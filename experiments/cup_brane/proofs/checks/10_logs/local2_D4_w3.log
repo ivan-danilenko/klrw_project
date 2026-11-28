@@ -1,0 +1,275 @@
+case D4_w3 elements: p1:c3 p2:c2 p3:c1 p4:c4 p5:c2 p6:c3
+  S_0 left [] right ['p1', 'p2', 'p4', 'p3', 'p5', 'p6']
+  S_1 left ['p1'] right ['p2', 'p4', 'p3', 'p5', 'p6']
+  S_2 left ['p1', 'p2'] right ['p4', 'p3', 'p5', 'p6']
+  S_3 left ['p1', 'p2', 'p4'] right ['p3', 'p5', 'p6']
+  S_4 left ['p1', 'p2', 'p3'] right ['p4', 'p5', 'p6']
+  S_5 left ['p1', 'p2', 'p3', 'p4'] right ['p5', 'p6']
+  S_6 left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6']
+  S_7 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] right []
+step 1 (S_1 -> envs [0]): graded maps 991, homotopy coords 158, chain maps 151, null-homotopic 150 [26.9s]
+  cover S_0 (p=p1): rule lambda/mu = r_3^2 t_3_2^2 / 1; base-vertex monomials {'i': '1', 'ii': 'r_3^-2 t_3_2^-2', 'iii p2': 'r_2^-2 t_2_1^-1 t_2_4^-1 t_3_2^-1 u_3', 'iii p4': 't_2_3 t_2_4^-1 t_3_2^-1 u_3', 'iii p3': 't_2_1^-1 t_2_3 t_3_2^-1 u_3', 'iii p5': 't_3_2^-1 u_3', 'iii p6': '1'}; normalised (ii) = r_2^2 t_2_1 t_2_4; chain maps 151, null-hom 150, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 2; 244 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : NO representative
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : NO representative
+  (b1)+Xmax                         : exists, solution space of dimension 0; 220 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 220 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 220 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 220 terms
+  (b1)+Xout3                        : NO representative
+  (b1)+Xin4                         : exists, solution space of dimension 0; 220 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 220 terms
+  (b1)+Xout5                        : NO representative
+  (b1)+Xout4                        : NO representative
+  (b1)+Xout                         : NO representative
+step 2 (S_2 -> envs [1]): graded maps 360, homotopy coords 32, chain maps 33, null-homotopic 32 [38.9s]
+  cover S_1 (p=p2): rule lambda/mu = r_2^2 t_2_1 t_2_4 / 1; base-vertex monomials {'i': '1', 'ii': 'r_2^-2 t_2_1^-1 t_2_4^-1', 'iii p1': 't_3_2 u_3^-1', 'iii p4': 't_2_3 t_2_4^-1', 'iii p3': 't_2_1^-1 t_2_3', 'iii p5': '1', 'iii p6': 't_3_2 u_3^-1'}; normalised (ii) = u_3; chain maps 33, null-hom 32, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 1; 180 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : exists, solution space of dimension 32; 196 terms
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 180 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 180 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 180 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 180 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 180 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 180 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 180 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 180 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 180 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 180 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 180 terms
+step 3 (S_3 -> envs [2]): graded maps 144, homotopy coords 0, chain maps 1, null-homotopic 0 [29.7s]
+  cover S_2 (p=p4): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_3^-1 t_2_4 t_3_2 u_3^-1', 'iii p2': 't_2_3^-1 t_2_4', 'iii p3': 't_2_1^-1 t_2_4', 'iii p5': 't_2_3^-1 t_2_4', 'iii p6': 't_2_3^-1 t_2_4 t_3_2 u_3^-1'}; normalised (ii) = t_2_1 t_2_3 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : exists, solution space of dimension 0; 128 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 128 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 128 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 128 terms
+  no exchange                       : exists, solution space of dimension 0; 128 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 128 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 128 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 128 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 128 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 128 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 128 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 128 terms
+  gcd of the N-representative is non-trivial: recomputing at the minimal shift {2: {'t_2_3': 1, 'u_3': 1}}
+step 3 (S_3 -> envs [2]): graded maps 128, homotopy coords 0, chain maps 1, null-homotopic 0 [1.6s]
+  cover S_2 (p=p4): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_3^-1 t_2_4 t_3_2 u_3^-1', 'iii p2': 't_2_3^-1 t_2_4', 'iii p3': 't_2_1^-1 t_2_4', 'iii p5': 't_2_3^-1 t_2_4', 'iii p6': 't_2_3^-1 t_2_4 t_3_2 u_3^-1'}; normalised (ii) = t_2_3 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : exists, solution space of dimension 0; 128 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 128 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 128 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 128 terms
+  no exchange                       : exists, solution space of dimension 0; 128 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 128 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 128 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 128 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 128 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 128 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 128 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 128 terms
+step 4 (S_4 -> envs [2]): graded maps 144, homotopy coords 0, chain maps 1, null-homotopic 0 [52.9s]
+  cover S_2 (p=p3): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_1 t_2_3^-1 t_3_2 u_3^-1', 'iii p2': 't_2_1 t_2_3^-1', 'iii p4': 't_2_1 t_2_4^-1', 'iii p5': 't_2_1 t_2_3^-1', 'iii p6': 't_2_1 t_2_3^-1 t_3_2 u_3^-1'}; normalised (ii) = t_2_3 t_2_4 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : exists, solution space of dimension 0; 128 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 128 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 128 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 128 terms
+  no exchange                       : exists, solution space of dimension 0; 128 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 128 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 128 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 128 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 128 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 128 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 128 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 128 terms
+  gcd of the N-representative is non-trivial: recomputing at the minimal shift {2: {'t_2_3': 1, 'u_3': 1}}
+step 4 (S_4 -> envs [2]): graded maps 128, homotopy coords 0, chain maps 1, null-homotopic 0 [1.4s]
+  cover S_2 (p=p3): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_1 t_2_3^-1 t_3_2 u_3^-1', 'iii p2': 't_2_1 t_2_3^-1', 'iii p4': 't_2_1 t_2_4^-1', 'iii p5': 't_2_1 t_2_3^-1', 'iii p6': 't_2_1 t_2_3^-1 t_3_2 u_3^-1'}; normalised (ii) = t_2_3 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : exists, solution space of dimension 0; 128 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 128 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 128 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 128 terms
+  no exchange                       : exists, solution space of dimension 0; 128 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 128 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 128 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 128 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 128 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 128 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 128 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 128 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 128 terms
+step 5 (S_5 -> envs [3, 4]): graded maps 288, homotopy coords 0, chain maps 2, null-homotopic 0 [12.8s]
+  cover S_3 (p=p3): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_1 t_2_3^-1 t_3_2 u_3^-1', 'iii p2': 't_2_1 t_2_3^-1', 'iii p4': 't_2_1 t_2_4^-1', 'iii p5': 't_2_1 t_2_3^-1', 'iii p6': 't_2_1 t_2_3^-1 t_3_2 u_3^-1'}; normalised (ii) = t_2_3 t_2_4 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  cover S_4 (p=p4): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_3^-1 t_2_4 t_3_2 u_3^-1', 'iii p2': 't_2_3^-1 t_2_4', 'iii p3': 't_2_1^-1 t_2_4', 'iii p5': 't_2_3^-1 t_2_4', 'iii p6': 't_2_3^-1 t_2_4 t_3_2 u_3^-1'}; normalised (ii) = t_2_1 t_2_3 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : exists, solution space of dimension 0; 256 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 256 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 256 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 256 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 256 terms
+  no exchange                       : exists, solution space of dimension 0; 256 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 256 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 256 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 256 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 256 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 256 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 256 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 256 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 256 terms
+  gcd of the N-representative is non-trivial: recomputing at the minimal shift {3: {'t_2_3': 1, 'u_3': 1}, 4: {'t_2_3': 1, 'u_3': 1}}
+step 5 (S_5 -> envs [3, 4]): graded maps 256, homotopy coords 0, chain maps 2, null-homotopic 0 [2.6s]
+  cover S_3 (p=p3): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_1 t_2_3^-1 t_3_2 u_3^-1', 'iii p2': 't_2_1 t_2_3^-1', 'iii p4': 't_2_1 t_2_4^-1', 'iii p5': 't_2_1 t_2_3^-1', 'iii p6': 't_2_1 t_2_3^-1 t_3_2 u_3^-1'}; normalised (ii) = t_2_3 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  cover S_4 (p=p4): rule lambda/mu = 1 / 1; base-vertex monomials {'i': '1', 'ii': '1', 'iii p1': 't_2_3^-1 t_2_4 t_3_2 u_3^-1', 'iii p2': 't_2_3^-1 t_2_4', 'iii p3': 't_2_1^-1 t_2_4', 'iii p5': 't_2_3^-1 t_2_4', 'iii p6': 't_2_3^-1 t_2_4 t_3_2 u_3^-1'}; normalised (ii) = t_2_3 u_3; chain maps 1, null-hom 0, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : exists, solution space of dimension 0; 256 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 256 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 256 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 256 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 256 terms
+  no exchange                       : exists, solution space of dimension 0; 256 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 256 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 256 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 256 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 256 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 256 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 256 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 256 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 256 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 256 terms
+step 6 (S_6 -> envs [5]): graded maps 360, homotopy coords 32, chain maps 33, null-homotopic 32 [5.7s]
+  cover S_5 (p=p5): rule lambda/mu = 1 / r_2^2 t_2_1 t_2_4; base-vertex monomials {'i': '1', 'ii': 'r_2^2 t_2_1 t_2_4', 'iii p1': 'r_2^2 t_2_1 t_2_4 t_3_2 u_3^-1', 'iii p2': 'r_2^2 t_2_1 t_2_4', 'iii p3': 'r_2^2 t_2_3 t_2_4', 'iii p4': 'r_2^2 t_2_1 t_2_3', 'iii p6': 'r_2^2 t_2_1 t_2_4 t_3_2 u_3^-1'}; normalised (ii) = r_2^2 t_2_1 t_2_4 u_3; chain maps 33, null-hom 32, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 1; 172 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : exists, solution space of dimension 32; 172 terms
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 172 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 172 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 172 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 172 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 172 terms
+  (b1)+Xout3                        : exists, solution space of dimension 0; 172 terms
+  (b1)+Xin4                         : exists, solution space of dimension 0; 172 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 172 terms
+  (b1)+Xout5                        : exists, solution space of dimension 0; 172 terms
+  (b1)+Xout4                        : exists, solution space of dimension 0; 172 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 172 terms
+step 7 (S_7 -> envs [6]): graded maps 991, homotopy coords 158, chain maps 151, null-homotopic 150 [25.9s]
+  cover S_6 (p=p6): rule lambda/mu = 1 / r_3^2 t_3_2^2; base-vertex monomials {'i': '1', 'ii': 'r_3^2 t_3_2^2', 'iii p1': 'r_3^2 t_3_2^2', 'iii p2': 'r_3^2 t_3_2 u_3', 'iii p3': 'r_3^2 t_2_1^-1 t_2_3 t_3_2 u_3', 'iii p4': 'r_3^2 t_2_3 t_2_4^-1 t_3_2 u_3', 'iii p5': 'r_2^-2 r_3^2 t_2_1^-1 t_2_4^-1 t_3_2 u_3'}; normalised (ii) = r_2^2 r_3^2 t_2_1 t_2_4 t_3_2^2; chain maps 151, null-hom 150, Ext 1; (ii) coordinate rigid
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 2; 210 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : NO representative
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 210 terms
+  (b1)+Xmax                         : NO representative
+  (b1)+Xin                          : exists, solution space of dimension 0; 210 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 210 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 210 terms
+  (b1)+Xout3                        : NO representative
+  (b1)+Xin4                         : exists, solution space of dimension 0; 210 terms
+  (b1)+Xin5                         : exists, solution space of dimension 0; 210 terms
+  (b1)+Xout5                        : NO representative
+  (b1)+Xout4                        : NO representative
+  (b1)+Xout                         : NO representative
+FINISHED

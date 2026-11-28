@@ -101,6 +101,30 @@ class Ctx:
                 out[self.Lb.tau_of(I, J, t)] += f
         return {k: v for k, v in out.items() if v != 0}
 
+    def mixed(self, I, J, el):
+        """
+        element of e_I A e_J without W-crossings -> dict (left word, tau) -> coefficient: the letters of
+        each klrw basis braid on the left of W are kept as a psi-word (dots at the source), those on the
+        right of W are expanded in the labelled calculus (brackets of the right block).
+        """
+        I, J = frozenset(I), frozenset(J)
+        src = self.Lb.std(I)
+        w = src.index("W") + 1          # position of W (1-based)
+        out = defaultdict(lambda: self.F.zero())
+        for braid, coeff in el:
+            word = tuple(int(a) for a in braid.word())
+            assert all(a != w - 1 and a != w for a in word), "W crossing"
+            left = tuple(a for a in word if a < w)
+            right = tuple(a for a in word if a > w)
+            start = {src: self.F(self.conv_poly(src, coeff))}
+            res = self.Lb.word_expand(src, right, intertwine=False, start=start)
+            for t, f in res.items():
+                t2 = list(t)
+                for a in left:
+                    t2[a - 1], t2[a] = t2[a], t2[a - 1]
+                out[(left, self.Lb.tau_of(I, J, tuple(t2)))] += f
+        return {k: v for k, v in out.items() if v != 0}
+
     def crosses_W(self, I, J, tau):
         """strands that change side of W."""
         return [s for s in range(1, self.m + 1) if (s in I) != (tau[s - 1] in J)]

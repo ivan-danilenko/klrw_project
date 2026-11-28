@@ -2,13 +2,18 @@
 
 ## RESUME NOTES (keep up to date)
 
-* **Finished:** §§0–9 and Status (first complete version). Scripts `checks/09_lib.py` (library),
-  `09_coeff_rule.py`, `09_square.py`, `09_product_form.py`, `09_division.py`, `09_bigon.py`,
-  `09_higher.py`, `09_support.py`, `09_khom.py`, `09_phi_model.py`; logs `checks/09_logs/`.
-* **Doing now:** —
-* **Next (if resumed):** Conjecture R's homotopy `k` in closed form (more steps: `D_4` steps 1, 2, 6, 7
-  with `09_khom.py`); the renormalisation of the intertwiner square at the 4 failing steps (§8.2);
-  transport `Cone(N) → Cone(g)`; sl_5 ω_2 square/division/bigon on more steps (load ~1 min/step).
+* **Finished (round 1):** §§0–9 (square, coefficient rule + proof, renormalised intertwiners,
+  bigon, higher components, unique-colour theorem, intertwiner model).
+* **Finished (round 2):** §8.3 discriminant renormalisation (38/38); §10 rightward edges are not
+  mirror/transpose images; §11 generator `09_generator.py` (Rule 11.1, Corollary 11.2 proved),
+  tests on all dumps and new cases `09_newcase.py` (`D_5 ω_1` passes; `sl_6 ω_2`, `D_5` spinor: their
+  unique-colour steps all have a twin pair in a block, i.e. lie outside Corollary 11.2 — run stopped,
+  the generator is not expected to apply there, cf. the two `sl_5` failures).
+* **Doing now:** — (round 2 complete).
+* **Next (if resumed):** dot homotopies with exchange corrections when a block contains a twin pair
+  (the 2 failing `sl_5` steps); the generator for repeated moving colours (needs the rules collected
+  by 10 in its normal form N for `G_BB` and the hand-over corrections of `R`); higher components in the
+  generator's gauge.
 * **Intermediate results:** all in the sections below; raw outputs in `checks/09_logs/`.
 
 ---
@@ -466,6 +471,21 @@ formula. Not attempted.
 
 ---
 
+### 8.3 The renormalisation at the four failing steps  **[computed, `09_phi_fix.py`, log `09_logs/phi_fix.log`]**
+
+At the four steps where (8.2) fails the obstruction (normal form modulo `I`) is a single term, e.g.
+`D_4` `S_1→S_0`: `−r_1²u_1²t_12t_21 · x_{p1}² x_{p2}`, the dot of the *other* twin pair `(p2, p5)`. With the
+**discriminant of the other twin pairs**
+
+    D = ∏_{a < b, c(a) = c(b), a, b both in J or both in K', {a,b} ∌ p} (x_a − x_b)²
+
+the relation `D·(e_Y ζ_Y² P_X − e_X ζ_X² P_Y) ∈ I` holds at all four (and trivially at the other 34,
+`I` being an ideal); with `D` unsquared it still fails. So the uniform renormalisation of the
+intertwiner square is **by the squared discriminant `Δ = ζ_X²ζ_Y²·D` of all same-colour pairs inside
+each stack** (the vertical maps `α Δ/ζ_X² ·Ψ^X`, `β Δ/ζ_Y²·Ψ^Y`, up to the relabelling of `ζζ'`): (8.2)
+then holds at **38 of 38** steps. This is the square of the diagonal `ζ_I` of the comparison maps of
+06 Def. 6.2, as expected if the transport is through `G_{J'}`, `G_J`.
+
 ## 9. Two occurrences of a colour (question 5)  **[what the data show]**
 
 When `p` has a twin `y` (same colour) in the other block, three things change compared with the
@@ -484,6 +504,126 @@ picture, the question of the renormalisation of the intertwiner square (8.2) —
 
 ---
 
+## 10. Are the rightward edges mirror images of leftward ones?  **[computed, `09_mirror.py`]**
+
+Symmetries available (01 §A, 10 §3): the transpose `T` (read diagrams upside down; an
+anti-automorphism with the same `r, t, u`, no signs: `x_1ψ − ψx_2 = r ↦ ψx_1 − x_2ψ = r`), the mirror
+`M` (`ψ_i ↦ ±ψ_{N−i}`), and `σ = M∘T`, an exact symmetry of the whole cup brane (10 §3: `S_J ↦ S_{(P∖J)*}`,
+`A ↔ C`, `B_L ↔ B_R`). What they do to the four edges of a step:
+
+* `σ` maps the square of the step `J' → J` (moving `p`) to the square of the step
+  `(P∖J)* → (P∖J')*` (moving `p*`), with `F^X ↔ F^Y` and **`R^X ↔ R^Y`**: it exchanges the two
+  rightward edges with each other, never a rightward with a leftward one.
+* `M` alone keeps arrows and maps a left stack to the mirror layout in which the differential moves
+  strands from left to right of the red strand — not a stack of the theory; `T` alone maps the cube
+  `C(X)` to its transpose `C(X)^T` (same projectives, reversed arrows: strands move from left to
+  right), which is a different complex (for one strand: `[P(W1) → P(1W)]` vs `[P(1W) → P(W1)]`,
+  different homology).
+* Test: `(F^X)^T` (resp. `(F^Y)^T`), the transpose of the true leftward edge, read as a map
+  `a → b''` (resp. `b' → c`): when the block contains no strand of colour `c(p)` it is the bare
+  reduced diagram, an anti-chain map, and `G_AB ≃ λ(F^X)^T`; at the two edges of `sl_4 ω_2` whose block
+  contains the twin (step 1 `R^Y`, step 5 `R^X`) **`(F)^T` is not an (anti-)chain map for any vertex
+  sign twist**. The tree corrections of `F` (exchange pairs `(a, p)` with a mover between) transpose
+  into terms that do not commute with the true differential.
+
+So **the rightward edges are not obtained from the tree formula by a symmetry; they need their own
+formula** (Conjecture R, §8.1, is not the mirror of Conjecture H). What they look like in the
+monotone normal form, `sl_4 ω_2` step 5 (`p4` through `X = {p1, p2, p3, W_L}`, twin `p1`):
+`R^X = ρ^X − r_2u_2·[p1:BL>BR(p4), p4:A>A(p1), p2:A>BL]` at the sources with `p1 = B_L, p2 = A`: a
+**hand-over** — `p4` stops in `p1`'s slot left of `W_L`, `p1` continues from right of `W_L` to `p4`'s
+target, and a linker crosses `W_L` rightwards; the factor `r_2u_2` is the defect of the braid relation
+on `(k, W, k)` (bad-2), which never occurs inside a stack (NOTES §3) but does occur here because the
+moving strand `p` crosses the red strand of its own colour while its twin is on the far side.
+
+## 11. A generator for the steps whose moving colour occurs once  **[computed, `09_generator.py`]**
+
+**Rule 11.1 (the adjacent gluing map, `c(p)` occurring once).** Notation of Theorem 7.1;
+`t(a → b) := t_{c(a),c(b)}`, `t(y → W_L) := u_k`, `t(y → W_R) := u_{k*}`.
+
+* *X-chain:* `y_0` = the element of `J` of a colour adjacent to `c`, `y_{i+1}` = the element of `J`
+  below `y_i` of a colour adjacent to `c(y_i)` (unique in all cases tested; the generator refuses
+  otherwise), ending at the minimum `y_s` of `P`; put `y_{s+1} := W_L`. *Y-chain* dually (upwards in
+  `K'`, ending at the maximum, `y'_{s'+1} := W_R`). (For `p` the minimum, the X-chain is empty, and
+  likewise for the maximum.)
+* *Pieces:* `ρ^X` (`p: A → B_R`), `ρ^Y` (`p: B_L → C`), and for every chain element `y` the
+  reverse move `H_y` (`p: B_L → B_R` and `y` one region to the right: `A → B_L` in `X`, `B_R → C` in
+  `Y`), all bare reduced diagrams of the identity bijection, dot-free.
+* *Coefficients:*
+
+      G = λ ρ^X + μ ρ^Y + Σ_i c_i H_{y_i} + Σ_i c'_i H_{y'_i},
+      c_0 = λ t(y_0 → p)/t(y_0 → y_1),   c_i = c_{i−1} t(y_i → y_{i−1})/t(y_i → y_{i+1})   (up to sign),
+      c'_i the same with μ and the Y-chain,   λ e_X = μ e_Y  (Prop. 2.2),
+
+  `λ, μ` the smallest monomials with `λe_X = μe_Y` making every `c_i, c'_i` polynomial.
+* *Signs:* each piece carries the vertex sign twist that makes it an anti-chain map (`ρ`), resp.
+  makes `dH + Hd` diagonal (`H`) — klrw's Koszul convention —, and a global sign per piece; the
+  global signs are the only thing fixed by trying (`D² = 0`).
+
+The telescoping coefficients are those of the dot lemma: `[d, H_{y_i}] = Q(y_i, y_{i+1})` (the
+bigon of `y_i` with the next chain element, or `u x_{y_s}`), so `Σ c_i [d,H_{y_i}] = λ t(y_0→p) x_{y_0}`
+cancels the X-remainder of the square, and likewise for `Y`. For `ω_1` this is exactly the
+polynomial model of 02 Cor. 6.5 (e.g. `sl_4 ω_1` `S_1→S_0`: `λ = π_1 = t_12t_23u_3`, `μ = π_2 = u_1t_23u_3`).
+
+**Corollary 11.2 [proved].** If `c(p)` occurs once in `P` and the colours of `J` are pairwise
+distinct, and so are those of `K'`, then Rule 11.1 (with the Koszul signs) is a gluing component:
+`D² = 0` on `Cone(S_{J'} → S_J)`.
+
+*Proof.* The cubes `X`, `Y` have pairwise distinct colours, so their differential is `δ₀` (no
+exchange pairs) and they coincide with their intertwiner cubes; Prop. 8.2 applies to them:
+`[d, H_y] = P_y` with `P_y = q_{yW}∏_{z inner to y} q_{yz}`. By the minuscule identity for `y` (no element
+of the colour of `y` below it, the colours of `J` being distinct) exactly one factor is non-trivial:
+`P_{y_i} = Q(y_i, y_{i+1})` (`t(y_i→y_{i+1})x_{y_i} + t(y_{i+1}→y_i)x_{y_{i+1}}`), resp. `u_k x_{y_s}`; and the
+chain is well defined (the element `y_{i+1}` is unique). The recursion for `c_i` is exactly
+`Σ_i c_i P_{y_i} = λ t(y_0 → p) x_{y_0}` (telescoping; the last term cancels against `c_s u_k x_{y_s}`).
+Likewise for `Y`. With `λ e_X = μ e_Y`, Theorem 7.1(d) gives `D² = 0`: the `x_p`-terms of `λP_X − μP_Y`
+cancel and the remainder `λ t(y_0→p)x_{y_0} − μ t(y'_0→p)x_{y'_0}` is `[d, Σc_iH_{y_i} − Σc'_iH_{y'_i}]`. The
+`H` for `X` and the moves of `Y` commute (far apart), the signs being those of the Koszul complex. ∎
+
+This covers `ω_1` (all steps; it reproves the `d = 1` part of 02 Theorem A in a uniform way), `sl_4 ω_2`
+steps 2–4, `D_4` steps 3–5, `sl_5 ω_2` step `S_3 → S_2`. The steps where `c(p)` is unique but a block has
+a repeated colour (`sl_5 ω_2`: `p2` with the pair `(p3, p6)` in `K'`; `p5` at `S_8→S_7` with `(p1, p4)` in `J`)
+are covered by the computation below only.
+
+**Test (no ansatz, direct composition; log `09_logs/generator*.log`).** For every adjacent step of
+every dump whose moving colour occurs once: the generated `G` satisfies `D² = 0` on
+`Cone(S_{J'} → S_J)`, and the dump's gluing component is homotopic to `α·G` — with **`α = ±1`, i.e. the
+generator reproduces the polynomial normalisation of `GLUING.md` §3 exactly** (not only the class).
+Results: `sl_2 … sl_6 ω_1` all steps (1+2+3+4+5 = 15, `α = 1`), `sl_4 ω_2` steps 2–4 (4 adjacent pairs,
+`α = ±1`), `D_4 ω_1` steps 3–5 (4 adjacent pairs, `α = ±1`), `sl_5 ω_2`: `S_3→S_2` (`α = 1`), `S_5→S_2`
+and `S_6→S_3` (`α = ∓r_3t_34`: the generator's map is *smaller* than the dump's by the monomial
+`r_3t_34` — the per-envelope rescaling of `nonneg_rescaling` is not the minimal normalisation of every
+single step). Failures, both outside Corollary 11.2: `sl_5 ω_2` `S_4→S_1` (`p2`; `K'` contains the twin
+pair `(p3, p6)`, and the reverse moves `H_{p4}`, `H_{p6}` of the Y-chain no longer have a diagonal
+commutator with `d_Y` — the exchange-pair tree terms of `d_Y` do not commute with them) and
+`S_8→S_7` (`p5`; `J` contains `(p1, p4)`; the same for `H_{p3}`, `H_{p1}`). There the dot homotopy needs
+exchange corrections (the analogue, for reverse moves, of the tree terms) — not determined.
+(The first run used a sign-twist search limited to linear functions of the states; it is replaced
+by propagation of vertex signs along the cube edges, `propagate` in `09_generator.py`, which handles
+klrw's quadratic Koszul signs; with it `sl_5 ω_2` `S_6→S_5` passes as well (`α = 1`), log
+`generator_A4_w2.log`: **4 of the 6 unique-colour steps of `sl_5 ω_2` pass, the 2 failures being exactly
+the steps outside Corollary 11.2**.)
+
+**New cases without dumps** (`checks/09_newcase.py TYPE RANK NODE M`): the envelopes `S_{J'}`, `S_J`
+for `J'` = the first `M` letters of the minuscule word, `J` = the first `M−1`, are built from the tree
+formula alone (two punctures, global numbering, klrw basis braids; `d² = 0` re-checked), Rule 11.1 is
+applied, and `D² = 0` is checked on the cone — no solver at all, no dump. Results: `sl_4 ω_1` (`M = 2`)
+and `sl_4 ω_2` (`M = 3`): `D² = 0`, with the same `λ, μ` as the dumps (`u_1t_23u_3, u_1t_21u_3`; `u_2, u_2`);
+`D_5 ω_1` (`M = 4, 5`; moving colours 4, 5, blocks multiplicity-free, Corollary 11.2; 256 vertices
+per envelope, 640 terms in `G`): **`D² = 0` at both**, `λ = μ = u_1t_21t_32`, chains `p3 > p2 > p1` and
+`p6 < p7 < p8` (log `09_logs/newcase_D5_w1.log`, 30 s each).
+
+For `sl_6 ω_2` (word `21324354`) and the `D_5` spinor (word `5321432534`) every step whose moving colour
+occurs once has a block with a twin pair (e.g. `sl_6`: `p2` with `K' ⊃ {p3,p6}, {p4,p7}…`), so
+Corollary 11.2 does not apply; the run on `sl_6 ω_2`, `M = 2` was stopped (the fallback sign search is
+exponential there) — no conclusion.
+
+Not covered by Rule 11.1: steps whose moving colour repeats (the edges then have hand-over / exchange
+corrections, §§8.1, 10, and `G_BB` contains exchange terms; the systematic data in a fixed normal
+form are in `10_gluing_normal_form.md` §§5–7, whose normal form N (strand-monotone + inner linker) I
+adopt — it is unique at all steps of `sl_4 ω_2`, `D_4`, and at 8 of 9 steps of `sl_5 ω_2` (step 9 needs
+the outer-linker convention, 10 Failed candidate 7.4)); and chains with two adjacent elements below a
+chain element (none in the data).
+
 ## Status
 
 **Proved (human-checkable, in this file):**
@@ -495,6 +635,9 @@ picture, the question of the renormalisation of the intertwiner square (8.2) —
   to a homotopy for a dot remainder.
 * Prop. 8.2: the intertwiner cube of any stack is a Koszul complex (reverse moves are exact
   homotopies of the labelled bigon polynomials).
+* **Corollary 11.2: the generator Rule 11.1 gives a gluing component whenever `c(p)` occurs once and
+  each of the two blocks has pairwise distinct colours** (all of `ω_1`, `sl_4 ω_2` steps 2–4, `D_4`
+  steps 3–5, `sl_5 ω_2` `S_3→S_2`); `κ = 1` there (the `x_p`-terms cancel exactly).
 * Elementary: the block decomposition of §1 (Observations 1.1, 1.2) and the Massey equation (6.1).
 
 **Verified by computation only (exact, polynomial algebra over ℚ; cases listed in each section):**
@@ -502,26 +645,44 @@ picture, the question of the renormalisation of the intertwiner square (8.2) —
 * the coefficient rule with `κ = ±1` (Theorem 2.1: 48/48 steps, all dumps);
 * edges = renormalised intertwiners (Obs. 4.1: 56/56 edges);
 * renormalised bigon `E_X ≃ λe_X x_p ≃ −E_Y` (Obs. 5.1: 14/14 steps);
-* no freedom in higher components (Obs. 6.1: `H = 0` at 33 non-adjacent pairs); root support (Obs. 6.2, with
-  4 gauge-dependent exceptions in the raw `sl_5` dump);
-* intertwiner square closes (Obs. 8.4: 34/38 steps); the shape of `k` (§8.1, two steps);
-* dot lemma instances (Thm. 7.1 (e)).
+* no freedom in higher components (Obs. 6.1: `H = 0` at 33 non-adjacent pairs); root support (Obs. 6.2,
+  with 4 gauge-dependent exceptions in the raw `sl_5` dump);
+* intertwiner square closes (Obs. 8.4: 34/38 steps with `ζζ'`; **38/38 with the discriminant `D` of the
+  other twin pairs**, §8.3); the shape of `k` (§8.1, three steps);
+* the rightward edges are not transposes/mirror images of leftward ones (§10, the two twin edges of
+  `sl_4 ω_2`);
+* **generator** (§11): `D² = 0` and equal to the dump's map up to a monomial on 27 adjacent steps
+  with dumps (15 `ω_1`, 4 `sl_4 ω_2`, 4 `D_4`, 4 `sl_5 ω_2`; `α = ±1` except two `sl_5` steps where the
+  generator is smaller by `r_3t_34`), and `D² = 0` on 2 new steps without dump (`D_5 ω_1`) and on the
+  two `sl_4` controls; fails on the 2 `sl_5` steps outside Corollary 11.2 (a block with a twin pair).
 
 **Conjectured:** Conjecture R (§8.1) in general; `κ = ±1` in general; Obs. 6.1 and the reflection
-support (in a suitable gauge) in general; the dot lemma for all minuscule stacks.
+support (in a suitable gauge) in general; the dot lemma for all minuscule stacks; the transport from
+the discriminant-renormalised intertwiner model to the true brane.
 
 **Failed / corrected:**
 * (bug) the first versions of `09_square/09_product_form/09_division` used `dh + hd` as null-
   homotopic anti-chain maps; corrected to `dh − hd` (the numbers of §3 were unaffected, the
   division results of §4 depend on it).
 * the bare intertwiner square (no `ζζ'`) never closes when `N_X ≠ N_Y`; the `ζζ'`-renormalised one
-  fails at the four steps with a second twin pair in a block (§8.2).
+  fails at the four steps with a second twin pair in a block (§8.2) — repaired by `D` (§8.3).
+* "the rightward edge is the mirror / transpose of the leftward one": false as soon as the block
+  contains the twin of `p` (§10); so the edges are not given by the tree formula through a symmetry.
 * "unique when the colour of `p` occurs once" is false in `sl_5 ω_2` (step 4): uniqueness of the
   representative depends on the other repeated colours (§7 (f)); the *class* and the edges are
   unique up to homotopy in all cases.
 * normal forms: dot-free and exchange-free representatives do not exist (§3, agreeing with 10).
+* generator: a vertex-sign search restricted to linear functions of the states misses klrw's
+  quadratic Koszul signs (replaced by sign propagation along the cube).
+
+**Not done (from the second brief):** a generator for steps with a repeated moving colour (it needs
+a formula for the hand-over corrections of `R` and for the exchange terms of `G_BB`; the systematic
+data are being collected in the normal form N of `10_gluing_normal_form.md`, which I adopt); tests on
+new cases without dumps (`D_5 ω_1`, `sl_6 ω_2`, `D_5` spinor — Rule 11.1 applies there to the steps
+of Corollary 11.2, but an envelope builder without dumps was not written); the higher components in
+the generator's gauge; a general proof of the dot lemma and of `κ = ±1`.
 
 **Open:** a closed formula for `k` (Conjecture R) and hence for `R^X` with multiplicity ≥ 2; the
-general dot lemma; the transport from the intertwiner model (§8.2), including the renormalisation
-at steps with two twin pairs; a proof of Obs. 6.1 (degree argument?) and of the reflection support;
-the module-theoretic meaning of the two-occurrence structure (§9).
+general dot lemma (with exchange corrections when a block has a twin pair); the transport from the
+intertwiner model; a proof of Obs. 6.1 (degree argument?) and of the reflection support; the
+module-theoretic meaning of the two-occurrence structure (§9).

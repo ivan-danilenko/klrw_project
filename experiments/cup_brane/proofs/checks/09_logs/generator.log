@@ -1,0 +1,28 @@
+== A1_w1
+S_1 -> S_0: {'p': 'p1', 'chain_X': [], 'chain_Y': [], 'lam': '1', 'mu': '1', 'cX': [], 'cY': [], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 2}
+== A2_w1
+S_1 -> S_0: {'p': 'p1', 'chain_X': [], 'chain_Y': ['p2'], 'lam': 't_1_2*u_2', 'mu': 'u_1*u_2', 'cX': [], 'cY': ['u_1*t_2_1'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 5}
+S_2 -> S_1: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': [], 'lam': 'u_1*u_2', 'mu': 'u_1*t_2_1', 'cX': ['t_1_2*u_2'], 'cY': [], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 5}
+== A4_w1
+S_1 -> S_0: {'p': 'p1', 'chain_X': [], 'chain_Y': ['p2', 'p3', 'p4'], 'lam': 't_1_2*t_2_3*t_3_4*u_4', 'mu': 'u_1*t_2_3*t_3_4*u_4', 'cX': [], 'cY': ['u_1*t_2_1*t_3_4*u_4', 'u_1*t_2_1*t_3_2*u_4', 'u_1*t_2_1*t_3_2*t_4_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 28}
+S_2 -> S_1: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p3', 'p4'], 'lam': 'u_1*t_2_3*t_3_4*u_4', 'mu': 'u_1*t_2_1*t_3_4*u_4', 'cX': ['t_1_2*t_2_3*t_3_4*u_4'], 'cY': ['u_1*t_2_1*t_3_2*u_4', 'u_1*t_2_1*t_3_2*t_4_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 28}
+S_3 -> S_2: {'p': 'p3', 'chain_X': ['p2', 'p1'], 'chain_Y': ['p4'], 'lam': 'u_1*t_2_1*t_3_4*u_4', 'mu': 'u_1*t_2_1*t_3_2*u_4', 'cX': ['u_1*t_2_3*t_3_4*u_4', 't_1_2*t_2_3*t_3_4*u_4'], 'cY': ['u_1*t_2_1*t_3_2*t_4_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 28}
+S_4 -> S_3: {'p': 'p4', 'chain_X': ['p3', 'p2', 'p1'], 'chain_Y': [], 'lam': 'u_1*t_2_1*t_3_2*u_4', 'mu': 'u_1*t_2_1*t_3_2*t_4_3', 'cX': ['u_1*t_2_1*t_3_4*u_4', 'u_1*t_2_3*t_3_4*u_4', 't_1_2*t_2_3*t_3_4*u_4'], 'cY': [], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 28}
+== A5_w1
+S_1 -> S_0: {'p': 'p1', 'chain_X': [], 'chain_Y': ['p2', 'p3', 'p4', 'p5'], 'lam': 't_1_2*t_2_3*t_3_4*t_4_5*u_5', 'mu': 'u_1*t_2_3*t_3_4*t_4_5*u_5', 'cX': [], 'cY': ['u_1*t_2_1*t_3_4*t_4_5*u_5', 'u_1*t_2_1*t_3_2*t_4_5*u_5', 'u_1*t_2_1*t_3_2*t_4_3*u_5', 'u_1*t_2_1*t_3_2*t_4_3*t_5_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 64}
+S_2 -> S_1: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p3', 'p4', 'p5'], 'lam': 'u_1*t_2_3*t_3_4*t_4_5*u_5', 'mu': 'u_1*t_2_1*t_3_4*t_4_5*u_5', 'cX': ['t_1_2*t_2_3*t_3_4*t_4_5*u_5'], 'cY': ['u_1*t_2_1*t_3_2*t_4_5*u_5', 'u_1*t_2_1*t_3_2*t_4_3*u_5', 'u_1*t_2_1*t_3_2*t_4_3*t_5_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 64}
+S_3 -> S_2: {'p': 'p3', 'chain_X': ['p2', 'p1'], 'chain_Y': ['p4', 'p5'], 'lam': 'u_1*t_2_1*t_3_4*t_4_5*u_5', 'mu': 'u_1*t_2_1*t_3_2*t_4_5*u_5', 'cX': ['u_1*t_2_3*t_3_4*t_4_5*u_5', 't_1_2*t_2_3*t_3_4*t_4_5*u_5'], 'cY': ['u_1*t_2_1*t_3_2*t_4_3*u_5', 'u_1*t_2_1*t_3_2*t_4_3*t_5_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 64}
+S_4 -> S_3: {'p': 'p4', 'chain_X': ['p3', 'p2', 'p1'], 'chain_Y': ['p5'], 'lam': 'u_1*t_2_1*t_3_2*t_4_5*u_5', 'mu': 'u_1*t_2_1*t_3_2*t_4_3*u_5', 'cX': ['u_1*t_2_1*t_3_4*t_4_5*u_5', 'u_1*t_2_3*t_3_4*t_4_5*u_5', 't_1_2*t_2_3*t_3_4*t_4_5*u_5'], 'cY': ['u_1*t_2_1*t_3_2*t_4_3*t_5_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 64}
+S_5 -> S_4: {'p': 'p5', 'chain_X': ['p4', 'p3', 'p2', 'p1'], 'chain_Y': [], 'lam': 'u_1*t_2_1*t_3_2*t_4_3*u_5', 'mu': 'u_1*t_2_1*t_3_2*t_4_3*t_5_4', 'cX': ['u_1*t_2_1*t_3_2*t_4_5*u_5', 'u_1*t_2_1*t_3_4*t_4_5*u_5', 'u_1*t_2_3*t_3_4*t_4_5*u_5', 't_1_2*t_2_3*t_3_4*t_4_5*u_5'], 'cY': [], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 64}
+== D4_w1
+S_3 -> S_2: {'p': 'p3', 'chain_X': ['p2', 'p1'], 'chain_Y': ['p5', 'p6'], 'lam': 'u_1*t_2_1', 'mu': 'u_1*t_2_1', 'cX': ['u_1*t_2_3', 't_1_2*t_2_3'], 'cY': ['u_1*t_2_3', 't_1_2*t_2_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 128}
+S_4 -> S_2: {'p': 'p4', 'chain_X': ['p2', 'p1'], 'chain_Y': ['p5', 'p6'], 'lam': 'u_1*t_2_1', 'mu': 'u_1*t_2_1', 'cX': ['u_1*t_2_4', 't_1_2*t_2_4'], 'cY': ['u_1*t_2_4', 't_1_2*t_2_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 128}
+S_5 -> S_3: {'p': 'p4', 'chain_X': ['p2', 'p1'], 'chain_Y': ['p5', 'p6'], 'lam': 'u_1*t_2_1', 'mu': 'u_1*t_2_1', 'cX': ['u_1*t_2_4', 't_1_2*t_2_4'], 'cY': ['u_1*t_2_4', 't_1_2*t_2_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(-1)*1', 'n_terms': 128}
+S_5 -> S_4: {'p': 'p3', 'chain_X': ['p2', 'p1'], 'chain_Y': ['p5', 'p6'], 'lam': 'u_1*t_2_1', 'mu': 'u_1*t_2_1', 'cX': ['u_1*t_2_3', 't_1_2*t_2_3'], 'cY': ['u_1*t_2_3', 't_1_2*t_2_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 128}
+== A4_w2
+S_3 -> S_2: {'p': 'p5', 'chain_X': ['p3', 'p1'], 'chain_Y': ['p6'], 'lam': 'u_2*t_3_2*u_3', 'mu': 'u_2*t_3_2*u_3', 'cX': ['u_2*t_3_4*u_3', 't_2_3*t_3_4*u_3'], 'cY': ['u_2*t_3_2*t_3_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 112}
+   a piece has no admissible sign twist: ['H_p4 (BR>C)', 'H_p6 (BR>C)']
+S_5 -> S_2: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p4', 'p6'], 'lam': 't_2_3*u_2*u_3', 'mu': 't_2_3*u_2*u_3', 'cX': ['t_2_1*t_2_3*u_3'], 'cY': ['t_2_1*u_2*u_3', 't_2_1*u_2*t_3_2'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(-1)*r_3*t_3_4', 'n_terms': 112}
+S_6 -> S_3: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p4', 'p6'], 'lam': 't_2_3*u_2*u_3', 'mu': 't_2_3*u_2*u_3', 'cX': ['t_2_1*t_2_3*u_3'], 'cY': ['t_2_1*u_2*u_3', 't_2_1*u_2*t_3_2'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*r_3*t_3_4', 'n_terms': 112}
+   a piece has no admissible sign twist: ['lam rho^X', 'mu rho^Y', 'H_p1 (A>BL)', 'H_p6 (BR>C)']
+   a piece has no admissible sign twist: ['H_p3 (A>BL)', 'H_p1 (A>BL)']

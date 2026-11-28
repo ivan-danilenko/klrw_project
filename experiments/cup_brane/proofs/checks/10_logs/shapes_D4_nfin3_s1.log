@@ -1,0 +1,190 @@
+case D4_w1, normal form nfin3, step 1 (chosen: (b1)+Xin3), 220 terms
+->S0 [p1:A>BR] dots 1 : 32 sources; coefficients [('1', 'r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4')]
+->S0 [p1:BL>BR p2:BR>BR(p5) p4:BR>C p5:BR>BR(p2)] dots 1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1^2 u_1')]
+      p3=BR p6=BR                              1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+      p3=BR p6=C                               1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+->S0 [p1:BL>BR p2:BR>BR(p5) p4:BR>C p5:BR>BR(p2)] dots x_2_2 : 2 sources; coefficients [('-1', 'r_1^2 r_2 t_1_2 t_2_1^2 t_2_3 u_1')]
+      p3=C p6=BR                               -1 r_1^2 r_2 t_1_2 t_2_1^2 t_2_3 u_1
+      p3=C p6=C                                -1 r_1^2 r_2 t_1_2 t_2_1^2 t_2_3 u_1
+->S0 [p1:BL>BR p2:BR>BR(p5) p4:BR>C p5:BR>BR(p2)] dots x_3_1 : 2 sources; coefficients [('-1', 'r_1^2 r_2 t_1_2 t_2_1^2 t_3_2 u_1')]
+      p3=C p6=BR                               -1 r_1^2 r_2 t_1_2 t_2_1^2 t_3_2 u_1
+      p3=C p6=C                                -1 r_1^2 r_2 t_1_2 t_2_1^2 t_3_2 u_1
+->S0 [p1:BL>BR p2:BR>BR(p5) p4:BR>C p5:C>C(p2)] dots 1 : 4 sources; coefficients [('-1', 'r_1^2 r_2 t_1_2 t_2_1^2 u_1')]
+      p3=BR p6=BR                              -1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+      p3=BR p6=C                               -1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+      p3=C p6=BR                               -1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+      p3=C p6=C                                -1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+->S0 [p1:BL>BR p2:BR>C] dots 1 : 16 sources; coefficients [('1', 'r_1^2 t_1_2 t_2_1 u_1')]
+      p3=BR p4=BR p5=BR p6=BR                  1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=BR p5=BR p6=C                   1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=BR p5=C p6=BR                   1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=BR p5=C p6=C                    1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=C p5=BR p6=BR                   1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=C p5=BR p6=C                    1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=C p5=C p6=BR                    1 r_1^2 t_1_2 t_2_1 u_1
+      p3=BR p4=C p5=C p6=C                     1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=BR p5=BR p6=BR                   1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=BR p5=BR p6=C                    1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=BR p5=C p6=BR                    1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=BR p5=C p6=C                     1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=C p5=BR p6=BR                    1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=C p5=BR p6=C                     1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=C p5=C p6=BR                     1 r_1^2 t_1_2 t_2_1 u_1
+      p3=C p4=C p5=C p6=C                      1 r_1^2 t_1_2 t_2_1 u_1
+->S0 [p1:BL>BR p2:BR>C(p5) p5:BR>BR(p2)] dots 1 : 4 sources; coefficients [('-1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 u_1'), ('-1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_4 u_1')]
+      p3=BR p4=C p6=BR                         -1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 u_1
+      p3=BR p4=C p6=C                          -1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 u_1
+      p3=C p4=BR p6=BR                         -1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 u_1
+      p3=C p4=BR p6=C                          -1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 u_1
+->S0 [p1:BL>BR p2:BR>C(p5) p5:BR>BR(p2)] dots x_2_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1')]
+      p3=C p4=C p6=BR                          1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p3=C p4=C p6=C                           1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR p2:BR>C(p5) p5:BR>BR(p2)] dots x_2_2 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1')]
+      p3=C p4=C p6=BR                          1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p3=C p4=C p6=C                           1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR p2:BR>C(p5) p5:BR>BR(p2)] dots x_3_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_4 t_3_2 u_1')]
+      p3=C p4=C p6=BR                          1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 t_3_2 u_1
+      p3=C p4=C p6=C                           1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 t_3_2 u_1
+->S0 [p1:BL>BR p2:BR>C(p5) p5:BR>BR(p2)] dots x_4_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_4_2 u_1')]
+      p3=C p4=C p6=BR                          1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_4_2 u_1
+      p3=C p4=C p6=C                           1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_4_2 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p4:BR>C p5:C>C(p2)] dots 1 : 2 sources; coefficients [('-1', 'r_1^2 r_2 t_1_2 t_2_1^2 u_1')]
+      p3=C p6=BR                               -1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+      p3=C p6=C                                -1 r_1^2 r_2 t_1_2 t_2_1^2 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p4:BR>C p5:C>C(p2)] dots x_2_2 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1^2 t_2_3 u_1')]
+      p3=BR p6=BR                              1 r_1^2 r_2 t_1_2 t_2_1^2 t_2_3 u_1
+      p3=BR p6=C                               1 r_1^2 r_2 t_1_2 t_2_1^2 t_2_3 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p4:BR>C p5:C>C(p2)] dots x_3_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1^2 t_3_2 u_1')]
+      p3=BR p6=BR                              1 r_1^2 r_2 t_1_2 t_2_1^2 t_3_2 u_1
+      p3=BR p6=C                               1 r_1^2 r_2 t_1_2 t_2_1^2 t_3_2 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p5:BR>C(p2)] dots 1 : 4 sources; coefficients [('-1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 u_1'), ('-1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_4 u_1')]
+      p3=BR p4=C p6=BR                         -1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 u_1
+      p3=BR p4=C p6=C                          -1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 u_1
+      p3=C p4=BR p6=BR                         -1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 u_1
+      p3=C p4=BR p6=C                          -1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p5:BR>C(p2)] dots x_2_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1')]
+      p3=BR p4=BR p6=BR                        1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p3=BR p4=BR p6=C                         1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p5:BR>C(p2)] dots x_2_2 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1')]
+      p3=BR p4=BR p6=BR                        1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p3=BR p4=BR p6=C                         1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p5:BR>C(p2)] dots x_3_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_4 t_3_2 u_1')]
+      p3=BR p4=BR p6=BR                        1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 t_3_2 u_1
+      p3=BR p4=BR p6=C                         1 r_1^2 r_2 t_1_2 t_2_1 t_2_4 t_3_2 u_1
+->S0 [p1:BL>BR p2:C>C(p5) p5:BR>C(p2)] dots x_4_1 : 2 sources; coefficients [('1', 'r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_4_2 u_1')]
+      p3=BR p4=BR p6=BR                        1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_4_2 u_1
+      p3=BR p4=BR p6=C                         1 r_1^2 r_2 t_1_2 t_2_1 t_2_3 t_4_2 u_1
+->S0 [p1:BL>BR p3:BR>C] dots 1 : 16 sources; coefficients [('-1', 'r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1'), ('1', 'r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1')]
+      p2=BR p4=BR p5=BR p6=BR                  1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=BR p5=BR p6=C                   1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=BR p5=C p6=BR                   1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=BR p5=C p6=C                    1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=C p5=BR p6=BR                   1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=C p5=BR p6=C                    1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=C p5=C p6=BR                    1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=BR p4=C p5=C p6=C                     1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=BR p5=BR p6=BR                   -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=BR p5=BR p6=C                    -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=BR p5=C p6=BR                    -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=BR p5=C p6=C                     -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=C p5=BR p6=BR                    -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=C p5=BR p6=C                     -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=C p5=C p6=BR                     -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+      p2=C p4=C p5=C p6=C                      -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_4 u_1
+->S0 [p1:BL>BR p4:BR>C] dots 1 : 8 sources; coefficients [('-1', 'r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1'), ('1', 'r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1')]
+      p2=BR p3=C p5=BR p6=BR                   -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=BR p3=C p5=BR p6=C                    -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=BR p3=C p5=C p6=BR                    -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=BR p3=C p5=C p6=C                     -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=C p3=BR p5=BR p6=BR                   -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=C p3=BR p5=BR p6=C                    -1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=C p3=C p5=C p6=BR                     1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+      p2=C p3=C p5=C p6=C                      1 r_1^2 r_2^2 t_1_2 t_2_1^2 t_2_3 u_1
+->S0 [p1:BL>BR p5:BR>C] dots 1 : 16 sources; coefficients [('-1', 'r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1'), ('1', 'r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1'), ('2', 'r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1')]
+      p2=BR p3=BR p4=BR p6=BR                  -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=BR p4=BR p6=C                   -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=BR p4=C p6=BR                   1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=BR p4=C p6=C                    1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=BR p6=BR                   1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=BR p6=C                    1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=C p6=BR                    -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=C p6=C                     -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=BR p6=BR                   2 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=BR p6=C                    2 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=C p6=BR                    -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=C p6=C                     -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=BR p6=BR                    -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=BR p6=C                     -1 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=C p6=BR                     2 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=C p6=C                      2 r_1^2 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR p6:BR>C] dots 1 : 16 sources; coefficients [('-1', 'r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4'), ('1', 'r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4')]
+      p2=BR p3=BR p4=BR p5=BR                  1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=BR p4=BR p5=C                   -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=BR p4=C p5=BR                   -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=BR p4=C p5=C                    1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=C p4=BR p5=BR                   -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=C p4=BR p5=C                    1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=C p4=C p5=BR                    1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=C p4=C p5=C                     -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=BR p5=BR                   -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=BR p5=C                    1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=BR                    1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=C                     -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=BR                    1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=C                     -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=BR                     -1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=C                      1 r_1^2 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+->S0 [p1:BL>BR(p6) p5:BR>C p6:BR>BR(p1)] dots 1 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1'), ('1', 'r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1')]
+      p2=BR p3=BR p4=BR                        -1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=BR p4=C                         1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=BR                         1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=C                          -1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR(p6) p5:BR>C p6:BR>BR(p1)] dots x_1_2 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1'), ('1', 'r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1')]
+      p2=C p3=BR p4=BR                         1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=C                          -1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=BR                          -1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=C                           1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR(p6) p5:BR>C p6:BR>BR(p1)] dots x_2_2 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_2_1^2 t_2_3 t_2_4 u_1'), ('1', 'r_1 r_2^2 t_2_1^2 t_2_3 t_2_4 u_1')]
+      p2=C p3=BR p4=BR                         1 r_1 r_2^2 t_2_1^2 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=C                          -1 r_1 r_2^2 t_2_1^2 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=BR                          -1 r_1 r_2^2 t_2_1^2 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=C                           1 r_1 r_2^2 t_2_1^2 t_2_3 t_2_4 u_1
+->S0 [p1:BL>BR(p6) p5:BR>C p6:C>C(p1)] dots 1 : 8 sources; coefficients [('1', 'r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1')]
+      p2=BR p3=BR p4=BR                        1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=BR p4=C                         1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=BR                         1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=BR p3=C p4=C                          1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=BR                         1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=BR p4=C                          1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=BR                          1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+      p2=C p3=C p4=C                           1 r_1 r_2^2 t_2_1 t_2_3 t_2_4 u_1
+->S0 [p1:BL>C] dots 1 : 32 sources; coefficients [('-1', 'r_2^2 t_2_1 t_2_3 t_2_4')]
+->S0 [p1:BL>C(p6) p6:BR>BR(p1)] dots 1 : 8 sources; coefficients [('-1', 'r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4'), ('1', 'r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4')]
+      p2=BR p3=BR p4=BR p5=C                   1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=BR p4=C p5=C                    -1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=C p4=BR p5=C                    -1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=BR p3=C p4=C p5=C                     1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=BR p5=BR                   1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=BR                    -1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=BR                    -1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=BR                     1 r_1 r_2^2 t_1_2 t_2_1 t_2_3 t_2_4
+->S0 [p1:BL>C(p6) p6:BR>BR(p1)] dots x_1_1 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4'), ('1', 'r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4')]
+      p2=C p3=BR p4=BR p5=C                    -1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=C                     1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=C                     1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=C                      -1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+->S0 [p1:BL>C(p6) p6:BR>BR(p1)] dots x_1_2 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4'), ('1', 'r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4')]
+      p2=C p3=BR p4=BR p5=C                    -1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=C                     1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=C                     1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=C                      -1 r_1 r_2^2 t_1_2^2 t_2_1 t_2_3 t_2_4
+->S0 [p1:BL>C(p6) p6:BR>BR(p1)] dots x_2_1 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4'), ('1', 'r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4')]
+      p2=C p3=BR p4=BR p5=C                    -1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=C                     1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=C                     1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=C                      -1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+->S0 [p1:BL>C(p6) p6:BR>BR(p1)] dots x_2_2 : 4 sources; coefficients [('-1', 'r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4'), ('1', 'r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4')]
+      p2=C p3=BR p4=BR p5=C                    -1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+      p2=C p3=BR p4=C p5=C                     1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+      p2=C p3=C p4=BR p5=C                     1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4
+      p2=C p3=C p4=C p5=C                      -1 r_1 r_2^2 t_1_2 t_2_1^2 t_2_3 t_2_4

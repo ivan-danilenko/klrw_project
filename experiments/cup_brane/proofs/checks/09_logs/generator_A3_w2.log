@@ -1,0 +1,8 @@
+S_2 -> S_1: {'p': 'p3', 'chain_X': ['p1'], 'chain_Y': ['p4'], 'lam': 'u_2', 'mu': 'u_2', 'cX': ['t_2_3'], 'cY': ['t_2_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 24}
+   [0.2s]
+S_3 -> S_1: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p4'], 'lam': 'u_2', 'mu': 'u_2', 'cX': ['t_2_1'], 'cY': ['t_2_1'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 24}
+   [0.2s]
+S_4 -> S_2: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p4'], 'lam': 'u_2', 'mu': 'u_2', 'cX': ['t_2_1'], 'cY': ['t_2_1'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(-1)*1', 'n_terms': 24}
+   [0.1s]
+S_4 -> S_3: {'p': 'p3', 'chain_X': ['p1'], 'chain_Y': ['p4'], 'lam': 'u_2', 'mu': 'u_2', 'cX': ['t_2_3'], 'cY': ['t_2_3'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 24}
+   [0.0s]

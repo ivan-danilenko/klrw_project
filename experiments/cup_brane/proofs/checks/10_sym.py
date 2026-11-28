@@ -39,6 +39,8 @@ NF_PRED = {
     "fullin": lambda p: p["nonmono_s"] or p["x_notin"],
     "nfin2": lambda p: p["nonmono_s"] or p["x_notin2"],
     "nfin3": lambda p: p["nonmono_s"] or p["x_notin3"],
+    "nfin5": lambda p: p["nonmono_s"] or p["x_notin5"],
+    "nfout5": lambda p: p["nonmono_s"] or p["x_notout5"],
 }
 
 

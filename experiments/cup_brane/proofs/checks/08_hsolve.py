@@ -31,7 +31,17 @@ from sage.all import QQ, matrix, vector  # noqa: E402
 def main():
     args = sys.argv[1:]
     plus = "--noplus" not in args
-    args = [a for a in args if a != "--noplus"]
+    only_res = "--residual-only" in args
+    comps = None
+    if "--comps" in args:
+        k = args.index("--comps")
+        comps = set()
+        for c in args[k + 1].split(";"):
+            a, b = c.split(">")
+            comps.add((frozenset(int(x) for x in a.split(",")), frozenset(int(x) for x in b.split(",") if x)))
+        del args[k:k + 2]
+    auto = "--auto" in args
+    args = [a for a in args if a not in ("--noplus", "--residual-only", "--auto")]
     nt = None
     if "--nt" in args:
         k = args.index("--nt")
@@ -84,16 +94,71 @@ def main():
             for K, b in dL.get(J, {}).items():
                 res[I, K] += h * b
     res = {k: v for k, v in res.items() if not v.is_zero()}
+    if res and data.get("kernel_terms"):
+        # N_T^mon is not unique: is some member of p + span(kernel) the quotient?  (only kernel vectors
+        # supported on C_R -> C_L are used; they change F and nothing else)
+        kcols = []
+        n_skip = 0
+        for kv in data["kernel_terms"]:
+            kel = defaultdict(lambda: S.KLRW.zero())
+            ok = True
+            for src, tgt, sg, mono, dots, v in kv:
+                I, K = frozenset(src), frozenset(tgt)
+                if not (m in I and m not in K):
+                    ok = False
+                    break
+                e = S.D(QQ(v))
+                for nm, pw in list(mono.items()) + list(dots.items()):
+                    e *= S.D(nm) ** pw
+                kel[I, K] += rows[I][I] * (e * S.term_element(sorted(I), sorted(K), tuple(sg)))
+            if not ok:
+                n_skip += 1
+                continue
+            col = {}
+            for IK, el in kel.items():
+                for c, v in L.coords(el).items():
+                    col[(IK, c)] = col.get((IK, c), 0) + int(v)
+            kcols.append(col)
+        rhs0 = {}
+        for IK, el in res.items():
+            for c, v in L.coords(el).items():
+                rhs0[(IK, c)] = -int(v)
+        sol = A8.solve_affine(kcols, rhs0) if kcols else None
+        print("  N_T^mon has a %d-dim kernel (%d vectors on C_R -> C_L, %d others): some member of the family is the quotient: %s" % (
+            len(data["kernel_terms"]), len(kcols), n_skip, sol is not None), flush=True)
+        if sol is not None:
+            print("  ==> the division with H%s gives a member of the N_T^mon family (kernel coordinates %s)" % (
+                "+" if plus else "", [str(x) for x in sol[0]]))
+            return
     print("%s%d red %d %s, %s: residual of (*) with h = h%s: %d components non-zero [%.0fs]" % (
         ct[0], ct[1], red, wstr, os.path.basename(nt), "+" if plus else "", len(res), time.time() - t0), flush=True)
     if not res:
         print("  ==> the division with H%s gives exactly this N_T^mon" % ("+" if plus else ""))
         return
+    if only_res:
+        for (I, K), el in list(res.items())[:6]:
+            for sigma, w, coeff in L.terms_of(S, I, K, el):
+                print("    residual %s -> %s : sigma %-26s %s" % (L.fmt_set(I), L.fmt_set(K), L.cycles_str(sigma), coeff))
+        return
     # unknowns dh(I -> J), m in I, m not in J, |J| = |I|
+    if auto and comps is None:
+        # unknown components: (I, J) with I a source and J a target of a residual component, |J| = |I|
+        comps = set()
+        srcs = {I for (I, K) in res}
+        tgts = {K for (I, K) in res}
+        for I in rows:
+            for J in L.subsets(m, len(I)):
+                if m in J:
+                    continue
+                if (I in srcs or any(I - {x} in srcs for x in I)) and (any(J - {x} in tgts for x in J) or any(J | {x} in tgts for x in range(1, m + 1))):
+                    comps.add((I, J))
+        print("  restricting dh to %d components near the residual" % len(comps), flush=True)
     vars_ = []
     for I in rows:
         for J in L.subsets(m, len(I)):
             if m in J:
+                continue
+            if comps is not None and (I, J) not in comps:
                 continue
             for b in S.basis(I, J, degA(I) - S.deg(J)):
                 vars_.append((I, J, b))

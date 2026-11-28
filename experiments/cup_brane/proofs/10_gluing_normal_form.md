@@ -2,20 +2,21 @@
 
 ## RESUME NOTES (keep up to date)
 
-* **Finished:** framework (`checks/10_lib.py`, `10_nf.py`, `10_batch.py`, `10_residual.py`,
-  `10_sym.py`, `10_shapes.py`, `10_degree.py`, `10_local.py`). Normal form **N = strand-monotone +
-  inner-linker convention Xin3** (§5): unique at every step of sl_4 ω_2, σ-symmetric there (§3);
-  D_4 step 1 unique. Step-local codomain (sum of covered envelopes, `Glued.local`) validated against
-  the full computation on all steps of sl_4 ω_2 (identical N-representatives).
-* **Doing now:** D_4 ω_1 full run with N (`batch_D4_w1_nfin3.log`, background); sl_5 ω_2
-  step-locally (`10_local.py A4_w2 ...`, class from the stored dump).
-* **Next (steering of the project lead):** systematic data in N for many cases (JSON per term in
-  poset language + coverage table): D_4 ω_3/ω_4, sl_6 ω_2/ω_3, D_5 ω_1/spinor step-locally (needs a
-  dump-free `Case` and the polynomial shift from the (i)/(ii) coefficient rule of 09), small
-  artificial words isolating one phenomenon; check 09's constructions; then the rule; record failed
-  candidate rules with smallest counterexamples.
-* **Intermediate results:** `checks/10_logs/`, `checks/10_data/batch_<case>_<nf>.json` (full runs:
-  one record per term with poset description), `checks/10_data/local_<case>_<step>.json`.
+* **Finished:** framework (§1, §11); normal form **N = strand-monotone + inner free linker (Xin5)**
+  (Definition 5.2); N **unique at every step** of sl_4 ω_2 (full gluing; σ-symmetric, §3), D_4 ω_1
+  (full gluing, all 7 steps), sl_5 ω_2 (step-local, all 9), D_4 ω_3 (dump-free step-local, all 7;
+  same statistics as D_4 ω_1: triality check). Degree principle proved (Prop. 5.3). Coverage table
+  and rule tests (§8: Rules 8.1, 8.3, 8.4 without exception; 8.2, 8.5 partial, counterexamples
+  listed), conjectures (§9), Status (§10), scripts (§11). Step-local maps re-verified from JSON
+  (`10_verify.py`, negative controls).
+* **Doing now:** nothing running except possibly the sl_6 ω_2 feasibility test
+  (`local2_A5_w2.log`, 20-minute cap) and the last verifications (`verify_local2_D4_w3.log`).
+* **Next:** sl_6 ω_2/ω_3, D_5 ω_1/spinor step-locally (envelopes of 8–10 strands; feasibility
+  unclear); artificial words via `Case(spec=...)` (implemented, untested); a rule for the
+  remaining X-terms; a σ-compatible linker convention.
+* **Intermediate results:** `checks/10_logs/` (`annotate.log` = coverage + tests),
+  `checks/10_data/` (`batch_A3_w2_nfin5.json`, `batch_D4_w1_nfin5.json`: full runs, one record per
+  term; `local_A4_w2_*.json`, `local2_D4_w3_*.json`: step-local; `annotated_terms.json`).
 
 ## 1. Set-up (framework)
 
@@ -118,8 +119,10 @@ non-unique steps) and the second-order components that depend on their gauge (18
 
 **Result (sl_4 ω_2, normal form N of §5 at every step, either convention):** all 452 non-zero
 components are mapped to the corresponding components with ratio ±1, and the ratios are a
-coboundary: `σ(D) = ε D ε` for a vertex sign `ε` (`10_sym.py A3_w2 nfmin|nfmax`, log
-`sym_A3w2_nfmin.log`). So **in the normal form σ is an automorphism of the whole cup brane**, and the
+coboundary: `σ(D) = ε D ε` for a vertex sign `ε` (`10_sym.py A3_w2 nfin5|nfout5` — also for the
+earlier conventions nfmin, nfmax, nfin, nfin3; log `sym_A3w2_nfmin.log`). That the signed mirror is
+an automorphism of the presentation is checked only through this test (all relations occur in the
+complex), not separately relation by relation. So **in the normal form σ is an automorphism of the whole cup brane**, and the
 step-5 map is the σ-image of the step-1 map. (σ preserves the condition N because it preserves
 strand-monotonicity and fixes the linkers `p2, p3`.)
 
@@ -150,30 +153,46 @@ Residual monotone gauge at step 1 (`residual_D4_s1.log`): 2-dim, spanned by
 exchanges the labels of some pair `(a, b)` (`σ(a) = b`, `σ(b) = a`) and the strand starting at the
 linker `y ∈ L(a, b)` crosses a red strand.
 
-**Definition 5.2 (normal form N).** A representative `g` of the Ext class at step `k` is in normal
-form if
+**Definition 5.2 (normal form N, final version "Xin5").** A representative `g` of the Ext class
+at step `k` is in normal form if
 1. *(strand-monotone)* no term of `g` has a strand crossing a red strand from right to left;
-2. *(inner linker)* in every component `S_k → S_j` with `|I_k ∖ I_j| = 1` (adjacent envelopes),
-   every X-term with crossing linker `y` has `y` innermost among the linkers of its pair that lie in
-   the same stack as `y` (depth counted from the red strand of that stack, in the chain of the
-   source envelope).
+2. *(inner linker)* for every term of `g`, every exchanged pair `(a, b)` of that term and each stack
+   (left/right): let `L` = the linkers of `(a, b)` lying in that stack that are neither *movers*
+   (elements changing stack in this component) nor *exchanged* (members of an exchanged pair of
+   this term); if some element of `L` has its strand crossing a red strand, then the innermost
+   element of `L` (depth counted from the red strand of the stack, in the chain of the source
+   envelope) is among the crossing ones.
 
-(`10_nf.py`: predicates `nonmono_s`, `x_notin`; `10_batch.py CASE nfin` glues every step with the
-N-representative; "Xout" = the opposite convention, "Xmin/Xmax" = the same with the index of the
-element instead of the depth.)
+Equivalently 2 says: "a label exchange of a pair may be carried by a crossing linker only if it is
+the innermost free linker". (`10_nf.py`: predicates `nonmono_s`, `x_notin5`; "Xout5" = the
+opposite convention, outermost.) History of the definition (each earlier version failed somewhere,
+§7.4): Xmin/Xmax (index instead of depth: Xmin has no solution at D_4 step 1), Xin on all
+components (no solution at sl_4 step 5: second-order components have forced X-terms whose crossing
+linker is a mover), Xin3 (movers excluded; no solution at sl_5 step 9: a forced double exchange whose
+crossing strand is itself exchanged), Xin5 (exchanged elements excluded as well).
+
+**Proposition 5.3 (degree principle for gluing maps) [proved, given an exact rank computation].**
+The degrees of the parameters `r_c, t_{cc'}, u_c` are linearly independent in the klrw grading
+group (`10_paramdeg.py`: rank 10, 14, 14, 14, 18, 18, 18, 18 = number of parameters for
+sl_4 ω_2, D_4 ω_1, sl_5 ω_2, D_4 ω_3, sl_6 ω_2, D_5 ω_1, sl_6 ω_3, D_5 ω_5). Hence in a homogeneous
+map of fixed degree the parameter monomial of a term is determined by its component, its braid and
+its dots: *every coefficient is an integer times the unique monomial of its degree.* *Proof.* The
+degree of the term `c·m·x^α·β : P_v → P_w` is `deg m + deg x^α + deg β = deg P_w − deg P_v`; with
+`v, w, β, α` fixed, `deg m` is fixed, and `m ↦ deg m` is injective on monomials by the rank. ∎
+(Checked directly as well, `10_degree.py`: no two coordinates of `M` share component, braid and dots.)
 
 **Results.**
-* sl_4 ω_2: N exists and is **unique at every step** (`batch_A3_w2_nfin.log`); the same for Xout,
-  Xmin, Xmax (the four conventions give two different normal forms at steps 1/5, exchanged by τ).
-  Condition 2 must be restricted to adjacent components: imposed on all components there is no
-  representative at step 5 (the second-order components contain forced X-terms with the other
-  linker).
+* sl_4 ω_2: N exists and is **unique at every step** (`batch_A3_w2_nfin5.log`); the same for the
+  opposite convention Xout5 (the two give two different normal forms at steps 1/5, exchanged by τ).
+  (The first version "Xin", without exempting movers, works only on adjacent components:
+  `batch_A3_w2_nfin.log`, `batch_A3_w2_fullin.log`.)
 * In N the whole sl_4 cup brane is σ-symmetric (§3).
 * D_4: Xmin has **no** representative at step 1, Xmax (= Xin there) is unique — the depth, not the
-  index, is the right convention (§4, in progress).
+  index, is the convention that works (§7).
 * Degree principle (`10_degree.py`): at every step the parameter monomial of a coordinate of `M` is
   determined by (component, basis braid, dots); so every coefficient of a gluing map is an integer
-  times the unique monomial of its degree. In N all integers are `±1` (sl_4).
+  times the unique monomial of its degree. In N all integers are `±1` except four `±2` at D_4
+  step 1 (and its triality image).
 
 ## 6. The rule at a step whose moving element has a repeated colour (sl_4 ω_2, step 1)
 
@@ -247,5 +266,193 @@ conventions (inner/outer by depth, min/max by index) are possible and give two d
 forms (212 / 238 terms). Under σ∘τ (τ: `c ↦ 5−c`; `p1↔p6, p2↔p5, p3↔p4`) step 1 ↔ step 9, and the
 inner linker `p2` of `(p1,p4)` at step 1 is mapped to `p5`, the *outer* linker at step 9 — the
 chains of `S_0` (right stack `p1 p3 p5 p2 p4 p6`) and of `S_9` (left stack `p1 … p6`) are not
-σ∘τ-symmetric. So the depth convention is chain-dependent and has to be replaced by an intrinsic
-one (§8, in progress).
+σ∘τ-symmetric. *Resolution:* the forced term is a double exchange
+`p1:A>A(p4) p3:A>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)` whose crossing strand `p3` is itself exchanged
+(with the mover `p6`); it is not a choice of linker for `(p1, p4)`. Excluding exchanged elements
+from the crossing linkers (Xin5, Definition 5.2) gives a unique representative at step 9 (234 terms;
+Xout5: 212). The depth convention remains chain-dependent (σ∘τ maps Xin5 at step 1 to an Xout5-type
+choice at step 9), which is why both conventions are kept as candidates.
+
+**7.5 Final runs with N = Xin5.**
+* sl_5 ω_2, step-local, class from the dump (`local_A4_w2_nfin5.log`): N **unique at all 9 steps**
+  (212, 164, 112, 112, 276, 224, 156, 268, 234 terms); Xout5 unique as well at step 9 (212 terms).
+* D_4 ω_1, full gluing (`batch_D4_w1_nfin5.log`): N **unique at all 7 steps** (220, 331, 342, 345,
+  350, 456, 610 terms), first- and higher-order components. (In this Xin5-glued complex Xout5 has no
+  representative at step 7; a consistent Xout5 run was not made.)
+* **Triality check.** D_4 ω_3, dump-free and step-local (`local2_D4_w3.log`; its poset is that of
+  ω_1 with colours `1 ↔ 3`): N unique at steps 1–6, and the adjacent components have exactly the
+  statistics of D_4 ω_1 (full gluing): terms 220, 180, 128, 128, 256, 172; coefficients `±1` except
+  four `±2` at step 1 in both; dotted terms 48, 24, 0, 0, 0, 24 in both. This tests the dump-free
+  normalisation (shift from the degree principle) and N on data not used to find N. Step 7 of D_4 ω_3:
+  unique as well (210 terms).
+
+## 8. Coverage and rule tests in the normal form (`checks/10_annotate.py`)
+
+Every term of every stored N-representative is annotated (`10_data/annotated_terms.json`): the
+movers, the state of every label at source and target, the exchanged pairs, the crossing strands,
+dots, coefficient, monomial, and the *role* of every element relative to the mover `p`: `partner`
+(same colour, consecutive), `linker` (linker of a pair containing `p`), `spair`/`slinker` (member /
+linker of an exchanged spectator pair), `nbr` (adjacent colour), `far`, `same`. A *kind* = order of
+the component + label type of `p` + other moving labels by role + exchanged pairs by role +
+crossing strands by role + dotted. The coverage table (`checks/10_logs/annotate.log`; final data: 4846 terms, 33 step records,
+**242 kinds, 44 of them with ≥ 5 independent components, 106 seen in a single component**;
+independent instance = distinct component) has, for the adjacent
+components (order 1): (i) and (ii) in every component; (iii) with `nbr`/`far`/`linker`/`partner`
+in 4–13 components each; the X-kinds (`exch (p,partner)` with crossing `p` or a linker, dotted or
+not) in 4–5 components each (sl_4 steps 1, 5; D_4 steps 1, 7 and the sl_5 steps whose mover has a
+repeated colour); more complicated kinds (two exchanges, spectator exchanges with several crossing
+strands) in 1–2 components each. **Following the brief, no rule is proposed for the kinds with
+fewer than ~5 independent instances.**
+
+**Rule 8.1 [(i), (ii); computed, all data: 32 of 32 adjacent components].** In every adjacent component `S_k → S_j` (mover `p`)
+of every N-representative, the term (i) `p: A → BR` (identity bijection, nothing else moves) occurs at
+**every** source with `p` in `A`, and (ii) `p: BL → C` at every source with `p` in `BL`, each with a
+single monomial and coefficient `±1`; the two monomials are in the ratio `λ/μ = e_Y/e_X` of 09
+Theorem 2.1 (09 checks the ratio on all 48 adjacent steps of the dumps). *Instances:* all 31 adjacent
+components of the final data (sl_4 ω_2 full, D_4 ω_1 full steps 1–6, sl_5 ω_2 step-local; log
+`checks/10_logs/annotate.log`).
+
+**Rule 8.2 [(iii); computed, 1598 of 1744 source checks on the final data (516/544 on the first data set)].** In an adjacent component with mover `p`,
+the uncrossed term (iii q) (`p: BL → BR`, `q` one region to the right, nothing else, no exchange)
+occurs at a source `v` (`p = BL`, `q` movable: `A` in the left stack, `BR` in the right stack)
+**iff** (a) `q` is comparable with `p` (below `p` if `q` is in the left stack, above if in the right),
+and (b) `q` is not the inner linker (convention of N) of a same-colour pair `(a, b)` whose other
+linker (in the same stack, `≠ p`) is also movable at `v`. Coefficients `±1·(unique monomial)`, with
+one exception: D_4 step 1, `q = p5`, coefficient `±2` at 4 sources.
+*Counterexamples (first data set, 28 source checks; on the final data 124, at the same kinds of steps plus sl_5 steps 4–9):* D_4 step 1 (`q = p5`: present although excluded by (b) — its
+pair `(p1, p6)` has two linkers `p2 < p5` of the same colour, which are themselves a pair; `q = p4`:
+2 + 2 sources), sl_5 step 1 (`q = p4`, `q = p6`: elements that are at the same time members of one
+pair and linkers of another), sl_4 step 5 (2 + 1 + 1 sources: there the klrw basis is the mirror
+image of the one at step 1 only up to `r`-corrections, so the uncrossed/crossed split of a component
+differs — a basis effect). So Rule 8.2 holds when the pairs do not interact (every element is in at
+most one pair or linker set), and fails otherwise.
+*Failed candidate (recorded):* (iii q) for every movable `q` as in ω_1 — fails already at sl_4 step 2
+(`q = p2` incomparable with `p = p3`: no term), and at every step with the inner-linker exception.
+
+**Rule 8.3 [second-order components; computed, 10 components (sl_4 ω_2 and D_4 ω_1 full), no exception].**
+Without exchanges, the terms of a component `S_k → S_j` with two movers `a < b` are exactly of the
+ω_1 types with `d = 2`: (i)₂ lower `A→C`, upper `A→BR`; (ii)₂ lower `BL→C`, upper `A→C`; (iii)₂
+lower `BL→C`, upper `A→BR` and one extra element one region to the right (`A→BL` or `BR→C`). There
+are no components between envelopes whose movers are incomparable (sl_4: `S_4 → S_1`, `S_5 → S_0`
+vanish). The exchange terms of these components (365 terms) are forced (N unique) but not described.
+The third-order components of D_4 (8 components) contain, without exchanges, exactly the state
+patterns of the ω_1 types (i)₃, (ii)₃, (iii)₃ (kinds `A>BR A>C A>C`, `A>C A>C BL>C`, and the latter
+with one extra element; the assignment of the states to the lower/upper movers was not tested).
+
+**Rule 8.4 [X(b); computed, 352 source checks, 12 components, no exception].** Let `p` be the mover,
+`b` its partner (same colour, consecutive) and `y, y'` the two linkers of `(p, b)`, all in one stack
+(side R: the right stack, `b > p`; side L: the left stack, `b < p`). X(b) = the terms whose only
+label exchange is `p ↔ b` and whose only crossing strand is that of `p` (side R) or of `b` (side L).
+Then **X(b) occurs at a source `v` iff `p = BL`, `b` is movable (`BR` resp. `A`) and at least one of
+`y, y'` is on the outer side (`C` resp. `A`); it is dotted iff both are.** Components: sl_4 steps 1, 5;
+sl_5 steps 1, 2, 5, 7, 8, 9; D_4 steps 1, 2, 6, 7 (`10_annotate.py`, `test_xb`).
+
+**Rule 8.5 [X(y); computed].** With `y_in`, `y_out` the inner / outer linker (depth in the stack):
+X(y_out) never occurs (this is condition 2 of N). On side R: **X(y_in) occurs at `v` iff `p = BL` and
+`y_in` is movable (`BR`); it is dotted iff `b` is movable and `y_out` is on the outer side (`C`)** —
+no exception in 6 components (sl_4 step 1; sl_5 steps 1, 2, 5; D_4 steps 1, 2). On side L (sl_4 step 5,
+sl_5 steps 7, 8, 9, D_4 step 6) the same statement fails at half of the predicted sources and in the
+dots (`test_xy`): these are σ-images of side-R steps (exactly, for sl_4), so the failure is a
+property of the klrw basis, which is not mirror-symmetric (dots at the source, klrw reduced words).
+*Failed candidate (recorded):* "Rule 8.5 on both sides with `A ↔ C` mirrored" — smallest
+counterexample sl_4 ω_2 step 5, `p = p4`, `b = p1`, 2 sources.
+
+**The X-terms (exchange terms) at a step whose mover has a repeated colour.** Only for sl_4 ω_2 is
+the full description written down (§6): X(b) = (ii)-move of `p` landing in the partner's slot, linked
+through the linkers in `C` by the spanning-tree × bigon rule; X(y) = the inner linker crossing `W'`
+with the exchange `p ↔ b` (factor `r u`). In D_4 step 1 the same two shapes occur for the pair
+`(p1, p6)` (X(p6) with dots `x_{1,1}, x_{1,2}, x_{2,1}, x_{2,2}` when both linkers `p2, p5` are in `C`;
+X(p5) with factor `r_1 … u_1`), plus the analogous terms for the spectator pair `(p2, p5)` and mixed
+terms with two exchanges. A uniform rule for the X-terms is **not** found.
+
+## 9. Conjectures
+
+**Conjecture 9.1 (normal form).** For the cup brane of a minuscule representation, glued over the
+polynomial algebra in the normalisation of `GLUING.md` §3, the Ext class at every gluing step has
+**exactly one representative in normal form N** (Definition 5.2: strand-monotone + inner free
+linker), in all components (first order and higher). Moreover the second-order and higher
+components of the N-representative are then determined by the first-order ones (no residual
+freedom), and the involution σ = mirror ∘ transpose (composed with the diagram automorphism
+`c ↦ c*` when `ω_k* ≠ ω_k`) maps the N-form cup brane to itself up to vertex signs whenever it
+preserves the inner-linker convention.
+
+*Evidence:* sl_4 ω_2 all 5 steps (full gluing; σ exact); D_4 ω_1 all 7 steps (full gluing); sl_5 ω_2
+all 9 steps step-locally (first order); D_4 ω_3 step-locally (§7.5); the opposite convention Xout5
+is unique as well wherever tested (sl_4 all steps, sl_5 step 9), so N is one of (at least) two
+equally good normal forms, which differ exactly by the residual gauge of §2.4 (exchange of a pair with
+both linkers crossing). *Not tested:* sl_6, D_5 (envelopes of 8–10 strands; not run in the time
+available), artificial non-minuscule words.
+
+**Conjecture 9.2 (the ω_1 part of the rule).** In N, at every adjacent step with mover `p`:
+(i) and (ii) occur at every admissible source with the coefficients `λ, μ` of 09 Theorem 2.1, and
+(iii q) occurs exactly as in Rule 8.2 when no element is simultaneously a pair member and a linker
+of another pair; the second-order components contain exactly the ω_1 terms (i)₂, (ii)₂, (iii)₂
+(Rule 8.3) plus exchange terms.
+
+## 10. Status
+
+**Proved.**
+* Proposition 5.3 (degree principle for gluing maps), given the exact rank computation
+  `10_paramdeg.py`.
+* Dots are unavoidable at sl_4 ω_2 steps 1/5 (and D_4 steps 1, 2, 6, 7, sl_5 steps 1, 2, 4, 5, 7, 8, 9:
+  "dot-free: no representative"), independently of the choice of basis: the obstruction is a dotted
+  coordinate of `r`-degree 1 that no homotopy touches, and all bases of reduced braids with dots at
+  either end agree modulo `r` (§2.3; the computation of rigidity is exact linear algebra).
+
+**Verified by exact computation** (base ℚ, polynomial algebra; every stored map is checked to be a
+chain map — `Step.is_cycle`; every full gluing builds the cone, whose construction asserts
+`d² = 0`; every stored step-local map is rebuilt from its JSON term list and its cone built again by
+`10_verify.py` (`d² = 0` asserted by klrw, a computation independent of the matrix `Dn` used to find
+the map), with a negative control — doubling one coefficient must break `d² = 0`; logs
+`verify_local_A4_w2.log`, `verify_local2_D4_w3.log`):
+* the dimensions of chain maps / null-homotopic maps of `GLUING.md` §3 (sl_4, D_4) and the
+  step-local ones for sl_5 ω_2 (§7.3);
+* existence and uniqueness of N (§§5, 7), its failure modes for the earlier conventions (§7.4);
+* σ-symmetry of the N-form sl_4 cup brane (`10_sym.py`): 452 components, ratios ±1, vertex-sign
+  coboundary; negative control: with the klrw representative 18 components are not proportional;
+* the step-local framework reproduces the full computation on all steps of sl_4 (negative control
+  for `Glued.local`), and the dump-free normalisation reproduces the dump-based one up to a sign per
+  cover;
+* Rules 8.1, 8.3 on all data; Rule 8.2 on 516 of 544 source checks (counterexamples listed).
+
+**Conjectured.** Conjectures 9.1, 9.2.
+
+**Failed attempts (with smallest counterexample).**
+* dot-free normal form — sl_4 ω_2 step 1 (rigid dotted term `−r_2t_21t_23x_{2,1}` in
+  `p1:BL>C(p4) p4:BR>BR(p1)` at `p1=BL p2=C p3=C p4=BR`).
+* label-monotone; "no label exchange"; ω_1-shape components (V) — none exist at sl_4 step 1.
+* τ-symmetric monotone representative (τ: `1 ↔ 3`) — exists only over ℤ[½] (λ = −½, §2.4).
+* linker convention by index (Xmin) — no representative at D_4 step 1 (`batch_D4_w1_nfmin.log`;
+  that run then fell back to a monotone particular solution, so its later steps say nothing about
+  Xmax). Xmax coincides with Xin at D_4 step 1 and with Xout at sl_5 step 9; it is not intrinsic
+  (the index order of incomparable linkers depends on the chosen linear extension) and was not
+  pursued.
+* inner linker imposed on all components including movers (Xin, Xin2) — sl_4 step 5; with movers
+  excluded but exchanged elements included (Xin3) — sl_5 step 9.
+* (iii q) for every movable `q` (ω_1 rule) — sl_4 step 2 (`q = p2`); Rule 8.2 itself — D_4 step 1.
+
+**Open.**
+* A rule for the exchange (X-) terms in general (only sl_4 ω_2 is described completely, §6), in
+  particular the coefficient `±2` of D_4 and the terms with two exchanges.
+* The higher (second-order) exchange terms (forced in N, not described).
+* A chain-independent linker convention: Xin5 and Xout5 are both unique wherever tested, but
+  σ∘τ maps Xin5 at sl_5 step 1 to an Xout5-type choice at step 9 (the chains of `S_0` and `S_9` are not
+  σ∘τ-symmetric), so neither convention is σ-compatible for sl_5 ω_2.
+* Whether N is unique for sl_6 ω_2/ω_3, D_5 ω_1/spinor and for non-minuscule words; and whether the
+  division construction of 09 (§4 there: each edge of the square is `ζ^{-1}·Nat` up to homotopy)
+  can be gauge-fixed to produce N directly.
+
+## 11. Scripts (`proofs/checks/`, sage unless marked)
+
+| script | content |
+|---|---|
+| `10_lib.py` | `Case` (dump / dump-free / artificial), `Glued` (cones, `local`), `Step` (M, H, Z, B with keys), `affine_solve`, `dump_terms` |
+| `10_nf.py` | coordinate predicates and conditions; existence / uniqueness of representatives |
+| `10_batch.py` | full gluing with a chosen normal form at every step; JSON per term |
+| `10_local.py`, `10_local2.py` | step-local computation (class from the dump / dump-free with the coefficient rule) |
+| `10_residual.py` | residual gauge of a condition (homotopies with admissible image) |
+| `10_sym.py` | the symmetry σ, vertex-sign coboundary test |
+| `10_explore.py`, `10_shapes.py` (python) | homotopy images; grouping of a stored map by move pattern |
+| `10_degree.py`, `10_paramdeg.py` | degree principle (coordinate check; rank of parameter degrees) |
+| `10_cmp_local.py` (python) | dump-free vs dump-based local normal forms |
+| `10_annotate.py` (python) | annotation per term, coverage table, tests of Rules 8.1–8.3 |

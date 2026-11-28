@@ -51,14 +51,16 @@ def solve_piece(C, P, procs=4):
     return res, base, cands, gauge
 
 
-def main(name, ct, red, word, ntops=3, seed=0):
+def main(name, ct, red, word, ntops=3, seed=0, given_tops=None):
     rng = random.Random(seed)
     os.makedirs(OUT, exist_ok=True)
     C = A8.Ctx(ct, red, word)
     W = C.W
     G = G8.Gen(ct, red, word)
     tops = []
-    for j, F in W.minimal_cyclic():
+    for top, j, F in (given_tops or []):
+        tops.append((j, F, frozenset(top)))
+    for j, F in ([] if given_tops else W.minimal_cyclic()):
         I0 = frozenset({j} | {b for a, b in F})
         tops.append((j, F, I0))
         others = [s for s in W.slots if s not in I0 and s not in {a for a, b in F}]
@@ -119,4 +121,16 @@ def main(name, ct, red, word, ntops=3, seed=0):
 
 if __name__ == "__main__":
     a = sys.argv
+    if a[1] == "list":
+        import re
+        for line in open(a[2]):
+            if not line.strip():
+                continue
+            body, comment = line.split("#", 1)
+            t, r, red, w, top = body.split()
+            mm = re.search(r"(\S+) mover (\d+) pairs (\[.*\])", comment)
+            typ, j, F = mm.group(1), int(mm.group(2)), tuple(tuple(p) for p in eval(mm.group(3)))
+            name = "%s_%s%s_W%s_%s" % (typ, t, r, red, w)
+            main(name, [t, int(r)], int(red), [int(c) for c in w], given_tops=[([int(x) for x in top.split(",")], j, F)])
+        sys.exit(0)
     main(a[1], [a[2], int(a[3])], int(a[4]), [int(c) for c in a[5]], int(a[6]) if len(a) > 6 else 3, int(a[7]) if len(a) > 7 else 0)

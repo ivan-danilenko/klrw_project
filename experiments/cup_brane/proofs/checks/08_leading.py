@@ -38,8 +38,11 @@ def check(path, verbose=False):
     if data.get("kernel_dim", 0):
         return None
     rep = AN.analyse(path, verbose=False)
+    vset = set(frozenset(v) for v in data["vertices"]) if "vertices" in data else None
     n_ok = n_bad = 0
     for I, J, sp, dotted, plain in rep:
+        if vset is not None and (I not in vset or J not in vset):
+            continue
         # recover the configuration
         j = None
         for (e, sign, mono, par) in sp:

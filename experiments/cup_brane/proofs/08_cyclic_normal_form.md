@@ -24,22 +24,22 @@
 * **Doing now:** `08_logs/verify_all.log` (independent `d²=0` of all stored data: 201 files so far, 0
   failures); targeted tests beyond the thresholds (`targeted_A7w4_16.log`, `targeted_D6w6_15.log`).
 * **Next (open):** a rule for the missing families 1–4 of §7; a convention for the pair-4-cycle gauge.
-* **PLAN after the lead's steering (2026-11-28)** and state:
-  1. one normal form for all data: `N_T^mon` + gauge condition **G** (if the kernel is non-zero: the
-     representative of `p + span(kernel)` with the fewest terms; `08_dotted.gauge_fix`; the kernel is
-     stored in the JSON, `kernel_terms`). Implemented.
-  2. annotated data set (`08_dataset.py`: one record per extra term with crossing strand, pairs,
-     hand-over cycles, link graph and type, nearest cyclic configuration and difference). Written, tested.
-  3. systematic runs (red = first letter, `08_batch.py sysN --dotted --monotone`): `sys7` (8 classes) DONE,
-     `sys8` (91 A_3 classes) RUNNING `08_logs/batch_sys8_mon.log`, then `sys8d4` (18 D_4 classes with
-     the trivalent node); `sys9a2` (72 A_2 classes of length 9, 512 vertices) RUNNING
-     `08_logs/batch_sys9a2_mon.log`; threshold pieces from several tops (`08_pieces.py`, list in
-     `08_logs/run_pieces.sh`: A7 15/16, D6 13/14, D7 16, E6 14/15/16, E7 15/16) RUNNING
-     `08_logs/pieces08.log`, data `08_data/pieces08/`.
-  4. **discovery via 06: the H⁺ division reproduces `N_T^mon` exactly** for `1322132` (B) and `1122112`
-     (N, pair above) — every component (`08_division.py`); running for all 78 sys7/sys8 words with a
-     cycle-free prefix (`08_logs/run_division.sh`, log `08_logs/division_Hplus.log`). Next: solve for the
-     homotopy `h` that produces `N_T^mon` after a cyclic prefix (linear in `h`).
+* **STATE after the lead's steering (2026-11-28):**
+  1. normal form of all data: `N_T^mon` + gauge condition **G** (§10). DONE. NEW: from length 9 on,
+     `N_T^mon` has kernels also without pair-4-cycles (dot-free degree-0 hand-over gauges, §10).
+  2. annotated data set `08_dataset.py` → `08_data/dataset_v1.jsonl` (preliminary, 5633 records); coverage
+     `08_coverage.py` → §10 table (preliminary). TO REDO at the end on all files (`08_data/dataset_files.txt`).
+  3. systematic runs: `sys7`, `sys8` (91), `sys8d4` (18) DONE (`N_T^mon` unique iff no pure pair-4-cycle,
+     117/117); `sys9a2` (72, length 9) RUNNING `08_logs/batch_sys9a2_mon.log`; threshold pieces RUNNING
+     `08_logs/pieces08.log` (A7 15 and D6 13: all tops exact for the generator); type pieces RUNNING
+     `08_logs/pieces08_types.log` (heavy: big kernels for words with high multiplicities).
+  4. **§8: `N_T^mon` = quotient of the `H⁺` division for 68/78 words of length 7–8 with cycle-free prefix,
+     always if the last colour occurs ≤ 3 times**; length 9 running (`08_logs/hres_Hplus_9.log`, 9/9 so
+     far). Missing homotopy term for `12121122` found (unique; `H⁺` shape with a non-tree hanging graph);
+     the other 9 failures RUNNING (`08_logs/run_hfix.sh` → `08_logs/hfix.log`); cyclic-prefix step
+     `12211221` RUNNING (`08_logs/hsolve_12211221.log`, 24 913 unknowns). Dropping the tree condition
+     altogether is wrong (`08_hplus.py`).
+  5. Not done: the Sliding-Lemma prediction (05) of the cyclic terms.
 
 ---
 
@@ -348,7 +348,9 @@ and there are no other dotted terms with this bijection. Equivalently: the dotte
 dot on one strand of each end, the two links at a source/sink on different strands, at an in-between
 node on the same strand (so they cancel). The monomials `mono(T_e) t_{c_v c_w}` are the unique monomials
 of Prop. 1.3 with one dot of colour `c_v`. *Verification:* `08_leading.py` on all stored unique `N_T`
-(length 7, length 8, `A_2` length 8): 576 components, 0 exceptions.
+(length 7, length 8, `A_2` length 8): 576 components, 0 exceptions; on the systematic data (sys7, sys8,
+sys8d4, first sys9a2 words, red = first letter) and all threshold pieces (A7 15/16, D6 13/14, E6, E7): 489
+components (153 files with unique `N_T^mon`), 0 exceptions.
 
 ### 6.3 The generator
 
@@ -417,19 +419,111 @@ of Prop. 1.3 with one dot of colour `c_v`. *Verification:* `08_leading.py` on al
 
 ---
 
-## 8. Relation to the intertwiner construction (step 5 of the task)
+## 8. The normal form is the quotient of the intertwiner division (06) — at the first cyclic step
 
-06 Remark 8.0(c),(d): changing the one-step homotopy `h⁺` by `ζ_m k` conjugates the quotient by `1+k`;
-for `1221122` the quotient with `h⁺` is `d_X = N_T` and the quotient with `h⁺ − ζ_7 h_g` is `d_F`. By
-Computation 5.1 the gauge `h` is unique and has the same shape (two terms `{4,6,7}→{1,2,3}`,
-`{4,5,6,7}→{1,2,3,5}`) for `2112211` and `2132213`; so in those cases `h⁺ − ζ_7 h` produces the dot-free
-form. Since dot-free forms do not exist at the thresholds (§3.2), **no modification of the homotopy can
-produce a dot-free quotient there** (the quotient of an exact division is a differential of the
-form `N_df` only if one exists). The natural target of the division is `N_T`. Not done: whether `H⁺`
-reproduces `N_T` on the length-8 words with a cycle-free prefix, and the homotopy after a cyclic step
-(`12211221`, where `H⁺` fails, has a pure pair-4-cycle — `N_T` is not unique there either, §4).
+06 Prop. 5.2 (★): for `w = w'·c` (last slot `m`) and `Γ = (ζ_m on C_R, 1 on C_L, h)`,
+`ζ_I F(I→K) = Φ_m(I)[K = I∖m] + Σ_J d'_R(I→J) h(J→K) − Σ_J h(I→J) d'_L(J→K)` (`m ∈ I`, `m ∉ K`). Given a
+differential `d` of the cube of `w`, take `F` = its components `C_R → C_L` and `d'_R, d'_L` = its components
+inside `C_R`, `C_L` (they fix slot `m`); then `d` is the quotient of the division with the homotopy `h`
+iff the **residual** of (★) vanishes. `08_hsolve.py --residual-only` computes this residual for `d = N_T^mon`
+and `h = h⁺` (Definition 8.1 of 06, `06_lib.step_formula_row` with `SHARED`) in a few seconds; `08_division.py`
+does the division itself (`06_divide.divide`) and compares the quotient with `N_T^mon` (slower; same answers).
 
----
+**Computation 8.1 [computed].** For words whose prefix `w'` is cycle-free (so that `d'` is the tree
+formula), compare the quotient of the `H⁺` division with `N_T^mon` (+ G):
+* **all 78 words of length 7–8 with a cycle-free prefix** of the systematic lists (`08_data/list_division.txt`:
+  the 8 length-7 classes and the sys8 classes, red = first letter; log `08_logs/hres_Hplus.log`; the 8
+  length-7 classes also by the full division, `08_logs/division_Hplus.log`): the quotient **equals
+  `N_T^mon` in every component for 68 words**, including `11122112`, `12112211`, `12132213`, where the
+  `cycle3`-generator fails (§7). By the number `|Same|` of earlier slots of the last colour:
+  `|Same| = 1`: 16/16, `= 2`: 21/21, `= 3`: 28/31, `= 4`: 3/10 exact. **Never a failure with
+  `|Same| ≤ 2`.**
+* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; running): 9/9 exact so far
+  (also where `N_T^mon` has a kernel: the G-representative is the quotient).
+* the 10 failures: `12121122, 12212122, 12212322, 12221122, 12221322, 12232122, 12321322, 21112211,
+  21121211, 21212211` (residual non-zero in 7–21 components). They are *not* characterised by cyclic
+  hanging graphs: `08_cyclic_hanging.py` (log `08_logs/cyclic_hanging.log`) finds `H⁺`-configurations with a
+  cyclic hanging graph in 5 of the 10 failing words but also in 18 of the 68 exact ones (there the tree
+  condition correctly omits them). Example `12121122`: the residual lives in
+  `{5,6,7,8} → {1,2,4}, {1,3,4}, {2,3,4}`, `{x,5,6,7,8} → {1,2,3,4}` with bijection `(1 6)(3 5)(2 7 4 8)`
+  (chain `(2,4)`, the shared pair `(4,7)` of `H⁺`, colour-1 pairs `(1,6)`, `(3,5)`; `(3,5)` is interlaced
+  with both arcs `(2,4)`, `(4,8)`) and factor `(x_7 − x_8)`.
+
+Solving (★) for the correction `dh = h − h⁺` (`08_hsolve.py A 3 1 12121122 --comps "5,6,7,8>1,2,3,4"`): the
+solution is **unique** and is the single term
+
+    dh : {5,6,7,8} → {1,2,3,4},   σ = (1 6)(3 5)(2 7 4 8),   coefficient  r_1² r_2³ t_12² t_21 · (x_7 − x_8)
+
+— exactly the `H`-coefficient `(−r_2)^2 ∏_{a∈Same∖𝔠}(x_a − x_m) ∏_{p∈F} r_p t_{c(p),c(x_p)}` of the chain
+`(2,4)` with the forest `{(1,6), (3,5), (4,7)}` (`(4,7)` the shared pair of `H⁺`), whose hanging graph is
+**not a tree** (`(3,5)` is interlaced with both arcs; `(4,7)` is linked to `(1,6)` and `(3,5)`). So the
+missing term is `H⁺` with the tree condition dropped, with the ordinary product coefficient (one term,
+no extra bigon factor) — in this instance. The other failures are being solved the same way
+(`08_logs/run_hfix.sh`, log `08_logs/hfix.log`).
+
+*Failed attempt:* dropping the tree condition altogether (`08_hplus.py`: every connected hanging graph,
+coefficient from a breadth-first spanning tree) makes things worse: residual in 159 components for
+`12121122` and 222 for `12112211` (which `H⁺` gets right). So cyclic hanging graphs need their own rule;
+one instance is not enough to propose it (the other 9 are being solved).
+
+So, at the first cyclic step, **"`N_T^mon` = quotient of the division with `H⁺`" is a closed formula**
+(chains + hanging forests + one division by `ζ_m`) in 68 of 78 words of length 7–8 and 9/9 of length 9
+so far, and always when the last colour has at most 3 occurrences; the dotted terms, the coefficients 2 and all hand-over terms (including the families 1, 3, 4 of §7
+that the `cycle3` generator misses) are its expansion. What remains: (i) `H⁺` with cyclic hanging graphs
+(the 6 exceptions); (ii) steps after a cyclic prefix (`12211221`: `08_hsolve.py A 3 1 12211221`, running),
+where `d'` itself has cyclic terms.
+
+## 10. The data set (one normal form, annotated) and its coverage
+
+**Normal form of the data.** `N_T^mon` (tree terms with ≤ 2 pairs fixed; complete monotone dotted ansatz at
+`r ≥ 3`) with the **gauge condition G**: if the solution space `p + span(K)` is not a point, the
+representative with the fewest non-zero coefficients (ties: smallest `ℓ¹`), exact for `dim K = 1`, greedy
+otherwise; the kernel is stored in each file (`kernel_terms`). Uniqueness without G: §4. **At length 9
+`N_T^mon` is no longer unique without pure pair-4-cycles** (`A_2`: `111212112` kernel 4, `111221112` 2,
+`111221212` 12, `112112112` 4, `112121112` 4, …): the kernel vectors are `[h, δ₀]` for dot-free degree-0
+elements `h` with long hand-over cycles, e.g. `(1 8 2 5 7 3)(4 6 9)` at `r_1r_2²t_12t_21²`
+(`08_data/A2_W1_111212112_mon_dotted_R3.json`, `kernel_terms`). So G is a genuine extra convention from
+length 9 on; where the `H⁺` division applies, its quotient picks a member of the family, and in all 9
+length-9 cases tested so far this member is the G-representative.
+
+**Files.** Full cubes: `08_data/<T><n>_W<red>_<word>_mon_dotted_R3.json` (systematic lists `sys7` (8),
+`sys8` (91 `A_3` classes), `sys8d4` (18 `D_4` classes with the trivalent node), `sys9a2` (72 `A_2` classes of
+length 9; running), red = first letter; logs `08_logs/batch_sys*_mon.log`). Pieces:
+`08_data/pieces08/<name>__<top>.json` (threshold words from several tops: `08_logs/pieces08.log`;
+configuration types: `08_logs/pieces08_types.log`, list `08_data/list_types.txt` from `08_typesearch.py`).
+Every stored differential is checked by `08_verify.py` (log `08_logs/verify_all.log`).
+
+**Annotated records.** `08_dataset.py` writes one JSON record per term that is not a tree term with its
+tree coefficient: word, type, red, source, target, bijection and its cycles, monomial, `r`-degree, dots (as
+source slots), coefficient, the strands crossing `W`, the shape (`config` = mover + exchange pairs, with
+the configuration's links, blocks, Betti number and type; or `handover`), and the nearest cyclic
+configuration (at the same vertex or one differing by a same-coloured swap or one slot) with the set of
+slots where the two diagrams differ. `08_data/dataset_v1.jsonl` (5633 records from 178 files; preliminary).
+
+**Coverage** (`08_coverage.py`, instance = (word, `(j,F)`) with the cyclic component inside the data;
+preliminary, `08_logs/coverage_v1.log`):
+
+| configuration type | instances | words |
+|---|---|---|
+| 4-cycle through the mover, pattern N | 235 | 124 |
+| 4-cycle, pattern B | 25 | 19 |
+| 4-cycle, pattern T | 22 | 17 |
+| pure pair-4-cycle (gauge, Prop. 1.4) | 14 | 12 |
+| 4-cycle through the mover + one tail pair | 10 | 8 |
+| tadpole (mover off the 4-cycle, tail 1) | 2 | 1 |
+| two cycles (Betti 2) | 1 | 1 |
+| 6-cycles, tails ≥ 2 | 0 (pieces running) | |
+
+Colour multiplicities in the data: 1–7 (most often 3–4). Types with fewer than 5 instances (tadpoles, two
+cycles, 6-cycles) are not covered well enough to propose a rule; no rule is proposed for them.
+
+**The homogeneous space of a cyclic component** (`08_space.py`; task step 2(c)): e.g. at the `sl_8 ω_4`
+threshold the component `{6,11,12,15} → {1,2,5}` of the cyclic configuration has 13 homogeneous basis
+elements in 5 bijections: 9 with the own bijection (one dot on any of the 9 strands of the configuration,
+Prop. 1.3) of which `N_T` uses 7 (Prop. 6.2: mover, both strands of the source/sink pairs), and 4 dot-free
+hand-overs of which `N_T` uses one, `(1 11 6)(2 12)(5 15)` (the mover hands over to `b_p = 6`). For
+`1322132` (B): 26 elements in 6 bijections, `N_T` uses 3 (the own bijection only; the hand-overs of rule H
+sit in neighbouring components). For `1221122`: 15 elements in 9 bijections, `N_T` uses 10.
 
 ## 9. Status
 

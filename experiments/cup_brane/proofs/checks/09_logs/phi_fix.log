@@ -1,0 +1,20 @@
+D4_w1 S_1 -> S_0 p=p1 pairs in X [], in Y [('p2', 'p5')]
+   D = 1                                : {1: False, -1: False}
+   D = prod (x_a-x_b)^2 other pairs     : {1: True, -1: False}
+   D = prod (x_a-x_b) other pairs       : {1: False, -1: False}
+   normal form of e_Y zY^2 P_X - e_X zX^2 P_Y mod I: (-1) * x_p2 * t_2_1 * t_1_2 * x_p1^2 * u_1^2 * r_1^2
+D4_w1 S_7 -> S_6 p=p6 pairs in X [('p2', 'p5')], in Y []
+   D = 1                                : {1: False, -1: False}
+   D = prod (x_a-x_b)^2 other pairs     : {1: True, -1: False}
+   D = prod (x_a-x_b) other pairs       : {1: False, -1: False}
+   normal form of e_Y zY^2 P_X - e_X zX^2 P_Y mod I: x_p5 * t_2_1 * t_1_2 * x_p6^2 * u_1^2 * r_1^2
+A4_w2 S_1 -> S_0 p=p1 pairs in X [], in Y [('p3', 'p6')]
+   D = 1                                : {1: False, -1: False}
+   D = prod (x_a-x_b)^2 other pairs     : {1: True, -1: False}
+   D = prod (x_a-x_b) other pairs       : {1: False, -1: False}
+   normal form of e_Y zY^2 P_X - e_X zX^2 P_Y mod I: (-1) * x_p3 * u_2 * t_3_2 * t_2_3 * t_2_1 * x_p1^2 * r_2^2
+A4_w2 S_9 -> S_8 p=p6 pairs in X [('p1', 'p4')], in Y []
+   D = 1                                : {1: False, -1: False}
+   D = prod (x_a-x_b)^2 other pairs     : {1: True, -1: False}
+   D = prod (x_a-x_b) other pairs       : {1: False, -1: False}
+   normal form of e_Y zY^2 P_X - e_X zX^2 P_Y mod I: x_p4 * u_3 * t_3_4 * t_3_2 * t_2_3 * x_p6^2 * r_3^2

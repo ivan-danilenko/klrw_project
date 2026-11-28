@@ -1,0 +1,211 @@
+A3 red 1 1122112, A3_W1_1122112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 1221122, A3_W1_1221122_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 1221322, A3_W1_1221322_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 1322132, A3_W1_1322132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 2112211, A3_W2_2112211_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 2132213, A3_W2_2132213_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [0s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 2211221, A3_W2_2211221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 2213221, A3_W2_2213221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11122112, A3_W1_11122112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11212112, A3_W1_11212112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11221112, A3_W1_11221112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11221132, A3_W1_11221132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11221212, A3_W1_11221212_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11221322, A3_W1_11221322_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11222112, A3_W1_11222112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11232112, A3_W1_11232112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11322112, A3_W1_11322112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 11322132, A3_W1_11322132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12112211, A3_W1_12112211_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12121122, A3_W1_12121122_mon_dotted_R3.json: residual of (*) with h = h+: 7 components non-zero [4s]
+    residual {5,6,7,8} -> {1,2,4} : sigma (1 6 3 5)(2 7 4 8)         -r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_3 + r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_4
+    residual {5,6,7,8} -> {1,3,4} : sigma (1 6)(2 7 4 8)(3 5)        -r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 + r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {5,6,7,8} -> {2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {1,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {2,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {3,5,6,7,8} -> {1,2,3,4} : sigma (1 5 3 6)(2 7 4 8)         r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_3 - r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_4
+A3 red 1 12121322, A3_W1_12121322_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12122112, A3_W1_12122112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [5s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12132213, A3_W1_12132213_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12211122, A3_W1_12211122_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12211212, A3_W1_12211212_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [5s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12211232, A3_W1_12211232_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12211322, A3_W1_12211322_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12212122, A3_W1_12212122_mon_dotted_R3.json: residual of (*) with h = h+: 21 components non-zero [9s]
+    residual {4,7,8} -> {1,3} : sigma (1 4)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {4,7,8} -> {2,3} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,8} -> {1,3} : sigma (1 6)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,8} -> {2,3} : sigma (1 6)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,4,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+A3 red 1 12212322, A3_W1_12212322_mon_dotted_R3.json: residual of (*) with h = h+: 11 components non-zero [7s]
+    residual {4,7,8} -> {1,3} : sigma (1 4)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {4,7,8} -> {2,3} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,4,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,4,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {4,5,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {4,6,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_3*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_3*x_2_5 + r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_4^2*x_2_5 - r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_4*x_2_5^2 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_1*x_2_4*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_4*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4^2*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_1*x_2_5*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_5*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_5^2*x_3_1
+    residual {4,6,7,8} -> {1,2,3} : sigma (1 4)(2 5 8)(3 7)          -r_1*r_2^5*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_4 + r_1*r_2^5*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_5 - r_1*r_2^5*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4*x_3_1 + r_1*r_2^5*t_1_2*t_2_1*t_2_3*t_3_2*x_2_5*x_3_1
+A3 red 1 12213212, A3_W1_12213212_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [7s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12213232, A3_W1_12213232_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12213322, A3_W1_12213322_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12221122, A3_W1_12221122_mon_dotted_R3.json: residual of (*) with h = h+: 21 components non-zero [9s]
+    residual {5,7,8} -> {1,3} : sigma (1 5)(2 7 3 4 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {5,7,8} -> {2,3} : sigma (1 5)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,8} -> {1,3} : sigma (1 6)(2 7 3 4 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,8} -> {2,3} : sigma (1 6)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,5,7,8} -> {1,2,3} : sigma (1 5)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+A3 red 1 12221322, A3_W1_12221322_mon_dotted_R3.json: residual of (*) with h = h+: 11 components non-zero [8s]
+    residual {5,7,8} -> {1,3} : sigma (1 5)(2 7 3 4 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {5,7,8} -> {2,3} : sigma (1 5)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,5,7,8} -> {1,2,3} : sigma (1 5)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,5,7,8} -> {1,2,3} : sigma (1 5)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,5,7,8} -> {1,2,3} : sigma (1 5)(2 4 8)(3 7)          -r_1*r_2^5*t_1_2*t_2_1^2*x_2_4 + r_1*r_2^5*t_1_2*t_2_1^2*x_2_5
+    residual {4,5,7,8} -> {1,2,3} : sigma (1 5)(2 7 3 4 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {5,6,7,8} -> {1,2,3} : sigma (1 5)(2 4 8)(3 7)          -r_1*r_2^5*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_4 + r_1*r_2^5*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_5 - r_1*r_2^5*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4*x_3_1 + r_1*r_2^5*t_1_2*t_2_1*t_2_3*t_3_2*x_2_5*x_3_1
+    residual {5,6,7,8} -> {1,2,3} : sigma (1 5)(2 7 3 4 8)           -r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_3*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_1*x_2_3*x_2_5 + r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_4^2*x_2_5 - r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_4*x_2_5^2 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_1*x_2_4*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_4*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4^2*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_1*x_2_5*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_5*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_5^2*x_3_1
+A3 red 1 12232122, A3_W1_12232122_mon_dotted_R3.json: residual of (*) with h = h+: 11 components non-zero [13s]
+    residual {6,7,8} -> {1,3} : sigma (1 6)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,8} -> {2,3} : sigma (1 6)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,6,7,8} -> {1,2,3} : sigma (1 6)(2 5 8)(3 7)          -r_1*r_2^5*t_1_2*t_2_1^2*x_2_4 + r_1*r_2^5*t_1_2*t_2_1^2*x_2_5
+    residual {4,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_2*x_2_3*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_2*x_2_3*x_2_5 - r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_4^2*x_2_5 + r_1*r_2^4*t_1_2*t_2_1*t_2_3^2*x_2_4*x_2_5^2 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_2*x_2_4*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_4*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4^2*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_2*x_2_5*x_3_1 - r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_5*x_3_1 + r_1*r_2^4*t_1_2*t_2_1*t_2_3*t_3_2*x_2_5^2*x_3_1
+    residual {4,6,7,8} -> {1,3,4} : sigma (1 6)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+A3 red 1 12233223, A3_W1_12233223_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12321122, A3_W1_12321122_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [7s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12321322, A3_W1_12321322_mon_dotted_R3.json: residual of (*) with h = h+: 7 components non-zero [9s]
+    residual {5,6,7,8} -> {1,2,4} : sigma (1 5)(2 7)(3 6)(4 8)       -r_1*r_2^4*r_3*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3 + r_1*r_2^4*r_3*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4
+    residual {5,6,7,8} -> {1,2,4} : sigma (1 5)(2 7 4 8)(3 6)        -r_1*r_2^3*r_3*t_1_2*t_2_1*t_2_3*t_3_2*x_2_3*x_2_4 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_2_3*t_3_2*x_2_4^2 - r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2^2*x_2_3*x_3_2 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2^2*x_2_4*x_3_2
+    residual {5,6,7,8} -> {1,3,4} : sigma (1 5)(2 7 4 8)(3 6)        r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_3 - r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_4
+    residual {5,6,7,8} -> {2,3,4} : sigma (1 5)(2 7 4 8)(3 6)        -r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_3 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_4
+    residual {1,5,6,7,8} -> {1,2,3,4} : sigma (1 5)(2 7 4 8)(3 6)        -r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_3 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_4
+    residual {2,5,6,7,8} -> {1,2,3,4} : sigma (1 5)(2 7 4 8)(3 6)        -r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_3 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2*x_2_4
+    residual {3,5,6,7,8} -> {1,2,3,4} : sigma (1 5)(2 7 4 8)(3 6)        -r_1*r_2^3*r_3*t_1_2*t_2_1*t_2_3*t_3_2*x_2_2*x_2_3 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_2_3*t_3_2*x_2_2*x_2_4 - r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2^2*x_2_3*x_3_1 + r_1*r_2^3*r_3*t_1_2*t_2_1*t_3_2^2*x_2_4*x_3_1
+A3 red 1 12322132, A3_W1_12322132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [7s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 12332233, A3_W1_12332233_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 13212132, A3_W1_13212132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [5s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 13221122, A3_W1_13221122_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 13221132, A3_W1_13221132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 13221232, A3_W1_13221232_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [5s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 1 13222132, A3_W1_13222132_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [5s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21112211, A3_W2_21112211_mon_dotted_R3.json: residual of (*) with h = h+: 21 components non-zero [10s]
+    residual {5,7,8} -> {1,3} : sigma (1 5)(2 7 3 4 8)           -r_1^4*r_2*t_1_2*t_2_1*x_1_4 + r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {5,7,8} -> {2,3} : sigma (1 5)(2 7 3 4 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {6,7,8} -> {1,3} : sigma (1 6)(2 7 3 4 8)           -r_1^4*r_2*t_1_2*t_2_1*x_1_4 + r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {6,7,8} -> {2,3} : sigma (1 6)(2 7 3 4 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {1,5,7,8} -> {1,2,3} : sigma (1 5)(2 7 3 4 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {1,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 4 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+A3 red 2 21121211, A3_W2_21121211_mon_dotted_R3.json: residual of (*) with h = h+: 21 components non-zero [12s]
+    residual {4,7,8} -> {1,3} : sigma (1 4)(2 7 3 5 8)           -r_1^4*r_2*t_1_2*t_2_1*x_1_4 + r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {4,7,8} -> {2,3} : sigma (1 4)(2 7 3 5 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {6,7,8} -> {1,3} : sigma (1 6)(2 7 3 5 8)           -r_1^4*r_2*t_1_2*t_2_1*x_1_4 + r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {6,7,8} -> {2,3} : sigma (1 6)(2 7 3 5 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {1,4,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+    residual {1,6,7,8} -> {1,2,3} : sigma (1 6)(2 7 3 5 8)           r_1^4*r_2*t_1_2*t_2_1*x_1_4 - r_1^4*r_2*t_1_2*t_2_1*x_1_5
+A3 red 2 21122121, A3_W2_21122121_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [7s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21122211, A3_W2_21122211_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21123211, A3_W2_21123211_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21132211, A3_W2_21132211_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21132213, A3_W2_21132213_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [1s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21211221, A3_W2_21211221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [7s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21212211, A3_W2_21212211_mon_dotted_R3.json: residual of (*) with h = h+: 7 components non-zero [6s]
+    residual {5,6,7,8} -> {1,2,4} : sigma (1 6 3 5)(2 7 4 8)         -r_1^3*r_2^3*t_1_2*t_2_1^3*x_1_3 + r_1^3*r_2^3*t_1_2*t_2_1^3*x_1_4
+    residual {5,6,7,8} -> {1,3,4} : sigma (1 6)(2 7 4 8)(3 5)        -r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_3 + r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_4
+    residual {5,6,7,8} -> {2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_3 - r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_4
+    residual {1,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_3 - r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_4
+    residual {2,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_3 - r_1^3*r_2^2*t_1_2*t_2_1^2*x_1_4
+    residual {3,5,6,7,8} -> {1,2,3,4} : sigma (1 5 3 6)(2 7 4 8)         r_1^3*r_2^3*t_1_2*t_2_1^3*x_1_3 - r_1^3*r_2^3*t_1_2*t_2_1^3*x_1_4
+A3 red 2 21213221, A3_W2_21213221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21213223, A3_W2_21213223_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21221122, A3_W2_21221122_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [11s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21221322, A3_W2_21221322_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [11s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21232213, A3_W2_21232213_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21233223, A3_W2_21233223_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21321213, A3_W2_21321213_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21322113, A3_W2_21322113_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21322123, A3_W2_21322123_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 21322213, A3_W2_21322213_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22111221, A3_W2_22111221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [8s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22112121, A3_W2_22112121_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [11s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22112221, A3_W2_22112221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22112321, A3_W2_22112321_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [5s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22113221, A3_W2_22113221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22113223, A3_W2_22113223_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22121221, A3_W2_22121221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22123221, A3_W2_22123221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22123223, A3_W2_22123223_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22132121, A3_W2_22132121_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [4s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22132123, A3_W2_22132123_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22132221, A3_W2_22132221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22211221, A3_W2_22211221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [3s]
+  ==> the division with H+ gives exactly this N_T^mon
+A3 red 2 22213221, A3_W2_22213221_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [2s]
+  ==> the division with H+ gives exactly this N_T^mon

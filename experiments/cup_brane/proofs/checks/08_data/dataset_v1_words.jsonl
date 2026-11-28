@@ -1,0 +1,178 @@
+{"word": "111122112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 6}, "max_multiplicity": 6, "source_file": "A2_W1_111122112_mon_dotted_R3.json"}
+{"word": "111212112", "type": ["A", 2], "red": 1, "kernel_dim": 4, "config_types": {"4cycle-N": 3, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 6, "source_file": "A2_W1_111212112_mon_dotted_R3.json"}
+{"word": "111221112", "type": ["A", 2], "red": 1, "kernel_dim": 2, "config_types": {"4cycle-N": 9, "multi-betti2-share3": 1}, "max_multiplicity": 6, "source_file": "A2_W1_111221112_mon_dotted_R3.json"}
+{"word": "111221121", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 6, "source_file": "A2_W1_111221121_mon_dotted_R3.json"}
+{"word": "111221122", "type": ["A", 2], "red": 1, "kernel_dim": 142, "config_types": {"4cycle-N": 9}, "max_multiplicity": 5, "source_file": "A2_W1_111221122_mon_dotted_R3.json"}
+{"word": "11122112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A2_W1_11122112_mon_dotted_R3.json"}
+{"word": "111221212", "type": ["A", 2], "red": 1, "kernel_dim": 12, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A2_W1_111221212_mon_dotted_R3.json"}
+{"word": "111222112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 9}, "max_multiplicity": 5, "source_file": "A2_W1_111222112_mon_dotted_R3.json"}
+{"word": "112112112", "type": ["A", 2], "red": 1, "kernel_dim": 4, "config_types": {"4cycle-N": 1}, "max_multiplicity": 6, "source_file": "A2_W1_112112112_mon_dotted_R3.json"}
+{"word": "112112211", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 6, "source_file": "A2_W1_112112211_mon_dotted_R3.json"}
+{"word": "112121112", "type": ["A", 2], "red": 1, "kernel_dim": 4, "config_types": {"4cycle-N": 3, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 6, "source_file": "A2_W1_112121112_mon_dotted_R3.json"}
+{"word": "11212112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A2_W1_11212112_mon_dotted_R3.json"}
+{"word": "11221112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A2_W1_11221112_mon_dotted_R3.json"}
+{"word": "11221121", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A2_W1_11221121_mon_dotted_R3.json"}
+{"word": "11221122", "type": ["A", 2], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-N": 4}, "max_multiplicity": 4, "source_file": "A2_W1_11221122_mon_dotted_R3.json"}
+{"word": "11221212", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A2_W1_11221212_mon_dotted_R3.json"}
+{"word": "11222112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A2_W1_11222112_mon_dotted_R3.json"}
+{"word": "12112211", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A2_W1_12112211_mon_dotted_R3.json"}
+{"word": "12121122", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A2_W1_12121122_mon_dotted_R3.json"}
+{"word": "12122112", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A2_W1_12122112_mon_dotted_R3.json"}
+{"word": "12211122", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A2_W1_12211122_mon_dotted_R3.json"}
+{"word": "12211212", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A2_W1_12211212_mon_dotted_R3.json"}
+{"word": "12211221", "type": ["A", 2], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A2_W1_12211221_mon_dotted_R3.json"}
+{"word": "12211222", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A2_W1_12211222_mon_dotted_R3.json"}
+{"word": "12212122", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A2_W1_12212122_mon_dotted_R3.json"}
+{"word": "12221122", "type": ["A", 2], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A2_W1_12221122_mon_dotted_R3.json"}
+{"word": "11122112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W1_11122112_mon_dotted_R3.json"}
+{"word": "11212112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W1_11212112_mon_dotted_R3.json"}
+{"word": "11221112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W1_11221112_mon_dotted_R3.json"}
+{"word": "11221121", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W1_11221121_mon_dotted_R3.json"}
+{"word": "11221122", "type": ["A", 3], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-N": 4}, "max_multiplicity": 4, "source_file": "A3_W1_11221122_mon_dotted_R3.json"}
+{"word": "11221123", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_11221123_mon_dotted_R3.json"}
+{"word": "1122112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_1122112_mon_dotted_R3.json"}
+{"word": "11221132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_11221132_mon_dotted_R3.json"}
+{"word": "11221212", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_11221212_mon_dotted_R3.json"}
+{"word": "11221322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_11221322_mon_dotted_R3.json"}
+{"word": "11222112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W1_11222112_mon_dotted_R3.json"}
+{"word": "11223112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_11223112_mon_dotted_R3.json"}
+{"word": "11232112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_11232112_mon_dotted_R3.json"}
+{"word": "11322112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_11322112_mon_dotted_R3.json"}
+{"word": "11322132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 2}, "max_multiplicity": 3, "source_file": "A3_W1_11322132_mon_dotted_R3.json"}
+{"word": "12112211", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W1_12112211_mon_dotted_R3.json"}
+{"word": "12121122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12121122_mon_dotted_R3.json"}
+{"word": "12121322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12121322_mon_dotted_R3.json"}
+{"word": "12122112", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12122112_mon_dotted_R3.json"}
+{"word": "12132213", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "A3_W1_12132213_mon_dotted_R3.json"}
+{"word": "12211122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W1_12211122_mon_dotted_R3.json"}
+{"word": "12211212", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12211212_mon_dotted_R3.json"}
+{"word": "12211221", "type": ["A", 3], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_12211221_mon_dotted_R3.json"}
+{"word": "12211222", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W1_12211222_mon_dotted_R3.json"}
+{"word": "12211223", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12211223_mon_dotted_R3.json"}
+{"word": "1221122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_1221122_mon_dotted_R3.json"}
+{"word": "12211232", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12211232_mon_dotted_R3.json"}
+{"word": "12211322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W1_12211322_mon_dotted_R3.json"}
+{"word": "12212122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W1_12212122_mon_dotted_R3.json"}
+{"word": "12212322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W1_12212322_mon_dotted_R3.json"}
+{"word": "12213212", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12213212_mon_dotted_R3.json"}
+{"word": "12213221", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_12213221_mon_dotted_R3.json"}
+{"word": "12213222", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W1_12213222_mon_dotted_R3.json"}
+{"word": "12213223", "type": ["A", 3], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_12213223_mon_dotted_R3.json"}
+{"word": "1221322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_1221322_mon_dotted_R3.json"}
+{"word": "12213232", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12213232_mon_dotted_R3.json"}
+{"word": "12213322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_12213322_mon_dotted_R3.json"}
+{"word": "12221122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W1_12221122_mon_dotted_R3.json"}
+{"word": "12221322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W1_12221322_mon_dotted_R3.json"}
+{"word": "12231122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W1_12231122_mon_dotted_R3.json"}
+{"word": "12231322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_12231322_mon_dotted_R3.json"}
+{"word": "12232122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W1_12232122_mon_dotted_R3.json"}
+{"word": "12233223", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12233223_mon_dotted_R3.json"}
+{"word": "12321122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12321122_mon_dotted_R3.json"}
+{"word": "12321322", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12321322_mon_dotted_R3.json"}
+{"word": "12322132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12322132_mon_dotted_R3.json"}
+{"word": "12332233", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_12332233_mon_dotted_R3.json"}
+{"word": "13212132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "A3_W1_13212132_mon_dotted_R3.json"}
+{"word": "13221122", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W1_13221122_mon_dotted_R3.json"}
+{"word": "13221132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 2}, "max_multiplicity": 3, "source_file": "A3_W1_13221132_mon_dotted_R3.json"}
+{"word": "13221232", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "A3_W1_13221232_mon_dotted_R3.json"}
+{"word": "13221321", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "A3_W1_13221321_mon_dotted_R3.json"}
+{"word": "13221322", "type": ["A", 3], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-B": 2, "4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W1_13221322_mon_dotted_R3.json"}
+{"word": "1322132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "A3_W1_1322132_mon_dotted_R3.json"}
+{"word": "13222132", "type": ["A", 3], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 3}, "max_multiplicity": 4, "source_file": "A3_W1_13222132_mon_dotted_R3.json"}
+{"word": "21112211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W2_21112211_mon_dotted_R3.json"}
+{"word": "21121211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_21121211_mon_dotted_R3.json"}
+{"word": "21122111", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W2_21122111_mon_dotted_R3.json"}
+{"word": "21122112", "type": ["A", 3], "red": 2, "kernel_dim": 1, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W2_21122112_mon_dotted_R3.json"}
+{"word": "21122113", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21122113_mon_dotted_R3.json"}
+{"word": "2112211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_2112211_mon_dotted_R3.json"}
+{"word": "21122121", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21122121_mon_dotted_R3.json"}
+{"word": "21122211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W2_21122211_mon_dotted_R3.json"}
+{"word": "21123211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21123211_mon_dotted_R3.json"}
+{"word": "21132211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21132211_mon_dotted_R3.json"}
+{"word": "21132213", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 2}, "max_multiplicity": 3, "source_file": "A3_W2_21132213_mon_dotted_R3.json"}
+{"word": "21211221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21211221_mon_dotted_R3.json"}
+{"word": "21212211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21212211_mon_dotted_R3.json"}
+{"word": "21213221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21213221_mon_dotted_R3.json"}
+{"word": "21213223", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21213223_mon_dotted_R3.json"}
+{"word": "21221122", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_21221122_mon_dotted_R3.json"}
+{"word": "21221322", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_21221322_mon_dotted_R3.json"}
+{"word": "21232213", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21232213_mon_dotted_R3.json"}
+{"word": "21233223", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21233223_mon_dotted_R3.json"}
+{"word": "21321213", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "A3_W2_21321213_mon_dotted_R3.json"}
+{"word": "21322113", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 2}, "max_multiplicity": 3, "source_file": "A3_W2_21322113_mon_dotted_R3.json"}
+{"word": "21322123", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21322123_mon_dotted_R3.json"}
+{"word": "21322132", "type": ["A", 3], "red": 2, "kernel_dim": 1, "config_types": {"4cycle-T": 1, "4cycle-B": 1}, "max_multiplicity": 4, "source_file": "A3_W2_21322132_mon_dotted_R3.json"}
+{"word": "2132213", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "A3_W2_2132213_mon_dotted_R3.json"}
+{"word": "21322213", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 3}, "max_multiplicity": 4, "source_file": "A3_W2_21322213_mon_dotted_R3.json"}
+{"word": "22111221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W2_22111221_mon_dotted_R3.json"}
+{"word": "22112121", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_22112121_mon_dotted_R3.json"}
+{"word": "22112211", "type": ["A", 3], "red": 2, "kernel_dim": 1, "config_types": {"4cycle-N": 4}, "max_multiplicity": 4, "source_file": "A3_W2_22112211_mon_dotted_R3.json"}
+{"word": "22112212", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_22112212_mon_dotted_R3.json"}
+{"word": "22112213", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_22112213_mon_dotted_R3.json"}
+{"word": "2211221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_2211221_mon_dotted_R3.json"}
+{"word": "22112221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W2_22112221_mon_dotted_R3.json"}
+{"word": "22112321", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_22112321_mon_dotted_R3.json"}
+{"word": "22113221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 4, "source_file": "A3_W2_22113221_mon_dotted_R3.json"}
+{"word": "22113223", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W2_22113223_mon_dotted_R3.json"}
+{"word": "22121221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_22121221_mon_dotted_R3.json"}
+{"word": "22123221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_22123221_mon_dotted_R3.json"}
+{"word": "22123223", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_22123223_mon_dotted_R3.json"}
+{"word": "22132121", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_22132121_mon_dotted_R3.json"}
+{"word": "22132123", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_22132123_mon_dotted_R3.json"}
+{"word": "22132211", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "A3_W2_22132211_mon_dotted_R3.json"}
+{"word": "22132212", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 5, "source_file": "A3_W2_22132212_mon_dotted_R3.json"}
+{"word": "22132213", "type": ["A", 3], "red": 2, "kernel_dim": 1, "config_types": {"4cycle-N": 2, "4cycle-T": 2}, "max_multiplicity": 4, "source_file": "A3_W2_22132213_mon_dotted_R3.json"}
+{"word": "2213221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "A3_W2_2213221_mon_dotted_R3.json"}
+{"word": "22132221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W2_22132221_mon_dotted_R3.json"}
+{"word": "22211221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W2_22211221_mon_dotted_R3.json"}
+{"word": "22213221", "type": ["A", 3], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 3}, "max_multiplicity": 5, "source_file": "A3_W2_22213221_mon_dotted_R3.json"}
+{"word": "12213224", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W1_12213224_mon_dotted_R3.json"}
+{"word": "12213242", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W1_12213242_mon_dotted_R3.json"}
+{"word": "12213422", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 2}, "max_multiplicity": 4, "source_file": "D4_W1_12213422_mon_dotted_R3.json"}
+{"word": "12234223", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W1_12234223_mon_dotted_R3.json"}
+{"word": "12321422", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W1_12321422_mon_dotted_R3.json"}
+{"word": "12342234", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D4_W1_12342234_mon_dotted_R3.json"}
+{"word": "13221324", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "D4_W1_13221324_mon_dotted_R3.json"}
+{"word": "13221342", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "D4_W1_13221342_mon_dotted_R3.json"}
+{"word": "13221422", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W1_13221422_mon_dotted_R3.json"}
+{"word": "13242132", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "D4_W1_13242132_mon_dotted_R3.json"}
+{"word": "13422132", "type": ["D", 4], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 3, "source_file": "D4_W1_13422132_mon_dotted_R3.json"}
+{"word": "21234223", "type": ["D", 4], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W2_21234223_mon_dotted_R3.json"}
+{"word": "21322134", "type": ["D", 4], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D4_W2_21322134_mon_dotted_R3.json"}
+{"word": "21324213", "type": ["D", 4], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D4_W2_21324213_mon_dotted_R3.json"}
+{"word": "21342213", "type": ["D", 4], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D4_W2_21342213_mon_dotted_R3.json"}
+{"word": "22132214", "type": ["D", 4], "red": 2, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D4_W2_22132214_mon_dotted_R3.json"}
+{"word": "33214333433", "type": ["A", 4], "red": 3, "kernel_dim": 2, "config_types": {"4cycle-N": 3, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 7, "source_file": "4cycle-through-mover+tail1_A4_W3_33214333433__3-6-7-9-10.json"}
+{"word": "31421213424", "type": ["D", 4], "red": 3, "kernel_dim": 0, "config_types": {"4cycle-B": 1, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 3, "source_file": "4cycle-through-mover+tail1_D4_W3_31421213424__4-5-8-9-10.json"}
+{"word": "31421213424", "type": ["D", 4], "red": 3, "kernel_dim": 2, "config_types": {"4cycle-B": 1, "4cycle-through-mover+tail1": 2}, "max_multiplicity": 3, "source_file": "4cycle-through-mover+tail1_D4_W3_31421213424__4-7-8-10-11.json"}
+{"word": "432154326543765", "type": ["A", 7], "red": 4, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "A7w4_15__4-6-11-12-15.json"}
+{"word": "432154326543765", "type": ["A", 7], "red": 4, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "A7w4_15__6-11-12-14-15.json"}
+{"word": "432154326543765", "type": ["A", 7], "red": 4, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "A7w4_15__6-11-12-15.json"}
+{"word": "6432154326435", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D6w6_13__5-7-11-12-13.json"}
+{"word": "6432154326435", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D6w6_13__7-11-12-13.json"}
+{"word": "6432154326435", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D6w6_13__7-8-11-12-13.json"}
+{"word": "6432154326435", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-T": 1}, "max_multiplicity": 3, "source_file": "D6w6_13__7-9-11-12-13.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__4-6-8-10-11-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 6, "config_types": {"4cycle-B": 1, "tadpole-4cycle-tail1": 1, "4cycle-through-mover+tail1": 1, "4cycle-T": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__4-7-10-12-13-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 3, "config_types": {"4cycle-B": 1, "tadpole-4cycle-tail1": 1, "4cycle-T": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__4-7-12-13-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 8, "config_types": {"4cycle-B": 1, "tadpole-4cycle-tail1": 1, "4cycle-T": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__4-7-8-12-13-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 2, "config_types": {"4cycle-B": 1, "4cycle-T": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__5-7-12-13-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__6-8-10-11-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 1, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__7-12-13-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 2, "config_types": {"4cycle-B": 1, "4cycle-T": 1, "tadpole-4cycle-tail1": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__7-9-12-13-14.json"}
+{"word": "64321543264354", "type": ["D", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "D6w6_14__8-10-11-14.json"}
+{"word": "13425431654234", "type": ["E", 6], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "E6w1_14__5-6-12-13-14.json"}
+{"word": "13425431654234", "type": ["E", 6], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "E6w1_14__6-12-13-14.json"}
+{"word": "13425431654234", "type": ["E", 6], "red": 1, "kernel_dim": 1, "config_types": {"4cycle-B": 1, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 4, "source_file": "E6w1_14__6-8-12-13-14.json"}
+{"word": "13425431654234", "type": ["E", 6], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E6w1_14__7-10-11-14.json"}
+{"word": "13425431654234", "type": ["E", 6], "red": 1, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E6w1_14__7-8-10-11-14.json"}
+{"word": "65423143542654", "type": ["E", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "E6w6_14__5-7-11-13-14.json"}
+{"word": "65423143542654", "type": ["E", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E6w6_14__6-8-9-10-14.json"}
+{"word": "65423143542654", "type": ["E", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "E6w6_14__7-11-13-14.json"}
+{"word": "65423143542654", "type": ["E", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-B": 1, "4cycle-through-mover+tail1": 1}, "max_multiplicity": 4, "source_file": "E6w6_14__7-8-11-13-14.json"}
+{"word": "65423143542654", "type": ["E", 6], "red": 6, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E6w6_14__8-9-10-14.json"}
+{"word": "765423143542654", "type": ["E", 7], "red": 7, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "E7w7_15__2-8-12-14-15.json"}
+{"word": "765423143542654", "type": ["E", 7], "red": 7, "kernel_dim": 0, "config_types": {"4cycle-B": 1}, "max_multiplicity": 4, "source_file": "E7w7_15__8-12-14-15.json"}
+{"word": "765423143542654", "type": ["E", 7], "red": 7, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E7w7_15__9-10-11-13-15.json"}
+{"word": "765423143542654", "type": ["E", 7], "red": 7, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E7w7_15__9-10-11-14-15.json"}
+{"word": "765423143542654", "type": ["E", 7], "red": 7, "kernel_dim": 0, "config_types": {"4cycle-N": 1}, "max_multiplicity": 4, "source_file": "E7w7_15__9-10-11-15.json"}

@@ -53,7 +53,7 @@ def main(case, choice="mono", last=None):
         NAMES = {"mono": "(b1) strand-monotone", "nfmin": "(b1)+Xmin, adjacent only", "nfmax": "(b1)+Xmax, adjacent only",
                  "fullmin": "(b1)+Xmin", "fullmax": "(b1)+Xmax",
                  "nfin": "(b1)+Xin, adjacent only", "nfout": "(b1)+Xout, adjacent only",
-                 "fullin": "(b1)+Xin", "fullout": "(b1)+Xout", "nfin2": "(b1)+Xin2", "nfin3": "(b1)+Xin3"}
+                 "fullin": "(b1)+Xin", "fullout": "(b1)+Xout", "nfin2": "(b1)+Xin2", "nfin3": "(b1)+Xin3", "nfin5": "(b1)+Xin5", "nfout5": "(b1)+Xout5"}
         rep, rec["chosen"] = v0, "klrw"
         if choice in NAMES:
             for nm in ([NAMES[choice]] + ([NAMES["mono"]] if choice != "mono" else [])):

@@ -1,0 +1,12 @@
+built 512 vertices in 0.9s
+  envelope 0 d^2 = 0: True
+  envelope 1 d^2 = 0: True
+moving element p4 colour 4 word [1, 2, 3, 4, 5, 3, 2, 1]
+S_1 -> S_0: {'p': 'p4', 'chain_X': ['p3', 'p2', 'p1'], 'chain_Y': ['p6', 'p7', 'p8'], 'lam': 'u_1*t_2_1*t_3_2', 'mu': 'u_1*t_2_1*t_3_2', 'cX': ['u_1*t_2_1*t_3_4', 'u_1*t_2_3*t_3_4', 't_1_2*t_2_3*t_3_4'], 'cY': ['u_1*t_2_1*t_3_4', 'u_1*t_2_3*t_3_4', 't_1_2*t_2_3*t_3_4'], 'D2_zero': True, 'n_terms': 640}
+result: {'p': 'p4', 'chain_X': ['p3', 'p2', 'p1'], 'chain_Y': ['p6', 'p7', 'p8'], 'lam': 'u_1*t_2_1*t_3_2', 'mu': 'u_1*t_2_1*t_3_2', 'cX': ['u_1*t_2_1*t_3_4', 'u_1*t_2_3*t_3_4', 't_1_2*t_2_3*t_3_4'], 'cY': ['u_1*t_2_1*t_3_4', 'u_1*t_2_3*t_3_4', 't_1_2*t_2_3*t_3_4'], 'D2_zero': True, 'n_terms': 640} [30.0s]
+built 512 vertices in 1.0s
+  envelope 0 d^2 = 0: True
+  envelope 1 d^2 = 0: True
+moving element p5 colour 5 word [1, 2, 3, 4, 5, 3, 2, 1]
+S_1 -> S_0: {'p': 'p5', 'chain_X': ['p3', 'p2', 'p1'], 'chain_Y': ['p6', 'p7', 'p8'], 'lam': 'u_1*t_2_1*t_3_2', 'mu': 'u_1*t_2_1*t_3_2', 'cX': ['u_1*t_2_1*t_3_5', 'u_1*t_2_3*t_3_5', 't_1_2*t_2_3*t_3_5'], 'cY': ['u_1*t_2_1*t_3_5', 'u_1*t_2_3*t_3_5', 't_1_2*t_2_3*t_3_5'], 'D2_zero': True, 'n_terms': 640}
+result: {'p': 'p5', 'chain_X': ['p3', 'p2', 'p1'], 'chain_Y': ['p6', 'p7', 'p8'], 'lam': 'u_1*t_2_1*t_3_2', 'mu': 'u_1*t_2_1*t_3_2', 'cX': ['u_1*t_2_1*t_3_5', 'u_1*t_2_3*t_3_5', 't_1_2*t_2_3*t_3_5'], 'cY': ['u_1*t_2_1*t_3_5', 'u_1*t_2_3*t_3_5', 't_1_2*t_2_3*t_3_5'], 'D2_zero': True, 'n_terms': 640} [30.1s]

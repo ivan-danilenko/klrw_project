@@ -1,0 +1,33 @@
+E6 red 1 word 13425431654234 (14 slots): piece 65 sources, 24 with m in I; formula H  [0s]
+   NOT DIVISIBLE  {7,10,11,14} -> {2,3,6}
+   NOT DIVISIBLE  {7,10,11,14} -> {2,5,6}
+   NOT DIVISIBLE  {7,10,11,14} -> {2,6,10}
+   NOT DIVISIBLE  {7,10,11,14} -> {3,5,6}
+   NOT DIVISIBLE  {7,10,11,14} -> {3,6,10}
+   source {7,10,11,14} done: ok 9, differ 0, not divisible 5  [1s]
+   source {2,3,14} done: ok 10, differ 0, not divisible 5  [2s]
+   source {2,5,14} done: ok 12, differ 0, not divisible 5  [2s]
+   source {2,6,14} done: ok 13, differ 0, not divisible 5  [2s]
+   source {2,10,14} done: ok 16, differ 0, not divisible 5  [2s]
+   source {3,5,14} done: ok 17, differ 0, not divisible 5  [2s]
+   source {3,6,14} done: ok 18, differ 0, not divisible 5  [2s]
+   source {3,7,14} done: ok 21, differ 0, not divisible 5  [3s]
+   source {3,10,14} done: ok 23, differ 0, not divisible 5  [3s]
+   source {5,6,14} done: ok 25, differ 0, not divisible 5  [3s]
+   source {5,7,14} done: ok 30, differ 0, not divisible 5  [3s]
+   source {6,7,14} done: ok 32, differ 0, not divisible 5  [4s]
+   source {6,10,14} done: ok 34, differ 0, not divisible 5  [4s]
+   source {7,10,14} done: ok 42, differ 0, not divisible 5  [4s]
+   NOT DIVISIBLE  {7,11,14} -> {2,6}
+   NOT DIVISIBLE  {7,11,14} -> {3,6}
+   source {7,11,14} done: ok 45, differ 0, not divisible 7  [5s]
+   source {10,11,14} done: ok 49, differ 0, not divisible 7  [5s]
+   source {2,14} done: ok 50, differ 0, not divisible 7  [5s]
+   source {3,14} done: ok 51, differ 0, not divisible 7  [5s]
+   source {5,14} done: ok 53, differ 0, not divisible 7  [5s]
+   source {6,14} done: ok 54, differ 0, not divisible 7  [6s]
+   source {7,14} done: ok 57, differ 0, not divisible 7  [6s]
+   source {10,14} done: ok 60, differ 0, not divisible 7  [6s]
+   source {11,14} done: ok 61, differ 0, not divisible 7  [6s]
+   source {14} done: ok 62, differ 0, not divisible 7  [6s]
+RESULT E6_W1_14_piece_7-10-11-14_mon.json: components equal to N_T 62, different 0, not divisible 7  [6s]

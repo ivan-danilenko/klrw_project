@@ -1,0 +1,5 @@
+4cycle-through-mover+tail1_D4_W3_31421213424 top [4, 5, 8, 9, 10] (config mover 4, [[1, 8], [2, 5], [3, 9], [6, 10]]): 194 vertices, 125 candidates; solved, kernel 0; generator differs in 2 components [16s]
+4cycle-through-mover+tail1_D4_W3_31421213424 top [4, 7, 8, 10, 11] (config mover 4, [[1, 8], [2, 7], [3, 11], [6, 10]]): 368 vertices, 170 candidates; solved, kernel 2 (gauge G); generator differs in 6 components [49s]
+4cycle-through-mover+tail1_A4_W3_33214333433 top [3, 6, 7, 9, 10] (config mover 3, [[1, 7], [2, 6], [5, 9], [8, 10]]): 264 vertices, 2457 candidates; solved, kernel 2 (gauge G); generator differs in 8 components [149s]
+4cycle-through-mover+tail1_A4_W3_33214333433 top [3, 6, 7, 9, 11] (config mover 3, [[1, 7], [2, 6], [5, 9], [8, 11]]): 274 vertices, 2281 candidates; solved, kernel 1 (gauge G); generator differs in 8 components [150s]
+4cycle-through-mover+tail1_A3_W2_212233222132 top [5, 7, 8, 10, 11] (config mover 5, [[1, 8], [2, 10], [3, 7], [6, 11]]): 277 vertices, 14454 candidates; solved, kernel 195 (gauge G); generator differs in 7 components [494s]

@@ -1,0 +1,12 @@
+S_3 -> S_2: {'p': 'p5', 'chain_X': ['p3', 'p1'], 'chain_Y': ['p6'], 'lam': 'u_2*t_3_2*u_3', 'mu': 'u_2*t_3_2*u_3', 'cX': ['u_2*t_3_4*u_3', 't_2_3*t_3_4*u_3'], 'cY': ['u_2*t_3_2*t_3_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 112}
+   [79.8s]
+   a piece has no admissible sign twist: ['H_p4 (BR>C)', 'H_p6 (BR>C)']
+   [2.6s]
+S_5 -> S_2: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p4', 'p6'], 'lam': 't_2_3*u_2*u_3', 'mu': 't_2_3*u_2*u_3', 'cX': ['t_2_1*t_2_3*u_3'], 'cY': ['t_2_1*u_2*u_3', 't_2_1*u_2*t_3_2'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(-1)*r_3*t_3_4', 'n_terms': 112}
+   [48.2s]
+S_6 -> S_3: {'p': 'p2', 'chain_X': ['p1'], 'chain_Y': ['p4', 'p6'], 'lam': 't_2_3*u_2*u_3', 'mu': 't_2_3*u_2*u_3', 'cX': ['t_2_1*t_2_3*u_3'], 'cY': ['t_2_1*u_2*u_3', 't_2_1*u_2*t_3_2'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*r_3*t_3_4', 'n_terms': 112}
+   [22.0s]
+S_6 -> S_5: {'p': 'p5', 'chain_X': ['p3', 'p1'], 'chain_Y': ['p6'], 'lam': 'u_2*t_3_2*u_3', 'mu': 'u_2*t_3_2*u_3', 'cX': ['u_2*t_3_4*u_3', 't_2_3*t_3_4*u_3'], 'cY': ['u_2*t_3_2*t_3_4'], 'D2_zero': True, 'dump ~ alpha G': True, 'alpha': '(1)*1', 'n_terms': 112}
+   [2.0s]
+   a piece has no admissible sign twist: ['H_p3 (A>BL)', 'H_p1 (A>BL)']
+   [2.0s]

@@ -1,0 +1,5 @@
+A2 red 1 word 1121: cyclic False, tree d^2=0 True, unknowns 169, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [3s]
+A2 red 1 word 11112: cyclic False, tree d^2=0 True, unknowns 6156, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [8s]
+A2 red 1 word 11212: cyclic False, tree d^2=0 True, unknowns 686, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [2s]
+A2 red 1 word 12112: cyclic False, tree d^2=0 True, unknowns 693, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [2s]
+A2 red 1 word 12212: cyclic False, tree d^2=0 True, unknowns 819, chain maps dim 16, null-homotopic 15 (homotopy unknowns 15), composite H chain map True, G from: composite H, diag = +-zeta_I True  [2s]
