@@ -69,11 +69,14 @@ def gauge_fix(p, K):
                     q[i] = q.get(i, QQ(0)) + lam * v
                 nz = [x for x in q.values() if x]
                 return (len(nz), sum(abs(x) for x in nz), abs(lam))
+            def integral(lam):
+                return all(QQ(p.get(i, QQ(0)) + lam * v).denominator() == 1 for i, v in kv.items())
+            cands = {l for l in cands if integral(l)} or {QQ(0)}
             lam = min(cands, key=cost)
             for i, v in kv.items():
                 p[i] = p.get(i, QQ(0)) + lam * v
     p = {i: v for i, v in p.items() if v}
-    return p, "G: fewest terms in p + span(kernel) (kernel dim %d; exact for dim 1, greedy otherwise)" % len(K)
+    return p, "G: fewest terms in p + span(kernel) among integral representatives (kernel dim %d; exact for dim 1, greedy otherwise)" % len(K)
 
 
 def element(C, cand):

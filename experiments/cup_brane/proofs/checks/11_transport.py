@@ -53,7 +53,10 @@ def forests(S, I, j, k):
     return found
 
 
-PERTURB = os.environ.get("TR_PERTURB", "")      # negative controls: "sign" (forest terms * -1), "W" (W_j at the source)
+PERTURB = os.environ.get("TR_PERTURB", "")
+WORDMODE = os.environ.get("TR_WORD", "leftmost")      # "random": a random reduced word for beta_F
+import random as _random
+_RNG = _random.Random(int(os.environ.get("TR_SEED", "1")))      # negative controls: "sign" (forest terms * -1), "W" (W_j at the source)
 
 
 def transport_row(S, I, k=None):
@@ -109,7 +112,7 @@ def transport_row(S, I, k=None):
                 if conn in I:
                     coeff *= -1
             tgt = L6.relabelled_state(S, J, tuple(sigma))
-            beta, lab2 = S.word_el(lab1, L6.reduced_word(lab1, tgt))
+            beta, lab2 = S.word_el(lab1, L6.reduced_word(lab1, tgt, _RNG if WORDMODE == "random" else None))
             assert lab2 == tgt
             out[J] += coeff * (head * beta)
     return {J: el for J, el in out.items() if not el.is_zero()}
@@ -229,6 +232,24 @@ if __name__ == "__main__":
         ct = [sys.argv[2], int(sys.argv[3])]
         for r, w in zip(sys.argv[4::2], sys.argv[5::2]):
             check(ct, int(r), tuple(int(c) for c in w))
+    elif mode == "wordtest":
+        # transport rows with the leftmost and with random reduced words for beta_F: equal as elements?
+        ct = [sys.argv[2], int(sys.argv[3])]
+        for r, w in zip(sys.argv[4::2], sys.argv[5::2]):
+            S = L6.Setup(ct, int(r), tuple(int(c) for c in w))
+            pass
+            nd = nt = 0
+            for I in L6.subsets(S.m):
+                if S.m not in I:
+                    continue
+                WORDMODE = "leftmost"; A = transport_row(S, I)
+                for seed in range(3):
+                    WORDMODE = "random"; B = transport_row(S, I)
+                    for J in set(A) | set(B):
+                        nt += 1
+                        if not (A.get(J, S.KLRW.zero()) - B.get(J, S.KLRW.zero())).is_zero():
+                            nd += 1
+            print("{}{} red {} word {}: transport rows, leftmost vs 3 random reduced words for beta_F: {} of {} components differ".format(ct[0], ct[1], r, w, nd, nt), flush=True)
     elif mode == "compare":
         compare([sys.argv[2], int(sys.argv[3])], int(sys.argv[4]), tuple(int(c) for c in sys.argv[5]))
     elif mode == "exact":

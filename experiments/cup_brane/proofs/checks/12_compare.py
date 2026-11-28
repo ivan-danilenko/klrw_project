@@ -108,6 +108,8 @@ if __name__ == "__main__":
     U12 = importlib.import_module("12_unique")
     if gen == "full":
         FG = importlib.import_module("12_full")
+    if gen == "sigma":
+        SG = importlib.import_module("12_sigma")
     for ci, ctx, k, j, p, step, M, n in DA.load_case(case):
         P = ci.P
         unique = sum(1 for q in P.elems if P.colour[q] == P.colour[p]) == 1
@@ -115,8 +117,10 @@ if __name__ == "__main__":
             continue
         if gen == "unique":
             Gm = U12.generator(step, U12.predicted(step))
-        else:
+        elif gen == "full":
             Gm = FG.generator(step)
+        else:
+            Gm = SG.SigmaGen(step).G
         Gd = lambda U, _M=M: {w: (-1) ** len(U) * x for w, x in _M.get(U, {}).items()} if tree else _M.get(U, {})
         res, oA, oB = compare(step, Gm, Gd, tree)
         log("%s S_%d -> S_%d p=%s: %s" % (case, k, j, p, res))

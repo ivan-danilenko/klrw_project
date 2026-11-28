@@ -34,6 +34,7 @@ for _p in (ROOT, HERE):
 
 import sage.all  # noqa: F401,E402
 from sage.rings.rational_field import QQ  # noqa: E402
+from sage.rings.integer_ring import ZZ  # noqa: E402
 from sage.combinat.root_system.cartan_type import CartanType  # noqa: E402
 from cupbrane import make_algebra, Cube, minuscule_word  # noqa: E402
 from klrw.stable_envelopes import braid_from_marked_state  # noqa: E402
@@ -297,6 +298,35 @@ def ext_sign(envS, U, envT, U2, replace=None):
     seq2 = [rep.get(q, q) for q in seq]
     assert frozenset(seq2) == U2, (U, U2, replace)
     return (-1) ** len(U) * wedge_sign(seq2, envT.slot_of)
+
+
+def strand_sign(envS, U, envT, U2, sigma=None):
+    """
+    Strand-following exterior sign of a term U -> U2 with strand bijection sigma (element -> element
+    whose target slot the strand reaches): P = (-1)^{|U|}; every source generator g_q (q in U) is
+    transported along its strand: to g_{sigma(q)} if the strand ends up (sigma(q) in U2); the strands
+    ending down are replaced in place by the generators of the strands that start down and end up
+    (matched in increasing source / target slot order); then sorted into the slot order of envT.
+    Returns 0 if |U| != |U2|.
+    """
+    sigma = sigma or {}
+    sg = lambda q: sigma.get(q, q)
+    if len(U) != len(U2):
+        return 0
+    seq = sorted(U, key=lambda q: envS.slot_of[q])
+    removed = [q for q in seq if sg(q) not in U2]
+    added = sorted([sg(q) for q in envS.slots if q not in U and sg(q) in U2], key=lambda z: envT.slot_of[z])
+    match = dict(zip(removed, added))
+    seq2 = [sg(q) if sg(q) in U2 else match[q] for q in seq]
+    return (-1) ** len(U) * wedge_sign(seq2, envT.slot_of)
+
+
+def term_sigma(envS, U, envT, U2, b):
+    """strand bijection of a klrw braid b from U to U2"""
+    lab = list(envS.labels(U))
+    for letter in b.word():
+        lab[letter - 1], lab[letter] = lab[letter], lab[letter - 1]
+    return {a: c for a, c in zip(lab, envT.labels(U2)) if a not in ("WL", "WR")}
 
 
 # ------------------------------------------------------------------------------------------ the step

@@ -1,0 +1,9 @@
+configuration type                                instances    words
+4cycle-N                                                340      149
+pure pair-4-cycle (gauge, Prop. 1.4)                     36       23
+4cycle-T                                                 30       22
+4cycle-B                                                 28       22
+4cycle-through-mover+tail1                               22       14
+tadpole-4cycle-tail1                                      9        5
+multi-betti2-share3                                       2        2
+words: 182; colours by number of occurrences: {1: 82, 2: 113, 3: 119, 4: 133, 5: 53, 6: 12, 7: 2}

@@ -18,16 +18,20 @@
     7–8 with cycle-free prefix; with `H⁺` at the `sl_8 ω_4` and `D_6` thresholds and the B-configurations of
     `E_6`, `E_7` (closed pieces); not at the N-configurations of `E_6`, `E_7`.**
   * §10: data set v2 (7542 annotated records, 201 files), coverage table.
+* **§11 (lead's priority 2, beyond the first cyclic step):** all 28 length-8 words `p·c` solved; transport
+  rule Conjecture 11.2 (9/9 instances; tested on 28 length-8 and 9 length-9 words); `N_T^mon` stops being unique one slot beyond
+  every threshold (pure pair-4-cycle created by the new slot, 03 Lemma 2.4); pieces one slot beyond stored.
+* **Verification:** `08_verify.py` on 383 stored files so far (`08_logs/verify_all.log`, `verify_all_2.log`,
+  `verify_kernel_files.log`): `d² = 0` exactly in all, homogeneous, all tree terms present, no `u`.
 * **Still running when this was written (results go to the logs; not used in the text unless stated):**
-  `08_logs/batch_sys9a2_mon.log` (A_2 length 9, ~20/72), `08_logs/hres_Hplus_9.log` and the length-9 part of
-  `08_logs/hres_Hprime.log`, `08_logs/hfix.log` (missing homotopy terms for the other `H⁺` exceptions),
-  `08_logs/hsolve_12211221.log` (homotopy after a cyclic prefix), `08_logs/local_division_E6_N_solve.log`
-  (missing homotopy term at the `E_6` N-threshold), `08_logs/local_division.log` (remaining threshold tops,
-  `D_7`), `08_logs/pieces08.log`, `08_logs/pieces08_types.log`, `08_logs/verify_all_2.log`,
-  `08_logs/verify_kernel_files.log` (independent `d² = 0` of the newer files).
-* **Next:** the homotopy terms for non-tree hanging graphs (solve `dh` for `12321322`, `21212211`, the E6
-  N-piece; ≥ 5 instances before a rule); the homotopy after a cyclic prefix; extend the data set with the
-  length-9 and type pieces once finished (`08_dataset.py`, `08_coverage.py` on `08_data/dataset_files.txt`).
+  `08_logs/batch_beyond9_mon.log`, `batch_beyond9b_mon.log` (72 length-9 words `p·c·c'`, ~10 done; rerun
+  `211221112` from `08_data/list_rerun.txt`, it failed before the integrality fix of G),
+  `08_logs/pieces08.log` (E6 15/16, E7 16, D7 16 still queued), `08_logs/pieces08_beyond.log` (D6 15, E7 17),
+  `08_logs/pieces08_types.log`, `08_logs/local_division.log` (remaining threshold tops), `08_logs/verify_all_2.log`.
+* **Next:** (1) `python3 08_transport_check.py 08_data/list_beyond9_all.txt` when the length-9 batch is done
+  (test of Conjecture 11.2 with two appended letters); (2) `08_beyond.py`, `08_dataset.py`, `08_coverage.py` on
+  all files; (3) a structural gauge condition replacing G for pure pair-4-cycles (beyond the thresholds);
+  (4) homotopy terms for non-tree hanging graphs (`12121122`, `12321322`, `21212211`, E6/E7 N-thresholds).
 
 ---
 
@@ -53,6 +57,7 @@ arguments. Scripts are in `proofs/checks/`, run from there with `sage -python` (
 | 8.1 | **`N_T^mon` is the quotient of the intertwiner division of 06** (`ζ_m F = Φ_m − (d'⊗1)h − h(1⊗d')`, `d'` the tree formula of the cycle-free prefix) with the homotopy `h = H⁺` of 06 Def. 8.1 for 68/78 words of length 7–8 with a cycle-free prefix (always when the last colour occurs ≤ 3 times: 37/37), and with the variant **`H⁺'`** (shared pairs ignore the chain arcs) for **75/78**; 12/13 length-9 words with `H⁺` so far. A closed formula (chains + hanging forests + one division) producing all dotted terms, coefficients 2 and hand-over terms, including those the drawing rule misses. Exceptions: 3 words of length 8 (non-tree hanging graphs; one missing term solved exactly). | computed |
 | 8.2 | **Minuscule thresholds** (closed pieces): the `H⁺` quotient equals `N_T^mon` for `sl_8 ω_4` (15 slots), `D_6` (13), and the B-configurations of `E_6`, `E_7`; it does **not** for the N-configurations of `E_6`, `E_7` (3 components, a missing homotopy term with a bigon factor). | computed |
 | 10 | Annotated data set in one normal form (`08_dataset.py`), coverage table; Prop. 6.2 re-verified on 489 further components including all threshold pieces. | computed |
+| 11 | **Beyond the first cyclic step** (`w = p·c`, `p` a cyclic class of length 7; all 28 words): `N_T^mon` unique iff no pair-4-cycle (22 unique, 6 with kernel 1); when `c` creates no new cyclic configuration, the connecting map `F` has 0 or exactly 1 term beyond the tree formula; the single term is a **transport of the prefix's cyclic configuration through the new strand** with an explicit coefficient (Observation 11.1: 5/5 instances, predicted exactly by a rule with no over-prediction on all 28 words). Length 9 and the pieces beyond the thresholds: running. | computed |
 
 So the answer to the question of the task: **no dot-free normal form** (it fails already at length 7 and
 at every minuscule threshold); **the right normal form is `N_T^mon`** — the tree formula untouched modulo
@@ -440,7 +445,7 @@ formula), compare the quotient of the `H⁺` division with `N_T^mon` (+ G):
   `cycle3`-generator fails (§7). By the number `|Same|` of earlier slots of the last colour:
   `|Same| = 1`: 16/16, `= 2`: 21/21, `= 3`: 28/31, `= 4`: 3/10 exact. **Never a failure with
   `|Same| ≤ 2`.**
-* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; running): 12 of the first 13
+* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; running): 13 of the first 15
   exact (also where `N_T^mon` has a kernel: the G-representative is the quotient); the exception
   `112212212` has `|Same| = 4` (residual of the shape `(3 7 4 6 9)`: chain `(3,4,6)` with the shared pair
   `(4,7)`, as in `12212322`).
@@ -531,6 +536,24 @@ that the `cycle3` generator misses) are its expansion. What remains: (i) `H⁺` 
 (the 6 exceptions); (ii) steps after a cyclic prefix (`12211221`: `08_hsolve.py A 3 1 12211221`, running),
 where `d'` itself has cyclic terms.
 
+**Remark 8.4 (why a division produces exactly `N_T`, and not another gauge).** Where `N_T^mon` is unique
+(§4: every word of length ≤ 8 without a pure pair-4-cycle, all threshold pieces), it is *characterised* by
+two properties: `d ≡ d_T mod (r)³` and monotonicity. A quotient of an exact division has both as soon as the
+homotopy is monotone and built from tree data (as `H⁺`, `H⁺'` and the transport homotopy of
+`11_comparison_map.md` Conjecture T are): monotone because every factor is; and equal to the tree formula
+modulo `(r)³` because a cycle needs at least three pairs, so modulo `(r)³` only configurations with ≤ 2 pairs
+enter (★), exactly as for a cycle-free word, where the quotient is the tree formula (06 §7, 07, 11). The
+last step is a heuristic, not a proof (it needs the division to be compatible with reduction modulo
+`(r)³`, i.e. that `ζ_m F ≡ R mod (r)³` determines `F mod (r)³`, which holds because `ζ_m` has no `r` and is a
+non-zero-divisor — 06 Prop. 4.4 — but the identification of the low-order part of `R` with the cycle-free
+computation was not written out). So **uniqueness of `N_T^mon` (computed) is the reason** the division
+returns it; where `N_T^mon` is not unique (pair-4-cycles, length ≥ 9) the division picks one member of the
+family — in 7 of the 9 non-unique length-9 cases checked so far it is exactly the G-representative (the other two are `H⁺`-exceptions with `|Same| = 4`). *Cross-check with
+`11_comparison_map.md`:* the transport homotopy (Conjecture T) of that front reproduces `N_T^mon` in the
+same cases; its Prop. 4.6 identifies the terms by which it exceeds `H⁺` as hand-overs at shared-pair slots —
+the same terms that the variant `H⁺'` (Definition 8.3) adds, which explains why `H⁺'` repairs 7 of the 10
+`H⁺` failures.
+
 ## 9. Status
 
 **Proved:** Prop. 1.3 (a configuration with `L` links on `|F|` pairs has only `(L − |F|)`-dotted
@@ -551,12 +574,17 @@ from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1); numerically re-checked (`08
   for 75/78; at the thresholds (closed pieces) for `sl_8 ω_4` 15, `D_6` 13 and the B-configurations of
   `E_6`, `E_7`; the missing homotopy terms of `12121122` and `12212322` (unique).
 
+* §11: data beyond the first cyclic step (all 28 words of length 8 with a cyclic length-7 prefix, the first
+  length-9 words, pieces one slot beyond the thresholds); `N_T^mon` unique iff no pure pair-4-cycle there
+  too; it stops being unique one slot beyond every threshold (pair-4-cycle by 03 Lemma 2.4); the transport
+  rule (Conjecture 11.2) on 9/9 instances.
+
 **Conjectured:** (C1) `N_T^mon` exists for every word. (C2) At a step `w = w'·c` with `w'` cycle-free and
 `c` occurring at most 3 times in `w`, `N_T^mon(w)` is the quotient of the `H⁺` division (in particular the
 division is exact). (C2') The `H⁺'` division (Definition 8.3) is exact and gives `N_T^mon` for every step with a cycle-free
 prefix except for a class of configurations not yet characterised (exceptions found: `12121122`, `12321322`,
 `21212211`, the N-configurations of the `E_6`, `E_7` thresholds; the missing homotopy terms are known
-exactly only for `12121122`). (C3) Prop. 6.2 for every 4-cycle configuration. (C4) At length ≤ 8, `N_T^mon` is
+exactly only for `12121122`). (C3) Prop. 6.2 for every 4-cycle configuration. (C5) Conjecture 11.2 (transport rule at the second step). (C4) At length ≤ 8, `N_T^mon` is
 unique iff there is no pure pair-4-cycle.
 
 **Failed / open (smallest counterexamples):**
@@ -601,31 +629,30 @@ tree coefficient: word, type, red, source, target, bijection and its cycles, mon
 source slots), coefficient, the strands crossing `W`, the shape (`config` = mover + exchange pairs, with
 the configuration's links, blocks, Betti number and type; or `handover`), and the nearest cyclic
 configuration (at the same vertex or one differing by a same-coloured swap or one slot) with the set of
-slots where the two diagrams differ. **`08_data/dataset_v2.jsonl`: 7542 records from 201 files** (all
-`N_T^mon` files with red = first letter and all pieces; list `08_data/dataset_files.txt`; per-word summaries
-`08_data/dataset_v2_words.jsonl`). Composition: 4 202 dotted terms with the bijection of a cyclic
-configuration (N 3306, T 511, B 261, 4-cycle+tail 51, tadpole 67, two cycles 6) and 3 340 dot-free
-hand-over terms; for 2 758 of the hand-overs the diagram differs from the nearest cyclic configuration in
-exactly 2 slots (a same-colour transposition: the dot-sliding corrections and rule H), for 534 in 3, for
-47 in 4–6. No record changes a tree term (every tree term is present with its coefficient in every file).
+slots where the two diagrams differ. **`08_data/dataset_v3.jsonl`: 10 008 records from 226 files** (all `N_T^mon` files with red = first letter,
+including the 28 words beyond the first cyclic step, and all pieces; list `08_data/dataset_files.txt`;
+per-word summaries `08_data/dataset_v3_words.jsonl`; v1, v2 are earlier subsets). Composition: 5 505 dotted
+terms with the bijection of a cyclic configuration (N 4280, T 679, B 324, tadpole 123, 4-cycle+tail 75,
+two cycles 21, blocked 3) and 4 503 dot-free hand-over terms; for 3 715 of the hand-overs the diagram differs
+from the nearest cyclic configuration in exactly 2 slots (a same-colour transposition: dot-sliding
+corrections and rule H), for 704 in 3 (e.g. the transport terms of §11), for 84 in 4–6. No record changes a tree term (every tree term is present with its coefficient in every file).
 
 **Coverage** (`08_coverage.py`, instance = (word, `(j,F)`) with the cyclic component inside the data;
-`08_logs/coverage_v2.log`; 166 words):
+`08_logs/coverage_v3.log`; data set `08_data/dataset_v3.jsonl`, 10 008 records, 226 files, 182 words):
 
 | configuration type | instances | words |
 |---|---|---|
-| 4-cycle through the mover, pattern N | 282 | 137 |
-| pure pair-4-cycle (gauge, Prop. 1.4) | 29 | 18 |
-| 4-cycle, pattern B | 26 | 20 |
-| 4-cycle, pattern T | 25 | 19 |
-| 4-cycle through the mover + one tail pair | 15 | 11 |
-| tadpole (mover off the 4-cycle, tail 1) | 5 | 3 |
-| two cycles (Betti 2, sharing a path) | 1 | 1 |
-| 6-cycles, tails ≥ 2 | 0 (type pieces of `08_data/list_types.txt` still running) | |
+| 4-cycle through the mover, pattern N | 340 | 149 |
+| pure pair-4-cycle (gauge, Prop. 1.4) | 36 | 23 |
+| 4-cycle, pattern T | 30 | 22 |
+| 4-cycle, pattern B | 28 | 22 |
+| 4-cycle through the mover + one tail pair | 22 | 14 |
+| tadpole (mover off the 4-cycle, tail 1) | 9 | 5 |
+| two cycles (Betti 2, sharing a path) | 2 | 2 |
+| 6-cycles, tails ≥ 2 | 0 (type pieces still running) | |
 
 Colour multiplicities in the data: 1–7 (most often 3–4). Types with fewer than 5 instances (two cycles,
-6-cycles) are not covered well enough to propose a rule, and none is proposed; tadpoles have exactly 5
-instances in 3 words.
+6-cycles) are not covered well enough to propose a rule, and none is proposed.
 
 **The homogeneous space of a cyclic component** (`08_space.py`; task step 2(c)): e.g. at the `sl_8 ω_4`
 threshold the component `{6,11,12,15} → {1,2,5}` of the cyclic configuration has 13 homogeneous basis
@@ -634,4 +661,121 @@ Prop. 1.3) of which `N_T` uses 7 (Prop. 6.2: mover, both strands of the source/s
 hand-overs of which `N_T` uses one, `(1 11 6)(2 12)(5 15)` (the mover hands over to `b_p = 6`). For
 `1322132` (B): 26 elements in 6 bijections, `N_T` uses 3 (the own bijection only; the hand-overs of rule H
 sit in neighbouring components). For `1221122`: 15 elements in 9 bijections, `N_T` uses 10.
+
+## 11. Beyond the first cyclic step: data (lead's priority 2)
+
+The recursion (06 §5, 11 Conjecture T) explains `N_T^mon` at the first cyclic step; the open problem is the
+step after it, where `d'` = `N_T^mon` of a cyclic prefix. Data in the same normal form (`N_T^mon` + G),
+full cubes, red = first letter (`08_batch.py … --dotted --monotone`):
+* `08_data/list_beyond8.txt`: the 8 cyclic length-7 classes `p` followed by one letter (`A_3`: 24 words;
+  `D_4`: the 4 classes using colour 3 followed by 4) — log `08_logs/batch_beyond8_mon.log`;
+* `08_data/list_beyond9_all.txt`: `p` followed by two letters (72 words, in two halves
+  `list_beyond9a.txt`, `list_beyond9b.txt`) — logs `08_logs/batch_beyond9_mon.log`, `batch_beyond9b_mon.log`;
+* local pieces one and two slots beyond the thresholds: `sl_8 ω_4` 16 slots (`A7w4_16`), `D_6` 14 and 15
+  (`D6w6_14`, `D6w6_15`), `E_6` 15 and 16 (`E6w1_15`, `E6w1_16`), `E_7` 16 and 17 (`E7w7_16`, `E7w7_17`),
+  `D_7` 16 (threshold) — `08_logs/pieces08.log`, `08_logs/pieces08_beyond.log`, data `08_data/pieces08/`.
+Each solved file is annotated by `08_dataset.py` (configuration of every term) and summarised below.
+(`sys9a2`, the cycle-free-prefix length-9 list, was stopped at 29/72 to free the machine for these runs.)
+
+**First results (length 8, prefix = a cyclic length-7 class; `08_beyond.py`, `08_data/beyond_summary.json`).**
+For `w = p·c` write `F` for the terms of `N_T^mon(w)` from `C_R` to `C_L` (the connecting map of the cone,
+which the recursion must produce) and "inherited" for the terms fixing the last slot (they should be `N_T^mon(p)` on `C_L` and on `C_R`;
+their number is exactly twice the number of extra terms of `N_T^mon(p)` in every row).
+
+| `w` (red) | kernel (pair-4-cycles) | extra terms | extra terms in `F` | cyclic configurations through `m` |
+|---|---|---|---|---|
+| `11221123` (1), `12211223` (1), `21122113` (2), `22112213` (2), `12213224`, `13221324`, `21322134`, `22132214` (`D_4`) | 0 (0) | 14–20 | **0** | none |
+| `11221121` (1), `13221321` (1), `13221323` (1), `22112212` (2), `22132212` (2) | 0 (0) | 11–15 | **1** | none |
+| `22132211` (2), `12213221` (1) | 0 (0) | 21, 30 | 11, 12 | 2 (N) |
+| `21322131`, `21322133` (2) | 0 (0) | 33 | 17 | 2 (T) |
+| `12211222`, `12213222`, `21122111` | 0 (0) | 56–62 | 38–42 | 4 (N) |
+| `11221122`, `22112211` | 1 (1) | 71 | 57 | 6 (N) |
+| `12211221`, `21122112`, `12213223`, `13221322`, `21322132`, `22132213` | 1 (1) | 29–58 | 12–48 | 2–6 (N, B, T) |
+
+*The one-term case is the cleanest instance of the second step:* no new cyclic configuration, yet `F`
+has exactly one term beyond the tree formula, always of the same shape (5/5 instances): with
+`C = (j; F_C)` the cyclic configuration of the prefix and `q = (a_q, b_q) ∈ F_C` its pair of the new colour
+(`c(m) = c(q)`), the term is at `I = I_C ∖ {b_q} ∪ {m}`, `J = J_C`, with the bijection of `C` in which the
+transposition `(a_q b_q)` is replaced by the 3-cycle `(a_q b_q m)` (`m ↦ a_q` on the right, `a_q ↦ b_q`,
+`b_q ↦ m` on the left: the strand of `m` takes over the role of `b_q`, the left strand at `b_q` is pushed
+out to `m`), dot-free, coefficient `−mono(T_e)·r_{c(q)}t_{c(q),c'}` (the magnitude of the dot-sliding
+corrections of §1.3), and in all five instances `q` is an **in-between** node of the cycle (Prop. 6.2: its
+leading dots cancel):
+
+| `w` | `C` (prefix) | term | coefficient |
+|---|---|---|---|
+| `11221121` | `(3; (1,6),(2,5),(4,7))` N | `{3,5,7,8} → {1,2,4}`, `(1 6 8)(2 5)(4 7)` | `−r_1³r_2t_12³t_21` |
+| `13221321` | `(3; (1,5),(2,6),(4,7))` B | `{3,6,7,8} → {1,2,4}`, `(1 5 8)(2 6)(4 7)` | `−r_1²r_2r_3t_12²t_23t_32` |
+| `22112212` | `(3; (1,6),(2,5),(4,7))` N | `{3,5,7,8} → {1,2,4}`, `(1 6 8)(2 5)(4 7)` | `−r_1r_2³t_12t_21³` |
+| `22132212` | `(4; (1,6),(2,5),(3,7))` N | `{4,5,7,8} → {1,2,3}`, `(1 6 8)(2 5)(3 7)` | `−r_1r_2³t_12t_21t_23²` |
+
+| `13221323` | `(3; (1,5),(2,6),(4,7))` B | `{3,5,7,8} → {1,2,4}`, `(1 5)(2 6 8)(4 7)` | `+r_1r_2r_3²t_12t_21t_32²` |
+
+(The fifth instance, `13221323`, completes the length-8 data: `08_logs/batch_beyond8_mon.log`, all 28 words
+solved; the other two new words `21322131`, `21322133` have new T-configurations through `m`, 17 extra
+terms in `F` each.)
+
+**Observation 11.1 (transport term; 5/5 instances, computed).** In each case the coefficient is
+
+    (−1)^{#{x ∈ I_C : b_q < x < m}} · r_{c(q)} · c_{e_<}(q),
+
+where `c_{e_<}(q) = sign(T_{e_<}) mono(T_{e_<}) t_{c(q), c(v_<)}` is the coefficient of Prop. 6.2 for the link
+`e_<` from `q` to its neighbour `v_<` on the cycle with the *smaller* `b` (for an in-between node the two
+links give opposite values, so the choice matters). Signs: `11221121`: `(−1)·(+1)`; `13221321`: `(+1)·(−1)`;
+`13221323`: `(−1)·(−1)`; `22112212`: `(−1)·(+1)`; `22132212`: `(−1)·(+1)` — all as observed. This is
+§7's family 4 ("a cyclic configuration propagated to a vertex where a cycle pair is replaced") seen from
+the recursion: the transport of the prefix's cyclic terms through the new strand (cf. 11 §4.7, where the
+correction for `12211221` consists of transports of the cyclic terms of `N_T(prefix)` plus one further
+component). Five instances, all of length 8 and with no unaffected slot.
+
+**Test as a rule (`08_transport_check.py`).** Predict, for every word `w = w'·c` and every vertex `I_C ∌ m`,
+every 4-cycle configuration `C` of `w'` admissible at `I_C` and every in-between pair `q` of `C` with
+`c(q) = c(m)`, the transport term above. Over-prediction found at once: in `11221121`, `22112212`,
+`22132212` the *inner* in-between pair `q' = (2,5)` gets no term. The condition that separates them:
+**no slot of the configuration `C` of colour `c(q)` lies strictly between `b_q` and `m`** (for `q' = (2,5)`
+the slot `6 = b_q` of the outer pair lies in between; in pattern N the transported pair is the outer one).
+Two stricter variants were refuted by the length-9 word `112211211`: "`m` is the next slot of colour `c(q)`
+after `b_q`" and "no slot of `I_C` of that colour in between" both miss its two transport terms
+(`{3,5,7,9} → {1,2,4}` and `{3,5,7,8,9} → {1,2,4,8}`, bijection `(1 6 9)(2 5)(4 7)`, with the unaffected slot 8
+of colour 1 on the left resp. on the right — the sign `(−1)^{#{x∈I_C : b_q<x<m}}` accounts for it). With the
+configuration condition (default of `08_transport_check.py`), on all 28 length-8 words and the first 9
+length-9 words `p·c·c'`: **9 predictions, 9 found with the right coefficient, 0 wrong, 0 missing**; terms of `F` not explained by the tree formula, the transport rule or a cyclic
+configuration through `m` (or a neighbouring vertex): none in the 22 words with unique `N_T^mon`, 1–2 in each
+of the 6 words with a pair-4-cycle (gauge-fixed by G; e.g. `11221122`: `{4,5,6,8} → {1,2,4}`,
+`(1 6)(2 5)(3 8 4)`). The remaining length-9 data (running) are the test proper: `python3 08_transport_check.py 08_data/list_beyond9_all.txt`.
+
+**Conjecture 11.2 (transport rule at the step after a cyclic prefix; computed on 9/9 instances, no
+counterexample among the 22 + 3 words with unique `N_T^mon`).** Let `w = w'·c`, `m` the last slot, `w'` with
+cyclic 4-cycle configurations. For every vertex `I_C ∌ m` of the cube of `w`, every 4-cycle configuration
+`C = (j; F_C)` of `w'` admissible at `I_C`, and every pair `q = (a_q, b_q) ∈ F_C` such that (i) `c(q) = c(m)`,
+(ii) `q` is an in-between node of the cycle (order by `b`, `b(M) = j`), (iii) no slot of `C` of colour `c(q)` lies
+in `(b_q, m)`, the normal form `N_T^mon(w)` contains the dot-free term
+
+    (−1)^{#{x ∈ I_C : b_q < x < m}} · r_{c(q)} · c_{e_<}(q) · β_σ :  I_C ∖ {b_q} ∪ {m}  →  J_C,
+    σ = σ_C with the transposition (a_q b_q) replaced by  a_q ↦ b_q ↦ m ↦ a_q,
+
+`c_{e_<}(q)` the Prop. 6.2 coefficient of the link from `q` to its neighbour with the smaller `b`; and, when
+no cyclic configuration of `w` passes through `m`, these are all the terms of the connecting map `F` beyond
+the tree formula. (Scope of the evidence: 4-cycles of length-7 prefixes; the transport of the *dotted* and
+hand-over terms of `N_T(w')` in general — 11 §4.7 — is not described by this rule.)
+
+**Where `N_T^mon` stops being unique: one slot beyond every threshold (computed + 03 Lemma 2.4).** At the
+four thresholds there is no pure pair-4-cycle and `N_T^mon` is unique on every piece solved (§4). One slot
+beyond (`D_6` 14, `sl_8 ω_4` 16, `E_6 ω_1` 15, `E_7` 16, and `D_6` 15) the new slot `m` has the colour of the
+mover of a threshold configuration `C = (j; F)` and lies beyond all its slots, so by 03 Lemma 2.4 (the mover
+is a chord to `+∞`) `F ∪ {(j, m)}` is a **pure pair-4-cycle** (`08_coverage.pure_pair_cycles`: `D_6` 14:
+`(2,7),(3,12),(6,13),(11,14)`; `sl_8` 16: `(1,6),(2,12),(5,15),(11,16)`; `E_6` 15: `(2,7),(3,14),(6,11),(10,15)`;
+`E_7` 16: `(3,10),(4,15),(8,11),(9,16)`), and its dot-free monotone degree-0 element `h_C` (Prop. 1.4) is a
+gauge of `N_T^mon`. Accordingly the pieces one slot beyond the thresholds (`08_logs/pieces08.log`) have
+kernels: `D_6` 14: 0 for the tops of the old configuration `(11; …)` and `(8; …)`, 1–11 for the tops of the
+configurations through slot 14; `sl_8` 16: 0 for `{6,11,12,15}`, 1–9 for the others (on a piece the kernel
+also contains the boundary gauges of the top vertex, so the local dimension is an upper bound for the
+global one). All these pieces are stored with the gauge condition G (`08_data/pieces08/`, kernels in the
+files). So: **`N_T^mon` is the normal form up to and including the minuscule thresholds; beyond them the
+pair-4-cycle gauge `h_C` must be fixed by a further convention** (G is a stated but not a structural one; a division, where it is exact, picks one member — beyond
+the thresholds the prefix is cyclic and no homotopy is known).
+
+*Length 9 (first 9 of 72 words `p·c·c'`, `08_logs/batch_beyond9*_mon.log`):* kernels of `N_T^mon` 0 (5 words),
+2, 16, 16, 32 (not analysed; presumably pair-cycle and hand-over gauges at several vertices, cf. §10),
+all fixed by G; the transport rule has no exception on them.
 

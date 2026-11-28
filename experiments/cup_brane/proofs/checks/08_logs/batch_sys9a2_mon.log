@@ -4592,3 +4592,4 @@ A2 red 1 word 112221212: candidates (dots allowed) r>=3: {3: 2436, 4: 293, 5: 6}
     kernel vector: [('1', [3, 6, 7, 8, 9], [1, 2, 4, 5], '(1 6 2 8)(3 5 7 4 9)', '1'), ('1', [3, 6, 7, 8, 9], [2, 3, 4, 5], '(1 6 2 8)(3 5 7 4 9)', '1'), ('1', [1, 3, 6, 7, 8, 9], [1, 2, 3, 4, 5], '(1 6 2 8)(3 5 7 4 9)', '1'), ('1', [2, 3, 6, 7, 8, 9], [1, 2, 3, 4, 5], '(1 6 2 8)(3 5 7 4 9)', '1'), ('-1', [3, 4, 6, 7, 8, 9], [1, 2, 3, 4, 5], '(1 6 2 8)(3 5 7 4 9)', '1'), ('1', [3, 4, 6, 7, 8, 9], [1, 2, 3, 4, 5], '(1 6 2 8)(3 5 9)(4 7)', '1')]
   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/08_data/A2_W1_112221212_mon_dotted_R3.json
 CASE 29/72 A2 red 1 112221212: solved, kernel 12, extra 102, tree missing 0 wrong None [314s]
+A2 red 1 word 112222112: candidates (dots allowed) r>=3: {3: 4644, 4: 773}; with dots 4644 [262.5s]

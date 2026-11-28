@@ -1,0 +1,370 @@
+[
+{
+"word": "11221121",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 15,
+"in_F": 1,
+"inherited": 14,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "11221122",
+"red": 1,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 71,
+"in_F": 57,
+"inherited": 14,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 6
+}
+},
+{
+"word": "11221123",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 14,
+"in_F": 0,
+"inherited": 14,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "12211221",
+"red": 1,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 36,
+"in_F": 16,
+"inherited": 20,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 2
+}
+},
+{
+"word": "12211222",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 62,
+"in_F": 42,
+"inherited": 20,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 4
+}
+},
+{
+"word": "12211223",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 20,
+"in_F": 0,
+"inherited": 20,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "12213221",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 30,
+"in_F": 12,
+"inherited": 18,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 2
+}
+},
+{
+"word": "12213222",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 56,
+"in_F": 38,
+"inherited": 18,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 4
+}
+},
+{
+"word": "12213223",
+"red": 1,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 30,
+"in_F": 12,
+"inherited": 18,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 2
+}
+},
+{
+"word": "12213224",
+"red": 1,
+"type": "D4",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 18,
+"in_F": 0,
+"inherited": 18,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "13221321",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 11,
+"in_F": 1,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "13221322",
+"red": 1,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 58,
+"in_F": 48,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-B": 2,
+"4cycle-N": 4
+}
+},
+{
+"word": "13221323",
+"red": 1,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 11,
+"in_F": 1,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "13221324",
+"red": 1,
+"type": "D4",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 10,
+"in_F": 0,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "21122111",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 62,
+"in_F": 42,
+"inherited": 20,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 4
+}
+},
+{
+"word": "21122112",
+"red": 2,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 36,
+"in_F": 16,
+"inherited": 20,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 2
+}
+},
+{
+"word": "21122113",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 20,
+"in_F": 0,
+"inherited": 20,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "21322131",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 33,
+"in_F": 17,
+"inherited": 16,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-T": 2
+}
+},
+{
+"word": "21322132",
+"red": 2,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 29,
+"in_F": 13,
+"inherited": 16,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-B": 2
+}
+},
+{
+"word": "21322133",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 33,
+"in_F": 17,
+"inherited": 16,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-T": 2
+}
+},
+{
+"word": "21322134",
+"red": 2,
+"type": "D4",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 16,
+"in_F": 0,
+"inherited": 16,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "22112211",
+"red": 2,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 71,
+"in_F": 57,
+"inherited": 14,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 6
+}
+},
+{
+"word": "22112212",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 15,
+"in_F": 1,
+"inherited": 14,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "22112213",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 14,
+"in_F": 0,
+"inherited": 14,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "22132211",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 21,
+"in_F": 11,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 2
+}
+},
+{
+"word": "22132212",
+"red": 2,
+"type": "A3",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 11,
+"in_F": 1,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {}
+},
+{
+"word": "22132213",
+"red": 2,
+"type": "A3",
+"kernel": 1,
+"pair4cycles": 1,
+"extra": 55,
+"in_F": 45,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {
+"4cycle-N": 2,
+"4cycle-T": 4
+}
+},
+{
+"word": "22132214",
+"red": 2,
+"type": "D4",
+"kernel": 0,
+"pair4cycles": 0,
+"extra": 10,
+"in_F": 0,
+"inherited": 10,
+"prefix_cyclic": true,
+"configs_through_m": {}
+}
+]

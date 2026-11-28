@@ -92,7 +92,8 @@ def main(path, prefix):
     t0 = time.time()
     data = json.load(open(path))
     ct, red, word = data["cartan_type"], data["red"], tuple(data["word"])
-    R = RP.Repair(ct, red, word, plus=True, rmin=3, prefix=prefix)
+    rmin = int([a[5:] for a in sys.argv[3:] if a.startswith("rmin=")][0]) if any(a.startswith("rmin=") for a in sys.argv[3:]) else 3
+    R = RP.Repair(ct, red, word, plus=True, rmin=rmin, prefix=prefix)
     S, m = R.S, R.m
     Sp = L6.Setup(ct, red, word[:-1])
     ex = extra_terms(S, Sp, prefix)

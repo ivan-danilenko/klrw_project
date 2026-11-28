@@ -1,0 +1,6 @@
+A2 red 1 word 122122: transport rows, leftmost vs 3 random reduced words for beta_F: 0 of 267 components differ
+A2 red 1 word 1221222: transport rows, leftmost vs 3 random reduced words for beta_F: 0 of 636 components differ
+A2 red 1 word 1211211: transport rows, leftmost vs 3 random reduced words for beta_F: 0 of 636 components differ
+A3 red 1 word 12121122: transport rows, leftmost vs 3 random reduced words for beta_F: 0 of 1335 components differ
+RESULT E6_W1_14_piece_7-10-11-14_mon.json [transport]: components equal to N_T 66, different 0, not divisible 0  [11s]
+RESULT A3_W1_12121122_mon_dotted_R3.json [transport]: components equal to N_T 370, different 0, not divisible 0  [21s]

@@ -206,18 +206,18 @@ batch `11_solve.py` was still running — "pending" = not yet reached; it goes b
 | type, max mult | classes | solved | unique outright | dim mod htpy = 1 | composite H ok | composite H+ used | diag zeta | solve timeout | solve pending | H every step | H+ every step | transport every step |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | A2 3 | 25 | 25 | 21 | 25 | 25 | 0 | 25 | 0 | 0 | 25 | 25 | 25 |
-| A2 4 | 21 | 17 | 16 | 17 | 16 | 1 | 17 | 0 | 4 | 20 | 21 | 21 |
+| A2 4 | 21 | 18 | 17 | 18 | 17 | 1 | 18 | 0 | 3 | 20 | 21 | 21 |
 | A2 5 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 7 |
 | A2 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
 | A3 3 | 130 | 130 | 116 | 130 | 130 | 0 | 130 | 0 | 0 | 130 | 130 | 130 |
 | A3 4 | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 | 60 | 62 | 62 |
 | A3 5 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 14 | 14 | 14 |
 | A3 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 |
-| D4 3 | 151 | 97 | 89 | 97 | 97 | 0 | 97 | 0 | 54 | 151 | 151 | 151 |
+| D4 3 | 151 | 108 | 99 | 108 | 108 | 0 | 108 | 0 | 43 | 151 | 151 | 151 |
 | D4 4 | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 | 60 | 62 | 62 |
 | D4 5 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 14 | 14 | 14 |
 | D4 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 |
-| total | 491 | 269 | 242 | 269 | 268 | 1 | 269 | 0 | 222 | 486 | 491 | 491 |
+| total | 491 | 281 | 253 | 281 | 280 | 1 | 281 | 0 | 210 | 486 | 491 | 491 |
 
 "unique outright": chain maps 1-dimensional, no null-homotopic ones; "dim mod htpy = 1": chain maps
 modulo null-homotopic maps 1-dimensional (every solved class); "composite H ok": the composite of the
@@ -251,6 +251,7 @@ Classes with null-homotopic chain maps (chain maps / null-homotopic):
     D4 red 1 122123: 31 / 30
     D4 red 1 122132: 31 / 30
     D4 red 1 123212: 19 / 18
+    D4 red 1 123323: 31 / 30
     D4 red 2 21121: 16 / 15
 
 Further: `11_solve.py` on the 7-strand words `1211211` (A_2, red 1) and `2132132` (A_3, red 2), log
@@ -432,26 +433,60 @@ the quotient is 08's normal form; where it fails, the transport formula repairs 
 
 ### 4.5 The transport formula
 
-**Definition 4.5.** Let `w = w′·c`, `m` the last slot (or the step `k`, with `m` replaced by `k`),
-`Same = {a < m : c(a) = c}`, `I ∋ m`. For `j ∈ Same ∖ I` let `𝔉_j(I)` be the set of hanging forests of the
-*one-element* chain `(j)` (06 §7.2: sets `F` of pairwise disjoint pairs `p = (a_p < b_p)`, `a_p ∉ I`,
-`b_p ∈ I`, `b_p < m`, `j ∉ p`, no pair of colour `c` interlaced with the arc `(j, m)`, no two equal-coloured
-pairs interlaced, link graph on `{root} ⊔ F` a tree; parents, connectors `x_p`, `ε_p`, `κ_F = ∏ r_p t_{c_p, c(x_p)} ε_p`
-as there). Put `Λ_j = {y ∈ Same : y ∉ I, j < y < m}` and
+**Definition 4.5 (the transport formula; complete).** Conventions: `PROOFS.md` §1 and README (product
+`ab` = first `a`; `ψ_i` = crossing of the strands at positions `i, i+1`; dots are positional at the state
+where they are written; `std(I)` = (slots not in `I` decreasing, `W`, slots of `I` increasing)).
+Labelled states are tuples of labels; a ψ-word applied to a labelled state moves the labels with the
+strands ("the dot of the label `y`" at a state = the dot at the position where `y` stands there).
 
-    T_{j,F}(I) = ε(I; j, F) (−r_c) κ_F · Z_j · LS_j · W_j · β_F ,
+*Data.* A step `k` (the last slot `m` of `w` for the last step; for `k < m` the slots `> k` are
+spectators and everything below is read with `m` replaced by `k`), its colour `c = c(k)`,
+`Same = {a < k : c(a) = c}`, and a vertex `I ∋ k` (if `k ∉ I`, `Γ^{(k)}_I = e_I`).
 
-* `LS_j`: the ψ-word in which the strand of `j` slides from its place in `std I` to the far left, past
-  **all** left slots in `(j, m)` (07 Def. 2.5);
-* `Z_j = ∏_{s ∈ Same ∖ (Λ_j ∪ j)} (x_s − x_m)` at the source, `W_j = ∏_{y∈Λ_j} (x_y − x_m)` read after `LS_j`
-  (dots of the labels `y`, `m` at the intermediate state);
-* `β_F`: the ψ-word of the leftmost bubble sort from the intermediate state to `σ^{-1}·std J`, where
-  `σ = (j m)·∏_{p∈F}(a_p b_p)` and `J = I` with `m ↦ j`, `b_p ↦ a_p`.
+*Diagonal.* `Γ^{(k)}_{I→I} = ζ_k(I) = ∏_{a∈Same} (x_a − x_k) e_I` (dots of the labels at `std I`).
 
-The **transport formula** is `h(I) = Σ_{j ∈ Same∖I} Σ_{F ∈ 𝔉_j(I)} T_{j,F}(I)`, `Γ = (ζ_m, 1, h)`
-(`11_transport.transport_row`). There are no chains and no shared pairs in the definition, and no
-exclusion: the longer chains, the shared pairs and everything else come out of the klrw expansion of
-the product `LS_j · W_j · β_F`.
+*Off-diagonal.* For every `j ∈ Same ∖ I`:
+
+1. **Left slide.** Let `p` be the position of `j` in `std I` and `n = #{y ∉ I : j < y < k}`. Then the `n`
+   positions immediately to the left of `j` are occupied by exactly these slots (the left block is
+   decreasing, and the slots `> k` not in `I` are further left). `LS_j = ψ_{p−1} ψ_{p−2} ⋯ ψ_{p−n}` (in this
+   order); it moves the strand of `j` past them; call the resulting labelled state `s_1`.
+2. **Dots.** `Λ_j = {y ∈ Same : y ∉ I, j < y < k}`. `Z_j = ∏_{a ∈ Same, a ≠ j, a ∉ Λ_j} (x_a − x_k)`, dots of
+   the labels at `std I`; `W_j = ∏_{y∈Λ_j} (x_y − x_k)`, dots of the labels at `s_1`.
+3. **Forests.** `𝔓 = {(a,b) : a < b < k, c(a) = c(b), a ∉ I, b ∈ I, j ∉ {a,b}}`. A *forest* is a set `F ⊆ 𝔓` of
+   pairwise disjoint pairs such that: no pair of colour `c` is interlaced with the arc `(j, k)` (interlaced:
+   `a < j < b`, since `b < k`); no two pairs of equal colour are interlaced; the graph on `{root} ⊔ F` with an
+   edge root–`p` when `p` is interlaced with `(j,k)` and `c(p) ∼ c`, and an edge `p`–`q` when `p, q` are
+   interlaced and `c(p) ∼ c(q)`, is a tree. Root the tree at `root`; the *connector* of a child `p` of `root`
+   is `j`; of a child `q` of a pair `p` with `a_p < a_q` it is `b_p`; with `a_q < a_p` it is `a_p`.
+   (`F = ∅` is a forest.) Equivalently (Lemma 4.5): the tree terms of the prefix `w_{<k}` at
+   `(I∖k)∪j` with mover `j`.
+4. **Bijection, target, sign.** `σ = (j k)·∏_{(a,b)∈F}(a b)` (as a map of slots: `k ↦ j`, `j ↦ k`, `a ↔ b`);
+   `J = σ(I)` = `I` with `k` replaced by `j` and each `b` by its `a`. `ε = ` sign of the permutation that
+   sorts the list `(σ(x))_{x ∈ I, increasing}`. Coefficient
+   `κ = ε · (−r_c) · ∏_{q ∈ F} r_{c(q)} t_{c(q), c(x_q)} · (−1)^{[x_q ∈ I]}`, `x_q` the connector of `q`.
+5. **Remaining diagram.** `s_2 = σ^{-1}·std J` (at the position of the slot `t` of `std J` put the label
+   `σ^{-1}(t)`); `β_F` = the ψ-word of the *leftmost bubble sort* from `s_1` to `s_2` (repeatedly swap the
+   leftmost adjacent pair of labels standing in the wrong order relative to `s_2`).
+
+Then `Γ^{(k)}_{I→J} = Σ κ · Z_j · LS_j · W_j · β_F` over the `(j, F)` with this target, and the transport
+formula is `h_k(I) = Σ_{j,F} κ Z_j LS_j W_j β_F`, `Γ^{(k)} = (ζ_k, 1, h_k)`. Implementations:
+`11_transport.transport_row` (klrw) and, from this text alone, `11_transport_text.py` (07's
+klrw-independent labelled engine, its own forest enumeration).
+
+*Reimplementation from this text* (`11_transport_text.py`, klrw-independent: 07's labelled engine over
+the fraction field, own forest enumeration, own bubble sort; (★) checked class by class with `F` = the
+tree formula; log `11_logs/transport_text.log`): `12121`, `1111`, `122122`, `121121`, `1221222`, `1222122`,
+`1211211` (A_2, red 1), `213212`, `2132132` (A_3, red 2), `123131` (A_3, red 1): every class `(I, K, τ)`
+vanishes (2 525, 2 600, 2 564 classes for the 7-strand words). This includes the two cycle-free words
+where `H⁺` fails.
+
+*Dependence on the reduced word `β_F`.* `β_F` is reduced (every pair of labels is out of order between
+`s_1` and `s_2` at most once, and the bubble sort swaps each such pair once). By 06/01 (`PROOFS.md`
+Thm 16(a)) the element does not depend on the reduced word if no diagram of the permutation has a bad
+triple (two outer black strands of one colour, middle strand of an adjacent colour or `W`); in
+general it may. Test: `11_transport.py` with a random reduced word for `β_F`
+(`TR_WORD=random`, §4.5 Computation 4.7).
 
 **Lemma 4.5 [proved, combinatorial].** For `j ∈ Same ∖ I` and `V = (I ∖ m) ∪ j`, a pair `p` with `b_p < m`
 is interlaced with the arc `(j, m)` iff `a_p < j < b_p`. Hence `F ↦ (j; F)` is a bijection from `𝔉_j(I)`

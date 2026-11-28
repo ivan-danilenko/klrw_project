@@ -257,3 +257,7 @@ D4 red 1 word 123334: cyclic False, tree d^2=0 True, unknowns 728, chain maps di
 D4 red 1 word 123332: cyclic False, tree d^2=0 True, unknowns 1406, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [27s]
 D4 red 1 word 123422: cyclic False, tree d^2=0 True, unknowns 656, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [31s]
 D4 red 2 word 211123: cyclic False, tree d^2=0 True, unknowns 1406, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [24s]
+D4 red 2 word 211122: cyclic False, tree d^2=0 True, unknowns 9433, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [54s]
+D4 red 2 word 211133: cyclic False, tree d^2=0 True, unknowns 1274, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [20s]
+D4 red 2 word 211132: cyclic False, tree d^2=0 True, unknowns 1406, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [30s]
+D4 red 2 word 211134: cyclic False, tree d^2=0 True, unknowns 728, chain maps dim 1, null-homotopic 0 (homotopy unknowns 0), composite H chain map True, G from: composite H, diag = +-zeta_I True  [20s]

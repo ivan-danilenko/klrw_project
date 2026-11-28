@@ -81,3 +81,6 @@ A2 red 1 111212112, A2_W1_111212112_mon_dotted_R3.json: residual of (*) with h =
 A2 red 1 111221112, A2_W1_111221112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [28s]
 A2 red 1 111221212, A2_W1_111221212_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [47s]
 A2 red 1 111222112, A2_W1_111222112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [49s]
+A2 red 1 112112112, A2_W1_112112112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [54s]
+A2 red 1 112112211, A2_W1_112112211_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [118s]
+A2 red 1 112121112, A2_W1_112121112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [24s]
