@@ -1,0 +1,2 @@
+   regauge to G_AC = 0: True
+S_1 -> S_0, p = p1 (c1): {'p': 'p1', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 64, 'GBC': 81, 'GBB': 151, 'GAC': 0}}

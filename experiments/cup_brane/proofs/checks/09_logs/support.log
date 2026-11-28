@@ -1,0 +1,69 @@
+case A3_w2
+   S_2 -> S_0  p1 p3                    terms   22  connected True  square False max colour mult 1  
+   S_3 -> S_0  p1 p2                    terms   18  connected True  square False max colour mult 1  
+   S_4 -> S_0  p1 p2 p3                 terms    8  connected True  square False max colour mult 1  
+   S_4 -> S_1  p2 p3                    terms    0  connected False square False max colour mult 1  
+   S_5 -> S_0  p1 p2 p3 p4              terms    0  connected True  square True  max colour mult 2  
+   S_5 -> S_1  p2 p3 p4                 terms    8  connected True  square False max colour mult 1  
+   S_5 -> S_2  p2 p4                    terms   20  connected True  square False max colour mult 1  
+   S_5 -> S_3  p3 p4                    terms   21  connected True  square False max colour mult 1  
+  (ribbon, nonzero): count {(True, True): 12, (False, False): 2}
+case D4_w1
+   S_2 -> S_0  p1 p2                    terms  183  connected True  square False max colour mult 1  
+   S_3 -> S_0  p1 p2 p3                 terms  100  connected True  square False max colour mult 1  
+   S_3 -> S_1  p2 p3                    terms  124  connected True  square False max colour mult 1  
+   S_4 -> S_0  p1 p2 p4                 terms  100  connected True  square False max colour mult 1  
+   S_4 -> S_1  p2 p4                    terms  104  connected True  square False max colour mult 1  
+   S_5 -> S_0  p1 p2 p3 p4              terms   48  connected True  square False max colour mult 1  
+   S_5 -> S_1  p2 p3 p4                 terms   48  connected True  square False max colour mult 1  
+   S_5 -> S_2  p3 p4                    terms    0  connected False square False max colour mult 1  
+   S_6 -> S_0  p1 p2 p3 p4 p5           terms    8  connected True  square True  max colour mult 2  <-- exception
+   S_6 -> S_1  p2 p3 p4 p5              terms    0  connected True  square True  max colour mult 2  
+   S_6 -> S_2  p3 p4 p5                 terms   48  connected True  square False max colour mult 1  
+   S_6 -> S_3  p4 p5                    terms  112  connected True  square False max colour mult 1  
+   S_6 -> S_4  p3 p5                    terms  116  connected True  square False max colour mult 1  
+   S_7 -> S_0  p1 p2 p3 p4 p5 p6        terms    0  connected True  square True  max colour mult 2  
+   S_7 -> S_1  p2 p3 p4 p5 p6           terms    8  connected True  square True  max colour mult 2  <-- exception
+   S_7 -> S_2  p3 p4 p5 p6              terms   44  connected True  square False max colour mult 1  
+   S_7 -> S_3  p4 p5 p6                 terms  108  connected True  square False max colour mult 1  
+   S_7 -> S_4  p3 p5 p6                 terms   98  connected True  square False max colour mult 1  
+   S_7 -> S_5  p5 p6                    terms  146  connected True  square False max colour mult 1  
+  (ribbon, nonzero): count {(True, True): 22, (False, False): 3, (False, True): 2}
+case A4_w2
+   S_2 -> S_0  p1 p3                    terms  189  connected True  square False max colour mult 1  
+   S_3 -> S_0  p1 p3 p5                 terms  102  connected True  square False max colour mult 1  
+   S_3 -> S_1  p3 p5                    terms  106  connected True  square False max colour mult 1  
+   S_4 -> S_0  p1 p2                    terms  258  connected True  square False max colour mult 1  
+   S_5 -> S_0  p1 p2 p3                 terms   92  connected True  square False max colour mult 1  
+   S_5 -> S_1  p2 p3                    terms   13  connected False square False max colour mult 1  <-- exception
+   S_6 -> S_0  p1 p2 p3 p5              terms   34  connected True  square False max colour mult 1  
+   S_6 -> S_1  p2 p3 p5                 terms    0  connected False square False max colour mult 1  
+   S_6 -> S_2  p2 p5                    terms    0  connected False square False max colour mult 1  
+   S_6 -> S_4  p3 p5                    terms  106  connected True  square False max colour mult 1  
+   S_7 -> S_0  p1 p2 p3 p4              terms    6  connected True  square True  max colour mult 2  <-- exception
+   S_7 -> S_1  p2 p3 p4                 terms   81  connected True  square False max colour mult 1  
+   S_7 -> S_2  p2 p4                    terms   98  connected True  square False max colour mult 1  
+   S_7 -> S_4  p3 p4                    terms  164  connected True  square False max colour mult 1  
+   S_8 -> S_0  p1 p2 p3 p4 p5           terms    0  connected True  square True  max colour mult 2  
+   S_8 -> S_1  p2 p3 p4 p5              terms   32  connected True  square False max colour mult 1  
+   S_8 -> S_2  p2 p4 p5                 terms    0  connected False square False max colour mult 1  
+   S_8 -> S_3  p2 p4                    terms   98  connected True  square False max colour mult 1  
+   S_8 -> S_4  p3 p4 p5                 terms   92  connected True  square False max colour mult 1  
+   S_8 -> S_5  p4 p5                    terms   14  connected False square False max colour mult 1  <-- exception
+   S_9 -> S_0  p1 p2 p3 p4 p5 p6        terms    0  connected True  square True  max colour mult 2  
+   S_9 -> S_1  p2 p3 p4 p5 p6           terms    0  connected True  square True  max colour mult 2  
+   S_9 -> S_2  p2 p4 p5 p6              terms   40  connected True  square False max colour mult 1  
+   S_9 -> S_3  p2 p4 p6                 terms   95  connected True  square False max colour mult 1  
+   S_9 -> S_4  p3 p4 p5 p6              terms    3  connected True  square True  max colour mult 2  <-- exception
+   S_9 -> S_5  p4 p5 p6                 terms  111  connected True  square False max colour mult 1  
+   S_9 -> S_6  p4 p6                    terms  171  connected True  square False max colour mult 1  
+   S_9 -> S_7  p5 p6                    terms  204  connected True  square False max colour mult 1  
+  (ribbon, nonzero): count {(True, True): 30, (False, True): 4, (False, False): 6}
+case A4_w1
+   S_2 -> S_0  p1 p2                    terms   12  connected True  square False max colour mult 1  
+   S_3 -> S_0  p1 p2 p3                 terms    5  connected True  square False max colour mult 1  
+   S_3 -> S_1  p2 p3                    terms   12  connected True  square False max colour mult 1  
+   S_4 -> S_0  p1 p2 p3 p4              terms    2  connected True  square False max colour mult 1  
+   S_4 -> S_1  p2 p3 p4                 terms    5  connected True  square False max colour mult 1  
+   S_4 -> S_2  p3 p4                    terms   12  connected True  square False max colour mult 1  
+  (ribbon, nonzero): count {(True, True): 10}

@@ -1,0 +1,2 @@
+sage -python 09_division.py D4_w1 > 09_logs/division_D4_w1.log 2>&1  134.53s user 2.47s system 99% cpu 2:17.86 total
+sage -python 09_square.py D4_w1 --solve > 09_logs/square_D4_w1.log 2>&1  115.72s user 3.77s system 99% cpu 1:59.54 total

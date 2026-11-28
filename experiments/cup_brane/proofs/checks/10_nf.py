@@ -67,10 +67,29 @@ def props(C, k, key):
     # crossing strands, exchanged pairs, linker convention
     crossing = [p for p in sig if REGION[st_t[sig[p]]] != REGION[st_s[p]]]
     pairs = {frozenset((p, sig[p])) for p in sig if sig[p] != p and sig[sig[p]] == p}
-    x_notmin = x_notmax = False
+    x_notmin = x_notmax = x_notin = x_notout = False
+    depth = C.depth(k)  # element -> (stack, depth from the red strand: 1 = innermost)
+    x_notin2 = x_notin3 = x_notout3 = x_notin4 = x_notout4 = False
+    movers = C.ideal[k] - C.ideal[tgt_env]
     for pr in pairs:
         a, b = tuple(pr)
         Lk = C.linkers(a, b)
+        for stack in ("L", "R"):
+            Ls = [z for z in Lk if depth[z][0] == stack]
+            Lc = [z for z in Ls if z in crossing]
+            if Lc and min(Ls, key=lambda z: depth[z][1]) not in Lc:
+                x_notin2 = True
+            Ls3 = [z for z in Ls if z not in movers]
+            Lc3 = [z for z in Ls3 if z in crossing]
+            if Lc3 and min(Ls3, key=lambda z: depth[z][1]) not in Lc3:
+                x_notin3 = True
+            if Lc3 and max(Ls3, key=lambda z: depth[z][1]) not in Lc3:
+                x_notout3 = True
+            avail = [z for z in Ls3 if z in Lc3 or st_s[z] == ("A" if stack == "L" else "BR")]
+            if Lc3 and min(avail, key=lambda z: depth[z][1]) not in Lc3:
+                x_notin4 = True
+            if Lc3 and max(avail, key=lambda z: depth[z][1]) not in Lc3:
+                x_notout4 = True
         for y in crossing:
             if y in pr or y not in Lk:
                 continue
@@ -78,10 +97,17 @@ def props(C, k, key):
                 x_notmin = True
             if y != Lk[-1]:
                 x_notmax = True
+            same = [z for z in Lk if depth[z][0] == depth[y][0]]
+            if any(depth[z][1] < depth[y][1] for z in same):
+                x_notin = True
+            if any(depth[z][1] > depth[y][1] for z in same):
+                x_notout = True
     return dict(dotted=bool(dots), nonmono_s=nonmono_s, nonmono_l=nonmono_l, exch=exch, rdeg=rdeg, udeg=udeg,
                 ndots=sum(e for _, e in dots), vtype=vt, moved=tuple(moved), tgt=tgt_env,
                 adjacent=len(C.ideal[k] - C.ideal[tgt_env]) == 1, crossing=tuple(crossing),
-                pairs=tuple(tuple(sorted(pr)) for pr in pairs), x_notmin=x_notmin, x_notmax=x_notmax)
+                pairs=tuple(tuple(sorted(pr)) for pr in pairs), x_notmin=x_notmin, x_notmax=x_notmax,
+                x_notin=x_notin, x_notout=x_notout, x_notin2=x_notin2, x_notin3=x_notin3, x_notout3=x_notout3,
+                x_notin4=x_notin4, x_notout4=x_notout4)
 
 
 def analyse(st, v0, conditions, out=print):
@@ -119,6 +145,16 @@ def standard_conditions():
         ("(b1)+Xmax", lambda p: p["nonmono_s"] or p["x_notmax"]),
         ("(b1)+Xmin, adjacent only", lambda p: p["nonmono_s"] or (p["x_notmin"] and p["adjacent"])),
         ("(b1)+Xmax, adjacent only", lambda p: p["nonmono_s"] or (p["x_notmax"] and p["adjacent"])),
+        ("(b1)+Xin, adjacent only", lambda p: p["nonmono_s"] or (p["x_notin"] and p["adjacent"])),
+        ("(b1)+Xout, adjacent only", lambda p: p["nonmono_s"] or (p["x_notout"] and p["adjacent"])),
+        ("(b1)+Xin", lambda p: p["nonmono_s"] or p["x_notin"]),
+        ("(b1)+Xin2", lambda p: p["nonmono_s"] or p["x_notin2"]),
+        ("(b1)+Xin3", lambda p: p["nonmono_s"] or p["x_notin3"]),
+        ("(b1)+Xout3", lambda p: p["nonmono_s"] or p["x_notout3"]),
+        ("(b1)+Xin4", lambda p: p["nonmono_s"] or p["x_notin4"]),
+        ("(b1)+Xout4", lambda p: p["nonmono_s"] or p["x_notout4"]),
+        ("(b1)+Xin2, adjacent only", lambda p: p["nonmono_s"] or (p["x_notin2"] and p["adjacent"])),
+        ("(b1)+Xout", lambda p: p["nonmono_s"] or p["x_notout"]),
     ]
 
 

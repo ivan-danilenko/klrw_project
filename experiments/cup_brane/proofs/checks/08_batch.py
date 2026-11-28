@@ -66,6 +66,17 @@ def case_list(name):
     if name == "a3len8":
         return [(["A", 3], red, w) for w in classes("A", 3, 8, [{1: 1, 2: 2, 3: 3}, {1: 3, 2: 2, 3: 1}]) if 3 in w and 1 in w
                 for red in (1, 2, 3)]
+    if name in ("sys7", "sys8", "sys8d4", "sys9a2"):
+        # systematic: every cyclic heap class, red = the first letter of the representative (non-degenerate)
+        if name == "sys7":
+            return [(["A", 3], w[0], w) for w in classes("A", 3, 7, [{1: 1, 2: 2, 3: 3}, {1: 3, 2: 2, 3: 1}])]
+        if name == "sys8":
+            return [(["A", 3], w[0], w) for w in classes("A", 3, 8, [{1: 1, 2: 2, 3: 3}, {1: 3, 2: 2, 3: 1}])]
+        if name == "sys8d4":
+            autos = [{**dict(zip([1, 3, 4], p)), 2: 2} for p in itertools.permutations([1, 3, 4])]
+            return [(["D", 4], w[0], w) for w in classes("D", 4, 8, autos) if len(set(w)) == 4]
+        if name == "sys9a2":
+            return [(["A", 2], w[0], w) for w in classes("A", 2, 9, [{1: 1, 2: 2}, {1: 2, 2: 1}])]
     out = []
     for line in open(name):
         line = line.split("#")[0].split()

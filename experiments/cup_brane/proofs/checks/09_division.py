@@ -48,24 +48,28 @@ def zeta_map(B, p, S, same, sign=1):
     return out
 
 
-def sign_twists(B, p, k, l, M, dS, dT):
-    """vertex sign twists (-1)^f, f a Z/2-combination of the counts #(X-elements in state s),
-    #(Y-elements in state s), making (-1)^f M an anti-chain map (d M' + M' d = 0).  Returns list of
-    twisted maps (the first one is used)."""
+def sign_twists(B, p, k, l, M, dS, dT, commuting=False):
+    """vertex sign twists (-1)^f making (-1)^f M an anti-chain map (d M' + M' d = 0); f runs through
+    Z/2-combinations of the indicator functions [q in state s] (q an element, s a state), smallest
+    combinations first.  (The klrw envelopes carry Koszul signs that depend on the slot order of
+    each envelope's words, so the twist can depend on single elements.)  Returns the list of
+    (twist, twisted map) of the smallest size found."""
     import itertools
-    X = set(B.ideal[l]); Y = set(B.elems) - set(B.ideal[k])
     basic = []
-    for part, P in (("X", X), ("Y", Y)):
+    for q in B.elems:
+        if q == p:
+            continue
         for st in ("A", "BL", "BR", "C"):
-            basic.append((part + st, P, st))
-    basic = [bf for bf in basic if any(B.V[v].st[q] == bf[2] for v in M for q in bf[1])]
+            vals = set(B.V[v].st[q] == st for v in M)
+            if len(vals) == 2:
+                basic.append((q + st, q, st))
     out = []
     for r in range(len(basic) + 1):
         for comb in itertools.combinations(basic, r):
             def f(v):
-                return sum(1 for (_, P, st) in comb for q in P if B.V[v].st[q] == st) % 2
+                return sum(1 for (_, q, st) in comb if B.V[v].st[q] == st) % 2
             Mt = {v: {w: (-1) ** f(v) * x for w, x in row.items()} for v, row in M.items()}
-            if B.is_zero(B.add(B.compose(dS, Mt), B.compose(Mt, dT))):
+            if B.is_zero(B.add(B.compose(dS, Mt), B.compose(Mt, dT), coeffs=[1, -1 if commuting else 1])):
                 out.append(([c[0] for c in comb], Mt))
         if out:
             return out
@@ -141,13 +145,18 @@ def analyse(B, k, l, verbose=True, names=("RX", "RY", "FX", "FY")):
 if __name__ == "__main__":
     case = sys.argv[1]
     B = L.Brane(case)
-    args = [a for a in sys.argv[2:]]
+    args = [a for a in sys.argv[2:] if not a.startswith("--")]
     if args:
         pairs = [(int(args[0]), int(args[1]))]
     else:
         pairs = [(k, l) for k in B.ideal for l in B.ideal
                  if B.ideal[l] < B.ideal[k] and len(B.ideal[k]) == len(B.ideal[l]) + 1]
+    noAC = "--noAC" in sys.argv
     for k, l in pairs:
+        if noAC:
+            p_, a_, b1_, b2_, c_ = SQ.split(B, k, l)
+            A_, C_ = set(a_), set(c_)
+            print("   regauge to G_AC = 0:", L.regauge(B, k, l, lambda v, w: v in A_ and w in C_))
         (p,) = B.ideal[k] - B.ideal[l]
         print("S_%d -> S_%d  p=%s (c%d)" % (k, l, p, B.colour[p]))
         analyse(B, k, l)

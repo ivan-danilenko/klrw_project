@@ -1,0 +1,6 @@
+   regauge to G_AC = 0: True
+S_1 -> S_0  p=p1 (c1)
+   RX (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*r_1^2*r_2^2*t_1_2^2*t_2_1*t_2_3*t_2_4', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.2}
+   RY (same colour ['p6']): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*r_2^2*t_2_1*t_2_3*t_2_4', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.3}
+   FX (same colour []): {'twist': ['p2BR', 'p3BR', 'p4BR', 'p5BR', 'p6BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 1.4}
+   FY (same colour ['p6']): {'twist': ['p2BR', 'p3BR', 'p4BR', 'p5BR', 'p6BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 13.5}

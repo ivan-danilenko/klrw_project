@@ -1,0 +1,30 @@
+S_1 -> S_0  p=p1 (c2)
+   RX (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*r_2^2*t_2_1*t_2_3', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.1}
+   RY (same colour ['p4']): {'twist': [], 'divisible': True, 'dimR': 1, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FX (same colour []): {'twist': ['p2BR', 'p3BR', 'p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FY (same colour ['p4']): {'twist': ['p2BR', 'p3BR', 'p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.1}
+S_2 -> S_1  p=p3 (c3)
+   RX (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.1}
+   RY (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FX (same colour []): {'twist': ['p2BR', 'p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FY (same colour []): {'twist': ['p2BR', 'p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+S_3 -> S_1  p=p2 (c1)
+   RX (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   RY (same colour []): {'twist': ['p3BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FX (same colour []): {'twist': ['p3BR', 'p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FY (same colour []): {'twist': ['p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+S_4 -> S_2  p=p2 (c1)
+   RX (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.1}
+   RY (same colour []): {'twist': ['p3A'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FX (same colour []): {'twist': ['p3A', 'p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FY (same colour []): {'twist': ['p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+S_4 -> S_3  p=p3 (c3)
+   RX (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   RY (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*u_2', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FX (same colour []): {'twist': ['p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FY (same colour []): {'twist': ['p4BR'], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+S_5 -> S_4  p=p4 (c2)
+   RX (same colour ['p1']): {'twist': [], 'divisible': True, 'dimR': 1, 'true ~ alpha R': True, 'alpha': '(1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.1}
+   RY (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*r_2^2*t_2_1*t_2_3', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FX (same colour ['p1']): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}
+   FY (same colour []): {'twist': [], 'divisible': True, 'dimR': 0, 'true ~ alpha R': True, 'alpha': '(-1)*1', 'alpha_free_dirs': 0, 'R null-homotopic': False, 'sec': 0.0}

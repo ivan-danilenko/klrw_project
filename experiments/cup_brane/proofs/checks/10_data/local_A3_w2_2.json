@@ -1,0 +1,660 @@
+{
+ "step": 2,
+ "covers": [
+  1
+ ],
+ "dimZ": 1,
+ "dimB": 0,
+ "graded_maps": 24,
+ "conditions": {
+  "(a) dot-free": 0,
+  "(b1) strand-monotone": 0,
+  "(b2) label-monotone": 0,
+  "(a)+(b1)": 0,
+  "(a)+(b2)": 0,
+  "no exchange": 0,
+  "exchange only with r^1, no dots": 0,
+  "rdeg<=2": 0,
+  "rdeg<=1": 0,
+  "no u in exchange terms": 0,
+  "(V) omega1-shape components": 0,
+  "(V)+(a)": 0,
+  "(V)+(b1)": 0,
+  "(b1)+Xmin": 0,
+  "(b1)+Xmax": 0,
+  "(b1)+Xin": 0,
+  "(b1)+Xin2": 0,
+  "(b1)+Xin3": 0,
+  "(b1)+Xout": 0
+ },
+ "chosen": "(b1)+Xin3",
+ "rep_terms": [
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "src_eps": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=A p2=BR p3=A p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "src_eps": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=A p2=BR p3=A p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "src_eps": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "word": [
+    5
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "-1",
+   "moves": "p3:BL>BR p4:BR>C",
+   "source": "p1=A p2=BR p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "src_eps": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=A p2=C p3=A p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "src_eps": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=A p2=BR p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "src_eps": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "word": [
+    1
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p1:A>BL p3:BL>BR",
+   "source": "p1=A p2=BR p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "src_eps": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=BL p2=BR p3=A p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "src_eps": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=A p2=C p3=A p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "src_eps": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "word": [
+    4
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>BR p4:BR>C",
+   "source": "p1=A p2=C p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "src_eps": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=A p2=BR p3=BL p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "src_eps": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=A p2=C p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "src_eps": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "word": [
+    1
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p1:A>BL p3:BL>BR",
+   "source": "p1=A p2=BR p3=BL p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "src_eps": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=BL p2=BR p3=A p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "src_eps": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "word": [
+    5
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "-1",
+   "moves": "p3:BL>BR p4:BR>C",
+   "source": "p1=BL p2=BR p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "src_eps": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "word": [
+    1
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p1:A>BL p3:BL>BR",
+   "source": "p1=A p2=C p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "src_eps": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=BL p2=C p3=A p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "src_eps": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=BL p2=BR p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "src_eps": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=A p2=C p3=BL p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "src_eps": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "word": [
+    1
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p1:A>BL p3:BL>BR",
+   "source": "p1=A p2=C p3=BL p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "src_eps": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "word": [
+    1,
+    2
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:A>BR",
+   "source": "p1=BL p2=C p3=A p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "src_eps": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "word": [
+    4
+   ],
+   "params": {
+    "t_2_3": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>BR p4:BR>C",
+   "source": "p1=BL p2=C p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "src_eps": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=BL p2=BR p3=BL p4=C"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "src_eps": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=BL p2=C p3=BL p4=BR"
+  },
+  {
+   "tgt_env": 1,
+   "tgt_eps": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "src_eps": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "word": [
+    3,
+    4,
+    5
+   ],
+   "params": {
+    "u_2": 1
+   },
+   "dots": {},
+   "coeff": "1",
+   "moves": "p3:BL>C",
+   "source": "p1=BL p2=C p3=BL p4=C"
+  }
+ ],
+ "compare": [
+  "1"
+ ]
+}

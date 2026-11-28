@@ -1,0 +1,58 @@
+case A1_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  -> 1 / 1 steps: the renormalised Phi-square closes
+case A2_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  -> 2 / 2 steps: the renormalised Phi-square closes
+case A3_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  -> 3 / 3 steps: the renormalised Phi-square closes
+case A4_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_4 -> S_3  p=p4 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  -> 4 / 4 steps: the renormalised Phi-square closes
+case A5_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_4 -> S_3  p=p4 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_5 -> S_4  p=p5 (c5)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  -> 5 / 5 steps: the renormalised Phi-square closes
+case A3_w2
+  S_1 -> S_0  p=p1 (c2)  N_X=0 N_Y=1:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_2 -> S_1  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_3 -> S_1  p=p2 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_4 -> S_2  p=p2 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_4 -> S_3  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_5 -> S_4  p=p4 (c2)  N_X=1 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  -> 6 / 6 steps: the renormalised Phi-square closes
+case A4_w2
+  S_1 -> S_0  p=p1 (c2)  N_X=0 N_Y=1:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: False, -1: False} ;  without zeta's: False
+  S_2 -> S_1  p=p3 (c3)  N_X=0 N_Y=1:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_3 -> S_2  p=p5 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_4 -> S_1  p=p2 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_5 -> S_2  p=p2 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_5 -> S_4  p=p3 (c3)  N_X=0 N_Y=1:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_6 -> S_3  p=p2 (c1)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_6 -> S_5  p=p5 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_7 -> S_5  p=p4 (c2)  N_X=1 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_8 -> S_6  p=p4 (c2)  N_X=1 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_8 -> S_7  p=p5 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_9 -> S_8  p=p6 (c3)  N_X=1 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: False, -1: False} ;  without zeta's: False
+  -> 10 / 12 steps: the renormalised Phi-square closes
+case D4_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=1:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: False, -1: False} ;  without zeta's: False
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=1:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_4 -> S_2  p=p4 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_5 -> S_3  p=p4 (c4)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_5 -> S_4  p=p3 (c3)  N_X=0 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: True
+  S_6 -> S_5  p=p5 (c2)  N_X=1 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: True, -1: False} ;  without zeta's: False
+  S_7 -> S_6  p=p6 (c1)  N_X=1 N_Y=0:  e_Y zY^2 P_X -/+ e_X zX^2 P_Y in I: {1: False, -1: False} ;  without zeta's: False
+  -> 6 / 8 steps: the renormalised Phi-square closes
+SOME FAIL

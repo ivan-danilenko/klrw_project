@@ -58,41 +58,79 @@ def mono_str(params):
 
 
 class Case:
-    """Algebra, envelopes, shifts and poset naming for one case of glue/data."""
+    """
+    Algebra, envelopes, shifts and poset naming.
 
-    def __init__(self, case):
-        self.case = case
-        D = json.load(open(os.path.join(GLUE, "data", case + ".json")))
-        self.D = D
-        glue_terms = [t for t in D["terms"] if t["src_envelope"] != t["tgt_envelope"]]
-        self.resc, _ = analyze.nonneg_rescaling(D, glue_terms, D["variables"])
-        ct = CartanType([D["cartan_type"][0], D["cartan_type"][1]])
-        self.ct = ct
-        Phi = RootSystem(ct)
-        lambd = Phi.weight_lattice().fundamental_weight(D["node"])
-        pos = weight_poset_in_minuscule_rep(Phi, lambd)
-        pos_dual = pos.dual()
-        seqs = {}
-        for mu in pos:
-            rs = tuple(moving_strands_from_weights(iter(next(pos_dual.maximal_chains_iterator([mu])))))
-            ls = tuple(moving_strands_from_weights(reversed(next(pos.maximal_chains_iterator([mu])))))
-            seqs[mu] = (ls, rs)
-        (lam_index, _), = tuple(lambd)
-        self.lf = NodeInFramedQuiver(lam_index, framing=True)
-        self.rf = NodeInFramedQuiver(ct.opposition_automorphism()[lam_index], framing=True)
+      Case("A3_w2")                    from the dump glue/data/A3_w2.json (shift: polynomial
+                                       normalisation of GLUING.md section 3)
+      Case("D4_w3")                    minuscule case without dump (chains from klrw; no rescaling;
+                                       step-local work only, shift from the coefficient rule)
+      Case(spec=dict(...))             artificial: ct=[T, r], kL, kR (colours of the red strands),
+                                       elements=[(name, colour), ...] in a linear extension,
+                                       less=[(a, b), ...] (a < b; transitively closed by the code),
+                                       envelopes=[(left names innermost first, right names outermost
+                                       first), ...] in gluing order.
+    """
+
+    def __init__(self, case=None, spec=None):
+        self.case = case if case is not None else spec.get("name", "artificial")
+        path = os.path.join(GLUE, "data", "%s.json" % case) if case else None
+        self.has_dump = bool(path and os.path.exists(path))
+        from klrw.framed_dynkin import NodeInFramedQuiver as NQ
+        if spec is None:
+            T, rest = case[0], case[1:]
+            rank, node = rest.split("_w")
+            ct = CartanType([T, int(rank)])
+            self.ct = ct
+            Phi = RootSystem(ct)
+            lambd = Phi.weight_lattice().fundamental_weight(int(node))
+            pos = weight_poset_in_minuscule_rep(Phi, lambd)
+            pos_dual = pos.dual()
+            seqs = {}
+            for mu in pos:
+                rs = tuple(moving_strands_from_weights(iter(next(pos_dual.maximal_chains_iterator([mu])))))
+                ls = tuple(moving_strands_from_weights(reversed(next(pos.maximal_chains_iterator([mu])))))
+                seqs[mu] = (ls, rs)
+            (lam_index, _), = tuple(lambd)
+            self.lf = NQ(lam_index, framing=True)
+            self.rf = NQ(ct.opposition_automorphism()[lam_index], framing=True)
+            self.weights = list(pos_dual.linear_extension())
+            env_seqs = [seqs[mu] for mu in self.weights]
+            words = [([int(x.node) for x in l], [int(x.node) for x in r]) for l, r in env_seqs]
+            self.cartan = [T, int(rank)]
+            explicit = None
+        else:
+            ct = CartanType(spec["ct"])
+            self.ct = ct
+            self.cartan = list(spec["ct"])
+            self.lf = NQ(spec["kL"], framing=True)
+            self.rf = NQ(spec["kR"], framing=True)
+            colour = dict(spec["elements"])
+            env_seqs = [(tuple(NQ(colour[x]) for x in l), tuple(NQ(colour[x]) for x in r))
+                        for l, r in spec["envelopes"]]
+            words = [([colour[x] for x in l], [colour[x] for x in r]) for l, r in spec["envelopes"]]
+            self.weights = list(range(len(env_seqs)))
+            explicit = spec
+        self.env_seqs = env_seqs
+        if self.has_dump:
+            D = json.load(open(path))
+            self.D = D
+            glue_terms = [t for t in D["terms"] if t["src_envelope"] != t["tgt_envelope"]]
+            self.resc, _ = analyze.nonneg_rescaling(D, glue_terms, D["variables"])
+            assert [str(w) for w in self.weights] == D["weights_in_gluing_order"]
+        else:
+            self.D = None
+            self.resc = [dict() for _ in env_seqs]
         DD = FramedDynkinDiagram_with_dimensions(ct)
         DD[self.lf] += 1
         DD[self.rf] += 1
-        l0, r0 = next(iter(seqs.values()))
+        l0, r0 = env_seqs[0]
         for nd in l0 + r0:
             DD[nd] += 1
         for v in DD.quiver.vertices():
             DD.dimensions_dict[v] += 0
         self.KZ = KLRWAlgebra(ZZ, DD, dot_scaling=True, edge_scaling=True, vertex_scaling=True,
                               invertible_parameters=False, warnings=True)
-        self.weights = list(pos_dual.linear_extension())
-        assert [str(w) for w in self.weights] == D["weights_in_gluing_order"]
-        self.seqs = seqs
         self.n = len(l0) + len(r0)
         self.vert = defaultdict(list)
         for eps in itertools.product(range(2), repeat=self.n):
@@ -102,32 +140,54 @@ class Case:
         self.Gr = self.KQ.grading_group
         self.Dalg = self.KQ.base()
         self.names = list(self.Dalg.variable_names())
-        # poset naming
-        envs = D["envelopes"]
-
-        def names(word):
-            cnt = Counter()
-            out = []
-            for c in word:
-                cnt[c] += 1
-                out.append((c, cnt[c]))
-            return out
-        canon = names(envs[-1]["left_word"] + envs[-1]["right_word"])
-        self.elem_name = {x: "p%d" % (i + 1) for i, x in enumerate(canon)}
-        self.colour = {self.elem_name[x]: x[0] for x in canon}
+        self.nenv = len(env_seqs)
+        if explicit is None:
+            def names(word):
+                cnt = Counter()
+                out = []
+                for c in word:
+                    cnt[c] += 1
+                    out.append((c, cnt[c]))
+                return out
+            canon = names(words[-1][0] + words[-1][1])
+            self.elem_name = {x: "p%d" % (i + 1) for i, x in enumerate(canon)}
+            self.colour = {self.elem_name[x]: x[0] for x in canon}
+            self.info = {i: ([self.elem_name[x] for x in names(l + r)], len(l)) for i, (l, r) in enumerate(words)}
+        else:
+            self.colour = dict(explicit["elements"])
+            self.info = {i: (list(l) + list(r), len(l)) for i, (l, r) in enumerate(explicit["envelopes"])}
         self.elems = sorted(self.colour, key=lambda x: int(x[1:]))
-        self.info = {e["index"]: ([self.elem_name[x] for x in names(e["left_word"] + e["right_word"])],
-                                  len(e["left_word"])) for e in envs}
-        self.ideal = {e["index"]: frozenset(self.info[e["index"]][0][:self.info[e["index"]][1]]) for e in envs}
-        self.nenv = len(envs)
-        # poset order (p < q iff every ideal containing q contains p) and Dynkin adjacency
-        ideals = list(self.ideal.values())
-        self.less = {(p, q) for p in self.elems for q in self.elems
-                     if p != q and all(p in I for I in ideals if q in I)}
+        self.ideal = {i: frozenset(self.info[i][0][:self.info[i][1]]) for i in range(self.nenv)}
+        if explicit is None:
+            ideals = list(self.ideal.values())
+            self.less = {(p, q) for p in self.elems for q in self.elems
+                         if p != q and all(p in I for I in ideals if q in I)}
+        else:
+            less = set(map(tuple, explicit.get("less", [])))
+            changed = True
+            while changed:
+                changed = False
+                for (a, b) in list(less):
+                    for (c, d) in list(less):
+                        if b == c and (a, d) not in less:
+                            less.add((a, d))
+                            changed = True
+            self.less = less
         from degree_model import edges as dyn_edges
-        self.E = dyn_edges([D["cartan_type"][0], D["cartan_type"][1]])
+        self.E = dyn_edges(self.cartan)
         self.adj = lambda a, b: frozenset((a, b)) in self.E
         self.index = {p: int(p[1:]) for p in self.elems}
+
+    def stab_sequences(self, k):
+        return self.env_seqs[k]
+
+    def depth(self, k):
+        """element -> ('L' or 'R', depth in its stack of envelope k; 1 = innermost, next to the red strand)"""
+        chain, nl = self.info[k]
+        out = {}
+        for s, p in enumerate(chain):
+            out[p] = ("L", s + 1) if s < nl else ("R", len(chain) - s)
+        return out
 
     def linkers(self, a, b):
         """elements strictly between a < b (same colour) whose colour is adjacent to c(a), by index"""
@@ -139,9 +199,8 @@ class Case:
     # ------------------------------------------------------------------ envelopes
     def stab(self, k):
         if k not in self._stab:
-            mu = self.weights[k]
-            st = stable_envelope(self.KZ, self.lf, self.rf, left_sequence=self.seqs[mu][0],
-                                 right_sequence=self.seqs[mu][1])
+            ls, rs = self.env_seqs[k]
+            st = stable_envelope(self.KZ, self.lf, self.rf, left_sequence=ls, right_sequence=rs)
             self._stab[k] = st.base_change(self.KQ)
         return self._stab[k]
 
@@ -150,8 +209,7 @@ class Case:
 
     def shifted(self, k, extra=None):
         """S_k[shift] as in glue_poly (polynomial normalisation)."""
-        mu = self.weights[k]
-        lseq, rseq = self.seqs[mu]
+        lseq, rseq = self.env_seqs[k]
         Gr = self.Gr
         degree = sum(Gr.crossing_grading(lseq[i], lseq[j]) for j in range(len(lseq)) for i in range(j))
         degree += sum(Gr.crossing_grading(lseq[i], self.lf) for i in range(len(lseq)))
@@ -225,6 +283,31 @@ class Glued:
         st, prov = case.base_complex(k)
         return Glued(case, st, prov, [k])
 
+    @staticmethod
+    def local(case, envs, extras=None):
+        """
+        Direct sum of the envelopes `envs` (increasing), each shifted exactly as it sits inside the
+        iterated cone (S_0 unshifted, S_j as shifted(j)[differential degree]), no differential
+        between them: the iterated cone of ZERO maps.  Codomain of the step-local computation.
+        """
+        envs = sorted(envs)
+        j = envs[0]
+        extras = extras or {}
+        if j == 0:
+            assert extras.get(0) is None
+            gl = Glued.start(case, 0)
+        else:
+            sh = case.shifted(j, extras.get(j))
+            T = sh[sh.differential.degree()]
+            hs = G.hint(T.hom_shift())
+            prov = {G.hint(g): [(j, case.vert[G.hint(g) + hs][p]) for p in range(len(projs))]
+                    for g, projs in T.projectives().items()}
+            gl = Glued(case, T, prov, [j])
+        for j in envs[1:]:
+            hom = case.shifted(j, extras.get(j)).hom_set(gl.E)
+            gl = gl.cone(j, hom.zero())
+        return gl
+
     def cone(self, k, rep):
         """Cone(rep: S_k[shift] -> self)"""
         new = rep.cone()
@@ -286,7 +369,8 @@ class Step:
         prev_set = self.amb_set.shift_codomain(-glued.E.differential.degree())
         self.prev_set = prev_set
         # hom shift of the shifted codomain relative to the original
-        cod_shift = G.hint(prev_set.codomain.hom_shift())
+        cod_shift = (G.hint(prev_set.codomain.hom_shift()) if hasattr(prev_set.codomain, "hom_shift") else 0) \
+            - (G.hint(glued.E.hom_shift()) if hasattr(glued.E, "hom_shift") else 0)
         self.hkeys = complex_keys(case, prev_set, k, glued.prov, cod_shift)
         assert self.Dp.ncols() == len(self.hkeys) and self.Dp.nrows() == len(self.keys)
         self.Zmat = self.Dn.right_kernel_matrix()  # rows = basis of Z
@@ -366,6 +450,26 @@ class Step:
             ch, st = self.desc(kk)
             sh[(kk[0], ch, mono_str(kk[4]), mono_str(kk[5]), abs(c))] += 1
         return sh
+
+
+def dump_terms(case, k, targets):
+    """
+    The terms of the stored (Laurent, klrw-representative) glued complex glue/data/<case>.json from
+    envelope k to the envelopes `targets`, rescaled to the polynomial model, as {key: coeff}.
+    """
+    D = case.D
+    glue_terms = [t for t in D["terms"] if t["src_envelope"] != t["tgt_envelope"]]
+    _, new = analyze.nonneg_rescaling(D, glue_terms, D["variables"])
+    P = D["projectives"]
+    out = {}
+    for t in new:
+        if t["src_envelope"] != k or t["tgt_envelope"] not in targets:
+            continue
+        s, g = P[t["source"]], P[t["target"]]
+        key = (g["envelope"], tuple(g["eps"]), tuple(s["eps"]), tuple(t["word"]),
+               tuple(sorted(t["params"].items())), tuple(sorted(t["dots"].items())))
+        out[key] = out.get(key, 0) + QQ(t["coeff"])
+    return out
 
 
 def l1_min(step, v0, Bbasis=None, fixed_zero=None, weights=None):

@@ -15,7 +15,7 @@
 1
 ],
 "basis": "klrw basis braid; dots at the left end, klrw names x_c_k",
-"what": "tree terms with < 3 pairs + complete dotted ansatz at r >= 3",
+"what": "tree terms with < 3 pairs + complete dotted ansatz at r >= 3, monotone",
 "n_terms": 1815,
 "terms": [
 [

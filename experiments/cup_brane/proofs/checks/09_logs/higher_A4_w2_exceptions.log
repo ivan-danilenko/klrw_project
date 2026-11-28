@@ -1,0 +1,5 @@
+S_5 -> S_1  |J_k - J_m| = 2  moved ['p2', 'p3']  comparable True  terms 13  Massey eq. True  | ansatz 48, anti-chain maps 0, null-homotopic 0, H = 0 [16.4s]
+S_5 -> S_2  |J_k - J_m| = 1  moved ['p2']  comparable True  terms 112  Massey eq. True  | ansatz 282, anti-chain maps 21, null-homotopic 20, H = 1 [0.9s]
+S_7 -> S_0  |J_k - J_m| = 4  moved ['p1', 'p2', 'p3', 'p4']  comparable True  terms 6  Massey eq. True  | ansatz 10, anti-chain maps 0, null-homotopic 0, H = 0 [9.4s]
+S_8 -> S_5  |J_k - J_m| = 2  moved ['p4', 'p5']  comparable True  terms 14  Massey eq. True  | ansatz 48, anti-chain maps 0, null-homotopic 0, H = 0 [12.2s]
+S_9 -> S_4  |J_k - J_m| = 4  moved ['p3', 'p4', 'p5', 'p6']  comparable True  terms 3  Massey eq. True  | ansatz 10, anti-chain maps 0, null-homotopic 0, H = 0 [9.5s]

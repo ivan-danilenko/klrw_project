@@ -55,6 +55,8 @@ def make_allowed(B, k, l, conds):
                 # s left of t before the crossing; s moves right, t moves left
                 if s in ("WL", "WR"):
                     return False      # a black strand t crosses a red strand from right to left
+        if "noAC" in conds and v in a and w in c:
+            return False
         if "product" in conds:
             moved = {q for q in B.elems if sigma[q] != q or B.V[v].st[q] != B.V[w].st[sigma[q]]}
             touched = set()

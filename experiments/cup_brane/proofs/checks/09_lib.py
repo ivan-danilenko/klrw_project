@@ -588,3 +588,45 @@ def divide(B, Nat, zeta, S, T, dS, dT, hshift=-1, allowed=None):
     dimR = matrix(QQ, [K.row(i)[:nR] for i in range(K.nrows())]).rank() if K.nrows() else 0
     R = sysR.assemble(x[:nR])
     return True, R, dimR, sysR
+
+
+def regauge(B, k, l, zero_block):
+    """Replace the component S_k -> S_l of B.d by g + (d h - h d) for a homotopy h : S_k -> S_l
+    (complete ansatz) such that the new component vanishes on the pairs (v, w) with zero_block(v, w).
+    Only this component is changed (enough for the pairwise tests; the higher components of the
+    glued complex would change too).  Returns True if possible."""
+    from sage.matrix.constructor import matrix
+    from sage.modules.free_module_element import vector
+    Sk, Sl = B.by_env[k], B.by_env[l]
+    dk, dl = B.env_d(k), B.env_d(l)
+    g = B.component(k, l)
+    sysM = MapSystem(B, Sk, Sl, dk, dl, hshift=B.dd)
+    sysH, imgs = _hom_images(B, Sk, Sl, dk, dl, B.G.zero(), hshift=B.dd + 1)
+    rows = [i for i, (v, w, b) in enumerate(sysM.vars) if zero_block(v, w)]
+    vg, miss = sysM.vector_of(g)
+    assert not miss
+    cols = []
+    for im in imgs:
+        vec, miss = sysM.vector_of(im)
+        assert not miss
+        cols.append(vec)
+    if not rows:
+        return True
+    A = matrix(QQ, [[c[i] for i in rows] for c in cols]).transpose() if cols else matrix(QQ, len(rows), 0)
+    rhs = vector(QQ, [-vg[i] for i in rows])
+    try:
+        x = A.solve_right(rhs)
+    except ValueError:
+        return False
+    new = vg + sum((x[j] * cols[j] for j in range(len(cols)) if x[j]), vector(QQ, len(vg), sparse=True))
+    G = sysM.assemble(new)
+    for v in Sk:
+        row = B.d.get(v, {})
+        for w in list(row):
+            if B.V[w].env == l:
+                del row[w]
+        for w, el in G.get(v, {}).items():
+            if not el.is_zero():
+                row[w] = el
+        B.d[v] = row
+    return True

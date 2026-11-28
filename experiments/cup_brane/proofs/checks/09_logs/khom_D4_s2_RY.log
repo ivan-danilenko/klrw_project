@@ -1,0 +1,40 @@
+    v93[S2 p1=A p2=BL p3=BR p4=BR p5=C p6=BR] -> v110[S1 p1=A p2=C p3=C p4=C p5=BR p6=BR]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  -r_2*t_2_1*x_2_1
+    v94[S2 p1=A p2=BL p3=BR p4=C p5=BR p6=BR] -> v110[S1 p1=A p2=C p3=C p4=C p5=BR p6=BR]
+        [p2:BL>BR(p5) p3:BR>C p5:BR>C(p2)]  r_2
+    v100[S2 p1=BL p2=BL p3=BR p4=BR p5=BR p6=BR] -> v120[S1 p1=BL p2=C p3=C p4=BR p5=BR p6=BR]
+        [p2:BL>BR(p5) p3:BR>C p5:BR>C(p2)]  -r_2
+    v177[S2 p1=A p2=BL p3=BR p4=BR p5=C p6=C] -> v195[S1 p1=A p2=C p3=C p4=BR p5=C p6=C]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  -r_2
+    v177[S2 p1=A p2=BL p3=BR p4=BR p5=C p6=C] -> v196[S1 p1=A p2=C p3=C p4=C p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  -r_2*t_2_1*x_2_2
+    v177[S2 p1=A p2=BL p3=BR p4=BR p5=C p6=C] -> v196[S1 p1=A p2=C p3=C p4=C p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  r_2*t_2_1*x_2_1
+    v178[S2 p1=A p2=BL p3=BR p4=C p5=BR p6=C] -> v196[S1 p1=A p2=C p3=C p4=C p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p5:BR>C(p2)]  -r_2
+    v179[S2 p1=A p2=BL p3=BR p4=C p5=C p6=BR] -> v197[S1 p1=A p2=C p3=C p4=C p5=C p6=BR]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  -r_2
+    v189[S2 p1=BL p2=BL p3=BR p4=BR p5=BR p6=C] -> v205[S1 p1=BL p2=C p3=C p4=BR p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p5:BR>C(p2)]  r_2
+    v190[S2 p1=BL p2=BL p3=BR p4=BR p5=C p6=BR] -> v206[S1 p1=BL p2=C p3=C p4=BR p5=C p6=BR]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  r_2
+    v190[S2 p1=BL p2=BL p3=BR p4=BR p5=C p6=BR] -> v207[S1 p1=BL p2=C p3=C p4=C p5=BR p6=BR]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  r_2*t_2_1*x_2_2
+    v190[S2 p1=BL p2=BL p3=BR p4=BR p5=C p6=BR] -> v207[S1 p1=BL p2=C p3=C p4=C p5=BR p6=BR]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  -r_2*t_2_1*x_2_1
+    v191[S2 p1=BL p2=BL p3=BR p4=C p5=BR p6=BR] -> v207[S1 p1=BL p2=C p3=C p4=C p5=BR p6=BR]
+        [p2:BL>BR(p5) p3:BR>C p5:BR>C(p2)]  r_2
+    v277[S2 p1=A p2=BL p3=BR p4=C p5=C p6=C] -> v291[S1 p1=A p2=C p3=C p4=C p5=C p6=C]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  r_2
+    v285[S2 p1=BL p2=BL p3=BR p4=BR p5=C p6=C] -> v294[S1 p1=BL p2=C p3=C p4=BR p5=C p6=C]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  -r_2
+    v285[S2 p1=BL p2=BL p3=BR p4=BR p5=C p6=C] -> v295[S1 p1=BL p2=C p3=C p4=C p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  -r_2*t_2_1*x_2_2
+    v285[S2 p1=BL p2=BL p3=BR p4=BR p5=C p6=C] -> v295[S1 p1=BL p2=C p3=C p4=C p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p4:BR>C p5:C>C(p2)]  r_2*t_2_1*x_2_1
+    v286[S2 p1=BL p2=BL p3=BR p4=C p5=BR p6=C] -> v295[S1 p1=BL p2=C p3=C p4=C p5=BR p6=C]
+        [p2:BL>BR(p5) p3:BR>C p5:BR>C(p2)]  -r_2
+    v287[S2 p1=BL p2=BL p3=BR p4=C p5=C p6=BR] -> v296[S1 p1=BL p2=C p3=C p4=C p5=C p6=BR]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  -r_2
+    v371[S2 p1=BL p2=BL p3=BR p4=C p5=C p6=C] -> v375[S1 p1=BL p2=C p3=C p4=C p5=C p6=C]
+        [p2:BL>C(p5) p3:BR>C p5:C>C(p2)]  r_2

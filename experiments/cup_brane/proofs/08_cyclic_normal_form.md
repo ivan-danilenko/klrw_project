@@ -2,55 +2,464 @@
 
 ## RESUME NOTES (keep at the top; updated after every result)
 
-* **Finished:**
-  * `checks/08_comb.py` (pure Python): word data, degree calculus (crossing content, Prop. 7.1 of 04),
-    DFS enumeration of all dot-free homogeneous basis elements of any homological degree
-    (reproduces 04 Thm 9.1(a): 2447, 1464, 204, 0, 7 for `1221122` red 2; hom. degree 0:
-    290 at `r¹`, 8 at `r²`, as R04).
-  * `checks/08_alg.py` (sage): maps on the cube, compose, vectorise; `d_T²` of `1221122` red 2
-    in 1 s (28 coefficients at `r³`, 14 at `r⁴`, as R04).
-  * `checks/08_solve.py`: complete solution set of `δ₀ + δ₁ + ε`, `ε` dot-free of `r`-degree ≥ 2,
-    `d² = 0` (deferred-kernel order-by-order solver, no minimisation). Reproduces `d_F` of
-    04 Thm 9.1(e) for `1221122` red 2 exactly (unique; 692 terms; 12 extra) in 5 s.
-  * **Length 7, all 8 heap classes × all reds (28 cases), `08_batch.py len7`, log `08_logs/batch_len7.log`:**
-    a dot-free completion of `δ₀+δ₁` exists (and is unique) only for `1221122`, `2112211`
-    (pattern N, same-colour pair *below* the mover) and `2132213` (pattern T); it does **not**
-    exist for `1122112`, `2211221`, `1221322`, `2213221` (N) and `1322132` (B): inconsistent at
-    `r³`. Independent of the red colour. Same answer with two other reduced-word bases
-    (`--basis left|right`, checked on `1221122`, `1322132`).
-  * **Normal form `N_T`** (tree terms with ≤ 2 pairs fixed, complete dotted ansatz at `r ≥ 3`,
-    `08_dotted.py`, `08_batch.py len7 --dotted`, log `08_logs/batch_len7_dotted.log`): exists and
-    is **unique (kernel 0 at every order)** in all 28 cases; keeps every tree term of `r ≥ 3`;
-    extra terms: 10/7/9/5/10/8/7/5 (classes in the order of the log), all at the cyclic
-    configuration's own component plus a few hand-over terms. Data `08_data/*_dotted_R3.json`.
-  * **Generator** `checks/08_gen.py` = tree formula + `../../cycle3.py` `cyclic_element(variant="mix")`
-    (NOTES §6 rule: spanning trees × bigon, dots at the touching points) for every unicyclic
-    configuration + **rule C (copies)**: for a pair `p` of the mover's colour with `a_p = j+1`, two
-    copies of the cyclic diagram, from `I − j + a_p` to `J` and from `I` to `J − a_p + j`, each with
-    coefficient `−½(mover's dot coefficient)·r_{c(j)}`. Reproduces `N_T` **exactly in all 8 length-7
-    classes** (`08_gen.py compare`).
-  * Length 8: `N_T` is NOT always unique: `11221122` red 1 has a 1-dim kernel at `r⁴` (a gauge
-    direction `[h, δ₀]`, `h : {5,6,7,8} → {1,2,3,4}`, `σ = (1 6)(2 5)(3 8)(4 7)`), and the
-    generator FAILS there (4 vertices): terms with all four pairs of a pair-4-cycle exchanged
-    (cycle not through the mover) are missing. Words with a first letter ≠ red are degenerate
-    (contractible cube, big kernels): use red = first letter.
-  * **MAIN NEGATIVE RESULT (computed): at all minuscule thresholds there is no dot-free completion of
-    `δ₀+δ₁`.** `08_local.py … --dotfree` on the piece `P` = vertices reachable from
-    `I₀ = {j} ∪ {b_p}` by homogeneous elements (closed, so a global completion would restrict to
-    `P`): inconsistent at `r³` for `A_7 ω_4` 15 slots (`{6,11,12,15}`, 73 vertices), `D_6` 13 slots
-    (`{7,11,12,13}`, 57; `{6,7,10,11,12,13}`, 255), `E_6 ω_1` 14 (`{6,12,13,14}`, 75; `{7,10,11,14}`, 66),
-    `E_6 ω_6` 14 (`{7,11,13,14}`, `{8,9,10,14}`), `E_7` 15 (`{8,12,14,15}`, 75; `{9,10,11,15}`, 66).
-  * Generator at the thresholds: `A_7 ω_4` 15: 12/12 targeted vertices OK; `D_6` 13: 6/12 FAIL.
-    Local `N_T` on the D6 piece from `{6,7,10,11,12,13}` (255 vertices) is unique and differs from
-    the generator in ONE component `{7,10,11,12,13} → {1,2,3,6}`, `σ = (1 10)(2 11)(3 12)(6 13)`,
-    coefficient `−r_3r_4³r_5r_6t_34t_43t_45t_46t_54t_64` (hand-over 7 ↔ 11 with the pair (1,10)
-    hanging from the new mover 7). Data `08_data/D6_W6_6432154326435_piece_6-7-10-11-12-13.json`.
-  * `11122112` (unique `N_T`): generator misses 4 'copies' (components with the same idempotents
-    as other cyclic components, several pair choices among 5 colour-1 slots) — `08_classify.py`.
-* **Doing now:** batch `08_logs/batch_ins8_dotted.log` (89 words of length 8 = length-7 classes
-  with one inserted letter, red 1); `08_logs/batch_a2len8.log` (dot-free, A_2 length 8: all
-  inconsistent at `r³` up to case 14; `12112211` solved, non-unique);
-  threshold tests `08_logs/targeted_A7w4_15.log`, `targeted_D6w6_13.log` (generator, vertices near
-  the cyclic configuration).
-* **Next:** fix the generator for two overlapping patterns; E_6/E_7 thresholds; write-up.
-* **Where things are:** scripts `checks/08_*.py`, data `checks/08_data/`, logs `checks/08_logs/`.
+* **Finished (all logs in `checks/08_logs/`, data in `checks/08_data/`):**
+  * Tools: `checks/08_comb.py` (pure Python: degree calculus, DFS enumeration of homogeneous basis
+    elements of any homological degree, dots allowed or not, reduced words), `08_alg.py` (maps on the
+    cube, compose, vectorise, block-decomposed exact linear algebra), `08_solve.py` (complete solution
+    set of dot-free completions of `δ₀+δ₁`), `08_dotted.py` (complete solution set of `N_T`, dots
+    allowed, optionally monotone), `08_local.py` (both problems on a closed local piece of a big
+    stack), `08_gauge.py` (gauge equivalence = a linear problem), `08_gen.py` (the conjectured term
+    generator; `compare`/`full`/`targeted` tests), `08_leading.py` (Prop. 6.2), `08_analyse.py`,
+    `08_fit.py`, `08_classify.py`, `08_verify.py` (independent check from the JSON alone), `08_batch.py`.
+  * §3 dot-free completions: length 7 (28 cases), A_2 length 8 (32), all four minuscule thresholds
+    (local pieces): **dot-free normal form does not exist in general; none at any threshold.**
+  * §4 `N_T` (tree formula fixed mod `(r)³`, dots allowed): unique at length 7 (28/28); monotone `N_T`
+    unique in 81/89 length-8 words, the 8 others have exactly one pure pair-4-cycle and a 1-dim kernel;
+    unique (monotone) on all 8 minimal threshold pieces and on a 255-vertex D6 piece.
+  * §5 gauge `d_F = (1+h) N_T (1+h)⁻¹`, unique `h`, 2 dot-free terms, in all 3 length-7 classes where
+    `d_F` exists.
+  * §6 Prop. 6.2 (leading dotted part of a 4-cycle, spanning trees × bigon) verified on 576 components;
+    generator (tree + `cycle3` mix + rule H) exact at length 7 and on all 8 minimal threshold pieces;
+    `A_7 ω_4` 72/72 targeted vertices; fails on D6/E6/E7 targeted vertices and on many length-8 words.
+* **Doing now:** `08_logs/verify_all.log` (independent `d²=0` of all stored data: 201 files so far, 0
+  failures); targeted tests beyond the thresholds (`targeted_A7w4_16.log`, `targeted_D6w6_15.log`).
+* **Next (open):** a rule for the missing families 1–4 of §7; a convention for the pair-4-cycle gauge.
+* **PLAN after the lead's steering (2026-11-28)** and state:
+  1. one normal form for all data: `N_T^mon` + gauge condition **G** (if the kernel is non-zero: the
+     representative of `p + span(kernel)` with the fewest terms; `08_dotted.gauge_fix`; the kernel is
+     stored in the JSON, `kernel_terms`). Implemented.
+  2. annotated data set (`08_dataset.py`: one record per extra term with crossing strand, pairs,
+     hand-over cycles, link graph and type, nearest cyclic configuration and difference). Written, tested.
+  3. systematic runs (red = first letter, `08_batch.py sysN --dotted --monotone`): `sys7` (8 classes) DONE,
+     `sys8` (91 A_3 classes) RUNNING `08_logs/batch_sys8_mon.log`, then `sys8d4` (18 D_4 classes with
+     the trivalent node); `sys9a2` (72 A_2 classes of length 9, 512 vertices) RUNNING
+     `08_logs/batch_sys9a2_mon.log`; threshold pieces from several tops (`08_pieces.py`, list in
+     `08_logs/run_pieces.sh`: A7 15/16, D6 13/14, D7 16, E6 14/15/16, E7 15/16) RUNNING
+     `08_logs/pieces08.log`, data `08_data/pieces08/`.
+  4. **discovery via 06: the H⁺ division reproduces `N_T^mon` exactly** for `1322132` (B) and `1122112`
+     (N, pair above) — every component (`08_division.py`); running for all 78 sys7/sys8 words with a
+     cycle-free prefix (`08_logs/run_division.sh`, log `08_logs/division_Hplus.log`). Next: solve for the
+     homotopy `h` that produces `N_T^mon` after a cyclic prefix (linear in `h`).
+
+---
+
+Notation and conventions: `../PROOFS.md` §1, `README_FOR_PROVERS.md` (products `ab` = first `a`;
+the signs of the tree formula are those of `../formula.py`), `04_first_order.md` §§1, 7 (vertices,
+`D(I)`, Prop. 7.1, Cor. 7.2). All computations are exact (over `ℤ`/`ℚ`) in the `klrw` implementation;
+"[computed]" marks statements that are verified only by such computations, "[proved]" marks complete
+arguments. Scripts are in `proofs/checks/`, run from there with `sage -python` (pure-Python ones with
+`python3`).
+
+## 0. Results at a glance
+
+| # | statement | status |
+|---|---|---|
+| 1.3 | In the component of a configuration `(j,F)` and with its own bijection, every homogeneous basis element has exactly `#links − #pairs` dots. So a cyclic configuration never has a dot-free term of its own shape. | **proved** (from 04 Cor. 7.2 and PROOFS Prop. 3) |
+| 1.4 | A family of pairs whose link graph is a 4-cycle (no mover) gives a dot-free homogeneous element of homological degree 0 (a gauge direction at `r⁴`). | **proved** (same) |
+| 3.1 | **No dot-free normal form in general.** A dot-free completion `δ₀+δ₁+ε` (`ε` dot-free, `ε ∈ (r)²`) exists for only 3 of the 8 cyclic heap classes of length 7 (`1221122`, `2112211`, `2132213`), for 3 of the 16 cyclic `A_2` classes of length 8, and **for none of the minuscule thresholds** (`sl_8 ω_4` 15 slots, `D_6` half-spin 13, `E_6` 14 (`ω_1` and `ω_6`), `E_7` 15). The obstruction is always at `r³`. | computed (exact, complete solution sets) |
+| 4.1 | **Normal form `N_T`:** the differential with `d ≡ d_T mod (r)³` (all tree terms with ≤ 2 pairs fixed) and arbitrary (dotted) terms at `r ≥ 3`. It exists in every case tested; it is unique in all 28 length-7 cases; with the extra condition **monotone** (no strand crosses `W` from left to right) it is unique in all tested words without a pure pair-4-cycle (81 length-8 words, 8 threshold pieces) and has a 1-dimensional kernel (a gauge at `r⁴`) in each of the 8 words with one. It contains every tree term. | computed |
+| 5.1 | Where the dot-free completion `d_F` exists (length 7), `d_F = (1+h) N_T (1+h)^{-1}` for a **unique** `h` (dots allowed in the ansatz), which has 2 dot-free terms, no strand crossing `W`: the dotted cyclic terms are a normal-form artefact exactly as in 04 Thm 9.1(f). | computed |
+| 6.2 | Leading dotted part of the cyclic terms of `N_T` for a 4-cycle configuration: `Σ_e sign(C−e) mono(C−e) (t x + t x)` with an explicit rule for the strands (sources/sinks: one dot on each strand; in-between nodes: none; mover: both). | computed (576 components, 186 files) |
+| 6.4 | Generator = tree formula + NOTES §6 cyclic element (`cycle3.py`, variant `mix`) + **hand-over rule H**: reproduces `N_T` exactly at length 7 (all classes), on all 8 minimal threshold pieces, and passes 72/72 targeted vertices of the `sl_8 ω_4` threshold. | computed |
+| 7 | The generator is **not** complete: it fails on 6/12 targeted vertices of `D_6`, 10–12/16 of `E_6`, `E_7`, and on 51 of 89 length-8 words; four missing families are identified by exact local solutions (hand-over with a tail, pure pair-4-cycles, several pair choices among ≥ 4 slots of one colour, cyclic configurations propagated to vertices where a cycle pair is replaced). | computed |
+
+So the answer to the question of the task is **negative for the dot-free form and positive, but only
+partly explicit, for `N_T`**: the right normal form is `N_T` (monotone), the tree formula untouched
+modulo `(r)³`; its cyclic terms carry dots (forced, Prop. 1.3), and a closed formula is known for the
+single-cycle part (Prop. 6.2 + `cycle3` + rule H), not in general.
+
+---
+
+## 1. Set-up
+
+### 1.1 Differentials, gauges, normal forms
+
+A *differential* is a map `d` of homological degree `−1` on the cube (components `d_{IJ} ∈ e_I A e_J`,
+`|J| = |I| − 1`, homogeneous of degree `D(I) − D(J)`), with `d² = 0` and `d ≡ δ₀ mod (r)` (H1 of 04 §8).
+Every coefficient of every homogeneous basis element is then `±` an integer times a fixed monomial in
+`r, t` (04 Cor. 7.2: for a fixed basis element `x^α β_σ` the monomial is unique), and `u` never occurs.
+
+*Basis.* "Basis element", "dot-free", "the `r`-degree-`k` part" refer to the `klrw` basis: `β_σ` =
+`fast.braid_for` (the Lehmer-code insertion word of `klrw.stable_envelopes.braid_from_marked_state`),
+dots at the source end, named `x_{c,k}` (k-th strand of colour `c` from the left of the source state).
+This is basis-dependent (04 §9). Two other bases were tested (`08_comb.WordData.reduced_word`, modes
+`left`, `right`: bubble sorts that always cross the leftmost/rightmost inverted adjacent pair), with
+the same answers (§3).
+
+*Gauge group.* `𝒢 = { g = 1 + h }`, `h` of homological degree 0, homogeneous of degree `D(I) − D(J)` in
+every component, every coefficient divisible by some `r_c` (`h ∈ (r)`). Then `h` is nilpotent (the
+`r`-degree of a homogeneous element in a fixed component is bounded, 04 Thm 8.1(c)), `g` is invertible
+and `g d g^{-1}` is again a differential, with the same `δ₀`. Sub-conditions that occur below: *dot-free*
+`h`, *monotone* `h` (no strand crosses `W` from left to right). The gauge problem is **linear**:
+`d_B = g d_A g^{-1}` ⟺ `h d_A − d_B h = d_B − d_A` (`08_gauge.py`).
+
+*Monotone.* A basis element is monotone if no strand crosses `W` from left to right (`LR(σ) = ∅`,
+04 §7). The tree formula, all cyclic terms found here and all gauges of §5 are monotone.
+
+*Normal forms considered.*
+* `N_df`: `d = δ₀ + δ₁ + ε`, `ε` a `ℚ`-combination of dot-free basis elements of `r`-degree ≥ 2
+  (`δ₁` = the one-pair tree terms). (The first-order part is fixed: by 04 Ex. 8.3 it is otherwise not
+  unique, even for cycle-free words.)
+* `N_T`: `d ≡ d_T mod (r)³`, i.e. `d = δ₀ + δ₁ + δ₂ + ε` (`δ₂` = tree terms with two pairs), `ε` an
+  arbitrary combination of homogeneous basis elements (dots allowed) of `r`-degree ≥ 3.
+* `N_T^mon`: as `N_T`, with `ε` monotone.
+
+### 1.2 Degree calculus (what can occur)
+
+Crossing content (NOTES §3): `s_c` (crossing of two strands of colour `c`), `e_{cc'}` (adjacent colours),
+`w` (a strand of the red colour crosses `W`); `r_c t_{cc'} ↔ s_c + 2e_{cc'}`, and a dot of colour `c`
+together with a `t_{cc'}` ↔ `2e_{cc'}`. A basis element `μ x^α β_σ : e_I → e_J` is homogeneous of degree
+`D(I) − D(J)` iff the *deficit* `Δ(I,J,σ) = D(I) − D(J) − content(β_σ)` is the content of `μ x^α`;
+by 04 Cor. 7.2 this means `n_c = Δ_{s_c} ≥ 0`, `Δ_w = 0`, `Δ_{e_{cc'}} = 2(m_{cc'} + m_{c'c})`,
+`a_c = Σ_{c'∼c} m_{cc'} − n_c ≥ 0`, and for `α` fixed the monomial is unique (forest elimination).
+
+`08_comb.WordData.candidates(h, sources, rmin, rmax, monotone, dots)` enumerates **all** homogeneous basis
+elements of homological degree `h` by a DFS over the colour-preserving bijections `σ`, pruned because the
+content of `β_σ` only grows when strands are added (a pair of strands contributes when its second strand
+is placed), followed by the forest elimination. Checks: for `1221122` red 2 it reproduces 04 Thm 9.1(a)
+(dot-free elements of homological degree −1 by `r`-degree: 2447, 1464, 204, 0, 7) and the referee's
+counts in homological degree 0 (290 at `r¹`, 8 at `r²`, R04 §4.6); every tree term is a candidate.
+
+**Lemma 1.2 (deficit of a configuration; PROOFS Prop. 3, NOTES §3).** For a configuration `(j, F)` at
+`I` (`j, b_p ∈ I`, `a_p ∉ I`, pairwise disjoint, `j ∉ p`) with target `J` and bijection `σ = σ(j,F)`,
+`Δ = Σ_{p∈F} s_{c(p)} + Σ_{p: a_p<j<b_p} 2[c(j),c(p)] + Σ_{p,q interlaced} 2[c(p),c(q)]`.
+
+**Proposition 1.3 [proved, using 04 Cor. 7.2 (F1) and Lemma 1.2].** If `(j,F)` is unblocked and its link
+graph has `L` links, then every homogeneous basis element `μ x^α β_σ` of `e_I A e_J` with `σ = σ(j,F)` has
+`r`-degree `|F|` and exactly `|α| = L − |F|` dots. In particular a configuration whose link graph has a
+cycle (`L > |F|` if connected) has **no** dot-free homogeneous element of its own shape, and a single
+cycle forces exactly one dot.
+
+*Proof.* Unblocked: every non-zero bracket in the second and third sums of Lemma 1.2 is an `e`
+(a link), so `Δ = Σ_p s_{c(p)} + 2Σ_{links} e_{c_u c_v}`. By Cor. 7.2, `n_c = #{p : c(p) = c}`, and
+`Σ_{c'} (m_{cc'} + m_{c'c})` over all edges equals `L`. Summing `a_c = Σ_{c'} m_{cc'} − n_c` over `c`
+gives `Σ_c a_c = Σ_{c,c'} m_{cc'} − Σ_c n_c = L − |F|`. ∎
+
+This explains why the dot-free normal forms of 04 Thm 9.1(e) need *other bijections* (hand-overs): the
+cyclic configuration itself can only carry dotted terms.
+
+**Proposition 1.4 [proved, same inputs].** Let `F` be an unblocked family of pairs (no mover) with
+`a_p ∉ I`, `b_p ∈ I`, `J = I ∖ {b_p} ∪ {a_p}`, `σ = ∏_p (a_p b_p)`. Then homogeneous elements of
+`e_I A e_J` with bijection `σ` (homological degree 0) have exactly `L − |F|` dots. If the link graph of
+`F` is a single cycle (`L = |F|`), the element `μ β_σ` with the unique forest monomial is a **dot-free,
+monotone, homogeneous element of homological degree 0 and `r`-degree `|F|`** — a gauge direction.
+
+*Proof.* As 1.3, without the mover term (the deficit of `σ_F` alone is `Σ_p s_{c(p)} + Σ_{p,q interlaced}
+2[c(p),c(q)]`: the computation of PROOFS Prop. 3 with the mover's crossings left out; checked by
+`08_prop13.py`). No strand crosses `W`: the strand of `a_p` goes from the left (`a_p ∉ I`) to slot `b_p`
+on the left (`b_p ∉ J`), that of `b_p` stays on the right, all others are fixed. ∎
+
+For 4 pairs forming a 4-cycle ("pure pair-4-cycle", e.g. `(1,6),(2,5),(3,8),(4,7)` in `11221122`) this is
+a gauge at `r⁴`; it is the source of every non-uniqueness of `N_T^mon` found (§4).
+
+### 1.3 Which bijections occur (classification of the extra terms)
+
+All terms outside the tree formula found in this work (§§3–6, 7) are of the following kinds, written
+with the bijection `σ` and the strand `s*` that crosses `W`:
+1. **cyclic terms**: `σ = σ(j,F)` for a cyclic configuration, with one dot (Prop. 1.3);
+2. **dot-sliding corrections**: `σ = σ(j,F)` followed by a transposition of two strands of equal colour
+   that cross in `β_{σ(j,F)}` (a "hand-over" in the sense of NOTES §6: e.g. `(1 4)(2 6 3 7)` instead
+   of `(1 4)(2 7)(3 6)` — two nested pairs of one colour exchange their left (or right) strands; or
+   `(1 5 4)` instead of `(1 4)` with mover 5 — the mover's strand ends in `b_p` and the strand of `a_p`
+   in `j`), `r`-degree `|F|+1`, dot-free;
+3. **hand-overs to a pair above the mover** (rule H, §6.3): `j ↦ a_p ↦ b_p ↦ j` or `a_p ↦ j ↦ b_p ↦ a_p`
+   in the neighbouring components `I → J ∖ a_p ∪ j`, `I ∖ j ∪ a_p → J`;
+4. at `r²` in the dot-free forms only: `[h, δ₀]` for the gauge `h` of §5 (bijection `σ(j,F)` with the
+   mover's strand replaced by a strand of `p`: the 8 resp. 12 terms of 04 Thm 9.1(e) and §3);
+5. (missing in the generator, §7) hand-overs carrying a further tree pair, and terms with the
+   bijection of a pure pair-4-cycle and one strand of it crossing `W`.
+
+---
+
+## 2. Method
+
+**2.1 The solver (`08_solve.complete`).** Unknowns: one rational coefficient `λ_c` for every candidate
+basis element `c` (dot-free ones for `N_df`, all for `N_T`). The coefficient of every basis element of
+`d²` has a fixed `r`-degree; order by order in it, the solution set is kept as an affine space
+`p + span(K)` over the candidates of smaller `r`-degree. At order `n` the unknowns are the coordinates
+`λ` of `K` and the new candidates `x_n`; the equation
+`(d_p²)_n + Σ λ_i [d_p, K_i]_n + [δ₀, x_n]_n + Σ λ_iλ_k (K_iK_k + K_kK_i)_n = 0`
+is linear as long as the quadratic products vanish, which is checked (it never failed). **No
+minimisation, no choice**: the result is the complete solution set; "unique" means kernel 0 at every
+order. (Unlike the solver of `cupbrane.correct_differential`, which picks an `ℓ¹`-minimal solution
+at every parameter monomial, and unlike `04_cyclic7_dotfree.py`, all products `δ_k · κ` are included:
+the referee's bug G0 of R04 cannot occur.) The linear systems are split into the connected blocks of
+their incidence graph and solved exactly over `ℚ` (`08_alg.solve_affine`).
+
+*Check against known data:* `08_solve.py A 2 2 1221122` returns exactly `d_F` of 04 Thm 9.1(e) (unique,
+692 terms, 12 extra), `08_dotted.py A 2 2 1221122` exactly `d_X` of 04 Thm 9.1(d) (unique, 10 extra).
+
+**2.2 Local pieces (`08_local.py`).** For a big stack, `P` = the set of vertices reachable from given
+top vertices by homogeneous basis elements of homological degree −1 (any `r`-degree, dots allowed).
+`P` is closed under the targets of every possible term, so (i) `d²=0` on `P` is a self-contained
+system, and (ii) **any global differential of the form considered restricts to one on `P`**. Hence
+non-existence on `P` is a global non-existence statement; uniqueness on `P` is a local statement only
+(a gauge whose source lies above `P` is invisible on `P`: this is what the non-monotone kernels on the
+E6/E7 pieces are, §4).
+
+**2.3 What the computations assume.** Correctness of the `klrw` products and basis expansion; the
+basis theorem (F1, `01_foundations.md` Thm A.5) for "every homogeneous element is a combination of
+homogeneous basis elements"; completeness of the enumeration `08_comb.candidates` (an exhaustive DFS;
+it agrees with 04's independent enumeration where both exist).
+
+**2.4 Independent verification.** Every stored differential is re-checked by `08_verify.py`, which
+reads only the JSON file, rebuilds the elements from `fast.braid_for`, and checks `d² = 0` by direct
+multiplication, homogeneity for `klrw`'s own grading (`cupbrane.Cube.eq_degree`; full cubes), and
+reports dots / `u` / monotonicity / presence of all tree terms. Log: `08_logs/verify_all.log`.
+
+---
+
+## 3. Dot-free completions of `δ₀ + δ₁`
+
+### 3.1 Small words
+
+Cyclic words up to heap equivalence (commutation of non-adjacent letters) and diagram automorphisms
+(`08_batch.classes`): none of length ≤ 6; length 7: 8 classes in `A_3` (they are also all classes in
+`D_4`): `1122112, 1221122, 1221322, 1322132, 2112211, 2132213, 2211221, 2213221`; length 8 in `A_2`:
+16 classes. Patterns (03 §1.5) by the minimal cyclic configuration (unique in each length-7 word):
+
+| word | min. cyclic configuration | pattern | dot-free completion of `δ₀+δ₁` (every red colour; `D_4` red 4 too) |
+|---|---|---|---|
+| `1221122` | mover 5; (1,4),(2,7),(3,6) | N, same-colour pair below the mover | **exists, unique** (12 extra terms) |
+| `2112211` | mover 5; (1,4),(2,7),(3,6) | N, same-colour pair below | **exists, unique** (12) |
+| `2132213` | mover 5; (1,4),(2,6),(3,7) | T | **exists, unique** (14) |
+| `1122112` | mover 3; (1,6),(2,5),(4,7) | N, same-colour pair above | none (inconsistent at `r³`) |
+| `2211221` | mover 3; (1,6),(2,5),(4,7) | N, pair above | none |
+| `1221322` | mover 5; (1,4),(2,7),(3,6) | N, `e ≠ c` | none |
+| `2213221` | mover 4; (1,6),(2,5),(3,7) | N, `e ≠ c` | none |
+| `1322132` | mover 3; (1,5),(2,6),(4,7) | B | none |
+
+(`08_batch.py len7`, log `08_logs/batch_len7.log`, data `08_data/A3_W*_{1221122,2112211,2132213}.json`,
+`D4_W4_2132213.json`.) The answer does not depend on the red colour, and is the same in the bases
+`left`, `right` (`08_solve.py … --basis left|right`, checked on `1221122` and `1322132`).
+
+*Reading of the table.* By Prop. 1.3 the cyclic component itself admits no dot-free term; a dot-free
+completion must use degree-allowed bijections of other shapes. They exist (at `r²`, in the components
+of the cyclic configuration with the mover replaced by a strand of `p`) exactly when the pair `p` of the
+mover's colour lies *below* the mover with `b_p = j − 1` (the hand-over 3-cycle `(a_p j b_p)` is then
+homogeneous): `1221122`, `2112211`, `2132213`. In all failing words the obstruction `(d_T²)_3` (one dot,
+04 Thm 9.1(b)) is not in the span of `[δ₀+δ₁, κ]` (`κ` the dot-free `r²`-cocycles) plus `[δ₀, dot-free r³]`.
+
+`A_2`, length 8, both reds (`08_batch.py a2len8`, log `08_logs/batch_a2len8.log`): a dot-free completion
+exists only for `12112211`, `12121122`, `12211222`; it is unique only for `12211222` (for the other two
+the solution space has dimension 10–181: dot-free gauges at `r²`); for the 13 other classes it does
+not exist (inconsistent at `r³`). (Appending a letter can destroy existence: `1221122·1` fails, its
+suffix `2211221` being a failing class.)
+
+### 3.2 The minuscule thresholds
+
+**Computation 3.1.** On the closed piece `P` generated by `I₀ = {j} ∪ {b_p}` of each minimal cyclic
+configuration, `δ₀ + δ₁` has no dot-free completion; the system is inconsistent at `r³`
+(`08_local.py … --dotfree`). By §2.2 **none of these stacks has a dot-free completion of `δ₀+δ₁`**.
+
+| stack (word, red) | slots | min. cyclic configuration (pattern) | piece `I₀` | `|P|` | result |
+|---|---|---|---|---|---|
+| `sl_8 ω_4`, `432154326543765`, 4 | 15 | mover 11; (1,6),(2,12),(5,15) (T) | `{6,11,12,15}` | 73 | none (`r³`) |
+| `D_6` half-spin, `6432154326435`, 6 | 13 | mover 11; (2,7),(3,12),(6,13) (T) | `{7,11,12,13}` | 57 | none |
+| — | | | `{6,7,10,11,12,13}` | 255 | none |
+| `E_6 ω_1`, `13425431654234`, 1 | 14 | mover 6; (2,13),(4,12),(11,14) (B) | `{6,12,13,14}` | 75 | none |
+| — | | mover 10; (2,7),(3,14),(6,11) (N) | `{7,10,11,14}` | 66 | none |
+| `E_6 ω_6`, `65423143542654`, 6 | 14 | mover 7 (B) / mover 8 (N) | `{7,11,13,14}`, `{8,9,10,14}` | 75, 66 | none, none |
+| `E_7 ω_7`, `765423143542654`, 7 | 15 | mover 8 (B) / mover 9 (N) | `{8,12,14,15}`, `{9,10,11,15}` | 75, 66 | none, none |
+
+(The words are the prefixes of `words.json` that are exactly the minimal cyclic ideals, `08_comb`
+check; the configurations agree with 03 §§3–5.) Note that even the T-pattern thresholds fail: there
+`b_p` and `j` are far apart (`b_p = 6, j = 11` in `sl_8`), so the hand-over of `2132213` is not
+homogeneous.
+
+**Conclusion of §3.** A dot-free normal form exists only by accident of small words; it exists at none
+of the minuscule thresholds, and where it exists it need not be unique.
+
+---
+
+## 4. The normal form `N_T`
+
+**Computation 4.1 (existence and uniqueness).**
+* Length 7, all 28 cases (8 classes × reds): `N_T` exists and is **unique** (kernel 0 in the complete
+  dotted ansatz at every order `≥ 3`); it contains every tree term; extra terms: 7/10/9/5/10/8/7/5
+  (classes in the order `1122112, 1221122, 1221322, 1322132, 2112211, 2132213, 2211221, 2213221`;
+  independent of the red colour). `08_batch.py len7 --dotted`, log `08_logs/batch_len7_dotted.log`,
+  data `08_data/*_dotted_R3.json`.
+* Length 8: the 89 classes obtained from the length-7 classes by inserting one letter (`08_data/list_ins8.txt`,
+  red 1): `N_T` exists in all 89; non-monotone ansatz: unique for 54 (kernels 1–150 otherwise, mostly
+  for words whose first letter is not the red colour — then the cube is contractible, 06 §7.1);
+  **monotone ansatz: unique for 81; the other 8 (`11221122, 12211221, 12213223` and five words with
+  first letter ≠ red) are exactly the words containing a pure pair-4-cycle, each with a 1-dimensional
+  kernel** (logs `08_logs/batch_ins8_dotted.log`, `batch_ins8_dotted_mon.log`, data `*_mon_dotted_R3.json`).
+  For `11221122` the kernel vector is `[h_C, δ₀]` for the gauge `h_C` of Prop. 1.4,
+  `C = (1,6),(2,5),(3,8),(4,7)`, `h_C : {5,6,7,8} → {1,2,3,4}` (components `{5,6,7,8}→{1,2,4}`,
+  `{5,6,7,8}→{2,3,4}`, `{1,5,6,7,8}→{1,2,3,4}`, `{3,5,6,7,8}→{1,2,3,4}`, bijection `(1 6)(2 5)(3 8)(4 7)`).
+* `A_2`, length 8 (`08_logs/batch_a2len8_dotted.log`): red 1 (non-degenerate) unique for 12 of 16; the
+  other four are `11221122, 12122112, 12211221` (kernel 1) and `12221122` (36). **Monotone ansatz**
+  (`08_logs/batch_a2len8_dotted_mon.log`, both reds): unique in 28 of 32; the other 4 are `11221122`,
+  `12211221` (both reds), exactly the two classes with a pure pair-4-cycle, kernel 1.
+* Together (`08_prop13`-style search for pure pair-4-cycles over the 121 length-8 cases): **`N_T^mon` is
+  unique iff the word has no pure pair-4-cycle; with one, the kernel is 1-dimensional** — no exception,
+  also for degenerate (contractible) cubes.
+* Threshold pieces (§3.2 table, `08_local.py … --monotone`, logs `08_logs/local_NT_thresholds.log`,
+  `local_NTmon_thresholds.log`, data `08_data/*_piece_*.json`): `N_T^mon` exists and is unique on all
+  8 minimal pieces and on the 255-vertex D6 piece. Without monotonicity the E6/E7 pieces have a
+  1-dimensional kernel: a non-monotone element `h : I₀ → L` (`L = I₀ ∖ {j, b_p} ∪ {a_p}` plus one strand
+  crossing `W` from left to right) whose `δ₀ ∘ h`-part lies above the piece — a local artefact.
+
+So `N_T^mon` is a genuine normal form on everything tested except in the presence of pure
+pair-4-cycles, where the gauge `h_C` of Prop. 1.4 (dot-free, monotone, degree 0, `r⁴`) acts and has to
+be fixed by a further convention (none was chosen).
+
+## 5. Dot-free forms are gauge transforms of `N_T`
+
+**Computation 5.1.** For the three length-7 classes with a dot-free completion, `08_gauge.py` solves
+`h N_T − d_F h = d_F − N_T` in the complete ansatz (all homogeneous elements of homological degree 0
+and `r`-degree ≥ 1, dots allowed: 142, 64, 298 unknowns): the solution is **unique** and
+`(1+h) N_T = d_F (1+h)` holds exactly (re-checked by multiplication). In all three cases
+(red 1; slot 5 the mover, `(1,4)` the pair of its colour)
+
+    h = ε · μ · ( β_{(1 5 4)σ'} : {4,6,7} → {1,2,3}   +   β_{(1 4 5)σ'} : {4,5,6,7} → {1,2,3,5} ),
+
+`σ'` the exchange of the two other pairs, `μ` the product of `r_{c(q)} t_{c(q), c(j)}` over those two
+pairs (`−r_2²t_21²` for `1221122`, `−r_1²t_12²` for `2112211`, `+r_1r_3t_12t_32` for `2132213`):
+dot-free, monotone, no strand crosses `W`. For `1221122` this is the referee's `h_g` (R04 G0). The
+`r²` hand-over terms of `d_F` are exactly `[h, δ₀]`. So in every case where a dot-free form exists it is
+the `N_T` normal form conjugated by an explicit two-term gauge; the dotted terms of `N_T` are traded for
+`r²` hand-over terms. This settles the open item of 04 §11 ("are the dotted cyclic terms removable?")
+negatively in general: they are removable by a dot-free gauge exactly in the three length-7 classes
+above, and not at all (by any dot-free completion) at the thresholds.
+
+---
+
+## 6. A closed formula for the single-cycle part of `N_T`
+
+### 6.1 The leading dotted part
+
+Let `C = (j; F)` be a configuration whose link graph is a 4-cycle (3 pairs, through the mover), admissible
+at `I`, `J = J(j,F)`. For a link `e = (v, w)` of `C` put `T_e = C − e` (a spanning tree: a tree
+configuration of the tree formula), `sign(T_e)` and `mono(T_e)` its sign and monomial (`formula.Stack`),
+and `c_e(v) := sign(T_e)·mono(T_e)·t_{c(v),c(w)}`. Order the nodes by `b` (`b(M) = j`): a node is a
+*source/sink* if it is smaller/larger than both neighbours, *in-between* otherwise.
+
+**Proposition 6.2 [computed].** In `N_T` (and `N_T^mon`) the dotted part of the component `I → J` with
+bijection `σ(j,F)` is `Σ_{v} D_v · β_{σ(j,F)}` (dots at the source), where for the two links `e, e'` at `v`:
+* `v = M` (always a source, since every neighbour of `M` contains `j`): `D_M = (c_e(M) + c_{e'}(M)) x_j`;
+* `v = p` a source or sink: `c_e(p) = c_{e'}(p)` and `D_p = c_e(p) (x_{a_p} + x_{b_p})`;
+* `v = p` in-between: `c_e(p) = −c_{e'}(p)` and `D_p = 0`;
+
+and there are no other dotted terms with this bijection. Equivalently: the dotted part is
+`Σ_{e=(v,w)} sign(T_e) mono(T_e) (t_{c_v c_w} y_v^e + t_{c_w c_v} y_w^e)` (NOTES §6), each link putting its
+dot on one strand of each end, the two links at a source/sink on different strands, at an in-between
+node on the same strand (so they cancel). The monomials `mono(T_e) t_{c_v c_w}` are the unique monomials
+of Prop. 1.3 with one dot of colour `c_v`. *Verification:* `08_leading.py` on all stored unique `N_T`
+(length 7, length 8, `A_2` length 8): 576 components, 0 exceptions.
+
+### 6.3 The generator
+
+`08_gen.Gen(ct, red, word).row(I)` returns `2·d(I → ·)` as `klrw` elements:
+1. **tree terms** (`formula.Stack.terms_from`);
+2. **cyclic elements**: for every mover `j ∈ I` and every connected unblocked configuration `F` at
+   `(I, j)` with exactly one cycle (`../cycle.py configurations(max_b1=1)`), the element
+   `../cycle3.py cyclic_element(…, variant="mix")`: the NOTES §6 rule — sum over the spanning trees
+   `T_e`, `e` on the cycle, of `sign(T_e) mono(T_e)` times the bigon polynomial of `e`, the dots placed
+   at the touching points of the time-ordered drawing (sources/sinks) or right before/after the node's
+   own move (in-between nodes). Its leading part is Prop. 6.2; its `klrw` expansion produces the
+   dot-sliding corrections (kind 2 of §1.3), e.g. `(1 4)(2 6 3 7)`, `(1 5 4)(2 7)(3 6)` of 04 Thm 9.1(d);
+3. **rule H (hand-overs to a pair above the mover)** [new]: for every pair `p ∈ F` with
+   `c(p) = c(j)` and `a_p > j` (pattern B, and N with `e = c` and `p` above `j`), with
+   `μ_M := ½·(coefficient of x_j in Prop. 6.2) = c_e(M)`:
+
+       −μ_M r_{c(j)} · β : I ∖ {j} ∪ {a_p} → J,        a_p ↦ j,  j ↦ b_p,  b_p ↦ a_p   (other slots as in σ(j,F)),
+       −μ_M r_{c(j)} · β : I → J ∖ {a_p} ∪ {j},         j ↦ a_p,  a_p ↦ b_p,  b_p ↦ j,
+
+   dot-free, monotone, `r`-degree `|F| + 1`. (For `a_p = j + 1` the source/target have the same
+   idempotent as `I`/`J`: these are then literally copies of the cyclic diagram in a neighbouring
+   component; for `a_p > j + 1`, as at the `E_6`, `E_7` thresholds, they are not.)
+
+**Computation 6.4.**
+* `08_gen.py compare`: equal to `N_T` in **every component** for all 8 length-7 classes (red 1).
+* All 8 minimal threshold pieces (`sl_8 ω_4`, `D_6`, `E_6 ω_1`, `E_6 ω_6`, `E_7`, both configurations
+  where there are two): equal to the unique `N_T^mon` in every component (`08_local.py … --monotone`).
+  Without rule H the `E_6`/`E_7` B-pieces differ in one component (the target hand-over).
+* `sl_8 ω_4` threshold (15 slots): `d² e_I = 0` at **72/72** vertices near the cyclic configuration
+  (`08_gen.py targeted`, `I = {j} ∪ {b_p} ∪ S`, `S` random, sometimes `∪ {a_p}`; logs
+  `targeted_A7w4_15.log`, `targeted_A7w4_15_b.log`; rule H is void there).
+
+## 7. Where the generator fails (missing families)
+
+* **`D_6` threshold**: 6/12 targeted vertices fail (`targeted_D6w6_13.log`). On the 255-vertex piece from
+  `{6,7,10,11,12,13}` (`N_T` unique) the generator differs in exactly one component:
+  `N_T ∋ −r_3r_4³r_5r_6 t_34t_43t_45t_46t_54t_64 · β : {7,10,11,12,13} → {1,2,3,6}`,
+  `σ = (1 10)(2 11)(3 12)(6 13)`: the strand of 7 crosses `W`, `11 ↦ 2`, `2 ↦ 11`. It is the in-component
+  hand-over `(2 11 7)` of the cyclic configuration `(11; (2,7),(3,12),(6,13))` (present in the generator,
+  coefficient `+r_3r_4²r_5t_34t_43t_45t_54`) *with the pair `(1,10)` hanging from the new crossing strand
+  7* (`1 < 7 < 10`, colours 6 ∼ 4; `(1,10)` is not linked to the original configuration). It cancels in
+  `d²` the product of the two tree terms `(6; (2,11),(3,12))` and `(7; (1,10),(6,13))`, whose union is
+  "cyclic through a block". **Family 1: hand-over terms carry their own tree extensions.**
+* **`E_6`, `E_7` thresholds**: 12/16, 10/16, 12/16 targeted vertices fail (`targeted_*_ruleH.log`),
+  although the minimal pieces are exact; the failing vertices contain further slots of colours on the
+  cycle (presumably family 1 and 3).
+* **Pure pair-4-cycles** (`11221122`): the generator misses terms with the bijection of the pair-cycle
+  `(1 6)(2 5)(3 8)(4 7)` in the four components of the kernel vector of §4 (one strand of the cycle
+  crossing `W`, `b = j` or `a = j`: "a pair starting or ending at the mover", the `H⁺` situation of
+  06 Def. 8.1); the generator's output is not in the `N_T` family. **Family 2.**
+* **Several pair choices among ≥ 4 slots of one colour** (`11122112`, unique `N_T`): four components
+  `{4,6,7,8} → {1,3,5}, {1,2,5}`, `{2,4,6,7,8}, {3,4,6,7,8} → {1,2,3,5}` at `r_1³r_2t_12³t_21`
+  (`08_classify.py`): the dot-sliding corrections of the cyclic elements for the different choices of
+  the colour-1 pairs (they share idempotents) do not add up as `cycle3` assumes. **Family 3.**
+* **Length 8 in general** (`08_logs/gen_compare_mon.log`, all 89 inserted words vs `N_T^mon`): the generator
+  is exact on **38**, differs on **51** (in 1 component: 15 words, 2: 13, 3–6: 23; 8 of the 51 have a
+  pair-4-cycle). Typical single-component failure (`12112211`, unique `N_T`, `08_classify.py`):
+  `N_T ∋ −r_1³r_2t_12³t_21 · β : {3,5,6,7,8} → {1,2,3,4}`, `σ = (1 8 3)(2 5)(4 7)` — the tree configuration
+  `(6; (1,8),(4,7),(2,5))` with the right strand of `(1,8)` handed over to the unaffected strand 3 of its
+  colour on the right. It belongs to the cyclic configuration `(6; (2,5),(3,8),(4,7))`, which is
+  admissible only when `3 ∉ I`: at `I ∋ 3` the cycle pair `(3,8)` is replaced by `(1,8)` (a tree), and the
+  correction survives. Same shape for `12132213`, `13221321`, `11221121`. **Family 4: cyclic configurations
+  propagate to neighbouring vertices at which a cycle pair is replaced by a same-coloured pair with an
+  outer left end; the replaced tree term carries an `r·t` hand-over correction.** (NOTES §6 described this
+  correction for in-between nodes; the generator does not produce it at these vertices.)
+
+---
+
+## 8. Relation to the intertwiner construction (step 5 of the task)
+
+06 Remark 8.0(c),(d): changing the one-step homotopy `h⁺` by `ζ_m k` conjugates the quotient by `1+k`;
+for `1221122` the quotient with `h⁺` is `d_X = N_T` and the quotient with `h⁺ − ζ_7 h_g` is `d_F`. By
+Computation 5.1 the gauge `h` is unique and has the same shape (two terms `{4,6,7}→{1,2,3}`,
+`{4,5,6,7}→{1,2,3,5}`) for `2112211` and `2132213`; so in those cases `h⁺ − ζ_7 h` produces the dot-free
+form. Since dot-free forms do not exist at the thresholds (§3.2), **no modification of the homotopy can
+produce a dot-free quotient there** (the quotient of an exact division is a differential of the
+form `N_df` only if one exists). The natural target of the division is `N_T`. Not done: whether `H⁺`
+reproduces `N_T` on the length-8 words with a cycle-free prefix, and the homotopy after a cyclic step
+(`12211221`, where `H⁺` fails, has a pure pair-4-cycle — `N_T` is not unique there either, §4).
+
+---
+
+## 9. Status
+
+**Proved:** Prop. 1.3 (a configuration with `L` links on `|F|` pairs has only `L − |F|`-dotted
+homogeneous elements of its own shape) and Prop. 1.4 (pure pair-cycles give dot-free monotone gauges),
+from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1).
+
+**Computed (exact; complete solution sets, no minimisation):**
+* §3: non-existence of dot-free completions of `δ₀+δ₁` for 5 of 8 length-7 classes, 13 of 16 `A_2`
+  length-8 classes and at all four minuscule thresholds (local pieces, a global statement by §2.2);
+  existence and uniqueness for `1221122`, `2112211`, `2132213`.
+* §4: existence of `N_T` everywhere tested; uniqueness at length 7; uniqueness of `N_T^mon` exactly in
+  the absence of pure pair-4-cycles (89 words) and on the threshold pieces.
+* §5: gauge equivalence `d_F = (1+h)N_T(1+h)^{-1}` with unique explicit `h` (3 classes).
+* §6: Prop. 6.2; exactness of the generator at length 7 and on the minimal threshold pieces; 72/72 at
+  the `sl_8 ω_4` threshold.
+
+**Conjectured:** `N_T^mon` exists for every word, and is unique iff the word has no pure pair-4-cycle
+(121 length-8 cases, 28 length-7 cases, 9 threshold pieces); Prop. 6.2 for every 4-cycle configuration of
+every word; rule H as stated.
+
+**Checks of the data:** `08_verify.py` (reads only the JSON files) on all stored differentials:
+`d² = 0` exactly, homogeneous for `klrw`'s own grading (full cubes), all tree terms present, `u`-free
+(log `08_logs/verify_all.log`); Props. 1.3/1.4 on 1727 random configurations and 501 cyclic
+configurations (`08_prop13.py`).
+
+**Failed / open:**
+* The dot-free normal form (the hope of the task) does not exist in general (§3); this is a negative
+  result, located exactly at `r³`.
+* A complete closed formula for `N_T`: the generator misses families 1–3 (§7); the `D_6`, `E_6`, `E_7`
+  thresholds fail at sampled vertices.
+* A convention fixing the `r⁴` gauge `h_C` of pure pair-4-cycles.
+* Words with two independent cycles beyond pair-4-cycles were not reached.

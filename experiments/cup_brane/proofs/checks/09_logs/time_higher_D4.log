@@ -1,0 +1,1 @@
+sage -python 09_higher.py D4_w1 --solve > 09_logs/higher_D4_w1.log 2>&1  184.53s user 5.64s system 107% cpu 2:56.78 total

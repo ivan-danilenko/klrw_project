@@ -1,0 +1,8 @@
+A3 red 1 1122112 (H+): divisible in all components: True (0 not divisible) [22s]
+  quotient vs N_T^mon (A3_W1_1122112_mon_dotted_R3.json): 0 of 163 components differ
+A3 red 1 1221122 (H+): divisible in all components: True (0 not divisible) [39s]
+  quotient vs N_T^mon (A3_W1_1221122_mon_dotted_R3.json): 0 of 153 components differ
+A3 red 1 1221322 (H+): divisible in all components: True (0 not divisible) [46s]
+  quotient vs N_T^mon (A3_W1_1221322_mon_dotted_R3.json): 0 of 149 components differ
+A3 red 1 1322132 (H+): divisible in all components: True (0 not divisible) [45s]
+  quotient vs N_T^mon (A3_W1_1322132_mon_dotted_R3.json): 0 of 155 components differ

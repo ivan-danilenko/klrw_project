@@ -87,5 +87,10 @@ if __name__ == "__main__":
     else:
         pairs = [(k, l) for k in B.ideal for l in B.ideal
                  if B.ideal[l] < B.ideal[k] and len(B.ideal[k]) == len(B.ideal[l]) + 1]
+    noAC = "--noAC" in sys.argv
     for k, l in pairs:
+        if noAC:
+            p_, a_, b1_, b2_, c_ = split(B, k, l)
+            A_, C_ = set(a_), set(c_)
+            print("   regauge to G_AC = 0:", L.regauge(B, k, l, lambda v, w: v in A_ and w in C_))
         analyse(B, k, l, solve=solve)

@@ -50,10 +50,17 @@ def main(case, choice="mono", last=None):
                    graded_maps=len(st.keys), homotopy_coords=len(st.hkeys), dimZ=st.dimZ, dimB=st.dimB,
                    seconds=st.seconds,
                    conditions={name: (None if sol is None else dim) for name, (sol, dim) in res.items()})
-        mono = res["(b1) strand-monotone"][0]
-        rep = mono if (choice == "mono" and mono is not None) else v0
+        NAMES = {"mono": "(b1) strand-monotone", "nfmin": "(b1)+Xmin, adjacent only", "nfmax": "(b1)+Xmax, adjacent only",
+                 "fullmin": "(b1)+Xmin", "fullmax": "(b1)+Xmax",
+                 "nfin": "(b1)+Xin, adjacent only", "nfout": "(b1)+Xout, adjacent only",
+                 "fullin": "(b1)+Xin", "fullout": "(b1)+Xout", "nfin2": "(b1)+Xin2", "nfin3": "(b1)+Xin3"}
+        rep, rec["chosen"] = v0, "klrw"
+        if choice in NAMES:
+            for nm in ([NAMES[choice]] + ([NAMES["mono"]] if choice != "mono" else [])):
+                if res[nm][0] is not None:
+                    rep, rec["chosen"] = res[nm][0], nm
+                    break
         assert st.is_cycle(rep)
-        rec["chosen"] = "mono" if rep is mono else "klrw"
         rec["rep_terms"] = term_list(st, rep)
         summary.append(rec)
         json.dump(dict(case=case, choice=choice, steps=summary), open(os.path.join(L.DATA10, "batch_%s_%s.json" % (case, choice)), "w"), indent=1, default=lambda o: int(o) if hasattr(o, "is_integer") or str(o).lstrip("-").isdigit() else str(o))

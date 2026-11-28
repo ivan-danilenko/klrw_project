@@ -1,0 +1,18 @@
+S_1 -> S_0, p = p1 (c2): {'p': 'p1', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 11, 'GBC': 10, 'GBB': 13, 'GAC': 0}}
+   a->b2: ansatz 18, chain maps 3, null-homotopic 2, quotient 1; the gluing block null-homotopic: False  [0.1s]
+   b1->c: ansatz 12, chain maps 2, null-homotopic 1, quotient 1; the gluing block null-homotopic: False  [0.0s]
+S_2 -> S_1, p = p3 (c3): {'p': 'p3', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 8, 'GBC': 8, 'GBB': 8, 'GAC': 0}}
+   a->b2: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+   b1->c: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+S_3 -> S_1, p = p2 (c1): {'p': 'p2', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 8, 'GBC': 8, 'GBB': 8, 'GAC': 0}}
+   a->b2: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.1s]
+   b1->c: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+S_4 -> S_2, p = p2 (c1): {'p': 'p2', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 8, 'GBC': 8, 'GBB': 8, 'GAC': 0}}
+   a->b2: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+   b1->c: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+S_4 -> S_3, p = p3 (c3): {'p': 'p3', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 8, 'GBC': 8, 'GBB': 8, 'GAC': 0}}
+   a->b2: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+   b1->c: ansatz 8, chain maps 1, null-homotopic 0, quotient 1; the gluing block null-homotopic: False  [0.0s]
+S_5 -> S_4, p = p4 (c2): {'p': 'p4', 'GAC_zero': True, 'GAB_chain': True, 'GBC_chain': True, 'square': True, 'n_terms': {'GAB': 10, 'GBC': 8, 'GBB': 13, 'GAC': 0}}
+   a->b2: ansatz 12, chain maps 2, null-homotopic 1, quotient 1; the gluing block null-homotopic: False  [0.0s]
+   b1->c: ansatz 18, chain maps 3, null-homotopic 2, quotient 1; the gluing block null-homotopic: False  [0.0s]

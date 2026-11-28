@@ -30,6 +30,16 @@ import glue as G  # noqa: E402
 from sage.all import QQ, ZZ  # noqa: E402
 
 DUAL = {"A": "C", "C": "A", "BL": "BR", "BR": "BL"}
+NF_PRED = {
+    "mono": lambda p: p["nonmono_s"],
+    "nfmin": lambda p: p["nonmono_s"] or (p["x_notmin"] and p["adjacent"]),
+    "nfmax": lambda p: p["nonmono_s"] or (p["x_notmax"] and p["adjacent"]),
+    "nfin": lambda p: p["nonmono_s"] or (p["x_notin"] and p["adjacent"]),
+    "nfout": lambda p: p["nonmono_s"] or (p["x_notout"] and p["adjacent"]),
+    "fullin": lambda p: p["nonmono_s"] or p["x_notin"],
+    "nfin2": lambda p: p["nonmono_s"] or p["x_notin2"],
+    "nfin3": lambda p: p["nonmono_s"] or p["x_notin3"],
+}
 
 
 class Sigma:
@@ -164,6 +174,31 @@ def complex_terms(C, glued):
     return out, dd
 
 
+def vertex_signs(edges):
+    """solve rho(v,w) = eps(v) eps(w) over GF(2) (union-find with parity); returns 'consistent' or a conflict"""
+    parent, par = {}, {}
+
+    def find(x):
+        if x not in parent:
+            parent[x], par[x] = x, 0
+        if parent[x] == x:
+            return x, 0
+        r, p = find(parent[x])
+        parent[x], par[x] = r, par[x] ^ p
+        return r, par[x]
+    for v, w, rho in edges:
+        if rho not in (1, -1):
+            return "ratio %s not a sign" % rho
+        b = 0 if rho == 1 else 1
+        (rv, pv), (rw, pw) = find(v), find(w)
+        if rv == rw:
+            if pv ^ pw != b:
+                return "INCONSISTENT at %s -> %s" % (v, w)
+        else:
+            parent[rv], par[rv] = rw, pv ^ pw ^ b
+    return "consistent (%d components, %d vertices)" % (len(edges), len(parent))
+
+
 def build(C, choice="klrw", reps=None):
     NF = importlib.import_module("10_nf")
     gl = L.Glued.start(C, 0)
@@ -172,18 +207,21 @@ def build(C, choice="klrw", reps=None):
         v = st.ext_rep()
         if reps is not None and k in reps:
             v = reps[k](st, v)
-        elif choice == "mono" and st.dimB:
+        elif choice in NF_PRED and st.dimB:
             P = [NF.props(C, k, kk) for kk in st.keys]
-            sol, dim = L.affine_solve(v, st.Bmod.basis(), [i for i in range(len(st.keys)) if P[i]["nonmono_s"]])
-            v = sol if sol is not None else v
+            sol, dim = L.affine_solve(v, st.Bmod.basis(), [i for i in range(len(st.keys)) if NF_PRED[choice](P[i])])
+            assert sol is not None, (k, choice)
+            v = sol
         gl = gl.cone(k, st.element(v))
     return gl
 
 
-def compare(C, S, T):
+def compare(C, S, T, edges=None):
     """sigma(T) versus T: per pair of envelopes, the ratio sigma(T)_comp / T_comp (if proportional)"""
     ratios = defaultdict(Counter)
     bad = []
+    if edges is None:
+        edges = []
     for (src, tgt), terms in T.items():
         img = None
         for key, c in terms.items():
@@ -200,7 +238,9 @@ def compare(C, S, T):
             a, b = tt.get(kk, 0), target.get(kk, 0)
             rs.add(None if (a == 0 or b == 0) else a / b)
         if len(rs) == 1 and None not in rs:
-            ratios[(src[0], tgt[0])][rs.pop()] += 1
+            rho = rs.pop()
+            ratios[(src[0], tgt[0])][rho] += 1
+            edges.append((src, tgt, rho))
         else:
             bad.append(((src, tgt), (s2, t2), tt, target))
             ratios[(src[0], tgt[0])]["not proportional"] += 1
@@ -215,10 +255,12 @@ if __name__ == "__main__":
     print("p -> p*:", S.star, "  envelope -> envelope:", S.env_star)
     gl = build(C, choice)
     T, dd = complex_terms(C, gl)
-    ratios, bad = compare(C, S, T)
+    edges = []
+    ratios, bad = compare(C, S, T, edges)
     for (a, b), r in sorted(ratios.items()):
         print("  S_%d -> S_%d  (image: S_%d -> S_%d):  %s" % (a, b, S.env_star[b], S.env_star[a], dict(r)))
     print("non-proportional components:", len(bad))
+    print("vertex signs eps with ratio = eps(v) eps(w) on every component:", vertex_signs(edges))
     for (st, (s2, t2), tt, target) in bad[:6]:
         print("  component", st, "-> image", (s2, t2))
         print("     sigma:", tt)

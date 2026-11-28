@@ -1,0 +1,24 @@
+   regauge to G_AC = 0: True
+S_1 -> S_0  p=p1 (c1):  E_X ~ (1)*r_1^2*r_2^2*t_1_2^2*u_1*t_2_1*t_2_3*t_2_4 * x_p (True);  E_Y ~ (-1)*r_1^2*r_2^2*t_1_2^2*u_1*t_2_1*t_2_3*t_2_4 * x_p (True); null-homotopic: False, False
+    [19.8s]
+   regauge to G_AC = 0: True
+S_2 -> S_1  p=p2 (c2):  E_X ~ (1)*r_2^2*u_1*t_2_1*t_2_3*t_2_4 * x_p (True);  E_Y ~ (-1)*r_2^2*u_1*t_2_1*t_2_3*t_2_4 * x_p (True); null-homotopic: False, False
+    [4.0s]
+   regauge to G_AC = 0: True
+S_3 -> S_2  p=p3 (c3):  E_X ~ (1)*u_1*t_2_1*t_3_2 * x_p (True);  E_Y ~ (-1)*u_1*t_2_1*t_3_2 * x_p (True); null-homotopic: False, False
+    [0.9s]
+   regauge to G_AC = 0: True
+S_4 -> S_2  p=p4 (c4):  E_X ~ (1)*u_1*t_2_1*t_4_2 * x_p (True);  E_Y ~ (-1)*u_1*t_2_1*t_4_2 * x_p (True); null-homotopic: False, False
+    [1.0s]
+   regauge to G_AC = 0: True
+S_5 -> S_3  p=p4 (c4):  E_X ~ (-1)*u_1*t_2_1*t_4_2 * x_p (True);  E_Y ~ (1)*u_1*t_2_1*t_4_2 * x_p (True); null-homotopic: False, False
+    [0.7s]
+   regauge to G_AC = 0: True
+S_5 -> S_4  p=p3 (c3):  E_X ~ (-1)*u_1*t_2_1*t_3_2 * x_p (True);  E_Y ~ (1)*u_1*t_2_1*t_3_2 * x_p (True); null-homotopic: False, False
+    [0.9s]
+   regauge to G_AC = 0: True
+S_6 -> S_5  p=p5 (c2):  E_X ~ (-1)*r_2^2*u_1*t_2_1*t_2_3*t_2_4 * x_p (True);  E_Y ~ (1)*r_2^2*u_1*t_2_1*t_2_3*t_2_4 * x_p (True); null-homotopic: False, False
+    [3.0s]
+   regauge to G_AC = 0: True
+S_7 -> S_6  p=p6 (c1):  E_X ~ (-1)*r_1^2*r_2^2*t_1_2^2*u_1^2*t_2_1*t_2_3*t_2_4 * x_p (True);  E_Y ~ (1)*r_1^2*r_2^2*t_1_2^2*u_1^2*t_2_1*t_2_3*t_2_4 * x_p (True); null-homotopic: False, False
+    [17.4s]

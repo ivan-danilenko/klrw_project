@@ -1,0 +1,12 @@
+S_1 -> S_0  p=p1 (c2):  E_X ~ (1)*r_2^2*t_2_1*t_2_3*u_2 * x_p (True);  E_Y ~ (-1)*r_2^2*t_2_1*t_2_3*u_2 * x_p (True); null-homotopic: False, False
+    [0.2s]
+S_2 -> S_1  p=p3 (c3):  E_X ~ (1)*u_2*t_3_2 * x_p (True);  E_Y ~ (-1)*u_2*t_3_2 * x_p (True); null-homotopic: False, False
+    [0.0s]
+S_3 -> S_1  p=p2 (c1):  E_X ~ (1)*t_1_2*u_2 * x_p (True);  E_Y ~ (-1)*t_1_2*u_2 * x_p (True); null-homotopic: False, False
+    [0.0s]
+S_4 -> S_2  p=p2 (c1):  E_X ~ (1)*t_1_2*u_2 * x_p (True);  E_Y ~ (-1)*t_1_2*u_2 * x_p (True); null-homotopic: False, False
+    [0.0s]
+S_4 -> S_3  p=p3 (c3):  E_X ~ (1)*u_2*t_3_2 * x_p (True);  E_Y ~ (-1)*u_2*t_3_2 * x_p (True); null-homotopic: False, False
+    [0.1s]
+S_5 -> S_4  p=p4 (c2):  E_X ~ (-1)*r_2^2*t_2_1*t_2_3*u_2 * x_p (True);  E_Y ~ (1)*r_2^2*t_2_1*t_2_3*u_2 * x_p (True); null-homotopic: False, False
+    [0.1s]

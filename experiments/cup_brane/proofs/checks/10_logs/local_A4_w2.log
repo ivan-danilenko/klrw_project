@@ -1,0 +1,190 @@
+step 1 (S_1 -> envs [0]): graded maps 1271, homotopy coords 217, chain maps 208, null-homotopic 207 [28.3s]
+  covers [0]; dump class: 420 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 3; 238 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : NO representative
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 212 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 238 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 212 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 212 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 212 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 238 terms
+step 2 (S_2 -> envs [1]): graded maps 308, homotopy coords 28, chain maps 29, null-homotopic 28 [13.8s]
+  covers [1]; dump class: 172 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 1; 164 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : exists, solution space of dimension 28; 172 terms
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 164 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 164 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 164 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 164 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 164 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 164 terms
+step 3 (S_3 -> envs [2]): graded maps 128, homotopy coords 0, chain maps 1, null-homotopic 0 [13.6s]
+  covers [2]; dump class: 112 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : exists, solution space of dimension 0; 112 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 112 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 112 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 112 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 112 terms
+  no exchange                       : exists, solution space of dimension 0; 112 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 112 terms
+  rdeg<=2                           : exists, solution space of dimension 0; 112 terms
+  rdeg<=1                           : exists, solution space of dimension 0; 112 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 112 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 112 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 112 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 112 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 112 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 112 terms
+step 4 (S_4 -> envs [1]): graded maps 333, homotopy coords 34, chain maps 35, null-homotopic 34 [29.2s]
+  covers [1]; dump class: 160 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : exists, solution space of dimension 2; 124 terms
+  (b1) strand-monotone              : exists, solution space of dimension 1; 112 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 112 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 112 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 112 terms
+  no exchange                       : exists, solution space of dimension 0; 112 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 112 terms
+  rdeg<=2                           : exists, solution space of dimension 34; 160 terms
+  rdeg<=1                           : exists, solution space of dimension 34; 160 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 112 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 112 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 112 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 112 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 112 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 112 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 112 terms
+step 5 (S_5 -> envs [2, 4]): graded maps 590, homotopy coords 48, chain maps 50, null-homotopic 48 [10.3s]
+  covers [2, 4]; dump class: 284 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 1; 276 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : exists, solution space of dimension 48; 284 terms
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 276 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 276 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 276 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 276 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 276 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 276 terms
+step 6 (S_6 -> envs [3, 5]): graded maps 410, homotopy coords 20, chain maps 22, null-homotopic 20 [18.2s]
+  covers [3, 5]; dump class: 224 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : exists, solution space of dimension 0; 224 terms
+  (b1) strand-monotone              : exists, solution space of dimension 0; 224 terms
+  (b2) label-monotone               : exists, solution space of dimension 0; 224 terms
+  (a)+(b1)                          : exists, solution space of dimension 0; 224 terms
+  (a)+(b2)                          : exists, solution space of dimension 0; 224 terms
+  no exchange                       : exists, solution space of dimension 0; 224 terms
+  exchange only with r^1, no dots   : exists, solution space of dimension 0; 224 terms
+  rdeg<=2                           : exists, solution space of dimension 20; 224 terms
+  rdeg<=1                           : exists, solution space of dimension 20; 224 terms
+  no u in exchange terms            : exists, solution space of dimension 0; 224 terms
+  (V) omega1-shape components       : exists, solution space of dimension 0; 224 terms
+  (V)+(a)                           : exists, solution space of dimension 0; 224 terms
+  (V)+(b1)                          : exists, solution space of dimension 0; 224 terms
+  (b1)+Xmin                         : exists, solution space of dimension 0; 224 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 224 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 224 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 224 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 224 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 224 terms
+step 7 (S_7 -> envs [5]): graded maps 308, homotopy coords 28, chain maps 29, null-homotopic 28 [25.4s]
+  covers [5]; dump class: 156 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 1; 156 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : exists, solution space of dimension 28; 156 terms
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 156 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 156 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 156 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 156 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 156 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 156 terms
+step 8 (S_8 -> envs [6, 7]): graded maps 645, homotopy coords 62, chain maps 64, null-homotopic 62 [12.6s]
+  covers [6, 7]; dump class: 314 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 2; 268 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : NO representative
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : exists, solution space of dimension 0; 268 terms
+  (b1)+Xmax                         : exists, solution space of dimension 0; 268 terms
+  (b1)+Xin                          : exists, solution space of dimension 0; 268 terms
+  (b1)+Xin2                         : exists, solution space of dimension 0; 268 terms
+  (b1)+Xin3                         : exists, solution space of dimension 0; 268 terms
+  (b1)+Xout                         : exists, solution space of dimension 0; 268 terms
+step 9 (S_9 -> envs [8]): graded maps 1039, homotopy coords 173, chain maps 165, null-homotopic 164 [20.8s]
+  covers [8]; dump class: 287 terms (0 not in M), chain map: True; null-homotopic: False
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 3; 204 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : NO representative
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative
+  (b1)+Xmin                         : NO representative
+  (b1)+Xmax                         : exists, solution space of dimension 0; 212 terms
+  (b1)+Xin                          : NO representative
+  (b1)+Xin2                         : NO representative
+  (b1)+Xin3                         : NO representative
+  (b1)+Xout                         : exists, solution space of dimension 0; 212 terms
+FINISHED

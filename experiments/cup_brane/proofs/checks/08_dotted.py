@@ -52,6 +52,30 @@ def dotted_candidates(C, rmin, rmax=None, dotfree_below=None, monotone=False):
     return out
 
 
+def gauge_fix(p, K):
+    """Gauge condition G: among p + span(K) choose the representative with the fewest non-zero
+    coefficients (ties: smallest l1 norm, then smallest |lambda|), coordinate by coordinate (exact for a
+    1-dimensional kernel, greedy otherwise).  Returns (p', description)."""
+    p = {i: QQ(v) for i, v in p.items()}
+    for _ in range(2):
+        for kv in K:
+            cands = {QQ(0)}
+            for i, v in kv.items():
+                if v:
+                    cands.add(-p.get(i, QQ(0)) / QQ(v))
+            def cost(lam):
+                q = dict(p)
+                for i, v in kv.items():
+                    q[i] = q.get(i, QQ(0)) + lam * v
+                nz = [x for x in q.values() if x]
+                return (len(nz), sum(abs(x) for x in nz), abs(lam))
+            lam = min(cands, key=cost)
+            for i, v in kv.items():
+                p[i] = p.get(i, QQ(0)) + lam * v
+    p = {i: v for i, v in p.items() if v}
+    return p, "G: fewest terms in p + span(kernel) (kernel dim %d; exact for dim 1, greedy otherwise)" % len(K)
+
+
 def element(C, cand):
     I, J, s, mono, dm = cand
     e = C.D.one()
@@ -80,6 +104,11 @@ def run(ct, red, word, R=3, dotfree_below=None, save_it=False, procs=12, basis_m
     rdegs = [C8.rdeg(c[3]) for c in cands]
     res = S8.complete(C, None, base, verbose=verbose, procs=procs, els=els, rdegs=rdegs, start=R)
     out = dict(status=res["status"], kernel_dim=len(res["K"]), steps=res["steps"])
+    if res["status"] == "solved" and res["K"]:
+        res["p"], out["gauge_condition"] = gauge_fix(res["p"], res["K"])
+        out["kernel"] = [{"%d" % i: str(v) for i, v in kv.items()} for kv in res["K"]]
+        out["kernel_terms"] = [[[sorted(cands[i][0]), sorted(cands[i][1]), list(cands[i][2]), dict(cands[i][3]), dict(cands[i][4]), str(v)]
+                                for i, v in kv.items()] for kv in res["K"]]
     if verbose:
         print("  status %s, kernel %d [%.0fs]" % (res["status"], len(res["K"]), time.time() - t0))
     if res["status"] == "solved":
@@ -117,7 +146,7 @@ def run(ct, red, word, R=3, dotfree_below=None, save_it=False, procs=12, basis_m
                     md.update(dict(dm))
                     terms.append([sorted(I), sorted(J), list(s), md, int(v) if QQ(v).denominator() == 1 else str(v)])
             data = dict(cartan_type=C.ct, red=C.red, word=list(C.word), basis="%s basis braid; dots at the left end, klrw names x_c_k" % basis_mode,
-                        what="tree terms with < %d pairs + complete dotted ansatz at r >= %d" % (R, R), n_terms=len(terms),
+                        what="tree terms with < %d pairs + complete dotted ansatz at r >= %d%s" % (R, R, ", monotone" if monotone else ""), n_terms=len(terms),
                         terms=terms, **{k: v for k, v in out.items() if k != "steps"})
             path = os.path.join(A8.DATA, S8.case_name(ct, red, word, monotone, basis_mode) + "_dotted_R%d.json" % R)
             json.dump(data, open(path, "w"), indent=0)

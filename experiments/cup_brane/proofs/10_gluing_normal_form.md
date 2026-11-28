@@ -2,18 +2,20 @@
 
 ## RESUME NOTES (keep up to date)
 
-* **Finished:** reading; framework `checks/10_lib.py` (+ `10_nf.py` conditions, `10_batch.py` all
-  steps of a case, `10_residual.py` residual gauge of a condition, `10_sym.py` the symmetry σ).
-  Results §§2–4: at every non-unique step of `sl_4 ω_2` and `D_4 ω_1` dot-free is impossible
-  (a rigid dotted term), strand-monotone exists and leaves a small residual family
-  (1; D_4: 2, 4, 1, 5); σ = mirror∘transpose is an exact symmetry (ratios ±1) on every envelope and
-  on every component fixed by the unique steps.
-* **Doing now:** the residual monotone gauge (D_4 steps 2, 6, 7: logs `residual_D4_s*.log`); a
-  chain-order condition that fixes it; then the rule.
-* **Next:** rule in the normal form (sl_4 steps 1/5); σ-compatibility of the normal form;
-  sl_5 ω_2; higher components; Status.
-* **Intermediate results:** `checks/10_logs/` (explore_*, nf_*, batch_*, residual_*),
-  `checks/10_data/batch_*_mono.json` (monotone particular representatives per step).
+* **Finished:** framework (`checks/10_lib.py`, `10_nf.py`, `10_batch.py`, `10_residual.py`,
+  `10_sym.py`, `10_shapes.py`, `10_degree.py`, `10_local.py`). Normal form **N = strand-monotone +
+  inner-linker convention Xin3** (§5): unique at every step of sl_4 ω_2, σ-symmetric there (§3);
+  D_4 step 1 unique. Step-local codomain (sum of covered envelopes, `Glued.local`) validated against
+  the full computation on all steps of sl_4 ω_2 (identical N-representatives).
+* **Doing now:** D_4 ω_1 full run with N (`batch_D4_w1_nfin3.log`, background); sl_5 ω_2
+  step-locally (`10_local.py A4_w2 ...`, class from the stored dump).
+* **Next (steering of the project lead):** systematic data in N for many cases (JSON per term in
+  poset language + coverage table): D_4 ω_3/ω_4, sl_6 ω_2/ω_3, D_5 ω_1/spinor step-locally (needs a
+  dump-free `Case` and the polynomial shift from the (i)/(ii) coefficient rule of 09), small
+  artificial words isolating one phenomenon; check 09's constructions; then the rule; record failed
+  candidate rules with smallest counterexamples.
+* **Intermediate results:** `checks/10_logs/`, `checks/10_data/batch_<case>_<nf>.json` (full runs:
+  one record per term with poset description), `checks/10_data/local_<case>_<step>.json`.
 
 ## 1. Set-up (framework)
 
@@ -112,7 +114,14 @@ corresponding one and every component determined by the unique steps 2, 3, 4 (`S
 S_4→S_3`, `S_3→S_1 ↔ S_4→S_2`, `S_3→S_0 ↔ S_5→S_2`, `S_4→S_0 ↔ S_5→S_1`) to the corresponding
 component, each component **exactly proportional with ratio ±1** (no monomial factors: the
 polynomial normalisation is σ-symmetric). Non-proportional: only `S_1→S_0` vs `S_5→S_4` (the
-non-unique steps) and the second-order components that depend on their gauge.
+non-unique steps) and the second-order components that depend on their gauge (18 components).
+
+**Result (sl_4 ω_2, normal form N of §5 at every step, either convention):** all 452 non-zero
+components are mapped to the corresponding components with ratio ±1, and the ratios are a
+coboundary: `σ(D) = ε D ε` for a vertex sign `ε` (`10_sym.py A3_w2 nfmin|nfmax`, log
+`sym_A3w2_nfmin.log`). So **in the normal form σ is an automorphism of the whole cup brane**, and the
+step-5 map is the σ-image of the step-1 map. (σ preserves the condition N because it preserves
+strand-monotonicity and fixes the linkers `p2, p3`.)
 
 ## 4. `D_4 ω_1`
 
@@ -131,3 +140,112 @@ Residual monotone gauge at step 1 (`residual_D4_s1.log`): 2-dim, spanned by
 `k_1` = exchange `p2 ↔ p5` with the two linkers `p3, p4` both crossing `W'`
 (`r_1²r_2t_12t_21²u_1`), and `k_2` = exchange `p1 ↔ p6` with the two linkers `p2, p5` both crossing
 `W'` (`r_1t_21u_1`), each summed over the states of the uninvolved elements. Same shape as in sl_4.
+
+## 5. The normal form N
+
+**Definition 5.1 (linkers).** For two elements `a < b` of the poset of the same colour `c`, the
+*linkers* of `(a, b)` are the elements `y` with `a < y < b` and `c(y)` adjacent to `c`
+(sl_4 ω_2: `L(p1,p4) = {p2, p3}`; D_4: `L(p1,p6) = {p2, p5}`, `L(p2,p5) = {p3, p4}`). A term
+(basis braid with dots and parameters) is an *X-term with crossing linker `y`* if its bijection
+exchanges the labels of some pair `(a, b)` (`σ(a) = b`, `σ(b) = a`) and the strand starting at the
+linker `y ∈ L(a, b)` crosses a red strand.
+
+**Definition 5.2 (normal form N).** A representative `g` of the Ext class at step `k` is in normal
+form if
+1. *(strand-monotone)* no term of `g` has a strand crossing a red strand from right to left;
+2. *(inner linker)* in every component `S_k → S_j` with `|I_k ∖ I_j| = 1` (adjacent envelopes),
+   every X-term with crossing linker `y` has `y` innermost among the linkers of its pair that lie in
+   the same stack as `y` (depth counted from the red strand of that stack, in the chain of the
+   source envelope).
+
+(`10_nf.py`: predicates `nonmono_s`, `x_notin`; `10_batch.py CASE nfin` glues every step with the
+N-representative; "Xout" = the opposite convention, "Xmin/Xmax" = the same with the index of the
+element instead of the depth.)
+
+**Results.**
+* sl_4 ω_2: N exists and is **unique at every step** (`batch_A3_w2_nfin.log`); the same for Xout,
+  Xmin, Xmax (the four conventions give two different normal forms at steps 1/5, exchanged by τ).
+  Condition 2 must be restricted to adjacent components: imposed on all components there is no
+  representative at step 5 (the second-order components contain forced X-terms with the other
+  linker).
+* In N the whole sl_4 cup brane is σ-symmetric (§3).
+* D_4: Xmin has **no** representative at step 1, Xmax (= Xin there) is unique — the depth, not the
+  index, is the right convention (§4, in progress).
+* Degree principle (`10_degree.py`): at every step the parameter monomial of a coordinate of `M` is
+  determined by (component, basis braid, dots); so every coefficient of a gluing map is an integer
+  times the unique monomial of its degree. In N all integers are `±1` (sl_4).
+
+## 6. The rule at a step whose moving element has a repeated colour (sl_4 ω_2, step 1)
+
+`p = p1` moves (left stack → outermost slot of the right stack), `b = p4` = its partner (same
+colour, innermost), linkers `p2` (inner, depth 2 in `S_0`) and `p3` (outer, depth 3).
+Source vertices: `p ∈ {A, BL}`, others `∈ {BR, C}`. Normal form N, all 37 terms
+(`10_shapes.py A3_w2 nfin 1`, log `shapes_A3w2_nfin_s1.log`); `Q(y,z) = t_{c(y)c(z)}x_y + t_{c(z)c(y)}x_z`
+(the bigon), `x_y` = dot on the strand of `y` at the source:
+
+| term (component) | where | coefficient |
+|---|---|---|
+| (i) `p: A→BR` | all 8 | `r_2² t_21 t_23` |
+| (ii) `p: BL→C` | all 8 | `−1` |
+| (iii) `p: BL→BR, b: BR→C` (uncrossed) | `b = BR` (4) | `(−1)^{#(linkers in C)} r_2² t_21 t_23` |
+| (iii) `p: BL→BR, p3: BR→C` (outer linker) | `p3 = BR` (4) | `−r_2² t_21 u_2` |
+| (iii) `p: BL→BR, p2: BR→C` (inner linker) | `p2 = BR`, **only if `p3 = C`** (2) | `+r_2² t_23 u_2` |
+| X(b): `p:BL>C(b) b:BR>BR(p)` (p crosses `W'` into b's slot) | `b = BR`, linkers in C = {y} | `+r_2 t_{2,c(y)}` |
+|  | `b = BR`, both linkers in C | `−r_2 (t_23 Q(p,p2) + t_21 Q(b,p3))` (dots) |
+| X(p2): `p:BL>BR(b) p2:BR>C b:·>·(p)` (inner linker crosses `W'`, `p ↔ b`) | `p2 = BR, b = C` | `+r_2 u_2` |
+|  | `p2 = BR, b = BR, p3 = BR` | `−r_2 u_2` |
+|  | `p2 = BR, b = BR, p3 = C` | `+r_2 u_2 Q(b, p3)` (dots) |
+
+Reading: the ω_1 terms (i), (ii), (iii) for every element that can move one region to the right,
+with the unique monomials, **except** that the inner linker's uncrossed (iii) is replaced by its
+crossed version X(p2) (factor `r_2u_2`: the pair `(p, b)` linked through the red strand `W'`)
+unless the outer linker is already in `C`; and X(b) is the (ii)-move of `p` landing in `b`'s slot,
+linked through the linkers in `C` with the spanning-tree × bigon rule of `NOTES.md` §6 (one
+linker: `r t`; two linkers: sum over the two spanning trees, the left-over link contributing
+`−Q`). The dots are forced (§2.3).
+
+## 7. Data in the normal form: D_4 ω_1 (full) and sl_5 ω_2 (step-local)
+
+**7.1 Step-local framework** (`Glued.local`, `10_local.py`, `10_local2.py`). Codomain = direct sum
+of the envelopes covered by `S_k` (each shifted as it sits in the iterated cone; built as an
+iterated cone of zero maps). A component to a covered envelope is a chain map on its own (no
+envelope lies strictly between), so this is the first-order problem. Two ways to get the class:
+(a) from a dump (`10_local.py`: adjacent components of the stored klrw representative, rescaled);
+(b) without a dump (`10_local2.py`): the shift of every cover is fixed by the degree principle —
+the Laurent monomials of (i), (ii) and every (iii q) at the base vertex (`p` in `BL`, all others in
+their lowest state) are computed from the grading, multiplied by the smallest monomial making them
+polynomial, then reduced by the gcd of the N-representative; the class = the local Ext generator
+of each cover (1-dimensional in all cases so far), normalised by `(ii) = +μ`.
+*Validation:* on all 5 steps of sl_4 ω_2 the step-local N-representative equals the adjacent part
+of the full computation (ratio 1, `10_local.py --compare`), and (b) equals (a) up to one sign per
+cover (`10_cmp_local.py`). The (ii) coefficient found by (b) agrees with 09's rule
+`λe_X = μe_Y` (09 Theorem 2.1) up to the overall monomial that (iii) needs (e.g. sl_4 step 2:
+`(i) = (ii) = u_2`, `(iii) = t_23`, while `λ = μ = 1` from the rule alone has no chain map).
+
+**7.2 D_4 ω_1, full gluing in N** (`10_batch.py D4_w1 nfin3`, log `batch_D4_w1_nfin3.log`):
+N (strand-monotone + Xin3 on all components) exists and is **unique at all 7 steps**
+(term counts 220, 331, 342, 345, 350, 456, 610), including the second-order components.
+
+**7.3 sl_5 ω_2, step-local** (`10_local.py A4_w2 1..9`, log `local_A4_w2.log`; class from the dump):
+
+| step | covers | chain maps / null-hom. | monotone family | N (Xin3) |
+|---|---|---|---|---|
+| 1 | S_0 | 208 / 207 | 3 | unique (212 terms) |
+| 2 | S_1 | 29 / 28 | 1 | unique |
+| 3 | S_2 | 1 / 0 | 0 | unique |
+| 4 | S_1 | 35 / 34 | 1 | unique |
+| 5 | S_2, S_4 | 50 / 48 | 1 | unique |
+| 6 | S_3, S_5 | 22 / 20 | 0 | unique |
+| 7 | S_5 | 29 / 28 | 1 | unique |
+| 8 | S_6, S_7 | 64 / 62 | 2 | unique |
+| 9 | S_8 | 165 / 164 | 3 | **none**; Xout/Xmax unique |
+
+**Failed candidate 7.4 (Xin3 as a universal convention).** Smallest counterexample: sl_5 ω_2,
+step 9 (`S_9 → S_8`, `p6` moves; pair `(p3, p6)` with linkers `p4` (depth 4) and `p5` (depth 5) in
+the left stack `p1…p6`): an X-term with crossing linker `p5` is forced. At step 1 all four
+conventions (inner/outer by depth, min/max by index) are possible and give two different normal
+forms (212 / 238 terms). Under σ∘τ (τ: `c ↦ 5−c`; `p1↔p6, p2↔p5, p3↔p4`) step 1 ↔ step 9, and the
+inner linker `p2` of `(p1,p4)` at step 1 is mapped to `p5`, the *outer* linker at step 9 — the
+chains of `S_0` (right stack `p1 p3 p5 p2 p4 p6`) and of `S_9` (left stack `p1 … p6`) are not
+σ∘τ-symmetric. So the depth convention is chain-dependent and has to be replaced by an intrinsic
+one (§8, in progress).
