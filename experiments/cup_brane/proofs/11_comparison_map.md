@@ -2,6 +2,24 @@
 
 ## RESUME NOTES (keep at the top; updated after every result)
 
+* **Phase 2 (coordinator, after commit): the recursion after a cyclic step.** Results (§4.8):
+  * The plain recursion `d_m := ζ_m^{-1}(Φ_m − [d_{m−1}, T(d_{m−1})])` with term-by-term transport is
+    **false** (span test, `N_T` and `d_F` gauges). The tree transport fails **iff** the prefix has a
+    cyclic configuration whose mover has the colour of `m` (14 cases).
+  * Lemma 4.11 (proved): the transported configurations are pure pair configurations containing `(j, m)`;
+    the corrections found (5 length-8 words, `D_6` slot 14, `sl_8 ω_4` slot 16, `E_6 ω_1` slot 15) are
+    their **cyclic elements** in 08's sense (Prop. 6.2 dots with the new statuses — checked on all 8 —, `b`-slot,
+    mirrored and in-between hand-overs). Conjectured recursion stated in §6. Not implemented as a
+    generator (would need 08's cycle3 for pair configurations).
+  * Joint solves (`11_joint.py`, monotone `h`): unique given `F`; 1-dim = pure pair-4-cycle gauge
+    (`12211221`, `11221122`). The 20 other length-8 joint solves were stopped (135k unknowns, too slow);
+    local solves (`11_second.py`) used instead.
+  * Item 2 done (Def. 4.5 explicit; from-text reimplementation; reduced-word independence).
+  * Item 3: Prop. 5.3 + reduction: for multiplicities ≤ 3, Conjecture T = Conjecture H; remaining
+    identities listed (§5).
+  * Still running at hand-over: the `11_second.py` solve for `E_7` slot 16 (N)
+    (`11_logs/second_E7_16_N_solve.log`); `E_6 ω_1` slot 15 done (matches the rule).
+* Phase 1 (below) is complete.
 * **Main result (computed):** the **transport formula** (§4.5, `checks/11_transport.py`) for the
   one-step homotopy — the compact diagram `Z_j · LS_j · W_j · β_F` of 07 Prop. 9.2 summed over the tree
   terms of the prefix with mover `j` (forests of the single arc `(j, m)`), with no exclusion of chains —
@@ -53,6 +71,7 @@ engine `07_lab` is named.
 | 4.4 | Threshold pieces (local division at the last step): `sl_8 ω_4` (15 slots), `D_6` half-spin (13), the B-pieces of `E_6 ω_1`, `E_6 ω_6`, `E_7`: exact, `= N_T^mon` in all components. The N-pieces of `E_6 ω_1`, `E_6 ω_6`, `E_7`: not exact in 3 components each. So **Conjecture H⁺ of 06 §8.5 is false** (first cyclic step, prefix cycle-free). | computed |
 | 4.5 | **The transport formula** (§4.5: the one-step homotopy is the compact diagram `Z_j · LS_j · W_j · β_F` of 07 Prop. 9.2 summed over the forests of the *single* arc `(j, m)`, i.e. over the tree terms of the prefix with mover `j`, **with no exclusion of chains**): a chain map at every step for **all 491** classes of length ≤ 6 (A_2, A_3, D_4) and for the minuscule words `A_5 ω_3` (9 strands), `D_5 ω_5` (10 strands); equal to `H⁺` componentwise where compared (except `12121122`, where it differs by exactly the repair term); and it makes the last-step division **exact and equal to `N_T^mon` in every component in all cases where `H⁺` fails** (the 3 E-type N-pieces, the 6 length-8 words), as well as in all cases where `H⁺` works that were rerun. | computed |
 | 4.6 | Prop. 4.6 [proved modulo 07's diagram identity (D)]: the transport formula = `H` + the terms with chain hand-overs at the slots excluded by 07 Lemma 9.1(b); these extra terms have the bijections of the shared pairs of `H⁺` and of the missing terms found by a blind ℓ¹-repair at the N-pieces (and on `12121122` transport − `H⁺` is exactly that repair term). | proved (mod (D)) |
+| 4.8 | **The recursion after a cyclic step** (§4.8): the plain recursion `d_m := ζ_m^{-1}(Φ_m − [d_{m−1}, T(d_{m−1})])`, `T` re-routing every klrw term of `d_{m−1}` with mover `j` as in Def. 4.5 (dots carried along), is **false** — even the span of all such transports leaves a rank defect (`12211221`; prefix in the gauge `N_T` or `d_F`; also with divisibility as the only condition). The tree transport fails **exactly** when the prefix has a cyclic configuration whose mover has the colour of `m` (14 cases). The missing terms are, in every case computed (`12211221`, `11221122`, `21122112`, `13221322`, `22132213`; `D_6` slot 14, `sl_8 ω_4` slot 16, `E_6 ω_1` slot 15), the **cyclic element of the transported configuration** — a pure pair configuration containing the pair `(j, m)` (Lemma 4.11) — with 08's Prop. 6.2 dot rule for the new source/sink statuses and 08's hand-overs. With monotone `h` the homotopy is unique given `F` (joint solve, `12211221`, `11221122`: solution space 1 = 08's pure pair-4-cycle gauge; `1221122`: 0). | computed |
 | 4.7 | After a cyclic step (`12211221`, prefix `1221122` cyclic, `d′ = N_T(prefix)`): `H⁺` (= transport of the tree terms) fails in 18 components. A correction exists (blind ℓ¹-repair: 5 components) with which the division is exact and `= N_T^mon` in all 463 components; it can be taken to consist of the transports of the 10 cyclic terms of `N_T(prefix)` (coefficients `±1`, dot polynomial modified) plus one further component `{5,6,7,8} → {1,2,3,5}`. No rule yet. | computed |
 
 **Answer to the question of the task.** At the level of the one-step factors of `G` there is a
@@ -132,6 +151,11 @@ with `ε` in the complete dotted ansatz of `r`-degree `≥ RMIN`.)
 | `11_transport.py` | the transport formula (Def. 4.5): `check` (chain map at every step), `compare` (vs `H⁺`), `local` (division on a stored differential); `TR_PERTURB` for negative controls |
 | `11_transport_cyc.py` | after a cyclic step: transports of the non-tree terms of a stored prefix differential with free coefficients, solved together with `ε` |
 | `11_brcheck.py` | check of `11_br.py` |
+| `11_transport_text.py` | the transport formula reimplemented from Def. 4.5 alone in 07's klrw-independent engine; (★) class by class |
+| `11_joint.py` | whole-cube joint solve of (★) for `(dh, ε)` relative to the tree transport, monotone ansatz, any prefix differential; solution-space dimensions; ℓ¹-minimal correction |
+| `11_joint_analyse.py` | matches each corrected bijection with the prefix's terms through `σ ↦ σ∘(j m)` |
+| `11_second.py` | second step beyond a threshold on a piece: the prefix differential by our own division on demand, then exactness and a local joint solve at the next slot |
+| `11_br_transport.py` | (failed idea) a transport rule in the labelled basis |
 | `11_coverage.py` | the coverage table of §2.3 from the logs |
 | `11_scan.py`, `11_explore.py`, `11_print_klrw.py`, `11_analyse.py` | factor structure / printing / statistics of `G` |
 
@@ -485,8 +509,12 @@ where `H⁺` fails.
 `s_1` and `s_2` at most once, and the bubble sort swaps each such pair once). By 06/01 (`PROOFS.md`
 Thm 16(a)) the element does not depend on the reduced word if no diagram of the permutation has a bad
 triple (two outer black strands of one colour, middle strand of an adjacent colour or `W`); in
-general it may. Test: `11_transport.py` with a random reduced word for `β_F`
-(`TR_WORD=random`, §4.5 Computation 4.7).
+general it may. Test (`11_transport.py wordtest`, `TR_WORD=random`; log `11_logs/transport_wordtest.log`): the
+transport rows computed with the leftmost bubble sort and with three random reduced words for `β_F` are
+**equal as elements** in every component of the last step for `122122` (267 components), `1221222`
+(636), `1211211` (636), `12121122` (1335); and the division on the `E_6 ω_1` N-piece and on `12121122`
+with random words gives `N_T^mon` in every component again. So in the cases tested the choice does not
+matter (no proof; it is 07's identity (D) in this form).
 
 **Lemma 4.5 [proved, combinatorial].** For `j ∈ Same ∖ I` and `V = (I ∖ m) ∪ j`, a pair `p` with `b_p < m`
 is interlaced with the arc `(j, m)` iff `a_p < j < b_p`. Hence `F ↦ (j; F)` is a bijection from `𝔉_j(I)`
@@ -623,6 +651,165 @@ prefix differential instead, the transports of its 12 extra terms alone again le
 `(x_1 + x_4 − 2x_5)` instead of `(x_1 + x_4 + 2x_5)`, its `t_21`-part dropped — is recorded for a
 successor.
 
+### 4.8 The step after a cyclic step
+
+**Computation 4.9 (joint solve on whole cubes, `11_joint.py`).** Unknowns: a correction `dh` of the
+homotopy relative to the transport of the tree terms (complete homogeneous ansatz, **monotone**: no
+strand crosses `W` from left to right, as everything in 08's `N_T^mon`) on every cone component, and
+`ε` (r-degree ≥ 3) on every component `C_R → C_L`; equations on every component; prefix differential
+= our own quotient `d_{m−1}` (= `N_T`) of the previous step (`11_data/d_A3_W*_<w′>_Hplus.json`).
+
+* Check: `1221122` (prefix cycle-free): solution space **0** — with monotone `h` the pair `(h, F)` is
+  unique (the 416-dimensional family of §4.2 consisted of non-monotone homotopies), and `dh = 0`
+  (transport = `H⁺`).
+* `12211221` (prefix `1221122` cyclic): the transport of the tree terms fails in 18 components; the
+  joint system is solvable with solution space **1**, all of it in the projection to `F` (`h` is unique
+  given `F`): the 1-dimensional freedom is 08's pure pair-4-cycle gauge (`(1,4),(2,7),(3,6),(5,8)`; its
+  bijection is the one of the dotted correction below). The correction (3 components, 5 bijections) is
+  the one of §4.7(a).
+* `11221122` (prefix `1122112`): 8 components not divisible; solution space 1 (again the pure pair-4-cycle
+  `(1,6),(2,5),(3,8),(4,7)`), correction in the single component `{5,6,7,8} → {1,2,3,4}`, 8 bijections.
+* The other 21 words with a cyclic length-7 prefix: the whole-cube joint systems have ~135 000 unknowns
+  (a colour five times) and were stopped; the corrections were found by local solves instead (below).
+
+**Computation 4.10 (second step beyond a threshold, `11_second.py`; the prefix differential is computed
+on demand by our own division at the threshold step).** `D_6` half-spin, slot 14 (word
+`64321543264354`, piece from `{7,11,12,13,14}`, 145 vertices): the threshold step is exact (0
+non-divisible components); at slot 14 the transport of the tree terms fails in 13 components; a local
+correction exists (4 bijections, ℓ¹-minimal), see below; the same for `sl_8 ω_4` slot 16. `E_6 ω_1` slot 15
+(N and B pieces), `E_6 ω_6` slot 15, `E_7` slot 16: exactness below; local solve for the N-piece of
+`E_6 ω_1` done (below), for `E_7` running at hand-over (`11_logs/second_*_solve.log`).
+
+**What the corrections are (`11_joint_analyse.py`).** In every case each corrected bijection `σ` is
+`τ ∘ (j m)` for a bijection `τ` of the prefix configuration with mover `j` of the colour of `m`
+(`j ∉ I`, and the transported strand of `m` takes the place of the mover on the right), i.e. a transport
+in the sense of Def. 4.5 of a **cyclic** term of the prefix differential (mover `j`), or of a hand-over
+variant of one; the factor `Z_j = ∏_{a∈Same∖j}(x_a − x_m)` and the monomial `(−r_c)·(monomial of the
+prefix term)` appear in every coefficient. But the transport is **not** term-by-term with the dots
+carried along:
+
+1. *Dotted part = 08's Prop. 6.2 for the transported configuration.* In the transported configuration
+   the mover `j` is replaced by the arc `(j, m)`, which behaves like a pair node with `b = m`; with the
+   nodes ordered by `b`, the source/sink/in-between status of every node changes, and the dotted
+   coefficient is the Prop. 6.2 expression for the new statuses, the arc contributing `±(x_j + x_m)`:
+   - `D_6` slot 14 (prefix configuration: mover 11; `(2,7)`, `(3,12)`, `(6,13)`; nodes by `b`: 7, 11, 12, 13):
+     prefix `N_T` has dots on all nodes; transported (`b`: 7, 12, 13, 14): `(2,7)` source, `(3,12)` and
+     `(6,13)` in-between (no dots), arc a sink: **found** `(x_2 + x_7 − x_11 − x_14)` — exactly this.
+   - `12211221` (mover 5; `(1,4)`, `(2,7)`, `(3,6)`): transported statuses `(1,4)` source, `(2,7)`, `(3,6)`
+     in-between, arc sink: found `(x_1 + x_4 − 2x_5)`, which is `(x_1 + x_4 − x_5 − x_8)` modulo the
+     pair-4-cycle gauge direction `(x_5 − x_8)` (the solution is only unique up to it); the `t_21`-part of the
+     prefix's dotted term (on the colour-2 nodes, now in-between) has disappeared, as predicted.
+   - `11221122` (mover 3; `(1,6)`, `(2,5)`, `(4,7)`): prefix statuses: `(1,6)`, `(2,5)` in-between (no colour-1
+     dots in `N_T`); transported: `(1,6)`, `(2,5)` sources, `(4,7)` sink, arc sink: found
+     `t_12(x_1 + x_2 + x_5 + x_6) + t_21(x_4 + x_7 + 2x_8)` = `t_12(x_1+x_6+x_2+x_5) + t_21(x_4+x_7+x_3+x_8)` modulo the
+     gauge direction `(x_3 − x_8)` — the colour-1 dots appear, as predicted.
+2. *Hand-over terms* of the prefix component are transported with the factor `−r_c Z_j` when the hand-over
+   exchanges strands of two pairs or ends at the `a`-slot of a pair (`11221122`: all three; `12211221`:
+   `(1 4)(2 6 3 7)`, `(1 4)(2 7 3 6)`), but with `+r_c Z_j` when the mover's strand ends at the `b`-slot of a
+   pair of its colour (`12211221`: `(1 5 4)` → `(1 5 8 4)`; `D_6`: `(2 11 7)` → `(2 11 14 7)`).
+3. *Extra hand-overs at another chain slot*: bijections `τ ∘ (j′ m)` with `j′ ≠ j` and `τ` not a term of
+   the prefix's `N_T` (`12211221`: `(1 4 8 5)(2 7)(3 6)` from `(1 4 5)(2 7)(3 6)`, a term of the dot-free
+   gauge `d_F` of 06 Remark 8.0; `11221122`: three bijections with chain slot 4 of blocked shape;
+   `D_6`: `(2 7 14 11)(3 12)(6 13)` at `{11,12,13,14}`, and `(2 7)(3 8 12)(6 13)(11 14)`, a hand-over to
+   the unaffected strand 8 of colour 3 inside `(3,12)`).
+
+*`D_6` slot 14 in detail* (threshold `N_T` at `{7,11,12,13} → {2,3,6}`, from 08's piece:
+dotted `(2 7)(3 12)(6 13)`: `r_3r_4r_5t_34t_54(t_34t_45(x_3+x_12) + t_43t_45(x_2+x_7+2x_11) + t_43t_54(x_6+x_13))`, and the
+hand-over `(2 11 7)(3 12)(6 13)`: `+r_3r_4²r_5t_34t_43t_45t_54`; `Z = (x_2 − x_14)(x_7 − x_14)`, `j = 11`):
+the correction has (a) `(2 11 14 7)(3 12)(6 13)` = `+r_4 Z ×` the hand-over (mover's strand ends at the
+`b`-slot 7 of `(2,7)`); (b) `(2 7)(3 12)(6 13)(11 14)` with `−r_4 Z × r_3r_4r_5t_34t_43t_45t_54 (x_2 + x_7 − x_11 − x_14)`:
+the `t_43t_45`-part of the prefix's dotted term with the mover's `2x_11` replaced by `−(x_11 + x_14)` and
+the parts on `(3,12)`, `(6,13)` (now in-between) gone; (c) the mirrored hand-over through the other chain
+slot 7: `(2 7 14 11)(3 12)(6 13)` at `{11,12,13,14}` (`= τ∘(7 14)`, `τ = (2 7 11)`); (d)
+`(2 7)(3 8 12)(6 13)(11 14)`, a hand-over between the strands of the pair `(3,12)` and the unaffected
+strand 8 of the same colour lying inside it. (d) is the kind of term that 08's cyclic element produces at
+an *in-between* node (08 §6.3: two dots, right before and right after the node's own move, whose klrw
+expansion gives a hand-over with the unaffected strands of that colour that the node's strands cross),
+and `(3,12)` is in-between only in the transported configuration. So (a)–(d) are the cyclic element of
+the transported configuration, piece by piece.
+
+*`sl_8 ω_4` slot 16* (word `4321543265437654`, red 4; threshold configuration mover 11; `(1,6)`, `(2,12)`,
+`(5,15)` (T); piece from `{6,11,12,15,16}`, 191 vertices; `11_logs/second_A7_16_solve.log`): the threshold
+step is exact; slot 16: 13 components not divisible; the ℓ¹-minimal local correction has exactly the same
+four kinds: (a) `(1 11 16 6)(2 12)(5 15)` (`b`-slot hand-over, `+r_4 Z`); (b) the dotted
+`(1 6)(2 12)(5 15)(11 16)` with `(x_1 + x_6 − x_11 − x_16)` — transported statuses: `(1,6)` source, `(2,12)`,
+`(5,15)` in-between, arc sink, exactly as predicted; (c) the mirrored `(1 6 16 11)(2 12)(5 15)` at
+`{11,12,15,16}`; (d) **two** in-between hand-overs, `(2 7 12)` and `(5 10 15)`, with the unaffected strands
+7 (colour 3, inside `(2,12)`) and 10 (colour 5, inside `(5,15)`) — in `D_6` the pair `(6,13)` has no
+unaffected strand of its colour inside, and there is only one.
+
+*`E_6 ω_1` slot 15, N-piece* (word `134254316542345`, red 1; threshold configuration mover 10 (colour 5);
+`(2,7)` (3), `(3,14)` (4), `(6,11)` (4); `Same = {5, 10}`, `Z_10 = (x_5 − x_15)`; piece from `{7,10,11,14,15}`;
+`11_logs/second_E6w1_15_N_solve.log`): 10 components not divisible; correction (ℓ¹-minimal, local, 5
+bijections): the dotted `(2 7)(3 14)(6 11)(10 15)` with `t_34t_45(x_2 + x_7) − t_43t_54(x_10 + x_15)` — transported
+statuses (`b`: 7, 11, 14, arc 15): `(2,7)` source, `(3,14)` and `(6,11)` in-between, arc sink: exactly the
+prediction, including **no** dots on the two in-between colour-4 pairs; the two hand-overs between the
+nested colour-4 pairs, `(2 7)(3 11 6 14)(10 15)`, `(2 7)(3 14 6 11)(10 15)` (transports of the threshold
+`N_T`'s hand-overs); and two mirrored hand-overs through the other chain slot 5,
+`(2 7)(3 14)(5 10 15)(6 11)`, `(2 7)(3 14)(5 15 10)(6 11)`. As predicted there is no `b`-slot hand-over (no
+pair of colour 5 in the configuration) and no in-between hand-over (no unaffected colour-4 strand inside
+`(3,14)` or `(6,11)`). So the rule holds for an N-type threshold as well (3 minuscule second steps: T, T, N).
+
+*Length 8, local* (`11_second.py <word> "1,…,8" solve`, the whole cube as piece, prefix = our own
+division at step 7; logs `11_logs/second8_*.log`):
+
+| word (red) | prefix's cyclic mover (colour) | `c(m)` | failing with tree transport | correction |
+|---|---|---|---|---|
+| `12213221` (1) | 5 (3) | 1 | 0 | — |
+| `21322131` (2) | 5 (2) | 1 | 0 | — |
+| `22112212` (2) | 3 (1) | 2 | 0 | — |
+| `21122112` (2) | 5 (2) | 2 | 18 | the five bijections of `12211221` with colours exchanged (`(1 5 8 4)`, `(1 4)(2 6 3 7)(5 8)`, `(1 4)(2 7 3 6)(5 8)`, dotted `(1 4)(2 7)(3 6)(5 8)`, mirrored `(1 4 8 5)`) |
+| `13221322` (1) | 3 (2) | 2 | 8 | 4 bijections in `{5,6,7,8} → {1,2,3,4}`, the dotted one `(1 5)(2 6)(3 8)(4 7)` |
+| `22132213` (2) | 4 (3) | 3 | 8 | 3 bijections in `{5,6,7,8} → {1,2,3,4}`: two hand-overs and the dotted `(1 6)(2 5)(3 7)(4 8)` |
+
+together with the joint solves (`12211221`, `11221122`) and the thresholds: **the transport of the tree
+terms fails exactly when the prefix has a cyclic configuration whose mover has the colour of `m`** (14
+cases, no exception: the 8 words of the table and of the joint solves; `D_6` slot 14 and `sl_8 ω_4` slot 16
+(mover 11 of colour 4); `E_6 ω_1` slot 15: the B-piece (mover 6 of colour 4 ≠ 5) is exact, the N-piece
+(mover 10 of colour 5) fails in 10 components; `E_6 ω_6` slot 15 (N-piece, mover 8 of colour 3 = `c(15)`)
+and `E_7` slot 16 (N-piece, mover 9 of colour 3 = `c(16)`) fail in 10 components each; logs
+`11_logs/second_*.log`).
+
+**Lemma 4.11 [proved, combinatorial].** For `j ∈ Same ∖ I`, `F ↦ {(j, m)} ∪ F` is a bijection from the
+configurations (no blocks, any link graph) of the prefix at `(I∖m)∪j` with mover `j` onto the sets of
+exchange pairs at `I` that contain the pair `(j, m)` and otherwise only pairs with `b < m`; it preserves the
+link graph, the mover becoming the pair `(j, m)`. *Proof.* As Lemma 4.5: `p` is interlaced with `(j, m)` iff
+`a_p < j < b_p`; links and blocks between the other pairs are unchanged. ∎
+
+*The dotted parts of the length-8 corrections, checked against the rule.* `22132213` (arc `(4,8)`; pairs
+`(1,6)`, `(2,5)` sources, `(3,7)` sink, arc sink): found `t_12t_23(x_3 + x_7) + t_21t_23(x_1 + x_2 + x_5 + x_6) +
+2t_21t_32 x_4`; `13221322` (arc `(3,8)`; `(1,5)`, `(2,6)` sources, `(4,7)` sink, arc sink): found
+`t_12t_23(x_1 + x_5) + t_21t_23(x_4 + x_7 + 2x_8) + t_21t_32(x_2 + x_6)` — the pair nodes exactly as predicted,
+the arc term `2x_j` resp. `2x_m`, i.e. `x_j + x_m` modulo `x_j − x_m`. *Gauge remark:* every transported
+cyclic configuration in these examples is a 4-cycle of four pairs, i.e. a **pure pair-4-cycle of `w`**
+(08 Prop. 1.4), which is a dot-free gauge direction of `N_T^mon`; correspondingly the correction is
+determined only modulo `ζ_m`·(that gauge), which changes the arc term by multiples of `(x_j − x_m)`. In these
+examples the 1-dimensional kernel of `N_T^mon` (08 §4: words with a pure pair-4-cycle) is spanned by the
+transported cyclic configuration of the prefix, and "the arc contributes `±(x_j + x_m)`" is a choice of
+representative (the one found directly at `D_6` and `sl_8`).
+
+So the transported configurations are **pure pair configurations containing the pair `(j, m)`** (homological
+degree 0, no mover), and the cyclic ones among them are exactly the transports of the cyclic
+configurations of the prefix with a mover of the colour of `m`. This explains the table, and it says
+what the homotopy is: **`h_m` is the degree-0 analogue of the differential, a sum over pure pair
+configurations rooted at a pair `(j, m)`: the tree ones contribute the transport formula of Def. 4.5, the
+cyclic ones a cyclic element** — by the data above, 08's cyclic element (Prop. 6.2 with the statuses of
+the pair configuration, the pair `(j, m)` having `b = m`; hand-overs at `b`-slots, at the other chain
+slot, and at in-between nodes), times `Z_j` and `−r_c`. At the first cyclic step all these configurations
+are trees, which is why Conjecture T needs no cyclic input.
+
+So: **after a cyclic step the homotopy is the transport of the whole prefix differential at the level of
+configurations** — every cyclic configuration of the prefix with a mover `j` of the colour of `m`
+contributes its *cyclic element* (08 §6) **computed for the transported configuration** (the mover
+replaced by the arc `(j, m)`, a pair node with `b = m`), not the re-routed terms of the prefix's
+`N_T`. The plain recursion `d_m := ζ_m^{-1}(Φ_m − [d_{m−1}, T(d_{m−1})])` with `T` re-routing the klrw
+terms of `d_{m−1}` one by one (dots carried along, with either choice of the mover's dot) is **false**:
+`11_transport_cyc.py` — even the span of all such transports (free coefficients) leaves a rank defect,
+with the `N_T` prefix (also when the new terms of `F` are allowed in every `r`-degree, i.e. with
+divisibility as the only condition) and with the dot-free `d_F` prefix (new terms of `F` from `r`-degree 2). What is needed is a cyclic
+element for configurations of homological degree 0 (the arc plus the pairs form a pure pair cycle),
+which 08's rules give in the cases above but which is not yet a closed formula in general (08 §7).
+
 ---
 ## 5. Proofs
 
@@ -662,6 +849,39 @@ colour `c` (links need adjacent colours), so it cannot be in a tree hanging from
 the transport formula is the formula of Conjecture H, and (★) holds by 07 Theorems H1a, H1 (proved
 there; 07 is not refereed). ∎
 
+**Proposition 5.3 [proved, combinatorial].** In Proposition 4.6, an excluded slot of the first kind
+(`y ∈ Λ_j` that is the left end of a pair of `F`) exists only if the colour `c` of `m` occurs at least
+four times in `w`. *Proof.* `y ∈ Λ_j` has colour `c` and lies on the left; a pair `q ∈ F` with `a_q = y`
+has colour `c` and `b_q ∈ I`, `b_q < m`, `b_q ∉ {j, y}`; with `j` and `m` these are four slots of colour `c`. ∎
+
+An excluded slot of the second kind (inside a relevant pair `q` with `a_q > j`) needs `q` to be joined to
+the root through a chain of linked pairs, while `q` itself is nested in the arc `(j, m)`. In the examples
+this comes with a fourth slot of colour `c` (the shared pair of §4.6) or with a cyclic configuration:
+the constructed word `212312231` (A_3, red 2; colour 1 three times) has such a term (`11_transport.py
+compare`: transport − `H⁺` is one inside-pair hand-over term at `{6,7,8,9} → {1,2,3,4}`) and is cyclic
+(pattern N: nested colour-2 pairs `(1,7) ⊃ (3,6)` around the slot 5 and the colour-3 pair `(4,8)`). Not
+proved in general. **Computed:** the transport formula equals `H` (= `H⁺`) componentwise at the last
+step of `12121`, `11211` (A_2), `123131`, `213212`, `2132132`, `1232123` (A_3), `2132423` (D_4) and of the
+minuscule word `A_5 ω_3 = 321432543` (log `11_logs/transport_compare_mult3.log`).
+
+*Consequence for C1′ on minuscule stacks.* Every non-cyclic minuscule stack has multiplicities ≤ 3
+(`PROOFS.md` Thms 18–20, Thm E), and all known counterexamples to Conjecture H have a colour at least
+four times (`122122`, `1122122`, …, `1222122`). For multiplicities ≤ 3, Conjecture T is (by Prop. 4.6,
+Prop. 5.3 and the computations above) the same statement as Conjecture H, so the open minuscule cases of
+C1′ still reduce to Conjecture H for multiplicities ≤ 3 — 07's stages H2/H3, whose missing identities
+are listed in 07 §7.4 (the forest part of (★); the compact form with forests, 07 Prop. 9.2, is the
+coefficient part of Prop. 4.6 here, and its diagram identity (D) is the first missing piece).
+
+**What remains for a proof of Conjecture T in the cycle-free range (multiplicities ≤ 3).** By
+Prop. 4.6, Prop. 5.3 and the computations, for multiplicities ≤ 3 the transport formula is Conjecture H
+(no excluded hand-overs occur in the examples). What is missing is then exactly 07's list (07 §7.4):
+(i) the diagram identity (D) — word-independence of the compact diagrams `LS_j·W_j·β_F` with forests
+(computed above, not proved); (ii) the forest identities: for each group of (★) (07 §5.1, by the mover of
+the prefix term) the analogue of 06's (P0)–(P2), now with the compact diagram in place of `[σ_F]` and the
+tree lemma 06 Lemma 6.7 applied to the forest of the single arc; (iii) Identity N of 07 §5.5 (nested
+families around an adjacent mover). No new identity is needed for multiplicities ≤ 3 beyond those, and
+none of them was proved here.
+
 *Not proved.* Conjecture T for words with forests; in particular the step from 07's Theorem H1 to
 words in which an adjacent colour occurs twice (where 07 already stopped, its §7) — and the examples
 `122122`, `12121122`, the E-type N thresholds show that exactly there the bookkeeping of H/`H⁺` breaks
@@ -675,7 +895,9 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
 
 ### Proved
 * Remark 1.1, Lemma 4.5, Proposition 5.1, Corollary 5.2 (relative to 07 Theorems H1a, H1, which are
-  proved in 07 but not refereed); Proposition 4.6 for the coefficients (the diagram part modulo 07 (D)).
+  proved in 07 but not refereed); Proposition 4.6 for the coefficients (the diagram part modulo 07 (D));
+  Lemma 4.11 (transported configurations = pure pair configurations containing `(j, m)`, link graphs
+  preserved); Proposition 5.3 (excluded hand-overs of the first kind need a colour four times).
 
 ### Computed (exact; `klrw` unless stated)
 * **Conjecture H is false** (`122122` red 1, `211211` red 2; cycle-free), confirmed in 07's klrw-independent
@@ -689,11 +911,22 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
   the transport formula on all 44 (and exactness on 16 new random cyclic words) (§4.3, §4.5); threshold pieces of `sl_8 ω_4`, `D_6`, `E_6 ω_1`,
   `E_6 ω_6`, `E_7` (T, B, N): `H⁺` fails on the three N-pieces, the transport formula gives `N_T^mon` on
   all eight (§4.4, §4.5).
-* After a cyclic step (`12211221`): a correction of the homotopy exists with which `G^{-1}d_ΦG = N_T^mon`
-  on the whole cube; it can be built from the transports of the cyclic terms of the prefix's `N_T` plus
-  one component (§4.7).
+* After a cyclic step (§4.7, §4.8): `12211221` — a correction of the homotopy exists with which
+  `G^{-1}d_ΦG = N_T^mon` on the whole cube, unique given `F` for monotone `h` (joint solve; 1-dim =
+  pure pair-4-cycle gauge), also `11221122`; local corrections for `21122112`, `13221322`, `22132213` and the
+  minuscule second steps `D_6` slot 14, `sl_8 ω_4` slot 16, `E_6 ω_1` slot 15; the tree transport is exact
+  iff no prefix cyclic configuration has a mover of the colour of `m` (14 cases); the transport formula
+  rows do not depend on the reduced word `β_F` (4 words) and the from-text reimplementation agrees (10
+  words).
 
 ### Conjectured
+* **Recursion (§4.8).** For every word, `d_m = ζ_m^{-1}(Φ_m − [d_{m−1}, h_m])` with `h_m` = the sum over the
+  pure pair configurations containing a pair `(j, m)` (`j` of the colour of `m`) of their element: the
+  transport formula for the tree ones, 08's cyclic element (with the statuses of the pair configuration)
+  for the cyclic ones; with monotone `h` this selects 08's `N_T` (up to the pure pair-4-cycle gauge).
+  Evidence: 7 second steps (5 length-8 words, `D_6` slot 14, `sl_8 ω_4` slot 16, `E_6 ω_1` slot 15) checked against the
+  dotted rule and the hand-over shapes by hand; no generator for the cyclic elements of pair
+  configurations written, so this is not tested as a formula.
 * **Conjecture T** (transport formula, §0/§4.5) for every word with a cycle-free prefix, and hence
   (Prop. 5.2 of 06 and induction) **C1′** for cycle-free words (the transport formula replaces Conjecture H
   in 06 Theorem 13(e)); in the cyclic case its quotient is 08's `N_T`.
@@ -705,8 +938,11 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
 * `H⁺` for cycle-free words: `1221222`, `1222122` (A_2, red 1), last step (§2.1, Computation 2.2).
 * Conjecture H⁺ of 06 §8.5: the E-type N thresholds (`E_6 ω_1` 14 slots, piece `{7,10,11,14}`, 3
   components) and `12121122` (A_3/A_2, red 1, 7 components) (§4.4, §4.3).
-* Naive transport of the cyclic terms of the prefix after a cyclic step (`12211221`): rank defect 1
-  (§4.7(b)).
+* Naive (term-by-term) transport of the cyclic terms of the prefix after a cyclic step (`12211221`):
+  rank defect 1 with the prefix in the gauge `N_T` and in the gauge `d_F`, also with the new terms of `F`
+  free in every `r`-degree (§4.7(b), §4.8).
+* A transport rule at the level of the labelled basis (`σ ↦ σ∘(j m)` with a constant factor): the ratios
+  are not constant already for `1111` (`11_br_transport.py A 2 1 1111`, log `11_logs/br_transport_1111.log`: 9 of 12 pairs `(I, j)` have several ratios).
 * Global closed forms of `G` (§3.4): labelled-basis product form (fails for blocks, `121121`); mixed
   basis (polynomial but not product form, `121121`); klrw basis (not product form already for `1111`);
   R-matrix products (no denominators, `111`); one compact diagram per component (`1111`); normalising by the

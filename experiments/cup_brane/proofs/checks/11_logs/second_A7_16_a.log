@@ -1,1 +1,16 @@
 A7 red 4 4321543265437654 (16 slots): piece 191 vertices, 76 sources with m  [53s]
+  prefix: 0 components of the step m-1 not divisible (should be 0)
+  step m with the transport of the tree terms: divisible 0, NOT divisible 13  [139s]
+     not divisible: {6,11,12,15,16} -> {1,2,5,11}
+     not divisible: {6,11,12,15,16} -> {1,2,5,6}
+     not divisible: {6,12,15,16} -> {2,5,11}
+     not divisible: {6,12,15,16} -> {2,5,6}
+     not divisible: {6,12,15,16} -> {1,2,6}
+     not divisible: {6,12,15,16} -> {1,2,11}
+     not divisible: {6,12,15,16} -> {1,2,5}
+     not divisible: {6,12,15,16} -> {1,5,11}
+     not divisible: {6,12,15,16} -> {1,5,6}
+     not divisible: {11,12,15,16} -> {2,5,11}
+     not divisible: {11,12,15,16} -> {1,2,11}
+     not divisible: {11,12,15,16} -> {1,2,5}
+     not divisible: {11,12,15,16} -> {1,5,11}

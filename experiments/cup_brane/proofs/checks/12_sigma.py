@@ -91,15 +91,15 @@ class SigmaGen:
     alpha = monomial * sign fixing (i) to the closed rule (sign (-1)^{N_X} * strand sign, lam e_X = mu e_Y).
     """
 
-    def __init__(self, step, rng=None):
+    def __init__(self, step, rng=None, flags=None):
         self.step = step
         ctx = step.ctx
         self.ctx = ctx
         self.ctxm = mirror_ctx(ctx)
         self.mstep = mirror_step(step, self.ctxm)
         self.sig = Sigma(ctx)
-        self.gY = FG.FullGen(step)
-        self.gX = FG.FullGen(self.mstep)
+        self.gY = FG.FullGen(step, flags)
+        self.gX = FG.FullGen(self.mstep, flags)
         rng = rng or random.Random(1)
         for g in (self.gY, self.gX):
             srcs = list(g.S.vertices())
@@ -128,7 +128,16 @@ class SigmaGen:
         return cache[U]
 
     def ypart(self, g, U):
-        """the Y-side terms of FullGen g at U (drop (i) and X-side (iii))"""
+        """the Y-side terms of FullGen g at U (drop (i) and X-side (iii)); cached"""
+        key = (id(g), U)
+        if not hasattr(self, "_ycache"):
+            self._ycache = {}
+        if key in self._ycache:
+            return self._ycache[key]
+        self._ycache[key] = self._ypart(g, U)
+        return self._ycache[key]
+
+    def _ypart(self, g, U):
         out = {}
         S, T = g.S, g.T
         for rec in g.raw_terms(U):
@@ -171,6 +180,8 @@ class SigmaGen:
                     cands.add((U - set(rem)) | set(add))
         for U2 in cands:
             V = self.all - U2       # vertex of mstep.S
+            if not any(rec[1] == Um for rec in self.gX.raw_terms(V)):
+                continue
             row = self.ypart(self.gX, V)
             if Um not in row:
                 continue
@@ -219,10 +230,10 @@ def ratio(y, x):
     return ks.pop() if len(ks) == 1 else None
 
 
-def run(ctx, J, p, samples=None, rng=None):
+def run(ctx, J, p, samples=None, rng=None, flags=None):
     t0 = time.time()
     step = L.StepData(ctx, J, p)
-    sg = SigmaGen(step, rng)
+    sg = SigmaGen(step, rng, flags)
     srcs = list(step.S.vertices())
     if samples and samples < len(srcs):
         srcs = rng.sample(srcs, samples)
@@ -245,6 +256,7 @@ if __name__ == "__main__":
     samples = int(opts[opts.index("--sample") + 1]) if "--sample" in opts else None
     seed = int(opts[opts.index("--seed") + 1]) if "--seed" in opts else 0
     which = [int(x) for x in opts[opts.index("--steps") + 1].split(",")] if "--steps" in opts else None
+    flags = opts[opts.index("--flags") + 1].split(",") if "--flags" in opts else None
     rng = random.Random(seed)
     P = L.Poset.minuscule(t, rank, node)
     log("case %s%d omega_%d: %s kL %d kR %d" % (t, rank, node, " ".join("%s:c%d" % (q, P.colour[q]) for q in P.elems), P.kL, P.kR))
@@ -253,7 +265,7 @@ if __name__ == "__main__":
     for i, (J, p) in enumerate(P.adjacent_steps()):
         if which is not None and i not in which:
             continue
-        res, sg, step, fails = run(ctx, J, p, samples, rng)
+        res, sg, step, fails = run(ctx, J, p, samples, rng, flags)
         summ["pass" if not res["failures"] else "FAIL"] += 1
         log("step %d: %s" % (i, res))
     log("SUMMARY", dict(summ))

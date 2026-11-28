@@ -1,0 +1,38 @@
+A4_w2 S_1 -> S_0 p=p1: {'mine': 212, 'data': 212, 'common': 212, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 196, 1: 16}, 'data/mine monomial': 't_3_2^1 t_3_4^1 u_3^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_2 -> S_1 p=p3: {'mine': 164, 'data': 164, 'common': 164, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 82, -1: 82}, 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_3 -> S_2 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_4 -> S_1 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 56, 1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_5 -> S_2 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_5 -> S_4 p=p3: {'mine': 164, 'data': 164, 'common': 164, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 82, 1: 82}, 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_6 -> S_3 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_6 -> S_5 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_7 -> S_5 p=p4: {'mine': 156, 'data': 156, 'common': 156, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 78, -1: 78}, 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_8 -> S_6 p=p4: {'mine': 156, 'data': 156, 'common': 156, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 78, 1: 78}, 'data/mine monomial': 'r_2^1 t_2_1^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_8 -> S_7 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 56, 1: 56}, 'data/mine monomial': 'r_2^1 t_2_1^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A4_w2 S_9 -> S_8 p=p6: {'mine': 204, 'data': 234, 'common': 172, 'only_mine': 32, 'only_data': 62, 'ratios': {-1: 88, 1: 84}, 'coboundary': False, 'D2=0 at': '20/64'}
+D4_w3 S_1 -> S_0 p=p1: {'mine': 220, 'data': 220, 'common': 220, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 204, -1: 16}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_2 -> S_1 p=p2: {'mine': 180, 'data': 180, 'common': 180, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 90, -1: 90}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_3 -> S_2 p=p4: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 64, 1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_4 -> S_2 p=p3: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 64, 1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_5 -> S_3 p=p3: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 64, -1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_5 -> S_4 p=p4: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 64, 1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_6 -> S_5 p=p5: {'mine': 172, 'data': 172, 'common': 172, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 86, 1: 86}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w3 S_7 -> S_6 p=p6: {'mine': 210, 'data': 210, 'common': 210, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 104, 1: 106}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_1 -> S_0 p=p1: {'mine': 220, 'data': 220, 'common': 220, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 204, 1: 16}, 'data/mine monomial': 't_2_1^1', 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_2 -> S_1 p=p2: {'mine': 180, 'data': 180, 'common': 180, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 90, 1: 90}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_3 -> S_2 p=p3: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 64, 1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_4 -> S_2 p=p4: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 64, 1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_5 -> S_3 p=p4: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 64, -1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_5 -> S_4 p=p3: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 64, 1: 64}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_6 -> S_5 p=p5: {'mine': 172, 'data': 172, 'common': 172, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 86, -1: 86}, 'coboundary': True, 'D2=0 at': '64/64'}
+D4_w1 S_7 -> S_6 p=p6: {'mine': 210, 'data': 210, 'common': 210, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 106, 1: 104}, 'data/mine monomial': 'u_1^1 t_2_1^1', 'coboundary': True, 'D2=0 at': '64/64'}
+A3_w2_tree S_1 -> S_0 p=p1: {'mine': 37, 'data': 37, 'common': 37, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 37}, 'D2=0 at': '16/16'}
+A3_w2_tree S_2 -> S_1 p=p3: {'mine': 24, 'data': 24, 'common': 24, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 24}, 'D2=0 at': '16/16'}
+A3_w2_tree S_3 -> S_1 p=p2: {'mine': 24, 'data': 24, 'common': 24, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 24}, 'D2=0 at': '16/16'}
+A3_w2_tree S_4 -> S_2 p=p2: {'mine': 24, 'data': 24, 'common': 24, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 24}, 'D2=0 at': '16/16'}
+A3_w2_tree S_4 -> S_3 p=p3: {'mine': 24, 'data': 24, 'common': 24, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 24}, 'D2=0 at': '16/16'}
+A3_w2_tree S_5 -> S_4 p=p4: {'mine': 35, 'data': 35, 'common': 35, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 35}, 'D2=0 at': '16/16'}
+D4_w3_tree S_1 -> S_0 p=p1: {'mine': 220, 'data': 220, 'common': 220, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 220}, 'D2=0 at': '64/64'}
+D4_w3_tree S_2 -> S_1 p=p2: {'mine': 180, 'data': 180, 'common': 180, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 180}, 'D2=0 at': '64/64'}
+D4_w3_tree S_6 -> S_5 p=p5: {'mine': 172, 'data': 172, 'common': 172, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 172}, 'D2=0 at': '64/64'}
+D4_w3_tree S_7 -> S_6 p=p6: {'mine': 210, 'data': 210, 'common': 210, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 210}, 'D2=0 at': '64/64'}

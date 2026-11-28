@@ -1,0 +1,29 @@
+D4_w1: 24 stored components (8 first order)
+   first order S_1 -> S_0: 220 common coordinates, 0 not common
+   first order S_2 -> S_1: 180 common coordinates, 0 not common
+   first order S_3 -> S_2: 128 common coordinates, 0 not common
+   first order S_4 -> S_2: 128 common coordinates, 0 not common
+   first order S_5 -> S_3: 128 common coordinates, 0 not common
+   first order S_5 -> S_4: 128 common coordinates, 0 not common
+   first order S_6 -> S_5: 172 common coordinates, 0 not common
+   first order S_7 -> S_6: 210 common coordinates, 0 not common
+order 2: S_2 -> S_0 movers ['p1', 'p2']: stored 143 terms, lower products 223; d g + g d = -sum g g with g = ((-1)/t_2_1) * stored: True
+order 2: S_3 -> S_1 movers ['p2', 'p3']: stored 112 terms, lower products 184; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_4 -> S_1 movers ['p2', 'p4']: stored 116 terms, lower products 224; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_6 -> S_3 movers ['p4', 'p5']: stored 112 terms, lower products 184; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_6 -> S_4 movers ['p3', 'p5']: stored 116 terms, lower products 224; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_7 -> S_5 movers ['p5', 'p6']: stored 139 terms, lower products 223; d g + g d = -sum g g with g = ((-1)/(-u_1*t_2_1)) * stored: True
+order 3: S_3 -> S_0 movers ['p1', 'p2', 'p3']: stored 102 terms, lower products 289; d g + g d = -sum g g with g = ((-1)/t_2_1) * stored: True
+order 3: S_4 -> S_0 movers ['p1', 'p2', 'p4']: stored 101 terms, lower products 318; d g + g d = -sum g g with g = ((-1)/t_2_1) * stored: True
+order 3: S_5 -> S_1 movers ['p2', 'p3', 'p4']: stored 48 terms, lower products 180; d g + g d = -sum g g with g = (1) * stored: True
+order 3: S_6 -> S_2 movers ['p3', 'p4', 'p5']: stored 48 terms, lower products 180; d g + g d = -sum g g with g = (1) * stored: True
+order 3: S_7 -> S_3 movers ['p4', 'p5', 'p6']: stored 102 terms, lower products 289; d g + g d = -sum g g with g = ((-1)/(-u_1*t_2_1)) * stored: True
+order 3: S_7 -> S_4 movers ['p3', 'p5', 'p6']: stored 99 terms, lower products 318; d g + g d = -sum g g with g = ((-1)/(-u_1*t_2_1)) * stored: True
+order 4: S_5 -> S_0 movers ['p1', 'p2', 'p3', 'p4']: stored 46 terms, lower products 193; d g + g d = -sum g g with g = ((-1)/t_2_1) * stored: True
+order 4: S_7 -> S_2 movers ['p3', 'p4', 'p5', 'p6']: stored 44 terms, lower products 193; d g + g d = -sum g g with g = ((-1)/(-u_1*t_2_1)) * stored: True
+order 5: S_6 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5']: stored 8 terms, lower products 60; d g + g d = -sum g g with g = ((-1)/t_2_1) * stored: True
+order 5: S_7 -> S_1 movers ['p2', 'p3', 'p4', 'p5', 'p6']: stored 8 terms, lower products 60; d g + g d = -sum g g with g = ((-1)/(-u_1*t_2_1)) * stored: True
+zero in N: S_5 -> S_2 (2 paths): sum of lower products vanishes: True
+zero in N: S_6 -> S_1 (4 paths): sum of lower products vanishes: True
+zero in N: S_7 -> S_0 (6 paths): sum of lower products vanishes: True
+checked 3 components that are zero in N

@@ -1,0 +1,3 @@
+SUMMARY (repeated colour?, non-trivial) -> steps: {(True, True): 2, (False, True): 4}
+SUMMARY (repeated colour?, non-trivial) -> steps: {(True, True): 6, (False, True): 6}
+SUMMARY (repeated colour?, non-trivial) -> steps: {(True, True): 4, (False, True): 4}

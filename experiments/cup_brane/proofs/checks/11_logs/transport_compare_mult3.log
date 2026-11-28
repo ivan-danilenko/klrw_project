@@ -1,0 +1,8 @@
+A 2 1 12121: components where transport != H+: 0
+A 2 1 11211: components where transport != H+: 0
+A 3 1 123131: components where transport != H+: 0
+A 3 2 213212: components where transport != H+: 0
+A 3 2 2132132: components where transport != H+: 0
+A 3 2 1232123: components where transport != H+: 0
+D 4 2 2132423: components where transport != H+: 0
+A 5 3 321432543: components where transport != H+: 0

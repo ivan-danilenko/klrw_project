@@ -1,0 +1,17 @@
+chains {'src': (['p1', 'p2', 'p5'], ['p10', 'p9', 'p7', 'p4', 'p8', 'p6', 'p3']), 'tgt': (['p1', 'p2'], ['p10', 'p9', 'p7', 'p4', 'p8', 'p6', 'p3', 'p5'])} chosen(0)
+failures 112
+defect move patterns: [('p3:C>C(p7) p5:BL>BR p7:BR>BR(p3)', 32), ('p3:C>C(p7) p5:BL>BR p6:C>BR p7:BR>BR(p3) p9:BR>C', 32), ('p3:C>BR(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p9:BR>BR(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:BR>BR(p9) p7:BR>BR(p3) p9:BR>BR(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p8:C>BR p9:BR>BR(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:C>BR(p9) p7:BR>BR(p3) p9:BR>C(p6)', 16), ('p3:C>BR(p7) p5:BL>BR p6:C>C(p9) p7:BR>BR(p3) p9:BR>C(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p9:C>BR(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:BR>C(p9) p7:C>BR(p3) p9:BR>BR(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:C>C(p9) p7:BR>BR(p3) p9:C>C(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:C>C(p9) p7:BR>BR(p3) p8:C>BR p9:BR>C(p6)', 16), ('p3:C>C(p7) p5:BL>BR p6:C>C(p9) p7:BR>BR(p3) p9:BR>BR(p6)', 16)]
+source p1=A p2=A p3=C p4=BR p5=BL p6=BR p7=BR p8=C p9=BR p10=BR
+    [p3:C>BR(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p9:BR>BR(p6)]  -r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3*u_4*u_5
+    [p3:C>C(p7) p5:BL>BR p6:BR>BR(p9) p7:BR>BR(p3) p9:BR>BR(p6)]  r_2*r_3*r_4^2*t_2_3*t_3_4*t_3_5*t_4_3*u_4*u_5*x_3_2 + r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3^2*u_4*u_5*x_4_2
+    [p3:C>C(p7) p5:BL>BR p7:BR>BR(p3)]  -r_2*r_3^2*r_4^2*t_2_3*t_3_4*t_3_5*t_4_3*u_4*u_5
+    [p3:C>C(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p8:C>BR p9:BR>BR(p6)]  r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3*u_4*u_5
+source p1=A p2=A p3=C p4=BR p5=BL p6=C p7=BR p8=BR p9=BR p10=BR
+    [p3:C>C(p7) p5:BL>BR p6:C>BR p7:BR>BR(p3) p9:BR>C]  r_2*r_3^2*r_4^2*t_2_3*t_3_2*t_3_5*t_4_3*u_4*u_5
+    [p3:C>C(p7) p5:BL>BR p6:C>BR(p9) p7:BR>BR(p3) p9:BR>C(p6)]  -r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3*u_4*u_5
+    [p3:C>BR(p7) p5:BL>BR p6:C>C(p9) p7:BR>BR(p3) p9:BR>C(p6)]  r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3*u_4*u_5
+source p1=A p2=A p3=C p4=BR p5=BL p6=BR p7=BR p8=C p9=BR p10=C
+    [p3:C>BR(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p9:BR>BR(p6)]  -r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3*u_4*u_5
+    [p3:C>C(p7) p5:BL>BR p6:BR>BR(p9) p7:BR>BR(p3) p9:BR>BR(p6)]  r_2*r_3*r_4^2*t_2_3*t_3_4*t_3_5*t_4_3*u_4*u_5*x_3_2 + r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3^2*u_4*u_5*x_4_2
+    [p3:C>C(p7) p5:BL>BR p7:BR>BR(p3)]  -r_2*r_3^2*r_4^2*t_2_3*t_3_4*t_3_5*t_4_3*u_4*u_5
+    [p3:C>C(p7) p5:BL>BR p6:BR>C(p9) p7:BR>BR(p3) p8:C>BR p9:BR>BR(p6)]  r_2*r_3*r_4^2*t_2_3*t_3_5*t_4_3*u_4*u_5

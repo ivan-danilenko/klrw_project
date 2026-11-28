@@ -6,3 +6,23 @@ D4_w1 S_5 -> S_3 p=p4: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0,
 D4_w1 S_5 -> S_4 p=p3: {'mine': 128, 'data': 128, 'common': 128, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 64, -1: 64}, 'coboundary': True}
 D4_w1 S_6 -> S_5 p=p5: {'mine': 172, 'data': 172, 'common': 172, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 86, -1: 86}, 'coboundary': True}
 D4_w1 S_7 -> S_6 p=p6: {'mine': 210, 'data': 210, 'common': 210, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 106, 1: 104}, 'data/mine monomial': 'u_1^1 t_2_1^1', 'coboundary': True}
+A4_w2 S_1 -> S_0 p=p1: {'mine': 216, 'data': 212, 'common': 208, 'only_mine': 8, 'only_data': 4, 'ratios': {-2: 8, 1: 16, -1: 184}, 'data/mine monomial': 't_3_2^1 t_3_4^1 u_3^1', 'coboundary': True}
+   only in generator: {'p1:BL>BR p4:BR>C': 8}
+   only in data: {'p1:BL>C(p4) p3:C>C(p6) p4:BR>BR(p1) p6:BR>BR(p3)': 2, 'p1:BL>BR(p4) p2:BR>C p3:C>C(p6) p4:BR>BR(p1) p6:BR>BR(p3)': 2}
+A4_w2 S_2 -> S_1 p=p3: {'mine': 164, 'data': 164, 'common': 164, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 82, 1: 82}, 'coboundary': True}
+A4_w2 S_3 -> S_2 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'coboundary': True}
+A4_w2 S_4 -> S_1 p=p2: {'mine': 140, 'data': 112, 'common': 100, 'only_mine': 40, 'only_data': 12, 'ratios': {-1: 50, 1: 50}, 'coboundary': True}
+   only in generator: {'p2:BL>BR p3:BR>BR(p6) p4:BR>C p6:BR>BR(p3)': 6, 'p2:BL>BR p3:C>C(p6) p6:BR>C(p3)': 12, 'p2:BL>BR p3:C>C(p6) p4:BR>C p6:C>C(p3)': 6, 'p2:BL>BR p3:BR>C(p6) p6:BR>BR(p3)': 12, 'p2:BL>BR p3:BR>BR(p6) p4:BR>C p6:C>C(p3)': 4}
+   only in data: {'p2:BL>BR p6:BR>C': 4, 'p2:BL>BR p4:BR>C': 8}
+A4_w2 S_5 -> S_2 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True}
+A4_w2 S_5 -> S_4 p=p3: {'mine': 164, 'data': 164, 'common': 164, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 82, -1: 82}, 'coboundary': True}
+A4_w2 S_6 -> S_3 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 56, 1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True}
+A4_w2 S_6 -> S_5 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 56, 1: 56}, 'coboundary': True}
+A4_w2 S_7 -> S_5 p=p4: {'mine': 156, 'data': 156, 'common': 156, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 78, 1: 78}, 'coboundary': True}
+A4_w2 S_8 -> S_6 p=p4: {'mine': 156, 'data': 156, 'common': 156, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 78, -1: 78}, 'data/mine monomial': 'r_2^1 t_2_1^1', 'coboundary': True}
+A4_w2 S_8 -> S_7 p=p5: {'mine': 156, 'data': 112, 'common': 108, 'only_mine': 48, 'only_data': 4, 'ratios': {1: 54, -1: 54}, 'coboundary': True}
+   only in generator: {'p1:A>A(p4) p4:A>BL(p1) p5:BL>BR': 12, 'p1:A>BL(p4) p4:BL>BL(p1) p5:BL>BR': 12, 'p1:BL>BL(p4) p2:A>BL p4:BL>BL(p1) p5:BL>BR': 6, 'p1:A>A(p4) p2:A>BL p4:A>A(p1) p5:BL>BR': 6, 'p2:A>BL p5:BL>BR': 8, 'p1:BL>BL(p4) p2:A>BL p4:A>A(p1) p5:BL>BR': 4}
+   only in data: {'p1:A>BL p5:BL>BR': 4}
+A4_w2 S_9 -> S_8 p=p6: {'mine': 204, 'data': 234, 'common': 172, 'only_mine': 32, 'only_data': 62, 'ratios': {-1: 88, 1: 84}, 'coboundary': False}
+   only in generator: {'p1:BL>BL(p4) p2:A>BL p4:BL>BL(p1) p6:BL>BR': 4, 'p1:A>A(p4) p4:A>BL(p1) p6:BL>BR': 7, 'p1:BL>BL(p4) p2:A>BL p4:A>A(p1) p6:BL>BR': 2, 'p1:A>BL(p4) p4:BL>BL(p1) p6:BL>BR': 7, 'p1:A>A(p4) p2:A>BL p4:A>A(p1) p6:BL>BR': 4, 'p4:A>BL p6:BL>BR': 4, 'p2:A>BL p6:BL>BR': 4}
+   only in data: {'p1:A>A(p4) p3:A>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)': 2, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)': 3, 'p1:A>BL p6:BL>BR': 2, 'p1:A>A(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:BL>BL(p3)': 6, 'p1:A>A(p4) p3:BL>BR(p6) p4:A>BL(p1) p6:BL>BL(p3)': 15, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:BL>BL(p3)': 3, 'p1:A>A(p4) p2:A>BL p4:A>A(p1) p6:BL>BR': 3, 'p1:A>A(p4) p4:A>BL(p1) p6:BL>BR': 3, 'p2:A>BL p3:BL>BR(p6) p6:BL>BL(p3)': 6, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:A>A(p3)': 2, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:BL>BL(p1) p6:A>A(p3)': 2, 'p1:A>A(p4) p3:BL>BR(p6) p4:A>BL(p1) p6:A>A(p3)': 2, 'p1:BL>BL(p4) p2:A>BL p4:BL>BL(p1) p6:BL>BR': 3, 'p1:A>BL(p4) p3:BL>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)': 3, 'p1:A>A(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:A>A(p3)': 2, 'p1:A>BL(p4) p4:BL>BL(p1) p6:BL>BR': 3, 'p1:A>BL(p4) p3:BL>BR(p6) p4:BL>BL(p1) p6:A>A(p3)': 2}

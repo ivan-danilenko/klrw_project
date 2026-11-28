@@ -176,6 +176,8 @@ class FullGen:
             if pi["nz"] != 2:
                 continue
             own = (bq == p)
+            if not own and not P.comparable(p, bq) and "spect_all" not in self.flags:
+                continue                      # spectator pair: only if b' is comparable with p
             sgn = (-1) ** self.NY if own else self.sign_iii(bq)
             bup = self.up(tst, bq)
             aup = self.up(tst, a)
@@ -202,8 +204,9 @@ class FullGen:
                                 dict(pair=(a, bq))))
                 mult[zin] += 1 if self.up(tst, zout) else 0
                 rolecount[zin] += 1
-                mult[a] += 1
-                rolecount[a] += 1
+                if not own or "own_arole" in self.flags:
+                    mult[a] += 1
+                    rolecount[a] += 1
             else:
                 ndown = 2 - nup
                 if not aup and ndown >= 1:
@@ -224,6 +227,30 @@ class FullGen:
                 rolecount[zin] += 1
                 mult[a] += 1 if nup in (0, 2) else 0
                 rolecount[a] += 1
+        # dot correction (12 section 3.5): a dot x_q on the inner linker q of a pair (a', b') with a' down
+        # and b' up is completed by the exchange of that pair (labels swapped, regions kept)
+        if "no_dotcorr" not in self.flags:
+            extra = []
+            for rec in out:
+                if rec[3] is None:
+                    continue
+                kind, U2, sig = rec[0], rec[1], rec[2]
+                dots_on = set(rec[3][1:])
+                own_pair = set(rec[6]["pair"]) if len(rec) > 6 and "pair" in rec[6] else set()
+                for pi2 in self.pairs["R"]:
+                    if pi2["nz"] != 2 or pi2["zin"] not in dots_on:
+                        continue
+                    a2, b2 = pi2["a"], pi2["b"]
+                    if {a2, b2} & own_pair or p in (a2, b2):
+                        continue
+                    if self.up(tst, a2) or not self.up(tst, b2):
+                        continue
+                    U3 = (U2 - {b2}) | {a2}
+                    sig3 = dict(sig or {})
+                    sig3[a2], sig3[b2] = b2, a2
+                    sgn3 = rec[5] * (-1 if "dotcorr_minus" in self.flags else 1)
+                    extra.append(("DX" + kind, U3, sig3, None, 1, sgn3, dict(pair=(a2, b2), parent=kind)))
+            out.extend(extra)
         # pairs of the left stack (X side): only the chain rule (iii q); roles as for the mirror
         # (not implemented beyond Rule 8.2(b)): inner linker excluded when the other linker is down
         for pi in self.pairs["L"]:

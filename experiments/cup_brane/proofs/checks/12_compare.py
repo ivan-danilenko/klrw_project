@@ -120,9 +120,13 @@ if __name__ == "__main__":
         elif gen == "full":
             Gm = FG.generator(step)
         else:
-            Gm = SG.SigmaGen(step).G
+            flags = sys.argv[sys.argv.index("--flags") + 1].split(",") if "--flags" in sys.argv else None
+            Gm = SG.SigmaGen(step, flags=flags).G
         Gd = lambda U, _M=M: {w: (-1) ** len(U) * x for w, x in _M.get(U, {}).items()} if tree else _M.get(U, {})
         res, oA, oB = compare(step, Gm, Gd, tree)
+        if "--check" in sys.argv:
+            nchk, fl = L.check_all(step, Gm)
+            res["D2=0 at"] = "%d/%d" % (nchk - len(fl), nchk)
         log("%s S_%d -> S_%d p=%s: %s" % (case, k, j, p, res))
         if oA:
             log("   only in generator:", dict(term_names(step, oA, Gm)))

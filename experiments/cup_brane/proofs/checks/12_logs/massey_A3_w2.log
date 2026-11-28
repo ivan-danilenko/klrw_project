@@ -1,0 +1,16 @@
+A3_w2: 12 stored components (6 first order)
+   first order S_1 -> S_0: 37 common coordinates, 0 not common
+   first order S_2 -> S_1: 24 common coordinates, 0 not common
+   first order S_3 -> S_1: 24 common coordinates, 0 not common
+   first order S_4 -> S_2: 24 common coordinates, 0 not common
+   first order S_4 -> S_3: 24 common coordinates, 0 not common
+   first order S_5 -> S_4: 35 common coordinates, 0 not common
+order 2: S_2 -> S_0 movers ['p1', 'p3']: stored 21 terms, lower products 35; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_3 -> S_0 movers ['p1', 'p2']: stored 20 terms, lower products 40; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_5 -> S_2 movers ['p2', 'p4']: stored 20 terms, lower products 40; d g + g d = -sum g g with g = (1) * stored: True
+order 2: S_5 -> S_3 movers ['p3', 'p4']: stored 21 terms, lower products 35; d g + g d = -sum g g with g = (1) * stored: True
+order 3: S_4 -> S_0 movers ['p1', 'p2', 'p3']: stored 8 terms, lower products 31; d g + g d = -sum g g with g = (1) * stored: True
+order 3: S_5 -> S_1 movers ['p2', 'p3', 'p4']: stored 8 terms, lower products 31; d g + g d = -sum g g with g = (1) * stored: True
+zero in N: S_4 -> S_1 (2 paths): sum of lower products vanishes: True
+zero in N: S_5 -> S_0 (4 paths): sum of lower products vanishes: True
+checked 2 components that are zero in N

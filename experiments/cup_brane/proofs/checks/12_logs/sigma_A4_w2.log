@@ -1,8 +1,0 @@
-case A4 omega_2: p1:c2 p2:c1 p3:c3 p4:c2 p5:c4 p6:c3 kL 2 kR 3
-step 0: {'p': 'p1', 'J': [], 'NX': 0, 'NY': 1, 'alpha': '1/1', 'checked': 64, 'failures': 32, 'seconds': 3.7, 'first_failure': 'p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR', 'first_failure_components': [('p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR', [('p1:BL>BR', 'r_2^2*r_3^2*t_1_2*t_2_3^2*u_2*t_3_4*u_3*x_1_1 + r_2^2*r_3^2*t_2_1*t_2_3^2*u_2*t_3_4*u_3*x_2_1 + r_2^2*r_3^2*t_2_1*t_2_3^2*u_2*t_3_4*u_3*x_2_2 + r_2^2*r_3^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4*u_3*x_3_1'), ('p1:BL>BR(p4) p4:BR>BR(p1)', '-r_2*r_3^2*t_2_3*u_2*t_3_4*u_3'), ('p1:BL>BR p3:BR>BR(p6) p6:BR>BR(p3)', '-r_2^2*r_3*t_2_1*t_2_3*u_2*u_3'), ('p1:BL>BR(p4) p3:BR>BR(p6) p4:BR>BR(p1) p6:BR>BR(p3)', '-r_2*r_3*t_2_3*u_2*u_3')])]}
-step 1: {'p': 'p2', 'J': ['p1'], 'NX': 0, 'NY': 0, 'alpha': '-r_3*t_3_4/1', 'checked': 64, 'failures': 32, 'seconds': 1.6, 'first_failure': 'p1=A p2=BL p3=BR p4=BR p5=BR p6=BR', 'first_failure_components': [('p1=A p2=BR p3=BR p4=BR p5=BR p6=BR', [('p2:BL>BR', '-r_3*t_2_1*t_2_3*u_2*t_3_4*u_3*x_2_2 - r_3*t_2_1*u_2*t_3_2*t_3_4*u_3*x_3_1'), ('p2:BL>BR p3:BR>BR(p6) p6:BR>BR(p3)', 't_2_1*u_2*u_3')])]}
-step 2: {'p': 'p3', 'J': ['p1'], 'NX': 0, 'NY': 1, 'alpha': '-1/1', 'checked': 64, 'failures': 0, 'seconds': 1.9}
-step 3: {'p': 'p3', 'J': ['p1', 'p2'], 'NX': 0, 'NY': 1, 'alpha': '1/1', 'checked': 64, 'failures': 0, 'seconds': 1.6}
-step 4: {'p': 'p2', 'J': ['p1', 'p3'], 'NX': 0, 'NY': 0, 'alpha': '1/1', 'checked': 64, 'failures': 0, 'seconds': 1.6}
-step 5: {'p': 'p5', 'J': ['p1', 'p3'], 'NX': 0, 'NY': 0, 'alpha': '1/1', 'checked': 64, 'failures': 0, 'seconds': 1.2}
-step 6: {'p': 'p4', 'J': ['p1', 'p2', 'p3'], 'NX': 1, 'NY': 0, 'alpha': '1/1', 'checked': 64, 'failures': 0, 'seconds': 1.9}

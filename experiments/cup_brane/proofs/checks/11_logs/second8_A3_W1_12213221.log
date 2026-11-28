@@ -1,0 +1,3 @@
+A3 red 1 12213221 (8 slots): piece 256 vertices, 128 sources with m  [7s]
+  prefix: 0 components of the step m-1 not divisible (should be 0)
+  step m with the transport of the tree terms: divisible 4, NOT divisible 0  [17s]
