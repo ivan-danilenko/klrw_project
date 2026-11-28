@@ -34,3 +34,13 @@ A2 red 1 112212212, A2_W1_112212212_mon_dotted_R3.json: residual of (*) with h =
     residual {2,5,7,9} -> {1,2,4} : sigma (1 5)(3 7 4 6 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
 A2 red 1 112221112, A2_W1_112221112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [28s]
   ==> the division with H+ gives exactly this N_T^mon
+  N_T^mon has a 12-dim kernel (12 vectors on C_R -> C_L, 0 others): some member of the family is the quotient: False
+A2 red 1 112221212, A2_W1_112221212_mon_dotted_R3.json: residual of (*) with h = h+: 39 components non-zero [102s]
+    residual {6,7,9} -> {1,4} : sigma (1 6)(3 7 4 5 9)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,9} -> {2,4} : sigma (2 6)(3 7 4 5 9)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,9} -> {3,4} : sigma (1 6)(3 7 4 5 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {6,7,9} -> {3,4} : sigma (2 6)(3 7 4 5 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,6,7,9} -> {1,2,4} : sigma (2 6)(3 7 4 5 9)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,6,7,9} -> {1,3,4} : sigma (1 6)(3 7 4 5 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,6,7,9} -> {1,3,4} : sigma (2 6)(3 7 4 5 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,6,7,9} -> {1,2,4} : sigma (1 6)(3 7 4 5 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5

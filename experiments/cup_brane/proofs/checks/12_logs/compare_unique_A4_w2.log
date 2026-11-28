@@ -1,0 +1,6 @@
+A4_w2 S_3 -> S_2 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 56, 1: 56}, 'coboundary': True}
+A4_w2 S_4 -> S_1 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True}
+A4_w2 S_5 -> S_2 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True}
+A4_w2 S_6 -> S_3 p=p2: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {-1: 56, 1: 56}, 'data/mine monomial': 'r_3^1 t_3_4^1', 'coboundary': True}
+A4_w2 S_6 -> S_5 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'coboundary': True}
+A4_w2 S_8 -> S_7 p=p5: {'mine': 112, 'data': 112, 'common': 112, 'only_mine': 0, 'only_data': 0, 'ratios': {1: 56, -1: 56}, 'data/mine monomial': 'r_2^1 t_2_1^1', 'coboundary': True}

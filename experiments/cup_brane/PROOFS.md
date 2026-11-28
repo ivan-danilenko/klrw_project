@@ -239,7 +239,9 @@ families `F, h` with `Φ = ζ_mF + h(1 ⊗ d') + (d' ⊗ 1)h` (★), `F` is a ch
 (d) (06 Thm. 6.2) For multiplicities ≤ 2 the explicit `G` of 06 Def. 6.2 (all sets of exchange pairs,
 a mixed bigon polynomial per linked couple; triangular for the order by the sum of the slots)
 satisfies `d_ΦG = Gd_tree`; with (b) this gives Theorem 9. (e) By (c) and induction on the length,
-Conjecture H (section 4) implies Conjecture C1′.
+any family of homotopies `h` satisfying (★) at every step with the tree formula for `d'` and `F`
+implies Conjecture C1′; this applies to Conjecture T (section 4). (It was stated for Conjecture H,
+which has since been found to be false, section 4.)
 
 ### 2.4 First order and forcedness (04; referee R04)
 
@@ -406,7 +408,8 @@ a sum of complete intersections (06 Cor. 9.4, Prop. 9.2). Nothing is proved over
 | A gauge changes the first-order part (C2 false for arbitrary words); `r`-free gauges under the weak hypothesis; monotone gauges | `1212` red 2; `1121` red 2; `12112` red 2 | klrw, 04 §8, R04 |
 | `Z₁ = B₁` (first-order cycles = gauge directions), also monotone | all words of length ≤ 6 (`A_2`), ≤ 5 (`A_3`), ≤ 4 (`D_4`), all reds | klrw, 04 Comp. 8.6 |
 | `1221122`, red 2: no dot-free completion keeps the tree formula's `r²`-part; the completion `d_X` keeping it (10 dotted terms, one component) is forced at its orders and is the single-cycle rule of `NOTES.md` §6; a dot-free `d_F` (8 hand-over terms at `r²`, 4 at `r⁴`) exists, unique of the form `δ₀ + δ₁ +` dot-free `(r)²`; `d_F = (1+h)d_X(1−h)`, `h` dot-free, monotone; the same `h` removes the dots for red 1 | klrw basis braids | 04 Thm. 9.1, R04 G0, 06 Rem. 8.0(d) |
-| Conjecture H: one-step maps are exact chain maps | 168 cycle-free words ≤ 10 strands, incl. `A_5 ω_3`, `D_5 ω_5`; fails at the cyclic step of 3 cyclic words | klrw, 06 §7.2; 07 §8 |
+| Conjecture H: one-step maps are exact chain maps | 168 cycle-free words ≤ 10 strands, incl. `A_5 ω_3`, `D_5 ω_5`; fails at the cyclic step of 3 cyclic words. **But false in general**: fails for the cycle-free word `122122` (11 §2) | klrw, 06 §7.2; 07 §8; 11 |
+| Conjecture T (transport formula): division is exact and gives the tree formula / `N_T` | 491 cycle-free classes ≤ 6 strands, `A_5 ω_3`, `D_5 ω_5`; first cyclic step of 8 + 44 + 16 cyclic words and of pieces at all minuscule thresholds | klrw, 11 §4 |
 | `G` exists and is unique (complete ansatz) | 17 non-degenerate words with a colour three times | klrw, 06 §7.1 |
 | Division with `H⁺` at the first cyclic step is exact | 5 cyclic 7-strand cases; not one step later (`12211221`) | klrw, 06 §8 |
 | Bad triples in cycle-free words need a colour four times, are shielded, and the element is word-independent | cycle-free words of length ≤ 9 (`A_3`), ≤ 8 (`D_4`): 552 terms; none in any cycle-free minuscule ideal of `A_7…A_9 ω_4`, `A_10 ω_3`, `D_5…D_8` spinors, `E_6 ω_1`, `E_7 ω_7` | klrw/Python, 01 §B.5–6 |
@@ -431,9 +434,32 @@ Theorems 18–20, Theorem E; none is covered by Theorem 11 or 07, because a minu
 neighbour letters between consecutive equal letters, 03 Lemma 2.12): `Λ³ℂ^n`, `Λ^{n−3}ℂ^n` (`n ≥ 6`);
 `Λ^kℂ^n`, `4 ≤ k ≤ n−4`, with `λ ⊉ (4,4,4,3)` and a diagonal of three boxes; such half-spin stacks
 of `D_n`, `n ≥ 5`; such stacks of `E_6`, `E_7`. Verified only by computation (section 3):
-`A_5…A_9 ω_3`, `D_5` spinors, 13-slot `E_6`, 14-slot `E_7`. *Routes:* 05 §10.5, or Conjecture H.
+`A_5…A_9 ω_3`, `D_5` spinors, 13-slot `E_6`, 14-slot `E_7`. *Routes:* 05 §10.5, or Conjecture T.
 
-**Conjecture H (06 §7.2).** Let `w = w'·c` be without cyclic configuration, `Same = {a < m : c(a) = c}`.
+**Conjecture T (transport formula; 11 §4.5; computed, not proved, not refereed).** Let `w = w'·c`
+with last slot `m`, `Same` the earlier slots of colour `c`, `I ∋ m`. Put
+
+    h(I) = Σ_{j ∈ Same∖I} Σ_F  ε(I;j,F) (−r_c) κ_F · Z_j · LS_j · W_j · β_F,
+
+where `F` runs over the forests hanging from the single arc `(j, m)` — these are exactly the tree
+terms of the prefix `w'` with mover `j` (11 Lemma 4.5) — `LS_j` is the slide of strand `j` to the far
+left, `W_j = ∏ (x_y − x_m)` over the left slots `y` of colour `c` in `(j, m)` read *after* the slide,
+`Z_j` the remaining factors of `ζ_m` read at the source, `β_F` a reduced word of the remaining
+permutation (precise definitions: 11 §4). No chains and no exclusions enter the definition. *Claim:*
+`Φ_m − (d' ⊗ 1)h − h(1 ⊗ d')` is divisible by `ζ_m`, with `d'` the tree formula of `w'`; the quotient
+is the tree formula of `w` if `w` is cycle-free, and the normal form `N_T` of 08 if `w` is cyclic and
+`w'` is not. By Theorem 13(c),(e) the first half implies C1′. *Evidence (exact):* all 491 classes of
+cycle-free words of length ≤ 6 in `A_2`, `A_3`, `D_4`; `A_5 ω_3`, `D_5 ω_5`; first cyclic step: all 8
+cyclic classes of length 7, 44 words of length 8, 16 further random cyclic words, and local pieces at
+every minuscule threshold (`sl_8 ω_4` 15 slots, `D_6` 13, `E_6 ω_1`, `E_6 ω_6` 14, `E_7` 15).
+*Open:* a proof; the rule after a cyclic step (for `12211221` a correction exists, no rule).
+
+**Conjecture H (06 §7.2) — FALSE** (11 §2): smallest counterexample the cycle-free word `122122`
+(`A_2`, red 1), 5 failing components at the last step; it fails on 8 of the 91 cycle-free `A_2`
+classes of length ≤ 7 with a colour at least four times. It agrees with Conjecture T whenever no
+forest exists, so the theorems of 07 (one colour; one colour repeated, others once, under (NN)) are
+unaffected. Conjecture H⁺ (06 §8.5) is false as well (`1221222`, `1222122`; three `E`-type threshold
+pieces). The statement is kept for reference: Let `w = w'·c` be without cyclic configuration, `Same = {a < m : c(a) = c}`.
 For `I ∋ m`,
 
     h e_I = Σ_{𝔠,F} ε(I;𝔠,F) (−r_c)^s ∏_{a∈Same∖𝔠}(x_a − x_m) ∏_{p∈F} r_p t_{c_p,c(x_p)} ε_p · β(I; σ_{𝔠,F}),
@@ -456,11 +482,14 @@ words uniqueness may hold outright: computed for the seven words of `data/`; ope
 **C3 (threshold) — resolved:** Theorems 18–20 (types A, D); exhaustive computation (`E`). A case-free
 proof of the uniqueness of the minimal cyclic ideal is not known.
 
-**C4′ (cyclic words; replaces C4).** In `1221122` (red 1 and 2), the only example studied in full,
-the dotted cyclic terms of `NOTES.md` §6 are an artefact of the normal form: a dot-free
-gauge-equivalent completion exists. *Open:* the right normal form, a rule for its extra terms, and
-whether the dotted terms of the 32 local pieces of `NOTES.md` §6 are gauge artefacts too. In
-progress: `proofs/08_cyclic_normal_form.md` (unfinished). Related: Conjecture H⁺ (06 §8.5).
+**C4′ (cyclic words; replaces C4).** In `1221122` (red 1 and 2) the dotted cyclic terms of
+`NOTES.md` §6 are an artefact of the normal form: a dot-free gauge-equivalent completion exists.
+**This is not general** (08, computed): a dot-free completion of `δ₀ + δ₁` exists for only 3 of the 8
+cyclic classes of length 7, and for none of the local pieces at the minuscule thresholds
+(`sl_8 ω_4`, `D_6`, `E_6`, `E_7`). The normal form `N_T` (all tree terms kept, dotted terms allowed
+from order `r³`) exists and is unique in all 28 cases of length 7 (08). At the first cyclic step it is
+produced by the division of Conjecture T. *Open:* a term-by-term rule for `N_T`; the differential
+after a cyclic step. In progress: `proofs/08_cyclic_normal_form.md`, `proofs/11_comparison_map.md`.
 
 **C5 (`ω_1` I-brane) — proved:** Theorem 22.
 
