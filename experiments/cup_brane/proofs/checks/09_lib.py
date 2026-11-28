@@ -490,13 +490,13 @@ class MapSystem:
 
 
 def homotopy_images(B, Src, Tgt, dS, dT, shift=None, allowed=None):
-    """the maps [d, h] = dS h + h dT for all basis homotopies h (hdeg preserving), as list of dict-maps
+    """the maps dS h - h dT (null-homotopic anti-chain maps) for all basis homotopies h (hdeg preserving), as list of dict-maps
     together with the list of h's."""
     sysH = MapSystem(B, Src, Tgt, dS, dT, hshift=0, shift=shift, allowed=allowed)
     out = []
     for (v, w, b) in sysH.vars:
         h = {v: {w: b}}
-        img = B.add(B.compose(B.restrict(dS, tgt=lambda u: u == v), h), B.compose(h, dT))
+        img = B.add(B.compose(B.restrict(dS, tgt=lambda u: u == v), h), B.compose(h, dT), coeffs=[1, -1])  # gauge (1+h)D(1-h)
         out.append(img)
     return sysH, out
 
@@ -515,7 +515,7 @@ def _hom_images(B, S, T, dS, dT, shift, hshift=0):
     imgs = []
     for (v, w, b) in sysH.vars:
         h = {v: {w: b}}
-        imgs.append(B.add(B.compose(B.restrict(dS, tgt=lambda u: u == v), h), B.compose(h, dT)))
+        imgs.append(B.add(B.compose(B.restrict(dS, tgt=lambda u: u == v), h), B.compose(h, dT), coeffs=[1, -1]))  # d h - h d
     return sysH, imgs
 
 

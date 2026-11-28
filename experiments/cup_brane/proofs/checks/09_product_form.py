@@ -104,7 +104,7 @@ def solve(B, k, l, conds, verbose=True):
     vecs = []
     for (v, w, b) in sysH.vars:
         h = {v: {w: b}}
-        img = B.add(B.compose(B.restrict(dk, tgt=lambda u: u == v), h), B.compose(h, dl))
+        img = B.add(B.compose(B.restrict(dk, tgt=lambda u: u == v), h), B.compose(h, dl), coeffs=[1, -1])  # gauge (1+h)D(1-h)
         vec, miss = sysM.vector_of(img)
         assert not miss
         vecs.append(vec)

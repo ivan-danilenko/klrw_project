@@ -120,6 +120,21 @@ class Case:
                                   len(e["left_word"])) for e in envs}
         self.ideal = {e["index"]: frozenset(self.info[e["index"]][0][:self.info[e["index"]][1]]) for e in envs}
         self.nenv = len(envs)
+        # poset order (p < q iff every ideal containing q contains p) and Dynkin adjacency
+        ideals = list(self.ideal.values())
+        self.less = {(p, q) for p in self.elems for q in self.elems
+                     if p != q and all(p in I for I in ideals if q in I)}
+        from degree_model import edges as dyn_edges
+        self.E = dyn_edges([D["cartan_type"][0], D["cartan_type"][1]])
+        self.adj = lambda a, b: frozenset((a, b)) in self.E
+        self.index = {p: int(p[1:]) for p in self.elems}
+
+    def linkers(self, a, b):
+        """elements strictly between a < b (same colour) whose colour is adjacent to c(a), by index"""
+        if (b, a) in self.less:
+            a, b = b, a
+        return sorted((z for z in self.elems if (a, z) in self.less and (z, b) in self.less
+                       and self.adj(self.colour[z], self.colour[a])), key=lambda z: self.index[z])
 
     # ------------------------------------------------------------------ envelopes
     def stab(self, k):

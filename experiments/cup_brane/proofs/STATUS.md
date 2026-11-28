@@ -20,14 +20,15 @@ proof was added after the report and has not been refereed.
 | 05 | `05_main_sliding.md` | colours ≤ 2 (Thm. B); one colour three times (Thm. C); new colour (Thm. A); Sliding Lemma, cone decomposition, Reduction Lemma | refereed (`R05`: no fatal error, one repairable gap in Prop. 10.2), revised (new full proof of the "only products" step; uses of (F1) made precise; all runs repeated). Post-referee: that new proof |
 | 06 | `06_main_intertwiner.md` | intertwiner cube; comparison map `G` (second proof for colours ≤ 2); homology after localisation (§9); Conjecture H (§7); cyclic case (§8, computations) | refereed (`R06`: no fatal error, one repairable point D1), revised. Post-referee: Lemma 5.0 and Remark 5.3 (colex triangularity, the repair of D1); Remark 8.0(c) |
 | 07 | `07_conjecture_H.md` | Conjecture H: Thm. H1a (one colour), Thm. H1 (one colour repeated, others once, condition (NN)), Cor. 6.1; tools for every word; §9 compact form with forests | **not refereed.** Phase 2 (hanging forests) **paused** at the coordinator's request; Prop. 9.2 proved only modulo the diagram identity (D) |
-| 08 | `08_cyclic_normal_form.md` | a normal form of the differential for cyclic words | **in progress** (resume notes only; nothing to quote yet) |
-| 10 | — | normal form of the gluing maps over the polynomial algebra | **in progress**: scripts `checks/10_*.py` only, no write-up yet |
+| 08 | `08_cyclic_normal_form.md` | a normal form of the differential for cyclic words | **in progress** (resume notes and computations only; nothing to quote yet) |
+| 09 | `09_gluing_structure.md` | structure of the gluing maps of the cup brane | **in progress** (resume notes only) |
+| 10 | `10_gluing_normal_form.md` | normal forms of the gluing maps over the polynomial algebra when colours repeat (`sl_4 ω_2` first) | **in progress** (framework `checks/10_lib.py`, first computations) |
 
 ## What remains
 
 1. **Referee passes.** (a) `07` (Theorems H1a, H1, Corollary 6.1, and the tools of §§2–4, 9).
    (b) The post-referee additions listed in the table, collected in `../PROOFS.md` §2½.
-   (c) Later: `08` and `10` when written.
+   (c) Later: `08`, `09`, `10` when written.
 2. **07, stages of Conjecture H.** Identity N (one colour repeated, others once, without (NN);
    computed on 7 words); H2–H4 (hanging forests): prove the diagram identity (D) of Prop. 9.2,
    regroup (★) for words with forests, combine with the tree lemma of `06` §6.5. Paused.
@@ -38,7 +39,8 @@ proof was added after the report and has not been refereed.
    non-cyclic minuscule stacks with a colour three times (`Λ³ℂ^n`, `D_5` spinors, …), via
    Conjecture H or `05` §10.5; Conjecture B.9 of `01` (C7); the type-D converse of the Deodhar
    comparison (C8); exactness of the cube over the base ring (`06` §9; C9); the gluing maps for
-   `ω_2`, `D_4` (C10); a case-free proof of the uniqueness of the minimal cyclic ideal (`03` §6).
+   `ω_2`, `D_4` (C10; fronts `09`, `10` in progress); a case-free proof of the uniqueness of the
+   minimal cyclic ideal (`03` §6).
 5. **Housekeeping.** `README_FOR_PROVERS.md` predates the effort: its "New facts" are now in
    `../PROOFS.md`, and its standing fact (F1) is now proved (01 Theorem A.5). New provers should
    read `../PROOFS.md` §1–2 first.

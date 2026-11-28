@@ -1,0 +1,6 @@
+E6 red 1 13425431654234: piece of 66 vertices from [[7, 10, 11, 14]]; base terms 239; candidates r>=3: {3: 11, 4: 3} [2s]
+  status solved, kernel 0 [3s]
+  generator vs N_T on the piece: 0 differing components (kernel of N_T: 0)
+E7 red 7 765423143542654: piece of 75 vertices from [[8, 12, 14, 15]]; base terms 284; candidates r>=3: {3: 12, 4: 3} [2s]
+  status solved, kernel 0 [4s]
+  generator vs N_T on the piece: 0 differing components (kernel of N_T: 0)

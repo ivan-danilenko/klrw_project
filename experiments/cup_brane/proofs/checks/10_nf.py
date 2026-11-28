@@ -64,9 +64,24 @@ def props(C, k, key):
     rdeg = sum(e for n, e in params if n.startswith("r_"))
     udeg = sum(e for n, e in params if n.startswith("u_"))
     moved, vt = vertex_type(C, k, tgt_env, st_s, st_t)
+    # crossing strands, exchanged pairs, linker convention
+    crossing = [p for p in sig if REGION[st_t[sig[p]]] != REGION[st_s[p]]]
+    pairs = {frozenset((p, sig[p])) for p in sig if sig[p] != p and sig[sig[p]] == p}
+    x_notmin = x_notmax = False
+    for pr in pairs:
+        a, b = tuple(pr)
+        Lk = C.linkers(a, b)
+        for y in crossing:
+            if y in pr or y not in Lk:
+                continue
+            if y != Lk[0]:
+                x_notmin = True
+            if y != Lk[-1]:
+                x_notmax = True
     return dict(dotted=bool(dots), nonmono_s=nonmono_s, nonmono_l=nonmono_l, exch=exch, rdeg=rdeg, udeg=udeg,
                 ndots=sum(e for _, e in dots), vtype=vt, moved=tuple(moved), tgt=tgt_env,
-                adjacent=len(C.ideal[k] - C.ideal[tgt_env]) == 1)
+                adjacent=len(C.ideal[k] - C.ideal[tgt_env]) == 1, crossing=tuple(crossing),
+                pairs=tuple(tuple(sorted(pr)) for pr in pairs), x_notmin=x_notmin, x_notmax=x_notmax)
 
 
 def analyse(st, v0, conditions, out=print):
@@ -100,6 +115,10 @@ def standard_conditions():
         ("(V) omega1-shape components", lambda p: p["adjacent"] and p["vtype"] is None),
         ("(V)+(a)", lambda p: (p["adjacent"] and p["vtype"] is None) or p["dotted"]),
         ("(V)+(b1)", lambda p: (p["adjacent"] and p["vtype"] is None) or p["nonmono_s"]),
+        ("(b1)+Xmin", lambda p: p["nonmono_s"] or p["x_notmin"]),
+        ("(b1)+Xmax", lambda p: p["nonmono_s"] or p["x_notmax"]),
+        ("(b1)+Xmin, adjacent only", lambda p: p["nonmono_s"] or (p["x_notmin"] and p["adjacent"])),
+        ("(b1)+Xmax, adjacent only", lambda p: p["nonmono_s"] or (p["x_notmax"] and p["adjacent"])),
     ]
 
 

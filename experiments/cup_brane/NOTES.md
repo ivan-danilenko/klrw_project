@@ -317,8 +317,9 @@ through the gluing maps between different `S_μ` (not done).
 ## 6. Beyond trees: what the true differential looks like (work in progress)
 
 > **Update — read this first.** The dotted cyclic terms described in this section were extracted
-> in an **arbitrary gauge**: the normal form chosen by the solver (tree formula kept, fewest terms
-> at the orders with a kernel). They are **not** invariants of the complex. For the cyclic word
+> in an **arbitrary gauge**: the normal form chosen by the solver (fewest terms at the orders where
+> the local system has a kernel; this choice happens to reproduce the tree formula). They are
+> **not** invariants of the complex. For the cyclic word
 > `1221122` (red 2, and also red 1) a **dot-free** completion exists and is gauge-equivalent to
 > the dotted one, `d_F = (1+h) d_X (1−h)` with `h` dot-free and monotone (`proofs/04` §9 Thm. 9.1(e),(f),
 > found in `proofs/R04_referee.md` G0; `proofs/06` Remark 8.0). Whether the dotted terms of the 32

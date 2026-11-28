@@ -477,8 +477,8 @@ words. Verified (section 3); the local identity 01 Lemma B.8 is proved, the glob
 **C9 (exactness over the base ring).** The tree complex is a resolution over `R`: no `Δ`-torsion in
 higher homology (06 §9). Likewise the homology of the I-brane over `R` (02). Open.
 
-**C10 (gluing beyond `ω_1`).** A closed formula for the gluing maps for `ω_2`, `D_4`. Open; the
-chain maps are far from unique even over the polynomial algebra (`GLUING.md` §3).
+**C10 (gluing beyond `ω_1`).** A closed formula for the gluing maps for `ω_2`, `D_4`. Open; the chain
+maps are far from unique even over the polynomial algebra (`GLUING.md` §3). In progress: 09, 10.
 
 ---
 

@@ -192,6 +192,7 @@ normal form is needed.
 
 * A rule for the steps in which the element changing stack has a repeated colour, and for the
   components between non-adjacent envelopes; then the same for `sl_5 ω_2` and `D_4`. (Still
-  open on 2026-11-27: `PROOFS.md` C10. Homology over the polynomial ring is open even for `ω_1`.)
+  open on 2026-11-27: `PROOFS.md` C10; work in progress in `proofs/09_gluing_structure.md` and
+  `proofs/10_gluing_normal_form.md`. Homology over the polynomial ring is open even for `ω_1`.)
 * The memory use of the Ext computation (about 16 GB for `sl_5 ω_2`) limits the brute-force
   gluing to roughly these sizes.
