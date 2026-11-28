@@ -25,9 +25,10 @@ def parse(path, pat):
 
 
 solve = parse(os.path.join(LOG, "solve_len6.log"), None)
-first = parse(os.path.join(LOG, "solve_len6_first.log"), None)
-for k, v in first.items():
-    solve.setdefault(k, v)
+for extra in ("solve_len6_first.log", "solve_A2_rest.log"):
+    for k, v in parse(os.path.join(LOG, extra), None).items():
+        if k not in solve or "TIMEOUT" in solve[k]:
+            solve[k] = v
 hchk = parse(os.path.join(LOG, "Hcheck_len6.log"), None)
 tchk = parse(os.path.join(LOG, "transport_check_len6.log"), None)
 words = [l.split() for l in open(os.path.join(HERE, "11_data", "list_len6.txt")) if l.strip()]

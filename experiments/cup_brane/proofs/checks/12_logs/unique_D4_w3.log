@@ -1,0 +1,7 @@
+case D4 omega_3: elements p1:c3 p2:c2 p3:c1 p4:c4 p5:c2 p6:c3, kL 3, kR 3
+unique-colour adjacent steps: 4 (of 8)
+step 0: {'p': 'p3', 'J': ['p1', 'p2'], 'chX': ['p2', 'p1'], 'chY': ['p5', 'p6'], 'unique': True, 'lam': 't_2_3*u_3', 'mu': 't_2_3*u_3', 'cX': ['t_2_1*u_3', 't_2_1*t_3_2'], 'cY': ['t_2_1*u_3', 't_2_1*t_3_2'], 'checked': 64, 'failures': 0, 'homogeneous': True, 'h0_nontrivial': True, 'seconds': 4.8}
+step 1: {'p': 'p4', 'J': ['p1', 'p2'], 'chX': ['p2', 'p1'], 'chY': ['p5', 'p6'], 'unique': True, 'lam': 't_2_3*u_3', 'mu': 't_2_3*u_3', 'cX': ['t_2_4*u_3', 't_2_4*t_3_2'], 'cY': ['t_2_4*u_3', 't_2_4*t_3_2'], 'checked': 64, 'failures': 0, 'homogeneous': True, 'h0_nontrivial': True, 'seconds': 2.4}
+step 2: {'p': 'p4', 'J': ['p1', 'p2', 'p3'], 'chX': ['p2', 'p1'], 'chY': ['p5', 'p6'], 'unique': True, 'lam': 't_2_3*u_3', 'mu': 't_2_3*u_3', 'cX': ['t_2_4*u_3', 't_2_4*t_3_2'], 'cY': ['t_2_4*u_3', 't_2_4*t_3_2'], 'checked': 64, 'failures': 0, 'homogeneous': True, 'h0_nontrivial': True, 'seconds': 2.5}
+step 3: {'p': 'p3', 'J': ['p1', 'p2', 'p4'], 'chX': ['p2', 'p1'], 'chY': ['p5', 'p6'], 'unique': True, 'lam': 't_2_3*u_3', 'mu': 't_2_3*u_3', 'cX': ['t_2_1*u_3', 't_2_1*t_3_2'], 'cY': ['t_2_1*u_3', 't_2_1*t_3_2'], 'checked': 64, 'failures': 0, 'homogeneous': True, 'h0_nontrivial': True, 'seconds': 2.2}
+SUMMARY D4 w3: {'pass': 4}

@@ -151,15 +151,25 @@ def compare(ct, red, word):
     print("components where transport != H+:", nd)
 
 
-def local(path, prefix=None):
+def local(path, prefix=None, word_spec=None):
+    """division at the last step with the transport formula, on the sources of a stored differential
+    (compared with it), or (word_spec = (ct, red, word)) on every source I containing m (exactness only)."""
     LOC = importlib.import_module("11_local")
     t0 = time.time()
-    data = json.load(open(path))
-    ct, red, word = data["cartan_type"], data["red"], tuple(data["word"])
+    if word_spec is None:
+        data = json.load(open(path))
+        ct, red, word = data["cartan_type"], data["red"], tuple(data["word"])
+    else:
+        ct, red, word = word_spec
+        data = {"terms": [[sorted(I), [], [], {}, 0] for I in L6.subsets(len(word)) if len(word) in I]}
+        path = "".join(map(str, ct)) + "_W%d_%s (all sources, exactness only)" % (red, "".join(map(str, word)))
     S = L6.Setup(ct, red, word)
     m = S.m
     piece = defaultdict(lambda: defaultdict(lambda: S.KLRW.zero()))
     for src, tgt, sg, mono, cf in data["terms"]:
+        if not tgt and not sg:
+            piece[frozenset(src)]
+            continue
         e = S.D(int(cf))
         for nm, pw in mono.items():
             e *= S.D(nm) ** pw
@@ -194,6 +204,8 @@ def local(path, prefix=None):
             if F is None:
                 nd += 1
                 print("   NOT DIVISIBLE  {} -> {}".format(L6.fmt_set(I), L6.fmt_set(K)), flush=True)
+            elif word_spec is not None:
+                ok += 1
             elif (F - piece[I].get(K, S.KLRW.zero())).is_zero():
                 ok += 1
             else:
@@ -219,6 +231,9 @@ if __name__ == "__main__":
             check(ct, int(r), tuple(int(c) for c in w))
     elif mode == "compare":
         compare([sys.argv[2], int(sys.argv[3])], int(sys.argv[4]), tuple(int(c) for c in sys.argv[5]))
+    elif mode == "exact":
+        for r, w in zip(sys.argv[4::2], sys.argv[5::2]):
+            local(None, None, ([sys.argv[2], int(sys.argv[3])], int(r), tuple(int(c) for c in w)))
     elif mode == "local":
         pre = [a[7:] for a in sys.argv[3:] if a.startswith("prefix=")]
         local(sys.argv[2], pre[0] if pre else None)

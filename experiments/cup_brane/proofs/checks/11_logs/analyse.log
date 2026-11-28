@@ -1,12 +1,16 @@
 A2 red 1 111      cyclic False chain maps 1 null-htpic 0 G composite H  | comps 14 terms 16 nonpoly 2 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 1111     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 42 terms 65 nonpoly 24 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 11111    cyclic None chain maps None null-htpic None G composite H  | comps 132 terms 326 nonpoly 204 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 11112    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 84 terms 130 nonpoly 48 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 111122   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 210 terms 325 nonpoly 120 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 1112     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 11121    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 84 terms 130 nonpoly 48 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 111212   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 210 terms 325 nonpoly 120 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 11122    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 111222   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 1121     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 11211    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 84 terms 130 nonpoly 48 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 112111   cyclic None chain maps None null-htpic None G composite H  | comps 264 terms 652 nonpoly 408 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 11212    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 112122   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 11221    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
@@ -15,7 +19,10 @@ A2 red 1 11222    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 
 A2 red 1 112221   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 112222   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 210 terms 325 nonpoly 120 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 1211     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 12111    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 84 terms 130 nonpoly 48 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 12112    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 121121   cyclic None chain maps None null-htpic None G composite H  | comps 210 terms 325 nonpoly 120 nonproduct 2 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 1211211  cyclic None chain maps None null-htpic None G composite H  | comps 660 terms 1630 nonpoly 1020 nonproduct 26 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 121122   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 12121    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 121212   cyclic False chain maps 172 null-htpic 171 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
@@ -27,10 +34,12 @@ A2 red 1 122112   cyclic False chain maps 496 null-htpic 495 G composite H  | co
 A2 red 1 12212    cyclic False chain maps 16 null-htpic 15 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 122121   cyclic False chain maps 256 null-htpic 255 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 122122   cyclic False chain maps 701 null-htpic 700 G composite H+ | comps 210 terms 325 nonpoly 120 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 1 122122   cyclic None chain maps None null-htpic None G composite H+ | comps 210 terms 325 nonpoly 120 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 1222     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 12221    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 122211   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A2 red 1 12222    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 84 terms 130 nonpoly 48 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A2 red 2 2121212  cyclic None chain maps None null-htpic None G composite H  | comps 588 terms 1040 nonpoly 466 nonproduct 8 W-cross 0 nonmonotone 0 den-right 0
 A3 red 1 111      cyclic False chain maps 1 null-htpic 0 G composite H  | comps 14 terms 16 nonpoly 2 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 1 1112     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 1 11122    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
@@ -124,35 +133,87 @@ A3 red 2 212113   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 
 A3 red 2 21212    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 212121   cyclic False chain maps 172 null-htpic 171 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 212123   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212132   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 2122     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 21221    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212211   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212213   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 21223    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212233   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 21232    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212321   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212323   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212332   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 212333   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 213211   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 213212   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 21322    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 213221   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22111    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221112   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221113   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22112    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221121   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221123   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221132   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 2212     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22121    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221211   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221213   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22123    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221233   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22132    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 221321   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 222      cyclic False chain maps 1 null-htpic 0 G composite H  | comps 14 terms 16 nonpoly 2 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 2221     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22211    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 222111   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+A3 red 2 222113   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 A3 red 2 22213    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 111      cyclic False chain maps 1 null-htpic 0 G composite H  | comps 14 terms 16 nonpoly 2 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 1112     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 11122    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 111222   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 111223   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 11123    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 111232   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 111233   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 111234   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 112 terms 128 nonpoly 16 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 1121     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 11212    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112122   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112123   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 11213    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112132   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112133   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112134   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 112 terms 128 nonpoly 16 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 11221    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112212   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112213   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 11222    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112221   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112223   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112232   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112321   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112322   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 112333   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 1211     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 12112    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121122   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121123   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 12113    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121132   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121133   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121134   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 112 terms 128 nonpoly 16 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 12121    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121212   cyclic False chain maps 172 null-htpic 171 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121213   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 12122    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121221   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 196 terms 256 nonpoly 60 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121223   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121232   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121321   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
+D4 red 1 121322   cyclic False chain maps 1 null-htpic 0 G composite H  | comps 140 terms 160 nonpoly 20 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 12211    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 12212    cyclic False chain maps 16 null-htpic 15 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 1 1222     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
@@ -183,5 +244,41 @@ D4 red 2 222      cyclic False chain maps 1 null-htpic 0 G composite H  | comps 
 D4 red 2 2221     cyclic False chain maps 1 null-htpic 0 G composite H  | comps 28 terms 32 nonpoly 4 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 2 22211    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 70 terms 80 nonpoly 10 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
 D4 red 2 22213    cyclic False chain maps 1 null-htpic 0 G composite H  | comps 56 terms 64 nonpoly 8 nonproduct 0 W-cross 0 nonmonotone 0 den-right 0
-TOTAL over 185 words: {'components': 18592, 'terms': 22507, 'nonpoly': 3942}
+TOTAL over 246 words: {'components': 28902, 'terms': 36766, 'nonpoly': 8004, 'nonproduct': 36}
 non-product terms (first 40):
+    ('121121', 1, [3, 5, 6], [1, 2, 3], '(1 4 6 3)(2 5)', '(x1^2*x3*x4*r_1^3*r_2*t_1_2^2 - 2*x1*x3*x4*x6*r_1^3*r_2*t_1_2^2 + x3*x4*x6^2*r_1^3*r_2*t_1_2^2 + x1*x2*x3*x4*r_1^3*r_2*t_1_2*t_2_1 + x1^2*x3*x5*r_1^3*r_2*t_1_2*')
+    ('121121', 1, [4, 5, 6], [1, 2, 3], '(1 4)(2 5)(3 6)', '(-x1^2*x3*x4*r_1^4*r_2*t_1_2^2 + 2*x1*x3*x4*x6*r_1^4*r_2*t_1_2^2 - x3*x4*x6^2*r_1^4*r_2*t_1_2^2 - x1*x2*x3*x4*r_1^4*r_2*t_1_2*t_2_1 - x1^2*x3*x5*r_1^4*r_2*t_1_2')
+    ('1211211', 1, [3, 5, 6], [1, 2, 3], '(1 4 6 3)(2 5)', '(x1^2*x3*x4*r_1^3*r_2*t_1_2^2 - 2*x1*x3*x4*x6*r_1^3*r_2*t_1_2^2 + x3*x4*x6^2*r_1^3*r_2*t_1_2^2 + x1*x2*x3*x4*r_1^3*r_2*t_1_2*t_2_1 + x1^2*x3*x5*r_1^3*r_2*t_1_2*')
+    ('1211211', 1, [3, 5, 7], [1, 2, 3], '(1 4 6 7 3)(2 5)', '(-x1^2*x3*x4^2*r_1^4*r_2*t_1_2^2 + x1^2*x3*x4*x7*r_1^4*r_2*t_1_2^2 + 2*x1*x3*x4^2*x7*r_1^4*r_2*t_1_2^2 - 2*x1*x3*x4*x7^2*r_1^4*r_2*t_1_2^2 - x3*x4^2*x7^2*r_1^4*')
+    ('1211211', 1, [3, 5, 7], [1, 2, 3], '(1 4 7 3)(2 5)', '(-x1^2*x3*x4*x6*r_1^3*r_2*t_1_2^2 + x1^2*x3*x4*x7*r_1^3*r_2*t_1_2^2 + 2*x1*x3*x4*x6*x7*r_1^3*r_2*t_1_2^2 - 2*x1*x3*x4*x7^2*r_1^3*r_2*t_1_2^2 - x3*x4*x6*x7^2*r_1')
+    ('1211211', 1, [4, 5, 6], [1, 2, 3], '(1 4)(2 5)(3 6)', '(-x1^2*x3*x4*r_1^4*r_2*t_1_2^2 + 2*x1*x3*x4*x6*r_1^4*r_2*t_1_2^2 - x3*x4*x6^2*r_1^4*r_2*t_1_2^2 - x1*x2*x3*x4*r_1^4*r_2*t_1_2*t_2_1 - x1^2*x3*x5*r_1^4*r_2*t_1_2')
+    ('1211211', 1, [4, 5, 7], [1, 2, 3], '(1 4)(2 5)(3 6 7)', '(x1^2*x3^2*x4*r_1^5*r_2*t_1_2^2 - x1^2*x3*x4*x7*r_1^5*r_2*t_1_2^2 - 2*x1*x3^2*x4*x7*r_1^5*r_2*t_1_2^2 + 2*x1*x3*x4*x7^2*r_1^5*r_2*t_1_2^2 + x3^2*x4*x7^2*r_1^5*r')
+    ('1211211', 1, [4, 5, 7], [1, 2, 3], '(1 4)(2 5)(3 7)', '(x1^2*x3*x4*x6*r_1^4*r_2*t_1_2^2 - x1^2*x3*x4*x7*r_1^4*r_2*t_1_2^2 - 2*x1*x3*x4*x6*x7*r_1^4*r_2*t_1_2^2 + 2*x1*x3*x4*x7^2*r_1^4*r_2*t_1_2^2 + x3*x4*x6*x7^2*r_1^')
+    ('1211211', 1, [5, 6, 7], [2, 3, 4], '(2 5)(3 6)(4 7)', '(-x1^2*x3^3*x4*r_1^4*r_2*t_1_2^2 + x1*x3^3*x4*x6*r_1^4*r_2*t_1_2^2 + 2*x1^2*x3^2*x4*x7*r_1^4*r_2*t_1_2^2 + x1*x3^3*x4*x7*r_1^4*r_2*t_1_2^2 - 2*x1*x3^2*x4*x6*x7*')
+    ('1211211', 1, [5, 6, 7], [2, 3, 4], '(2 5)(3 6 4 7)', '(x1^2*x3^3*x4*r_1^3*r_2*t_1_2^2 - x1^2*x3^2*x4*x6*r_1^3*r_2*t_1_2^2 - x1*x3^3*x4*x6*r_1^3*r_2*t_1_2^2 + x1*x3^2*x4*x6^2*r_1^3*r_2*t_1_2^2 - x1^2*x3^2*x4*x7*r_1^')
+    ('1211211', 1, [5, 6, 7], [1, 2, 3], '(1 4 7 3 6)(2 5)', '(x1^3*x3^2*x4*r_1^6*r_2*t_1_2^2 - x1^2*x3^2*x4*x6*r_1^6*r_2*t_1_2^2 - x1^3*x3*x4*x7*r_1^6*r_2*t_1_2^2 - 2*x1^2*x3^2*x4*x7*r_1^6*r_2*t_1_2^2 + x1^2*x3*x4*x6*x7*r')
+    ('1211211', 1, [5, 6, 7], [1, 2, 3], '(1 4 7)(2 5)(3 6)', '(-x1^3*x3^2*x4*r_1^5*r_2*t_1_2^2 + 2*x1^2*x3^2*x4*x6*r_1^5*r_2*t_1_2^2 - x1*x3^2*x4*x6^2*r_1^5*r_2*t_1_2^2 + x1^3*x3*x4*x7*r_1^5*r_2*t_1_2^2 + x1^2*x3^2*x4*x7*r')
+    ('1211211', 1, [5, 6, 7], [1, 2, 3], '(1 4 6)(2 5)(3 7)', '(x1^3*x3*x4^2*r_1^5*r_2*t_1_2^2 - x1^2*x3*x4^2*x6*r_1^5*r_2*t_1_2^2 - x1^3*x3*x4*x7*r_1^5*r_2*t_1_2^2 - 2*x1^2*x3*x4^2*x7*r_1^5*r_2*t_1_2^2 + x1^2*x3*x4*x6*x7*r')
+    ('1211211', 1, [5, 6, 7], [1, 2, 3], '(1 4 6 3 7)(2 5)', '(x1^3*x3*x4^2*r_1^4*r_2*t_1_2^2 - 2*x1^2*x3*x4^2*x6*r_1^4*r_2*t_1_2^2 + x1*x3*x4^2*x6^2*r_1^4*r_2*t_1_2^2 - x1^3*x3*x4*x7*r_1^4*r_2*t_1_2^2 - x1^2*x3*x4^2*x7*r_')
+    ('1211211', 1, [1, 5, 6, 7], [1, 2, 3, 4], '(2 5)(3 6)(4 7)', '(-x1^2*x3^3*x4*r_1^4*r_2*t_1_2^2 + x1*x3^3*x4*x6*r_1^4*r_2*t_1_2^2 + 2*x1^2*x3^2*x4*x7*r_1^4*r_2*t_1_2^2 + x1*x3^3*x4*x7*r_1^4*r_2*t_1_2^2 - 2*x1*x3^2*x4*x6*x7*')
+    ('1211211', 1, [1, 5, 6, 7], [1, 2, 3, 4], '(2 5)(3 6 4 7)', '(x1^2*x3^3*x4*r_1^3*r_2*t_1_2^2 - x1^2*x3^2*x4*x6*r_1^3*r_2*t_1_2^2 - x1*x3^3*x4*x6*r_1^3*r_2*t_1_2^2 + x1*x3^2*x4*x6^2*r_1^3*r_2*t_1_2^2 - x1^2*x3^2*x4*x7*r_1^')
+    ('1211211', 1, [3, 5, 6, 7], [1, 2, 3, 4], '(1 6 3)(2 5)(4 7)', '(x1^3*x3^2*x4*r_1^5*r_2*t_1_2^2 - x1^2*x3^2*x4*x6*r_1^5*r_2*t_1_2^2 - x1^3*x3*x4*x7*r_1^5*r_2*t_1_2^2 - 2*x1^2*x3^2*x4*x7*r_1^5*r_2*t_1_2^2 + x1^2*x3*x4*x6*x7*r')
+    ('1211211', 1, [3, 5, 6, 7], [1, 2, 3, 4], '(1 6 4 7 3)(2 5)', '(x1^3*x3^2*x4*r_1^4*r_2*t_1_2^2 - x1^3*x3*x4*x6*r_1^4*r_2*t_1_2^2 - x1^2*x3^2*x4*x6*r_1^4*r_2*t_1_2^2 + x1^2*x3*x4*x6^2*r_1^4*r_2*t_1_2^2 - 2*x1^2*x3^2*x4*x7*r_')
+    ('1211211', 1, [3, 5, 6, 7], [1, 2, 3, 6], '(1 4 7 6 3)(2 5)', '(-x1^3*x3^2*x4^2*r_1^4*r_2*t_1_2^2 + 2*x1^2*x3^2*x4^2*x6*r_1^4*r_2*t_1_2^2 - x1*x3^2*x4^2*x6^2*r_1^4*r_2*t_1_2^2 + x1^3*x3^2*x4*x7*r_1^4*r_2*t_1_2^2 + x1^3*x3*x')
+    ('1211211', 1, [3, 5, 6, 7], [1, 2, 3, 6], '(1 4 7 3)(2 5)', '(-x1^3*x3^2*x4^2*r_1^3*r_2*t_1_2^2 + x1^3*x3^2*x4*x6*r_1^3*r_2*t_1_2^2 + x1^3*x3*x4^2*x6*r_1^3*r_2*t_1_2^2 + x1^2*x3^2*x4^2*x6*r_1^3*r_2*t_1_2^2 - x1^3*x3*x4*x6')
+    ('1211211', 1, [3, 5, 6, 7], [1, 2, 3, 7], '(1 4 6 3)(2 5)', '(x1^3*x3^2*x4^2*x6*r_1^3*r_2*t_1_2^2 - 2*x1^2*x3^2*x4^2*x6^2*r_1^3*r_2*t_1_2^2 + x1*x3^2*x4^2*x6^3*r_1^3*r_2*t_1_2^2 - x1^3*x3^2*x4^2*x7*r_1^3*r_2*t_1_2^2 - x1^')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 4], '(1 6 3 7 4)(2 5)', '(-x1^3*x3^2*x4*r_1^6*r_2*t_1_2^2 + x1^2*x3^2*x4*x6*r_1^6*r_2*t_1_2^2 + x1^3*x3*x4*x7*r_1^6*r_2*t_1_2^2 + 2*x1^2*x3^2*x4*x7*r_1^6*r_2*t_1_2^2 - x1^2*x3*x4*x6*x7*')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 4], '(1 6 4)(2 5)(3 7)', '(-x1^3*x3^2*x4*r_1^5*r_2*t_1_2^2 + x1^3*x3*x4*x6*r_1^5*r_2*t_1_2^2 + x1^2*x3^2*x4*x6*r_1^5*r_2*t_1_2^2 - x1^2*x3*x4*x6^2*r_1^5*r_2*t_1_2^2 + 2*x1^2*x3^2*x4*x7*r')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 4], '(1 7 4)(2 5)(3 6)', '(-x1^2*x3^3*x4*r_1^5*r_2*t_1_2^2 + x1*x3^3*x4*x6*r_1^5*r_2*t_1_2^2 + 2*x1^2*x3^2*x4*x7*r_1^5*r_2*t_1_2^2 + x1*x3^3*x4*x7*r_1^5*r_2*t_1_2^2 - 2*x1*x3^2*x4*x6*x7*')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 4], '(1 7 3 6 4)(2 5)', '(-x1^2*x3^3*x4*r_1^4*r_2*t_1_2^2 + x1^2*x3^2*x4*x6*r_1^4*r_2*t_1_2^2 + x1*x3^3*x4*x6*r_1^4*r_2*t_1_2^2 - x1*x3^2*x4*x6^2*r_1^4*r_2*t_1_2^2 + x1^2*x3^2*x4*x7*r_1')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 6], '(1 4)(2 5)(3 7 6)', '(x1^3*x3^2*x4^2*r_1^5*r_2*t_1_2^2 - 2*x1^2*x3^2*x4^2*x6*r_1^5*r_2*t_1_2^2 + x1*x3^2*x4^2*x6^2*r_1^5*r_2*t_1_2^2 - x1^3*x3^2*x4*x7*r_1^5*r_2*t_1_2^2 - x1^3*x3*x4')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 6], '(1 4)(2 5)(3 7)', '(x1^3*x3^2*x4^2*r_1^4*r_2*t_1_2^2 - x1^3*x3^2*x4*x6*r_1^4*r_2*t_1_2^2 - x1^3*x3*x4^2*x6*r_1^4*r_2*t_1_2^2 - x1^2*x3^2*x4^2*x6*r_1^4*r_2*t_1_2^2 + x1^3*x3*x4*x6^')
+    ('1211211', 1, [4, 5, 6, 7], [1, 2, 3, 7], '(1 4)(2 5)(3 6)', '(-x1^3*x3^2*x4^2*x6*r_1^4*r_2*t_1_2^2 + 2*x1^2*x3^2*x4^2*x6^2*r_1^4*r_2*t_1_2^2 - x1*x3^2*x4^2*x6^3*r_1^4*r_2*t_1_2^2 + x1^3*x3^2*x4^2*x7*r_1^4*r_2*t_1_2^2 + x1')
+    ('2121212', 2, [3, 6, 7], [1, 2, 3], '(1 5 7 3)(2 4 6)', '(-x1^2*x2*x4*x6*r_1^2*r_2^3*t_1_2^2 + x1^2*x4*x6^2*r_1^2*r_2^3*t_1_2^2 + 2*x1*x2*x4*x6*x7*r_1^2*r_2^3*t_1_2^2 - 2*x1*x4*x6^2*x7*r_1^2*r_2^3*t_1_2^2 - x2*x4*x6*x')
+    ('2121212', 2, [3, 6, 7], [1, 2, 3], '(1 5 7 3)(2 6)', '(-x1^2*x2*x4*x6*r_1*r_2^3*t_1_2^2 + x1^2*x2*x6^2*r_1*r_2^3*t_1_2^2 + 2*x1*x2*x4*x6*x7*r_1*r_2^3*t_1_2^2 - 2*x1*x2*x6^2*x7*r_1*r_2^3*t_1_2^2 - x2*x4*x6*x7^2*r_1*')
+    ('2121212', 2, [5, 6, 7], [1, 2, 3], '(1 5)(2 4 6)(3 7)', '(x1^2*x2*x4*x6*r_1^2*r_2^4*t_1_2^2 - x1^2*x4*x6^2*r_1^2*r_2^4*t_1_2^2 - 2*x1*x2*x4*x6*x7*r_1^2*r_2^4*t_1_2^2 + 2*x1*x4*x6^2*x7*r_1^2*r_2^4*t_1_2^2 + x2*x4*x6*x7')
+    ('2121212', 2, [5, 6, 7], [1, 2, 3], '(1 5)(2 6)(3 7)', '(x1^2*x2*x4*x6*r_1*r_2^4*t_1_2^2 - x1^2*x2*x6^2*r_1*r_2^4*t_1_2^2 - 2*x1*x2*x4*x6*x7*r_1*r_2^4*t_1_2^2 + 2*x1*x2*x6^2*x7*r_1*r_2^4*t_1_2^2 + x2*x4*x6*x7^2*r_1*r')
+    ('2121212', 2, [3, 4, 6, 7], [1, 2, 3, 4], '(1 5 7 3)(2 6 4)', '(x1^2*x2^2*x4*r_1^2*r_2^3*t_1_2^2 - x1^2*x2*x4*x6*r_1^2*r_2^3*t_1_2^2 - 2*x1*x2^2*x4*x7*r_1^2*r_2^3*t_1_2^2 + 2*x1*x2*x4*x6*x7*r_1^2*r_2^3*t_1_2^2 + x2^2*x4*x7^')
+    ('2121212', 2, [3, 4, 6, 7], [1, 2, 3, 4], '(1 5 7 3)(2 6)', '(x1^2*x2^2*x6*r_1*r_2^3*t_1_2^2 - x1^2*x2*x4*x6*r_1*r_2^3*t_1_2^2 - 2*x1*x2^2*x6*x7*r_1*r_2^3*t_1_2^2 + 2*x1*x2*x4*x6*x7*r_1*r_2^3*t_1_2^2 + x2^2*x6*x7^2*r_1*r_')
+    ('2121212', 2, [4, 5, 6, 7], [1, 2, 3, 4], '(1 5)(2 6 4)(3 7)', '(x1^2*x2^2*x4*r_1^2*r_2^4*t_1_2^2 - x1^2*x2*x4*x6*r_1^2*r_2^4*t_1_2^2 - 2*x1*x2^2*x4*x7*r_1^2*r_2^4*t_1_2^2 + 2*x1*x2*x4*x6*x7*r_1^2*r_2^4*t_1_2^2 + x2^2*x4*x7^')
+    ('2121212', 2, [4, 5, 6, 7], [1, 2, 3, 4], '(1 5)(2 6)(3 7)', '(x1^2*x2^2*x6*r_1*r_2^4*t_1_2^2 - x1^2*x2*x4*x6*r_1*r_2^4*t_1_2^2 - 2*x1*x2^2*x6*x7*r_1*r_2^4*t_1_2^2 + 2*x1*x2*x4*x6*x7*r_1*r_2^4*t_1_2^2 + x2^2*x6*x7^2*r_1*r_')

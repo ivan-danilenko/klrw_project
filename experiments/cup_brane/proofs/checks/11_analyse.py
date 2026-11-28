@@ -11,7 +11,7 @@ Statistics over the stored comparison maps 11_data/G_*.jsonl (written by 11_solv
     sage -python 11_analyse.py [GLOB]          (default 11_data/G_*.jsonl)
 """
 import sys, os, glob, json, importlib
-from collections import Counter
+from collections import Counter, defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 L7 = importlib.import_module("07_lab")
@@ -43,8 +43,13 @@ def main(pattern):
         Lb = L7.Lab(ct, red, word)
         F = Lb.F
         st = Counter()
-        for line in lines[1:]:
-            rec = json.loads(line)
+        recs = [json.loads(line) for line in lines[1:]]
+        if recs and "tau" in recs[0]:            # 11_scan format: one record per bracket term
+            grouped = defaultdict(list)
+            for rec in recs:
+                grouped[(tuple(rec["I"]), tuple(rec["J"]))].append(rec)
+            recs = [{"I": list(k[0]), "J": list(k[1]), "brackets": v} for k, v in grouped.items()]
+        for rec in recs:
             I, J = frozenset(rec["I"]), frozenset(rec["J"])
             st["components"] += 1
             for br in rec["brackets"]:
@@ -70,7 +75,7 @@ def main(pattern):
             tot[k] += v
         rows.append((head, st))
         print("{}{} red {} {:<8} cyclic {} chain maps {} null-htpic {} G {:<12} | comps {} terms {} nonpoly {} nonproduct {} W-cross {} nonmonotone {} den-right {}".format(
-            ct[0], ct[1], red, head["word"], head["cyclic"], head["chain_map_dim"], head["null_homotopic_dim"], head["G_from"],
+            ct[0], ct[1], red, head["word"], head.get("cyclic"), head.get("chain_map_dim"), head.get("null_homotopic_dim"), head.get("G_from", head.get("source")),
             st["components"], st["terms"], st["nonpoly"], st["nonproduct"], st["W_crossing"], st["not_monotone_support"],
             st["denominator_with_right_strand"]), flush=True)
     print("TOTAL over {} words: {}".format(len(files), dict(tot)))

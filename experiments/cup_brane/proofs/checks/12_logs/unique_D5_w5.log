@@ -1,0 +1,2 @@
+case D5 omega_5: elements p1:c5 p2:c3 p3:c2 p4:c1 p5:c4 p6:c3 p7:c2 p8:c5 p9:c3 p10:c4, kL 5, kR 4
+unique-colour adjacent steps: 4 (of 20)

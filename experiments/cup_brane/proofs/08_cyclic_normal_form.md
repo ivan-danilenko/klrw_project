@@ -2,48 +2,32 @@
 
 ## RESUME NOTES (keep at the top; updated after every result)
 
-* **Finished (all logs in `checks/08_logs/`, data in `checks/08_data/`):**
-  * Tools: `checks/08_comb.py` (pure Python: degree calculus, DFS enumeration of homogeneous basis
-    elements of any homological degree, dots allowed or not, reduced words), `08_alg.py` (maps on the
-    cube, compose, vectorise, block-decomposed exact linear algebra), `08_solve.py` (complete solution
-    set of dot-free completions of `δ₀+δ₁`), `08_dotted.py` (complete solution set of `N_T`, dots
-    allowed, optionally monotone), `08_local.py` (both problems on a closed local piece of a big
-    stack), `08_gauge.py` (gauge equivalence = a linear problem), `08_gen.py` (the conjectured term
-    generator; `compare`/`full`/`targeted` tests), `08_leading.py` (Prop. 6.2), `08_analyse.py`,
-    `08_fit.py`, `08_classify.py`, `08_verify.py` (independent check from the JSON alone), `08_batch.py`.
-  * §3 dot-free completions: length 7 (28 cases), A_2 length 8 (32), all four minuscule thresholds
-    (local pieces): **dot-free normal form does not exist in general; none at any threshold.**
-  * §4 `N_T` (tree formula fixed mod `(r)³`, dots allowed): unique at length 7 (28/28); monotone `N_T`
-    unique in 81/89 length-8 words, the 8 others have exactly one pure pair-4-cycle and a 1-dim kernel;
-    unique (monotone) on all 8 minimal threshold pieces and on a 255-vertex D6 piece.
-  * §5 gauge `d_F = (1+h) N_T (1+h)⁻¹`, unique `h`, 2 dot-free terms, in all 3 length-7 classes where
-    `d_F` exists.
-  * §6 Prop. 6.2 (leading dotted part of a 4-cycle, spanning trees × bigon) verified on 576 components;
-    generator (tree + `cycle3` mix + rule H) exact at length 7 and on all 8 minimal threshold pieces;
-    `A_7 ω_4` 72/72 targeted vertices; fails on D6/E6/E7 targeted vertices and on many length-8 words.
-* **Doing now:** `08_logs/verify_all.log` (independent `d²=0` of all stored data: 201 files so far, 0
-  failures); targeted tests beyond the thresholds (`targeted_A7w4_16.log`, `targeted_D6w6_15.log`).
-* **Next (open):** a rule for the missing families 1–4 of §7; a convention for the pair-4-cycle gauge.
-* **STATE after the lead's steering (2026-11-28):**
-  1. normal form of all data: `N_T^mon` + gauge condition **G** (§10). DONE. NEW: from length 9 on,
-     `N_T^mon` has kernels also without pair-4-cycles (dot-free degree-0 hand-over gauges, §10).
-  2. annotated data set `08_dataset.py` → `08_data/dataset_v1.jsonl` (preliminary, 5633 records); coverage
-     `08_coverage.py` → §10 table (preliminary). TO REDO at the end on all files (`08_data/dataset_files.txt`).
-  3. systematic runs: `sys7`, `sys8` (91), `sys8d4` (18) DONE (`N_T^mon` unique iff no pure pair-4-cycle,
-     117/117); `sys9a2` (72, length 9) RUNNING `08_logs/batch_sys9a2_mon.log`; threshold pieces RUNNING
-     `08_logs/pieces08.log` (A7 15 and D6 13: all tops exact for the generator); type pieces RUNNING
-     `08_logs/pieces08_types.log` (heavy: big kernels for words with high multiplicities).
-  4. **§8: `N_T^mon` = quotient of the `H⁺` division for 68/78 words of length 7–8 with cycle-free prefix,
-     always if the last colour occurs ≤ 3 times**; length 9 running (`08_logs/hres_Hplus_9.log`, 9/9 so
-     far). Missing homotopy term for `12121122` found (unique; `H⁺` shape with a non-tree hanging graph);
-     the other 9 failures RUNNING (`08_logs/run_hfix.sh` → `08_logs/hfix.log`); cyclic-prefix step
-     `12211221` RUNNING (`08_logs/hsolve_12211221.log`, 24 913 unknowns). Dropping the tree condition
-     altogether is wrong (`08_hplus.py`).
-  5. Not done: the Sliding-Lemma prediction (05) of the cyclic terms.
-  6. NEW: second missing homotopy term (`12212322`: shared pair blocked by an arc); variant `H⁺'`
-     (`08_hplus2.py`: shared pairs ignore the chain arcs) fixes 3 of the 10 `H⁺` exceptions; full check of
-     `H⁺'` on all words RUNNING (`08_logs/hres_Hprime.log`). Dataset v2 (`08_data/dataset_v2.jsonl`, 7542
-     records, 201 files) and coverage v2 (`08_logs/coverage_v2.log`) DONE; §10 table to be updated.
+* **Finished (logs `checks/08_logs/`, data `checks/08_data/`):**
+  * Tools: `08_comb.py` (degree calculus, DFS enumeration of homogeneous elements, pure Python), `08_alg.py`,
+    `08_solve.py` (dot-free completions), `08_dotted.py` (`N_T`, `--monotone`, gauge condition G), `08_local.py`
+    and `08_pieces.py` (closed local pieces), `08_gauge.py`, `08_gen.py` (drawing generator), `08_hsolve.py`
+    (residual of 06 (★) for `h = H⁺` and the missing homotopy terms), `08_hplus2.py` (homotopy `H⁺'`),
+    `08_local_division.py` (division at the thresholds), `08_dataset.py`, `08_coverage.py`, `08_space.py`,
+    `08_leading.py`, `08_verify.py`, `08_batch.py`, `08_typesearch.py`, `08_prop13.py`.
+  * §3: no dot-free normal form (fails at length 7 and at every minuscule threshold).
+  * §4/§10: normal form `N_T^mon` (+ gauge condition G); unique iff no pure pair-4-cycle at length ≤ 8;
+    further gauges from length 9.
+  * §5: dot-free forms = `N_T` conjugated by unique two-term gauges (3 classes).
+  * §6: Prop. 6.2 (leading dotted part), > 1000 components; drawing generator limited (§7).
+  * **§8: `N_T^mon` = quotient of the division of 06 with `H⁺'` (Definition 8.3) for 75/78 words of length
+    7–8 with cycle-free prefix; with `H⁺` at the `sl_8 ω_4` and `D_6` thresholds and the B-configurations of
+    `E_6`, `E_7` (closed pieces); not at the N-configurations of `E_6`, `E_7`.**
+  * §10: data set v2 (7542 annotated records, 201 files), coverage table.
+* **Still running when this was written (results go to the logs; not used in the text unless stated):**
+  `08_logs/batch_sys9a2_mon.log` (A_2 length 9, ~20/72), `08_logs/hres_Hplus_9.log` and the length-9 part of
+  `08_logs/hres_Hprime.log`, `08_logs/hfix.log` (missing homotopy terms for the other `H⁺` exceptions),
+  `08_logs/hsolve_12211221.log` (homotopy after a cyclic prefix), `08_logs/local_division_E6_N_solve.log`
+  (missing homotopy term at the `E_6` N-threshold), `08_logs/local_division.log` (remaining threshold tops,
+  `D_7`), `08_logs/pieces08.log`, `08_logs/pieces08_types.log`, `08_logs/verify_all_2.log`,
+  `08_logs/verify_kernel_files.log` (independent `d² = 0` of the newer files).
+* **Next:** the homotopy terms for non-tree hanging graphs (solve `dh` for `12321322`, `21212211`, the E6
+  N-piece; ≥ 5 instances before a rule); the homotopy after a cyclic prefix; extend the data set with the
+  length-9 and type pieces once finished (`08_dataset.py`, `08_coverage.py` on `08_data/dataset_files.txt`).
 
 ---
 
@@ -66,16 +50,19 @@ arguments. Scripts are in `proofs/checks/`, run from there with `sage -python` (
 | 6.2 | Leading dotted part of the cyclic terms of `N_T` for a 4-cycle configuration: `Σ_e sign(C−e) mono(C−e) (t x + t x)` with an explicit rule for the strands (sources/sinks: one dot on each strand; in-between nodes: none; mover: both). | computed (576 components, 186 files) |
 | 6.4 | Generator = tree formula + NOTES §6 cyclic element (`cycle3.py`, variant `mix`) + **hand-over rule H**: reproduces `N_T` exactly at length 7 (all classes), on all 8 minimal threshold pieces, and passes 72/72 targeted vertices of the `sl_8 ω_4` threshold. | computed |
 | 7 | The generator is **not** complete: it fails on 6/12 targeted vertices of `D_6`, 10–12/16 of `E_6`, `E_7`, and on 51 of 89 length-8 words; four missing families are identified by exact local solutions (hand-over with a tail, pure pair-4-cycles, several pair choices among ≥ 4 slots of one colour, cyclic configurations propagated to vertices where a cycle pair is replaced). | computed |
-| 8.1 | **`N_T^mon` is the quotient of the intertwiner division of 06 with the homotopy `H⁺`** (`ζ_m F = Φ_m − (d'⊗1)h⁺ − h⁺(1⊗d')`, `d'` the tree formula of the cycle-free prefix): exact in every component for 68 of the 78 words of length 7–8 with a cycle-free prefix and for all length-9 words tested so far; **always when the last colour occurs at most 3 times** (37/37). This is a closed formula (chains + hanging forests + one division) that produces all dotted terms, coefficients 2 and hand-over terms, including those the drawing rule misses. The 10 exceptions need extra homotopy terms of `H⁺` shape (one instance solved exactly: unique, a non-tree hanging graph). | computed |
+| 8.1 | **`N_T^mon` is the quotient of the intertwiner division of 06** (`ζ_m F = Φ_m − (d'⊗1)h − h(1⊗d')`, `d'` the tree formula of the cycle-free prefix) with the homotopy `h = H⁺` of 06 Def. 8.1 for 68/78 words of length 7–8 with a cycle-free prefix (always when the last colour occurs ≤ 3 times: 37/37), and with the variant **`H⁺'`** (shared pairs ignore the chain arcs) for **75/78**; 12/13 length-9 words with `H⁺` so far. A closed formula (chains + hanging forests + one division) producing all dotted terms, coefficients 2 and hand-over terms, including those the drawing rule misses. Exceptions: 3 words of length 8 (non-tree hanging graphs; one missing term solved exactly). | computed |
+| 8.2 | **Minuscule thresholds** (closed pieces): the `H⁺` quotient equals `N_T^mon` for `sl_8 ω_4` (15 slots), `D_6` (13), and the B-configurations of `E_6`, `E_7`; it does **not** for the N-configurations of `E_6`, `E_7` (3 components, a missing homotopy term with a bigon factor). | computed |
 | 10 | Annotated data set in one normal form (`08_dataset.py`), coverage table; Prop. 6.2 re-verified on 489 further components including all threshold pieces. | computed |
 
 So the answer to the question of the task: **no dot-free normal form** (it fails already at length 7 and
 at every minuscule threshold); **the right normal form is `N_T^mon`** — the tree formula untouched modulo
 `(r)³`, monotone — whose cyclic terms carry forced dots (Prop. 1.3); its leading dotted part has a closed
 spanning-tree formula (Prop. 6.2); and **its general closed formula, at the first cyclic step, is the
-`H⁺` division of 06** (Computation 8.1), which reproduces `N_T^mon` term by term in 68/78 + 11/11 cases,
-while the diagrammatic generator (NOTES §6 rule + rule H) is exact only for single cycles in sparse words.
-Open: the homotopy for the 10 exceptions and after a cyclic prefix; normal forms for words with large
+intertwiner division of 06 with the homotopy `H⁺'`** (Computations 8.1, 8.2), which reproduces `N_T^mon`
+term by term in 75/78 words of length 7–8 and at the `sl_8 ω_4`, `D_6` thresholds and the B-configurations
+of `E_6`, `E_7`, while the diagrammatic generator (NOTES §6 rule + rule H) is exact only for single cycles in
+sparse words. Open: the homotopy terms for non-tree hanging graphs (3 words of length 8, the N-configurations
+of the `E_6`, `E_7` thresholds), the homotopy after a cyclic prefix, and normal forms for words with large
 gauge freedom (length ≥ 9).
 
 ---
@@ -453,8 +440,10 @@ formula), compare the quotient of the `H⁺` division with `N_T^mon` (+ G):
   `cycle3`-generator fails (§7). By the number `|Same|` of earlier slots of the last colour:
   `|Same| = 1`: 16/16, `= 2`: 21/21, `= 3`: 28/31, `= 4`: 3/10 exact. **Never a failure with
   `|Same| ≤ 2`.**
-* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; running): 9/9 exact so far
-  (also where `N_T^mon` has a kernel: the G-representative is the quotient).
+* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; running): 12 of the first 13
+  exact (also where `N_T^mon` has a kernel: the G-representative is the quotient); the exception
+  `112212212` has `|Same| = 4` (residual of the shape `(3 7 4 6 9)`: chain `(3,4,6)` with the shared pair
+  `(4,7)`, as in `12212322`).
 * the 10 failures: `12121122, 12212122, 12212322, 12221122, 12221322, 12232122, 12321322, 21112211,
   21121211, 21212211` (residual non-zero in 7–21 components). They are *not* characterised by cyclic
   hanging graphs: `08_cyclic_hanging.py` (log `08_logs/cyclic_hanging.log`) finds `H⁺`-configurations with a
@@ -483,13 +472,29 @@ free), `dh : {4,7,8} → {1,2,3}` and `{4,6,7,8} → {1,2,3,6}`, `σ = (1 4)(2 7
 instances violate *different* admissibility conditions of `H⁺` while carrying the standard coefficient;
 no rule is proposed from two instances.
 
+**Definition 8.3 (the homotopy `H⁺'`).** `w = w'·c`, last slot `m`, `Same = {a < m : c(a) = c}`, `I ∋ m`. Terms
+`(𝔠, F)`: a chain `𝔠 = (a_1 < ⋯ < a_s)` in `Same ∖ I` (`s ≥ 0`; arcs `(a_1,a_2), …, (a_s, m)`), and a set `F`
+of pairwise disjoint pairs, disjoint from `{a_1, m}`, of two kinds: *ordinary* pairs `p = (a_p < b_p)`,
+`a_p ∉ I`, `b_p ∈ I`, `b_p < m`, `a_p ∉ 𝔠`, and *shared* pairs `(a_i, b)`, `i ≥ 2`, `b ∈ I`, `a_i < b < m`,
+`c(b) = c` (at most one per `a_i`). Admissible iff (i) no ordinary pair is interlaced with an arc and of
+colour `c`; (ii) no two pairs of `F` of equal colour are interlaced; (iii) the graph on `{root} ⊔ F` with an
+edge `root — p` for every arc interlaced with an *ordinary* pair `p` of adjacent colour (connector: the arc's
+end inside `p`) and an edge `p — q` for linked pairs is a **tree**. Bijection, target, sign and coefficient
+`ε · (−r_c)^s ∏_{a ∈ Same∖𝔠}(x_a − x_m) ∏_{p∈F} r_p t_{c(p),c(x_p)} ε_p` exactly as in 06 Conjecture H / Def. 8.1.
+The only change from `H⁺` (06 Def. 8.1, `06_lib` with `SHARED`): shared pairs are not compared with the
+chain arcs at all (06 exempts only the arcs ending or starting at `a_i`). Implementation: `08_hplus2.py`
+(monkeypatches `06_lib._hanging_parents`, nothing in 06 is modified).
+
 **Modification `H⁺'` (`08_hplus2.py`, tested, not yet a rule):** in `H⁺`, a hanging pair that starts at
 a chain slot (the shared pairs of 06 Def. 8.1) is neither blocked by nor linked to any chain arc (06 only
-exempts the arcs ending or starting at that slot); everything else unchanged (tree condition kept). It
-removes the residual completely for `12212322`, `12221322`, `12232122` (3 of the 10 exceptions) and leaves
-`12121122`, `12321322` unchanged (7 components each: the non-tree hanging graph of the first instance).
-Whether `H⁺'` keeps all 68 + length-9 exact words exact: `08_logs/run_hres_prime.sh` → `08_logs/hres_Hprime.log`
-(running).
+exempts the arcs ending or starting at that slot); everything else unchanged (tree condition kept). **Result
+(`08_logs/run_hres_prime.sh` → `08_logs/hres_Hprime.log`): on all 78 words of length 7–8 with a cycle-free
+prefix, the `H⁺'` quotient equals `N_T^mon` for 75** — the 68 `H⁺`-exact words stay exact, and 7 of the 10
+exceptions (`12212122, 12212322, 12221122, 12221322, 12232122, 21112211, 21121211`) become exact. The 3
+remaining exceptions `12121122`, `12321322`, `21212211` all have a 7-component residual of the same shape
+(for `12121122` the missing term is the non-tree hanging graph solved above). So **`H⁺'` is the better
+homotopy**; `H⁺` is the special case where no shared pair meets a later arc. (Length 9 under `H⁺'`: running
+in the same log.) At the `E_6`/`E_7` N-thresholds `H⁺'` does not help (Computation 8.2).
 
 **Computation 8.2 (the division at the minuscule thresholds) [computed].** The minimal cyclic stacks have a
 cycle-free prefix, so (★) applies with `d'` = tree formula. `08_local_division.py` takes the piece closed under
@@ -542,12 +547,16 @@ from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1); numerically re-checked (`08
 * §6: Prop. 6.2 (leading dotted part) on > 1000 components; exactness of the drawing generator at
   length 7 and on the minimal threshold pieces; 72/72 targeted vertices at the `sl_8 ω_4` threshold.
 * §8: `N_T^mon` = quotient of the `H⁺` division for 68/78 words of length 7–8 with cycle-free prefix
-  (all with ≤ 3 occurrences of the last colour) and for every length-9 word tested; the missing homotopy
-  term of `12121122` (unique).
+  (all 37 with ≤ 3 occurrences of the last colour), 12/13 of length 9 so far; with `H⁺'` (Definition 8.3)
+  for 75/78; at the thresholds (closed pieces) for `sl_8 ω_4` 15, `D_6` 13 and the B-configurations of
+  `E_6`, `E_7`; the missing homotopy terms of `12121122` and `12212322` (unique).
 
 **Conjectured:** (C1) `N_T^mon` exists for every word. (C2) At a step `w = w'·c` with `w'` cycle-free and
 `c` occurring at most 3 times in `w`, `N_T^mon(w)` is the quotient of the `H⁺` division (in particular the
-division is exact). (C3) Prop. 6.2 for every 4-cycle configuration. (C4) At length ≤ 8, `N_T^mon` is
+division is exact). (C2') The `H⁺'` division (Definition 8.3) is exact and gives `N_T^mon` for every step with a cycle-free
+prefix except for a class of configurations not yet characterised (exceptions found: `12121122`, `12321322`,
+`21212211`, the N-configurations of the `E_6`, `E_7` thresholds; the missing homotopy terms are known
+exactly only for `12121122`). (C3) Prop. 6.2 for every 4-cycle configuration. (C4) At length ≤ 8, `N_T^mon` is
 unique iff there is no pure pair-4-cycle.
 
 **Failed / open (smallest counterexamples):**
@@ -559,9 +568,11 @@ unique iff there is no pure pair-4-cycle.
   component each, §7 family 4), `11122112` (family 3), `11221122` (family 2); at thresholds `D_6` 13
   (family 1, 6/12 vertices), `E_6`, `E_7` (10–12/16 vertices); beyond the thresholds (16-slot `sl_8`,
   15-slot `D_6`) almost every targeted vertex fails.
-* `H⁺` division: fails for 10 words (smallest `12121122`, `12321322`); dropping the tree condition of
-  the hanging graph altogether is wrong (`08_hplus.py`); the needed extra terms are being solved
-  (`08_logs/hfix.log`). After a cyclic prefix (`12211221`): the homotopy is being solved.
+* `H⁺` division: fails for 10 words of length 8 (smallest `12121122`, `12321322`); `H⁺'` repairs 7 of
+  them; dropping the tree condition of the hanging graph altogether is wrong (`08_hplus.py`: 159 / 222
+  residual components for `12121122` / `12112211`); the N-configurations of the `E_6`, `E_7` thresholds
+  are not given by `H⁺` or `H⁺'` (3 residual components, with a bigon factor). After a cyclic prefix
+  (`12211221`): the homotopy was not determined (solve still running).
 * Not done: prediction of the cyclic terms from the Sliding Lemma of 05; types with fewer than 5 instances
   in the data (tadpoles, two cycles, 6-cycles) — no rule proposed for them.
 

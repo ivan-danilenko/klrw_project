@@ -1,0 +1,2 @@
+case A5 omega_3: elements p1:c3 p2:c2 p3:c1 p4:c4 p5:c3 p6:c2 p7:c5 p8:c4 p9:c3, kL 3, kR 3
+unique-colour adjacent steps: 12 (of 30)

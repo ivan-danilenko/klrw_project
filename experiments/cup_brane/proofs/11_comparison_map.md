@@ -9,20 +9,24 @@
   the first cyclic step its exact division gives 08's `N_T` in every component, in every case run:
   length 7 (all classes), length 8 (all failing-for-`H⁺` words and others), all eight threshold pieces
   (`sl_8 ω_4`, `D_6`, `E_6 ω_1`, `E_6 ω_6`, `E_7`; T, B and N). `H` and `H⁺` are this formula with some
-  hand-overs excluded (Prop. 4.6); **Conjecture H is false** (`122122`), **Conjecture H⁺ (06 §8.5) is
-  false** (E-type N thresholds, six length-8 words).
-* **Finished:** everything in §§1–6 except the coverage table §2.3 and the final counts of the batches
-  below. Tools: `11_lib.py`, `11_br.py`, `11_brcheck.py`, `11_words.py`, `11_solve.py`, `11_Hcheck.py`,
+  hand-overs excluded (Prop. 4.6); **Conjecture H is false** (`122122` and 7 more cycle-free words),
+  **`H⁺` is false** for the cycle-free words `1221222`, `1222122` and (as Conjecture H⁺ of 06 §8.5) at
+  the E-type N thresholds and six length-8 words; the transport formula holds in all these cases.
+* **Finished:** §§0–6 and the appendix; the coverage table §2.3 shows the state at hand-over (the
+  complete-ansatz batch had reached 247 of 491 classes, all multiplicity-3 classes of A_2, A_3 and half
+  of D_4, plus 13 of A_2 with multiplicity 4). Tools: `11_lib.py`, `11_br.py`, `11_brcheck.py`, `11_words.py`, `11_solve.py`, `11_Hcheck.py`,
   `11_Hdiff.py`, `11_star_plus.py`, `11_divide.py`, `11_step.py`, `11_local.py`, `11_repair.py`,
   `11_transport.py`, `11_transport_cyc.py`, `11_scan.py`, `11_explore.py`, `11_print_klrw.py`,
-  `11_analyse.py`.
-* **Doing now (background, logs in `checks/11_logs/`):** `solve_len6.log` (complete ansatz on the 491
-  short classes, sorted by multiplicity, timeout 400 s per word, 3 workers); `transport_check_len6.log`
-  (transport, every step, 491 classes); `transport_local8.log` (all 44 length-8 cases);
-  `transport_local.log` (+ red-2 length-7 classes, the 255-vertex D_6 piece); `transport_negctrl.log`
-  (negative controls); `transport_check_minuscule.log` (A_5 ω_3, D_5 ω_5); `Hcheck_A2_len7_mult4.log`.
-* **Next:** fill §2.3 from `solve_len6.log` + `11_analyse.py`; final counts into §0/§4; transport after a
-  cyclic step needs a rule (§4.7); a proof of Conjecture T with forests (§5, last paragraph).
+  `11_analyse.py`, `11_coverage.py`, `11_refresh_doc.py`.
+* **Still running in the background at hand-over** (logs in `checks/11_logs/`; nothing else depends
+  on them): `solve_len6.log` + `solve_A2_rest.log` (complete ansatz, the remaining higher-multiplicity
+  classes; refresh §2.3 with `python3 checks/11_refresh_doc.py`), `solve_len7.log` (`1211211`, `2132132`),
+  `transport_check_A2_len7_mult4.log`, `Hcheck_A2_len7_mult4.log`. (Finished: `transport_local8.log` 44/44
+  exact `= N_T^mon`; `transport_exact_new.log` 16/16 exact; `transport_check_len6.log` 491/491.)
+* **Next:** a rule for the homotopy after a cyclic step (§4.7: transports of the cyclic terms of the
+  prefix differential — dot polynomials and one extra component unexplained); a proof of Conjecture T
+  with forests (§5, last paragraph); larger thresholds (more vertices of the `E_6`, `E_7`, `D_6` stacks,
+  where 08's generator fails) with `11_transport.py local`.
 
 ---
 
@@ -39,16 +43,16 @@ engine `07_lab` is named.
 
 | # | statement | status |
 |---|---|---|
-| 2.1 | **Conjecture H (06 §7.2, `PROOFS.md` §4) is false**: for the cycle-free word `122122` (A_2, red 1) its one-step map at the last step is not a chain map (5 failing components; also in 07's klrw-independent labelled engine). The formula `H⁺` (06 Def. 8.1) is a chain map at every step. Among all 491 classes of length ≤ 6 (A_2, A_3, D_4, red = first letter) H fails exactly for `122122` (red 1) and `211211` (red 2) and their copies in A_3, D_4; `H⁺` holds for all 491. | computed |
+| 2.1 | **Conjecture H (06 §7.2, `PROOFS.md` §4) is false**: for the cycle-free word `122122` (A_2, red 1) its one-step map at the last step is not a chain map (5 failing components; also in 07's klrw-independent labelled engine). Among all 491 classes of length ≤ 6 (A_2, A_3, D_4, red = first letter) H fails exactly for `122122` (red 1) and `211211` (red 2) and their copies in A_3, D_4, where `H⁺` (06 Def. 8.1) holds; but among the 91 cycle-free A_2 classes of length ≤ 7 with a colour ≥ 4 times H fails on 8 and **`H⁺` fails on `1221222`, `1222122`**. The transport formula holds on all of them. | computed |
 | 2.2 | For cycle-free words the comparison map with `G_∅ = 1` exists and is unique up to null-homotopic maps; it is unique outright except for a few shapes (`12212`: chain maps 16-dim, 15 null-homotopic; `122122`: 701 / 700). The composite `Γ^{(1)}⋯Γ^{(m)}` of the `H⁺` one-step maps is a representative of cone form (triangular for `<_c`, diagonal `ζ_I`). | computed (coverage table §2.3) |
 | 3.1 | In the labelled basis of 06 §3 (brackets `[τ]`, dots at the source) every term of `G` has: no strand crossing `W`; right strands move weakly down, left strands weakly up. Coefficients are **not polynomial** from multiplicity 3 on, the denominators being `x_a − x_b` with `a, b` both left of `W` at the source; almost all coefficients are products of linear factors, `Q`'s and parameters; the exceptions (sums of two such products) occur for blocked pairs of equal colour (smallest: `121121`, 2 of 325 terms). | computed |
-| 3.2 | No closed "sum over configurations" form of the global `G` was found beyond multiplicity 2; the closed form that works is the factorised one (`Γ^{(k)}` by `H⁺`). Failed ideas: §3.4. | — |
+| 3.2 | No closed "sum over configurations" form of the global `G` was found beyond multiplicity 2; the closed form that works is the factorised one, with the one-step maps given by the transport formula (row 4.5). Failed ideas: §3.4. | — |
 | 4.1 | **First cyclic step: `d := G^{-1} d_Φ G` (iterated exact division) with `G` from `H⁺` is polynomial and equals 08's normal form `N_T` (and `N_T^mon`) in every component, for all 8 cyclic classes of length 7** (red = first letter). | computed |
 | 4.2 | Last step with `h` and `F` unknown simultaneously, `F ≡ F_T mod (r)³` (a **linear** problem): consistent in all 8 classes; `F` is **unique** (= `N_T`) in all 8; `h` is unique in 5 of 8 and otherwise determined up to `[d′, ·]`-closed maps (416 / 260 dim); the ℓ¹-minimal ("simplest") `h` is exactly `H⁺` in all 8; `H` alone admits no `F` in 3 classes. | computed |
-| 4.3 | Length 8, cycle-free prefix (44 word/type cases of 08's lists): `H⁺` division exact and `= N_T^mon` on 35; not exact on `12121122`, `12212122`, `12212322`, `12221122`, `12221322`, `12321322` (A_3; three of them also as A_2 cases). | computed |
+| 4.3 | Length 8, cycle-free prefix (44 word/type cases of 08's lists): `H⁺` division exact and `= N_T^mon` on 35; not exact on `12121122`, `12212122`, `12212322`, `12221122`, `12221322`, `12321322` (A_3; three of them also as A_2 cases). The transport formula: exact and `= N_T^mon` in every component on **all 44**. New cyclic words with cycle-free prefix not in 08's data (16 random words: 4 of A_2 length 9, 4 of A_3 length 8 with reds 2, 3, 8 of D_4 lengths 7–8): transport division exact on every component of every one. | computed |
 | 4.4 | Threshold pieces (local division at the last step): `sl_8 ω_4` (15 slots), `D_6` half-spin (13), the B-pieces of `E_6 ω_1`, `E_6 ω_6`, `E_7`: exact, `= N_T^mon` in all components. The N-pieces of `E_6 ω_1`, `E_6 ω_6`, `E_7`: not exact in 3 components each. So **Conjecture H⁺ of 06 §8.5 is false** (first cyclic step, prefix cycle-free). | computed |
-| 4.5 | **The transport formula** (§4.5: the one-step homotopy is the compact diagram `Z_j · LS_j · W_j · β_F` of 07 Prop. 9.2 summed over the forests of the *single* arc `(j, m)`, i.e. over the tree terms of the prefix with mover `j`, **with no exclusion of chains**): a chain map at every step of every one of the 491 short classes (so far: see log); equal to `H⁺` componentwise where checked; and it makes the last-step division **exact and equal to `N_T^mon` in every component in all cases where `H⁺` fails** (the 3 E-type N-pieces, the 6 length-8 words), as well as in all cases where `H⁺` works that were rerun. | computed |
-| 4.6 | Prop. 4.6 [proved modulo 07's diagram identity (D)]: the transport formula = `H` + the terms with chain hand-overs at the slots excluded by 07 Lemma 9.1(b); these extra terms are exactly the shared pairs of `H⁺` and the missing terms found by a blind ℓ¹-repair at the N-pieces. | proved (mod (D)) |
+| 4.5 | **The transport formula** (§4.5: the one-step homotopy is the compact diagram `Z_j · LS_j · W_j · β_F` of 07 Prop. 9.2 summed over the forests of the *single* arc `(j, m)`, i.e. over the tree terms of the prefix with mover `j`, **with no exclusion of chains**): a chain map at every step for **all 491** classes of length ≤ 6 (A_2, A_3, D_4) and for the minuscule words `A_5 ω_3` (9 strands), `D_5 ω_5` (10 strands); equal to `H⁺` componentwise where compared (except `12121122`, where it differs by exactly the repair term); and it makes the last-step division **exact and equal to `N_T^mon` in every component in all cases where `H⁺` fails** (the 3 E-type N-pieces, the 6 length-8 words), as well as in all cases where `H⁺` works that were rerun. | computed |
+| 4.6 | Prop. 4.6 [proved modulo 07's diagram identity (D)]: the transport formula = `H` + the terms with chain hand-overs at the slots excluded by 07 Lemma 9.1(b); these extra terms have the bijections of the shared pairs of `H⁺` and of the missing terms found by a blind ℓ¹-repair at the N-pieces (and on `12121122` transport − `H⁺` is exactly that repair term). | proved (mod (D)) |
 | 4.7 | After a cyclic step (`12211221`, prefix `1221122` cyclic, `d′ = N_T(prefix)`): `H⁺` (= transport of the tree terms) fails in 18 components. A correction exists (blind ℓ¹-repair: 5 components) with which the division is exact and `= N_T^mon` in all 463 components; it can be taken to consist of the transports of the 10 cyclic terms of `N_T(prefix)` (coefficients `±1`, dot polynomial modified) plus one further component `{5,6,7,8} → {1,2,3,5}`. No rule yet. | computed |
 
 **Answer to the question of the task.** At the level of the one-step factors of `G` there is a
@@ -64,8 +68,7 @@ case tested at the first cyclic step:
 > cycle-free, and it is 08's normal form `N_T` if `w` is cyclic.
 
 Evidence (all exact): chain map at every step for all short classes checked (§4.5); quotient `= N_T`
-(`= N_T^mon`) in every component for the 8 cyclic classes of length 7 (via `H⁺`, which equals the
-transport formula there), all 44 length-8 cases with cycle-free prefix, and the threshold pieces of
+(`= N_T^mon`) in every component for the 8 cyclic classes of length 7, all 44 length-8 cases with cycle-free prefix, and the threshold pieces of
 `sl_8 ω_4`, `D_6`, `E_6 ω_1`, `E_6 ω_6`, `E_7` (B and N). The formulas H (06 §7.2) and `H⁺` (06 Def. 8.1)
 are the special cases of this one rule obtained by excluding chains through certain slots
 (Prop. 4.6); both exclusions are wrong in some cases (§2.1, §4.4). So **the dotted terms, the
@@ -126,6 +129,10 @@ with `ε` in the complete dotted ansatz of `r`-degree `≥ RMIN`.)
 | `11_step.py` | last step, `(h, F)` unknown, linear system, dims, ℓ¹-minimal solutions vs H, H⁺, `N_T` |
 | `11_local.py` | division at the last step on the sources of a stored differential (a piece of a big stack, or a whole cube), optionally with a prefix differential `d′` read from a file (extended by `−ι_R`, `ι_L`) |
 | `11_repair.py` | local search for a correction `dh` of `h` (complete ansatz with dots, cone form) making the division exact, and verification on the whole piece |
+| `11_transport.py` | the transport formula (Def. 4.5): `check` (chain map at every step), `compare` (vs `H⁺`), `local` (division on a stored differential); `TR_PERTURB` for negative controls |
+| `11_transport_cyc.py` | after a cyclic step: transports of the non-tree terms of a stored prefix differential with free coefficients, solved together with `ε` |
+| `11_brcheck.py` | check of `11_br.py` |
+| `11_coverage.py` | the coverage table of §2.3 from the logs |
 | `11_scan.py`, `11_explore.py`, `11_print_klrw.py`, `11_analyse.py` | factor structure / printing / statistics of `G` |
 
 ---
@@ -153,13 +160,26 @@ A 2 1 122122 2 211211 1 121121`: 0 non-zero classes with `H⁺`).
 
 (chain `(2,3)` of colour 2, the shared pair `(3,5)` of Def. 8.1, the pair `(1,4)` of colour 1): the
 cycle-free analogue of the four terms of 06 §8.2. **So the statement "Conjecture H" of `PROOFS.md` §4
-and 06 §7.2 is wrong; the evidence quoted there (168 words) contains no word of this shape.** The
-replacement is Conjecture H⁺ for cycle-free words (06 already noted that `H⁺` passes the same tests);
+and 06 §7.2 is wrong; the evidence quoted there (168 words) contains no word of this shape.** A
+replacement that holds on all 491 classes is `H⁺` (06 already noted that `H⁺` passes the same tests;
 06 §8.5 says it differs from H only if the chain colour has at least four slots — `122122` has four
-slots of colour 2.
+slots of colour 2); but `H⁺` fails at the first cyclic step (§4.4), and the rule that works in all
+cases is the transport formula of §4.5, which equals `H⁺` on these words.
 
-**Computation 2.2** (`11_Hcheck.py --file 11_data/list_A2_len7_mult4.txt`, 93 classes of length 7 in A_2
-with a colour at least four times; log `11_logs/Hcheck_A2_len7_mult4.log`): see the table of §2.3.
+**Computation 2.2** (`11_Hcheck.py --file 11_data/list_A2_len7_mult4.txt`: the 93 classes of length ≤ 7 in
+A_2 with a colour at least four times, 91 of them cycle-free; log `11_logs/Hcheck_A2_len7_mult4.log`).
+H fails (at the last step, `1221221` at step 6) for the cycle-free words
+
+    122122, 1122122, 1211211, 1212122, 1221212, 1221221, 1221222, 1222122      (A_2, red 1),
+
+and **`H⁺` fails as well for the two cycle-free words `1221222` and `1222122`** (last step). The transport
+formula (§4.5) is a chain map at every step for both (`11_transport.py check A 2 1 1221222 1 1222122`:
+`YYYYYYY`, `YYYYYYY`); for `1221222` it differs from `H⁺` at the last step by the single term
+`{4,6,7} → {1,2,3}`, `(1 4)(2 6 3 5 7)`, `−r_1 r_2⁴ t_12 t_21 (x_6 − x_7)` — the chain `(2,3,5)` with the
+shared pair `(3,6)` and the pair `(1,4)`, i.e. a hand-over at the chain slot 5 *inside* the shared pair
+`(3,6)`, the second kind of excluded hand-over of Prop. 4.6 (log `11_logs/transport_compare.log`). So
+`H⁺` is wrong already for cycle-free words, and the transport formula is the replacement of
+Conjecture H there too.
 
 ### 2.2 Existence and uniqueness
 
@@ -180,7 +200,64 @@ preserves triangularity, so triangularity alone does not fix `G`).
 
 ### 2.3 Coverage table
 
-(Filled in at the end of the run; see RESUME NOTES.)
+State at the time of writing (`python3 11_coverage.py` regenerates it from the logs; the complete-ansatz
+batch `11_solve.py` was still running — "pending" = not yet reached; it goes by increasing multiplicity):
+
+| type, max mult | classes | solved | unique outright | dim mod htpy = 1 | composite H ok | composite H+ used | diag zeta | solve timeout | solve pending | H every step | H+ every step | transport every step |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A2 3 | 25 | 25 | 21 | 25 | 25 | 0 | 25 | 0 | 0 | 25 | 25 | 25 |
+| A2 4 | 21 | 17 | 16 | 17 | 16 | 1 | 17 | 0 | 4 | 20 | 21 | 21 |
+| A2 5 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 7 |
+| A2 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
+| A3 3 | 130 | 130 | 116 | 130 | 130 | 0 | 130 | 0 | 0 | 130 | 130 | 130 |
+| A3 4 | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 | 60 | 62 | 62 |
+| A3 5 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 14 | 14 | 14 |
+| A3 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 |
+| D4 3 | 151 | 97 | 89 | 97 | 97 | 0 | 97 | 0 | 54 | 151 | 151 | 151 |
+| D4 4 | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 | 60 | 62 | 62 |
+| D4 5 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 14 | 14 | 14 |
+| D4 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 |
+| total | 491 | 269 | 242 | 269 | 268 | 1 | 269 | 0 | 222 | 486 | 491 | 491 |
+
+"unique outright": chain maps 1-dimensional, no null-homotopic ones; "dim mod htpy = 1": chain maps
+modulo null-homotopic maps 1-dimensional (every solved class); "composite H ok": the composite of the
+H one-step maps is the chain map (`H⁺` used for `122122`); "diag zeta": its diagonal is `±ζ_I`. The last
+three columns are the one-step checks of §2.1 and §4.5 (every step a chain map), which need no solver.
+Classes with null-homotopic chain maps (chain maps / null-homotopic):
+
+    A2 red 1 121212: 172 / 171
+    A2 red 1 122112: 496 / 495
+    A2 red 1 12212: 16 / 15
+    A2 red 1 122121: 256 / 255
+    A2 red 1 122122: 701 / 700
+    A3 red 1 121212: 172 / 171
+    A3 red 1 122112: 496 / 495
+    A3 red 1 12212: 16 / 15
+    A3 red 1 122121: 256 / 255
+    A3 red 1 122123: 31 / 30
+    A3 red 1 122132: 31 / 30
+    A3 red 1 123212: 19 / 18
+    A3 red 1 123323: 31 / 30
+    A3 red 2 21121: 16 / 15
+    A3 red 2 211212: 256 / 255
+    A3 red 2 211213: 31 / 30
+    A3 red 2 211221: 496 / 495
+    A3 red 2 211321: 31 / 30
+    A3 red 2 212121: 172 / 171
+    D4 red 1 121212: 172 / 171
+    D4 red 1 122112: 496 / 495
+    D4 red 1 12212: 16 / 15
+    D4 red 1 122121: 256 / 255
+    D4 red 1 122123: 31 / 30
+    D4 red 1 122132: 31 / 30
+    D4 red 1 123212: 19 / 18
+    D4 red 2 21121: 16 / 15
+
+Further: `11_solve.py` on the 7-strand words `1211211` (A_2, red 1) and `2132132` (A_3, red 2), log
+`11_logs/solve_len7.log` (running); labelled-basis statistics of all stored maps: `11_analyse.py`, log
+`11_logs/analyse.log` (246 words, 36 766 bracket terms: no `W`-crossing, support monotone in every
+term, 8 004 non-polynomial coefficients, all denominators between left strands, 36 non-product
+terms, all in the block configurations of §3.1 in `121121`, `1211211`, `2121212`).
 
 ---
 
@@ -258,8 +335,9 @@ pairs and cycles, one factor per relation" cannot hold literally in the labelled
 * *Normalising by the diagonal* (`ζ_I^{-1}G`, or `G^{-1}`): pure denominators for `|I| = 1` (the
   moving-strand form `−r^s/((x_{a_s} − x_m) ∏_y (x_y − x_{μ_y}))`), numerators again for `|I| ≥ 2`.
 
-The closed form that does work is the factorised one (§2.1), with the one-step maps in the compact
-form of 07 (one diagram per first chain element and forest).
+The closed form that does work is the factorised one, `G = Γ^{(1)}⋯Γ^{(m)}`, with the one-step maps
+given by the transport formula (§4.5): one compact diagram per tree term of the prefix with a mover of
+the colour of the new slot.
 
 ---
 
@@ -286,22 +364,26 @@ class of `N_T`); the system is linear (Remark 1.1).
 
 | word (red) | unknowns `h` / `ε` | solution space | `F` | ℓ¹-minimal `h` | H admits an `F`? |
 |---|---|---|---|---|---|
-| `1122112` (1) | 4438 / 11 | 0 (unique) | `N_T` | `= H = H⁺` | yes |
+| `1122112` (1) | 4438 / 11 | 0 (unique) | `N_T` | `= H = H⁺` (297 terms) | yes |
 | `1221122` (1) | 13340 / 11 | 416, all with `ε` fixed | `N_T` (unique) | `= H⁺` (692 terms) | **no** |
-| `1221322` (1) | | 0 | `N_T` | `= H⁺` | **no** |
-| `1322132` (1) | | 260, `ε` fixed | `N_T` | `= H = H⁺` | yes |
-| `2112211` (2) | 13340 / 11 | 416, `ε` fixed | `N_T` | `= H⁺` | **no** |
-| `2132213` (2) | | 0 | `N_T` | `= H = H⁺` | yes |
-| `2211221` (2) | 4438 / 11 | 0 | `N_T` | `= H = H⁺` | yes |
-| `2213221` (2) | (see log) | | | | |
+| `1221322` (1) | 4874 / 9 | 0 | `N_T` | `= H⁺` (590) | **no** |
+| `1322132` (1, contractible) | 2628 / 11 | 260, `ε` fixed | `N_T` | `= H = H⁺` (225) | yes |
+| `2112211` (2) | 13340 / 11 | 416, `ε` fixed | `N_T` | `= H⁺` (692) | **no** |
+| `2132213` (2) | 106 / 9 | 0 | `N_T` | `= H = H⁺` (52) | yes |
+| `2211221` (2) | 4438 / 11 | 0 | `N_T` | `= H = H⁺` (297) | yes |
+| `2213221` (2) | 336 / 9 | 0 | `N_T` | `= H = H⁺` (66) | yes |
 
 So at the first cyclic step: **`F` is forced** (given the tree formula modulo `(r)³`), the homotopy is
 forced up to `[d′,·]`-closed maps, and **the simplest homotopy is `H⁺`** in every class. The dotted
 terms, the coefficient 2 and the hand-over terms of `N_T` (08 §§4, 6) are produced by the exact division
 from a homotopy without them.
 
-With `ε` allowed from `r`-degree 2 (`rmin=2`, `1221122`, log `step_A3_W1_1221122_r2.log`): see that log
-(the dot-free `d_F` of 04/06 Remark 8.0 is then a second solution, `h⁺ − ζ_7 h_g`).
+With `ε` allowed from `r`-degree 2 (`rmin=2`, `1221122`, log `step_A3_W1_1221122_r2.log`: 13340 / 79
+unknowns): solution space 418, of which 416 with `ε` fixed — the projection to `F` is **2-dimensional**,
+the two directions being the dot-free gauge `h_g` of 06 Remark 8.0 (its two components); the dot-free
+`d_F` is in this family (`h⁺ − ζ_7 h_g`), and the ℓ¹-minimal solution is still `(H⁺, N_T)`. So with the
+`r²`-part free, `G` and `d` are determined up to exactly the gauge of 04/06, and "simplest `G`" selects
+`N_T`, not `d_F`. (`H⁺` = the transport formula in all 8 classes: §4.5.)
 
 ### 4.3 Length 8 with a cycle-free prefix
 
@@ -321,14 +403,20 @@ counts); every divisible component equals `N_T^mon`. All six are repaired by the
 | piece (08) | slots, pattern | components | H | H⁺ |
 |---|---|---|---|---|
 | `sl_8 ω_4` `{6,11,12,15}` | 15, T | 54 | exact, `= N_T^mon` | exact, `= N_T^mon` |
-| `D_6` `{7,11,12,13}` | 13, T | 42 | | exact, `= N_T^mon` |
+| `D_6` `{7,11,12,13}` | 13, T | 42 | exact, `= N_T^mon` | exact, `= N_T^mon` |
 | `E_6 ω_1` `{6,12,13,14}` | 14, B | 62 | exact, `= N_T^mon` | exact, `= N_T^mon` |
 | `E_6 ω_6` `{7,11,13,14}` | 14, B | 62 | exact | exact, `= N_T^mon` |
 | `E_7` `{8,12,14,15}` | 15, B | 62 | exact | exact, `= N_T^mon` |
 | `E_6 ω_1` `{7,10,11,14}` | 14, N | 67 | 7 not divisible | **3 not divisible**, 64 `= N_T^mon` |
 | `E_6 ω_6` `{8,9,10,14}` | 14, N | 67 | 7 not divisible | **3 not divisible**, 64 `= N_T^mon` |
 | `E_7` `{9,10,11,15}` | 15, N | 67 | 7 not divisible | **3 not divisible**, 64 `= N_T^mon` |
-| `D_6` `{6,7,10,11,12,13}` (255 vertices) | 13 | | (see log) | (see log) |
+| `D_6` `{6,7,10,11,12,13}` (255 vertices, 08's `N_T`, unique) | 13 | 238 | exact, `= N_T` | exact, `= N_T` |
+
+*Remark.* On the 255-vertex `D_6` piece 08's term generator (tree + cyclic elements + rule H) misses one
+component ("family 1", 08 §7: a hand-over carrying its own tree pair); the division reproduces it, as
+it reproduces all the terms of `N_T` on the length-8 words on which 08's generator fails (51 of 89,
+08 §7; here 35 + 9 of the 44 cases with a cycle-free prefix by `H⁺`/transport). So the families that
+are hard to describe at the level of `d` need no description at the level of `G`.
 
 The pieces are closed (08 §2.2), the prefix is cycle-free (the threshold ideal is minimal cyclic), so
 the division needs only the tree formula and the formula for `h` on the components met. Each
@@ -404,15 +492,34 @@ transport = H on every word where no excluded slot occurs is the content of 07 P
 proved.
 
 **Computation 4.7.**
-* `11_transport.py compare A 2 1 122122`, `… 121121`: the transport formula equals `H⁺` in every
-  component of the last step (klrw elements).
-* `11_transport.py check` on all 491 classes of length ≤ 6 (log `11_logs/transport_check_len6.log`):
-  a chain map `C^{(k−1)} → C^{(k)}` at every step `k` — see the log for the final count.
+* `11_transport.py compare` (log `11_logs/transport_compare.log`): the transport formula equals `H⁺` in
+  every component of the last step for `122122`, `121121` (A_2) and `1221122` (A_3, cyclic); for
+  `12121122` it differs from `H⁺` in exactly **one** component, by exactly the term found by the blind
+  ℓ¹-repair of §4.6: `{5,6,7,8} → {1,2,3,4}`, `(1 6)(2 7 4 8)(3 5)`, `r_1² r_2³ t_12² t_21 (x_7 − x_8)`
+  (same sign).
+* Negative controls (`TR_PERTURB=sign`: forest terms with the opposite sign; `TR_PERTURB=W`: `W_j` read
+  at the source, i.e. all hand-overs excluded; log `11_logs/transport_negctrl.log`): `12121` `YYYNN`,
+  `121121` `YYYYNN` / `YYYNYN`, `1111` `YYNN`, `122122` `YYYYNN`; on the `E_6 ω_1` N-piece 83 components
+  not divisible.
+* `11_transport.py check` (chain map `C^{(k−1)} → C^{(k)}` at every step `k`, i.e. `d_Φ G = G d_T` for the
+  composite — the decisive test that needs no solver): **all 491 classes** of length ≤ 6, every step
+  (log `11_logs/transport_check_len6.log`), the minuscule words `A_5 ω_3 = 321432543` (9 strands,
+  red 3) and `D_5 ω_5 = 5321432534` (10 strands, red 5), every step (log
+  `11_logs/transport_check_minuscule.log`), and the A_2 words with a colour ≥ 4 times up to length 7
+  (log `11_logs/transport_check_A2_len7_mult4.log`).
 * `11_transport.py local` (logs `11_logs/transport_local.log`, `transport_local8.log`): the last-step
   division with the transport formula is exact and equals `N_T^mon` in **every** component for the
-  three E-type N-pieces (66 components each), the three B-pieces, `sl_8 ω_4`, `D_6`, and the six
-  length-8 words where `H⁺` fails (`12121122`: 370, `12212122`: 386, `12212322`: 360, `12221122`: 450,
-  `12221322`: 424, `12321322`: 352 components), and on the other length-8 cases rerun (log).
+  three E-type N-pieces (66 components each), the three B-pieces (62 each), `sl_8 ω_4` (54), `D_6`
+  (42), the six length-8 words where `H⁺` fails (`12121122`: 370, `12212122`: 386, `12212322`: 360,
+  `12221122`: 450, `12221322`: 424, `12321322`: 352 components), all eight cyclic classes of length 7
+  (red = first letter; `N_T` of 08 in every component), and the other length-8 cases (log
+  `transport_local8.log`, counts in §0).
+* `11_transport.py exact` (no reference differential: every component `I → K`, `m ∈ I ∌ K`, of the last
+  step must be divisible; by 06 Prop. 5.2 this alone gives a differential of the cube of `w`): new cyclic
+  words with a cycle-free prefix, chosen at random (`11_data/list_newcyclic.txt`: A_2 length 9, A_3
+  length 8 with reds 2, 3, D_4 lengths 7, 8), log `11_logs/transport_exact_new.log`: **all 16 words exact
+  in every component** (e.g. `212212122`, A_2 red 2: 1098 components; `121212112`: 1300; `23221322`, A_3
+  red 2: 432; `31221332`, D_4 red 3: 440).
 
 ### 4.6 Independent confirmation: blind repair
 
@@ -472,7 +579,14 @@ the cyclic component (variant A; the three monomials of the dotted term get `+1,
 polynomial is changed) and 4 terms in the extra component; the division is then exact and `= N_T^mon`
 in all 463 components. So after a cyclic step the homotopy contains the transports of the cyclic terms
 of the prefix differential, but neither their dot polynomials nor the extra component are explained by
-a rule yet.
+a rule yet. (The extra component carries the bijection `(1 4 8 5)(2 7)(3 6)` = the re-routing, through
+the chain slot 4, of `(1 4 5)(2 7)(3 6)` — a bijection of the gauge `h_g` between `d_X = N_T` and the
+dot-free `d_F` of 06 Remark 8.0. With the dot-free `d_F(1221122)` (`08_data/A3_W1_1221122.json`) as
+prefix differential instead, the transports of its 12 extra terms alone again leave a rank defect 1
+(with `ε` restricted to `r`-degree ≥ 3, so this is inconclusive).) The dot pattern of the λ's — the
+`t_12`-part of the dotted cyclic term of `N_T` transported with the sign of the mover's dot reversed,
+`(x_1 + x_4 − 2x_5)` instead of `(x_1 + x_4 + 2x_5)`, its `t_21`-part dropped — is recorded for a
+successor.
 
 ---
 ## 5. Proofs
@@ -535,9 +649,9 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
   1-dimensional in every non-degenerate class computed; null-homotopic maps exist for some shapes (§2.2).
 * Labelled-basis structure of `G` (§3.1): support, denominators only between left strands, product
   form except for blocks; the failed global forms of §3.4.
-* Cyclic, first step: `G^{-1}d_ΦG = N_T` for all 8 classes of length 7 (`H⁺` = transport there); `F` forced
+* Cyclic, first step: `G^{-1}d_ΦG = N_T` for all 8 classes of length 7 (with `H⁺` by iterated division, and with the transport formula at the last step); `F` forced
   and the ℓ¹-minimal `h` = `H⁺` in the simultaneous linear problem (§4.2); length 8: `H⁺` on 35 of 44 cases,
-  the transport formula on all cases run (§4.3, §4.5); threshold pieces of `sl_8 ω_4`, `D_6`, `E_6 ω_1`,
+  the transport formula on all 44 (and exactness on 16 new random cyclic words) (§4.3, §4.5); threshold pieces of `sl_8 ω_4`, `D_6`, `E_6 ω_1`,
   `E_6 ω_6`, `E_7` (T, B, N): `H⁺` fails on the three N-pieces, the transport formula gives `N_T^mon` on
   all eight (§4.4, §4.5).
 * After a cyclic step (`12211221`): a correction of the homotopy exists with which `G^{-1}d_ΦG = N_T^mon`
@@ -553,6 +667,7 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
 
 ### Failed attempts (smallest counterexamples)
 * Conjecture H: `122122` (A_2, red 1), last step, 5 components (§2.1).
+* `H⁺` for cycle-free words: `1221222`, `1222122` (A_2, red 1), last step (§2.1, Computation 2.2).
 * Conjecture H⁺ of 06 §8.5: the E-type N thresholds (`E_6 ω_1` 14 slots, piece `{7,10,11,14}`, 3
   components) and `12121122` (A_3/A_2, red 1, 7 components) (§4.4, §4.3).
 * Naive transport of the cyclic terms of the prefix after a cyclic step (`12211221`): rank defect 1
@@ -568,7 +683,8 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
   cycle-free words tested is correct for those words, but the conjecture should be replaced by Conjecture
   T (or at least by `H⁺` for cycle-free words — which is in turn not the right rule at the first cyclic
   step).
-* 06 §8.5 **Conjecture H⁺ is false** (E-type N thresholds, six length-8 words).
+* 06 §8.5 **Conjecture H⁺ is false** (E-type N thresholds, six length-8 words), and `H⁺` is not even
+  a chain map for the cycle-free words `1221222`, `1222122` (A_2, red 1).
 * 06 §7.1 "`G` is unique": up to homotopy only, in general.
 
 ---
