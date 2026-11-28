@@ -8,9 +8,9 @@
   same statistics as D_4 ω_1: triality check). Degree principle proved (Prop. 5.3). Coverage table
   and rule tests (§8: Rules 8.1, 8.3, 8.4 without exception; 8.2, 8.5 partial, counterexamples
   listed), conjectures (§9), Status (§10), scripts (§11). Step-local maps re-verified from JSON
-  (`10_verify.py`, negative controls).
-* **Doing now:** nothing running except possibly the sl_6 ω_2 feasibility test
-  (`local2_A5_w2.log`, 20-minute cap) and the last verifications (`verify_local2_D4_w3.log`).
+  (`10_verify.py`: sl_5 ω_2 9/9, D_4 ω_3 7/7, sl_4 5/5, negative controls all fail as required).
+* **Doing now:** nothing (all runs finished; the sl_6 ω_2 feasibility test hit its 20-minute cap
+  during envelope construction, §9).
 * **Next:** sl_6 ω_2/ω_3, D_5 ω_1/spinor step-locally (envelopes of 8–10 strands; feasibility
   unclear); artificial words via `Case(spec=...)` (implemented, untested); a rule for the
   remaining X-terms; a σ-compatible linker convention.
@@ -380,14 +380,18 @@ preserves the inner-linker convention.
 all 9 steps step-locally (first order); D_4 ω_3 step-locally (§7.5); the opposite convention Xout5
 is unique as well wherever tested (sl_4 all steps, sl_5 step 9), so N is one of (at least) two
 equally good normal forms, which differ exactly by the residual gauge of §2.4 (exchange of a pair with
-both linkers crossing). *Not tested:* sl_6, D_5 (envelopes of 8–10 strands; not run in the time
-available), artificial non-minuscule words.
+both linkers crossing). *Not tested:* sl_6, D_5 — a feasibility run of sl_6 ω_2 step 1 (`10_local2.py A5_w2 1`, log
+`local2_A5_w2.log`) was stopped by its 20-minute cap while klrw was still constructing the corrected
+stable envelopes of 8 strands (11.5 GB), before any hom space was computed; artificial
+non-minuscule words (`Case(spec=...)` is implemented but was not run).
 
 **Conjecture 9.2 (the ω_1 part of the rule).** In N, at every adjacent step with mover `p`:
 (i) and (ii) occur at every admissible source with the coefficients `λ, μ` of 09 Theorem 2.1, and
 (iii q) occurs exactly as in Rule 8.2 when no element is simultaneously a pair member and a linker
-of another pair; the second-order components contain exactly the ω_1 terms (i)₂, (ii)₂, (iii)₂
-(Rule 8.3) plus exchange terms.
+of another pair; for the mover's own pair `(p, b)` with both linkers on one side, the exchange term
+X(b) occurs exactly as in Rule 8.4 (dotted iff both linkers are on the outer side), and on the right
+side the crossed inner-linker term X(y_in) exactly as in Rule 8.5; the second-order components
+contain exactly the ω_1 terms (i)₂, (ii)₂, (iii)₂ (Rule 8.3) plus exchange terms.
 
 ## 10. Status
 
@@ -413,7 +417,10 @@ the map), with a negative control — doubling one coefficient must break `d² =
 * the step-local framework reproduces the full computation on all steps of sl_4 (negative control
   for `Glued.local`), and the dump-free normalisation reproduces the dump-based one up to a sign per
   cover;
-* Rules 8.1, 8.3 on all data; Rule 8.2 on 516 of 544 source checks (counterexamples listed).
+* Rules 8.1 (32/32 components), 8.3 (10/10), 8.4 (352 source checks in 12 components) without
+  exception; Rule 8.5 on all right-side instances (6 components); Rule 8.2 on 1598 of 1744 source
+  checks (counterexamples listed);
+* triality: D_4 ω_3 (dump-free) reproduces the statistics of D_4 ω_1 at all 7 steps.
 
 **Conjectured.** Conjectures 9.1, 9.2.
 
@@ -455,4 +462,5 @@ the map), with a negative control — doubling one coefficient must break `d² =
 | `10_explore.py`, `10_shapes.py` (python) | homotopy images; grouping of a stored map by move pattern |
 | `10_degree.py`, `10_paramdeg.py` | degree principle (coordinate check; rank of parameter degrees) |
 | `10_cmp_local.py` (python) | dump-free vs dump-based local normal forms |
-| `10_annotate.py` (python) | annotation per term, coverage table, tests of Rules 8.1–8.3 |
+| `10_annotate.py` (python) | annotation per term, coverage table, tests of Rules 8.1–8.5 |
+| `10_verify.py` | rebuild stored step-local maps from JSON, cone `d² = 0`, negative control |

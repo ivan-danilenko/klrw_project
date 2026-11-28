@@ -1,0 +1,9 @@
+A3 red 1 12212322, A3_W1_12212322_mon_dotted_R3.json: residual of (*) with h = h+: 11 components non-zero [13s]
+  restricting dh to 90 components near the residual
+  unknowns dh: 12315 [190s]
+  ==> solvable; solution space of dh: dimension 0
+  l1-minimal integral dh: 4 terms
+    dh {4,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    dh {4,7,8} -> {1,2,3} : sigma (1 4)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4
+    dh {4,6,7,8} -> {1,2,3,6} : sigma (1 4)(2 7 3 5 8)           r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    dh {4,6,7,8} -> {1,2,3,6} : sigma (1 4)(2 7 3 5 8)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4

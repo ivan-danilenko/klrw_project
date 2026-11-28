@@ -1,0 +1,11 @@
+dh: 5564 components, 1455 candidates  [5s]
+touched components: 169  [5s]
+eps candidates: 13  [7s]
+system 6311 x 1468: rank 1468, augmented 1468: SOLVABLE  [16s]
+l1-minimal correction: |dh| = 2, |eps| = 10
+  dh     {7,10,11,14} -> {2,3,5,6}        sigma (2 7)(3 11 6 14)(5 10)       len 13  (-1) * (x_4_3 - x_4_4) * t_5_4 * t_4_3 * t_3_4 * r_5 * r_3 * r_4^3
+  eps     {7,10,11,14} -> {2,3,6}          sigma (2 7)(3 11 6 14)             len 19  t_4_3 * t_3_4 * r_3 * t_4_5^2 * r_4^3
+  eps     {7,10,11,14} -> {2,3,6}          sigma (2 7)(3 14 6 11)             len 19  (-1) * t_4_3 * t_3_4 * r_3 * t_4_5^2 * r_4^3
+  eps     {7,10,11,14} -> {2,3,6}          sigma (2 7)(3 14)(6 11)            len 20  (-1) * t_4_5 * t_3_4 * r_3 * r_4^2 * (t_3_4*t_4_5*x_3_2 + t_3_4*t_4_5*x_3_3 + t_4_3*t_4_5*x_4_1 + t_4_3*t_4_5*x_4_2 + t_4_3*t_4_5*x_4_3 + t_4_3*t_4_5*x_4_4 + 2*t_4_3*t_5_4*x_5_2)
+  eps     {7,10,11,14} -> {2,3,6}          sigma (2 7)(3 14)(5 10)(6 11)      len 17  (-1) * t_5_4 * t_4_5 * t_4_3 * t_3_4 * r_5 * r_3 * r_4^2
+VERIFY with H+ + dh on the piece: components = N_T 66, different 0, not divisible 0

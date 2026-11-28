@@ -41,7 +41,7 @@ def main():
             comps.add((frozenset(int(x) for x in a.split(",")), frozenset(int(x) for x in b.split(",") if x)))
         del args[k:k + 2]
     auto = "--auto" in args
-    args = [a for a in args if a not in ("--noplus", "--residual-only", "--auto")]
+    args = [a for a in args if a not in ("--noplus", "--residual-only", "--auto", "--tight")]
     nt = None
     if "--nt" in args:
         k = args.index("--nt")
@@ -141,6 +141,23 @@ def main():
                 print("    residual %s -> %s : sigma %-26s %s" % (L.fmt_set(I), L.fmt_set(K), L.cycles_str(sigma), coeff))
         return
     # unknowns dh(I -> J), m in I, m not in J, |J| = |I|
+    if "--tight" in sys.argv and comps is None:
+        comps = set()
+        srcs = {I for (I, K) in res}
+        tgts = {K for (I, K) in res}
+        for I in srcs:
+            for J in dR.get(I, {}):
+                for K in tgts:
+                    if m not in K and len(K) == len(J):
+                        comps.add((J, K))
+        for K in tgts:
+            preds = {J for J, row in dL.items() if K in row}
+            for I in srcs:
+                for J in preds:
+                    if len(J) == len(I):
+                        comps.add((I, J))
+        comps = {(I, J) for (I, J) in comps if I in rows}
+        print("  restricting dh to the %d components that can meet the residual" % len(comps), flush=True)
     if auto and comps is None:
         # unknown components: (I, J) with I a source and J a target of a residual component, |J| = |I|
         comps = set()

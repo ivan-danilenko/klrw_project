@@ -2,33 +2,28 @@
 
 ## RESUME NOTES (keep at the top; updated after every result)
 
-* **Finished:**
-  * Tools: `checks/11_lib.py` (klrw element → labelled basis of 06 §3, composite
-    `G = Γ^{(1)}⋯Γ^{(m)}` of the one-step maps of Conjecture H / `H⁺`, chain-map check),
-    `11_explore.py` (print `G` in the labelled basis), `11_print_klrw.py` (print `G` in the klrw
-    basis), `11_scan.py` (factor structure of all bracket coefficients).
-  * First observation (computed): in the labelled (bracket) basis every coefficient of `G` is a
-    product of linear factors `(x_a − x_b)^{±1}` (equal colours), bigon polynomials `Q` and
-    parameters, on `111, 1111, 11111, 1121, 1211, 12121, 11211, 2112, 1212` (A_2). It is **not**
-    polynomial in general: denominators `(x_a − x_b)` with `a, b ∉ I` (left strands) occur from
-    multiplicity 3 on.
-  * **Conjecture H is false as stated (computed):** for the cycle-free word `122122` (A_2, red 1;
-    `find_cycle` finds no cyclic configuration) the formula of Conjecture H fails at the last step
-    (`06_check_step_formula.py A 2 1 122122` → `YYYYYN`), the formula `H⁺` (06 Def. 8.1) holds at every
-    step (`… plus` → `YYYYYY`), and the composite with `H⁺` is the comparison map. Also: there the
-    space of chain maps `C_Φ → C` has dimension 701, of which 700 null-homotopic (`11_solve.py`), and
-    for `12212` (red 1) dimension 16, 15 null-homotopic: uniqueness of `G` holds only up to homotopy
-    for these non-degenerate cycle-free words (06 §7.1 claimed dim 1 on its list).
-  * Cyclic, division with `H⁺`, compared with 08's `N_T`: `1221122` (red 1) and `1122112` (red 1):
-    exact, quotient = `N_T` in every component (`11_logs/divide_len7_Hplus.log`).
-  * Bracket algebra engine `checks/11_br.py` (composition by 06 (6.1), triangular inverse); checked:
-    `d_Φ G = G d_T` and `G^{-1} d_Φ G = d_T` in brackets for `1111`.
-* **Doing now (background):** `11_solve.py` on all 491 classes of length ≤ 6 (`11_data/list_len6*.txt`,
-  logs `11_logs/solve_len6_part*.log`); `11_Hcheck.py` (H vs H⁺) on the same list
-  (`11_logs/Hcheck_len6.log`); `11_divide.py … plus` on the 8 cyclic classes of length 7
-  (`11_logs/divide_len7_Hplus.log`); `11_step.py A 3 1 1221122 rmin=3 l1` (last step with `h` and `F`
-  both unknown, `11_logs/step_A3_W1_1221122_r3.log`).
-* **Next:** closed form of the bracket coefficients; threshold pieces by local division
-  (`11_local.py`, to write); the step after a cyclic step (`12211221`).
+* **Finished** (all logs in `checks/11_logs/`, data in `checks/11_data/`; every statement below is
+  labelled in the body):
+  * Tools: `11_lib.py` (klrw element → labelled basis; composite `G = Γ^{(1)}⋯Γ^{(m)}` with H / H⁺;
+    chain-map test; mixed basis), `11_br.py` (maps in the labelled basis over the fraction field:
+    composition by 06 (6.1), triangular inverse), `11_solve.py` (complete ansatz: chain maps,
+    null-homotopic maps, `G`, storage), `11_Hcheck.py`, `11_Hdiff.py`, `11_star_plus.py` (H vs H⁺;
+    the last one in 07's klrw-independent engine), `11_divide.py` (iterated division, comparison
+    with 08's `N_T`), `11_step.py` (last step with `h` and `F` both unknown), `11_local.py` (local
+    division on pieces of big stacks / with an arbitrary prefix differential), `11_repair.py`
+    (local search for the missing terms of `h`), `11_scan.py`, `11_explore.py`, `11_print_klrw.py`,
+    `11_analyse.py`, `11_words.py`.
+  * §2 **Conjecture H is false; H⁺ repairs it** (cycle-free `122122`, `211211`).
+  * §4 First cyclic step: division with `H⁺` gives exactly 08's `N_T` on all 8 cyclic classes of
+    length 7, on 41 of 44 length-8 words with cycle-free prefix, on the T and B threshold pieces;
+    fails on the three E-type N threshold pieces and on 3 length-8 words; the missing terms found
+    (§4.5); after a cyclic step (`12211221`) the missing terms are the transports of the cyclic
+    terms of the prefix's `N_T` (§4.6).
+* **Doing now (background):** `11_solve.py` on the 491 classes of length ≤ 6 (sorted by
+  multiplicity, timeout 400 s, `11_logs/solve_len6.log`); `11_local.py` on the 44 length-8 words
+  (`11_logs/local8_Hplus.log`); `11_step.py` rmin=2 on `1221122` (`11_logs/step_A3_W1_1221122_r2.log`);
+  repairs of `12212122`, `12212322` (`11_logs/repair_1221*.log`).
+* **Next:** when the batches finish: rerun `11_analyse.py` (coverage table of §3), fill in the
+  length-8 table, and test the transport rule of §4.7 as a generator.
 
 ---

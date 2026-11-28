@@ -1,0 +1,13 @@
+A3 red 2 word 2112211; prefix tree; F0 tree; N_T file A3_W2_2112211_mon_dotted_R3.json
+unknowns: h 13340, eps 11 (r-degree >= 3); equations 70424  [123s]
+rank 12935 (augmented 12935): consistent; solution space dim 416 (h-part only, eps = 0: dim 416)  [162s]
+formula H: exists eps completing it: False
+formula H+: exists eps completing it: True
+min |h| + |eps|: |h| = 692 terms, |eps| = 10 terms
+   h differs from formula H in 4 components
+   h differs from formula H+ in 0 components
+   F differs from N_T in 0 components
+min |h| (eps weight 0.001): |h| = 692 terms, |eps| = 10 terms
+   h differs from formula H in 4 components
+   h differs from formula H+ in 0 components
+   F differs from N_T in 0 components

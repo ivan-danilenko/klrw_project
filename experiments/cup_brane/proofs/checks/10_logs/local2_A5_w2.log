@@ -13,3 +13,101 @@ case A5_w2 elements: p1:c2 p2:c1 p3:c3 p4:c2 p5:c4 p6:c3 p7:c5 p8:c4
   S_11 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p7'] right ['p6', 'p8']
   S_12 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] right ['p7', 'p8']
   S_13 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'] right ['p8']
+  S_14 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'] right []
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1970, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:13868)
+KeyError: ((None, (0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), True), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1970, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:13868)
+KeyError: (((V2, W2, V3, V4, V5, V1, V4, W4, V3, V2),), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1019, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8808)
+  File "sage/misc/weak_dict.pyx", line 709, in sage.misc.weak_dict.WeakValueDictionary.__getitem__ (build/cythonized/sage/misc/weak_dict.c:5777)
+KeyError: ((<class 'klrw.klrw_braid.KLRWbraid_set.element_class'>, <klrw.klrw_braid.KLRWbraid_set object at 0x70679524e0>, (W2, V1, V2, V3, W4, V3, V2, V4, V4, V5), (1, 2, 5, 4, 3, 2, 6, 5, 7, 6, 5, 4, 3, 8, 7, 6, 5, 4, 3, 9, 8, 7, 6, 5, 4, 3)), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/10_local2.py", line 307, in <module>
+    run(C, k, name)
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/10_local2.py", line 218, in run
+    st, rules = setup(C, k, mult)
+                ^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/10_local2.py", line 160, in setup
+    dom = C.shifted(k)
+          ^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/10_lib.py", line 220, in shifted
+    return self.stab(k)[shift_h, eq]
+           ^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/10_lib.py", line 203, in stab
+    st = stable_envelope(self.KZ, self.lf, self.rf, left_sequence=ls, right_sequence=rs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/stable_envelopes.py", line 199, in stable_envelope
+    stab = PerfectComplex(
+           ^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/glue/patches.py", line 183, in PerfectComplex_serial
+    return original(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/perfect_complex_corrections.py", line 50, in PerfectComplex
+    d_csc = corrected_diffirential_csc(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/perfect_complex_corrections.py", line 151, in corrected_diffirential_csc
+    corrections = possible_corrections(
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/perfect_complex_corrections.py", line 244, in possible_corrections
+    corrections = dict(starmap(possible_corrections_in_hom_degree_and_print, tasks))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/perfect_complex_corrections.py", line 275, in possible_corrections_in_hom_degree_and_print
+    corrections_in_hom_deg = possible_corrections_in_hom_degree(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/perfect_complex_corrections.py", line 331, in possible_corrections_in_hom_degree
+    basis = graded_component.basis(
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/cachefunc.pyx", line 1975, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:14004)
+  File "sage/misc/cachefunc.pyx", line 1851, in sage.misc.cachefunc.CachedMethodCaller._instance_call (build/cythonized/sage/misc/cachefunc.c:13452)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py", line 938, in basis
+    return tuple(
+           ^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py", line 985, in _basis_iter_as_tuples_
+    for braid in self.KLRW_algebra.KLRWBraid.braids_by_states(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 435, in braids_by_states
+    return self.braids_with_left_state_by_right_state(left_state)[right_state]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/cachefunc.pyx", line 1975, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:14004)
+  File "sage/misc/cachefunc.pyx", line 1851, in sage.misc.cachefunc.CachedMethodCaller._instance_call (build/cythonized/sage/misc/cachefunc.c:13452)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 425, in braids_with_left_state_by_right_state
+    for br in self._braids_with_left_state_iter_(left_state):
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 411, in _braids_with_left_state_iter_
+    braid = braid.add_right_intersection(i)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 191, in add_right_intersection
+    return self.parent()._element_constructor_(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 317, in _element_constructor_
+    return self.element_class(self, state, word)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 321, in sage.misc.classcall_metaclass.ClasscallMetaclass.__call__ (build/cythonized/sage/misc/classcall_metaclass.c:3209)
+  File "sage/misc/cachefunc.pyx", line 1024, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8936)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 1113, in __classcall__
+    return super().__classcall__(cls, *args, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 597, in __classcall__
+    instance = typecall(cls, *args, **options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 472, in sage.misc.classcall_metaclass.typecall (build/cythonized/sage/misc/classcall_metaclass.c:3663)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 46, in __init__
+    self.parent().check_minimality(self)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 561, in check_minimality
+    moving_strands += tuple(
+                      ^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 561, in <genexpr>
+    moving_strands += tuple(
+
+  File "cysignals/signals.pyx", line 355, in cysignals.signals.python_check_interrupt

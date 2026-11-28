@@ -1,0 +1,33 @@
+E6 red 6 word 65423143542654 (14 slots): piece 65 sources, 24 with m in I; formula H  [0s]
+   NOT DIVISIBLE  {8,9,10,14} -> {2,3,7}
+   NOT DIVISIBLE  {8,9,10,14} -> {2,5,7}
+   NOT DIVISIBLE  {8,9,10,14} -> {2,7,8}
+   NOT DIVISIBLE  {8,9,10,14} -> {3,5,7}
+   NOT DIVISIBLE  {8,9,10,14} -> {3,7,8}
+   source {8,9,10,14} done: ok 9, differ 0, not divisible 5  [2s]
+   source {2,3,14} done: ok 10, differ 0, not divisible 5  [2s]
+   source {2,5,14} done: ok 12, differ 0, not divisible 5  [2s]
+   source {2,7,14} done: ok 13, differ 0, not divisible 5  [3s]
+   source {2,8,14} done: ok 16, differ 0, not divisible 5  [3s]
+   source {3,5,14} done: ok 17, differ 0, not divisible 5  [3s]
+   source {3,7,14} done: ok 18, differ 0, not divisible 5  [3s]
+   source {3,8,14} done: ok 20, differ 0, not divisible 5  [4s]
+   source {3,9,14} done: ok 23, differ 0, not divisible 5  [4s]
+   source {5,7,14} done: ok 25, differ 0, not divisible 5  [4s]
+   source {5,9,14} done: ok 30, differ 0, not divisible 5  [5s]
+   source {7,8,14} done: ok 32, differ 0, not divisible 5  [5s]
+   source {7,9,14} done: ok 34, differ 0, not divisible 5  [6s]
+   source {8,9,14} done: ok 42, differ 0, not divisible 5  [7s]
+   source {8,10,14} done: ok 46, differ 0, not divisible 5  [7s]
+   NOT DIVISIBLE  {9,10,14} -> {2,7}
+   NOT DIVISIBLE  {9,10,14} -> {3,7}
+   source {9,10,14} done: ok 49, differ 0, not divisible 7  [7s]
+   source {2,14} done: ok 50, differ 0, not divisible 7  [7s]
+   source {3,14} done: ok 51, differ 0, not divisible 7  [8s]
+   source {5,14} done: ok 53, differ 0, not divisible 7  [8s]
+   source {7,14} done: ok 54, differ 0, not divisible 7  [8s]
+   source {8,14} done: ok 57, differ 0, not divisible 7  [8s]
+   source {9,14} done: ok 60, differ 0, not divisible 7  [9s]
+   source {10,14} done: ok 61, differ 0, not divisible 7  [9s]
+   source {14} done: ok 62, differ 0, not divisible 7  [9s]
+RESULT E6_W6_14_piece_8-9-10-14_mon.json: components equal to N_T 62, different 0, not divisible 7  [9s]

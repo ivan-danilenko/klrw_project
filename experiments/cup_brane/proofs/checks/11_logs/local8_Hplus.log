@@ -1,0 +1,136 @@
+== 08_data/A3_W1_11122112_mon_dotted_R3.json
+RESULT A3_W1_11122112_mon_dotted_R3.json: components equal to N_T 370, different 0, not divisible 0  [6s]
+== 08_data/A3_W1_11212112_mon_dotted_R3.json
+RESULT A3_W1_11212112_mon_dotted_R3.json: components equal to N_T 408, different 0, not divisible 0  [10s]
+== 08_data/A3_W1_11221112_mon_dotted_R3.json
+RESULT A3_W1_11221112_mon_dotted_R3.json: components equal to N_T 486, different 0, not divisible 0  [9s]
+== 08_data/A3_W1_11223112_mon_dotted_R3.json
+RESULT A3_W1_11223112_mon_dotted_R3.json: components equal to N_T 458, different 0, not divisible 0  [9s]
+== 08_data/A3_W1_11221212_mon_dotted_R3.json
+RESULT A3_W1_11221212_mon_dotted_R3.json: components equal to N_T 406, different 0, not divisible 0  [13s]
+== 08_data/A3_W1_11221322_mon_dotted_R3.json
+RESULT A3_W1_11221322_mon_dotted_R3.json: components equal to N_T 324, different 0, not divisible 0  [9s]
+== 08_data/A3_W1_11222112_mon_dotted_R3.json
+RESULT A3_W1_11222112_mon_dotted_R3.json: components equal to N_T 476, different 0, not divisible 0  [11s]
+== 08_data/A3_W1_11232112_mon_dotted_R3.json
+RESULT A3_W1_11232112_mon_dotted_R3.json: components equal to N_T 392, different 0, not divisible 0  [9s]
+== 08_data/A3_W1_11322132_mon_dotted_R3.json
+RESULT A3_W1_11322132_mon_dotted_R3.json: components equal to N_T 340, different 0, not divisible 0  [7s]
+== 08_data/A3_W1_12112211_mon_dotted_R3.json
+RESULT A3_W1_12112211_mon_dotted_R3.json: components equal to N_T 440, different 0, not divisible 0  [16s]
+== 08_data/A3_W1_12121122_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {3,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,4}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,4}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,4}
+RESULT A3_W1_12121122_mon_dotted_R3.json: components equal to N_T 366, different 0, not divisible 7  [12s]
+== 08_data/A3_W1_12121322_mon_dotted_R3.json
+RESULT A3_W1_12121322_mon_dotted_R3.json: components equal to N_T 360, different 0, not divisible 0  [10s]
+== 08_data/A3_W1_12122112_mon_dotted_R3.json
+RESULT A3_W1_12122112_mon_dotted_R3.json: components equal to N_T 484, different 0, not divisible 0  [14s]
+== 08_data/A3_W1_12132213_mon_dotted_R3.json
+RESULT A3_W1_12132213_mon_dotted_R3.json: components equal to N_T 254, different 0, not divisible 0  [6s]
+== 08_data/A3_W1_12211122_mon_dotted_R3.json
+RESULT A3_W1_12211122_mon_dotted_R3.json: components equal to N_T 422, different 0, not divisible 0  [12s]
+== 08_data/A3_W1_12211212_mon_dotted_R3.json
+RESULT A3_W1_12211212_mon_dotted_R3.json: components equal to N_T 464, different 0, not divisible 0  [15s]
+== 08_data/A3_W1_12211232_mon_dotted_R3.json
+RESULT A3_W1_12211232_mon_dotted_R3.json: components equal to N_T 438, different 0, not divisible 0  [12s]
+== 08_data/A3_W1_12231122_mon_dotted_R3.json
+RESULT A3_W1_12231122_mon_dotted_R3.json: components equal to N_T 414, different 0, not divisible 0  [12s]
+== 08_data/A3_W1_12212122_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,4,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {1,4,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {2,4,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {2,4,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {1,4,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {1,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,4,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,3,4}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,3,6}
+   NOT DIVISIBLE  {4,6,7,8} -> {2,3,4}
+   NOT DIVISIBLE  {4,6,7,8} -> {2,3,6}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,7,8} -> {1,3}
+   NOT DIVISIBLE  {4,7,8} -> {2,3}
+   NOT DIVISIBLE  {6,7,8} -> {1,3}
+   NOT DIVISIBLE  {6,7,8} -> {2,3}
+RESULT A3_W1_12212122_mon_dotted_R3.json: components equal to N_T 377, different 0, not divisible 21  [19s]
+== 08_data/A3_W1_12212322_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,4,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {2,4,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {1,4,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,4,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,3,6}
+   NOT DIVISIBLE  {4,6,7,8} -> {2,3,6}
+   NOT DIVISIBLE  {4,7,8} -> {1,3}
+   NOT DIVISIBLE  {4,7,8} -> {2,3}
+RESULT A3_W1_12212322_mon_dotted_R3.json: components equal to N_T 355, different 0, not divisible 11  [15s]
+== 08_data/A3_W1_12213212_mon_dotted_R3.json
+RESULT A3_W1_12213212_mon_dotted_R3.json: components equal to N_T 456, different 0, not divisible 0  [13s]
+== 08_data/A3_W1_12213232_mon_dotted_R3.json
+RESULT A3_W1_12213232_mon_dotted_R3.json: components equal to N_T 414, different 0, not divisible 0  [8s]
+== 08_data/A3_W1_12231322_mon_dotted_R3.json
+RESULT A3_W1_12231322_mon_dotted_R3.json: components equal to N_T 388, different 0, not divisible 0  [9s]
+== 08_data/A3_W1_12221122_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,5}
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,5}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,5}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {1,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {1,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,5}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,6}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,5}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,6}
+   NOT DIVISIBLE  {5,7,8} -> {1,3}
+   NOT DIVISIBLE  {5,7,8} -> {2,3}
+   NOT DIVISIBLE  {6,7,8} -> {1,3}
+   NOT DIVISIBLE  {6,7,8} -> {2,3}
+RESULT A3_W1_12221122_mon_dotted_R3.json: components equal to N_T 441, different 0, not divisible 21  [14s]
+== 08_data/A3_W1_12221322_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {1,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,6}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,6}
+   NOT DIVISIBLE  {5,7,8} -> {1,3}
+   NOT DIVISIBLE  {5,7,8} -> {2,3}
+RESULT A3_W1_12221322_mon_dotted_R3.json: components equal to N_T 419, different 0, not divisible 11  [11s]
+== 08_data/A3_W1_12321122_mon_dotted_R3.json
+RESULT A3_W1_12321122_mon_dotted_R3.json: components equal to N_T 358, different 0, not divisible 0  [11s]
+== 08_data/A3_W1_12321322_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {3,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,4}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,4}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,4}
+RESULT A3_W1_12321322_mon_dotted_R3.json: components equal to N_T 348, different 0, not divisible 7  [12s]
+== 08_data/A3_W1_12322132_mon_dotted_R3.json
+RESULT A3_W1_12322132_mon_dotted_R3.json: components equal to N_T 444, different 0, not divisible 0  [12s]
+== 08_data/A3_W1_13212132_mon_dotted_R3.json
+RESULT A3_W1_13212132_mon_dotted_R3.json: components equal to N_T 380, different 0, not divisible 0  [10s]

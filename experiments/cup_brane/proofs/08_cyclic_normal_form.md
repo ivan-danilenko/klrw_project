@@ -57,16 +57,22 @@ arguments. Scripts are in `proofs/checks/`, run from there with `sage -python` (
 | 1.3 | In the component of a configuration `(j,F)` and with its own bijection, every homogeneous basis element has exactly `#links − #pairs` dots. So a cyclic configuration never has a dot-free term of its own shape. | **proved** (from 04 Cor. 7.2 and PROOFS Prop. 3) |
 | 1.4 | A family of pairs whose link graph is a 4-cycle (no mover) gives a dot-free homogeneous element of homological degree 0 (a gauge direction at `r⁴`). | **proved** (same) |
 | 3.1 | **No dot-free normal form in general.** A dot-free completion `δ₀+δ₁+ε` (`ε` dot-free, `ε ∈ (r)²`) exists for only 3 of the 8 cyclic heap classes of length 7 (`1221122`, `2112211`, `2132213`), for 3 of the 16 cyclic `A_2` classes of length 8, and **for none of the minuscule thresholds** (`sl_8 ω_4` 15 slots, `D_6` half-spin 13, `E_6` 14 (`ω_1` and `ω_6`), `E_7` 15). The obstruction is always at `r³`. | computed (exact, complete solution sets) |
-| 4.1 | **Normal form `N_T`:** the differential with `d ≡ d_T mod (r)³` (all tree terms with ≤ 2 pairs fixed) and arbitrary (dotted) terms at `r ≥ 3`. It exists in every case tested; it is unique in all 28 length-7 cases; with the extra condition **monotone** (no strand crosses `W` from left to right) it is unique in all tested words without a pure pair-4-cycle (81 length-8 words, 8 threshold pieces) and has a 1-dimensional kernel (a gauge at `r⁴`) in each of the 8 words with one. It contains every tree term. | computed |
+| 4.1 | **Normal form `N_T^mon`:** `d ≡ d_T mod (r)³` (all tree terms with ≤ 2 pairs fixed), arbitrary (dotted) monotone terms at `r ≥ 3`. Exists in every case tested (≈ 300 full cubes and pieces); contains every tree term; **unique iff the word has no pure pair-4-cycle, in every tested case of length 7–8** (117 systematic classes with red = first letter, and 121 earlier cases incl. degenerate reds; kernel = 1 = number of pair-4-cycles otherwise); from length 9 on further dot-free degree-0 hand-over gauges appear; data fixed by the stated gauge condition G (fewest terms). | computed |
 | 5.1 | Where the dot-free completion `d_F` exists (length 7), `d_F = (1+h) N_T (1+h)^{-1}` for a **unique** `h` (dots allowed in the ansatz), which has 2 dot-free terms, no strand crossing `W`: the dotted cyclic terms are a normal-form artefact exactly as in 04 Thm 9.1(f). | computed |
 | 6.2 | Leading dotted part of the cyclic terms of `N_T` for a 4-cycle configuration: `Σ_e sign(C−e) mono(C−e) (t x + t x)` with an explicit rule for the strands (sources/sinks: one dot on each strand; in-between nodes: none; mover: both). | computed (576 components, 186 files) |
 | 6.4 | Generator = tree formula + NOTES §6 cyclic element (`cycle3.py`, variant `mix`) + **hand-over rule H**: reproduces `N_T` exactly at length 7 (all classes), on all 8 minimal threshold pieces, and passes 72/72 targeted vertices of the `sl_8 ω_4` threshold. | computed |
 | 7 | The generator is **not** complete: it fails on 6/12 targeted vertices of `D_6`, 10–12/16 of `E_6`, `E_7`, and on 51 of 89 length-8 words; four missing families are identified by exact local solutions (hand-over with a tail, pure pair-4-cycles, several pair choices among ≥ 4 slots of one colour, cyclic configurations propagated to vertices where a cycle pair is replaced). | computed |
+| 8.1 | **`N_T^mon` is the quotient of the intertwiner division of 06 with the homotopy `H⁺`** (`ζ_m F = Φ_m − (d'⊗1)h⁺ − h⁺(1⊗d')`, `d'` the tree formula of the cycle-free prefix): exact in every component for 68 of the 78 words of length 7–8 with a cycle-free prefix and for all length-9 words tested so far; **always when the last colour occurs at most 3 times** (37/37). This is a closed formula (chains + hanging forests + one division) that produces all dotted terms, coefficients 2 and hand-over terms, including those the drawing rule misses. The 10 exceptions need extra homotopy terms of `H⁺` shape (one instance solved exactly: unique, a non-tree hanging graph). | computed |
+| 10 | Annotated data set in one normal form (`08_dataset.py`), coverage table; Prop. 6.2 re-verified on 489 further components including all threshold pieces. | computed |
 
-So the answer to the question of the task is **negative for the dot-free form and positive, but only
-partly explicit, for `N_T`**: the right normal form is `N_T` (monotone), the tree formula untouched
-modulo `(r)³`; its cyclic terms carry dots (forced, Prop. 1.3), and a closed formula is known for the
-single-cycle part (Prop. 6.2 + `cycle3` + rule H), not in general.
+So the answer to the question of the task: **no dot-free normal form** (it fails already at length 7 and
+at every minuscule threshold); **the right normal form is `N_T^mon`** — the tree formula untouched modulo
+`(r)³`, monotone — whose cyclic terms carry forced dots (Prop. 1.3); its leading dotted part has a closed
+spanning-tree formula (Prop. 6.2); and **its general closed formula, at the first cyclic step, is the
+`H⁺` division of 06** (Computation 8.1), which reproduces `N_T^mon` term by term in 68/78 + 11/11 cases,
+while the diagrammatic generator (NOTES §6 rule + rule H) is exact only for single cycles in sparse words.
+Open: the homotopy for the 10 exceptions and after a cyclic prefix; normal forms for words with large
+gauge freedom (length ≥ 9).
 
 ---
 
@@ -302,7 +308,12 @@ of the minuscule thresholds, and where it exists it need not be unique.
   1-dimensional kernel: a non-monotone element `h : I₀ → L` (`L = I₀ ∖ {j, b_p} ∪ {a_p}` plus one strand
   crossing `W` from left to right) whose `δ₀ ∘ h`-part lies above the piece — a local artefact.
 
-So `N_T^mon` is a genuine normal form on everything tested except in the presence of pure
+* **Systematic lists** (red = first letter, `08_batch.py sys7|sys8|sys8d4 --dotted --monotone`, logs
+  `08_logs/batch_sys*_mon.log`): `N_T^mon` exists for all 8 + 91 + 18 classes; it is unique exactly for the
+  109 classes without a pure pair-4-cycle; the 8 others have one each and kernel 1. Length 9 (`sys9a2`,
+  running): kernels also without pair-4-cycles (§10).
+
+So `N_T^mon` is a genuine normal form on everything of length ≤ 8 tested except in the presence of pure
 pair-4-cycles, where the gauge `h_C` of Prop. 1.4 (dot-free, monotone, degree 0, `r⁴`) acts and has to
 be fixed by a further convention (none was chosen).
 
@@ -473,6 +484,45 @@ that the `cycle3` generator misses) are its expansion. What remains: (i) `H⁺` 
 (the 6 exceptions); (ii) steps after a cyclic prefix (`12211221`: `08_hsolve.py A 3 1 12211221`, running),
 where `d'` itself has cyclic terms.
 
+## 9. Status
+
+**Proved:** Prop. 1.3 (a configuration with `L` links on `|F|` pairs has only `(L − |F|)`-dotted
+homogeneous elements of its own shape) and Prop. 1.4 (pure pair-cycles give dot-free monotone gauges),
+from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1); numerically re-checked (`08_prop13.py`).
+
+**Computed (exact; complete solution sets, no minimisation; all stored data re-verified by `08_verify.py`):**
+* §3: non-existence of dot-free completions of `δ₀+δ₁` for 5 of 8 length-7 classes, 13 of 16 `A_2`
+  length-8 classes and **at all four minuscule thresholds** (closed local pieces, a global statement by
+  §2.2); existence and uniqueness for `1221122`, `2112211`, `2132213`.
+* §4: existence of `N_T^mon` everywhere tested; uniqueness iff no pure pair-4-cycle at length ≤ 8;
+  uniqueness on all minimal threshold pieces.
+* §5: gauge equivalence `d_F = (1+h)N_T(1+h)^{-1}` with unique explicit two-term `h` (3 classes).
+* §6: Prop. 6.2 (leading dotted part) on > 1000 components; exactness of the drawing generator at
+  length 7 and on the minimal threshold pieces; 72/72 targeted vertices at the `sl_8 ω_4` threshold.
+* §8: `N_T^mon` = quotient of the `H⁺` division for 68/78 words of length 7–8 with cycle-free prefix
+  (all with ≤ 3 occurrences of the last colour) and for every length-9 word tested; the missing homotopy
+  term of `12121122` (unique).
+
+**Conjectured:** (C1) `N_T^mon` exists for every word. (C2) At a step `w = w'·c` with `w'` cycle-free and
+`c` occurring at most 3 times in `w`, `N_T^mon(w)` is the quotient of the `H⁺` division (in particular the
+division is exact). (C3) Prop. 6.2 for every 4-cycle configuration. (C4) At length ≤ 8, `N_T^mon` is
+unique iff there is no pure pair-4-cycle.
+
+**Failed / open (smallest counterexamples):**
+* The dot-free normal form (the hope of the task): does not exist — smallest counterexamples the
+  length-7 classes `1122112, 2211221, 1221322, 2213221, 1322132` (every red), and every threshold.
+* `N_T^mon` without a gauge condition: not unique from `11221122` (pair-4-cycle) and from length 9 on
+  without pair-4-cycles (`111212112`, kernel 4).
+* The drawing generator (NOTES §6 rule + rule H): smallest failures `12112211`, `11221121` (one
+  component each, §7 family 4), `11122112` (family 3), `11221122` (family 2); at thresholds `D_6` 13
+  (family 1, 6/12 vertices), `E_6`, `E_7` (10–12/16 vertices); beyond the thresholds (16-slot `sl_8`,
+  15-slot `D_6`) almost every targeted vertex fails.
+* `H⁺` division: fails for 10 words (smallest `12121122`, `12321322`); dropping the tree condition of
+  the hanging graph altogether is wrong (`08_hplus.py`); the needed extra terms are being solved
+  (`08_logs/hfix.log`). After a cyclic prefix (`12211221`): the homotopy is being solved.
+* Not done: prediction of the cyclic terms from the Sliding Lemma of 05; types with fewer than 5 instances
+  in the data (tadpoles, two cycles, 6-cycles) — no rule proposed for them.
+
 ## 10. The data set (one normal form, annotated) and its coverage
 
 **Normal form of the data.** `N_T^mon` (tree terms with ≤ 2 pairs fixed; complete monotone dotted ansatz at
@@ -525,35 +575,3 @@ hand-overs of which `N_T` uses one, `(1 11 6)(2 12)(5 15)` (the mover hands over
 `1322132` (B): 26 elements in 6 bijections, `N_T` uses 3 (the own bijection only; the hand-overs of rule H
 sit in neighbouring components). For `1221122`: 15 elements in 9 bijections, `N_T` uses 10.
 
-## 9. Status
-
-**Proved:** Prop. 1.3 (a configuration with `L` links on `|F|` pairs has only `L − |F|`-dotted
-homogeneous elements of its own shape) and Prop. 1.4 (pure pair-cycles give dot-free monotone gauges),
-from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1).
-
-**Computed (exact; complete solution sets, no minimisation):**
-* §3: non-existence of dot-free completions of `δ₀+δ₁` for 5 of 8 length-7 classes, 13 of 16 `A_2`
-  length-8 classes and at all four minuscule thresholds (local pieces, a global statement by §2.2);
-  existence and uniqueness for `1221122`, `2112211`, `2132213`.
-* §4: existence of `N_T` everywhere tested; uniqueness at length 7; uniqueness of `N_T^mon` exactly in
-  the absence of pure pair-4-cycles (89 words) and on the threshold pieces.
-* §5: gauge equivalence `d_F = (1+h)N_T(1+h)^{-1}` with unique explicit `h` (3 classes).
-* §6: Prop. 6.2; exactness of the generator at length 7 and on the minimal threshold pieces; 72/72 at
-  the `sl_8 ω_4` threshold.
-
-**Conjectured:** `N_T^mon` exists for every word, and is unique iff the word has no pure pair-4-cycle
-(121 length-8 cases, 28 length-7 cases, 9 threshold pieces); Prop. 6.2 for every 4-cycle configuration of
-every word; rule H as stated.
-
-**Checks of the data:** `08_verify.py` (reads only the JSON files) on all stored differentials:
-`d² = 0` exactly, homogeneous for `klrw`'s own grading (full cubes), all tree terms present, `u`-free
-(log `08_logs/verify_all.log`); Props. 1.3/1.4 on 1727 random configurations and 501 cyclic
-configurations (`08_prop13.py`).
-
-**Failed / open:**
-* The dot-free normal form (the hope of the task) does not exist in general (§3); this is a negative
-  result, located exactly at `r³`.
-* A complete closed formula for `N_T`: the generator misses families 1–3 (§7); the `D_6`, `E_6`, `E_7`
-  thresholds fail at sampled vertices.
-* A convention fixing the `r⁴` gauge `h_C` of pure pair-4-cycles.
-* Words with two independent cycles beyond pair-4-cycles were not reached.
