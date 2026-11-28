@@ -321,6 +321,8 @@ if __name__ == "__main__":
         import json
         data = json.load(open(opts["piece"]))
         srcs = sorted({frozenset(t[0]) for t in data["terms"] if R.m in t[0]}, key=sorted)
+    if opts.get("near") == "0":           # sources: the failing ones only
+        srcs = sorted({I0 for I0, K0 in failing}, key=sorted)
     if opts.get("near") == "1":           # sources: the failing ones and their neighbours in C_R
         near = set()
         for I0, K0 in failing:

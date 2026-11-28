@@ -1,0 +1,10 @@
+case D5_w1_tree elements: p1:c1 p2:c2 p3:c3 p4:c4 p5:c5 p6:c3 p7:c2 p8:c1
+  S_0 left [] right ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8']
+  S_1 left ['p1'] right ['p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8']
+  S_2 left ['p1', 'p2'] right ['p3', 'p4', 'p5', 'p6', 'p7', 'p8']
+  S_3 left ['p1', 'p2', 'p3'] right ['p4', 'p5', 'p6', 'p7', 'p8']
+  S_4 left ['p1', 'p2', 'p3', 'p4'] right ['p5', 'p6', 'p7', 'p8']
+  S_5 left ['p1', 'p2', 'p3', 'p5'] right ['p4', 'p6', 'p7', 'p8']
+  S_6 left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6', 'p7', 'p8']
+  S_7 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] right ['p7', 'p8']
+  S_8 left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'] right ['p8']

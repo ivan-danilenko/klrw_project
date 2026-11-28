@@ -1,0 +1,8 @@
+case D4_w3_tree elements: p1:c3 p2:c2 p3:c1 p4:c4 p5:c2 p6:c3
+  S_0 left [] right ['p1', 'p2', 'p4', 'p3', 'p5', 'p6']
+  S_1 left ['p1'] right ['p2', 'p4', 'p3', 'p5', 'p6']
+  S_2 left ['p1', 'p2'] right ['p4', 'p3', 'p5', 'p6']
+  S_3 left ['p1', 'p2', 'p4'] right ['p3', 'p5', 'p6']
+  S_4 left ['p1', 'p2', 'p3'] right ['p4', 'p5', 'p6']
+  S_5 left ['p1', 'p2', 'p3', 'p4'] right ['p5', 'p6']
+  S_6 left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6']

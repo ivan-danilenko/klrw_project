@@ -171,8 +171,30 @@ def load_all():
                     recs.append((case, "local-" + r.get("chosen", "?"), r))
     for path in sorted(glob.glob(os.path.join(HERE, "10_data", "local2_*.json"))):
         r = json.load(open(path))
+        if r.get("chosen") != "(b1)+Xin5":
+            continue
         recs.append((r["case"], "local2-" + r.get("chosen", "?"), r))
-    return recs
+    # one record per (case, step): full gluing > step-local from a dump > dump-free (tree) > dump-free
+    seen, out = set(), []
+    rank = lambda x: (0 if x[1].startswith("nfin") else 1 if x[1].startswith("local-") else
+                      2 if x[0].endswith("_tree") else 3)
+    for case, nf, r in sorted(recs, key=rank):
+        base = case.replace("_tree", "")
+        if (base, r["step"]) in seen:
+            continue
+        seen.add((base, r["step"]))
+        out.append((base, nf, r))
+    return out
+
+
+def case_data_from_record(r):
+    """CaseData from a self-describing record (10_local2.py output)"""
+    if "less" not in r:
+        return None
+    cd = CaseData(r["cartan"], [tuple(x) for x in r["elements"]], {int(j): set(v) for j, v in r["ideals"].items()})
+    cd.less = set(tuple(x) for x in r["less"])
+    cd.chain = {int(j): (v[0], v[1]) for j, v in r["chains"].items()}
+    return cd
 
 
 def case_data(case):
@@ -211,8 +233,7 @@ def tests(allterms, cds, out=print):
     res = Counter()
     fails = defaultdict(list)
     for key, terms in by.items():
-        case = key[0]
-        n = len(cds[case].elems)
+        n = len(cds[terms[0]["cdkey"]].elems)
         p = terms[0]["movers"][0]
         # rule (i)/(ii): present at every source with p = A (resp. BL), constant monomial, |coeff| 1
         for typ, st in (("A>BR", "A"), ("BL>C", "BL")):
@@ -273,7 +294,7 @@ def test_iii_rule(allterms, cds, out=print):
         if t["kind"]["order"] == 1:
             by[(t["case"], t["nf"], t["step"], t["tgt_env"])].append(t)
     for key, terms in by.items():
-        cd = cds[key[0]]
+        cd = cds[terms[0]["cdkey"]]
         if not hasattr(cd, "chain"):
             continue
         k = key[2]
@@ -322,7 +343,7 @@ def test_order2(allterms, cds, out=print):
     for t in allterms:
         if t["kind"]["order"] != 2:
             continue
-        cd = cds[t["case"]]
+        cd = cds[t["cdkey"]]
         a, b = t["movers"]
         comparable = (a, b) in cd.less or (b, a) in cd.less
         if (b, a) in cd.less:
@@ -361,7 +382,7 @@ def test_xb(allterms, cds, out=print):
             by[(t["case"], t["nf"], t["step"], t["tgt_env"])].append(t)
     import itertools
     for key, terms in by.items():
-        cd = cds[key[0]]
+        cd = cds[terms[0]["cdkey"]]
         if not hasattr(cd, "chain"):
             continue
         k = key[2]
@@ -420,7 +441,7 @@ def test_xy(allterms, cds, out=print):
             by[(t["case"], t["nf"], t["step"], t["tgt_env"])].append(t)
     import itertools
     for key, terms in by.items():
-        cd = cds[key[0]]
+        cd = cds[terms[0]["cdkey"]]
         if not hasattr(cd, "chain"):
             continue
         k = key[2]
@@ -462,16 +483,124 @@ def test_xy(allterms, cds, out=print):
         out("   mismatch %s p=%s b=%s: %d sources" % (kk[0], kk[1], kk[2], c))
 
 
+def mono_div(a, b):
+    out = dict(a)
+    for x, e in b.items():
+        out[x] = out.get(x, 0) - e
+    return {x: e for x, e in out.items() if e}
+
+
+def test_rule111(allterms, cds, out=print):
+    """
+    09 Rule 11.1 at every adjacent step whose moving colour occurs once in P: predicted terms (i), (ii)
+    at every source, (iii y) exactly for the chain elements y (X-chain in J downwards, Y-chain in K'
+    upwards, each next element adjacent in colour), with c_i / lambda (resp. c'_i / mu) given by the
+    telescoping recursion; no exchange terms.  Compares with N; reports the differences.
+    """
+    by = defaultdict(list)
+    for t in allterms:
+        if t["kind"]["order"] == 1:
+            by[(t["case"], t["step"], t["tgt_env"])].append(t)
+    summary = Counter()
+    for key, terms in sorted(by.items()):
+        cd = cds[terms[0]["cdkey"]]
+        p = terms[0]["movers"][0]
+        c = cd.colour[p]
+        if sum(1 for q in cd.elems if cd.colour[q] == c) != 1:
+            continue
+        Ik = set(terms[0]["source"])  # all elements
+        J = set(cd.ideals[key[2]]) if key[2] in cd.ideals else None
+        if J is None:
+            continue
+        Kp = set(cd.elems) - J - {p}
+        red = getattr(cd, "red", None)
+
+        def chain(S, down):
+            ys, cur, ok = [], p, True
+            while True:
+                cand = [z for z in S if cd.adj(z, cur) and (((z, cur) in cd.less) if down else ((cur, z) in cd.less))
+                        and z not in ys]
+                if cur != p:
+                    cand = [z for z in cand if ((z, cur) in cd.less if down else (cur, z) in cd.less)]
+                if not cand:
+                    return ys, ok
+                if len(cand) > 1:
+                    ok = False
+                    # take the one closest to cur in the order
+                cur = cand[0]
+                ys.append(cur)
+        xc, okx = chain(J, True)
+        yc, oky = chain(Kp, False)
+        # observed (iii q) set and exchange terms
+        iii = defaultdict(set)
+        exch = Counter()
+        for t in terms:
+            if t["exchanges"]:
+                exch[" ".join("(%s,%s)" % e for e in t["exchanges"])] += 1
+                continue
+            if t["kind"]["p"] == "BL>BR":
+                qs = [x for x in t["source"] if t["target_labels"][x] != t["source"][x] and x != p]
+                if len(qs) == 1:
+                    iii[qs[0]].add(tuple(sorted(t["params"].items())))
+        lam = [t["params"] for t in terms if t["kind"]["p"] == "A>BR" and not t["kind"]["others"] and not t["exchanges"]]
+        mu = [t["params"] for t in terms if t["kind"]["p"] == "BL>C" and not t["kind"]["others"] and not t["exchanges"]]
+        pred = set(xc) | set(yc)
+        obs = set(iii)
+        # telescoping coefficients (ratios to lambda / mu), using t(y -> W) = u_k
+        kL, kR = cd.red if hasattr(cd, "red") else (None, None)
+
+        def tname(a, b):
+            ca = cd.colour[a]
+            if b == "WL":
+                return "u_%d" % ca
+            if b == "WR":
+                return "u_%d" % ca
+            return "t_%d_%d" % (ca, cd.colour[b])
+        coeff_ok = True
+        if lam and mu:
+            for ch, base, endW in ((xc, lam[0], "WL"), (yc, mu[0], "WR")):
+                prev, cur_ratio = p, {}
+                for i, y in enumerate(ch):
+                    nxt = ch[i + 1] if i + 1 < len(ch) else endW
+                    r = dict(cur_ratio)
+                    r[tname(y, prev)] = r.get(tname(y, prev), 0) + 1
+                    r[tname(y, nxt)] = r.get(tname(y, nxt), 0) - 1
+                    cur_ratio = {x: e for x, e in r.items() if e}
+                    predicted = {x: e for x, e in Counter(dict(base)).items()}
+                    for x, e in cur_ratio.items():
+                        predicted[x] = predicted.get(x, 0) + e
+                    predicted = tuple(sorted((x, e) for x, e in predicted.items() if e))
+                    if y in iii and predicted not in iii[y]:
+                        coeff_ok = False
+                    prev = y
+        status = "OK" if (pred == obs and not exch and coeff_ok) else "DIFFERS"
+        summary[status] += 1
+        out("  Rule 11.1 %-8s %s step %d -> S_%d (p=%s): chains X %s Y %s%s; (iii) observed %s; extra %s, missing %s;"
+            " coefficients %s; exchange terms %s" % (status, key[0], key[1], key[2], p, xc, yc,
+                                                    "" if okx and oky else " (chain not unique)", sorted(obs),
+                                                    sorted(obs - pred), sorted(pred - obs), "ok" if coeff_ok else "DIFFER",
+                                                    dict(exch) or "none"))
+    out("Rule 11.1 summary: %s" % dict(summary))
+
+
 if __name__ == "__main__":
     recs = load_all()
     allterms = []
     cds = {}
     for case, nf, r in recs:
-        if case not in cds:
-            cds[case] = case_data(case) or r.get("_cd")
-        if cds[case] is None:
+        cd = case_data_from_record(r)
+        if cd is not None:
+            key = case + "#%d" % r["step"]
+            cds[key] = cd
+        else:
+            if case not in cds:
+                cds[case] = case_data(case)
+            cd, key = cds[case], case
+        if cd is None:
             continue
-        allterms += annotate(cds[case], r, case, nf)
+        for t in annotate(cd, r, case, nf):
+            t["cdkey"] = key
+            allterms.append(t)
     json.dump(allterms, open(os.path.join(HERE, "10_data", "annotated_terms.json"), "w"), indent=0)
     # coverage: kind -> instances
     cov = defaultdict(lambda: [set(), 0, Counter()])
@@ -489,3 +618,5 @@ if __name__ == "__main__":
     test_order2(allterms, cds)
     test_xb(allterms, cds)
     test_xy(allterms, cds)
+    print("\nRule 11.1 (09) against N, unique-colour steps:")
+    test_rule111(allterms, cds)

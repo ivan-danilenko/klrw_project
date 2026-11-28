@@ -1,9 +1,9 @@
-4846 terms annotated from 33 step records
+4678 terms annotated from 28 step records
 kind                                                                                                            comps  terms |coeff|
-ord1 p:A>BR | cross p                                                                                              26    736 {1: 736}
-ord1 p:BL>C | cross p                                                                                              26    736 {1: 736}
-ord1 p:BL>BR + nbr:A>BL | cross nbr                                                                                19    270 {1: 270}
-ord1 p:BL>BR + nbr:BR>C | cross nbr                                                                                19    268 {1: 268}
+ord1 p:A>BR | cross p                                                                                              26    688 {1: 688}
+ord1 p:BL>C | cross p                                                                                              26    688 {1: 688}
+ord1 p:BL>BR + nbr:A>BL | cross nbr                                                                                19    254 {1: 254}
+ord1 p:BL>BR + nbr:BR>C | cross nbr                                                                                19    252 {1: 252}
 ord2 p:order2 + mover:A>BR mover:A>C | cross mover,mover                                                           10    112 {1: 112}
 ord2 p:order2 + mover:A>C mover:BL>C | cross mover,mover                                                           10    112 {1: 112}
 ord1 p:BL>BR + far:A>BL | cross far                                                                                 9    140 {1: 140}
@@ -12,20 +12,20 @@ ord3 p:order3 + mover:A>BR mover:A>C mover:A>C | cross mover,mover,mover        
 ord3 p:order3 + mover:A>C mover:A>C mover:BL>C | cross mover,mover,mover                                            8     62 {1: 62}
 ord2 p:order2 + ?:A>BL mover:A>BR mover:BL>C | cross ?,mover,mover                                                  7     76 {1: 76}
 ord2 p:order2 + ?:BR>C mover:A>BR mover:BL>C | cross ?,mover,mover                                                  7     80 {1: 80}
-ord1 p:A>BR + linker:A>BL partner:BL>A | exch (partner,p) | cross linker                                            6     44 {1: 44}
-ord1 p:BL>BR + linker:A>BL | cross linker                                                                           6    138 {1: 132, 2: 6}
-ord1 p:BL>BR + linker:A>BL | exch (partner,p) | cross linker                                                        6     22 {1: 22}
-ord1 p:BL>BR + linker:A>BL | exch (partner,p) | cross linker | dots                                                 6     44 {1: 44}
-ord1 p:BL>BR + linker:BR>C | cross linker                                                                           6    140 {1: 136, 2: 4}
-ord1 p:BL>BR + linker:BR>C | exch (p,partner) | cross linker                                                        6     22 {1: 22}
-ord1 p:BL>BR + linker:BR>C | exch (p,partner) | cross linker | dots                                                 6     44 {1: 44}
-ord1 p:BL>BR + partner:A>BL | cross partner                                                                         6     44 {1: 44}
-ord1 p:BL>BR + partner:A>BL | exch (partner,p) | cross partner                                                      6     44 {1: 44}
-ord1 p:BL>BR + partner:A>BL | exch (partner,p) | cross partner | dots                                               6     88 {1: 88}
-ord1 p:BL>BR + partner:BR>C | cross partner                                                                         6     80 {1: 80}
-ord1 p:BL>BR + partner:BR>C | exch (p,partner) | cross p                                                            6     44 {1: 44}
-ord1 p:BL>BR + partner:BR>C | exch (p,partner) | cross p | dots                                                     6     88 {1: 88}
-ord1 p:BL>C + linker:BR>C partner:C>BR | exch (p,partner) | cross linker                                            6     44 {1: 44}
+ord1 p:A>BR + linker:A>BL partner:BL>A | exch (partner,p) | cross linker                                            6     42 {1: 42}
+ord1 p:BL>BR + linker:A>BL | cross linker                                                                           6    132 {1: 126, 2: 6}
+ord1 p:BL>BR + linker:A>BL | exch (partner,p) | cross linker                                                        6     21 {1: 21}
+ord1 p:BL>BR + linker:A>BL | exch (partner,p) | cross linker | dots                                                 6     42 {1: 42}
+ord1 p:BL>BR + linker:BR>C | cross linker                                                                           6    134 {1: 130, 2: 4}
+ord1 p:BL>BR + linker:BR>C | exch (p,partner) | cross linker                                                        6     21 {1: 21}
+ord1 p:BL>BR + linker:BR>C | exch (p,partner) | cross linker | dots                                                 6     42 {1: 42}
+ord1 p:BL>BR + partner:A>BL | cross partner                                                                         6     42 {1: 42}
+ord1 p:BL>BR + partner:A>BL | exch (partner,p) | cross partner                                                      6     42 {1: 42}
+ord1 p:BL>BR + partner:A>BL | exch (partner,p) | cross partner | dots                                               6     84 {1: 84}
+ord1 p:BL>BR + partner:BR>C | cross partner                                                                         6     76 {1: 76}
+ord1 p:BL>BR + partner:BR>C | exch (p,partner) | cross p                                                            6     42 {1: 42}
+ord1 p:BL>BR + partner:BR>C | exch (p,partner) | cross p | dots                                                     6     84 {1: 84}
+ord1 p:BL>C + linker:BR>C partner:C>BR | exch (p,partner) | cross linker                                            6     42 {1: 42}
 ord2 p:order2 + ?:A>BL ?:A>BL mover:A>BR mover:BL>BR | exch (?,mover) | cross ?,?,mover                             5     18 {1: 18}
 ord2 p:order2 + ?:A>BL ?:A>BL mover:BL>BR mover:BL>C | exch (?,mover) | cross ?,?,mover                             5     28 {1: 28}
 ord2 p:order2 + ?:A>BL ?:BL>A mover:A>C mover:BL>C | exch (?,mover) | cross ?,?,mover                               5     14 {1: 14}
@@ -244,26 +244,23 @@ ord5 p:order5 + ?:A>BL mover:A>BR mover:A>C mover:A>C mover:A>C mover:BL>C | cro
 ord5 p:order5 + ?:BR>C mover:A>BR mover:A>C mover:A>C mover:A>C mover:BL>C | cross ?,mover,mover,mover,mover,m      1      2 {1: 2}
 
 rule tests (adjacent components):
-  (A>BR) at every source, one monomial, coeff +-1                                            True  32
-  (BL>C) at every source, one monomial, coeff +-1                                            True  32
-  (iii q) absent for role far                                                                True  28
+  (A>BR) at every source, one monomial, coeff +-1                                            True  26
+  (BL>C) at every source, one monomial, coeff +-1                                            True  26
+  (iii q) absent for role far                                                                True  24
   (iii q), role far: at every source with p=BL, q movable; one monomial; +-1                 False 3
   (iii q), role far: at every source with p=BL, q movable; one monomial; +-1                 True  17
-  (iii q), role linker: at every source with p=BL, q movable; one monomial; +-1              False 14
-  (iii q), role linker: at every source with p=BL, q movable; one monomial; +-1              True  14
+  (iii q), role linker: at every source with p=BL, q movable; one monomial; +-1              False 12
+  (iii q), role linker: at every source with p=BL, q movable; one monomial; +-1              True  12
   (iii q), role nbr: at every source with p=BL, q movable; one monomial; +-1                 False 2
-  (iii q), role nbr: at every source with p=BL, q movable; one monomial; +-1                 True  44
-  (iii q), role partner: at every source with p=BL, q movable; one monomial; +-1             False 8
-  (iii q), role partner: at every source with p=BL, q movable; one monomial; +-1             True  6
+  (iii q), role nbr: at every source with p=BL, q movable; one monomial; +-1                 True  36
+  (iii q), role partner: at every source with p=BL, q movable; one monomial; +-1             False 7
+  (iii q), role partner: at every source with p=BL, q movable; one monomial; +-1             True  5
   failures iii-linker: [(('A3_w2', 'nfin5', 1, 0), 'p2', 2, 4, {1: 2}), (('A3_w2', 'nfin5', 5, 4), 'p2', 2, 4, {1: 2}), (('D4_w1', 'nfin5', 1, 0), 'p5', 16, 16, {1: 12, 2: 4}), (('D4_w1', 'nfin5', 2, 1), 'p4', 8, 16, {1: 8}), (('D4_w1', 'nfin5', 6, 5), 'p3', 8, 16, {1: 8}), (('D4_w1', 'nfin5', 7, 6), 'p2', 14, 16, {2: 6, 1: 8}), (('A4_w2', 'local-(b1)+Xin5', 1, 0), 'p2', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 2, 1), 'p4', 8, 16, {1: 8})]
-  failures iii-partner: [(('A3_w2', 'nfin5', 5, 4), 'p1', 2, 4, {1: 2}), (('D4_w1', 'nfin5', 6, 5), 'p2', 8, 16, {1: 8}), (('D4_w1', 'nfin5', 7, 6), 'p1', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 1, 0), 'p4', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 7, 5), 'p1', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 8, 6), 'p1', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 9, 8), 'p3', 8, 16, {1: 8}), (('A3_w2', 'local2-(b1)+Xin3', 5, 4), 'p1', 2, 4, {1: 2})]
+  failures iii-partner: [(('A3_w2', 'nfin5', 5, 4), 'p1', 2, 4, {1: 2}), (('D4_w1', 'nfin5', 6, 5), 'p2', 8, 16, {1: 8}), (('D4_w1', 'nfin5', 7, 6), 'p1', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 1, 0), 'p4', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 7, 5), 'p1', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 8, 6), 'p1', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 9, 8), 'p3', 8, 16, {1: 8})]
   failures iii-far: [(('D4_w1', 'nfin5', 1, 0), 'p4', 8, 16, {1: 8}), (('D4_w1', 'nfin5', 7, 6), 'p3', 8, 16, {1: 8}), (('A4_w2', 'local-(b1)+Xin5', 9, 8), 'p2', 4, 16, {1: 4})]
   failures iii-nbr: [(('A4_w2', 'local-(b1)+Xin5', 1, 0), 'p6', 12, 16, {1: 12}), (('A4_w2', 'local-(b1)+Xin5', 9, 8), 'p1', 14, 16, {1: 14})]
 
-R-iii test: (predicted, observed) -> count: {(False, False): 431, (True, True): 1167, (True, False): 81, (False, True): 65}
-   mismatch ('A3_w2', 'local2-(b1)+Xin3', 5, 4) q=p1 predicted: 2 sources
-   mismatch ('A3_w2', 'local2-(b1)+Xin3', 5, 4) q=p2 not predicted: 1 sources
-   mismatch ('A3_w2', 'local2-(b1)+Xin3', 5, 4) q=p2 predicted: 1 sources
+R-iii test: (predicted, observed) -> count: {(False, False): 412, (True, True): 1118, (True, False): 78, (False, True): 64}
    mismatch ('A3_w2', 'nfin5', 5, 4) q=p1 predicted: 2 sources
    mismatch ('A3_w2', 'nfin5', 5, 4) q=p2 not predicted: 1 sources
    mismatch ('A3_w2', 'nfin5', 5, 4) q=p2 predicted: 1 sources
@@ -304,15 +301,31 @@ second-order components: 10 (comparable movers: 10)
    lower BL>C, upper A>C                                        comparable=True  112 terms
    with exchange                                                comparable=True  456 terms
 
-Rule 8.4 (X(b)) test: {'pred False obs False': 220, 'pred True obs True': 132, 'dots as predicted': 132}
+Rule 8.4 (X(b)) test: {'pred False obs False': 210, 'pred True obs True': 126, 'dots as predicted': 126}
    components with a predicted X(b): 12: [('A3_w2', 1, 0, 'p1', 'p4'), ('A3_w2', 5, 4, 'p4', 'p1'), ('A4_w2', 1, 0, 'p1', 'p4'), ('A4_w2', 2, 1, 'p3', 'p6'), ('A4_w2', 5, 4, 'p3', 'p6'), ('A4_w2', 7, 5, 'p4', 'p1'), ('A4_w2', 8, 6, 'p4', 'p1'), ('A4_w2', 9, 8, 'p6', 'p3'), ('D4_w1', 1, 0, 'p1', 'p6'), ('D4_w1', 2, 1, 'p2', 'p5'), ('D4_w1', 6, 5, 'p5', 'p2'), ('D4_w1', 7, 6, 'p6', 'p1')]
 
-Rule 8.5 (X(y)) test: {'X(y_out) terms observed': 0, 'pred True obs True': 132, 'dots as predicted': 110, 'pred False obs False': 176, 'pred True obs False': 44, 'dots NOT as predicted': 22}
+Rule 8.5 (X(y)) test: {'X(y_out) terms observed': 0, 'pred True obs True': 126, 'dots as predicted': 105, 'pred False obs False': 168, 'pred True obs False': 42, 'dots NOT as predicted': 21}
    components: 12: [('A3_w2', 1, 0, 'p1', 'p4', 'p2'), ('A3_w2', 5, 4, 'p4', 'p1', 'p2'), ('A4_w2', 1, 0, 'p1', 'p4', 'p2'), ('A4_w2', 2, 1, 'p3', 'p6', 'p4'), ('A4_w2', 5, 4, 'p3', 'p6', 'p4'), ('A4_w2', 7, 5, 'p4', 'p1', 'p2'), ('A4_w2', 8, 6, 'p4', 'p1', 'p2'), ('A4_w2', 9, 8, 'p6', 'p3', 'p4'), ('D4_w1', 1, 0, 'p1', 'p6', 'p5'), ('D4_w1', 2, 1, 'p2', 'p5', 'p4'), ('D4_w1', 6, 5, 'p5', 'p2', 'p3'), ('D4_w1', 7, 6, 'p6', 'p1', 'p2')]
-   mismatch ('A3_w2', 'local2-(b1)+Xin3', 5, 4) p=p4 b=p1: 2 sources
    mismatch ('A3_w2', 'nfin5', 5, 4) p=p4 b=p1: 2 sources
    mismatch ('A4_w2', 'local-(b1)+Xin5', 7, 5) p=p4 b=p1: 8 sources
    mismatch ('A4_w2', 'local-(b1)+Xin5', 8, 6) p=p4 b=p1: 8 sources
    mismatch ('A4_w2', 'local-(b1)+Xin5', 9, 8) p=p6 b=p3: 8 sources
    mismatch ('D4_w1', 'nfin5', 6, 5) p=p5 b=p2: 8 sources
    mismatch ('D4_w1', 'nfin5', 7, 6) p=p6 b=p1: 8 sources
+
+Rule 11.1 (09) against N, unique-colour steps:
+  Rule 11.1 OK       A3_w2 step 2 -> S_1 (p=p3): chains X ['p1'] Y ['p4']; (iii) observed ['p1', 'p4']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A3_w2 step 3 -> S_1 (p=p2): chains X ['p1'] Y ['p4']; (iii) observed ['p1', 'p4']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A3_w2 step 4 -> S_2 (p=p2): chains X ['p1'] Y ['p4']; (iii) observed ['p1', 'p4']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A3_w2 step 4 -> S_3 (p=p3): chains X ['p1'] Y ['p4']; (iii) observed ['p1', 'p4']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A4_w2 step 3 -> S_2 (p=p5): chains X ['p3', 'p1'] Y ['p6']; (iii) observed ['p1', 'p3', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A4_w2 step 4 -> S_1 (p=p2): chains X ['p1'] Y ['p4', 'p6']; (iii) observed ['p1', 'p4', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A4_w2 step 5 -> S_2 (p=p2): chains X ['p1'] Y ['p4', 'p6']; (iii) observed ['p1', 'p4', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A4_w2 step 6 -> S_3 (p=p2): chains X ['p1'] Y ['p4', 'p6']; (iii) observed ['p1', 'p4', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A4_w2 step 6 -> S_5 (p=p5): chains X ['p3', 'p1'] Y ['p6']; (iii) observed ['p1', 'p3', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       A4_w2 step 8 -> S_7 (p=p5): chains X ['p3', 'p1'] Y ['p6']; (iii) observed ['p1', 'p3', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       D4_w1 step 3 -> S_2 (p=p3): chains X ['p2', 'p1'] Y ['p5', 'p6']; (iii) observed ['p1', 'p2', 'p5', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       D4_w1 step 4 -> S_2 (p=p4): chains X ['p2', 'p1'] Y ['p5', 'p6']; (iii) observed ['p1', 'p2', 'p5', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       D4_w1 step 5 -> S_3 (p=p4): chains X ['p2', 'p1'] Y ['p5', 'p6']; (iii) observed ['p1', 'p2', 'p5', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+  Rule 11.1 OK       D4_w1 step 5 -> S_4 (p=p3): chains X ['p2', 'p1'] Y ['p5', 'p6']; (iii) observed ['p1', 'p2', 'p5', 'p6']; extra [], missing []; coefficients ok; exchange terms none
+Rule 11.1 summary: {'OK': 14}

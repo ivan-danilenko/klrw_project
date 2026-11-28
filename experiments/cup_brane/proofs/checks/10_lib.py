@@ -197,7 +197,86 @@ class Case:
                        and self.adj(self.colour[z], self.colour[a])), key=lambda z: self.index[z])
 
     # ------------------------------------------------------------------ envelopes
+    use_tree = False   # True: build every envelope from the tree formula instead of klrw's solver
+
+    def stab_tree(self, k):
+        """
+        The envelope S_k from the tree formula (formula.Stack with two punctures, global numbering,
+        NOTES section 2 "two punctures"; klrw basis braids via fast.braid_for), as a
+        KLRWPerfectComplex in the vertex order of this Case (itertools.product over the chain:
+        left stack innermost first, right stack outermost first).  Equivariant degrees: 0 at the
+        vertex eps = 0, propagated along the differential (deg P_v = deg P_w - deg d_vw).
+        """
+        from cupbrane import Cube
+        from formula import Stack
+        from sample_verify import element as tree_element
+        from klrw.perfect_complex import KLRWPerfectComplex, KLRWIrreducibleProjectiveModule
+        chain, nl = self.info[k]
+        left, right = chain[:nl], chain[nl:]
+        lw = [self.colour[x] for x in left]
+        rw_in = [self.colour[x] for x in reversed(right)]
+        P = [(int(self.lf.node), lw), (int(self.rf.node), rw_in)]
+        cube = Cube(self.KQ, P, build=False)
+        st = Stack(self.cartan, lw + rw_in, puncture=[0] * len(lw) + [1] * len(rw_in))
+        n = len(chain)
+
+        def to_cube(eps):
+            return tuple(eps[:nl]) + tuple(reversed(eps[nl:]))
+        verts = [eps for eps in itertools.product(range(2), repeat=n)]
+        I_of = {eps: frozenset(s + 1 for s, e in enumerate(to_cube(eps)) if e) for eps in verts}
+        eps_of = {I: eps for eps, I in I_of.items()}
+        St = self.KQ.KLRWBraid.KLRWstate_set
+        from klrw.framed_dynkin import NodeInFramedQuiver as NQ
+        for eps in verts[:4] + verts[-4:]:
+            pos, _ = self.layout(k, eps)
+            mine = St._element_constructor_(tuple(self.lf if x == "W" else self.rf if x == "W'" else NQ(self.colour[x]) for x in pos))
+            assert cube.state(to_cube(eps)) == mine, (k, eps)
+        cache = {}
+        d = {}
+        for eps in verts:
+            I = I_of[eps]
+            out = defaultdict(lambda: self.KQ.zero())
+            for term in st.terms_from(I):
+                out[eps_of[term[0]]] += tree_element(cube, st, I, term, cache)
+            d[eps] = {w: x for w, x in out.items() if not x.is_zero()}
+        # degrees
+        G = self.Gr
+        deg = {tuple([0] * n): G.zero()}
+        pending = True
+        while pending:
+            pending = False
+            for v in verts:
+                if v in deg:
+                    continue
+                for w, x in d[v].items():
+                    if w in deg:
+                        deg[v] = deg[w] - x.degree(check_if_homogeneous=True)
+                        pending = True
+                        break
+        assert len(deg) == len(verts)
+        for v in verts:
+            for w, x in d[v].items():
+                assert deg[w] - deg[v] == x.degree(check_if_homogeneous=True)
+        projectives = {}
+        pos_of = {}
+        for h, lst in self.vert.items():
+            projectives[h] = [KLRWIrreducibleProjectiveModule(cube.state(to_cube(eps)), deg[eps]) for eps in lst]
+            for i, eps in enumerate(lst):
+                pos_of[eps] = i
+        diff = {}
+        for h, lst in self.vert.items():
+            if h == 0:
+                continue
+            ent = {}
+            for eps in lst:
+                for w, x in d[eps].items():
+                    ent[(pos_of[w], pos_of[eps])] = x
+            diff[h] = matrix(self.KQ.opposite, len(projectives[h - 1]), len(projectives[h]), ent, sparse=True)
+        return KLRWPerfectComplex(ring=self.KQ, projectives=projectives, differential=diff, differential_degree=-1)
+
     def stab(self, k):
+        if k not in self._stab and self.use_tree:
+            self._stab[k] = self.stab_tree(k)
         if k not in self._stab:
             ls, rs = self.env_seqs[k]
             st = stable_envelope(self.KZ, self.lf, self.rf, left_sequence=ls, right_sequence=rs)

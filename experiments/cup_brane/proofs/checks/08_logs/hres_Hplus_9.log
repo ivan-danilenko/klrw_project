@@ -20,3 +20,5 @@ A2 red 1 112122112, A2_W1_112122112_mon_dotted_R3.json: residual of (*) with h =
   ==> the division with H+ gives exactly this N_T^mon
 A2 red 1 112211112, A2_W1_112211112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [16s]
   ==> the division with H+ gives exactly this N_T^mon
+A2 red 1 112212112, A2_W1_112212112_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [50s]
+  ==> the division with H+ gives exactly this N_T^mon

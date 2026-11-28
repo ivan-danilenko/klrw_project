@@ -1,2 +1,6 @@
-sage -python 11_repair.py A 3 1 12212122 "1,4,6,7,8>1,2,3,4;1,4,6,7,8>1,2,3,6;2,4,6,7,8>1,2,3,4;2,4,6,7,8>1,2,3,6;4,5,6,7,8>1,2,3,4;4,5,6,7,8>1,2,3,6;1,4,7,8>1,2,3;1,6,7,8>1,2,3;2,4,7,8>1,2,3;2,6,7,8>1,2,3;4,5,7,8>1,2,3;4,6,7,8>1,2,3;4,6,7,8>1,3,4;4,6,7,8>1,3,6;4,6,7,8>2,3,4;4,6,7,8>2,3,6;5,6,7,8>1,2,3;4,7,8>1,3;4,7,8>2,3;6,7,8>1,3;6,7,8>2,3" piece=08_data/A3_W1_12212122_mon_dotted_R3.json near=1 > 11_logs/repair_12212122.log 2>&1
-sage -python 11_repair.py A 3 1 12212322 "1,4,6,7,8>1,2,3,6;2,4,6,7,8>1,2,3,6;4,5,6,7,8>1,2,3,6;1,4,7,8>1,2,3;2,4,7,8>1,2,3;4,5,7,8>1,2,3;4,6,7,8>1,2,3;4,6,7,8>1,3,6;4,6,7,8>2,3,6;4,7,8>1,3;4,7,8>2,3" piece=08_data/A3_W1_12212322_mon_dotted_R3.json near=1 > 11_logs/repair_12212322.log 2>&1
+#!/bin/bash
+cd /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks
+for w in 12121122 12212322 12321322 12221322 12212122 12221122; do
+  F=$(awk '/^== /{f=$2} /NOT DIV/{print f": "$0}' 11_logs/local8_Hplus.log | grep "_${w}_" | sed 's/.*NOT DIVISIBLE  {\([0-9,]*\)} -> {\([0-9,]*\)}/\1>\2/' | paste -sd ';' -)
+  timeout 1500 sage -python 11_repair.py A 3 1 $w "$F" piece=08_data/A3_W1_${w}_mon_dotted_R3.json near=0 > 11_logs/repair_${w}_near0.log 2>&1
+done

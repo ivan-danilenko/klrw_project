@@ -1,6 +1,7 @@
 {
  "case": "A3_w2",
  "step": 2,
+ "envelopes": "klrw stable_envelope",
  "covers": [
   1
  ],
@@ -48,9 +49,14 @@
   "(b1)+Xin": 0,
   "(b1)+Xin2": 0,
   "(b1)+Xin3": 0,
+  "(b1)+Xout3": 0,
+  "(b1)+Xin4": 0,
+  "(b1)+Xin5": 0,
+  "(b1)+Xout5": 0,
+  "(b1)+Xout4": 0,
   "(b1)+Xout": 0
  },
- "chosen": "(b1)+Xin3",
+ "chosen": "(b1)+Xin5",
  "rep_terms": [
   {
    "tgt_env": 1,

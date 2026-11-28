@@ -40,6 +40,10 @@
      `12211221` RUNNING (`08_logs/hsolve_12211221.log`, 24 913 unknowns). Dropping the tree condition
      altogether is wrong (`08_hplus.py`).
   5. Not done: the Sliding-Lemma prediction (05) of the cyclic terms.
+  6. NEW: second missing homotopy term (`12212322`: shared pair blocked by an arc); variant `H⁺'`
+     (`08_hplus2.py`: shared pairs ignore the chain arcs) fixes 3 of the 10 `H⁺` exceptions; full check of
+     `H⁺'` on all words RUNNING (`08_logs/hres_Hprime.log`). Dataset v2 (`08_data/dataset_v2.jsonl`, 7542
+     records, 201 files) and coverage v2 (`08_logs/coverage_v2.log`) DONE; §10 table to be updated.
 
 ---
 
@@ -470,7 +474,22 @@ solution is **unique** and is the single term
 **not a tree** (`(3,5)` is interlaced with both arcs; `(4,7)` is linked to `(1,6)` and `(3,5)`). So the
 missing term is `H⁺` with the tree condition dropped, with the ordinary product coefficient (one term,
 no extra bigon factor) — in this instance. The other failures are being solved the same way
-(`08_logs/run_hfix.sh`, log `08_logs/hfix.log`).
+(`08_logs/run_hfix.sh`, log `08_logs/hfix.log`, restricted to the components near the residual). Second
+instance, `12212322` (`m = 8`, `Same = {2,3,5,7}`): again **unique**, two terms (the unaffected slot 6
+free), `dh : {4,7,8} → {1,2,3}` and `{4,6,7,8} → {1,2,3,6}`, `σ = (1 4)(2 7 3 5 8)`, coefficient
+`−r_1r_2⁴t_12t_21·(x_7 − x_8)`: the chain `(2,3,5)` with the shared pair `(3,7)` and the pair `(1,4)`, with the
+`H`-coefficient `(−r_2)³(x_7 − x_8)·r_2t_21·r_1t_12` — but here `H⁺` rejects it because the shared pair
+`(3,7)` is **blocked by the arc `(5,8)`** (interlaced, same colour), not because of a cycle. So the two
+instances violate *different* admissibility conditions of `H⁺` while carrying the standard coefficient;
+no rule is proposed from two instances.
+
+**Modification `H⁺'` (`08_hplus2.py`, tested, not yet a rule):** in `H⁺`, a hanging pair that starts at
+a chain slot (the shared pairs of 06 Def. 8.1) is neither blocked by nor linked to any chain arc (06 only
+exempts the arcs ending or starting at that slot); everything else unchanged (tree condition kept). It
+removes the residual completely for `12212322`, `12221322`, `12232122` (3 of the 10 exceptions) and leaves
+`12121122`, `12321322` unchanged (7 components each: the non-tree hanging graph of the first instance).
+Whether `H⁺'` keeps all 68 + length-9 exact words exact: `08_logs/run_hres_prime.sh` → `08_logs/hres_Hprime.log`
+(running).
 
 *Failed attempt:* dropping the tree condition altogether (`08_hplus.py`: every connected hanging graph,
 coefficient from a breadth-first spanning tree) makes things worse: residual in 159 components for
@@ -548,24 +567,31 @@ tree coefficient: word, type, red, source, target, bijection and its cycles, mon
 source slots), coefficient, the strands crossing `W`, the shape (`config` = mover + exchange pairs, with
 the configuration's links, blocks, Betti number and type; or `handover`), and the nearest cyclic
 configuration (at the same vertex or one differing by a same-coloured swap or one slot) with the set of
-slots where the two diagrams differ. `08_data/dataset_v1.jsonl` (5633 records from 178 files; preliminary).
+slots where the two diagrams differ. **`08_data/dataset_v2.jsonl`: 7542 records from 201 files** (all
+`N_T^mon` files with red = first letter and all pieces; list `08_data/dataset_files.txt`; per-word summaries
+`08_data/dataset_v2_words.jsonl`). Composition: 4 202 dotted terms with the bijection of a cyclic
+configuration (N 3306, T 511, B 261, 4-cycle+tail 51, tadpole 67, two cycles 6) and 3 340 dot-free
+hand-over terms; for 2 758 of the hand-overs the diagram differs from the nearest cyclic configuration in
+exactly 2 slots (a same-colour transposition: the dot-sliding corrections and rule H), for 534 in 3, for
+47 in 4–6. No record changes a tree term (every tree term is present with its coefficient in every file).
 
 **Coverage** (`08_coverage.py`, instance = (word, `(j,F)`) with the cyclic component inside the data;
-preliminary, `08_logs/coverage_v1.log`):
+`08_logs/coverage_v2.log`; 166 words):
 
 | configuration type | instances | words |
 |---|---|---|
-| 4-cycle through the mover, pattern N | 235 | 124 |
-| 4-cycle, pattern B | 25 | 19 |
-| 4-cycle, pattern T | 22 | 17 |
-| pure pair-4-cycle (gauge, Prop. 1.4) | 14 | 12 |
-| 4-cycle through the mover + one tail pair | 10 | 8 |
-| tadpole (mover off the 4-cycle, tail 1) | 2 | 1 |
-| two cycles (Betti 2) | 1 | 1 |
-| 6-cycles, tails ≥ 2 | 0 (pieces running) | |
+| 4-cycle through the mover, pattern N | 282 | 137 |
+| pure pair-4-cycle (gauge, Prop. 1.4) | 29 | 18 |
+| 4-cycle, pattern B | 26 | 20 |
+| 4-cycle, pattern T | 25 | 19 |
+| 4-cycle through the mover + one tail pair | 15 | 11 |
+| tadpole (mover off the 4-cycle, tail 1) | 5 | 3 |
+| two cycles (Betti 2, sharing a path) | 1 | 1 |
+| 6-cycles, tails ≥ 2 | 0 (type pieces of `08_data/list_types.txt` still running) | |
 
-Colour multiplicities in the data: 1–7 (most often 3–4). Types with fewer than 5 instances (tadpoles, two
-cycles, 6-cycles) are not covered well enough to propose a rule; no rule is proposed for them.
+Colour multiplicities in the data: 1–7 (most often 3–4). Types with fewer than 5 instances (two cycles,
+6-cycles) are not covered well enough to propose a rule, and none is proposed; tadpoles have exactly 5
+instances in 3 words.
 
 **The homogeneous space of a cyclic component** (`08_space.py`; task step 2(c)): e.g. at the `sl_8 ω_4`
 threshold the component `{6,11,12,15} → {1,2,5}` of the cyclic configuration has 13 homogeneous basis

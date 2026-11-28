@@ -2,18 +2,14 @@
 
 ## RESUME NOTES (keep up to date)
 
-* **Finished (round 1):** §§0–9 (square, coefficient rule + proof, renormalised intertwiners,
-  bigon, higher components, unique-colour theorem, intertwiner model).
-* **Finished (round 2):** §8.3 discriminant renormalisation (38/38); §10 rightward edges are not
-  mirror/transpose images; §11 generator `09_generator.py` (Rule 11.1, Corollary 11.2 proved),
-  tests on all dumps and new cases `09_newcase.py` (`D_5 ω_1` passes; `sl_6 ω_2`, `D_5` spinor: their
-  unique-colour steps all have a twin pair in a block, i.e. lie outside Corollary 11.2 — run stopped,
-  the generator is not expected to apply there, cf. the two `sl_5` failures).
-* **Doing now:** — (round 2 complete).
-* **Next (if resumed):** dot homotopies with exchange corrections when a block contains a twin pair
-  (the 2 failing `sl_5` steps); the generator for repeated moving colours (needs the rules collected
-  by 10 in its normal form N for `G_BB` and the hand-over corrections of `R`); higher components in the
-  generator's gauge.
+* **Finished:** rounds 1–2 (§§0–11); round 3 partial (§12: corrected dot homotopies tested on the
+  two failing `sl_5` steps, Conjecture D; the `r_ku_k` analogy; exterior-algebra sign rule for
+  Corollary 11.2).
+* **Doing now:** — (round 3 handed back).
+* **Next (if resumed):** test Conjecture D (transpose of the Conjecture-H cone map of a chain element)
+  on `sl_5 ω_2` `S_4→S_1`, `S_8→S_7`; implement the §12.3 sign rule in `09_newcase.py` (tree-formula
+  envelopes in the `a/g` encoding) and drop the sign trial; compare the generator term by term with
+  10's N-maps (`checks/10_data/annotated_terms.json`); higher components in N (root support).
 * **Intermediate results:** all in the sections below; raw outputs in `checks/09_logs/`.
 
 ---
@@ -624,6 +620,70 @@ adopt — it is unique at all steps of `sl_4 ω_2`, `D_4`, and at 8 of 9 steps o
 the outer-linker convention, 10 Failed candidate 7.4)); and chains with two adjacent elements below a
 chain element (none in the data).
 
+## 12. Round 3: towards repeated colours in the blocks  **[computed, partial]**
+
+### 12.1 Corrected dot homotopies (`checks/09_dotfix.py`, logs `09_logs/dotfix_A4_w2_*.log`)
+
+At the two `sl_5 ω_2` steps outside Corollary 11.2 the bare reverse move `H_y` of a chain element
+fails. Candidate: **`H̃_y` = the transpose of the part of the block differential whose mover is `y`**
+(the elementary move of `y` *and* all tree terms with mover `y`, i.e. exchange pairs hanging on `y`),
+read on the `b`-cube, with the vertex signs propagated from the leading term. Result:
+
+| step | chain element `y` | situation | `[d, H̃_y]` |
+|---|---|---|---|
+| `S_4→S_1` (`p2`) | `p1` (X, no pair) | bare move | diagonal ✓ (`−u_2 x_{2,1}` …) |
+| | `p4` (Y; pair `(p3,p6)` linked to `p4`) | hanging pair | residual off-diagonal `r_3t_32·[p4: B_R→C, (p3,p6) exchanged by the mover p6]` (28 components) |
+| | `p6` (Y; `p6` is itself the twin of `p3`) | twin in the chain | leading signs inconsistent (no vertex sign system) |
+| `S_8→S_7` (`p5`) | `p6` (Y, no pair) | bare move | diagonal ✓ (`u_3 x_{3,2}`) |
+| | `p3` (X; pair `(p1,p4)` linked to `p3`) | hanging pair | residual `−r_2t_23·[pure exchange p1 ↔ p4]` (28 components) |
+| | `p1` (X; twin of `p4`) | twin in the chain | leading signs inconsistent |
+
+So the exchange pairs hanging on a chain element are needed (the transposed tree terms remove
+most of the failure) but are not sufficient: a residual **pure exchange** of the pair remains, and it
+has to be absorbed by the homotopy of the *next* chain element — which, in both examples, is a member
+of the pair itself (`p3 → p1` with `p1` paired to `p4`; `p4 → p6` with `p6` paired to `p3`). The correct
+object for a chain element that has a twin inside the block is therefore not a single reverse move but
+a reverse move *with its chain of same-coloured slots*, i.e. presumably the transpose of the one-step map
+of Conjecture H (06 §7.2: chains `a_1 < … < a_s` of the colour of the moving slot, hanging forests).
+**Conjecture D (corrected dot homotopy, not tested beyond the two failures above):** for a chain element
+`y` of the telescoping, `H_y` is the transpose of the Conjecture-H cone map of the slot `y` in its stack
+(chains of `y`'s colour below `y`, forests hanging on the chain), renormalised as in §8.1. The two steps
+above, with 2 + 2 failing chain elements, are the smallest counterexamples to the bare rule.
+
+### 12.2 The repeated moving colour
+
+Not extended beyond §§8.1, 10: the edges are renormalised intertwiners `R = ζ'^{-1}(Ψ − (dk − kd))`,
+the sparsest `k` is "exchange of `p` with its twin + one linker between them moving one region right"
+(3 steps), and in the monotone gauge `R^X` has the hand-over term with `r_k u_k`. This matches the
+data of 10 (§6 there: the crossed inner-linker term `X(p2)` with factor `r_2u_2`, "the pair `(p, b)`
+linked through the red strand `W'`"): **the red strand of the colour of `p` plays the role of a strand of
+an adjacent colour in a link, the braid defect `r_k u_k` of `(k, W, k)` replacing `r_c t_{cc'}` of
+`(c, c', c)`.** A tree-type formula "p moves across the block, exchange pairs hang on it, links
+through strands of adjacent colour *or* through the red strand of `p`'s colour" is the natural
+conjecture; it was **not** formulated precisely or tested here (fewer than 5 independent instances
+examined by me; 10's Rules 8.1–8.5 are the data to test it against).
+
+### 12.3 Signs without trial (for the steps of Corollary 11.2)  **[derivation sketch; NOT checked by computation, not implemented]**
+
+Encode a vertex, as in `GLUING.md` §2, by the monomial `m(v) = ∏_{q ∈ A∪B_L} a_q ∧ ∏_{q ∈ B_L∪C} g_q` in the
+exterior algebra on `a_{p1} < … < a_{pN} < g_{pN} < … < g_{p1}` (`p1, …, pN` a linear extension), states
+`B_R ↔ 1`, `A ↔ a_q`, `C ↔ g_q`, `B_L ↔ a_q g_q`. When every stack involved is multiplicity-free (or more
+generally when no two strands of equal colour cross in any of the maps involved — Corollary 11.2), the
+envelope differential is `Σ_q ι(g_q)` (one sign system on the cube; any two differ by a vertex gauge,
+02 §7.1), and Rule 11.1 with
+
+    G = λ ι(a_p) + μ ι(a_p) + Σ_i (−1)^i c_i ε(g_{y_i}) ι(g_p) ι(a_p) − Σ_i (−1)^i c'_i ε(g_{y'_i}) ι(g_p) ι(a_p)
+
+(operators applied right to left, `i` the position in the chain) is exactly the `d = 1` part of the
+`GLUING.md` §2 rule restricted to the chains (there `(−1)^{(l+1−c)+d}` resp. `(−1)^{c−k}`), and `D² = 0`
+follows from the same Clifford computation as 02 Theorem 5.2, case `D = 1`, with the colour interval
+replaced by the two chains: the scalar reduction (02 Prop. 3.2) applies because no two strands of
+equal colour cross in any composite (no bad triples, only bigons), the internal moves of the elements
+not on a chain anticommute with everything, and the chain relation `Σ_i c_i P_{y_i} = λt(y_0→p)x_{y_0}` is
+the analogue of `Σ(−1)^xT_xQ_x = 0`. This removes the sign trial for these steps in the tree-formula
+model; for the klrw dumps a vertex gauge between the two encodings is still needed (found by
+propagation). Writing the generator in this encoding was not done.
+
 ## Status
 
 **Proved (human-checkable, in this file):**
@@ -674,6 +734,14 @@ the discriminant-renormalised intertwiner model to the true brane.
 * normal forms: dot-free and exchange-free representatives do not exist (§3, agreeing with 10).
 * generator: a vertex-sign search restricted to linear functions of the states misses klrw's
   quadratic Koszul signs (replaced by sign propagation along the cube).
+
+**Round 3 (brief of the project lead), done / not done:** corrected dot homotopies — partial
+(§12.1: the transposed tree terms of the mover are necessary, a residual pure exchange remains when the
+next chain element is a twin; Conjecture D); the repeated moving colour — no new rule (§12.2: the
+`r_ku_k` ↔ `r_ct_{cc'}` analogy is supported by 10's data, not formalised); generator not extended to
+these steps; higher components in N — not done; signs — an exterior-algebra rule sketched for the
+steps of Corollary 11.2 (§12.3), neither checked by computation nor implemented (to be treated as a
+conjecture until checked).
 
 **Not done (from the second brief):** a generator for steps with a repeated moving colour (it needs
 a formula for the hand-over corrections of `R` and for the exchange terms of `G_BB`; the systematic

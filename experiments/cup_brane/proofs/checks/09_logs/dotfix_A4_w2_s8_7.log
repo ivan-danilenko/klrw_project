@@ -1,0 +1,8 @@
+p = p5 chains ['p3', 'p1'] ['p6']
+     off-diagonal components: 28 e.g. v385[S8 p1=A p2=A p3=A p4=BL p5=BL p6=BR] -> v165[S7 p1=BL p2=A p3=A p4=A p5=BR p6=BR]
+        [p1:A>A(p4) p4:BL>BL(p1) p5:BL>BR]  -r_2*t_2_3
+  y = p3 H~ terms 20  [d,H~] diagonal after a twist: False
+     sign propagation failed
+  y = p1 H~ terms 16  [d,H~] diagonal after a twist: False
+  y = p6 H~ terms 16  [d,H~] diagonal after a twist: True
+     e.g. at v265[S8 p1=A p2=A p3=A p4=A p5=BL p6=BR] : [p5:BL>BR]  u_3*x_3_2

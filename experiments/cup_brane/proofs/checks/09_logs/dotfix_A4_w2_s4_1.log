@@ -1,0 +1,8 @@
+p = p2 chains ['p1'] ['p4', 'p6']
+  y = p1 H~ terms 16  [d,H~] diagonal after a twist: True
+     e.g. at v36[S4 p1=A p2=BL p3=BR p4=BR p5=BR p6=BR] : [p2:BL>BR]  -u_2*x_2_1
+     off-diagonal components: 28 e.g. v94[S4 p1=A p2=BL p3=BR p4=BR p5=BR p6=C] -> v11[S1 p1=A p2=BR p3=BR p4=C p5=BR p6=BR]
+        [p2:BL>BR p3:BR>BR(p6) p4:BR>C p6:C>BR(p3)]  r_3*t_3_2
+  y = p4 H~ terms 20  [d,H~] diagonal after a twist: False
+     sign propagation failed
+  y = p6 H~ terms 16  [d,H~] diagonal after a twist: False

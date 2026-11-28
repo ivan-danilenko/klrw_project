@@ -1,0 +1,8 @@
+converted [0s]
+dPhi G = G dT in brackets: True [8s]
+inverse [9s]
+G^-1 dPhi G = dT: True [15s]
+converted [0s]
+dPhi G = G dT in brackets: True [14s]
+inverse [16s]
+G^-1 dPhi G = dT: True [24s]
