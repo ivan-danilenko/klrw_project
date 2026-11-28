@@ -1,0 +1,3 @@
+E6 red 1 13425431654234, top [7, 10, 11, 14]: closed piece (d-targets and h+-targets) of 84 vertices [10s]
+  N_T^mon on the piece: solved, kernel 0 [27s]
+  residual of (*) with h = h+ on the piece: 3 of 161 components non-zero [35s]

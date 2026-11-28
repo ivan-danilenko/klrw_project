@@ -491,6 +491,29 @@ removes the residual completely for `12212322`, `12221322`, `12232122` (3 of the
 Whether `H⁺'` keeps all 68 + length-9 exact words exact: `08_logs/run_hres_prime.sh` → `08_logs/hres_Hprime.log`
 (running).
 
+**Computation 8.2 (the division at the minuscule thresholds) [computed].** The minimal cyclic stacks have a
+cycle-free prefix, so (★) applies with `d'` = tree formula. `08_local_division.py` takes the piece closed under
+the targets of all homogeneous elements of homological degree −1 *and* of the rows of `h⁺` (so that every
+term of (★) at a vertex of the piece is known), solves `N_T^mon` there and computes the residual
+(log `08_logs/local_division.log`):
+
+| threshold, top | piece | `N_T^mon` | residual of (★) with `h⁺` |
+|---|---|---|---|
+| `sl_8 ω_4` 15, `{6,11,12,15}` (T) | 96 | unique | **0** of 130 components |
+| `D_6` 13, `{7,11,12,13}` (T) | 68 | unique | **0** of 80 |
+| `E_6 ω_1` 14, `{6,12,13,14}` (B) | 92 | unique | **0** of 127 |
+| `E_6 ω_1` 14, `{7,10,11,14}` (N) | 84 | unique | 3 of 161 non-zero |
+| `E_7` 15, `{8,12,14,15}` (B) | 92 | unique | **0** of 127 |
+| `E_7` 15, `{9,10,11,15}` (N) | 84 | unique | 3 of 161 non-zero |
+
+So at the `sl_8`, `D_6` thresholds and for the B-configurations of `E_6`, `E_7` the normal form is, on these
+pieces, exactly the quotient of the `H⁺` division. For the N-configurations of `E_6`/`E_7` (last colour 4
+with `Same = {3,6,11}`: the case `|Same| = 3`) it is not: the residual in `{7,10,11,14} → {2,3,6}, {3,5,6},
+{2,5,6}` has bijections `(2 7)(5 10)(3 11 6 14)` (chain `(3,6)` with the shared pair `(6,11)`) and
+`(2 7)(3 11)(5 10)(6 14)`, and contains the factor `(x_{4,3} − x_{4,4})` and, in one component, a bigon factor
+`(t_45 x_{4,4} + t_54 x_{5,2})` — a missing homotopy term with a cyclic hanging graph and one bigon factor
+(the local `dh` solve is running: `08_logs/local_division_E6_N_solve.log`). `H⁺'` does not remove it.
+
 *Failed attempt:* dropping the tree condition altogether (`08_hplus.py`: every connected hanging graph,
 coefficient from a breadth-first spanning tree) makes things worse: residual in 159 components for
 `12121122` and 222 for `12112211` (which `H⁺` gets right). So cyclic hanging graphs need their own rule;

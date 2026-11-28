@@ -6155,5 +6155,104 @@
   "p1",
   "p2"
  ],
- "note": "step-local (codomain = covered envelopes); shift from the coefficient rule; per cover normalised by (ii) coefficient +mu at the base vertex"
+ "note": "step-local (codomain = covered envelopes); shift from the coefficient rule; per cover normalised by (ii) coefficient +mu at the base vertex",
+ "cartan": [
+  "D",
+  4
+ ],
+ "red": [
+  3,
+  3
+ ],
+ "less": [
+  [
+   "p1",
+   "p2"
+  ],
+  [
+   "p1",
+   "p3"
+  ],
+  [
+   "p1",
+   "p4"
+  ],
+  [
+   "p1",
+   "p5"
+  ],
+  [
+   "p1",
+   "p6"
+  ],
+  [
+   "p2",
+   "p3"
+  ],
+  [
+   "p2",
+   "p4"
+  ],
+  [
+   "p2",
+   "p5"
+  ],
+  [
+   "p2",
+   "p6"
+  ],
+  [
+   "p3",
+   "p5"
+  ],
+  [
+   "p3",
+   "p6"
+  ],
+  [
+   "p4",
+   "p5"
+  ],
+  [
+   "p4",
+   "p6"
+  ],
+  [
+   "p5",
+   "p6"
+  ]
+ ],
+ "chains": {
+  "2": [
+   [
+    "p1",
+    "p2",
+    "p4",
+    "p3",
+    "p5",
+    "p6"
+   ],
+   2
+  ],
+  "1": [
+   [
+    "p1",
+    "p2",
+    "p4",
+    "p3",
+    "p5",
+    "p6"
+   ],
+   1
+  ]
+ },
+ "ideals": {
+  "2": [
+   "p1",
+   "p2"
+  ],
+  "1": [
+   "p1"
+  ]
+ }
 }

@@ -53,6 +53,9 @@ def forests(S, I, j, k):
     return found
 
 
+PERTURB = os.environ.get("TR_PERTURB", "")      # negative controls: "sign" (forest terms * -1), "W" (W_j at the source)
+
+
 def transport_row(S, I, k=None):
     k = S.m if k is None else k
     I = frozenset(I)
@@ -82,7 +85,13 @@ def transport_row(S, I, k=None):
         Wj = S.e(lab1)
         for y in Lam:
             Wj = Wj * (S.dot_of(lab1, y) - S.dot_of(lab1, k))
-        head = Zj * LS * Wj
+        if PERTURB == "W":          # read W_j at the source instead of after LS_j (= exclude all hand-overs)
+            W0 = S.eI(I)
+            for y in Lam:
+                W0 = W0 * (S.dot_of(lab, y) - S.dot_of(lab, k))
+            head = Zj * W0 * LS
+        else:
+            head = Zj * LS * Wj
         for F, par in forests(S, I, j, k).items():
             sigma = list(range(1, S.m + 1))
             sigma[k - 1], sigma[j - 1] = j, k
@@ -93,6 +102,8 @@ def transport_row(S, I, k=None):
             J = frozenset(img.get(x, x) for x in I)
             eps = perm_sign([img.get(x, x) for x in sorted(I)])
             coeff = S.D(eps) * (-S.r(c))
+            if PERTURB == "sign" and F:
+                coeff = -coeff
             for q, conn in par.items():
                 coeff *= S.r(S.col(q[0])) * S.t(S.col(q[0]), S.col(conn))
                 if conn in I:
@@ -194,6 +205,14 @@ def local(path, prefix=None):
 
 if __name__ == "__main__":
     mode = sys.argv[1]
+    if mode == "checkfile":
+        for line in open(sys.argv[2]):
+            if line.strip() and not line.startswith("#"):
+                t, n, r, w = line.split()[:4]
+                try:
+                    check([t, int(n)], int(r), tuple(int(c) for c in w))
+                except Exception as e:
+                    print(t, n, r, w, "ERROR", repr(e), flush=True)
     if mode == "check":
         ct = [sys.argv[2], int(sys.argv[3])]
         for r, w in zip(sys.argv[4::2], sys.argv[5::2]):

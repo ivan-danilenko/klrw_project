@@ -1,0 +1,4 @@
+prefix extra terms: 10
+transport candidates: 20
+touched components: 20 [13s]
+system 601 x 64 (20 transport columns): rank 54, augmented 55: not solvable  [14s]

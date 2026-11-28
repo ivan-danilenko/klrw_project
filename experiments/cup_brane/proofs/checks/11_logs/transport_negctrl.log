@@ -1,0 +1,6 @@
+A2 red 1 word 12121: cyclic False, transport steps OK: YYYNN  [1s]
+A2 red 1 word 121121: cyclic False, transport steps OK: YYYYNN  [5s]
+A2 red 1 word 1111: cyclic False, transport steps OK: YYNN  [0s]
+A2 red 1 word 121121: cyclic False, transport steps OK: YYYNYN  [5s]
+A2 red 1 word 122122: cyclic False, transport steps OK: YYYYNN  [4s]
+RESULT E6_W1_14_piece_7-10-11-14_mon.json [transport]: components equal to N_T 6, different 0, not divisible 83  [11s]

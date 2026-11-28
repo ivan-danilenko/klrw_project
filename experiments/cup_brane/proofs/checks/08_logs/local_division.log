@@ -1,3 +1,45 @@
 A7 red 4 432154326543765, top [6, 11, 12, 15]: closed piece (d-targets and h+-targets) of 96 vertices [5s]
   N_T^mon on the piece: solved, kernel 0 [24s]
   residual of (*) with h = h+ on the piece: 0 of 130 components non-zero [31s]
+D6 red 6 6432154326435, top [7, 11, 12, 13]: closed piece (d-targets and h+-targets) of 68 vertices [2s]
+  N_T^mon on the piece: solved, kernel 0 [13s]
+  residual of (*) with h = h+ on the piece: 0 of 80 components non-zero [16s]
+E6 red 1 13425431654234, top [6, 12, 13, 14]: closed piece (d-targets and h+-targets) of 92 vertices [11s]
+  N_T^mon on the piece: solved, kernel 0 [36s]
+  residual of (*) with h = h+ on the piece: 0 of 127 components non-zero [46s]
+E6 red 1 13425431654234, top [7, 10, 11, 14]: closed piece (d-targets and h+-targets) of 84 vertices [7s]
+  N_T^mon on the piece: solved, kernel 0 [22s]
+  residual of (*) with h = h+ on the piece: 3 of 161 components non-zero [29s]
+    residual {7,10,11,14} -> {2,3,6} : sigma (2 7)(3 11 6 14)(5 10)       -r_3*r_4^3*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_3*x_4_4 + r_3*r_4^3*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_4^2 - r_3*r_4^3*r_5*t_3_4*t_4_3*t_5_4^2*x_4_3*x_5_2 + r_3*r_4^3*r_5*t_3_4*t_4_3*t_5_4^2*x_4_4*x_5_2
+    residual {7,10,11,14} -> {2,3,6} : sigma (2 7)(3 11)(5 10)(6 14)      -r_3*r_4^4*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_3 + r_3*r_4^4*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_4
+    residual {7,10,11,14} -> {3,5,6} : sigma (2 7)(3 11 6 14)(5 10)       -r_3*r_4^3*r_5*t_3_4*t_4_3*t_5_4*x_4_3 + r_3*r_4^3*r_5*t_3_4*t_4_3*t_5_4*x_4_4
+    residual {7,10,11,14} -> {2,5,6} : sigma (2 7)(3 11 6 14)(5 10)       r_3*r_4^3*r_5*t_3_4*t_4_3*t_5_4*x_4_3 - r_3*r_4^3*r_5*t_3_4*t_4_3*t_5_4*x_4_4
+E7 red 7 765423143542654, top [8, 12, 14, 15]: closed piece (d-targets and h+-targets) of 92 vertices [7s]
+  N_T^mon on the piece: solved, kernel 0 [31s]
+  residual of (*) with h = h+ on the piece: 0 of 127 components non-zero [40s]
+E7 red 7 765423143542654, top [9, 10, 11, 15]: closed piece (d-targets and h+-targets) of 84 vertices [9s]
+  N_T^mon on the piece: solved, kernel 0 [27s]
+  residual of (*) with h = h+ on the piece: 3 of 161 components non-zero [35s]
+    residual {9,10,11,15} -> {4,6,8} : sigma (3 10)(4 11 8 15)(6 9)       r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_3 - r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_4
+    residual {9,10,11,15} -> {3,4,8} : sigma (3 10)(4 11 8 15)(6 9)       r_3*r_4^3*r_5*t_3_4^2*t_4_5*t_5_4*x_3_2*x_4_3 - r_3*r_4^3*r_5*t_3_4^2*t_4_5*t_5_4*x_3_2*x_4_4 + r_3*r_4^3*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_3*x_4_4 - r_3*r_4^3*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_4^2
+    residual {9,10,11,15} -> {3,4,8} : sigma (3 10)(4 11)(6 9)(8 15)      r_3*r_4^4*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_3 - r_3*r_4^4*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_4
+    residual {9,10,11,15} -> {3,6,8} : sigma (3 10)(4 11 8 15)(6 9)       -r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_3 + r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_4
+E6 red 6 65423143542654, top [7, 11, 13, 14]: closed piece (d-targets and h+-targets) of 92 vertices [7s]
+  N_T^mon on the piece: solved, kernel 0 [31s]
+  residual of (*) with h = h+ on the piece: 0 of 127 components non-zero [41s]
+E6 red 6 65423143542654, top [8, 9, 10, 14]: closed piece (d-targets and h+-targets) of 84 vertices [9s]
+  N_T^mon on the piece: solved, kernel 0 [25s]
+  residual of (*) with h = h+ on the piece: 3 of 161 components non-zero [33s]
+    residual {8,9,10,14} -> {2,3,7} : sigma (2 9)(3 10 7 14)(5 8)        r_3*r_4^3*r_5*t_3_4^2*t_4_5*t_5_4*x_3_2*x_4_3 - r_3*r_4^3*r_5*t_3_4^2*t_4_5*t_5_4*x_3_2*x_4_4 + r_3*r_4^3*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_3*x_4_4 - r_3*r_4^3*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_4^2
+    residual {8,9,10,14} -> {2,3,7} : sigma (2 9)(3 10)(5 8)(7 14)       r_3*r_4^4*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_3 - r_3*r_4^4*r_5*t_3_4*t_4_3*t_4_5*t_5_4*x_4_4
+    residual {8,9,10,14} -> {3,5,7} : sigma (2 9)(3 10 7 14)(5 8)        r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_3 - r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_4
+    residual {8,9,10,14} -> {2,5,7} : sigma (2 9)(3 10 7 14)(5 8)        -r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_3 + r_3*r_4^3*r_5*t_3_4*t_4_5*t_5_4*x_4_4
+D6 red 6 6432154326435, top [7, 9, 11, 12, 13]: closed piece (d-targets and h+-targets) of 216 vertices [13s]
+  N_T^mon on the piece: solved, kernel 0 [79s]
+  residual of (*) with h = h+ on the piece: 0 of 375 components non-zero [90s]
+A7 red 4 432154326543765, top [4, 6, 11, 12, 15]: closed piece (d-targets and h+-targets) of 202 vertices [21s]
+  N_T^mon on the piece: solved, kernel 0 [78s]
+  residual of (*) with h = h+ on the piece: 0 of 367 components non-zero [96s]
+D7 red 7 7543216543275436, top [8, 13, 14, 16]: closed piece (d-targets and h+-targets) of 68 vertices [4s]
+  N_T^mon on the piece: solved, kernel 0 [22s]
+  residual of (*) with h = h+ on the piece: 0 of 80 components non-zero [26s]

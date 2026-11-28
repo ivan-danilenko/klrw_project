@@ -2,21 +2,20 @@
 
 ## RESUME NOTES (keep up to date)
 
-* **Finished:** framework (§1, §11); normal form **N = strand-monotone + inner free linker (Xin5)**
-  (Definition 5.2); N **unique at every step** of sl_4 ω_2 (full gluing; σ-symmetric, §3), D_4 ω_1
-  (full gluing, all 7 steps), sl_5 ω_2 (step-local, all 9), D_4 ω_3 (dump-free step-local, all 7;
-  same statistics as D_4 ω_1: triality check). Degree principle proved (Prop. 5.3). Coverage table
-  and rule tests (§8: Rules 8.1, 8.3, 8.4 without exception; 8.2, 8.5 partial, counterexamples
-  listed), conjectures (§9), Status (§10), scripts (§11). Step-local maps re-verified from JSON
-  (`10_verify.py`: sl_5 ω_2 9/9, D_4 ω_3 7/7, sl_4 5/5, negative controls all fail as required).
-* **Doing now:** nothing (all runs finished; the sl_6 ω_2 feasibility test hit its 20-minute cap
-  during envelope construction, §9).
-* **Next:** sl_6 ω_2/ω_3, D_5 ω_1/spinor step-locally (envelopes of 8–10 strands; feasibility
-  unclear); artificial words via `Case(spec=...)` (implemented, untested); a rule for the
-  remaining X-terms; a σ-compatible linker convention.
-* **Intermediate results:** `checks/10_logs/` (`annotate.log` = coverage + tests),
-  `checks/10_data/` (`batch_A3_w2_nfin5.json`, `batch_D4_w1_nfin5.json`: full runs, one record per
-  term; `local_A4_w2_*.json`, `local2_D4_w3_*.json`: step-local; `annotated_terms.json`).
+* **Round 1 finished** (§§1–11): normal form N (Definition 5.2), rules 8.1–8.5, conjectures §9,
+  status §10.
+* **Round 2 finished so far** (§12): tree-formula envelopes without solver (validated); JSON schema
+  (§12.1); 09's Rule 11.1 vs N (18/18 agree up to signs, §12.3); Koszul sign rule (§12.4);
+  Xout5 eliminated (§12.5); artificial three-linker case has no Ext class (§12.6); enlarged rule
+  tests (§12.7).
+* **Running** (background, at the end of round 2): sl_6 ω_2 and D_5 ω_1 step-local, all steps
+  (`checks/10_logs/local2_A5_w2_tree.log`, `local2_D5_w1_tree.log`; JSON per step in
+  `checks/10_data/local2_*_tree_<k>.json`). After they finish: `sage -python 10_augment.py
+  10_data/local2_*_tree_*.json` (only needed for records written before the schema fields existed),
+  then `python3 10_annotate.py` and `python3 10_signs.py`.
+* **Next:** a hom-space builder restricted by the degree principle (klrw's enumeration over all
+  vertex pairs is the bottleneck now); then sl_6 ω_3, D_5 spinors, sl_7 ω_2; ±2 / double exchanges
+  from the D_5 data; chain-independent convention; 09's division construction.
 
 ## 1. Set-up (framework)
 
@@ -464,3 +463,111 @@ the map), with a negative control — doubling one coefficient must break `d² =
 | `10_cmp_local.py` (python) | dump-free vs dump-based local normal forms |
 | `10_annotate.py` (python) | annotation per term, coverage table, tests of Rules 8.1–8.5 |
 | `10_verify.py` | rebuild stored step-local maps from JSON, cone `d² = 0`, negative control |
+| `10_lib.py` `Case.stab_tree` (round 2) | envelopes from the tree formula (no solver) |
+| `10_cmp_tree.py` (python) | tree-built vs klrw-built normal forms (support, \|coeff\|, vertex-sign coboundary) |
+| `10_signs.py` (python) | Koszul sign rule for (iii y) |
+| `10_artificial.py` | artificial one-step examples (two stacks + moving element, heap order) |
+| `10_augment.py` | add the schema fields to older step-local records |
+
+## 12. Round 2: data without the solver; tests of 09
+
+**12.1 JSON schema of the data** (stable; consumed by 09). Files `checks/10_data/`:
+`batch_<case>_<nf>.json` (full gluing: `{case, choice, steps: [record]}`), `local_<case>_<k>.json`
+(step-local, class from the dump), `local2_<name>_<k>.json` (step-local, dump-free; `<name>` ends in
+`_tree` when the envelopes come from the tree formula). A *record* (one step) has: `step`,
+`covers` (target envelopes), `chosen` (the condition that selected the representative, `"(b1)+Xin5"`
+= N), `dimZ`, `dimB`, `graded_maps`, `conditions` (name → dimension of the solution space or null),
+and `rep_terms`, a list of terms, each
+`{tgt_env, tgt_eps, src_eps, word, params, dots, coeff, moves, source}`:
+`src_eps`/`tgt_eps` = vertex (0/1 per slot of the chain of the envelope: left stack innermost first,
+right stack outermost first; 1 = right of its red strand), `word` = klrw basis braid (letters
+1-based, read from the source state), `params`/`dots` = exponents (`x_c_k` = dot on the k-th strand
+of colour c from the left of the source state; dots at the source end), `coeff` = integer,
+`moves` = poset description (`p:X>Y(q)`), `source` = states of all elements at the source.
+Dump-free records also carry `elements` (name, colour), `cartan`, `red` (colours of `W`, `W'`),
+`less` (the poset order), `chains` and `ideals` of the source and target envelopes, `cover_info`
+(per cover: λ, μ, normalising monomial, Ext dimension). `annotated_terms.json` (from
+`10_annotate.py`): one record per term with `movers`, `target_labels`, `exchanges`, `crossing`,
+`roles`, `kind` (§8).
+
+**12.2 Envelopes from the tree formula.** `Case.use_tree = True` builds every envelope as a
+`KLRWPerfectComplex` from `formula.Stack` (two punctures, global numbering) with klrw basis braids
+(`fast.braid_for`, `sample_verify.element`), in the vertex order of `Case`; equivariant degrees are
+propagated along the differential from the vertex `ε = 0` (homogeneity asserted), `d² = 0` asserted
+by klrw. No solver is involved (an 8-strand envelope takes seconds instead of > 20 minutes and
+11 GB). *Validation:* on all 5 steps of sl_4 ω_2 the tree-built N-representatives coincide with
+the klrw-built ones: same support, same |coefficients|, signs differing by a vertex-sign coboundary
+(`10_cmp_tree.py`). D_4 ω_3 step 1 (tree): N unique, 220 terms, as with klrw's envelopes.
+
+**12.3 09's Rule 11.1 against N** (`10_annotate.py`, `test_rule111`). At all 14 adjacent
+components whose moving colour occurs once (sl_4 steps 2–4; sl_5 `S_3→S_2, S_4→S_1, S_5→S_2,
+S_6→S_3, S_6→S_5, S_8→S_7`; D_4 steps 3–5) the N-representative consists **exactly** of the terms of
+Rule 11.1: (i), (ii) at every source, (iii y) at every source with `y` movable for exactly the
+elements of the X- and Y-chains, monomials = the telescoping coefficients `c_i`, `c'_i`; **no
+exchange terms**. This includes `S_4→S_1` and `S_8→S_7` of sl_5, where 09's generator fails (blocks
+with a twin pair): there the true map has the same terms; *the difference is only in the signs* —
+09's sign recipe (the twist making `[d, H_y]` diagonal) is wrong there, the true signs are those of
+12.4.
+
+**12.4 Signs of (iii y)** (`10_signs.py`). In 85 of 94 (component, y) families the coefficient of
+(iii y) at the source `v` is `const · (−1)^{n_y(v) + n_p(v)}`, `n_y` (resp. `n_p`) = the number of
+elements of the stack of `y` (resp. of the mover `p`) lying outside `y` (resp. `p`) that are in the
+upper state `BL`/`C` at `v` — the Koszul sign of moving `y` and `p` past the outer slots (klrw
+convention, envelopes from klrw or from the dump). Exceptions: sl_5 `S_6→S_5` and `S_8→S_6` (all
+chain elements; not resolved) and the two D_4 families containing the coefficients `±2`.
+
+**12.5 The opposite convention fails in D_4.** D_4 ω_3 on tree-formula envelopes
+(`local2_D4_w3_tree.log`, steps 1, 2, 6, 7): N (Xin5) unique with 220, 180, 172, 210 terms — the same
+as on klrw's envelopes —, but **Xout5 has no representative at steps 1 and 7** (it is unique at
+step 6). So of the two conventions only Xin5 (inner free linker) works at every computed step;
+Xout5 is discarded. (Conjecture 9.1 is about Xin5.)
+
+**12.6 Artificial cases: when does an Ext class exist?** (`10_artificial.py`: one step
+`(X + [p] | Y) → (X | [p] + Y)` with the heap order of the word.) Negative example: a pair with
+*three* linkers, D_4, `p` of colour 2, `Y = (1, 3, 4, 2)`, `kL = 2`, `kR ∈ {1, 3, 4}` (the identity
+`δ_{c,k} + #adjacent − 2#same = 1` holds for `p` on both sides): **no non-null-homotopic chain map**
+at the degree-principle shift nor at any shift by one further parameter
+(`spec_three_linkers_R3.json`; 52 chain maps, all null-homotopic). Explanation (necessary
+condition): every element of a stack must satisfy its own identity relative to that stack (the stack
+word must be a weight chain); for `Y = (1,3,4,2)` the innermost element forces `kR = 2`, and then `p`
+violates its identity. With this condition two consecutive same-coloured elements have exactly two
+linkers, so the "three linkers" phenomenon does not exist; artificial examples must be weight chains
+with pairing 1 at every step (sub-configurations of minuscule ones, or such chains in other
+representations) — not pursued further.
+
+**12.7 Coverage and rule tests on the enlarged data** (`10_annotate.py`, log `annotate.log`;
+28 step records — sl_4 ω_2 5 (full), D_4 ω_1 7 (full), sl_5 ω_2 9 (step-local), D_4 ω_3 7
+(step-local; steps 1, 2, 6, 7 on tree-formula envelopes) —, 5972 terms, 34 adjacent components):
+
+| rule | checks | result |
+|---|---|---|
+| 8.1 (i), (ii) at every source, one monomial, ±1 | 34 components | **no exception** |
+| 8.2 (iii q) presence | 2312 source checks | 1620 + 500 agree, 192 disagree (interacting pairs, left side) |
+| 8.3 second-order ω_1 pattern | 10 components | no exception |
+| 8.4 X(b) presence and dots | 464 source checks | **no exception** |
+| 8.5 X(y) presence and dots | right side | no exception; left side fails (basis effect) |
+| 09 Rule 11.1 (unique moving colour) | 18 components | **support and monomials agree at all 18**; signs as 12.4 |
+| 12.4 Koszul signs of (iii y) | 130 families | 115 hold; 15 fail (sl_5 `S_6→S_5`, `S_8→S_6`, D_4/D_4 ω_3 ±2 families) |
+
+**12.8 Status of this round.**
+* *Done:* tree-formula envelopes (no solver), validated; dump-free step-local runs on them; JSON
+  schema; Rule 11.1 of 09 tested on 18 components (agreement except signs at the twin-pair steps;
+  the correct signs follow the Koszul rule 12.4); Xout5 eliminated (fails at D_4 steps 1, 7);
+  artificial three-linker example has no Ext class, with the explanation (12.6).
+* *Running at the end of the round* (background, one JSON per finished step,
+  `local2_A5_w2_tree_<k>.json`, `local2_D5_w1_tree_<k>.json`; logs `local2_A5_w2_tree.log`,
+  `local2_D5_w1_tree.log`): sl_6 ω_2 and D_5 ω_1, all steps. Envelopes are now cheap; the bottleneck
+  is klrw's enumeration of the graded hom space (`_types_iter_` over all 256 × 256 vertex pairs),
+  which on tree-built envelopes is ~5× slower than on klrw-built ones (D_4: 150 s vs 27 s per step)
+  and was > 20 minutes per step under the machine load of this round. *Not started:* sl_6 ω_3,
+  D_5 spinors, sl_7 ω_2 (1024 vertices: infeasible with klrw's hom enumeration; needs a hom-space
+  builder restricted to the vertex pairs allowed by the degree principle).
+* *Not done:* the ±2 / double-exchange rule (no new instances yet: they need D_5-type nesting,
+  pending the D_5 run), a chain-independent linker convention (Xin5 is the only convention that
+  works at all computed steps, but it is chain-dependent: σ∘τ does not preserve it for sl_5), and
+  the test of 09's division construction for the edges.
+
+*Verification of the round-2 maps:* every stored representative is a chain map by construction
+(`Step.is_cycle`), and the tree-built D_4 ω_3 and sl_4 maps agree with the independently verified
+klrw-built ones (12.2); `10_verify.py` was not rerun on the tree-built records (it does not yet
+take `--tree`).

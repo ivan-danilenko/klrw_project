@@ -111,3 +111,5 @@ Traceback (most recent call last):
     moving_strands += tuple(
 
   File "cysignals/signals.pyx", line 355, in cysignals.signals.python_check_interrupt
+cysignals.signals.AlarmInterrupt
+EXIT 0

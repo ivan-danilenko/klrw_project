@@ -165,3 +165,51 @@ RESULT A2_W1_12121122_mon_dotted_R3.json: components equal to N_T 366, different
 RESULT A2_W1_12122112_mon_dotted_R3.json: components equal to N_T 484, different 0, not divisible 0  [20s]
 == 08_data/A2_W1_12211122_mon_dotted_R3.json
 RESULT A2_W1_12211122_mon_dotted_R3.json: components equal to N_T 422, different 0, not divisible 0  [16s]
+== 08_data/A2_W1_12211212_mon_dotted_R3.json
+RESULT A2_W1_12211212_mon_dotted_R3.json: components equal to N_T 464, different 0, not divisible 0  [23s]
+== 08_data/A2_W1_12212122_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,4,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {1,4,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {2,4,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {2,4,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,4}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {1,4,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {1,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,4,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,3,4}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,3,6}
+   NOT DIVISIBLE  {4,6,7,8} -> {2,3,4}
+   NOT DIVISIBLE  {4,6,7,8} -> {2,3,6}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,7,8} -> {1,3}
+   NOT DIVISIBLE  {4,7,8} -> {2,3}
+   NOT DIVISIBLE  {6,7,8} -> {1,3}
+   NOT DIVISIBLE  {6,7,8} -> {2,3}
+RESULT A2_W1_12212122_mon_dotted_R3.json: components equal to N_T 377, different 0, not divisible 21  [27s]
+== 08_data/A2_W1_12221122_mon_dotted_R3.json
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,5}
+   NOT DIVISIBLE  {1,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,5}
+   NOT DIVISIBLE  {2,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,5}
+   NOT DIVISIBLE  {4,5,6,7,8} -> {1,2,3,6}
+   NOT DIVISIBLE  {1,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {1,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {2,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,5,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {4,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,2,3}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,5}
+   NOT DIVISIBLE  {5,6,7,8} -> {1,3,6}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,5}
+   NOT DIVISIBLE  {5,6,7,8} -> {2,3,6}
+   NOT DIVISIBLE  {5,7,8} -> {1,3}
+   NOT DIVISIBLE  {5,7,8} -> {2,3}
+   NOT DIVISIBLE  {6,7,8} -> {1,3}
+   NOT DIVISIBLE  {6,7,8} -> {2,3}
+RESULT A2_W1_12221122_mon_dotted_R3.json: components equal to N_T 441, different 0, not divisible 21  [20s]

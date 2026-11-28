@@ -1,0 +1,15 @@
+prefix extra terms: 10
+transport candidates: 81
+touched components: 22 [14s]
+system 952 x 125 (81 transport columns): rank 115, augmented 115: SOLVABLE  [15s]
+   lambda = +1  for the transport of ('{4,5,6,7}', '{1,2,3}', '(1 4)(2 7)(3 6)', 'A')
+   lambda = +1  for the transport of ('{4,5,6,7}', '{1,2,3}', '(1 4)(2 7)(3 6)', 'A')
+   lambda = -1  for the transport of ('{4,5,6,7}', '{1,2,3}', '(1 4)(2 7)(3 6)', 'A')
+   lambda = +1  for the transport of ('{4,5,6,7}', '{1,2,3}', '(1 4)(2 6 3 7)', 'A')
+   lambda = +1  for the transport of ('{4,5,6,7}', '{1,2,3}', '(1 4)(2 7 3 6)', 'A')
+   lambda = -1  for the transport of ('{4,5,6,7}', '{1,2,3}', '(1 5 4)(2 7)(3 6)', 'A')
+   lambda = -1  for the transport of ('ansatz', '{5,6,7,8}', '{1,2,3,5}')
+   lambda = +1  for the transport of ('ansatz', '{5,6,7,8}', '{1,2,3,5}')
+   lambda = +1  for the transport of ('ansatz', '{5,6,7,8}', '{1,2,3,5}')
+   lambda = -1  for the transport of ('ansatz', '{5,6,7,8}', '{1,2,3,5}')
+VERIFY with H+ + dh on the piece: components = N_T 463, different 0, not divisible 0

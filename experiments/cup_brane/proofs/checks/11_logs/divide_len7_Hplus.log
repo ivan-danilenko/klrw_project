@@ -5,3 +5,4 @@ A3 red 1 word 1322132 [H+]: cyclic True; non-divisible (step, #components): none
 A3 red 2 word 2112211 [H+]: cyclic True; non-divisible (step, #components): none; d^2=0: True; components != tree: 1; components != N_T_mon_dotted_R3: 0, components != N_T_dotted_R3: 0  [237s]
 A3 red 2 word 2132213 [H+]: cyclic True; non-divisible (step, #components): none; d^2=0: True; components != tree: 1; components != N_T_mon_dotted_R3: 0, components != N_T_dotted_R3: 0  [488s]
 A3 red 2 word 2211221 [H+]: cyclic True; non-divisible (step, #components): none; d^2=0: True; components != tree: 3; components != N_T_mon_dotted_R3: 0, components != N_T_dotted_R3: 0  [67s]
+A3 red 2 word 2213221 [H+]: cyclic True; non-divisible (step, #components): none; d^2=0: True; components != tree: 1; components != N_T_mon_dotted_R3: 0, components != N_T_dotted_R3: 0  [532s]
