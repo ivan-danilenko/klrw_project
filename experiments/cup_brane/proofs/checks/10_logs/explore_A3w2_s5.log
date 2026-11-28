@@ -1,0 +1,144 @@
+step 5 (S_5 -> envs [0, 1, 2, 3, 4]): graded maps 122, homotopy coords 6, chain maps 7, null-homotopic 6 [0.6s]
+rigid coordinates (same coefficient in every representative of the class): 61
+rigid part
+  ->S1   -1  [p1:A>BL p2:A>C p3:BL>C p4:A>BR]                    t_2_3 u_2              dots 1          | p1=A p2=A p3=BL p4=A
+  ->S1   -1  [p1:A>BL p2:BL>C p3:A>C p4:A>BR]                    t_2_1 u_2              dots 1          | p1=A p2=BL p3=A p4=A
+  ->S1   -1  [p2:A>C p3:A>C p4:A>BR]                             u_2^2                  dots 1          | p1=A p2=A p3=A p4=A
+  ->S1   -1  [p2:A>C p3:A>C p4:A>BR]                             u_2^2                  dots 1          | p1=BL p2=A p3=A p4=A
+  ->S1    1  [p2:A>C p3:BL>C p4:A>C]                             t_2_3 u_2              dots 1          | p1=A p2=A p3=BL p4=A
+  ->S1    1  [p2:A>C p3:BL>C p4:A>C]                             t_2_3 u_2              dots 1          | p1=BL p2=A p3=BL p4=A
+  ->S1    1  [p2:BL>C p3:A>C p4:A>C]                             t_2_1 u_2              dots 1          | p1=A p2=BL p3=A p4=A
+  ->S1    1  [p2:BL>C p3:A>C p4:A>C]                             t_2_1 u_2              dots 1          | p1=BL p2=BL p3=A p4=A
+  ->S2    1  [p1:A>BL p2:BL>C p4:A>BR]                           t_2_1                  dots 1          | p1=A p2=BL p3=A p4=A
+  ->S2    1  [p1:A>BL p2:BL>C p4:A>BR]                           t_2_1                  dots 1          | p1=A p2=BL p3=BL p4=A
+  ->S2    1  [p1:A>BR(p4) p2:A>BR p3:A>BL p4:A>A(p1)]            r_2 t_2_1 u_2          dots 1          | p1=A p2=A p3=A p4=A
+  ->S2   -1  [p1:A>BR(p4) p2:BL>C p3:A>BL p4:A>A(p1)]            r_2 t_2_1 u_2          dots 1          | p1=A p2=BL p3=A p4=A
+  ->S2    1  [p1:A>BR(p4) p2:BL>C p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1 u_2          dots 1          | p1=A p2=BL p3=A p4=BL
+  ->S2   -1  [p1:A>C(p4) p2:BL>C p4:BL>BL(p1)]                   r_2 t_2_1 t_2_3        dots 1          | p1=A p2=BL p3=A p4=BL
+  ->S2   -1  [p1:BL>C(p4) p2:BL>C p3:A>BL p4:A>A(p1)]            r_2 t_2_1 u_2          dots 1          | p1=BL p2=BL p3=A p4=A
+  ->S2   -1  [p1:BL>C(p4) p2:BL>C p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1 u_2          dots 1          | p1=BL p2=BL p3=A p4=BL
+  ->S2    1  [p2:A>C p4:A>BR]                                    u_2                    dots 1          | p1=A p2=A p3=A p4=A
+  ->S2    1  [p2:A>C p4:A>BR]                                    u_2                    dots 1          | p1=A p2=A p3=BL p4=A
+  ->S2    1  [p2:A>C p4:A>BR]                                    u_2                    dots 1          | p1=BL p2=A p3=A p4=A
+  ->S2    1  [p2:A>C p4:A>BR]                                    u_2                    dots 1          | p1=BL p2=A p3=BL p4=A
+  ->S2    1  [p2:BL>C p4:A>C]                                    t_2_1                  dots 1          | p1=A p2=BL p3=A p4=A
+  ->S2   -1  [p2:BL>C p4:A>C]                                    t_2_1                  dots 1          | p1=A p2=BL p3=BL p4=A
+  ->S2    1  [p2:BL>C p4:A>C]                                    t_2_1                  dots 1          | p1=BL p2=BL p3=A p4=A
+  ->S2   -1  [p2:BL>C p4:A>C]                                    t_2_1                  dots 1          | p1=BL p2=BL p3=BL p4=A
+  ->S3   -1  [p1:A>BL p3:BL>C p4:A>BR]                           t_2_3                  dots 1          | p1=A p2=A p3=BL p4=A
+  ->S3    1  [p1:A>BL p3:BL>C p4:A>BR]                           t_2_3                  dots 1          | p1=A p2=BL p3=BL p4=A
+  ->S3   -1  [p1:A>BR(p4) p2:A>BL p3:A>BR p4:A>A(p1)]            r_2 t_2_3 u_2          dots 1          | p1=A p2=A p3=A p4=A
+  ->S3    1  [p1:A>BR(p4) p2:A>BL p3:BL>C p4:A>A(p1)]            r_2 t_2_3 u_2          dots 1          | p1=A p2=A p3=BL p4=A
+  ->S3   -1  [p1:A>BR(p4) p2:A>BL p3:BL>C p4:BL>BL(p1)]          r_2 t_2_3 u_2          dots 1          | p1=A p2=A p3=BL p4=BL
+  ->S3    1  [p1:A>C(p4) p3:BL>C p4:BL>BL(p1)]                   r_2 t_2_1 t_2_3        dots 1          | p1=A p2=A p3=BL p4=BL
+  ->S3    1  [p1:BL>C(p4) p2:A>BL p3:BL>C p4:A>A(p1)]            r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=BL p4=A
+  ->S3    1  [p1:BL>C(p4) p2:A>BL p3:BL>C p4:BL>BL(p1)]          r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=BL p4=BL
+  ->S3   -1  [p3:A>C p4:A>BR]                                    u_2                    dots 1          | p1=A p2=A p3=A p4=A
+  ->S3   -1  [p3:A>C p4:A>BR]                                    u_2                    dots 1          | p1=A p2=BL p3=A p4=A
+  ->S3   -1  [p3:A>C p4:A>BR]                                    u_2                    dots 1          | p1=BL p2=A p3=A p4=A
+  ->S3   -1  [p3:A>C p4:A>BR]                                    u_2                    dots 1          | p1=BL p2=BL p3=A p4=A
+  ->S3   -1  [p3:BL>C p4:A>C]                                    t_2_3                  dots 1          | p1=A p2=A p3=BL p4=A
+  ->S3   -1  [p3:BL>C p4:A>C]                                    t_2_3                  dots 1          | p1=A p2=BL p3=BL p4=A
+  ->S3   -1  [p3:BL>C p4:A>C]                                    t_2_3                  dots 1          | p1=BL p2=A p3=BL p4=A
+  ->S3   -1  [p3:BL>C p4:A>C]                                    t_2_3                  dots 1          | p1=BL p2=BL p3=BL p4=A
+  ->S4    1  [p1:A>BL p4:BL>BR]                                  r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=BL p3=BL p4=BL
+  ->S4    1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_2_3        dots x_2_1      | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p2:A>BL p4:BL>BR]                                  r_2^2 t_2_3 u_2        dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4    1  [p2:A>BL p4:BL>BR]                                  r_2^2 t_2_3 u_2        dots 1          | p1=BL p2=A p3=BL p4=BL
+  ->S4   -1  [p3:A>BL p4:BL>BR]                                  r_2^2 t_2_1 u_2        dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p3:A>BL p4:BL>BR]                                  r_2^2 t_2_1 u_2        dots 1          | p1=BL p2=BL p3=A p4=BL
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=A p2=A p3=A p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=A p2=A p3=BL p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=A p2=BL p3=A p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=A p2=BL p3=BL p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=BL p2=A p3=A p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=BL p2=A p3=BL p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=BL p2=BL p3=A p4=A
+  ->S4    1  [p4:A>BR]                                           1                      dots 1          | p1=BL p2=BL p3=BL p4=A
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=A p3=BL p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=BL p3=A p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=BL p3=BL p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=BL p2=A p3=BL p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=BL p2=BL p3=A p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=BL p2=BL p3=BL p4=BL
+
+coordinates touched by homotopies: 55
+
+homotopy h0: ->S4 [p1:BL>BR(p4) p2:A>BL p3:A>BL p4:A>A(p1)] r_2 u_2 dots 1 | p1=BL p2=A p3=A p4=A   (d h + h d: 13 terms)
+  ->S2    1  [p1:BL>BR(p4) p2:A>BR p3:A>BL p4:A>BL(p1)]          r_2 t_2_1 u_2          dots 1          | p1=BL p2=A p3=A p4=A
+  ->S2   -1  [p1:BL>BR(p4) p2:A>C p3:A>BL p4:A>A(p1)]            r_2 u_2^2              dots 1          | p1=BL p2=A p3=A p4=A
+  ->S2    1  [p1:BL>C(p4) p2:A>BR p3:A>BL p4:A>A(p1)]            r_2 t_2_1 u_2          dots 1          | p1=BL p2=A p3=A p4=A
+  ->S3    1  [p1:BL>BR(p4) p2:A>BL p3:A>BR p4:A>BL(p1)]          r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=A p4=A
+  ->S3   -1  [p1:BL>BR(p4) p2:A>BL p3:A>C p4:A>A(p1)]            r_2 u_2^2              dots 1          | p1=BL p2=A p3=A p4=A
+  ->S3    1  [p1:BL>C(p4) p2:A>BL p3:A>BR p4:A>A(p1)]            r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=A p4=A
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p3:A>BL p4:BL>A(p1)]          r_2 u_2                dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p4:A>A(p1)]                   r_2 u_2                dots 1          | p1=BL p2=A p3=A p4=A
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p4:A>A(p1)]                   r_2 u_2                dots 1          | p1=BL p2=A p3=BL p4=A
+  ->S4   -1  [p1:BL>BR(p4) p3:A>BL p4:A>A(p1)]                   r_2 u_2                dots 1          | p1=BL p2=A p3=A p4=A
+  ->S4    1  [p1:BL>BR(p4) p3:A>BL p4:A>A(p1)]                   r_2 u_2                dots 1          | p1=BL p2=BL p3=A p4=A
+  ->S4    1  [p2:A>BL p4:BL>BR]                                  r_2^2 t_2_3 u_2        dots 1          | p1=A p2=A p3=BL p4=BL
+  ->S4    1  [p3:A>BL p4:BL>BR]                                  r_2^2 t_2_1 u_2        dots 1          | p1=A p2=BL p3=A p4=BL
+
+homotopy h1: ->S4 [p1:A>BR(p4) p3:A>BL p4:BL>BL(p1)] r_2 t_2_1 dots 1 | p1=A p2=A p3=A p4=BL   (d h + h d: 10 terms)
+  ->S2    1  [p1:A>BR(p4) p2:A>BR p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1 u_2          dots 1          | p1=A p2=A p3=A p4=BL
+  ->S3   -1  [p1:A>BR(p4) p3:A>C p4:BL>BL(p1)]                   r_2 t_2_1 u_2          dots 1          | p1=A p2=A p3=A p4=BL
+  ->S3    1  [p1:A>C(p4) p3:A>BR p4:BL>BL(p1)]                   r_2 t_2_1 t_2_3        dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4    1  [p1:A>BL p4:BL>BR]                                  r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p1:A>BR(p4) p2:BL>A p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1              dots 1          | p1=A p2=BL p3=A p4=BL
+  ->S4   -1  [p1:A>BR(p4) p3:A>BL p4:BL>A(p1)]                   r_2 t_2_1              dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_2_1              dots 1          | p1=A p2=A p3=BL p4=BL
+  ->S4    1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_2_3        dots x_2_2      | p1=A p2=A p3=A p4=BL
+  ->S4    1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_3_2        dots x_3_1      | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>BR(p4) p3:A>BL p4:BL>BL(p1)]                 r_2 t_2_1 u_2          dots x_2_1      | p1=BL p2=A p3=A p4=BL
+
+homotopy h2: ->S4 [p1:A>BR(p4) p2:A>BL p4:BL>BL(p1)] r_2 t_2_3 dots 1 | p1=A p2=A p3=A p4=BL   (d h + h d: 10 terms)
+  ->S2    1  [p1:A>BR(p4) p2:A>C p4:BL>BL(p1)]                   r_2 t_2_3 u_2          dots 1          | p1=A p2=A p3=A p4=BL
+  ->S2   -1  [p1:A>C(p4) p2:A>BR p4:BL>BL(p1)]                   r_2 t_2_1 t_2_3        dots 1          | p1=A p2=A p3=A p4=BL
+  ->S3   -1  [p1:A>BR(p4) p2:A>BL p3:A>BR p4:BL>BL(p1)]          r_2 t_2_3 u_2          dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4    1  [p1:A>BL p4:BL>BR]                                  r_2^2 t_2_1 t_2_3      dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p1:A>BR(p4) p2:A>BL p3:BL>A p4:BL>BL(p1)]          r_2 t_2_3              dots 1          | p1=A p2=A p3=BL p4=BL
+  ->S4   -1  [p1:A>BR(p4) p2:A>BL p4:BL>A(p1)]                   r_2 t_2_3              dots 1          | p1=A p2=A p3=A p4=BL
+  ->S4    1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_1_2 t_2_3        dots x_1_1      | p1=A p2=A p3=A p4=BL
+  ->S4    1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_2_3        dots x_2_2      | p1=A p2=A p3=A p4=BL
+  ->S4   -1  [p1:A>BR(p4) p4:BL>BL(p1)]                          r_2 t_2_3              dots 1          | p1=A p2=BL p3=A p4=BL
+  ->S4   -1  [p1:BL>BR(p4) p2:A>BL p4:BL>BL(p1)]                 r_2 t_2_3 u_2          dots x_2_1      | p1=BL p2=A p3=A p4=BL
+
+homotopy h3: ->S4 [p1:BL>C(p4) p3:A>BL p4:BL>BL(p1)] r_2 t_2_1 dots 1 | p1=BL p2=A p3=A p4=BL   (d h + h d: 10 terms)
+  ->S2    1  [p1:BL>C(p4) p2:A>BR p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1 u_2          dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S3   -1  [p1:BL>C(p4) p3:A>C p4:BL>BL(p1)]                   r_2 t_2_1 u_2          dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4    1  [p1:BL>BR(p4) p3:A>BL p4:BL>BL(p1)]                 r_2 t_2_1 u_2          dots x_2_1      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p2:BL>A p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1              dots 1          | p1=BL p2=BL p3=A p4=BL
+  ->S4    1  [p1:BL>C(p4) p3:A>BL p4:BL>A(p1)]                   r_2 t_2_1              dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p4:BL>BL(p1)]                          r_2 t_2_1              dots 1          | p1=BL p2=A p3=BL p4=BL
+  ->S4   -1  [p1:BL>C(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_2_3        dots x_2_2      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_3_2        dots x_3_1      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p3:A>BL p4:BL>BR]                                  r_2^2 t_2_1 u_2        dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=BL p2=A p3=A p4=BL
+
+homotopy h4: ->S4 [p1:BL>C(p4) p2:A>BL p4:BL>BL(p1)] r_2 t_2_3 dots 1 | p1=BL p2=A p3=A p4=BL   (d h + h d: 10 terms)
+  ->S2    1  [p1:BL>C(p4) p2:A>C p4:BL>BL(p1)]                   r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S3   -1  [p1:BL>C(p4) p2:A>BL p3:A>BR p4:BL>BL(p1)]          r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p4:BL>BL(p1)]                 r_2 t_2_3 u_2          dots x_2_1      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p2:A>BL p3:BL>A p4:BL>BL(p1)]          r_2 t_2_3              dots 1          | p1=BL p2=A p3=BL p4=BL
+  ->S4    1  [p1:BL>C(p4) p2:A>BL p4:BL>A(p1)]                   r_2 t_2_3              dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p4:BL>BL(p1)]                          r_2 t_1_2 t_2_3        dots x_1_1      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p4:BL>BL(p1)]                          r_2 t_2_1 t_2_3        dots x_2_2      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>C(p4) p4:BL>BL(p1)]                          r_2 t_2_3              dots 1          | p1=BL p2=BL p3=A p4=BL
+  ->S4   -1  [p2:A>BL p4:BL>BR]                                  r_2^2 t_2_3 u_2        dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p4:BL>C]                                           r_2^2 t_2_1 t_2_3      dots 1          | p1=BL p2=A p3=A p4=BL
+
+homotopy h5: ->S4 [p1:BL>BR(p4) p2:A>BL p3:A>BL p4:BL>BL(p1)] r_2 u_2 dots 1 | p1=BL p2=A p3=A p4=BL   (d h + h d: 13 terms)
+  ->S2   -1  [p1:BL>BR(p4) p2:A>C p3:A>BL p4:BL>BL(p1)]          r_2 u_2^2              dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S2    1  [p1:BL>C(p4) p2:A>BR p3:A>BL p4:BL>BL(p1)]          r_2 t_2_1 u_2          dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S3   -1  [p1:BL>BR(p4) p2:A>BL p3:A>C p4:BL>BL(p1)]          r_2 u_2^2              dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S3    1  [p1:BL>C(p4) p2:A>BL p3:A>BR p4:BL>BL(p1)]          r_2 t_2_3 u_2          dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p3:A>BL p4:BL>A(p1)]          r_2 u_2                dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p4:BL>BL(p1)]                 r_2 t_2_3 u_2          dots x_2_2      | p1=BL p2=A p3=A p4=BL
+  ->S4    1  [p1:BL>BR(p4) p2:A>BL p4:BL>BL(p1)]                 r_2 t_3_2 u_2          dots x_3_1      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>BR(p4) p2:A>BL p4:BL>BL(p1)]                 r_2 u_2                dots 1          | p1=BL p2=A p3=BL p4=BL
+  ->S4   -1  [p1:BL>BR(p4) p3:A>BL p4:BL>BL(p1)]                 r_2 t_1_2 u_2          dots x_1_1      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>BR(p4) p3:A>BL p4:BL>BL(p1)]                 r_2 t_2_1 u_2          dots x_2_2      | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p1:BL>BR(p4) p3:A>BL p4:BL>BL(p1)]                 r_2 u_2                dots 1          | p1=BL p2=BL p3=A p4=BL
+  ->S4    1  [p2:A>BL p4:BL>BR]                                  r_2^2 t_2_3 u_2        dots 1          | p1=BL p2=A p3=A p4=BL
+  ->S4   -1  [p3:A>BL p4:BL>BR]                                  r_2^2 t_2_1 u_2        dots 1          | p1=BL p2=A p3=A p4=BL

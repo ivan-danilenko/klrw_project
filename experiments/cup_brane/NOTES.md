@@ -4,6 +4,11 @@ Status of every statement is marked: **[verified]** = checked by exact computati
 KLRW algebra (which cases: section 5), **[derived]** = pen-and-paper argument,
 **[conjecture]** = extrapolation.
 
+> **Update 2026-11-27.** This file was written before the proof effort in `proofs/`. A new mark is
+> used below: **[proved]** = written proof in `proofs/` that has passed one referee pass inside
+> the project. `PROOFS.md` is the master list, with the exact hypotheses. The corrections below
+> are marked "Update"; everything else is the original text.
+
 Conventions are those of `klrw/` with all three scalings switched on
 (`dot_scaling`, `edge_scaling`, `vertex_scaling`), base ring ℤ. The parameters are all
 independent: one `r_c` per colour (the ħ of that colour), one `t_{c c'}` for every *ordered*
@@ -32,6 +37,17 @@ cyclic configurations (section 4) **[verified, section 5]**; in general it gives
 part of the differential **[verified on local pieces, section 6]**. That it holds for all
 `n` in the families of section 4 is a **[conjecture]**.
 
+> **Update (scope).** *Proved:* the formula is a differential for **every** word (minuscule or
+> not, any simply-laced type, any red colour) in which each colour occurs at most twice
+> **[proved: `PROOFS.md` Theorem 9; two independent proofs, `proofs/05` Thm. B, `proofs/06`
+> Cor. 6.3]** — this covers `sl_n` with `ω_1, ω_2` (and duals), `so_{2n}` with `ω_1`, all of `D_4`,
+> for all `n`; also when one colour occurs three times and the others at most once (`05` Thm. C);
+> and modulo `(r)²` for every word (`proofs/04` Thm. C). *Conjectured* (`PROOFS.md` C1′): it is a
+> differential for **every word without cyclic configuration**, not only minuscule ones
+> **[verified: section 5, and `proofs/checks/general_words.py`: 197 random non-cyclic words]**.
+> Open minuscule cases: those with a colour three times (`Λ³ℂ^n`, `D_5` spinors, small
+> `E_6`/`E_7` stacks, …), verified by computation only. For cyclic words it is not a differential.
+
 Fix a vertex `I`. Write `c(p) = c(a_p) = c(b_p)` for the colour of a pair. A **term** of
 `d e_I` is given by
 
@@ -52,6 +68,15 @@ strands of a pair "exchange their labels". Strands cross minimally; in all teste
 element does not depend on the reduced word chosen (`wordcheck.py`), the stored data use the
 basis braid of `klrw`.
 
+> **Update (definition of the diagram).** `β(I; j, F)` is *defined* as the `klrw` basis braid of
+> the bijection (insertion-sort word, `proofs/01` Definition B.10); all data and checks use it.
+> It is independent of the reduced word whenever no triple of pairwise crossing strands is bad
+> (`01` Prop. B.5), in particular for colour multiplicities ≤ 2, for cycle-free words with
+> multiplicities ≤ 3, and for the minuscule words of `Λ^{1,2,3}` (and duals), `so_{2n}` `ω_1`, `D_4`
+> **[proved: `01` Thm. B.6]**. For other cycle-free words this is `01` Conjecture B.9 **[verified]**.
+> In general it is **false**: in the cyclic word `11221121` two reduced words of one term differ
+> by `r_1 t_12` times a hand-over diagram (`01` §B.7).
+
 **Links.** Call a pair `p` *linked to the mover* if `a_p < j < b_p` and `c(j)` is adjacent to
 `c(p)` in the Dynkin diagram. Call two pairs `p, q` *linked* if they are interlaced
 (`a_p < a_q < b_p < b_q` or `a_q < a_p < b_q < b_p`) and their colours are adjacent.
@@ -65,7 +90,9 @@ basis braid of `klrw`.
 Condition 1 only matters for pairs attached through other pairs (a pair of the mover's
 colour is never linked to the mover). Condition 2 and repeated factors such as `r_c²` need a
 colour occurring four times; they do not occur in the cycle-free stacks and are tested only
-on the local pieces of section 6.
+on the local pieces of section 6. *(Update: "they do not occur in the cycle-free minuscule
+stacks" is **[proved]** for types A, D and computed for E, `proofs/03` Cor. 6.1; in arbitrary
+cycle-free words colours may occur four times.)*
 
 Root the tree at the mover. Every pair `p` then has a parent, and a **connector** `x_p`: the
 slot of the parent that lies strictly inside the interval `(a_p, b_p)`. Explicitly `x_p = j`
@@ -116,14 +143,27 @@ right multidegree, dots allowed): kernel 0 in every case with ≤ 6 strands, and
 restricted ansatz of section 3 for all cases up to 10 strands. So there is no gauge freedom
 and the formula is not a choice of normal form.
 
+> **Update (uniqueness).** True as stated for the cases tested: for the seven minuscule words of
+> `data/` there is not even a homogeneous gauge element of positive `r`-degree (`proofs/R04`, G1).
+> Caveat: the solver only looks for corrections at orders where `d²` fails. **Not true for
+> arbitrary words:** for the cycle-free non-minuscule word `1212` (red 2) a gauge `(1+h)d(1−h)`
+> gives a second differential with a different first-order part (`proofs/04` Ex. 8.3); so for
+> general words uniqueness can hold at best up to gauge (`PROOFS.md` C2, corrected), or under the
+> extra normalisation (M₁) when every colour occurs at most twice **[proved: `04` Thm. 8.4]**. For
+> cyclic words the solver's output is one normal form among several (`04` §9, `06` Rem. 8.0).
+
 **Degree principle [verified].** Every term of `d` is a dot-free basis diagram times a
 monomial in `r, t`, with coefficient ±1. If every colour occurs at most twice in the stack,
-`d` is exactly the sum of *all* such elements of the correct multidegree. With a colour
+`d` is exactly the sum of *all* such elements of the correct multidegree (*Update:* in the
+minuscule stacks tested; for arbitrary words with multiplicities ≤ 2 this is **[proved]** only for
+the monotone elements at first order, `proofs/04` Prop. 7.4, and false in general: `1212`, red 2,
+has further homogeneous dot-free elements, `04` Ex. 8.3). With a colour
 occurring three times this fails (extra degree-allowed diagrams exist in which
 equal-coloured strands cross, or a second strand crosses the red strand); the terms that
 occur are exactly the degree-allowed ones of the shape "mover + exchange pairs" above.
 
-**Degree count [derived].** Write the multidegree additively in "crossing content":
+**Degree count [derived; now proved: `PROOFS.md` Prop. 3, Cor. 3.1, Prop. 4].** Write the
+multidegree additively in "crossing content":
 `s_c` for a crossing of two strands of colour `c`, `e_{cc'}` for adjacent colours, `w` for a
 strand of the red colour crossing `W`. Then `r_c t_{cc'} ↔ s_c + 2 e_{cc'}` and
 `r_k u_k ↔ s_k + 2w`. For a configuration (mover, `F`) one finds
@@ -148,21 +188,39 @@ arises because only one strand crosses `W`.
 Call a configuration (mover, `F`) *cyclic* if it has no blocked pairs, its link graph is
 connected, and it has more links than pairs. `cyclefree.py` searches for such configurations.
 
+> **Update (pattern theorem).** For **arbitrary** words (any forest `Γ`): a word is cyclic iff it
+> has a cyclic configuration with exactly three pairs, iff it contains one of three explicit
+> patterns **T**, **B**, **N** of at most 7 letters **[proved: `proofs/03` Thm. 2.8; patterns in
+> `PROOFS.md` §1.4]**. So `find_cycle` with `max_pairs ≥ 3` is exhaustive, and the bounded searches
+> below were complete. That the tree formula is complete for every non-cyclic word is
+> `PROOFS.md` C1′ (proved for multiplicities ≤ 2 and a few more cases); that it fails for every
+> cyclic word is observed only (C6).
+
 | stack | cyclic configurations | status of the tree formula |
 |---|---|---|
 | `sl_n`, `ω_1, ω_2, ω_3` (and duals), checked `n ≤ 11` | none | complete **[verified]** |
 | `so_{2n}`, vector `ω_1`, checked `n ≤ 8` | none | complete **[verified]** |
 | `D_4` (all three), `D_5` spinors | none | complete **[verified]** |
-| `sl_n`, `ω_k` with `4 ≤ k ≤ n−3` (first: `sl_8, ω_4`, 15 of its 16 slots) | exist | incomplete |
+| `sl_n`, `ω_k` with `4 ≤ k ≤ n−4` (first: `sl_8, ω_4`, 15 of its 16 slots) | exist | incomplete |
 | `D_n` spinors, `n ≥ 6` (first 14 of 15 slots of `D_6`) | exist | incomplete |
 | `E_6` (first 14 of 16 slots), `E_7` | exist | incomplete |
+
+> **Update (table).** Row 4 read `4 ≤ k ≤ n−3` before; correct is `4 ≤ k ≤ n−4` (`sl_8, ω_5` is the
+> 5×3 rectangle, not cyclic; `proofs/03` §8, R03). Column 2 is now **[proved]** for all `n` in
+> rows 1–3 (`03` Cor. 3.4, Prop. 4.1, Cor. 4.4) and rows 4–5 (`03` Thms. A, D), and an exhaustive
+> computation in row 6 (`03` Thm. E). Column 3: complete is **[proved]** for `ω_1, ω_2` and duals,
+> `so_{2n}`, `D_4` (`PROOFS.md` Thm. 9); `ω_3`, `D_5` spinors remain **[verified]**. In row 5 the
+> smallest cyclic ideal of `D_6` has 13 slots (`03` Thm. D), consistent with the second table.
 
 ### The cyclic condition in terms of the weights of the representation
 
 Whether a stack admits a cyclic configuration depends only on its order ideal of the
 minuscule poset, i.e. on the weight `μ` reached by the chain `λ → μ`, and is inherited by
 larger ideals. Computed with `cyclic_weights.py` **[verified by enumeration for every weight
-of the cases listed; cycles with up to 4 pairs, re-tested with up to 6 near the threshold]**:
+of the cases listed; cycles with up to 4 pairs, re-tested with up to 6 near the threshold]**
+*(Update: now **[proved]** for types A and D, all ranks, `proofs/03` Thm. U; for `E_6`, `E_7` an
+exhaustive computation with no bound on the number of pairs, `03` Thm. E: minimal cyclic ideals
+of 14 and 15 slots. All entries of the table below are confirmed.)*:
 
 > In every case there is a **unique minimal cyclic weight `μ_c`**: the stack of `μ` admits a
 > cyclic configuration if and only if `μ ≤ μ_c` in the usual order on weights (equivalently
@@ -191,23 +249,51 @@ no cyclic configuration, and there the tree formula is a homogeneous differentia
 passes 400 random vertices for the other `E_6` weight **[verified]**. See
 `reports/KLR resolutions trees bigons Demazure.md`.
 
+> **Update (Deodhar).** Type A: non-cyclic ⇔ Deodhar is **[proved]** (`proofs/03` Prop. 7.1,
+> assuming Billey–Warrington Thm. 1). Type D: "cyclic ⇒ non-Deodhar" is **[proved]** for all `n`
+> (`03` Prop. 7.3, using one exact Hecke computation in `D_6`); the converse is **[verified]** for
+> `D_6 … D_9` only. Type E: the 13-slot `E_6` ideal is **not** cyclic by an exhaustive search
+> (`03` Thm. E), so the mismatch is real; `E_7` has three such ideals (`03` §7).
+
 For `sl_n`, `Λ^k ℂ^n` with basis `e_S`, `S = {s_1 < … < s_k}`: `e_S` is cyclic if and only if
 the Young diagram of `S` contains the shape (4,4,4,3) — the 4×4 square without its corner —
-i.e. `s_{k−2} ≥ k+2` and `s_{k−3} ≥ k` **[verified for all subsets, `sl_8 … sl_10`]**.
+i.e. `s_{k−2} ≥ k+2` and `s_{k−3} ≥ k` **[verified for all subsets, `sl_8 … sl_10`]**
+*(Update: **[proved]** for all `n` and `k`, `proofs/03` Thm. A; for `k ≤ 3` never cyclic.)*
 
 The minimal cyclic configuration always has the same shape: three consecutive slots
 `x_1 < x_2 < x_3` of one colour `c` (the mover and one exchange pair), and one exchange pair
 in each of two colours `c′, c″` adjacent to `c`, with one slot between `x_1` and `x_2` (or
 below `x_1`) and the other above `x_3` (or between `x_2` and `x_3`).
 
+> **Update (shape).** True only **at the thresholds of types A and D**, where the minimal cyclic
+> configurations are of pattern T (`proofs/03` Thm. D; in type A the minimal one is unique, `03`
+> Prop. 3.3). The two alternatives are coupled: either both pairs lie between
+> `x_1, x_2` and above `x_3` (pattern T, mover `x_3`), or both below `x_1` and between `x_2, x_3`
+> (pattern B, mover `x_1`). At the thresholds of `E_6` and `E_7` the minimal cyclic ideal has exactly
+> two minimal configurations, one of pattern B and one of a third shape **N** (two nested pairs of
+> one colour around the mover and a pair interlacing both), and none of pattern T (`03` Thm. E).
+> In larger ideals minimal cyclic configurations are "tadpoles" with chordless cycles of length
+> 4, 6, 8, …, and the mover may lie off the cycle (`03` Lemma 2.3, §3.3). The general statement is
+> the pattern theorem (update at the start of this section).
+
 In the incomplete cases every term of the tree formula is still a term of the true
 differential with the right coefficient **[verified on 32 local pieces, see section 6]**;
-what is missing are additional terms attached to the cyclic configurations.
+what is missing are additional terms attached to the cyclic configurations. *(Update: "true
+differential" means the solver's normal form; see the note at the start of section 6.)*
 
 `u`-corrections do not occur inside a stable envelope in any case. They can only enter
 through the gluing maps between different `S_μ` (not done).
 
 ## 5. Evidence for the tree formula
+
+> **Update (proofs and further evidence).** Proofs: `PROOFS.md` §2 (Theorems 9–11, 14) and the
+> write-ups `proofs/04_first_order.md`, `proofs/05_main_sliding.md`, `proofs/06_main_intertwiner.md`,
+> with referee reports `proofs/R04`–`R06`. Further computations: `proofs/checks/general_words.py`
+> (200 random arbitrary words in `A_2`, `A_3`, `D_4`: `d² = 0` exactly for the 197 non-cyclic ones);
+> the referees' runs (`R05`, `R06`: every word with multiplicities ≤ 2 of length ≤ 6 or 7 in `A_3`,
+> `D_4`); Conjecture H on 168 cycle-free words (`06` §7.2). The cases below with multiplicities ≤ 2
+> are now covered by the proof; the others (`A_5 ω_3`, `A_6 ω_3`, `D_5` spinors, `A_7…A_9 ω_3`, `E`)
+> are still evidence only.
 
 * **Independent re-implementation**: `review/reimpl.py` was written from the text of
   sections 1–2 alone (by a separate agent that did not read `formula.py`) and reproduces all
@@ -229,6 +315,16 @@ through the gluing maps between different `S_μ` (not done).
 * The diagrams do not depend on the reduced word used to draw them (`wordcheck.py`).
 
 ## 6. Beyond trees: what the true differential looks like (work in progress)
+
+> **Update — read this first.** The dotted cyclic terms described in this section were extracted
+> in an **arbitrary gauge**: the normal form chosen by the solver (tree formula kept, fewest terms
+> at the orders with a kernel). They are **not** invariants of the complex. For the cyclic word
+> `1221122` (red 2, and also red 1) a **dot-free** completion exists and is gauge-equivalent to
+> the dotted one, `d_F = (1+h) d_X (1−h)` with `h` dot-free and monotone (`proofs/04` §9 Thm. 9.1(e),(f),
+> found in `proofs/R04_referee.md` G0; `proofs/06` Remark 8.0). Whether the dotted terms of the 32
+> pieces below are gauge artefacts as well is open, and so is the right normal form
+> (`PROOFS.md` C4′; work in progress in `proofs/08_cyclic_normal_form.md`). "True differential"
+> below means "the solver's normal form". The rest of this section is kept as a record.
 
 Tools: `interval.py` solves for the true differential with the complete ansatz on a
 down-set of the cube (a subcomplex) of a 14–16 strand stack; `cyc_batch.py` lists minimal

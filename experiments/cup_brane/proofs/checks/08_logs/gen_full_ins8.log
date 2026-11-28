@@ -1,0 +1,36 @@
+FULL A3 red 1 11122112: vertices with d^2 e_I != 0: 9  (cyclic elements 6, copies 6) [5s] [([4, 6, 7, 8], [[2, 5], [3, 5], [1, 2], [1, 3]]), ([1, 4, 6, 7, 8], [[1, 2, 5], [1, 3, 5]]), ([2, 4, 6, 7, 8], [[1, 3, 5], [2, 3, 5], [1, 2, 3]])]
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1970, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:13868)
+KeyError: ((KLRWbraid_data(state_=(V2, V1, V1, V2, V1, W1, V1, V1, V2), word_=(3, 2, 5, 4, 7)), KLRWbraid_data(state_=(V2, V1, V1, V1, V1, V1, W1, V2, V2), word_=(6,))), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/08_gen.py", line 236, in <module>
+    n, b, _ = G.check_vertex(frozenset(c))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/08_gen.py", line 154, in check_vertex
+    total[K] += x * y
+                ~~^~~
+  File "sage/structure/element.pyx", line 1510, in sage.structure.element.Element.__mul__ (build/cythonized/sage/structure/element.c:21602)
+  File "sage/structure/element.pyx", line 1556, in sage.structure.element.Element._mul_ (build/cythonized/sage/structure/element.c:21962)
+  File "sage/categories/coercion_methods.pyx", line 52, in sage.categories.coercion_methods._mul_parent (build/cythonized/sage/categories/coercion_methods.c:4299)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py", line 47, in _product_from_product_on_basis_multiply
+    return self.linear_combination(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py", line 1078, in linear_combination
+    return self._from_dict(blas.linear_combination(((element._monomial_coefficients, coeff)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/data_structures/blas_dict.pyx", line 312, in sage.data_structures.blas_dict.linear_combination (build/cythonized/sage/data_structures/blas_dict.c:5207)
+  File "sage/data_structures/blas_dict.pyx", line 361, in sage.data_structures.blas_dict.linear_combination (build/cythonized/sage/data_structures/blas_dict.c:4873)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py", line 1078, in <genexpr>
+    return self._from_dict(blas.linear_combination(((element._monomial_coefficients, coeff)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py", line 70, in _product_from_product_on_basis_iter_
+    self.product_on_basis(mon_mid, mon_right),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/cachefunc.pyx", line 1975, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:14004)
+  File "sage/misc/cachefunc.pyx", line 1851, in sage.misc.cachefunc.CachedMethodCaller._instance_call (build/cythonized/sage/misc/cachefunc.c:13452)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py", line 762, in product_on_basis
+    raise ValueError()
+ValueError

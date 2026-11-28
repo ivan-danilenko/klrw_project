@@ -40,10 +40,10 @@ def dot_monomials(C, I, a):
     return out
 
 
-def dotted_candidates(C, rmin, rmax=None, dotfree_below=None):
+def dotted_candidates(C, rmin, rmax=None, dotfree_below=None, monotone=False):
     W = C.W
     out = []
-    for (I, J, s, mono, a) in W.candidates(-1, rmin=rmin, rmax=rmax, dots=True):
+    for (I, J, s, mono, a) in W.candidates(-1, rmin=rmin, rmax=rmax, dots=True, monotone=monotone):
         rd = C8.rdeg(mono)
         if dotfree_below is not None and rd < dotfree_below and a:
             continue
@@ -67,10 +67,10 @@ def fmt(C, cand, v):
         C.W.cycle_str(s), C.W.describe(I, J, s))
 
 
-def run(ct, red, word, R=3, dotfree_below=None, save_it=False, procs=12, basis_mode="klrw", verbose=True, base_maxpairs=None):
+def run(ct, red, word, R=3, dotfree_below=None, save_it=False, procs=12, basis_mode="klrw", verbose=True, base_maxpairs=None, monotone=False):
     t0 = time.time()
     C = A8.Ctx(ct, red, word, basis_mode=basis_mode)
-    cands = dotted_candidates(C, R, dotfree_below=dotfree_below)
+    cands = dotted_candidates(C, R, dotfree_below=dotfree_below, monotone=monotone)
     base = C.tree_terms(maxpairs=(R - 1) if base_maxpairs is None else base_maxpairs)
     if verbose:
         print("%s%d red %d word %s: candidates (dots allowed) r>=%d: %s; with dots %d [%.1fs]" % (
@@ -119,7 +119,7 @@ def run(ct, red, word, R=3, dotfree_below=None, save_it=False, procs=12, basis_m
             data = dict(cartan_type=C.ct, red=C.red, word=list(C.word), basis="%s basis braid; dots at the left end, klrw names x_c_k" % basis_mode,
                         what="tree terms with < %d pairs + complete dotted ansatz at r >= %d" % (R, R), n_terms=len(terms),
                         terms=terms, **{k: v for k, v in out.items() if k != "steps"})
-            path = os.path.join(A8.DATA, S8.case_name(ct, red, word, False, basis_mode) + "_dotted_R%d.json" % R)
+            path = os.path.join(A8.DATA, S8.case_name(ct, red, word, monotone, basis_mode) + "_dotted_R%d.json" % R)
             json.dump(data, open(path, "w"), indent=0)
             print("  saved", path)
     out["seconds"] = time.time() - t0
@@ -137,6 +137,7 @@ if __name__ == "__main__":
     ap.add_argument("--save", action="store_true")
     ap.add_argument("--procs", type=int, default=12)
     ap.add_argument("--basis", default="klrw")
+    ap.add_argument("--monotone", action="store_true")
     a = ap.parse_args()
     run([a.type, a.rank], a.red, [int(c) for c in a.word], R=a.R, dotfree_below=a.dotfree_below, save_it=a.save,
-        procs=a.procs, basis_mode=a.basis)
+        procs=a.procs, basis_mode=a.basis, monotone=a.monotone)

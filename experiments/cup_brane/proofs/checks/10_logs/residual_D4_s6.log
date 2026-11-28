@@ -1,0 +1,40 @@
+step 6 (S_6 -> envs [0, 1, 2, 3, 4, 5]): graded maps 753, homotopy coords 32, chain maps 33, null-homotopic 32 [24.9s]
+residual monotone gauge: dimension 1
+residual homotopy #0 (8 homotopy terms):
+   +1 h0   ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:A>A(p2)] r_2 t_2_1 u_1 dots 1 | p1=A p2=BL p3=A p4=A p5=A p6=BR
+   -1 h3   ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:A>A(p2)] r_2 t_2_1 u_1 dots 1 | p1=A p2=BL p3=A p4=A p5=A p6=C
+   -1 h10  ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 u_1 dots 1 | p1=A p2=BL p3=A p4=A p5=BL p6=BR
+   +1 h11  ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:A>A(p2)] r_2 t_2_1 u_1 dots 1 | p1=BL p2=BL p3=A p4=A p5=A p6=BR
+   +1 h18  ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 u_1 dots 1 | p1=A p2=BL p3=A p4=A p5=BL p6=C
+   -1 h19  ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:A>A(p2)] r_2 t_2_1 u_1 dots 1 | p1=BL p2=BL p3=A p4=A p5=A p6=C
+   -1 h28  ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 u_1 dots 1 | p1=BL p2=BL p3=A p4=A p5=BL p6=BR
+   +1 h31  ->S5 [p2:BL>BR(p5) p3:A>BL p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 u_1 dots 1 | p1=BL p2=BL p3=A p4=A p5=BL p6=C
+   image: 112 terms; shapes:
+      x2 ->S3 [p1:A>BL p2:BL>BR(p5) p3:A>BL p4:A>BR p5:A>A(p2)] r_2 t_1_2 t_2_1 t_2_4 u_1 dots 1
+      x2 ->S3 [p1:A>BL p2:BL>BR(p5) p3:A>BL p4:A>BR p5:BL>BL(p2)] r_2 t_1_2 t_2_1 t_2_4 u_1 dots 1
+      x2 ->S3 [p2:BL>BR(p5) p3:A>BL p4:A>BR p5:A>A(p2) p6:BR>C] r_2 t_1_2 t_2_1 t_2_4 u_1 dots 1
+      x4 ->S3 [p2:BL>BR(p5) p3:A>BL p4:A>BR p5:A>BL(p2)] r_2 t_2_1 t_2_4 u_1^2 dots 1
+      x2 ->S3 [p2:BL>BR(p5) p3:A>BL p4:A>BR p5:BL>BL(p2) p6:BR>C] r_2 t_1_2 t_2_1 t_2_4 u_1 dots 1
+      x4 ->S3 [p2:BL>BR(p5) p3:A>BL p4:A>C p5:A>A(p2)] r_2 t_2_1^2 u_1^2 dots 1
+      x4 ->S3 [p2:BL>BR(p5) p3:A>BL p4:A>C p5:BL>BL(p2)] r_2 t_2_1^2 u_1^2 dots 1
+      x4 ->S3 [p2:BL>C(p5) p3:A>BL p4:A>BR p5:A>A(p2)] r_2 t_2_1 t_2_4 u_1^2 dots 1
+      x4 ->S3 [p2:BL>C(p5) p3:A>BL p4:A>BR p5:BL>BL(p2)] r_2 t_2_1 t_2_4 u_1^2 dots 1
+      x2 ->S4 [p1:A>BL p2:BL>BR(p5) p3:A>BR p4:A>BL p5:A>A(p2)] r_2 t_1_2 t_2_1 t_2_3 u_1 dots 1
+      x2 ->S4 [p1:A>BL p2:BL>BR(p5) p3:A>BR p4:A>BL p5:BL>BL(p2)] r_2 t_1_2 t_2_1 t_2_3 u_1 dots 1
+      x2 ->S4 [p2:BL>BR(p5) p3:A>BR p4:A>BL p5:A>A(p2) p6:BR>C] r_2 t_1_2 t_2_1 t_2_3 u_1 dots 1
+      x4 ->S4 [p2:BL>BR(p5) p3:A>BR p4:A>BL p5:A>BL(p2)] r_2 t_2_1 t_2_3 u_1^2 dots 1
+      x2 ->S4 [p2:BL>BR(p5) p3:A>BR p4:A>BL p5:BL>BL(p2) p6:BR>C] r_2 t_1_2 t_2_1 t_2_3 u_1 dots 1
+      x4 ->S4 [p2:BL>BR(p5) p3:A>C p4:A>BL p5:A>A(p2)] r_2 t_2_1^2 u_1^2 dots 1
+      x4 ->S4 [p2:BL>BR(p5) p3:A>C p4:A>BL p5:BL>BL(p2)] r_2 t_2_1^2 u_1^2 dots 1
+      x4 ->S4 [p2:BL>C(p5) p3:A>BR p4:A>BL p5:A>A(p2)] r_2 t_2_1 t_2_3 u_1^2 dots 1
+      x4 ->S4 [p2:BL>C(p5) p3:A>BR p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 t_2_3 u_1^2 dots 1
+      x8 ->S5 [p2:BL>BR(p5) p3:A>BL p5:A>A(p2)] r_2 t_2_1 u_1 dots 1
+      x4 ->S5 [p2:BL>BR(p5) p3:A>BL p5:BL>BL(p2)] r_2 t_2_1 t_2_4 u_1 dots x_2_2
+      x4 ->S5 [p2:BL>BR(p5) p3:A>BL p5:BL>BL(p2)] r_2 t_2_1 t_4_2 u_1 dots x_4_1
+      x4 ->S5 [p2:BL>BR(p5) p3:A>BL p5:BL>BL(p2)] r_2 t_2_1 u_1 dots 1
+      x8 ->S5 [p2:BL>BR(p5) p4:A>BL p5:A>A(p2)] r_2 t_2_1 u_1 dots 1
+      x4 ->S5 [p2:BL>BR(p5) p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 t_2_3 u_1 dots x_2_2
+      x4 ->S5 [p2:BL>BR(p5) p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 t_3_2 u_1 dots x_3_1
+      x4 ->S5 [p2:BL>BR(p5) p4:A>BL p5:BL>BL(p2)] r_2 t_2_1 u_1 dots 1
+      x8 ->S5 [p3:A>BL p5:BL>BR] r_2^2 t_2_1 t_2_4 u_1 dots 1
+      x8 ->S5 [p4:A>BL p5:BL>BR] r_2^2 t_2_1 t_2_3 u_1 dots 1

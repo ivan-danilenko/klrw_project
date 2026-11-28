@@ -98,7 +98,7 @@ if __name__ == "__main__":
         t0 = time.time()
         try:
             if dotted:
-                out, res, C, cands = D8.run(ct, red, list(w), R=3, save_it=True, procs=procs, verbose=True, basis_mode=basis_mode)
+                out, res, C, cands = D8.run(ct, red, list(w), R=3, save_it=True, procs=procs, verbose=True, basis_mode=basis_mode, monotone=monotone)
                 out["patterns"] = sorted(C.W.patterns())
             else:
                 out, res, C, cands = S8.run(ct, red, list(w), monotone=monotone, save_it=True, procs=procs, verbose=True, basis_mode=basis_mode)

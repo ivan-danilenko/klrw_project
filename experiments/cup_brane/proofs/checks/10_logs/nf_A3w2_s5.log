@@ -1,0 +1,14 @@
+step 5 (S_5 -> envs [0, 1, 2, 3, 4]): graded maps 122, homotopy coords 6, chain maps 7, null-homotopic 6 [0.6s]
+  (a) dot-free                      : NO representative
+  (b1) strand-monotone              : exists, solution space of dimension 1; 84 terms
+  (b2) label-monotone               : NO representative
+  (a)+(b1)                          : NO representative
+  (a)+(b2)                          : NO representative
+  no exchange                       : NO representative
+  exchange only with r^1, no dots   : NO representative
+  rdeg<=2                           : exists, solution space of dimension 6; 84 terms
+  rdeg<=1                           : NO representative
+  no u in exchange terms            : NO representative
+  (V) omega1-shape components       : NO representative
+  (V)+(a)                           : NO representative
+  (V)+(b1)                          : NO representative

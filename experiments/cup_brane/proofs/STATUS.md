@@ -1,33 +1,47 @@
 # Proof effort: state of play
 
-Last updated 2026-11-26, shortly before a usage-limit interruption. Everything named here is
-committed on the branch `claude/youthful-ride-a6dudi`. `README_FOR_PROVERS.md` is the brief
-every prover and referee was given.
+Last updated 2026-11-27. `README_FOR_PROVERS.md` is the brief every prover and referee was
+given. The results are collected, with their exact hypotheses and status, in `../PROOFS.md`
+(rewritten on this date from the fronts below); `../NOTES.md` and `../GLUING.md` carry
+"Update" notes pointing here.
 
 ## Fronts
 
+"Refereed" means: one independent referee pass by a separate agent inside the project. Nobody
+outside the project has checked anything. "Post-referee additions" are statements whose written
+proof was added after the report and has not been refereed.
+
 | # | file | content | state |
 |---|---|---|---|
-| 01 | `01_foundations.md` | presentation with exact signs; basis theorem over ℤ[r,t,u] (one red strand); torsion-freeness; intertwiners (exact braid relations, naturality); when the diagram of a tree term is independent of the reduced word; referee pass on Tier 1 of `../PROOFS.md` | finished; **not refereed** |
-| 02 | `02_omega1_ibrane.md` | `ω_1` I-brane: `d² = 0` for all `n`, homogeneity, iterated cone (rank-one Hom), resolution over the Laurent ring | refereed (`R02_referee.md`: no fatal error, 3 repairable points); **author is applying the repairs** (see "REVISION NOTES" at the top of the file, if present) |
-| 03 | `03_cyclic_combinatorics.md` | cyclic ⇔ one of three patterns T, B, N; type A (4,4,4,3); type D (5,4,3,1); exhaustive `E_6`, `E_7`; Deodhar comparison | refereed (`R03_referee.md`: nothing wrong); **author is applying one repair and cosmetic fixes** |
-| 04 | `04_first_order.md` | `d² ≡ 0 mod (r)²` for every word; forcedness and gauge freedom at first order; the 7-strand cyclic word `1221122` | finished; **referee running** (`R04_referee.md`) |
-| 05 | `05_main_sliding.md` | `d² = 0` when every colour occurs at most twice (Theorem B); one colour three times, others once (Theorem C); sliding lemma, cone decomposition, reduction lemma for arbitrary words | finished; **referee running** (`R05_referee.md`; scripts `checks/R05_*.py` of an earlier interrupted referee exist) |
-| 06 | `06_main_intertwiner.md` | intertwiner cube `C_Φ`, comparison map `G` with `d_Φ G = G d` (second proof for colours ≤ 2); Conjecture H (explicit one-step homotopy for all cycle-free words, implies C1′); division in the first cyclic step | finished; **referee running** (`R06_referee.md`) |
-| 07 | `07_conjecture_H.md` | proof of Conjecture H in stages H1 (chains only) → H2 → H3 (multiplicities ≤ 3, non-cyclic) → H4 (all non-cyclic words) | **prover running** |
+| 01 | `01_foundations.md` | presentation with exact signs; basis theorem over `ℤ[r,t,u]` (Thm. A.5); torsion-freeness (Thm. E.1); intertwiners from the relations alone (§D); when the diagram of a tree term is independent of the reduced word (Thm. B.6); review of Tier 1 of `PROOFS.md` (§F) | refereed (`R01`: no fatal error, 3 repairable, 6 cosmetic), revised. Post-referee: Remark A.5′ (any number of red strands; not checked numerically) |
+| 02 | `02_omega1_ibrane.md` | `ω_1` I-brane: `d² = 0` for all `n`, homogeneity, rank-one Hom and iterated cone, resolution over the Laurent ring | refereed (`R02`: no fatal error, 3 repairable), revised. Post-referee: Theorem 7.3′ (`q`-grading only) |
+| 03 | `03_cyclic_combinatorics.md` | pattern theorem (T, B, N); types A and D; `E_6`, `E_7` exhaustive; Deodhar comparison | refereed (`R03`: nothing wrong; 1 repairable, cosmetic), revised. Post-referee: self-contained Lemmas 3.1(c),(d), 4.2(c),(d); addendum to Prop. 3.3 |
+| 04 | `04_first_order.md` | first order for every word; forcedness and gauge freedom; the cyclic word `1221122` | refereed (`R04`: one fatal error in the Tier-2 part — Thm. 9.1(c), a script bug — corrected; the dot-free gauge-equivalent completion found by the referee), revised. Post-referee: uniqueness of `d_F` (Thm. 9.1(e), computational) |
+| 05 | `05_main_sliding.md` | colours ≤ 2 (Thm. B); one colour three times (Thm. C); new colour (Thm. A); Sliding Lemma, cone decomposition, Reduction Lemma | refereed (`R05`: no fatal error, one repairable gap in Prop. 10.2), revised (new full proof of the "only products" step; uses of (F1) made precise; all runs repeated). Post-referee: that new proof |
+| 06 | `06_main_intertwiner.md` | intertwiner cube; comparison map `G` (second proof for colours ≤ 2); homology after localisation (§9); Conjecture H (§7); cyclic case (§8, computations) | refereed (`R06`: no fatal error, one repairable point D1), revised. Post-referee: Lemma 5.0 and Remark 5.3 (colex triangularity, the repair of D1); Remark 8.0(c) |
+| 07 | `07_conjecture_H.md` | Conjecture H: Thm. H1a (one colour), Thm. H1 (one colour repeated, others once, condition (NN)), Cor. 6.1; tools for every word; §9 compact form with forests | **not refereed.** Phase 2 (hanging forests) **paused** at the coordinator's request; Prop. 9.2 proved only modulo the diagram identity (D) |
+| 08 | `08_cyclic_normal_form.md` | a normal form of the differential for cyclic words | **in progress** (resume notes only; nothing to quote yet) |
+| 10 | — | normal form of the gluing maps over the polynomial algebra | **in progress**: scripts `checks/10_*.py` only, no write-up yet |
 
-## To do after the running agents finish
+## What remains
 
-1. Apply referee repairs to 04, 05, 06 (as for 02, 03); referee 01 and 07.
-2. Rewrite `../PROOFS.md` from the refereed fronts: move statements between tiers, fix the
-   basis-theorem reference, state C1′ (arbitrary words avoiding T, B, N) and Conjecture H.
-3. Corrections to `../NOTES.md`: §3 uniqueness holds only up to gauge for general words
-   (04, Example 8.3); §4 range `4 ≤ k ≤ n−4`, pattern N, "same shape" claim; §2 the diagram of
-   a term is the `klrw` basis braid (independent of the reduced word only in the cases of
-   01, Theorem B.6). `../GLUING.md`: remark about the tensor product is misleading (02).
-4. Open mathematics: Conjecture H for multiplicity ≥ 3 (07); the differential after the first
-   cyclic step (06 §8); exactness of the cube over the base ring (06 §9); gluing maps for
-   `ω_2`, `D_4`.
+1. **Referee passes.** (a) `07` (Theorems H1a, H1, Corollary 6.1, and the tools of §§2–4, 9).
+   (b) The post-referee additions listed in the table, collected in `../PROOFS.md` §2½.
+   (c) Later: `08` and `10` when written.
+2. **07, stages of Conjecture H.** Identity N (one colour repeated, others once, without (NN);
+   computed on 7 words); H2–H4 (hanging forests): prove the diagram identity (D) of Prop. 9.2,
+   regroup (★) for words with forests, combine with the tree lemma of `06` §6.5. Paused.
+3. **08.** Normal form for cyclic words; whether the dotted cyclic terms of other cyclic words
+   (`1322312`, `2132213`, `2211221`, the 32 local pieces of `../NOTES.md` §6) are gauge
+   artefacts as in `1221122`; a rule for the extra terms (`../PROOFS.md` C4′).
+4. **Open mathematics** (`../PROOFS.md` §4): C1′ beyond the proved families — in particular the
+   non-cyclic minuscule stacks with a colour three times (`Λ³ℂ^n`, `D_5` spinors, …), via
+   Conjecture H or `05` §10.5; Conjecture B.9 of `01` (C7); the type-D converse of the Deodhar
+   comparison (C8); exactness of the cube over the base ring (`06` §9; C9); the gluing maps for
+   `ω_2`, `D_4` (C10); a case-free proof of the uniqueness of the minimal cyclic ideal (`03` §6).
+5. **Housekeeping.** `README_FOR_PROVERS.md` predates the effort: its "New facts" are now in
+   `../PROOFS.md`, and its standing fact (F1) is now proved (01 Theorem A.5). New provers should
+   read `../PROOFS.md` §1–2 first.
 
 ## How to resume an interrupted agent
 
