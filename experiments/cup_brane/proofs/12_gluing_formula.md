@@ -16,11 +16,17 @@
   * Step 3 (scale, `checks/12_scale.py`): §4 tables (sl_6 ω_2, D_5 ω_1 all vertices; sl_6 ω_3, sl_7 ω_2,
     D_5 ω_5 sampled). Step 4 (`checks/12_higher.py`, `checks/12_massey.py`): §5 (whole sl_4 ω_2 and D_4 ω_1
     branes close with the generated first-order maps + N's higher components).
+  * Step 5 (2026-11-29): §6 = the self-contained statement (definitions 6.1, terms 6.2, X part / coefficients /
+    signs 6.3, Conjectures 6.1–6.2, coverage table 6.5); §7 = status and the open points with their smallest
+    counterexamples (all computed: `typeII_fail_A4_w2.log`, `defect_*.log`, `second_order_A3_w2_S2S0.log`);
+    H_0 test of the σ-generator positive at all 56 steps of sl_4, sl_5, D_4 ω_1, D_5 ω_1, sl_6 ω_2
+    (`h0_sigma.log`).
 * **Doing now:** — (round finished). An unrequested E_6 ω_1 sampled run was stopped after 5 steps: all five
   have a repeated moving colour (multiplicities 2–4) and many type-II interlacings, and fail, as expected
   (log `scale_E6_w1.log`).
-* **Next (if resumed):** type-II interlacing (recursive corrected raises, §3.5), nesting depth 3 (D_5 ω_1
-  step 0), two interlacings (sl_6 ω_2 step 0), a generator for second-order components.
+* **Next (if resumed):** the open points of §7 in this order: role multiplicities for two interlacings (sl_6 ω_2
+  step 0, already wrong at the base vertex), nesting depth 3 (D_5 ω_1 step 0), spectator pairs incomparable with
+  `p` (D_5 ω_5 step 3), type II (sl_5 `S_9→S_8`, data chain), a generator for second-order components.
 * **Machine:** shared; at 12:00 the load was ≈ 55 on 14 cores and sampled runs were starved (stopped, then
   relaunched sequentially, `12_scale.py`); later runs took 5–40 s per step.
 * **Where:** logs `checks/12_logs/`: `unique_*.log` (step 1), `scale_*.log` (σ-generator, every case incl.
@@ -214,7 +220,8 @@ separately — it is implied wherever the final `D² = 0` test passes), `α` the
 | D_4 ω_3 (klrw, all 7 steps) | 8 | 8/8 | 8/8 (coboundary) |
 
 **Non-triviality** (H_0 test of §0 applied to the σ-generator, `12_h0.py`, log `12_logs/h0_sigma.log`): positive
-at every step of sl_4 ω_2 (6), sl_5 ω_2 (12), D_4 ω_1 (8), repeated colours included.
+at every step of sl_4 ω_2 (6), sl_5 ω_2 (12), D_4 ω_1 (8), D_5 ω_1 (10), sl_6 ω_2 (20), repeated colours
+included (56 of 56 steps).
 
 ### 3.5 Interlaced pairs
 
@@ -304,42 +311,109 @@ form: the generated component is multiplied by `(−1)^{#{q ∈ J : q before p}}
   never occur in these cases), and no rule for those exchange terms was formulated; the test above uses N's
   components. Open.
 
-## 6. The formula as it stands
+## 6. The formula as it stands (self-contained statement)
 
-**Input.** A minuscule poset `P` (colours, order, red colours `k = kL`, `k* = kR`), an ideal `J`, `p` minimal
-in `P ∖ J`; chains: a linear extension of `J` (left stack of `S_J`, innermost first), a reverse linear
-extension of `K' = P ∖ (J+p)` (right stack of `S_{J+p}`), with `p` outermost in the left stack of `S_{J+p}` and
-in the right stack of `S_J`; envelopes = tree formula (two punctures, global numbering, klrw basis braids).
+### 6.1 Data and definitions
 
-**Output.** `G : S_{J+p} → S_J`, a sum of terms `ε · m · x^α · ψ_w` (klrw basis braid `ψ_w` of the strand
-bijection, dots `x^α` at the source, parameter monomial `m`, integer `ε`):
+* **Input.** A minuscule poset `P` with colouring `c : P → Γ` (`Γ` simply laced), red colours `k = kL`
+  (left) and `k* = kR` (right), a fixed linear extension `p_1, p_2, …` of `P` (the *index*), an order ideal `J`
+  and an element `p` minimal in `P ∖ J`; `J' = J + p`, `K' = P ∖ J'`. *Chains:* a linear extension of `J` (the
+  left stack of `S_J`, innermost first) and a reverse linear extension of `K'` (the right stack of `S_{J'}`,
+  innermost first); `S_{J'}` has left stack `J`-chain + `p`, right stack the `K'`-chain; `S_J` has left stack the
+  `J`-chain, right stack `K'`-chain + `p` (`p` outermost in both).
+* **Envelopes.** `S_{J'}`, `S_J` = the tree formula of `NOTES.md` §2 for the two-stack word (global
+  numbering: left stack then right stack, innermost first), klrw basis braids. A *vertex* is the set `U` of
+  elements with `ε = 1`; the state of `q` is `A`/`BL` (left stack, `ε = 0/1`) or `BR`/`C` (right stack). *Down* =
+  `A` or `BR`, *up* = `BL` or `C`. The *depth* of `q` is its position in its stack (1 = innermost). In `G_BB`
+  terms below, `p` counts as the outermost element of the right stack of `S_J`, in state `BR` (down).
+* **Pairs.** In a stack word, a *pair* `π = (a, b')` = two elements of one colour `c_π`, comparable, with no
+  element of that colour strictly between them in `P`, `a` the inner one (smaller depth). Its *linkers* are the
+  elements of the stack strictly between `a` and `b'` in `P` with colour adjacent to `c_π` (there are always two,
+  10 §12.6); `z_in`, `z_out` = the inner and the outer linker (by depth). The *own pair* is the pair of the right
+  stack of `S_J` with `b' = p` (it exists iff `p` has a same-coloured element above it in `K'`); the other pairs of
+  the right stack are *spectator* pairs. Pairs `π_1, π_2` of one stack are *interlaced* if `a(π_1)` is a linker of
+  `π_2` and `b'(π_2)` a linker of `π_1`; **type I** if `a(π_1) = z_in(π_2)`, `b'(π_2) = z_out(π_1)`, **type II** if
+  `a(π_1) = z_out(π_2)`, `b'(π_2) = z_in(π_1)`.
+* **Numbers.** `N_X = #{q ∈ J : c(q) = c(p)}`, `N_Y = #{q ∈ K' : c(q) = c(p)}`; for `y ≠ p`, `N(y)` = the number of
+  elements of colour `c(y)` inner to `y` in its stack of `S_J`; `η(y) = β(c(y))β(c(p)) ∈ {±1}` for a fixed
+  bipartition `β : Γ → {±1}` of the Dynkin tree. `t(a→b) = t_{c(a)c(b)}`, `Q(y,z) = t(y→z)x_y + t(z→y)x_z`
+  (dots at the source, on the strands of `y`, `z`).
+* **Exterior sign** of a term `U → U2` with strand bijection `σ` (`σ(q)` = the element at whose target slot the
+  strand of `q` ends): `strand_sign = (−1)^{|U|} · sgn`, where `sgn` is the sign of the permutation sorting the
+  sequence obtained from `U` (written in the slot order of `S_{J'}`) by replacing each `q` by `σ(q)` if
+  `σ(q) ∈ U2`, and the `q` whose strands end down by the targets `σ(q')` of the strands `q' ∉ U` with
+  `σ(q') ∈ U2` (matched in increasing slot order), into the slot order of `S_J` (`12_lib.strand_sign`). Without label
+  exchange this is the sign of `(−1)^{|U|}` composed with in-place replacement `g_p ↦ g_y` (§1).
 
-1. **Support (Y side, pairs of the right stack of `S_J`, `p` its outermost element, "down"):**
-   `(ii)` at every source with `p ∈ BL`; `(iii q)` for `q ∈ K'` comparable with `p` and movable, with the
-   role multiplicities of §3.2; T1–T4 for `p`'s own pair and for every spectator pair whose outer member is
-   comparable with `p` (§3.2 table); the dot completion of §3.5 for dots on inner linkers.
-   **(X side)** = σ of the Y side of the mirrored step (§3.3), i.e. `(i)`, `(iii q)` for `q ∈ J`, and the
-   mirrored exchange terms, re-expanded in the klrw basis.
-2. **Monomials:** the unique parameter monomial of the multidegree of the term (degree principle), times the
-   least monomial making all terms polynomial; for a unique colour these are the telescoping coefficients
-   `λ, μ, c_i, c'_i` of Rule 2.1, with `λe_X = μe_Y`.
-3. **Dots:** only in T1/T3 (`t_{c,c(z_out)}Q(b',z_in) + t_{c,c(z_in)}Q(a,z_out)`) and T2/T4 (`Q(z_out,a)`,
-   `Q(z_out,b')`), each `Q` with coefficients +1 (before the sign).
-4. **Signs:** `ε = κ_type × strand_sign` with `κ`: `(i)` `(−1)^{N_X}`, `(ii)` `(−1)^{N_Y}`, `(iii y)`
-   `∓η(y)(−1)^{N(y)}` (− on X, + on Y), exchange terms of the own pair: as `(ii)`, of a spectator pair
-   `(a',b')`: as `(iii b')`, dot completions: as the completed term; times the global sign
-   `(−1)^{#{q∈J : q before p}}` when components of different steps are composed (§5).
+### 6.2 The terms of the Y part (right stack of `S_J`)
 
-**Theorem-shaped conjecture 6.1.** Let `P` be the poset of `Λ^kℂ^n` (type A) or of the vector representation
-of `D_n` (and its triality images in `D_4`). For chains with (H1) every interlacing of type I and at most one per
-stack, and (H2) nesting depth of pairs ≤ 2, `G` is a non-null-homotopic gluing component
-(`d_{J+p}G + G d_J = 0`), equal to the normal form N of 10 (up to the vertex twist `(−1)^{|U|}` / a vertex
-coboundary on klrw envelopes, and a monomial). For a unique moving colour (Rule 2.1) the only hypothesis is
-the uniqueness of the chains, for every minuscule representation.
-*Not sufficient in general:* the half-spin `D_5 ω_5` steps 2, 3, 16, 17 satisfy (H1), (H2) and fail (§7).
+At a source `U` of `S_{J'}` with `p ∈ BL` (all terms lower `p` to `BR`, except (ii)):
 
-**Proved:** Lemma 1.1 (sign calculus), Theorem 2.3 (unique colour, multiplicity-free blocks; with the
-explicit sign rule). **Computed:** everything in the tables of §§2.5, 3.4, 4, 5.
+| name | condition at `U` | target `U2`, bijection `σ` | dots | type sign `κ` |
+|---|---|---|---|---|
+| (ii) | — | `U2 = U` (`p: BL→C`), `σ = id` | — | `(−1)^{N_Y}` |
+| (iii q) | `q ∈ K'` down, `q` comparable with `p`, multiplicity `μ(q) ≠ 0` | `U2 = U − p + q`, `σ = id` | — | `η(q)(−1)^{N(q)}` |
+| T1 | `b'` down, `a` down, `#(z up) ≥ 1` | `U − p + a`, `σ = (a b')` | iff both `z` up: `x_{b'}, x_{z_in}, x_a, x_{z_out}` | of π |
+| T2 | `b'` down, `z_in` down | `U − p + z_in`, and `− a + b'` if `a` up; `σ = (a b')` | iff `a` down, `z_out` up: `x_{z_out}, x_a` | of π |
+| T3 | `b'` up, `a` down, `#(z down) ≥ 1` | `U − p + a`, `σ = (a b')` | iff both `z` down: `x_{b'}, x_{z_in}, x_a, x_{z_out}` | of π |
+| T4 | `b'` up, `a` up, `z_in` down | `U − p + z_in`, `σ = (a b')` | iff `z_out` down: `x_{z_out}, x_{b'}` | of π |
+| DX | a dotted term above with a dot on `q = z_in(π_2)` of a pair `π_2 = (a_2,b_2)` disjoint from π and `p`, `a_2` down, `b_2` up | its `U2 − b_2 + a_2`, `σ ∘ (a_2 b_2)` | — | that of the dotted term |
+
+T1–T4 are taken for the own pair and for every spectator pair whose `b'` is comparable with `p`; "of π" =
+`(−1)^{N_Y}` for the own pair, `η(b')(−1)^{N(b')}` for a spectator pair. A dotted entry is the sum of the listed
+dots, each with integer coefficient `+1` times its own monomial (for T1/T3 this is, up to the common monomial,
+`t_{c,c(z_out)}Q(b',z_in) + t_{c,c(z_in)}Q(a,z_out)`; for T2 `Q(z_out,a)`, for T4 `Q(z_out,b')`).
+*Multiplicity of (iii q):* `μ(q) = 1` if `q` has no role; otherwise the sum over its roles of
+`[z_out up]` (`q = z_in` of a pair with `b'` down), `[z_out and a both up or both down]` (`q = z_in`, `b'` up),
+`1` (`q = a` of a spectator pair, `b'` down), `[#(z up) ∈ {0,2}]` (`q = a`, `b'` up); being `a` of the own pair
+is not a role.
+
+### 6.3 The X part, the coefficients, the map
+
+* **X part** (`(i)`, `(iii q)` for `q ∈ J`, the exchange terms of the pairs of the left stack): the σ-image of
+  the Y part of the **mirrored step** (poset reversed, `kL ↔ kR`, ideal `P ∖ J'`, chains (right, left), vertices
+  `U ↦ P ∖ U`), `σ` = mirror ∘ transpose of 10 §3 applied to klrw elements and re-expanded in the klrw basis,
+  conjugated by the vertex signs `ε` with `σ(d^σ) = εdε` (one chain of elementary moves per vertex).
+* **Monomials (degree principle).** Put `e_X = r_c^{2N_X}∏_{z∈J, c(z)∼c} t(p→z)·u_k^{[c=k]}`,
+  `e_Y = r_c^{2N_Y}∏_{z∈K', c(z)∼c} t(p→z)·u_{k*}^{[c=k*]}` (`c = c(p)`), `λ_0 = e_Y/gcd`, `μ_0 = e_X/gcd`. The
+  degree offset of the map is that of `λ_0ρ^X` at `∅`; every term's parameter monomial is the unique monomial
+  `m` with `deg m = deg_{S_J}(U2) − deg_{S_{J'}}(U) + offset − deg ψ_w − deg(dot)`; finally every term is
+  multiplied by the least monomial making all monomials polynomial. The X part is rescaled so that its `(i)`
+  term at `∅` is `(−1)^{N_X}·λ·strand_sign` with `λ e_X = μ e_Y` (`μ` the coefficient of `(ii)`).
+* **The map:** `G(U) = Σ_terms κ · strand_sign · m · (dots) · ψ_w`, Y part + X part. **Unique colour:** this is
+  Rule 2.1 exactly (`λ, μ, c_i, c'_i` the telescoping monomials, `κ(iii y) = ∓η(y)`).
+* **Composition across steps** (the whole brane): multiply the component `S_{J+p} → S_J` by
+  `(−1)^{#{q∈J : index(q) < index(p)}}` (§5).
+
+### 6.4 Statements
+
+**Conjecture 6.1 (unique colour; theorem-shaped).** For every minuscule representation, every step with
+`c(p)` occurring once and unique chains (§2), Rule 2.1 is a non-null-homotopic gluing component equal to N.
+*Proved* (Theorem 2.3) when the blocks are multiplicity-free; *computed* at all 56 unique-colour steps of nine cases (§2.5, §4, table 6.5).
+
+**Conjecture 6.2 (repeated colour).** Let `P` be the poset of `Λ^kℂ^n` or of the vector representation of `D_n`
+(or a triality image in `D_4`). If the chains satisfy (H1) every interlacing is of type I and there is at most
+one per stack, and (H2) no pair has as linkers two elements forming a pair whose own linkers form a pair
+(nesting depth ≤ 2), then `G` of §6.2–6.3 satisfies `d_{J'}G + G d_J = 0`, is not null-homotopic, and equals N
+(vertex twist `(−1)^{|U|}`, vertex coboundary on klrw envelopes, an overall monomial). (H1), (H2) are **not**
+sufficient for the half-spin `D_5` (§7).
+
+### 6.5 Coverage (all by direct composition; `*` = sampled sources)
+
+| case | steps | unique colour | repeated, (H1)+(H2) | repeated, outside | = N (data) | H_0 |
+|---|---|---|---|---|---|---|
+| sl_4 ω_2 | 6 | 4/4 | 2/2 | — | 6/6 exact | 6/6 |
+| sl_5 ω_2 | 12 | 6/6 | 6/6 (type-I chains) | data chain at `S_9→S_8` (type II): fails | 12/13 | 12/12 |
+| D_4 ω_1 | 8 | 4/4 | 4/4 | — | 8/8 | 8/8 |
+| D_4 ω_3 | 8 | 4/4 | 4/4 | — | 8/8 (4 exact) | — |
+| D_5 ω_1 | 10 | 4/4 | 4/4 | 0/2 (depth 3) | no data | 10/10 |
+| sl_6 ω_2 | 20 | 8/8 | 10/10 | 0/2 (two interlacings) | no data | 20/20 |
+| sl_7 ω_2* | 30 | 10/10 | 14/14 | 0/6 (two or three interlacings) | no data | — |
+| sl_6 ω_3* | 30 | 12/12 | 12/12 (4 with colour ×3, partners on both sides) | 0/6 (type II unavoidable) | no data | — |
+| D_5 ω_5* | 20 | 4/4 | 8/12 | 0/4 (type II) | no data | — |
+
+Totals: **unique colour 56/56 steps**; repeated colour under (H1)+(H2) **64/68** (the 4 failures: D_5 ω_5);
+outside (H1)+(H2) 0/20 (plus the sl_5 component with the data's type-II chain). Higher components: §5 (whole sl_4 ω_2 and D_4 ω_1 branes close).
 
 ## 7. Status
 
@@ -363,27 +437,44 @@ with the closed sign rule is a gluing component when `c(p)` occurs once and both
 * ±2 = two coinciding role contributions of `(iii q)` (no new rule).
 * The whole sl_4 ω_2 and D_4 ω_1 branes close with the generated first-order maps (§5).
 
-**Conjectured.** Conjecture 2.2/6.1; Conjecture 2.4 (dot operators `X_q`).
+**Conjectured.** Conjectures 2.2 = 6.1 (unique colour), 6.2 (repeated colour, types A and D_n ω_1 under (H1),
+(H2)), 2.4 (dot operators `X_q`).
 
 **Fitted on few instances (marked, against the ~5-instance standard).** T3, T4 and the role values at
 `b'` up (one component, D_4 step 1, + its triality and σ-images); the dot completion (sl_5 `S_1→S_0`, 4 terms).
 Their validation is the scale test of §4 (no data): they pass in every configuration of that type there.
 
-**Failed / open (smallest counterexamples).**
-* Type-II interlacing (chain dependent): sl_5 ω_2 `S_9→S_8` with the data's chains (and step 0 with the
-  default chains); the data show recursive double exchanges (§3.5). Avoidable by the chain choice for
-  sl_5, sl_6 ω_2, sl_7 ω_2; not for sl_6 ω_3 (steps 1, 2, 27, 28), D_5 ω_5 (0, 1, 18, 19), E_6.
-* Two interlacings in one stack: sl_6 ω_2 step 0 (`J = ∅`, `p = p1`; pairs `(p1,p4),(p3,p6),(p5,p8)` in a chain):
-  128 of 256 sources fail.
-* Nesting depth 3: D_5 ω_1 step 0 (`J = ∅`, `p = p1`), 22 of 256 sources; defect described in §4.
-* D_5 ω_5 steps 2, 3, 16, 17 (half-spin; (H1), (H2) hold). Step 3 (`J = {p1,p2}`, `p = p5`, all 1024 sources: 112 fail; `12_logs/defect_D5_w5_s3.log`):
-  the defect is the label swap of the pair `(p7,p3)` (`p3` up, `p7` down; `p3` is *not* comparable with `p`,
-  so the rules give that pair no terms) and double exchanges with `(p9,p6)`, `p6` being a linker of `(p3,p7)`
-  and a member of `(p6,p9)` — the same recursion as in D_5 ω_1 step 0: pairs whose linkers are pair members
-  need nested completions, also for pairs not comparable with `p`.
-* Second-order generator (§5): not formulated.
-* A closed product formula for the monomials (the generator uses the degree principle, which is exact);
-  not derived.
+**Failed / open (smallest counterexamples).** (Logs in `checks/12_logs/`.)
+1. **The one data component where the generator differs from N:** sl_5 ω_2 `S_9→S_8` (`p = p6`, `J = {p1..p5}`)
+   with the data's chains (left stack of `S_9` = `p1 … p6`), where the own pair `(p3,p6)` and the pair `(p1,p4)` are
+   interlaced of **type II**. Generator 204 terms, N 234, common 172 (62 coordinates of N missing — double
+   exchanges of `(p1,p4)` and `(p3,p6)` and exchange-corrected raises of `p4`, e.g.
+   `[p1:A>A(p4) p3:BL>BR(p6) p4:A>BL(p1) p6:BL>BL(p3)]` at 15 sources); `D² = 0` fails at 44 of 64 sources, smallest
+   `p1=A p2=A p3=BL p4=A p5=A p6=A` (`typeII_fail_A4_w2.log`). With a type-I chain the same step passes. Rule
+   for type II: open (§3.5: recursive trees of corrected raises).
+2. **Two interlacings in one stack:** sl_6 ω_2 step 0 (`J = ∅`, `p = p1`, pairs `(p4,p1),(p6,p3),(p8,p5)` in an
+   interlacing chain, type-I chain): 128 of 256 sources fail; the smallest failing source is the base vertex
+   `p1=BL`, all others `BR`, with an uncancelled diagonal dot remainder `[p1:BL>BR] ∝ t_34 x_{3,2} + t_43 x_{4,2}`
+   — the role multiplicities `μ(q)` of `(iii q)` are wrong for an element with roles in two interlaced pairs —
+   and missing label swaps of `(p8,p5)` and `(p6,p3)` (`defect_A5_w2_s0.log`).
+3. **Nesting depth 3:** D_5 ω_1 step 0 (`J = ∅`, `p = p1`; `(p8,p1) ⊃ (p7,p2) ⊃ (p6,p3)`): 22 of 256 sources fail,
+   smallest `p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR`; defect = double exchanges `(p2,p7)&(p3,p6)` and the
+   label swap of `(p7,p2)` (§4).
+4. **Type II unavoidable:** sl_6 ω_3 step 2 (`J = {p1}`, `p = p4`; no type-II-free chain among 200): 96 of 512
+   sources fail, smallest `p1=A p2=C p3=BR p4=BL p5..p9=BR`, defect = label swap of the pair `(p6,p2)` with
+   double exchanges with `(p9,p5)` (`defect_A5_w3_s2.log`). Also D_5 ω_5 steps 0, 1, 18, 19, E_6 ω_1.
+5. **(H1)+(H2) not sufficient:** D_5 ω_5 step 3 (`J = {p1,p2}`, `p = p5`, half-spin): 112 of 1024 sources fail,
+   smallest `p1=A p2=A p3=C p4=BR p5=BL p6=BR p7=BR p8=C p9=BR p10=BR`; defect = label swap of the pair `(p7,p3)`
+   (`b' = p3` *incomparable* with `p`, so §6.2 gives it no terms) and double exchanges with `(p9,p6)`
+   (`defect_D5_w5_s3.log`); likewise steps 2, 16, 17.
+6. **Higher components:** no generator. Smallest case: sl_4 ω_2 `S_2→S_0` (movers `p1 < p3`), 21 terms in N:
+   the ω_1 part `(i)₂ [p1:A>C p3:A>BR]` (`t_23`, ×4), `(ii)₂ [p1:BL>C p3:A>C]` (`u_2`, ×4), `(iii)₂ [p1:BL>C
+   p3:A>BR p4:BR>C]` (`t_23`, ×2) and 11 exchange terms `p1 ↔ p4` of order `r_2`
+   (`second_order_A3_w2_S2S0.log`); the exchange terms have no rule yet. What is established: with the
+   generated first-order maps N's higher components (rescaled) close the sl_4 ω_2 and D_4 ω_1 branes, and at
+   incomparable squares no higher component is needed (§5).
+7. Proofs: Conjecture 2.4 (dot operators `X_q`, which would prove Conjecture 6.1 beyond multiplicity-free
+   blocks); a closed product formula for the monomials (the generator uses the exact degree principle).
 
 ## 8. Scripts (`proofs/checks/`, run with `python3` = sage's python)
 
@@ -401,3 +492,5 @@ Their validation is the scale test of §4 (no data): they pass in every configur
 | `12_scale.py` | type-II-avoiding chain choice; the generator on all steps of a case (§4) |
 | `12_defect.py` | smallest failing sources and move patterns of the defect at one step |
 | `12_higher.py`, `12_massey.py` | §5: incomparable squares; the whole brane with N's higher components |
+| `12_h0.py` | H_0 non-triviality test of the σ-generator at every step of a case |
+| `12_typeII_fail.py` | the data component where the generator differs from N (sl_5 `S_9→S_8`) |

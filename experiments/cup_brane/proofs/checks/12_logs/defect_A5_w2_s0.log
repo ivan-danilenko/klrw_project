@@ -1,0 +1,9 @@
+chains {'src': (['p1'], ['p8', 'p6', 'p4', 'p7', 'p2', 'p5', 'p3']), 'tgt': ([], ['p8', 'p6', 'p4', 'p7', 'p2', 'p5', 'p3', 'p1'])} chosen(0)
+failures 128
+defect move patterns: [('p1:BL>BR', 128), ('p1:BL>BR p5:C>C(p8) p8:BR>BR(p5)', 32), ('p1:BL>BR p3:C>C(p6) p6:BR>BR(p3)', 32), ('p1:BL>BR p3:C>C(p6) p5:C>BR p6:BR>BR(p3) p8:BR>C', 8), ('p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:C>C(p3) p8:BR>BR(p5)', 8), ('p1:BL>BR p3:C>BR(p6) p5:BR>C(p8) p6:BR>BR(p3) p8:BR>BR(p5)', 4), ('p1:BL>BR p3:C>C(p6) p5:BR>BR(p8) p6:BR>BR(p3) p8:BR>BR(p5)', 4), ('p1:BL>BR p3:C>C(p6) p5:BR>C(p8) p6:BR>BR(p3) p7:C>BR p8:BR>BR(p5)', 4), ('p1:BL>BR p3:C>C(p6) p5:C>BR(p8) p6:BR>C(p3) p8:BR>BR(p5)', 4), ('p1:BL>BR p3:C>BR(p6) p5:C>C(p8) p6:BR>C(p3) p8:BR>BR(p5)', 4), ('p1:BL>BR(p4) p3:C>C(p6) p4:BR>BR(p1) p5:C>C(p8) p6:BR>BR(p3) p8:BR>BR(p5)', 4), ('p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>BR(p3) p8:BR>BR(p5)', 4)]
+source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR
+    [p1:BL>BR]  r_2^2*r_3^2*r_4^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4^2*t_4_5*u_4*x_3_2 + r_2^2*r_3^2*r_4^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4*t_4_3*t_4_5*u_4*x_4_2
+source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C
+    [p1:BL>BR]  r_2^2*r_3^2*r_4^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4^2*t_4_5*u_4*x_3_2 + r_2^2*r_3^2*r_4^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4*t_4_3*t_4_5*u_4*x_4_2
+source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR
+    [p1:BL>BR]  r_2^2*r_3^2*r_4^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4^2*t_4_5*u_4*x_3_2 + r_2^2*r_3^2*r_4^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4*t_4_3*t_4_5*u_4*x_4_2

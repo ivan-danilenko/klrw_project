@@ -1,0 +1,14 @@
+chains {'src': (['p1', 'p4'], ['p9', 'p8', 'p7', 'p6', 'p5', 'p3', 'p2']), 'tgt': (['p1'], ['p9', 'p8', 'p7', 'p6', 'p5', 'p3', 'p2', 'p4'])} default (no type-II-free chain in 200 tries)
+failures 96
+defect move patterns: [('p2:C>C(p6) p4:BL>BR p6:BR>BR(p2)', 48), ('p2:C>C(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p9:BR>BR(p5)', 16), ('p2:C>C(p6) p4:BL>BR p5:C>BR p6:BR>BR(p2) p9:BR>C', 16), ('p2:C>C(p6) p4:BL>BR p5:C>BR p6:BR>BR(p2) p8:BR>C', 16), ('p2:C>C(p6) p4:BL>BR(p8) p6:BR>BR(p2) p8:BR>BR(p4)', 16), ('p2:C>C(p6) p4:BL>BR p5:C>C(p9) p6:BR>BR(p2) p9:C>C(p5)', 16), ('p2:C>C(p6) p4:BL>BR p5:C>C(p9) p6:BR>BR(p2) p9:BR>BR(p5)', 12), ('p2:C>BR(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5)', 8), ('p2:C>C(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p8:BR>C p9:C>BR(p5)', 8), ('p2:C>BR(p6) p4:BL>BR p5:BR>C(p9) p6:BR>BR(p2) p9:BR>BR(p5)', 8), ('p2:C>C(p6) p4:BL>BR p5:BR>C(p9) p6:BR>BR(p2) p8:C>BR p9:BR>BR(p5)', 8), ('p2:C>C(p6) p4:BL>BR p5:BR>BR(p9) p6:C>BR(p2) p8:BR>C p9:BR>BR(p5)', 8)]
+source p1=A p2=C p3=BR p4=BL p5=BR p6=BR p7=BR p8=BR p9=BR
+    [p2:C>BR(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5)]  r_2*r_3*r_4^2*t_2_3*u_3*t_4_3*t_4_5
+    [p2:C>C(p6) p4:BL>BR p6:BR>BR(p2)]  r_2*r_3^2*r_4^2*t_2_3*t_3_4*u_3*t_4_3*t_4_5
+    [p2:C>C(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p9:BR>BR(p5)]  -r_2*r_3*r_4^2*t_2_3*u_3*t_4_3*t_4_5
+source p1=A p2=C p3=BR p4=BL p5=BR p6=BR p7=BR p8=BR p9=C
+    [p2:C>C(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p8:BR>C p9:C>BR(p5)]  -r_2*r_3*r_4^2*t_2_3*u_3*t_4_3*t_4_5
+source p1=A p2=C p3=BR p4=BL p5=BR p6=BR p7=BR p8=C p9=BR
+    [p2:C>BR(p6) p4:BL>BR p5:BR>C(p9) p6:BR>BR(p2) p9:BR>BR(p5)]  -r_2*r_3*r_4^2*t_2_3*t_3_4*t_4_3*t_4_5
+    [p2:C>C(p6) p4:BL>BR p6:BR>BR(p2)]  r_2*r_3^2*r_4^2*t_2_3*t_3_4*u_3*t_4_3*t_4_5
+    [p2:C>C(p6) p4:BL>BR p5:BR>BR(p9) p6:BR>BR(p2) p9:BR>BR(p5)]  -r_2*r_3*r_4^2*t_2_3*t_3_4*u_3*t_4_3*t_4_5*x_3_2 - r_2*r_3*r_4^2*t_2_3*t_3_4*u_3*t_4_3*t_4_5*x_3_3 - r_2*r_3*r_4^2*t_2_3*u_3*t_4_3^2*t_4_5*x_4_2
+    [p2:C>C(p6) p4:BL>BR p5:BR>C(p9) p6:BR>BR(p2) p8:C>BR p9:BR>BR(p5)]  r_2*r_3*r_4^2*t_2_3*t_3_4*t_4_3*t_4_5

@@ -1,0 +1,7 @@
+chains {'src': (['p1', 'p2', 'p3', 'p4', 'p5', 'p6'], []), 'tgt': (['p1', 'p2', 'p3', 'p4', 'p5'], ['p6'])}
+D^2 = 0 fails at 44 of 64 sources; smallest:
+  source p1=A p2=A p3=BL p4=A p5=A p6=A - 1 defect components
+  source p1=A p2=A p3=A p4=A p5=BL p6=BL - 2 defect components
+vs N: {'mine': 204, 'data': 234, 'common': 172, 'only_mine': 32, 'only_data': 62, 'coboundary': False}
+only in N: {'p1:A>BL(p4) p3:BL>BR(p6) p4:BL>BL(p1) p6:A>A(p3)': 2, 'p1:A>BL p6:BL>BR': 2, 'p2:A>BL p3:BL>BR(p6) p6:BL>BL(p3)': 6, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:BL>BL(p1) p6:A>A(p3)': 2, 'p1:A>A(p4) p3:BL>BR(p6) p4:A>BL(p1) p6:BL>BL(p3)': 15, 'p1:A>BL(p4) p4:BL>BL(p1) p6:BL>BR': 3, 'p1:A>BL(p4) p3:BL>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)': 3, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:BL>BL(p3)': 3, 'p1:A>A(p4) p3:BL>BR(p6) p4:A>BL(p1) p6:A>A(p3)': 2, 'p1:A>A(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:BL>BL(p3)': 6, 'p1:BL>BL(p4) p2:A>BL p4:BL>BL(p1) p6:BL>BR': 3, 'p1:A>A(p4) p2:A>BL p4:A>A(p1) p6:BL>BR': 3, 'p1:A>A(p4) p4:A>BL(p1) p6:BL>BR': 3, 'p1:A>A(p4) p3:A>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)': 2, 'p1:A>A(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:A>A(p3)': 2, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:BL>BL(p1) p6:BL>BL(p3)': 3, 'p1:BL>BL(p4) p2:A>BL p3:BL>BR(p6) p4:A>A(p1) p6:A>A(p3)': 2}
+only in generator: {'p2:A>BL p6:BL>BR': 4, 'p1:A>A(p4) p2:A>BL p4:A>A(p1) p6:BL>BR': 4, 'p1:A>A(p4) p4:A>BL(p1) p6:BL>BR': 7, 'p1:BL>BL(p4) p2:A>BL p4:BL>BL(p1) p6:BL>BR': 4, 'p1:A>BL(p4) p4:BL>BL(p1) p6:BL>BR': 7, 'p4:A>BL p6:BL>BR': 4, 'p1:BL>BL(p4) p2:A>BL p4:A>A(p1) p6:BL>BR': 2}

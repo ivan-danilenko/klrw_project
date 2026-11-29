@@ -1,0 +1,15 @@
+sl_4 omega_2, stored N component S_2 -> S_0 (movers p1 < p3): 21 terms
+  [p1:A>BR(p4) p2:BR>C p3:A>BR p4:BR>BR(p1)]             r_2^1 t_2_3^1 u_2^1            x1
+  [p1:A>BR(p4) p2:BR>C p3:A>BR p4:C>C(p1)]               r_2^1 t_2_3^1 u_2^1            x1
+  [p1:A>C p3:A>BR]                                       t_2_3^1                        x4
+  [p1:A>C(p4) p3:A>BR p4:BR>BR(p1)]                      r_2^1 t_2_1^1 t_2_3^1          x1
+  [p1:BL>BR(p4) p2:BR>C p3:A>C p4:BR>BR(p1)]             r_2^1 u_2^2                    x1
+  [p1:BL>BR(p4) p2:BR>C p3:A>C p4:C>C(p1)]               r_2^1 u_2^2                    x1
+  [p1:BL>BR(p4) p2:BR>C p3:BL>C p4:BR>C(p1)]             r_2^1 t_2_3^1 u_2^1            x1
+  [p1:BL>C p3:A>BR p4:BR>C]                              t_2_3^1                        x2
+  [p1:BL>C p3:A>C]                                       u_2^1                          x4
+  [p1:BL>C(p4) p2:BR>C p3:A>BR p4:BR>BR(p1)]             r_2^1 t_2_3^1 u_2^1            x1
+  [p1:BL>C(p4) p2:BR>C p3:A>BR p4:C>C(p1)]               r_2^1 t_2_3^1 u_2^1            x1
+  [p1:BL>C(p4) p2:BR>C p3:BL>C p4:BR>BR(p1)]             r_2^1 t_2_3^1 u_2^1            x1
+  [p1:BL>C(p4) p2:BR>C p3:BL>C p4:C>C(p1)]               r_2^1 t_2_3^1 u_2^1            x1
+  [p1:BL>C(p4) p3:A>C p4:BR>BR(p1)]                      r_2^1 t_2_1^1 u_2^1            x1
