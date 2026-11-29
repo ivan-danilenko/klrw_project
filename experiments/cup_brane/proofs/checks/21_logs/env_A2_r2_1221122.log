@@ -1,0 +1,22 @@
+word 1221122 (type A2, red 2): length 7, multiplicities {1: 3, 2: 4}, cyclic: True
+  vertices 128, components 681, non-divisible components in the recursion: 0, d^2 != 0 at 0 places
+  degree inconsistencies 0; Delta_q - h values {0: 5, -3: 15, -1: 10, -4: 21, -6: 15, -7: 12, -2: 12, -5: 21, -8: 10, -9: 5, 1: 1, -10: 1}
+time: command terminated abnormally
+       20.18 real        18.80 user         1.23 sys
+         12787187712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              861687  page reclaims
+                  15  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                  23  voluntary context switches
+                1769  involuntary context switches
+            12097462  instructions retired
+             6560949  cycles elapsed
+             1196272  peak memory footprint

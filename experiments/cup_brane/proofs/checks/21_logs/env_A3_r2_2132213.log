@@ -1,0 +1,22 @@
+word 2132213 (type A3, red 2): length 7, multiplicities {2: 3, 1: 2, 3: 2}, cyclic: True
+  vertices 128, components 609, non-divisible components in the recursion: 0, d^2 != 0 at 0 places
+  degree inconsistencies 0; Delta_q - h values {0: 64, -2: 64}
+time: command terminated abnormally
+     1829.07 real      1822.49 user         4.23 sys
+          1375436800  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              251342  page reclaims
+                  19  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                   9  voluntary context switches
+              134585  involuntary context switches
+            11195889  instructions retired
+             4961032  cycles elapsed
+             1196272  peak memory footprint

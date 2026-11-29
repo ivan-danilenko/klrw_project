@@ -1,0 +1,21 @@
+Laurent brane: 96 vertices, 452 components
+brane_A3_w2.json: 96 vertices, 452 components; components not lowering h by 1: 0; unreached: 0; degree inconsistencies: 0; Delta_q - h values: {0: 96}
+  distinct states: 56; states with End_{<0} != 0 or dim End_0 > 1: 24
+  primitive idempotents per state: {2: 24, 1: 32}
+  types (indecomposables up to shift) among the summands: 34
+  summands in the brane: 132; in the minimal resolution: 100 (cancelled 32)
+  top(d)^2 = 0: True
+  negative control (one top entry doubled): top(d)^2 non-zero at 1 places
+  blocks (type, position) with cancellation: 14
+  types in the minimal resolution: 34; types occurring with more than one offset a-h: 0 
+  offsets s_T of the types (normalised position = a - s_T): {0: 34}
+  positivity in the normalised grading (Hom(P_T, P_T')_m = 0 for m < 0, = kappa delta_TT' for m = 0, m >= -4): True 
+  dim B_1 (normalised degree 1) between types of the minimal resolution: distribution {0: 976, 1: 180}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_exact.py", line 499, in <module>
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_exact.py", line 281, in main
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_exact.py", line 168, in split
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_exact.py", line 154, in coords
+  File "sage/matrix/matrix2.pyx", line 993, in sage.matrix.matrix2.Matrix.solve_right (build/cythonized/sage/matrix/matrix2.c:21045)
+  File "sage/matrix/matrix2.pyx", line 1110, in sage.matrix.matrix2.Matrix._solve_right_general (build/cythonized/sage/matrix/matrix2.c:22570)
+ValueError: matrix equation has no solutions

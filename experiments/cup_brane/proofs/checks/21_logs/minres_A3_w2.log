@@ -1,0 +1,26 @@
+brane_A3_w2.json: 96 vertices, 452 components; components not lowering h by 1: 0; unreached: 0; degree inconsistencies: 0; Delta_q - h values: {0: 96}
+  distinct states: 56; states with End_{<0} != 0 or dim End_0 > 1: 24
+  primitive idempotents per state: {2: 24, 1: 32}
+  types (indecomposables up to shift) among the summands: 34
+  summands in the brane: 132; in the minimal resolution: 100 (cancelled 32)
+  top(d)^2 = 0: True
+  negative control (one top entry doubled): top(d)^2 non-zero at 1 places
+  blocks (type, position) with cancellation: 14
+  types in the minimal resolution: 34; types occurring with more than one offset a-h: 0 
+  offsets s_T of the types (normalised position = a - s_T): {0: 34}
+  positivity in the normalised grading (Hom(P_T, P_T')_m = 0 for m < 0, = kappa delta_TT' for m = 0, m >= -4): True 
+  dim B_1 (normalised degree 1) between types of the minimal resolution: distribution {0: 976, 1: 180}
+brane in summand form: 132 summands, 658 non-zero components
+eliminated 16 pairs; correction products that were non-zero: 82
+minimal complex: 100 summands, 440 components (524 basis terms); brane: 96 vertices, 132 summands, 452 components
+cross components Y_i -> X_j (i != j) between pivot pairs in the original brane: 0
+pivot pairs by origin: {(True, 1): 12, (False, 0): 4}
+pivots that are original brane components (restricted to summands): 16 of 16
+CHECK d_min^2 = 0: True
+CHECK d_brane^2 = 0 in summand form: True
+CHECK G chain map (d_min G = G d_brane): True
+CHECK F chain map (d_brane F = F d_min): True
+CHECK F after G = id (G F = id_min): True
+negative control (one component doubled): d^2 = 0: False; G chain map: False
+minimal summands by h: {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}
+saved 21_data/minres_A3_w2.json (100 summands, 440 components)

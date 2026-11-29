@@ -55,13 +55,14 @@ class Lin:
     def __init__(self, ctx, p, seed):
         self.ctx, self.K, self.D = ctx, ctx.KLRW, ctx.D
         self.p = p
-        self.F = GF(p)
+        from sage.all import QQ as _QQ
+        self.F = GF(p) if p else _QQ           # p = 0: exact over Q with all parameters = 1
         self.E = ctx.P.E
         rnd = random.Random(seed)
         names = [str(v) for v in self.D.gens()]
         self.names = names
         self.isdot = [nm.startswith("x_") for nm in names]
-        self.val = [None if self.isdot[i] else self.F(rnd.randint(1, p - 1)) for i in range(len(names))]
+        self.val = [None if self.isdot[i] else (self.F(rnd.randint(1, p - 1)) if p else self.F(1)) for i in range(len(names))]
         self._basis = {}
         self._prod = {}
 
@@ -159,9 +160,14 @@ class Lin:
 
 
 # ------------------------------------------------------------------------------------------ idempotents
+DMAX = int(os.environ.get("KOSZUL21_DMAX", "600"))
+
+
 def primitive_idempotents(Lin_, s, rnd):
     elems, keys = Lin_.basis(s, s, 0)
     d = len(elems)
+    if d > DMAX:
+        raise RuntimeError("E_0 of state %s has dimension %d > %d (too large for dense splitting)" % (s, d, DMAX))
     F = Lin_.F
     one = Lin_.vec(Lin_.K.idempotent(s), s, s, 0)
 
@@ -211,7 +217,7 @@ def primitive_idempotents(Lin_, s, rnd):
         for attempt in range(12):
             y = [F(0)] * d
             for v in sub:
-                c = F(rnd.randint(0, Lin_.p - 1))
+                c = F(rnd.randint(0, Lin_.p - 1)) if Lin_.p else F(rnd.randint(-9, 9))
                 y = [a + c * b for a, b in zip(y, v)]
             Mmat = lmat(y, sub)
             mp = Mmat.minpoly().change_ring(F)
@@ -235,7 +241,7 @@ def primitive_idempotents(Lin_, s, rnd):
             for attempt in range(4):
                 y = [F(0)] * d
                 for v in sub:
-                    c = F(rnd.randint(0, Lin_.p - 1))
+                    c = F(rnd.randint(0, Lin_.p - 1)) if Lin_.p else F(rnd.randint(-9, 9))
                     y = [a + c * b for a, b in zip(y, v)]
                 fac = list(R(lmat(y, sub).minpoly()).factor())
                 if len(fac) != 1 or fac[0][0].degree() != 1:
@@ -255,12 +261,19 @@ def primitive_idempotents(Lin_, s, rnd):
 # ------------------------------------------------------------------------------------------ main analysis
 def run(path, seed=11, p=2147483629, out_json=None, rho=RHO):
     br, verts, states, h, deg, comps, endo = BR.analyse(path)
-    ctx = br["ctx"]
+    env = br["env"]
+    st_of = {v: env[v[0]].state(v[1]) for v in verts}
+    return run_core(br["ctx"], verts, st_of, h, deg, comps, seed=seed, p=p, out_json=out_json, rho=rho, br=br,
+                    fname=os.path.basename(path))
+
+
+def run_core(ctx, verts, st_of, h, deg, comps, seed=11, p=2147483629, out_json=None, rho=RHO, br=None, fname=""):
+    """the analysis for an arbitrary complex of vertex projectives: verts (tuples (k, U)), st_of[v] = klrw state,
+    h[v] = homological degree, deg[v] = full multidegree, comps = [(v, w, element of e_v A e_w)].
+    ctx needs .KLRW, .D, .Braid, .P.E (edges of the Dynkin diagram)."""
     Lx = Lin(ctx, p, seed)
     F = Lx.F
     rnd = random.Random(seed + 1)
-    env = br["env"]
-    st_of = {v: env[v[0]].state(v[1]) for v in verts}
     dq = {v: int(deg[v].ordinary_grading()) for v in verts}
     distinct = sorted(set(st_of.values()), key=repr)
     # 1. idempotents
@@ -270,6 +283,12 @@ def run(path, seed=11, p=2147483629, out_json=None, rho=RHO):
     nsum = Counter(len(v) for v in idem.values())
     log("  primitive idempotents per state: %s" % dict(nsum))
     # 2. types
+    _mbd = {}
+    def mbd(a, b):
+        """minimal q-degree of a braid a -> b (a lower bound for the q-degree of every element of e_a A e_b)"""
+        if (a, b) not in _mbd:
+            _mbd[(a, b)] = BR.min_braid_degree(Lx.E, colstate(a), colstate(b))
+        return _mbd[(a, b)]
     types = []          # list of (state, g)
     type_of = {}        # (s, i) -> (T, rho, c, c')  with c in (g_T A g)_rho, c' in (g A g_T)_{-rho}, c c' = g_T
     def gT_coeff(T, y):
@@ -284,7 +303,8 @@ def run(path, seed=11, p=2147483629, out_json=None, rho=RHO):
         for i, g in enumerate(idem[s]):
             found = None
             for T, (sT, gT) in enumerate(types):
-                for r in range(-rho, rho + 1):
+                lo, hi = mbd(sT, s), -mbd(s, sT)
+                for r in range(max(-rho, lo), min(rho, hi) + 1):
                     X = Lx.basis(sT, s, r)[0]
                     Y = Lx.basis(s, sT, -r)[0]
                     if not X or not Y:
@@ -448,6 +468,8 @@ def run(path, seed=11, p=2147483629, out_json=None, rho=RHO):
     def corner_dim(T1, T2, m):
         s1, g1 = types[T1]
         s2, g2 = types[T2]
+        if m < mbd(s1, s2):
+            return 0
         X = Lx.basis(s1, s2, m)[0]
         if not X:
             return 0
@@ -478,14 +500,14 @@ def run(path, seed=11, p=2147483629, out_json=None, rho=RHO):
             T, fmt(types[T][0]), "whole projective" if len(idem[types[T][0]]) == 1 else "summand", rows))
         table.append(dict(type=T, rep_state=fmt(types[T][0]), rows=rows))
     if out_json:
-        json.dump(dict(file=os.path.basename(path), seed=seed, p=p, ntypes=len(types),
+        json.dump(dict(file=fname, seed=seed, p=p, ntypes=len(types),
                        summands=tot_summ, minimal=tot_min, nonlinear_types={str(k): {str(a): b for a, b in v.items()} for k, v in nonlin.items()},
                        table=table,
                        vertex_summands=[dict(k=v[0], U=sorted(v[1]), h=h[v], Dq=dq[v],
                                              summands=[(T, a) for (_, T, a) in summ[v]]) for v in verts]),
                   open(out_json, "w"), indent=1)
     return dict(result=result, types=types, summ=summ, entries=entries, blocks=blocks, idem=idem, type_of=type_of,
-                Lx=Lx, br=br, verts=verts, h=h, dq=dq, st_of=st_of, comps=comps, B1=B1, shift=shift)
+                Lx=Lx, br=br, verts=verts, h=h, dq=dq, st_of=st_of, comps=comps, B1=B1, shift=shift, fulldeg=deg)
 
 
 if __name__ == "__main__":
