@@ -1,0 +1,17 @@
+# watchdog: sage -python R13_rec.py A 3 1 112211212 Tother=0 cmp=13_data/rec_A3_W1_112211212.json | mem limit 4.0 GB | timeout 1200 s | start 2026-11-29 14:40:01
+== R13_rec A3 red 1 word 112211212  OPT {'T': 1, 'Tother': 0, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'gen', 'kissorder': 'min'}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [2s]
+   step 3: non-divisible components 0   [2s]
+   step 4: non-divisible components 0   [4s]
+   step 5: non-divisible components 0   [8s]
+   step 6: non-divisible components 0   [15s]
+   step 7: non-divisible components 0   [23s]
+   step 8: non-divisible components 0   [42s]
+   step 9: non-divisible components 5   [67s]
+   d^2 = 0 fails at 11 of 512 vertices
+   stats: {'T: tree terms': 3080, 'T: non-involution terms skipped': 9, 'T: involution non-tree terms skipped': 2, 'cyclic pure pair configurations': 2, 'kiss elements': 16}
+   non-divisible: {9: [((5, 7, 8, 9), (1, 2, 4)), ((5, 7, 8, 9), (2, 3, 4)), ((1, 5, 7, 8, 9), (1, 2, 3, 4)), ((3, 5, 7, 8, 9), (1, 2, 3, 4)), ((5, 6, 7, 8, 9), (1, 2, 3, 4))]}
+   vs rec_A3_W1_112211212.json: 4793 components, 3 differ [([5, 7, 8, 9], [2, 3, 4]), ([1, 5, 7, 8, 9], [1, 2, 3, 4]), ([5, 6, 7, 8, 9], [1, 2, 3, 4])]
+RESULT A3 red 1 112211212: nondiv {9: 5}, d2-bad 11  [93s]
+# watchdog: exit 0 after 102 s, peak resident memory of the process tree 0.78 GB

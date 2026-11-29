@@ -1,0 +1,9 @@
+R13_logs/lit_132213221.log:RESULT A3 red 1 132213221: nondiv {8: 16, 9: 13}, d2-bad 28  [58s]
+R13_logs/neg_jplace0_213221332.log:RESULT A3 red 2 213221332: nondiv {9: 17}, d2-bad 22  [59s]
+R13_logs/neg_copies0_12211221.log:RESULT A3 red 1 12211221: nondiv {8: 12}, d2-bad 11  [16s]
+R13_logs/neg_kissinsert_12211221.log:RESULT A3 red 1 12211221: nondiv {8: 6}, d2-bad 10  [16s]
+R13_logs/neg_kzneg_112211212.log:RESULT A3 red 1 112211212: nondiv {9: 5}, d2-bad 11  [77s]
+A3 red 1 12211221: {'tree configurations': 152, 'equal as elements': 152}  [0s]
+A3 red 2 22132213: {'tree configurations': 84, 'equal as elements': 84}  [0s]
+A3 red 1 112211212: {'tree configurations': 600, 'equal as elements': 599, 'DIFFERENT': 1}  [1s]
+DONE

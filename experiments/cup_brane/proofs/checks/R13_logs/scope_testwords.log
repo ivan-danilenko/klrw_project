@@ -1,0 +1,110 @@
+# watchdog: sage -python R13_scope.py 5 words=R13_logs/words_tested.txt last=0 tlimit=60 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 15:12:52
+A3 red 1 11221121     PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 1 11221122     PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 1 11221123     PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 1 12211221     PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 1 12211222     PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 1 12211223     PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 1 12213221     PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1
+A3 red 1 12213222     PASS supported 0  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2
+A3 red 1 12213223     PASS supported 1  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2
+D4 red 1 12213224     PASS supported 0  choices 0  blocked 1  tadpole 0  b1>=2 0 | k=7: blocked 1
+A3 red 1 13221321     PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 1 13221322     PASS supported 1  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=8: blocked 3
+A3 red 1 13221323     PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+D4 red 1 13221324     PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 21122111     PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 2 21122112     PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 2 21122113     PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 2 21322131     PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 21322132     PASS supported 1  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=8: blocked 3
+A3 red 2 21322133     PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+D4 red 2 21322134     PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 22112211     PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 2 22112212     PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 2 22112213     PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 2 22132211     PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1
+A3 red 2 22132212     PASS supported 0  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2
+A3 red 2 22132213     PASS supported 1  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2
+D4 red 2 22132214     PASS supported 0  choices 0  blocked 1  tadpole 0  b1>=2 0 | k=7: blocked 1
+A3 red 1 122132231    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 2
+A3 red 2 213221321    PASS supported 1  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 2
+A3 red 1 112211211    PASS supported 0  choices 0  blocked 12  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 6
+A3 red 1 122132232    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 8
+A3 red 2 213221322    PASS supported 3  choices 0  blocked 9  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 6
+A3 red 1 122132233    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 2
+A3 red 1 112211212    PASS supported 1  choices 0  blocked 31  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 25
+A3 red 1 132213211    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 213221323    PASS supported 1  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 2
+A3 red 1 112211213    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 2 213221331    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 1 132213212    PASS supported 1  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=9: blocked 5
+A3 red 1 112211221    FAIL supported 3  choices 2  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16, choices 2
+A3 red 2 213221332    PASS supported 2  choices 2  blocked 5  tadpole 0  b1>=2 0 | k=9: blocked 5, choices 2
+A3 red 1 112211222    PASS supported 3  choices 2  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16, choices 2
+A3 red 1 132213213    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 213221333    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 1 112211223    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 1 132213221    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 2
+A3 red 2 221122111    PASS supported 3  choices 2  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16, choices 2
+A3 red 1 112211231    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 4
+A3 red 1 132213222    PASS supported 3  choices 2  blocked 9  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 6, choices 2
+A3 red 1 112211232    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 9
+A3 red 1 112211233    PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 2 221122112    FAIL supported 3  choices 2  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16, choices 2
+A3 red 1 132213223    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 2
+A3 red 2 221122113    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 1 122112211    PASS supported 3  choices 0  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16
+A3 red 1 132213231    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 221122121    PASS supported 1  choices 0  blocked 31  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 25
+A3 red 1 132213232    PASS supported 1  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=9: blocked 5
+A3 red 1 122112212    PASS supported 1  choices 0  blocked 31  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 20
+A3 red 1 132213233    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 2 221122122    PASS supported 0  choices 0  blocked 12  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 6
+A3 red 1 122112213    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 2 211221111    PASS supported 0  choices 0  blocked 12  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 6
+A3 red 2 221122123    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 1 122112221    PASS supported 3  choices 4  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 21, choices 4
+A3 red 2 221122131    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 9
+A3 red 2 211221112    PASS supported 3  choices 4  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 21, choices 4
+A3 red 1 122112222    PASS supported 0  choices 0  blocked 12  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4; k=9: blocked 6
+A3 red 2 221122132    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 4
+A3 red 2 221122133    PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 2 211221113    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 1 122112223    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 4
+A3 red 2 221322111    PASS supported 0  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1; k=9: blocked 1
+A3 red 1 122112231    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 9
+A3 red 2 211221121    PASS supported 1  choices 0  blocked 31  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 20
+A3 red 1 122112232    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 4
+A3 red 2 221322112    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1; k=9: blocked 4
+A3 red 1 122112233    PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 2 221322113    PASS supported 2  choices 2  blocked 5  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1; k=9: blocked 3, choices 2
+A3 red 2 211221122    PASS supported 3  choices 0  blocked 27  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16
+A3 red 1 122132211    PASS supported 0  choices 0  blocked 3  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1; k=9: blocked 1
+A3 red 2 221322121    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 3
+A3 red 2 211221123    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9
+A3 red 2 211221131    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 4
+A3 red 1 122132212    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1; k=9: blocked 4
+A3 red 2 221322122    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 3
+A3 red 2 211221132    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 2; k=9: blocked 9
+A3 red 1 122132213    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 1; k=9: blocked 3
+A3 red 2 211221133    PASS supported 0  choices 0  blocked 2  tadpole 0  b1>=2 0 | k=7: blocked 2
+A3 red 2 213221311    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 1 122132221    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 3
+A3 red 2 221322123    PASS supported 1  choices 0  blocked 11  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 8
+A3 red 2 221322131    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 2
+A3 red 2 213221312    PASS supported 2  choices 2  blocked 5  tadpole 0  b1>=2 0 | k=9: blocked 5, choices 2
+A3 red 1 122132222    PASS supported 0  choices 0  blocked 6  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 3
+A3 red 2 221322132    FAIL supported 3  choices 2  blocked 9  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 6, choices 2
+A3 red 2 213221313    PASS supported 0  choices 0  blocked 0  tadpole 0  b1>=2 0 | 
+A3 red 1 122132223    PASS supported 3  choices 4  blocked 9  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 6, choices 4
+A3 red 2 221322133    PASS supported 2  choices 0  blocked 5  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 2
+A3 red 1 1221122111   PASS supported 6  choices 2  blocked 50  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16; k=10: blocked 23, choices 2
+A3 red 1 1221122112   FAIL supported 5  choices 2  blocked 87  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16; k=10: blocked 60, choices 2
+A3 red 1 1122112211   FAIL supported 6  choices 4  blocked 50  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16, choices 2; k=10: blocked 23, choices 2
+A3 red 2 2112211221   FAIL supported 5  choices 2  blocked 87  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16; k=10: blocked 60, choices 2
+A3 red 1 1322132213   PASS supported 4  choices 0  blocked 8  tadpole 0  b1>=2 0 | k=8: blocked 3; k=9: blocked 2; k=10: blocked 3
+A3 red 2 2213221312   FAIL supported 6  choices 8  blocked 15  tadpole 0  b1>=2 0 | k=7: blocked 1; k=8: blocked 2; k=9: blocked 2; k=10: blocked 10, choices 8
+A2 red 2 2112211221   FAIL supported 5  choices 2  blocked 87  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16; k=10: blocked 60, choices 2
+A2 red 1 1221122112   FAIL supported 5  choices 2  blocked 87  tadpole 0  b1>=2 0 | k=7: blocked 2; k=8: blocked 9; k=9: blocked 16; k=10: blocked 60, choices 2
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.21 GB

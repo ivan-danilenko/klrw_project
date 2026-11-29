@@ -1,0 +1,79 @@
+# watchdog: sage -python R13_scope.py 6 tlimit=300 | mem limit 4.0 GB | timeout 3600 s | start 2026-11-29 15:16:43
+== A5 red 3  word 321432543  (9 slots, MAXP 6, 0s)
+   supported  none
+   (choices: 0 with the alternative pair of colour c(k), 0 of another colour)
+   choices    none
+   blocked    none
+   tadpole    none
+   b1>=2      none
+== A6 red 3  word 321432543654  (12 slots, MAXP 6, 0s)
+   supported  none
+   (choices: 0 with the alternative pair of colour c(k), 0 of another colour)
+   choices    none
+   blocked    none
+   tadpole    none
+   b1>=2      none
+== A7 red 4  word 4321543265437654  (16 slots, MAXP 6, 0s)
+   supported  first at step 16   e.g. ((1, 6), (2, 12), (5, 15), (11, 16))   (1 configurations in all)
+   (choices: 0 with the alternative pair of colour c(k), 0 of another colour)
+   choices    none
+   blocked    none
+   tadpole    none
+   b1>=2      none
+== A8 red 4  word 43215432654376548765  (20 slots, MAXP 6, 0s)
+   supported  first at step 16   e.g. ((1, 6), (2, 12), (5, 15), (11, 16))   (6 configurations in all)
+   (choices: 0 with the alternative pair of colour c(k), 2 of another colour)
+   choices    first at step 20   e.g. (((2, 7), (5, 10), (6, 16), (9, 19), (15, 20)), ((2, 12), (5, 10), (6, 16), (9, 19), (15, 20)))   (2 configurations in all)
+   blocked    first at step 18   e.g. ((1, 11), (2, 12), (5, 10), (6, 16), (9, 14), (13, 18))   (95 configurations in all)
+   tadpole    first at step 19   e.g. ((1, 6), (2, 12), (5, 15), (9, 19), (11, 16))   (3 configurations in all)
+   b1>=2      none
+== A9 red 5  word 5432165432765438765498765  (25 slots, MAXP 6, 0s)
+   supported  first at step 19   e.g. ((1, 7), (2, 14), (3, 15), (6, 18), (13, 19))   (224 configurations in all)
+   (choices: 32 with the alternative pair of colour c(k), 226 of another colour)
+   choices    first at step 19   e.g. (((1, 7), (2, 14), (3, 15), (6, 18), (13, 19)), ((1, 7), (2, 14), (6, 18), (9, 15), (13, 19)))   (258 configurations in all)
+   blocked    first at step 20   e.g. ((1, 13), (2, 20), (6, 18), (7, 19))   (2125 configurations in all)
+   tadpole    first at step 22   e.g. ((2, 8), (3, 15), (6, 12), (7, 19), (11, 17), (14, 20), (16, 22))   (29 configurations in all)
+   b1>=2      first at step 24   e.g. ((2, 8), (3, 15), (6, 12), (7, 19), (11, 23), (14, 20), (18, 24))   (1 configurations in all)
+== D5 red 5  word 5321432534  (10 slots, MAXP 6, 0s)
+   supported  none
+   (choices: 0 with the alternative pair of colour c(k), 0 of another colour)
+   choices    none
+   blocked    none
+   tadpole    none
+   b1>=2      none
+== D6 red 6  word 643215432643546  (15 slots, MAXP 6, 0s)
+   supported  first at step 14   e.g. ((2, 7), (3, 12), (6, 13), (11, 14))   (1 configurations in all)
+   (choices: 0 with the alternative pair of colour c(k), 0 of another colour)
+   choices    none
+   blocked    first at step 15   e.g. ((2, 11), (3, 12), (6, 13), (7, 14), (10, 15))   (12 configurations in all)
+   tadpole    none
+   b1>=2      none
+== D7 red 7  word 754321654327543654756  (21 slots, MAXP 6, 0s)
+   supported  first at step 17   e.g. ((2, 8), (3, 14), (4, 15), (7, 16), (13, 17))   (118 configurations in all)
+   (choices: 8 with the alternative pair of colour c(k), 92 of another colour)
+   choices    first at step 17   e.g. (((2, 8), (3, 14), (4, 15), (7, 16), (13, 17)), ((2, 8), (3, 14), (7, 16), (10, 15), (13, 17)))   (100 configurations in all)
+   blocked    first at step 18   e.g. ((1, 12), (2, 13), (3, 18), (7, 16), (8, 17))   (1385 configurations in all)
+   tadpole    first at step 19   e.g. ((3, 9), (4, 15), (7, 16), (8, 17), (12, 19), (14, 18))   (39 configurations in all)
+   b1>=2      first at step 21   e.g. ((1, 12), (2, 20), (3, 9), (4, 15), (8, 17), (14, 18), (16, 21))   (1 configurations in all)
+== D8 red 8  word 8654321765432865437654865768  (28 slots, MAXP 6, 7s)
+   supported  first at step 20   e.g. ((2, 9), (3, 16), (4, 17), (5, 18), (8, 19), (15, 20))   (5232 configurations in all)
+   (choices: 892 with the alternative pair of colour c(k), 10246 of another colour)
+   choices    first at step 20   e.g. (((2, 9), (3, 16), (4, 17), (5, 18), (8, 19), (15, 20)), ((2, 9), (3, 16), (4, 17), (8, 19), (12, 18), (15, 20)))   (11138 configurations in all)
+   blocked    first at step 21   e.g. ((1, 14), (2, 15), (3, 21), (8, 19), (9, 20))   (75096 configurations in all)
+   tadpole    first at step 22   e.g. ((2, 9), (3, 16), (4, 22), (5, 12), (8, 19), (11, 17), (15, 20))   (2524 configurations in all)
+   b1>=2      first at step 22   e.g. ((1, 14), (2, 20), (4, 11), (5, 18), (9, 15), (10, 21), (17, 22))   (654 configurations in all)
+== E6 red 1  word 1342543165423456  (16 slots, MAXP 6, 0s)
+   supported  first at step 15   e.g. ((2, 7), (3, 14), (6, 11), (10, 15))   (1 configurations in all)
+   (choices: 0 with the alternative pair of colour c(k), 0 of another colour)
+   choices    none
+   blocked    first at step 15   e.g. ((2, 7), (3, 11), (4, 12), (5, 15), (6, 14))   (33 configurations in all)
+   tadpole    none
+   b1>=2      none
+== E7 red 7  word 765423143542654317654234567  (27 slots, MAXP 6, 7s)
+   supported  first at step 16   e.g. ((3, 10), (4, 15), (8, 11), (9, 16))   (3824 configurations in all)
+   (choices: 444 with the alternative pair of colour c(k), 6586 of another colour)
+   choices    first at step 20   e.g. (((2, 13), (4, 15), (8, 11), (9, 16), (10, 20)), ((2, 19), (4, 15), (8, 11), (9, 16), (10, 20)))   (7030 configurations in all)
+   blocked    first at step 16   e.g. ((3, 10), (4, 11), (5, 12), (6, 16), (8, 15))   (85431 configurations in all)
+   tadpole    first at step 20   e.g. ((1, 18), (2, 19), (3, 10), (4, 15), (8, 11), (9, 16), (14, 20))   (3711 configurations in all)
+   b1>=2      first at step 21   e.g. ((2, 13), (3, 20), (4, 8), (5, 12), (6, 16), (10, 14), (11, 21))   (630 configurations in all)
+# watchdog: exit 0 after 19 s, peak resident memory of the process tree 0.28 GB

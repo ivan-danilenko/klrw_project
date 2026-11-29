@@ -1,0 +1,18 @@
+# watchdog: python3 R13_d6check.py | mem limit 4.0 GB | timeout 600 s | start 2026-11-29 15:24:29
+== D6w6_14__4-7-10-12-13-14.json (D6, word 64321543264354), step 14
+  source [7, 10, 12, 13, 14]:
+    arc (11, 14)  Q [(2, 7), (3, 12), (6, 13), (11, 14)]  links 4  blocks []  b1(links) 1
+  source [4, 7, 10, 12, 13, 14]:
+    arc (11, 14)  Q [(2, 7), (3, 12), (6, 13), (11, 14)]  links 4  blocks []  b1(links) 1
+== E6w1_15__7-11-12-14-15.json (E6, word 134254316542345), step 15
+  source [7, 11, 12, 14, 15]:
+    arc (5, 15)  Q [(2, 7), (3, 11), (4, 12), (5, 15), (6, 14)]  links 5  blocks [((3, 11), (6, 14))]  b1(links) 1
+    arc (5, 15)  Q [(2, 7), (3, 11), (5, 15), (6, 14)]  links 3  blocks [((3, 11), (6, 14))]  b1(links) 0
+    arc (5, 15)  Q [(3, 11), (4, 12), (5, 15), (6, 14)]  links 3  blocks [((3, 11), (6, 14))]  b1(links) 0
+    arc (5, 15)  Q [(3, 11), (5, 15), (6, 14)]  links 1  blocks [((3, 11), (6, 14))]  b1(links) -1
+    arc (10, 15)  Q [(2, 7), (3, 11), (4, 12), (6, 14), (10, 15)]  links 6  blocks [((3, 11), (6, 14))]  b1(links) 2
+    arc (10, 15)  Q [(2, 7), (3, 11), (6, 14), (10, 15)]  links 4  blocks [((3, 11), (6, 14))]  b1(links) 1
+    arc (10, 15)  Q [(3, 11), (4, 12), (6, 14), (10, 15)]  links 4  blocks [((3, 11), (6, 14))]  b1(links) 1
+    arc (10, 15)  Q [(3, 11), (6, 14), (10, 15)]  links 2  blocks [((3, 11), (6, 14))]  b1(links) 0
+    arc (10, 15)  Q [(2, 7), (3, 14), (6, 11), (10, 15)]  links 4  blocks []  b1(links) 1
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

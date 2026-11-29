@@ -1,0 +1,23 @@
+   stats: {'T: tree terms': 3080, 'T: non-involution terms skipped (s in K)': 4, 'T: involution non-tree terms skipped': 2, 'T: non-involution terms skipped': 4, 'cyclic pure pair configurations': 2, 'kiss elements': 16, 'T: non-involution terms transported': 1}
+   vs 13_lib.Rec (author, v6 defaults): 4793 components, 0 differ []; author's non-divisible {}
+   stats: {'T: tree terms': 2008, 'T: involution non-tree terms skipped': 2, 'T: non-involution terms skipped': 4, 'cyclic pure pair configurations': 2, 'kiss elements': 16, 'T: non-involution terms transported': 1}
+   vs 13_lib.Rec (author, v6 defaults): 4193 components, 0 differ []; author's non-divisible {}
+   stats: {'T: tree terms': 1752, 'T: involution non-tree terms skipped': 4, 'T: non-involution terms skipped': 8, 'cyclic pure pair configurations': 4, 'kiss elements': 24, 'in-between elements': 8, 'T: non-involution terms transported': 2}
+   vs 13_lib.Rec (author, v6 defaults): 3900 components, 0 differ []; author's non-divisible {}
+RESULT A3 red 1 122132213: nondiv 0, d2-bad 0  [68s]
+   stats: {'T: tree terms': 1752, 'T: involution non-tree terms skipped': 4, 'T: non-involution terms skipped': 5, 'cyclic pure pair configurations': 4, 'kiss elements': 16, 'in-between elements': 16, 'rule-H copies': 8}
+   vs 13_lib.Rec (author, v6 defaults): 4147 components, 0 differ []; author's non-divisible {}
+RESULT A3 red 2 213221332: nondiv 0, d2-bad 0  [79s]
+   stats: {'T: tree terms': 1752, 'T: non-involution terms skipped (s in K)': 4, 'T: involution non-tree terms skipped': 6, 'cyclic pure pair configurations': 4, 'kiss elements': 24, 'T: non-involution terms skipped': 4, 'in-between elements': 8, 'rule-H copies': 2}
+   vs 13_lib.Rec (author, v6 defaults): 3914 components, 0 differ []; author's non-divisible {}
+RESULT A3 red 1 132213221: nondiv 0, d2-bad 0  [75s]
+   stats: {'T: tree terms': 1752, 'T: involution non-tree terms skipped': 6, 'T: non-involution terms skipped': 8, 'cyclic pure pair configurations': 4, 'kiss elements': 24, 'in-between elements': 8, 'rule-H copies': 2}
+   vs 13_lib.Rec (author, v6 defaults): 3900 components, 0 differ []; author's non-divisible {}
+RESULT A3 red 1 122132231: nondiv 0, d2-bad 0  [78s]
+   stats: {'T: tree terms': 1752, 'T: involution non-tree terms skipped': 6, 'T: non-involution terms skipped': 8, 'cyclic pure pair configurations': 4, 'kiss elements': 16, 'in-between elements': 16}
+   vs 13_lib.Rec (author, v6 defaults): 3572 components, 0 differ []; author's non-divisible {}
+RESULT A3 red 1 122132233: nondiv 0, d2-bad 0  [55s]
+   stats: {'T: tree terms': 2960, 'T: non-involution terms skipped (s in K)': 4, 'T: involution non-tree terms skipped': 8, 'T: non-involution terms skipped': 17, 'cyclic pure pair configurations': 6, 'kiss elements': 32, 'in-between elements': 16, 'rule-H copies': 12}
+   vs 13_lib.Rec (author, v6 defaults): 4704 components, 0 differ []; author's non-divisible {9: 13}
+RESULT A3 red 1 112211221: nondiv {9: 13}, d2-bad 15  [107s]
+DONE

@@ -1,0 +1,17 @@
+# watchdog: sage -python R13_rec.py A 3 1 112211221 Tnotin=1 author=1 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 14:55:03
+== R13_rec A3 red 1 word 112211221  OPT {'T': 1, 'Tother': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'gen', 'kissorder': 'min', 'Tfix': 0, 'Tnotin': 1}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [2s]
+   step 3: non-divisible components 0   [2s]
+   step 4: non-divisible components 0   [4s]
+   step 5: non-divisible components 0   [9s]
+   step 6: non-divisible components 0   [15s]
+   step 7: non-divisible components 0   [24s]
+   step 8: non-divisible components 0   [37s]
+   step 9: non-divisible components 13   [66s]
+   d^2 = 0 fails at 15 of 512 vertices
+   stats: {'T: tree terms': 2960, 'T: non-involution terms skipped (s in K)': 4, 'T: involution non-tree terms skipped': 8, 'T: non-involution terms skipped': 17, 'cyclic pure pair configurations': 6, 'kiss elements': 32, 'in-between elements': 16, 'rule-H copies': 12}
+   non-divisible: {9: [((5, 7, 8, 9), (1, 3, 4)), ((5, 7, 8, 9), (2, 3, 4)), ((5, 7, 8, 9), (1, 2, 4)), ((1, 5, 7, 8, 9), (1, 2, 3, 4)), ((2, 5, 7, 8, 9), (1, 2, 3, 4)), ((3, 5, 7, 8, 9), (1, 2, 3, 4))]}
+   vs 13_lib.Rec (author, v6 defaults): 4704 components, 0 differ []; author's non-divisible {9: 13}
+RESULT A3 red 1 112211221: nondiv {9: 13}, d2-bad 15  [107s]
+# watchdog: exit 0 after 116 s, peak resident memory of the process tree 0.72 GB

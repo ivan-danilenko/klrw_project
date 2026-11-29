@@ -1,0 +1,6 @@
+# watchdog: bash -c sage -python R13_canon.py A 3 1 12211221; sage -python R13_canon.py A 3 2 22132213; sage -python R13_canon.py A 3 1 112211212 | mem limit 4.0 GB | timeout 1200 s | start 2026-11-29 15:01:28
+A3 red 1 12211221: {'tree configurations': 152, 'equal as elements': 152}  [0s]
+A3 red 2 22132213: {'tree configurations': 84, 'equal as elements': 84}  [0s]
+A3 red 1 112211212: {'tree configurations': 600, 'equal as elements': 599, 'DIFFERENT': 1}  [1s]
+   different: ([5, 7, 8, 9], ((1, 8), (2, 5), (3, 9), (4, 7)))
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.21 GB

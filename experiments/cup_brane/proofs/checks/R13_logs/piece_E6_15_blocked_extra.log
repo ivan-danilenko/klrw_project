@@ -1,0 +1,8 @@
+# watchdog: sage -python R13_piece.py 08_data/pieces08/E6w1_15__7-11-12-14-15.json Tnotin=1 extra=e6 | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 15:14:21
+== R13_piece E6w1_15__7-11-12-14-15.json (289 vertices, 59 sources) OPT {'T': 1, 'Tother': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'gen', 'kissorder': 'min', 'Tfix': 0, 'Tnotin': 1} extra e6
+   non-divisible by step: {}  [36s]
+   d^2 != 0 at 0 of 289 piece vertices  [68s]
+   components out of the sources, moving the last slot: 304, different from the stored N_T^mon: 0 (kernel dim 2)
+   stats: {'T: tree terms': 734, 'T: involution non-tree terms skipped': 5, 'T: non-involution terms skipped': 4, 'cyclic pure pair configurations': 2, 'kiss elements': 8, 'in-between elements': 8, 'rule-H copies': 4}
+RESULT E6w1_15__7-11-12-14-15.json extra=e6: nondiv 0, d2-bad 0  [68s]
+# watchdog: exit 0 after 77 s, peak resident memory of the process tree 0.86 GB

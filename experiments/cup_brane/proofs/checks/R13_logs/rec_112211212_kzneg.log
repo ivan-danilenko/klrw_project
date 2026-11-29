@@ -1,0 +1,22 @@
+# watchdog: sage -python R13_rec.py A 3 1 112211212 koszulH=neg cmp=13_data/rec_A3_W1_112211212.json | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 14:36:32
+== R13_rec A3 red 1 word 112211212  OPT {'T': 1, 'Tother': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'neg', 'kissorder': 'min'}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [2s]
+   step 3: non-divisible components 0   [2s]
+   step 4: non-divisible components 0   [4s]
+   step 5: non-divisible components 0   [8s]
+   step 6: non-divisible components 0   [15s]
+   step 7: non-divisible components 0   [22s]
+   step 8: non-divisible components 0   [39s]
+   step 9: non-divisible components 17   [63s]
+   d^2 = 0 fails at 22 of 512 vertices
+   stats: {'T: tree terms': 3080, 'T: non-involution terms transported': 5, 'T: involution non-tree terms skipped': 2, 'T: non-involution terms skipped': 4, 'cyclic pure pair configurations': 2, 'kiss elements': 16}
+   transported non-involution term: I=(5, 6, 7, 9) s=3 sigma=(6, 5, 4, 7, 2, 1, 3, 8, 9) K=(1, 2, 3) kappa_V=-1
+   transported non-involution term: I=(5, 6, 7, 9) s=4 sigma=(6, 5, 7, 3, 2, 1, 4, 8, 9) K=(1, 2, 4) kappa_V=-1
+   transported non-involution term: I=(5, 7, 8, 9) s=3 sigma=(6, 5, 3, 7, 2, 8, 4, 1, 9) K=(1, 2, 4) kappa_V=1
+   transported non-involution term: I=(5, 6, 7, 8, 9) s=3 sigma=(6, 5, 4, 7, 2, 1, 3, 8, 9) K=(1, 2, 3, 8) kappa_V=1
+   transported non-involution term: I=(5, 6, 7, 8, 9) s=4 sigma=(6, 5, 7, 3, 2, 1, 4, 8, 9) K=(1, 2, 4, 8) kappa_V=1
+   non-divisible: {9: [((5, 6, 7, 9), (2, 3, 4)), ((5, 6, 7, 9), (1, 2, 3)), ((5, 6, 7, 9), (1, 2, 4)), ((5, 7, 8, 9), (1, 2, 4)), ((5, 7, 8, 9), (2, 3, 4)), ((1, 5, 6, 7, 9), (1, 2, 3, 4))]}
+   vs rec_A3_W1_112211212.json: 4793 components, 11 differ [([5, 6, 7, 9], [2, 3, 4]), ([5, 6, 7, 9], [1, 2, 4]), ([5, 7, 8, 9], [2, 3, 4]), ([1, 5, 6, 7, 9], [1, 2, 3, 4]), ([1, 5, 7, 8, 9], [1, 2, 3, 4]), ([3, 5, 6, 7, 9], [1, 2, 3, 4]), ([5, 6, 7, 8, 9], [1, 2, 4, 8]), ([5, 6, 7, 8, 9], [2, 3, 4, 8])]
+RESULT A3 red 1 112211212: nondiv {9: 17}, d2-bad 22  [89s]
+# watchdog: exit 0 after 97 s, peak resident memory of the process tree 0.79 GB

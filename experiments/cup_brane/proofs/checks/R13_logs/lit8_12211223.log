@@ -1,0 +1,15 @@
+# watchdog: sage -python R13_rec.py A 3 1 12211223 | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 15:04:23
+== R13_rec A3 red 1 word 12211223  OPT {'T': 1, 'Tother': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'gen', 'kissorder': 'min', 'Tfix': 0, 'Tnotin': 0}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [0s]
+   step 3: non-divisible components 0   [1s]
+   step 4: non-divisible components 0   [2s]
+   step 5: non-divisible components 0   [4s]
+   step 6: non-divisible components 0   [7s]
+   step 7: non-divisible components 0   [12s]
+   step 8: non-divisible components 0   [12s]
+   d^2 = 0 fails at 0 of 256 vertices
+   stats: {'T: tree terms': 712}
+   non-divisible: {}
+RESULT A3 red 1 12211223: nondiv 0, d2-bad 0  [17s]
+# watchdog: exit 0 after 22 s, peak resident memory of the process tree 0.35 GB

@@ -1,0 +1,12 @@
+# watchdog: sage -python R13_piece.py tops E 7 7 76542314354265431765 10,11,15,16,20 Tnotin=1 | mem limit 4.0 GB | timeout 3600 s | start 2026-11-29 15:15:39
+== R13_piece tops E7 red 7 76542314354265431765 [[10, 11, 15, 16, 20]] OPT {'T': 1, 'Tother': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'gen', 'kissorder': 'min', 'Tfix': 0, 'Tnotin': 1}
+   source [10, 11, 15, 16, 20]: 52 components; non-divisible so far {20: 6}  [52s]
+     step 20: (10, 11, 15, 16, 20) -> (4, 8, 9, 14)
+     step 20: (10, 11, 15, 16, 20) -> (3, 4, 8, 9)
+     step 20: (10, 11, 15, 16, 20) -> (3, 4, 6, 14)
+     step 20: (10, 11, 15, 16, 20) -> (3, 4, 9, 14)
+     step 20: (10, 11, 15, 16, 20) -> (3, 8, 9, 14)
+     step 20: (10, 11, 15, 16, 20) -> (3, 4, 8, 14)
+   stats: {'T: tree terms': 1022, 'T: involution non-tree terms skipped': 11, 'T: non-involution terms skipped': 10, 'cyclic pure pair configurations': 6, 'kiss elements': 28, 'in-between elements': 12, 'rule-H copies': 8, 'T: non-involution terms transported': 1, 'unsupported: arc off the cycle (tadpole)': 1}
+RESULT tops: nondiv {20: 6}  [52s]
+# watchdog: exit 0 after 59 s, peak resident memory of the process tree 0.68 GB

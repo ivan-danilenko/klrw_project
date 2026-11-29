@@ -1,0 +1,19 @@
+# watchdog: sage -python R13_piece.py 08_data/pieces08/D6w6_14__4-7-10-12-13-14.json Tnotin=1 | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 15:17:06
+== R13_piece D6w6_14__4-7-10-12-13-14.json (555 vertices, 127 sources) OPT {'T': 1, 'Tother': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'kissmode': 'lit', 'jplace': 1, 'koszulH': 'gen', 'kissorder': 'min', 'Tfix': 0, 'Tnotin': 1} extra None
+   non-divisible by step: {14: 11}  [76s]
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 3, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 3, 4, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (2, 3, 4, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 3, 4, 6)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 4, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 3, 4, 7)
+     step 14: (7, 10, 12, 13, 14) -> (1, 3, 6, 7)
+     step 14: (7, 10, 12, 13, 14) -> (2, 3, 6, 7)
+     step 14: (7, 10, 12, 13, 14) -> (1, 2, 3, 6)
+     step 14: (7, 10, 12, 13, 14) -> (1, 2, 6, 7)
+     step 14: (7, 10, 12, 13, 14) -> (1, 2, 3, 7)
+   d^2 != 0 at 2 of 555 piece vertices  [157s]
+   components out of the sources, moving the last slot: 821, different from the stored N_T^mon: 3 (kernel dim 6)
+   stats: {'T: tree terms': 1031, 'T: involution non-tree terms skipped': 4, 'T: non-involution terms skipped': 4, 'cyclic pure pair configurations': 4, 'kiss elements': 16, 'in-between elements': 16, 'rule-H copies': 8}
+RESULT D6w6_14__4-7-10-12-13-14.json extra=None: nondiv {14: 11}, d2-bad 2  [157s]
+# watchdog: exit 0 after 176 s, peak resident memory of the process tree 1.48 GB
