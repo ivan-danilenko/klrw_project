@@ -1,0 +1,18 @@
+parameters: rand {'r_1': '9/2', 'r_2': '-4/3', 'r_3': '1/7', 't_1_2': '-1', 'u_1': '2/3', 't_2_1': '-9/7', 't_2_3': '-7/6', 'u_2': '2/3', 't_3_2': '9/4', 'u_3': '1'}
+vertices 96, components 452 (env 200)
+component q-degrees {1: 452}; inconsistent 0; Delta_q - h: {0: 96}
+distinct states 56 [0s]
+primitive idempotents per state: {2: 24, 1: 32}; types: 34 [0s]
+indecomposable summands in the brane (sum of pairing ranks): 132 [0s]
+vertices by summand offsets a - Delta(v): {(0,): 60, (0, 0): 28, (-1, 1): 8}
+minimal resolution: 100 summands; cancelled 32; (type, position) blocks with cancellation 14 [0s]
+types in the minimal resolution: 34; types with more than one offset a-h: 0 {}
+offsets: {0: 34}
+terms of the minimal resolution by h: [1, 6, 10, 24, 18, 24, 10, 6, 1]
+cover type(s): [28], state [(W2, V2, V1, V3, V2, W2)]; Ext^*(L, L) = {0: 1, 2: 1, 4: 2, 6: 1, 8: 1}
+Ext polynomials (multiset): {'1 t^0 + 1 t^2 + 2 t^4 + 1 t^6 + 1 t^8': 1, '1 t^1 + 2 t^3 + 2 t^5 + 1 t^7': 6, '1 t^2 + 1 t^4 + 1 t^6': 8, '1 t^3 + 1 t^5': 12, '1 t^4': 6, '1 t^2 + 2 t^4 + 1 t^6': 1}
+positivity (complete range of degrees <= 0): True []
+dim B_1(T, T') distribution over ordered pairs: {0: 976, 1: 180}
+block: 180 states
+block: summands 288; types 34 (of which 34 occur in the brane, 34 in the minimal resolution) [1s]
+MEMGUARD: exit, elapsed 6s

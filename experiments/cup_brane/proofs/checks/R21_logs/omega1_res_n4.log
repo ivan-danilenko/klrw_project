@@ -1,0 +1,3 @@
+n=4 (internal degrees <= 10): 80 generators in all; off-diagonal (m != h): 0; Ext(L, L_b) = t^z(b)(1+...+t^(2|b|-2)) for all 31 types: True []
+   Ext(L, L) = {0: 1, 2: 1, 4: 1, 6: 1, 8: 1}
+MEMGUARD: exit, elapsed 27s

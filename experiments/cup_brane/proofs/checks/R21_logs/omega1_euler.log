@@ -1,0 +1,8 @@
+n=1: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=2: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=3: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=4: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=5: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=6: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=7: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True
+n=8: sum_b E_b(-t) t^d(T,b) / (1-t^2)^n = delta_{T,cover} for all T: True

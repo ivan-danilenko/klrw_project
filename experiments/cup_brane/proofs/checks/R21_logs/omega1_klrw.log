@@ -1,0 +1,5 @@
+n=1: 3 states, 3 orientations realised (= 2^(n+1)-1 = 3); 0 isomorphisms; 4 2-cycles = Q_x; 2 length-2 non-backtracking paths = long diagram: OK
+n=2: 12 states, 7 orientations realised (= 2^(n+1)-1 = 7); 5 isomorphisms; 18 2-cycles = Q_x; 30 length-2 non-backtracking paths = long diagram: OK
+n=3: 60 states, 15 orientations realised (= 2^(n+1)-1 = 15); 45 isomorphisms; 56 2-cycles = Q_x; 156 length-2 non-backtracking paths = long diagram: OK
+n=4: 360 states, 31 orientations realised (= 2^(n+1)-1 = 31); 329 isomorphisms; 150 2-cycles = Q_x; 580 length-2 non-backtracking paths = long diagram: OK
+MEMGUARD: exit, elapsed 6s

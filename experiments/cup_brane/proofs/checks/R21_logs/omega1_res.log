@@ -1,0 +1,7 @@
+n=1 (internal degrees <= 4): 4 generators in all; off-diagonal (m != h): 0; Ext(L, L_b) = t^z(b)(1+...+t^(2|b|-2)) for all 3 types: True []
+   Ext(L, L) = {0: 1, 2: 1}
+n=2 (internal degrees <= 6): 12 generators in all; off-diagonal (m != h): 0; Ext(L, L_b) = t^z(b)(1+...+t^(2|b|-2)) for all 7 types: True []
+   Ext(L, L) = {0: 1, 2: 1, 4: 1}
+n=3 (internal degrees <= 8): 32 generators in all; off-diagonal (m != h): 0; Ext(L, L_b) = t^z(b)(1+...+t^(2|b|-2)) for all 15 types: True []
+   Ext(L, L) = {0: 1, 2: 1, 4: 1, 6: 1}
+MEMGUARD: exit, elapsed 6s
