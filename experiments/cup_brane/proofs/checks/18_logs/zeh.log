@@ -1,0 +1,13 @@
+# 18_zeh.py: Z = F H^Y_div + H^X_div F vs e h (16's Rule D / X' as H_div, 11's h)
+  32412 red 3: e = -r_2^2*t_2_1*t_2_3*t_2_4 ; components 8 ; Z != c e h at 0 ; ratios found [1] [0s]
+  32142 red 3: e = -r_2^2*t_2_1*t_2_3*t_2_4 ; components 8 ; Z != c e h at 0 ; ratios found [1] [0s]
+  324123 red 3: e = -r_3^2*u_3*t_3_2^2 ; components 16 ; Z != c e h at 0 ; ratios found [1] [0s]
+  321423 red 3: e = -r_3^2*u_3*t_3_2^2 ; components 16 ; Z != c e h at 0 ; ratios found [1] [0s]
+  2132 red 2: e = -r_2^2*u_2*t_2_1*t_2_3 ; components 4 ; Z != c e h at 0 ; ratios found [1] [0s]
+  213243 red 2: e = -r_3^2*t_3_2^2*t_3_4 ; components 20 ; Z != c e h at 0 ; ratios found [1] [0s]
+  5645 red 5: e = -r_5^2*u_5*t_5_4*t_5_6 ; components 4 ; Z != c e h at 0 ; ratios found [1] [0s]
+  564534 red 5: e = -r_4^2*t_4_3*t_4_5^2 ; components 20 ; Z != c e h at 0 ; ratios found [1] [1s]
+  5645324 red 5: e = -r_4^2*t_4_3*t_4_5^2 ; components 40 ; Z != c e h at 0 ; ratios found [1] [1s]
+  1234654 red 1: e = -r_4^2*t_4_3*t_4_5*t_4_6 ; components 32 ; Z != c e h at 0 ; ratios found [1] [1s]
+  12346543 red 1: e = -r_3^2*t_3_2*t_3_4^2 ; components 64 ; Z != c e h at 0 ; ratios found [1] [2s]
+# done
