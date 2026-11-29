@@ -1,13 +1,58 @@
 # 14 — The gluing maps of the cup brane by division
 
+## REVISION NOTES (after the referee report `R14_15_referee.md`, 2026-11-29)
+
+The report found no fatal error. The repairs are listed below, by the report's numbering (§C). Statement numbers are
+unchanged; inserted items have primes. Everything marked **post-referee** was written after the report and has not
+been refereed. My own checks are `checks/F14_prop11.py` (log `checks/F14_logs/prop11_all.log`).
+
+* **C.1, Prop. 1.1, "Equivalently" clause (sign error).** The first version had `Kos(f) = Cone(fι)`, with `ι`
+  commuting with the differentials. Read in the twisted-complex convention, that object is not a complex. The clause
+  now uses `Kos(f) = (b' ⊕ b'', D_K = d_{b'} − d_{b''} + fι)`. With it, `χ_1 = (1, λH^X, λR^X)` is a **chain map**,
+  `χ_2 = (μR^Y, μH^Y, 1)` is an **anti-chain map**, and `χ_1χ_2 = G`. The clause has a new proof (component by
+  component), post-referee.
+  * New Lemma 1.0′ (post-referee): `ι = (−1)^{|U∩J|}·e` on tree-formula envelopes, with a proof from Prop. 6's sign.
+  * New hypotheses of Prop. 1.1: (i) `p` is outermost in the left stack of `S_{J'}` and in the right stack of `S_J`;
+    (ii) `α, β ≠ 0`. Also (iii): "gluing component" means an anti-chain map, and non-triviality is not claimed.
+  * Counterexample to the setting without (i): `brane_D4_w1` `S_4→S_2`, `S_5→S_4` and `brane_A4_w2` `S_4→S_1`. There
+    the vertices `U` and `U∖p` are different idempotents at 16, 16 and 24 of the 32 vertices of `b'`, so `ι` is not
+    an identification. Among the remaining vertices, `d_{b'}ι = ιd_{b''}` fails at 16, 0 and 8.
+  * Checked by my own exact computation (`F14_prop11.py`, exact elimination over ℚ, direct composition) at 8
+    components. Five of them are new against the referee's 12: `sl_5 ω_2` steps 3, 6, 9 and `sl_6 ω_2` steps 5, 11.
+    Of the eight, `sl_5 ω_2` step 9 has a unique moving colour, steps 3 and 5 have the twin on the Y side, and the
+    other five (`sl_5 ω_2` step 6 and `S_9→S_8` with the data chain, `D_4 ω_3` `S_7→S_6`, `sl_6 ω_2` step 11, and
+    `D_4 ω_1` `S_2→S_1`) have it on the X side.
+* **"Splits into two one-stack problems"** (report §B.1): now said to hold up to homotopy. The Koszul twists needed to
+  identify an X-datum literally with a one-stack datum of `J·p` are named as not derived.
+* **C.2, Prop. 3.1 and Thm. 6.3(a): missing hypothesis.** Added: `d'² = 0`, i.e. the tree formula of the prefix is a
+  differential. It is known for the stack words of most cases and only computed for those of `sl_6 ω_3` and `D_5 ω_5`
+  (said in the text).
+* **C.3, Cor. 1.2 and Thm. 6.3(d): overstatement.** What is proved is the reduction (`ζ = 1`, `h = k = 0`, `R = Ψ`,
+  `RF = P`). The existence of the dot homotopy `H` is 12 Thm. 2.3 only when both blocks are multiplicity-free.
+  Otherwise it is 12 Conj. 6.1, which is computed only.
+* **C.4, §4.2 third bullet, §5.2, §7: overstated conclusion of the ideal computation.** The computation excludes only
+  homotopies of Koszul form `Σ_j a_j(x)Ψ_j`, transported by the comparison map. The sentence "the true cube has
+  strictly more null-homotopic central elements than the intertwiner cube" is downgraded to an unproved remark: it
+  would need the Koszul property of `C_Φ`. The label "[proved by a Gröbner computation]" now applies to the ideal
+  statement only. The ideal is in fact `(x_1, …, x_4, x_5³)` (report §B.1).
+* **Cosmetic, §4.1.** "`c_0` is not null-homotopic" is [computed] at the words where it was computed: `124321` (14)
+  and `324123` (the referee's rerun, `R14_logs/rerun_theta_D4w3_324123.log`). It is not a general fact.
+* **Cosmetic, Lemma 4.1 and §0.** The `x_j`-leading coefficient of `Q_j` is `(−1)^{N_j}e_j`, because
+  `ζ_jζ'_j = (−1)^{N_j}∏(x_a − x_j)²`. So `Q = (−1)^N(e x_m + c_0)`.
+* **§7 Status, Thm. 6.3, resume notes:** updated accordingly. No statement was renumbered.
+
+I agree with every point of the report.
+
 ## RESUME NOTES (keep at the top; updated after every result)
 
 * **State: round 1 finished** (2026-11-29). §§0–8 written; every quoted number has a log in `checks/14_logs/`. One
   long run (complete ansatz at sl_6 ω_3 step 0) hit its 3500 s timeout while building the ansatz: no result.
 * **Main results.**
-  1. *Reduction* [proved, Prop. 1.1]: an adjacent gluing component in square form (`G_AC = 0`) is the composite of two
-     one-stack maps through the Koszul complex of `x_p`; the edges `G_AB, G_BC` are the rightward edges `R` of the stacks
-     `J·p`, `K'·p`, and `G_BB = λH^X + μH^Y` with one-sided null-homotopies `H` of the renormalised bigon.
+  1. *Reduction* [proved, Prop. 1.1; hypotheses and the Koszul clause repaired after R14_15]: an adjacent gluing component
+     in square form (`G_AC = 0`, `p` outermost in both stacks) is the composite of a chain map and an anti-chain map
+     through the Koszul complex of `x_p` (`D_K = d_{b'} − d_{b''} + fι`, `ι = (−1)^{|U∩J|}`); the edges `G_AB, G_BC` are the
+     rightward edges `R` of the stacks `J·p`, `K'·p`, and `G_BB = λH^X + μH^Y` with one-sided null-homotopies `H` of the
+     renormalised bigon.
   2. *Exact natural identity* [proved given (★); computed]: `(ζΨ)F + [d_L, Ψh] = P` on `C_L` (Prop. 2.1).
   3. *Edges by division* [Def. 3.2 closed formula, Prop. 3.1 proved, computed]: one twin `a`, free linker `z`:
      `k = −r_c(−1)^{#{i∈I:i>z}}[hand-over (a m), z raised]`, `R = ζ'^{-1}(Ψ − d_Lk + kd_R)`; **exact at 68/70 one-twin stack
@@ -16,8 +61,9 @@
      the bare formula is not exact). Two free linkers give N's two normal forms (Xin5/Xout5), explicit homotopy (§3.3).
   4. *Failures of the edge division*: two twins on one side (sl_6 ω_3 steps 0/29, D_5 ω_5 steps 1/18; complete ansatz at the
      small word `2132132`); one twin without free linker (D_5 ω_5 step 0 right stack, step 19 left).
-  5. *(iii) component* [§4]: not a division phenomenon (natural candidates fail; Koszul homotopies of the intertwiner cube
-     too weak, Gröbner); it is the dot lemma for the constant term `c_0` of `Q = ⌊P/ζζ'⌋`. **Closed formula for 12's
+  5. *(iii) component* [§4]: not a division phenomenon (natural candidates fail; Koszul-form homotopies `Σa_j(x)Ψ_j` of the
+     intertwiner cube too weak at D_4 ω_1 step 0, an ideal computation); it is the dot lemma for the constant term `c_0` of
+     `(−1)^NQ`, `Q = ⌊P/ζζ'⌋`. **Closed formula for 12's
      normalisation monomials `λ, μ`** (expansion of `c_0` in the renormalised bigons of the block): 110/114 steps; the 4
      others are failing steps of 12. **(iii) coefficients = expansion coefficients**: 98/130 base-vertex coefficients of
      12, the rest in 4 explained classes. With the division edge, the Y part exists in a small ansatz at the failing
@@ -54,8 +100,10 @@ braids, dots at the source).
 * `ζ = ∏_{a∈Same}(x_a − x_m)`, `ζ' = ∏_{a∈Same}(x_m − x_a) = (−1)^N ζ` (labelled dots at the source).
 * `P = ∏_{z ≠ m} q_{mz}` (06 Def. 3.4, `z` over all other strands, `W` included): the labelled bigon of `m`.
 * `Q := ⌊P/ζζ'⌋_{x_m}`: the quotient of the Euclidean division of `P` by the monic (up to sign) `ζζ'` in the
-  variable `x_m`, coefficients in the other dots; `Q = e x_m + c_0` with `e` the `x_m`-leading coefficient of `P`
-  (= `e_Y` of 09 §2 for a right stack, `e_X` for a left stack) and `c_0` linear in the prefix dots.
+  variable `x_m`, coefficients in the other dots; `Q = (−1)^N(e x_m + c_0)` with `e` the `x_m`-leading coefficient of `P`
+  (= `e_Y` of 09 §2 for a right stack, `e_X` for a left stack) and `c_0` linear in the prefix dots (the sign: `ζζ' =
+  (−1)^N∏_a(x_a − x_m)²` has `x_m`-leading coefficient `(−1)^N`; corrected after R14_15, the first version wrote
+  `Q = e x_m + c_0`).
 * `(★)` = 06 Prop. 5.2's relation `Φ = ζF + h d_L − d_R h` for the transport `h` (11 Def. 4.5; computed on all
   491 classes of length ≤ 6 and the minuscule words of 11 §4.5; re-checked here on every word used, §2).
 
@@ -68,41 +116,191 @@ with `C_L = b''`, `C_R = c`. So **both rightward edges are the map "`R : C_L →
 
 ---
 
-## 1. Reduction: a gluing component is a composite of two one-stack maps  **[proved]**
+## 1. Reduction: a gluing component is a composite of two one-stack maps  **[proved; hypotheses and the Koszul clause repaired after R14_15]**
 
-Write `ι : b' → b''` for the identification of the two copies of the middle position (same strands; `ι` = the
-vertex sign that makes `d_{b'} ι = ι d_{b''}`, 09 §1, 12 Lemma 1.1). For a central polynomial `f` on `b`
-(e.g. `x_p`, `p` being a spectator there) let `Kos(f) = Cone(f ι : b' → b'')`.
+**Standing hypothesis of §1 (made explicit after R14_15).** `p` is the **outermost** element of the left stack of
+`S_{J'}` (the last letter of the word `J·p`) and of the right stack of `S_J` (the last letter of `K'·p`). This holds
+for 12's chains: `12_lib.StepData` and `12_scale.choose_chains` append `p` as the last letter on both sides. These are
+the chains of every component of 14 and of all 47 `first_*` records of 15, checked. It fails for many first-order
+components of 15's branes, which have one chain per envelope: 2 of 8 in `D_4 ω_1`, 12 of 20 in `sl_6 ω_2`. Without it,
+the identification of `b'` with `b''` is not available, and the cone decompositions `S_{J'} = Cone(F^X : b' → a)`,
+`S_J = Cone(F^Y : c → b'')` of §0 need not hold: a pair `(p, b)` with `b` outer to `p` would give components `a → b'`. Example (`checks/F14_prop11.py`, log `F14_logs/prop11_all.log`): in `15_data/brane_D4_w1.json`
+the components `S_4 → S_2` (`p = p4`, left stack of `S_{J'}` = `p1 p2 p4`, right stack of `S_J` = `p6 p5 p4 p3`) and
+`S_5 → S_4` have `p` not outermost. There, at 16 of the 32 vertices `U` of `b'`, the idempotents `e_U` (in `S_{J'}`)
+and `e_{U∖p}` (in `S_J`) are different states, because the strand of `p` sits elsewhere. So no "identification"
+`ι` exists, and the signed identity fails to intertwine `d_{b'}` and `d_{b''}` at 16 vertices of `S_4 → S_2`.
+`brane_A4_w2` `S_4 → S_1` behaves the same way: 24 vertices with different states, 8 failures.
+
+**Lemma 1.0′ (the identification `ι`) [proved; post-referee].** Assume the standing hypothesis, tree-formula envelopes
+(`formula.py`, global numbering, i.e. Prop. 6's sign: a term of the left stack carries `(−1)^{|U_R|}`, `U_R` = the
+up elements of the right stack). For `U ∈ b'` the states of `U` in `S_{J'}` and of `U ∖ p` in `S_J` coincide. Put
+`ι(U) := (−1)^{|U∩J|}·e_U : U → U ∖ p`. Then `d_{b'}ι = ιd_{b''}`, where `d_{b'}`, `d_{b''}` are the components of the
+envelope differentials inside `b'` and `b''`.
+
+*Proof.* *States.* In `S_{J'}` the left block is (down elements of `J` decreasing, `W_L`, up elements of `J·p`
+increasing). Since `p` is the outermost slot and is up, `p` is the last strand of that block. In `S_J` the right block
+is (down elements of `K'·p` decreasing, `W_R`, up elements increasing). Since `p` is outermost and down, `p` is the
+first strand of that block. Both sequences are therefore (left block of `J` at `U_X`, then `p`, then the right block
+of `K'` at `U_Y`).
+
+*Terms.* The terms of `d_{b'}` and of `d_{b''}` are of two kinds.
+* A term with mover in `J` (resp. in `K'`) involves only pairs inside `J` (resp. `K'`). A pair `(a, p)` lowers `p`;
+  such a term belongs to `F^X`, not to `d_{b'}`. A pair `(p, b)` would need `b` outer to `p`.
+* `p` is outside every pair of `J` and of `K'`, so it is neither a member nor a linker. Hence the configurations, link
+  graphs, connectors and monomials of these terms are the same at `U` (in `S_{J'}`) and at `U ∖ p` (in `S_J`).
+* The basis braids are equal. A `J`-mover lands left of `W_L` and a raised pair member lands among the up elements of
+  `J`, both left of `p`. Dually, a `K'`-mover lands among the down elements of `K'`, right of `p`. So the strand of `p`
+  is crossed in neither envelope, and the permutations agree on the common state sequence.
+
+*Signs.* The sign of a term (`formula.py`, `Stack.sign`) is
+* `(−1)^{#{i∈I : i after the mover}}` times the sign of the substituted permutation of `I`,
+* times `(−1)` for every connector in `I`.
+
+Only the first factor can differ.
+* For a mover in `K'` the elements of `I` after it are those of `K'` in both envelopes: `p` precedes the right stack
+  in `S_{J'}`, and `p ∉ I` in `S_J`.
+* For a mover in `J` they are (those of `J`) + `U_Y` + one more in `S_{J'}`, namely `p ∈ I` after every slot of `J`.
+  In `S_J` they are (those of `J`) + `U_Y`.
+
+So the `K'`-terms of `d_{b'}` and `d_{b''}` are equal, and the `J`-terms are opposite. A `J`-term changes `|U ∩ J|` by
+exactly one: the mover goes down, and each pair exchange inside `J` raises one element and lowers one. A `K'`-term
+does not change `U ∩ J`. Hence `d_{b'}(U → W)·(−1)^{|W∩J|} = (−1)^{|U∩J|}·d_{b''}(U∖p → W∖p)` for every edge. ∎
+
+*Check:* `F14_prop11.py` verifies `d_{b'}ι = ιd_{b''}` at every vertex of `b'`, at all 8 components of the table
+below. The unsigned identity fails at 16–120 vertices, depending on the component. The referee found the same sign by
+propagation along `d` at 12 components (R14_15 §E.2).
+
+For a central polynomial `f` on `b` (e.g. `x_p`, `p` being a spectator there), `fι` commutes with the differentials.
+The **Koszul complex** is
+
+    Kos(f) := (b' ⊕ b'',  D_K = d_{b'} − d_{b''} + fι)          (fι : b' → b''),
+
+with `D_K² = 0`, because `d_{b'}fι − fιd_{b''} = f(d_{b'}ι − ιd_{b''}) = 0`. *(Corrected after R14_15.)* The first
+version defined `Kos(f) = Cone(fι)` with the total differential `d_{b'} + d_{b''} + fι`. In the twisted-complex
+convention this is not a complex: `D² = 2f d_{b'}ι ≠ 0`. `F14_prop11.py` finds `D² ≠ 0` at 31/64 resp. 127/256
+sources; the referee found 7/8, 31/32, 127/128 on the sources of `b'`.
 
 **Definition 1.0.** *X-data* for the step: `R^X : a → b''` and `H^X : b' → b''` with
 `d R^X + R^X d = 0` and `F^X R^X + d H^X + H^X d = α · x_p ι`. *Y-data*: `R^Y : b' → c`, `H^Y : b' → b''` with
 `d R^Y + R^Y d = 0` and `R^Y F^Y + d H^Y + H^Y d = β · x_p ι` (`α, β` monomials in `r, t, u` up to sign).
 
-**Proposition 1.1.** Given X- and Y-data, put `λ = β/g`, `μ = −α/g` (`g` = gcd, so `λα + μβ = 0`). Then
-`G := λ R^X + μ R^Y + (λ H^X + μ H^Y)` (components `a → b''`, `b' → c`, `b' → b''`; no `a → c`) is an
-anti-chain map `S_{J'} → S_J`, i.e. a gluing component. Equivalently: `(1, λH^X, λR^X) : S_{J'} → Kos(λα x_p)` and
-`(μR^Y, μH^Y, 1) : Kos(−μβ x_p) → S_J` are chain maps (the Koszul complexes agree since `λα = −μβ`) and `G` is
-their composite.
+**Proposition 1.1.** Assume the standing hypothesis of §1 (`p` outermost in both stacks), and let `ι` be as in Lemma
+1.0′. Let X- and Y-data be given with `α, β ≠ 0` *(the last two hypotheses made explicit after R14_15)*. Put
+`λ = β/g`, `μ = −α/g` (`g` = gcd), so that `λα + μβ = 0`. Then
 
-*Proof.* The components of `D² = 0` on the cone of `G` (09 §0 twisted-complex convention): `a → b''`:
-`d G_AB + G_AB d = λ(dR^X + R^X d) = 0`; `b' → c`: `μ(dR^Y + R^Y d) = 0`; `a → c`: no path of length two
-(`G_AC = 0`, `d_J` has no component `b'' → c`, `d_{J'}` none `a → b'`); `b' → b''`:
-`F^X G_AB + G_BC F^Y + d G_BB + G_BB d = λ(α x_pι − [d,H^X]) + μ(β x_pι − [d,H^Y]) + [d, λH^X + μH^Y] = 0`. ∎
+    G := λ R^X + μ R^Y + (λ H^X + μ H^Y)        (components a → b'', b' → c, b' → b''; no a → c)
 
-So the gluing problem of a step splits into **two one-stack problems**: for the stack `J·p` the pair `(R^X,H^X)`
-("`FR ≃ α x_m` on `C_R`"), for `K'·p` the pair `(R^Y, H^Y)` ("`RF ≃ β x_m` on `C_L`"). The rightward edges `R`
-are the same kind of object on both sides (§0); the homotopies are one-sided null-homotopies of the
-renormalised bigon (09 §5) on the two halves of a stack cube. In module language: `Kos(x_p) ⊠ (X ⊠ Y)` resolves the
-induced module "`L(p)` with dot 0" and the two maps lift the canonical maps `M_{J'} → L(p)∘(…) → M_J`.
-12's decomposition "Y part + σ-image of the Y part of the mirrored step" (12 §3.3) is this splitting.
-*Converse* [computed only]: in every computed case with `G_AC = 0` (09 Prop. 1.3: sl_4 ω_2, D_4) the
-composites `F^XG_AB`, `G_BCF^Y` are homotopic to multiples of `x_p ι` (09 Obs. 5.1), so `G_BB` splits.
+is an anti-chain map `S_{J'} → S_J` (`D_{J'}G + GD_J = 0`), i.e. a gluing component in the sense of 12 §0. That it is
+not null-homotopic (12's `H_0` test) is not part of the statement.
+
+**Equivalently** *(corrected after R14_15; the proof below is post-referee)*: put `f := λα x_p = −μβ x_p`. Then:
+* `χ_1 := (1_{b'}, λH^X, λR^X) : S_{J'} → Kos(f)`, with components `b' → b'`, `b' → b''`, `a → b''`, is a **chain
+  map**: `D_{J'}χ_1 = χ_1D_K`;
+* `χ_2 := (μR^Y, μH^Y, 1_{b''}) : Kos(f) → S_J`, with components `b' → c`, `b' → b''`, `b'' → b''`, is an
+  **anti-chain map**: `D_Kχ_2 + χ_2D_J = 0`;
+* `χ_1χ_2 = G`.
+
+Conversely, the chain-map property of `χ_1` is equivalent to the X-data equations with `f = λαx_p`, and the anti-chain
+property of `χ_2` to the Y-data equations with `f = −μβx_p`. (The first version asserted that both maps are chain maps
+into and out of `Cone(fι)`; that object is not a complex, see above. One may instead twist one of the two maps by the
+homological sign.)
+
+*Proof of the main statement.* The components of `D² = 0` on the cone of `G` (09 §0 twisted-complex convention):
+* `a → b''`: `d G_AB + G_AB d = λ(dR^X + R^X d) = 0`;
+* `b' → c`: `μ(dR^Y + R^Y d) = 0`;
+* `a → c`: no path of length two (`G_AC = 0`, `d_J` has no component `b'' → c`, `d_{J'}` none `a → b'`; here the
+  standing hypothesis is used);
+* `b' → b''`: `F^X G_AB + G_BC F^Y + d G_BB + G_BB d = λ(α x_pι − [d,H^X]) + μ(β x_pι − [d,H^Y]) + [d, λH^X + μH^Y] = 0`.
+∎
+
+*Proof of the Koszul clause (post-referee).* Products are first-then; the components of `D_{J'}` are `d_a`, `d_{b'}`
+and `F^X : b' → a`, those of `D_J` are `d_{b''}`, `d_c` and `F^Y : c → b''`, and those of `D_K` are `d_{b'}`,
+`−d_{b''}` and `fι`.
+
+*`D_{J'}χ_1 = χ_1D_K`*, component by component:
+* `a → b''`: `d_a·λR^X = λR^X·(−d_{b''})`, i.e. `R^X` is anti-chain;
+* `b' → b'`: `d_{b'}·1 = 1·d_{b'}`;
+* `b' → b''`: `d_{b'}λH^X + F^XλR^X = 1·fι + λH^X(−d_{b''})`, i.e. `λ(F^XR^X + [d, H^X]) = fι`. This is the X-equation
+  times `λ`, given `f = λαx_p`;
+* there are no components `a → b'` (neither map has one), and `b' → a` is absent from `χ_1`.
+
+*`D_Kχ_2 + χ_2D_J = 0`*, component by component:
+* `b'' → b''`: `(−d_{b''})·1 + 1·d_{b''} = 0`;
+* `b'' → c`: both terms vanish, since neither `D_K` nor `D_J` has a component `b'' → c`;
+* `b' → c`: `d_{b'}μR^Y + μR^Yd_c = 0`, i.e. `R^Y` is anti-chain;
+* `b' → b''`: `d_{b'}μH^Y + fι·1 + μH^Yd_{b''} + μR^YF^Y = 0`, i.e. `μ(R^YF^Y + [d, H^Y]) = −fι`. This is the
+  Y-equation times `μ`, given `f = −μβx_p`.
+
+*The composite.* `(χ_1χ_2)(a → ·) = λR^X·1_{b''} = λR^X` (and nothing to `c`, since `χ_2` has no component `b'' → c`).
+`(χ_1χ_2)(b' → ·) = 1·(μR^Y + μH^Y) + λH^X·1 = μR^Y + (λH^X + μH^Y)`. So `χ_1χ_2 = G`. Finally, a chain map followed
+by an anti-chain map is anti-chain: `D_{J'}χ_1χ_2 = χ_1D_Kχ_2 = −χ_1χ_2D_J`. This reproves the main statement. ∎
+
+*Check (post-referee; `checks/F14_prop11.py`, log `checks/F14_logs/prop11_all.log`; own code: 15_lib's normal-form
+space `b' → b''` for `H`, an own exact elimination over ℚ, direct composition).* For a stored first-order component
+`G` of `15_data` (`G_AC = 0` at all 8; at all 47 first-order records by the referee's census, R14_15 §E.2):
+* split `G`;
+* solve `F^XG_AB + [d, H] = c·x_pι` exactly for `H` and the scalar `c`;
+* put `λH^X := H`, `μH^Y := G_BB − H`;
+* check by direct composition the X- and Y-equations, `D_K² = 0`, the chain-map property of `χ_1`, the anti-chain
+  property of `χ_2`, and `χ_1χ_2 = G`.
+
+| component | moving colour | `H` space (kernel) | `c` | `f/(λx_p)` | all checks | controls (failing sources) |
+|---|---|---|---|---|---|---|
+| `D_4 ω_1` `S_2→S_1` (brane) | twin on the Y side | 152 (0) | 1 | `e_X` | pass (64/64) | literal cone `D² ≠ 0` 31/64; `χ_1` vs literal cone 47; `χ_2` with `−1_{b''}` 32 |
+| `sl_5 ω_2` step 3 (**new**) | Y side | 120 (0) | 1 | `e_X` | pass | 31; 47; 32 |
+| `sl_5 ω_2` step 6 (**new**) | X side | 120 (0) | 1 | `−e_X` | pass | 31; 59; 32 |
+| `sl_5 ω_2` step 9 (**new**) | unique | 48 (0) | 1 | `e_X` | pass | 31; 55; 32 |
+| `sl_5 ω_2` `S_9→S_8`, data chain (type II on the X side) | X side | 361 (0) | 1 | `−e_X` | pass | 31; 62; 32 |
+| `D_4 ω_3` `S_7→S_6` (brane) | X side | 317 (0) | −1 | `−e_X` | pass | 31; 62; 32 |
+| `sl_6 ω_2` step 5 (**new**, 256 sources) | Y side | 736 (0) | 1 | `e_X` | pass (256/256) | 127/256; 223; 128 |
+| `sl_6 ω_2` step 11 (**new**) | X side | 736 (0) | 1 | `−e_X` | pass | 127/256; 239; 128 |
+
+"All checks" means: the X- and Y-equations at every source of `b'`; `D_K² = 0`, `χ_1` chain and `χ_2` anti-chain at
+every source; `χ_1χ_2 = G` at every source of `S_{J'}`. The referee's independent implementation passed the same tests
+at 12 components (R14_15 §E.2; four of them are also in this table).
+
+So the gluing problem of a step splits into **two one-stack problems** (up to homotopy; R14_15 §B.1): for the stack
+`J·p` the pair `(R^X,H^X)` ("`FR ≃ α x_m` on `C_R`"), for `K'·p` the pair `(R^Y, H^Y)` ("`RF ≃ β x_m` on `C_L`"). The
+rightward edges `R` are the same kind of object on both sides (§0); the homotopies are one-sided null-homotopies of
+the renormalised bigon (09 §5) on the two halves of a stack cube.
+
+*Caveat (after R14_15).* To identify an X-datum literally with a one-stack datum `(R, H)` of the cube of `J·p`, tensored
+with the Y-cube, one needs explicit Koszul twists. For example, Prop. 6 gives `F^X` the sign `(−1)^{|U_Y|}`, which
+must be matched by `R ⊗ (−1)^{|U_Y|}`. These twists are not derived here (Construction 6.1: "not implemented"), and
+whoever transports one-stack data into the envelopes must fix them. Prop. 1.1 itself is not affected.
+
+In module language: `Kos(x_p) ⊠ (X ⊠ Y)` resolves the induced module "`L(p)` with dot 0", and the two maps lift the
+canonical maps `M_{J'} → L(p)∘(…) → M_J` [heuristic, not proved]. 12's decomposition "Y part + σ-image of the Y part
+of the mirrored step" (12 §3.3) is this splitting.
+
+*Converse* [computed only]: given a true component with `G_AC = 0`, are `F^XG_AB` and `G_BCF^Y` homotopic to
+multiples of `x_p ι`, so that `G_BB` splits?
+* First version: in every computed case (09 Prop. 1.3: sl_4 ω_2, D_4) yes (09 Obs. 5.1).
+* Now also at the 8 components of the table above, where `H` is unique in the normal-form ansatz (kernel 0) and
+  `f = ±λe_Xx_p`.
+* The referee's 12 components (R14_15 §E.2) include `D_5 ω_1` step 0 and `sl_6 ω_2` step 0, two failing steps of 12.
+
 *Remark.* `G_AC = 0` is an assumption; §3.4 gives evidence that it may fail at steps with two twins.
 
-**Corollary 1.2 (unique moving colour) [proved].** If `c(p)` occurs once, `ζ = 1`, `h = 0`, `k = 0`, `R = Ψ` is
-the bare reverse move and the whole content of the step is the dot lemma `H` for `c_0 = t(y_0→p)x_{y_0}`
-(the telescoping chain); this is 12 Theorem 2.3 (where both blocks are multiplicity-free). So "division"
-is void for a unique moving colour, and 12's failures there do not occur (12 §2.5: 56/56).
+**Corollary 1.2 (unique moving colour) [proved: the reduction; relabelled after R14_15].** Let `c(p)` occur once.
+Then:
+* `N = 0`, `ζ = 1`, `F = Φ`, and `h = 0` (no twin, so `k = 0` in §3);
+* `R = Ψ` is the bare rightward move. It is an anti-chain map by naturality alone (§2), and it is the klrw basis braid,
+  because its permutation has a unique reduced word;
+* `RF = P = e x_p + c_0` on `C_L`, with `c_0 = t(y_0→p)x_{y_0}` for the inner slot `y_0` of adjacent colour, or
+  `c_0 = 0` if the bigon is the one with the red strand.
+
+So the step reduces to the **dot lemma**: a null-homotopy `H` of `c_0` (the telescoping chain), on each side, and
+"division" is void for a unique moving colour. *What is proved here is this reduction.*
+
+*Existence of `H`:*
+* When both blocks are multiplicity-free, `H` exists: this is 12 Theorem 2.3 (= 09 Cor. 11.2), proved.
+* When a block contains a repeated colour (twin pairs in the blocks), the existence of `H` is 12 Conjecture 6.1 (via
+  12 Conjecture 2.4) and is **computed only**: 56/56 unique-colour steps in 12 §2.5, and 28/28 further steps with a
+  repeated colour in a block, by the referee of 12 (R09_12 §B.3).
+
+(The first version said "the whole content of the step is the dot lemma; this is 12 Theorem 2.3", which overstated
+the proved part.)
 
 ---
 
@@ -140,14 +338,24 @@ the strand of `m` ends at the slot of `a` and is moved again by `d`, which creat
 
 ### 3.1 Exactness implies the chain-map property  **[proved]**
 
-**Proposition 3.1** (rightward analogue of 06 Prop. 5.2). Let `k : C_L → C_R` (components `I → K`,
-`|K| = |I| + 2`) be any family such that every coefficient (klrw basis, dots at the source) of
-`Ψ − d_L k + k d_R` is divisible by `ζ'` at the source, and let `R` be the quotient. Then `d_L R + R d_R = 0`.
+**Proposition 3.1** (rightward analogue of 06 Prop. 5.2). Assume `d'² = 0`, i.e. the tree formula of the prefix `w'`
+is a differential *(hypothesis made explicit after R14_15)*. Let `k : C_L → C_R` (components `I → K`, `|K| = |I| + 2`)
+be any family such that every coefficient (klrw basis, dots at the source) of `Ψ − d_L k + k d_R` is divisible by `ζ'`
+at the source, and let `R` be the quotient. Then `d_L R + R d_R = 0`.
+
+*Where the hypothesis is known.*
+* *Proved* (PROOFS.md Theorems 9, 11): when every colour of `w'` occurs at most twice, or one colour three times and
+  the others at most once. This covers every stack word of `sl_4 ω_2`, `sl_5 ω_2`, `sl_6 ω_2`, `D_4`, `D_5 ω_1`.
+* *Computed only* (PROOFS.md §3; C1′ open): the prefixes of `sl_6 ω_3` and `D_5 ω_5` with a colour three times and
+  another repeated colour.
+* The runs of Computation 3.3 below re-check the anti-chain property of `R` directly in every case, so the counts
+  there do not depend on the hypothesis.
 
 *Proof.* `ζ'` is a product of differences of dots of colour `c`, symmetric in the prefix strands of colour `c`
 and involving otherwise only the dot of the spectator `m`; so it commutes with `d_L` and with `d_R` (06 Prop.
 4.4). Hence `ζ'(d_L R + R d_R) = d_L(Ψ − d_Lk + kd_R) + (Ψ − d_Lk + kd_R)d_R = (d_LΨ + Ψd_R) + (d_Lkd_R − d_Lkd_R)
-= 0` (naturality, `d_L² = d_R² = 0`), and left multiplication by `ζ'` is injective (F1′, 01 Thm. E.1). ∎
+= 0` (naturality, and `d_L² = d_R² = 0`, which is the hypothesis `d'² = 0` since `d_L = 1 ⊗ d'`, `d_R = −d' ⊗ 1`), and
+left multiplication by `ζ'` is injective (F1′, 01 Thm. E.1). ∎
 
 ### 3.2 The homotopy for one twin: a closed formula
 
@@ -252,10 +460,20 @@ needs new shapes beyond.**
 
 With `R` from §3 (Ψ-gauge, `(ii)` coefficient 1), on `C_L`:
 
-    R F  ≃  ±(e x_m + c_0),        e x_m + c_0 = Q = ⌊P/ζζ'⌋_{x_m},
+    R F  ≃  ±(e x_m + c_0),        e x_m + c_0 = (−1)^N Q,   Q = ⌊P/ζζ'⌋_{x_m},
 
-with `c_0` a linear form in the prefix dots that is **not** null-homotopic over the polynomial ring
-(`14_theta.py D 4 1 124321`, log `theta_D4w1_s0.log`, complete ansatz for the homotopy plus a free central linear term: `RF ≃
+with `c_0` a linear form in the prefix dots. *Scope (restricted after R14_15):* that `RF` has this form and that
+`c_0` is **not** null-homotopic over the polynomial ring is **computed at two words only**, not a general fact:
+* `124321` (D_4 ω_1 step 0, right stack): 14's run, below;
+* `324123` (D_4 ω_3 step 0, right stack, the triality image): the referee's rerun of `14_theta.py`, log
+  `R14_logs/rerun_theta_D4w3_324123.log`. The exact identity of Prop. 2.1 holds at 32/32 sources, and
+  `RF ≃ −(e x_m + r_3²t_23t_32u_3(x_{2,1} + x_{2,2}))`. The only null-homotopic central form of the degree is
+  `r_3²t_32²u_3x_{3,2}`.
+
+In both cases "not null-homotopic" means: in the complete homogeneous hom space of the degree of the homotopy, with
+all central linear forms of the degree as free terms. At `124321` (`14_theta.py D 4 1 124321`, log
+`theta_D4w1_s0.log`; 88 unknowns for `H`), the solution set in the coordinates of the central forms is an affine line:
+`RF ≃
 −r_1²t_12²u_1·x_m − r_1²t_12t_21u_1(x_{2,1}+x_{2,2})`, modulo the null-homotopic `r_1²t_12²u_1 x_{1,2}`; the second
 term is exactly the `x_m`-polynomial part of `P/ζζ'`, `14_bigons.py`). Consequently `M·RF + [d_L, H] = ∓M e x_m` has
 **no** solution for `M ∈ {1, u_1, t_21, t_12, u_1t_21, t_12t_21}` (`14_theta2.py`, log `theta2_D4w1_s0.log`, complete
@@ -273,27 +491,38 @@ on `1 ⊗ C(w')` with a homotopy congruent to `M(Ψh + ζkF)` modulo `ζζ'`.
   `tau_A3w2_s0.log`) is not a
   Koszul combination `Σ c_j(x)(1⊗R_j)` of reverse moves of the prefix: it has exchange terms with coefficients
   divisible by `ζ` but not by `ζζ'`.
-* *The intertwiner (Koszul) homotopies are too weak* [proved by a Gröbner computation, `14_phi_ideal.py`, log
-  `phi_ideal.log`]. On
-  `C_Φ(w')` the reverse moves are homotopies for the bigons `P_j` (09 Prop. 8.2); conjugating them through the
-  comparison map produces null-homotopies only of elements of the ideal `(P_1, …, P_{m−1})`. For the D_4 prefix
-  `12432` (red 1) `x_2 + x_5 ∉ (P_1, …, P_5)` and `x_5 ∉`, even over `ℚ(r,t,u)` (while `x_5³ ∈`). But
-  `M c_0 ∝ x_2 + x_5` is null-homotopic on the true cube (4.1). The true cube has strictly more null-homotopic
-  central elements than the intertwiner cube: its homotopies are *renormalised* (`Q_j ≈ P_j/ζ_jζ'_j`, §5).
+* *Koszul-form intertwiner homotopies are too weak* (scope restricted after R14_15).
+  * *The ideal statement* [proved by an ideal computation; `14_phi_ideal.py`, log `phi_ideal.log`]: for the D_4 prefix
+    `12432` (red 1), `x_2 + x_5 ∉ (P_1, …, P_5)` and `x_5 ∉ (P_1, …, P_5)`, even over `ℚ(r,t,u)`, while `x_5³ ∈`.
+    This is elementary (R14_15 §B.1):
+    * `P_1 = u x_1`;
+    * `P_2, P_3, P_4` are linear with leading terms `t x_2`, `t x_3`, `t x_4` modulo the earlier ones;
+    * `P_5 ≡ r_2²t_21t_23t_24 x_5³` modulo `(x_1, …, x_4)`;
+    * so `(P_1, …, P_5) = (x_1, x_2, x_3, x_4, x_5³)` over `ℚ(r,t,u)`.
+  * *What follows* [proved]: on `C_Φ(w')` the reverse moves `Ψ_j` are homotopies for the bigons `P_j` (09 Prop. 8.2).
+    Homotopies of the **Koszul form** `Σ_j a_j(x)Ψ_j` (polynomial coefficients), transported by the comparison map,
+    null-homotope only elements of the ideal `(P_1, …, P_{m−1})`. Since `M c_0 ∝ x_2 + x_5` is null-homotopic on the
+    true cube (4.1), **such homotopies do not produce the (iii) component at D_4 ω_1 step 0**.
+  * *What does not follow* (downgraded after R14_15; unproved remark): that "the true cube has strictly more
+    null-homotopic central elements than the intertwiner cube". This would need every null-homotopic central element
+    of `C_Φ` to lie in `(P_j)`, i.e. a Koszul (resolution) property of `C_Φ`. That property is plausible in the
+    labelled category of 06 Remark 3.5(1) but is not shown. The heuristic remains that the homotopies of the true
+    cube are *renormalised* (`Q_j ≈ P_j/ζ_jζ'_j`, §5).
 
 ### 4.3 What the (iii) component is: the expansion of `c_0` in the renormalised bigons of the block
 
 **Lemma 4.1 [proved].** For every slot `j` of a stack word let `Q_j = ⌊P_j/(ζ_jζ'_j)⌋_{x_j}`. If the pairing
 identity `δ_{c(j),k} + A_j − 2N_j = 1` holds (`A_j` = number of inner slots of adjacent colour; always true in a
-minuscule stack), `Q_j` is a linear form `Q_j = e_j x_j + (linear form in the dots of the slots inner to j)` with
-`e_j = r_{c(j)}^{2N_j}∏ t_{c(j),c(i)}·u^{δ}` ≠ 0. Hence the `Q_j` (`j < m`) are triangular with respect to the slot order,
+minuscule stack), `Q_j` is a linear form `Q_j = (−1)^{N_j}e_j x_j + (linear form in the dots of the slots inner to j)`
+with `e_j = r_{c(j)}^{2N_j}∏ t_{c(j),c(i)}·u^{δ}` ≠ 0 (the sign `(−1)^{N_j}` corrected after R14_15; the first version
+wrote `e_j`). Hence the `Q_j` (`j < m`) are triangular with respect to the slot order,
 every linear form `f` in the prefix dots has a unique expansion `f = Σ_j γ_j Q_j`, `γ_j ∈ ℚ(r,t,u)`, computed
 top-down.
 
-*Proof.* `P_j` has `x_j`-degree `A_j + δ = 2N_j + 1` and leading coefficient `e_j`; `ζ_jζ'_j = ±∏(x_a − x_j)²` is monic of
-degree `2N_j` in `x_j` up to sign; the quotient of a polynomial of degree `2N+1` by a monic one of degree `2N` is linear
-in `x_j` with leading coefficient `±e_j`, and all coefficients are polynomials in the inner dots of total degree one
-by homogeneity. ∎
+*Proof.* `P_j` has `x_j`-degree `A_j + δ = 2N_j + 1` and leading coefficient `e_j`; `ζ_jζ'_j = (−1)^{N_j}∏(x_a − x_j)²`
+has degree `2N_j` in `x_j` and leading coefficient `(−1)^{N_j}`; the quotient of a polynomial of degree `2N+1` by one of
+degree `2N` with leading coefficient `±1` is linear in `x_j` with leading coefficient `(−1)^{N_j}e_j`, and all
+coefficients are polynomials in the inner dots of total degree one by homogeneity. ∎
 
 **Proposition 4.2 (closed formula for the normalisation monomials) [computed].** Expand the constant term `c_0^Y`
 of `Q_p` for the right stack `K'·p` in the `Q_j` of `K'`, and `c_0^X` for the left stack `J·p` in the `Q_j` of `J`.
@@ -380,11 +609,13 @@ diagonal blocks and the off-diagonal block
     ω = ζ_k^{-1} ( 𝔨 h_k − h_k 𝔨 )          (C_R(k) → C_L(k)),
 
 because `ζ_k(F_k𝔨 − 𝔨F_k) = [d, 𝔨h_k − h_k𝔨]` (naturality of `Φ_k`, `(★)`, `[d,𝔨] = f`, `[f, h_k] = 0`). Starting from the
-Koszul homotopies `Ψ_j` of `C_Φ` this produces explicit (if the divisions are exact) null-homotopies on the true cube —
-but only of elements of the intertwiner ideal `(P_1, …, P_n)`, which by 4.2 do not include the elements the gluing
-needs (`x_2 + x_5` at D_4). So the 13-style recursion does **not** extend naively from the differential to the
-gluing maps: the dot homotopies must be renormalised (divided by the twins' `ζζ'`), and the renormalisation is the
-rightward division of §3, applied to the steps of the block elements (5.1).
+Koszul homotopies `Ψ_j` of `C_Φ` (and their combinations `Σ a_j(x)Ψ_j`) this produces explicit (if the divisions are
+exact) null-homotopies on the true cube — but only of elements of the intertwiner ideal `(P_1, …, P_n)`, which by 4.2
+do not include the elements the gluing needs (`x_2 + x_5` at D_4). So the 13-style recursion does **not** extend
+naively from the differential to the gluing maps, *in this Koszul form* (the restriction of 4.2, made explicit after
+R14_15: other homotopies of `C_Φ` are not excluded); heuristically the dot homotopies must be renormalised (divided by
+the twins' `ζζ'`), and the renormalisation is the rightward division of §3, applied to the steps of the block
+elements (5.1).
 
 ### 5.3 Plan for the brane recursion (not carried out)
 
@@ -417,10 +648,16 @@ coefficientwise in the klrw basis with dots at the source). If `p` has no twin: 
 **Construction 6.2 (the normalisation; closed formula).** `λ, μ` of Prop. 4.2 (expansion of `c_0` in the renormalised
 bigons `Q_j` of the block; triangular, Lemma 4.1).
 
-**Theorem 6.3 [proved].** (a) If the division of 6.1 is exact, `R` is an anti-chain map (Prop. 3.1). (b) Given X- and
-Y-data (Def. 1.0) with `F^XR^X + [d,H^X] = α x_pι`, `R^YF^Y + [d,H^Y] = β x_pι`, the map of Prop. 1.1 is a gluing
-component (no `A → C` part). (c) Given `(★)`, `(ζΨ, Ψh)` is an exact Y-datum for the bigon `P` (Prop. 2.1). (d) For a
-unique moving colour 6.1 is void (`R = Ψ`) and the statement reduces to 12 Theorem 2.3.
+**Theorem 6.3 [proved; hypotheses repaired after R14_15].**
+* (a) If the tree formula of the prefix is a differential (`d'² = 0`) and the division of 6.1 is exact, `R` is an
+  anti-chain map (Prop. 3.1).
+* (b) Let `p` be outermost in both stacks. Given X- and Y-data (Def. 1.0) with `F^XR^X + [d,H^X] = α x_pι`,
+  `R^YF^Y + [d,H^Y] = β x_pι`, `α, β ≠ 0`, `ι = (−1)^{|U∩J|}` (Lemma 1.0′), the map of Prop. 1.1 is an anti-chain map
+  (no `A → C` part). Equivalently it is the composite of the chain map `χ_1` into `Kos(f)` and the anti-chain map
+  `χ_2` out of it, with `D_K = d_{b'} − d_{b''} + fι`.
+* (c) Given `(★)`, `(ζΨ, Ψh)` is an exact Y-datum for the bigon `P` (Prop. 2.1).
+* (d) For a unique moving colour 6.1 is void (`R = Ψ`), and the step reduces to the dot lemma for `c_0` (Cor. 1.2).
+  That lemma holds by 12 Theorem 2.3 when both blocks are multiplicity-free, and is computed only otherwise.
 
 **Conjecture 6.4.** (a) For every minuscule step at which the moving element has one twin on the relevant side and the
 arc has a free linker, Construction 6.1 is exact and `R ≃ G_AB/λ` (resp. `G_BC/μ`). (b) The normalisation of the
@@ -450,14 +687,23 @@ solver-free formula**: the (iii) component is missing in general.
 
 ## 7. Status
 
-**Proved (in this file).**
-* Prop. 1.1: an adjacent gluing component in square form is a composite of two one-stack maps through `Kos(x_p)`; the
-  gluing problem splits into an X and a Y one-stack problem. Cor. 1.2: for a unique moving colour this is 12 Thm. 2.3.
+**Proved (in this file).** All of these passed the referee pass `R14_15`, with the repairs listed in the REVISION NOTES;
+parts written after it are marked post-referee (not refereed).
+* Prop. 1.1 (hypotheses after R14_15: `p` outermost in both stacks, `α, β ≠ 0`): X- and Y-data give an anti-chain map
+  `G` (no claim of non-triviality). **Post-referee:** the corrected Koszul clause (`D_K = d_{b'} − d_{b''} + fι`; `χ_1`
+  chain, `χ_2` anti-chain, `χ_1χ_2 = G`) and Lemma 1.0′ (`ι = (−1)^{|U∩J|}`), with new proofs; checked at 8 components
+  (`F14_prop11.py`) and by the referee at 12. Splitting into an X and a Y one-stack problem: up to homotopy; the literal
+  identification with one-stack data needs Koszul twists not derived here.
+* Cor. 1.2 (relabelled): for a unique moving colour the step reduces to the dot lemma for `c_0` (`R = Ψ`, `RF = P`); the
+  dot lemma is 12 Thm. 2.3 for multiplicity-free blocks and computed only otherwise.
 * Prop. 2.1: `(ζΨ)F + [d_L, Ψh] = P` on `C_L`, given `(★)` (06 Prop. 5.2's relation for the transport formula).
-* Prop. 3.1: exact rightward division ⇒ anti-chain edge (the analogue of 06 Prop. 5.2 requested in the brief).
-* Lemma 4.1: the renormalised bigons are triangular linear forms; Lemma 5.1: Y-part of a step = one-stack problem of a prefix.
-* 4.2 (third item) as a Gröbner computation: `x_2 + x_5 ∉ (P_1..P_5)` for the D_4 prefix (so Koszul homotopies of the
-  intertwiner cube cannot give the (iii) component there).
+* Prop. 3.1 (hypothesis `d'² = 0` added after R14_15): exact rightward division ⇒ anti-chain edge (the analogue of 06
+  Prop. 5.2 requested in the brief).
+* Lemma 4.1 (sign `(−1)^{N_j}` corrected): the renormalised bigons are triangular linear forms; Lemma 5.1: Y-part of a
+  step = one-stack problem of a prefix.
+* 4.2 (third item), the ideal statement: `(P_1..P_5) = (x_1..x_4, x_5³)`, so `x_2 + x_5 ∉` for the D_4 prefix; hence
+  homotopies of the Koszul form `Σ a_j(x)Ψ_j` of the intertwiner cube cannot give the (iii) component there. (That the
+  true cube has strictly more null-homotopic central elements than `C_Φ` is **not** proved.)
 
 **Computed (exact arithmetic; klrw; tree-formula cubes; scripts named in each section).**
 * Identity 2.1 with negative controls (3 words). Euclidean division in `x_m` fails (defects shown).
@@ -466,7 +712,8 @@ solver-free formula**: the (iii) component is missing in general.
 * Conjecture R false for two twins in every ansatz tried (complete ansatz at the non-minuscule `2132132`; structured at
   sl_6 ω_3 step 0, where no anti-chain edge with `(ii)` exists in the structured ansatz at all — 12's `G_BC` there is in
   that ansatz, hence not anti-chain); and at the two D_5 ω_5 words without a free linker.
-* `RF ≃ ±(e x_m + c_0)`, `c_0` not null-homotopic; the Y datum exists exactly with 12's normalisation (D_4 step 0).
+* `RF ≃ ±(e x_m + c_0)`, `c_0` not null-homotopic (complete ansatz of the degree): at `124321` (D_4 ω_1 step 0) and, by the
+  referee's rerun, `324123` (D_4 ω_3 step 0) only; the Y datum exists exactly with 12's normalisation (D_4 step 0).
 * Closed formula 4.2 for `λ, μ`: 110 of 114 steps of eight cases; the 4 others are failing steps of 12 (one extra `t`
   there), and at D_5 ω_1 step 0 the smaller predicted normalisation is realised (Y part exists, structured ansatz).
 * (iii) coefficients = expansion coefficients: 98 of 130 at the base vertices of four cases; the other 32 in four classes.
@@ -489,7 +736,8 @@ validated on 68; the sign `−(−1)^{#{i∈I: i>z}}` likewise.
    the brief by direct composition in the two-stack envelopes were **not run** for a division generator.
 4. *`G_AC`:* whether an `A → C` part is forced at the steps of items 1, 2 is undecided (no admissible shape in the ansätze).
 5. *Task B:* the element-by-element recursion for `Cone(g)` or the whole brane was not built; the naive extension
-   (transport of the intertwiner Koszul homotopies, 5.2) provably cannot give the (iii) component at D_4.
+   (transport of the intertwiner homotopies of Koszul form `Σ a_j(x)Ψ_j`, 5.2) provably cannot give the (iii) component
+   at D_4; other homotopies of the intertwiner cube are not excluded (R14_15).
 
 ---
 
@@ -511,6 +759,7 @@ validated on 68; the sign `−(−1)^{#{i∈I: i>z}}` likewise.
 | `14_words.py` | the stack words of all steps of a case |
 | `14_cmp_edge.py`, `14_cmp_edge_all.sh` | division edge vs 12's `G_BC` term by term (one step / all one-twin right stacks) |
 | `14_check12_bc.py` | is 12's `G_BC` an anti-chain map on its own (direct composition, sampled) |
+| `F14_prop11.py`, `F14_prop11_batch.sh` (post-referee, the fixer's) | Prop. 1.1 as revised: cone shape, `ι = (−1)^{|U∩J|}`, X-datum by exact solve, X/Y equations, `D_K² = 0`, `χ_1` chain, `χ_2` anti-chain, `χ_1χ_2 = G`; log `F14_logs/prop11_all.log` |
 
 *Rerun commands for the logs quoted:* `python3 14_onestack.py identity A 3 2 2312 --negctrl`;
 `python3 14_rdiv.py case D 5 5` (etc.); `python3 14_norm.py D 5 1 --compare`; `python3 14_roles.py D 4 1`;

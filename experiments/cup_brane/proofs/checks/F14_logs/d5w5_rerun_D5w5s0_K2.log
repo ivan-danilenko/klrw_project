@@ -1,0 +1,118 @@
+== D5 omega_5 step 0 (default (no type-II-free chain in 200 tries)): p = p1, J = [], chains {'src': (['p1'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2']), 'tgt': ([], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'])}
+   normalisation: (i) at the empty vertex = 1 x the monomial with exponents (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) (12's sigma-generator)
+   piece: 56 sources with at most 2 elements up; closed under d_{S_J'}: True [2s]
+-- variant xin5: linker in,src, enlargement none, max dots 4, monotone + linker condition
+   M_N: 2890 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2890, 'xin5_excluded': 199}
+      assembled 2000/2890 columns, 3058 rows [7s]
+   system: 4051 rows x 2890 columns [7.2s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [7.6s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant avail: linker in,src,avail, enlargement none, max dots 4, monotone + linker condition
+   M_N: 3033 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 3033, 'xin5_excluded': 169}
+      assembled 2000/3033 columns, 3004 rows [0s]
+   system: 4170 rows x 3033 columns [0.4s]
+      2000 pivots [0s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 3 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = 1): True [0.8s]
+      row (weight 1): component p1=BL p2=C p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (7, 6, 8, 7, 6, 9, 10, 11, 10, 9, 8, 7, 6, 5, 4, 3)
+      row (weight -1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+      row (weight -1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid (3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3)
+-- variant in_sigma: linker in,sigma, enlargement none, max dots 4, monotone + linker condition
+   M_N: 3033 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 3033, 'xin5_excluded': 169}
+      assembled 2000/3033 columns, 3004 rows [0s]
+   system: 4170 rows x 3033 columns [0.3s]
+      2000 pivots [0s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 3 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = 1): True [0.7s]
+      row (weight 1): component p1=BL p2=C p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (7, 6, 8, 7, 6, 9, 10, 11, 10, 9, 8, 7, 6, 5, 4, 3)
+      row (weight -1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+      row (weight -1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid (3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3)
+-- variant out: linker out,src, enlargement none, max dots 4, monotone + linker condition
+   M_N: 2773 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2773, 'xin5_excluded': 185}
+      assembled 2000/2773 columns, 3037 rows [2s]
+   system: 3910 rows x 2773 columns [2.5s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [2.9s]
+      row (weight 1): component p1=BL p2=BR p3=C p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (2, 3, 4, 6, 5, 4, 3, 7, 6, 5, 4, 3, 2, 8, 7)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant out_sigma: linker out,sigma, enlargement none, max dots 4, monotone + linker condition
+   M_N: 3033 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 3033, 'xin5_excluded': 169}
+      assembled 2000/3033 columns, 3004 rows [0s]
+   system: 4170 rows x 3033 columns [0.3s]
+      2000 pivots [0s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 3 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = 1): True [0.7s]
+      row (weight 1): component p1=BL p2=C p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (7, 6, 8, 7, 6, 9, 10, 11, 10, 9, 8, 7, 6, 5, 4, 3)
+      row (weight -1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+      row (weight -1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid (3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3)
+-- variant r5: linker in,src, enlargement r_5, max dots 4, monotone + linker condition
+   M_N: 2890 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2890, 'xin5_excluded': 199}
+      assembled 2000/2890 columns, 3058 rows [0s]
+   system: 4051 rows x 2890 columns [0.3s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [0.7s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant u5: linker in,src, enlargement u_5, max dots 4, monotone + linker condition
+   M_N: 2890 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2890, 'xin5_excluded': 199}
+      assembled 2000/2890 columns, 3058 rows [0s]
+   system: 4051 rows x 2890 columns [0.3s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [0.8s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant r3: linker in,src, enlargement r_3, max dots 4, monotone + linker condition
+   M_N: 2896 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2896, 'xin5_excluded': 199}
+      assembled 2000/2896 columns, 3054 rows [0s]
+   system: 4057 rows x 2896 columns [0.3s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [0.7s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant t53: linker in,src, enlargement t_5_3, max dots 4, monotone + linker condition
+   M_N: 2890 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2890, 'xin5_excluded': 199}
+      assembled 2000/2890 columns, 3058 rows [0s]
+   system: 4051 rows x 2890 columns [0.3s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [0.7s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant big: linker in,src, enlargement r_3*r_5*t_5_3*t_3_5*u_5, max dots 4, monotone + linker condition
+   M_N: 3654 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 3654, 'xin5_excluded': 199}
+      assembled 2000/3654 columns, 3283 rows [1s]
+   system: 5076 rows x 3654 columns [2.2s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [2.7s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant dots8: linker in,src, enlargement none, max dots 8, monotone + linker condition
+   M_N: 2890 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 2890, 'xin5_excluded': 199}
+      assembled 2000/2890 columns, 3058 rows [0s]
+   system: 4051 rows x 2890 columns [0.3s]
+   inconsistent system (mod p) [0.0s]
+   mod p: INCONSISTENT
+   EXACT over QQ: INCONSISTENT; certificate = combination of 2 original rows; re-verified on the original columns (y A = 0 on the free unknowns, y b = -1): True [0.7s]
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, braid (8, 7, 9, 10, 11, 10, 9, 8)
+      row (weight 1): component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, braid ()
+-- variant mono: linker in,src, enlargement none, max dots 4, strand-monotone only
+   M_N: 3327 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 3327}
+      assembled 2000/3327 columns, 3020 rows [1s]
+   system: 4439 rows x 3327 columns [1.2s]
+      2000 pivots [0s]
+   solved mod p: 3326 unknowns, 3305 pivots, kernel 21 [0.0s]
+   mod p: consistent, kernel 21
+   EXACT over QQ: consistent; rank 3305 of 3326 free unknowns, kernel 21 [1.7s]
+done [23s]
+exit 0

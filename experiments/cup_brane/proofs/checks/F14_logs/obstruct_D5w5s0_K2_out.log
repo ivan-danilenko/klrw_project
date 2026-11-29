@@ -1,0 +1,10 @@
+step 0 p p1 chains {'src': (['p1'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2']), 'tgt': ([], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'])} default (no type-II-free chain in 200 tries) {'L': [], 'R': [('mixed(in,in)', ('p8', 'p1'), ('p9', 'p6')), ('II', ('p7', 'p3'), ('p9', 'p6')), ('II', ('p6', 'p2'), ('p10', 'p5')), ('I', ('p6', 'p2'), ('p7', 'p3'))]}
+   M_N: 3327 coordinates on 56 sources [0.4s] {'candidates': 6576, 'coords': 3327}
+      assembled 2000/3327 columns, 3245 rows [6s]
+   system: 4439 rows x 3327 columns [10.9s]
+      2000 pivots [0s]
+   solved mod p: 3326 unknowns, 3305 pivots, kernel 21 [0.0s]
+monotone solutions on the piece: kernel 21 basis vectors 21
+linker convention ('out', 'src') - violating coordinates rigid in every monotone solution: 2
+   p1:BL>BR p5:BR>BR(p10) p9:BR>C p10:BR>BR(p5) | source p1=BL p2=C p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR | dots () | coefficient -1
+   p1:BL>BR p5:BR>BR(p10) p9:BR>C p10:BR>BR(p5) | source p1=BL p2=BR p3=C p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR | dots () | coefficient -1

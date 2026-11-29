@@ -1,0 +1,17 @@
+first_* records with N: 47 (of them pieces: 1); no-solution records: 1
+   by case: {("['A', 4]", '2', '3'): 13, ("['A', 5]", '2', '4'): 20, ("['A', 5]", '3', '3'): 3, ("['A', 6]", '2', '5'): 4, ("['D', 5]", '1', '1'): 1, ("['D', 5]", '5', '4'): 5, ("['A', 3]", '2', '2'): 1}
+brane_A3_w2.json                         first-order non-zero components: 6
+brane_A4_w2.json                         first-order non-zero components: 12
+brane_A4_w2_canon.json                   first-order non-zero components: 12
+brane_A5_w2.json                         first-order non-zero components: 20
+brane_D4_w1.json                         first-order non-zero components: 8
+brane_D4_w3.json                         first-order non-zero components: 8
+brane_D5_w1.json                         first-order non-zero components: 10
+exploratory/brane_A4_w2_avail.json       first-order non-zero components: 12
+exploratory/brane_A4_w2_canon_sigma.json first-order non-zero components: 12
+exploratory/brane_A4_w2_sigma.json       first-order non-zero components: 12
+brane first-order components: top level 76, exploratory 36
+TOTAL records: non-exploratory 123 (= 47 first_* + 76 brane); with exploratory 159
+distinct mathematical components (case, J, p, chains of both envelopes) over all records incl. exploratory: 109
+   of them occurring in more than one record: 26
+distinct among the non-exploratory files: 109; the exploratory branes add none (computed inline, same keys)

@@ -1,7 +1,7 @@
 # Proof effort: state of play
 
 Last updated 2026-11-29 (previous update 2026-11-27; rows 08, 11 after the referee report `R08_11` and its
-repair, rows 14–16 brought up to date). `README_FOR_PROVERS.md` is the brief every
+repair; rows 14, 15 after the referee report `R14_15` and its repair; row 16 brought up to date). `README_FOR_PROVERS.md` is the brief every
 prover and referee was given. The results are collected, with their exact hypotheses and status, in
 `../PROOFS.md` (updated on this date from the write-ups 08–13: proved statements in its §2½, computations
 in §3, conjectures in §4); `../NOTES.md` and `../GLUING.md` carry "Update" notes pointing here.
@@ -28,8 +28,8 @@ file back; it says nothing about correctness.
 | 11 | `11_comparison_map.md` | comparison map `G` for every word; **Conjecture H false**; the transport formula (**Conjecture T**); first cyclic step: quotient `= N_T^mon`; after a cyclic step: the term-by-term transport is false, the transported configurations are pure pair configurations (Lemma 4.11) | **refereed (`R08_11`: no fatal error; gaps in Prop. 4.6 — identity of the two words `β_F` — and in §5 — "multiplicities ≤ 3: T = H" drawn from computations; a missing citation in Prop. 5.1; "unblocked" missing in Lemma 4.11; the sign `δ`, numbering, `N_T` vs `N_T^mon`, an incomplete log), revised.** Passed the referee pass: Remark 1.1, Lemmas 4.5′ (= the old Lemma 4.5), 4.11, Props. 4.6 (coefficients; diagrams modulo 07's (D)), 5.1 (relative to 07 §§2, 9), 5.3, Cor. 5.2. Post-referee: Lemma 4.5″ (the bubble sort of Def. 4.5 is the basis braid; closes the gap in 4.6), Lemma 5.4 (= the referee's Lemma R.1) and Cor. 5.5 (multiplicities ≤ 3: transport row = H row, modulo (D)). The referee's own implementation of Def. 4.5 confirms Conjecture T on 21 new cycle-free and 35 new cyclic first-step cases and completes the multiplicity-4 log (91 of 91 cycle-free classes). `T` is now defined with 13's sign `δ`; the plain sign of `11_transport_cyc.py` is recorded in its docstring (harmless there, free coefficients) |
 | 12 | `12_gluing_formula.md` | generator for the adjacent gluing maps, tested by direct composition: unique moving colour (Rule 2.1 with closed signs, 56/56 steps); repeated moving colour (σ-symmetric generator, `= N` on 34 of 35 data components; Conjecture 6.2 under (H1), (H2): 64 of 68 steps); the whole `sl_4 ω_2` and `D_4 ω_1` branes close | **refereed (`R09_12`: Thm. 2.3 correct with one wrong citation in step (a); Lemma 1.1, `H_0` criterion correct, cosmetic gaps), revised.** Proved (passed the referee pass; repairs of wording/citation only, not refereed): Lemma 1.1 (hypothesis `d² = 0` stated), Theorem 2.3 (= 09 Cor. 11.2 with explicit signs; step (a) now via 09 Prop. 8.2, written out), the `H_0` criterion (for the component `G(∅→∅)`, over the polynomial algebra; at every step examined a pure degree statement). Referee's independent tests: Rule 2.1 at the Thm.-2.3 steps of `D_6 ω_1`, `D_7 ω_1`, `sl_8 ω_1`, `sl_7 ω_2`, `sl_8 ω_2`, and at 28/28 unique-colour steps with repeated colours in a block (`D_6 ω_6`, `sl_7 ω_3`; evidence for Conj. 6.1). Open: type II, two interlacings, nesting depth 3, `D_5 ω_5`, higher components |
 | 13 | `13_recursion.md` | the recursion after a cyclic step as a formula (generator v6): all first-step and all 28 second-step cubes, 69/72 third-step cubes, 2/8 of length 10, 74/89 pieces beyond the thresholds, the whole `sl_8 ω_4` poset; three failing configuration types (several pair choices, a cycle through a block, a tadpole) | **done, not refereed.** Nothing new proved. Corrects the sign of 11's `11_transport_cyc.py` (`δ`, Def. 2.5′). One piece (`E6w1_16__7-8-11-13-14-15`) was still running at hand-over and is not counted |
-| 14 | `14_gluing_division.md` | the gluing maps by division: an adjacent gluing component in square form = two one-stack maps through `Kos(x_p)` (Prop. 1.1); rightward edges by exact division (one twin); closed formula for the normalisations `λ, μ` | **done (round 1), not refereed.** Proved: Prop. 1.1, Cor. 1.2, Prop. 2.1 (given (★)), Prop. 3.1, Lemmas 4.1, 5.1. Computed: Conjecture R for one twin with a closed `k` at 68 of 70 stack words, false for two twins; the formula for `λ, μ` at 110 of 114 steps; no full generator (the (iii) component is not obtained by division) |
-| 15 | `15_gluing_data.md` | gluing data beyond the range of the rule of 12: an independent hom-space solver for gluing maps in the normal form N of 10; 131 first-order components; whole branes at all orders | **done, not refereed.** Nothing new proved. Computed: N exists and is unique at every first-order component computed except `D_5 ω_5` step 0, where it does not exist (a counterexample to 10's Conjecture 9.1 at first order); whole branes for `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2`, `D_5 ω_1`; root support fails for `sl_5 ω_2` in N |
+| 14 | `14_gluing_division.md` | the gluing maps by division: an adjacent gluing component in square form = an X- and a Y-datum (two one-stack problems) through `Kos(x_p)` (Prop. 1.1); rightward edges by exact division (one twin, free linker); closed formula for the normalisations `λ, μ`; the (iii) component is a dot lemma, not a division | **refereed (`R14_15`: no fatal error; sign error in the Koszul reformulation of Prop. 1.1; missing hypotheses in Props. 1.1 (`p` outermost, `α, β ≠ 0`) and 3.1 (`d'² = 0`); Cor. 1.2 overstated; §4.2's conclusion overstated), revised.** Passed the referee pass (with the repairs of hypotheses/wording): Prop. 1.1 main statement, Cor. 1.2 as the reduction (existence of the dot homotopy = 12 Thm. 2.3 for multiplicity-free blocks, computed otherwise), Prop. 2.1 (given (★)), Prop. 3.1, Lemmas 4.1 (sign `(−1)^{N_j}` corrected), 5.1, the ideal statement of §4.2 (only Koszul-form homotopies excluded). Post-referee: Lemma 1.0′ (`ι = (−1)^{|U∩J|}`) and the corrected Koszul clause (`χ_1` chain, `χ_2` anti-chain), checked at 8 components by `F14_prop11.py` (5 new) and at 12 by the referee. Computed: edges by division 68/70, `λ, μ` 110/114, "`c_0` not null-homotopic" at two words only (`124321`, and `324123` by the referee); no full generator (the (iii) component is not obtained by division) |
+| 15 | `15_gluing_data.md` | gluing data beyond the range of 12's rule: a hom-space solver for gluing maps in the normal form N of 10; N at first order at 109 distinct components; rules A (attached swaps) and M3 for 12's generator; whole branes at all orders | **refereed (`R14_15`: data re-verify; two logical gaps — mod-p inconsistency / kernels used as statements over ℚ, and "unique in the sense of 10" without the `H_0` argument; Rule A's degree filter unstated; non-root claim overstated beyond order 2; §5.3 misreported; no logs for `D_5 ω_5` step 0), revised.** Proved: nothing of substance; post-referee Lemma 1.2′ (kernel 0 + not null-homotopic ⇒ unique in 10's sense). Exact over ℚ after the revision: no N at `D_5 ω_5` step 0 (12's chains, degree of `λ` and 5 enlargements, ≤ 8 dots, 5 linker conventions, a class with `(i)(∅) ≠ 0`; rerun with logs, certificates, plus the referee's), every higher component of `sl_5 ω_2` in all conventions and `sl_6 ω_2` `S_2→S_0` (N not unique, not always existing), the `H_0` test at all 123 first-order records. Rule A (with the degree filter) and M3: computed rules; the referee's implementation passes 6 new components (`sl_8 ω_2`, `sl_7 ω_3`). Root support fails in N at order 2 (`sl_5 ω_2`, `sl_6 ω_2`); at higher order not meaningful. Counts corrected (123 records / 109 distinct, not 131); stale loader log replaced |
 | 16 | `16_one_stack.md` | the one-stack ingredients of a gluing map: the rightward edge and the null-homotopy of the renormalised bigon | **in progress** |
 
 ## What remains
@@ -41,7 +41,9 @@ file back; it says nothing about correctness.
    are: 09 Theorem 7.1(b) second half and (d) as corrected, 09 Lemmas 2.3, 2.4, the restatement of 09
    Corollary 11.2, the written-out step (a) of 12 Theorem 2.3; the existence paragraph of 08 Proposition 1.4;
    11 Lemma 4.5″ (bubble sort = basis braid), Lemma 5.4 (the referee's Lemma R.1, written into 11) and
-   Corollary 5.5. 13 proves nothing new of substance. (d) Computational counts that disagree inside the
+   Corollary 5.5; 14 Lemma 1.0′ (`ι = (−1)^{|U∩J|}`) and the corrected Koszul clause of 14 Prop. 1.1 (the
+   proved statements of 14 and 15 were refereed in `R14_15_referee.md`); 15 Lemma 1.2′. 13 proves nothing new of
+   substance. (d) Computational counts that disagree inside the
    write-ups: 08 length 9 and 11's length-7 transport log are resolved by R08_11 (counts corrected in 08; the
    log completed by the referee, 91 of 91); 09 Thm. 2.1 / Obs. 8.4 and 10 Rule 8.1 by R09_12; open: 13 ("33
    second-step cubes" count the five words of 11 §4.8 twice, and "cyclic elements occur in 9" of the 28
@@ -58,14 +60,30 @@ file back; it says nothing about correctness.
    `D6w6_14__4-7-10-12-13-14` not solved); tadpoles (`E_7` slot 20). Then the length-10 failures, the whole
    `D_6` poset and `E_7` beyond slot 18. A structural gauge condition replacing 08's G beyond the
    thresholds (pure pair-4-cycles). No statement about cyclic words beyond 08 Props. 1.3, 1.4 is proved.
-4. **Gluing (C10).** Fronts 14 and 15 are finished (not refereed); front 16 is in progress. Open (12 §7, 09, 10): type-II interlacings, two
-   interlacings in one stack, nesting depth 3, the half-spin `D_5` (where (H1), (H2) are not
-   sufficient), a generator for the higher components; 12 Conjecture 2.4 (dot operators), which would
-   prove 12 Conjecture 6.1 beyond multiplicity-free blocks; a closed formula for the homotopy `k` of 09
-   Conjecture R; the transport from the intertwiner model to the true brane; a linker convention
-   independent of the chains (10); larger cases (`sl_6 ω_3`, `D_5` spinors, `sl_7 ω_2` need a hom-space
-   builder restricted by the degree principle, 10 §12.8). Homology over the polynomial ring is open even
-   for `ω_1`.
+4. **Gluing (C10).** Fronts 14 and 15 are finished, refereed (`R14_15`) and revised; front 16 (the one-stack
+   ingredients: rightward edge and dot homotopy, on the reduction of 14 Prop. 1.1) is in progress.
+   *Open from 14, 15:*
+   * the rightward edge with two twins, or with one twin and no free linker (`sl_6 ω_3` step 0, `D_5 ω_5` step 0), and
+     whether `G_AC ≠ 0` is forced there;
+   * a formula for the (iii) component (the dot lemma for `c_0`; 14 Conj. 6.4(c));
+   * the Koszul twists that identify the X-/Y-data with one-stack data literally (14 §1);
+   * the Koszul property of the intertwiner cube (needed to turn 14 §4.2 into "strictly more null-homotopic
+     elements");
+   * a rule for type II at the own pair, for multiplicity 3 (non-consecutive exchanges, 3-cycles) and for the
+     second-order exchange terms (15 §4.3);
+   * a replacement for N where it fails: `D_5 ω_5` step 0, other chains there, and whether the gluing class there has
+     a representative with `(i)(∅) ≠ 0` (no global solution computed); the higher components of `sl_5 ω_2`,
+     `sl_6 ω_2`;
+   * root support "in a suitable gauge" (false in N at order 2);
+   * the mod-p-only `conventions_tried` of `sl_6 ω_2`.
+
+   *Still open from before* (12 §7, 09, 10):
+   * nesting depth 3 and the half-spin `D_5` beyond rule A's range; a generator for the higher components;
+   * 12 Conjecture 2.4 (dot operators), which would prove 12 Conjecture 6.1 beyond multiplicity-free blocks;
+   * the transport from the intertwiner model to the true brane;
+   * a linker convention independent of the chains (10).
+
+   Homology over the polynomial ring is open even for `ω_1`.
 5. **Other open mathematics** (`../PROOFS.md` §4): Conjecture B.9 of `01` (C7); the type-D converse of
    the Deodhar comparison (C8); exactness of the cube over the base ring (`06` §9; C9); a case-free proof
    of the uniqueness of the minimal cyclic ideal (`03` §6).

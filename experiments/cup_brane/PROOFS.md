@@ -5,7 +5,9 @@ Master list of results of the cup-brane project, updated 2026-11-27 from the wri
 and on 2026-11-29 from the write-ups `proofs/08`–`13` (their proved statements are in section 2½, their
 computations in section 3, their conjectures in section 4). Of these, the proved statements of 09, 10, 12
 were refereed in `proofs/R09_12_referee.md`, those of 08 and 11 in `proofs/R08_11_referee.md`, and all five
-were repaired (2026-11-29); 13 is not refereed.
+were repaired (2026-11-29); 13 is not refereed. Also on 2026-11-29: the write-ups `proofs/14` (gluing by division)
+and `proofs/15` (gluing data beyond 12's rule), refereed together in `proofs/R14_15_referee.md` and repaired
+(proved statements in section 2½, computations in section 3, conjectures and refutations in section 4, under C10).
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
   in the write-up named) and has passed one independent referee pass by a separate agent inside
@@ -35,6 +37,20 @@ post-referee). Computed only: the normal form `N_T^mon` of cyclic
 words (08); Conjecture T, the transport formula that replaces the refuted Conjecture H (11); the
 recursion after a cyclic step as a formula, which fails for three configuration types (13); a
 generator for the adjacent gluing maps and the normal form N (09, 10, 12).
+*Added 2026-11-29 (14, 15; refereed in R14_15, repaired).*
+* *Proved (section 2½):*
+  * an adjacent gluing component in square form is assembled from an X-datum and a Y-datum, i.e. one one-stack
+    problem per side (14 Prop. 1.1; the Koszul reformulation corrected post-referee);
+  * an exact rightward division gives an anti-chain edge (14 Prop. 3.1).
+* *Computed:*
+  * the rightward edges by explicit division for one twin with a free linker (68 of 70 stack words);
+  * a closed formula for 12's normalisations (110 of 114 steps);
+  * the normal form N at first order at 109 components;
+  * a rule for its corrections (Rule A, 15).
+* *Refuted, in a stated scope:*
+  * the existence of N (10 Conjecture 9.1) at `D_5 ω_5` step 0;
+  * uniqueness and existence of N for higher components (`sl_5 ω_2`, `sl_6 ω_2`);
+  * root support of the higher components in N at order 2 (`sl_5 ω_2`, `sl_6 ω_2`).
 *Numbering:* Lemma 1 – Proposition 8 keep their old numbers (other files cite them); new ones from 9.
 
 ---
@@ -537,6 +553,57 @@ after it ("post-referee", not refereed). They stay in this section.*
 * **13** proves nothing new of substance (13 Status): its objects are 11 Lemma 4.11, and that exactness
   of the division at every step implies `d² = 0` is Theorem 13(c) with induction on the length.
 
+*From the write-ups 14 and 15 (2026-11-29). Their proved statements were refereed in `proofs/R14_15_referee.md` (no
+fatal error; a sign error in the Koszul reformulation of 14 Prop. 1.1; missing hypotheses in 14 Prop. 1.1 and 3.1; an
+overstated corollary and an overstated conclusion in 14; the mod-p logic of 15). All were repaired the same day; the
+convention is that of the 08–12 entries above. Notation of 09 (above) and 14 §0: one stack word `w = w'·m`, `C_L`
+(`m ∉ I`), `C_R` (`m ∈ I`), `d_L = 1 ⊗ d'`, `d_R = −d' ⊗ 1`, `F : C_R → C_L`; `Ψ` the rightward natural move (`φ` at
+every crossing of `m` with a twin); `ζ' = ∏_{a<m, c(a)=c(m)}(x_m − x_a)`; `P` the labelled bigon of `m`.*
+
+* **14** (`14_gluing_division.md` §§1–5; refereed: `R14_15`, no fatal error; repaired).
+
+  *Passed the referee pass*, with repairs of hypotheses or wording only:
+  * *Proposition 1.1*, main statement. Hypotheses, made explicit after R14_15:
+    * `p` is outermost in the left stack of `S_{J'}` and in the right stack of `S_J` (12's default chains);
+    * X-data `(R^X : a → b'', H^X : b' → b'')` with `R^X` anti-chain and `F^XR^X + [d, H^X] = α x_pι`;
+    * Y-data `(R^Y : b' → c, H^Y)` with `R^YF^Y + [d, H^Y] = β x_pι`;
+    * `α, β ≠ 0`.
+
+    Then `G = λR^X + μR^Y + λH^X + μH^Y` (`λα + μβ = 0`) is an anti-chain map `S_{J'} → S_J` without `A → C` part.
+    Non-triviality is not claimed. Without the first hypothesis the identification of `b'` with `b''` fails:
+    `brane_D4_w1` `S_4 → S_2` (`proofs/checks/F14_logs/prop11_all.log`).
+  * *Corollary 1.2*, relabelled: for a moving colour that occurs once, the step reduces to the dot lemma for `c_0`
+    (`R = Ψ`, `RF = P`). The dot lemma itself is 12 Thm. 2.3 for multiplicity-free blocks, and computed only otherwise.
+  * *Proposition 2.1*: if (★) of Theorem 13(c) holds at the last slot, then `(ζΨ)F + [d_L, Ψh] = P` on `C_L`.
+  * *Proposition 3.1* (hypothesis `d'² = 0` added after R14_15): if every coefficient of `Ψ − d_Lk + kd_R` is divisible by
+    `ζ'`, the quotient `R` is an anti-chain map `C_L → C_R`.
+  * *Lemma 4.1*: under the pairing identity, `Q_j = ⌊P_j/ζ_jζ'_j⌋_{x_j}` is a linear form with `x_j`-coefficient
+    `(−1)^{N_j}e_j`. The sign was corrected after R14_15; the `Q_j` are triangular.
+  * *Lemma 5.1*: the Y-part of the step of `y_j` is the one-stack problem of the prefix `w_{≤j}`.
+  * *14 §4.2, the ideal statement*: for the `D_4` prefix `12432`, `(P_1, …, P_5) = (x_1, …, x_4, x_5³)` over `ℚ(r,t,u)`.
+    Hence homotopies of the Koszul form `Σ a_j(x)Ψ_j` of the intertwiner cube cannot give the (iii) component at
+    `D_4 ω_1` step 0. That the true cube has strictly more null-homotopic central elements is **not** proved
+    (downgraded after R14_15).
+
+  ***Post-referee*** (written after R14_15, not refereed):
+  * *Lemma 1.0′*: on tree-formula envelopes (Prop. 6's sign), with `p` outermost, `ι = (−1)^{|U∩J|}·e : b' → b''`
+    satisfies `d_{b'}ι = ιd_{b''}`. Proof: `p` is neither a member nor a linker of any pair of `J` or `K'`, and is
+    crossed by no move. The `K'`-terms of both envelopes agree, and the `J`-terms differ by the sign of `p ∈ I`.
+  * *The Koszul clause of Prop. 1.1*, which as first stated had a sign error. With `f = λαx_p` and
+    `Kos(f) = (b' ⊕ b'', d_{b'} − d_{b''} + fι)`:
+    * `χ_1 = (1, λH^X, λR^X) : S_{J'} → Kos(f)` is a chain map;
+    * `χ_2 = (μR^Y, μH^Y, 1) : Kos(f) → S_J` is an anti-chain map;
+    * `χ_1χ_2 = G`.
+
+    The first version's `Cone(fι)`, with the total differential `d + d + fι`, is not a complex.
+  * Both were checked at 8 components (`F14_prop11.py`; 5 of them new) and, by the referee's implementation, at 12
+    (R14_15 §E.2).
+  * The literal identification of an X-datum with a one-stack datum of `J·p` needs Koszul twists that are not derived.
+* **15** proves nothing of substance (a data file). Its uniqueness criterion (kernel mod `p` ≥ kernel over ℚ, integer
+  matrices) passed the referee pass. ***Post-referee:*** *15 Lemma 1.2′*: if the homogeneous system on `M_N` has
+  kernel 0 and the normalised anti-chain `G ∈ M_N` is not null-homotopic (12's `H_0` criterion), then the class of `G`
+  has exactly one representative in N (10's sense).
+
 ---
 
 ## 3. Tier 2: finite exact computation
@@ -589,6 +656,20 @@ after it ("post-referee", not refereed). They stay in this section.*
 | Rules for the terms of N (10 §8): 8.1 ((i), (ii) at every source) 34 of 34 components (10 first said 32 and 31; corrected after R09_12); 8.3 (second-order `ω_1` pattern) 10/10; 8.4 (X(b)) 464 source checks; 8.5 (X(y)) on the right side only; 8.2 ((iii q)) fails when pairs interact (192 of 2312 source checks) | `sl_4 ω_2`, `D_4 ω_1` full; `sl_5 ω_2`, `D_4 ω_3` step-local | klrw, 10 §12.7 |
 | 12 Rule 2.1 (unique moving colour, closed signs; section 2½) satisfies `D² = 0` by direct composition | 56 of 56 unique-colour steps in nine cases (`sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2` at all vertices, `sl_7 ω_2`, `sl_6 ω_3`, `D_5 ω_5` at sampled vertices); not null-homotopic by the `H_0` criterion at the 30 steps of the first six cases (a degree statement: the span is empty, R09_12); `= N` on all 18 data components, including the two `sl_5 ω_2` steps where 09's generator failed (a sign problem only). *Independently (referee's own implementation from the text):* all Theorem-2.3 steps of `D_6 ω_1` (4, all 1024 sources; also random chains), `D_7 ω_1` (4, 200 sampled), `sl_8 ω_1` (7, all 128), `sl_7 ω_2` (4, all 1024; random chains 300 sampled), `sl_8 ω_2` (4, 256 sampled), negative controls detected; and, outside Theorem 2.3 (12 Conj. 6.1), 28 of 28 unique-colour steps with a repeated colour in a block: `D_6 ω_6` 8 (150 sampled each), `sl_7 ω_3` 20 (120 sampled each) | direct composition, 12 §§2, 4, 6.5; `R09_rule21.py`, R09_12 §B.3 |
 | 12's σ-symmetric generator for a repeated moving colour (12 §6) | `= N` on 34 of the 35 adjacent data components (exception: `sl_5 ω_2` `S_9 → S_8` with the data's type-II chain); under 12's hypotheses (H1), (H2) 64 of 68 steps pass (the 4 failures: `D_5 ω_5`), outside them 0 of 20; with these first-order maps and N's higher components the whole `sl_4 ω_2` and `D_4 ω_1` branes satisfy `D² = 0` | direct composition, 12 §§3–6 |
+| 14 Prop. 1.1 (section 2½) in action: a true first-order component (`G_AC = 0`) splits through `Kos(x_p)`. `F^XG_AB ≃ c·x_pι`, with `H` unique in the normal-form ansatz `b' → b''`, `c = ±λe_X`; the revised Koszul clause holds (`χ_1` chain, `χ_2` anti-chain, `χ_1χ_2 = G`); the literal cone `d + d + fι` has `D² ≠ 0` | 8 components, 5 new against the referee's (`sl_5 ω_2` steps 3, 6, 9, `S_9→S_8` data chain; `sl_6 ω_2` steps 5, 11; `D_4 ω_1` `S_2→S_1`, `D_4 ω_3` `S_7→S_6`); the referee's own implementation at 12 (incl. the failing steps `D_5 ω_1` step 0, `sl_6 ω_2` step 0 of 12) | klrw, `F14_prop11.py` (post-referee); R14_15 §E.2 |
+| 14 Prop. 2.1, the exact natural identity `(ζΨ)F + [d_L, Ψh] = P` on `C_L`, with negative controls | `2312`, `3423412`, `12354321` (14); independently 7 words not used in 14, incl. the two-twin word `345234123` (`124321`, `342312`, `324123`, `45342312`, `43523124`, `34523124`) | klrw, 14 §2; R14_15 §B.1 |
+| Rightward edges by division (14 Def. 3.2; one twin `a`, free linker `z`, `k = −r_c(−1)^{#{i∈I:i>z}}`[hand-over `(a m)`, `z` raised]): `Ψ − d_Lk + kd_R` is divisible by `ζ'` at every source, `R` anti-chain | **68 of 70** one-twin stack words (left and right stacks of all steps, 12's chains) of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_6 ω_2`, `D_5 ω_1`, `sl_6 ω_3`, `D_5 ω_5`, for every free linker; the 2 others have no free linker (`D_5 ω_5` step 0 right stack, step 19 left); negative control detected; the referee's reruns (4 cases) identical. With the innermost free linker `μR` = 12's `G_BC` term by term at 25 of the 34 one-twin right stacks (at the other 9, 12 uses a linker with an inner twin) | klrw, 14 §3.3; R14_15 §E.4 |
+| Where the edge division fails | two twins: no `k` in the complete ansatz at the non-minuscule `2132132`; no anti-chain edge with `(ii)` in the structured ansatz at `sl_6 ω_3` step 0 (12's `G_BC` there is in that ansatz, hence not anti-chain: 16 of 24 sampled sources); one twin, no free linker (`D_5 ω_5` step 0); the complete-ansatz run at `sl_6 ω_3` step 0 timed out | klrw, 14 §3.4 |
+| `RF ≃ ±(e x_m + c_0)` on `C_L` with `c_0` not null-homotopic (complete ansatz of the degree); the Y datum exists exactly with 12's normalisation | `124321` (`D_4 ω_1` step 0); `324123` (`D_4 ω_3` step 0, the referee's rerun). Not a general fact | klrw, 14 §4.1; R14_15 §B.1 |
+| Closed formula for 12's normalisation monomials `λ, μ` (14 Prop. 4.2: expansion of `c_0` in the renormalised bigons `Q_j`) | **110 of 114** steps: `sl_4 ω_2` 6/6, `sl_5 ω_2` 12/12, `D_4 ω_1` 8/8, `D_4 ω_3` 8/8, `sl_6 ω_2` 20/20, `sl_6 ω_3` 30/30, `D_5 ω_1` 8/10, `D_5 ω_5` 18/20. The 4 others are failing steps of 12, where 12's monomial has one extra `t`; at `D_5 ω_1` step 0 the smaller predicted one is realised. The referee's reruns (4 cases) are identical | klrw, 14 §4.3; R14_15 §E.4 |
+| 12's (iii) coefficients at the base vertex = the expansion coefficients `±μγ_q` | 98 of 130 (four cases), the other 32 in four explained classes | klrw, 14 Obs. 4.3 |
+| The Y part `M·(R_div, H)` exists, with the division edge and `H` in a small structured ansatz | at the failing steps of 12 `D_5 ω_1` step 0 (also with the smaller predicted `M`) and `sl_6 ω_2` step 0; complete ansatz at `D_4 ω_1` step 0 | klrw, 14 §4.4 |
+| Normal form N (10 Def. 5.2) at first order: exists (exact, direct composition at every source), kernel 0 (mod `p`, hence over ℚ), not null-homotopic (exact `H_0` test; the span at `∅` empty at 122 of the 123 records), hence unique in 10's sense (15 Lemma 1.2′) | 123 first-order records = **109 distinct components** (step × chains) in 15's data: all steps of `sl_5 ω_2`, `sl_6 ω_2` (12's chains), whole-brane first orders of `sl_4 ω_2`, `sl_5 ω_2` (two chain choices), `sl_6 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, and the failing steps of 12 (`sl_6 ω_3` steps 0, 1, 2; `D_5 ω_1` step 0; `D_5 ω_5` steps 2, 3, 16, 17, step 1 on a piece; `sl_7 ω_2` steps 0, 24, 28, 29). At `sl_6 ω_3` step 0, `D_5 ω_5` step 1: among maps with ≤ 4 dots per term. Every data file re-verified by 15's loader (rerun after R14_15) and 13 files by the referee | klrw, 15 §§1–2, `F14_h0.py`, `F14_count.py`; R14_15 §E.1 |
+| **No N at `D_5 ω_5` step 0:** on the piece of the 56 sources with ≤ 2 elements up (closed under `d`, so global), no anti-chain map in `M_N` with `(i)(∅) ≠ 0`; the `H_0` span at `∅` is empty, so `(i)(∅)` is a homotopy invariant | 12's chains; the degree of `λ` and the enlargements `×r_5, u_5, r_3, t_5_3, r_3r_5t_5_3t_3_5u_5`; up to 8 dots; the linker conventions `in,src` (Xin5), `in,src,avail`, `in,sigma`, `out,src`, `out,sigma`: each **inconsistent over ℚ**, with a re-verified certificate of 2–3 rows. Strand-monotone alone: an exact 21-dimensional family, in which 2 Xin5-violating coordinates are rigid. Independently by the referee (own enumeration and solver) | klrw, 15 §2, `F14_d5w5_rerun.py`; R14_15 §E.3 |
+| 15's Rule A (attached swaps, with the degree filter) and Rule M3, added to 12's σ-generator: generator `= N` term by term, or `D² = 0` | `= N` at 8 components not used for fitting (`D_5 ω_5` s2, s3, s16, s17; `sl_6 ω_2` s2, s3; `sl_5 ω_2` s0; `sl_7 ω_2` s0, 5676 terms, 750 attached); `D² = 0` at `sl_7 ω_2` s2, s3 and on `D_6 ω_1` (12/12, sampled); **independently** (the referee's implementation from the text): `sl_8 ω_2` s9, s5, `sl_7 ω_3` s16, s11 at all 4096 sources, `sl_8 ω_2` s0, s15 sampled, negative controls detected. Fails: type II at the own pair, multiplicity 3 with non-consecutive exchanges, `sl_6 ω_2` s19, `sl_7 ω_2` s24, 28, 29, `D_5 ω_5` s0, 1, 18, 19, `E_6 ω_1` s0–10 (sampled) | klrw, 15 §4; R14_15 §§B.2(d), E.6 |
+| Whole branes in N, all orders (Massey equation exact at every source) | `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1` (every component unique; support = root pairs); `sl_5 ω_2` (two chain choices), `sl_6 ω_2` (78 non-zero components). 10's Rule 8.3 holds on the five branes it was tested on | klrw, 15 §5 |
+| Higher components of N, exact over ℚ in all seven linker conventions (stored lower components): **not unique** (Xin5 kernel 1 at `sl_5 ω_2` `7→4` dump chains, `6→2` canonical; kernels independent of the lower components), **not existing** in Xin5 (`4→0` dump, `3→0`, `9→6`, `9→7` canonical; `sl_6 ω_2` `2→0` in every linker convention, a 5-dimensional `mono` family) | all higher components of both `sl_5 ω_2` branes and `sl_6 ω_2` `S_2→S_0`; the other `sl_6 ω_2` components mod `p` only | klrw, 15 §5.3, `F14_massey_exact.py`; R14_15 §E.5 |
+| Non-root higher components in N are non-zero **at order 2** (forced: unique, with non-zero right-hand side from the unique first-order N) | `sl_5 ω_2`: `8→5` (dump), `4→1`, `8→4` (canonical); `sl_6 ω_2`: `4→1`, `7→3`, `9→4`, `12→7`, `13→9` (mod `p`). At order 4 (`sl_5 ω_2`) they depend on choices in non-unique lower components | klrw, 15 §5 |
 | Cyclic local pieces: all tree terms present (solver's normal form); single-cycle rule fits 95 of 101 components | 32 pieces of `D_6`, `E_6`, `A_7 ω_4`. *(Superseded by the rows on `N_T^mon` above: the single-cycle rule misses four families, 08 §7.)* | klrw, `NOTES.md` §6 |
 | Identity N (07 §5.5) | 7 words in `A_2`, `A_3`, `D_4` | own engine, 07 |
 
@@ -607,6 +688,15 @@ on the `H⁺`/`H⁺'` division (08 §9, C2, C2′) by Conjecture T; 11's recursi
 of 13; 09's Conjecture D (corrected dot homotopies) is not needed at the steps that motivated it (C10).
 **New:** the normal-form conjectures of 08 (under C4′), the recursion of 13, Conjecture R and the
 intertwiner square of 09, Conjectures 9.1, 9.2 of 10, Conjectures 6.1, 6.2, 2.4 of 12 (under C10).
+*Changes of 2026-11-29 (from 14, 15, after R14_15).* All under C10.
+* **Refuted, in the scope stated there:**
+  * the existence part of 10's Conjecture 9.1 at first order, at `D_5 ω_5` step 0;
+  * 10's Conjecture 9.1 for higher components: N is neither unique nor always existing (`sl_5 ω_2`, `sl_6 ω_2`);
+  * 09's root support of the higher components, *in N*, at order 2 (`sl_5 ω_2`, `sl_6 ω_2`). The "suitable gauge"
+    version stays open.
+* **Settled in part:** 09's Conjecture R, by an explicit `k` for one twin with a free linker (computed, 68/70). It is
+  false or needs new shapes for two twins (computed).
+* **New:** Conjecture 6.4 of 14; Rules A and M3 of 15 (computed rules).
 
 **C1′ (tree formula; replaces C1).** For every word (any simply-laced `Γ`, any red colour) without
 cyclic configuration — equivalently (Theorem 17) avoiding T, B, N — the tree formula satisfies
@@ -799,8 +889,9 @@ higher homology (06 §9). Likewise the homology of the I-brane over `R` (02). Op
 
 **C10 (gluing beyond `ω_1`).** A closed formula for the gluing maps for `ω_2`, `D_4`. Open; the chain
 maps are far from unique even over the polynomial algebra (`GLUING.md` §3). In progress: 09, 10.
-*Update 2026-11-29 (09, 10, 12 finished, their proved statements refereed in R09_12 and repaired; in progress: 14, the gluing maps by division,
-`proofs/14_gluing_division.md`, and 15, gluing data beyond the range of the rule, `proofs/15_gluing_data.md`).*
+*Update 2026-11-29 (09, 10, 12 finished, their proved statements refereed in R09_12 and repaired; 14, the gluing maps
+by division, `proofs/14_gluing_division.md`, and 15, gluing data beyond the range of the rule, `proofs/15_gluing_data.md`,
+finished, refereed in R14_15 and repaired; front 16 (the one-stack ingredients) in progress).*
 Notation of section 2½ (09). Known: the square picture, the edges as renormalised intertwiners and the
 coefficient rule `λe_X = μe_Y` (computed; its monomial part proved, 09 Prop. 2.2); every higher component
 is fixed up to gauge by the adjacent ones (computed, 33 pairs); for a moving colour that occurs once a
@@ -845,6 +936,20 @@ conjectures:
   second-order components contain exactly the `ω_1` terms plus exchange terms (9.2). The opposite linker convention Xout5, called equally good in the first version of 10 §9, has no
   representative at `D_4 ω_1` steps 1, 7 and `D_4 ω_3` steps 1, 7 (10 §§7.5, 12.5; R09_12 §F.5). Open: a linker convention independent of the chains (Xin5 is not
   preserved by σ∘τ for `sl_5 ω_2`, 10 §10).
+  **Status after 15 (R14_15; all exact over ℚ):**
+  * *First order, where it holds:* N exists and is unique (in 10's sense, 15 Lemma 1.2′) at 109 distinct first-order
+    components (section 3).
+  * *First order, where it fails:* at `D_5 ω_5` step 0, with 12's chains, there is **no N-representative with
+    `(i)(∅) ≠ 0`**. This holds in the degree of `λ` and five enlargements, up to 8 dots, and for the linker conventions
+    `in,src`, `in,src,avail`, `in,sigma`, `out,src`, `out,sigma`. The `(i)(∅)` coefficient is a homotopy invariant
+    there (empty `H_0` span). So Conjecture 9.1 fails at this step **if** the gluing class has a representative of
+    such a degree with `(i)(∅) ≠ 0`, which is not computed: no global solution exists in the data. Other chains were
+    not tried; none of 12's chooser's 200 random tries was type-II-free.
+  * *Higher components, uniqueness:* false. Xin5 kernel 1 at `sl_5 ω_2` `7→4` (dump chains) and `6→2` (canonical).
+  * *Higher components, existence:* false in Xin5, e.g. `sl_5 ω_2` `4→0` (dump), `3→0` (canonical), both of order 2.
+    At `sl_6 ω_2` `2→0` there is no solution in any linker convention, and a 5-dimensional `mono` family.
+  * So "the higher components are then determined by the first-order ones" fails *in N*. That they are determined up
+    to gauge (09 §6) is not affected.
 * **09 Conjecture R (rightward renormalisation, 09 §8.1).** For an adjacent step let `Ψ^X : a → b''` be
   the move of `p` rightwards through `X` with the intertwiner `φ` at every same-colour crossing, and
   `ζ'_X = ∏_{y∈J, c(y)=c}(x_p − x_y)`. Conjecture: for every minuscule step there are a polynomial `R^X` and a
@@ -853,6 +958,15 @@ conjectures:
   at three steps with a colour twice the sparsest `k` is the exchange of `p` with its twin together with
   one linker between them moving one region to the right. The rightward edges are not mirror images or
   transposes of the leftward ones once the block contains the twin of `p` (09 §10).
+  *Status after 14 (computed):*
+  * **One twin with a free linker:** an explicit `k`, hence an explicit `R`, exact at 68 of the 70 such stack words of
+    eight cases (14 Def. 3.2, section 3). Here `k` is the hand-over at the twin with the free linker `z` raised; a
+    free linker is a linker with no slot of its own colour inside it.
+  * **Two twins** (complete ansatz at the non-minuscule `2132132`; structured ansatz at `sl_6 ω_3` step 0 right stack)
+    and **one twin without a free linker** (`D_5 ω_5` step 0 right stack): no solution in the ansätze tried. The other
+    two-twin stacks (`sl_6 ω_3` step 29, `D_5 ω_5` steps 1, 18) and `D_5 ω_5` step 19 were not solved. 12's `G_BC` is not anti-chain at
+    `sl_6 ω_3` step 0. Whether `G_AC ≠ 0` is forced there is undecided.
+  * The proved part is 14 Prop. 3.1 (exact division ⇒ anti-chain edge, given `d'² = 0`).
 * **09 intertwiner square (09 Def. 8.3, §8.3).** In the intertwiner model (envelopes = cones of the
   intertwiner moves) the map `N = αζ_Yζ'_YΨ^X + βζ_Xζ'_XΨ^Y + Σ_jc_jh_j` (`α = e_Y`, `β = e_X`, `h_j` the
   reverse moves of 09 Prop. 8.2) is a gluing component iff the ideal-membership relation (8.2) holds; it
@@ -865,6 +979,29 @@ conjectures:
   (observed in the dumps of `sl_5 ω_1`, `sl_6 ω_1`, `sl_4 ω_2`, `D_4 ω_1`; 4 non-root non-zero components
   in the raw `sl_5 ω_2` dump, which by Observation 6.1 are gauge-dependent); the dot lemma (09 §7(e)) for
   all minuscule stacks.
+  *Root support, status after 15 (R14_15):*
+  * **False in N at order 2.** The non-root components `sl_5 ω_2` `8→5` (dump chains), `4→1`, `8→4` (canonical) are
+    unique over ℚ, and their right-hand side, built from the unique first-order N, is non-zero; so they are non-zero
+    in N. The same holds for 5 order-2 components of `sl_6 ω_2` (mod p).
+  * **Not meaningful at order 4.** The non-root components there depend on choices inside non-unique lower components.
+  * **Exactly the root pairs** for `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, at every order.
+  * "In a suitable gauge" is open: no gauge search was made, and a gauge may leave N at first order.
+* **14 Conjecture 6.4 (gluing by division).**
+  * (a) At every minuscule step where the moving element has one twin on the relevant side and the arc has a free
+    linker, the division of 14 §3 is exact and `R ≃ G_AB/λ` (resp. `G_BC/μ`). *Evidence:* 68/70; equal to 12's
+    `G_BC/μ` term by term at 25 of 34.
+  * (b) The normalisation of the adjacent gluing class is the closed formula of 14 Prop. 4.2. *Evidence:* 110/114.
+  * (c) The (iii) component is `Σ_q μγ_q(1⊗(R_q + H_q))^{ext}` plus a division part plus exchange corrections; the role
+    multiplicities of 12 are the expansion coefficients `γ_q`. *Evidence:* 98/130 coefficients; no generator.
+* **15 Rules A and M3** (corrections to 12's generator, computed rules). *Rule A*, attached swaps:
+  * a term `T` gets the child `T∘swap(π_2)` for every pair `π_2` in the tree state that is linked to `T` through
+    exactly one member `z` of an exchanged pair of `T`;
+  * `z` must carry a dot of `T` if `T` is dotted;
+  * the degree principle must give a polynomial monomial for the child;
+  * the sign is `−1` iff `z` is the outer member.
+
+  *Rule M3* lowers by one the `a`-role of an element that is also the inner linker of an interlaced spectator pair.
+  *Evidence:* section 3 (the referee tested 6 new components); M3 has 4 positive components and is a candidate.
 
 ---
 
@@ -885,7 +1022,10 @@ conjectures:
   Lemmas 4.5″ (bubble sort = basis braid), 5.4 (second-kind slots); degrees and the linear
   independence of the parameter degrees — 09 Prop. 2.2 with Lemmas 2.3, 2.4, 10 Prop. 5.3 (given its rank
   computation, or by 09 Lemma 2.3), 08 Props. 1.3, 1.4 (which use 04 Cor. 7.2, hence (F1)); only the
-  presentation — 09 Thm. 7.1, Prop. 8.2, Cor. 11.2, 12 Lemma 1.1, Thm. 2.3.
+  presentation — 09 Thm. 7.1, Prop. 8.2, Cor. 11.2, 12 Lemma 1.1, Thm. 2.3. *14 (R14_15):* formal homological algebra —
+  14 Prop. 1.1 with its Koszul clause and Lemma 1.0′ (the sign rule of `formula.py`, Prop. 6); the presentation and
+  (F1′) — 14 Props. 2.1 (given (★)), 3.1 (injectivity of `ζ'·`); polynomial algebra — 14 Lemma 4.1 and the ideal
+  statement of 14 §4.2; combinatorial — 14 Lemma 5.1; linear algebra — 15 Lemma 1.2′.
 * **Tier 2** would have to be redone by verified code; every `klrw`-based row rests on the unproved
   identification of Definition A.1 with `klrw`.
 * **Fixed definitions:** §1.1 with its signs; `β` = 01 Def. B.10 (other reduced words only where

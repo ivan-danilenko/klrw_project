@@ -1,0 +1,11 @@
+== brane_A5_w2.json: 1 components [4s]
+S_2 -> S_0: order 2, movers ['p1', 'p2'], root True; rhs 1562 terms; 15 recorded: convention mono, kernel 5, tried [['in,src', 6729, None], ['in,sigma', 6911, None], ['in,src,avail', 6911, None], ['out,src', 6473, None], ['out,sigma', 6911, None], ['mono', 7093, 5], ['none', 10167, 1031]]
+   in,src          6729 coords: NO solution (certificate: 1 rows, re-verified True) [64.0s]
+   in,sigma        6911 coords: NO solution (certificate: 2 rows, re-verified True) [4.7s]
+   in,src,avail    6911 coords: NO solution (certificate: 2 rows, re-verified True) [2.4s]
+   out,src         6473 coords: NO solution (certificate: 1 rows, re-verified True) [3.6s]
+   out,sigma       6911 coords: NO solution (certificate: 2 rows, re-verified True) [2.4s]
+   mono            7093 coords: solvable, kernel 5 [3.9s]
+   none           10167 coords: solvable, kernel 1031 [79.6s]
+done [167s]
+exit 0

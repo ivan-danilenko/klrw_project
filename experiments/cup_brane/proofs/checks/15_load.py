@@ -153,10 +153,18 @@ if __name__ == "__main__":
             bad = massey_defect(ctx, env[k], env[m], G2, [], [U] + [V for V in env[k].vertices() if U in env[k].d(V)])
             log("negative control (one coefficient of S_%d -> S_%d doubled): %s" % (k, m, "detected" if bad else "NOT detected"))
     else:
+        if "N_terms" not in raw:               # (added after R14_15 E.1) a no-solution record: nothing to rebuild
+            log("%s: no-solution record (solution: %s, %s): nothing to check" % (path, raw.get("solution"), raw.get("piece", "all sources")))
+            sys.exit(0)
         rec = load_first(path)
         step, G = rec["step"], rec["G"]
-        n, fails = L.check_all(step, lambda U: G.get(U, {}))
-        log("%s: %d terms; d G + G d = 0 at %d/%d sources" % (path, len(raw["N_terms"]), n - len(fails), n))
+        srcs = None
+        if "maxup" in str(raw.get("piece", "")):     # (added after R14_15 E.1) a piece record: check on the piece only
+            K = int(str(raw["piece"]).split("maxup")[1].strip(" )"))
+            srcs = [U for U in step.S.vertices() if len(U) <= K]
+        n, fails = L.check_all(step, lambda U: G.get(U, {}), srcs)
+        log("%s: %d terms; d G + G d = 0 at %d/%d sources%s" % (path, len(raw["N_terms"]), n - len(fails), n,
+                                                               " (the piece: sources with <= %d up)" % K if srcs is not None else ""))
         if "--noneg" not in sys.argv:
             G2, U = perturbed(G)
             _, f2 = L.check_all(step, lambda V: G2.get(V, {}), [U] + [V for V in step.S.vertices() if U in step.S.d(V)])

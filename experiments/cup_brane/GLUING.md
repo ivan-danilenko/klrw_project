@@ -217,7 +217,7 @@ normal form is needed.
   *(Update 2026-11-29: partly done, §5 — a closed rule for a moving colour occurring once, a rule with a
   known range and known failures for a repeated one; the components between non-adjacent envelopes
   are determined up to gauge by the adjacent ones, but their exchange terms have no rule. Fronts
-  `proofs/14_gluing_division.md` and `proofs/15_gluing_data.md` are in progress.)*
+  `proofs/14_gluing_division.md` and `proofs/15_gluing_data.md` are finished and refereed, §6.)*
 * The memory use of the Ext computation (about 16 GB for `sl_5 ω_2`) limits the brute-force
   gluing to roughly these sizes. *(Update 2026-11-29: `proofs/10` §12.2 builds the envelopes from the
   tree formula without the solver, and `proofs/12` tests generated maps by direct composition, with no
@@ -305,4 +305,47 @@ post-referee (not refereed). Exact statements, hypotheses, statuses and test cou
   squared discriminant of the other twin pairs it holds at every step computed **[verified]**, and for
   `ω_1` it is the `d = 1` part of §2. The passage back to the true brane has not been made. Fronts
   `proofs/14_gluing_division.md` (the gluing maps by division) and `proofs/15_gluing_data.md` (gluing
-  data beyond the range of the rule) are in progress.
+  data beyond the range of the rule): §6.
+
+## 6. Update 2026-11-29: gluing by division and gluing data (pointer to `proofs/14`, `15`)
+
+Both files were refereed together in `proofs/R14_15_referee.md` (no fatal error) and repaired. Parts written after
+the report are post-referee (not refereed). Exact statements and counts: `PROOFS.md` §2½ (14 Prop. 1.1 etc.), §3 (the
+14/15 rows), C10. Notation of §5.
+
+* **Reduction to one stack** (`proofs/14` Prop. 1.1) **[proved, refereed; hypotheses made explicit after the report]**.
+  * *Hypotheses:* `p` outermost in both stacks (12's default chains), and `G_AC = 0`.
+  * *Statement:* an X-datum and a Y-datum give a gluing component `G = λR^X + μR^Y + λH^X + μH^Y`. An X-datum is the
+    rightward edge `R^X` through `X` with a homotopy `H^X` such that `F^XR^X ≃ α x_p`; a Y-datum is the same for `Y`.
+  * *Koszul form* (corrected post-referee; the first version had a sign error): `G` is the composite of a chain map
+    `S_{J'} → Kos(x_p)` and an anti-chain map `Kos(x_p) → S_J`, where `Kos = (b' ⊕ b'', d − d + fι)` and
+    `ι = (−1)^{|U∩J|}`.
+  * *So:* the gluing problem of a step is, up to homotopy, two one-stack problems. Front `proofs/16` works on these.
+  * *Checks:* the converse (true components split this way) at 8 + 12 components **[verified]**.
+* **Edges by division, and where it fails** (`proofs/14` §3) **[verified]**.
+  * *One twin with a free linker* (a linker with no slot of its own colour inside it): the rightward edge is an exact
+    division `R = (Ψ − [d, k])/ζ'`, with an explicit hand-over homotopy `k`. Exact at 68 of 70 one-twin stack words of
+    eight cases. With the innermost free linker it equals 12's edge term by term at 25 of 34.
+  * *That exact division gives an anti-chain edge* is proved (14 Prop. 3.1, given that the prefix's tree formula is a
+    differential).
+  * *Where it fails:* with two twins (`sl_6 ω_3` step 0; there 12's own edge is not anti-chain), and with one twin but
+    no free linker (`D_5 ω_5` step 0).
+  * *The normalisations:* 12's `λ, μ` have a closed formula (110 of 114 steps).
+  * *The square-filling component (iii) is not a division.* It is the dot lemma for a constant term `c_0`, which is
+    not null-homotopic at the two words computed. Koszul-form intertwiner homotopies cannot produce it (`D_4`).
+* **Rule A** (`proofs/15` §4) **[verified on the stated components; a computed rule]**.
+  * *The rule:* 12's generator needs *attached swaps*. A term `T` gets the extra term `T∘swap(π_2)` for every pair
+    `π_2` in the tree state linked to `T` through exactly one member `z` of an exchanged pair of `T`. If `T` is dotted,
+    `z` must carry a dot of it, and the child must have a polynomial monomial (degree filter). The sign is `−1` iff
+    `z` is the outer member. Rule M3 is a multiplicity correction.
+  * *Evidence:* with A + M3 the generator equals N at 8 unfitted components and satisfies `D² = 0` at 6 more tested by
+    the referee (`sl_8 ω_2`, `sl_7 ω_3`). It fails at type II at the own pair, at multiplicity 3, and at some mirrored
+    chains.
+* **What is refuted** (`proofs/15` §§2, 5; exact over ℚ) **[verified]**.
+  * *The normal form N of `proofs/10` need not exist.* At `D_5 ω_5` step 0, with 12's chains, no N-representative
+    with non-zero (i) at the empty vertex exists. This holds in the degree of `λ` and five enlargements and for five
+    linker conventions. 10 Conj. 9.1 therefore fails there if the gluing class has such a representative.
+  * *Higher components:* N is neither unique (`sl_5 ω_2`) nor always existing (`sl_5 ω_2`, `sl_6 ω_2`).
+  * *Root support:* the non-root components of `sl_5 ω_2` (and `sl_6 ω_2`) are non-zero in N already at order 2
+    (forced). At higher order the statement depends on choices. "Root support in a suitable gauge" remains open.
+  * *What holds:* at first order, N exists and is unique at 109 distinct components computed.

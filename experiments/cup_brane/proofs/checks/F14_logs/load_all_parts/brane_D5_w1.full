@@ -1,0 +1,46 @@
+S_1 -> S_0: 972 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_2 -> S_0: 792 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_2 -> S_1: 880 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_3 -> S_0: 696 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_3 -> S_1: 684 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_3 -> S_2: 784 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_0: 498 terms, 3 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_1: 532 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_2: 560 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_3: 640 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_0: 506 terms, 3 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_1: 564 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_2: 608 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_3: 640 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_6 -> S_0: 233 terms, 4 lower paths; D^2 = 0 on this component: yes
+S_6 -> S_1: 264 terms, 3 lower paths; D^2 = 0 on this component: yes
+S_6 -> S_2: 256 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_6 -> S_4: 640 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_6 -> S_5: 640 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_7 -> S_0: 46 terms, 5 lower paths; D^2 = 0 on this component: yes
+S_7 -> S_1: 48 terms, 4 lower paths; D^2 = 0 on this component: yes
+S_7 -> S_3: 256 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_7 -> S_4: 560 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_7 -> S_5: 608 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_7 -> S_6: 752 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_0: 8 terms, 6 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_2: 48 terms, 4 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_3: 256 terms, 3 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_4: 532 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_5: 556 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_6: 668 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_8 -> S_7: 840 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_1: 8 terms, 6 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_2: 44 terms, 5 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_3: 225 terms, 4 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_4: 503 terms, 3 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_5: 495 terms, 3 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_6: 680 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_7: 766 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_9 -> S_8: 932 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_6 -> S_3 (zero component): sum of lower products vanishes: True
+S_7 -> S_2 (zero component): sum of lower products vanishes: True
+S_8 -> S_1 (zero component): sum of lower products vanishes: True
+S_9 -> S_0 (zero component): sum of lower products vanishes: True
+TOTAL: D^2 = 0 on all components: True
+negative control (one coefficient of S_1 -> S_0 doubled): detected

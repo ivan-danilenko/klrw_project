@@ -1,0 +1,165 @@
+# 15_load.py on every file of 15_data (rerun 2026-11-29 07:13 by F14_load_all.sh; timeout 3600 s per file)
+15_data/brane_A3_w2.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_A3_w2.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_A3_w2.json: [4 s]
+15_data/brane_A4_w2.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_A4_w2.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_A4_w2.json: [42 s]
+15_data/brane_A4_w2_canon.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_A4_w2_canon.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_A4_w2_canon.json: [42 s]
+15_data/brane_A5_w2.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_A5_w2.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_A5_w2.json: [1342 s]
+15_data/brane_D4_w1.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_D4_w1.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_D4_w1.json: [32 s]
+15_data/brane_D4_w3.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_D4_w3.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_D4_w3.json: [30 s]
+15_data/brane_D5_w1.json: TOTAL: D^2 = 0 on all components: True
+15_data/brane_D5_w1.json: negative control (one coefficient of S_1 -> S_0 doubled): detected
+15_data/brane_D5_w1.json: [685 s]
+15_data/first_A4_w2_S9S8_data.json: 15_data/first_A4_w2_S9S8_data.json: 234 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_S9S8_data.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_S9S8_data.json: [4 s]
+15_data/first_A4_w2_s0.json: 15_data/first_A4_w2_s0.json: 212 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s0.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s0.json: [3 s]
+15_data/first_A4_w2_s1.json: 15_data/first_A4_w2_s1.json: 112 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s1.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s1.json: [4 s]
+15_data/first_A4_w2_s10.json: 15_data/first_A4_w2_s10.json: 156 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s10.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s10.json: [3 s]
+15_data/first_A4_w2_s11.json: 15_data/first_A4_w2_s11.json: 212 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s11.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s11.json: [4 s]
+15_data/first_A4_w2_s2.json: 15_data/first_A4_w2_s2.json: 164 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s2.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s2.json: [4 s]
+15_data/first_A4_w2_s3.json: 15_data/first_A4_w2_s3.json: 164 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s3.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s3.json: [4 s]
+15_data/first_A4_w2_s4.json: 15_data/first_A4_w2_s4.json: 112 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s4.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s4.json: [3 s]
+15_data/first_A4_w2_s5.json: 15_data/first_A4_w2_s5.json: 112 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s5.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s5.json: [4 s]
+15_data/first_A4_w2_s6.json: 15_data/first_A4_w2_s6.json: 156 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s6.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s6.json: [4 s]
+15_data/first_A4_w2_s7.json: 15_data/first_A4_w2_s7.json: 112 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s7.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s7.json: [3 s]
+15_data/first_A4_w2_s8.json: 15_data/first_A4_w2_s8.json: 112 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s8.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s8.json: [4 s]
+15_data/first_A4_w2_s9.json: 15_data/first_A4_w2_s9.json: 112 terms; d G + G d = 0 at 64/64 sources
+15_data/first_A4_w2_s9.json: negative control (one coefficient doubled): detected
+15_data/first_A4_w2_s9.json: [4 s]
+15_data/first_A5_w2_s0.json: 15_data/first_A5_w2_s0.json: 1132 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s0.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s0.json: [14 s]
+15_data/first_A5_w2_s1.json: 15_data/first_A5_w2_s1.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s1.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s1.json: [7 s]
+15_data/first_A5_w2_s10.json: 15_data/first_A5_w2_s10.json: 720 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s10.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s10.json: [6 s]
+15_data/first_A5_w2_s11.json: 15_data/first_A5_w2_s11.json: 688 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s11.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s11.json: [7 s]
+15_data/first_A5_w2_s12.json: 15_data/first_A5_w2_s12.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s12.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s12.json: [6 s]
+15_data/first_A5_w2_s13.json: 15_data/first_A5_w2_s13.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s13.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s13.json: [6 s]
+15_data/first_A5_w2_s14.json: 15_data/first_A5_w2_s14.json: 912 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s14.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s14.json: [9 s]
+15_data/first_A5_w2_s15.json: 15_data/first_A5_w2_s15.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s15.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s15.json: [7 s]
+15_data/first_A5_w2_s16.json: 15_data/first_A5_w2_s16.json: 688 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s16.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s16.json: [7 s]
+15_data/first_A5_w2_s17.json: 15_data/first_A5_w2_s17.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s17.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s17.json: [6 s]
+15_data/first_A5_w2_s18.json: 15_data/first_A5_w2_s18.json: 912 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s18.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s18.json: [9 s]
+15_data/first_A5_w2_s19.json: 15_data/first_A5_w2_s19.json: 1132 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s19.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s19.json: [13 s]
+15_data/first_A5_w2_s2.json: 15_data/first_A5_w2_s2.json: 912 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s2.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s2.json: [8 s]
+15_data/first_A5_w2_s3.json: 15_data/first_A5_w2_s3.json: 912 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s3.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s3.json: [7 s]
+15_data/first_A5_w2_s4.json: 15_data/first_A5_w2_s4.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s4.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s4.json: [5 s]
+15_data/first_A5_w2_s5.json: 15_data/first_A5_w2_s5.json: 720 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s5.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s5.json: [7 s]
+15_data/first_A5_w2_s6.json: 15_data/first_A5_w2_s6.json: 688 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s6.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s6.json: [6 s]
+15_data/first_A5_w2_s7.json: 15_data/first_A5_w2_s7.json: 720 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s7.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s7.json: [6 s]
+15_data/first_A5_w2_s8.json: 15_data/first_A5_w2_s8.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s8.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s8.json: [5 s]
+15_data/first_A5_w2_s9.json: 15_data/first_A5_w2_s9.json: 512 terms; d G + G d = 0 at 256/256 sources
+15_data/first_A5_w2_s9.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w2_s9.json: [5 s]
+15_data/first_A5_w3_s0.json: 15_data/first_A5_w3_s0.json: 4608 terms; d G + G d = 0 at 512/512 sources
+15_data/first_A5_w3_s0.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w3_s0.json: [53 s]
+15_data/first_A5_w3_s1.json: 15_data/first_A5_w3_s1.json: 2056 terms; d G + G d = 0 at 512/512 sources
+15_data/first_A5_w3_s1.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w3_s1.json: [23 s]
+15_data/first_A5_w3_s2.json: 15_data/first_A5_w3_s2.json: 1864 terms; d G + G d = 0 at 512/512 sources
+15_data/first_A5_w3_s2.json: negative control (one coefficient doubled): detected
+15_data/first_A5_w3_s2.json: [19 s]
+15_data/first_A6_w2_s0.json: 15_data/first_A6_w2_s0.json: 5676 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_A6_w2_s0.json: negative control (one coefficient doubled): detected
+15_data/first_A6_w2_s0.json: [104 s]
+15_data/first_A6_w2_s24.json: 15_data/first_A6_w2_s24.json: 4784 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_A6_w2_s24.json: negative control (one coefficient doubled): detected
+15_data/first_A6_w2_s24.json: [55 s]
+15_data/first_A6_w2_s28.json: 15_data/first_A6_w2_s28.json: 4784 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_A6_w2_s28.json: negative control (one coefficient doubled): detected
+15_data/first_A6_w2_s28.json: [60 s]
+15_data/first_A6_w2_s29.json: 15_data/first_A6_w2_s29.json: 5676 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_A6_w2_s29.json: negative control (one coefficient doubled): detected
+15_data/first_A6_w2_s29.json: [96 s]
+15_data/first_D5_w1_s0.json: 15_data/first_D5_w1_s0.json: 1164 terms; d G + G d = 0 at 256/256 sources
+15_data/first_D5_w1_s0.json: negative control (one coefficient doubled): detected
+15_data/first_D5_w1_s0.json: [11 s]
+15_data/first_D5_w5_s0_piece3.json: 15_data/first_D5_w5_s0_piece3.json: no-solution record (solution: None, sources: 176 (maxup 3)): nothing to check
+15_data/first_D5_w5_s0_piece3.json: [3 s]
+15_data/first_D5_w5_s16.json: 15_data/first_D5_w5_s16.json: 3904 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_D5_w5_s16.json: negative control (one coefficient doubled): detected
+15_data/first_D5_w5_s16.json: [39 s]
+15_data/first_D5_w5_s17.json: 15_data/first_D5_w5_s17.json: 4160 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_D5_w5_s17.json: negative control (one coefficient doubled): detected
+15_data/first_D5_w5_s17.json: [40 s]
+15_data/first_D5_w5_s1_piece3.json: 15_data/first_D5_w5_s1_piece3.json: 977 terms; d G + G d = 0 at 176/176 sources (the piece: sources with <= 3 up)
+15_data/first_D5_w5_s1_piece3.json: negative control (one coefficient doubled): detected
+15_data/first_D5_w5_s1_piece3.json: [9 s]
+15_data/first_D5_w5_s2.json: 15_data/first_D5_w5_s2.json: 4160 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_D5_w5_s2.json: negative control (one coefficient doubled): detected
+15_data/first_D5_w5_s2.json: [41 s]
+15_data/first_D5_w5_s3.json: 15_data/first_D5_w5_s3.json: 4064 terms; d G + G d = 0 at 1024/1024 sources
+15_data/first_D5_w5_s3.json: negative control (one coefficient doubled): detected
+15_data/first_D5_w5_s3.json: [39 s]
+15_data/first_test_A3_s1.json: 15_data/first_test_A3_s1.json: 37 terms; d G + G d = 0 at 16/16 sources
+15_data/first_test_A3_s1.json: negative control (one coefficient doubled): detected
+15_data/first_test_A3_s1.json: [3 s]

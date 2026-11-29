@@ -1,0 +1,141 @@
+################ brane 15_data/brane_D4_w1.json 2 1
+== brane_D4_w1.json S_2->S_1: p = p2 (colour 2); J = ['p1']
+   S_{J'}: left ['p1', 'p2'] right ['p6', 'p5', 'p4', 'p3'] | S_J: left ['p1'] right ['p6', 'p5', 'p4', 'p3', 'p2']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 16
+   G: AB 32, AC 0, BC 40, BB 92 terms; G_AB anti-chain fails at 0/32, G_BC at 0/32
+   H-space b' -> b'' (strand-monotone + Xin5): 152 coordinates; system 692 rows; exact: consistent, rank 153 of 153 unknowns
+   solution: c = 1; H has 16 terms, H^Y := G_BB - H has 76
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/32; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/32
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/64 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 31/64
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/64 sources (against the literal cone: 47)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/64 (with 1_{b''} replaced by -1: 32)
+   chi_1 chi_2 = G fails at 0/64 sources of S_{J'}
+   lambda = r_2^2*u_1*t_2_3*t_2_4; f = r_2^2*u_1*t_2_1*t_2_3*t_2_4 x_p; f/(lambda x_p) = t_2_1; e_X = t_2_1; ratio 1 [1s]
+exit 0
+################ brane 15_data/brane_D4_w1.json 4 2
+== brane_D4_w1.json S_4->S_2: p = p4 (colour 4); J = ['p1', 'p2']
+   S_{J'}: left ['p1', 'p2', 'p4'] right ['p6', 'p5', 'p3'] | S_J: left ['p1', 'p2'] right ['p6', 'p5', 'p4', 'p3']
+   p outermost in left(S_{J'}) and right(S_J): False; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 16 vertices; d_{b'} iota = iota d_{b''} fails at 16/32 vertices of b'; unsigned identity (control) fails at 16
+   the setting of Prop. 1.1 does not apply (cone shape / identification of b' and b''): stop [0s]
+exit 0
+################ brane 15_data/brane_D4_w1.json 5 4
+== brane_D4_w1.json S_5->S_4: p = p3 (colour 3); J = ['p1', 'p2', 'p4']
+   S_{J'}: left ['p1', 'p2', 'p3', 'p4'] right ['p6', 'p5'] | S_J: left ['p1', 'p2', 'p4'] right ['p6', 'p5', 'p3']
+   p outermost in left(S_{J'}) and right(S_J): False; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 16 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 12
+   the setting of Prop. 1.1 does not apply (cone shape / identification of b' and b''): stop [0s]
+exit 0
+################ brane 15_data/brane_A4_w2.json 4 1
+== brane_A4_w2.json S_4->S_1: p = p2 (colour 1); J = ['p1']
+   S_{J'}: left ['p1', 'p2'] right ['p6', 'p4', 'p5', 'p3'] | S_J: left ['p1'] right ['p6', 'p4', 'p2', 'p5', 'p3']
+   p outermost in left(S_{J'}) and right(S_J): False; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 24 vertices; d_{b'} iota = iota d_{b''} fails at 8/32 vertices of b'; unsigned identity (control) fails at 8
+   the setting of Prop. 1.1 does not apply (cone shape / identification of b' and b''): stop [0s]
+exit 0
+################ first 15_data/first_A4_w2_s3.json
+== first_A4_w2_s3.json: p = p3 (colour 3); J = ['p1', 'p2']
+   S_{J'}: left ['p1', 'p2', 'p3'] right ['p6', 'p5', 'p4'] | S_J: left ['p1', 'p2'] right ['p6', 'p5', 'p4', 'p3']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 24
+   G: AB 32, AC 0, BC 40, BB 76 terms; G_AB anti-chain fails at 0/32, G_BC at 0/32
+   H-space b' -> b'' (strand-monotone + Xin5): 120 coordinates; system 550 rows; exact: consistent, rank 121 of 121 unknowns
+   solution: c = 1; H has 16 terms, H^Y := G_BB - H has 60
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/32; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/32
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/64 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 31/64
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/64 sources (against the literal cone: 47)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/64 (with 1_{b''} replaced by -1: 32)
+   chi_1 chi_2 = G fails at 0/64 sources of S_{J'}
+   lambda = r_3^2*u_2*t_3_4*u_3; f = r_3^2*u_2*t_3_2*t_3_4*u_3 x_p; f/(lambda x_p) = t_3_2; e_X = t_3_2; ratio 1 [1s]
+exit 0
+################ first 15_data/first_A4_w2_s6.json
+== first_A4_w2_s6.json: p = p4 (colour 2); J = ['p1', 'p2', 'p3']
+   S_{J'}: left ['p1', 'p2', 'p3', 'p4'] right ['p6', 'p5'] | S_J: left ['p1', 'p2', 'p3'] right ['p6', 'p5', 'p4']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 28
+   G: AB 40, AC 0, BC 32, BB 68 terms; G_AB anti-chain fails at 0/32, G_BC at 0/32
+   H-space b' -> b'' (strand-monotone + Xin5): 120 coordinates; system 550 rows; exact: consistent, rank 121 of 121 unknowns
+   solution: c = 1; H has 52 terms, H^Y := G_BB - H has 16
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/32; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/32
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/64 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 31/64
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/64 sources (against the literal cone: 59)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/64 (with 1_{b''} replaced by -1: 32)
+   chi_1 chi_2 = G fails at 0/64 sources of S_{J'}
+   lambda = -u_3; f = r_2^2*t_2_1*t_2_3*u_2*u_3 x_p; f/(lambda x_p) = -r_2^2*t_2_1*t_2_3*u_2; e_X = r_2^2*t_2_1*t_2_3*u_2; ratio -1 [1s]
+exit 0
+################ first 15_data/first_A4_w2_s9.json
+== first_A4_w2_s9.json: p = p5 (colour 4); J = ['p1', 'p2', 'p3', 'p4']
+   S_{J'}: left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6'] | S_J: left ['p1', 'p2', 'p3', 'p4'] right ['p6', 'p5']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 30
+   G: AB 32, AC 0, BC 32, BB 48 terms; G_AB anti-chain fails at 0/32, G_BC at 0/32
+   H-space b' -> b'' (strand-monotone + Xin5): 48 coordinates; system 238 rows; exact: consistent, rank 49 of 49 unknowns
+   solution: c = 1; H has 32 terms, H^Y := G_BB - H has 16
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/32; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/32
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/64 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 31/64
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/64 sources (against the literal cone: 55)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/64 (with 1_{b''} replaced by -1: 32)
+   chi_1 chi_2 = G fails at 0/64 sources of S_{J'}
+   lambda = u_2*t_3_2*u_3; f = u_2*t_3_2*u_3*t_4_3 x_p; f/(lambda x_p) = t_4_3; e_X = t_4_3; ratio 1 [1s]
+exit 0
+################ first 15_data/first_A4_w2_S9S8_data.json
+== first_A4_w2_S9S8_data.json: p = p6 (colour 3); J = ['p1', 'p2', 'p3', 'p4', 'p5']
+   S_{J'}: left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] right [] | S_J: left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 31
+   G: AB 50, AC 0, BC 32, BB 104 terms; G_AB anti-chain fails at 0/32, G_BC at 0/32
+   H-space b' -> b'' (strand-monotone + Xin5): 361 coordinates; system 1625 rows; exact: consistent, rank 362 of 362 unknowns
+   solution: c = 1; H has 104 terms, H^Y := G_BB - H has 0
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/32; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/32
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/64 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 31/64
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/64 sources (against the literal cone: 62)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/64 (with 1_{b''} replaced by -1: 32)
+   chi_1 chi_2 = G fails at 0/64 sources of S_{J'}
+   lambda = -r_2^2*t_2_1*u_2*u_3; f = r_2^2*r_3^2*t_2_1*u_2*t_3_2^2*t_3_4*u_3 x_p; f/(lambda x_p) = -r_3^2*t_3_2^2*t_3_4; e_X = r_3^2*t_3_2^2*t_3_4; ratio -1 [2s]
+exit 0
+################ brane 15_data/brane_D4_w3.json 7 6
+== brane_D4_w3.json S_7->S_6: p = p6 (colour 3); J = ['p1', 'p2', 'p3', 'p4', 'p5']
+   S_{J'}: left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] right [] | S_J: left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/32 vertices of b'; unsigned identity (control) fails at 31
+   G: AB 40, AC 0, BC 32, BB 106 terms; G_AB anti-chain fails at 0/32, G_BC at 0/32
+   H-space b' -> b'' (strand-monotone + Xin5): 317 coordinates; system 1450 rows; exact: consistent, rank 318 of 318 unknowns
+   solution: c = -1; H has 106 terms, H^Y := G_BB - H has 0
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/32; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/32
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/64 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 31/64
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/64 sources (against the literal cone: 62)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/64 (with 1_{b''} replaced by -1: 32)
+   chi_1 chi_2 = G fails at 0/64 sources of S_{J'}
+   lambda = r_2^2*t_2_1*t_2_4; f = -r_2^2*r_3^2*t_2_1*t_2_4*t_3_2^2*u_3 x_p; f/(lambda x_p) = -r_3^2*t_3_2^2*u_3; e_X = r_3^2*t_3_2^2*u_3; ratio -1 [2s]
+exit 0
+################ first 15_data/first_A5_w2_s5.json
+== first_A5_w2_s5.json: p = p5 (colour 4); J = ['p1', 'p3']
+   S_{J'}: left ['p1', 'p3', 'p5'] right ['p8', 'p7', 'p6', 'p4', 'p2'] | S_J: left ['p1', 'p3'] right ['p8', 'p7', 'p6', 'p4', 'p2', 'p5']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/128 vertices of b'; unsigned identity (control) fails at 96
+   G: AB 128, AC 0, BC 160, BB 368 terms; G_AB anti-chain fails at 0/128, G_BC at 0/128
+   H-space b' -> b'' (strand-monotone + Xin5): 736 coordinates; system 4008 rows; exact: consistent, rank 737 of 737 unknowns
+   solution: c = 1; H has 128 terms, H^Y := G_BB - H has 240
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/128; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/128
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/256 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 127/256
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/256 sources (against the literal cone: 223)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/256 (with 1_{b''} replaced by -1: 128)
+   chi_1 chi_2 = G fails at 0/256 sources of S_{J'}
+   lambda = r_4^2*u_2*t_3_2*t_4_5*u_4; f = r_4^2*u_2*t_3_2*t_4_3*t_4_5*u_4 x_p; f/(lambda x_p) = t_4_3; e_X = t_4_3; ratio 1 [6s]
+exit 0
+################ first 15_data/first_A5_w2_s11.json
+== first_A5_w2_s11.json: p = p4 (colour 2); J = ['p1', 'p2', 'p3', 'p5']
+   S_{J'}: left ['p1', 'p2', 'p3', 'p5', 'p4'] right ['p8', 'p7', 'p6'] | S_J: left ['p1', 'p2', 'p3', 'p5'] right ['p8', 'p7', 'p6', 'p4']
+   p outermost in left(S_{J'}) and right(S_J): True; d_{J'} components a -> b': 0; d_J components b'' -> c: 0
+   iota = (-1)^{|U cap J|} e: states differ at 0 vertices; d_{b'} iota = iota d_{b''} fails at 0/128 vertices of b'; unsigned identity (control) fails at 120
+   G: AB 160, AC 0, BC 128, BB 336 terms; G_AB anti-chain fails at 0/128, G_BC at 0/128
+   H-space b' -> b'' (strand-monotone + Xin5): 736 coordinates; system 4008 rows; exact: consistent, rank 737 of 737 unknowns
+   solution: c = 1; H has 208 terms, H^Y := G_BB - H has 128
+   X-equation F^X G_AB + [d, H] = f iota fails at 0/128; Y-equation G_BC F^Y + [d, G_BB - H] = -f iota fails at 0/128
+   D_K = d_{b'} - d_{b''} + f iota: D_K^2 != 0 at 0/256 sources; literal cone d_{b'} + d_{b''} + f iota: D^2 != 0 at 127/256
+   chi_1 = (1, H, G_AB): D_{J'} chi_1 = chi_1 D_K fails at 0/256 sources (against the literal cone: 239)
+   chi_2 = (G_BC, G_BB - H, 1): D_K chi_2 + chi_2 D_J = 0 fails at 0/256 (with 1_{b''} replaced by -1: 128)
+   chi_1 chi_2 = G fails at 0/256 sources of S_{J'}
+   lambda = -t_3_4*u_4; f = r_2^2*t_2_1*t_2_3*u_2*t_3_4*u_4 x_p; f/(lambda x_p) = -r_2^2*t_2_1*t_2_3*u_2; e_X = r_2^2*t_2_1*t_2_3*u_2; ratio -1 [5s]
+exit 0

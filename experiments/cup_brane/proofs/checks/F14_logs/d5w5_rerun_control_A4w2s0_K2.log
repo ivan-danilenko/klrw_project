@@ -1,0 +1,16 @@
+== A4 omega_2 step 0 (chosen(0)): p = p1, J = [], chains {'src': (['p1'], ['p6', 'p4', 'p2', 'p5', 'p3']), 'tgt': ([], ['p6', 'p4', 'p2', 'p5', 'p3', 'p1'])}
+   normalisation: (i) at the empty vertex = 1 x the monomial with exponents (0, 2, 2, 0, 0, 0, 1, 2, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0) (12's sigma-generator)
+   piece: 22 sources with at most 2 elements up; closed under d_{S_J'}: True [0s]
+-- variant xin5: linker in,src, enlargement none, max dots 4, monotone + linker condition
+   M_N: 131 coordinates on 22 sources [0.0s] {'candidates': 188, 'coords': 131, 'xin5_excluded': 9}
+   system: 234 rows x 131 columns [0.2s]
+   solved mod p: 130 unknowns, 130 pivots, kernel 0 [0.0s]
+   mod p: consistent, kernel 0
+   EXACT over QQ: consistent; rank 130 of 130 free unknowns, kernel 0 [0.2s]
+-- variant mono: linker in,src, enlargement none, max dots 4, strand-monotone only
+   M_N: 148 coordinates on 22 sources [0.0s] {'candidates': 188, 'coords': 148}
+   system: 246 rows x 148 columns [0.0s]
+   solved mod p: 147 unknowns, 144 pivots, kernel 3 [0.0s]
+   mod p: consistent, kernel 3
+   EXACT over QQ: consistent; rank 144 of 147 free unknowns, kernel 3 [0.1s]
+done [1s]

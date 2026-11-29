@@ -1,0 +1,16 @@
+S_1 -> S_0: 33 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_2 -> S_0: 21 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_2 -> S_1: 24 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_3 -> S_0: 20 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_3 -> S_1: 24 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_0: 8 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_2: 24 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_3: 24 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_1: 8 terms, 2 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_2: 20 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_3: 21 terms, 1 lower paths; D^2 = 0 on this component: yes
+S_5 -> S_4: 31 terms, 0 lower paths; D^2 = 0 on this component: yes
+S_4 -> S_1 (zero component): sum of lower products vanishes: True
+S_5 -> S_0 (zero component): sum of lower products vanishes: True
+TOTAL: D^2 = 0 on all components: True
+negative control (one coefficient of S_1 -> S_0 doubled): detected
