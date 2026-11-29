@@ -21,10 +21,11 @@
      edge at D_5 ω_5 s0.
   5. [computed] **Ports** (§4): sl_6 ω_3 step 0 — `D² = 0` at 64/64 sampled sources (12's `check_all`), H_0 non-trivial,
      negative controls; D_5 ω_5 step 0 (N does not exist) — one-stack Y-datum exact (512/512), two-stack `D² = 0` at 12/12
-     sampled sources, other `s_X` fails; H_0 test still running at hand-back.
+     sampled sources, other `s_X` fails; the H_0 test did not complete (the process ended without output inside it,
+     after the hand-back; probably memory).
   6. Open: a formula for `k`; `N = 3`; arcs without one-twin linker; proofs of Rule E / Conjecture N.
-* **Running at hand-back:** `17_port.py D 5 5 steps=0 sample=12 nother=4 --progress --negctrl` (log
-  `17_logs/port_D5_w5_s0_sample12.log`, one line per source; 3 h timeout, 32 GB watchdog). The first run (24 sampled
+* **After hand-back:** `17_port.py D 5 5 steps=0 sample=12 nother=4 --progress --negctrl` (log
+  `17_logs/port_D5_w5_s0_sample12.log`) ended without output inside the H_0 test (no watchdog kill recorded). The first run (24 sampled
   sources) was killed by its 1 h timeout after the exact one-stack Y-datum, evidently inside the H_0 test (the rerun shows
   that the 12-source `check_all` takes 1 s) (`port_D5_w5_s0_sample24_timeout.log`).
 * **Next (if resumed):** read that log into §4; a role ansatz for `k` (its leading term is known, §2.2) to prove Rule E
@@ -297,13 +298,13 @@ independent of 06_lib), 12's H_0 test, a negative control (one coefficient doubl
 | step | Y stack (N, `ν`) | `μ` | Y equation | `D² = 0` (sources) | H_0 | neg. control / other `s_X` |
 |---|---|---|---|---|---|---|
 | **sl_6 ω_3 step 0** (12 §7 item 4, 15: 12's rule fails) | `345234123` (2, `r_4²t_43t_45`) | `r_2²r_4²t_21t_23t_43t_45` (= 15's `μ₀`) | 256/256 | **64/64 sampled of 512** | non-trivial | detected / fails |
-| **D_5 ω_5 step 0** (N does not exist) | `4352341235` (1, `r_3²t_32t_34`) | `r_2²r_3⁴r_4²u_4u_5t_21t_23t_32²t_34²t_43` | **512/512** | **12/12 sampled of 1024** | (running at hand-back) | — / other `s_X` fails (4 sources) |
+| **D_5 ω_5 step 0** (N does not exist) | `4352341235` (1, `r_3²t_32t_34`) | `r_2²r_3⁴r_4²u_4u_5t_21t_23t_32²t_34²t_43` | **512/512** | **12/12 sampled of 1024** | **not completed** (the process ended without output inside 12's H_0 test, twice) | — / other `s_X` fails (4 sources) |
 
 By 14 Prop. 1.1 (main statement; correct as written per R14_15) the one-stack Y-datum of D_5 ω_5 step 0 together with the
 trivial X-datum (`J = ∅`, X word `5`) gives a gluing component, **provided** the identification of one-stack data with
 the two-stack envelopes (16 §2's Koszul signs, validated by 16 on 83 stored components and by the sl_6 ω_3 port above)
-applies; the direct two-stack check confirms it at 12 of 12 sampled sources (the opposite `s_X` fails), the H_0 test was
-still running at hand-back (the first run, 24 sampled sources, spent its whole 1 h in the H_0 test after the Y-datum and
+applies; the direct two-stack check confirms it at 12 of 12 sampled sources (the opposite `s_X` fails), the H_0 test did not
+complete (the first run, 24 sampled sources, spent its whole 1 h in the H_0 test after the Y-datum and
 was killed). So **a gluing component at D_5 ω_5 step 0 exists outside 10/15's normal form N** [computed: one-stack data
 exact at every source, two-stack `D² = 0` at the sampled sources; non-triviality (H_0) pending]; its edge is Rule E
 (= the lifted edge, strand-monotone; Xin5 not checked).
