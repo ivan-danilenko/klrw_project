@@ -1,0 +1,17 @@
+== A3 red 1 word 1222232  cyclic: False  max mult 5
+   step  3:    5 components,    2 h-components, non-zero: 0   [0s]
+   step  4:   16 components,    8 h-components, non-zero: 0   [0s]
+   step  5:   52 components,   24 h-components, non-zero: 0   [0s]
+   step  7:  384 components,  128 h-components, non-zero: 0   [1s]
+RESULT A3 red 1 1222232 steps 3,4,5,7 : YYYY
+== D4 red 2 word 1222432  cyclic: False  max mult 4
+   step  3:    5 components,    2 h-components, non-zero: 0   [0s]
+   step  4:   16 components,    8 h-components, non-zero: 0   [0s]
+   step  7:  304 components,   96 h-components, non-zero: 0   [1s]
+RESULT D4 red 2 1222432 steps 3,4,7 : YYY
+== A2 red 2 word 11111  cyclic: False  max mult 5
+   step  2:    2 components,    1 h-components, non-zero: 0   [0s]
+   step  3:    6 components,    4 h-components, non-zero: 0   [0s]
+   step  4:   20 components,   12 h-components, non-zero: 0   [0s]
+   step  5:   64 components,   32 h-components, non-zero: 0   [0s]
+RESULT A2 red 2 11111 steps 2,3,4,5 : YYYY

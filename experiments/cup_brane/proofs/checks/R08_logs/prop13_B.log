@@ -1,0 +1,6 @@
+B: ['A', 3] 3 112231122 [6, 7, 8, 9] -> [1, 2, 3, 4] mover None pairs [(1, 7), (2, 6), (3, 9), (4, 8)] links 4 expected dots 0 | deficit q/2 = 0 | monomials (split, dots, homogeneous): [((2,), 0, True)]
+B: ['A', 3] 3 112231122 [5, 6, 7, 8, 9] -> [1, 2, 3, 4, 5] mover None pairs [(1, 7), (2, 6), (3, 9), (4, 8)] links 4 expected dots 0 | deficit q/2 = 0 | monomials (split, dots, homogeneous): [((2,), 0, True)]
+B: ['D', 4] 2 213422132 [5, 6, 7, 8] -> [1, 2, 3] mover 6 pairs [(1, 5), (2, 7), (3, 8)] links 4 expected dots 1 | deficit q/2 = 1 | monomials (split, dots, homogeneous): [((1, 0), 1, True), ((1, 1), 1, True), ((2, 1), 1, True)]
+    dot-free r-part only: degree == target? False
+B: ['D', 4] 2 213422132 [5, 6, 7, 8, 9] -> [1, 2, 3, 9] mover 6 pairs [(1, 5), (2, 7), (3, 8)] links 4 expected dots 1 | deficit q/2 = 1 | monomials (split, dots, homogeneous): [((1, 0), 1, True), ((1, 1), 1, True), ((2, 1), 1, True)]
+    dot-free r-part only: degree == target? False

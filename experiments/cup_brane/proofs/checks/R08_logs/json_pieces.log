@@ -1,0 +1,5 @@
+RESULT E6_W1_14_piece_7-10-11-14_mon.json: 24 sources, 161 components, non-zero (quotient != stored normal form or not divisible): 0  [3s]
+RESULT E6_W6_14_piece_8-9-10-14_mon.json: 24 sources, 161 components, non-zero (quotient != stored normal form or not divisible): 0  [3s]
+RESULT E7_W7_15_piece_9-10-11-15_mon.json: 24 sources, 161 components, non-zero (quotient != stored normal form or not divisible): 0  [3s]
+RESULT A7_W4_15_piece_6-11-12-15_mon.json: 17 sources, 130 components, non-zero (quotient != stored normal form or not divisible): 0  [2s]
+RESULT D6_W6_13_piece_7-11-12-13_mon.json: 17 sources, 80 components, non-zero (quotient != stored normal form or not divisible): 0  [1s]

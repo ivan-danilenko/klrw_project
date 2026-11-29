@@ -1,0 +1,18 @@
+A2 red 1 12122212 (mult 5):
+     no-excluded      T=H   T=H+   : 52 vertices
+     trivial-forests  T=H   T=H+   : 76 vertices
+A2 red 1 12212212 (mult 5):
+     both             T!=H  T!=H+  : 2 vertices
+     no-excluded      T=H   T=H+   : 48 vertices
+     only-1st         T!=H  T=H+   : 4 vertices
+     trivial-forests  T=H   T=H+   : 74 vertices
+A2 red 1 12112111 (mult 6):
+     both             T!=H  T!=H+  : 2 vertices
+     no-excluded      T=H   T=H+   : 18 vertices
+     only-1st         T!=H  T=H+   : 4 vertices
+     trivial-forests  T=H   T=H+   : 104 vertices
+A2 red 1 121222122 (mult 6):
+     both             T!=H  T!=H+  : 12 vertices
+     no-excluded      T=H   T=H+   : 74 vertices
+     only-1st         T!=H  T=H+   : 18 vertices
+     trivial-forests  T=H   T=H+   : 152 vertices

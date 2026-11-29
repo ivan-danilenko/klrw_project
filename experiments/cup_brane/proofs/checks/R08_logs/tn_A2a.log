@@ -1,0 +1,24 @@
+== A2 red 1 word 12122212  cyclic: False  max mult 5
+   step  3:    5 components,    2 h-components, non-zero: 0   [0s]
+   step  4:   14 components,    5 h-components, non-zero: 0   [0s]
+   step  5:   46 components,   18 h-components, non-zero: 0   [0s]
+   step  6:  148 components,   52 h-components, non-zero: 0   [1s]
+   step  7:  308 components,   88 h-components, non-zero: 0   [1s]
+   step  8: 1408 components,  396 h-components, non-zero: 0   [9s]
+RESULT A2 red 1 12122212 steps 3,4,5,6,7,8 : YYYYYY
+== A2 red 1 word 12212212  cyclic: False  max mult 5
+   step  3:    5 components,    2 h-components, non-zero: 0   [0s]
+   step  4:   12 components,    4 h-components, non-zero: 0   [0s]
+   step  5:   46 components,   20 h-components, non-zero: 0   [0s]
+   step  6:  150 components,   57 h-components, non-zero: 0   [0s]
+   step  7:  370 components,   98 h-components, non-zero: 0   [1s]
+   step  8: 1420 components,  400 h-components, non-zero: 0   [6s]
+RESULT A2 red 1 12212212 steps 3,4,5,6,7,8 : YYYYYY
+== A2 red 1 word 12112111  cyclic: False  max mult 6
+   step  3:    5 components,    2 h-components, non-zero: 0   [0s]
+   step  4:   16 components,    8 h-components, non-zero: 0   [0s]
+   step  5:   37 components,   12 h-components, non-zero: 0   [0s]
+   step  6:  156 components,   57 h-components, non-zero: 0   [0s]
+   step  7:  487 components,  148 h-components, non-zero: 0   [3s]
+   step  8: 1460 components,  364 h-components, non-zero: 0   [15s]
+RESULT A2 red 1 12112111 steps 3,4,5,6,7,8 : YYYYYY

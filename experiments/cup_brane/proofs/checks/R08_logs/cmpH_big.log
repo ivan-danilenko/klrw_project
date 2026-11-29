@@ -1,0 +1,9 @@
+A6 red 3 3425316423 (mult 3):
+     no-excluded      T=H   T=H+   : 112 vertices
+     trivial-forests  T=H   T=H+   : 400 vertices
+A4 red 2 213243212 (mult 4):
+     no-excluded      T=H   T=H+   : 72 vertices
+     trivial-forests  T=H   T=H+   : 184 vertices
+D6 red 6 64321543264 (mult 3):
+     no-excluded      T=H   T=H+   : 288 vertices
+     trivial-forests  T=H   T=H+   : 736 vertices

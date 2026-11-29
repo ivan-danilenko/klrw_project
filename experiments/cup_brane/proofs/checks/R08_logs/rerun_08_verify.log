@@ -1,0 +1,5 @@
+### 08_verify.py 08_data/A3_W1_12121122_mon_dotted_R3.json 08_data/A2_W1_112212212_mon_dotted_R3.json 08_data/E6_W1_14_piece_7-10-11-14_mon.json 08_data/A3_W2_2132213_mon_dotted_R3.json
+A3_W1_12121122_mon_dotted_R3.json               1767 terms; d^2 = 0: True (9610 products); homogeneous (klrw grading): True; dots True; u False; monotone True; all 1746 tree terms present: True
+A2_W1_112212212_mon_dotted_R3.json              4393 terms; d^2 = 0: True (28916 products); homogeneous (klrw grading): True; dots True; u False; monotone True; all 4361 tree terms present: True
+E6_W1_14_piece_7-10-11-14_mon.json               250 terms; d^2 = 0: True (536 products); homogeneous (klrw grading): n/a (piece); dots True; u False; monotone True; all 240 tree terms present: True
+A3_W2_2132213_mon_dotted_R3.json                 616 terms; d^2 = 0: True (2382 products); homogeneous (klrw grading): True; dots True; u False; monotone True; all 608 tree terms present: True

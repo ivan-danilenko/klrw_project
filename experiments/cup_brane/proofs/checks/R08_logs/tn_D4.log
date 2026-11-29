@@ -1,0 +1,12 @@
+== D4 red 1 word 12324212  cyclic: False  max mult 4
+   step  4:   12 components,    4 h-components, non-zero: 0   [0s]
+   step  6:   96 components,   32 h-components, non-zero: 0   [1s]
+   step  7:  160 components,   32 h-components, non-zero: 0   [1s]
+   step  8:  862 components,  240 h-components, non-zero: 0   [7s]
+RESULT D4 red 1 12324212 steps 4,6,7,8 : YYYY
+== D4 red 2 word 21342132  cyclic: False  max mult 3
+   step  5:   28 components,    8 h-components, non-zero: 0   [0s]
+   step  6:   76 components,   20 h-components, non-zero: 0   [0s]
+   step  7:  181 components,   42 h-components, non-zero: 0   [1s]
+   step  8:  712 components,  164 h-components, non-zero: 0   [5s]
+RESULT D4 red 2 21342132 steps 5,6,7,8 : YYYY

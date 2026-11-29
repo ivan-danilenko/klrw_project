@@ -1,0 +1,30 @@
+### 08_hsolve.py A 3 1 12121122 --residual-only
+A3 red 1 12121122, A3_W1_12121122_mon_dotted_R3.json: residual of (*) with h = h+: 7 components non-zero [4s]
+    residual {5,6,7,8} -> {1,2,4} : sigma (1 6 3 5)(2 7 4 8)         -r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_3 + r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_4
+    residual {5,6,7,8} -> {1,3,4} : sigma (1 6)(2 7 4 8)(3 5)        -r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 + r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {5,6,7,8} -> {2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {1,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {2,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {3,5,6,7,8} -> {1,2,3,4} : sigma (1 5 3 6)(2 7 4 8)         r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_3 - r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_4
+### 08_hsolve.py A 2 1 112212212 --residual-only
+  N_T^mon has a 2-dim kernel (2 vectors on C_R -> C_L, 0 others): some member of the family is the quotient: False
+A2 red 1 112212212, A2_W1_112212212_mon_dotted_R3.json: residual of (*) with h = h+: 43 components non-zero [19s]
+    residual {5,7,9} -> {1,4} : sigma (1 5)(3 7 4 6 9)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {5,7,9} -> {2,4} : sigma (2 5)(3 7 4 6 9)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {5,7,9} -> {3,4} : sigma (1 5)(3 7 4 6 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {5,7,9} -> {3,4} : sigma (2 5)(3 7 4 6 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,5,7,9} -> {1,2,4} : sigma (2 5)(3 7 4 6 9)           -r_1*r_2^4*t_1_2*t_2_1*x_2_4 + r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,5,7,9} -> {1,3,4} : sigma (1 5)(3 7 4 6 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {1,5,7,9} -> {1,3,4} : sigma (2 5)(3 7 4 6 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+    residual {2,5,7,9} -> {1,2,4} : sigma (1 5)(3 7 4 6 9)           r_1*r_2^4*t_1_2*t_2_1*x_2_4 - r_1*r_2^4*t_1_2*t_2_1*x_2_5
+### 08_hplus2.py A 3 1 12212122 --residual-only
+A3 red 1 12212122, A3_W1_12212122_mon_dotted_R3.json: residual of (*) with h = h+: 0 components non-zero [6s]
+  ==> the division with H+ gives exactly this N_T^mon
+### 08_hplus2.py A 3 1 12121122 --residual-only
+A3 red 1 12121122, A3_W1_12121122_mon_dotted_R3.json: residual of (*) with h = h+: 7 components non-zero [3s]
+    residual {5,6,7,8} -> {1,2,4} : sigma (1 6 3 5)(2 7 4 8)         -r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_3 + r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_4
+    residual {5,6,7,8} -> {1,3,4} : sigma (1 6)(2 7 4 8)(3 5)        -r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 + r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {5,6,7,8} -> {2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {1,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {2,5,6,7,8} -> {1,2,3,4} : sigma (1 6)(2 7 4 8)(3 5)        r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_3 - r_1^2*r_2^3*t_1_2^2*t_2_1*x_2_4
+    residual {3,5,6,7,8} -> {1,2,3,4} : sigma (1 5 3 6)(2 7 4 8)         r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_3 - r_1^3*r_2^3*t_1_2^3*t_2_1*x_2_4

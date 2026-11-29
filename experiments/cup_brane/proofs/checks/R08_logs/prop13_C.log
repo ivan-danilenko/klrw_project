@@ -1,0 +1,10 @@
+  done ('A', 4) 2 213243213 cyclic
+  done ('A', 4) 3 3243213243 cyclic
+  done ('D', 5) 3 3214352313 cycle-free
+  done ('D', 4) 2 2134213242 cycle-free
+  done ('A', 2) 2 2112212112 cyclic
+  done ('E', 6) 4 4352431465 cycle-free
+  done ('A', 7) 4 432154326543765 cyclic
+  done ('D', 6) 6 6432154326435 cyclic
+Part C: {'pure L-|F|=0': 2408, 'mover L-|F|=0': 24501, 'mover L-|F|=1': 27}
+failures: 0

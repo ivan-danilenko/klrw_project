@@ -1,0 +1,5 @@
+== D5 red 3 word 32143523  cyclic: False  max mult 3
+   step  5:   28 components,    8 h-components, non-zero: 0   [0s]
+   step  7:  172 components,   40 h-components, non-zero: 0   [1s]
+   step  8:  600 components,  144 h-components, non-zero: 0   [4s]
+RESULT D5 red 3 32143523 steps 5,7,8 : YYY

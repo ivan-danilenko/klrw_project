@@ -1,0 +1,18 @@
+== A2 red 1 word 1221222  cyclic: False  max mult 5
+RESULT A2 red 1 1221222 steps 7 : Y
+== A2 red 1 word 1222122  cyclic: False  max mult 5
+RESULT A2 red 1 1222122 steps 7 : Y
+== A2 red 1 word 1211211  cyclic: False  max mult 5
+RESULT A2 red 1 1211211 steps 7 : Y
+--- perturb sign
+== A2 red 1 word 12121  cyclic: False  max mult 3
+RESULT A2 red 1 12121 steps 5 : N
+== A2 red 1 word 122122  cyclic: False  max mult 4
+RESULT A2 red 1 122122 steps 6 : N
+--- perturb W
+== A2 red 1 word 1111  cyclic: False  max mult 4
+RESULT A2 red 1 1111 steps 4 : N
+== A2 red 1 word 122122  cyclic: False  max mult 4
+RESULT A2 red 1 122122 steps 6 : N
+== A2 red 1 word 1221222  cyclic: False  max mult 5
+RESULT A2 red 1 1221222 steps 7 : N

@@ -1,0 +1,7 @@
+### 11_transport.py exact A 2 1 121212112
+RESULT A2_W1_121212112 (all sources, exactness only) [transport]: components equal to N_T 1300, different 0, not divisible 0  [25s]
+### 11_transport_text.py A 2 1 1221222
+A2 red 1 word 1221222 [transport, from the text, 07 engine]: 2525 (I,K,tau) classes, 0 nonzero  [30s]
+### 11_Hcheck.py A 2 1 122122 1 1221222
+A2 red 1 word 122122: cyclic False, H YYYYYN, H+ YYYYYY   <-- H fails, H+ holds  [1s]
+A2 red 1 word 1221222: cyclic False, H YYYYYNN, H+ YYYYYYN   <-- differ  [7s]

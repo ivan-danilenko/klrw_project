@@ -1,0 +1,9 @@
+08_data/A2_W1_111221112_mon_dotted_R3.json
+08_data/A2_W1_112112112_mon_dotted_R3.json
+08_data/A2_W1_112121212_mon_dotted_R3.json
+08_data/A2_W1_112212112_mon_dotted_R3.json
+08_data/A2_W1_112221212_mon_dotted_R3.json
+08_data/D4_W1_12234223_mon_dotted_R3.json
+08_data/D4_W1_13221342_mon_dotted_R3.json
+08_data/D4_W1_13422132_mon_dotted_R3.json
+08_data/D4_W2_21342213_mon_dotted_R3.json

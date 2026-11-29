@@ -1,0 +1,2 @@
+Part A: {'pure checked': 8465, 'pure L-|F|=0': 3027, 'mover checked': 10336, 'mover L-|F|=0': 4839, 'pure L-|F|=-1': 3822, 'mover L-|F|=-1': 4179, 'mover L-|F|=-2': 1193, 'pure L-|F|=-3': 226, 'pure L-|F|=-2': 1373, 'blocked (skipped)': 1199, 'mover L-|F|=-3': 118, 'mover L-|F|=-4': 5, 'pure L-|F|=-4': 17, 'mover L-|F|=1': 2}
+failures: 0

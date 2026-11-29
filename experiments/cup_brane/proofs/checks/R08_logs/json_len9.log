@@ -1,0 +1,4 @@
+RESULT A2_W1_112212212_mon_dotted_R3.json: 256 sources, 3999 components, non-zero (quotient != stored normal form or not divisible): 0  [19s]
+RESULT A2_W1_112221212_mon_dotted_R3.json: 256 sources, 3803 components, non-zero (quotient != stored normal form or not divisible): 0  [15s]
+RESULT A3_W1_12121122_mon_dotted_R3.json: 128 sources, 1186 components, non-zero (quotient != stored normal form or not divisible): 0  [3s]
+RESULT A3_W1_12212322_mon_dotted_R3.json: 128 sources, 1110 components, non-zero (quotient != stored normal form or not divisible): 0  [4s]

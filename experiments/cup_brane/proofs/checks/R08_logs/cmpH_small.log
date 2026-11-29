@@ -1,0 +1,21 @@
+A3 red 3 32123213 (mult 3):
+     no-excluded      T=H   T=H+   : 24 vertices
+     trivial-forests  T=H   T=H+   : 104 vertices
+A3 red 2 2132213 (mult 3):
+     no-excluded      T=H   T=H+   : 12 vertices
+     trivial-forests  T=H   T=H+   : 52 vertices
+A3 red 1 1322132 (mult 3):
+     no-excluded      T=H   T=H+   : 21 vertices
+     trivial-forests  T=H   T=H+   : 43 vertices
+A3 red 2 21321232 (mult 4):
+     no-excluded      T=H   T=H+   : 36 vertices
+     trivial-forests  T=H   T=H+   : 92 vertices
+D4 red 2 21342132 (mult 3):
+     no-excluded      T=H   T=H+   : 28 vertices
+     trivial-forests  T=H   T=H+   : 100 vertices
+D4 red 1 12324212 (mult 4):
+     no-excluded      T=H   T=H+   : 28 vertices
+     trivial-forests  T=H   T=H+   : 100 vertices
+D5 red 3 32143523 (mult 3):
+     no-excluded      T=H   T=H+   : 16 vertices
+     trivial-forests  T=H   T=H+   : 112 vertices

@@ -1,0 +1,8 @@
+== A2 red 2 word 12122212  cyclic: False  max mult 5
+   step  3:    5 components,    2 h-components, non-zero: 0   [0s]
+   step  4:   14 components,    5 h-components, non-zero: 0   [0s]
+   step  5:   46 components,   18 h-components, non-zero: 0   [0s]
+   step  6:  148 components,   52 h-components, non-zero: 0   [0s]
+   step  7:  308 components,   88 h-components, non-zero: 0   [1s]
+   step  8: 1408 components,  396 h-components, non-zero: 0   [7s]
+RESULT A2 red 2 12122212 steps 3,4,5,6,7,8 : YYYYYY
