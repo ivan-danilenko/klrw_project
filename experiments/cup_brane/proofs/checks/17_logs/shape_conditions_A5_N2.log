@@ -1,0 +1,12 @@
+C+a1    in 43 words: constant role states {'a1': 'not in I', 'z1': 'in I', 'z0': 'in I', 'a': 'in I'}; 172 role-state classes in total
+C+z1    in 43 words: constant role states {'a1': 'not in I', 'z1': 'not in I', 'a': 'in I'}; 172 role-state classes in total
+C-m     in 43 words: constant role states {'a1': 'not in I', 'z1': 'not in I', 'z0': 'not in I', 'a': 'in I'}; 172 role-state classes in total
+C-z1    in 43 words: constant role states {'a1': 'in I', 'z1': 'not in I', 'z0': 'not in I', 'a': 'in I'}; 172 role-state classes in total
+S0      in 43 words: constant role states {}; 2080 role-state classes in total
+S1      in 43 words: constant role states {'a': 'in I', 'z': 'not in I'}; 520 role-state classes in total
+S2      in 43 words: constant role states {'z0': 'not in I', 'y': 'in I', 'a': 'in I', 'z': 'not in I'}; 130 role-state classes in total
+S3      in 43 words: constant role states {'z0': 'not in I', 'y': 'not in I', 'a': 'in I', 'z': 'in I'}; 130 role-state classes in total
+S4      in 43 words: constant role states {'z0': 'not in I', 'y': 'not in I', 'a': 'in I', 'z': 'not in I'}; 130 role-state classes in total
+S5      in 43 words: constant role states {'z0': 'in I', 'y': 'not in I', 'a': 'in I', 'z': 'not in I'}; 130 role-state classes in total
+S6      in 43 words: constant role states {'z0': 'in I', 'y': 'not in I', 'a': 'in I', 'z': 'in I'}; 130 role-state classes in total
+S7      in 43 words: constant role states {'a1': 'in I', 'z1': 'not in I'}; 520 role-state classes in total

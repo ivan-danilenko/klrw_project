@@ -1,0 +1,16 @@
+import sys, importlib, time, json
+sys.path.insert(0, "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks")
+L = importlib.import_module("17_lib")
+T = importlib.import_module("16_lib")
+RD = importlib.import_module("17_rdiv")
+w = sys.argv[1]; ct = [sys.argv[2], int(sys.argv[3])]; red = int(sys.argv[4]); nu = sys.argv[5]; kfile = sys.argv[6]; rfile = sys.argv[7]
+st = L.Stack(ct, red, [int(c) for c in w])
+k = T.map_from_json(st.O, json.load(open(kfile))["k"])
+R = T.map_from_json(st.O, json.load(open(rfile))["R"])
+Dv = RD.Division(st, lambda I: k.get(I, {}), nu)
+nd, an = Dv.check()
+same = sum(1 for I in st.CL() if T.addrows(Dv.R(I)[0], R.get(I, {}), coeffs=[1, -1]))
+print("direct composition: (nu Psi - d_L k + k d_R)/zeta' non-divisible at %d, anti-chain defects %d, quotient != lifted R at %d of %d sources" % (len(nd), len(an), same, len(st.CL())))
+# negative control: nu replaced by 1 (or k sign flipped)
+nd2, _ = RD.Division(st, lambda I: {K: -x for K, x in k.get(I, {}).items()}, nu).check()
+print("negative control (k -> -k): non-divisible at %d sources" % len(nd2))

@@ -1,0 +1,2 @@
+  4352341235 red 4: nu = r_3*r_3*t_3_2*t_3_4 SOLVABLE at levels <= 1 (18 unknowns, max dots 0) [123.0s]
+H0-SCAN 4352341235 red 4 params ['r_3', 'r_5', 't_3_5', 't_5_3', 't_3_2', 't_2_3', 't_3_4', 't_4_3', 'u_5', 'u_3', 'u_4', 'r_2', 'r_4'] maxdeg 4: 2380 monomials tested; minimal solvable: ['r_3*r_3*t_3_2*t_3_4'] [499.4s]

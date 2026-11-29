@@ -1,0 +1,8 @@
+  edge_test 2112132 red 2 nu=1: |Hom^1| = 172, rows 824, exists with bare coeff nu: False, dim Z = 0, dim B = 0, dim Z/B = 0 [39.5s]
+  division 2112132 red 2 nu=1: unknowns R 172, k 324, equations 2854, solvable: False [1.4s]
+  edge_test 2112312 red 2 nu=1: |Hom^1| = 172, rows 824, exists with bare coeff nu: False, dim Z = 0, dim B = 0, dim Z/B = 0 [21.8s]
+  division 2112312 red 2 nu=1: unknowns R 172, k 324, equations 2854, solvable: False [1.2s]
+  edge_test 2123132 red 2 nu=1: |Hom^1| = 96, rows 344, exists with bare coeff nu: True, dim Z = 1, dim B = 0, dim Z/B = 1 [56.4s]
+  division 2123132 red 2 nu=1: unknowns R 96, k 144, equations 1272, solvable: False [0.8s]
+
+[exited with code 0]

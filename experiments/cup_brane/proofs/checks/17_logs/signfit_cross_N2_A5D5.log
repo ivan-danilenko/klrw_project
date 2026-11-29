@@ -1,0 +1,12 @@
+  C+a1     1072 terms in 66 words: +1 k_all(a,a1); -1 k_all(a,z1)
+  C+z1     1072 terms in 66 words: +1 k_all(a,a1); +1 k_all(a,z1)
+  C-m      1072 terms in 66 words: -1 k_all(a,a1); -1 k_all(a,z1)
+  C-z1     1072 terms in 66 words: -1 k_all(a,a1); -1 k_all(a,z1)
+  S0       17152 terms in 66 words: +1
+  S1       4288 terms in 66 words: -1 k_all(a,z)
+  S2       1072 terms in 66 words: -1 k_all(z0,a)
+  S3       1072 terms in 66 words: +1 k_all(z0,a)
+  S4       1072 terms in 66 words: -1 k_all(y,a)
+  S5       1072 terms in 66 words: -1 k_all(z0,z) k_all(y,a)
+  S6       1072 terms in 66 words: +1 k_all(y,a)
+  S7       4288 terms in 66 words: -1

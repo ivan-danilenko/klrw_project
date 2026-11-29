@@ -1,0 +1,12 @@
+  C+a1      688 terms in 42 words: +1 k_all(0,a); +1 k_all(a,a1); -1 k_all(a,z1)
+  C+z1      688 terms in 42 words: +1 k_all(0,a); +1 k_all(a,a1); +1 k_all(a,z1)
+  C-m       688 terms in 42 words: -1 k_all(0,a); -1 k_all(a,a1); -1 k_all(a,z1)
+  C-z1      688 terms in 42 words: +1 k_all(0,a); -1 k_all(a,a1); -1 k_all(a,z1)
+  S0       11008 terms in 42 words: +1
+  S1       2752 terms in 42 words: -1 k_all(a,z)
+  S2        688 terms in 42 words: -1 k_all(z0,a)
+  S3        688 terms in 42 words: +1 k_all(z0,a)
+  S4        688 terms in 42 words: -1 k_all(y,a)
+  S5        688 terms in 42 words: -1 k_all(z0,z) k_all(y,a)
+  S6        688 terms in 42 words: +1 k_all(y,a)
+  S7       2752 terms in 42 words: -1

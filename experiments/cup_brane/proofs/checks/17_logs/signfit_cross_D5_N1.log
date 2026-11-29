@@ -1,0 +1,7 @@
+  S0       6144 terms in 12 words: +1
+  S1       1536 terms in 12 words: +1 k_all(a,z)
+  S2        384 terms in 12 words: +1 k_all(z0,a)
+  S3        384 terms in 12 words: -1 k_~cy(0,a); -1 k_all(z0,a); -1 k_~cy(z0,a); -1 k_all(y,a); -1 k_~cy(y,a)
+  S4        384 terms in 12 words: +1 k_~cy(0,a); +1 k_all(z0,a); +1 k_~cy(z0,a); +1 k_all(y,a); +1 k_~cy(y,a)
+  S5        384 terms in 12 words: -1 k_all(a,z); -1 k_~cy(a,z)
+  S6        384 terms in 12 words: +1 k_~cy(0,a); -1 k_all(z0,a); -1 k_~cy(z0,a); -1 k_all(y,a); -1 k_~cy(y,a)

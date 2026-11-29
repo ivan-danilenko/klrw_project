@@ -1,0 +1,588 @@
+  role ansatz 321432543 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [10.4s]
+[1/42] 321432543 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,z1)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z1)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 321435243 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.3s]
+[2/42] 321435243 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,z1)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z1)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,z)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 321435423 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 4, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [7.1s]
+[3/42] 321435423 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 4, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,z0)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z0)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z0)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z0)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 321453243 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [7.0s]
+[4/42] 321453243 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) +1 k(y,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1 k(y,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 321453423 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 4, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.5s]
+[5/42] 321453423 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 4, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324132543 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.0s]
+[6/42] 324132543 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,y)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324135243 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.6s]
+[7/42] 324135243 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(y,z)
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,z)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324135423 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.4s]
+[8/42] 324135423 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1 k(a,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(z1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,a)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324153243 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.2s]
+[9/42] 324153243 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(z1,a)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,y)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,a)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324153423 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.3s]
+[10/42] 324153423 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,y)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,y)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,y)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324312543 red 3 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 2, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [5.8s]
+[11/42] 324312543 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 2, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324315243 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.9s]
+[12/42] 324315243 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,z)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324315423 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.5s]
+[13/42] 324315423 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,y)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,y)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324351243 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [5.6s]
+[14/42] 324351243 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,y)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,y)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324351423 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.2s]
+[15/42] 324351423 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,z)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324354123 red 3 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.7s]
+[16/42] 324354123 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324513243 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.4s]
+[17/42] 324513243 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,y)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324513423 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.5s]
+[18/42] 324513423 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(z1,a)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,a)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324531243 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [5.0s]
+[19/42] 324531243 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1 k(a,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 324531423 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.1s]
+[20/42] 324531423 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(y,z)
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,z)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 324534123 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.9s]
+[21/42] 324534123 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342132543 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [5.7s]
+[22/42] 342132543 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342135243 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.9s]
+[23/42] 342135243 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(y,z)
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,z)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342135423 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [5.2s]
+[24/42] 342135423 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1 k(a,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342153243 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.6s]
+[25/42] 342153243 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(z1,a)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,a)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342153423 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.2s]
+[26/42] 342153423 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,y)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342312543 red 3 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.1s]
+[27/42] 342312543 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342315243 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.0s]
+[28/42] 342315243 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,z)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342315423 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.2s]
+[29/42] 342315423 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 6, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,y)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,y)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342351243 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.9s]
+[30/42] 342351243 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,y)
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,y)
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342351423 red 3 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.3s]
+[31/42] 342351423 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 7, 'z0': 2, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,z)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342354123 red 3 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 2, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.0s]
+[32/42] 342354123 red 3 N=2 roles {'m': 9, 'a': 4, 'z': 6, 'z0': 2, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff (-1) * t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342513243 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.3s]
+[33/42] 342513243 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,y)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,y)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,y)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342513423 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [2.9s]
+[34/42] 342513423 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(z1,a)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,y)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,a)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342531243 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.5s]
+[35/42] 342531243 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1 k(a,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(z1,a)
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(z1,a)
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,a)
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 342531423 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.2s]
+[36/42] 342531423 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(y,z)
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,z)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 342534123 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [3.0s]
+[37/42] 342534123 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 3} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,y)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,y)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 345213243 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 4, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [6.1s]
+[38/42] 345213243 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 4, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,a)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 345213423 red 3 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [5.7s]
+[39/42] 345213423 red 3 N=2 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) +1 k(0,a)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) +1 k(y,a)
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,a)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1 k(y,a)
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 345231243 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 4, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.0s]
+[40/42] 345231243 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 4, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 2} kernel 0:
+     C+a1   [ 16] coeff t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2           ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,z0)
+     C+z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z0)
+     C-m    [ 16] coeff (-1) * t_3_4 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z0)
+     C-z1   [ 16] coeff (-1) * u_3 * t_3_2 * t_2_3 * t_2_1 * r_3^2 * r_2^2      ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z0)
+     S0     [256] coeff t_2_3 * t_2_1 * r_2^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z0,z)
+     S2     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S3     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_1 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S4     [ 16] coeff (-1) * u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1
+     S5     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff u_3 * t_3_4 * t_3_2 * t_2_3 * r_2 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S7     [ 64] coeff (-1) * u_3 * t_2_3 * t_2_1 * r_3 * r_2^2                ratio to predicted -1   sign rule (coeff/predicted) -1
+  role ansatz 345231423 red 3 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.1s]
+[41/42] 345231423 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,z1)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z1)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) +1 k(z1,z)
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(z1,z)
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)
+  role ansatz 345234123 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4}: edge exists (anti-chain defects 0), 528 terms, total local kernel 0 [4.7s]
+[42/42] 345234123 red 3 N=2 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4} kernel 0:
+     C+a1   [ 16] coeff t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2           ratio to predicted 1    sign rule (coeff/predicted) -1 k(0,z1)
+     C+z1   [ 16] coeff t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2             ratio to predicted 1    sign rule (coeff/predicted) +1
+     C-m    [ 16] coeff (-1) * t_4_5 * t_4_3 * t_3_4 * t_3_2 * r_4^2 * r_3^2    ratio to predicted -1   sign rule (coeff/predicted) -1 k(0,z1)
+     C-z1   [ 16] coeff (-1) * t_4_5 * t_4_3 * u_3 * t_3_4 * r_4^2 * r_3^2      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S0     [256] coeff t_4_5 * t_4_3 * r_4^2                                   ratio to predicted 1    sign rule (coeff/predicted) +1
+     S1     [ 64] coeff (-1) * u_3 * t_3_4 * t_3_2 * r_3^3                      ratio to predicted -1   sign rule (coeff/predicted) -1
+     S2     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S3     [ 16] coeff t_4_5 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1 k(a1,a)
+     S4     [ 16] coeff (-1) * t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3        ratio to predicted -1   sign rule (coeff/predicted) -1 k(a1,a)
+     S5     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) +1
+     S6     [ 16] coeff t_4_3 * u_3 * t_3_4 * t_3_2 * r_4 * r_3^3               ratio to predicted 1    sign rule (coeff/predicted) -1 k(a1,a)
+     S7     [ 64] coeff (-1) * t_4_5 * t_4_3 * u_3 * r_3 * r_4^2                ratio to predicted -1   sign rule (coeff/predicted) +1 k(0,z1)

@@ -1,0 +1,7 @@
+  lift 4352341235 red 4 nu=r_3^2*t_3_2*t_3_4: levels 0..1 jointly (10 sources): solvable, 15 unknowns, 12 kept [0.9s]
+  lift: all 512 sources solved [48.2s]
+  exact re-check (direct composition): anti-chain defects 0 of 512 sources; R has 800 terms [48.4s]
+  stored /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/17_data/lift_D5_4352341235_red4_nur_32t_3_2t_3_4.json
+{'word': '4352341235', 'red': 4, 'nu': 'r_3^2*t_3_2*t_3_4', 'ok': True, 'bad': 0, 'nterms': 800}
+  lift k 4352341235 nu=r_3^2*t_3_2*t_3_4: all 512 sources solved [62.1s]
+k terms 704

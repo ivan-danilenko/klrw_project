@@ -1,0 +1,6 @@
+64534623451234 red 6 nu=r_5^2*t_5_4^2*r_4^2*t_4_6*t_4_3: levels <= 1, monotone: not solvable [8.9s]
+64534623451234 red 6 nu=r_5*t_5_4^2*r_4^2*t_4_6*t_4_3: levels <= 1, monotone: not solvable [1.6s]
+64534623451234 red 6 nu=r_5^2*t_5_4*r_4^2*t_4_6*t_4_3: levels <= 1, monotone: not solvable [1.7s]
+64534623451234 red 6 nu=r_5^2*t_5_4^2*r_4*t_4_6*t_4_3: levels <= 1, monotone: not solvable [1.6s]
+64534623451234 red 6 nu=r_5^2*t_5_4^2*r_4^2*t_4_3: levels <= 1, monotone: not solvable [1.6s]
+64534623451234 red 6 nu=r_5^2*t_5_4^2*r_4^2*t_4_6: levels <= 1, monotone: not solvable [1.6s]

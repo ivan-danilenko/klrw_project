@@ -1,0 +1,7 @@
+N 2 same [1, 4] o_R 2*d_{V2--W2} + 4*d_{V2,c} + 4*d_{V1--V2} + 4*d_{V2--V3} + 2*d_{0}
+  edge_test 2132132 red 2 nu=1: |Hom^1| = 140, rows 544, exists with bare coeff nu: False, dim Z = 8, dim B = 8, dim Z/B = 0 [42.2s]
+  edge_test 2132132 red 2 nu=r_1^2*t_1_2: |Hom^1| = 1350, rows 3452, exists with bare coeff nu: True, dim Z = 219, dim B = 216, dim Z/B = 3 [6.7s]
+  edge_test 2132132 red 2 nu=r_3^2*t_3_2: |Hom^1| = 1350, rows 3452, exists with bare coeff nu: True, dim Z = 219, dim B = 216, dim Z/B = 3 [6.8s]
+  edge_test 2132132 red 2 nu=r_1^2*t_1_2*r_3^2*t_3_2: |Hom^1| = 10297, rows 17320, exists with bare coeff nu: True, dim Z = 2865, dim B = 2858, dim Z/B = 7 [161.2s]
+
+[exited with code 0]

@@ -1,0 +1,4 @@
+  division 2132132 red 2 nu=r_1*t_1_2: unknowns R 1066, k 3872, equations 14265, solvable: False [83.7s]
+  division 2132132 red 2 nu=r_3*t_3_2: unknowns R 1066, k 3872, equations 14265, solvable: False [41.8s]
+  division 2132132 red 2 nu=r_1^2*t_1_2: unknowns R 1350, k 6148, equations 19367, solvable: True [82.6s]
+  division 2132132 red 2 nu=r_3^2*t_3_2: unknowns R 1350, k 6148, equations 19367, solvable: True [80.0s]

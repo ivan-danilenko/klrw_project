@@ -1,0 +1,8 @@
+nu=r_4^2*t_4_3*t_4_5: (nu Psi - d_L k + k d_R)/zeta' non-divisible at 0, anti-chain defects 0, quotient != lifted R at 0 of 256
+   negative control (k -> -k): non-divisible at 256
+   stored edge (mu0 = -r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5) == +1 * r_2^2*t_2_1*t_2_3 * R_lift at all but 256 sources
+   stored edge (mu0 = -r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5) == -1 * r_2^2*t_2_1*t_2_3 * R_lift at all but 0 sources
+nu=r_2^2*t_2_1*t_2_3: (nu Psi - d_L k + k d_R)/zeta' non-divisible at 0, anti-chain defects 0, quotient != lifted R at 0 of 256
+   negative control (k -> -k): non-divisible at 256
+   stored edge (mu0 = -r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5) == +1 * r_4^2*t_4_3*t_4_5 * R_lift at all but 256 sources
+   stored edge (mu0 = -r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5) == -1 * r_4^2*t_4_3*t_4_5 * R_lift at all but 120 sources

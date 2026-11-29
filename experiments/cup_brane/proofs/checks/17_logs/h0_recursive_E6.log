@@ -1,0 +1,4 @@
+1342543165423456 red 1: recursive nu = r_4^2*r_5^2*t_4_2*t_4_3*t_5_4^2: SOLVABLE; proper divisors fail 5/5 [116.6s]
+6543245613452431 red 6: recursive nu = r_3^2*r_4^2*t_3_4^2*t_4_2*t_4_5: SOLVABLE; proper divisors fail 5/5 [116.3s]
+
+[exited with code 0]

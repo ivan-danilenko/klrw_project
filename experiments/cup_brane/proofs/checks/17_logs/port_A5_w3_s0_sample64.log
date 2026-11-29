@@ -1,0 +1,5 @@
+  lift 345234123 red 3 nu=r_4^2*t_4_3*t_4_5: levels 0..1 jointly (9 sources): solvable, 19 unknowns, 13 kept [0.8s]
+  lift: all 256 sources solved [18.9s]
+  lift H^Y 345234123 mu=r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5: all 256 sources solved [124.9s]
+  Y datum 345234123: nu=r_4^2*t_4_3*t_4_5, M_dot=r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5, mu=r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5, scale=r_2^2*t_2_1*t_2_3: R~ anti-chain defects 0, (scale R~ F + [d_L, H] = mu e x_m) defects 0 of 256 [144.2s]
+step 0 (p=p1, J=[]): Y 345234123 (N=2, nu=r_4^2*t_4_3*t_4_5), lam=r_2^2*r_3^4*r_4^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3*t_4_5, mu=r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 368; negctrl detected; other sign fails: True [400.0s]

@@ -1,0 +1,4 @@
+  lift 4352341235 red 4 nu=r_3^2*t_3_2*t_3_4: levels 0..1 jointly (10 sources): solvable, 15 unknowns, 12 kept [0.8s]
+  lift: all 512 sources solved [41.3s]
+  lift H^Y 4352341235 mu=r_2^2*r_3^4*r_4^2*u_4*u_5*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3: all 512 sources solved [703.6s]
+  Y datum 4352341235: nu=r_3^2*t_3_2*t_3_4, M_dot=r_2^2*r_3^4*r_4^2*u_4*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3, mu=r_2^2*r_3^4*r_4^2*u_4*u_5*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3, scale=r_2^2*r_3^2*r_4^2*u_4*u_5*t_2_1*t_2_3*t_3_2*t_3_4*t_4_3: R~ anti-chain defects 0, (scale R~F / FR~ + [d, H] = mu e x_m) defects 0 of 512 [746.3s]

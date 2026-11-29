@@ -1,0 +1,2 @@
+RuleE(z=6) - (+1) R_lift(nu_6) = d_L g - g d_R: SOLVABLE (homotopic) [12.2s]
+RuleE(z=6) - (-1) R_lift(nu_6) = d_L g - g d_R: not solvable [0.0s]

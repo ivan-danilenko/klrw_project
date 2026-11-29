@@ -1,0 +1,12 @@
+a 1 z 2 zp 3
+17_data/rdiv14_2312_red2.json (R of 2312 red 2, nu=1):
+  4:d>u                                                      [  8] coeff 1 ; sign: eps=+1 * kappa[]
+  1:u>u(4) 2:d>u 4:d>d(1)                                    [  2] coeff (-1) * u_2 * r_2 ; sign: eps=+1 * kappa[]
+a 1 z 2 zp 7
+17_data/rdiv14_12354321_red1.json (R of 12354321 red 1, nu=1):
+  8:d>u                                                      [128] coeff 1 ; sign: eps=+1 * kappa[]
+  1:u>u(8) 2:d>u 8:d>d(1)                                    [ 32] coeff (-1) * u_1 * r_1 ; sign: eps=+1 * kappa[]
+a 2 z 3 zp 5
+17_data/rdiv14_34523124_red3.json (R of 34523124 red 3, nu=1):
+  8:d>u                                                      [128] coeff 1 ; sign: eps=+1 * kappa[]
+  2:u>u(8) 3:d>u 8:d>d(2)                                    [ 32] coeff (-1) * t_4_3 * r_4 ; sign: eps=+1 * kappa[]

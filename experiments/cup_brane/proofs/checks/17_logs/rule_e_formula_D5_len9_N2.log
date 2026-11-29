@@ -1,0 +1,36 @@
+[1/24] Rule E 432153243 red 4 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 5}: anti-chain defects 0 of 256 sources [8.4s]
+     negative control (sign of E1 flipped): defects 128
+     negative control (sign of E2 flipped): defects 32
+     negative control (sign of E3 flipped): defects 48
+     negative control (sign of E4 flipped): defects 48
+     negative control (sign of E5 flipped): defects 64
+     negative control (sign of E6 flipped): defects 32
+     negative control (sign of E7 flipped): defects 180
+     negative control (sign of C+a1 flipped): defects 36
+     negative control (sign of C+z1 flipped): defects 52
+     negative control (sign of C-m flipped): defects 64
+     negative control (sign of C-z1 flipped): defects 48
+[2/24] Rule E 432153423 red 4 roles {'m': 9, 'a': 6, 'z': 8, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 5}: anti-chain defects 0 of 256 sources [5.3s]
+[3/24] Rule E 432513243 red 4 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [4.6s]
+[4/24] Rule E 432513423 red 4 roles {'m': 9, 'a': 6, 'z': 8, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [3.2s]
+[5/24] Rule E 432531243 red 4 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [5.4s]
+[6/24] Rule E 432531423 red 4 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [3.3s]
+[7/24] Rule E 432534123 red 4 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 3, 'y': 7, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [5.3s]
+[8/24] Rule E 435213243 red 4 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 4, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [5.0s]
+[9/24] Rule E 435213423 red 4 roles {'m': 9, 'a': 6, 'z': 8, 'z0': 4, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [2.9s]
+[10/24] Rule E 435231243 red 4 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 4, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [2.9s]
+[11/24] Rule E 435231423 red 4 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 4, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [3.0s]
+[12/24] Rule E 435234123 red 4 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 4, 'y': 7, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [2.8s]
+[13/24] Rule E 532143253 red 5 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 5}: anti-chain defects 0 of 256 sources [8.5s]
+[14/24] Rule E 532143523 red 5 roles {'m': 9, 'a': 6, 'z': 8, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 5}: anti-chain defects 0 of 256 sources [5.0s]
+[15/24] Rule E 532413253 red 5 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [5.7s]
+[16/24] Rule E 532413523 red 5 roles {'m': 9, 'a': 6, 'z': 8, 'z0': 3, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [3.0s]
+[17/24] Rule E 532431253 red 5 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [5.1s]
+[18/24] Rule E 532431523 red 5 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 3, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [3.4s]
+[19/24] Rule E 532435123 red 5 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 3, 'y': 7, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 4}: anti-chain defects 0 of 256 sources [6.4s]
+[20/24] Rule E 534213253 red 5 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 4, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [4.4s]
+[21/24] Rule E 534213523 red 5 roles {'m': 9, 'a': 6, 'z': 8, 'z0': 4, 'y': 5, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [3.0s]
+[22/24] Rule E 534231253 red 5 roles {'m': 9, 'a': 5, 'z': 7, 'z0': 4, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [3.1s]
+[23/24] Rule E 534231523 red 5 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 4, 'y': 6, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [2.1s]
+[24/24] Rule E 534235123 red 5 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 4, 'y': 7, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [2.9s]
+SUMMARY Rule E D5 len 9 N=2: 24 words, exact 24

@@ -1,0 +1,3 @@
+stored true edge (sl_6 w3 s0) == +1 * r_2^2 t_21 t_23 * RuleE(z=6) at all but 256 of 256 sources
+stored true edge (sl_6 w3 s0) == -1 * r_2^2 t_21 t_23 * RuleE(z=6) at all but 128 of 256 sources
+D_5 w5 s0: lifted edge == RuleE at all but 0 of 512 sources

@@ -1,0 +1,14 @@
+  lift 345234123 red 3 nu=r_4^2*t_4_3*t_4_5: levels 0..1 jointly (9 sources): solvable, 19 unknowns, 13 kept [0.7s]
+  lift: all 256 sources solved [17.2s]
+  exact re-check (direct composition): anti-chain defects 0 of 256 sources; R has 528 terms [17.4s]
+  stored /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/17_data/lift_A5_345234123_red3_nur_42t_4_3t_4_5.json
+{'word': '345234123', 'red': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'ok': True, 'bad': 0, 'nterms': 528}
+  lift k 345234123 nu=r_4^2*t_4_3*t_4_5: all 256 sources solved [48.7s]
+k terms 1182
+  lift 345234123 red 3 nu=r_2^2*t_2_1*t_2_3: levels 0..1 jointly (9 sources): solvable, 19 unknowns, 13 kept [0.0s]
+  lift: all 256 sources solved [9.7s]
+  exact re-check (direct composition): anti-chain defects 0 of 256 sources; R has 528 terms [9.8s]
+  stored /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/17_data/lift_A5_345234123_red3_nur_22t_2_1t_2_3.json
+{'word': '345234123', 'red': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'ok': True, 'bad': 0, 'nterms': 528}
+  lift k 345234123 nu=r_2^2*t_2_1*t_2_3: all 256 sources solved [46.0s]
+k terms 1406

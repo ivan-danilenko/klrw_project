@@ -1,0 +1,53 @@
+A5 w3 step 0 R (len 9) Rule E 345234123 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_5', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 256 sources [8.1s]
+A5 w3 step 29 L (len 9) Rule E 321432543 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 256 sources [7.9s]
+D5 w5 step 0 R (len 10) Rule E 4352341235 red 4 roles {'m': 10, 'a': 3, 'z': 5, 'z0': 2, 'y': 4, 'nu': 'r_3^2*t_3_2*t_3_4'}: anti-chain defects 0 of 512 sources [20.7s]
+D5 w5 step 1 R (len 9) Rule E 435234123 red 4 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 4, 'y': 7, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [8.0s]
+D5 w5 step 18 L (len 9) Rule E 532143253 red 5 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 2, 'z1': 5}: anti-chain defects 0 of 256 sources [8.5s]
+D5 w5 step 19 L (len 10) Rule E 5321432534 red 5 roles {'m': 10, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_3^2*t_3_2*t_3_5'}: anti-chain defects 0 of 512 sources [21.3s]
+A6 w3 step 0 R (len 12) 456345234123: longer than 11, not run
+A6 w3 step 2 R (len 11) Rule E 45634523124 red 4 roles {'m': 11, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_5^2*t_5_4*t_5_6', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 1024 sources [57.5s]
+A6 w3 step 4 R (len 10) Rule E 4563452314 red 4 roles {'m': 10, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_5^2*t_5_4*t_5_6', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 512 sources [21.8s]
+A6 w3 step 7 R (len 9) Rule E 456345234 red 4 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_5^2*t_5_4*t_5_6', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 256 sources [7.5s]
+A6 w3 step 47 L (len 9) Rule E 321432543 red 3 roles {'m': 9, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 256 sources [10.4s]
+A6 w3 step 54 L (len 10) Rule E 3214325463 red 3 roles {'m': 10, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 512 sources [19.3s]
+A6 w3 step 58 L (len 11) Rule E 32143254653 red 3 roles {'m': 11, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_2^2*t_2_1*t_2_3', 'a1': 1, 'z1': 4}: anti-chain defects 0 of 1024 sources [62.7s]
+A6 w3 step 59 L (len 12) 321432543654: longer than 11, not run
+D6 w6 step 0 R (len 15) 645346234512346: longer than 11, not run
+D6 w6 step 2 R (len 13) 6453462345123: longer than 11, not run
+D6 w6 step 3 R (len 13) 6453462341235: longer than 11, not run
+D6 w6 step 5 R (len 12) 645346234125: longer than 11, not run
+D6 w6 step 6 R (len 12) 645346234123: longer than 11, not run
+D6 w6 step 8 R (len 11) Rule E 64534623415 red 6 roles {'m': 11, 'a': 3, 'z': 5, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_6'}: anti-chain defects 0 of 1024 sources [55.1s]
+D6 w6 step 10 R (len 11) Rule E 64534623124 red 6 roles {'m': 11, 'a': 5, 'z': 8, 'z0': 4, 'y': 7, 'nu': 'r_3^2*t_3_2*t_3_4', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 1024 sources [54.7s]
+D6 w6 step 11 R (len 10) Rule E 6453462345 red 6 roles {'m': 10, 'a': 3, 'z': 5, 'z0': 2, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_6'}: anti-chain defects 0 of 512 sources [26.6s]
+D6 w6 step 13 R (len 10) Rule E 6453462314 red 6 roles {'m': 10, 'a': 5, 'z': 8, 'z0': 4, 'y': 7, 'nu': 'r_3^2*t_3_2*t_3_4', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 512 sources [19.6s]
+D6 w6 step 16 R (len 9) Rule E 645346234 red 6 roles {'m': 9, 'a': 5, 'z': 8, 'z0': 4, 'y': 7, 'nu': 'r_3^2*t_3_2*t_3_4', 'a1': 2, 'z1': 3}: anti-chain defects 0 of 256 sources [7.3s]
+D6 w6 step 31 L (len 9) Rule E 643254364 red 6 roles {'m': 9, 'a': 6, 'z': 7, 'z0': 3, 'y': 4, 'nu': 'r_3^2*t_3_2*t_3_4', 'a1': 2, 'z1': 5}: anti-chain defects 0 of 256 sources [7.5s]
+D6 w6 step 34 L (len 10) Rule E 6432154364 red 6 roles {'m': 10, 'a': 7, 'z': 8, 'z0': 3, 'y': 4, 'nu': 'r_3^2*t_3_2*t_3_4', 'a1': 2, 'z1': 6}: anti-chain defects 0 of 512 sources [31.6s]
+D6 w6 step 36 L (len 10) Rule E 6432543645 red 6 roles {'m': 10, 'a': 5, 'z': 6, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_6'}: anti-chain defects 0 of 512 sources [18.8s]
+D6 w6 step 37 L (len 11) Rule E 64321543264 red 6 roles {'m': 11, 'a': 7, 'z': 8, 'z0': 3, 'y': 4, 'nu': 'r_3^2*t_3_2*t_3_4', 'a1': 2, 'z1': 6}: anti-chain defects 0 of 1024 sources [60.3s]
+D6 w6 step 39 L (len 11) Rule E 64321543645 red 6 roles {'m': 11, 'a': 6, 'z': 7, 'z0': 2, 'y': 3, 'nu': 'r_4^2*t_4_3*t_4_6'}: anti-chain defects 0 of 1024 sources [63.0s]
+D6 w6 step 41 L (len 12) 643215432643: longer than 11, not run
+D6 w6 step 42 L (len 12) 643215432645: longer than 11, not run
+D6 w6 step 44 L (len 13) 6432154326435: longer than 11, not run
+D6 w6 step 45 L (len 13) 6432154326453: longer than 11, not run
+D6 w6 step 47 L (len 15) 643215432643546: longer than 11, not run
+E6 w1 step 0 R (len 16) 6543245613452431: longer than 11, not run
+E6 w1 step 1 R (len 15) 654324561345243: longer than 11, not run
+E6 w1 step 3 R (len 13) 6543245613452: longer than 11, not run
+E6 w1 step 4 R (len 13) 6543245613425: longer than 11, not run
+E6 w1 step 5 R (len 12) 654324561345: longer than 11, not run
+E6 w1 step 6 R (len 12) 654324561342: longer than 11, not run
+E6 w1 step 8 R (len 11) Rule E 65432456134 red 6 roles {'m': 11, 'a': 6, 'z': 10, 'z0': 4, 'y': 9, 'nu': 'r_3^2*t_3_1*t_3_4', 'a1': 3, 'z1': 5}: anti-chain defects 0 of 1024 sources [75.8s]
+E6 w1 step 10 R (len 11) Rule E 65432451342 red 6 roles {'m': 11, 'a': 5, 'z': 6, 'z0': 3, 'y': 4, 'nu': 'r_4^2*t_4_3*t_4_5'}: anti-chain defects 0 of 1024 sources [52.0s]
+E6 w1 step 13 R (len 10) Rule E 6543245134 red 6 roles {'m': 10, 'a': 6, 'z': 9, 'z0': 4, 'y': 8, 'nu': 'r_3^2*t_3_1*t_3_4', 'a1': 3, 'z1': 5}: anti-chain defects 0 of 512 sources [21.8s]
+E6 w1 step 24 L (len 10) Rule E 1342543654 red 1 roles {'m': 10, 'a': 6, 'z': 9, 'z0': 5, 'y': 8, 'nu': 'r_5^2*t_5_4*t_5_6', 'a1': 3, 'z1': 4}: anti-chain defects 0 of 512 sources [20.8s]
+E6 w1 step 25 L (len 11) Rule E 13425431654 red 1 roles {'m': 11, 'a': 6, 'z': 10, 'z0': 5, 'y': 9, 'nu': 'r_5^2*t_5_4*t_5_6', 'a1': 3, 'z1': 4}: anti-chain defects 0 of 1024 sources [92.5s]
+E6 w1 step 27 L (len 11) Rule E 13425436542 red 1 roles {'m': 11, 'a': 4, 'z': 6, 'z0': 3, 'y': 5, 'nu': 'r_4^2*t_4_3*t_4_5'}: anti-chain defects 0 of 1024 sources [50.6s]
+E6 w1 step 28 L (len 12) 134254316542: longer than 11, not run
+E6 w1 step 29 L (len 12) 134254316543: longer than 11, not run
+E6 w1 step 31 L (len 13) 1342543165423: longer than 11, not run
+E6 w1 step 32 L (len 13) 1342543165432: longer than 11, not run
+E6 w1 step 34 L (len 15) 134254316542345: longer than 11, not run
+E6 w1 step 35 L (len 16) 1342543165423456: longer than 11, not run
+SUMMARY Rule E on stack words (len <= 11): 28 words, exact 28, failing 0, undefined 0
