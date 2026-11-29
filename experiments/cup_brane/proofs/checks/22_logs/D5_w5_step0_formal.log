@@ -2,3 +2,21 @@
 == D5_w5_formal_min_edges_1-0: cartan ['D', 5], kL = 5, kR = 4, 10 elements, 16 weights (envelopes), 20 adjacent pairs, 110 pairs J_m < J_k, 2^10 = 1024 vertices per envelope; chains: canonical
    poset: p1(5) p2(3) p3(2) p4(1) p5(4) p6(3) p7(2) p8(5) p9(3) p10(4)
    stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 4, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 26}
+   envelopes: d_k^2 = 0 at 5470 sources (all one-stack sub-cubes, 64 sampled mixed) [173s]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 1369, in <module>
+    run(sys.argv[1:])
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 1315, in run
+    lam0 = B.lambdas_from(src.split(":", 1)[1] if ":" in src else src)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 447, in lambdas_from
+    raw = json.load(gzip.open(path, "rt"))
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '22_data/brane_D5_w5_edges_1-0.json.gz'
+# watchdog: exit 1 after 205 s, peak resident memory of the process tree 3.32 GB
