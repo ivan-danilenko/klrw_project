@@ -56,6 +56,30 @@
   If resumed: (1) a combinatorial model of the types (test the Crawley-Boevey canonical-basis guess, §6 item 2);
   (2) prove Koszulity of the cup along BLPW's standard-module route (§6 item 1(c)); (3) D_5 ω_1 / a cyclic word.
 
+* **Round 4 (2026-11-29, new agent).** New tool `checks/21_probe.py` (§9.1): no decomposition at all; a probe state t
+  gives the character chi_t(z) = 1_t . z of E_0(t) on the constant of the polynomial representation, hence one type T(t),
+  and the pairing ranks / top-complex ranks are computed by applying operators to polynomials (mod p = 268435399; Singular
+  cannot divide above 2^29). Validated on sl_4 ω_2 (log `21_logs/probe_A3_w2_near.log`, 21 s): with probes = vertex states +
+  distance-one states, **34 types, 132 brane summands, 100 minimal summands, all linear, Ext polynomials as in §2.2** —
+  exactly the known numbers. Self-check rho(ab) = rho(b)rho(a) vs klrw: 40/40; chi multiplicative 48/48.
+  Next: (a) sl_6 ω_3 envelope, then (d), (c), (b).
+* Round 4 engineering: pure-Python dict polynomials (sl_4 ω_2 in 3 s instead of 21 s), `--workers N` (fork pool,
+  `maxtasksperchild=25`). Two memory leaks found and fixed (unbounded caches of bases and of reduced words across probes:
+  runs killed at 6–12 GB, logs `*_killed_cache*.log`, results there are valid but partial). sl_6 ω_3 `321432543`: 1226 probes
+  (460 vertex classes + 766 at distance one); partial serial run (90 probes) all linear. Running: `probe_A5_w3_321432543.log`.
+  2132213: partial (112/216 probes, all linear; most probe types absent from the minimal model) in
+  `probe_A3_r2_2132213_killed_cache.log`; to be rerun.
+* **Results so far (§9.3, §9.4):** (a) sl_6 ω_3 envelope: 1226 probes / 258 types, all linear, 404 minimal summands; coverage
+  NOT saturated (distance one added 89 types to 169) — distance-two run `probe_A5_w3_321432543_near2.log` started.
+  (c) 2132213: 216 probes / 41 types, minimal model 0 on all of them (contractible on the probed types). 1221122 running
+  (`probe_A2_r2_1221122.log`). Then (d) D_5 ω_1 via `brane22 22_data/brane_D5_w1.json.gz` (adapter validated on sl_4 ω_2).
+  (b) not started.
+* **Round 4 finished (§9.7).** All probes linear in every case: sl_6 ω_3 envelope 296 types / 453 minimal summands; D_5 ω_1
+  cup 427 / 2762 (cover `H^*(Q⁸)`); sl_6 ω_2 cup 557 / 4261 (cover `H^*(Gr(2,6))`); 2132213 envelope minimal model 0 on 41
+  types; D_4 ω_1 calibration complete (124 / 1018 / 554). Coverage not certified on the new cases. 1221122 killed (4.1 GB, no
+  result); (b), D_5 ω_5 not run. No process left running. If resumed: (1) a coverage certificate or distance-three probes;
+  (2) fix the memory of 1221122 (stream the smaller side); (3) (b) on a truncated cube; (4) a second seed/prime.
+
 ## 0. Summary
 
 * **Negative findings first.** (1) The iterated cone of stable envelopes is **not minimal** once a colour repeats: in sl_4 ω_2
@@ -673,6 +697,174 @@ Not attempted in this round.
    question is whether the summands' shifts compensate.
 4. *(d)* `22_data/brane_D5_w1.json.gz`, `brane_A5_w2.json.gz` (loader `22_load.py`). The D_5 ω_1 type search ran out of memory
    before the lazy caches (§7.2). It should now fit in memory; time is untested.
+
+## 9. Round 4: linearity beyond multiplicity two, by probes (appended)
+
+### 9.1 The method: probes in the polynomial representation (no decomposition)
+
+The bottleneck of rounds 2–3 was the splitting of `E_0(s) = (e_sAe_s)_0`. For the sl_6 ω_3 stack `321432543` these algebras have
+dimension up to **4774** (all 512 vertex states are distinct; `dim E_0 ≥ 1000` for 16 of them), so any method that needs their
+structure constants (`d²` klrw products, 1.6 ms each) is out of reach. The divided-power pre-splitting of §8.2 was **not**
+implemented; it is replaced by the following, which never computes an idempotent.
+
+*Setting.* `V = ⊕_s V_s`, `V_s = κ[y_1..y_n]`, the polynomial representation of `01_polyrep.py` (right action: dots multiply,
+same-colour crossings act by `r_c·∂_i`, other crossings by `s_i` or `Q·s_i` according to the colour order, red–black of the
+red's colour by `u·y`), `κ = GF(p)`, `p = 268435399`, all parameters random non-zero residues (the same as generic parameters,
+R21 §B.1; one prime and seed per run).
+
+**Lemma 9.1 (probe types) [proved, from the grading of V].** For a state `t`, every `z ∈ E_0(t)` maps the constant `1_t` to a
+multiple `χ_t(z)·1_t` (the operators are homogeneous and `1_t` spans the lowest degree of `V_t`). `χ_t` is a character of `E_0(t)`
+with `χ_t(e_t) = 1`, so it factors through a `1×1` block of `E_0(t)/rad`: it singles out one indecomposable summand
+`P_{T(t)}` of `P_t` (multiplicity one at its shift), with primitive idempotent `g_t`, `χ_t(g_t) = 1`, and on the local algebra
+`(g_tAg_t)_0` the map `χ_t` is the residue map. Hence, with `φ_T := χ_t` in R21's method:
+(a) for `x ∈ (e_tAe_v)_m`, `y ∈ (e_vAe_t)_{−m}`, the rank of `[χ_t(xy)] = [((1_t.x).y)]` is the multiplicity of `P_{T(t)}` at
+    position `a = Δ(v) + m` in `P_v`;
+(b) the rank of `[χ_t(x d_{vw} y)] = [(((1_t.x).d_{vw}).y)]` (`x` at the vertices of degree `h`, `y` at those of degree `h−1`,
+    same `a`) is the rank of the top complex `L_T ⊗_A P_•` of the block `(T(t), a)` (`L_T` = right simple of `T`); `a` is conserved
+    because `d_{vw}` has degree `Δ(v) − Δ(w)`;
+(c) the multiplicity of `P_{T(t)}⟨a⟩` in degree `h` of the minimal model is `Σ_v rank(a) − rk_h − rk_{h+1}`.
+*Proof.* (a), (b) are R21 §B.2 with `φ_T(z) = χ_t(g_tzg_t) = χ_t(z)`: `g_t z g_t = χ_t(z)g_t + (radical)`; the rank of
+`(x, y) ↦ φ_T(xy)` is the multiplicity (R21, from graded Krull–Schmidt), and for (b) the rows of `x` in the left kernel of (a)
+vanish, so the rank is that of the induced map on multiplicity spaces. ∎ Only spans are needed: the rows are reduced to a
+basis of `span{1_t.x}`, the columns to pivots of (a).
+
+*Linearity test.* For a probe type `T`, "linear" = every surviving `(h, a)` has the same offset `a − h` (then the type offset
+`s_T` can be renormalised to put it on the diagonal; this is the definition of §1 / §2.2). Off-diagonal summands of the brane
+appear as several values of `a − h` among the brane summands of `T` (column "offsets a−h" in the logs).
+
+*No splitting step (coordinator note / R21b, point 1).* The probe method computes no idempotent and declares no corner
+local: that `χ_t` sees a single indecomposable summand with `End_0 = κ` residue is Lemma 9.1, not a heuristic. So the
+"unsplit, not visibly local" warnings of `21_top` (§7.2, §8.1, where primitive-idempotent counts are only lower bounds) do not
+arise here. The alternating formula of §7.4 is not used as a test of linearity anywhere in §9.
+
+*Coverage (not certified).* Only types of the form `T(t)` for a probe state `t` are tested. Probes: one state per commutation
+class of the vertex states (commuting adjacent strands that do not interact gives `T(t) = T(t′)`, since the crossing acts by
+`s_i`), plus (`--probes near`) the states one adjacent transposition away. Distinct types are counted by their footprint
+(the list of `(v, m, rank)`) — a heuristic for counting only; it plays no role in the linearity verdict of a probe.
+
+*Implementation and checks* (`checks/21_probe.py`; polynomials as Python dicts mod p, bases of `(e_sAe_t)_m` from the basis
+theorem with klrw's reduced words, no klrw product in the main loop; components `d_{vw}` are klrw elements compiled to operators).
+Built-in checks: `ρ(ab) = ρ(b)∘ρ(a)` for random klrw basis elements `a, b` and random test polynomials (klrw products); `χ_t`
+multiplicative and constant-valued on `E_0(t)`; the klrw-free bases have the dimensions of `21_top.Lin`'s bases.
+
+### 9.2 Validation on sl_4 ω_2 **[computed, mod p]**
+
+`sage -python 21_probe.py brane 15_data/brane_A3_w2.json --probes near --check 60` (log `21_logs/probe_A3_w2_near.log`,
+data `21_data/probe_A3_w2_near.json`; 3 s): self-checks 60/60 and 48/48 pass; 44 vertex classes + 8 distance-one probes;
+**34 distinct probe types, carrying all 132 summands of the brane, 100 summands in the minimal model, every probe linear**, Ext
+polynomials (cover `H^*(Gr(2,4))`; 12 × `t³(1+t²)`, 6 × `t(1+t²)(1+t²+t⁴)`, 8 × `t²(1+t²+t⁴)`, 6 × `t⁴`, 1 × `t²(1+t²)²`) — exactly
+§2.2 / R21. With vertex probes only, 32 of the 34 types are found (two `t³(1+t²)` types are not of the form `T(v)`).
+So the probe set "vertex classes + distance one" was complete here; this is the only evidence for coverage elsewhere.
+The same numbers (34 types, 132 → 100, all linear) come out of the *verified* round-22 brane with its different gluing
+maps (`21_probe.py brane22 22_data/brane_A3_w2.json.gz --probes near --check 30`, 96 projectives, 457 entries; log
+`21_logs/probe22_A3_w2.log`), as they must (uniqueness of minimal models).
+
+*Engineering notes.* The pairing of Lemma 9.1(a) is computed by streaming over `x ∈ (e_tAe_v)_m` and keeping only rows that
+raise the rank (memory `O(dim (e_vAe_t)_{−m})`); three earlier runs on sl_6 ω_3 / 2132213 were killed by the watchdog because
+whole bases of the large spaces `(e_tAe_v)_m` (up to ~10⁴ elements for the top degrees allowed by the minimal braid degrees) and
+the reduced words of all bijections were cached (logs `21_logs/*_killed_cache*.log`; their probe lines are valid but partial).
+A further test, the homology of `V ⊗_A P` (`--vtest`), turned out not to discriminate: it vanishes in total degrees ≤ 12 for
+the sl_4 ω_2 cup brane itself (`21_logs/vtest_A3_w2.log`), i.e. `V ⊗_A L = 0`. It is not used.
+
+### 9.3 (a) sl_6 ω_3, single envelope of `321432543` **[computed, mod p; coverage not certified]**
+
+`sage -python 21_probe.py env A 5 3 321432543 --check 40 --probes near --workers 5` (log
+`21_logs/probe_A5_w3_321432543.log`, data `21_data/probe_A5_w3_321432543.json`; 24 min, peak 5.3 GB summed over 6 processes).
+* Cube: 512 vertices, 3232 components (tree formula, `d² = 0` exact — §8.1), `Δ_q = h` at every vertex. Self-checks 40/40, 48/48.
+* Probes: 460 commutation classes of vertex states + 766 classes at distance one = 1226 probes.
+* **Every one of the 1226 probes is linear**: for each probe type all surviving summands have one offset `a − h`, although in the
+  brane the same types occur with up to 11 different offsets (number of distinct brane offsets per type: 1 → 97 types, 3 → 103,
+  5 → 39, 7 → 13, 9 → 4, 11 → 2; e.g. probe `2 4 2 W3 3 1 3 5 4 3`: 54 brane summands at offsets 0…6, minimal model 2 summands
+  at offset 3). So all off-diagonal summands of these types cancel, also those of the divided powers `3^{(3)}`.
+* Distinct probe types (footprints): **258**; they carry 3560 summands of the brane and **404** summands of the minimal model;
+  minimal terms by `h`: `1, 18, 41, 73, 90, 81, 57, 30, 12, 1` (one summand in degree 0 = the top of `P_∅`, one in degree 9).
+  Ext polynomials: 1 × `1` (degree 0), 159 types with a single term `t^z`, the others `t^z(1+t²)`, `t^z(1+t²+t⁴)`, `t^z(1+t²)²`.
+* **Coverage is not saturated**: the vertex classes alone give 169 types (2396 brane summands, 260 minimal); the distance-one
+  probes add 89 types (+1164, +144). So the brane has types that no probe in this set sees, and the result is: *linear for the
+  258 types found* — not a proof that the whole minimal model is linear.
+* *Distance two* (`--probes near --near2 --near2only`, 602 further probes; log `21_logs/probe_A5_w3_321432543_near2.log`, data
+  `…_near2.json`; 7 min): **all 602 linear**; 38 new types (+225 brane summands, +49 minimal). Cumulative: **296 types, 3785
+  brane summands, 453 minimal summands, all linear**; minimal terms by `h`: `1, 20, 45, 79, 101, 94, 63, 35, 14, 1`. Coverage
+  grows 169 → 258 → 296 (increments 89, 38): still not saturated, so the totals are lower bounds and the terms by `h` are
+  incomplete (not palindromic; no reason they should be for a single envelope).
+* Not compared with an independent decomposition (21_top cannot split `E_0` here, §8.1).
+* **Verdict (a), sl_6 ω_3:** no non-linearity found among 296 types (2428 probes); every off-diagonal summand of those types,
+  including all those coming from the triple colour `3`, cancels. Undecided for the types not reached by the probes.
+  D_5 ω_5 `532143253`: **not run** (time went to (d)).
+
+### 9.4 (c) cyclic non-minuscule words
+
+**`2132213`** (A_3, red 2; `--probes near --workers 2`; log `21_logs/probe_A3_r2_2132213.log`, data
+`21_data/probe_A3_r2_2132213.json`; 8 min, 1.05 GB) **[computed, mod p; coverage not certified]**: recursion of `13_lib.Rec`
+exact (0 non-divisible components), `Δ_q − h ∈ {0: 64, −2: 64}`, self-checks pass; 96 vertex classes + 128 at distance one = 216
+probes, 41 distinct probe types carrying 1144 summands of the envelope — and **for every one of them the minimal model is
+zero** (all brane summands of the type cancel; e.g. `3 2 2 3 W2 2 1 1`: 72 summands at offsets −2…6, nothing survives).
+Reading: on the probed types the envelope is contractible; the vertex-level non-linearity (`Δ_q − h = −2` at half the
+vertices) is entirely in the contractible part. This is consistent with the weight `ω_2 − 2α_1 − 3α_2 − 2α_3` not being a weight
+of `V(ω_2)` (so the cyclotomic image of the envelope is 0) — an expectation, not checked. So for `2132213` the question
+"renormalised offsets vs genuine failure" has the answer **neither: the minimal model (on 41 types) is 0, trivially linear**.
+
+## Status
+
+### 9.5 (d) whole cups from the verified round-22 branes **[computed, mod p; coverage not certified]**
+
+*Coverage calibration on D_4 ω_1* (`brane22 22_data/brane_D4_w1_stored.json.gz --probes near --near2`; log
+`21_logs/probe22_D4_w1_near2.log`; 7 s): vertex classes 206 probes → 107 types (900 brane summands, 492 minimal); + distance one
+(72) → 121 (1010, 546); + distance two (20) → **124 types, 1018 brane summands, 554 minimal, all linear = exactly the known
+numbers** (§2.2, R21). So on D_4 ω_1 distance two saturates, with increments 14, 3.
+
+**D_5 ω_1** (`brane22 22_data/brane_D5_w1.json.gz`, 2560 projectives, 33683 entries, `Δ_q = h` everywhere; self-checks 30/30,
+48/48; logs `21_logs/probe22_D5_w1.log` (vertex classes, 95 s), `probe22_D5_w1_near.log`, `probe22_D5_w1_near2.log`; data
+`21_data/probe22_D5_w1*.json`):
+* probes: 942 vertex classes, +460 at distance one, +154 at distance two — **all 1556 linear**;
+* distinct types 347 → 410 → **427** (increments 63, 17, converging as on D_4); brane summands carried 7238; **minimal model
+  2762 summands**, by `h`: `1, 12, 52, 103, 145, 262, 310, 334, 324, 334, 310, 262, 145, 103, 52, 12, 1` (palindromic at every
+  stage, as in all earlier cups);
+* cover: `1 + t² + t⁴ + t⁶ + 2t⁸ + t¹⁰ + t¹² + t¹⁴ + t¹⁶ = H^*(Q⁸)`, `Q⁸ = D_5/P_1` (the so_10 vector unknot) — an independent
+  check;
+* the round-2 failure (§7.2: killed at 12.7 GB in the type search) does not recur: no decomposition is computed.
+* **Verdict: the D_5 ω_1 minimal model is linear on all 427 types found**; total counts are lower bounds if coverage is
+  incomplete (on D_4 ω_1 the same procedure was complete).
+* *One-step reduction `d_min = d − d_{•X}·U·d_{Y•}` (§7.3):* **not addressed** — the probe method gives the terms and the ranks of
+  the minimal model, not the elimination itself.
+
+**sl_6 ω_2** (cup with red strands `W2 … W4`; `brane22 22_data/brane_A5_w2.json.gz`, 3840 projectives, 56629 entries, `Δ_q = h`
+everywhere; self-checks 20/20, 48/48; logs `21_logs/probe22_A5_w2_near.log` (5 min), `probe22_A5_w2_near2.log`; data
+`21_data/probe22_A5_w2_near*.json`):
+* probes: 1244 vertex classes, +744 at distance one, +196 at distance two — **all 2184 linear**;
+* distinct types 417 → 530 → **557** (increments 113, 27); brane summands carried 11309; **minimal model 4261 summands**, by `h`:
+  `1, 15, 42, 118, 207, 366, 481, 614, 573, 614, 481, 366, 207, 118, 42, 15, 1` (palindromic);
+* cover: `1 + t² + 2t⁴ + 2t⁶ + 3t⁸ + 2t¹⁰ + 2t¹² + t¹⁴ + t¹⁶ = H^*(Gr(2,6))` ✓;
+* **Verdict: linear on all 557 types found**; coverage not certified (still +27 at distance two).
+
+### 9.6 (c) `1221122` and (b): not decided
+
+* **`1221122`** (A_2, red 2; `Δ_q − h` takes 10 values `0 … −9` here): the probe run was **killed by the watchdog at 4.1 GB after
+  21 min with no probe finished** (log `21_logs/probe_A2_r2_1221122.log`). Cause (not verified in detail): with four strands of
+  colour 2 the degree windows `[mbd(t,v), −mbd(v,t)]` are wide and the stored column bases `(e_vAe_t)_{−m}` become very large.
+  What would fix it: stream the smaller of the two sides, or bound the window by the support of the decomposition numbers.
+  **Undecided.**
+* **(b)** (Λ⁴ℂ⁸, D_6 half-spin, E_6 27, local test on a piece): **not run**. The probe method applies to a truncated cube
+  without change (homology in degrees `< H` of the piece `h ≤ H` is correct); that is the natural next step.
+* D_5 ω_5 `532143253` (second item of (a)): not run.
+
+### 9.7 Status of round 4
+
+* **Proved:** Lemma 9.1 (probe characters; pairing and top-complex ranks via `χ_t`), from the grading of the polynomial
+  representation and R21's pairing lemma.
+* **Computed (mod p = 268435399, random parameters, one seed; checks: `ρ(ab) = ρ(b)ρ(a)` against klrw, `χ_t` multiplicative):**
+  validation on sl_4 ω_2 (two branes) and D_4 ω_1 — complete agreement with the known exact numbers; **no non-linear probe type
+  in any case**: sl_6 ω_3 envelope (296 types, 453 minimal summands), D_5 ω_1 cup (427 types, 2762), sl_6 ω_2 cup (557 types,
+  4261), `2132213` envelope (41 types, minimal model 0 on all).
+* **Not certified:** coverage — only types of the form `T(t)` (t within distance two of a vertex state) are tested; on sl_4 ω_2 and
+  D_4 ω_1 this was complete, on the new cases the type counts were still growing (increments: sl_6 ω_3 89, 38; D_5 ω_1 63, 17;
+  sl_6 ω_2 113, 27). Mod p: one prime, one seed (a second seed was not run).
+* **Conjectural (supported):** the minimal models of the cups D_5 ω_1, sl_6 ω_2 and of the sl_6 ω_3 envelope are linear.
+* **Failed / not run:** `1221122` (memory, no result), (b), D_5 ω_5, the one-step reduction question of (d), a second seed.
+
+## Status
+
+**Proved** (from `02` and the standing facts, no computer):
 
 ## Status
 

@@ -1,0 +1,122 @@
+# watchdog: sage -python 21_probe.py brane 15_data/brane_A3_w2.json --check 40 --json 21_data/probe_A3_w2.json | mem limit 12.0 GB | timeout 1800 s | start 2026-11-29 14:08:39
+brane_A3_w2.json: 96 vertices, 452 components; components not lowering h by 1: 0; unreached: 0; degree inconsistencies: 0; Delta_q - h values: {0: 96}
+  distinct states: 56; states with End_{<0} != 0 or dim End_0 > 1: 24
+    1 2 W2 2 W2 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    1 W2 2 2 W2 3                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [4]
+    1 W2 2 3 2 W2                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [3, 5, 7]
+    1 W2 2 W2 2 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 1 2 W2 3 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 2 W2 1 3 W2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [6]
+    2 3 2 W2 1 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 W2 2 1 3 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [7]
+    2 W2 2 W2 1 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    3 1 2 W2 2 W2                End_{<=0} dims {0: 2} ; occurs at 2 vertices, h in [3, 5]
+    3 1 W2 2 2 W2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 2 vertices, h in [4, 6]
+    3 1 W2 2 W2 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    3 2 W2 2 W2 1                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    3 W2 2 1 2 W2                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [3, 5, 7]
+    3 W2 2 2 W2 1                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [4]
+    3 W2 2 W2 2 1                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    W2 1 W2 2 3 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    W2 2 1 2 W2 3                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [1, 3, 5]
+    W2 2 2 W2 1 3                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 2 vertices, h in [2, 4]
+    W2 2 3 2 W2 1                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [1, 3, 5]
+    W2 2 W2 2 1 3                End_{<=0} dims {0: 2} ; occurs at 2 vertices, h in [3, 5]
+    W2 3 1 2 W2 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [1]
+    W2 3 1 W2 2 2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [2]
+    W2 3 W2 2 1 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+setup 0s
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 457, in <module>
+    selfcheck(pb, int(a[a.index("--check") + 1]))
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 330, in selfcheck
+    lhs = P.act(a, P.compile(a, xy), f) if not xy.is_zero() else P.R(0)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 148, in act
+    st, g = self.psi(st, i, g)
+            ^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 105, in psi
+    q, rem = num.quo_rem(self._lin[i])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/structure/element.pyx", line 4765, in sage.structure.element.coerce_binop.new_method (build/cythonized/sage/structure/element.c:43563)
+  File "sage/rings/polynomial/multi_polynomial_libsingular.pyx", line 5270, in sage.rings.polynomial.multi_polynomial_libsingular.MPolynomial_libsingular.quo_rem (build/cythonized/sage/rings/polynomial/multi_polynomial_libsingular.cpp:52257)
+NotImplementedError: Division of multivariate polynomials over prime fields with characteristic > 2^29 is not implemented.
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 21_probe.py brane 15_data/brane_A3_w2.json --check 40 --json 21_data/probe_A3_w2.json | mem limit 12.0 GB | timeout 1800 s | start 2026-11-29 14:08:54
+brane_A3_w2.json: 96 vertices, 452 components; components not lowering h by 1: 0; unreached: 0; degree inconsistencies: 0; Delta_q - h values: {0: 96}
+  distinct states: 56; states with End_{<0} != 0 or dim End_0 > 1: 24
+    1 2 W2 2 W2 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    1 W2 2 2 W2 3                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [4]
+    1 W2 2 3 2 W2                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [3, 5, 7]
+    1 W2 2 W2 2 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 1 2 W2 3 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 2 W2 1 3 W2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [6]
+    2 3 2 W2 1 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 W2 2 1 3 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [7]
+    2 W2 2 W2 1 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    3 1 2 W2 2 W2                End_{<=0} dims {0: 2} ; occurs at 2 vertices, h in [3, 5]
+    3 1 W2 2 2 W2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 2 vertices, h in [4, 6]
+    3 1 W2 2 W2 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    3 2 W2 2 W2 1                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    3 W2 2 1 2 W2                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [3, 5, 7]
+    3 W2 2 2 W2 1                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [4]
+    3 W2 2 W2 2 1                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    W2 1 W2 2 3 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    W2 2 1 2 W2 3                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [1, 3, 5]
+    W2 2 2 W2 1 3                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 2 vertices, h in [2, 4]
+    W2 2 3 2 W2 1                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [1, 3, 5]
+    W2 2 W2 2 1 3                End_{<=0} dims {0: 2} ; occurs at 2 vertices, h in [3, 5]
+    W2 3 1 2 W2 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [1]
+    W2 3 1 W2 2 2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [2]
+    W2 3 W2 2 1 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+setup 0s
+  self-check rho(a*b) = rho(b) o rho(a): 40 random pairs of basis elements, 0 failures
+  chi_t multiplicative and constant-valued on E_0(t): 48 tests, 0 failures
+vertex states 56, commutation classes (probes) 44
+  probe   1/44 1 2 W2 2 W2 3: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe   2/44 1 2 W2 3 2 W2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe   3/44 1 2 W2 3 W2 2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe   4/44 1 2 W2 W2 2 3: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe   5/44 1 W2 2 2 W2 3: brane summands 10 (offsets a-h {1: 8, 0: 1, 2: 1}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [1s]
+  probe   6/44 1 W2 2 3 2 W2: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [2s]
+  probe   7/44 1 W2 2 W2 2 3: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [3s]
+  probe   8/44 2 1 2 W2 3 W2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [3s]
+  probe   9/44 2 2 W2 1 3 W2: brane summands 6 (offsets a-h {1: 4, 0: 1, 2: 1}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [4s]
+  probe  10/44 2 3 1 2 W2 W2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [4s]
+  probe  11/44 2 3 2 W2 1 W2: brane summands 6 (offsets a-h {0: 4, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [4s]
+  probe  12/44 2 W2 1 2 W2 3: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [4s]
+  probe  13/44 2 W2 1 W2 2 3: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [4s]
+  probe  14/44 2 W2 2 W2 1 3: brane summands 6 (offsets a-h {0: 4, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [5s]
+  probe  15/44 2 W2 3 1 2 W2: brane summands 6 (offsets a-h {0: 6}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [5s]
+  probe  16/44 2 W2 3 1 W2 2: brane summands 4 (offsets a-h {0: 4}) -> minimal [(2, 2, 1), (4, 4, 2), (6, 6, 1)]; offsets {0: 4} LINEAR  [5s]
+  probe  17/44 2 W2 3 2 W2 1: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [5s]
+  probe  18/44 2 W2 3 W2 2 1: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [5s]
+  probe  19/44 2 W2 W2 2 1 3: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [5s]
+  probe  20/44 3 1 2 W2 2 W2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [6s]
+  probe  21/44 3 1 2 W2 W2 2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [6s]
+  probe  22/44 3 1 W2 2 2 W2: brane summands 14 (offsets a-h {1: 10, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [8s]
+  probe  23/44 3 2 W2 1 2 W2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [8s]
+  probe  24/44 3 2 W2 1 W2 2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [8s]
+  probe  25/44 3 2 W2 2 W2 1: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [8s]
+  probe  26/44 3 2 W2 W2 2 1: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [8s]
+  probe  27/44 3 W2 2 1 2 W2: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [9s]
+  probe  28/44 3 W2 2 2 W2 1: brane summands 10 (offsets a-h {1: 8, 0: 1, 2: 1}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [10s]
+  probe  29/44 3 W2 2 W2 2 1: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [11s]
+  probe  30/44 W2 1 2 W2 3 2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [11s]
+  probe  31/44 W2 1 W2 2 3 2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [11s]
+  probe  32/44 W2 2 1 2 W2 3: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [12s]
+  probe  33/44 W2 2 1 W2 2 3: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [12s]
+  probe  34/44 W2 2 2 W2 1 3: brane summands 14 (offsets a-h {1: 10, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [14s]
+  probe  35/44 W2 2 3 1 2 W2: brane summands 6 (offsets a-h {0: 6}) -> minimal [(0, 0, 1), (2, 2, 1), (4, 4, 2), (6, 6, 1), (8, 8, 1)]; offsets {0: 6} LINEAR  [14s]
+  probe  36/44 W2 2 3 2 W2 1: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [15s]
+  probe  37/44 W2 2 3 W2 2 1: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [15s]
+  probe  38/44 W2 2 W2 1 3 2: brane summands 6 (offsets a-h {0: 6}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [15s]
+  probe  39/44 W2 2 W2 2 1 3: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [16s]
+  probe  40/44 W2 3 1 2 W2 2: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [18s]
+  probe  41/44 W2 3 1 W2 2 2: brane summands 6 (offsets a-h {1: 4, 0: 1, 2: 1}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [18s]
+  probe  42/44 W2 3 2 W2 1 2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [18s]
+  probe  43/44 W2 3 W2 2 1 2: brane summands 6 (offsets a-h {0: 4, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [19s]
+  probe  44/44 W2 W2 2 1 3 2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [19s]
+brane_A3_w2.json: 44 probes, 0 with more than one surviving offset (non-linear)
+total 23s
+# watchdog: exit 0 after 25 s, peak resident memory of the process tree 0.27 GB

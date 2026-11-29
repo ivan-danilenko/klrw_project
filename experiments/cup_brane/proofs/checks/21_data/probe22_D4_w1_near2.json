@@ -1,0 +1,10141 @@
+{
+ "label": "brane_D4_w1_stored.json.gz",
+ "rows": [
+  {
+   "probe": "1 1 W1 2 3 4 2 W1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "97448d7ebde2845d"
+  },
+  {
+   "probe": "1 2 1 W1 2 3 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 2 2 1 W1 3 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "e808128e8aa4b2e3"
+  },
+  {
+   "probe": "1 2 3 1 W1 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 2 3 2 1 W1 4 W1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "e808128e8aa4b2e3"
+  },
+  {
+   "probe": "1 2 4 1 W1 2 3 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 2 4 2 1 W1 3 W1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "e808128e8aa4b2e3"
+  },
+  {
+   "probe": "1 2 4 3 1 W1 2 W1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "97448d7ebde2845d"
+  },
+  {
+   "probe": "1 2 4 3 2 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "0779ae99318d820c"
+  },
+  {
+   "probe": "1 3 1 W1 2 4 2 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "1 3 2 1 W1 4 2 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "1 4 1 W1 2 3 2 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "1 4 2 1 W1 3 2 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "1 4 3 1 W1 2 2 W1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 11,
+    "1": 5,
+    "3": 5,
+    "0": 1,
+    "4": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "91ee69445592ff25"
+  },
+  {
+   "probe": "1 4 3 2 1 W1 2 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 11,
+    "0": 5,
+    "2": 5,
+    "-1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "91ee69445592ff25"
+  },
+  {
+   "probe": "1 W1 1 W1 2 4 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "97448d7ebde2845d"
+  },
+  {
+   "probe": "1 W1 2 1 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 W1 2 2 1 W1 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "449a6f4b9c36e365"
+  },
+  {
+   "probe": "1 W1 2 2 W1 1 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 6
+   },
+   "all_offsets": {
+    "1": 10,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 14,
+   "footprint": "4dabfccb8fb7f8f5"
+  },
+  {
+   "probe": "1 W1 2 3 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "2d0ac5d19624c865"
+  },
+  {
+   "probe": "1 W1 2 3 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "449a6f4b9c36e365"
+  },
+  {
+   "probe": "1 W1 2 3 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 14,
+   "footprint": "4dabfccb8fb7f8f5"
+  },
+  {
+   "probe": "1 W1 2 3 4 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "7e58ee1d54fdbdd6"
+  },
+  {
+   "probe": "1 W1 2 3 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "56546dede9b10b9b"
+  },
+  {
+   "probe": "1 W1 2 3 4 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 6
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     1
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "7f78278ef26311d0"
+  },
+  {
+   "probe": "1 W1 2 3 4 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 6
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "c42a1018982124cf"
+  },
+  {
+   "probe": "1 W1 2 3 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "6c2af8204a2c0cd6"
+  },
+  {
+   "probe": "1 W1 2 4 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "d7e782cd1f36fe67"
+  },
+  {
+   "probe": "1 W1 2 4 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "449a6f4b9c36e365"
+  },
+  {
+   "probe": "1 W1 2 4 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 14,
+   "footprint": "4dabfccb8fb7f8f5"
+  },
+  {
+   "probe": "1 W1 2 4 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "dc06267bad244b30"
+  },
+  {
+   "probe": "1 W1 2 W1 1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "ecdc40e1f185a745"
+  },
+  {
+   "probe": "1 W1 3 1 W1 2 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "1 W1 3 2 1 W1 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "79be8ad4ccccd5b8"
+  },
+  {
+   "probe": "1 W1 3 2 W1 1 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "f12e0d114e6830f8"
+  },
+  {
+   "probe": "1 W1 3 4 1 W1 2 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 11,
+    "0": 5,
+    "2": 5,
+    "-1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "91ee69445592ff25"
+  },
+  {
+   "probe": "1 W1 3 4 2 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 11,
+    "-1": 5,
+    "1": 5,
+    "-2": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "91ee69445592ff25"
+  },
+  {
+   "probe": "1 W1 3 4 2 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "4a90d30a7291452f"
+  },
+  {
+   "probe": "1 W1 3 4 W1 1 2 2",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "4a90d30a7291452f"
+  },
+  {
+   "probe": "1 W1 3 W1 1 2 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "5f65f788b7cf3fb7"
+  },
+  {
+   "probe": "1 W1 4 1 W1 2 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "1 W1 4 2 1 W1 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "ac4708106934487c"
+  },
+  {
+   "probe": "1 W1 4 2 W1 1 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "43e23e2b5b41b00d"
+  },
+  {
+   "probe": "1 W1 4 W1 1 2 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d21509ce0c459fdf"
+  },
+  {
+   "probe": "1 W1 W1 1 2 4 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "809c12d92af8cb9b"
+  },
+  {
+   "probe": "2 1 W1 1 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "e808128e8aa4b2e3"
+  },
+  {
+   "probe": "2 1 W1 2 1 W1 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "449a6f4b9c36e365"
+  },
+  {
+   "probe": "2 1 W1 2 W1 1 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 14,
+   "footprint": "4dabfccb8fb7f8f5"
+  },
+  {
+   "probe": "2 1 W1 3 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "157646fdf87c2a30"
+  },
+  {
+   "probe": "2 1 W1 3 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "7917d2bb5d19a043"
+  },
+  {
+   "probe": "2 1 W1 3 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "dd0cee5d4bc6f73f"
+  },
+  {
+   "probe": "2 1 W1 3 4 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 6
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "30a6347fd988319a"
+  },
+  {
+   "probe": "2 1 W1 3 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "1bf3c7c7273a3a41"
+  },
+  {
+   "probe": "2 1 W1 3 4 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 6
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "83b0f443f3be148b"
+  },
+  {
+   "probe": "2 1 W1 3 4 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "3940ef7bd53ba672"
+  },
+  {
+   "probe": "2 1 W1 3 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "e1bec8f865856cfa"
+  },
+  {
+   "probe": "2 1 W1 4 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "0f02050f81647ea1"
+  },
+  {
+   "probe": "2 1 W1 4 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "665410e368ec1e81"
+  },
+  {
+   "probe": "2 1 W1 4 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "ed625fe48dcc2ee7"
+  },
+  {
+   "probe": "2 1 W1 4 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "5e21a223d060cc55"
+  },
+  {
+   "probe": "2 1 W1 W1 1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "fbb88a2973f02b71"
+  },
+  {
+   "probe": "2 2 1 W1 3 4 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 7,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "d7b072913446434f"
+  },
+  {
+   "probe": "2 2 1 W1 3 4 W1 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "d4c54079f5b3b853"
+  },
+  {
+   "probe": "2 2 W1 1 3 4 1 W1",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 26,
+    "1": 11,
+    "3": 11,
+    "0": 2,
+    "4": 2
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "49b9eba3b7622c85"
+  },
+  {
+   "probe": "2 3 2 1 W1 4 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 7,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "d7b072913446434f"
+  },
+  {
+   "probe": "2 3 2 1 W1 4 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "d4c54079f5b3b853"
+  },
+  {
+   "probe": "2 3 2 W1 1 4 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 26,
+    "0": 11,
+    "2": 11,
+    "-1": 2,
+    "3": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "49b9eba3b7622c85"
+  },
+  {
+   "probe": "2 4 2 1 W1 3 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 7,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "d7b072913446434f"
+  },
+  {
+   "probe": "2 4 2 1 W1 3 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "d4c54079f5b3b853"
+  },
+  {
+   "probe": "2 4 2 W1 1 3 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 26,
+    "0": 11,
+    "2": 11,
+    "-1": 2,
+    "3": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "49b9eba3b7622c85"
+  },
+  {
+   "probe": "2 4 3 2 1 W1 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "6375a38efba16f45"
+  },
+  {
+   "probe": "2 4 3 2 1 W1 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "b0333cc9d7492ed9"
+  },
+  {
+   "probe": "2 4 3 2 W1 1 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "78d9de7fefef075e"
+  },
+  {
+   "probe": "2 W1 1 1 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 16,
+    "0": 4,
+    "2": 4
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "7b80ba10ef0594de"
+  },
+  {
+   "probe": "2 W1 1 2 1 W1 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 16,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "7b80ba10ef0594de"
+  },
+  {
+   "probe": "2 W1 1 3 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "7c6de50bb5c0a56b"
+  },
+  {
+   "probe": "2 W1 1 3 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "7c6de50bb5c0a56b"
+  },
+  {
+   "probe": "2 W1 1 3 4 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "1": 16
+   },
+   "all_offsets": {
+    "1": 24,
+    "0": 4,
+    "2": 4
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     3
+    ],
+    [
+     5,
+     6,
+     4
+    ],
+    [
+     7,
+     8,
+     4
+    ],
+    [
+     9,
+     10,
+     3
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 32,
+   "footprint": "5220d3641a30d5c6"
+  },
+  {
+   "probe": "2 W1 1 3 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 16
+   },
+   "all_offsets": {
+    "0": 24,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     5,
+     5,
+     4
+    ],
+    [
+     7,
+     7,
+     4
+    ],
+    [
+     9,
+     9,
+     3
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 32,
+   "footprint": "5220d3641a30d5c6"
+  },
+  {
+   "probe": "2 W1 1 3 4 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 16
+   },
+   "all_offsets": {
+    "0": 24,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     5,
+     5,
+     4
+    ],
+    [
+     7,
+     7,
+     4
+    ],
+    [
+     9,
+     9,
+     3
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 32,
+   "footprint": "5220d3641a30d5c6"
+  },
+  {
+   "probe": "2 W1 1 3 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "7c6de50bb5c0a56b"
+  },
+  {
+   "probe": "2 W1 1 4 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "427144cd7310b656"
+  },
+  {
+   "probe": "2 W1 1 4 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "427144cd7310b656"
+  },
+  {
+   "probe": "2 W1 1 4 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "427144cd7310b656"
+  },
+  {
+   "probe": "2 W1 1 W1 1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 16,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "7b80ba10ef0594de"
+  },
+  {
+   "probe": "3 1 W1 2 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "3 1 W1 2 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 10,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "463ff62a0c4f4ae8"
+  },
+  {
+   "probe": "3 1 W1 2 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "1": 6
+   },
+   "all_offsets": {
+    "1": 8,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 10,
+   "footprint": "0ea7c9c11ffb22a7"
+  },
+  {
+   "probe": "3 1 W1 2 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "463ff62a0c4f4ae8"
+  },
+  {
+   "probe": "3 1 W1 2 4 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 8,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 10,
+   "footprint": "0ea7c9c11ffb22a7"
+  },
+  {
+   "probe": "3 1 W1 2 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "5f65f788b7cf3fb7"
+  },
+  {
+   "probe": "3 2 1 W1 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "8719c5149d6025a6"
+  },
+  {
+   "probe": "3 2 1 W1 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "463ff62a0c4f4ae8"
+  },
+  {
+   "probe": "3 2 1 W1 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 8,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 10,
+   "footprint": "0ea7c9c11ffb22a7"
+  },
+  {
+   "probe": "3 2 1 W1 4 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "4a6ae131a3b84ab1"
+  },
+  {
+   "probe": "3 2 1 W1 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "608bd31946cc3f46"
+  },
+  {
+   "probe": "3 2 1 W1 4 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "39f16ba359c09cb0"
+  },
+  {
+   "probe": "3 2 1 W1 4 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "3027bc81e8aa3f02"
+  },
+  {
+   "probe": "3 2 1 W1 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "9130a122cb5a6f3f"
+  },
+  {
+   "probe": "3 2 W1 1 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "02e23577df9e696b"
+  },
+  {
+   "probe": "3 2 W1 1 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "02e23577df9e696b"
+  },
+  {
+   "probe": "3 2 W1 1 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "526def752967e49f"
+  },
+  {
+   "probe": "3 2 W1 1 4 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "0287f2831c98b988"
+  },
+  {
+   "probe": "3 2 W1 1 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "0287f2831c98b988"
+  },
+  {
+   "probe": "3 2 W1 1 4 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "0287f2831c98b988"
+  },
+  {
+   "probe": "3 2 W1 1 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "02e23577df9e696b"
+  },
+  {
+   "probe": "3 W1 1 2 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "3 W1 1 2 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "02e23577df9e696b"
+  },
+  {
+   "probe": "3 W1 1 2 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 10,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "526def752967e49f"
+  },
+  {
+   "probe": "3 W1 1 2 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "02e23577df9e696b"
+  },
+  {
+   "probe": "3 W1 1 2 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "4 1 W1 2 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "4 1 W1 2 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 10,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "8624e32085dcd4f0"
+  },
+  {
+   "probe": "4 1 W1 2 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "1": 6
+   },
+   "all_offsets": {
+    "1": 8,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 10,
+   "footprint": "3022e3527ba3f468"
+  },
+  {
+   "probe": "4 1 W1 2 3 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "8624e32085dcd4f0"
+  },
+  {
+   "probe": "4 1 W1 2 3 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 8,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 10,
+   "footprint": "3022e3527ba3f468"
+  },
+  {
+   "probe": "4 1 W1 2 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d21509ce0c459fdf"
+  },
+  {
+   "probe": "4 2 1 W1 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "03f38678d531b024"
+  },
+  {
+   "probe": "4 2 1 W1 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "8624e32085dcd4f0"
+  },
+  {
+   "probe": "4 2 1 W1 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 8,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 10,
+   "footprint": "3022e3527ba3f468"
+  },
+  {
+   "probe": "4 2 1 W1 3 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "b6f72f2f6d916733"
+  },
+  {
+   "probe": "4 2 1 W1 3 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "5c82908ec76cf55f"
+  },
+  {
+   "probe": "4 2 1 W1 3 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "f3b6329cd9c56fad"
+  },
+  {
+   "probe": "4 2 1 W1 3 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "a4edba72b81e686e"
+  },
+  {
+   "probe": "4 2 1 W1 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "efcf03179532c4ff"
+  },
+  {
+   "probe": "4 2 W1 1 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "536a91faf2ceded2"
+  },
+  {
+   "probe": "4 2 W1 1 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "536a91faf2ceded2"
+  },
+  {
+   "probe": "4 2 W1 1 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "3f7452c7cb3e7fca"
+  },
+  {
+   "probe": "4 2 W1 1 3 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "f1a4471a2810d87f"
+  },
+  {
+   "probe": "4 2 W1 1 3 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "f1a4471a2810d87f"
+  },
+  {
+   "probe": "4 2 W1 1 3 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "f1a4471a2810d87f"
+  },
+  {
+   "probe": "4 2 W1 1 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "536a91faf2ceded2"
+  },
+  {
+   "probe": "4 3 1 W1 2 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "64a0703d42515f46"
+  },
+  {
+   "probe": "4 3 1 W1 2 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "1": 6
+   },
+   "all_offsets": {
+    "1": 10,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 14,
+   "footprint": "acde938669d034c8"
+  },
+  {
+   "probe": "4 3 2 1 W1 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "b7a853654cecc1a9"
+  },
+  {
+   "probe": "4 3 2 1 W1 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "64a0703d42515f46"
+  },
+  {
+   "probe": "4 3 2 1 W1 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 14,
+   "footprint": "acde938669d034c8"
+  },
+  {
+   "probe": "4 3 2 1 W1 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "d10dba6a28a1338b"
+  },
+  {
+   "probe": "4 3 2 W1 1 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 16,
+    "0": 4,
+    "2": 4
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "8f02ab001744a0ee"
+  },
+  {
+   "probe": "4 3 2 W1 1 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 16,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "8f02ab001744a0ee"
+  },
+  {
+   "probe": "4 3 2 W1 1 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 16,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "8f02ab001744a0ee"
+  },
+  {
+   "probe": "4 3 W1 1 2 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 16,
+    "0": 4,
+    "2": 4
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "8f02ab001744a0ee"
+  },
+  {
+   "probe": "4 W1 1 2 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "4 W1 1 2 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "536a91faf2ceded2"
+  },
+  {
+   "probe": "4 W1 1 2 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 10,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "3f7452c7cb3e7fca"
+  },
+  {
+   "probe": "4 W1 1 2 3 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "536a91faf2ceded2"
+  },
+  {
+   "probe": "4 W1 1 2 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "W1 1 1 W1 2 4 3 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 12,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "6059c6da3b7976d4"
+  },
+  {
+   "probe": "W1 1 2 1 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 2 2 1 W1 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 16,
+    "0": 4,
+    "2": 4
+   },
+   "surviving": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ],
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "7b80ba10ef0594de"
+  },
+  {
+   "probe": "W1 1 2 2 W1 1 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "1fc2bc98890d447b"
+  },
+  {
+   "probe": "W1 1 2 3 1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 2 3 2 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 16,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "7b80ba10ef0594de"
+  },
+  {
+   "probe": "W1 1 2 3 2 W1 1 4",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "1fc2bc98890d447b"
+  },
+  {
+   "probe": "W1 1 2 3 4 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "6059c6da3b7976d4"
+  },
+  {
+   "probe": "W1 1 2 3 4 2 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     1
+    ],
+    [
+     10,
+     10,
+     1
+    ],
+    [
+     12,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "03fd6face582a93a"
+  },
+  {
+   "probe": "W1 1 2 3 4 2 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "d42fbae9f0762684"
+  },
+  {
+   "probe": "W1 1 2 3 4 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "9ffcd75aea014820"
+  },
+  {
+   "probe": "W1 1 2 3 W1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "c67ea1d396341212"
+  },
+  {
+   "probe": "W1 1 2 4 1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 2 4 2 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 16,
+    "-1": 4,
+    "1": 4
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 24,
+   "footprint": "7b80ba10ef0594de"
+  },
+  {
+   "probe": "W1 1 2 4 2 W1 1 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "1fc2bc98890d447b"
+  },
+  {
+   "probe": "W1 1 2 4 W1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "41acfa2a10716e7d"
+  },
+  {
+   "probe": "W1 1 2 W1 1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 3 1 W1 2 4 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "W1 1 3 2 1 W1 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "W1 1 3 2 W1 1 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "5d0ceff9b69e1eb8"
+  },
+  {
+   "probe": "W1 1 3 4 1 W1 2 2",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "1": 11,
+    "0": 2,
+    "3": 11,
+    "2": 26,
+    "4": 2
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "8ffb307294a9815d"
+  },
+  {
+   "probe": "W1 1 3 4 2 1 W1 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "0": 11,
+    "-1": 2,
+    "2": 11,
+    "1": 26,
+    "3": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "8ffb307294a9815d"
+  },
+  {
+   "probe": "W1 1 3 4 2 W1 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "-1": 11,
+    "-2": 2,
+    "1": 11,
+    "0": 26,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "8ffb307294a9815d"
+  },
+  {
+   "probe": "W1 1 3 4 W1 1 2 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "0": 11,
+    "-1": 2,
+    "2": 11,
+    "1": 26,
+    "3": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "8ffb307294a9815d"
+  },
+  {
+   "probe": "W1 1 3 W1 1 2 4 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "W1 1 4 1 W1 2 3 2",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "W1 1 4 2 1 W1 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "W1 1 4 2 W1 1 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "77a0c300101a1aaa"
+  },
+  {
+   "probe": "W1 1 4 W1 1 2 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "W1 1 W1 1 2 4 3 2",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "6059c6da3b7976d4"
+  },
+  {
+   "probe": "W1 2 1 W1 2 4 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "1fc2bc98890d447b"
+  },
+  {
+   "probe": "W1 2 2 1 W1 4 3 1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 26,
+    "0": 11,
+    "2": 11,
+    "-1": 2,
+    "3": 2
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "49b9eba3b7622c85"
+  },
+  {
+   "probe": "W1 2 2 W1 1 4 3 1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 11,
+    "1": 5,
+    "0": 1,
+    "3": 5,
+    "4": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "33908877d1ab8d41"
+  },
+  {
+   "probe": "W1 2 3 1 W1 2 4 1",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "c3075b62448746c2"
+  },
+  {
+   "probe": "W1 2 3 2 1 W1 4 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 26,
+    "-1": 11,
+    "1": 11,
+    "-2": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "49b9eba3b7622c85"
+  },
+  {
+   "probe": "W1 2 3 2 W1 1 4 1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 11,
+    "0": 5,
+    "-1": 1,
+    "2": 5,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "33908877d1ab8d41"
+  },
+  {
+   "probe": "W1 2 3 4 1 W1 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 8
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 8,
+   "footprint": "bd8f1e97744bc4ee"
+  },
+  {
+   "probe": "W1 2 3 4 2 1 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 12,
+    "-1": 2,
+    "1": 2
+   },
+   "surviving": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ],
+    [
+     11,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 16,
+   "footprint": "78d9de7fefef075e"
+  },
+  {
+   "probe": "W1 2 3 4 2 W1 1 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "01fa833072eeb26e"
+  },
+  {
+   "probe": "W1 2 3 4 W1 1 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 6
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "a79e5a5720b16679"
+  },
+  {
+   "probe": "W1 2 3 W1 1 2 4 1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "c8a0a2697bfcb005"
+  },
+  {
+   "probe": "W1 2 4 1 W1 2 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "19a6fb3814428153"
+  },
+  {
+   "probe": "W1 2 4 2 1 W1 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 26,
+    "-1": 11,
+    "1": 11,
+    "-2": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 52,
+   "footprint": "49b9eba3b7622c85"
+  },
+  {
+   "probe": "W1 2 4 2 W1 1 3 1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 11,
+    "0": 5,
+    "-1": 1,
+    "2": 5,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 23,
+   "footprint": "33908877d1ab8d41"
+  },
+  {
+   "probe": "W1 2 4 W1 1 2 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "0ae69d1225411b01"
+  },
+  {
+   "probe": "W1 2 W1 1 2 4 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "487e3a7851f5e846"
+  },
+  {
+   "probe": "W1 3 1 W1 2 4 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "526def752967e49f"
+  },
+  {
+   "probe": "W1 3 2 1 W1 4 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "bb0d1ff8a9993fe6"
+  },
+  {
+   "probe": "W1 3 2 W1 1 4 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "27381987e5b3501c"
+  },
+  {
+   "probe": "W1 3 4 1 W1 2 2 1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "29ee1e1215bb9993"
+  },
+  {
+   "probe": "W1 3 4 2 1 W1 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "29ee1e1215bb9993"
+  },
+  {
+   "probe": "W1 3 4 2 W1 1 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "3ebb6397f960bf6f"
+  },
+  {
+   "probe": "W1 3 4 W1 1 2 2 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "3ebb6397f960bf6f"
+  },
+  {
+   "probe": "W1 3 W1 1 2 4 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "31526946e7243899"
+  },
+  {
+   "probe": "W1 4 1 W1 2 3 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 10,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 12,
+   "footprint": "3f7452c7cb3e7fca"
+  },
+  {
+   "probe": "W1 4 2 1 W1 3 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 4
+   },
+   "all_offsets": {
+    "0": 4
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 4,
+   "footprint": "4c1efb3fd460b3f0"
+  },
+  {
+   "probe": "W1 4 2 W1 1 3 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "a0ed60fe25ef7664"
+  },
+  {
+   "probe": "W1 4 W1 1 2 3 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d40bb14ef291c134"
+  },
+  {
+   "probe": "W1 W1 1 2 4 3 2 1",
+   "linear": true,
+   "offsets": {
+    "0": 1
+   },
+   "all_offsets": {
+    "0": 1
+   },
+   "surviving": [
+    [
+     6,
+     6,
+     1
+    ]
+   ],
+   "summands_in_brane": 1,
+   "footprint": "86362d4bbe9c1a3c"
+  },
+  {
+   "probe": "1 1 2 W1 2 3 4 W1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 5,
+    "1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 1 W1 2 3 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 3 1 W1 2 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 5,
+    "1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "1 3 2 1 W1 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "1 3 2 2 1 W1 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "8719c5149d6025a6"
+  },
+  {
+   "probe": "1 4 1 W1 2 2 3 W1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 5,
+    "1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "1 4 2 1 W1 2 3 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "1 4 2 2 1 W1 3 W1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "03f38678d531b024"
+  },
+  {
+   "probe": "1 4 2 3 2 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "03f38678d531b024"
+  },
+  {
+   "probe": "1 W1 1 2 3 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 W1 1 2 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 W1 1 W1 2 4 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 5,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 W1 3 1 W1 2 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "cb1964903590e22c"
+  },
+  {
+   "probe": "1 W1 3 W1 1 2 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "5f65f788b7cf3fb7"
+  },
+  {
+   "probe": "1 W1 4 1 W1 2 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "4f3de115a2017a5e"
+  },
+  {
+   "probe": "1 W1 4 W1 1 2 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d21509ce0c459fdf"
+  },
+  {
+   "probe": "1 W1 W1 1 2 4 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "ecdc40e1f185a745"
+  },
+  {
+   "probe": "2 1 1 W1 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "e808128e8aa4b2e3"
+  },
+  {
+   "probe": "2 1 2 1 W1 3 4 W1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 4,
+    "-1": 1,
+    "1": 1
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "e808128e8aa4b2e3"
+  },
+  {
+   "probe": "2 1 3 1 W1 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "157646fdf87c2a30"
+  },
+  {
+   "probe": "2 1 3 2 1 W1 4 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "157646fdf87c2a30"
+  },
+  {
+   "probe": "2 1 4 1 W1 2 3 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "0f02050f81647ea1"
+  },
+  {
+   "probe": "2 1 4 2 1 W1 3 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "0f02050f81647ea1"
+  },
+  {
+   "probe": "2 1 4 3 1 W1 2 W1",
+   "linear": true,
+   "offsets": {
+    "1": 6
+   },
+   "all_offsets": {
+    "1": 6
+   },
+   "surviving": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "30a6347fd988319a"
+  },
+  {
+   "probe": "2 1 4 3 2 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 6
+   },
+   "all_offsets": {
+    "0": 6
+   },
+   "surviving": [
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     5,
+     5,
+     2
+    ],
+    [
+     7,
+     7,
+     2
+    ],
+    [
+     9,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "30a6347fd988319a"
+  },
+  {
+   "probe": "2 4 3 2 1 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "6375a38efba16f45"
+  },
+  {
+   "probe": "2 W1 W1 1 1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "487e3a7851f5e846"
+  },
+  {
+   "probe": "3 2 1 1 W1 W1 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "8719c5149d6025a6"
+  },
+  {
+   "probe": "3 2 2 1 W1 4 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "fa73ba7016c2eb3b"
+  },
+  {
+   "probe": "3 2 2 1 W1 4 W1 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "033d0dd1c6cbd575"
+  },
+  {
+   "probe": "3 2 W1 2 1 1 W1 4",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 14,
+    "1": 3,
+    "3": 3
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "3db84285e6843995"
+  },
+  {
+   "probe": "3 2 W1 W1 1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "31526946e7243899"
+  },
+  {
+   "probe": "4 2 1 1 W1 W1 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "03f38678d531b024"
+  },
+  {
+   "probe": "4 2 2 1 W1 3 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "a8b496598d9a916e"
+  },
+  {
+   "probe": "4 2 2 1 W1 3 W1 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "6dcf09fc746945a2"
+  },
+  {
+   "probe": "4 2 3 2 1 W1 1 W1",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "a8b496598d9a916e"
+  },
+  {
+   "probe": "4 2 3 2 1 W1 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "6dcf09fc746945a2"
+  },
+  {
+   "probe": "4 2 3 2 W1 1 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "331bcf7ef6083d0b"
+  },
+  {
+   "probe": "4 2 3 2 W1 1 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "331bcf7ef6083d0b"
+  },
+  {
+   "probe": "4 2 W1 2 1 1 W1 3",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 14,
+    "1": 3,
+    "3": 3
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "331bcf7ef6083d0b"
+  },
+  {
+   "probe": "4 2 W1 W1 1 1 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d40bb14ef291c134"
+  },
+  {
+   "probe": "4 3 2 1 1 W1 W1 2",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "b7a853654cecc1a9"
+  },
+  {
+   "probe": "4 3 2 W1 2 1 1 W1",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 14,
+    "1": 3,
+    "3": 3
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "355f674a4ffd8554"
+  },
+  {
+   "probe": "4 3 2 W1 2 1 W1 1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "355f674a4ffd8554"
+  },
+  {
+   "probe": "W1 1 1 2 W1 2 4 3",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 14,
+    "1": 3,
+    "3": 3
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 1 W1 2 4 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 3 1 W1 2 2 4",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 14,
+    "1": 3,
+    "3": 3
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "W1 1 3 W1 1 2 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "66ad05a41cd9dadb"
+  },
+  {
+   "probe": "W1 1 4 1 W1 2 2 3",
+   "linear": true,
+   "offsets": {
+    "2": 8
+   },
+   "all_offsets": {
+    "2": 14,
+    "1": 3,
+    "3": 3
+   },
+   "surviving": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     8,
+     2
+    ],
+    [
+     8,
+     10,
+     2
+    ],
+    [
+     10,
+     12,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "W1 1 4 W1 1 2 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "39b83c5675163d82"
+  },
+  {
+   "probe": "W1 1 W1 1 2 4 2 3",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 2 3 4 W1 1 1 2",
+   "linear": true,
+   "offsets": {
+    "1": 6
+   },
+   "all_offsets": {
+    "1": 6
+   },
+   "surviving": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     7,
+     8,
+     2
+    ],
+    [
+     9,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "a79e5a5720b16679"
+  },
+  {
+   "probe": "W1 3 2 2 1 W1 4 1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "3db84285e6843995"
+  },
+  {
+   "probe": "W1 3 2 2 W1 1 4 1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 5,
+    "1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "8b8c0e0e72dbe9b9"
+  },
+  {
+   "probe": "W1 3 2 4 2 1 W1 1",
+   "linear": true,
+   "offsets": {
+    "0": 8
+   },
+   "all_offsets": {
+    "0": 14,
+    "-1": 3,
+    "1": 3
+   },
+   "surviving": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     4,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     10,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "3db84285e6843995"
+  },
+  {
+   "probe": "W1 3 2 4 2 W1 1 1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "8b8c0e0e72dbe9b9"
+  },
+  {
+   "probe": "W1 3 2 W1 1 2 4 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "31526946e7243899"
+  },
+  {
+   "probe": "W1 3 2 W1 1 4 1 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "27381987e5b3501c"
+  },
+  {
+   "probe": "W1 3 4 2 W1 1 1 2",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 4,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 6,
+   "footprint": "3ebb6397f960bf6f"
+  },
+  {
+   "probe": "W1 3 4 2 W1 2 1 1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 5,
+    "1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "8fb87bb973b36b7f"
+  },
+  {
+   "probe": "W1 3 4 W1 1 2 1 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 7,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "ea5282a11a7ed715"
+  },
+  {
+   "probe": "W1 3 W1 1 2 2 4 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "31526946e7243899"
+  },
+  {
+   "probe": "W1 3 W1 1 2 4 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "cf9d00880787f9e0"
+  },
+  {
+   "probe": "W1 4 2 2 1 W1 3 1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "331bcf7ef6083d0b"
+  },
+  {
+   "probe": "W1 4 2 2 W1 1 3 1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 5,
+    "1": 1,
+    "3": 1
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "fae750133c799918"
+  },
+  {
+   "probe": "W1 4 2 W1 1 2 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d40bb14ef291c134"
+  },
+  {
+   "probe": "W1 4 2 W1 1 3 1 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "a0ed60fe25ef7664"
+  },
+  {
+   "probe": "W1 4 W1 1 2 2 3 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "d40bb14ef291c134"
+  },
+  {
+   "probe": "W1 4 W1 1 2 3 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 3
+   },
+   "all_offsets": {
+    "0": 3
+   },
+   "surviving": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     6,
+     6,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "73dd760b7c5c027c"
+  },
+  {
+   "probe": "W1 W1 1 1 2 4 3 2",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "510afa113338bb73"
+  },
+  {
+   "probe": "W1 W1 1 2 4 2 3 1",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "487e3a7851f5e846"
+  },
+  {
+   "probe": "W1 W1 1 2 4 3 1 2",
+   "linear": true,
+   "offsets": {
+    "0": 2
+   },
+   "all_offsets": {
+    "0": 2
+   },
+   "surviving": [
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     7,
+     7,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "510afa113338bb73"
+  },
+  {
+   "probe": "1 1 W1 W1 2 4 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "666a847959a73875"
+  },
+  {
+   "probe": "1 4 3 2 2 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "b7a853654cecc1a9"
+  },
+  {
+   "probe": "1 W1 W1 1 2 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "ecdc40e1f185a745"
+  },
+  {
+   "probe": "2 2 1 1 W1 3 4 W1",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 7,
+    "1": 2,
+    "3": 2
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "d7b072913446434f"
+  },
+  {
+   "probe": "2 3 W1 W1 1 1 2 4",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "c8a0a2697bfcb005"
+  },
+  {
+   "probe": "2 4 2 3 1 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 7,
+    "0": 2,
+    "2": 2
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "d7b072913446434f"
+  },
+  {
+   "probe": "2 W1 W1 1 1 4 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "0ae69d1225411b01"
+  },
+  {
+   "probe": "3 2 1 1 W1 W1 4 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "4a6ae131a3b84ab1"
+  },
+  {
+   "probe": "4 2 1 1 W1 W1 3 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "b6f72f2f6d916733"
+  },
+  {
+   "probe": "4 2 3 2 1 1 W1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "a8b496598d9a916e"
+  },
+  {
+   "probe": "4 2 3 2 W1 W1 1 1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 5,
+    "0": 1,
+    "2": 1
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 7,
+   "footprint": "fae750133c799918"
+  },
+  {
+   "probe": "4 3 2 2 1 W1 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "b58e1e34a7ef5cca"
+  },
+  {
+   "probe": "4 3 2 2 1 W1 W1 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "e2afea34120ea1da"
+  },
+  {
+   "probe": "W1 1 1 2 3 2 4 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 1 W1 1 2 2 4 3",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "316b6b7e80c3b172"
+  },
+  {
+   "probe": "W1 3 2 4 2 1 1 W1",
+   "linear": true,
+   "offsets": {
+    "1": 8
+   },
+   "all_offsets": {
+    "1": 14,
+    "0": 3,
+    "2": 3
+   },
+   "surviving": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     2
+    ],
+    [
+     6,
+     7,
+     2
+    ],
+    [
+     8,
+     9,
+     2
+    ],
+    [
+     10,
+     11,
+     1
+    ]
+   ],
+   "summands_in_brane": 20,
+   "footprint": "3db84285e6843995"
+  },
+  {
+   "probe": "W1 3 4 W1 1 1 2 2",
+   "linear": true,
+   "offsets": {
+    "2": 3
+   },
+   "all_offsets": {
+    "2": 7,
+    "1": 2,
+    "3": 2
+   },
+   "surviving": [
+    [
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     8,
+     1
+    ],
+    [
+     8,
+     10,
+     1
+    ]
+   ],
+   "summands_in_brane": 11,
+   "footprint": "ea5282a11a7ed715"
+  },
+  {
+   "probe": "W1 W1 1 1 2 4 2 3",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "026b2bd4a58c2a25"
+  },
+  {
+   "probe": "W1 W1 1 1 4 2 3 2",
+   "linear": true,
+   "offsets": {
+    "1": 3
+   },
+   "all_offsets": {
+    "1": 3
+   },
+   "surviving": [
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     6,
+     7,
+     1
+    ],
+    [
+     8,
+     9,
+     1
+    ]
+   ],
+   "summands_in_brane": 3,
+   "footprint": "73dd760b7c5c027c"
+  },
+  {
+   "probe": "W1 W1 1 2 2 4 3 1",
+   "linear": true,
+   "offsets": {
+    "1": 2
+   },
+   "all_offsets": {
+    "1": 2
+   },
+   "surviving": [
+    [
+     5,
+     6,
+     1
+    ],
+    [
+     7,
+     8,
+     1
+    ]
+   ],
+   "summands_in_brane": 2,
+   "footprint": "487e3a7851f5e846"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# watchdog: sage -python 21_probe.py env A 5 3 321432543 --check 30 --only 0:3 | mem limit 12.0 GB | timeout 1200 s | start 2026-11-29 14:11:26
+word 321432543 (A5, red 3): 512 vertices, 3232 components, non-divisible 0; Delta_q - h values {0: 512}
+setup 1s
+  self-check rho(a*b) = rho(b) o rho(a): 30 random pairs of basis elements, 0 failures
+  chi_t multiplicative and constant-valued on E_0(t): 48 tests, 0 failures
+vertex states 512, commutation classes (probes) 3
+  probe   1/3 1 2 3 W3 4 3 2 5 4 3: brane summands 1 (offsets a-h {0: 1}) -> minimal [(6, 6, 1)]; offsets {0: 1} LINEAR  [17s]
+  probe   2/3 1 2 W3 3 4 3 2 5 4 3: brane summands 1 (offsets a-h {0: 1}) -> minimal [(7, 7, 1)]; offsets {0: 1} LINEAR  [144s]
+  probe   3/3 1 3 W3 2 4 3 2 5 4 3: brane summands 8 (offsets a-h {0: 6, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 2), (7, 7, 1)]; offsets {0: 4} LINEAR  [195s]
+env_A5_3_321432543: 3 probes, 0 with more than one surviving offset (non-linear)
+  distinct probe types (by footprint in the brane): 3; their summands in the brane 10, in the minimal model 6
+  Ext polynomials of the distinct probe types: t^h0 * [(h - h0, mult)] : count
+     t^3 [(0, 1), (2, 2), (4, 1)] : 1
+     t^6 [(0, 1)] : 1
+     t^7 [(0, 1)] : 1
+total 204s
+# watchdog: exit 0 after 207 s, peak resident memory of the process tree 0.32 GB
