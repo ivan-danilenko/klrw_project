@@ -1,0 +1,15 @@
+== A4_w2_s3 default: p = p3, J = ['p1', 'p2']; chains {'src': (['p1', 'p2', 'p3'], ['p6', 'p5', 'p4']), 'tgt': (['p1', 'p2'], ['p6', 'p5', 'p4', 'p3'])} (default)
+   interlacings: L [] R []
+   generator: (i) at empty vertex coefficient 1, monomial (0, 0, 2, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 208 coordinates on 64 sources [0.0s] {'candidates': 376, 'coords': 208, 'xin5_excluded': 16}
+   degree sanity check on 30 coordinates: ok
+   system: 798 rows x 208 columns [0.4s]
+   solved mod p: 207 unknowns, 207 pivots, kernel 0 [0.0s]
+   EXACT check d G + G d = 0 over QQ: 64/64 sources pass
+   N: 164 terms, coefficients {'1': 82, '-1': 82}
+   H_0 non-triviality test: True
+   negative control (double one coefficient): detected
+   vs 12 generator: {'N': 164, 'gen': 164, 'common': 164, 'equal': 164, 'only_N': 0, 'only_gen': 0}
+   12 generator passes at 64/64 sources
+   correction C = N - G_12: 0 coordinates; move patterns (top 25):
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A4_w2_s3.json

@@ -1,0 +1,130 @@
+== A5_w3_s0 default (no type-II-free chain in 200 tries): p = p1, J = []; chains {'src': (['p1'], ['p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2']), 'tgt': ([], ['p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'])} (default (no type-II-free chain in 200 tries))
+   interlacings: L [] R [('I', ('p8', 'p4'), ('p9', 'p5')), ('II', ('p6', 'p2'), ('p9', 'p5')), ('II', ('p5', 'p1'), ('p8', 'p4')), ('I', ('p5', 'p1'), ('p6', 'p2'))]
+   generator: (i) at empty vertex coefficient 1, monomial (0, 2, 4, 2, 0, 0, 0, 1, 1, 0, 2, 2, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 90416 coordinates on 512 sources [3.8s] {'candidates': 36864, 'coords': 90416, 'too_many_dots': 6, 'xin5_excluded': 1505}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/90416 columns, 15749 rows [6s]
+      assembled 4000/90416 columns, 30919 rows [11s]
+      assembled 6000/90416 columns, 45714 rows [14s]
+      assembled 8000/90416 columns, 58203 rows [15s]
+      assembled 10000/90416 columns, 69051 rows [17s]
+      assembled 12000/90416 columns, 82011 rows [22s]
+      assembled 14000/90416 columns, 91869 rows [23s]
+      assembled 16000/90416 columns, 104270 rows [29s]
+      assembled 18000/90416 columns, 115602 rows [36s]
+      assembled 20000/90416 columns, 133396 rows [47s]
+      assembled 22000/90416 columns, 149578 rows [58s]
+      assembled 24000/90416 columns, 164568 rows [63s]
+      assembled 26000/90416 columns, 176585 rows [65s]
+      assembled 28000/90416 columns, 188109 rows [68s]
+      assembled 30000/90416 columns, 203843 rows [83s]
+      assembled 32000/90416 columns, 216866 rows [89s]
+      assembled 34000/90416 columns, 230135 rows [97s]
+      assembled 36000/90416 columns, 242717 rows [103s]
+      assembled 38000/90416 columns, 252954 rows [106s]
+      assembled 40000/90416 columns, 269155 rows [119s]
+      assembled 42000/90416 columns, 280974 rows [121s]
+      assembled 44000/90416 columns, 292703 rows [123s]
+      assembled 46000/90416 columns, 304143 rows [126s]
+      assembled 48000/90416 columns, 314956 rows [133s]
+      assembled 50000/90416 columns, 330841 rows [140s]
+      assembled 52000/90416 columns, 345594 rows [145s]
+      assembled 54000/90416 columns, 357501 rows [147s]
+      assembled 56000/90416 columns, 367492 rows [149s]
+      assembled 58000/90416 columns, 375385 rows [151s]
+      assembled 60000/90416 columns, 386048 rows [154s]
+      assembled 62000/90416 columns, 392891 rows [155s]
+      assembled 64000/90416 columns, 404702 rows [167s]
+      assembled 66000/90416 columns, 414711 rows [170s]
+      assembled 68000/90416 columns, 424518 rows [178s]
+      assembled 70000/90416 columns, 435922 rows [184s]
+      assembled 72000/90416 columns, 443467 rows [185s]
+      assembled 74000/90416 columns, 453199 rows [197s]
+      assembled 76000/90416 columns, 465230 rows [203s]
+      assembled 78000/90416 columns, 475513 rows [211s]
+      assembled 80000/90416 columns, 486968 rows [224s]
+      assembled 82000/90416 columns, 495108 rows [232s]
+      assembled 84000/90416 columns, 503873 rows [242s]
+      assembled 86000/90416 columns, 514304 rows [250s]
+      assembled 88000/90416 columns, 523439 rows [259s]
+      assembled 90000/90416 columns, 530942 rows [274s]
+   system: 532322 rows x 90416 columns [282.0s]
+      2000 pivots [1s]
+      4000 pivots [1s]
+      6000 pivots [1s]
+      8000 pivots [1s]
+      10000 pivots [1s]
+      12000 pivots [1s]
+      14000 pivots [1s]
+      16000 pivots [1s]
+      18000 pivots [1s]
+      20000 pivots [1s]
+      22000 pivots [1s]
+      24000 pivots [1s]
+      26000 pivots [1s]
+      28000 pivots [1s]
+      30000 pivots [1s]
+      32000 pivots [1s]
+      34000 pivots [1s]
+      36000 pivots [1s]
+      38000 pivots [1s]
+      40000 pivots [1s]
+      42000 pivots [2s]
+      44000 pivots [2s]
+      46000 pivots [2s]
+      48000 pivots [2s]
+      50000 pivots [2s]
+      52000 pivots [2s]
+      54000 pivots [2s]
+      56000 pivots [2s]
+      58000 pivots [2s]
+      60000 pivots [2s]
+      62000 pivots [2s]
+      64000 pivots [2s]
+      66000 pivots [2s]
+      68000 pivots [2s]
+      70000 pivots [2s]
+      72000 pivots [2s]
+      74000 pivots [2s]
+      76000 pivots [2s]
+      78000 pivots [2s]
+      80000 pivots [2s]
+      82000 pivots [2s]
+      84000 pivots [2s]
+      86000 pivots [2s]
+      88000 pivots [2s]
+      90000 pivots [2s]
+   solved mod p: 90415 unknowns, 90415 pivots, kernel 0 [2.8s]
+   EXACT check d G + G d = 0 over QQ: 512/512 sources pass
+   N: 4608 terms, coefficients {'1': 2136, '-1': 2468, '2': 2, '-2': 2}
+   H_0 non-triviality test: True
+   negative control (double one coefficient): detected
+   vs 12 generator: {'N': 4608, 'gen': 2656, 'common': 2164, 'equal': 1974, 'only_N': 2444, 'only_gen': 492}
+   12 generator passes at 256/512 sources
+   correction C = N - G_12: 3126 coordinates; move patterns (top 25):
+      100  p1:BL>BR p8:BR>C
+       64  p1:BL>BR(p9) p8:BR>C p9:C>C(p1)
+       48  p1:BL>C(p9) p9:BR>BR(p1) [dots p9]
+       44  p1:BL>C(p9) p9:BR>BR(p1) [dots p1]
+       32  p1:BL>BR(p9) p8:BR>C p9:BR>BR(p1) [dots p9]
+       32  p1:BL>BR p7:BR>C
+       32  p1:BL>BR p2:BR>BR(p6) p5:BR>C p6:C>C(p2)
+       24  p1:BL>C(p9) p9:BR>BR(p1)
+       24  p1:BL>BR(p5) p4:C>C(p8) p5:BR>BR(p1) p8:BR>C(p4) [dots p5]
+       24  p1:BL>BR(p5) p5:BR>C(p9) p9:BR>BR(p1)
+       24  p1:BL>BR p9:BR>C
+       24  p1:BL>C(p9) p9:BR>BR(p1) [dots p1,p9]
+       20  p1:BL>BR p5:BR>BR(p9) p8:BR>C p9:C>C(p5)
+       20  p1:BL>C(p9) p5:BR>BR(p1) p9:BR>BR(p5)
+       20  p1:BL>BR(p5) p5:BR>C(p9) p9:BR>BR(p1) [dots p9]
+       20  p1:BL>BR(p5) p5:BR>C(p9) p9:BR>BR(p1) [dots p5]
+       20  p1:BL>C(p9) p5:BR>BR(p1) p9:BR>BR(p5) [dots p1]
+       20  p1:BL>BR(p5) p5:BR>C(p9) p9:BR>BR(p1) [dots p1]
+       20  p1:BL>C(p9) p5:BR>BR(p1) p9:BR>BR(p5) [dots p9]
+       16  p1:BL>BR p2:BR>BR(p6) p5:BR>C p6:BR>BR(p2)
+       16  p1:BL>BR(p5) p5:BR>BR(p1) p8:BR>C
+       16  p1:BL>BR p2:BR>BR(p6) p5:BR>C p6:BR>BR(p2) [dots p6]
+       16  p1:BL>BR p2:BR>BR(p6) p5:BR>C p6:BR>BR(p2) [dots p3]
+       16  p1:BL>BR(p5) p4:BR>BR(p8) p5:C>C(p1) p7:BR>C p8:BR>BR(p4)
+       16  p1:BL>BR(p5) p5:C>C(p9) p9:BR>C(p1)
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A5_w3_s0.json

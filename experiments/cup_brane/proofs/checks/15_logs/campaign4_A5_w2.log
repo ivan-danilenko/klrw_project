@@ -1,0 +1,2 @@
+('A', 5, 2) step 0: pass {'step': 0, 'p': 'p1', 'chains': 'chosen(0)', 'checked': 256, 'failures': 0, 'attach': {'children': 152}, 'seconds': 12.8, 'vs_N': {'gen': 1132, 'N': 1132, 'equal': 1132, 'only_gen': 0, 'only_N': 0, 'differ': 0}, 'differences': []}
+('A', 5, 2) step 1: pass {'step': 1, 'p': 'p2', 'chains': 'chosen(3)', 'checked': 256, 'failures': 0, 'attach': {}, 'seconds': 4.1, 'vs_N': {'gen': 512, 'N': 512, 'equal': 512, 'only_gen': 0, 'only_N': 0, 'differ': 0}, 'differences': []}

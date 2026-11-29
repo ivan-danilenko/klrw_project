@@ -1,0 +1,15 @@
+== A5_w2_s13 default: p = p2, J = ['p1', 'p3', 'p5', 'p7']; chains {'src': (['p1', 'p3', 'p5', 'p7', 'p2'], ['p8', 'p6', 'p4']), 'tgt': (['p1', 'p3', 'p5', 'p7'], ['p8', 'p6', 'p4', 'p2'])} (default)
+   interlacings: L [] R []
+   generator: (i) at empty vertex coefficient 1, monomial (0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 640 coordinates on 256 sources [0.2s] {'candidates': 1525, 'coords': 640}
+   degree sanity check on 30 coordinates: ok
+   system: 2944 rows x 640 columns [2.2s]
+   solved mod p: 639 unknowns, 639 pivots, kernel 0 [0.0s]
+   EXACT check d G + G d = 0 over QQ: 256/256 sources pass
+   N: 512 terms, coefficients {'1': 256, '-1': 256}
+   H_0 non-triviality test: True
+   negative control (double one coefficient): detected
+   vs 12 generator: {'N': 512, 'gen': 512, 'common': 512, 'equal': 512, 'only_N': 0, 'only_gen': 0}
+   12 generator passes at 256/256 sources
+   correction C = N - G_12: 0 coordinates; move patterns (top 25):
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A5_w2_s13.json

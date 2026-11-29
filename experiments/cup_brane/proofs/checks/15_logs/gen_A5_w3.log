@@ -1,0 +1,6 @@
+('A', 5, 3) step 0: FAIL {'step': 0, 'p': 'p1', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 128, 'failures': 67, 'attach': {'children': 463, 'duplicate': 18}, 'seconds': 11.6, 'smallest_failing_source': 'p1=BL p2=BR p3=C p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR'}
+('A', 5, 3) step 1: FAIL {'step': 1, 'p': 'p2', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 128, 'failures': 62, 'attach': {'children': 109}, 'seconds': 5.5, 'smallest_failing_source': 'p1=BL p2=BL p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=C'}
+('A', 5, 3) step 27: FAIL {'step': 27, 'p': 'p8', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 128, 'failures': 91, 'attach': {}, 'seconds': 7.8, 'smallest_failing_source': 'p1=A p2=A p3=A p4=BL p5=A p6=A p7=A p8=A p9=BR'}
+('A', 5, 3) step 28: FAIL {'step': 28, 'p': 'p6', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 128, 'failures': 4, 'attach': {}, 'seconds': 7.9, 'smallest_failing_source': 'p1=A p2=BL p3=A p4=A p5=BL p6=BL p7=A p8=BL p9=BR'}
+('A', 5, 3) step 29: FAIL {'step': 29, 'p': 'p9', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 128, 'failures': 112, 'attach': {}, 'seconds': 15.9, 'smallest_failing_source': 'p1=BL p2=A p3=BL p4=A p5=A p6=A p7=A p8=A p9=A'}
+SUMMARY ('A', 5, 3) flags ['mu1']: {'FAIL': 5}

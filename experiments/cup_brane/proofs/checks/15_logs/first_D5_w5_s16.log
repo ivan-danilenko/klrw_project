@@ -1,0 +1,30 @@
+== D5_w5_s16 default: p = p8, J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7']; chains {'src': (['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'], ['p10', 'p9']), 'tgt': (['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'], ['p10', 'p9', 'p8'])} (default)
+   interlacings: L [('I', ('p3', 'p7'), ('p2', 'p6'))] R []
+   generator: (i) at empty vertex coefficient -1, monomial (0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 19212 coordinates on 1024 sources [6.6s] {'candidates': 54016, 'coords': 19212, 'xin5_excluded': 1852}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/19212 columns, 16939 rows [12s]
+      assembled 4000/19212 columns, 30319 rows [19s]
+      assembled 6000/19212 columns, 45005 rows [30s]
+      assembled 8000/19212 columns, 59568 rows [45s]
+      assembled 10000/19212 columns, 74415 rows [58s]
+      assembled 12000/19212 columns, 88248 rows [71s]
+      assembled 14000/19212 columns, 100767 rows [79s]
+      assembled 16000/19212 columns, 111769 rows [90s]
+      assembled 18000/19212 columns, 124702 rows [103s]
+   system: 130551 rows x 19212 columns [118.9s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+      8000 pivots [0s]
+      10000 pivots [0s]
+      12000 pivots [0s]
+      14000 pivots [0s]
+      16000 pivots [0s]
+      18000 pivots [0s]
+   solved mod p: 19211 unknowns, 19211 pivots, kernel 0 [0.5s]
+   EXACT check d G + G d = 0 over QQ: 1024/1024 sources pass
+   N: 3904 terms, coefficients {'-1': 1904, '1': 1904, '-2': 48, '2': 48}
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s16.json
+   negative control (double one coefficient): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s16.json

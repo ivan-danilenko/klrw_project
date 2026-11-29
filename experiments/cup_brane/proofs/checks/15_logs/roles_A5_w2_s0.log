@@ -1,0 +1,35 @@
+A5_w2_s0: p=p1; right-stack pairs (a, b', z_in, z_out): [('p8', 'p5', 'p6', 'p7'), ('p6', 'p3', 'p4', 'p5'), ('p4', 'p1', 'p2', 'p3')]
+
+== q = p6: roles [('zin', ('p8', 'p5'), 'spect'), ('a', ('p6', 'p3'), 'spect')]; sources 64, mu_N != mu_12 at 64
+   p8=d p5=d p7=d p3=d p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=d p7=d p3=d p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=d p7=d p3=u p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=d p7=d p3=u p4=u : mu_N=-1 mu_12=0  (2 sources)   <--
+   p8=d p5=d p7=u p3=d p4=d : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=d p5=d p7=u p3=d p4=u : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=d p5=d p7=u p3=u p4=d : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=d p5=d p7=u p3=u p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=u p7=d p3=d p4=d : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=d p5=u p7=d p3=d p4=u : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=d p5=u p7=d p3=u p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=u p7=d p3=u p4=u : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=d p5=u p7=u p3=d p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=u p7=u p3=d p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=d p5=u p7=u p3=u p4=d : mu_N=-1 mu_12=0  (2 sources)   <--
+   p8=d p5=u p7=u p3=u p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=d p7=d p3=d p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=d p7=d p3=d p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=d p7=d p3=u p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=d p7=d p3=u p4=u : mu_N=-1 mu_12=0  (2 sources)   <--
+   p8=u p5=d p7=u p3=d p4=d : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=u p5=d p7=u p3=d p4=u : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=u p5=d p7=u p3=u p4=d : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=u p5=d p7=u p3=u p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=u p7=d p3=d p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=u p7=d p3=d p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=u p7=d p3=u p4=d : mu_N=-1 mu_12=0  (2 sources)   <--
+   p8=u p5=u p7=d p3=u p4=u : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=u p7=u p3=d p4=d : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=u p5=u p7=u p3=d p4=u : mu_N=1 mu_12=2  (2 sources)   <--
+   p8=u p5=u p7=u p3=u p4=d : mu_N=0 mu_12=1  (2 sources)   <--
+   p8=u p5=u p7=u p3=u p4=u : mu_N=1 mu_12=2  (2 sources)   <--

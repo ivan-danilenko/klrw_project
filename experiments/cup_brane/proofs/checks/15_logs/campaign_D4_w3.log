@@ -1,0 +1,9 @@
+('D', 4, 3) step 0: pass {'step': 0, 'p': 'p1', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 1.1}
+('D', 4, 3) step 1: pass {'step': 1, 'p': 'p2', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.4}
+('D', 4, 3) step 2: pass {'step': 2, 'p': 'p3', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.4}
+('D', 4, 3) step 3: pass {'step': 3, 'p': 'p4', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.3}
+('D', 4, 3) step 4: pass {'step': 4, 'p': 'p4', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.4}
+('D', 4, 3) step 5: pass {'step': 5, 'p': 'p3', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.3}
+('D', 4, 3) step 6: pass {'step': 6, 'p': 'p5', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.6}
+('D', 4, 3) step 7: pass {'step': 7, 'p': 'p6', 'chains': 'default', 'checked': 64, 'failures': 0, 'attach': {}, 'seconds': 0.9}
+SUMMARY ('D', 4, 3) flags ['mu1']: {'pass': 8}

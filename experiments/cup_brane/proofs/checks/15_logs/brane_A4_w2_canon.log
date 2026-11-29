@@ -1,0 +1,55 @@
+== brane A4_w2_canon: p1:c2 p2:c1 p3:c3 p4:c2 p5:c4 p6:c3; kL 2 kR 3; 10 envelopes
+   S_0: J = [], chains ([], ['p6', 'p5', 'p4', 'p3', 'p2', 'p1'])
+   S_1: J = ['p1'], chains (['p1'], ['p6', 'p5', 'p4', 'p3', 'p2'])
+   S_2: J = ['p1', 'p2'], chains (['p1', 'p2'], ['p6', 'p5', 'p4', 'p3'])
+   S_3: J = ['p1', 'p3'], chains (['p1', 'p3'], ['p6', 'p5', 'p4', 'p2'])
+   S_4: J = ['p1', 'p2', 'p3'], chains (['p1', 'p2', 'p3'], ['p6', 'p5', 'p4'])
+   S_5: J = ['p1', 'p3', 'p5'], chains (['p1', 'p3', 'p5'], ['p6', 'p4', 'p2'])
+   S_6: J = ['p1', 'p2', 'p3', 'p4'], chains (['p1', 'p2', 'p3', 'p4'], ['p6', 'p5'])
+   S_7: J = ['p1', 'p2', 'p3', 'p5'], chains (['p1', 'p2', 'p3', 'p5'], ['p6', 'p4'])
+   S_8: J = ['p1', 'p2', 'p3', 'p4', 'p5'], chains (['p1', 'p2', 'p3', 'p4', 'p5'], ['p6'])
+   S_9: J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'], chains (['p1', 'p2', 'p3', 'p4', 'p5', 'p6'], [])
+S_1 -> S_0 (p=p1): M_N 548, kernel 0, 238 terms, exact 64/64 [1.4s]
+S_2 -> S_1 (p=p2): M_N 112, kernel 0, 112 terms, exact 64/64 [0.3s]
+S_3 -> S_1 (p=p3): M_N 208, kernel 0, 164 terms, exact 64/64 [0.4s]
+S_4 -> S_2 (p=p3): M_N 208, kernel 0, 164 terms, exact 64/64 [0.4s]
+S_4 -> S_3 (p=p2): M_N 128, kernel 0, 112 terms, exact 64/64 [0.2s]
+S_5 -> S_3 (p=p5): M_N 128, kernel 0, 112 terms, exact 64/64 [0.3s]
+S_6 -> S_4 (p=p4): M_N 208, kernel 0, 156 terms, exact 64/64 [0.3s]
+S_7 -> S_4 (p=p5): M_N 128, kernel 0, 112 terms, exact 64/64 [0.2s]
+S_7 -> S_5 (p=p2): M_N 128, kernel 0, 112 terms, exact 64/64 [0.2s]
+S_8 -> S_6 (p=p5): M_N 112, kernel 0, 112 terms, exact 64/64 [0.3s]
+S_8 -> S_7 (p=p4): M_N 208, kernel 0, 156 terms, exact 64/64 [0.3s]
+S_9 -> S_8 (p=p6): M_N 548, kernel 0, 234 terms, exact 64/64 [1.3s]
+incomparable squares: [((4, 2, 3, 1), '1', 'by solvability {1: False, -1: True}'), ((7, 4, 5, 3), '1', 'proportional'), ((8, 6, 7, 4), '1', 'by solvability {1: False, -1: True}')]
+component signs flipped: [(4, 2), (7, 4)]
+order 2 S_2 -> S_0 movers ['p1', 'p2'] root True: convention in,sigma (tried [('in,src', 400, None), ('in,sigma', 409, 0)]), kernel 0, 198 terms, Massey exact fails at 0 sources [3.1s]
+order 2 S_3 -> S_0 movers ['p1', 'p3'] root True: convention in,sigma (tried [('in,src', 328, None), ('in,sigma', 343, 1), ('in,src,avail', 343, 1), ('out,src', 318, None), ('out,sigma', 343, 1), ('mono', 347, 2), ('none', 398, 24)]), kernel 1, 183 terms, Massey exact fails at 0 sources [3.7s]
+order 2 S_4 -> S_1 movers ['p2', 'p3'] root False: convention in,src (tried [('in,src', 41, 0)]), kernel 0, 6 terms, Massey exact fails at 0 sources [0.1s]
+order 2 S_5 -> S_1 movers ['p3', 'p5'] root True: convention in,src (tried [('in,src', 138, 0)]), kernel 0, 98 terms, Massey exact fails at 0 sources [0.8s]
+order 2 S_6 -> S_2 movers ['p3', 'p4'] root True: convention in,src (tried [('in,src', 276, 1), ('in,sigma', 276, 1), ('in,src,avail', 276, 1), ('out,src', 276, 1), ('out,sigma', 276, 1), ('mono', 276, 1), ('none', 294, 9)]), kernel 1, 184 terms, Massey exact fails at 0 sources [2.0s]
+order 2 S_6 -> S_3 movers ['p2', 'p4'] root True: convention in,src (tried [('in,src', 138, 0)]), kernel 0, 98 terms, Massey exact fails at 0 sources [0.7s]
+order 2 S_7 -> S_2 movers ['p3', 'p5'] root True: convention in,src (tried [('in,src', 138, 0)]), kernel 0, 98 terms, Massey exact fails at 0 sources [0.7s]
+order 2 S_7 -> S_3 movers ['p2', 'p5'] root False: lower products vanish -> g = 0
+order 2 S_8 -> S_4 movers ['p4', 'p5'] root False: convention in,src (tried [('in,src', 41, 0)]), kernel 0, 6 terms, Massey exact fails at 0 sources [0.1s]
+order 2 S_8 -> S_5 movers ['p2', 'p4'] root True: convention in,src (tried [('in,src', 138, 0)]), kernel 0, 98 terms, Massey exact fails at 0 sources [0.6s]
+order 2 S_9 -> S_6 movers ['p5', 'p6'] root True: convention mono (tried [('in,src', 400, None), ('in,sigma', 409, None), ('in,src,avail', 409, None), ('out,src', 386, None), ('out,sigma', 409, None), ('mono', 418, 1), ('none', 478, 28)]), kernel 1, 206 terms, Massey exact fails at 0 sources [4.0s]
+order 2 S_9 -> S_7 movers ['p4', 'p6'] root True: convention in,sigma (tried [('in,src', 328, None), ('in,sigma', 343, 1), ('in,src,avail', 332, None), ('out,src', 318, None), ('out,sigma', 343, 1), ('mono', 347, 2), ('none', 398, 24)]), kernel 1, 154 terms, Massey exact fails at 0 sources [3.2s]
+order 3 S_4 -> S_0 movers ['p1', 'p2', 'p3'] root True: convention in,sigma (tried [('in,src', 183, None), ('in,sigma', 203, 0)]), kernel 0, 104 terms, Massey exact fails at 0 sources [3.0s]
+order 3 S_5 -> S_0 movers ['p1', 'p3', 'p5'] root True: convention in,src (tried [('in,src', 152, 0)]), kernel 0, 96 terms, Massey exact fails at 0 sources [2.5s]
+order 3 S_6 -> S_1 movers ['p2', 'p3', 'p4'] root True: convention in,src (tried [('in,src', 136, 0)]), kernel 0, 96 terms, Massey exact fails at 0 sources [2.1s]
+order 3 S_7 -> S_1 movers ['p2', 'p3', 'p5'] root False: lower products vanish -> g = 0
+order 3 S_8 -> S_2 movers ['p3', 'p4', 'p5'] root True: convention in,src (tried [('in,src', 136, 0)]), kernel 0, 90 terms, Massey exact fails at 0 sources [1.4s]
+order 3 S_8 -> S_3 movers ['p2', 'p4', 'p5'] root False: lower products vanish -> g = 0
+order 3 S_9 -> S_4 movers ['p4', 'p5', 'p6'] root True: convention out,src (tried [('in,src', 183, None), ('in,sigma', 203, None), ('in,src,avail', 190, None), ('out,src', 176, 0)]), kernel 0, 120 terms, Massey exact fails at 0 sources [2.2s]
+order 3 S_9 -> S_5 movers ['p2', 'p4', 'p6'] root True: convention in,src (tried [('in,src', 152, 0)]), kernel 0, 89 terms, Massey exact fails at 0 sources [1.9s]
+order 4 S_6 -> S_0 movers ['p1', 'p2', 'p3', 'p4'] root False: convention in,src (tried [('in,src', 10, 0)]), kernel 0, 7 terms, Massey exact fails at 0 sources [1.3s]
+order 4 S_7 -> S_0 movers ['p1', 'p2', 'p3', 'p5'] root True: convention in,src (tried [('in,src', 55, 0)]), kernel 0, 32 terms, Massey exact fails at 0 sources [2.7s]
+order 4 S_8 -> S_1 movers ['p2', 'p3', 'p4', 'p5'] root True: convention in,src (tried [('in,src', 44, 0)]), kernel 0, 32 terms, Massey exact fails at 0 sources [1.4s]
+order 4 S_9 -> S_2 movers ['p3', 'p4', 'p5', 'p6'] root False: convention in,src (tried [('in,src', 10, 0)]), kernel 0, 4 terms, Massey exact fails at 0 sources [1.1s]
+order 4 S_9 -> S_3 movers ['p2', 'p4', 'p5', 'p6'] root True: convention in,src (tried [('in,src', 55, 0)]), kernel 0, 44 terms, Massey exact fails at 0 sources [1.7s]
+order 5 S_8 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5'] root False: lower products vanish -> g = 0
+order 5 S_9 -> S_1 movers ['p2', 'p3', 'p4', 'p5', 'p6'] root False: lower products vanish -> g = 0
+order 6 S_9 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] root False: lower products vanish -> g = 0
+saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/brane_A4_w2_canon.json
+SUPPORT (order, root?, zero?): {(2, 'root', 'nonzero'): 9, (2, 'non-root', 'nonzero'): 2, (2, 'non-root', 'zero'): 1, (3, 'root', 'nonzero'): 6, (3, 'non-root', 'zero'): 2, (4, 'non-root', 'nonzero'): 2, (4, 'root', 'nonzero'): 3, (5, 'non-root', 'zero'): 2, (6, 'non-root', 'zero'): 1}

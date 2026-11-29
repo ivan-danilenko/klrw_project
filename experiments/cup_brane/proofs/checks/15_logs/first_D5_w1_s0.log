@@ -1,0 +1,24 @@
+== D5_w1_s0 default: p = p1, J = []; chains {'src': (['p1'], ['p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2']), 'tgt': ([], ['p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'])} (default)
+   interlacings: L [] R []
+   generator: (i) at empty vertex coefficient 1, monomial (2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 6476 coordinates on 256 sources [0.4s] {'candidates': 5632, 'coords': 6476, 'xin5_excluded': 298}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/6476 columns, 12408 rows [6s]
+      assembled 4000/6476 columns, 23921 rows [12s]
+      assembled 6000/6476 columns, 32832 rows [19s]
+   system: 34245 rows x 6476 columns [21.2s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+   solved mod p: 6475 unknowns, 6475 pivots, kernel 0 [0.1s]
+   EXACT check d G + G d = 0 over QQ: 256/256 sources pass
+   N: 1164 terms, coefficients {'1': 584, '-1': 544, '2': 20, '-2': 16}
+   H_0 non-triviality test: True
+   negative control (double one coefficient): detected
+   vs 12 generator: {'N': 1164, 'gen': 1170, 'common': 1164, 'equal': 1164, 'only_N': 0, 'only_gen': 6}
+   12 generator passes at 234/256 sources
+   correction C = N - G_12: 6 coordinates; move patterns (top 25):
+        2  p1:BL>BR p2:C>C(p7) p3:C>C(p6) p6:BR>C(p3) p7:BR>BR(p2)
+        2  p1:BL>BR p2:C>C(p7) p3:BR>BR(p6) p5:BR>C p6:BR>BR(p3) p7:BR>BR(p2)
+        2  p1:BL>BR p2:C>C(p7) p3:BR>C(p6) p6:BR>BR(p3) p7:BR>BR(p2)
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w1_s0.json

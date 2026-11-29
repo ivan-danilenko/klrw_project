@@ -1,0 +1,4 @@
+('A', 6, 2) step 0: pass {'step': 0, 'p': 'p1', 'chains': 'chosen(0)', 'checked': 1024, 'failures': 0, 'attach': {'children': 750, 'duplicate': 23}, 'seconds': 118.7, 'vs_N': {'gen': 5676, 'N': 5676, 'equal': 5676, 'only_gen': 0, 'only_N': 0, 'differ': 0}, 'differences': []}
+('A', 6, 2) step 2: pass {'step': 2, 'p': 'p3', 'chains': 'chosen(0)', 'checked': 1024, 'failures': 0, 'attach': {'children': 446}, 'seconds': 43.9}
+('A', 6, 2) step 3: pass {'step': 3, 'p': 'p3', 'chains': 'chosen(2)', 'checked': 1024, 'failures': 0, 'attach': {'children': 441}, 'seconds': 62.7}
+SUMMARY ('A', 6, 2) flags ['mu3']: {'pass': 3}

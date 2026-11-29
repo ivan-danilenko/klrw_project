@@ -1,0 +1,36 @@
+== D5_w5_s2 chosen(28): p = p3, J = ['p1', 'p2']; chains {'src': (['p1', 'p2', 'p3'], ['p10', 'p9', 'p7', 'p4', 'p8', 'p6', 'p5']), 'tgt': (['p1', 'p2'], ['p10', 'p9', 'p7', 'p4', 'p8', 'p6', 'p5', 'p3'])} (chosen(28))
+   interlacings: L [] R [('I', ('p7', 'p3'), ('p9', 'p6'))]
+   generator: (i) at empty vertex coefficient 1, monomial (0, 2, 2, 0, 0, 0, 0, 1, 1, 0, 0, 2, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 24464 coordinates on 1024 sources [5.7s] {'candidates': 54016, 'coords': 24464, 'xin5_excluded': 1514}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/24464 columns, 17531 rows [8s]
+      assembled 4000/24464 columns, 32882 rows [16s]
+      assembled 6000/24464 columns, 46700 rows [23s]
+      assembled 8000/24464 columns, 62063 rows [32s]
+      assembled 10000/24464 columns, 76512 rows [42s]
+      assembled 12000/24464 columns, 88938 rows [54s]
+      assembled 14000/24464 columns, 101830 rows [62s]
+      assembled 16000/24464 columns, 115454 rows [70s]
+      assembled 18000/24464 columns, 126487 rows [79s]
+      assembled 20000/24464 columns, 140326 rows [87s]
+      assembled 22000/24464 columns, 152881 rows [97s]
+      assembled 24000/24464 columns, 163287 rows [108s]
+   system: 164911 rows x 24464 columns [110.1s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+      8000 pivots [0s]
+      10000 pivots [0s]
+      12000 pivots [0s]
+      14000 pivots [0s]
+      16000 pivots [0s]
+      18000 pivots [0s]
+      20000 pivots [0s]
+      22000 pivots [0s]
+      24000 pivots [0s]
+   solved mod p: 24463 unknowns, 24463 pivots, kernel 0 [0.6s]
+   EXACT check d G + G d = 0 over QQ: 1024/1024 sources pass
+   N: 4160 terms, coefficients {'1': 2080, '-1': 2080}
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s2.json
+   negative control (double one coefficient): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s2.json

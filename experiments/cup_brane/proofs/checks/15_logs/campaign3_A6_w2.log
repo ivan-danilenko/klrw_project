@@ -1,0 +1,2 @@
+('A', 6, 2) step 0: pass {'step': 0, 'p': 'p1', 'chains': 'chosen(0)', 'checked': 1024, 'failures': 0, 'attach': {'children': 750, 'duplicate': 23}, 'seconds': 108.0, 'vs_N': {'gen': 5676, 'N': 5676, 'equal': 5676, 'only_gen': 0, 'only_N': 0, 'differ': 0}, 'differences': []}
+SUMMARY ('A', 6, 2) flags ['mu2']: {'pass': 1}

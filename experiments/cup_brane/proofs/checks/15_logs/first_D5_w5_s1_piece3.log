@@ -1,0 +1,23 @@
+== D5_w5_s1_piece3 default (no type-II-free chain in 200 tries): p = p2, J = ['p1']; chains {'src': (['p1', 'p2'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3']), 'tgt': (['p1'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2'])} (default (no type-II-free chain in 200 tries))
+   interlacings: L [] R [('II', ('p7', 'p3'), ('p9', 'p6')), ('II', ('p6', 'p2'), ('p10', 'p5')), ('I', ('p6', 'p2'), ('p7', 'p3'))]
+   generator: (i) at empty vertex coefficient 1, monomial (0, 2, 4, 2, 0, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   piece: all 176 sources with at most 3 elements up (closed under d)
+   M_N: 11904 coordinates on 176 sources [1.7s] {'candidates': 15168, 'coords': 11904, 'xin5_excluded': 530}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/11904 columns, 17078 rows [24s]
+      assembled 4000/11904 columns, 19355 rows [28s]
+      assembled 6000/11904 columns, 21536 rows [29s]
+      assembled 8000/11904 columns, 24164 rows [32s]
+      assembled 10000/11904 columns, 26396 rows [36s]
+   system: 29238 rows x 11904 columns [37.5s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+      8000 pivots [0s]
+      10000 pivots [0s]
+   solved mod p: 11903 unknowns, 11903 pivots, kernel 0 [0.1s]
+   EXACT check d G + G d = 0 over QQ: 176/176 sources pass
+   N: 977 terms, coefficients {'1': 396, '-1': 579, '-2': 2}
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s1_piece3.json
+   negative control (double one coefficient): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s1_piece3.json

@@ -1,0 +1,2 @@
+('A', 5, 3) step 2: pass {'step': 2, 'p': 'p4', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 512, 'failures': 0, 'attach': {'children': 256}, 'seconds': 18.5, 'vs_N': {'gen': 1864, 'N': 1864, 'equal': 1864, 'only_gen': 0, 'only_N': 0, 'differ': 0}, 'differences': []}
+SUMMARY ('A', 5, 3) flags ['mu3']: {'pass': 1}

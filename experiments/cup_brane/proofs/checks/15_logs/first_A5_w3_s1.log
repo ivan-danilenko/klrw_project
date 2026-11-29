@@ -1,0 +1,20 @@
+== A5_w3_s1 default (no type-II-free chain in 200 tries): p = p2, J = ['p1']; chains {'src': (['p1', 'p2'], ['p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3']), 'tgt': (['p1'], ['p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2'])} (default (no type-II-free chain in 200 tries))
+   interlacings: L [] R [('I', ('p8', 'p4'), ('p9', 'p5')), ('II', ('p6', 'p2'), ('p9', 'p5'))]
+   generator: (i) at empty vertex coefficient 1, monomial (0, 2, 2, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 8210 coordinates on 512 sources [3.1s] {'candidates': 19456, 'coords': 8210, 'xin5_excluded': 698}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/8210 columns, 14830 rows [13s]
+      assembled 4000/8210 columns, 26362 rows [25s]
+      assembled 6000/8210 columns, 39436 rows [38s]
+      assembled 8000/8210 columns, 50390 rows [53s]
+   system: 51106 rows x 8210 columns [55.5s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+      8000 pivots [0s]
+   solved mod p: 8209 unknowns, 8209 pivots, kernel 0 [0.2s]
+   EXACT check d G + G d = 0 over QQ: 512/512 sources pass
+   N: 2056 terms, coefficients {'1': 1028, '-1': 1028}
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A5_w3_s1.json
+   negative control (double one coefficient): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A5_w3_s1.json

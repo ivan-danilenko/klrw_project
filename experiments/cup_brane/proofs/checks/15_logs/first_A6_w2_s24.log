@@ -1,0 +1,42 @@
+== A6_w2_s24 chosen(0): p = p8, J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7']; chains {'src': (['p1', 'p3', 'p2', 'p5', 'p7', 'p4', 'p6', 'p8'], ['p10', 'p9']), 'tgt': (['p1', 'p3', 'p2', 'p5', 'p7', 'p4', 'p6'], ['p10', 'p9', 'p8'])} (chosen(0))
+   interlacings: L [('I', ('p3', 'p6'), ('p1', 'p4')), ('I', ('p5', 'p8'), ('p3', 'p6'))] R []
+   generator: (i) at empty vertex coefficient -1, monomial (0, 2, 2, 0, 0, 0, 0, 0, 1, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 30508 coordinates on 1024 sources [6.0s] {'candidates': 34304, 'coords': 30508, 'xin5_excluded': 998}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/30508 columns, 18601 rows [12s]
+      assembled 4000/30508 columns, 32917 rows [18s]
+      assembled 6000/30508 columns, 46642 rows [29s]
+      assembled 8000/30508 columns, 61576 rows [37s]
+      assembled 10000/30508 columns, 73667 rows [46s]
+      assembled 12000/30508 columns, 87669 rows [59s]
+      assembled 14000/30508 columns, 100028 rows [72s]
+      assembled 16000/30508 columns, 111364 rows [82s]
+      assembled 18000/30508 columns, 123407 rows [92s]
+      assembled 20000/30508 columns, 137112 rows [103s]
+      assembled 22000/30508 columns, 148535 rows [105s]
+      assembled 24000/30508 columns, 158769 rows [115s]
+      assembled 26000/30508 columns, 169303 rows [125s]
+      assembled 28000/30508 columns, 178869 rows [135s]
+      assembled 30000/30508 columns, 188321 rows [155s]
+   system: 189990 rows x 30508 columns [160.0s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+      8000 pivots [0s]
+      10000 pivots [0s]
+      12000 pivots [0s]
+      14000 pivots [0s]
+      16000 pivots [0s]
+      18000 pivots [0s]
+      20000 pivots [0s]
+      22000 pivots [0s]
+      24000 pivots [0s]
+      26000 pivots [0s]
+      28000 pivots [0s]
+      30000 pivots [1s]
+   solved mod p: 30507 unknowns, 30507 pivots, kernel 0 [0.8s]
+   EXACT check d G + G d = 0 over QQ: 1024/1024 sources pass
+   N: 4784 terms, coefficients {'-1': 2392, '1': 2392}
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A6_w2_s24.json
+   negative control (double one coefficient): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_A6_w2_s24.json

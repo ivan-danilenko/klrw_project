@@ -1,0 +1,11 @@
+== D5_w5_s1 default (no type-II-free chain in 200 tries): p = p2, J = ['p1']; chains {'src': (['p1', 'p2'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3']), 'tgt': (['p1'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2'])} (default (no type-II-free chain in 200 tries))
+   interlacings: L [] R [('II', ('p7', 'p3'), ('p9', 'p6')), ('II', ('p6', 'p2'), ('p10', 'p5')), ('I', ('p6', 'p2'), ('p7', 'p3'))]
+   generator: (i) at empty vertex coefficient 1, monomial (0, 2, 4, 2, 0, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 198113 coordinates on 1024 sources [18.3s] {'candidates': 102912, 'coords': 198113, 'too_many_dots': 13, 'xin5_excluded': 4098}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/198113 columns, 20081 rows [6s]
+      assembled 4000/198113 columns, 36891 rows [11s]
+      assembled 6000/198113 columns, 54397 rows [17s]
+      assembled 8000/198113 columns, 72981 rows [20s]
+      assembled 10000/198113 columns, 88435 rows [22s]
+      assembled 12000/198113 columns, 103104 rows [25s]

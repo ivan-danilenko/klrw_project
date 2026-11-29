@@ -1,0 +1,59 @@
+== brane D5_w1: p1:c1 p2:c2 p3:c3 p4:c4 p5:c5 p6:c3 p7:c2 p8:c1; kL 1 kR 1; 10 envelopes
+   S_0: J = [], chains ([], ['p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'])
+   S_1: J = ['p1'], chains (['p1'], ['p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2'])
+   S_2: J = ['p1', 'p2'], chains (['p1', 'p2'], ['p8', 'p7', 'p6', 'p5', 'p4', 'p3'])
+   S_3: J = ['p1', 'p2', 'p3'], chains (['p1', 'p2', 'p3'], ['p8', 'p7', 'p6', 'p5', 'p4'])
+   S_4: J = ['p1', 'p2', 'p3', 'p4'], chains (['p1', 'p2', 'p3', 'p4'], ['p8', 'p7', 'p6', 'p5'])
+   S_5: J = ['p1', 'p2', 'p3', 'p5'], chains (['p1', 'p2', 'p3', 'p5'], ['p8', 'p7', 'p6', 'p4'])
+   S_6: J = ['p1', 'p2', 'p3', 'p4', 'p5'], chains (['p1', 'p2', 'p3', 'p4', 'p5'], ['p8', 'p7', 'p6'])
+   S_7: J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'], chains (['p1', 'p2', 'p3', 'p4', 'p5', 'p6'], ['p8', 'p7'])
+   S_8: J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'], chains (['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'], ['p8'])
+   S_9: J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'], chains (['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'], [])
+S_1 -> S_0 (p=p1): M_N 6476, kernel 0, 1164 terms, exact 256/256 [23.7s]
+S_2 -> S_1 (p=p2): M_N 2692, kernel 0, 1008 terms, exact 256/256 [5.4s]
+S_3 -> S_2 (p=p3): M_N 1248, kernel 0, 848 terms, exact 256/256 [3.0s]
+S_4 -> S_3 (p=p4): M_N 640, kernel 0, 640 terms, exact 256/256 [1.4s]
+S_5 -> S_3 (p=p5): M_N 640, kernel 0, 640 terms, exact 256/256 [1.7s]
+S_6 -> S_4 (p=p5): M_N 640, kernel 0, 640 terms, exact 256/256 [2.0s]
+S_6 -> S_5 (p=p4): M_N 640, kernel 0, 640 terms, exact 256/256 [1.5s]
+S_7 -> S_6 (p=p6): M_N 1248, kernel 0, 816 terms, exact 256/256 [2.7s]
+S_8 -> S_7 (p=p7): M_N 2692, kernel 0, 968 terms, exact 256/256 [7.5s]
+S_9 -> S_8 (p=p8): M_N 5913, kernel 0, 1124 terms, exact 256/256 [21.1s]
+incomparable squares: [((6, 4, 5, 3), '1')]
+component signs flipped: [(6, 4)]
+order 2 S_2 -> S_0 movers ['p1', 'p2'] root True: M_N 4887, kernel 0, 880 terms, Massey exact fails at 0 sources [69.2s]
+order 2 S_3 -> S_1 movers ['p2', 'p3'] root True: M_N 1618, kernel 0, 716 terms, Massey exact fails at 0 sources [22.0s]
+order 2 S_4 -> S_2 movers ['p3', 'p4'] root True: M_N 880, kernel 0, 560 terms, Massey exact fails at 0 sources [8.9s]
+order 2 S_5 -> S_2 movers ['p3', 'p5'] root True: M_N 880, kernel 0, 608 terms, Massey exact fails at 0 sources [11.9s]
+order 2 S_6 -> S_3 movers ['p4', 'p5'] root False: lower products vanish -> g = 0
+order 2 S_7 -> S_4 movers ['p5', 'p6'] root True: M_N 880, kernel 0, 560 terms, Massey exact fails at 0 sources [10.7s]
+order 2 S_7 -> S_5 movers ['p4', 'p6'] root True: M_N 880, kernel 0, 608 terms, Massey exact fails at 0 sources [9.8s]
+order 2 S_8 -> S_6 movers ['p6', 'p7'] root True: M_N 1618, kernel 0, 700 terms, Massey exact fails at 0 sources [23.4s]
+order 2 S_9 -> S_7 movers ['p7', 'p8'] root True: M_N 4221, kernel 0, 854 terms, Massey exact fails at 0 sources [52.3s]
+order 3 S_3 -> S_0 movers ['p1', 'p2', 'p3'] root True: M_N 2538, kernel 0, 736 terms, Massey exact fails at 0 sources [97.6s]
+order 3 S_4 -> S_1 movers ['p2', 'p3', 'p4'] root True: M_N 1017, kernel 0, 532 terms, Massey exact fails at 0 sources [31.3s]
+order 3 S_5 -> S_1 movers ['p2', 'p3', 'p5'] root True: M_N 1017, kernel 0, 564 terms, Massey exact fails at 0 sources [39.0s]
+order 3 S_6 -> S_2 movers ['p3', 'p4', 'p5'] root True: M_N 416, kernel 0, 256 terms, Massey exact fails at 0 sources [10.3s]
+order 3 S_7 -> S_3 movers ['p4', 'p5', 'p6'] root True: M_N 416, kernel 0, 256 terms, Massey exact fails at 0 sources [11.0s]
+order 3 S_8 -> S_4 movers ['p5', 'p6', 'p7'] root True: M_N 1017, kernel 0, 532 terms, Massey exact fails at 0 sources [29.4s]
+order 3 S_8 -> S_5 movers ['p4', 'p6', 'p7'] root True: M_N 1017, kernel 0, 556 terms, Massey exact fails at 0 sources [29.5s]
+order 3 S_9 -> S_6 movers ['p6', 'p7', 'p8'] root True: M_N 2278, kernel 0, 720 terms, Massey exact fails at 0 sources [69.7s]
+order 4 S_4 -> S_0 movers ['p1', 'p2', 'p3', 'p4'] root True: M_N 1004, kernel 0, 498 terms, Massey exact fails at 0 sources [77.3s]
+order 4 S_5 -> S_0 movers ['p1', 'p2', 'p3', 'p5'] root True: M_N 1004, kernel 0, 506 terms, Massey exact fails at 0 sources [94.6s]
+order 4 S_6 -> S_1 movers ['p2', 'p3', 'p4', 'p5'] root True: M_N 469, kernel 0, 264 terms, Massey exact fails at 0 sources [35.6s]
+order 4 S_7 -> S_2 movers ['p3', 'p4', 'p5', 'p6'] root False: lower products vanish -> g = 0
+order 4 S_8 -> S_3 movers ['p4', 'p5', 'p6', 'p7'] root True: M_N 469, kernel 0, 256 terms, Massey exact fails at 0 sources [37.0s]
+order 4 S_9 -> S_4 movers ['p5', 'p6', 'p7', 'p8'] root True: M_N 1004, kernel 0, 503 terms, Massey exact fails at 0 sources [176.1s]
+order 4 S_9 -> S_5 movers ['p4', 'p6', 'p7', 'p8'] root True: M_N 1004, kernel 0, 495 terms, Massey exact fails at 0 sources [104.7s]
+order 5 S_6 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5'] root True: M_N 381, kernel 0, 233 terms, Massey exact fails at 0 sources [83.8s]
+order 5 S_7 -> S_1 movers ['p2', 'p3', 'p4', 'p5', 'p6'] root True: M_N 124, kernel 0, 48 terms, Massey exact fails at 0 sources [38.9s]
+order 5 S_8 -> S_2 movers ['p3', 'p4', 'p5', 'p6', 'p7'] root True: M_N 124, kernel 0, 48 terms, Massey exact fails at 0 sources [33.2s]
+order 5 S_9 -> S_3 movers ['p4', 'p5', 'p6', 'p7', 'p8'] root True: M_N 381, kernel 0, 225 terms, Massey exact fails at 0 sources [70.3s]
+order 6 S_7 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] root True: M_N 86, kernel 0, 46 terms, Massey exact fails at 0 sources [114.5s]
+order 6 S_8 -> S_1 movers ['p2', 'p3', 'p4', 'p5', 'p6', 'p7'] root False: lower products vanish -> g = 0
+order 6 S_9 -> S_2 movers ['p3', 'p4', 'p5', 'p6', 'p7', 'p8'] root True: M_N 86, kernel 0, 44 terms, Massey exact fails at 0 sources [32.1s]
+order 7 S_8 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'] root True: M_N 11, kernel 0, 8 terms, Massey exact fails at 0 sources [11.3s]
+order 7 S_9 -> S_1 movers ['p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'] root True: M_N 11, kernel 0, 8 terms, Massey exact fails at 0 sources [11.3s]
+order 8 S_9 -> S_0 movers ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'] root False: lower products vanish -> g = 0
+saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/brane_D5_w1.json
+SUPPORT (order, root?, zero?): {(2, 'root', 'nonzero'): 8, (2, 'non-root', 'zero'): 1, (3, 'root', 'nonzero'): 8, (4, 'root', 'nonzero'): 6, (4, 'non-root', 'zero'): 1, (5, 'root', 'nonzero'): 4, (6, 'root', 'nonzero'): 2, (6, 'non-root', 'zero'): 1, (7, 'root', 'nonzero'): 2, (8, 'non-root', 'zero'): 1}

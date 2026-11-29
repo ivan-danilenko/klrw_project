@@ -1,0 +1,205 @@
+files: 29
+
+(connectors (position, type), child dots, parent dots) -> (kappa ratio, monomial ratio / (r_c2 t_c2,c(z))) : count
+
+  276  ((('zin/down', 'member'),), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor t_2_3^-1: 62
+          ratio 1.0, extra factor t_4_3^-1: 56
+          ratio 1.0, extra factor t_3_4^-1: 52
+          ratio 1.0, extra factor t_3_2^-1: 36
+          ratio 1.0, extra factor t_2_3^-1 t_3_2 t_3_4^-1: 20
+          ratio 1.0, extra factor t_3_2^-1 t_3_4 t_4_3^-1: 16
+          ratio 1.0, extra factor t_4_3^-1 t_4_5 t_5_4^-1: 16
+          ratio 1.0, extra factor t_1_2^-1 t_2_1 t_2_3^-1: 10
+          e.g. A4_w2_s0 | p1:BL>BR(p4) p2:BR>C p3:C>C(p6) p4:BR>BR(p1) p6:BR>BR(p3) | p1=BL p2=BR p3=C p4=BR p5=BR p6=BR | child 1 parent -1 (parent dots p3, child dots )
+          e.g. A4_w2_s0 | p1:BL>BR(p4) p2:BR>C p3:C>C(p6) p4:BR>BR(p1) p6:BR>BR(p3) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR | child 1 parent 1 (parent dots p3, child dots )
+
+  144  ((('zin/down', 'member+dotted'),), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor t_3_2^-1: 52
+          ratio 1.0, extra factor t_3_4^-1: 40
+          ratio 1.0, extra factor t_4_3^-1: 32
+          ratio 1.0, extra factor t_2_3^-1: 20
+          e.g. A4_w2_s0 | p1:BL>BR(p4) p2:BR>C p3:C>C(p6) p4:BR>BR(p1) p6:BR>BR(p3) | p1=BL p2=BR p3=C p4=BR p5=BR p6=BR | child 1 parent -1 (parent dots p4, child dots )
+          e.g. A4_w2_s0 | p1:BL>BR(p4) p2:BR>C p3:C>C(p6) p4:BR>BR(p1) p6:BR>BR(p3) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR | child 1 parent 1 (parent dots p4, child dots )
+
+  104  ((('zin/down', 'member+dotted'),), 'child dotted', 'parent dotted')
+          ratio 1.0, extra factor t_3_2^-1: 32
+          ratio 1.0, extra factor t_3_2^-1 t_3_4 t_4_3^-1: 12
+          ratio 1.0, extra factor t_2_3^-1 t_3_4^-1 t_4_3: 12
+          ratio 1.0, extra factor t_3_2^-1 t_3_4^-1 t_4_3: 12
+          ratio 1.0, extra factor t_2_3^-1: 8
+          ratio 1.0, extra factor t_3_2^-1 t_4_5 t_5_4^-1: 8
+          ratio 1.0, extra factor t_3_2^-1 t_4_5^-1 t_5_4: 8
+          ratio 1.0, extra factor t_3_2^-1 t_3_4 t_4_3^-1 t_4_5 t_5_4^-1: 4
+          e.g. A5_w3_s0 | p1:BL>BR(p5) p2:C>C(p6) p4:C>C(p8) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p2,p5, child dots p5)
+          e.g. A5_w3_s0 | p1:BL>BR(p5) p2:C>C(p6) p4:C>C(p8) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p5, child dots p5)
+
+  104  ((), 'child dotted', 'parent dotted')
+          ratio -1.0, extra factor None: 104
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p2, child dots p5)
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p9, child dots p5)
+
+   72  ((('zout/down', 'member'),), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor t_2_3^-1 t_3_2 t_3_4^-1: 16
+          ratio 1.0, extra factor t_3_4^-1: 16
+          ratio 1.0, extra factor t_4_3^-1: 16
+          ratio 1.0, extra factor t_1_2^-1 t_2_1 t_2_3^-1: 8
+          ratio 1.0, extra factor t_2_3^-1: 8
+          ratio 1.0, extra factor t_3_2^-1: 8
+          e.g. A5_w3_s0 | p1:BL>C(p5) p4:C>C(p8) p5:BR>BR(p1) p8:BR>BR(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child 1 parent -1 (parent dots p2, child dots )
+          e.g. A5_w3_s0 | p1:BL>C(p5) p4:C>C(p8) p5:BR>BR(p1) p8:BR>BR(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child 1 parent -1 (parent dots p1, child dots )
+
+   62  ((('zin/up', 'member'),), 'child undotted', 'parent dotted')
+          ratio -1.0, extra factor t_2_3^-1: 18
+          ratio -1.0, extra factor t_3_2^-1: 12
+          ratio -1.0, extra factor t_3_2^-1 t_3_4 t_4_3^-1: 12
+          ratio 1.0, extra factor t_2_3^-1: 8
+          ratio 1.0, extra factor t_3_2^-1 t_3_4 t_4_3^-1: 6
+          ratio 1.0, extra factor t_3_2^-1: 4
+          ratio 0.5, extra factor t_3_2^-1: 2
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p2, child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p1, child dots )
+
+   56  ((('zin/down', 'member'),), 'child dotted', 'parent dotted')
+          ratio 1.0, extra factor t_2_3^-1: 24
+          ratio 1.0, extra factor t_2_3^-1 t_3_4 t_4_3^-1: 12
+          ratio 1.0, extra factor t_2_3^-1 t_4_5 t_5_4^-1: 8
+          ratio 1.0, extra factor t_2_3^-1 t_4_5^-1 t_5_4: 8
+          ratio 1.0, extra factor t_2_3^-1 t_3_4 t_4_3^-1 t_4_5 t_5_4^-1: 4
+          e.g. A5_w3_s0 | p1:BL>BR(p5) p2:C>C(p6) p4:C>C(p8) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p2,p8, child dots p5)
+          e.g. A5_w3_s0 | p1:BL>BR(p5) p2:C>C(p6) p4:C>C(p8) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p2,p4, child dots p5)
+
+   36  ((('zout/up', 'member'),), 'child undotted', 'parent dotted')
+          ratio -1.0, extra factor t_3_4^-1: 10
+          ratio -1.0, extra factor t_4_3^-1: 8
+          ratio -1.0, extra factor t_2_3^-1 t_3_2 t_3_4^-1: 6
+          ratio -1.0, extra factor t_4_3^-1 t_4_5 t_5_4^-1: 4
+          ratio 1.0, extra factor t_3_4^-1: 4
+          ratio -1.0, extra factor t_1_2^-1 t_2_1 t_2_3^-1 t_3_2 t_3_4^-1: 2
+          ratio 1.0, extra factor t_4_3^-1: 2
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>BR(p3) p8:BR>C(p5) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent -1 (parent dots p6, child dots )
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>BR(p3) p8:BR>C(p5) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent -1 (parent dots p8, child dots )
+
+   36  ((), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor None: 20
+          ratio -1.0, extra factor None: 16
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:BR>BR(p8) p6:BR>BR(p2) p7:BR>C p8:BR>BR(p4) | p1=BL p2=C p3=BR p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p2, child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:BR>BR(p8) p6:BR>BR(p2) p7:BR>C p8:BR>BR(p4) | p1=BL p2=C p3=BR p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p8, child dots )
+
+   24  ((('zout/down', 'member+dotted'),), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor t_3_4^-1: 16
+          ratio 1.0, extra factor t_2_3^-1: 8
+          e.g. A5_w3_s0 | p1:BL>C(p5) p4:C>C(p8) p5:BR>BR(p1) p8:BR>BR(p4) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child 1 parent -1 (parent dots p5, child dots )
+          e.g. A5_w3_s0 | p1:BL>C(p5) p4:C>C(p8) p5:BR>BR(p1) p8:BR>BR(p4) | p1=BL p2=C p3=C p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots p5, child dots )
+
+   24  ((('zout/up', 'member'),), 'child dotted', 'parent dotted')
+          ratio -1.0, extra factor t_2_3^-1 t_3_2 t_3_4^-1: 4
+          ratio -1.0, extra factor t_3_4^-1: 4
+          ratio -1.0, extra factor t_4_3^-1: 4
+          ratio -1.0, extra factor t_1_2 t_2_1^-1 t_2_3^-1 t_3_2 t_3_4^-1: 2
+          ratio -1.0, extra factor t_1_2 t_2_1^-1 t_3_4^-1: 2
+          ratio -1.0, extra factor t_1_2 t_2_1^-1 t_4_3^-1: 2
+          ratio -1.0, extra factor t_1_2^-1 t_2_1 t_2_3^-1 t_3_2 t_3_4^-1: 2
+          ratio -1.0, extra factor t_1_2^-1 t_2_1 t_3_4^-1: 2
+          e.g. A5_w3_s0 | p1:BL>BR p2:BR>BR(p6) p4:C>C(p8) p5:C>C(p9) p6:BR>BR(p2) p8:BR>BR(p4) p9:BR>C(p5) | p1=BL p2=BR p3=C p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p3,p6, child dots p3)
+          e.g. A5_w3_s0 | p1:BL>BR p2:BR>BR(p6) p4:C>C(p8) p5:C>C(p9) p6:BR>BR(p2) p8:BR>BR(p4) p9:BR>C(p5) | p1=BL p2=BR p3=C p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p6, child dots p3)
+
+   20  ((('zin/up', 'member'),), 'child undotted', 'parent undotted')
+          ratio -1.0, extra factor 1: 12
+          ratio 1.0, extra factor 1: 8
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p4:BR>C p5:C>C(p8) p6:C>C(p3) p8:BR>BR(p5) | p1=BL p2=BR p3=C p4=BR p5=C p6=C p7=BR p8=BR | child 1 parent 1 (parent dots , child dots )
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p4:BR>C p5:C>C(p8) p6:C>C(p3) p8:BR>BR(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=C p7=BR p8=BR | child 1 parent -1 (parent dots , child dots )
+
+   20  ((('zin/up', 'member+dotted'),), 'child undotted', 'parent dotted')
+          ratio -1.0, extra factor t_3_2^-1: 16
+          ratio 1.0, extra factor t_3_2^-1: 4
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=BR p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p5, child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=BR p4=C p5=C p6=BR p7=C p8=BR p9=BR | child -1 parent -1 (parent dots p5, child dots )
+
+   18  ((('zin/down', 'raised+member'),), 'child undotted', 'parent undotted')
+          ratio -1.0, extra factor 1: 10
+          ratio 1.0, extra factor 1: 8
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>C(p3) p8:BR>BR(p5) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent 1 (parent dots , child dots )
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>C(p3) p8:BR>BR(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent -1 (parent dots , child dots )
+
+   16  ((('zin/down', 'member'),), 'child undotted', 'parent undotted')
+          ratio -1.0, extra factor 1: 12
+          ratio 1.0, extra factor 1: 4
+          e.g. A5_w2_s0 | p1:BL>BR(p4) p2:BR>C p3:C>C(p6) p4:BR>BR(p1) p5:C>C(p8) p6:BR>BR(p3) p8:BR>BR(p5) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child 1 parent 1 (parent dots , child dots )
+          e.g. A5_w2_s0 | p1:BL>C(p4) p3:C>C(p6) p4:BR>BR(p1) p5:C>C(p8) p6:BR>BR(p3) p8:BR>BR(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent 1 (parent dots , child dots )
+
+   16  ((('zout/down', 'raised+member'),), 'child undotted', 'parent undotted')
+          ratio -1.0, extra factor 1: 8
+          ratio 1.0, extra factor 1: 8
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:BR>C(p8) p6:BR>BR(p3) p8:BR>BR(p5) | p1=BL p2=BR p3=C p4=BR p5=BR p6=BR p7=C p8=BR | child 1 parent 1 (parent dots , child dots )
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:BR>C(p8) p6:BR>BR(p3) p8:BR>BR(p5) | p1=BL p2=C p3=C p4=BR p5=BR p6=BR p7=C p8=BR | child 1 parent -1 (parent dots , child dots )
+
+   16  ((('zin/down', 'dotted'),), 'child dotted', 'parent dotted')
+          ratio -1.0, extra factor 1: 8
+          ratio -1.0, extra factor t_3_4^-1 t_4_3: 8
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p5, child dots p5)
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p5, child dots p4)
+
+   12  ((), 'child undotted', 'parent undotted')
+          ratio -1.0, extra factor None: 12
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent 1 (parent dots , child dots )
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:BR>BR(p5) | p1=BL p2=C p3=C p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots , child dots )
+
+    8  ((('zout/up', 'member+dotted'),), 'child undotted', 'parent dotted')
+          ratio -1.0, extra factor t_4_3^-1: 4
+          ratio -1.0, extra factor t_3_4^-1: 4
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>BR(p3) p8:BR>C(p5) | p1=BL p2=BR p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent -1 (parent dots p5, child dots )
+          e.g. A5_w2_s0 | p1:BL>BR p3:C>C(p6) p5:C>C(p8) p6:BR>BR(p3) p8:BR>C(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR | child -1 parent 1 (parent dots p5, child dots )
+
+    8  ((('zout/up', 'member+dotted'),), 'child dotted', 'parent dotted')
+          ratio -1.0, extra factor t_3_4^-1: 4
+          ratio -1.0, extra factor t_1_2 t_2_1^-1 t_3_4^-1: 2
+          ratio -1.0, extra factor t_1_2^-1 t_2_1 t_3_4^-1: 2
+          e.g. A5_w3_s0 | p1:BL>BR p2:BR>BR(p6) p4:C>C(p8) p5:C>C(p9) p6:BR>BR(p2) p8:BR>BR(p4) p9:BR>C(p5) | p1=BL p2=BR p3=C p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p3,p5, child dots p3)
+          e.g. A5_w3_s0 | p1:BL>BR p2:BR>BR(p6) p4:C>C(p8) p5:C>C(p9) p6:BR>BR(p2) p8:BR>BR(p4) p9:BR>C(p5) | p1=BL p2=BR p3=C p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p6,p5, child dots p3)
+
+    8  ((('zout/down', 'raised+member'),), 'child dotted', 'parent dotted')
+          ratio -1.0, extra factor 1: 4
+          ratio -1.0, extra factor t_1_2 t_2_1^-1: 2
+          ratio -1.0, extra factor t_1_2^-1 t_2_1: 2
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:C>C(p8) p5:BR>C(p9) p6:C>C(p2) p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=C p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p3, child dots p3)
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:C>C(p8) p5:BR>C(p9) p6:C>C(p2) p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=C p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p2, child dots p3)
+
+    8  ((('zout/down', 'dotted'),), 'child dotted', 'parent dotted')
+          ratio -1.0, extra factor t_2_3 t_3_2^-1: 4
+          ratio -1.0, extra factor 1: 4
+          e.g. A5_w3_s0 | p1:BL>C(p9) p4:C>C(p8) p5:BR>BR(p1) p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=C p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p5, child dots p2)
+          e.g. A5_w3_s0 | p1:BL>C(p9) p4:C>C(p8) p5:BR>BR(p1) p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=C p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots p5, child dots p5)
+
+    4  ((('zin/down', 'member'), ('zout/down', 'member')), 'child undotted', 'parent undotted')
+          ratio 1.0, extra factor None: 4
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:BR>BR(p8) p5:C>C(p9) p6:BR>BR(p2) p7:BR>C p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots , child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:BR>BR(p8) p5:C>C(p9) p6:BR>BR(p2) p7:BR>C p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots , child dots )
+
+    4  ((('zin/up', 'member'), ('zout/up', 'dotted')), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor None: 4
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots p3, child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=C p4=BR p5=C p6=BR p7=C p8=BR p9=BR | child 1 parent 1 (parent dots p3, child dots )
+
+    4  ((('zout/up', 'member'),), 'child undotted', 'parent undotted')
+          ratio -1.0, extra factor 1: 4
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p4:C>C(p8) p5:C>C(p9) p6:BR>C(p2) p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=C p3=BR p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent 1 (parent dots , child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:BR>C(p6) p4:C>C(p8) p5:C>C(p9) p6:BR>BR(p2) p8:BR>BR(p4) p9:BR>BR(p5) | p1=BL p2=BR p3=C p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child -1 parent -1 (parent dots , child dots )
+
+    4  ((('zin/up', 'member'), ('zout/down', 'dotted')), 'child undotted', 'parent dotted')
+          ratio -1.0, extra factor None: 4
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=BR p4=C p5=C p6=BR p7=BR p8=BR p9=BR | child 1 parent -1 (parent dots p3, child dots )
+          e.g. A5_w3_s0 | p1:BL>BR p2:C>C(p6) p5:C>C(p9) p6:BR>BR(p2) p9:BR>C(p5) | p1=BL p2=C p3=BR p4=C p5=C p6=BR p7=C p8=BR p9=BR | child -1 parent 1 (parent dots p3, child dots )
+
+    4  ((('zin/down', 'dotted'),), 'child undotted', 'parent dotted')
+          ratio 1.0, extra factor t_3_2^-1: 4
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:C>C(p5) | p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=C | child 1 parent 1 (parent dots p5, child dots )
+          e.g. A5_w3_s0 | p1:BL>BR(p9) p2:C>C(p6) p5:BR>BR(p1) p6:BR>BR(p2) p8:BR>C p9:C>C(p5) | p1=BL p2=C p3=C p4=C p5=BR p6=BR p7=BR p8=BR p9=C | child 1 parent -1 (parent dots p5, child dots )
+
+children whose parent is absent (file, connectors among the child's own active strands, child dots):
+      4  ('A5_w2_s0', ('zin', 'zout'), 'child undotted')
+      8  ('A5_w3_s0', (), 'child undotted')
+      6  ('A5_w3_s0', ('zin',), 'child undotted')
+      8  ('A5_w3_s0', ('zin', 'zout'), 'child undotted')
+      2  ('A5_w3_s0', ('zout',), 'child undotted')
+      8  ('A5_w3_s2', ('zin', 'zout'), 'child undotted')

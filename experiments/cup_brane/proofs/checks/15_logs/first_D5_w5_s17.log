@@ -1,0 +1,36 @@
+== D5_w5_s17 default: p = p7, J = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p8']; chains {'src': (['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p8', 'p7'], ['p10', 'p9']), 'tgt': (['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p8'], ['p10', 'p9', 'p7'])} (default)
+   interlacings: L [('I', ('p3', 'p7'), ('p2', 'p6'))] R []
+   generator: (i) at empty vertex coefficient 1, monomial (0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   M_N: 24476 coordinates on 1024 sources [7.5s] {'candidates': 54016, 'coords': 24476, 'xin5_excluded': 1782}
+   degree sanity check on 30 coordinates: ok
+      assembled 2000/24476 columns, 17024 rows [10s]
+      assembled 4000/24476 columns, 33505 rows [19s]
+      assembled 6000/24476 columns, 47046 rows [23s]
+      assembled 8000/24476 columns, 59837 rows [35s]
+      assembled 10000/24476 columns, 75447 rows [46s]
+      assembled 12000/24476 columns, 89606 rows [56s]
+      assembled 14000/24476 columns, 102428 rows [73s]
+      assembled 16000/24476 columns, 116352 rows [83s]
+      assembled 18000/24476 columns, 129492 rows [91s]
+      assembled 20000/24476 columns, 139984 rows [100s]
+      assembled 22000/24476 columns, 152687 rows [108s]
+      assembled 24000/24476 columns, 163296 rows [119s]
+   system: 165189 rows x 24476 columns [123.9s]
+      2000 pivots [0s]
+      4000 pivots [0s]
+      6000 pivots [0s]
+      8000 pivots [0s]
+      10000 pivots [0s]
+      12000 pivots [0s]
+      14000 pivots [0s]
+      16000 pivots [0s]
+      18000 pivots [0s]
+      20000 pivots [0s]
+      22000 pivots [0s]
+      24000 pivots [0s]
+   solved mod p: 24475 unknowns, 24475 pivots, kernel 0 [0.7s]
+   EXACT check d G + G d = 0 over QQ: 1024/1024 sources pass
+   N: 4160 terms, coefficients {'1': 2080, '-1': 2080}
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s17.json
+   negative control (double one coefficient): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_data/first_D5_w5_s17.json
