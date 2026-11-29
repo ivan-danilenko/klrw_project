@@ -88,3 +88,4 @@ Done:  293
 Repeated:  1
 OK   BraidingFunctor(1) (the two red strands crossed), over ZZ    1536 projectives [74s]
 OK   Hom(braided cup, cap) homology (unknot with one crossing)    {'lambda': t^2*q^6 + t^2*q^4 + 2*t^2*q^2 + t^2 + t^2*q^-2, 'lambda*': t^2*q^6 + t^2*q^4 + 2*t^2*q^2 + t^2 + t^2*q^-2} [0s]
+# watchdog: exit 0 after 84 s, peak resident memory of the process tree 1.13 GB
