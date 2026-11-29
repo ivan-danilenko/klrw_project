@@ -196,8 +196,9 @@ exchanged, `J^σ = P ∖ J'`, chains `(right, left)`; vertices `U ↦ P ∖ U`. 
 
     G = Ypart(step) + α · ε σ(Ypart(mirrored step)) ε,
 
-`ε` the vertex signs with `σ(d^σ) = ε d ε` (found by propagation along elementary moves; asserted ±1 on
-every edge used), `α` the monomial and sign fixing `(i)` to `(−1)^{N_X}·λ·strand_sign` with `λe_X = μe_Y`.
+`ε` the vertex signs with `σ(d^σ) = ε d ε` (determined along one chain of elementary moves per vertex, the
+ratio asserted to be ±1 on each move used; that they form a coboundary on *all* components is not checked
+separately — it is implied wherever the final `D² = 0` test passes), `α` the monomial and sign fixing `(i)` to `(−1)^{N_X}·λ·strand_sign` with `λe_X = μe_Y`.
 **Answer to the brief's question: yes** — on side L, Rule 8.5's failures (10 §8) are a basis effect: the
 σ-image of the side-R rule, re-expanded in the klrw basis, is the side-L N-representative exactly (sl_4 step
 5: 35/35 terms; D_4 ω_3 steps 6, 7: 172/172, 210/210).
@@ -211,6 +212,9 @@ every edge used), `α` the monomial and sign fixing `(i)` to `(−1)^{N_X}·λ·
 | D_4 ω_1 (klrw) | 8 | 8/8 | 8/8 (coboundary; factor `t_21`, `u_1t_21` at 2) |
 | sl_5 ω_2 (klrw) | 13 | 12/13 components (data chains); 12/12 steps (type-I chains) | 12/13 (coboundary) |
 | D_4 ω_3 (klrw, all 7 steps) | 8 | 8/8 | 8/8 (coboundary) |
+
+**Non-triviality** (H_0 test of §0 applied to the σ-generator, `12_h0.py`, log `12_logs/h0_sigma.log`): positive
+at every step of sl_4 ω_2 (6), sl_5 ω_2 (12), D_4 ω_1 (8), repeated colours included.
 
 ### 3.5 Interlaced pairs
 
