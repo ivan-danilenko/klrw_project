@@ -1,0 +1,7 @@
+# watchdog: sage -python 22_brane.py D 5 5 --edges 1->0 --bound 4 --workers 1 --worker-mem-gb 1 | mem limit 12.0 GB | timeout 9000 s | start 2026-11-29 13:19:13
+== D5_w5_edges_1-0: cartan ['D', 5], kL = 5, kR = 4, 10 elements, 16 weights (envelopes), 20 adjacent pairs, 110 pairs J_m < J_k, 2^10 = 1024 vertices per envelope; chains: canonical
+   poset: p1(5) p2(3) p3(2) p4(1) p5(4) p6(3) p7(2) p8(5) p9(3) p10(4)
+   stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 4, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 26}
+   envelopes: d_k^2 = 0 at 5470 sources (all one-stack sub-cubes, 64 sampled mixed) [171s]
+   module maps: 20 generators c*rho_p, all non-zero on H_0; 5 squares commute on H_0 ({'cancel exactly': 5}); scalars {'1': 16, '-1': 4} [3s]
+# watchdog: KILLED: resident memory 12.18 GB > 12.0 GB after 2473 s, peak resident memory of the process tree 12.18 GB
