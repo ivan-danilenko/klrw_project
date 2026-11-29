@@ -2,3 +2,7 @@
 == A5_w3_edges_1-0: cartan ['A', 5], kL = 3, kR = 3, 9 elements, 20 weights (envelopes), 30 adjacent pairs, 155 pairs J_m < J_k, 2^9 = 512 vertices per envelope; chains: canonical
    poset: p1(3) p2(2) p3(1) p4(4) p5(3) p6(2) p7(5) p8(4) p9(3)
    stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
+   envelopes: d_k^2 = 0 at 10240 sources (all one-stack sub-cubes, all mixed) [101s]
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [5s]
+   precomputed the envelope differentials at 10240 sources [0s, peak 2.47 GB]
+# watchdog: KILLED: resident memory 12.07 GB > 12.0 GB after 369 s, peak resident memory of the process tree 12.07 GB
