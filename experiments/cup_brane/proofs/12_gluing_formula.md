@@ -1,5 +1,32 @@
 # 12 — A generator for the adjacent gluing maps of the cup (I-) brane, tested by direct composition
 
+## REVISION NOTES (fixer, 2026-11-29, in response to `R09_12_referee.md`)
+
+Point numbers are those of the report's §C. Changes made after the report are **not refereed**.
+* **C3 (Theorem 2.3, proof step (a)).** The citation "far commutation for `h_y`, `y ≠ s`" was wrong when `s`
+  and `y` lie in the same block (both moves cross the red strand and the inner strands). Replaced by the
+  argument of 09 Prop. 8.2, written out case by case (no pair crossed twice, both products reduced diagrams
+  of one bijection, no bad braid move in a multiplicity-free block). The rest of the proof is unchanged;
+  added: the referee's independent tests and the scope remark (R09_12 §B.3), and the pointer to the
+  restated 09 Corollary 11.2 / corrected 09 Theorem 7.1.
+* **C5 (H_0 criterion, §0).** "the term `λρ^X` of `G(∅→∅)`" → "the component `G(∅→∅)`"; the conclusion is now
+  "not null-homotopic over the polynomial algebra" (the span enumerated has polynomial coefficients); the
+  sign `G(∅→∅) = −Σ h d_J` and the reason why only one-element vertices contribute are written out; the
+  referee's observation recorded: at every step examined the span is empty, so the test reduces to
+  `G(∅→∅) ≠ 0` (a degree statement). Also noted at §3.4.
+* **C8 (Lemma 1.1).** Hypothesis `d_{J'}² = d_J² = 0` and the first-then composition convention stated.
+* **C11.** Smallest failing source of `D_5 ω_1` step 0 corrected in §4 and §7 item 3 to the one in the log,
+  `p1=BL p2=C p3=C p4=BR p5=BR …` (`12_logs/scale_D5_w1.log`, confirmed by me; same in the referee's rerun).
+* Conjecture 6.1: the referee's new evidence (`D_6 ω_6`, `sl_7 ω_3`: 28 of 28 unique-colour steps with
+  repeated colours in the blocks) added as computed. §7 Status: referee status recorded.
+* Disagreement (minor, on a reason only): R09_12 §B.3 justifies "over the polynomial ring" by "the degree
+  pieces are finite-dimensional over ℚ only with polynomial coefficients". I did not adopt that sentence:
+  by the independence of the parameter degrees (09 Lemma 2.3) a fixed braid and dot monomial admit at
+  most one parameter monomial of a given degree, and the `q`-degree fixes the number of dots, so the degree
+  pieces are finite-dimensional over the Laurent ring too. The reason the conclusion is stated over the
+  polynomial algebra is that the span tested is enumerated with polynomial coefficients; the Laurent span
+  can be larger. The repair itself is as the referee asked.
+
 ## RESUME NOTES (keep up to date)
 
 * **Finished.**
@@ -53,11 +80,24 @@ needed, `G` the generated map; no hom space, no solver.
 the vertex sign `(−1)^{|U|}`, satisfy `d_{J'}G + G d_J = 0` for my envelopes at every source (all 6
 components of sl_4 ω_2, `12_data.py`); so 10's maps and mine differ by exactly that vertex twist.
 
-**Non-triviality (H_0 test)** (`12_unique.h0_test`). If `G = dh − hd`, then at the bottom vertex `∅`
-(no outgoing `d`) `G(∅→∅) = Σ_{w'} h(∅,w') d_J(w',∅)` lies in `Σ_{|w'|=1} e_∅ A e_{w'} · d_J(w',∅)`. If the
-term `λρ^X` of `G(∅→∅)` is not in this span (finite linear algebra over ℚ in one degree), `G` is **not
-null-homotopic**. *Proof.* `d_{J'}` has no component out of `∅`. ∎ (A sufficient test; it does not see
-classes that vanish on `H_0`.)
+**Non-triviality (H_0 test)** (`12_unique.h0_test`) **[revised after R09_12 §C.5]**. Work over the
+polynomial algebra (base `ℚ[r, t, u]`, the parameters not inverted). If `G = d_{J'}h − hd_J` for a homotopy `h`
+with coefficients in the polynomial algebra (which may be taken homogeneous of the degree of `G`, since
+`G` and the differentials are homogeneous), then at the bottom vertex `∅` of `S_{J'}` (no outgoing `d_{J'}`)
+`G(∅→∅) = −Σ_{w'} h(∅,w') d_J(w',∅)`, and every component of `d_J` into `∅` starts at a one-element vertex
+(every term of the tree formula lowers `|U|` by one), so `G(∅→∅)` lies in the span
+`Σ_{|w'|=1} e_∅ A e_{w'} · d_J(w',∅)` of the degree of `G`. If the **component** `G(∅→∅)` is not in this span
+(finite linear algebra over ℚ: the homogeneous elements of a fixed degree with polynomial coefficients,
+enumerated by `09_lib.monomials_of_degree`), `G` is **not null-homotopic over the polynomial algebra**.
+*Proof.* `d_{J'}` has no component out of `∅`. ∎ (A sufficient test; it does not see classes that vanish on
+`H_0`. The first version said "the term `λρ^X` of `G(∅→∅)`"; for Rule 2.1 the component consists of this
+one term, and `12_unique.h0_test` always tested the whole component.) *Observation (R09_12 §B.3, §E):* at
+the degree of the gluing map the span is **empty** — no homogeneous homotopy component out of `∅` exists —
+at every step where it was examined (all 26 adjacent steps of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, repeated
+colours included, with 12's enumerator and with the referee's own, `R09_logs/h0_span_sizes.log`; the 7
+steps of `sl_8 ω_1`, `R09_logs/h0_A7_w1.log`). There the test is a pure degree statement: it reduces to
+`G(∅→∅) ≠ 0`. This explains why it never failed (§§2.5, 3.4); that the span is empty in general was not
+shown.
 
 **Degree principle** (10 Prop. 5.3, used constructively in `12_full.ParamSolver`): the parameter monomial
 of a term is the unique solution `e ∈ ℤ^{params}` of `Σ e_i deg(param_i) = deg(target) − deg(source) +
@@ -73,9 +113,12 @@ connector sign, which is constant on each configuration type (the connector is a
 whose state is fixed). [Read off from `formula.Stack.koszul`.]
 
 **Lemma 1.1 [proved].** Let `T` be an operator `Λ(g) → Λ(g)` (with algebra-element coefficients) and put
-`G(U → U2)` = coefficient of `g_{U2}` (slot order of `S_J`) in `T g_U` (slot order of `S_{J'}`). Then the
-cone `S_{J'} ⊕ S_J` with `D = d_{J'} + d_J + G` (twisted-complex convention, 09 §0) satisfies `D² = 0` iff
-`T d_{J'} + d_J T = 0` as operators. *Proof.* Embed `S_{J'}` as `a ∧ Λ(g)` for one more odd generator
+`G(U → U2)` = coefficient of `g_{U2}` (slot order of `S_J`) in `T g_U` (slot order of `S_{J'}`). Assume
+`d_{J'}² = 0` and `d_J² = 0`. Then the cone `S_{J'} ⊕ S_J` with `D = d_{J'} + d_J + G` (twisted-complex
+convention, 09 §0) satisfies `D² = 0` iff `T d_{J'} + d_J T = 0` as operators — compositions of operators
+being read with the algebra coefficients multiplied in the order of application (first-then, the
+convention of 09 §0), so that this operator identity is the matrix identity `d_{J'}G + Gd_J = 0`. *(Revised
+after R09_12 §C.8: the hypothesis `d² = 0` on the envelopes and the composition convention were implicit.)* *Proof.* Embed `S_{J'}` as `a ∧ Λ(g)` for one more odd generator
 `a`; right contractions `ι_R(g_s)` and `ι_L(a)` commute (both odd, `ι_R(ξ)m = (−1)^{|m|+1}ι_L(ξ)m`), so
 the total differential is `Σ ι_R(g_s)(…) + ι_L(a)T` and its square is `ι_L(a)(T d_{J'} + d_J T)`. ∎
 
@@ -117,9 +160,31 @@ below it in `J`; true in all cases tested — the script reports otherwise).
 holds if in addition the colours of `J` are pairwise distinct and so are those of `K'`.
 *Proof.* Lemma 1.1 reduces `D² = 0` to `T d_{J'} + d_J T = 0` for the operator in brackets composed with `P`.
 The blocks are multiplicity-free, so `d_{J'}, d_J` are `δ₀ = Σ_s m_s ι_R(g_s)` (no exchange pairs). (a) For
-`s ≠ p` and any piece, `m_s` commutes with the piece's diagram (naturality, 09 Thm. 7.1(b), and far
-commutation for `h_y`, `y ≠ s`), while `ι_R(g_s)` anticommutes with `P` and commutes with `Π`, `R_{p→y}`
-(`s ∉ {p, y}`): these contributions cancel. (b) `s = p`: `T` and `ι_R(g_p)` give
+`s ≠ p` and any piece other than `h_s`, the diagram `m_s` (from `d_{J'}` before the piece, resp. from `d_J`
+after it) and the piece's diagram `D` satisfy `m_s·D = D·m_s` as elements between the same idempotents, while
+`ι_R(g_s)` anticommutes with `P` and commutes with `Π`, `R_{p→y}` (`s ∉ {p, y}`): these contributions cancel.
+The diagram identity, case by case *(written out after R09_12 §C.3; the first version cited "far
+commutation" also for `s, y` in the same block, which is wrong: both moves cross the red strand and the
+inner strands of that stack)*:
+  * `D = ρ^X`, `s ∈ J`, or `D = ρ^Y`, `s ∈ K'`: naturality of `ρ^X`, `ρ^Y` (09 Theorem 7.1(b), first half —
+    its proof is unaffected by the sign correction of 09 §7);
+  * `D = ρ^X`, `s ∈ K'`; `D = ρ^Y`, `s ∈ J`; `D = h_y` with `s` and `y` in different blocks: the two diagrams
+    move disjoint sets of strands at disjoint positions ((R1));
+  * `D = h_y` with `s ≠ y` in the same block (say `X`; `Y` is the same with the right stack): this is 09
+    Prop. 8.2, `Φ_sΨ_y = Ψ_yΦ_s` for `s ≠ y`. Here directly: `m_s` moves the strand of `s` from the right
+    to the left of `W_L`, crossing `W_L` and the strands of the slots inner to `s` once each; `h_y` moves
+    the strand of `y` back from the left to the right of `W_L`, crossing `W_L` and the strands of the slots
+    inner to `y`; the strand of `p` (between the blocks) and the block `Y` are not touched. In either
+    product (`m_s` then `h_y`, or `h_y` then `m_s`) no pair of strands is crossed twice: the only pair
+    crossed by both factors could be `{s, y}`, and it is crossed only by the move of the outer of the two
+    slots. So both products are reduced diagrams of the same bijection (identity labels, same end states).
+    The block's colours are pairwise distinct, so no braid move between them is bad (a bad triple
+    `(c, c', c)` or `(k, W, k)` needs two black strands of one colour); by Matsumoto (F3) and the exact
+    braid and commutation relations (R1), (R4) the two products are equal. (In the language of 09 Prop. 8.2:
+    the multiplicity-free cube is its own intertwiner cube, `φ = ψ` at every crossing, `m_s = Φ_s`,
+    `h_y = Ψ_y`.)
+
+(b) `s = p`: `T` and `ι_R(g_p)` give
 `P ι_R(g_p)(λ m^X_pρ^X − μρ^Y m^Y_p) = P ι_R(g_p)(λP_X − μP_Y)` (09 Thm. 7.1(c): bigons `P_X = Q(p,y_0)` or
 `u_k x_p`). (c) `s = y` for a chain piece: `P[ε_R(g_y)ι_R(g_p)ι_R(g_y)(m_y h_y) − ι_R(g_y)ε_R(g_y)ι_R(g_p)(h_y m_y)]`
 `= −P(ε_Rι_R + ι_Rε_R)(g_y) ι_R(g_p) P_y = −P ι_R(g_p) P_y`, with `P_y = m_yh_y = h_ym_y` the bigon of `y` with
@@ -129,6 +194,19 @@ factor `Q(y, y_{+})` or `u x_y` (09 Cor. 11.2). Summing: `P ι_R(g_p)[λP_X − 
 same for Y with `μ`) and `λt(p→y_0) = μt(p→y'_0)` (`λe_X = μe_Y`). (d) All other composites vanish
 (`ι_R(g_p)² = 0`, `ε_R(g_y)` on `g_y`-containing monomials). ∎ (This replaces 09's sign recipe by an explicit
 one; checked against the computation: it is what `12_unique.py` implements.)
+
+*Referee pass (R09_12 §B.3).* The proof was rechecked line by line: correct, with the one wrong citation in
+step (a) repaired above (post-referee wording of step (a); the argument is that of 09 Prop. 8.2). The
+referee's own implementation of Rule 2.1 from the text passes direct composition at every Theorem-2.3 step
+of five cases not used here — `D_6 ω_1` (4 steps, all 1024 sources; also with random chains), `D_7 ω_1` (4,
+200 sampled), `sl_8 ω_1` (7, all 128, `p` the minimum and the maximum included), `sl_7 ω_2` (4, all 1024; random
+chains, 300 sampled), `sl_8 ω_2` (4, 256 sampled) — with negative controls detected (`R09_logs/rule21_*.log`).
+*Scope.* "For every minuscule representation" in Conjecture 2.2 is wider than the cases where the
+hypotheses of Theorem 2.3 can hold: no colour occurs once in the posets of `E_6 ω_1`, `E_6 ω_6`, `E_7 ω_7`,
+and among the enumerated cases the steps under Theorem 2.3 occur for `ω_1`, `ω_2` (and duals) of `sl_n` and
+`ω_1` of `D_n` only (none in `sl_6 ω_3`, `sl_7 ω_3`, `sl_8 ω_3`, `D_5 ω_5`, `D_6 ω_6`; `R09_logs/thm23_coverage.log`).
+In 09's matrix language the map of Rule 2.1 is 09 Corollary 11.2 (restated there after R09_12 with these
+signs as explicit vertex twists); its blocks `a → b''`, `b' → c` are the corrected 09 Theorem 7.1(b).
 
 **Where the proof stops when a block has a twin pair.** Then `d` has exchange terms and `[d, h_y]` is no
 longer diagonal: computed (`12_residual.py`), at sl_5 ω_2 `J = {p1..p4}, p = p5`, the off-diagonal part of
@@ -221,7 +299,8 @@ separately — it is implied wherever the final `D² = 0` test passes), `α` the
 
 **Non-triviality** (H_0 test of §0 applied to the σ-generator, `12_h0.py`, log `12_logs/h0_sigma.log`): positive
 at every step of sl_4 ω_2 (6), sl_5 ω_2 (12), D_4 ω_1 (8), D_5 ω_1 (10), sl_6 ω_2 (20), repeated colours
-included (56 of 56 steps).
+included (56 of 56 steps). (At every step where the span was examined it is empty, so this is the degree
+statement `G(∅→∅) ≠ 0`, §0, R09_12.)
 
 ### 3.5 Interlaced pairs
 
@@ -279,7 +358,7 @@ fail). Apart from D_5 ω_5 the failures are exactly the configurations absent fr
 rules (two interlacings, type II, nesting depth 3).
 
 **Smallest failing component, D_5 ω_1 step 0** (`J = ∅`, `p = p1`, default chains; 22 of 256 sources fail;
-smallest failing source `p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR`). The defect consists of
+smallest failing source `p1=BL p2=C p3=C p4=BR p5=BR p6=BR p7=BR p8=BR` (corrected after R09_12 §C.11: as in `12_logs/scale_D5_w1.log`)). The defect consists of
 double exchanges `(p2,p7)&(p3,p6)` (e.g. `[p1:BL>BR p2:C>C(p7) p3:BR>BR(p6) p6:BR>BR(p3) p7:BR>BR(p2)]`) and
 the pure label swap `[p1:BL>BR p2:C>C(p7) p7:BR>BR(p2)]`: the spectator pair `(p7,p2)` with `b' = p2` up has
 two linkers `p6, p3` that are **themselves a pair** — nesting depth three, where D_4 (depth two) was the
@@ -390,6 +469,11 @@ is not a role.
 **Conjecture 6.1 (unique colour; theorem-shaped).** For every minuscule representation, every step with
 `c(p)` occurring once and unique chains (§2), Rule 2.1 is a non-null-homotopic gluing component equal to N.
 *Proved* (Theorem 2.3) when the blocks are multiplicity-free; *computed* at all 56 unique-colour steps of nine cases (§2.5, §4, table 6.5).
+*Computed by the referee (R09_12 §B.3, own implementation; `R09_logs/rule21_D6_w6_unique.log`,
+`rule21_A6_w3_unique.log`):* also at all 8 unique-colour steps of `D_6 ω_6` (150 sampled sources each; at 4 of them
+both blocks have a repeated colour) and all 20 of `sl_7 ω_3` (120 sampled sources each; every one has a block
+with a repeated colour) — 28 of 28 steps outside Theorem 2.3, cases not in table 6.5; applied literally to a
+repeated moving colour it fails (`D_6 ω_1`, 8 of 8 such steps), as expected.
 
 **Conjecture 6.2 (repeated colour).** Let `P` be the poset of `Λ^kℂ^n` or of the vector representation of `D_n`
 (or a triality image in `D_4`). If the chains satisfy (H1) every interlacing is of type I and there is at most
@@ -417,9 +501,14 @@ outside (H1)+(H2) 0/20 (plus the sl_5 component with the data's type-II chain). 
 
 ## 7. Status
 
-**Proved (in this file).** Lemma 1.1 (exterior sign calculus for a gluing component); Theorem 2.3: Rule 2.1
-with the closed sign rule is a gluing component when `c(p)` occurs once and both blocks are multiplicity-free
-(09 Cor. 11.2 with explicit signs); the H_0 non-triviality criterion.
+**Proved (in this file).** Lemma 1.1 (exterior sign calculus for a gluing component; given `d² = 0` on the
+envelopes); Theorem 2.3: Rule 2.1 with the closed sign rule is a gluing component when `c(p)` occurs once and
+both blocks are multiplicity-free (09 Cor. 11.2 with explicit signs); the H_0 non-triviality criterion (over the
+polynomial algebra). *Referee status:* all three passed the referee pass `R09_12_referee.md` (one pass by a
+separate agent inside the project): Theorem 2.3 correct with one wrong citation in step (a), Lemma 1.1 and the
+H_0 criterion correct with cosmetic gaps. The repairs (step (a) of Theorem 2.3 written out with 09 Prop. 8.2;
+the hypothesis and composition convention of Lemma 1.1; "component" and the base ring in the H_0 criterion)
+were made after the report and are not refereed; they do not change the substance of the proofs.
 
 **Verified by exact computation (direct composition, base ℚ, polynomial algebra; tree-formula envelopes).**
 * Rule 2.1 (unique moving colour): every unique-colour step of sl_4 ω_2, sl_5 ω_2, D_4 ω_1, D_4 ω_3, D_5 ω_1 (all
@@ -458,7 +547,7 @@ Their validation is the scale test of §4 (no data): they pass in every configur
    — the role multiplicities `μ(q)` of `(iii q)` are wrong for an element with roles in two interlaced pairs —
    and missing label swaps of `(p8,p5)` and `(p6,p3)` (`defect_A5_w2_s0.log`).
 3. **Nesting depth 3:** D_5 ω_1 step 0 (`J = ∅`, `p = p1`; `(p8,p1) ⊃ (p7,p2) ⊃ (p6,p3)`): 22 of 256 sources fail,
-   smallest `p1=BL p2=C p3=BR p4=C p5=BR p6=BR p7=BR p8=BR`; defect = double exchanges `(p2,p7)&(p3,p6)` and the
+   smallest `p1=BL p2=C p3=C p4=BR p5=BR p6=BR p7=BR p8=BR` (log `scale_D5_w1.log`; corrected after R09_12 §C.11); defect = double exchanges `(p2,p7)&(p3,p6)` and the
    label swap of `(p7,p2)` (§4).
 4. **Type II unavoidable:** sl_6 ω_3 step 2 (`J = {p1}`, `p = p4`; no type-II-free chain among 200): 96 of 512
    sources fail, smallest `p1=A p2=C p3=BR p4=BL p5..p9=BR`, defect = label swap of the pair `(p6,p2)` with

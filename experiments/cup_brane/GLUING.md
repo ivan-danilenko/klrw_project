@@ -226,7 +226,9 @@ normal form is needed.
 
 ## 5. What is now known (pointer to `proofs/09`, `10`, `12`; added 2026-11-29)
 
-None of the three files has been refereed. Exact statements, hypotheses and test counts:
+The proved statements of the three files were refereed in `proofs/R09_12_referee.md` (2026-11-29: no fatal
+error; one sign error, in 09 Theorem 7.1(b),(d)) and repaired; parts rewritten after the report are
+post-referee (not refereed). Exact statements, hypotheses, statuses and test counts:
 `PROOFS.md` §2½ (proved), §3 (computed), C10 (conjectures). Notation: an *adjacent step*
 `S_{J'} → S_J` with `J' = J ⊔ {p}`, `c = c(p)`; `X` = the left stack of `S_J` (the strands of `J` and
 `W_L`), `Y` = the right stack of `S_{J'}` (the strands of `K' = P ∖ J'` and `W_R`); the states
@@ -250,8 +252,9 @@ None of the three files has been refereed. Exact statements, hypotheses and test
 * **The coefficient rule** (`proofs/09` §2). With `λ`, `μ` the coefficients of (i), (ii),
   `e_X = r_c^{2N_X} ∏_{y∈J, c(y)∼c} t_{c,c(y)} · u_k^{[c=k]}` (`N_X` the number of elements of `J` of colour
   `c`) and `e_Y` the same for `K'` and the colour `k*` of `W_R`: `λe_X = μe_Y` at every adjacent step of
-  the dumps **[verified]**; that `λe_X/(μe_Y)` is a rational number, for every minuscule representation
-  **[proved, not refereed: 09 Prop. 2.2]**. For `ω_1` it is `μ/λ = τ_k` of §2. The mechanism: `p` going
+  the dumps **[verified: 47 of 47]**; that `λe_X/(μe_Y)` is a rational number, for every minuscule
+  representation **[proved: 09 Prop. 2.2, refereed (R09_12); the two gaps found there closed post-referee,
+  09 Lemmas 2.3, 2.4]**. For `ω_1` it is `μ/λ = τ_k` of §2. The mechanism: `p` going
   once round a block and back is, up to homotopy, `e·x_p` (09 §5).
 * **Higher components** (`proofs/09` §6) **[verified: 33 pairs in `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`]**:
   between non-adjacent envelopes every anti-chain map of the right degree is null-homotopic, so the
@@ -260,20 +263,31 @@ None of the three files has been refereed. Exact statements, hypotheses and test
 * **The normal form N** (`proofs/10` Def. 5.2): no strand crosses a red strand from right to left, and a
   label exchange of a same-coloured pair is carried by a crossing linker only if the innermost free
   linker crosses. It exists and is unique at every step of `sl_4 ω_2` and `D_4 ω_1` (full gluing, all
-  orders), `sl_5 ω_2` (step-local) and `D_4 ω_3` **[verified]**; in general this is 10 Conjecture 9.1. Every
-  coefficient is an integer times the unique monomial of its degree **[proved, not refereed, given a
-  rank computation: 10 Prop. 5.3]**; in N the integers are `±1` except four `±2` at `D_4` step 1 (and its
-  triality image), which `proofs/12` §3.2 explains as two coinciding terms of its rule.
+  orders), `sl_5 ω_2` (step-local) and `D_4 ω_3` **[verified]**; in general this is 10 Conjecture 9.1 (the
+  opposite linker convention has no representative at `D_4 ω_1` and `D_4 ω_3` steps 1, 7). Every
+  coefficient is a scalar times the unique monomial of its degree **[proved, refereed (R09_12): 10 Prop. 5.3,
+  given a rank computation; without it by 09 Lemma 2.3, post-referee]**; in N the scalars are `±1` except
+  four `±2` at `D_4` step 1 (and its triality image), which `proofs/12` §3.2 explains as two coinciding
+  terms of its rule.
 * **A moving colour that occurs once: a closed rule** (`proofs/09` Rule 11.1; signs in closed form,
   `proofs/12` Rule 2.1). The terms (i), (ii), and one term (iii) for each element of two chains: `y_0` the
   element of `J` below `p` of adjacent colour, `y_{i+1}` the element of `J` below `y_i` of colour adjacent
   to `c(y_i)`, down to the minimum of `P`, and dually upwards in `K'`; the coefficients telescope,
   `c_0 = λ t(y_0→p)/t(y_0→y_1)`, `c_i = c_{i−1} t(y_i→y_{i−1})/t(y_i→y_{i+1})` (`t(a→b) = t_{c(a)c(b)}`,
-  `t(y→W) = u`), exactly as in the `ω_1` formula of §2. **[proved, not refereed: 09 Cor. 11.2, 12
-  Thm. 2.3]** when the colours of `J` are pairwise distinct and so are those of `K'` (all of `ω_1`,
-  `sl_4 ω_2` steps 2–4, `D_4 ω_1` steps 3–5, `sl_5 ω_2` `S_3 → S_2`); **[verified]** at all 56 unique-colour
-  steps of nine cases, and equal to N on all 18 components with data; in general it is 12
-  Conjecture 6.1.
+  `t(y→W) = u`), exactly as in the `ω_1` formula of §2. **[proved: 12 Thm. 2.3, refereed (R09_12; one
+  citation repaired); = 09 Cor. 11.2, restated post-referee with these signs as explicit vertex twists]**
+  when the colours of `J` are pairwise distinct and so are those of `K'`. Steps of this kind (corrected
+  coverage, R09_12 §C.10): all of `ω_1`; `sl_4 ω_2` steps 2–4 (4 adjacent pairs); `D_4 ω_1` steps 3–5 (4);
+  **four** of the six unique-colour steps of `sl_5 ω_2` — `S_3 → S_2`, `S_5 → S_2`, `S_6 → S_3`, `S_6 → S_5`
+  (the first version listed only `S_3 → S_2`); 4 each in `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2`, `sl_7 ω_2`, `sl_8 ω_2`,
+  `D_6 ω_1`, `D_7 ω_1`; none in `sl_6 ω_3`, `sl_7 ω_3`, `sl_8 ω_3`, `D_5 ω_5`, `D_6 ω_6`, `E_6`, `E_7`
+  (`proofs/checks/R09_logs/thm23_coverage.log`). As vertex signs (tree-formula envelopes): (i) carries
+  `(−1)^{|U|}` and (ii) carries `−(−1)^{|U_X|}` (`U` = the elements in `B_L` or `C`, `U_X` = those of `J`), not
+  `(−1)^{|U|}` as 09 Theorem 7.1 first stated.
+  **[verified]** at all 56 unique-colour steps of nine cases, at the Theorem-2.3 steps of `D_6 ω_1`,
+  `D_7 ω_1`, `sl_8 ω_1`, `sl_7 ω_2`, `sl_8 ω_2` and at 28 further unique-colour steps with repeated colours in
+  the blocks (`D_6 ω_6`, `sl_7 ω_3`) — these two by the referee's own implementation (R09_12 §B.3) —, and equal to N on all 18
+  components with data; in general it is 12 Conjecture 6.1.
 * **A repeated moving colour: a rule with a known range** (`proofs/12` §§3–6). A generator (rules for the
   exchange terms of the pairs of the right stack, the left side obtained as the image under
   σ = mirror ∘ transpose) equals N on 34 of the 35 adjacent components with data **[verified]**.
@@ -286,7 +300,7 @@ None of the three files has been refereed. Exact statements, hypotheses and test
   generated first-order maps and N's higher components the whole `sl_4 ω_2` and `D_4 ω_1` branes satisfy
   `D² = 0`; for the exchange terms of the higher components there is no rule.
 * **The intertwiner model** (`proofs/09` §8): in the intertwiner cube of a stack the reverse moves are
-  exact homotopies of the labelled bigon polynomials **[proved, not refereed: 09 Prop. 8.2]**, so the
+  exact homotopies of the labelled bigon polynomials **[proved, refereed (R09_12): 09 Prop. 8.2]**, so the
   gluing condition for the intertwiner square becomes an ideal membership; after multiplying by the
   squared discriminant of the other twin pairs it holds at every step computed **[verified]**, and for
   `ω_1` it is the `d = 1` part of §2. The passage back to the true brane has not been made. Fronts

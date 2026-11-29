@@ -2,14 +2,17 @@
 
 Master list of results of the cup-brane project, updated 2026-11-27 from the write-ups
 `proofs/01`–`07` ("01" = `proofs/01_foundations.md`, …) and the referee reports `proofs/R01`–`R06`,
-and on 2026-11-29 from the write-ups `proofs/08`–`13`, none of which has been refereed (their proved
-statements are in section 2½, their computations in section 3, their conjectures in section 4).
+and on 2026-11-29 from the write-ups `proofs/08`–`13` (their proved statements are in section 2½, their
+computations in section 3, their conjectures in section 4). Of these, the proved statements of 09, 10, 12
+were refereed in `proofs/R09_12_referee.md` and repaired (2026-11-29); 08, 11, 13 are not refereed.
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
   in the write-up named) and has passed one independent referee pass by a separate agent inside
   this project (the report named), with the repairs listed there applied. Nobody outside the
   project has checked any of it.
-* **Proved, not yet refereed** (section 2½): a written proof that no referee has read.
+* **Proved, not yet refereed** (section 2½): a written proof that no referee has read. (Since 2026-11-29
+  section 2½ also keeps the statements of 09, 10, 12, refereed in R09_12; their entries say which passed that
+  pass and which proofs were rewritten after it.)
 * **Tier 2 — finite exact computation.** True in the listed cases only. Statements about the
   algebra are relative to the `klrw` implementation, itself only verified by computation (first
   row of section 3); combinatorial ones are relative to the pure-Python scripts named.
@@ -21,10 +24,12 @@ formula is a differential when every colour occurs at most twice (so for `sl_n` 
 is a differential modulo `(r)²` for every word; the cyclic condition (pattern theorem, types A, D);
 the `ω_1` I-brane of `sl_{n+1}` for all `n`. Not proved: the tree formula for general cycle-free
 words (C1′; e.g. `Λ³ℂ^n`), uniqueness (false in general), cyclic words, gluing beyond `ω_1`.
-*Added 2026-11-29 (08–13, not refereed).* Proved, not refereed (section 2½): a cyclic configuration
-has no dot-free term of its own shape (08); the monomial part of the gluing coefficient rule (09); an
-explicit gluing component, with closed signs, at the adjacent steps where the moving colour occurs once
-and both blocks are multiplicity-free (09 Cor. 11.2, 12 Thm. 2.3). Computed only: the normal form `N_T^mon` of cyclic
+*Added 2026-11-29 (08–13).* Proved (section 2½): a cyclic configuration has no dot-free term of its own
+shape (08, not refereed); the monomial part of the gluing coefficient rule (09 Prop. 2.2); an explicit
+gluing component, with closed signs, at the adjacent steps where the moving colour occurs once and both
+blocks are multiplicity-free (12 Thm. 2.3 = 09 Cor. 11.2) — these two passed one referee pass (R09_12), the
+gaps it found in 09 Prop. 2.2 closed after it (post-referee); 09 Thm. 7.1(b),(d) had a sign error (corrected,
+post-referee). Computed only: the normal form `N_T^mon` of cyclic
 words (08); Conjecture T, the transport formula that replaces the refuted Conjecture H (11); the
 recursion after a cyclic step as a formula, which fails for three configuration types (13); a
 generator for the adjacent gluing maps and the normal form N (09, 10, 12).
@@ -399,7 +404,11 @@ a sum of complete intersections (06 Cor. 9.4, Prop. 9.2). Nothing is proved over
 * **05 Prop. 10.2:** the new proof of "only these products" (statement refereed; R05 has its own proof).
 * **04 Theorem 9.1(e), uniqueness of `d_F`** (Tier 2): stated after R04, from R04's computations (§4.6).
 
-*From the write-ups 08–13 (2026-11-28/29; no referee report exists for any of them).*
+*From the write-ups 08–13 (2026-11-28/29). No referee report exists for 08, 11, 13. The proved statements
+of 09, 10, 12 were refereed in `proofs/R09_12_referee.md` (2026-11-29; no fatal error, one sign error) and
+repaired the same day; each entry says which statements passed that referee pass (one pass by a separate
+agent inside the project) and which proofs were rewritten after it ("post-referee", not refereed).
+They stay in this section.*
 
 * **08 Propositions 1.3, 1.4** (from Prop. 3 and 04 Cor. 7.2, hence using (F1); re-checked numerically by
   `08_prop13.py`). Let `(j, F)` be an unblocked configuration at `I` (section 1.4) whose link graph has `L`
@@ -413,34 +422,59 @@ a sum of complete intersections (06 Cor. 9.4, Prop. 9.2). Nothing is proved over
   gauge direction (1.4). For four pairs this is a *pure pair-4-cycle* (e.g. `(1,6),(2,5),(3,8),(4,7)` in
   `11221122`), a gauge at `r⁴`; it is the source of every non-uniqueness of `N_T^mon` found at length
   ≤ 8 (section 3).
-* **09, gluing.** *Notation (09 §§0–1, `GLUING.md` §2):* an *adjacent step* `S_{J'} → S_J`,
-  `J' = J ⊔ {p}`, `c = c(p)`; the block `X` = the strands of `J` and `W_L`, the block `Y` = those of
-  `K' = P ∖ J'` and `W_R`; the terms (i) `p: A → B_R` and (ii) `p: B_L → C` (identity bijection, no dots)
-  with coefficients `λ`, `μ`; `ρ^X`, `ρ^Y` = the dot-free reduced diagrams in which only `p` moves,
-  rightwards through `X`, resp. `Y`; `e_X = r_c^{2N_X} ∏_{y∈J, c(y)∼c} t_{c,c(y)} · u_k^{[c=k]}` with
-  `N_X = #{y ∈ J : c(y) = c}`, and `e_Y` likewise with `K'` and the red colour `k*` of `W_R`.
-  *Proposition 2.2:* for every minuscule representation and every adjacent step, a homogeneous gluing
-  component containing `λρ^X` and `μρ^Y` (`λ, μ` Laurent monomials) has `λe_X = κ·μe_Y` with `κ ∈ ℚ`
-  (from homogeneity, the linear independence of the parameter degrees and the minuscule identity
-  `δ_{c,k} + #{y < p : c(y) ∼ c} − 2#{y < p : c(y) = c} = 1`). *Theorem 7.1(a)–(d):* if `c` occurs once in
-  `P`, the leftward edges of the square (section 3, 09 row) are the bare elementary moves, `ρ^X`, `ρ^Y`
-  are natural, the composite of a leftward and a rightward edge is one linear bigon (`Q_{c,c(y)}(x_p,x_y)`
-  for the unique `y ∈ J` of adjacent colour, or `u_kx_p` if `p` is the minimum of `P`; dually for `Y`),
-  and `λσρ^X + μσρ^Y + G_BB` (`σ` the vertex sign of the source) is a gluing component iff
-  `dG_BB + G_BBd = ∓(λP_X − μP_Y)`. *Proposition 8.2:* in the intertwiner cube of any stack the reverse
-  moves `Ψ_j` satisfy `Φ_iΨ_j = Ψ_jΦ_i` (`i ≠ j`) and `Φ_jΨ_j = Ψ_jΦ_j = P_j e`, `P_j = q_{jW}∏_{z<j}q_{jz}`, so
-  every labelled polynomial in the ideal `(P_1, …, P_m)` acts null-homotopically. *Corollary 11.2:* if `c`
-  occurs once in `P` and the colours of `J` are pairwise distinct, and so are those of `K'`, 09's Rule
-  11.1 (the map of 12 Rule 2.1 below, with Koszul signs) is a gluing component; this covers all of
-  `ω_1`, `sl_4 ω_2` steps 2–4, `D_4 ω_1` steps 3–5, `sl_5 ω_2` `S_3 → S_2`.
-* **10 Proposition 5.3** (degree principle for gluing maps; relative to the exact rank computation
-  `10_paramdeg.py`): the degrees of the parameters `r_c, t_{cc'}, u_c` are linearly independent in the
+* **09, gluing** (refereed: `R09_12`; repaired). *Notation (09 §§0–1, `GLUING.md` §2):* an *adjacent step*
+  `S_{J'} → S_J`, `J' = J ⊔ {p}`, `c = c(p)`; the block `X` = the strands of `J` and `W_L`, the block `Y` = those of
+  `K' = P ∖ J'` and `W_R`; the cubes `a`, `b'` (`S_{J'}`, `p` in `A`, resp. `B_L`) and `b''`, `c` (`S_J`, `p` in `B_R`,
+  resp. `C`); for a vertex `U` (elements in the upper state) `U_X = U ∩ J`, `U_Y = U ∩ K'`; the terms (i)
+  `p: A → B_R` and (ii) `p: B_L → C` (identity bijection, no dots) with coefficients `λ`, `μ`; `ρ^X`, `ρ^Y` = the
+  dot-free reduced diagrams in which only `p` moves, rightwards through `X`, resp. `Y`;
+  `e_X = r_c^{2N_X} ∏_{y∈J, c(y)∼c} t_{c,c(y)} · u_k^{[c=k]}` with `N_X = #{y ∈ J : c(y) = c}`, and `e_Y` likewise
+  with `K'` and the red colour `k*` of `W_R`.
+  *Proposition 2.2* (passed the referee pass; the two gaps found there are closed by 09 Lemmas 2.3, 2.4,
+  **post-referee**): assume the vertex degrees of the envelopes are those of the cube of pairs (true for
+  tree-formula envelopes and for cone-form ones whose elementary moves have scalar coefficients). For every minuscule representation and every adjacent
+  step, a homogeneous gluing component containing `λρ^X` and `μρ^Y` (`λ, μ` non-zero scalar multiples of
+  Laurent monomials) has `λe_X = κ·μe_Y` with `κ ∈ ℚ^×` (`κ = 1` if `λ, μ` are monomials), from homogeneity,
+  the minuscule identity `δ_{c,k} + #{y < p : c(y) ∼ c} − 2#{y < p : c(y) = c} = 1`, the linear independence of
+  the parameter degrees (*09 Lemma 2.3*, leaf peeling on the Dynkin forest as in Cor. 3.1) and the
+  constancy of `Δ_J − Δ_{J'}` on `a` and on `b'` (*09 Lemma 2.4*).
+  *Theorem 7.1(a)–(d)*, if `c` occurs once in `P`, tree-formula envelopes with the sign of Prop. 6 — (a), (b)
+  first half and (c) passed the referee pass; **(b) second half and (d) were false as first stated** (the
+  vertex sign `(−1)^{|U|}` on the `ρ^Y` piece) and are restated and re-proved **post-referee**: (a) the
+  leftward edges of the square (section 3, 09 row) are the bare elementary moves, `F^X = (−1)^{|U_Y|}m^X_p`,
+  `F^Y = m^Y_p` as cube maps; (b) `ρ^X`, `ρ^Y` are natural, and with `σ(U) = (−1)^{|U|}`,
+  `σ'(U) = (−1)^{|U|+|U_Y|} = −(−1)^{|U_X|}` the maps `σρ^X : a → b''` and `σ'ρ^Y : b' → c` are anti-chain maps
+  (a twist `s` makes `ρ^Y` anti-chain iff `s = ±(−1)^{|U_X|}`); (c) the composite of a leftward and a rightward
+  edge is one linear bigon, `P_X = Q_{c,c(y)}(x_p,x_y)` for the unique `y ∈ J` of adjacent colour, or `u_kx_p`
+  if `p` is the minimum of `P`; dually `P_Y`; (d) `λσρ^X + μσ'ρ^Y + G_BB` is a gluing component iff
+  `dG_BB + G_BBd = −τ·(λP_X − μP_Y)` on `b' → b''`, where `τ·f` has the components `U → U ∖ p` equal to
+  `(−1)^{|U_X|}f e` (the twisted identity is a chain map `b' → b''`, the untwisted one is not); if
+  `λe_X = μe_Y` the `x_p`-terms cancel and null-homotopies `H_∓` of the twisted dots `τ·x_{y_∓}`, *if they
+  exist*, give `G_BB`.
+  *Proposition 8.2* (passed the referee pass: correct and complete): in the intertwiner cube of any stack
+  the reverse moves `Ψ_j` satisfy `Φ_iΨ_j = Ψ_jΦ_i` (`i ≠ j`) and `Φ_jΨ_j = Ψ_jΦ_j = P_j e`,
+  `P_j = q_{jW}∏_{z<j}q_{jz}`, so every labelled polynomial in the ideal `(P_1, …, P_m)` acts null-homotopically.
+  *Corollary 11.2* (as first stated its signs were fixed "by trying" and its proof used the false 7.1(d);
+  restated with explicit vertex twists — `σ` on (i), `σ'` on (ii), `(−1)^{|U|}(−1)^{#{z∈U_X outer to y}}` on (iii
+  `y ∈ J`), `(−1)^{|U|}(−1)^{#{z∈U_Y inner to y}}` on (iii `y ∈ K'`), which are 12's `ext_sign` — **post-referee**;
+  its proof is 12 Theorem 2.3, which passed the referee pass): if `c` occurs once in `P` and the colours of `J`
+  are pairwise distinct, and so are those of `K'`, 09's Rule 11.1 with these signs (= the map of 12 Rule 2.1
+  below) is a gluing component; this covers all of `ω_1`, `sl_4 ω_2` steps 2–4, `D_4 ω_1` steps 3–5, and four
+  of the six unique-colour steps of `sl_5 ω_2`, `S_3 → S_2`, `S_5 → S_2`, `S_6 → S_3`, `S_6 → S_5` (the first
+  version listed only `S_3 → S_2`); further cases with such steps: `GLUING.md` §5.
+* **10 Proposition 5.3** (degree principle for gluing maps; passed the referee pass `R09_12`: correct; relative
+  to the exact rank computation `10_paramdeg.py`, which the referee repeated and extended to `D_6 ω_1`,
+  `E_6 ω_1`, `E_7 ω_7`): the degrees of the parameters `r_c, t_{cc'}, u_c` are linearly independent in the
   grading group (rank = number of parameters for `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`, `D_4 ω_3`, `sl_6 ω_2`,
-  `D_5 ω_1`, `sl_6 ω_3`, `D_5 ω_5`); hence every coefficient of a homogeneous gluing map is an integer
-  times the unique monomial of its degree. 10 §10 also lists as proved that dots are unavoidable,
-  independently of the basis, at `sl_4 ω_2` steps 1, 5, `D_4 ω_1` steps 1, 2, 6, 7 and `sl_5 ω_2` steps 1,
-  2, 4, 5, 7, 8, 9; the input is an exact linear-algebra computation (a dotted coordinate of `r`-degree 1
-  that no homotopy touches) plus the remark that all bases of reduced braids agree modulo `r`.
+  `D_5 ω_1`, `sl_6 ω_3`, `D_5 ω_5`); hence every coefficient of a homogeneous gluing map is a **scalar** (first
+  version: "an integer"; integrality is only observed) times the unique monomial of its degree. The
+  independence holds for every simply-laced type without the rank computation (09 Lemma 2.3, leaf peeling;
+  **post-referee**). 10 §10 also lists as proved that dots are unavoidable, independently of the basis, at
+  `sl_4 ω_2` steps 1, 5, `D_4 ω_1` steps 1, 2, 6, 7 and `sl_5 ω_2` steps 1, 2, 4, 5, 7, 8, 9; the input is an exact
+  linear-algebra computation (a dotted coordinate of `r`-degree 1 that no homotopy touches) plus the remark
+  that all bases of reduced braids agree modulo `r`. (Not in the referee's list; R09_12 §B.2 notes that the
+  argument needs in addition that the `r⁰`-part of every representative is dot-free, true at the listed steps
+  according to the referee, not stated in the first version.)
 * **11** (`11_comparison_map.md` §§1, 4, 5). *Remark 1.1:* for fixed `d'`, (★) of Theorem 13(c) is
   linear in the pair `(h, F)`; its solution set is empty or affine, and the gauge `k` of 06 Remark 8.0(c)
   acts by `(h, F) ↦ (h − ζ_mk, F + [d', k])`. *Lemma 4.5:* for `j ∈ Same ∖ I` the forests of the single
@@ -457,19 +491,27 @@ a sum of complete intersections (06 Cor. 9.4, Prop. 9.2). Nothing is proved over
   identification of the diagrams uses 07's identity (D), verified on 8 words, not proved).
   *Proposition 5.3:* an excluded slot of the first kind exists only if the colour of `m` occurs at least
   four times in `w`.
-* **12** (`12_gluing_formula.md` §§0–2). *Lemma 1.1:* if a gluing component is given by an operator `T`
-  on the exterior algebra of the vertices (12 §1), then `D² = 0` on the cone iff `Td_{J'} + d_JT = 0`.
-  *`H_0` criterion:* if the term `λρ^X` of `G(∅ → ∅)` does not lie in
-  `Σ_{|w'|=1} e_∅Ae_{w'}·d_J(w', ∅)`, then `G` is not null-homotopic. **Theorem 2.3** (09 Cor. 11.2 with an
-  explicit sign rule): let `c(p)` occur once in `P` and let the colours of `J`, and those of `K'`, be
-  pairwise distinct. *Rule 2.1:* let `y_0` be the element of `J` below `p` of adjacent colour,
-  `y_{i+1}` the element of `J` below `y_i` of colour adjacent to `c(y_i)`, ending at the minimum of `P`
-  (`y_{s+1} := W_L`), and dually `y'_0 < y'_1 < ⋯` in `K'` (ending at `W_R`); `t(a → b) = t_{c(a)c(b)}`,
-  `t(y → W) = u_{c(y)}`; `λ = e_Ym/g`, `μ = e_Xm/g` (`g` the gcd, `m` the least monomial making all
-  `c_i, c'_i` polynomial); `c_0 = λt(y_0→p)/t(y_0→y_1)`, `c_i = c_{i−1}t(y_i→y_{i−1})/t(y_i→y_{i+1})`, and
+* **12** (`12_gluing_formula.md` §§0–2; all three statements passed the referee pass `R09_12`, the repairs
+  below made after it do not change the substance of the proofs). *Lemma 1.1* (hypothesis `d² = 0` on the
+  envelopes and the first-then composition convention now stated): if a gluing component is given by an
+  operator `T` on the exterior algebra of the vertices (12 §1), then `D² = 0` on the cone iff
+  `Td_{J'} + d_JT = 0`. *`H_0` criterion* (wording repaired: "component", base ring): over the polynomial
+  algebra, if the component `G(∅ → ∅)` does not lie in `Σ_{|w'|=1} e_∅Ae_{w'}·d_J(w', ∅)` (homogeneous of the
+  degree of `G`, polynomial coefficients), then `G` is not null-homotopic over the polynomial algebra. At every
+  step where it was examined (26 steps of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`; 7 of `sl_8 ω_1`; R09_12) that span is
+  empty, so there the criterion is the degree statement `G(∅ → ∅) ≠ 0`. **Theorem 2.3** (09 Cor. 11.2 with an
+  explicit sign rule; R09_12: correct, with one wrong citation in step (a) — "far commutation" for two moves
+  in the same block — replaced by the argument of 09 Prop. 8.2, written out in 12): let `c(p)` occur once in
+  `P` and let the colours of `J`, and those of `K'`, be pairwise distinct. *Rule 2.1:* let `y_0` be the element
+  of `J` below `p` of adjacent colour, `y_{i+1}` the element of `J` below `y_i` of colour adjacent to `c(y_i)`,
+  ending at the minimum of `P` (`y_{s+1} := W_L`), and dually `y'_0 < y'_1 < ⋯` in `K'` (ending at `W_R`);
+  `t(a → b) = t_{c(a)c(b)}`, `t(y → W) = u_{c(y)}`; `λ = e_Ym/g`, `μ = e_Xm/g` (`g` the gcd, `m` the least monomial
+  making all `c_i, c'_i` polynomial); `c_0 = λt(y_0→p)/t(y_0→y_1)`, `c_i = c_{i−1}t(y_i→y_{i−1})/t(y_i→y_{i+1})`, and
   `c'_i` likewise with `μ`; `h_y` = the bare diagram in which `p: B_L → B_R` and `y` moves one region to
   the right. Then `G` = (i) with coefficient `λ` + (ii) with `μ` + `Σ_i (−1)^ic_i h_{y_i} − Σ_i (−1)^ic'_i h_{y'_i}`,
-  each term times its exterior sign `ext_sign` (12 §1), satisfies `d_{J'}G + Gd_J = 0`.
+  each term times its exterior sign `ext_sign` (12 §1; as vertex twists: 09 Cor. 11.2), satisfies
+  `d_{J'}G + Gd_J = 0`. *Scope:* such steps occur for `ω_1`, `ω_2` (and duals) of `sl_n` and `ω_1` of `D_n`
+  among the enumerated cases, not for `E_6`, `E_7` (no colour occurs once there).
 * **13** proves nothing new of substance (13 Status): its objects are 11 Lemma 4.11, and that exactness
   of the division at every step implies `d² = 0` is Theorem 13(c) with induction on the length.
 
@@ -513,14 +555,16 @@ a sum of complete intersections (06 Cor. 9.4, Prop. 9.2). Nothing is proved over
 | Gluing `ω_2`, `D_4`: Ext one-dimensional per step, integral, polynomial after rescaling; chain-map and homotopy dimensions | `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1` | klrw, `GLUING.md` §1, §3 |
 | The representative of a gluing step is **not** unique just because the moving colour occurs once | `sl_5 ω_2` step 4 (`p2`, colour 1 once): 70 chain maps, 69 null-homotopic | klrw, 09 §7(f) |
 | Square picture (notation: section 2½, 09): after removing the `A → C` terms by a homotopy (needed at `D_4` step 1 only), the gluing component is `G_AB + G_BC + G_BB` with `G_AB : a → b''`, `G_BC : b' → c` anti-chain maps and `G_BB` the homotopy making the square of the four moves of `p` commute; each vertical edge is unique up to homotopy and a scalar | all 6 steps of `sl_4 ω_2`, all 8 of `D_4 ω_1` | klrw, 09 §1 |
-| Coefficient rule `λe_X = μe_Y` (09 Thm. 2.1; its monomial part is 09 Prop. 2.2, section 2½) | every adjacent step of the dumps `sl_2 … sl_7 ω_1`, `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1` (09 says 48 of 48; the case list it gives, and its log, add up to 47) | Python, 09 §2 |
+| Coefficient rule `λe_X = μe_Y` (09 Thm. 2.1; its monomial part is 09 Prop. 2.2, section 2½) | every adjacent step of the dumps `sl_2 … sl_7 ω_1`, `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`: 47 of 47 (09 first said 48; corrected after R09_12, which reran the log identically), and 6 of 6 for the `l¹` dump `A3_w2__l1` | Python, 09 §2; R09_12 §F.1 |
+| Degree identity of 09 Prop. 2.2 (`deg ρ^X + deg m^X_p − deg e_X = deg ρ^Y + deg m^Y_p − deg e_Y = deg x_p`) and the constancy of `Δ_J − Δ_{J'}` at random vertices (09 Lemma 2.4) | 263 of 263 adjacent steps: `D_6 ω_1` 12, `D_5 ω_5` 20, `sl_6 ω_3` 30, `sl_7 ω_2` 30, `E_6 ω_1` 36, `E_6 ω_6` 36, `E_7 ω_7` 84, `sl_8 ω_1` 7, `D_4 ω_1` 8 (tree-formula envelopes); negative control (drop `r_c^{2N}`) detected | klrw grading, referee's script `R09_degrees.py` (R09_12 §B.1) |
+| 09 Thm. 7.1 with the corrected signs (section 2½): the components of (a), the anti-chain blocks `σρ^X`, `σ'ρ^Y`, the bigons (c) as explicit polynomials, `F^XG_AB + G_BCF^Y = τ(λP_X − μP_Y)`, the twisted identity a chain map, and `D² = 0` with the homotopies of Cor. 11.2 | 34 of 34 unique-colour steps, all vertices: `sl_4 ω_2` 4, `sl_5 ω_1` 4, `D_4 ω_1` 4, `sl_5 ω_2` 6 (also with random chains), `sl_6 ω_2` 8, `D_4 ω_3` 4, `D_5 ω_1` 4 (6 of them with a repeated colour in a block); the old sign `(−1)^{|U|}ρ^Y` fails at exactly the 33 steps with `K' ≠ ∅`; flipping one (iii) sign detected at every step | direct composition, `checks/F09_thm71.py` (post-referee); the referee's `R09_signs71.py` on `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_1` |
 | Edges of the square are renormalised intertwiners: `Nat_e = ζR_e + (dh − hd)` has a polynomial solution, and the true edge is `≃ α_eR_e` (`α = λ, μ, ±1`); `E_X := F^XG_AB ≃ λe_Xx_p`, `E_Y ≃ −μe_Yx_p`, neither null-homotopic | 56 edges, resp. 14 steps (`sl_4 ω_2`, `D_4 ω_1`) | klrw, 09 §§4–5 |
 | Between non-adjacent envelopes every anti-chain map of the degree of `D` is null-homotopic, so the higher components are fixed up to gauge by the adjacent ones | 33 pairs (`sl_4 ω_2` 9, `D_4 ω_1` 20, `sl_5 ω_2` 4) | klrw, 09 §6 |
-| Intertwiner square (09 Def. 8.3) closes, i.e. relation (8.2) holds in the labelled polynomial ring | with the factors `ζζ'`: at all steps except the four extreme steps of `sl_5 ω_2` and `D_4 ω_1` whose block containing the twin of `p` contains a second twin pair (09 says 34 of 38; its log `09_logs/phi_model.log` gives 1+2+3+4+5 steps of `sl_2 … sl_6 ω_1`, 6/6 `sl_4 ω_2`, 10/12 `sl_5 ω_2`, 6/8 `D_4 ω_1`, i.e. 37 of 41); with the squared discriminant `D` of the other twin pairs also at the four failing steps | Gröbner bases, 09 §§8.2–8.3 |
-| Normal form N (10 Def. 5.2: no strand crosses a red strand from right to left, and a label exchange of a same-coloured pair may be carried by a crossing linker — an element between the two of adjacent colour — only if the innermost free linker is among the crossing ones) exists and is unique | `sl_4 ω_2` all steps (full gluing); `D_4 ω_1` all 7 steps (full gluing, all orders); `sl_5 ω_2` all 9 steps (step-local, first order); `D_4 ω_3` (step-local, without dump). The opposite convention Xout5 has no representative at `D_4 ω_3` steps 1, 7 (tree-formula envelopes) and is discarded | klrw, 10 §§5, 7, 12.5 |
+| Intertwiner square (09 Def. 8.3) closes, i.e. relation (8.2) holds in the labelled polynomial ring | with the factors `ζζ'`: at all steps except the four extreme steps of `sl_5 ω_2` and `D_4 ω_1` whose block containing the twin of `p` contains a second twin pair (37 of 41: 1+2+3+4+5 steps of `sl_2 … sl_6 ω_1`, 6/6 `sl_4 ω_2`, 10/12 `sl_5 ω_2`, 6/8 `D_4 ω_1`, log `09_logs/phi_model.log`; 09 first said 34 of 38, corrected after R09_12); with the squared discriminant `D` of the other twin pairs also at the four failing steps, i.e. 41 of 41 | Gröbner bases, 09 §§8.2–8.3 |
+| Normal form N (10 Def. 5.2: no strand crosses a red strand from right to left, and a label exchange of a same-coloured pair may be carried by a crossing linker — an element between the two of adjacent colour — only if the innermost free linker is among the crossing ones) exists and is unique | `sl_4 ω_2` all steps (full gluing); `D_4 ω_1` all 7 steps (full gluing, all orders); `sl_5 ω_2` all 9 steps (step-local, first order); `D_4 ω_3` (step-local, without dump). The opposite convention Xout5 has no representative at `D_4 ω_1` steps 1, 7 and `D_4 ω_3` steps 1, 7 (klrw- and tree-built envelopes; step 1 is the first gluing step) and is discarded (10 §9 first called the two conventions "equally good"; corrected after R09_12 §F.5) | klrw, 10 §§5, 7, 12.5 |
 | In N, `σ` = mirror ∘ transpose maps the `sl_4 ω_2` cup brane to itself | 452 components, ratios ±1, a vertex-sign coboundary | klrw, 10 §3 |
-| Rules for the terms of N (10 §8): 8.1 ((i), (ii) at every source) 34 components; 8.3 (second-order `ω_1` pattern) 10/10; 8.4 (X(b)) 464 source checks; 8.5 (X(y)) on the right side only; 8.2 ((iii q)) fails when pairs interact (192 of 2312 source checks) | `sl_4 ω_2`, `D_4 ω_1` full; `sl_5 ω_2`, `D_4 ω_3` step-local | klrw, 10 §12.7 |
-| 12 Rule 2.1 (unique moving colour, closed signs; section 2½) satisfies `D² = 0` by direct composition | 56 of 56 unique-colour steps in nine cases (`sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2` at all vertices, `sl_7 ω_2`, `sl_6 ω_3`, `D_5 ω_5` at sampled vertices); not null-homotopic by the `H_0` criterion at the 30 steps of the first six cases; `= N` on all 18 data components, including the two `sl_5 ω_2` steps where 09's generator failed (a sign problem only) | direct composition, 12 §§2, 4, 6.5 |
+| Rules for the terms of N (10 §8): 8.1 ((i), (ii) at every source) 34 of 34 components (10 first said 32 and 31; corrected after R09_12); 8.3 (second-order `ω_1` pattern) 10/10; 8.4 (X(b)) 464 source checks; 8.5 (X(y)) on the right side only; 8.2 ((iii q)) fails when pairs interact (192 of 2312 source checks) | `sl_4 ω_2`, `D_4 ω_1` full; `sl_5 ω_2`, `D_4 ω_3` step-local | klrw, 10 §12.7 |
+| 12 Rule 2.1 (unique moving colour, closed signs; section 2½) satisfies `D² = 0` by direct composition | 56 of 56 unique-colour steps in nine cases (`sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2` at all vertices, `sl_7 ω_2`, `sl_6 ω_3`, `D_5 ω_5` at sampled vertices); not null-homotopic by the `H_0` criterion at the 30 steps of the first six cases (a degree statement: the span is empty, R09_12); `= N` on all 18 data components, including the two `sl_5 ω_2` steps where 09's generator failed (a sign problem only). *Independently (referee's own implementation from the text):* all Theorem-2.3 steps of `D_6 ω_1` (4, all 1024 sources; also random chains), `D_7 ω_1` (4, 200 sampled), `sl_8 ω_1` (7, all 128), `sl_7 ω_2` (4, all 1024; random chains 300 sampled), `sl_8 ω_2` (4, 256 sampled), negative controls detected; and, outside Theorem 2.3 (12 Conj. 6.1), 28 of 28 unique-colour steps with a repeated colour in a block: `D_6 ω_6` 8 (150 sampled each), `sl_7 ω_3` 20 (120 sampled each) | direct composition, 12 §§2, 4, 6.5; `R09_rule21.py`, R09_12 §B.3 |
 | 12's σ-symmetric generator for a repeated moving colour (12 §6) | `= N` on 34 of the 35 adjacent data components (exception: `sl_5 ω_2` `S_9 → S_8` with the data's type-II chain); under 12's hypotheses (H1), (H2) 64 of 68 steps pass (the 4 failures: `D_5 ω_5`), outside them 0 of 20; with these first-order maps and N's higher components the whole `sl_4 ω_2` and `D_4 ω_1` branes satisfy `D² = 0` | direct composition, 12 §§3–6 |
 | Cyclic local pieces: all tree terms present (solver's normal form); single-cycle rule fits 95 of 101 components | 32 pieces of `D_6`, `E_6`, `A_7 ω_4`. *(Superseded by the rows on `N_T^mon` above: the single-cycle rule misses four families, 08 §7.)* | klrw, `NOTES.md` §6 |
 | Identity N (07 §5.5) | 7 words in `A_2`, `A_3`, `D_4` | own engine, 07 |
@@ -713,7 +757,7 @@ higher homology (06 §9). Likewise the homology of the I-brane over `R` (02). Op
 
 **C10 (gluing beyond `ω_1`).** A closed formula for the gluing maps for `ω_2`, `D_4`. Open; the chain
 maps are far from unique even over the polynomial algebra (`GLUING.md` §3). In progress: 09, 10.
-*Update 2026-11-29 (09, 10, 12 finished, none refereed; in progress: 14, the gluing maps by division,
+*Update 2026-11-29 (09, 10, 12 finished, their proved statements refereed in R09_12 and repaired; in progress: 14, the gluing maps by division,
 `proofs/14_gluing_division.md`, and 15, gluing data beyond the range of the rule, `proofs/15_gluing_data.md`).*
 Notation of section 2½ (09). Known: the square picture, the edges as renormalised intertwiners and the
 coefficient rule `λe_X = μe_Y` (computed; its monomial part proved, 09 Prop. 2.2); every higher component
@@ -725,7 +769,8 @@ conjectures:
   every adjacent step at which `c(p)` occurs once in `P` and the chains of 12 Rule 2.1 are unique, Rule
   2.1 is a gluing component, not null-homotopic, equal to N (up to the vertex twist `(−1)^{|U|}` and, for
   `klrw`-built envelopes, a vertex coboundary). Proved for multiplicity-free blocks; computed at all 56
-  unique-colour steps of nine cases. A proof beyond multiplicity-free blocks would follow from **12
+  unique-colour steps of nine cases, and by the referee (R09_12, own implementation) at 28 of 28 further
+  unique-colour steps with a repeated colour in a block (`D_6 ω_6` 8, `sl_7 ω_3` 20, sampled sources). A proof beyond multiplicity-free blocks would follow from **12
   Conjecture 2.4**: `[d, h_y] = t(y→y_+)X_y + t(y_+→y)X_{y_+}` for chain endomorphisms `X_q` (`= x_q` for a
   colour occurring once, `x_q + r·`(exchange terms) otherwise; `y_+` the next chain element), which makes
   the telescoping formal. 09's Conjecture D (corrected dot homotopies, 09 §12.1) was motivated by the
@@ -755,8 +800,8 @@ conjectures:
   the coefficients `λ, μ`; the uncrossed (iii) terms occur as in 10's Rule 8.2 when no element is at the
   same time a member of one pair and a linker of another; for the mover's own pair the exchange term X(b)
   occurs as in Rule 8.4 and, on the right side, the crossed inner-linker term X(y_in) as in Rule 8.5; the
-  second-order components contain exactly the `ω_1` terms plus exchange terms (9.2). The opposite linker convention Xout5, called equally good in 10 §9, has no representative
-  at `D_4 ω_3` steps 1, 7 (10 §12.5). Open: a linker convention independent of the chains (Xin5 is not
+  second-order components contain exactly the `ω_1` terms plus exchange terms (9.2). The opposite linker convention Xout5, called equally good in the first version of 10 §9, has no
+  representative at `D_4 ω_1` steps 1, 7 and `D_4 ω_3` steps 1, 7 (10 §§7.5, 12.5; R09_12 §F.5). Open: a linker convention independent of the chains (Xin5 is not
   preserved by σ∘τ for `sl_5 ω_2`, 10 §10).
 * **09 Conjecture R (rightward renormalisation, 09 §8.1).** For an adjacent step let `Ψ^X : a → b''` be
   the move of `p` rightwards through `X` with the intertwiner `φ` at every same-colour crossing, and
@@ -793,10 +838,11 @@ conjectures:
 * **Need (F1)/(F1′):** Prop. 4; Theorem 12(c) and so 05's proofs of Theorems 9, 11; Theorem 13(b)–(d)
   and so 06's proof of Theorem 9; Theorems 15, 23; 07. (F1) itself: polynomial representation and
   Artin's lemma (01). Other external inputs: Billey–Warrington, Kazhdan–Lusztig positivity (Thm. 21).
-* **Not refereed, by kind (section 2½, 08–13):** combinatorial — 11 Lemmas 4.5, 4.11, Prop. 5.3;
-  degrees and the linear independence of the parameter degrees — 09 Prop. 2.2, 10 Prop. 5.3 (given its
-  rank computation), 08 Props. 1.3, 1.4 (which use 04 Cor. 7.2, hence (F1)); only the presentation —
-  09 Thm. 7.1, Prop. 8.2, Cor. 11.2, 12 Lemma 1.1, Thm. 2.3.
+* **Section 2½, 08–13, by kind** (09, 10, 12 refereed in R09_12, with post-referee parts as stated in
+  section 2½; 08, 11 not refereed): combinatorial — 11 Lemmas 4.5, 4.11, Prop. 5.3; degrees and the linear
+  independence of the parameter degrees — 09 Prop. 2.2 with Lemmas 2.3, 2.4, 10 Prop. 5.3 (given its rank
+  computation, or by 09 Lemma 2.3), 08 Props. 1.3, 1.4 (which use 04 Cor. 7.2, hence (F1)); only the
+  presentation — 09 Thm. 7.1, Prop. 8.2, Cor. 11.2, 12 Lemma 1.1, Thm. 2.3.
 * **Tier 2** would have to be redone by verified code; every `klrw`-based row rests on the unproved
   identification of Definition A.1 with `klrw`.
 * **Fixed definitions:** §1.1 with its signs; `β` = 01 Def. B.10 (other reduced words only where

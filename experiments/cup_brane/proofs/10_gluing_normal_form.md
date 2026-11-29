@@ -1,5 +1,26 @@
 # 10 — Normal forms for the gluing maps of the cup (I-) brane when colours repeat
 
+## REVISION NOTES (fixer, 2026-11-29, in response to `R09_12_referee.md`)
+
+Point numbers are those of the report's §C / §F. Changes made after the report are **not refereed**.
+* **C9 (Prop. 5.3).** "every coefficient is an integer times the unique monomial" → "a scalar times …"
+  (integrality is an observation on the computed maps); the referee's rank computation (11 cases) cited;
+  a proof of the independence of the parameter degrees without the rank computation, for every
+  simply-laced type, added by reference to 09 Lemma 2.3 (leaf peeling) — post-referee. Same wording fix in
+  the §5 results.
+* **C12 / F.4 (Rule 8.1).** 32 → **34 of 34** adjacent components (heading, §10); the instance list
+  corrected (sl_4 ω_2 6, D_4 ω_1 8, sl_5 ω_2 12, D_4 ω_3 8). Confirmed by me in `10_logs/annotate.log`
+  ("… at every source, one monomial, coeff +-1 True 34") and in the referee's recount `R09_logs/rule81.log`.
+  09's step count in the same paragraph: 48 → 47.
+* **C12 / F.5 (Xout5).** Conjecture 9.1's evidence no longer says "N is one of (at least) two equally good
+  normal forms": Xout5 has no representative at D_4 ω_1 steps 1, 7 and D_4 ω_3 steps 1, 7 (klrw- and
+  tree-built). §7.5 now records step 1 of D_4 ω_1 (first gluing step, so not an artefact of earlier Xin5
+  choices); §12.5 and §10 "Open" updated. Confirmed by me: `batch_D4_w1_nfin5.log` lines 36, 216,
+  `local2_D4_w3.log` lines 33, 272, `local2_D4_w3_tree.log` lines 33, 111 ("(b1)+Xout5 : NO representative").
+* **§B.2 remark (not in the report's error list).** §10 "dots are unavoidable": the extra hypothesis the
+  referee identified (the `r⁰`-part of every representative is dot-free) is now stated; not re-checked here.
+* No disagreement with the referee.
+
 ## RESUME NOTES (keep up to date)
 
 * **Round 1 finished** (§§1–11): normal form N (Definition 5.2), rules 8.1–8.5, conjectures §9,
@@ -170,15 +191,23 @@ components (no solution at sl_4 step 5: second-order components have forced X-te
 linker is a mover), Xin3 (movers excluded; no solution at sl_5 step 9: a forced double exchange whose
 crossing strand is itself exchanged), Xin5 (exchanged elements excluded as well).
 
-**Proposition 5.3 (degree principle for gluing maps) [proved, given an exact rank computation].**
-The degrees of the parameters `r_c, t_{cc'}, u_c` are linearly independent in the klrw grading
-group (`10_paramdeg.py`: rank 10, 14, 14, 14, 18, 18, 18, 18 = number of parameters for
-sl_4 ω_2, D_4 ω_1, sl_5 ω_2, D_4 ω_3, sl_6 ω_2, D_5 ω_1, sl_6 ω_3, D_5 ω_5). Hence in a homogeneous
+**Proposition 5.3 (degree principle for gluing maps) [proved; R09_12: correct. Wording "integer" →
+"scalar" and the rank-free proof of the independence added after R09_12 §C.9 — that addition is
+post-referee].** The degrees of the parameters `r_c, t_{cc'}, u_c` are linearly independent in the klrw
+grading group (`10_paramdeg.py`: rank 10, 14, 14, 14, 18, 18, 18, 18 = number of parameters for
+sl_4 ω_2, D_4 ω_1, sl_5 ω_2, D_4 ω_3, sl_6 ω_2, D_5 ω_1, sl_6 ω_3, D_5 ω_5; the referee's own rank computation
+agrees and adds `D_6 ω_1`, `E_6 ω_1`, `E_7 ω_7`: 22, 22, 26, `R09_logs/paramrank.log`). Hence in a homogeneous
 map of fixed degree the parameter monomial of a term is determined by its component, its braid and
-its dots: *every coefficient is an integer times the unique monomial of its degree.* *Proof.* The
-degree of the term `c·m·x^α·β : P_v → P_w` is `deg m + deg x^α + deg β = deg P_w − deg P_v`; with
-`v, w, β, α` fixed, `deg m` is fixed, and `m ↦ deg m` is injective on monomials by the rank. ∎
-(Checked directly as well, `10_degree.py`: no two coordinates of `M` share component, braid and dots.)
+its dots: *every coefficient is a scalar (over base ℚ: a rational number) times the unique monomial of its
+degree.* (That the scalars are integers — in N even `±1` except four `±2` — is an observation on the computed
+maps, not part of the proposition.) *Proof.* The degree of the term `c·m·x^α·β : P_v → P_w` is
+`deg m + deg x^α + deg β = deg P_w − deg P_v`; with `v, w, β, α` fixed, `deg m` is fixed, and `m ↦ deg m` is
+injective on monomials by the rank. ∎ *The independence without the rank computation, for every
+simply-laced type (post-referee):* this is 09 Lemma 2.3 — the `σ_c`-coefficient isolates `r_c`, the
+`ε_{cW}`-coefficient isolates `u_c`, and the `ε_{cc'}`- and `δ_c`-equations force the exponents of the `t`'s to form
+an antisymmetric function on the oriented edges with zero sum at every node, which vanishes on a forest by
+peeling leaves (as in PROOFS Cor. 3.1). (Checked directly as well, `10_degree.py`: no two coordinates of `M`
+share component, braid and dots.)
 
 **Results.**
 * sl_4 ω_2: N exists and is **unique at every step** (`batch_A3_w2_nfin5.log`); the same for the
@@ -189,8 +218,8 @@ degree of the term `c·m·x^α·β : P_v → P_w` is `deg m + deg x^α + deg β 
 * D_4: Xmin has **no** representative at step 1, Xmax (= Xin there) is unique — the depth, not the
   index, is the convention that works (§7).
 * Degree principle (`10_degree.py`): at every step the parameter monomial of a coordinate of `M` is
-  determined by (component, basis braid, dots); so every coefficient of a gluing map is an integer
-  times the unique monomial of its degree. In N all integers are `±1` except four `±2` at D_4
+  determined by (component, basis braid, dots); so every coefficient of a gluing map is a scalar
+  times the unique monomial of its degree (integers in all computed maps). In N all integers are `±1` except four `±2` at D_4
   step 1 (and its triality image).
 
 ## 6. The rule at a step whose moving element has a repeated colour (sl_4 ω_2, step 1)
@@ -276,8 +305,10 @@ choice at step 9), which is why both conventions are kept as candidates.
 * sl_5 ω_2, step-local, class from the dump (`local_A4_w2_nfin5.log`): N **unique at all 9 steps**
   (212, 164, 112, 112, 276, 224, 156, 268, 234 terms); Xout5 unique as well at step 9 (212 terms).
 * D_4 ω_1, full gluing (`batch_D4_w1_nfin5.log`): N **unique at all 7 steps** (220, 331, 342, 345,
-  350, 456, 610 terms), first- and higher-order components. (In this Xin5-glued complex Xout5 has no
-  representative at step 7; a consistent Xout5 run was not made.)
+  350, 456, 610 terms), first- and higher-order components. In this run Xout5 has **no representative at
+  steps 1 and 7** (log lines 36, 216). Step 1 is the first gluing step (codomain `S_0` only), so its failure is
+  not an artefact of the earlier Xin5 choices; for step 7 a consistent Xout5 run was not made. *(Step 1 was
+  missing from the first version of this item; R09_12 §F.5.)*
 * **Triality check.** D_4 ω_3, dump-free and step-local (`local2_D4_w3.log`; its poset is that of
   ω_1 with colours `1 ↔ 3`): N unique at steps 1–6, and the adjacent components have exactly the
   statistics of D_4 ω_1 (full gluing): terms 220, 180, 128, 128, 256, 172; coefficients `±1` except
@@ -295,7 +326,9 @@ linker of an exchanged spectator pair), `nbr` (adjacent colour), `far`, `same`. 
 the component + label type of `p` + other moving labels by role + exchanged pairs by role +
 crossing strands by role + dotted. The coverage table (`checks/10_logs/annotate.log`; final data: 4846 terms, 33 step records,
 **242 kinds, 44 of them with ≥ 5 independent components, 106 seen in a single component**;
-independent instance = distinct component) has, for the adjacent
+independent instance = distinct component; *note added in the revision: these numbers are from an earlier
+state of the data — the current `annotate.log` reports 5972 terms from 28 step records, §12.7; the kind
+counts were not recounted*) has, for the adjacent
 components (order 1): (i) and (ii) in every component; (iii) with `nbr`/`far`/`linker`/`partner`
 in 4–13 components each; the X-kinds (`exch (p,partner)` with crossing `p` or a linker, dotted or
 not) in 4–5 components each (sl_4 steps 1, 5; D_4 steps 1, 7 and the sl_5 steps whose mover has a
@@ -303,13 +336,15 @@ repeated colour); more complicated kinds (two exchanges, spectator exchanges wit
 strands) in 1–2 components each. **Following the brief, no rule is proposed for the kinds with
 fewer than ~5 independent instances.**
 
-**Rule 8.1 [(i), (ii); computed, all data: 32 of 32 adjacent components].** In every adjacent component `S_k → S_j` (mover `p`)
+**Rule 8.1 [(i), (ii); computed, all data: 34 of 34 adjacent components].** In every adjacent component `S_k → S_j` (mover `p`)
 of every N-representative, the term (i) `p: A → BR` (identity bijection, nothing else moves) occurs at
 **every** source with `p` in `A`, and (ii) `p: BL → C` at every source with `p` in `BL`, each with a
 single monomial and coefficient `±1`; the two monomials are in the ratio `λ/μ = e_Y/e_X` of 09
-Theorem 2.1 (09 checks the ratio on all 48 adjacent steps of the dumps). *Instances:* all 31 adjacent
-components of the final data (sl_4 ω_2 full, D_4 ω_1 full steps 1–6, sl_5 ω_2 step-local; log
-`checks/10_logs/annotate.log`).
+Theorem 2.1 (09 checks the ratio on all 47 adjacent steps of the dumps). *Instances:* all 34 adjacent
+components of the final data — sl_4 ω_2 6 (full), D_4 ω_1 8 (full, steps 1–7), sl_5 ω_2 12 (step-local), D_4 ω_3 8
+(step-local) — log `checks/10_logs/annotate.log` ("(A>BR) / (BL>C) at every source … True 34"; recounted
+from the stored records by the referee, `R09_logs/rule81.log`). *(Corrected after R09_12 §F.4: the first
+version said 32 here and 31 in the instance list, both stale, and its instance list added up to 25.)*
 
 **Rule 8.2 [(iii); computed, 1598 of 1744 source checks on the final data (516/544 on the first data set)].** In an adjacent component with mover `p`,
 the uncrossed term (iii q) (`p: BL → BR`, `q` one region to the right, nothing else, no exchange)
@@ -376,10 +411,12 @@ freedom), and the involution σ = mirror ∘ transpose (composed with the diagra
 preserves the inner-linker convention.
 
 *Evidence:* sl_4 ω_2 all 5 steps (full gluing; σ exact); D_4 ω_1 all 7 steps (full gluing); sl_5 ω_2
-all 9 steps step-locally (first order); D_4 ω_3 step-locally (§7.5); the opposite convention Xout5
-is unique as well wherever tested (sl_4 all steps, sl_5 step 9), so N is one of (at least) two
-equally good normal forms, which differ exactly by the residual gauge of §2.4 (exchange of a pair with
-both linkers crossing). *Not tested:* sl_6, D_5 — a feasibility run of sl_6 ω_2 step 1 (`10_local2.py A5_w2 1`, log
+all 9 steps step-locally (first order); D_4 ω_3 step-locally (§7.5). The opposite convention Xout5 is
+unique at all steps of sl_4 ω_2 and sl_5 ω_2 (where the two differ by the residual gauge of §2.4, exchange of
+a pair with both linkers crossing), but it has **no representative** at D_4 ω_1 steps 1 and 7 and at D_4 ω_3
+steps 1 and 7, on klrw-built and on tree-built envelopes (§§7.5, 12.5). *(Corrected after R09_12 §F.5: the
+first version concluded here that "N is one of (at least) two equally good normal forms"; that is refuted by
+these data.)* *Not tested:* sl_6, D_5 — a feasibility run of sl_6 ω_2 step 1 (`10_local2.py A5_w2 1`, log
 `local2_A5_w2.log`) was stopped by its 20-minute cap while klrw was still constructing the corrected
 stable envelopes of 8 strands (11.5 GB), before any hom space was computed; artificial
 non-minuscule words (`Case(spec=...)` is implemented but was not run).
@@ -396,11 +433,17 @@ contain exactly the ω_1 terms (i)₂, (ii)₂, (iii)₂ (Rule 8.3) plus exchang
 
 **Proved.**
 * Proposition 5.3 (degree principle for gluing maps), given the exact rank computation
-  `10_paramdeg.py`.
+  `10_paramdeg.py` — refereed (R09_12: correct; "integer" corrected to "scalar"); the independence of the
+  parameter degrees also without the rank computation, for every simply-laced type, by 09 Lemma 2.3
+  (post-referee).
 * Dots are unavoidable at sl_4 ω_2 steps 1/5 (and D_4 steps 1, 2, 6, 7, sl_5 steps 1, 2, 4, 5, 7, 8, 9:
   "dot-free: no representative"), independently of the choice of basis: the obstruction is a dotted
   coordinate of `r`-degree 1 that no homotopy touches, and all bases of reduced braids with dots at
-  either end agree modulo `r` (§2.3; the computation of rigidity is exact linear algebra).
+  either end agree modulo `r` (§2.3; the computation of rigidity is exact linear algebra). *(Not in the
+  referee's list; R09_12 §B.2 remarks that the argument needs in addition that the `r⁰`-part of every
+  representative is dot-free — only dotted `r⁰`-terms could feed dotted `r¹`-coordinates under a change of
+  basis — which holds at the steps listed according to the referee but was not stated; not re-checked
+  here. Read the item with this hypothesis.)*
 
 **Verified by exact computation** (base ℚ, polynomial algebra; every stored map is checked to be a
 chain map — `Step.is_cycle`; every full gluing builds the cone, whose construction asserts
@@ -416,7 +459,7 @@ the map), with a negative control — doubling one coefficient must break `d² =
 * the step-local framework reproduces the full computation on all steps of sl_4 (negative control
   for `Glued.local`), and the dump-free normalisation reproduces the dump-based one up to a sign per
   cover;
-* Rules 8.1 (32/32 components), 8.3 (10/10), 8.4 (352 source checks in 12 components) without
+* Rules 8.1 (34/34 components), 8.3 (10/10), 8.4 (352 source checks in 12 components) without
   exception; Rule 8.5 on all right-side instances (6 components); Rule 8.2 on 1598 of 1744 source
   checks (counterexamples listed);
 * triality: D_4 ω_3 (dump-free) reproduces the statistics of D_4 ω_1 at all 7 steps.
@@ -441,9 +484,9 @@ the map), with a negative control — doubling one coefficient must break `d² =
 * A rule for the exchange (X-) terms in general (only sl_4 ω_2 is described completely, §6), in
   particular the coefficient `±2` of D_4 and the terms with two exchanges.
 * The higher (second-order) exchange terms (forced in N, not described).
-* A chain-independent linker convention: Xin5 and Xout5 are both unique wherever tested, but
-  σ∘τ maps Xin5 at sl_5 step 1 to an Xout5-type choice at step 9 (the chains of `S_0` and `S_9` are not
-  σ∘τ-symmetric), so neither convention is σ-compatible for sl_5 ω_2.
+* A chain-independent linker convention: Xin5 is unique wherever tested, Xout5 fails at D_4 ω_1 and
+  D_4 ω_3 steps 1, 7 (§§7.5, 12.5); but σ∘τ maps Xin5 at sl_5 step 1 to an Xout5-type choice at step 9 (the
+  chains of `S_0` and `S_9` are not σ∘τ-symmetric), so Xin5 is not σ-compatible for sl_5 ω_2.
 * Whether N is unique for sl_6 ω_2/ω_3, D_5 ω_1/spinor and for non-minuscule words; and whether the
   division construction of 09 (§4 there: each edge of the square is `ζ^{-1}·Nat` up to homotopy)
   can be gauge-fixed to produce N directly.
@@ -519,7 +562,8 @@ chain elements; not resolved) and the two D_4 families containing the coefficien
 **12.5 The opposite convention fails in D_4.** D_4 ω_3 on tree-formula envelopes
 (`local2_D4_w3_tree.log`, steps 1, 2, 6, 7): N (Xin5) unique with 220, 180, 172, 210 terms — the same
 as on klrw's envelopes —, but **Xout5 has no representative at steps 1 and 7** (it is unique at
-step 6). So of the two conventions only Xin5 (inner free linker) works at every computed step;
+step 6); the same on klrw-built envelopes (`local2_D4_w3.log`, steps 1, 7) and at D_4 ω_1 steps 1, 7
+(`batch_D4_w1_nfin5.log`, §7.5). So of the two conventions only Xin5 (inner free linker) works at every computed step;
 Xout5 is discarded. (Conjecture 9.1 is about Xin5.)
 
 **12.6 Artificial cases: when does an Ext class exist?** (`10_artificial.py`: one step

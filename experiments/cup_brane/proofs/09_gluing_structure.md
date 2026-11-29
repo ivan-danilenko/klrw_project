@@ -1,5 +1,38 @@
 # 09 — The structure of the gluing maps of the cup (I-) brane
 
+## REVISION NOTES (fixer, 2026-11-29, in response to `R09_12_referee.md`)
+
+Point numbers are those of the report's §C. "Post-referee" = written after the report, **not refereed**.
+My scripts: `checks/F09_thm71.py`, `checks/F09_extsign.py`; logs `checks/F09_logs/`.
+* **C1 (Theorem 7.1(b) second half, (d): sign error).** §7 rewritten: the `ρ^Y` piece carries
+  `σ' = (−1)^{|U|+|U_Y|} = −(−1)^{|U_X|}` (12's `ext_sign`), (7.1) carries the twist `τ = (−1)^{|U_X|}`, the
+  null-homotopies in (d) are now conditional ("if `H_∓` exist"), the minimum/maximum case of the formula is
+  stated, (a) gives the cube signs `F^X = (−1)^{|U_Y|}m^X_p`, `F^Y = m^Y_p` (C6). New proofs of (b) second half
+  and (d) (a sign table of the four cubes) — **post-referee**. Verified by my own exact computation at all
+  vertices: every unique-colour step of `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_1` and, not used by the referee,
+  `sl_5 ω_2` (with default and with random chains), `sl_6 ω_2`, `D_4 ω_3`, `D_5 ω_1`: 34 of 34 steps; 09's old
+  sign fails at exactly the 33 steps with `K' ≠ ∅`.
+* **C2, C10 (Corollary 11.2).** Restated with explicit vertex twists equal to 12's signs (checked against
+  `12_lib.ext_sign`, 24 168 cases); proof = 12 Theorem 2.3 plus a translation into the language of 7.1
+  (post-referee); coverage corrected: `sl_5 ω_2` has four such steps (`S_3→S_2`, `S_5→S_2`, `S_6→S_3`,
+  `S_6→S_5`), not one; Rule 11.1's trial sign recipe marked as superseded; the "failures" of §11's test
+  marked as a sign problem only (12 §2.5).
+* **C4, C6 (Proposition 2.2).** Hypothesis (V) on the vertex degrees stated (cone-form / tree-formula
+  envelopes); new Lemma 2.3 (independence of the parameter degrees by leaf peeling on the Dynkin forest)
+  and Lemma 2.4 (`Δ_J − Δ_{J'}` constant on `a` and on `b'`, so no matched vertices are needed) — both
+  **post-referee**; `κ` stated for scalar multiples of monomials (`κ = 1` for monomials). The statement is
+  unchanged in substance.
+* **C6.** Prop. 8.2: "(`j ∉ I∖j`)" replaced by "for `j ∈ I`".
+* **C7.** §2: "(i), (ii) present at every vertex" corrected — false in the klrw dumps (10 of 47 steps miss
+  sources, listed from `09_logs/coeff_rule_all.log`), true in N (10 Rule 8.1, 34 of 34).
+* **C12 (counts), each confirmed against the log by me:** Theorem 2.1 **47 of 47** (`coeff_rule_all.log`,
+  identical to the referee's rerun; 6 of 6 more for the `l¹` dump); Obs. 8.4 **37 of 41** (`phi_model.log`:
+  15 + 6 + 10 + 6); §8.3 **41 of 41** (`phi_fix.log`: the four failing steps pass with `D`); Status updated;
+  the "Not done" list corrected (the dump-free builder `09_newcase.py` exists, `newcase_D5_w1.log`: `D² = 0`
+  at both `D_5 ω_1` steps). Also §11: the remark on `sl_6 ω_2` restricted to the prefix steps `09_newcase.py`
+  builds (other `sl_6 ω_2` steps are under Corollary 11.2).
+* No disagreement with the referee.
+
 ## RESUME NOTES (keep up to date)
 
 * **Finished:** rounds 1–2 (§§0–11); round 3 partial (§12: corrected dot homotopies tested on the
@@ -60,7 +93,8 @@ both envelopes are `(vertex of X) × (position of p) × (vertex of Y)` with thre
     S_{J'} = Cone( F^X : b' → a ) ,        S_J = Cone( F^Y : c → b'' ),
 
 `F^X` = `p` crosses `X` leftwards (the elementary move of the outermost slot plus the tree terms
-with a pair `(a, p)`), `F^Y` = `p` crosses `Y` leftwards (right stack). On `a`, `b'`, `b''`, `c` the
+with a pair `(a, p)`; as a component of the cube of pairs it carries the Prop. 6 sign `(−1)^{|U_Y|}`,
+cf. Theorem 7.1(a) — added after R09_12), `F^Y` = `p` crosses `Y` leftwards (right stack, no extra sign). On `a`, `b'`, `b''`, `c` the
 differential is `d_X ⊠ d_Y` with `p` a spectator (Lemma 3.2 of `05`).
 
 **Proposition 1.3 [computed: all 6 adjacent steps of `sl_4 ω_2` and all 8 of `D_4 ω_1`,
@@ -132,34 +166,78 @@ carry constant monomials `λ`, `μ` (up to sign) and
     λ · e_X = μ · e_Y .
 
 Checked by `checks/09_coeff_rule.py` (pure Python, polynomial normalisation): `sl_2 … sl_7 ω_1`
-(1+2+3+4+5+6 steps), `sl_4 ω_2` (6), `sl_5 ω_2` (12), `D_4 ω_1` (8): **48 of 48 steps**, also for the
-`l¹`-normal-form dump `A3_w2__l1`. Examples: `sl_4 ω_2` step 1 (`p1`, colour 2, `N_Y = 1`):
+(1+2+3+4+5+6 steps), `sl_4 ω_2` (6), `sl_5 ω_2` (12), `D_4 ω_1` (8): **47 of 47 steps** (log
+`09_logs/coeff_rule_all.log`; the earlier "48" was a miscount, R09_12 §F.1), and 6 of 6 for the
+`l¹`-normal-form dump `A3_w2__l1` (run separately, `R09_logs/rerun_coeff_rule_l1.log`). Examples: `sl_4 ω_2` step 1 (`p1`, colour 2, `N_Y = 1`):
 `e_X = u_2`, `e_Y = r_2² t_21 t_23 u_2`, `λ = r_2² t_21 t_23`, `μ = 1`; `D_4` step `S_1 → S_0` (`p1`,
 colour 1, `N_Y = 1`): `e_X = u_1`, `e_Y = r_1² t_12² u_1`; `sl_5 ω_2` `S_9 → S_8` (`p6`, colour 3,
 `N_X = 1`): `e_X = r_3² t_32² t_34`, `e_Y = u_3`. For `ω_1` it is `μ/λ = τ_k = t_{k,k−1}/t_{k,k+1}`,
 the coefficient of (ii)_1 in `GLUING.md` §2.
 
-**Proposition 2.2 (the rule is forced by the grading) [proved].** Let `G` be any homogeneous
-gluing component `S_{J'} → S_J` (degree `Δ(w) − Δ(v)` on the component `v → w`, envelope
-differentials homogeneous of degree 0) whose `a → b''` part contains the term `λ·ρ^X` and whose
-`b' → c` part contains `μ·ρ^Y`, with `λ, μ` Laurent monomials in `r, t, u` and `ρ^X`, `ρ^Y` the
-reduced dot-free diagrams in which only `p` moves (through `X`, resp. `Y`, rightwards). Then
-`λ e_X = κ · μ e_Y` for a rational number `κ`.
+**Proposition 2.2 (the rule is forced by the grading) [proved; statement and proof revised after
+R09_12 (§C.4, §C.6) — the revised parts (hypothesis (V), Lemmas 2.3, 2.4) are post-referee, not
+refereed].** Assume
 
-*Proof.* Grading (F2) of `PROOFS.md`. Let `a_0 ∈ a`, `b'_0 ∈ b'`, `b''_0 ∈ b''`, `c_0 ∈ c` be the four
-vertices with the same states of all elements other than `p`. Homogeneity of the envelope
-differentials gives `Δ(a_0) − Δ(b'_0) = deg m^X_p` and `Δ(b''_0) − Δ(c_0) = deg m^Y_p`, where
-`m^X_p` (`m^Y_p`) is the elementary move of `p` (the leftward reduced diagram through `X`, `Y`;
-by 05 Lemma 3.2 it is the `F = ∅` part of the cone map, and every term of a homogeneous map has the
-same degree). Homogeneity of `G`: `deg λ = Δ(b''_0) − Δ(a_0) − deg ρ^X`, `deg μ = Δ(c_0) − Δ(b'_0) − deg ρ^Y`.
-Hence
+* **(V)** the vertex degrees of the two envelopes are those of the cube of pairs: in the convention
+  "a component `v → w` has degree `Δ(w) − Δ(v)`",
+  `Δ(U) = −D_L(U ∩ left stack) − D_R(U ∩ right stack) + s_E`, with `D_L`, `D_R` the cube degrees of
+  `PROOFS.md` §1.3 for the two stacks (red strands `W_L`, `W_R`) and `s_E` a constant per envelope.
 
-    deg λ − deg μ = (deg m^Y_p + deg ρ^Y) − (deg m^X_p + deg ρ^X) = 2κ_Y − 2κ_X,
+(V) holds for the tree-formula envelopes (PROOFS Prop. 2, Prop. 6), and for every homogeneous envelope
+of cone form whose differential contains, at every vertex `U ∋ j`, the elementary move `m_j(U)` with a
+non-zero *scalar* coefficient (the cube is connected by these edges and `deg m_j(U) = D(U) − D(U ∖ j)`,
+PROOFS Lemma 1, Prop. 2). For other envelopes (V) is a hypothesis; the first version used it tacitly
+("`m^X_p` is a term of `d`"), R09_12 §B.1. Let `G` be a homogeneous gluing
+component `S_{J'} → S_J` (degree `Δ_J(w) − Δ_{J'}(v)` on the component `v → w`, the shifts of the cone
+absorbed into the constants `s_E`) whose `a → b''` part contains, at some vertex, the term `λ·ρ^X` and
+whose `b' → c` part contains, at some vertex, the term `μ·ρ^Y`, with `λ = αλ_0`, `μ = βμ_0`, `α, β ∈ ℚ^×`,
+`λ_0, μ_0` Laurent monomials in `r, t, u`, and `ρ^X`, `ρ^Y` the reduced dot-free diagrams in which only
+`p` moves (through `X`, resp. `Y`, rightwards). Then `λ_0 e_X = μ_0 e_Y`, i.e. `λ e_X = κ · μ e_Y` with
+`κ = α/β ∈ ℚ^×`; in particular `κ = 1` if `λ, μ` are monomials.
 
-where `κ_X = Σ_{z ∈ X ∪ {W_L}} [c, c(z)]` is the sum of the degrees of the crossings of `p` with the
-strands of `X` (each crossed once by `m^X_p` and once by `ρ^X`), `[c,c] = −2q + σ_c`, `[c,c'] = q + ε_{cc'}`
-for `c ∼ c'`, `[c, W_L] = q + ε_{kW}` if `c = k`, all others 0. With `N = N_X`, `A = #{y ∈ J : c(y) ∼ c}`,
-`δ = [c = k]`:
+**Lemma 2.3 (the parameter degrees are independent) [post-referee].** The map sending an exponent
+vector `(n_c, m_{cc'}, l_c) ∈ ℤ^{params}` to `Σ n_c deg r_c + Σ m_{cc'} deg t_{cc'} + Σ l_c deg u_c ∈ G`
+(grading (F2) of `PROOFS.md`) is injective; so a Laurent monomial in `r, t, u` is determined by its
+degree. *Proof.* Let the sum vanish. Compare coefficients (F2: `deg r_c = σ_c + δ_c`,
+`deg t_{cc'} = 2ε_{cc'} − δ_c`, `deg u_c = 2ε_{cW} − δ_c`, one generator `ε_{cc'}` per edge): at `σ_c`,
+`n_c = 0`; at `ε_{cW}`, `2l_c = 0`; at `ε_{cc'}`, `2(m_{cc'} + m_{c'c}) = 0`; at `δ_c`,
+`n_c − Σ_{c'∼c} m_{cc'} − l_c = 0`. So `b(c,c') := m_{cc'}` is antisymmetric on the oriented edges and
+`Σ_{c'∼c} b(c,c') = 0` at every node. The Dynkin diagram is a forest: if `b ≠ 0`, the edges with
+`b ≠ 0` form a non-empty forest; at a leaf `c` of it, with neighbour `c'` in it, the node equation reads
+`b(c,c') = 0`, a contradiction. ∎ (This is the leaf-peeling argument of PROOFS Cor. 3.1. The forest
+hypothesis is needed — on a cycle `b = ±1` around it solves the equations — so the earlier sentence
+"`t_{cc'}` and `t_{c'c}` are separated by `δ_c`, `δ_{c'}`" was not a proof, R09_12 §B.1. The referee
+checked the rank numerically in 11 cases, `R09_logs/paramrank.log`.)
+
+**Lemma 2.4 (vertex independence) [post-referee].** Under (V), `Δ_J(U) − Δ_{J'}(U)` takes one value
+`c_a` for all `U ⊆ J ∪ K'` (`U` read as a vertex of `b''` and of `a`), and one value `c_b` for all `U ∋ p`
+(`U` read as a vertex of `c` and of `b'`); and `c_a − c_b = κ_Y − κ_X` (notation below). *Proof.* In
+`PROOFS.md` §1.3, `D(I) = Σ_{x∈I} d(x)` with `d(x) = w_{c(x)} + Σ_{i<x}[c(i),c(x)]`, which depends only on
+`x` and the slots inner to `x`. The left stack of `S_{J'}` is that of `S_J` with `p` added outermost, the
+right stack of `S_J` is that of `S_{J'}` with `p` added outermost. Hence for `p ∉ U` the `D`-values of the
+two stacks agree on both envelopes and `Δ_J(U) − Δ_{J'}(U) = s_J − s_{J'}`; for `p ∈ U` the left stack of
+`S_{J'}` contributes in addition `d_L(p) = w^L_c + Σ_{y∈J}[c(y),c]` and the right stack of `S_J`
+`d_R(p) = w^R_c + Σ_{y∈K'}[c(y),c]`, both independent of `U`. So
+`c_b = s_J − s_{J'} − d_R(p) + d_L(p)` and `c_a − c_b = d_R(p) − d_L(p)`. Finally `d_L(p) = κ_X`,
+`d_R(p) = κ_Y`. ∎ (This is the precise form of "the block differentials act identically on `a` and `b''`,
+resp. `b'` and `c`" (05 Lemma 3.2, case 1 and (α)); it removes the earlier tacit assumption that the
+terms `λρ^X`, `μρ^Y` sit at four vertices with the same states of the other elements. The referee
+verified the vertex independence numerically at random vertices, `R09_logs/degrees.log`.)
+
+*Proof of Proposition 2.2.* Grading (F2) of `PROOFS.md`. Let `λρ^X` occur at the component `U_1 → U_1`
+(`U_1 ∈ a`) and `μρ^Y` at `U_2 → U_2` (`U_2 ∈ b'`). The diagram `ρ^X` crosses the strand of `p` once with
+every strand of `X` (the strands of `J` and `W_L`) and nothing else, whatever the vertex; so
+`deg ρ^X = κ_X`, and likewise `deg ρ^Y = κ_Y`, where
+
+    κ_X = Σ_{z ∈ X ∪ {W_L}} [c, c(z)],      κ_Y = Σ_{z ∈ Y ∪ {W_R}} [c, c(z)],
+
+`[c,c] = −2q + σ_c`, `[c,c'] = q + ε_{cc'}` for `c ∼ c'`, `[c, W_L] = q + ε_{kW}` if `c = k`, all others 0.
+(These are also the degrees of the elementary moves `m^X_p`, `m^Y_p` of `p`, PROOFS Lemma 1.)
+Homogeneity of `G` and Lemma 2.4: `deg λ_0 + κ_X = c_a`, `deg μ_0 + κ_Y = c_b`. Hence
+
+    deg λ_0 − deg μ_0 = (c_a − c_b) − κ_X + κ_Y = 2κ_Y − 2κ_X.
+
+With `N = N_X`, `A = #{y ∈ J : c(y) ∼ c}`, `δ = [c = k]`:
 
     2κ_X = N(−4q + 2σ_c) + A(2q + 2ε_{cc'}) + δ(2q + 2ε_{kW}),
     deg e_X = N(2σ_c + 2δ_c) + A(2ε_{cc'} − δ_c) + δ(2ε_{kW} − δ_c),
@@ -170,17 +248,20 @@ the last step by the **minuscule identity** `δ_{c,k} + #{y < p : c(y) ∼ c} �
 `{y < p}` and in a minuscule representation `ν − α_c` is a weight iff `⟨ν, α_c^∨⟩ = 1`; all elements
 of `J` of colour equal or adjacent to `c` are comparable with `p`, hence below it, so `A`, `N` count
 exactly the `y < p`). Dually (right stack = stack of `V^*`, red colour `k*`, poset reversed)
-`2κ_Y − deg e_Y = 2q + δ_c`. So `deg(λ e_X) = deg(μ e_Y)`. The degrees of `r_c, t_{cc'}, u_c`
-(`σ_c + δ_c`, `2ε_{cc'} − δ_c`, `2ε_{cW} − δ_c`) are linearly independent (`r_c` is the only parameter
-with a `σ_c`-component, `u_c` the only one with `ε_{cW}`, `t_{cc'}` and `t_{c'c}` are separated by
-`δ_c`, `δ_{c'}`), so a Laurent monomial is determined by its degree, and `λe_X/(μ e_Y)` is a
-scalar. ∎
+`2κ_Y − deg e_Y = 2q + δ_c`. So `deg(λ_0 e_X) = deg(μ_0 e_Y)`, and by Lemma 2.3 the two Laurent
+monomials `λ_0e_X`, `μ_0e_Y` are equal. ∎
 
 So the *monomial* part of Theorem 2.1 is a consequence of homogeneity and of the minuscule
-identity, for every minuscule representation; what the computation adds is that `κ = ±1` and that
-the terms `λρ^X`, `μρ^Y` are present at every vertex (in the polynomial normalisation and, after a
-regauge, as the leading terms of the renormalised edges, §4). The scalar `κ = ±1` is explained by
-§5 (`E_X ≃ λe_X x_p`, `E_Y ≃ −μe_Y x_p`).
+identity, for every minuscule representation; what the computation adds is that `κ = ±1`, i.e. the
+scalars of `λ` and `μ` agree up to sign. *Presence of the terms (corrected after R09_12 §C.7):* in the
+klrw dumps the terms (i), (ii) are **not** present at every source of their part — at 10 of the 47
+steps of `09_logs/coeff_rule_all.log` one of them misses sources: `sl_4 ω_2` `S_1→S_0` ((i) at 7 of 8
+sources), `sl_5 ω_2` `S_1→S_0` ((i) 23, (ii) 29 of 32), `S_2→S_1` and `S_5→S_4` ((i) 28 of 32), `S_4→S_1`
+((i), (ii) 30 of 32), `S_8→S_7` and `S_9→S_8` ((i), (ii) 26 of 32), `D_4 ω_1` `S_1→S_0` ((i) 24, (ii) 29 of 32),
+`S_2→S_1` ((i) 28 of 32), `S_7→S_6` ((i), (ii) 26 of 32) — the dumps are not in a normal form. In the normal
+form N of `10_gluing_normal_form.md` they are present at every source, with one monomial each (10
+Rule 8.1: 34 of 34 adjacent components). (After a regauge they are the leading terms of the
+renormalised edges, §4.) The scalar `κ = ±1` is explained by §5 (`E_X ≃ λe_X x_p`, `E_Y ≃ −μe_Y x_p`).
 
 So **the ratio of the two leading terms is the ratio of the renormalised bigons of `p` with the two
 stacks**; `r_c^{2N}` comes from the `N` same-colour strands (each contributes `q = r²` to `P` and
@@ -312,54 +393,157 @@ In poset language the leading terms of a higher component follow the `ω_1` patt
 
 ---
 
-## 7. The case of a colour occurring once  **[proved: (a)–(d); computed: the rest]**
+## 7. The case of a colour occurring once  **[proved: (a)–(d), with the sign of (b), (d) corrected after R09_12; computed: the rest]**
+
+*Revision (R09_12 §C.1).* The first version of (b) and (d) put the vertex sign `σ = (−1)^{|U|}` of the
+source on the `ρ^Y` piece. That is false: `σ·ρ^Y` is not an anti-chain map `b' → c` (it anti-commutes
+with the `X`-part and commutes with the `Y`-part of the differentials), and `λσρ^X + μσρ^Y + G_BB` is a
+gluing component for no `G_BB` as soon as `μ ≠ 0` and `K' ≠ ∅` (the referee's `R09_signs71.py`; my
+`checks/F09_thm71.py`, control `(b2ctl)`: fails at exactly the steps with `K' ≠ ∅`). The correct twist on
+the `ρ^Y` piece is `σ' = (−1)^{|U|+|U_Y|} = −(−1)^{|U_X|}`, which is 12's `ext_sign` (12 §1). The statements
+(b) (second half) and (d) below and their proofs are **post-referee (not refereed)**; (a) (with the cube
+signs now written out), (b) (first half) and (c) are unchanged in substance.
 
 **Theorem 7.1.** Let `p ∈ P` be such that `c = c(p)` occurs only once in `P`; `J' = J ⊔ {p}` ideals.
-Use the tree-formula model of the envelopes with the product sign of `PROOFS.md` Prop. 6, and let
-`σ` denote the vertex sign `(−1)^{hdeg}` of the source.
+Use the tree-formula model of the envelopes with the product sign of `PROOFS.md` Prop. 6: global slot
+order = the left stack (innermost first), then the right stack (innermost first); `p` is the outermost
+slot of the left stack of `S_{J'}` and of the right stack of `S_J` (§1). For a vertex `U` (the set of
+elements in the upper state `B_L` or `C`) write `U_X = U ∩ J`, `U_Y = U ∩ K'`, and put
 
-(a) `F^X = m^X_p` and `F^Y = m^Y_p` (the elementary moves; no tree corrections).
+    σ(U) = (−1)^{|U|}  (U ∈ a),      σ'(U) = (−1)^{|U|+|U_Y|} = −(−1)^{|U_X|}  (U ∈ b'),      τ(U) = (−1)^{|U_X|}  (U ∈ b').
+
+(In the exterior encoding of 12 §1 — vertex `U` ↔ the wedge `g_U` in the slot order of its envelope —
+`σ` and `σ'` are the matrix entries of the one operator `P = (−1)^{|·|}` read with the slot order of
+`S_{J'}` at the source and of `S_J` at the target; `σ'/σ = (−1)^{|U_Y|}` is the Koszul sign of moving `g_p`
+past the generators of `U_Y`.)
+
+(a) The components of `d_{J'}` from `b'` into `a`, and of `d_J` from `c` into `b''`, are only `U → U ∖ p`, and
+
+    F^X(U → U∖p) = (−1)^{|U_Y|} m^X_p,        F^Y(U → U∖p) = + m^Y_p,
+
+`m^X_p`, `m^Y_p` the elementary (bare) moves of `p` through `X`, resp. `Y` (no tree corrections).
 
 (b) The reduced diagrams `ρ^X : p X Y → X p Y` and `ρ^Y : X p Y → X Y p` (only `p` moves,
 rightwards) are natural: `(1_p ⊗ a)·ρ^X = ρ^X·(a ⊗ 1_p)` for every element `a` of the algebra of the
 block `X` (strands of `J` and `W_L`), and likewise for `Y`. Hence `σρ^X ⊠ 1_Y : a → b''` and
-`σ 1_X ⊠ ρ^Y : b' → c` are anti-chain maps.
+`σ' 1_X ⊠ ρ^Y : b' → c` are anti-chain maps. (A vertex twist `s` makes `1_X ⊠ ρ^Y` anti-chain iff
+`s = ±(−1)^{|U_X|}`; `σ = (−1)^{|U|}` works only if `K' = ∅`.)
 
-(c) `m^X_p · ρ^X = P_X · e`, `ρ^Y · m^Y_p = P_Y · e` with
-`P_X = Q_{c c(y_-)}(x_p, x_{y_-})` if `p` is not the minimum of `P` (`y_-` = the unique element of `J` of a
-colour adjacent to `c`), `P_X = u_k x_p` if `p` is the minimum (then `c = k`); `P_Y` likewise with the
-unique element `y_+` of `K'` of adjacent colour, resp. `u_{k*}x_p` if `p` is the maximum.
+(c) `m^X_p · ρ^X = P_X · e`, `ρ^Y · m^Y_p = P_Y · e` (dots at the source) with
+`P_X = Q_{c c(y_-)}(x_p, x_{y_-}) = t(p→y_-)x_p + t(y_-→p)x_{y_-}` if `p` is not the minimum of `P` (`y_-` = the
+unique element of `J` of a colour adjacent to `c`), `P_X = u_k x_p` if `p` is the minimum (then `c = k`);
+`P_Y` likewise with the unique element `y_+` of `K'` of adjacent colour, resp. `u_{k*}x_p` if `p` is the
+maximum.
 
-(d) For Laurent monomials `λ, μ` and a map `G_BB : b' → b''`,
-`G = λσρ^X + μσρ^Y + G_BB` is an anti-chain map `S_{J'} → S_J` iff
-`d G_BB + G_BB d = ∓(λ P_X − μ P_Y)` (multiplication operators on the cube `b`, signs as in §1). If
-`λ t_{c,c(y_-)} = μ t_{c,c(y_+)}` (with `t_{c,W} := u`; this is `λ e_X = μ e_Y`) the right side is
-`λ t_{c(y_-),c} x_{y_-} − μ t_{c(y_+),c} x_{y_+}`, and `G_BB = λ t_{c(y_-),c} H_- − μ t_{c(y_+),c} H_+` for
-any null-homotopies `H_∓` of `x_{y_∓}` on `X`, resp. `Y`.
+(d) Let `λ, μ ∈ R` (e.g. Laurent monomials) and let `G_BB : b' → b''` be a map. Then
+`G = λσρ^X + μσ'ρ^Y + G_BB` is an anti-chain map `S_{J'} → S_J` iff
 
-*Proof.* (a) 05 Lemma 3.2 applied to the outermost slot `m = p` of the left stack of `J'`: the terms of
-kind (β) have `F = ∅`; kind (γ) needs a pair `(a, p)`, i.e. another slot of colour `c`: none. The same for
-the right stack. (b) Dots: they slide through crossings of different colours and red–black
+    d G_BB + G_BB d  =  −τ · (λ P_X − μ P_Y)          on b' → b'',                                    (7.1)
+
+where `d G_BB` = `d_{J'}|_{b'→b'}·G_BB`, `G_BB d` = `G_BB·d_J|_{b''→b''}`, and `τ·f` (`f` a polynomial in the dots)
+denotes the map `b' → b''` whose only component at `U ∈ b'` is `U → U ∖ p` (the same idempotent), equal to
+`τ(U) f e`. The twisted identity `τ·1` is a (commuting) chain map `b' → b''`; the untwisted identity is
+neither a chain nor an anti-chain map when `J ≠ ∅`. If `λ t(p→y_-) = μ t(p→y_+)` (with `t(p→y_-) := u_k` if `p`
+is the minimum, `t(p→y_+) := u_{k*}` if `p` is the maximum; this is `λe_X = μe_Y`), the `x_p`-terms cancel:
+`λP_X − μP_Y = λ t(y_-→p) x_{y_-} − μ t(y_+→p) x_{y_+}` (a term read as 0 when `p` is the minimum, resp. the
+maximum). Consequently, **if** there are maps `H_-, H_+ : b' → b''` with `dH_∓ + H_∓d = τ·x_{y_∓}`
+(null-homotopies of the twisted dot operators), then `G_BB = −λ t(y_-→p) H_- + μ t(y_+→p) H_+` satisfies
+(7.1). Whether such `H_∓` exist is not part of the statement: in general only after multiplying `λ, μ` by
+suitable monomials (the dot lemma, Complement (e)); for multiplicity-free blocks they are the telescoping
+sums of reverse moves of Corollary 11.2 / 12 Theorem 2.3.
+
+*Proof.* **The differentials on the four cubes.** By 05 Lemma 3.2, applied to the outermost slot `p` of
+the left stack of `S_{J'}` and of the right stack of `S_J` (kind (γ) needs a pair `(a, p)`, i.e. a second
+slot of colour `c`: none), and by Prop. 6 (the terms of the left stack are multiplied by
+`(−1)^{|U ∩ right stack|}`; no cross terms), the components of `d_{J'}`, `d_J` between vertices with the same
+position of `p` are the terms of the two blocks with `p` a spectator. Write a term of the `X`-block (the
+tree formula of the stack `J` alone) as `κ·x` and a term of the `Y`-block (stack `K'` alone) as `κ'·y`, `κ, κ'`
+their coefficients and `x, y` their diagrams. At a vertex `U` the term appears with the coefficient
+
+| cube | `X`-term | `Y`-term |
+|---|---|---|
+| `a` (`S_{J'}`, `p ∉ U`, `p` at the far left) | `(−1)^{|U_Y|} κ` | `κ'` |
+| `b'` (`S_{J'}`, `p ∈ U`, `p` right of `X`) | `−(−1)^{|U_Y|} κ` | `κ'` |
+| `b''` (`S_J`, `p ∉ U`, `p` left of `Y`) | `(−1)^{|U_Y|} κ` | `κ'` |
+| `c` (`S_J`, `p ∈ U`, `p` at the far right) | `−(−1)^{|U_Y|} κ` | `−κ'` |
+
+and with the diagram `x` resp. `y` juxtaposed with the vertical strand of `p` at the stated place (05
+Lemma 3.2 and its Convention: the klrw basis braids satisfy `β_w = ι_Lβ_{w'}` in case 1 and `ι_Rβ_{w'}` in case
+(α)). Reasons: on `a` and `b''`, `p ∉ U`, case 1 of 05 Lemma 3.2 changes nothing, and the Prop. 6 sign of the
+left-stack terms is `(−1)^{|U_Y|}` on both envelopes; on `b'`, case (α) for the left stack of `S_{J'}` gives
+`−1`, the Prop. 6 sign is `(−1)^{|U_Y|}`; on `c`, the Prop. 6 sign is `(−1)^{|U_Y|+1}` (`p ∈ U` lies in the right
+stack of `S_J`) and case (α) for the right stack of `S_J` gives `−κ'`. So **`a` and `b''` carry the same signs;
+`b'` and `c` carry the same signs on the `X`-terms and opposite signs on the `Y`-terms.** Every term lowers
+`|U|` by one: an `X`-term lowers `|U_X|` and keeps `U_Y`, a `Y`-term lowers `|U_Y|` and keeps `U_X` (the mover and
+the pairs of a block term lie in that block). — (a) The components out of `b'` that change the position of
+`p` are the terms of the left stack of `S_{J'}` with mover `p`: kind (β), `F = ∅`, sign `+1` in the stack,
+times the Prop. 6 sign `(−1)^{|U_Y|}`; dually the right stack of `S_J` (no Prop. 6 sign on the right stack).
+
+(b) *Naturality.* Dots: they slide through crossings of different colours and red–black
 crossings (R2). A crossing `ψ_i` of two strands `S, S'` of the block: the braid move of `ψ_i` past the
 strand `p` is a triple point of `p, S, S'` in which `p` is an outer strand (it enters from one end);
 it is bad only if the two outer strands are black of one colour and the middle one adjacent or red
 (README); the outer strands are `p` and one of `S, S'`, which has a colour `≠ c`. So every braid move
 is exact and commutation moves are (R1); `ρ^X` commutes with every generator of the algebra of `X`,
-hence with every element (the relations are local, `ι_L`, `ι_R` are homomorphisms). The envelope
-differentials restricted to `a` and `b''` are both `d_X ⊠ d_Y` with `p` a spectator (05 Lemma 3.2,
-case 1 and (α); Prop. 6 for the second stack), so `ρ^X ⊠ 1` commutes with them, and the vertex
-sign `σ` turns a commuting map of odd total degree into an anti-commuting one (the computation
-`D(σf) + (σf)D = σ(df − fd)` with the Koszul rule `d(x⊗y) = (−1)^{|y|}dx⊗y + x⊗dy`). (c) The word
-`m^X_p ρ^X` moves only `p`, which crosses every strand `z` of the block twice and nothing else; no
+hence with every element (the relations are local, `ι_L`, `ι_R` are homomorphisms). The diagrams of the
+other block commute with `ρ^X` (resp. `ρ^Y`) by (R1) (disjoint strands at disjoint positions). *Anti-chain
+property.* Let `f` have the components `f(U) = s(U)·ρ(U)` (`U → U`) for a vertex sign `s`, with `ρ = ρ^X` on
+`a → b''`, resp. `ρ = ρ^Y` on `b' → c`. For a block term `U → U'` with coefficients `θ` on the source cube and
+`θ'` on the target cube (table) and diagrams `z`, `z'` (the same block diagram with `p` on either side of
+the block), the component `U → U'` of `d f + f d` is `θ s(U')·zρ + s(U) θ'·ρz' = (θ s(U') + θ' s(U))·zρ`, by
+naturality `zρ = ρz'`; and `zρ ≠ 0` when `z` is an elementary move (a reduced diagram: no pair of strands
+is crossed by both factors; (F1)), while the elementary moves (coefficient `±1`) connect the cube. For `ρ^X` (`a → b''`): `θ' = θ` for both kinds of terms, so `f` is anti-chain iff
+`s(U') = −s(U)` for every term, i.e. `s = ±σ`. For `ρ^Y` (`b' → c`): `θ' = θ` for the `X`-terms and `θ' = −θ` for the
+`Y`-terms, so `f` is anti-chain iff `s(U') = −s(U)` across `X`-terms and `s(U') = s(U)` across `Y`-terms, i.e.
+`s = ±(−1)^{|U_X|}`, e.g. `s = σ'`. (With `s = σ` the `Y`-components are `2θσ(U')·zρ^Y`, non-zero whenever a
+`Y`-term exists, i.e. whenever `K' ≠ ∅`.)
+
+(c) The word `m^X_p ρ^X` moves only `p`, which crosses every strand `z` of the block twice and nothing else; no
 three strands cross pairwise, no two strands of equal colour cross (c unique), and the strands of
 the pairs `{p, z}` cross no strand of their own colour. So 05 Lemma 1.3 applies: the product is
 `∏_z Q_{pz}` times the reduced diagram of the identity, `Q_{pz} = Q_{c,c(z)}(x_p,x_z)` for adjacent
 colours, `u_k x_p` for `z = W_L` of colour `c`, `1` otherwise. By the minuscule identity (proof of
 Prop. 2.2) with `N = 0`, `#{y < p : c(y) ∼ c} + δ_{c,k} = 1`, and all elements of `J` of adjacent
-colour are below `p`: exactly one factor is `≠ 1`. Dually for `Y`. (d) Split `D² = 0` on the cone by
-the position of `p`: the blocks `a → b''`, `b' → c` are (b); there is no block `a → c`; the block
-`b' → b''` is `F^X·G_AB + G_BC·F^Y + dG_BB + G_BBd = 0`, and by (c) the first two terms are `±λP_X`,
-`±μP_Y` times the identity. ∎
+colour are below `p`: exactly one factor is `≠ 1`. Dually for `Y`.
+
+(d) Split `d_{J'}G + Gd_J = 0` by the position of `p` at source and target. `a` is a subcomplex of `S_{J'}`
+and `b''` one of `S_J`, and `G` maps `a` into `b''`; so the block `a → b''` is `d_aG_AB + G_ABd_{b''} = 0`, the block
+`b' → c` is `d_{b'}G_BC + G_BCd_c = 0` (both hold by (b)), the block `a → c` vanishes identically, and the
+block `b' → b''` is
+
+    F^X·G_AB + G_BC·F^Y + d G_BB + G_BB d = 0.
+
+At `U ∈ b'`, by (a) and (c), with `|U| − 1 = |U_X| + |U_Y|`:
+`F^X(U)·G_AB(U∖p) = (−1)^{|U_Y|} m^X_p · λ(−1)^{|U|−1}ρ^X = λ τ(U) P_X e` and
+`G_BC(U)·F^Y(U) = μσ'(U) ρ^Y m^Y_p = −μ τ(U) P_Y e`. So the block condition is (7.1). *The twisted identity.*
+For an `X`-term `U → U'` inside `b'` (coefficient `−(−1)^{|U_Y|}κ`, and `+(−1)^{|U_Y|}κ` for the same term
+`U∖p → U'∖p` inside `b''`, with the same diagram `x`) the two composites through `τ·1` are
+`−(−1)^{|U_Y|}κ τ(U') x` and `τ(U)(−1)^{|U_Y|}κ x`, equal because `τ(U') = −τ(U)`; for a `Y`-term both are
+`κ'τ(U)y` (`τ(U') = τ(U)`). Without `τ` the `X`-composites differ by the sign `−1`, the `Y`-composites
+agree. (So `τ·(λP_X − μP_Y) = F^XG_AB + G_BCF^Y`, a composite of anti-chain maps, is a chain map, and so is
+`τ·x_q` for a dot on any strand not touched by the blocks, e.g. `q = p`; hence also `t(y_-→p)τ·x_{y_-}` and,
+the algebra being free over `R` (F1), `τ·x_{y_-}` — likewise `τ·x_{y_+}`: the question of null-homotopies
+of them makes sense.) The rest is the computation of the `x_p`-coefficient: `λP_X − μP_Y` has
+`x_p`-coefficient `λ t(p→y_-) − μ t(p→y_+)`, and with `H_∓` as stated
+`d G_BB + G_BB d = −λ t(y_-→p) τ·x_{y_-} + μ t(y_+→p) τ·x_{y_+} = −τ·(λP_X − μP_Y)`. ∎
+
+*Check [computed, post-referee].* `checks/F09_thm71.py` (direct composition, exact over `ℚ[r,t,u]`, all
+vertices; logs `checks/F09_logs/thm71_*.log`) tests every claim of (a)–(d) separately — the components
+of (a) with their signs; the blocks `a → b''`, `b' → c` of `df + fd` for `σρ^X`, `σ'ρ^Y`; the composites of
+(c) against the explicit polynomials `P_X`, `P_Y`; `F^XG_AB = λτP_Xe`, `G_BCF^Y = −μτP_Ye`; the twisted
+identity as a chain map; and, with `G_BB` the chain homotopies of Rule 11.1 with the signs of
+Corollary 11.2, that (7.1) holds and `D² = 0` on the cone — at every unique-colour step of `sl_4 ω_2` (4),
+`D_4 ω_1` (4), `sl_5 ω_1` (4) (the cases of `R09_signs71.py`), and of `sl_5 ω_2` (6; also with random
+linear extensions of both blocks, which differ from the default chains at 4 of the 6 steps), `sl_6 ω_2`
+(8), `D_4 ω_3` (4), `D_5 ω_1` (4): **34 of 34 steps** (40 runs), including the 6 steps (`sl_5 ω_2`: 2,
+`sl_6 ω_2`: 4) where a block has a repeated colour — Theorem 7.1 does not need multiplicity-free blocks, and
+at these steps the full map with the chain homotopies also passes, as 12 found. Controls: 09's original
+sign `σρ^Y` fails at exactly the 33 steps with `K' ≠ ∅` (not at the one step with `K' = ∅`, `sl_5 ω_1`
+`J = {p1,p2,p3}`), at exactly the sources with `U_Y ≠ ∅` (6, 6, 4, 4 of 8 at `sl_4 ω_2`, 28, 28, 24, 24 of 32
+at `D_4 ω_1`, 7, 6, 4 of 8 at `sl_5 ω_1`, as in `R09_logs/signs71.log`); with it `G_BCF^Y ≠ −μτP_Ye` at exactly
+half of the sources of `b'` at each of these 33 steps (the relative sign is `(−1)^{|U_Y|}`); the untwisted
+identity fails to be a chain map at exactly the 33 steps with `J ≠ ∅`; flipping the sign of one (iii)
+term at one source breaks `D² = 0` at every step.
 
 **Complements [computed].** (e) *Dot lemma.* In all unique-colour steps of the data the dot
 remainders are null-homotopic after multiplication by the polynomial-normalisation monomials, and
@@ -415,8 +599,9 @@ is **open**; the data agent can test the candidate
 
 ### 8.2 The intertwiner model of one step
 
-**Proposition 8.2 (the intertwiner cube is a Koszul complex) [proved].** In the intertwiner cube
-`C_Φ` of one stack (06 §4, any word, any red colour) let `Ψ_j(I) : e_{I∖j} → e_I` (`j ∉ I∖j`) be the
+**Proposition 8.2 (the intertwiner cube is a Koszul complex) [proved; R09_12: correct and complete,
+2048 identities checked].** In the intertwiner cube
+`C_Φ` of one stack (06 §4, any word, any red colour) let, for `j ∈ I`, `Ψ_j(I) : e_{I∖j} → e_I` be the
 reverse elementary move of slot `j` with intertwiners. Then `Φ_i Ψ_j = Ψ_j Φ_i` for `i ≠ j` (as
 elements between the same idempotents) and `Φ_j Ψ_j = Ψ_j Φ_j = P_j e`, with the labelled polynomial
 `P_j = q_{jW} ∏_{z<j} q_{jz}`. Consequently `h_j := ±Ψ_j` (the Koszul sign of 06 Prop. 4.3) satisfies
@@ -450,8 +635,8 @@ stacks (`P_j` as in Prop. 8.2: inner = below `j` in the left stack, above `j` in
 
 **Observation 8.4 [computed, `09_phi_model.py`, log `09_logs/phi_model.log`; Gröbner bases over
 `ℚ[r,t,u,x]`, membership after inverting the parameters].** With `α = e_Y`, `β = e_X` (§2), (8.2) is
-solvable at **34 of 38** steps: all of `sl_{n+1} ω_1` (`n ≤ 5`), all 6 of `sl_4 ω_2`, 10/12 of `sl_5 ω_2`,
-6/8 of `D_4`. For `ω_1` (no twins) it is exactly the linear relation `Σ(−1)^xT_xQ_x = 0` of 02 Lemma 5.1
+solvable at **37 of 41** steps: all 15 of `sl_{n+1} ω_1` (`n ≤ 5`: 1+2+3+4+5), all 6 of `sl_4 ω_2`, 10/12 of
+`sl_5 ω_2`, 6/8 of `D_4` (log `09_logs/phi_model.log`; the earlier "34 of 38" was a miscount, R09_12 §F.2). For `ω_1` (no twins) it is exactly the linear relation `Σ(−1)^xT_xQ_x = 0` of 02 Lemma 5.1
 and `N` **is** the `d = 1` part of the `ω_1` I-brane ((i), (ii), and (iii) = the Koszul homotopy
 `Σ c_j h_j`): *the `ω_1` I-brane is its own intertwiner model.* Without the factors `ζζ'`, (8.2) fails at
 every step with `N_X ≠ N_Y`. **It fails at the four extreme steps** `sl_5` `S_1→S_0`, `S_9→S_8`, `D_4`
@@ -475,11 +660,11 @@ At the four steps where (8.2) fails the obstruction (normal form modulo `I`) is 
 
     D = ∏_{a < b, c(a) = c(b), a, b both in J or both in K', {a,b} ∌ p} (x_a − x_b)²
 
-the relation `D·(e_Y ζ_Y² P_X − e_X ζ_X² P_Y) ∈ I` holds at all four (and trivially at the other 34,
+the relation `D·(e_Y ζ_Y² P_X − e_X ζ_X² P_Y) ∈ I` holds at all four (and trivially at the other 37,
 `I` being an ideal); with `D` unsquared it still fails. So the uniform renormalisation of the
 intertwiner square is **by the squared discriminant `Δ = ζ_X²ζ_Y²·D` of all same-colour pairs inside
 each stack** (the vertical maps `α Δ/ζ_X² ·Ψ^X`, `β Δ/ζ_Y²·Ψ^Y`, up to the relabelling of `ζζ'`): (8.2)
-then holds at **38 of 38** steps. This is the square of the diagonal `ζ_I` of the comparison maps of
+then holds at **41 of 41** steps. This is the square of the diagonal `ζ_I` of the comparison maps of
 06 Def. 6.2, as expected if the transport is through `G_{J'}`, `G_J`.
 
 ## 9. Two occurrences of a colour (question 5)  **[what the data show]**
@@ -551,34 +736,69 @@ moving strand `p` crosses the red strand of its own colour while its twin is on 
       c'_i the same with μ and the Y-chain,   λ e_X = μ e_Y  (Prop. 2.2),
 
   `λ, μ` the smallest monomials with `λe_X = μe_Y` making every `c_i, c'_i` polynomial.
-* *Signs:* each piece carries the vertex sign twist that makes it an anti-chain map (`ρ`), resp.
-  makes `dH + Hd` diagonal (`H`) — klrw's Koszul convention —, and a global sign per piece; the
-  global signs are the only thing fixed by trying (`D² = 0`).
+* *Signs (first version, used by `09_generator.py` on the klrw dumps):* each piece carries the vertex
+  sign twist that makes it an anti-chain map (`ρ`), resp. makes `dH + Hd` diagonal (`H`) — klrw's Koszul
+  convention —, and a global sign per piece; the global signs are fixed by trying (`D² = 0`). This
+  recipe is not a definite statement and it fails at the two `sl_5 ω_2` steps with a twin pair in a
+  block (below). *Superseded* (after R09_12 §C.2) by the closed signs of 12 Rule 2.1, written as vertex
+  twists in Corollary 11.2.
 
 The telescoping coefficients are those of the dot lemma: `[d, H_{y_i}] = Q(y_i, y_{i+1})` (the
 bigon of `y_i` with the next chain element, or `u x_{y_s}`), so `Σ c_i [d,H_{y_i}] = λ t(y_0→p) x_{y_0}`
 cancels the X-remainder of the square, and likewise for `Y`. For `ω_1` this is exactly the
 polynomial model of 02 Cor. 6.5 (e.g. `sl_4 ω_1` `S_1→S_0`: `λ = π_1 = t_12t_23u_3`, `μ = π_2 = u_1t_23u_3`).
 
-**Corollary 11.2 [proved].** If `c(p)` occurs once in `P` and the colours of `J` are pairwise
-distinct, and so are those of `K'`, then Rule 11.1 (with the Koszul signs) is a gluing component:
-`D² = 0` on `Cone(S_{J'} → S_J)`.
+**Corollary 11.2 [proved; restated after R09_12 §C.2 with the signs of 12 Rule 2.1 — the restatement
+and the translation below are post-referee; the proof is 12 Theorem 2.3, refereed by R09_12].** Let
+`c(p)` occur once in `P`, let the colours of `J` be pairwise distinct, and so those of `K'`. Use the
+tree-formula envelopes and the vertex signs `σ`, `σ'` of Theorem 7.1, and let `λ, μ, c_i, c'_i` be those
+of Rule 11.1 (the least monomials, as in 12 Rule 2.1). Define `G` at a source `U` of `S_{J'}` by
 
-*Proof.* The cubes `X`, `Y` have pairwise distinct colours, so their differential is `δ₀` (no
-exchange pairs) and they coincide with their intertwiner cubes; Prop. 8.2 applies to them:
-`[d, H_y] = P_y` with `P_y = q_{yW}∏_{z inner to y} q_{yz}`. By the minuscule identity for `y` (no element
-of the colour of `y` below it, the colours of `J` being distinct) exactly one factor is non-trivial:
-`P_{y_i} = Q(y_i, y_{i+1})` (`t(y_i→y_{i+1})x_{y_i} + t(y_{i+1}→y_i)x_{y_{i+1}}`), resp. `u_k x_{y_s}`; and the
-chain is well defined (the element `y_{i+1}` is unique). The recursion for `c_i` is exactly
-`Σ_i c_i P_{y_i} = λ t(y_0 → p) x_{y_0}` (telescoping; the last term cancels against `c_s u_k x_{y_s}`).
-Likewise for `Y`. With `λ e_X = μ e_Y`, Theorem 7.1(d) gives `D² = 0`: the `x_p`-terms of `λP_X − μP_Y`
-cancel and the remainder `λ t(y_0→p)x_{y_0} − μ t(y'_0→p)x_{y'_0}` is `[d, Σc_iH_{y_i} − Σc'_iH_{y'_i}]`. The
-`H` for `X` and the moves of `Y` commute (far apart), the signs being those of the Koszul complex. ∎
+    U ∈ a :   G(U) = λ σ(U) ρ^X ,
+    U ∈ b':   G(U) = μ σ'(U) ρ^Y + Σ_{i : y_i ∉ U} (−1)^i c_i ε_i(U) h_{y_i} − Σ_{i : y'_i ∉ U} (−1)^i c'_i ε'_i(U) h_{y'_i},
 
-This covers `ω_1` (all steps; it reproves the `d = 1` part of 02 Theorem A in a uniform way), `sl_4 ω_2`
-steps 2–4, `D_4` steps 3–5, `sl_5 ω_2` step `S_3 → S_2`. The steps where `c(p)` is unique but a block has
-a repeated colour (`sl_5 ω_2`: `p2` with the pair `(p3, p6)` in `K'`; `p5` at `S_8→S_7` with `(p1, p4)` in `J`)
-are covered by the computation below only.
+where `h_y : U → (U ∖ p) ∪ y` is the bare reverse move of `y` (`p: B_L → B_R`, `y` one region to the right:
+`A → B_L` in `X`, `B_R → C` in `Y`; identity bijection, dot-free) and
+
+    ε_i(U)  = (−1)^{|U|} · (−1)^{#{z ∈ U_X : z outer to y_i in the left stack}},
+    ε'_i(U) = (−1)^{|U|} · (−1)^{#{z ∈ U_Y : z inner to y'_i in the right stack}}.
+
+Then `d_{J'}G + Gd_J = 0`: `G` is a gluing component, `D² = 0` on `Cone(S_{J'} → S_J)`. In the notation of
+Theorem 7.1, `G_AB = λσρ^X`, `G_BC = μσ'ρ^Y`, and `G_BB` = the `h`-terms satisfies (7.1).
+
+*Proof.* The twists `σ, σ', ε_i, ε'_i` are exactly 12's `ext_sign` of the four kinds of terms
+(`(−1)^{|U|}` times the sign of replacing `g_p` in place by `g_y` in the wedge `g_U` and sorting into the slot
+order of `S_J`: `y ∈ J` passes the elements of `U_X` outer to it, `y ∈ K'` those of `U_Y` inner to it;
+checked against `12_lib.ext_sign` at all 24 168 (vertex, term) pairs of all adjacent steps of `sl_4 ω_2`,
+`D_4 ω_1`, `sl_5 ω_2`, `sl_6 ω_2`, `D_5 ω_1`, `checks/F09_extsign.py`, log `checks/F09_logs/extsign.log`), so
+`G` is the map of 12 Rule 2.1, and 12 Theorem 2.3 gives `D² = 0` (its proof, with the step-(a) citation
+repaired to 09 Prop. 8.2, R09_12 §C.3, was rechecked line by line by the referee). In the language of
+Theorem 7.1: the blocks `a → b''` and `b' → c` are Theorem 7.1(b); the block `b' → b''` is (7.1), whose right
+side is `−τ·(λ t(y_0→p)x_{y_0} − μ t(y'_0→p)x_{y'_0})` because `λe_X = μe_Y` cancels the `x_p`-terms; and the
+commutators of the `h`-terms telescope — the cubes `X`, `Y` have pairwise distinct colours, so their
+differential is `δ₀`, they coincide with their intertwiner cubes and Prop. 8.2 gives `m_yh_y = h_ym_y = P_y e`
+with `P_y = Q(y_i, y_{i+1})` (resp. `u_kx_{y_s}`; one factor by the minuscule identity for `y`), the moves of
+other slots commuting with `h_y` (Prop. 8.2 for slots of the same block, (R1) for the other block);
+`Σ_i c_iP_{y_i} = λt(y_0→p)x_{y_0}` is the recursion for the `c_i`. The bookkeeping of the signs in this
+translation is 12 Theorem 2.3, steps (a)–(d). ∎
+
+*(The first version of this proof invoked the first version of Theorem 7.1(d), whose sign was wrong, and
+"the signs being those of the Koszul complex" without computing them; the mathematical content —
+chains well defined, `P_{y_i} = Q(y_i, y_{i+1})`, telescoping, `x_p`-cancellation — was confirmed by
+R09_12.)* *Computed (post-referee, `checks/F09_thm71.py`):* this `G` passes `D² = 0` at all 34 unique-colour
+steps listed after Theorem 7.1, the 28 steps of the corollary among them and also the 6 steps where a
+block has a repeated colour; flipping the sign of one (iii) term at one source is detected at every step.
+
+**Coverage (corrected after R09_12 §C.10).** The corollary covers `ω_1` (all steps; it reproves the
+`d = 1` part of 02 Theorem A in a uniform way), `sl_4 ω_2` steps 2–4 (4 adjacent pairs), `D_4 ω_1` steps 3–5
+(4 adjacent pairs), and **four** of the six unique-colour steps of `sl_5 ω_2`: `S_3 → S_2` (`J = {p1,p3}`, `p5`),
+`S_5 → S_2` (`J = {p1,p3}`, `p2`), `S_6 → S_3` (`J = {p1,p3,p5}`, `p2`), `S_6 → S_5` (`J = {p1,p2,p3}`, `p5`) — the
+first version listed only `S_3 → S_2` (enumeration `R09_logs/thm23_coverage.log`; these are the four steps
+where `09_generator.py` passes, §11 Test). Further cases with such steps (same enumeration): `D_4 ω_3`,
+`D_5 ω_1`, `sl_6 ω_2`, `sl_7 ω_2`, `D_6 ω_1`, `D_7 ω_1`, `sl_8 ω_2` 4 each, `sl_8 ω_1` 7; none in `sl_6 ω_3`, `sl_7 ω_3`,
+`sl_8 ω_3`, `D_5 ω_5`, `D_6 ω_6`, `E_6 ω_1`, `E_6 ω_6`, `E_7 ω_7`. The two remaining unique-colour steps of `sl_5 ω_2`
+(`S_4→S_1`: `p2` with the pair `(p3, p6)` in `K'`; `S_8→S_7`: `p5` with `(p1, p4)` in `J`) are outside the
+corollary; there Theorem 7.1 holds and the map above passes `D² = 0` by computation (12 §2.5; `F09_thm71.py`).
 
 **Test (no ansatz, direct composition; log `09_logs/generator*.log`).** For every adjacent step of
 every dump whose moving colour occurs once: the generated `G` satisfies `D² = 0` on
@@ -592,7 +812,10 @@ single step). Failures, both outside Corollary 11.2: `sl_5 ω_2` `S_4→S_1` (`p
 pair `(p3, p6)`, and the reverse moves `H_{p4}`, `H_{p6}` of the Y-chain no longer have a diagonal
 commutator with `d_Y` — the exchange-pair tree terms of `d_Y` do not commute with them) and
 `S_8→S_7` (`p5`; `J` contains `(p1, p4)`; the same for `H_{p3}`, `H_{p1}`). There the dot homotopy needs
-exchange corrections (the analogue, for reverse moves, of the tree terms) — not determined.
+exchange corrections (the analogue, for reverse moves, of the tree terms) — not determined. *(Superseded,
+noted after R09_12: 12 §2.5 shows that both failures are a sign problem of the trial recipe; with the closed
+signs of Corollary 11.2 the same terms pass `D² = 0` at both steps (12 §2.5; `checks/F09_thm71.py`), the
+off-diagonal parts of the individual commutators `[d, H_y]` cancelling along the chain, 12 §2.)*
 (The first run used a sign-twist search limited to linear functions of the states; it is replaced
 by propagation of vertex signs along the cube edges, `propagate` in `09_generator.py`, which handles
 klrw's quadratic Koszul signs; with it `sl_5 ω_2` `S_6→S_5` passes as well (`α = 1`), log
@@ -608,8 +831,9 @@ and `sl_4 ω_2` (`M = 3`): `D² = 0`, with the same `λ, μ` as the dumps (`u_1t
 per envelope, 640 terms in `G`): **`D² = 0` at both**, `λ = μ = u_1t_21t_32`, chains `p3 > p2 > p1` and
 `p6 < p7 < p8` (log `09_logs/newcase_D5_w1.log`, 30 s each).
 
-For `sl_6 ω_2` (word `21324354`) and the `D_5` spinor (word `5321432534`) every step whose moving colour
-occurs once has a block with a twin pair (e.g. `sl_6`: `p2` with `K' ⊃ {p3,p6}, {p4,p7}…`), so
+For `sl_6 ω_2` (word `21324354`) and the `D_5` spinor (word `5321432534`) every *prefix* step (the steps
+`09_newcase.py` builds) whose moving colour occurs once has a block with a twin pair (other steps of
+`sl_6 ω_2` are under Corollary 11.2, see Coverage above) (e.g. `sl_6`: `p2` with `K' ⊃ {p3,p6}, {p4,p7}…`), so
 Corollary 11.2 does not apply; the run on `sl_6 ω_2`, `M = 2` was stopped (the fallback sign search is
 exponential there) — no conclusion.
 
@@ -665,6 +889,11 @@ examined by me; 10's Rules 8.1–8.5 are the data to test it against).
 
 ### 12.3 Signs without trial (for the steps of Corollary 11.2)  **[derivation sketch; NOT checked by computation, not implemented]**
 
+*(Superseded, noted after R09_12: the closed sign rule was implemented and proved in 12 — Rule 2.1,
+Theorem 2.3, in the exterior encoding with the slot orders of the two envelopes — and is written as
+explicit vertex twists in Corollary 11.2 above. The sketch below, in another encoding, was not compared
+with it.)*
+
 Encode a vertex, as in `GLUING.md` §2, by the monomial `m(v) = ∏_{q ∈ A∪B_L} a_q ∧ ∏_{q ∈ B_L∪C} g_q` in the
 exterior algebra on `a_{p1} < … < a_{pN} < g_{pN} < … < g_{p1}` (`p1, …, pN` a linear extension), states
 `B_R ↔ 1`, `A ↔ a_q`, `C ↔ g_q`, `B_L ↔ a_q g_q`. When every stack involved is multiplicity-free (or more
@@ -686,35 +915,51 @@ propagation). Writing the generator in this encoding was not done.
 
 ## Status
 
-**Proved (human-checkable, in this file):**
-* Prop. 2.2: the monomial part of the coefficient rule (`λe_X = κ μe_Y`, `κ ∈ ℚ`) for every minuscule
-  representation and every adjacent step, from homogeneity, independence of the parameter degrees
-  and the minuscule identity.
+**Proved (human-checkable, in this file).** *Referee status:* all items below passed the referee pass
+`R09_12_referee.md` (one pass by a separate agent inside the project) **except** the parts marked
+post-referee, which were rewritten after it and have not been refereed.
+* Prop. 2.2: the monomial part of the coefficient rule (`λ_0e_X = μ_0e_Y` for the monomial parts, i.e.
+  `λe_X = κ μe_Y`, `κ ∈ ℚ^×`) for every minuscule representation and every adjacent step, from homogeneity
+  (under the hypothesis (V) on the vertex degrees), the independence of the parameter degrees and the
+  minuscule identity. R09_12: correct with two gaps; the gaps are closed by Lemmas 2.3 (leaf peeling) and
+  2.4 (vertex independence) — **post-referee**.
 * Theorem 7.1 (a)–(d): for a colour occurring once, the four edges are the bare elementary /
   reverse moves, natural; their composites are a single linear bigon; the gluing condition reduces
-  to a homotopy for a dot remainder.
+  to a homotopy for a twisted dot remainder. R09_12: (a), (b) first half, (c) correct; **(b) second half
+  and (d) were false as first stated (sign on the `ρ^Y` piece)**; restated with `σ' = −(−1)^{|U_X|}` and the
+  twist `τ = (−1)^{|U_X|}` in (7.1), proofs rewritten — **post-referee**; checked by `F09_thm71.py` (34 of 34
+  steps, controls detected).
 * Prop. 8.2: the intertwiner cube of any stack is a Koszul complex (reverse moves are exact
-  homotopies of the labelled bigon polynomials).
-* **Corollary 11.2: the generator Rule 11.1 gives a gluing component whenever `c(p)` occurs once and
-  each of the two blocks has pairwise distinct colours** (all of `ω_1`, `sl_4 ω_2` steps 2–4, `D_4`
-  steps 3–5, `sl_5 ω_2` `S_3→S_2`); `κ = 1` there (the `x_p`-terms cancel exactly).
-* Elementary: the block decomposition of §1 (Observations 1.1, 1.2) and the Massey equation (6.1).
+  homotopies of the labelled bigon polynomials). R09_12: correct and complete.
+* **Corollary 11.2: Rule 11.1 with the closed signs (explicit vertex twists = 12's `ext_sign`) gives a gluing
+  component whenever `c(p)` occurs once and each of the two blocks has pairwise distinct colours**
+  (all of `ω_1`, `sl_4 ω_2` steps 2–4, `D_4` steps 3–5, `sl_5 ω_2` `S_3→S_2`, `S_5→S_2`, `S_6→S_3`, `S_6→S_5`);
+  `κ = 1` there (the `x_p`-terms cancel exactly). R09_12: as first stated its sign content was undefined
+  and its proof used the false 7.1(d); restated, proof = 12 Theorem 2.3 (refereed) — the restatement and
+  translation are **post-referee**.
+* Elementary: the block decomposition of §1 (Observations 1.1, 1.2; with the cube sign
+  `F^X = (−1)^{|U_Y|}m^X_p`, Theorem 7.1(a)) and the Massey equation (6.1). R09_12: correct.
 
 **Verified by computation only (exact, polynomial algebra over ℚ; cases listed in each section):**
 * the square structure (Prop. 1.3: `sl_4 ω_2`, `D_4`), each edge unique up to homotopy and scalar;
-* the coefficient rule with `κ = ±1` (Theorem 2.1: 48/48 steps, all dumps);
+* the coefficient rule with `κ = ±1` (Theorem 2.1: 47/47 steps of the dumps, and 6/6 of the `l¹` dump);
 * edges = renormalised intertwiners (Obs. 4.1: 56/56 edges);
 * renormalised bigon `E_X ≃ λe_X x_p ≃ −E_Y` (Obs. 5.1: 14/14 steps);
 * no freedom in higher components (Obs. 6.1: `H = 0` at 33 non-adjacent pairs); root support (Obs. 6.2,
   with 4 gauge-dependent exceptions in the raw `sl_5` dump);
-* intertwiner square closes (Obs. 8.4: 34/38 steps with `ζζ'`; **38/38 with the discriminant `D` of the
+* intertwiner square closes (Obs. 8.4: 37/41 steps with `ζζ'`; **41/41 with the discriminant `D` of the
   other twin pairs**, §8.3); the shape of `k` (§8.1, three steps);
 * the rightward edges are not transposes/mirror images of leftward ones (§10, the two twin edges of
   `sl_4 ω_2`);
 * **generator** (§11): `D² = 0` and equal to the dump's map up to a monomial on 27 adjacent steps
   with dumps (15 `ω_1`, 4 `sl_4 ω_2`, 4 `D_4`, 4 `sl_5 ω_2`; `α = ±1` except two `sl_5` steps where the
   generator is smaller by `r_3t_34`), and `D² = 0` on 2 new steps without dump (`D_5 ω_1`) and on the
-  two `sl_4` controls; fails on the 2 `sl_5` steps outside Corollary 11.2 (a block with a twin pair).
+  two `sl_4` controls; with the trial signs it fails on the 2 `sl_5` steps outside Corollary 11.2 (a block
+  with a twin pair) — a sign problem only (12 §2.5); with the closed signs they pass;
+* *(post-referee)* the corrected Theorem 7.1(a)–(d) and the map of Corollary 11.2 by direct composition
+  (`F09_thm71.py`): 34 of 34 unique-colour steps of `sl_4 ω_2`, `sl_5 ω_1`, `sl_5 ω_2` (also with random
+  chains), `sl_6 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, incl. 6 steps with a repeated colour in a block; the
+  explicit twists equal 12's `ext_sign` at 24 168 (vertex, term) pairs (`F09_extsign.py`).
 
 **Conjectured:** Conjecture R (§8.1) in general; `κ = ±1` in general; Obs. 6.1 and the reflection
 support (in a suitable gauge) in general; the dot lemma for all minuscule stacks; the transport from
@@ -734,6 +979,11 @@ the discriminant-renormalised intertwiner model to the true brane.
 * normal forms: dot-free and exchange-free representatives do not exist (§3, agreeing with 10).
 * generator: a vertex-sign search restricted to linear functions of the states misses klrw's
   quadratic Koszul signs (replaced by sign propagation along the cube).
+* **(R09_12)** Theorem 7.1(b) second half and (d) as first stated: the vertex sign `σ = (−1)^{|U|}` on the
+  `ρ^Y` piece; `σρ^Y` is not an anti-chain map `b' → c` when `K' ≠ ∅` (e.g. `sl_4 ω_2`, step `J = {p1}`,
+  `p = p2`: the block `b' → c` of `df + fd` is non-zero at 6 of 8 sources), and Corollary 11.2's proof relied on it. Corrected (§7, §11).
+* **(R09_12)** miscounts: Theorem 2.1 "48" (47), Obs. 8.4 "34 of 38" (37 of 41), §8.3 "38 of 38" (41 of 41);
+  the coverage of Corollary 11.2 in `sl_5 ω_2` (four steps, not one). Corrected.
 
 **Round 3 (brief of the project lead), done / not done:** corrected dot homotopies — partial
 (§12.1: the transposed tree terms of the mover are necessary, a residual pure exchange remains when the
@@ -745,10 +995,12 @@ conjecture until checked).
 
 **Not done (from the second brief):** a generator for steps with a repeated moving colour (it needs
 a formula for the hand-over corrections of `R` and for the exchange terms of `G_BB`; the systematic
-data are being collected in the normal form N of `10_gluing_normal_form.md`, which I adopt); tests on
-new cases without dumps (`D_5 ω_1`, `sl_6 ω_2`, `D_5` spinor — Rule 11.1 applies there to the steps
-of Corollary 11.2, but an envelope builder without dumps was not written); the higher components in
-the generator's gauge; a general proof of the dot lemma and of `κ = ±1`.
+data are being collected in the normal form N of `10_gluing_normal_form.md`, which I adopt; 12 §§3–6
+later gave one); tests on new cases without dumps: *done* for `D_5 ω_1` (§11, `09_newcase.py` builds the
+envelopes from the tree formula without dumps; `D² = 0` at both prefix steps `M = 4, 5`), *not concluded*
+for `sl_6 ω_2` (run stopped) and not run for the `D_5` spinor — both were later done by 12 (§§2.5, 4)
+(this item was stale in the first version: R09_12 §F.3); the higher components in the generator's gauge;
+a general proof of the dot lemma and of `κ = ±1`.
 
 **Open:** a closed formula for `k` (Conjecture R) and hence for `R^X` with multiplicity ≥ 2; the
 general dot lemma (with exchange corrections when a block has a twin pair); the transport from the
