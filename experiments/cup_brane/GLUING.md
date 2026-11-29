@@ -2,7 +2,9 @@
 
 Status marks as in `NOTES.md`: **[verified]** = exact computation, **[conjecture]** =
 extrapolation, **[proved]** = written proof in `proofs/`, refereed inside the project (mark added
-2026-11-27; the corrections of that date are marked "Update"; master list: `PROOFS.md`).
+2026-11-27; the corrections of that date are marked "Update"; master list: `PROOFS.md`),
+**[proved, not refereed]** = written proof in `proofs/` that no referee has read (mark added
+2026-11-29, with the updates of that date and §5).
 Conventions of `klrw/standard_ebranes.py`: all scalings on, parameters
 invertible (Laurent ring), gluing along the linear extension of the weight poset, each step
 a cone over the unique Ext class.
@@ -41,7 +43,8 @@ General observations **[verified on these cases]**:
 * No gluing component is an identity map.
 * `r` and dots occur in the gluing maps only when a colour repeats (`ω_2`, `D_4`).
 * For `ω_2` and `D_4` the chain map is far from unique (large spaces of null-homotopic maps),
-  so a normal form has to be chosen before looking for a formula. Not done yet.
+  so a normal form has to be chosen before looking for a formula. Not done yet. *(Update
+  2026-11-29: done, the normal form N of `proofs/10_gluing_normal_form.md`; see §5.)*
 
 ## 2. Closed formula for `sl_{n+1}`, `ω_1`
 
@@ -188,11 +191,104 @@ So the gluing map is unique only at a few steps (3 of 7 for `D_4`, 1 of 9 for `s
 elsewhere large families of homotopies remain even over the polynomial algebra, and a
 normal form is needed.
 
+> **Update 2026-11-29 (uniqueness is not a property of the moving colour; `proofs/09` §7(f)).** The
+> description of steps 2–4 of `sl_4 ω_2` above suggests that the gluing map is unique when the
+> element that changes stack has a colour occurring once. **This is false in general:** in `sl_5 ω_2`
+> step 4 moves `p2`, whose colour 1 occurs once in the poset, and there are 70 chain maps, 69 of them
+> null-homotopic (the list above) **[verified]**. The homotopies there are label exchanges of the
+> other repeated colours inside the two blocks, so whether the representative is unique depends on the
+> whole step. What is unique in every case computed is the class (Ext is one-dimensional at every step)
+> and, at the 14 steps of `sl_4 ω_2` and `D_4 ω_1` where it was computed, each edge of the square of §5
+> up to homotopy and a scalar (`proofs/09` Prop. 1.3) **[verified]**. The terms of steps 1 and 5 "of order
+> `r_2` in which `p1` and `p4` exchange labels, some with one dot" are, by `proofs/09` §9, the `r`-part of
+> the intertwiner surviving the division by `ζ' = x_p − x_y` together with gauge terms; their dots cannot
+> be removed by any homotopy, in any basis of reduced braids with dots at either end (`proofs/10` §2.3;
+> **[proved, not refereed]**, resting on an exact rigidity computation), and the 6-dimensional
+> family is fixed by the normal form N of `proofs/10` (§5). The description of steps 2–4 itself is
+> confirmed: (iii) `= t_{2,c(p)}(H_{p1} − H_{p4})` with the reverse moves `H` of the chain elements
+> (`proofs/09` §7(e)).
+
 ## 4. Open
 
 * A rule for the steps in which the element changing stack has a repeated colour, and for the
   components between non-adjacent envelopes; then the same for `sl_5 ω_2` and `D_4`. (Still
   open on 2026-11-27: `PROOFS.md` C10; work in progress in `proofs/09_gluing_structure.md` and
   `proofs/10_gluing_normal_form.md`. Homology over the polynomial ring is open even for `ω_1`.)
+  *(Update 2026-11-29: partly done, §5 — a closed rule for a moving colour occurring once, a rule with a
+  known range and known failures for a repeated one; the components between non-adjacent envelopes
+  are determined up to gauge by the adjacent ones, but their exchange terms have no rule. Fronts
+  `proofs/14_gluing_division.md` and `proofs/15_gluing_data.md` are in progress.)*
 * The memory use of the Ext computation (about 16 GB for `sl_5 ω_2`) limits the brute-force
-  gluing to roughly these sizes.
+  gluing to roughly these sizes. *(Update 2026-11-29: `proofs/10` §12.2 builds the envelopes from the
+  tree formula without the solver, and `proofs/12` tests generated maps by direct composition, with no
+  hom space; this reaches `D_5 ω_1`, `sl_6 ω_2` at all vertices and `sl_7 ω_2`, `sl_6 ω_3`, `D_5 ω_5` at
+  sampled vertices.)*
+
+## 5. What is now known (pointer to `proofs/09`, `10`, `12`; added 2026-11-29)
+
+None of the three files has been refereed. Exact statements, hypotheses and test counts:
+`PROOFS.md` §2½ (proved), §3 (computed), C10 (conjectures). Notation: an *adjacent step*
+`S_{J'} → S_J` with `J' = J ⊔ {p}`, `c = c(p)`; `X` = the left stack of `S_J` (the strands of `J` and
+`W_L`), `Y` = the right stack of `S_{J'}` (the strands of `K' = P ∖ J'` and `W_R`); the states
+`A, B_L, B_R, C` of §2.
+
+* **The square** (`proofs/09` §1) **[verified: all 6 steps of `sl_4 ω_2`, all 8 of `D_4 ω_1`]**. The
+  vertices of both envelopes are (vertex of `X`) × (position of `p`) × (vertex of `Y`), with three
+  positions `a = pXY` (`p` in `A`), `b = XpY` (`p` in `B_L` or `B_R`, the same position) and `c = XYp`
+  (`p` in `C`). After removing the `a → c` part by a homotopy (needed only at `D_4` step 1) the gluing
+  map is `G_AB` (`a → b`) + `G_BC` (`b → c`) + `G_BB`, and one step is the homotopy-commutative square of
+  the four ways the strand `p` passes a whole block: leftwards through `X` and through `Y` (parts of the
+  envelopes), rightwards through `X` (`G_AB`, whose leading term is (i)) and through `Y` (`G_BC`, leading
+  term (ii)); `G_BB` is the homotopy that makes the square commute (the terms (iii)). Each edge is unique
+  up to homotopy and a scalar. Over the polynomial algebra all four edges are renormalised
+  intertwiners, "`Ψ/ζ`" up to homotopy and a scalar: `p` crossing the block with the intertwiner at every
+  same-colour crossing, divided by the product of the differences of the dots of `p` and of the elements
+  of its colour in the block (56 edges) **[verified]**. For the leftward edges this is the one-stack
+  statement of `proofs/06`; for the rightward ones it is new, and that it holds at every minuscule step
+  is `proofs/09` Conjecture R. The rightward edges are not mirror images or transposes of the leftward
+  ones once the block contains an element of the colour of `p`.
+* **The coefficient rule** (`proofs/09` §2). With `λ`, `μ` the coefficients of (i), (ii),
+  `e_X = r_c^{2N_X} ∏_{y∈J, c(y)∼c} t_{c,c(y)} · u_k^{[c=k]}` (`N_X` the number of elements of `J` of colour
+  `c`) and `e_Y` the same for `K'` and the colour `k*` of `W_R`: `λe_X = μe_Y` at every adjacent step of
+  the dumps **[verified]**; that `λe_X/(μe_Y)` is a rational number, for every minuscule representation
+  **[proved, not refereed: 09 Prop. 2.2]**. For `ω_1` it is `μ/λ = τ_k` of §2. The mechanism: `p` going
+  once round a block and back is, up to homotopy, `e·x_p` (09 §5).
+* **Higher components** (`proofs/09` §6) **[verified: 33 pairs in `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`]**:
+  between non-adjacent envelopes every anti-chain map of the right degree is null-homotopic, so the
+  higher components are fixed, up to gauge, by the adjacent ones; conjecturally, in a suitable gauge,
+  `S_k → S_m` is non-zero only if `μ_k = s_βμ_m` for a positive root `β`.
+* **The normal form N** (`proofs/10` Def. 5.2): no strand crosses a red strand from right to left, and a
+  label exchange of a same-coloured pair is carried by a crossing linker only if the innermost free
+  linker crosses. It exists and is unique at every step of `sl_4 ω_2` and `D_4 ω_1` (full gluing, all
+  orders), `sl_5 ω_2` (step-local) and `D_4 ω_3` **[verified]**; in general this is 10 Conjecture 9.1. Every
+  coefficient is an integer times the unique monomial of its degree **[proved, not refereed, given a
+  rank computation: 10 Prop. 5.3]**; in N the integers are `±1` except four `±2` at `D_4` step 1 (and its
+  triality image), which `proofs/12` §3.2 explains as two coinciding terms of its rule.
+* **A moving colour that occurs once: a closed rule** (`proofs/09` Rule 11.1; signs in closed form,
+  `proofs/12` Rule 2.1). The terms (i), (ii), and one term (iii) for each element of two chains: `y_0` the
+  element of `J` below `p` of adjacent colour, `y_{i+1}` the element of `J` below `y_i` of colour adjacent
+  to `c(y_i)`, down to the minimum of `P`, and dually upwards in `K'`; the coefficients telescope,
+  `c_0 = λ t(y_0→p)/t(y_0→y_1)`, `c_i = c_{i−1} t(y_i→y_{i−1})/t(y_i→y_{i+1})` (`t(a→b) = t_{c(a)c(b)}`,
+  `t(y→W) = u`), exactly as in the `ω_1` formula of §2. **[proved, not refereed: 09 Cor. 11.2, 12
+  Thm. 2.3]** when the colours of `J` are pairwise distinct and so are those of `K'` (all of `ω_1`,
+  `sl_4 ω_2` steps 2–4, `D_4 ω_1` steps 3–5, `sl_5 ω_2` `S_3 → S_2`); **[verified]** at all 56 unique-colour
+  steps of nine cases, and equal to N on all 18 components with data; in general it is 12
+  Conjecture 6.1.
+* **A repeated moving colour: a rule with a known range** (`proofs/12` §§3–6). A generator (rules for the
+  exchange terms of the pairs of the right stack, the left side obtained as the image under
+  σ = mirror ∘ transpose) equals N on 34 of the 35 adjacent components with data **[verified]**.
+  12 Conjecture 6.2: for `Λ^kℂ^n`, the vector representation of `D_n` and triality images in `D_4` it is
+  correct when the chains satisfy (H1) at most one interlacing of pairs per stack, of type I, and (H2)
+  nesting depth ≤ 2 (definitions: `proofs/12` §6.1) **[verified on 64 of 68 steps; the 4 failures are at
+  `D_5 ω_5`, so (H1), (H2) do not suffice for the half-spin `D_5`]**. Smallest failures outside the
+  hypotheses: two interlacings (`sl_6 ω_2` step 0), nesting depth 3 (`D_5 ω_1` step 0), type II
+  (`sl_5 ω_2` `S_9 → S_8` with the chains of the data; unavoidable at `sl_6 ω_3` step 2). With the
+  generated first-order maps and N's higher components the whole `sl_4 ω_2` and `D_4 ω_1` branes satisfy
+  `D² = 0`; for the exchange terms of the higher components there is no rule.
+* **The intertwiner model** (`proofs/09` §8): in the intertwiner cube of a stack the reverse moves are
+  exact homotopies of the labelled bigon polynomials **[proved, not refereed: 09 Prop. 8.2]**, so the
+  gluing condition for the intertwiner square becomes an ideal membership; after multiplying by the
+  squared discriminant of the other twin pairs it holds at every step computed **[verified]**, and for
+  `ω_1` it is the `d = 1` part of §2. The passage back to the true brane has not been made. Fronts
+  `proofs/14_gluing_division.md` (the gluing maps by division) and `proofs/15_gluing_data.md` (gluing
+  data beyond the range of the rule) are in progress.

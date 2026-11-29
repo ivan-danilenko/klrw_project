@@ -294,6 +294,12 @@ through the gluing maps between different `S_μ` (not done).
 > `D_4`); Conjecture H on 168 cycle-free words (`06` §7.2). The cases below with multiplicities ≤ 2
 > are now covered by the proof; the others (`A_5 ω_3`, `A_6 ω_3`, `D_5` spinors, `A_7…A_9 ω_3`, `E`)
 > are still evidence only.
+>
+> **Update 2026-11-29.** Conjecture H is **false** (`proofs/11` §2): its one-step map is not a chain
+> map for the cycle-free word `122122` (`A_2`, red 1), which is not among the 168 words. Its
+> replacement is Conjecture T, the transport formula of `proofs/11` §4.5 (`PROOFS.md` §4; computed,
+> not proved), whose one-step maps are chain maps at every step in all cycle-free cases run, among
+> them `A_5 ω_3` and `D_5 ω_5`.
 
 * **Independent re-implementation**: `review/reimpl.py` was written from the text of
   sections 1–2 alone (by a separate agent that did not read `formula.py`) and reproduces all
@@ -326,6 +332,35 @@ through the gluing maps between different `S_μ` (not done).
 > pieces below are gauge artefacts as well is open, and so is the right normal form
 > (`PROOFS.md` C4′; work in progress in `proofs/08_cyclic_normal_form.md`). "True differential"
 > below means "the solver's normal form". The rest of this section is kept as a record.
+>
+> **Update 2026-11-29 (`proofs/08`, `11`, `13`; computed, not refereed, except `08` Props. 1.3, 1.4,
+> which are proved but not refereed).** The two questions left open above are answered by computation.
+> *Gauge artefacts:* only in small words. A dot-free completion of `δ₀ + δ₁` exists for 3 of the 8
+> cyclic classes of length 7 (`1221122`, `2112211`, `2132213`; there it is `N_T` conjugated by a unique
+> two-term dot-free gauge) and for **none** of the minuscule thresholds `sl_8 ω_4`, `D_6`, `E_6`, `E_7`
+> (`08` §§3, 5); moreover a cyclic configuration has no dot-free homogeneous term of its own shape at all,
+> and a single cycle forces exactly one dot (`08` Prop. 1.3). So at the thresholds the dotted terms are
+> not removable. *Normal form:* `N_T^mon` of `08` (the tree formula kept modulo `(r)³`, arbitrary
+> monotone dotted terms from `r³` on), unique on the minimal threshold pieces and, at length ≤ 8,
+> exactly when the word has no pure pair-4-cycle. The findings below were extracted from the solver's
+> normal form and are superseded as follows:
+> * *The single-cycle rule.* Its leading dotted part is confirmed (`08` Prop. 6.2, 1065 components, no
+>   exception), in the refined form of the bullet on in-between nodes: a source or sink pair gets one
+>   dot on each strand, an in-between pair none (the sentence "each pair on the cycle receives one dot on
+>   each of its two strands" holds only for sources and sinks). As a rule for **all** terms it is not
+>   complete: even with the extra "rule H" of `08` §6.3 it fails at 6 of 12 targeted vertices of the
+>   `D_6` threshold, 10–12 of 16 of the `E_6`, `E_7` thresholds and on 51 of 89 words of length 8 (four
+>   missing families, `08` §7), so "this reproduces all such cases exactly" holds only on the pieces
+>   it was fitted to.
+> * *The hand-over terms "not yet understood".* They are classified in `08` §1.3, and at the first
+>   cyclic step they — together with all dotted terms and coefficients 2 — come out of an exact
+>   division by the transport homotopy of Conjecture T (`proofs/11` §§4.4–4.5), which needs no
+>   description of them; after a cyclic step out of the recursion of `proofs/13` §6, which fails for
+>   three configuration types (several pair choices for one cycle, a cycle through a block, a tadpole).
+> * *"No complete closed formula yet outside the cycle-free range."* At the first cyclic step the
+>   closed formula is that division (computed, not proved); beyond it, the recursion of `13` with the
+>   failures just listed. Link graphs with two cycles remain essentially untested (2 instances in `08`'s
+>   data, no rule).
 
 Tools: `interval.py` solves for the true differential with the complete ansatz on a
 down-set of the cube (a subcomplex) of a 14–16 strand stack; `cyc_batch.py` lists minimal
