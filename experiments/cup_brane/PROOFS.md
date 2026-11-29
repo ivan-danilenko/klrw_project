@@ -4,15 +4,16 @@ Master list of results of the cup-brane project, updated 2026-11-27 from the wri
 `proofs/01`–`07` ("01" = `proofs/01_foundations.md`, …) and the referee reports `proofs/R01`–`R06`,
 and on 2026-11-29 from the write-ups `proofs/08`–`13` (their proved statements are in section 2½, their
 computations in section 3, their conjectures in section 4). Of these, the proved statements of 09, 10, 12
-were refereed in `proofs/R09_12_referee.md` and repaired (2026-11-29); 08, 11, 13 are not refereed.
+were refereed in `proofs/R09_12_referee.md`, those of 08 and 11 in `proofs/R08_11_referee.md`, and all five
+were repaired (2026-11-29); 13 is not refereed.
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
   in the write-up named) and has passed one independent referee pass by a separate agent inside
   this project (the report named), with the repairs listed there applied. Nobody outside the
   project has checked any of it.
 * **Proved, not yet refereed** (section 2½): a written proof that no referee has read. (Since 2026-11-29
-  section 2½ also keeps the statements of 09, 10, 12, refereed in R09_12; their entries say which passed that
-  pass and which proofs were rewritten after it.)
+  section 2½ also keeps the statements of 09, 10, 12, refereed in R09_12, and of 08, 11, refereed in R08_11;
+  their entries say which passed that pass and which proofs were written or rewritten after it.)
 * **Tier 2 — finite exact computation.** True in the listed cases only. Statements about the
   algebra are relative to the `klrw` implementation, itself only verified by computation (first
   row of section 3); combinatorial ones are relative to the pure-Python scripts named.
@@ -25,7 +26,8 @@ is a differential modulo `(r)²` for every word; the cyclic condition (pattern t
 the `ω_1` I-brane of `sl_{n+1}` for all `n`. Not proved: the tree formula for general cycle-free
 words (C1′; e.g. `Λ³ℂ^n`), uniqueness (false in general), cyclic words, gluing beyond `ω_1`.
 *Added 2026-11-29 (08–13).* Proved (section 2½): a cyclic configuration has no dot-free term of its own
-shape (08, not refereed); the monomial part of the gluing coefficient rule (09 Prop. 2.2); an explicit
+shape (08; passed one referee pass, R08_11); for multiplicities ≤ 3 the transport formula of Conjecture T is
+the formula of Conjecture H, modulo 07's diagram identity (D) (11 Cor. 5.5; post-referee); the monomial part of the gluing coefficient rule (09 Prop. 2.2); an explicit
 gluing component, with closed signs, at the adjacent steps where the moving colour occurs once and both
 blocks are multiplicity-free (12 Thm. 2.3 = 09 Cor. 11.2) — these two passed one referee pass (R09_12), the
 gaps it found in 09 Prop. 2.2 closed after it (post-referee); 09 Thm. 7.1(b),(d) had a sign error (corrected,
@@ -404,22 +406,29 @@ a sum of complete intersections (06 Cor. 9.4, Prop. 9.2). Nothing is proved over
 * **05 Prop. 10.2:** the new proof of "only these products" (statement refereed; R05 has its own proof).
 * **04 Theorem 9.1(e), uniqueness of `d_F`** (Tier 2): stated after R04, from R04's computations (§4.6).
 
-*From the write-ups 08–13 (2026-11-28/29). No referee report exists for 08, 11, 13. The proved statements
-of 09, 10, 12 were refereed in `proofs/R09_12_referee.md` (2026-11-29; no fatal error, one sign error) and
-repaired the same day; each entry says which statements passed that referee pass (one pass by a separate
-agent inside the project) and which proofs were rewritten after it ("post-referee", not refereed).
-They stay in this section.*
+*From the write-ups 08–13 (2026-11-28/29). No referee report exists for 13. The proved statements
+of 09, 10, 12 were refereed in `proofs/R09_12_referee.md` (2026-11-29; no fatal error, one sign error), those
+of 08 and 11 in `proofs/R08_11_referee.md` (2026-11-29; no fatal error, four repairable points: two gaps,
+two imprecise statements), and all were repaired the same day; each entry says which statements passed that
+referee pass (one pass by a separate agent inside the project) and which proofs were written or rewritten
+after it ("post-referee", not refereed). They stay in this section.*
 
-* **08 Propositions 1.3, 1.4** (from Prop. 3 and 04 Cor. 7.2, hence using (F1); re-checked numerically by
-  `08_prop13.py`). Let `(j, F)` be an unblocked configuration at `I` (section 1.4) whose link graph has `L`
+* **08 Propositions 1.3, 1.4** (refereed: `R08_11` — 1.3 correct, 1.4 correct with one gap; repaired. From Prop. 3 and 04 Cor. 7.2, hence
+  using (F1); re-checked numerically by `08_prop13.py`, by the referee's own degree calculus `R08_prop13.py`
+  and by `F08_prop14.py`). Let `(j, F)` be an unblocked configuration at `I` (section 1.4) whose link graph has `L`
   links, target `J`, bijection `σ = σ(j,F)`. Every homogeneous basis element of `e_IAe_J` with bijection
-  `σ` has `r`-degree `|F|` and exactly `L − |F|` dots (1.3). So a cyclic configuration has no dot-free
-  homogeneous element of its own shape, and a configuration with one cycle forces exactly one dot. Let
+  `σ` has `r`-degree `|F|` and exactly `L − |F|` dots (1.3; passed the referee pass). So a configuration whose
+  link graph is connected and has a cycle — e.g. a cyclic configuration — has no dot-free
+  homogeneous element of its own shape, and one whose link graph is connected with one cycle forces exactly
+  one dot ("connected" added after R08_11). Let
   `F` be an unblocked family of pairs without mover (`a_p ∉ I`, `b_p ∈ I`, `J = I ∖ {b_p} ∪ {a_p}`,
-  `σ = ∏(a_p b_p)`); the same count holds in homological degree 0, and if the link graph of `F` is a
-  single cycle, `μβ_σ` with the unique forest monomial `μ` is a dot-free, monotone (no strand crosses
-  `W` from left to right), homogeneous element of homological degree 0 and `r`-degree `|F|`, i.e. a
-  gauge direction (1.4). For four pairs this is a *pure pair-4-cycle* (e.g. `(1,6),(2,5),(3,8),(4,7)` in
+  `σ = ∏(a_p b_p)`); the same count holds in homological degree 0, and if the link graph of `F` is
+  connected with exactly one cycle (first version: "a single cycle"), there is exactly one dot-free
+  homogeneous element `μβ_σ`; it is monotone (no strand crosses
+  `W` from left to right), of homological degree 0 and `r`-degree `|F|`, i.e. a
+  gauge direction (1.4). The count passed the referee pass; the **existence** of the dot-free monomial was not
+  argued in the first version (R08_11 point 3) and is now proved by orienting the cycle cyclically and every
+  other link towards it (**post-referee**). For four pairs this is a *pure pair-4-cycle* (e.g. `(1,6),(2,5),(3,8),(4,7)` in
   `11221122`), a gauge at `r⁴`; it is the source of every non-uniqueness of `N_T^mon` found at length
   ≤ 8 (section 3).
 * **09, gluing** (refereed: `R09_12`; repaired). *Notation (09 §§0–1, `GLUING.md` §2):* an *adjacent step*
@@ -475,22 +484,35 @@ They stay in this section.*
   that all bases of reduced braids agree modulo `r`. (Not in the referee's list; R09_12 §B.2 notes that the
   argument needs in addition that the `r⁰`-part of every representative is dot-free, true at the listed steps
   according to the referee, not stated in the first version.)
-* **11** (`11_comparison_map.md` §§1, 4, 5). *Remark 1.1:* for fixed `d'`, (★) of Theorem 13(c) is
-  linear in the pair `(h, F)`; its solution set is empty or affine, and the gauge `k` of 06 Remark 8.0(c)
-  acts by `(h, F) ↦ (h − ζ_mk, F + [d', k])`. *Lemma 4.5:* for `j ∈ Same ∖ I` the forests of the single
+* **11** (`11_comparison_map.md` §§1, 4, 5; refereed: `R08_11`, no fatal error; repaired). *Passed the
+  referee pass* (repairs of statement, wording or citation only): *Remark 1.1:* for fixed `d'`, (★) of
+  Theorem 13(c) is linear in the pair `(h, F)`; its solution set is empty or affine, and the gauge `k` of 06
+  Remark 8.0(c) acts by `(h, F) ↦ (h − ζ_mk, F + [d', k])`. *Lemma 4.5′* (called Lemma 4.5 in the first version;
+  renumbered because of the clash with Def. 4.5): for `j ∈ Same ∖ I` the forests of the single
   arc `(j, m)` (Conjecture T, section 4) are in bijection with the tree terms of the prefix `w'` at
-  `(I ∖ m) ∪ j` with mover `j`, with the same link graph, parents and connector colours. *Lemma 4.11:*
+  `(I ∖ m) ∪ j` with mover `j`, with the same link graph, parents and connector colours (not the same signs:
+  they differ by 13's sign `δ`, 11 Remark after Lemma 4.5′). *Lemma 4.11:*
   more generally the unblocked configurations of `w'` at `(I ∖ m) ∪ j` with mover `j` (any link graph)
-  are in bijection with the *pure pair configurations rooted at the arc `(j, m)`*: sets of disjoint
-  equal-coloured pairs `(a < b)`, `a ∉ I`, `b ∈ I`, containing `(j, m)`, all other pairs with `b < m`;
-  link graphs agree, the mover becoming the node `(j, m)`. *Proposition 5.1, Corollary 5.2:* at a vertex
-  where no forest hangs from any arc `(j, m)` the transport row equals the row of Conjecture H; hence
-  the transport formula satisfies (★) for `w = c^{N+1}` and for the words of 07 Theorem H1 (relative to
-  07, not refereed). *Proposition 4.6:* the transport formula is the sum of the compatible H-terms
-  and of chain hand-overs at the slots excluded by 07 Lemma 9.1(b) (proved for the coefficients; the
-  identification of the diagrams uses 07's identity (D), verified on 8 words, not proved).
-  *Proposition 5.3:* an excluded slot of the first kind exists only if the colour of `m` occurs at least
-  four times in `w`.
+  are in bijection with the *pure pair configurations rooted at the arc `(j, m)`*: **unblocked** sets of disjoint
+  equal-coloured pairs `(a < b)`, `a ∉ I`, `b ∈ I`, containing `(j, m)` (the other pairs then have `b < m`);
+  link graphs agree, the mover becoming the node `(j, m)` ("unblocked" added after R08_11). *Proposition 5.1,
+  Corollary 5.2:* at a vertex where no forest hangs from any arc `(j, m)` the transport row equals the row of
+  Conjecture H; hence the transport formula satisfies (★) for `w = c^{N+1}` and for the words of 07 Theorem H1
+  (relative to 07 §§2, 9 — Def. 2.5, Prop. 2.6, Lemma 9.1(b), the last citation added after R08_11 — and to 07
+  Theorems H1a, H1; 07 is not refereed). *Proposition 4.6:* the transport formula is the sum of the compatible
+  H-terms and of chain hand-overs at the slots excluded by 07 Lemma 9.1(b) (proved for the coefficients,
+  relative to 07 Lemma 9.1, Prop. 9.2; the identification of the diagrams uses 07's identity (D), verified on 8
+  words, not proved, and — missing in the first version, R08_11 point 1 — the identity of the bubble-sort word
+  `β_F` of 11 Def. 4.5 with the basis braid of 07, now 11 Lemma 4.5″). *Proposition 5.3:* an excluded slot of
+  the first kind exists only if the colour of `m` occurs at least four times in `w`.
+  ***Post-referee*** (written after R08_11, not refereed): *Lemma 4.5″:* the leftmost bubble sort from a
+  labelled state `s` to `t` is, letter by letter, the basis-braid word of 01 Def. B.10 (insertion sort); checked
+  on 15 627 triples `(I, j, F)` of 31 words (`F08_betaF.py`). *Lemma 5.4* (the referee's Lemma R.1, `Γ` a forest):
+  an excluded slot of the second kind (inside a relevant pair `B ∈ F` with `a_B > j`) exists only if the colour
+  `c` of `m` occurs at least four times or some colour adjacent to `c` occurs at least four times. *Corollary 5.5:*
+  if every colour occurs at most three times, then at every step and vertex the transport row equals the row
+  of Conjecture H, **provided 07's diagram identity (D) holds** (Props. 4.6, 5.3, Lemmas 4.5″, 5.4, 07 Lemma 9.1(b));
+  so for such words Conjecture T and Conjecture H are the same statement modulo (D).
 * **12** (`12_gluing_formula.md` §§0–2; all three statements passed the referee pass `R09_12`, the repairs
   below made after it do not change the substance of the proofs). *Lemma 1.1* (hypothesis `d² = 0` on the
   envelopes and the first-then composition convention now stated): if a gluing component is given by an
@@ -535,11 +557,12 @@ They stay in this section.*
 | `1221122`, red 2: no dot-free completion keeps the tree formula's `r²`-part; the completion `d_X` keeping it (10 dotted terms, one component) is forced at its orders and is the single-cycle rule of `NOTES.md` §6; a dot-free `d_F` (8 hand-over terms at `r²`, 4 at `r⁴`) exists, unique of the form `δ₀ + δ₁ +` dot-free `(r)²`; `d_F = (1+h)d_X(1−h)`, `h` dot-free, monotone; the same `h` removes the dots for red 1 | klrw basis braids | 04 Thm. 9.1, R04 G0, 06 Rem. 8.0(d) |
 | Conjecture H: one-step maps are exact chain maps | 168 cycle-free words ≤ 10 strands, incl. `A_5 ω_3`, `D_5 ω_5`; fails at the cyclic step of 3 cyclic words. **But false in general**: among the 491 classes of length ≤ 6 with a colour at least three times (`A_2`, `A_3`, `D_4`, red = first letter) it fails exactly for the cycle-free words `122122` (red 1) and `211211` (red 2) and their copies, last step (also in 07's `klrw`-independent engine); among the 91 cycle-free `A_2` classes of length ≤ 7 with a colour at least four times it fails on 8 | klrw, 06 §7.2; 07 §8; 11 §2.1 |
 | One-step maps of `H⁺` (06 Def. 8.1) are chain maps | all 491 classes of length ≤ 6 above; **fails** for the cycle-free words `1221222`, `1222122` (`A_2`, red 1), last step | klrw, 11 Comp. 2.1, 2.2 |
-| Conjecture T (transport formula): every step a chain map, i.e. the division is exact with quotient the tree formula (cycle-free words) | all 491 classes above; `A_5 ω_3` (9 strands), `D_5 ω_5` (10); `1221222`, `1222122`; 8 cycle-free words through 13's driver; the `A_2` words of length ≤ 7 with a colour at least four times — 11 §0 says all 91 cycle-free ones, but the log it cites (`11_logs/transport_check_A2_len7_mult4.log`, listed as still running in 11's resume notes) contains 60 of the 93 classes, the 59 cycle-free ones passing | klrw, 11 §4.5, Comp. 4.7; 13 §3.0 |
-| Conjecture T at the first cyclic step: the division is exact and the quotient `= N_T^mon` in every component | all 8 cyclic classes of length 7 (red = first letter); all 44 (word, type, red) cases of length 8 with a cycle-free prefix in 08's data; the 8 threshold pieces (`sl_8 ω_4` 15 slots, `D_6` 13, `E_6 ω_1` and `E_6 ω_6` 14 with patterns B and N, `E_7` 15 B and N); exact (no reference differential) on 16 random cyclic words with cycle-free prefix; re-run by 13 (68 cubes, 15 pieces) | klrw, 11 §§4.3–4.5; 13 §3.0 |
-| Transport rows do not depend on the reduced word `β_F`; a reimplementation from the text of 11 Def. 4.5 alone (07's engine) satisfies (★) | 4 words (3 random reduced words each); 10 words | klrw / own engine, 11 §4.5 |
+| Conjecture T (transport formula): every step a chain map, i.e. the division is exact with quotient the tree formula (cycle-free words) | all 491 classes above; `A_5 ω_3` (9 strands), `D_5 ω_5` (10); `1221222`, `1222122`; 8 cycle-free words through 13's driver; all 91 cycle-free `A_2` classes of length ≤ 7 with a colour at least four times (11's log `11_logs/transport_check_A2_len7_mult4.log` has 60 of the 93 classes, the 59 cycle-free ones passing; the referee completed it — 11's script on the 33 missing classes, and the referee's own implementation on all 93, R08_11 §D.2). *Independently* (the referee's implementation of 11 Def. 4.5 from its text, in klrw, R08_11 §D.1): 21 new (type, red, word) cases, all exact — `A_2` `12122212` (reds 1, 2), `12212212`, `12112111`, `121222122`; `A_3` `21321232`, `32123213`; `A_4` `213243212`; `A_5` `3214325433`; `A_6` `3425316423` (`Λ³ℂ⁷`); `A_7` `432154326543` (`sl_8 ω_4`, 12 slots); `D_4` `12324212`, `21342132`; `D_5` `32143523`, `3214352313`; `D_6` half-spin stacks of 11 and 12 slots; `E_6` `1342543165423` (13-slot `ω_1` stack); `1222232` (`A_3`), `1222432` (`D_4`), `11111` (`A_2` red 2) — types `A_2`–`A_7`, `D_4`–`D_6`, `E_6`, maximal multiplicities 3–6 | klrw, 11 §4.5, Comp. 4.7; 13 §3.0; R08_11 §D |
+| Conjecture T at the first cyclic step: the division is exact and the quotient `= N_T^mon` in every component | all 8 cyclic classes of length 7 (red = first letter); all 44 (word, type, red) cases of length 8 with a cycle-free prefix in 08's data; the 8 threshold pieces (`sl_8 ω_4` 15 slots, `D_6` 13, `E_6 ω_1` and `E_6 ω_6` 14 with patterns B and N, `E_7` 15 B and N); exact (no reference differential) on 16 random cyclic words with cycle-free prefix; re-run by 13 (68 cubes, 15 pieces). *Independently* (the referee's implementation, R08_11 §D.3): 35 cyclic words not in 11's lists — ten of length 8 (`A_3` red 2 `21112211`, `21121211`, `21212211`, `A_3` red 1 `12232122`, i.e. the four `H⁺` failures of 08 that were in no list; `A_2` red 2 `12121122`, `12212122`, `12221122`; `D_4` `12213242`, `13242132`, `21324213`), 14 `A_2` words of length 9 and 11 further `D_4` words of length 8 of 08's `list_division9.txt` — exact, quotient = the stored `N_T^mon` in every component; in particular the G-representative in all 9 length-9 cases where `N_T^mon` is not unique, including the two `H⁺` failures `112212212`, `112221212` | klrw, 11 §§4.3–4.5; 13 §3.0; R08_11 §D.3 |
+| Transport rows do not depend on the reduced word `β_F`; a reimplementation from the text of 11 Def. 4.5 alone (07's engine) satisfies (★); a second one, by the referee (klrw, own forest enumeration, bubble sort and signs), satisfies (★) in all cases of the two rows above; the referee found the text of Def. 4.5 complete and unambiguous and both authors' implementations to follow the same reading, letter by letter. (That the leftmost bubble sort of Def. 4.5 *is* the klrw basis braid is proved, 11 Lemma 4.5″, section 2½; checked on 15 627 triples `(I, j, F)` of 31 words, `F08_betaF.py`) | 4 words (3 random reduced words each); 10 words; the cases of the two rows above | klrw / own engine, 11 §4.5; R08_11 §B |
+| Transport row vs. the rows of H and `H⁺`, as elements, at every vertex of the last step | 16 words (R08_11 §D.4): equal to H and `H⁺` at all 2 048 vertices of 7 words with multiplicities ≤ 3 (two of them cyclic; consistent with 11 Cor. 5.5); equal to H at all 2 407 vertices with trivial forests (11 Prop. 5.1) and at the 843 further vertices without excluded slots; `≠ H` but `= H⁺` at the 29 vertices with excluded slots of the first kind only; `≠ H⁺` at the 17 with both kinds | klrw, referee's `R08_compareH.py` |
 | `G` exists and is unique (complete ansatz) | 17 non-degenerate words with a colour three times. **In general unique only up to null-homotopic maps**: of the 491 classes, 281 solved, all with chain maps modulo null-homotopic ones of dimension 1, 253 unique outright (e.g. `12212`: 16 chain maps, 15 null-homotopic; `122122`: 701 / 700) | klrw, 06 §7.1; 11 §§2.2–2.3 |
-| Division with `H⁺` at the first cyclic step is exact | 5 cyclic 7-strand cases (06); all 8 length-7 classes, with quotient `N_T` (11 §4.1); 35 of the 44 length-8 cases above (11 §4.3) and 68 of the 78 words of length 7–8 with cycle-free prefix of 08's systematic lists (all 37 in which the last colour occurs at most three times; with 08's variant `H⁺'`, Def. 8.3: 75 of 78); the threshold pieces of `sl_8 ω_4`, `D_6` and the B-pieces; **not** the three E-type N-pieces (3 components each); not one step later (`12211221`) | klrw, 06 §8; 08 §8; 11 §§4.1–4.4 |
+| Division with `H⁺` at the first cyclic step is exact | 5 cyclic 7-strand cases (06); all 8 length-7 classes, with quotient `N_T` (11 §4.1); 35 of the 44 length-8 cases above (11 §4.3) and 68 of the 78 words of length 7–8 with cycle-free prefix of 08's systematic lists (all 37 in which the last colour occurs at most three times; with 08's variant `H⁺'`, Def. 8.3: 75 of 78); 13 of the 15 `A_2` words of length 9 that were run (9 of them with non-unique `N_T^mon`, of which 7 give the G-representative; exceptions `112212212`, `112221212`, both with four earlier slots of the last colour; counts corrected in 08 after R08_11 §E.1); the threshold pieces of `sl_8 ω_4`, `D_6` and the B-pieces; **not** the three E-type N-pieces (3 components each); not one step later (`12211221`) | klrw, 06 §8; 08 §8; 11 §§4.1–4.4 |
 | First cyclic step, `h` and `F` solved together with `F ≡ F_T mod (r)³` (a linear problem): `F` unique (`= N_T`); the ℓ¹-minimal `h` is `H⁺`; with formula H alone no `F` exists in 3 classes | the 8 cyclic classes of length 7 | klrw, 11 §4.2 |
 | Dot-free completion `δ₀ + δ₁ + ε` (`ε` dot-free, in `(r)²`) of a cyclic word | exists only for `1221122`, `2112211`, `2132213` among the 8 cyclic classes of length 7 (unique there), and for 3 of the 16 cyclic `A_2` classes of length 8; **none** at the minuscule thresholds (closed pieces of `sl_8 ω_4` 15, `D_6` 13, `E_6 ω_1`, `E_6 ω_6` 14, `E_7` 15; non-existence on a closed piece is global, 08 §2.2); the obstruction is always at `r³` | klrw, 08 §3 |
 | Normal form `N_T^mon` (08 §1.1: `d ≡` tree formula mod `(r)³`, arbitrary monotone dotted terms from `r³` on) exists, contains every tree term, and is unique iff the word has no pure pair-4-cycle (kernel 1 otherwise) | existence: every case tested (08: ≈ 300 full cubes and pieces); the uniqueness criterion: all 28 cases of length 7, the 117 systematic classes of length 7–8 with red = first letter, 121 earlier length-8 cases; unique on the 8 minimal threshold pieces and the 255-vertex `D_6` piece. From length 9 on further gauges without pair-4-cycles (`111212112`: kernel 4); one slot beyond every threshold a pure pair-4-cycle appears (03 Lemma 2.4). Stored data fixed by the gauge condition G (fewest terms) | klrw, 08 §§4, 10, 11 |
@@ -594,35 +617,45 @@ neighbour letters between consecutive equal letters, 03 Lemma 2.12): `Λ³ℂ^n`
 `Λ^kℂ^n`, `4 ≤ k ≤ n−4`, with `λ ⊉ (4,4,4,3)` and a diagonal of three boxes; such half-spin stacks
 of `D_n`, `n ≥ 5`; such stacks of `E_6`, `E_7`. Verified only by computation (section 3):
 `A_5…A_9 ω_3`, `D_5` spinors, 13-slot `E_6`, 14-slot `E_7`. *Routes:* 05 §10.5, or Conjecture T.
-For multiplicities ≤ 3 — which covers every open minuscule case — 11 §5 argues (from Props. 4.6, 5.3
-and computations, not a proof: excluded hand-overs of the second kind are not shown to be absent) that
-Conjecture T is the same statement as Conjecture H, so these cases still reduce to 07's stages H2/H3,
+For multiplicities ≤ 3 — which covers every open minuscule case — Conjecture T is the same statement as
+Conjecture H **modulo 07's diagram identity (D)**: 11 Cor. 5.5 (section 2½; post-referee, not refereed) shows
+that then no hand-over is excluded (11 Prop. 5.3 for the first kind; 11 Lemma 5.4, the referee's Lemma R.1 of
+R08_11, for the second) and the transport row is the H row. (The first version of 11 §5 drew this conclusion
+from computations; R08_11 point 2.) So these cases still reduce to 07's stages H2/H3,
 whose missing identities are listed in 07 §7.4 and 11 §5 (the diagram identity (D), the forest
 identities, Identity N).
 
-**Conjecture T (transport formula; 11 §4.5; computed, not proved, not refereed).** Let `w = w'·c`
+**Conjecture T (transport formula; 11 §4.5; computed, not proved).** (The proved statements of 11 around it
+were refereed in R08_11; the referee found its definition, 11 Def. 4.5, complete and unambiguous and
+reimplemented it from the text, section 3.) Let `w = w'·c`
 with last slot `m`, `Same` the earlier slots of colour `c`, `I ∋ m`. Put
 
     h(I) = Σ_{j ∈ Same∖I} Σ_F  ε(I;j,F) (−r_c) κ_F · Z_j · LS_j · W_j · β_F,
 
 where `F` runs over the forests hanging from the single arc `(j, m)` — these are exactly the tree
-terms of the prefix `w'` with mover `j` (11 Lemma 4.5) — `LS_j` is the slide of strand `j` to the far
+terms of the prefix `w'` with mover `j` (11 Lemma 4.5′) — `LS_j` is the slide of strand `j` to the far
 left, `W_j = ∏ (x_y − x_m)` over the left slots `y` of colour `c` in `(j, m)` read *after* the slide,
-`Z_j` the remaining factors of `ζ_m` read at the source, `β_F` a reduced word of the remaining
-permutation (precise definitions: 11 §4). No chains and no exclusions enter the definition. *Claim:*
+`Z_j` the remaining factors of `ζ_m` read at the source, `β_F` the leftmost-bubble-sort word of the remaining
+permutation, which is its klrw basis braid (11 Lemma 4.5″) (precise definitions: 11 §4). No chains and no
+exclusions enter the definition. *Claim:*
 `Φ_m − (d' ⊗ 1)h − h(1 ⊗ d')` is divisible by `ζ_m`, with `d'` the tree formula of `w'`; the quotient
-is the tree formula of `w` if `w` is cycle-free, and the normal form `N_T` of 08 if `w` is cyclic and
-`w'` is not. By Theorem 13(c),(e) the first half implies C1′. *Evidence (exact; section 3):* every step
+is the tree formula of `w` if `w` is cycle-free, and a member of 08's normal-form family `N_T^mon` if `w` is
+cyclic and `w'` is not (unique where `N_T^mon` is unique; in every non-unique case computed it was 08's
+G-representative). By Theorem 13(c),(e) the first half implies C1′. *Evidence (exact; section 3):* every step
 a chain map for the 491 classes of length ≤ 6 with a colour at least three times (`A_2`, `A_3`, `D_4`,
 red = first letter; all cycle-free), for `A_5 ω_3`, `D_5 ω_5`, for the two cycle-free words where `H⁺`
-fails, and for cycle-free `A_2` words of length ≤ 7 with a colour at least four times (59 classes in
-the log; 11 §0 says all 91 — see section 3); first cyclic step, exact with quotient `N_T^mon`: all 8
+fails, and for all 91 cycle-free `A_2` classes of length ≤ 7 with a colour at least four times (59 in 11's
+log, the other 32 in the referee's completion, R08_11 §D.2); first cyclic step, exact with quotient `N_T^mon`: all 8
 cyclic classes of length 7, the 44 length-8 cases of 08's data with cycle-free prefix, and the pieces at
 every minuscule threshold (`sl_8 ω_4` 15 slots, `D_6` 13, `E_6 ω_1`, `E_6 ω_6` 14, `E_7` 15, patterns T, B
-and N); exact (no reference) on 16 further random cyclic words; re-run by 13. Proved special cases:
+and N); exact (no reference) on 16 further random cyclic words; re-run by 13. *Independent tests by the
+referee* (R08_11 §D, own implementation from the text; section 3): 21 new cycle-free cases (`A_2`–`A_7`,
+`D_4`–`D_6`, `E_6`, maximal multiplicities 3–6), all exact; 35 new cyclic words at the first cyclic step,
+exact with quotient the stored `N_T^mon` (the G-representative in all 9 non-unique length-9 cases); no
+counterexample. Proved special cases:
 `w = c^{N+1}` and the words of 07 Theorem H1, where the transport formula is the formula of
 Conjecture H (11 Cor. 5.2; relative to 07, not refereed). *Open:* a proof (for multiplicities ≤ 3 it is
-Conjecture H, C1′ above); the rule after a cyclic step: the recursion of 13, below.
+Conjecture H modulo (D), 11 Cor. 5.5, C1′ above); the rule after a cyclic step: the recursion of 13, below.
 
 **Conjecture H (06 §7.2) — FALSE** (11 §2): smallest counterexample the cycle-free word `122122`
 (`A_2`, red 1), 5 failing components at the last step; it fails on 8 of the 91 cycle-free `A_2`
@@ -633,7 +666,8 @@ unaffected. The variant `H⁺` (06 Def. 8.1) is not a chain map for the cycle-fr
 whenever the prefix is cycle-free) fails at the three `E`-type N threshold pieces and at six words of
 length 8 (11 §§4.3–4.4); 08's variant `H⁺'` (08 Def. 8.3) repairs 7 of 08's 10 `H⁺` failures of length
 7–8 but not the `E`-type N pieces. By 11 Prop. 4.6, H and `H⁺` are the transport formula with certain
-chain hand-overs excluded. The statement is kept for reference: Let `w = w'·c` be without cyclic configuration, `Same = {a < m : c(a) = c}`.
+chain hand-overs excluded; for multiplicities ≤ 3 none is excluded, and H is the transport formula modulo
+(D) (11 Cor. 5.5, post-referee). The statement is kept for reference: Let `w = w'·c` be without cyclic configuration, `Same = {a < m : c(a) = c}`.
 For `I ∋ m`,
 
     h e_I = Σ_{𝔠,F} ε(I;𝔠,F) (−r_c)^s ∏_{a∈Same∖𝔠}(x_a − x_m) ∏_{p∈F} r_p t_{c_p,c(x_p)} ε_p · β(I; σ_{𝔠,F}),
@@ -700,7 +734,9 @@ second step) comes out of the division by itself (13 §3.3); and **the sign `δ`
 `11_transport_cyc.py`**, which used the plain sign: without `δ`, `T(tree terms)` differs from 11's
 transport row in 40 components of `221322123` and 32 of `122132213` (`δ = −1` there). 13 finds `δ = 1`
 throughout for `12211221`, the word on which 11 §§4.7–4.8 tested the term-by-term transport, so those
-results are not affected.
+results are not affected (confirmed by R08_11 §C: `δ = +1` on all 10 transported terms there, and the transported
+terms enter with free coefficients, so 11's span statements hold for either sign). After R08_11, 11 defines
+`T` with `δ` (11 §4.8, Remark after Lemma 4.5′) and the script's docstring records the plain sign.
 
 **C2 (uniqueness; corrected).** *Original:* for cycle-free words the tree formula is the only
 degree-preserving differential `δ₀ + (terms divisible by a parameter)`. **False for arbitrary
@@ -721,7 +757,8 @@ cyclic classes of length 7, and for none of the local pieces at the minuscule th
 from order `r³`) exists and is unique in all 28 cases of length 7 (08). At the first cyclic step it is
 produced by the division of Conjecture T. *Open:* a term-by-term rule for `N_T`; the differential
 after a cyclic step. In progress: `proofs/08_cyclic_normal_form.md`, `proofs/11_comparison_map.md`.
-*Update 2026-11-29 (08, 11 and 13 finished; computed, not refereed).* Where a dot-free completion
+*Update 2026-11-29 (08, 11 and 13 finished; computed; the proved statements of 08 and 11 refereed in
+R08_11, those of 13 not refereed).* Where a dot-free completion
 exists it is `N_T` conjugated by a unique two-term gauge (08 §5), so the dotted terms are a normal-form
 artefact exactly there; at the thresholds no dot-free completion exists at all, and by 08 Prop. 1.3
 (section 2½) a cyclic configuration has no dot-free term of its own shape. The term-by-term rule
@@ -739,7 +776,9 @@ failures (`12232122`, `21112211`, `21121211`, `21212211`) are in neither 11's no
 were run afterwards through 13's recursion (whole cubes, red strand = first letter, `A_3` resp. `A_2`;
 log `proofs/checks/13_logs/gap4_coordinator.log`, 2026-11-29): every division is exact, `d² = 0` at all
 256 vertices, no non-tree term of `r`-degree ≤ 2 and no non-monotone term, and no cyclic element is used.
-The quotient was not compared with the stored `N_T^mon` of these words.
+That run did not compare the quotient with the stored `N_T^mon`; the referee's run of the transport formula
+on these four words (R08_11 §D.3, `A_3` red 2 resp. 1, against 08's stored files) did: exact, quotient
+`= N_T^mon` in every component (1 134–1 340 components each).
 *Not covered by any rule:* link graphs with two cycles (2 instances in 08's data), 6-cycles (none),
 tadpoles (123 records in homological degree −1, 08 §10; one failure of the recursion, above).
 
@@ -841,8 +880,9 @@ conjectures:
 * **Need (F1)/(F1′):** Prop. 4; Theorem 12(c) and so 05's proofs of Theorems 9, 11; Theorem 13(b)–(d)
   and so 06's proof of Theorem 9; Theorems 15, 23; 07. (F1) itself: polynomial representation and
   Artin's lemma (01). Other external inputs: Billey–Warrington, Kazhdan–Lusztig positivity (Thm. 21).
-* **Section 2½, 08–13, by kind** (09, 10, 12 refereed in R09_12, with post-referee parts as stated in
-  section 2½; 08, 11 not refereed): combinatorial — 11 Lemmas 4.5, 4.11, Prop. 5.3; degrees and the linear
+* **Section 2½, 08–13, by kind** (09, 10, 12 refereed in R09_12, 08, 11 in R08_11, with post-referee parts
+  as stated in section 2½): combinatorial — 11 Lemmas 4.5′, 4.11, Prop. 5.3, and the post-referee 11
+  Lemmas 4.5″ (bubble sort = basis braid), 5.4 (second-kind slots); degrees and the linear
   independence of the parameter degrees — 09 Prop. 2.2 with Lemmas 2.3, 2.4, 10 Prop. 5.3 (given its rank
   computation, or by 09 Lemma 2.3), 08 Props. 1.3, 1.4 (which use 04 Cor. 7.2, hence (F1)); only the
   presentation — 09 Thm. 7.1, Prop. 8.2, Cor. 11.2, 12 Lemma 1.1, Thm. 2.3.

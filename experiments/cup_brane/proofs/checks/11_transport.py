@@ -1,18 +1,18 @@
 """
-The transport formula for the one-step homotopy (11 §4.7): for the step k (colour c = c(k)),
+The transport formula for the one-step homotopy (11 §4.5, Definition 4.5): for the step k (colour c = c(k)),
 
     h_k(I) = sum_{j < k, c(j) = c, j not in I}  sum_{F}  eps(I; j, F) (-r_c) kappa_F *
              Z_j * LS_j * W_j * beta_F,
 
 F running over the forests hanging from the SINGLE arc (j, k) (= the forests of the tree terms of the
-prefix with mover j, 11 Lemma 4.7), kappa_F = prod_p r_p t_{c_p, c(x_p)} eps_p (06 §7.2), and
+prefix with mover j, 11 Lemma 4.5' -- called Lemma 4.7, later Lemma 4.5, in earlier versions), kappa_F = prod_p r_p t_{c_p, c(x_p)} eps_p (06 §7.2), and
   LS_j   the psi-word in which the strand of j slides out past all left slots in (j, k),
   W_j    = prod_{y in Same, y not in I, j < y < k} (x_y - x_k), read after LS_j,
   Z_j    = prod_{other s in Same} (x_s - x_k), read at the source,
   beta_F a reduced psi-word (leftmost bubble sort) of the remaining permutation (strand k slides to +j,
-         the pairs of F are exchanged).
+         the pairs of F are exchanged); by 11 Lemma 4.5'' this is the klrw basis braid word (01 Def. B.10).
 No chain, no shared pair, no exclusion: the longer chains of H, the shared pairs of H+ and the terms of
-11 §4.5 are meant to come out of the product LS_j W_j beta_F.  This is 07 Prop. 9.2 without the
+11 §4.6 (blind repair) are meant to come out of the product LS_j W_j beta_F.  This is 07 Prop. 9.2 without the
 restriction to the compatible chains.
 
     sage -python 11_transport.py check TYPE RANK RED WORD [RED WORD ...]      chain map at every step

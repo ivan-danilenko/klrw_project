@@ -1,5 +1,38 @@
 # 08 — A normal form of the differential for cyclic words
 
+## REVISION NOTES (after the referee report `R08_11_referee.md`, 2026-11-29)
+
+The referee found no fatal error; Props. 1.3 and 1.4 are correct (R08_11 §A.1), the latter with a gap.
+What was changed, by point of the report (§ "Errors, by severity"):
+* **Point 3 (Prop. 1.4, repairable gap).** The existence of the dot-free monomial was not argued. The
+  hypothesis "single cycle" is now "connected, with exactly one cycle" (`L = |F|`), and the existence is
+  proved by orienting the cycle cyclically and every other link towards it (the referee's one-line repair,
+  written out in the proof, paragraph *Existence*). **Post-referee, not refereed:** that paragraph. The rest
+  of the proof of 1.4 (the deficit, monotonicity, homological degree) passed the referee pass and is
+  unchanged. Check: `checks/F08_prop14.py` (log `checks/F08_logs/prop14.log`: 542 connected unblocked pure
+  families with `L = |F|` at random vertices of 240 random words, 80 of them with tails; deficit by the
+  referee's degree calculus, the orientation monomial satisfies the conditions and is the unique dot-free
+  solution in every case; 0 failures).
+* **Point 6 (Prop. 1.3, cosmetic).** "a configuration whose link graph has a cycle" → "whose link graph is
+  connected and has a cycle" (without "connected" the sentence is false: a pure pair-4-cycle together with a
+  mover linked to nothing has `L = |F|`); one sentence added on the vacuous case (`L < |F|` or some `a_c < 0`:
+  no homogeneous element). Proof unchanged (passed the referee pass).
+* **Point 7 (counts at length 9, cosmetic).** Re-read `checks/08_logs/hres_Hplus_9.log` (the kernel line of
+  `08_hsolve.py` is printed *before* the header line of its word, source lines 127/133, which is how the
+  first reading went wrong) and the kernel sizes stored in the 15 data files: the run stopped after 15 `A_2`
+  words; **13 of 15 exact; the exceptions are `112212212` (kernel 2, 43 residual components) and
+  `112221212` (kernel 12, 39), both with `|Same| = 4`; `112212112` is exact.** 9 of the 15 words have a
+  kernel (`111212112` 4, `111221112` 2, `111221212` 12, `112112112` 4, `112121112` 4, `112122112` 2,
+  `112212112` 2, `112212212` 2, `112221212` 12); in 7 of them the `H⁺` quotient is the G-representative, the
+  other two are the two exceptions. Corrected in §0 (row 8.1), §8 (Computation 8.1, end of §8), §9 and §10;
+  Remark 8.4 was already right. Added, from the referee's independent runs (R08_11 §D.3,
+  `checks/R08_logs/json_div9.log`, `json_len9.log`): with 11's transport formula in place of `H⁺` the division is
+  exact and its quotient is the stored `N_T^mon` (the G-representative) for all 15 `A_2` words of length 9
+  with stored files, including the two `H⁺` exceptions and all 9 with a kernel, and for the 14 `D_4` words of
+  length 8 of `list_division9.txt` [computed, by the referee].
+* Nothing else was changed. The [computed] statements are unchanged apart from the counts above; the
+  resume notes below are kept as they were at hand-over (the runs they list as running were not resumed).
+
 ## RESUME NOTES (keep at the top; updated after every result)
 
 * **Finished (logs `checks/08_logs/`, data `checks/08_data/`):**
@@ -46,15 +79,15 @@ arguments. Scripts are in `proofs/checks/`, run from there with `sage -python` (
 
 | # | statement | status |
 |---|---|---|
-| 1.3 | In the component of a configuration `(j,F)` and with its own bijection, every homogeneous basis element has exactly `#links − #pairs` dots. So a cyclic configuration never has a dot-free term of its own shape. | **proved** (from 04 Cor. 7.2 and PROOFS Prop. 3) |
-| 1.4 | A family of pairs whose link graph is a 4-cycle (no mover) gives a dot-free homogeneous element of homological degree 0 (a gauge direction at `r⁴`). | **proved** (same) |
+| 1.3 | In the component of a configuration `(j,F)` and with its own bijection, every homogeneous basis element has exactly `#links − #pairs` dots. So a cyclic configuration never has a dot-free term of its own shape. | **proved** (from 04 Cor. 7.2 and PROOFS Prop. 3; passed the referee pass R08_11) |
+| 1.4 | A family of pairs (no mover) whose link graph is connected with exactly one cycle (e.g. a 4-cycle) gives a dot-free homogeneous element of homological degree 0 (a gauge direction; at `r⁴` for a 4-cycle). | **proved** (same; passed R08_11 except the existence of the dot-free monomial, written out after it: post-referee) |
 | 3.1 | **No dot-free normal form in general.** A dot-free completion `δ₀+δ₁+ε` (`ε` dot-free, `ε ∈ (r)²`) exists for only 3 of the 8 cyclic heap classes of length 7 (`1221122`, `2112211`, `2132213`), for 3 of the 16 cyclic `A_2` classes of length 8, and **for none of the minuscule thresholds** (`sl_8 ω_4` 15 slots, `D_6` half-spin 13, `E_6` 14 (`ω_1` and `ω_6`), `E_7` 15). The obstruction is always at `r³`. | computed (exact, complete solution sets) |
 | 4.1 | **Normal form `N_T^mon`:** `d ≡ d_T mod (r)³` (all tree terms with ≤ 2 pairs fixed), arbitrary (dotted) monotone terms at `r ≥ 3`. Exists in every case tested (≈ 300 full cubes and pieces); contains every tree term; **unique iff the word has no pure pair-4-cycle, in every tested case of length 7–8** (117 systematic classes with red = first letter, and 121 earlier cases incl. degenerate reds; kernel = 1 = number of pair-4-cycles otherwise); from length 9 on further dot-free degree-0 hand-over gauges appear; data fixed by the stated gauge condition G (fewest terms). | computed |
 | 5.1 | Where the dot-free completion `d_F` exists (length 7), `d_F = (1+h) N_T (1+h)^{-1}` for a **unique** `h` (dots allowed in the ansatz), which has 2 dot-free terms, no strand crossing `W`: the dotted cyclic terms are a normal-form artefact exactly as in 04 Thm 9.1(f). | computed |
 | 6.2 | Leading dotted part of the cyclic terms of `N_T` for a 4-cycle configuration: `Σ_e sign(C−e) mono(C−e) (t x + t x)` with an explicit rule for the strands (sources/sinks: one dot on each strand; in-between nodes: none; mover: both). | computed (576 components, 186 files) |
 | 6.4 | Generator = tree formula + NOTES §6 cyclic element (`cycle3.py`, variant `mix`) + **hand-over rule H**: reproduces `N_T` exactly at length 7 (all classes), on all 8 minimal threshold pieces, and passes 72/72 targeted vertices of the `sl_8 ω_4` threshold. | computed |
 | 7 | The generator is **not** complete: it fails on 6/12 targeted vertices of `D_6`, 10–12/16 of `E_6`, `E_7`, and on 51 of 89 length-8 words; four missing families are identified by exact local solutions (hand-over with a tail, pure pair-4-cycles, several pair choices among ≥ 4 slots of one colour, cyclic configurations propagated to vertices where a cycle pair is replaced). | computed |
-| 8.1 | **`N_T^mon` is the quotient of the intertwiner division of 06** (`ζ_m F = Φ_m − (d'⊗1)h − h(1⊗d')`, `d'` the tree formula of the cycle-free prefix) with the homotopy `h = H⁺` of 06 Def. 8.1 for 68/78 words of length 7–8 with a cycle-free prefix (always when the last colour occurs ≤ 3 times: 37/37), and with the variant **`H⁺'`** (shared pairs ignore the chain arcs) for **75/78**; 12/13 length-9 words with `H⁺` so far. A closed formula (chains + hanging forests + one division) producing all dotted terms, coefficients 2 and hand-over terms, including those the drawing rule misses. Exceptions: 3 words of length 8 (non-tree hanging graphs; one missing term solved exactly). | computed |
+| 8.1 | **`N_T^mon` is the quotient of the intertwiner division of 06** (`ζ_m F = Φ_m − (d'⊗1)h − h(1⊗d')`, `d'` the tree formula of the cycle-free prefix) with the homotopy `h = H⁺` of 06 Def. 8.1 for 68/78 words of length 7–8 with a cycle-free prefix (always when the last colour occurs ≤ 3 times: 37/37), and with the variant **`H⁺'`** (shared pairs ignore the chain arcs) for **75/78**; with `H⁺` for 13 of the 15 length-9 words run (9 of them with a kernel, of which 7 give the G-representative; exceptions `112212212`, `112221212`, both with four earlier slots of the last colour); with 11's transport formula for all 15 (referee, R08_11 §D.3). A closed formula (chains + hanging forests + one division) producing all dotted terms, coefficients 2 and hand-over terms, including those the drawing rule misses. Exceptions: 3 words of length 8 (non-tree hanging graphs; one missing term solved exactly). | computed |
 | 8.2 | **Minuscule thresholds** (closed pieces): the `H⁺` quotient equals `N_T^mon` for `sl_8 ω_4` (15 slots), `D_6` (13), and the B-configurations of `E_6`, `E_7`; it does **not** for the N-configurations of `E_6`, `E_7` (3 components, a missing homotopy term with a bigon factor). | computed |
 | 10 | Annotated data set in one normal form (`08_dataset.py`), coverage table; Prop. 6.2 re-verified on 489 further components including all threshold pieces. | computed |
 | 11 | **Beyond the first cyclic step** (`w = p·c`, `p` a cyclic class of length 7; all 28 words): `N_T^mon` unique iff no pair-4-cycle (22 unique, 6 with kernel 1); when `c` creates no new cyclic configuration, the connecting map `F` has 0 or exactly 1 term beyond the tree formula; the single term is a **transport of the prefix's cyclic configuration through the new strand** with an explicit coefficient (Observation 11.1: 5/5 instances, predicted exactly by a rule with no over-prediction on all 28 words). Length 9 and the pieces beyond the thresholds: running. | computed |
@@ -128,9 +161,13 @@ counts in homological degree 0 (290 at `r¹`, 8 at `r²`, R04 §4.6); every tree
 
 **Proposition 1.3 [proved, using 04 Cor. 7.2 (F1) and Lemma 1.2].** If `(j,F)` is unblocked and its link
 graph has `L` links, then every homogeneous basis element `μ x^α β_σ` of `e_I A e_J` with `σ = σ(j,F)` has
-`r`-degree `|F|` and exactly `|α| = L − |F|` dots. In particular a configuration whose link graph has a
-cycle (`L > |F|` if connected) has **no** dot-free homogeneous element of its own shape, and a single
-cycle forces exactly one dot.
+`r`-degree `|F|` and exactly `|α| = L − |F|` dots. In particular a configuration whose link graph is
+connected and has a cycle (then `L > |F|`; e.g. every cyclic configuration) has **no** dot-free
+homogeneous element of its own shape, and a connected link graph with exactly one cycle forces exactly
+one dot. (If `L < |F|` — the link graph on `{mover} ⊔ F` is then disconnected — or if the conditions of
+04 Cor. 7.2 force some `a_c < 0`, there is no homogeneous element with this bijection at all, and the
+statement is vacuous.) [R08_11 point 6: "connected" added; without it the sentence is false, e.g. a pure
+pair-4-cycle together with a mover linked to nothing has `L = |F|`.]
 
 *Proof.* Unblocked: every non-zero bracket in the second and third sums of Lemma 1.2 is an `e`
 (a link), so `Δ = Σ_p s_{c(p)} + 2Σ_{links} e_{c_u c_v}`. By Cor. 7.2, `n_c = #{p : c(p) = c}`, and
@@ -140,16 +177,42 @@ gives `Σ_c a_c = Σ_{c,c'} m_{cc'} − Σ_c n_c = L − |F|`. ∎
 This explains why the dot-free normal forms of 04 Thm 9.1(e) need *other bijections* (hand-overs): the
 cyclic configuration itself can only carry dotted terms.
 
-**Proposition 1.4 [proved, same inputs].** Let `F` be an unblocked family of pairs (no mover) with
+**Proposition 1.4 [proved, same inputs; the existence paragraph post-referee].** Let `F` be an unblocked
+family of pairs (no mover) with
 `a_p ∉ I`, `b_p ∈ I`, `J = I ∖ {b_p} ∪ {a_p}`, `σ = ∏_p (a_p b_p)`. Then homogeneous elements of
 `e_I A e_J` with bijection `σ` (homological degree 0) have exactly `L − |F|` dots. If the link graph of
-`F` is a single cycle (`L = |F|`), the element `μ β_σ` with the unique forest monomial is a **dot-free,
+`F` is **connected, with exactly one cycle** (equivalently: connected and `L = |F|`; e.g. a single cycle),
+there is exactly one dot-free homogeneous element `μ β_σ` (up to a scalar), and it is a **dot-free,
 monotone, homogeneous element of homological degree 0 and `r`-degree `|F|`** — a gauge direction.
 
 *Proof.* As 1.3, without the mover term (the deficit of `σ_F` alone is `Σ_p s_{c(p)} + Σ_{p,q interlaced}
 2[c(p),c(q)]`: the computation of PROOFS Prop. 3 with the mover's crossings left out; checked by
-`08_prop13.py`). No strand crosses `W`: the strand of `a_p` goes from the left (`a_p ∉ I`) to slot `b_p`
-on the left (`b_p ∉ J`), that of `b_p` stays on the right, all others are fixed. ∎
+`08_prop13.py`, and redone by hand in R08_11 §A.1). So `Δ = Σ_p s_{c(p)} + 2Σ_{links} e_{c_u c_v}`, and by 04
+Cor. 7.2 a homogeneous element `μ x^α β_σ` has `n_c = #{p : c(p) = c}`, `m_{cc'} + m_{c'c} = L_{cc'}` (the number
+of links between a pair of colour `c` and one of colour `c'`; links join adjacent, hence different, colours),
+no `u`, and `a_c = Σ_{c'∼c} m_{cc'} − n_c` dots of colour `c`, `Σ_c a_c = L − |F|`; for fixed `α` the monomial `μ` is
+unique. No strand crosses `W`: the strand of `a_p` goes from the left (`a_p ∉ I`) to slot `b_p`
+on the left (`b_p ∉ J`), that of `b_p` stays on the right, all others are fixed.
+
+*Existence* [post-referee, R08_11 point 3; not refereed]. Let the link graph be connected with exactly one
+cycle. Removing the edges of the cycle leaves trees, each containing exactly one node of the cycle; orient
+every edge of such a tree towards that node, and orient the cycle cyclically (it has length ≥ 4: the
+colouring `p ↦ c(p)` maps links to edges of the Dynkin forest, so every cycle of the link graph has even
+length, and the link graph has no multiple edges). Then every node `p` has **exactly one outgoing edge**
+`p → q(p)`: a node off the cycle the edge towards its tree's root, a node on the cycle its cycle successor
+(tree edges at a cycle node point into it). Put `μ = ∏_{p∈F} r_{c(p)} t_{c(p),c(q(p))}`, i.e. `m_{cc'} =
+#{p : c(p) = c, c(q(p)) = c'}`. Every link is oriented exactly once, so `m_{cc'} + m_{c'c} = L_{cc'}`; every pair
+of colour `c` has exactly one outgoing edge, so `Σ_{c'} m_{cc'} = n_c`, i.e. `a_c = 0` for every `c`. Hence all
+conditions of 04 Cor. 7.2 hold with `α = 0`: `μβ_σ` is homogeneous of degree `D(I) − D(J)` and dot-free, and
+by the uniqueness in Cor. 7.2 it is the only dot-free homogeneous element with this bijection (up to a
+scalar). It is non-zero, being a monomial times a basis element (F1). [Check: `checks/F08_prop14.py`, log
+`checks/F08_logs/prop14.log`: 542 connected unblocked pure families with `L = |F|` (462 pure 4-cycles, 80
+cycles with one or two tails) at random vertices of 240 random words of types `A_2`, `A_3`, `D_4`, lengths
+12–14; the referee's degree calculus `R08_prop13.Deg` gives the deficit above, the orientation monomial
+satisfies both conditions and is the unique dot-free solution (brute force) in every case; also the
+referee's Part C (`R08_logs/prop13_C.log`: 8 pure single cycles) and Part B (klrw grading, the pure
+pair-4-cycle of `112231122`).] For a *disconnected* family with `L = |F|` the argument does not apply as stated
+(a component may have two cycles and another none), and existence is not claimed. ∎
 
 For 4 pairs forming a 4-cycle ("pure pair-4-cycle", e.g. `(1,6),(2,5),(3,8),(4,7)` in `11221122`) this is
 a gauge at `r⁴`; it is the source of every non-uniqueness of `N_T^mon` found (§4).
@@ -445,10 +508,17 @@ formula), compare the quotient of the `H⁺` division with `N_T^mon` (+ G):
   `cycle3`-generator fails (§7). By the number `|Same|` of earlier slots of the last colour:
   `|Same| = 1`: 16/16, `= 2`: 21/21, `= 3`: 28/31, `= 4`: 3/10 exact. **Never a failure with
   `|Same| ≤ 2`.**
-* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; running): 13 of the first 15
-  exact (also where `N_T^mon` has a kernel: the G-representative is the quotient); the exception
-  `112212212` has `|Same| = 4` (residual of the shape `(3 7 4 6 9)`: chain `(3,4,6)` with the shared pair
-  `(4,7)`, as in `12212322`).
+* length 9 (`A_2`, `08_data/list_division9.txt`, log `08_logs/hres_Hplus_9.log`; the run stopped after the
+  first 15 of the 41 `A_2` words): **13 of 15 exact**. 9 of the 15 have a kernel (`111212112` 4, `111221112` 2,
+  `111221212` 12, `112112112` 4, `112121112` 4, `112122112` 2, `112212112` 2, `112212212` 2, `112221212` 12);
+  in 7 of them the quotient is exactly the G-representative. The two exceptions are **`112212212`** (43
+  residual components, shape `(3 7 4 6 9)`: chain `(3,4,6)` with the shared pair `(4,7)`, as in `12212322`)
+  and **`112221212`** (39 components, shape `(3 7 4 5 9)`), both with `|Same| = 4`; no member of their
+  `N_T^mon` family is the `H⁺` quotient. [Corrected after R08_11 §E.1: the first version named `112212112`,
+  which is exact, and only one exception; in the log the kernel line of `08_hsolve.py` precedes the header
+  of its word.] With 11's transport formula instead of `H⁺` (referee's own implementation,
+  `R08_logs/json_div9.log`, `json_len9.log`) the division is exact and its quotient is the stored `N_T^mon`
+  for all 15 words, the two exceptions included, and for the 14 `D_4` words of length 8 of the same list.
 * the 10 failures: `12121122, 12212122, 12212322, 12221122, 12221322, 12232122, 12321322, 21112211,
   21121211, 21212211` (residual non-zero in 7–21 components). They are *not* characterised by cyclic
   hanging graphs: `08_cyclic_hanging.py` (log `08_logs/cyclic_hanging.log`) finds `H⁺`-configurations with a
@@ -530,8 +600,9 @@ coefficient from a breadth-first spanning tree) makes things worse: residual in 
 one instance is not enough to propose it (the other 9 are being solved).
 
 So, at the first cyclic step, **"`N_T^mon` = quotient of the division with `H⁺`" is a closed formula**
-(chains + hanging forests + one division by `ζ_m`) in 68 of 78 words of length 7–8 and 9/9 of length 9
-so far, and always when the last colour has at most 3 occurrences; the dotted terms, the coefficients 2 and all hand-over terms (including the families 1, 3, 4 of §7
+(chains + hanging forests + one division by `ζ_m`) in 68 of 78 words of length 7–8 and 13 of the 15 of
+length 9 that were run (the two exceptions have `|Same| = 4`), and always, in these data, when the last
+colour has at most 3 occurrences; the dotted terms, the coefficients 2 and all hand-over terms (including the families 1, 3, 4 of §7
 that the `cycle3` generator misses) are its expansion. What remains: (i) `H⁺` with cyclic hanging graphs
 (the 6 exceptions); (ii) steps after a cyclic prefix (`12211221`: `08_hsolve.py A 3 1 12211221`, running),
 where `d'` itself has cyclic terms.
@@ -548,7 +619,8 @@ last step is a heuristic, not a proof (it needs the division to be compatible wi
 non-zero-divisor — 06 Prop. 4.4 — but the identification of the low-order part of `R` with the cycle-free
 computation was not written out). So **uniqueness of `N_T^mon` (computed) is the reason** the division
 returns it; where `N_T^mon` is not unique (pair-4-cycles, length ≥ 9) the division picks one member of the
-family — in 7 of the 9 non-unique length-9 cases checked so far it is exactly the G-representative (the other two are `H⁺`-exceptions with `|Same| = 4`). *Cross-check with
+family — in 7 of the 9 non-unique length-9 cases checked so far it is exactly the G-representative (the other two are `H⁺`-exceptions with `|Same| = 4`); with the transport formula of 11 in place of `H⁺`, in all 9 (referee's
+computation, R08_11 §D.3, `R08_logs/json_div9.log`). *Cross-check with
 `11_comparison_map.md`:* the transport homotopy (Conjecture T) of that front reproduces `N_T^mon` in the
 same cases; its Prop. 4.6 identifies the terms by which it exceeds `H⁺` as hand-overs at shared-pair slots —
 the same terms that the variant `H⁺'` (Definition 8.3) adds, which explains why `H⁺'` repairs 7 of the 10
@@ -557,8 +629,11 @@ the same terms that the variant `H⁺'` (Definition 8.3) adds, which explains wh
 ## 9. Status
 
 **Proved:** Prop. 1.3 (a configuration with `L` links on `|F|` pairs has only `(L − |F|)`-dotted
-homogeneous elements of its own shape) and Prop. 1.4 (pure pair-cycles give dot-free monotone gauges),
-from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1); numerically re-checked (`08_prop13.py`).
+homogeneous elements of its own shape) and Prop. 1.4 (pure pair families whose link graph is connected with
+exactly one cycle give dot-free monotone gauges), from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1);
+numerically re-checked (`08_prop13.py`; the referee's `R08_prop13.py`; `F08_prop14.py`). Both passed one referee
+pass (R08_11: correct), except the existence paragraph of 1.4, which was written after the report
+(post-referee, not refereed).
 
 **Computed (exact; complete solution sets, no minimisation; all stored data re-verified by `08_verify.py`):**
 * §3: non-existence of dot-free completions of `δ₀+δ₁` for 5 of 8 length-7 classes, 13 of 16 `A_2`
@@ -570,7 +645,9 @@ from PROOFS Prop. 3 and 04 Cor. 7.2 (which uses F1); numerically re-checked (`08
 * §6: Prop. 6.2 (leading dotted part) on > 1000 components; exactness of the drawing generator at
   length 7 and on the minimal threshold pieces; 72/72 targeted vertices at the `sl_8 ω_4` threshold.
 * §8: `N_T^mon` = quotient of the `H⁺` division for 68/78 words of length 7–8 with cycle-free prefix
-  (all 37 with ≤ 3 occurrences of the last colour), 12/13 of length 9 so far; with `H⁺'` (Definition 8.3)
+  (all 37 with ≤ 3 occurrences of the last colour), 13 of the 15 `A_2` words of length 9 that were run (9 with
+  a kernel, of which 7 give the G-representative; exceptions `112212212`, `112221212`, `|Same| = 4`; with 11's
+  transport formula all 15, referee R08_11 §D.3); with `H⁺'` (Definition 8.3)
   for 75/78; at the thresholds (closed pieces) for `sl_8 ω_4` 15, `D_6` 13 and the B-configurations of
   `E_6`, `E_7`; the missing homotopy terms of `12121122` and `12212322` (unique).
 
@@ -614,8 +691,11 @@ otherwise; the kernel is stored in each file (`kernel_terms`). Uniqueness withou
 `111221212` 12, `112112112` 4, `112121112` 4, …): the kernel vectors are `[h, δ₀]` for dot-free degree-0
 elements `h` with long hand-over cycles, e.g. `(1 8 2 5 7 3)(4 6 9)` at `r_1r_2²t_12t_21²`
 (`08_data/A2_W1_111212112_mon_dotted_R3.json`, `kernel_terms`). So G is a genuine extra convention from
-length 9 on; where the `H⁺` division applies, its quotient picks a member of the family, and in all 9
-length-9 cases tested so far this member is the G-representative.
+length 9 on; where the `H⁺` division applies, its quotient picks a member of the family: of the 15 `A_2`
+words of length 9 run with `H⁺` (§8), 9 have a kernel, and in 7 of them the quotient is the
+G-representative (the other two, `112212212`, `112221212`, are `H⁺` failures); with 11's transport formula
+the quotient is the G-representative in all 9 (referee, R08_11 §D.3). [Corrected after R08_11 §E.1: the first
+version said "in all 9 length-9 cases tested so far", a state after 9 words of which 5 had a kernel.]
 
 **Files.** Full cubes: `08_data/<T><n>_W<red>_<word>_mon_dotted_R3.json` (systematic lists `sys7` (8),
 `sys8` (91 `A_3` classes), `sys8d4` (18 `D_4` classes with the trivalent node), `sys9a2` (72 `A_2` classes of

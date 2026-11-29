@@ -1,0 +1,4 @@
+  |F| = 4, pure cycle      : 462 families
+  |F| = 5, cycle with tails: 77 families
+  |F| = 6, cycle with tails: 3 families
+RESULT F08_prop14: 542 connected unblocked pure families with L = |F| (80 with tails); failures: 0

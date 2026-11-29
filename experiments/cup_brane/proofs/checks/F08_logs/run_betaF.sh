@@ -1,0 +1,10 @@
+#!/bin/bash
+# F08: leftmost bubble sort (11 Def. 4.5) vs klrw basis braid (01 Def. B.10) for beta_F, every step
+cd "$(dirname "$0")/.."
+sage -python F08_betaF.py A 2 1 122122 1 1221222 1 1222122 1 1211211 1 1221221 1 12122212 1 12212212 1 12112111 1 121222122 2 12122212 1 112212212 1 112221212
+sage -python F08_betaF.py A 3 1 12121122 1 12212322 2 2132132 2 213212 1 1232123 2 21321232 3 32123213 1 1221122 2 2132213
+sage -python F08_betaF.py D 4 2 2132423 1 12324212 2 21342132 1 12213242
+sage -python F08_betaF.py A 4 2 213243212
+sage -python F08_betaF.py D 5 3 32143523 3 3214352313
+sage -python F08_betaF.py A 5 3 321432543 3 3214325433
+sage -python F08_betaF.py D 5 5 5321432534

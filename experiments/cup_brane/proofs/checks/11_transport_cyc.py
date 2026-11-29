@@ -8,6 +8,16 @@ left), c(j) = c(m), at I = V - j + m:  bijection sigma_T o (j m), element
     Z_j * (dots of T, by label; the mover's dots on label j [A] or on label m [B]) * LS_j * W_j * beta,
 times (-r_c) * (parameter monomial of T).
 
+SIGN (note added after the referee report R08_11, point 9; docstring only, the code is unchanged): this is
+the PLAIN sign (-r_c) * (parameter monomial of T).  It contains neither the sign of T's coefficient nor the
+sign delta = eps(I, tau o (j m)) * kappa_V(tau) * (-1)^{n_root} of 13 Def. 2.5' (tau the bijection of T,
+kappa_V its Koszul sign, n_root the number of root children).  With delta and T's coefficient, the transport
+of a TREE term is exactly its term of 11 Def. 4.5 (11, Remark after Lemma 4.5'); without delta the two differ
+where delta = -1 (13: 221322123, 122132213).  The corrected version is 13's T (13_Tcheck.py, T_SIGN=delta).
+Here the sign is harmless: every transported term enters with a free coefficient lambda_T, so ranks and
+solvability do not depend on it, and for 12211221 delta = +1 on all 10 non-tree terms of N_T(1221122)
+(R08_11 section C), so the signed lambda_T reported in 11 section 4.7(b) are unchanged.
+
     sage -python 11_transport_cyc.py WORDFILE PREFIXFILE
 """
 import sys, os, json, time, importlib, itertools
@@ -41,7 +51,9 @@ def extra_terms(S, Sp, prefix_path):
 
 
 def transported(S, Ip, Kp, sigma, mono, variant):
-    """the transport of one basis term of d' (prefix slots) to the cube of w; None if not applicable."""
+    """the transport of one basis term of d' (prefix slots) to the cube of w; None if not applicable.
+    Plain sign (-r_c) * (parameter monomial): NOT the sign of 11 Def. 4.5 where 13's delta = -1 (see the
+    module docstring; 13 Def. 2.5', T_SIGN=delta, is the corrected version)."""
     m = S.m
     c = S.col(m)
     movers = [s for s in Ip if sigma[s - 1] not in Kp]
