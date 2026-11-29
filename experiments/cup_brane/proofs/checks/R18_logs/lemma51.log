@@ -1,0 +1,2 @@
+even, T x 1 unsigned: commutator non-zero at 16/32 sources; = [d_1,T] x 1 fails at 8; = (-1)^{|U_Y|}[d_1,T] x 1 fails at 0
+odd, (-1)^|U_Y| T x 1: commutator non-zero at 32/32 sources; = [d_1,T] x 1 fails at 0; = (-1)^{|U_Y|}[d_1,T] x 1 fails at 16

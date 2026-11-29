@@ -1,0 +1,9 @@
+word 1234654321 red 1: a=1 m=10 linkers [2, 9] free [2]; pairing at a,m,linkers {1: 1, 10: 1, 2: 1, 9: 1}; prefix pairs [(2, 9), (3, 8), (4, 7)]
+  z=2 free=True | (a) 0  (b) 0  (c) 0  (d) 0  (e) 0  | (f) nondiv 0/512 anti-chain fails 0 G'-intertwining fails 0 | neg: k flipped at {} -> nondiv 10 ; k flipped globally -> nondiv 512
+  z=9 free=False | (a) 0  (b) 256  (c) 0  (d) 512  (e) 384  | (f) nondiv 512/512 anti-chain fails None G'-intertwining fails None | neg: k flipped at {} -> nondiv 512 ; k flipped globally -> nondiv 512
+word 12346543 red 1: a=3 m=8 linkers [4, 7] free [4]; pairing at a,m,linkers {3: 1, 8: 1, 4: 1, 7: 1}; prefix pairs [(4, 7)]
+  z=4 free=True | (a) 0  (b) 0  (c) 0  (d) 0  (e) 0  | (f) nondiv 0/128 anti-chain fails 0 G'-intertwining fails 0 | neg: k flipped at {} -> nondiv 8 ; k flipped globally -> nondiv 128
+  z=7 free=False | (a) 0  (b) 64  (c) 0  (d) 128  (e) 96  | (f) nondiv 128/128 anti-chain fails None G'-intertwining fails None | neg: k flipped at {} -> nondiv 128 ; k flipped globally -> nondiv 128
+word 6756453423 red 6: a=7 m=10 linkers [8, 9] free [9]; pairing at a,m,linkers {7: 1, 10: 1, 8: 1, 9: 1}; prefix pairs [(1, 4), (3, 6), (5, 8)]
+  z=8 free=False | (a) 0  (b) 256  (c) 0  (d) 512  (e) 384  | (f) nondiv 512/512 anti-chain fails None G'-intertwining fails None | neg: k flipped at {} -> nondiv 512 ; k flipped globally -> nondiv 512
+  z=9 free=True | (a) 0  (b) 0  (c) 0  (d) 0  (e) 0  | (f) nondiv 0/512 anti-chain fails 0 G'-intertwining fails 0 | neg: k flipped at {} -> nondiv 10 ; k flipped globally -> nondiv 512

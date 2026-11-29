@@ -1,0 +1,12 @@
+21342 red 2: prefix pairs [] | (star) with -r E^: 0/16 fail ; with Conj. H h: 0/16 fail ; h_F1 != h_H at 0 sources
+   delta Q = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1  (= e: False)
+   x_n - h                chain map of C(u): fails at 0/32 sources
+   x_a + h                chain map of C(u): fails at 0/32 sources
+   Q + e h                chain map of C(u): fails at 16/32 sources
+   NEG x_n + h            chain map of C(u): fails at 16/32 sources
+   NEG x_n                chain map of C(u): fails at 16/32 sources
+   NEG Q                  chain map of C(u): fails at 16/32 sources
+   NEG Q - e h            chain map of C(u): fails at 16/32 sources
+   NEG Q + 2e h           chain map of C(u): fails at 16/32 sources
+   Q + (delta Q) h        chain map of C(u): fails at 0/32 sources
+   [h, x_a] = -zeta h: fails at 0/16 sources

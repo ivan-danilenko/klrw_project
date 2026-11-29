@@ -1,0 +1,4 @@
+421324 red 4 (prefix pairs [(2, 5)]): d_Phi G = G d fails 0; G(w) = G^'.Gamma_H fails at 0/64; (star) for h_H fails 0
+675645 red 6 (prefix pairs [(1, 4)]): d_Phi G = G d fails 0; G(w) = G^'.Gamma_H fails at 0/64; (star) for h_H fails 0
+412341 red 3 (prefix pairs [(1, 5)]): d_Phi G = G d fails 0; G(w) = G^'.Gamma_H fails at 0/64; (star) for h_H fails 0
+23451234 red 2 (prefix pairs [(1, 6), (2, 7)]): d_Phi G = G d fails 0; G(w) = G^'.Gamma_H fails at 0/256; (star) for h_H fails 0

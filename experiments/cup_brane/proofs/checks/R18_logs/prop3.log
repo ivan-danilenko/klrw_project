@@ -1,0 +1,25 @@
+42132 red 4: a=2, linkers [3, 4], free [3, 4], prefix pairs []
+   3.1: (star) fails 0; corrected identity fails at 0/16; round-1 form fails at 16/16; W# = Psi h + zeta k F + (khd_L - d_Lkh) fails at 0
+   3.3: [dPhiL, E'] = rho' fails 0; E' = k Phi mod zeta' fails 0/16 (control z<->z': 12/16); R_Phi Phi = Q' - [dPhiL, H1'] fails 0
+   3.4 (sign +1): non-divisible at 0/16; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails 0
+   3.4 (sign -1): non-divisible at 16/16; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails None
+421324 red 4: a=1, linkers [2, 5], free [2], prefix pairs [(2, 5)]
+   3.1: (star) fails 0; corrected identity fails at 0/32; round-1 form fails at 32/32; W# = Psi h + zeta k F + (khd_L - d_Lkh) fails at 0
+   3.3: [dPhiL, E'] = rho' fails 0; E' = k Phi mod zeta' fails 0/32 (control z<->z': 24/32); R_Phi Phi = Q' - [dPhiL, H1'] fails 0
+   3.4 (sign +1): non-divisible at 0/32; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails 0
+   3.4 (sign -1): non-divisible at 32/32; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails None
+6756 red 6: a=1, linkers [2, 3], free [2, 3], prefix pairs []
+   3.1: (star) fails 0; corrected identity fails at 0/8; round-1 form fails at 8/8; W# = Psi h + zeta k F + (khd_L - d_Lkh) fails at 0
+   3.3: [dPhiL, E'] = rho' fails 0; E' = k Phi mod zeta' fails 0/8 (control z<->z': 6/8); R_Phi Phi = Q' - [dPhiL, H1'] fails 0
+   3.4 (sign +1): non-divisible at 0/8; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails 0
+   3.4 (sign -1): non-divisible at 8/8; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails None
+675645 red 6: a=3, linkers [4, 5], free [5], prefix pairs [(1, 4)]
+   3.1: (star) fails 0; corrected identity fails at 0/32; round-1 form fails at 32/32; W# = Psi h + zeta k F + (khd_L - d_Lkh) fails at 0
+   3.3: [dPhiL, E'] = rho' fails 0; E' = k Phi mod zeta' fails 0/32 (control z<->z': 24/32); R_Phi Phi = Q' - [dPhiL, H1'] fails 0
+   3.4 (sign +1): non-divisible at 0/32; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails 0
+   3.4 (sign -1): non-divisible at 32/32; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails None
+23412 red 2: a=1, linkers [2, 4], free [2, 4], prefix pairs []
+   3.1: (star) fails 0; corrected identity fails at 0/16; round-1 form fails at 16/16; W# = Psi h + zeta k F + (khd_L - d_Lkh) fails at 0
+   3.3: [dPhiL, E'] = rho' fails 0; E' = k Phi mod zeta' fails 0/16 (control z<->z': 12/16); R_Phi Phi = Q' - [dPhiL, H1'] fails 0
+   3.4 (sign +1): non-divisible at 0/16; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails 0
+   3.4 (sign -1): non-divisible at 16/16; F_Phi chain-map (d_PhiR F + F d_PhiL = 0) fails None

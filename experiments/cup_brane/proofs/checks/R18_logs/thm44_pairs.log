@@ -1,0 +1,22 @@
+675645 red 6, f = sum x_[3, 6]: mu = r_5^2*r_6^2*t_5_4*t_5_6^2*t_6_7*u_6 ; mu*gamma = {6: '-r_6^2*t_6_7*u_6', 5: '-r_5^2*r_6^2*t_5_6^2*t_6_7*u_6', 4: 'r_5^2*t_5_4*t_5_6', 3: 'r_5^2*r_6^2*t_5_4*t_5_6*t_6_7*u_6', 2: 'r_5^2*r_6^2*t_5_4*t_5_6*t_6_5*u_6', 1: '-r_5^2*r_6^2*t_5_4*t_5_6*t_6_5*t_6_7'}
+   level 1: no twin
+   level 2: no twin
+   level 3: no twin
+   level 4: twin a=1, omega = 0: True, omega divisible by zeta: True, prefix pairs []
+   level 5: no twin
+   level 6: twin a=3, omega = 0: True, omega divisible by zeta: True, prefix pairs [(1, 4)]
+   [d, K] = mu f . id : fails at 0/64 sources
+   control no_k     : fails at 64/64 sources
+   control no_omega : fails at 0/64 sources
+   control negB     : recursion stopped
+421324 red 4, f = sum x_[1, 6]: mu = -r_2^2*r_4^2*t_2_1*t_2_3*t_4_2^2*u_4 ; mu*gamma = {6: 'r_2^2*t_2_1*t_2_3', 5: '-r_4^2*t_4_2*u_4', 4: '-r_2^2*r_4^2*t_2_1*t_2_4*t_4_2*u_4', 3: '-r_2^2*r_4^2*t_2_3*t_2_4*t_4_2*u_4', 2: 'r_2^2*r_4^2*t_2_1*t_2_3*t_4_2*u_4', 1: '-r_2^2*r_4^2*t_2_1*t_2_3*t_4_2^2'}
+   level 1: no twin
+   level 2: no twin
+   level 3: no twin
+   level 4: no twin
+   level 5: twin a=2, omega = 0: True, omega divisible by zeta: True, prefix pairs []
+   level 6: twin a=1, omega = 0: False, omega divisible by zeta: True, prefix pairs [(2, 5)]
+   [d, K] = mu f . id : fails at 0/64 sources
+   control no_k     : fails at 64/64 sources
+   control no_omega : fails at 18/64 sources
+   control negB     : recursion stopped

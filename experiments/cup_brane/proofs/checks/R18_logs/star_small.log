@@ -1,0 +1,90 @@
+2132 red 2: prefix pairs [] | (star) with -r E^: 0/8 fail ; with Conj. H h: 0/8 fail ; h_F1 != h_H at 0 sources
+   Q(empty) = -r_2^2*t_1_2*t_2_3*u_2*x_1_1 - r_2^2*t_2_1*t_2_3*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*u_2*x_2_2 - r_2^2*t_2_1*u_2*t_3_2*x_3_1  e = -r_2^2*t_2_1*t_2_3*u_2  rho = u_2 * r_2^2 * (2*t_1_2*t_2_3*x_1_1*x_2_1*x_2_2 - t_1_2*t_2_3*x_1_1*x_2_2^2 + 3*t_2_1*t_2_3*x_2_1*x_2_2^2 - 2*t_2_1*t_2_3*x_2_2^3 + t_1_2*t_3_2*x_1_1*x_2_1*x_3_1 + 2*t_2_1*t_3_2*x_2_1*x_2_2*x_3_1 - t_2_1*t_3_2*x_2_2^2*x_3_1)
+   delta Q = -r_2^2*t_2_1*t_2_3*u_2  (= e: True)
+   x_n - h                chain map of C(u): fails at 0/16 sources
+   x_a + h                chain map of C(u): fails at 0/16 sources
+   Q + e h                chain map of C(u): fails at 0/16 sources
+   NEG x_n + h            chain map of C(u): fails at 8/16 sources
+   NEG x_n                chain map of C(u): fails at 8/16 sources
+   NEG Q                  chain map of C(u): fails at 8/16 sources
+   NEG Q - e h            chain map of C(u): fails at 8/16 sources
+   NEG Q + 2e h           chain map of C(u): fails at 8/16 sources
+   [h, x_a] = -zeta h: fails at 0/8 sources
+6756 red 6: prefix pairs [] | (star) with -r E^: 0/8 fail ; with Conj. H h: 0/8 fail ; h_F1 != h_H at 0 sources
+   Q(empty) = -r_6^2*t_5_6*t_6_7*u_6*x_5_1 - r_6^2*t_6_5*t_6_7*u_6*x_6_1 - 2*r_6^2*t_6_5*t_6_7*u_6*x_6_2 - r_6^2*t_6_5*u_6*t_7_6*x_7_1  e = -r_6^2*t_6_5*t_6_7*u_6  rho = u_6 * r_6^2 * (2*t_5_6*t_6_7*x_5_1*x_6_1*x_6_2 - t_5_6*t_6_7*x_5_1*x_6_2^2 + 3*t_6_5*t_6_7*x_6_1*x_6_2^2 - 2*t_6_5*t_6_7*x_6_2^3 + t_5_6*t_7_6*x_5_1*x_6_1*x_7_1 + 2*t_6_5*t_7_6*x_6_1*x_6_2*x_7_1 - t_6_5*t_7_6*x_6_2^2*x_7_1)
+   delta Q = -r_6^2*t_6_5*t_6_7*u_6  (= e: True)
+   x_n - h                chain map of C(u): fails at 0/16 sources
+   x_a + h                chain map of C(u): fails at 0/16 sources
+   Q + e h                chain map of C(u): fails at 0/16 sources
+   NEG x_n + h            chain map of C(u): fails at 8/16 sources
+   NEG x_n                chain map of C(u): fails at 8/16 sources
+   NEG Q                  chain map of C(u): fails at 8/16 sources
+   NEG Q - e h            chain map of C(u): fails at 8/16 sources
+   NEG Q + 2e h           chain map of C(u): fails at 8/16 sources
+   [h, x_a] = -zeta h: fails at 0/8 sources
+675645 red 6: prefix pairs [(1, 4)] | (star) with -r E^: 12/32 fail ; with Conj. H h: 0/32 fail ; h_F1 != h_H at 4 sources
+   Q(empty) = -r_5^2*t_4_5*t_5_6^2*x_4_1 - r_5^2*t_5_4*t_5_6^2*x_5_1 - 2*r_5^2*t_5_4*t_5_6^2*x_5_2 - r_5^2*t_5_4*t_5_6*t_6_5*x_6_1 - r_5^2*t_5_4*t_5_6*t_6_5*x_6_2  e = -r_5^2*t_5_4*t_5_6^2  rho = r_5^2 * (2*t_4_5*t_5_6^2*x_4_1*x_5_1*x_5_2 - t_4_5*t_5_6^2*x_4_1*x_5_2^2 + 3*t_5_4*t_5_6^2*x_5_1*x_5_2^2 - 2*t_5_4*t_5_6^2*x_5_2^3 + t_4_5*t_5_6*t_6_5*x_4_1*x_5_1*x_6_1 + 2*t_5_4*t_5_6*t_6_5*x_5_1*x_5_2*x_6_1 - t_5_4*t_5_6*t_6_5*x_5_2^2*x_6_1 + t_4_5*t_5_6*t_6_5*x_4_1*x_5_1*x_6_2 + 2*t_5_4*t_5_6*t_6_5*x_5_1*x_5_2*x_6_2 - t_5_4*t_5_6*t_6_5*x_5_2^2*x_6_2 + t_4_5*t_6_5^2*x_4_1*x_6_1*x_6_2 + t_5_4*t_6_5^2*x_5_1*x_6_1*x_6_2)
+   delta Q = -r_5^2*t_5_4*t_5_6^2  (= e: True)
+   x_n - h                chain map of C(u): fails at 0/64 sources
+   x_a + h                chain map of C(u): fails at 0/64 sources
+   Q + e h                chain map of C(u): fails at 0/64 sources
+   NEG x_n + h            chain map of C(u): fails at 32/64 sources
+   NEG x_n                chain map of C(u): fails at 32/64 sources
+   NEG Q                  chain map of C(u): fails at 32/64 sources
+   NEG Q - e h            chain map of C(u): fails at 32/64 sources
+   NEG Q + 2e h           chain map of C(u): fails at 32/64 sources
+   s_6 = x_1 + x_4        chain map of C(u): fails at 0/64 sources
+   NEG x_4 (pair member)  chain map of C(u): fails at 32/64 sources
+   [h, x_a] = -zeta h: fails at 0/32 sources
+42132 red 4: prefix pairs [] | (star) with -r E^: 0/16 fail ; with Conj. H h: 0/16 fail ; h_F1 != h_H at 0 sources
+   Q(empty) = -r_2^2*t_1_2*t_2_3*t_2_4*x_1_1 - r_2^2*t_2_1*t_2_3*t_2_4*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*x_2_2 - r_2^2*t_2_1*t_2_4*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*t_4_2*x_4_1  e = -r_2^2*t_2_1*t_2_3*t_2_4  rho = r_2^2 * (2*t_1_2*t_2_3*t_2_4*x_1_1*x_2_1*x_2_2 - t_1_2*t_2_3*t_2_4*x_1_1*x_2_2^2 + 3*t_2_1*t_2_3*t_2_4*x_2_1*x_2_2^2 - 2*t_2_1*t_2_3*t_2_4*x_2_2^3 + t_1_2*t_2_4*t_3_2*x_1_1*x_2_1*x_3_1 + 2*t_2_1*t_2_4*t_3_2*x_2_1*x_2_2*x_3_1 - t_2_1*t_2_4*t_3_2*x_2_2^2*x_3_1 + t_1_2*t_2_3*t_4_2*x_1_1*x_2_1*x_4_1 + 2*t_2_1*t_2_3*t_4_2*x_2_1*x_2_2*x_4_1 - t_2_1*t_2_3*t_4_2*x_2_2^2*x_4_1 + t_1_2*t_3_2*t_4_2*x_1_1*x_3_1*x_4_1 + t_2_1*t_3_2*t_4_2*x_2_1*x_3_1*x_4_1)
+   delta Q = -r_2^2*t_2_1*t_2_3*t_2_4  (= e: True)
+   x_n - h                chain map of C(u): fails at 0/32 sources
+   x_a + h                chain map of C(u): fails at 0/32 sources
+   Q + e h                chain map of C(u): fails at 0/32 sources
+   NEG x_n + h            chain map of C(u): fails at 16/32 sources
+   NEG x_n                chain map of C(u): fails at 16/32 sources
+   NEG Q                  chain map of C(u): fails at 16/32 sources
+   NEG Q - e h            chain map of C(u): fails at 16/32 sources
+   NEG Q + 2e h           chain map of C(u): fails at 16/32 sources
+   [h, x_a] = -zeta h: fails at 0/16 sources
+421324 red 4: prefix pairs [(2, 5)] | (star) with -r E^: 0/32 fail ; with Conj. H h: 0/32 fail ; h_F1 != h_H at 0 sources
+   Q(empty) = -r_4^2*t_2_4*t_4_2*u_4*x_2_1 - r_4^2*t_2_4*t_4_2*u_4*x_2_2 - r_4^2*t_4_2^2*u_4*x_4_1 - 2*r_4^2*t_4_2^2*u_4*x_4_2  e = -r_4^2*t_4_2^2*u_4  rho = u_4 * r_4^2 * (t_2_4^2*x_2_1*x_2_2*x_4_1 + 2*t_2_4*t_4_2*x_2_1*x_4_1*x_4_2 + 2*t_2_4*t_4_2*x_2_2*x_4_1*x_4_2 - t_2_4*t_4_2*x_2_1*x_4_2^2 - t_2_4*t_4_2*x_2_2*x_4_2^2 + 3*t_4_2^2*x_4_1*x_4_2^2 - 2*t_4_2^2*x_4_2^3)
+   delta Q = -r_4^2*t_4_2^2*u_4  (= e: True)
+   x_n - h                chain map of C(u): fails at 0/64 sources
+   x_a + h                chain map of C(u): fails at 0/64 sources
+   Q + e h                chain map of C(u): fails at 0/64 sources
+   NEG x_n + h            chain map of C(u): fails at 32/64 sources
+   NEG x_n                chain map of C(u): fails at 32/64 sources
+   NEG Q                  chain map of C(u): fails at 32/64 sources
+   NEG Q - e h            chain map of C(u): fails at 32/64 sources
+   NEG Q + 2e h           chain map of C(u): fails at 32/64 sources
+   s_2 = x_2 + x_5        chain map of C(u): fails at 0/64 sources
+   NEG x_5 (pair member)  chain map of C(u): fails at 32/64 sources
+   [h, x_a] = -zeta h: fails at 0/32 sources
+21342 red 2: prefix pairs [] | (star) with -r E^: 0/16 fail ; with Conj. H h: 0/16 fail ; h_F1 != h_H at 0 sources
+   Q(empty) = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1*x_2_1 - r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1^2 - 2*r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1*x_2_2 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1*x_2_2 - 3*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2^2 - r_2^2*t_1_2*t_2_4*u_2*t_3_2*x_1_1*x_3_1 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_2_1*x_3_1 - 2*r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_2_2*x_3_1 - r_2^2*t_1_2*t_2_3*u_2*t_4_2*x_1_1*x_4_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_2_1*x_4_1 - 2*r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_2_2*x_4_1 - r_2^2*t_2_1*u_2*t_3_2*t_4_2*x_3_1*x_4_1  e = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1  rho = u_2 * r_2^2 * (3*t_1_2*t_2_3*t_2_4*x_1_1*x_2_1*x_2_2^2 - 2*t_1_2*t_2_3*t_2_4*x_1_1*x_2_2^3 + 4*t_2_1*t_2_3*t_2_4*x_2_1*x_2_2^3 - 3*t_2_1*t_2_3*t_2_4*x_2_2^4 + 2*t_1_2*t_2_4*t_3_2*x_1_1*x_2_1*x_2_2*x_3_1 - t_1_2*t_2_4*t_3_2*x_1_1*x_2_2^2*x_3_1 + 3*t_2_1*t_2_4*t_3_2*x_2_1*x_2_2^2*x_3_1 - 2*t_2_1*t_2_4*t_3_2*x_2_2^3*x_3_1 + 2*t_1_2*t_2_3*t_4_2*x_1_1*x_2_1*x_2_2*x_4_1 - t_1_2*t_2_3*t_4_2*x_1_1*x_2_2^2*x_4_1 + 3*t_2_1*t_2_3*t_4_2*x_2_1*x_2_2^2*x_4_1 - 2*t_2_1*t_2_3*t_4_2*x_2_2^3*x_4_1 + t_1_2*t_3_2*t_4_2*x_1_1*x_2_1*x_3_1*x_4_1 + 2*t_2_1*t_3_2*t_4_2*x_2_1*x_2_2*x_3_1*x_4_1 - t_2_1*t_3_2*t_4_2*x_2_2^2*x_3_1*x_4_1)
+   delta Q = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1  (= e: False)
+   x_n - h                chain map of C(u): fails at 0/32 sources
+   x_a + h                chain map of C(u): fails at 0/32 sources
+   Q + e h                chain map of C(u): fails at 16/32 sources
+   NEG x_n + h            chain map of C(u): fails at 16/32 sources
+   NEG x_n                chain map of C(u): fails at 16/32 sources
+   NEG Q                  chain map of C(u): fails at 16/32 sources
+   NEG Q - e h            chain map of C(u): fails at 16/32 sources
+   NEG Q + 2e h           chain map of C(u): fails at 16/32 sources
+   [h, x_a] = -zeta h: fails at 0/16 sources
+412341 red 3: prefix pairs [(1, 5)] | (star) with -r E^: 0/32 fail ; with Conj. H h: 0/32 fail ; h_F1 != h_H at 0 sources
+   Q(empty) = 0  e = 0  rho = r_1^2 * (t_1_2*x_1_1 + t_2_1*x_2_1)
+   delta Q = 0  (= e: True)
+   x_n - h                chain map of C(u): fails at 0/64 sources
+   x_a + h                chain map of C(u): fails at 0/64 sources
+   Q + e h                chain map of C(u): fails at 0/64 sources
+   NEG x_n + h            chain map of C(u): fails at 32/64 sources
+   NEG x_n                chain map of C(u): fails at 32/64 sources
+   NEG Q                  chain map of C(u): fails at 0/64 sources
+   NEG Q - e h            chain map of C(u): fails at 0/64 sources
+   NEG Q + 2e h           chain map of C(u): fails at 0/64 sources
+   s_4 = x_1 + x_5        chain map of C(u): fails at 0/64 sources
+   NEG x_5 (pair member)  chain map of C(u): fails at 32/64 sources
+   [h, x_a] = -zeta h: fails at 0/32 sources

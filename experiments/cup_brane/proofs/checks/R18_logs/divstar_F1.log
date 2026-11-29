@@ -1,0 +1,40 @@
+42132 red 4: twin 2, free linker 3, prefix pairs [], (star) fails 0, edge non-divisible 0
+   system: 138 unknowns, 522 rows  (1.3s)
+  (Div*) full ansatz : solution found (138 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+   system: 138 unknowns, 522 rows  (0.0s)
+  (Div*) c = 0       : solution found (138 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+  control NEG LR block 0      : no solution (as expected)
+  control NEG LR block -R     : no solution (as expected)
+  control NEG rhs Q (no e h)  : no solution (as expected)
+6756 red 6: twin 1, free linker 2, prefix pairs [], (star) fails 0, edge non-divisible 0
+   system: 62 unknowns, 192 rows  (0.7s)
+  (Div*) full ansatz : solution found (62 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+   system: 62 unknowns, 192 rows  (0.0s)
+  (Div*) c = 0       : solution found (62 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+  control NEG LR block 0      : no solution (as expected)
+  control NEG LR block -R     : no solution (as expected)
+  control NEG rhs Q (no e h)  : no solution (as expected)
+23412 red 2: twin 1, free linker 2, prefix pairs [], (star) fails 0, edge non-divisible 0
+   system: 130 unknowns, 446 rows  (1.2s)
+  (Div*) full ansatz : solution found (130 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+   system: 130 unknowns, 446 rows  (0.0s)
+  (Div*) c = 0       : solution found (130 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+  control NEG LR block 0      : no solution (as expected)
+  control NEG LR block -R     : no solution (as expected)
+  control NEG rhs Q (no e h)  : no solution (as expected)
+532143 red 5: twin 2, free linker 3, prefix pairs [], (star) fails 0, edge non-divisible 0
+   system: 288 unknowns, 1182 rows  (6.6s)
+  (Div*) full ansatz : solution found (288 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+   system: 288 unknowns, 1182 rows  (0.1s)
+  (Div*) c = 0       : solution found (288 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+  control NEG LR block 0      : no solution (as expected)
+  control NEG LR block -R     : no solution (as expected)
+  control NEG rhs Q (no e h)  : no solution (as expected)
+134254 red 1: twin 3, free linker 4, prefix pairs [], (star) fails 0, edge non-divisible 0
+   system: 288 unknowns, 1182 rows  (6.7s)
+  (Div*) full ansatz : solution found (288 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+   system: 288 unknowns, 1182 rows  (0.0s)
+  (Div*) c = 0       : solution found (288 unknowns); block checks {'DivY': 0, 'DivX': 0, 'Z': 0, 'full': 0, 'c_components': 0}
+  control NEG LR block 0      : no solution (as expected)
+  control NEG LR block -R     : no solution (as expected)
+  control NEG rhs Q (no e h)  : no solution (as expected)

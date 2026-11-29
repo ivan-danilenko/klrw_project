@@ -1,0 +1,24 @@
+A4 w2 step 9: left J.p = 21324 (red 2), right K'.p = 34 (red 3)
+   X datum: N=0 mu=u_2*t_3_2 alpha=u_2*t_3_2*t_4_3, one-stack eq fails 0, R anti-chain fails 0
+   Y datum: N=0 mu=u_3 beta=u_3*t_4_3,  one-stack eq fails 0, R anti-chain fails 0
+   lambda = u_3, mu = -u_2*t_3_2 ; D_{J'} G + G D_J = 0 fails at 0/64 sources
+   G(empty -> empty) != 0: 1 klrw terms
+   control iota unsigned:           fails at 62
+   control no (-1)^{|U_Y|} on X:   fails at 32
+   control mu -> -mu:               fails at 32
+A4 w2 step 3: left J.p = 213 (red 2), right K'.p = 3423 (red 3)
+   X datum: N=0 mu=u_2 alpha=u_2*t_3_2, one-stack eq fails 0, R anti-chain fails 0
+   Y datum: N=1 mu=1 beta=-r_3^2*t_3_2*t_3_4*u_3,  one-stack eq fails 0, R anti-chain fails 0
+   lambda = -r_3^2*t_3_4*u_3, mu = -u_2 ; D_{J'} G + G D_J = 0 fails at 0/64 sources
+   G(empty -> empty) != 0: 1 klrw terms
+   control iota unsigned:           fails at 56
+   control no (-1)^{|U_Y|} on X:   fails at 50
+   control mu -> -mu:               fails at 32
+D4 w1 step 6: left J.p = 12342 (red 1), right K'.p = 12 (red 1)
+   X datum: N=1 mu=u_1 alpha=-r_2^2*u_1*t_2_1*t_2_3*t_2_4, one-stack eq fails 0, R anti-chain fails 0
+   Y datum: N=0 mu=u_1 beta=u_1*t_2_1,  one-stack eq fails 0, R anti-chain fails 0
+   lambda = 1, mu = r_2^2*t_2_3*t_2_4 ; D_{J'} G + G D_J = 0 fails at 0/64 sources
+   G(empty -> empty) != 0: 1 klrw terms
+   control iota unsigned:           fails at 62
+   control no (-1)^{|U_Y|} on X:   fails at 32
+   control mu -> -mu:               fails at 32
