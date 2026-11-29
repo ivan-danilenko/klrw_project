@@ -1,0 +1,49 @@
+D 4 red 1 word 124321: |C_L| = 32
+  (a) Psi Phi = P on C_L fails at 0/32
+  (b) d_L Psi + Psi d_R = 0 fails at 0/32
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/32 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/32
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 32/32
+  [0.9s]
+A 4 red 3 word 342312: |C_L| = 32
+  (a) Psi Phi = P on C_L fails at 0/32
+  (b) d_L Psi + Psi d_R = 0 fails at 0/32
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/32 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/32
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 32/32
+  [0.9s]
+D 4 red 3 word 324123: |C_L| = 32
+  (a) Psi Phi = P on C_L fails at 0/32
+  (b) d_L Psi + Psi d_R = 0 fails at 0/32
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/32 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/32
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 32/32
+  [0.8s]
+A 5 red 4 word 45342312: |C_L| = 128
+  (a) Psi Phi = P on C_L fails at 0/128
+  (b) d_L Psi + Psi d_R = 0 fails at 0/128
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/128 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/128
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 128/128
+  [6.2s]
+D 5 red 4 word 43523124: |C_L| = 128
+  (a) Psi Phi = P on C_L fails at 0/128
+  (b) d_L Psi + Psi d_R = 0 fails at 0/128
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/128 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/128
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 128/128
+  [5.6s]
+A 5 red 3 word 34523124: |C_L| = 128
+  (a) Psi Phi = P on C_L fails at 0/128
+  (b) d_L Psi + Psi d_R = 0 fails at 0/128
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/128 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/128
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 128/128
+  [6.0s]
+A 5 red 3 word 345234123: |C_L| = 256
+  (a) Psi Phi = P on C_L fails at 0/256
+  (b) d_L Psi + Psi d_R = 0 fails at 0/256
+  (c) hypothesis (*) Phi = zeta F + h d_L - d_R h fails at 0/256 sources of C_R
+  (d) identity: zeta Psi F + [d_L, Psi h] = P fails at 0/256
+  (d) negative control (-Psi h): zeta Psi F + [d_L, Psi h] = P fails at 256/256
+  [56.3s]

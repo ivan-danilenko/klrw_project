@@ -1,0 +1,9 @@
+== brane_A4_w2_canon.json S_9 -> S_6: order 2, movers ['p5', 'p6'], stored convention mono, stored kernel (mod p) 1
+   space: 418 coordinates on 64 sources [0.3s] {'cand': 3168, 'coords': 418}
+   stored component: terms outside my space: 0
+   system: 2252 rows x 418 columns [2.4s]
+   consistent over QQ: 418 free unknowns, rank 417, kernel 1 [0.0s]
+   homogeneous system over QQ: kernel 1
+   kernel vector 1: 29 terms; d X + X d = 0 fails at 0/64 sources (direct composition)
+   kernel vector at the empty source: {}
+   stored component: Massey equation fails at 0 sources

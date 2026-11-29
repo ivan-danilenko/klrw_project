@@ -1,0 +1,16 @@
+== first_A5_w2_s0.json: p = p1 (colour 2), J = []; S.left ['p1'] S.right ['p8', 'p6', 'p4', 'p7', 'p2', 'p5', 'p3'] | T.left [] T.right ['p8', 'p6', 'p4', 'p7', 'p2', 'p5', 'p3', 'p1']
+   terms: G_AB 128, G_AC 0, G_BC 160, G_BB 652
+   p outermost in the left stack of S_{J'} and in the right stack of S_J: True
+   G_AC = 0: True; d G_AB + G_AB d = 0 fails at 0/128 sources of a; d G_BC + G_BC d = 0 fails at 0/128 of b'
+   iota: 520 edges compared, 0 components not +-equal; vertices without sign 0; d iota = iota d fails at 0; eps*(-1)^|U_X| and eps*(-1)^|U_Y| take values [(1, -1), (1, 1)]
+   (i) at the empty vertex: r_2^2*r_3^2*r_4^2*t_2_1*t_2_3^2*t_3_4^2*t_4_5*u_4 ; degree offset computed
+   x_p iota: parameter monomial r_2^2*r_3^2*r_4^2*t_2_1*t_2_3^2*u_2*t_3_4^2*t_4_5*u_4
+   space: 5114 coordinates on 128 sources [1.4s] {'cand': 24024, 'coords': 5114, 'xin5_excluded': 224}
+   H space: 5114 coordinates; system 27669 rows x 5116 columns [29.3s]
+   consistent over QQ: 5115 free unknowns, rank 5115, kernel 0 [0.2s]
+   solvable: kernel 0; c = 1 (determined)
+   DIRECT: F^X G_AB + [d,H] = c x_p iota fails at 0/128; G_BC F^Y + [d, G_BB - H] = -c x_p iota fails at 0/128
+   Koszul: chi1 chain map fails at 0/256; chi2 anti-chain fails at 0/256; literal cone d+d+c x iota: D^2 != 0 at 127/128
+   lambda = r_2^2*r_3^2*r_4^2*t_2_1*t_2_3^2*t_3_4^2*t_4_5*u_4; c x_p-monomial = 1 * r_2^2*r_3^2*r_4^2*t_2_1*t_2_3^2*u_2*t_3_4^2*t_4_5*u_4; alpha = c/lambda = u_2; e_X = u_2; e_Y = r_2^2*t_2_1*t_2_3^2
+   alpha / e_X = 1
+   done [34.4s]

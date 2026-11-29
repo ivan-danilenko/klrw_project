@@ -1,0 +1,1 @@
+('A', 5, 3) step 2 (default (no type-II-free chain in 200 tries)): mine 1864 coords, 15_gen 1864, equal 1864, differing 0 | my stats Y {'children_same_target_and_bijection': 0, 'children': 256, 'children_outer_connector': 128, 'children_level1': 224, 'children_level2': 32} X {'children_same_target_and_bijection': 0} | 15_gen Y {'children': 256} X {}

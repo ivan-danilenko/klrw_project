@@ -1,0 +1,20 @@
+step 0 p=p1 how=chosen(0) cfg={'L': [], 'R': [('I', ('p6', 'p3'), ('p8', 'p5')), ('I', ('p4', 'p1'), ('p6', 'p3'))]} | Y: {'m3_fired': 56, 'children_same_target_and_bijection': 0, 'children': 76, 'children_outer_connector': 12, 'children_level1': 68, 'children_level2': 8, 'm3_fired_new': 8} | X(mirror): {'children_same_target_and_bijection': 0}
+step 1 p=p2 how=chosen(3) cfg={'L': [], 'R': [('I', ('p6', 'p3'), ('p8', 'p5'))]} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 2 p=p3 how=chosen(0) cfg={'L': [], 'R': [('I', ('p6', 'p3'), ('p8', 'p5'))]} | Y: {'children_same_target_and_bijection': 0, 'children': 32, 'children_outer_connector': 0, 'children_level1': 32} | X(mirror): {'children_same_target_and_bijection': 0}
+step 3 p=p3 how=chosen(3) cfg={'L': [], 'R': [('I', ('p6', 'p3'), ('p8', 'p5'))]} | Y: {'children_same_target_and_bijection': 0, 'children': 32, 'children_outer_connector': 0, 'children_level1': 32} | X(mirror): {'children_same_target_and_bijection': 0}
+step 4 p=p2 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 5 p=p5 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 6 p=p4 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 7 p=p5 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 8 p=p2 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 9 p=p7 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 10 p=p5 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 11 p=p4 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 12 p=p7 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 13 p=p2 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 14 p=p6 how=chosen(0) cfg={'L': [('I', ('p3', 'p6'), ('p1', 'p4'))], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0, 'children': 32, 'children_outer_connector': 0, 'children_level1': 32}
+step 15 p=p7 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 16 p=p4 how=default cfg={'L': [], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 17 p=p7 how=chosen(0) cfg={'L': [('I', ('p3', 'p6'), ('p1', 'p4'))], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0}
+step 18 p=p6 how=chosen(0) cfg={'L': [('I', ('p3', 'p6'), ('p1', 'p4'))], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'children_same_target_and_bijection': 0, 'children': 32, 'children_outer_connector': 0, 'children_level1': 32}
+step 19 p=p8 how=chosen(0) cfg={'L': [('I', ('p3', 'p6'), ('p1', 'p4')), ('I', ('p5', 'p8'), ('p3', 'p6'))], 'R': []} | Y: {'children_same_target_and_bijection': 0} | X(mirror): {'m3_fired': 56, 'children_same_target_and_bijection': 0, 'children': 76, 'children_outer_connector': 12, 'children_level1': 68, 'children_level2': 8, 'm3_fired_new': 8}

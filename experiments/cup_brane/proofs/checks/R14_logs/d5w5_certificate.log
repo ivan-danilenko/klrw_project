@@ -1,0 +1,21 @@
+   closed-formula lambda exponents over ['r_1', 'r_2', 'r_3', 'r_4', 'r_5', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 't_3_5', 'u_3', 't_4_3', 'u_4', 't_5_3', 'u_5']: (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0); 15's log (12's generator): (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0) -> EQUAL
+   e_X = u_5, e_Y = r_5^2*t_5_3^3; lambda e_X = - mu e_Y
+   space: 2890 coordinates on 56 sources [2.7s] {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}
+      assembled 2000/2890 [9s]
+   system: 4051 rows x 2890 columns [9.3s]
+   INCONSISTENT over QQ (exact) [0.0s]: certificate with 2 original rows
+   certificate re-verified on the original columns: True (y b = -1), 2 rows
+   certificate rows by |source|: {2: 1, 1: 1}
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR
+      assembled 2000/2890 [0s]
+   system: 4051 rows x 2890 columns [0.3s]
+   ROW weight 1: component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=C p8=BR p9=BR p10=BR, basis braid (8, 7, 9, 10, 11, 10, 9, 8), monomial r_2^2*r_3^3*r_4^2*r_5^2*t_2_1*t_2_3*t_3_2*t_3_4^2*t_3_5*t_4_3*u_4*t_5_3^2*u_5*x_3_1
+      column 18: coefficient -1 | p1:BL>BR(p8) p6:BR>BR(p9) p7:BR>C p8:BR>BR(p1) p9:BR>BR(p6) | source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR | dots () | params (('r_2', 2), ('r_3', 3), ('r_4', 2), ('r_5', 1), ('t_2_1', 1), ('t_2_3', 1), ('t_3_2', 1), ('t_3_4', 2), ('t_4_3', 1), ('t_5_3', 1), ('u_4', 1), ('u_5', 1))
+   ROW weight 1: component p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR -> p1=BR p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR, basis braid (), monomial r_2^2*r_3^4*r_4^2*r_5^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3*u_4*t_5_3^3*u_5*x_5_1
+      column 0 (FIXED (i)=1): coefficient 1 | p1:A>BR | source p1=A p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR | dots () | params (('r_2', 2), ('r_3', 4), ('r_4', 2), ('r_5', 2), ('t_2_1', 1), ('t_2_3', 1), ('t_3_2', 2), ('t_3_4', 2), ('t_4_3', 1), ('t_5_3', 3), ('u_4', 1))
+      column 18: coefficient 1 | p1:BL>BR(p8) p6:BR>BR(p9) p7:BR>C p8:BR>BR(p1) p9:BR>BR(p6) | source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR | dots () | params (('r_2', 2), ('r_3', 3), ('r_4', 2), ('r_5', 1), ('t_2_1', 1), ('t_2_3', 1), ('t_3_2', 1), ('t_3_4', 2), ('t_4_3', 1), ('t_5_3', 1), ('u_4', 1), ('u_5', 1))
+   space: 3327 coordinates on 56 sources [1.3s] {'cand': 102048, 'coords': 3327}
+      assembled 2000/3327 [3s]
+   system: 4439 rows x 3327 columns [3.8s]
+   Xin5-excluded coordinate meeting the certificate rows: p1:BL>BR p6:BR>BR(p9) p7:BR>C p9:BR>BR(p6) | source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR | dots (('x_3_1', 1),) | [('(8, 7, 9, 10, 11, 10, 9, 8)', -1)]

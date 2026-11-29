@@ -1,0 +1,7 @@
+== control 15_data/first_D5_w5_s3.json: p = p5, J = ['p1', 'p2']; (i) at empty: coefficient 1
+   piece: 56 sources (<= 2 up), closed: True
+   space: 329 coordinates on 56 sources [0.6s] {'cand': 102048, 'coords': 329, 'xin5_excluded': 57}
+   system: 566 rows x 329 columns [0.6s]
+   consistent over QQ: 328 free unknowns, rank 328, kernel 0 [0.0s]
+   RESULT control: {'tag': 'control', 'coords': 329, 'rows': 566, 'stats': {'cand': 102048, 'coords': 329, 'xin5_excluded': 57}, 'consistent': True, 'vertex_degree_checks': 210, 'rank': 328, 'kernel_dim': 0}
+   own solution vs stored N on the piece: own 139 terms, stored 139, equal 139, kernel 0 -> REPRODUCED

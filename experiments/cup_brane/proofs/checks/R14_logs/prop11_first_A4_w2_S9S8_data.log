@@ -1,0 +1,16 @@
+== first_A4_w2_S9S8_data.json: p = p6 (colour 3), J = ['p1', 'p2', 'p3', 'p4', 'p5']; S.left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] S.right [] | T.left ['p1', 'p2', 'p3', 'p4', 'p5'] T.right ['p6']
+   terms: G_AB 50, G_AC 0, G_BC 32, G_BB 104
+   p outermost in the left stack of S_{J'} and in the right stack of S_J: True
+   G_AC = 0: True; d G_AB + G_AB d = 0 fails at 0/32 sources of a; d G_BC + G_BC d = 0 fails at 0/32 of b'
+   iota: 88 edges compared, 0 components not +-equal; vertices without sign 0; d iota = iota d fails at 0; eps*(-1)^|U_X| and eps*(-1)^|U_Y| take values [(1, -1), (1, 1)]
+   (i) at the empty vertex: -r_2^2*t_2_1*u_2*u_3 ; degree offset computed
+   x_p iota: parameter monomial r_2^2*r_3^2*t_2_1*u_2*t_3_2^2*t_3_4*u_3
+   space: 361 coordinates on 32 sources [0.2s] {'cand': 840, 'coords': 361, 'xin5_excluded': 24}
+   H space: 361 coordinates; system 1625 rows x 363 columns [1.8s]
+   consistent over QQ: 362 free unknowns, rank 362, kernel 0 [0.0s]
+   solvable: kernel 0; c = 1 (determined)
+   DIRECT: F^X G_AB + [d,H] = c x_p iota fails at 0/32; G_BC F^Y + [d, G_BB - H] = -c x_p iota fails at 0/32
+   Koszul: chi1 chain map fails at 0/64; chi2 anti-chain fails at 0/64; literal cone d+d+c x iota: D^2 != 0 at 31/32
+   lambda = -r_2^2*t_2_1*u_2*u_3; c x_p-monomial = 1 * r_2^2*r_3^2*t_2_1*u_2*t_3_2^2*t_3_4*u_3; alpha = c/lambda = -r_3^2*t_3_2^2*t_3_4; e_X = r_3^2*t_3_2^2*t_3_4; e_Y = u_3
+   alpha / e_X = -1
+   done [2.7s]

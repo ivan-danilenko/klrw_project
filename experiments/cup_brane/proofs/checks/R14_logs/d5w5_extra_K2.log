@@ -1,0 +1,42 @@
+   closed-formula lambda exponents over ['r_1', 'r_2', 'r_3', 'r_4', 'r_5', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 't_3_5', 'u_3', 't_4_3', 'u_4', 't_5_3', 'u_5']: (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0); 15's log (12's generator): (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0) -> EQUAL
+   e_X = u_5, e_Y = r_5^2*t_5_3^3; lambda e_X = - mu e_Y
+-- (c1) Xin5, max 8 dots
+   space: 2890 coordinates on 56 sources [2.2s] {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}
+      assembled 2000/2890 [7s]
+   system: 4051 rows x 2890 columns [7.7s]
+   INCONSISTENT over QQ (exact) [0.0s]: certificate with 2 original rows
+   certificate re-verified on the original columns: True (y b = -1), 2 rows
+   certificate rows by |source|: {2: 1, 1: 1}
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR
+   RESULT: {'tag': 'xin5_8dots', 'coords': 2890, 'rows': 4051, 'stats': {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}, 'consistent': False, 'vertex_degree_checks': 226, 'certificate_rows': 2, 'certificate_verified': True, 'certificate_sources_by_size': {2: 1, 1: 1}, 'certificate_sources': ['p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR', 'p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR']}
+-- (c2) Xin5, normalisation enlarged by r_5
+   space: 2890 coordinates on 56 sources [1.1s] {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}
+      assembled 2000/2890 [0s]
+   system: 4051 rows x 2890 columns [0.4s]
+   INCONSISTENT over QQ (exact) [0.0s]: certificate with 2 original rows
+   certificate re-verified on the original columns: True (y b = -1), 2 rows
+   certificate rows by |source|: {2: 1, 1: 1}
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR
+   RESULT: {'tag': 'xin5_x_r_5', 'coords': 2890, 'rows': 4051, 'stats': {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}, 'consistent': False, 'vertex_degree_checks': 226, 'certificate_rows': 2, 'certificate_verified': True, 'certificate_sources_by_size': {2: 1, 1: 1}, 'certificate_sources': ['p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR', 'p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR']}
+-- (c2) Xin5, normalisation enlarged by u_5
+   space: 2890 coordinates on 56 sources [1.1s] {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}
+      assembled 2000/2890 [0s]
+   system: 4051 rows x 2890 columns [0.3s]
+   INCONSISTENT over QQ (exact) [0.0s]: certificate with 2 original rows
+   certificate re-verified on the original columns: True (y b = -1), 2 rows
+   certificate rows by |source|: {2: 1, 1: 1}
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR
+   RESULT: {'tag': 'xin5_x_u_5', 'coords': 2890, 'rows': 4051, 'stats': {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}, 'consistent': False, 'vertex_degree_checks': 226, 'certificate_rows': 2, 'certificate_verified': True, 'certificate_sources_by_size': {2: 1, 1: 1}, 'certificate_sources': ['p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR', 'p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR']}
+-- (c2) Xin5, normalisation enlarged by r_3*r_5*t_5_3*t_3_5*u_5
+   space: 3654 coordinates on 56 sources [1.0s] {'cand': 102048, 'coords': 3654, 'xin5_excluded': 477}
+      assembled 2000/3654 [2s]
+   system: 5076 rows x 3654 columns [2.3s]
+   INCONSISTENT over QQ (exact) [0.0s]: certificate with 2 original rows
+   certificate re-verified on the original columns: True (y b = -1), 2 rows
+   certificate rows by |source|: {2: 1, 1: 1}
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR
+   RESULT: {'tag': 'xin5_x_r_3*r_5*t_5_3*t_3_5*u_5', 'coords': 3654, 'rows': 5076, 'stats': {'cand': 102048, 'coords': 3654, 'xin5_excluded': 477}, 'consistent': False, 'vertex_degree_checks': 226, 'certificate_rows': 2, 'certificate_verified': True, 'certificate_sources_by_size': {2: 1, 1: 1}, 'certificate_sources': ['p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR', 'p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR']}

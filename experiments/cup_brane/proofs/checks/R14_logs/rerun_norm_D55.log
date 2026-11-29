@@ -1,0 +1,24 @@
+step 0 p=p1: predicted lambda = r_2^2*r_3^4*r_4^2*r_5^2*u_4*t_3_4^2*t_4_3*t_2_3*t_3_2^2*t_5_3^3*t_2_1, mu = -r_2^2*r_3^4*r_4^2*u_4*u_5*t_3_4^2*t_4_3*t_2_3*t_3_2^2*t_2_1   | 12: (i) r_2^2*r_3^4*r_4^2*r_5^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3*u_4*t_5_3^3, (ii) r_2^2*r_3^4*r_4^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3*u_4*u_5  -> AGREE
+step 1 p=p2: predicted lambda = -r_2^2*r_3^4*r_4^2*u_4*u_5*t_3_4^2*t_4_3*t_2_3*t_3_2^2*t_2_1, mu = -r_2^2*r_4^2*u_4*u_5*t_4_3*t_2_3*t_2_1   | 12: (i) r_2^2*r_3^4*r_4^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3*u_4*u_5, (ii) -r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*u_4*u_5  -> AGREE
+step 2 p=p3: predicted lambda = -r_2^2*r_3^2*u_4*u_5*t_3_4*t_2_3*t_3_5*t_2_1, mu = r_3^2*u_4*u_5*t_3_4*t_3_5   | 12: (i) r_2^2*r_3^2*t_2_1*t_2_3*t_3_4^2*t_3_5*u_4*u_5, (ii) r_3^2*t_3_4^2*t_3_5*u_4*u_5  -> differ
+step 3 p=p5: predicted lambda = -r_3^2*r_4^2*u_4*u_5*t_4_3*t_3_2*t_3_5, mu = r_3^2*u_5*t_3_2*t_3_5   | 12: (i) r_3^2*r_4^2*t_3_2*t_3_5*t_4_3*u_4*u_5, (ii) r_3^2*t_3_2*t_3_5*u_5  -> AGREE
+step 4 p=p4: predicted lambda = u_4*u_5*t_3_4*t_2_3*t_3_5, mu = u_4*u_5*t_3_4*t_2_3*t_3_5   | 12: (i) t_2_3*t_3_4*t_3_5*u_4*u_5, (ii) -t_2_3*t_3_4*t_3_5*u_4*u_5  -> AGREE
+step 5 p=p5: predicted lambda = -r_3^2*r_4^2*u_4*u_5*t_4_3*t_3_2*t_3_5, mu = r_3^2*u_5*t_3_2*t_3_5   | 12: (i) r_3^2*r_4^2*t_3_2*t_3_5*t_4_3*u_4*u_5, (ii) r_3^2*t_3_2*t_3_5*u_5  -> AGREE
+step 6 p=p3: predicted lambda = -r_2^2*r_3^2*u_4*u_5*t_3_4*t_2_3*t_3_5*t_2_1, mu = r_3^2*u_4*u_5*t_3_4*t_3_5   | 12: (i) r_2^2*r_3^2*t_2_1*t_2_3*t_3_4*t_3_5*u_4*u_5, (ii) r_3^2*t_3_4*t_3_5*u_4*u_5  -> AGREE
+step 7 p=p5: predicted lambda = -r_3^2*r_4^2*u_4*u_5*t_4_3*t_3_2*t_3_5, mu = r_3^2*u_5*t_3_2*t_3_5   | 12: (i) r_3^2*r_4^2*t_3_2*t_3_5*t_4_3*u_4*u_5, (ii) r_3^2*t_3_2*t_3_5*u_5  -> AGREE
+step 8 p=p4: predicted lambda = u_4*u_5*t_3_4*t_2_3*t_3_5, mu = u_4*u_5*t_3_4*t_2_3*t_3_5   | 12: (i) t_2_3*t_3_4*t_3_5*u_4*u_5, (ii) -t_2_3*t_3_4*t_3_5*u_4*u_5  -> AGREE
+step 9 p=p6: predicted lambda = -u_4*u_5, mu = -u_4*u_5   | 12: (i) -u_4*u_5, (ii) u_4*u_5  -> AGREE
+step 10 p=p6: predicted lambda = -u_4*u_5, mu = -u_4*u_5   | 12: (i) -u_4*u_5, (ii) u_4*u_5  -> AGREE
+step 11 p=p4: predicted lambda = u_4*u_5*t_3_4*t_2_3*t_3_5, mu = u_4*u_5*t_3_4*t_2_3*t_3_5   | 12: (i) t_2_3*t_3_4*t_3_5*u_4*u_5, (ii) -t_2_3*t_3_4*t_3_5*u_4*u_5  -> AGREE
+step 12 p=p8: predicted lambda = -r_3^2*u_4*t_3_4*t_3_2, mu = r_3^2*r_5^2*u_4*u_5*t_3_4*t_3_2*t_5_3   | 12: (i) -r_3^2*t_3_2*t_3_4*u_4, (ii) -r_3^2*r_5^2*t_3_2*t_3_4*u_4*t_5_3*u_5  -> AGREE
+step 13 p=p7: predicted lambda = -r_3^2*u_4*u_5*t_3_4*t_3_5, mu = r_2^2*r_3^2*u_4*u_5*t_3_4*t_2_3*t_3_5*t_2_1   | 12: (i) -r_3^2*t_3_4*t_3_5*u_4*u_5, (ii) -r_2^2*r_3^2*t_2_1*t_2_3*t_3_4*t_3_5*u_4*u_5  -> AGREE
+step 14 p=p8: predicted lambda = -r_3^2*u_4*t_3_4*t_3_2, mu = r_3^2*r_5^2*u_4*u_5*t_3_4*t_3_2*t_5_3   | 12: (i) -r_3^2*t_3_2*t_3_4*u_4, (ii) -r_3^2*r_5^2*t_3_2*t_3_4*u_4*t_5_3*u_5  -> AGREE
+step 15 p=p4: predicted lambda = u_4*u_5*t_3_4*t_2_3*t_3_5, mu = u_4*u_5*t_3_4*t_2_3*t_3_5   | 12: (i) t_2_3*t_3_4*t_3_5*u_4*u_5, (ii) -t_2_3*t_3_4*t_3_5*u_4*u_5  -> AGREE
+step 16 p=p8: predicted lambda = -r_3^2*u_4*t_3_4*t_3_2, mu = r_3^2*r_5^2*u_4*u_5*t_3_4*t_3_2*t_5_3   | 12: (i) -r_3^2*t_3_2*t_3_4*u_4, (ii) -r_3^2*r_5^2*t_3_2*t_3_4*u_4*t_5_3*u_5  -> AGREE
+step 17 p=p7: predicted lambda = -r_3^2*u_4*u_5*t_3_4*t_3_5, mu = r_2^2*r_3^2*u_4*u_5*t_3_4*t_2_3*t_3_5*t_2_1   | 12: (i) r_3^2*t_3_4*t_3_5^2*u_4*u_5, (ii) r_2^2*r_3^2*t_2_1*t_2_3*t_3_4*t_3_5^2*u_4*u_5  -> differ
+step 18 p=p9: predicted lambda = -r_2^2*r_5^2*u_4*u_5*t_2_3*t_5_3*t_2_1, mu = -r_2^2*r_3^4*r_5^2*u_4*u_5*t_2_3*t_3_2^2*t_3_5^2*t_5_3*t_2_1   | 12: (i) r_2^2*r_5^2*t_2_1*t_2_3*u_4*t_5_3*u_5, (ii) -r_2^2*r_3^4*r_5^2*t_2_1*t_2_3*t_3_2^2*t_3_5^2*u_4*t_5_3*u_5  -> AGREE
+step 19 p=p10: predicted lambda = -r_2^2*r_3^4*r_5^2*u_4*u_5*t_2_3*t_3_2^2*t_3_5^2*t_5_3*t_2_1, mu = r_2^2*r_3^4*r_4^2*r_5^2*u_5*t_4_3^3*t_2_3*t_3_2^2*t_3_5^2*t_5_3*t_2_1   | 12: (i) -r_2^2*r_3^4*r_5^2*t_2_1*t_2_3*t_3_2^2*t_3_5^2*u_4*t_5_3*u_5, (ii) -r_2^2*r_3^4*r_4^2*r_5^2*t_2_1*t_2_3*t_3_2^2*t_3_5^2*t_4_3^3*t_5_3*u_5  -> AGREE
+agreement 18 of 20
+real 97.57
+user 65.05
+sys 6.72

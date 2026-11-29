@@ -1,0 +1,14 @@
+step 0 p=p1: predicted lambda = r_1^2*r_2^2*r_3^2*t_3_4*t_2_3^2*t_3_5*t_1_2^2, mu = -r_2^2*r_3^2*t_3_4*t_2_3^2*t_3_5   | 12: (i) r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_2*t_3_4*t_3_5, (ii) r_2^2*r_3^2*t_2_3^2*t_3_2*t_3_4*t_3_5  -> differ
+step 1 p=p2: predicted lambda = r_2^2*r_3^2*u_1*t_3_4*t_2_3^2*t_3_5, mu = -r_3^2*u_1*t_3_4*t_3_5   | 12: (i) r_2^2*r_3^2*u_1*t_2_3^2*t_3_4*t_3_5, (ii) r_3^2*u_1*t_3_4*t_3_5  -> AGREE
+step 2 p=p3: predicted lambda = -r_3^2*u_1*t_3_4*t_3_5*t_2_1, mu = u_1*t_2_1   | 12: (i) r_3^2*u_1*t_2_1*t_3_4*t_3_5, (ii) u_1*t_2_1  -> AGREE
+step 3 p=p4: predicted lambda = u_1*t_3_2*t_2_1, mu = u_1*t_3_2*t_2_1   | 12: (i) u_1*t_2_1*t_3_2, (ii) -u_1*t_2_1*t_3_2  -> AGREE
+step 4 p=p5: predicted lambda = u_1*t_3_2*t_2_1, mu = u_1*t_3_2*t_2_1   | 12: (i) u_1*t_2_1*t_3_2, (ii) -u_1*t_2_1*t_3_2  -> AGREE
+step 5 p=p5: predicted lambda = u_1*t_3_2*t_2_1, mu = u_1*t_3_2*t_2_1   | 12: (i) u_1*t_2_1*t_3_2, (ii) -u_1*t_2_1*t_3_2  -> AGREE
+step 6 p=p4: predicted lambda = u_1*t_3_2*t_2_1, mu = u_1*t_3_2*t_2_1   | 12: (i) u_1*t_2_1*t_3_2, (ii) -u_1*t_2_1*t_3_2  -> AGREE
+step 7 p=p6: predicted lambda = u_1*t_2_1, mu = -r_3^2*u_1*t_3_4*t_3_5*t_2_1   | 12: (i) -u_1*t_2_1, (ii) -r_3^2*u_1*t_2_1*t_3_4*t_3_5  -> AGREE
+step 8 p=p7: predicted lambda = -r_3^2*u_1*t_3_4*t_3_5, mu = r_2^2*r_3^2*u_1*t_3_4*t_2_3^2*t_3_5   | 12: (i) -r_3^2*u_1*t_3_4*t_3_5, (ii) -r_2^2*r_3^2*u_1*t_2_3^2*t_3_4*t_3_5  -> AGREE
+step 9 p=p8: predicted lambda = -r_2^2*r_3^2*t_3_4*t_2_3^2*t_3_5, mu = r_1^2*r_2^2*r_3^2*t_3_4*t_2_3^2*t_3_5*t_1_2^2   | 12: (i) r_2^2*r_3^2*t_2_3^2*t_3_2*t_3_4*t_3_5, (ii) r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_2*t_3_4*t_3_5  -> differ
+agreement 8 of 10
+real 20.44
+user 12.70
+sys 1.98

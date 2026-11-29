@@ -1,0 +1,7 @@
+== control 15_data/first_A4_w2_s0.json: p = p1, J = []; (i) at empty: coefficient 1
+   piece: 22 sources (<= 2 up), closed: True
+   space: 131 coordinates on 22 sources [0.1s] {'cand': 1048, 'coords': 131, 'xin5_excluded': 10}
+   system: 234 rows x 131 columns [0.3s]
+   consistent over QQ: 130 free unknowns, rank 130, kernel 0 [0.0s]
+   RESULT control: {'tag': 'control', 'coords': 131, 'rows': 234, 'stats': {'cand': 1048, 'coords': 131, 'xin5_excluded': 10}, 'consistent': True, 'vertex_degree_checks': 78, 'rank': 130, 'kernel_dim': 0}
+   own solution vs stored N on the piece: own 60 terms, stored 60, equal 60, kernel 0 -> REPRODUCED

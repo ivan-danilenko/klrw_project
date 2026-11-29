@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_load.py", line 156, in <module>
+    rec = load_first(path)
+          ^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/15_load.py", line 75, in load_first
+    G = build_map(ctx, step.S, step.T, raw["N_terms"])
+                                       ~~~^^^^^^^^^^^
+KeyError: 'N_terms'
+real 3.91
+user 2.90
+sys 0.53

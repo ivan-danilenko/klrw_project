@@ -1,0 +1,23 @@
+== D_5 omega_5 step 0: p = p1, J = [], chains {'src': (['p1'], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2']), 'tgt': ([], ['p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'])}
+   closed-formula lambda exponents over ['r_1', 'r_2', 'r_3', 'r_4', 'r_5', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 't_3_5', 'u_3', 't_4_3', 'u_4', 't_5_3', 'u_5']: (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0); 15's log (12's generator): (0, 2, 4, 2, 2, 0, 0, 1, 1, 0, 2, 2, 0, 0, 1, 1, 3, 0) -> EQUAL
+   e_X = u_5, e_Y = r_5^2*t_5_3^3; lambda e_X = - mu e_Y
+   piece: 56 sources with <= 2 up; closed under d_S: True (112 d-components checked)
+-- (a) strand-monotone + Xin5, max 4 dots
+   space: 2890 coordinates on 56 sources [3.5s] {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}
+      assembled 2000/2890 [12s]
+   system: 4051 rows x 2890 columns [12.6s]
+   INCONSISTENT over QQ (exact) [0.0s]: certificate with 2 original rows
+   certificate re-verified on the original columns: True (y b = -1), 2 rows
+   certificate rows by |source|: {2: 1, 1: 1}
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR
+      source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR
+   RESULT xin5: {'tag': 'xin5', 'coords': 2890, 'rows': 4051, 'stats': {'cand': 102048, 'coords': 2890, 'xin5_excluded': 477}, 'consistent': False, 'vertex_degree_checks': 226, 'certificate_rows': 2, 'certificate_verified': True, 'certificate_sources_by_size': {2: 1, 1: 1}, 'certificate_sources': ['p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR', 'p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR']}
+-- (b) strand-monotone only, max 4 dots
+   space: 3327 coordinates on 56 sources [1.7s] {'cand': 102048, 'coords': 3327}
+      assembled 2000/3327 [4s]
+   system: 4439 rows x 3327 columns [4.8s]
+   consistent over QQ: 3326 free unknowns, rank 3305, kernel 21 [0.0s]
+   monotone: Xin5-violating coordinates 437, not identically zero 190, RIGID 2:
+      p1:BL>BR p6:BR>BR(p9) p7:BR>C p9:BR>BR(p6) | source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR | dots (('x_3_1', 1),) | value 1
+      p1:BL>BR p6:BR>BR(p9) p7:BR>C p9:BR>BR(p6) | source p1=BL p2=BR p3=BR p4=BR p5=BR p6=BR p7=BR p8=C p9=BR p10=BR | dots (('x_5_1', 1),) | value 1
+   RESULT mono: {'tag': 'mono', 'coords': 3327, 'rows': 4439, 'stats': {'cand': 102048, 'coords': 3327}, 'consistent': True, 'vertex_degree_checks': 226, 'rank': 3305, 'kernel_dim': 21, 'particular_verified': True, 'xin5_violating_coords': 437, 'xin5_violating_not_identically_zero': 190}

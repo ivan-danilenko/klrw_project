@@ -1,0 +1,7 @@
+('A', 5, 2) 0 any-linker: {'m3_fired': 56, 'm3_fired_new': 8} type-I-only: {'m3_fired': 56, 'm3_fired_new': 8} same (iii) multiplicities: True
+('A', 6, 2) 0 any-linker: {'m3_fired': 448, 'm3_fired_new': 64} type-I-only: {'m3_fired': 448, 'm3_fired_new': 64} same (iii) multiplicities: True
+('A', 7, 2) 5 any-linker: {'m3_fired': 896, 'm3_fired_new': 128} type-I-only: {'m3_fired': 896, 'm3_fired_new': 128} same (iii) multiplicities: True
+('A', 7, 2) 0 any-linker: {'m3_fired': 2688, 'm3_fired_new': 384} type-I-only: {'m3_fired': 2688, 'm3_fired_new': 384} same (iii) multiplicities: True
+('A', 6, 3) 11 any-linker: {'m3_fired': 896, 'm3_fired_new': 128} type-I-only: {'m3_fired': 896, 'm3_fired_new': 128} same (iii) multiplicities: True
+('D', 5, 5) 2 any-linker: {} type-I-only: {} same (iii) multiplicities: True
+('D', 5, 5) 3 any-linker: {} type-I-only: {} same (iii) multiplicities: True

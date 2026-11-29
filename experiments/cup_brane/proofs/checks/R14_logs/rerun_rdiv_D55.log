@@ -1,0 +1,22 @@
+  word 4352341235 red 4: no linker with N_z = 0
+  word 435234123 red 4 (step 1 side R): N = 2, not covered
+  word 43523412 red 4: a=4 linkers(N_z=0)=[7]  [z: non-divisible sources, anti-chain defects] [(7, 0, 0)]  EXACT [9.3s]
+  word 43523124 red 4: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [5.4s]
+  word 4352314 red 4: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [1.6s]
+  word 4352312 red 4: a=4 linkers(N_z=0)=[6]  [z: non-divisible sources, anti-chain defects] [(6, 0, 0)]  EXACT [2.5s]
+  word 435234 red 4: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [0.5s]
+  word 435213 red 4: a=2 linkers(N_z=0)=[3, 4]  [z: non-divisible sources, anti-chain defects] [(3, 0, 0), (4, 0, 0)]  EXACT [0.8s]
+  word 53243 red 5: a=2 linkers(N_z=0)=[3, 4]  [z: non-divisible sources, anti-chain defects] [(3, 0, 0), (4, 0, 0)]  EXACT [0.3s]
+  word 43523 red 4: a=2 linkers(N_z=0)=[3, 4]  [z: non-divisible sources, anti-chain defects] [(3, 0, 0), (4, 0, 0)]  EXACT [0.8s]
+  word 532143 red 5: a=2 linkers(N_z=0)=[3, 5]  [z: non-divisible sources, anti-chain defects] [(3, 0, 0), (5, 0, 0)]  EXACT [0.7s]
+  word 532435 red 5: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [0.5s]
+  word 5321432 red 5: a=3 linkers(N_z=0)=[4]  [z: non-divisible sources, anti-chain defects] [(4, 0, 0)]  EXACT [1.7s]
+  word 5321435 red 5: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [2.1s]
+  word 53214325 red 5: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [5.2s]
+  word 53214352 red 5: a=3 linkers(N_z=0)=[4]  [z: non-divisible sources, anti-chain defects] [(4, 0, 0)]  EXACT [7.1s]
+  word 532143253 red 5 (step 18 side L): N = 2, not covered
+  word 5321432534 red 5: no linker with N_z = 0
+SUMMARY D5 w5: {'exact': 14, 'fail': 2, 'N0': 22, 'N>=2': 2}
+real 57.56
+user 37.82
+sys 3.72

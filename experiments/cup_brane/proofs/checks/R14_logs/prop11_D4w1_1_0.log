@@ -1,0 +1,16 @@
+== brane_D4_w1.json S_1->S_0: p = p1 (colour 1), J = []; S.left ['p1'] S.right ['p6', 'p5', 'p4', 'p3', 'p2'] | T.left [] T.right ['p6', 'p5', 'p4', 'p3', 'p2', 'p1']
+   terms: G_AB 32, G_AC 0, G_BC 40, G_BB 116
+   p outermost in the left stack of S_{J'} and in the right stack of S_J: True
+   G_AC = 0: True; d G_AB + G_AB d = 0 fails at 0/32 sources of a; d G_BC + G_BC d = 0 fails at 0/32 of b'
+   iota: 88 edges compared, 0 components not +-equal; vertices without sign 0; d iota = iota d fails at 0; eps*(-1)^|U_X| and eps*(-1)^|U_Y| take values [(1, -1), (1, 1)]
+   (i) at the empty vertex: r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4 ; degree offset computed
+   x_p iota: parameter monomial r_1^2*r_2^2*t_1_2^2*u_1*t_2_3*t_2_4
+   space: 317 coordinates on 32 sources [0.1s] {'cand': 840, 'coords': 317, 'xin5_excluded': 32}
+   H space: 317 coordinates; system 1452 rows x 319 columns [1.5s]
+   consistent over QQ: 318 free unknowns, rank 318, kernel 0 [0.1s]
+   solvable: kernel 0; c = 1 (determined)
+   DIRECT: F^X G_AB + [d,H] = c x_p iota fails at 0/32; G_BC F^Y + [d, G_BB - H] = -c x_p iota fails at 0/32
+   Koszul: chi1 chain map fails at 0/64; chi2 anti-chain fails at 0/64; literal cone d+d+c x iota: D^2 != 0 at 31/32
+   lambda = r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4; c x_p-monomial = 1 * r_1^2*r_2^2*t_1_2^2*u_1*t_2_3*t_2_4; alpha = c/lambda = u_1; e_X = u_1; e_Y = r_1^2*t_1_2^2*u_1
+   alpha / e_X = 1
+   done [2.8s]

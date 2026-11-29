@@ -1,0 +1,16 @@
+  word 45342312 red 4: a=5 linkers(N_z=0)=[7]  [z: non-divisible sources, anti-chain defects] [(7, 0, 0)]  EXACT [7.8s]
+  word 4534213 red 4: a=3 linkers(N_z=0)=[5]  [z: non-divisible sources, anti-chain defects] [(5, 0, 0)]  EXACT [2.2s]
+  word 453423 red 4: a=3 linkers(N_z=0)=[5]  [z: non-divisible sources, anti-chain defects] [(5, 0, 0)]  EXACT [0.7s]
+  word 453214 red 4: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.6s]
+  word 2132 red 2: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.1s]
+  word 45324 red 4: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.5s]
+  word 4534 red 4: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.1s]
+  word 21342 red 2: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.2s]
+  word 213243 red 2: a=3 linkers(N_z=0)=[5]  [z: non-divisible sources, anti-chain defects] [(5, 0, 0)]  EXACT [0.6s]
+  word 213452 red 2: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.6s]
+  word 2132453 red 2: a=3 linkers(N_z=0)=[5]  [z: non-divisible sources, anti-chain defects] [(5, 0, 0)]  EXACT [2.2s]
+  word 21324354 red 2: a=5 linkers(N_z=0)=[7]  [z: non-divisible sources, anti-chain defects] [(7, 0, 0)]  EXACT [7.8s]
+SUMMARY A5 w2: {'exact': 12, 'fail': 0, 'N0': 28, 'N>=2': 0}
+real 35.58
+user 26.16
+sys 2.77

@@ -1,0 +1,8 @@
+  word 124321 red 1: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [0.6s]
+  word 12432 red 1: a=2 linkers(N_z=0)=[3, 4]  [z: non-divisible sources, anti-chain defects] [(3, 0, 0), (4, 0, 0)]  EXACT [0.4s]
+  word 12342 red 1: a=2 linkers(N_z=0)=[3, 4]  [z: non-divisible sources, anti-chain defects] [(3, 0, 0), (4, 0, 0)]  EXACT [0.2s]
+  word 123421 red 1: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [0.4s]
+SUMMARY D4 w1: {'exact': 4, 'fail': 0, 'N0': 6, 'N>=2': 0}
+real 11.35
+user 5.66
+sys 1.51
