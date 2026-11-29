@@ -1,0 +1,42 @@
+== A 3 2
+step 0 p=p1: p2:=  p3:pred -r_2^2*u_2*t_2_1, 12 none (crossed?)  p4:12 -r_2^2*t_2_1*t_2_3, pred 0
+step 1 p=p2: p1:=  p4:=
+step 2 p=p3: p1:=  p4:=
+step 3 p=p3: p1:=  p4:=
+step 4 p=p2: p1:=  p4:=
+step 5 p=p4: p1:12 r_2^2*t_2_1*t_2_3, pred 0  p2:=  p3:=
+SUMMARY A3 w2: 14 coefficients, 11 equal (up to sign), 1 predicted but uncrossed term absent in 12, 2 other
+== D 4 1
+step 0 p=p1: p2:=  p3:=  p4:pred -r_1^2*r_2^2*u_1*t_2_3*t_1_2*t_2_1, 12 none (crossed?)  p5:=  p6:12 -r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4, pred 0
+step 1 p=p2: p1:=  p3:=  p4:pred -r_2^2*u_1*t_2_3*t_2_1, 12 none (crossed?)  p5:12 -r_2^2*u_1*t_2_3*t_2_4, pred 0  p6:=
+step 2 p=p3: p1:=  p2:=  p5:=  p6:=
+step 3 p=p4: p1:=  p2:=  p5:=  p6:=
+step 4 p=p4: p1:=  p2:=  p5:=  p6:=
+step 5 p=p3: p1:=  p2:=  p5:=  p6:=
+step 6 p=p5: p1:=  p2:12 r_2^2*u_1*t_2_3*t_2_4, pred 0  p3:=  p4:=  p6:=
+step 7 p=p6: p1:12 r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4, pred 0  p2:DIFF(pred r_1^2*r_2^2*u_1*t_2_4*t_2_3*t_1_2, 12 -2*r_1^2*r_2^2*t_1_2*u_1*t_2_3*t_2_4)  p3:pred -r_1^2*r_2^2*u_1*t_2_4*t_1_2*t_2_1, 12 none (crossed?)  p4:=  p5:=
+SUMMARY D4 w1: 36 coefficients, 28 equal (up to sign), 3 predicted but uncrossed term absent in 12, 5 other
+== A 4 2
+step 0 p=p1: p2:=  p3:pred r_2^2*u_2*t_2_3*t_2_1, 12 none (crossed?)  p4:12 -r_2^2*r_3^2*t_2_1*t_2_3*u_2*t_3_4*u_3, pred 0  p5:pred r_2^2*r_3^2*u_2*u_3*t_2_3*t_3_2*t_2_1, 12 none (crossed?)  p6:12 r_2^2*r_3^2*t_2_1*t_2_3*u_2*t_3_2*t_3_4, pred 0
+step 1 p=p2: p1:=  p4:=  p6:=
+step 2 p=p3: p1:=  p4:=  p5:pred -r_3^2*u_2*u_3*t_3_2, 12 none (crossed?)  p6:12 -r_3^2*u_2*t_3_2*t_3_4, pred 0
+step 3 p=p3: p1:=  p4:=  p5:pred -r_3^2*u_2*u_3*t_3_2, 12 none (crossed?)  p6:12 -r_3^2*u_2*t_3_2*t_3_4, pred 0
+step 4 p=p2: p1:=  p4:=  p6:=
+step 5 p=p5: p1:=  p3:=  p6:=
+step 6 p=p4: p1:12 r_2^2*t_2_1*t_2_3*u_3, pred 0  p2:=  p3:=  p6:=
+step 7 p=p5: p1:=  p3:=  p6:=
+step 8 p=p2: p1:=  p4:=  p6:=
+step 9 p=p5: p1:=  p3:=  p6:=
+step 10 p=p4: p1:12 r_2^2*t_2_1*t_2_3*u_3, pred 0  p2:=  p3:=  p6:=
+step 11 p=p6: p1:12 -r_2^2*r_3^2*t_2_1*t_2_3*t_3_2*t_3_4*u_3, pred 0  p2:pred r_2^2*r_3^2*u_2*u_3*t_3_4*t_2_3*t_3_2, 12 none (crossed?)  p3:12 r_2^2*r_3^2*t_2_1*u_2*t_3_2*t_3_4*u_3, pred 0  p4:=  p5:=
+SUMMARY A4 w2: 44 coefficients, 31 equal (up to sign), 5 predicted but uncrossed term absent in 12, 8 other
+== D 4 3
+step 0 p=p1: p2:=  p3:=  p4:pred -r_2^2*r_3^2*u_3*t_2_3*t_3_2*t_2_1, 12 none (crossed?)  p5:=  p6:12 -r_2^2*r_3^2*t_2_1*t_2_4*t_3_2^2, pred 0
+step 1 p=p2: p1:=  p3:=  p4:pred -r_2^2*u_3*t_2_3*t_2_1, 12 none (crossed?)  p5:12 -r_2^2*t_2_1*t_2_4*u_3, pred 0  p6:=
+step 2 p=p3: p1:=  p2:=  p5:=  p6:=
+step 3 p=p4: p1:=  p2:=  p5:=  p6:=
+step 4 p=p4: p1:=  p2:=  p5:=  p6:=
+step 5 p=p3: p1:=  p2:=  p5:=  p6:=
+step 6 p=p5: p1:=  p2:12 r_2^2*t_2_1*t_2_4*u_3, pred 0  p3:=  p4:=  p6:=
+step 7 p=p6: p1:12 r_2^2*r_3^2*t_2_1*t_2_4*t_3_2^2, pred 0  p2:DIFF(pred r_2^2*r_3^2*u_3*t_2_4*t_3_2*t_2_1, 12 -2*r_2^2*r_3^2*t_2_1*t_2_4*t_3_2*u_3)  p3:pred -r_2^2*r_3^2*u_3*t_2_4*t_2_3*t_3_2, 12 none (crossed?)  p4:=  p5:=
+SUMMARY D4 w3: 36 coefficients, 28 equal (up to sign), 3 predicted but uncrossed term absent in 12, 5 other

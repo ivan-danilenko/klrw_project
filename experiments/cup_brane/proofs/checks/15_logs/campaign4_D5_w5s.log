@@ -1,0 +1,21 @@
+('D', 5, 5) step 0: FAIL {'step': 0, 'p': 'p1', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 96, 'failures': 55, 'attach': {'children': 548, 'skipped_two_connectors': 130, 'duplicate': 5}, 'seconds': 21.7, 'smallest_failing_source': 'p1=BL p2=BR p3=BR p4=C p5=BR p6=BR p7=BR p8=BR p9=BR p10=BR'}
+('D', 5, 5) step 1: FAIL {'step': 1, 'p': 'p2', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 96, 'failures': 54, 'attach': {'children': 355, 'skipped_two_connectors': 140, 'duplicate': 18}, 'seconds': 14.3, 'smallest_failing_source': 'p1=BL p2=BL p3=BR p4=BR p5=BR p6=BR p7=BR p8=BR p9=BR p10=C'}
+('D', 5, 5) step 2: pass {'step': 2, 'p': 'p3', 'chains': 'chosen(28)', 'checked': 96, 'failures': 0, 'attach': {'skipped_two_connectors': 105, 'children': 112}, 'seconds': 9.0}
+('D', 5, 5) step 3: pass {'step': 3, 'p': 'p5', 'chains': 'chosen(0)', 'checked': 96, 'failures': 0, 'attach': {'children': 44}, 'seconds': 10.2}
+('D', 5, 5) step 4: pass {'step': 4, 'p': 'p4', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 7.2}
+('D', 5, 5) step 5: pass {'step': 5, 'p': 'p5', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 7.3}
+('D', 5, 5) step 6: pass {'step': 6, 'p': 'p3', 'chains': 'chosen(0)', 'checked': 96, 'failures': 0, 'attach': {'children': 115}, 'seconds': 8.4}
+('D', 5, 5) step 7: pass {'step': 7, 'p': 'p5', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 5.9}
+('D', 5, 5) step 8: pass {'step': 8, 'p': 'p4', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 5.1}
+('D', 5, 5) step 9: pass {'step': 9, 'p': 'p6', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 7.7}
+('D', 5, 5) step 10: pass {'step': 10, 'p': 'p6', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 6.8}
+('D', 5, 5) step 11: pass {'step': 11, 'p': 'p4', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 5.4}
+('D', 5, 5) step 12: pass {'step': 12, 'p': 'p8', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 10.7}
+('D', 5, 5) step 13: pass {'step': 13, 'p': 'p7', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 9.2}
+('D', 5, 5) step 14: pass {'step': 14, 'p': 'p8', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 11.6}
+('D', 5, 5) step 15: pass {'step': 15, 'p': 'p4', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 5.9}
+('D', 5, 5) step 16: pass {'step': 16, 'p': 'p8', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 10.3}
+('D', 5, 5) step 17: pass {'step': 17, 'p': 'p7', 'chains': 'default', 'checked': 96, 'failures': 0, 'attach': {}, 'seconds': 14.9}
+('D', 5, 5) step 18: FAIL {'step': 18, 'p': 'p9', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 96, 'failures': 88, 'attach': {}, 'seconds': 17.7, 'smallest_failing_source': 'p1=A p2=A p3=A p4=BL p5=A p6=BL p7=A p8=A p9=A p10=BR'}
+('D', 5, 5) step 19: FAIL {'step': 19, 'p': 'p10', 'chains': 'default (no type-II-free chain in 200 tries)', 'checked': 96, 'failures': 75, 'attach': {}, 'seconds': 26.1, 'smallest_failing_source': 'p1=A p2=A p3=A p4=A p5=A p6=A p7=A p8=A p9=A p10=BL'}
+SUMMARY ('D', 5, 5) flags ['mu3']: {'FAIL': 4, 'pass': 16}

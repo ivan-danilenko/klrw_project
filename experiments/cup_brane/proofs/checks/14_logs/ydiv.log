@@ -1,0 +1,2 @@
+ydiv ['A', 3] red 2 word 2312: R anti-chain defects 4; RF + [d,H] + E0 = Q: 7 bad; without E0: 7 bad; E0 != 0 at 2 of 8 sources; Q(empty) = -r_2^2*t_1_2*t_2_3*u_2*x_1_1 - r_2^2*t_2_1*t_2_3*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*u_2*x_2_2 - r_2^2*t_2_1*u_2*t_3_2*x_3_1 [0.1s]
+ydiv ['D', 4] red 1 word 124321: R anti-chain defects 16; RF + [d,H] + E0 = Q: 28 bad; without E0: 28 bad; E0 != 0 at 8 of 32 sources; Q(empty) = -r_1^2*t_1_2^2*u_1*x_1_1 - 2*r_1^2*t_1_2^2*u_1*x_1_2 - r_1^2*t_1_2*u_1*t_2_1*x_2_1 - r_1^2*t_1_2*u_1*t_2_1*x_2_2 [0.6s]

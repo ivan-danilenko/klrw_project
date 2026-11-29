@@ -1,0 +1,6 @@
+  word 2312 red 2: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0), (3, 0, 0)]  EXACT [0.1s]
+ negative control (sign of k flipped at the empty vertex):
+  word 2312 red 2: a=1 linkers(N_z=0)=[2, 3]  [z: non-divisible sources, anti-chain defects] [(2, 4, 3), (3, 4, 3)]  FAIL [0.0s]
+  word 124321 red 1: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 0, 0)]  EXACT [0.3s]
+ negative control (sign of k flipped at the empty vertex):
+  word 124321 red 1: a=1 linkers(N_z=0)=[2]  [z: non-divisible sources, anti-chain defects] [(2, 6, 5)]  FAIL [0.0s]

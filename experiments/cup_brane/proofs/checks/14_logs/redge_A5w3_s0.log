@@ -1,0 +1,4 @@
+M = 1
+word 345234123: R unknowns 512, anti-chain R with (ii) = 1 at the empty vertex: False; kernel dim - [15.7s]
+M = r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*t_4_5
+word 345234123: R unknowns 1184, anti-chain R with (ii) = 1 at the empty vertex: False; kernel dim - [25.8s]
