@@ -1,0 +1,28 @@
+# 18_zeh.py div: (Div)_Y with 16's Rule D, (Div)_X with Rule X', every class-B word
+  DIV 2312 red 2: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 2132 red 2: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 34213 red 3: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 3423 red 3: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 2132 red 2: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 21342 red 2: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 453214 red 4: (Div)_Y fails at 0/32, (Div)_X fails at 0/32
+  DIV 2132 red 2: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 45324 red 4: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 4534 red 4: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 21342 red 2: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 213452 red 2: (Div)_Y fails at 0/32, (Div)_X fails at 0/32
+  DIV 12432 red 1: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 12342 red 1: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 32412 red 3: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 32142 red 3: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 123543 red 1: (Div)_Y fails at 0/32, (Div)_X fails at 0/32
+  DIV 123453 red 1: (Div)_Y fails at 0/32, (Div)_X fails at 0/32
+  DIV 2132 red 2: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 5643215 red 5: (Div)_Y fails at 0/64, (Div)_X fails at 0/64
+  DIV 21342 red 2: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 564325 red 5: (Div)_Y fails at 0/32, (Div)_X fails at 0/32
+  DIV 56435 red 5: (Div)_Y fails at 0/16, (Div)_X fails at 0/16
+  DIV 213452 red 2: (Div)_Y fails at 0/32, (Div)_X fails at 0/32
+  DIV 5645 red 5: (Div)_Y fails at 0/8, (Div)_X fails at 0/8
+  DIV 2134562 red 2: (Div)_Y fails at 0/64, (Div)_X fails at 0/64
+# done

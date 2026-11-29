@@ -17,6 +17,12 @@
   the needed identity is `F H^Y_div + H^X_div F = e·h`, computed on 13 words, controls), Prop. 4.5 (`ω = 0` for
   multiplicity-free prefixes, proved), Corollary 4.6 (L3 for ≤ 1 prefix twin pair modulo (Div*) at one slot). Items (2)–(4):
   (2) reduced to the single statement (Div*) (Prop. 4.3) but the second division is still open; (3), (4) not attempted.
+* **Round 3 (target (Div*)):** §3.6. Proposition 3.6 (edge + both one-sided homotopies = one null-homotopy of `Q̃ = Γ^{−1}QΓ`;
+  equivalent to a null-homotopy of `Q` on `Cone(Φ_n)` with polynomial `Γ`-conjugate) [proved]. Routes (a), (b) examined: two
+  obstructions (the conjugated `Ψ`-block is not polynomial; a prefix-natural null-homotopy of `ρ` cannot work — 8/8 non-divisible
+  exchange coefficients) — so (Div*) is **not** proved. **Erratum found and fixed:** Prop. 3.1 / Cor. 3.2 of round 1 had `ζ` on the
+  wrong side of `R`; corrected (`W♯ = ζ′Rh + kΦ − 2ζ′kF`, = 14's identity). (Div*) computed on all 26 family-F1 words of seven
+  cases; coverage table (proved: 4 steps per case; modulo (Div*) in F1: 6/6, 10/12, 12/20, 12/30, 6/8, 6/8, 6/10).
 * **If resumed:** (1) the second division (3.2): find `E″` (start from `checks/18_l2explore.py … M`, which prints `M mod ζ`);
   (2) the conjugation formula for linked prefix pairs (compare `18_t1.py` failures with 16's (A2)); (3) the identity
   `γ_n(FH^Y_div + H^X_divF) = −g_a h` of §4; (4) a degree proof of the `H_0` span emptiness.
@@ -245,18 +251,29 @@ explicit: PROOFS §2.3 Theorem 13(c),(d), 06 Thm. 6.2 / Rem. 5.3), `Q′ := ⌊P
 `ρ := P − ζζ′Q` (central on `C_L`: symmetric in the dots of every colour `≠ c`, and of colour `c` only `x_a`, `x_m` occur,
 both central for `1⊗A′`).
 
-**Proposition 3.1 (exact identity) [proved].** On `C_L`: `ζRF = RΦ − [d_L, Rh]`, `ζ′RΦ = P − [d_L, kΦ]`, hence
-`ζζ′RF = P − [d_L, ζ′Rh + kΦ]`.
+**Proposition 3.1 (exact identity) [proved; corrected in round 3].** On `C_L` (all `ζ, ζ′` at the source unless said):
+(a) `R·(ζF) = RΦ − [d_L, Rh]`, where `ζ` stands **between** `R` and `F` (at the vertex of `C_R`);
+(b) `ζ′RΦ = P − [d_L, kΦ]`;
+(c) `R·ζ = ζ·R − 2(d_Lk − kd_R)` (on the left of `=`, `ζ` at the target of `R`);
+hence `ζζ′RF = P − [d_L, W♯]` with **`W♯ := ζ′Rh + kΦ − 2ζ′kF`**.
 
-*Proof.* Multiply (★) by `R` on the left: `ζRF = RΦ − Rhd_L + Rd_Rh = RΦ − Rhd_L − d_LRh` (Theorem 2.8: `Rd_R = −d_LR`).
-Multiply `ζ′R = Ψ − d_Lk + kd_R` by `Φ` on the right: `ΨΦ = P` (06 Prop. 3.5: every pair `{m,y}` is inverted twice), and
-`d_RΦ = −Φd_L` (naturality of `Φ`, 06 Prop. 4.2), so `ζ′RΦ = P − d_LkΦ − kΦd_L`. `ζ, ζ′` commute with `d_L` (Lemma 2.3(b)). ∎
-(This is 14 §4.1's identity `ζζ′RF = P − [d_L, Ψh + ζkF]` in another arrangement; the two differ by `[d_L, [d_L, kh]]`-type
-terms, which vanish.)
+*Proof.* (a) Multiply (★) `ζF = Φ − hd_L + d_Rh` by `R` on the left and use `Rd_R = −d_LR` (Theorem 2.8). (b) Multiply
+`ζ′R = Ψ − d_Lk + kd_R` by `Φ` on the right: `ΨΦ = P` (06 Prop. 3.5), `d_RΦ = −Φd_L` (06 Prop. 4.2). (c) `Ψζ = ζΨ` (labelled dots
+slide through `𝒟`, 06 Prop. 3.3); every term of `k` exchanges the strands of `a` and `m` without crossing them, so `kζ = −ζk`;
+`ζ` commutes with `d_L, d_R` (Lemma 2.3(b)). Hence `ζ′(Rζ − ζR) = −d_L(kζ − ζk) + (kζ − ζk)d_R = 2ζ(d_Lk − kd_R)`, and
+`ζ = −ζ′`. Combining: `ζRF = RζF + 2(d_Lk − kd_R)F = RΦ − [d_L, Rh] + 2[d_L, kF]` (`kd_RF = −kFd_L`), then multiply by `ζ′`. ∎
+`W♯ = Ψh + ζkF + (khd_L − d_Lkh)`, and `[d_L, khd_L − d_Lkh] = 0`: this is 14 §4.1's identity `ζζ′RF = P − [d_L, Ψh + ζkF]`
+(checked there at `124321` and in R14_15). *Erratum:* the first version of this proposition (round 1) wrote `ζRF` in (a), i.e.
+put `ζ` on the left of `R`; `R` does not commute with `ζ` (its bare move has a `ψ`-crossing of the two strands of colour `c`,
+its hand-over terms exchange them), and the identity `ζζ′RF = P − [d_L, ζ′Rh + kΦ]` stated then is **false** (fails at every
+source of `2132`, `2312`, `124321`; `checks/18_flat.py` and the scratch check in round 3); the corrected identity holds at every
+source (`checks/18_flat.py WORD corr`, log `prop31_corrected.log`: `2132`, `324123`, `213243`, `564534`, `1234654` — 0 failures;
+the round-1 form fails at every source of each). Nothing in §2 depended on it; Cor. 3.2 and (3.2) below are corrected accordingly.
 
-**Corollary 3.2 (reformulation of (Div)) [proved].** There is an `H_div` with `RF + [d_L, H_div] = Q` iff `ρ` has a
-null-homotopy `E` on `C_L` (`[d_L, E] = ρ`) with `E ≡ ζ′Rh + kΦ` modulo `ζζ′`; then `H_div = (ζ′Rh + kΦ − E)/(ζζ′)`.
-*Proof.* "If": `ζζ′(RF − Q) = ρ − [d_L, ζ′Rh + kΦ] = −ζζ′[d_L, H_div]`; cancel `ζζ′` (F1′). "Only if": `E := ζ′Rh + kΦ − ζζ′H_div`. ∎
+**Corollary 3.2 (reformulation of (Div)) [proved; corrected].** There is an `H_div` with `RF + [d_L, H_div] = Q` iff `ρ` has a
+null-homotopy `E` on `C_L` (`[d_L, E] = ρ`) with `E ≡ W♯` modulo `ζζ′`; then `H_div = (W♯ − E)/(ζζ′)`.
+*Proof.* As before with `W♯`: "if": `ζζ′(RF − Q) = ρ − [d_L, W♯] = −ζζ′[d_L, H_div]`, cancel `ζζ′` (F1′); "only if":
+`E := W♯ − ζζ′H_div`. ∎
 
 So (Div) is a statement about one central element `ρ` of the form `ρ = r_c²·[P_aP_zq_{az′} + (x_m − x_a)·∂_{x_m}P/r_c²|_{x_m=x_a}]`
 (by Lemma 2.1(a) the strands with a non-trivial bigon with `m` are `a` (`q = r_c²`), the strands inner to `a` and `W` (product
@@ -266,9 +283,10 @@ So (Div) is a statement about one central element `ρ` of the form `ρ = r_c²·
 congruence modulo `ζζ′`. It splits into two first-order divisions (`ζ = −ζ′`):
 
     RΦ = Q′ − [d_L, H′_1]           with H′_1 = (kΦ − E′)/ζ′,  [d_L, E′] = ρ′,  E′ ≡ kΦ  (mod ζ′),          (3.1)
-    RF = Q − [d_L, H_div]           with H_div = (M − E″)/ζ,  M := H′_1 + Rh,  [d_L, E″] = ρ″ := Q′|_{x_m=x_a},  E″ ≡ M (mod ζ).   (3.2)
+    RF = Q − [d_L, H_div]           with H_div = (M − E″)/ζ,  M := H′_1 + Rh − 2kF,  [d_L, E″] = ρ″ := Q′|_{x_m=x_a},  E″ ≡ M (mod ζ).   (3.2)
 
-(Indeed `Q′ = ζQ + ρ″`, and Prop. 3.1 gives `ζRF = Q′ − [d_L, M]` once (3.1) holds.)
+(Indeed `Q′ = ζQ + ρ″`, and Prop. 3.1 (a), (c) give `ζRF = Q′ − [d_L, M]` once (3.1) holds; checked exactly in the
+intertwiner world on `2132`, `checks/18_l2explore.py … M2`.)
 
 **Proposition 3.3 (the first division in the intertwiner world) [proved].** Let `w` satisfy (M2), `N = 1`, a free linker
 `z`, the other linker `z′`, and the pairing identity at `a` and `m`. In the intertwiner prefix world (`d_{Φ,L}, d_{Φ,R}`,
@@ -305,7 +323,8 @@ opposite sign of `h_Φ` fails at every source (16–64), and `E′ ≡ kΦ` modu
 **Where the proof of (Div) stops.** (i) *Second division (3.2).* `M` modulo `ζ` is **not** a Koszul combination: at `2132`
 (red 2) it has, besides identity-bijection terms `r_c²t_{23}P_aY_z`, `r_c²t_{21}q_{az′}Y_a`, … (which match three of the four
 terms of `ρ″ = r_c²[lc_aP_zq_{az′} + t_{c,c(z)}P_aq_{az′} + t_{c,c(z′)}P_aP_z]`), exchange terms `(a m)` with `z` or `a` raised
-(log of `18_l2explore.py … M`). A closed `E″` was not found; 16's Rule D (D1–D4 + completion) is such a solution in the computed
+(log of `18_l2explore.py … M`; rechecked with the corrected `M = H′_1 + Rh − 2kF`, `18_l2explore.py … M2`: still 8 exchange
+terms at `2132`). A closed `E″` was not found; 16's Rule D (D1–D4 + completion) is such a solution in the computed
 cases, but no derivation of it from (3.2) is given here. (ii) *Transfer.* For a prefix with twin pairs, (3.1) and (3.2) in the
 tree world need the conjugates `(1⊗G′)^{−1}T(1⊗G′)` of the intertwiner-world homotopies to be polynomial. For a single prefix
 pair, or several pairwise **unlinked** ones, the conjugate of a labelled dot is explicit: `X_b = x_b + ε r_p[σ_p]`,
@@ -318,6 +337,64 @@ reduces to the intertwiner-world one by an explicit conjugation only for unlinke
 `d_LH + Hd_L = Q − RF` on `C_L` (and `d_RH + Hd_R = Q − FR` on `C_R`) with `H` ranging over **all** homogeneous elements of the
 degree (every klrw braid × every monomial), `R` the edge of Theorem 2.8, solved exactly over `ℚ`; negative control `RF ≃ 2Q`
 (which would mean `Q ≃ 0`). Log `checks/18_logs/l2_exist.log`.
+
+### 3.6 Round 3: (Div*) — one null-homotopy of `Q̃`
+
+**Proposition 3.6 (the edge and both one-sided homotopies are one null-homotopy) [proved].** Let `u = u′·n` satisfy (M2), let
+`n` have one twin `a` and a free linker, let `h` satisfy (★) at `n`, `Γ = [[ζ, h],[0,1]] : Cone(Φ_n) → C(u)`, `R` the edge of
+Theorem 2.8, `Q = Q_n`, `e` its `x_n`-coefficient.
+(a) `Q̃ := Γ^{−1}QΓ = Q·id + e·h` (the `h`-term in the block `C_R → C_L`) is a polynomial chain endomorphism of the tree cube
+`C(u)` (Lemma 4.2).
+(b) For families `H^Y : C_L → C_L`, `H^X : C_R → C_R`, `c : C_R → C_L` of homological degree `+1`, the homotopy
+`𝔨 := [[H^X, c],[R, H^Y]]` satisfies `[D, 𝔨] = Q̃` iff
+ `RF + [d_L, H^Y] = Q` on `C_L`, `FR + [d_R, H^X] = Q` on `C_R`, and `FH^Y + H^XF + d_Rc + cd_L = e·h`.
+(c) Such a `𝔨` provides at once the Y-datum `(R, H^Y)` and the X-datum `(R, H^X)` of 14 Def. 1.0 / Prop. 5.2 for the
+normalised bigon `Q` (the passage from `Q` to `e·x_n` is the dot lemma for `c_0`, §4), and it is the `𝔨_n` of Theorem 4.4.
+(d) Over `A[ζ^{−1}]`, `𝔮 := Γ𝔨Γ^{−1}` is a null-homotopy of the labelled polynomial `Q` on `Cone(Φ_n)`, and conversely a
+null-homotopy `𝔮` of `Q` on `Cone(Φ_n)` gives `[D, Γ^{−1}𝔮Γ] = Q̃`; so **(Div*) ⟺ `Q` is null-homotopic on `Cone(Φ_n)` by a
+homotopy `𝔮` (coefficients in `A[ζ^{−1}]`) with `Γ^{−1}𝔮Γ` polynomial and with `C_L → C_R` block `𝔮_{LR}ζ = R`.**
+*Proof.* (a) Lemma 4.2 with `δQ = e`. (b) Block multiplication with `D = [[d_R, F],[0, d_L]]`; the block `C_L → C_R` of `[D, 𝔨]` is
+`d_LR + Rd_R = 0`. (c) Restriction to the diagonal blocks. (d) `D_ΦΓ = ΓD` (06 Prop. 5.2), so `[D, Γ^{−1}𝔮Γ] = Γ^{−1}[D_Φ, 𝔮]Γ`;
+the block `C_L → C_R` of `Γ^{−1}𝔮Γ` is `𝔮_{LR}ζ` (block computation). ∎
+*Status of (Div*):* proved nowhere in general; **computed** for 16's data `(R, Rule D, Rule X′, c = 0)` on **every** stack word of
+the family F1 below occurring in `sl_4 ω_2 … sl_7 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1` (26 words: (Div)_Y and (Div)_X at every
+source, `checks/18_logs/div_F1.log`; `Z = eh`, `zeh_F1.log`) and on the 13 words of §4.3.
+
+**The suggested routes, examined.**
+1. *Through `Cone(Φ_n)` (route (a) of the coordinator).* `P = [D_Φ, 𝔭]` with `𝔭 = Ψ` in the block `C_L → C_R`, and
+   `𝔭′ := 𝔭 − [D_Φ, k]` (`k` in the block `C_L → C_R`, homological degree 2) has the blocks `ζ′R` (`C_L → C_R`), `kΦ` (`C_L`),
+   `−Φk` (`C_R`) and still `[D_Φ, 𝔭′] = P`. With a null-homotopy `𝔢` of `ρ = P − ζζ′Q` on `Cone(Φ_n)`, `𝔮 := (𝔭′ − 𝔢)/ζζ′` is a
+   null-homotopy of `Q` ( `ζζ′` is central on `Cone(Φ_n)`). Two obstructions [proved / computed]:
+   (i) the block `C_L → C_R` of `Γ^{−1}𝔮Γ` is `ζ^{−1}Rζ = R + 2ζ′^{−1}(d_Lk − kd_R)` (Prop. 3.1(c)), which is **not polynomial**:
+   `d_Lk − kd_R ≡ −r_cX ≢ 0` modulo `ζ′` (Lemma 2.2, Theorem 2.8) [proved]; a further correction by `[D_Φ, ·]` is needed;
+   (ii) if `𝔢 = diag(−E⊗1, 1⊗E)` is *prefix-natural* — `E` a family of elements of the prefix algebra with coefficients polynomial
+   in `x_n`, which is what the prefix dot lemma provides (`ρ = ρ_0 + ρ_1x_n` with `ρ_0, ρ_1` central on `C(u′)`, in the ideal of
+   null-homotopic linear forms) — then `E` has no term whose bijection exchanges `a` and `n`, so Cor. 3.2 would need the
+   `(a n)`-part of `W♯` to be divisible by `ζζ′`; it is not: **8 of 8** such coefficients at `2132` and at `2312`
+   (`checks/18_r3explore.py`) [computed]. So the null-homotopy of `ρ` hidden in (Div) has exchange terms (16's Rule D: its
+   `(a n)`-part is `ζ′·V|_{x_n=x_a}` where `W♯_{(a n)} = ζ′V`, observed at `2132`), and route (a) in the proposed form fails.
+   The first-order Taylor truncation `E := J(W♯)` (`J(T) = T|_{x_n=x_a} + (x_n−x_a)∂_{x_n}T|_{x_n=x_a}`, which makes `H_div`
+   automatically polynomial) is not a null-homotopy of `ρ`: (Div) fails at 7 of 8 sources of `2132` (`checks/18_taylor.py`).
+2. *Induction on the prefix (route (b)).* Theorem 4.4 transports null-homotopies of central forms of the prefix; these are
+   prefix-natural, so by 1(ii) they cannot supply the exchange part of the homotopy of `ρ`. (Div*) at `n` is a statement about the
+   top slot itself; it does not follow from (Div*) at earlier slots by Theorem 4.4 alone.
+3. *The smallest family (route (c)).* **Family F1**: `p` has one twin and the prefix is otherwise multiplicity-free (both linkers are
+   then free, `d′ = δ₀`, `G′ = 1`, `h = −r_cÊ`, Rule D has no completion terms). (Div*) in F1 is the four local rules D1–D4 of
+   16 §3.1 on `C_L`, Rule X (X1–X4, valid there) on `C_R`, and `Z = eh`; a term-by-term proof was **not** completed. Coverage
+   (`checks/18_coverage.py`, log `coverage.log`; classes per stack word: A = no twin, multiplicity-free prefix — proved;
+   B = family F1; C = no twin, one prefix twin pair — needs (Div*) in F1 at that pair (Cor. 4.6)):
+
+   | case | steps | both stacks A: gluing map **proved** anti-chain | both stacks in A/B/C: proved **modulo (Div*) in F1** |
+   |---|---|---|---|
+   | `sl_4 ω_2` | 6 | 4 (steps 1–4) | 6 (all) |
+   | `sl_5 ω_2` | 12 | 4 | 10 (not steps 0, 11) |
+   | `sl_6 ω_2` | 20 | 4 | 12 |
+   | `sl_7 ω_2` | 30 | 4 | 12 |
+   | `D_4 ω_1`, `D_4 ω_3` | 8 each | 4 each | 6 each |
+   | `D_5 ω_1` | 10 | 4 | 6 |
+
+   (Per-step lists in `coverage.log`.) On all of these, (Div*) in F1 is computed exact (above), so the gluing maps there are
+   anti-chain maps modulo one computed statement; the "proved" column is 12 Thm. 2.3's range, re-derived (§7 (c)).
 
 ## 4. L3: the dot lemma  **[proved for multiplicity-free prefixes; for ≤ 1 prefix twin pair modulo (Div*) (§4.3); 16 Lemma 3.3 corrected and replaced]**
 
@@ -492,16 +569,17 @@ kind, (a)–(c) give the whole gluing component (this is 12 Thm. 2.3 re-derived;
 holds on it provided the packaged one-stack statement (i) of Theorem 4.4 — a null-homotopy of `Q̃ = Q + e·h` on `C(w_{≤b})`
 with block `C_L → C_R` equal to `R` (Prop. 4.3) — holds at `b` (Corollary 4.6). In general, the recursion of 16 is a proof
 (Theorem 4.4) at every twin slot where (i) and the divisibility (ii) hold.
-(d) *Homotopies, partial.* For a side with a twin, the identity `ζζ′RF = P − [d_L, ζ′Rh + kΦ]` holds, (Div) is equivalent to a
+(d) *Homotopies, partial.* For a side with a twin, the identity `ζζ′RF = P − [d_L, W♯]` holds (Prop. 3.1, corrected), (Div) is equivalent to a
 congruence for a null-homotopy of the central remainder `ρ` (Cor. 3.2), and in the intertwiner prefix world the first of the two
 divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the leftward division (Prop. 3.4).
 
 **Not proved** (exact list of what remains for Theorem 18.1; updated in round 2):
-1. **(Div*)** at every twin slot `n` used (the top slot `p` of each stack word, and the outer slots of the prefix twin pairs): a
+1. **(Div*)** (Prop. 3.6) at every twin slot `n` used (the top slot `p` of each stack word, and the outer slots of the prefix twin pairs): a
    null-homotopy `𝔨_n` of `Q̃_n = Q_n + e_nh_n` on `C(w_{≤n})` whose block `C_L → C_R` is the edge `R_n` of Theorem 2.8. This is
    (Div)_Y ∧ (Div)_X ∧ (`F H^Y_div + H^X_div F = e·h`) (Prop. 4.3). What is proved of it: Prop. 3.1, Cor. 3.2, Props. 3.3, 3.4 (the
-   first division and the leftward division in the intertwiner world). Open: the second division (3.2) (`M mod ζ` has exchange
-   terms), and the compatibility `Z = eh` (a cycle that must vanish). Computed: (Div) on both sides (complete ansatz, 17 words),
+   first division and the leftward division in the intertwiner world), Prop. 3.6 (reformulations). Open: the second division
+   (3.2) (`M mod ζ` has exchange terms), and the compatibility `Z = eh` (a cycle that must vanish); routes through `Cone(Φ_n)`
+   with prefix-natural homotopies are obstructed (§3.6). Smallest open case: family F1 (one twin pair in all), e.g. `2132`, `2312`. Computed: (Div) on both sides (complete ansatz, 17 words),
    `Z = eh` for 16's Rule D / X′ (13 words), and 16's 106/106.
 2. **Transfer intertwiner → tree world** for prefixes with **linked** twin pairs (16's attached swaps (A2); `18_t1.py`). Not
    attempted further in round 2.
@@ -528,7 +606,7 @@ divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the
   Prop. 4.3 (packaging), **Theorem 4.4** (the recursion through a twin slot is the transfer of the natural homotopy through `Γ`;
   16 Lemma 3.3 corrected and replaced), Prop. 4.5 (`ω = 0` for multiplicity-free prefixes), Corollary 4.6 (L3 for prefixes with
   at most one twin pair, modulo (Div*) at one slot).
-* Theorem 18.2 (§7).
+* Theorem 18.2 (§7). Round 3: Proposition 3.6; Prop. 3.1 corrected (erratum).
 
 **Proved assuming:** Theorem 18.1 assuming the one-stack homotopies (items 1–3 of §7) — i.e. Theorem 18.1 ⇐ (Div) on both sides
 + (Dot), and its non-triviality ⇐ the `H_0`-span emptiness.
@@ -547,8 +625,10 @@ divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the
 * A direct transfer of everything through `G′` by conjugating labelled dots works only for unlinked prefix pairs (§3).
 * The second division (3.2): `M mod ζ` contains exchange terms, so no Koszul `E″` exists in the naive form; not resolved.
 * A degree proof of the `H_0`-span emptiness covers only some homotopy components (§6).
+* Round 3: routes to (Div*) through `Cone(Φ_n)` with prefix-natural homotopies, and the Taylor truncation `J(W♯)`, fail (§3.6).
 
 **Scripts** (`proofs/checks/`, `sage -python`): `18_lib.py` (one stack: `C_L, C_R`, both worlds, `Ψ`, `X`, `κ_z`, `k`, `Y_z`, `G′`,
 division), `18_l1.py` (L1, modes word / `case`), `18_l2explore.py` (Props. 3.3, 3.4; `M mod ζ`), `18_l2check.py` + `18_l2_batch.sh`,
-`18_l2_batch2.sh` (Computation 3.5), `18_l3check.py` + `18_l3_batch.sh` (Computation 4.2), `18_hg.py` (§4), `18_t1.py` (§3); round 2: `18_zeh.py`, `18_omega.py`, `18_r2_batch.sh` (§4.3).
-Logs: `checks/18_logs/l1_{A6w2,D6w1,D4w3}.log`, `l2_phi_props.log`, `l2_exist.log`, `l3_exist.log`, `zeh.log`, `zeh_negctrl.log`, `omega.log`.
+`18_l2_batch2.sh` (Computation 3.5), `18_l3check.py` + `18_l3_batch.sh` (Computation 4.2), `18_hg.py` (§4), `18_t1.py` (§3); round 2: `18_zeh.py`, `18_omega.py`, `18_r2_batch.sh` (§4.3); round 3: `18_r3explore.py`, `18_taylor.py`, `18_flat.py`,
+`18_coverage.py`, `18_r3_batch.sh`, `18_r3_batch2.sh` (§3.6).
+Logs: `checks/18_logs/l1_{A6w2,D6w1,D4w3}.log`, `l2_phi_props.log`, `l2_exist.log`, `l3_exist.log`, `zeh.log`, `zeh_negctrl.log`, `omega.log`, `zeh_F1.log`, `div_F1.log`, `coverage.log`.

@@ -193,3 +193,44 @@ def show_M(ct, red, word):
 
 if __name__ == "__main__" and len(sys.argv) > 5 and sys.argv[5] == "M":
     show_M([sys.argv[1], int(sys.argv[2])], int(sys.argv[3]), [int(ch) for ch in sys.argv[4]])
+
+
+def show_M2(ct, red, word):
+    """corrected second-division datum: zeta R F = Q' - [d_L, M],  M = H'_1 + R h - 2 k F  (intertwiner prefix world)."""
+    ns = setup(ct, red, word)
+    O, S, a, m, z, zp, rc = ns.O, ns.S, ns.a, ns.m, ns.z, ns.zp, ns.rc
+    H1, Mrows = {}, {}
+    for I in ns.CL:
+        xm, xa = O.xdot(I, m), O.xdot(I, a)
+        lab = S.labels(I)
+        E1 = O.scal(rc ** 2 * O.Pz(a, I) * L6.qfactor(S, lab, a, zp), O.Y(z, "L")(I))
+        q, nb = L18.divide_row(O.add(O.compose(ns.k, ns.Phi, I), E1, coeffs=[1, -1]), xm - xa)
+        assert nb == 0
+        H1[I] = q
+    for I in ns.CL:
+        Mrows[I] = O.add(H1[I], O.compose(ns.R, ns.h, I), O.compose(ns.k, ns.F, I), coeffs=[1, 1, -2])
+    # check zeta R F = Q' - [d, M]
+    bad = 0
+    for I in ns.CL:
+        xm, xa = O.xdot(I, m), O.xdot(I, a)
+        Q1, _ = divide_in(bigon_P(ns, I), xm, xm - xa)
+        lhs = O.scal(xa - xm, O.compose(ns.R, ns.F, I))
+        Mf = lambda J: Mrows[J]
+        rhs = O.add({I: Q1 * S.eI(I)}, O.compose(O.dPhiL, Mf, I), O.compose(Mf, O.dPhiL, I), coeffs=[1, -1, -1])
+        bad += bool(O.add(lhs, rhs, coeffs=[1, -1]))
+    log("  identity zeta R F = Q' - [d, M] fails at", bad, "sources")
+    nonid = 0
+    for I in ns.CL:
+        xm, xa = O.xdot(I, m), O.xdot(I, a)
+        Mr = reduce_mod(Mrows[I], xm, xa)
+        for K, el in Mr.items():
+            for sigma, wd, coeff in L6.terms_of(S, I, K, el):
+                if sigma[m - 1] == a:
+                    nonid += 1
+                log("  %8s -> %-8s %-10s %s" % (L6.fmt_set(I), L6.fmt_set(K), L6.cycles_str(sigma), coeff.factor()))
+    log("  exchange terms of M mod zeta:", nonid)
+    return ns
+
+
+if __name__ == "__main__" and len(sys.argv) > 5 and sys.argv[5] == "M2":
+    show_M2([sys.argv[1], int(sys.argv[2])], int(sys.argv[3]), [int(ch) for ch in sys.argv[4]])

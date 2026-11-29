@@ -84,3 +84,23 @@ def negctrl(ct, red, word):
 
 if __name__ == "__main__" and len(sys.argv) > 5 and sys.argv[5] == "neg":
     negctrl([sys.argv[1], int(sys.argv[2])], int(sys.argv[3]), [int(ch) for ch in sys.argv[4]])
+
+
+def divcheck(ct, red, word):
+    """(Div)_Y with Rule D and (Div)_X with Rule X' (16), at every source: the other two blocks of (Div*)."""
+    O = T.onestack(ct, red, word)
+    S = O.S
+    WY = RU.OneTwin(ct, red, word)
+    WX = SG.OneTwinXsigma(ct, red, word)
+    z = O.zero
+    bY = len(WY.check_hdiv())
+    bX = 0
+    for I in O.CR():
+        lhs = T.addrows(T.compose(O.F, WY.R, I, z), T.compose(O.dR, WX.Hdiv, I, z), T.compose(WX.Hdiv, O.dR, I, z))
+        if T.addrows(lhs, {I: WY.Q(I) * O.eI(I)}, coeffs=[1, -1]):
+            bX += 1
+    log("  DIV %s red %d: (Div)_Y fails at %d/%d, (Div)_X fails at %d/%d" % ("".join(map(str, word)), red, bY, len(O.CL()), bX, len(O.CR())))
+
+
+if __name__ == "__main__" and len(sys.argv) > 5 and sys.argv[5] == "div":
+    divcheck([sys.argv[1], int(sys.argv[2])], int(sys.argv[3]), [int(ch) for ch in sys.argv[4]])

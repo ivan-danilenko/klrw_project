@@ -1,0 +1,5 @@
+  CORR 2132 red 2: W#: fails at 0/8; W(round 1): fails at 8/8
+  CORR 324123 red 3: W#: fails at 0/32; W(round 1): fails at 32/32
+  CORR 213243 red 2: W#: fails at 0/32; W(round 1): fails at 32/32
+  CORR 564534 red 5: W#: fails at 0/32; W(round 1): fails at 32/32
+  CORR 1234654 red 1: W#: fails at 0/64; W(round 1): fails at 64/64
