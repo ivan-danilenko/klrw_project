@@ -1,0 +1,6 @@
+# 19_assembled.py on 8-letter F1 words (256 vertices)
+  67543216 red 6 (a=1 z=2 z'=3 n=8): R anti-chain fails at 0/128; [D,k] = Q~ fails at 0/256 vertices  EXACT | controls (failing vertices): D1:192 D2:160 D3:128 D4:128 X1:96 X2:80 X3:112 X4:64 noR1:144 no-eh:64 | with Rule X' (16_sigma1): fails at 0 [12s]
+  21345672 red 2 (a=1 z=2 z'=3 n=8): R anti-chain fails at 0/128; [D,k] = Q~ fails at 0/256 vertices  EXACT | controls (failing vertices): D1:192 D2:160 D3:128 D4:128 X1:96 X2:80 X3:112 X4:64 noR1:144 no-eh:64 | with Rule X' (16_sigma1): fails at 0 [12s]
+  12345675 red 1 (a=5 z=6 z'=7 n=8): R anti-chain fails at 0/128; [D,k] = Q~ fails at 0/256 vertices  EXACT | controls (failing vertices): D1:192 D2:160 D3:128 D4:128 X1:96 X2:80 X3:112 X4:64 noR1:144 no-eh:64 | with Rule X' (16_sigma1): fails at 0 [12s]
+  12345765 red 1 (a=5 z=6 z'=7 n=8): R anti-chain fails at 0/128; [D,k] = Q~ fails at 0/256 vertices  EXACT | controls (failing vertices): D1:192 D2:160 D3:128 D4:128 X1:96 X2:80 X3:112 X4:64 noR1:144 no-eh:64 | with Rule X' (16_sigma1): fails at 0 [10s]
+# done

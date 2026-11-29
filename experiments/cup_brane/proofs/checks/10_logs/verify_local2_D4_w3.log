@@ -1,0 +1,8 @@
+local2 D4_w3 step 1: 220 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+local2 D4_w3 step 2: 180 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+local2 D4_w3 step 3: 128 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+local2 D4_w3 step 4: 128 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+local2 D4_w3 step 5: 256 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+local2 D4_w3 step 6: 172 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+local2 D4_w3 step 7: 210 terms, missing 0, cone d^2 = 0: True; negative control (one coefficient doubled) d^2 = 0: False
+FINISHED

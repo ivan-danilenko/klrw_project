@@ -1,0 +1,514 @@
+step   0: left 2 A | right 2312 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step   1: left 21 A | right 231 A   => PROVED
+step   2: left 23 A | right 213 A   => PROVED
+step   3: left 213 A | right 23 A   => PROVED
+step   4: left 231 A | right 21 A   => PROVED
+step   5: left 2132 B (a=1 z=2 z'=3 l0=W) | right 2 A   => PROVED
+SUMMARY A3 w2: 6 steps; Theorem 19.3 applies to 6: [0, 1, 2, 3, 4, 5]; (H) holds wherever needed: True
+step   0: left 2 A | right 342312 B2
+step   1: left 21 A | right 34231 C (w_<=b = 3423: a=1 z=2 z'=3 l0=W)   => PROVED
+step   2: left 23 A | right 34213 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step   3: left 213 A | right 3423 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step   4: left 231 A | right 3421 A   => PROVED
+step   5: left 234 A | right 3214 A   => PROVED
+step   6: left 2132 B (a=1 z=2 z'=3 l0=W) | right 342 A   => PROVED
+step   7: left 2134 A | right 324 A   => PROVED
+step   8: left 2341 A | right 321 A   => PROVED
+step   9: left 21324 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 34 A   => PROVED
+step  10: left 21342 B (a=1 z=2 z'=3 l0=W) | right 32 A   => PROVED
+step  11: left 213243 B2 | right 3 A
+SUMMARY A4 w2: 12 steps; Theorem 19.3 applies to 10: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; (H) holds wherever needed: True
+step   0: left 2 A | right 45342312 X
+step   1: left 21 A | right 4534231 X
+step   2: left 23 A | right 4534213 B2
+step   3: left 213 A | right 453423 B2
+step   4: left 231 A | right 453421 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)   => PROVED
+step   5: left 234 A | right 453214 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step   6: left 2132 B (a=1 z=2 z'=3 l0=W) | right 45342 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)   => PROVED
+step   7: left 2134 A | right 45324 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step   8: left 2341 A | right 45321 A   => PROVED
+step   9: left 2345 A | right 43215 A   => PROVED
+step  10: left 21324 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 4534 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  11: left 21342 B (a=1 z=2 z'=3 l0=W) | right 4532 A   => PROVED
+step  12: left 21345 A | right 4325 A   => PROVED
+step  13: left 23451 A | right 4321 A   => PROVED
+step  14: left 213243 B2 | right 453 A
+step  15: left 213245 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 435 A   => PROVED
+step  16: left 213452 B (a=1 z=2 z'=3 l0=W) | right 432 A   => PROVED
+step  17: left 2132435 X | right 45 A
+step  18: left 2132453 B2 | right 43 A
+step  19: left 21324354 X | right 4 A
+SUMMARY A5 w2: 20 steps; Theorem 19.3 applies to 12: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]; (H) holds wherever needed: True
+step   0: left 2 A | right 5645342312 X
+step   1: left 21 A | right 564534231 X
+step   2: left 23 A | right 564534213 X
+step   3: left 213 A | right 56453423 X
+step   4: left 231 A | right 56453421 X
+step   5: left 234 A | right 56453214 B2
+step   6: left 2132 B (a=1 z=2 z'=3 l0=W) | right 5645342 X
+step   7: left 2134 A | right 5645324 B2
+step   8: left 2341 A | right 5645321 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)   => PROVED
+step   9: left 2345 A | right 5643215 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  10: left 21324 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 564534 B2
+step  11: left 21342 B (a=1 z=2 z'=3 l0=W) | right 564532 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)   => PROVED
+step  12: left 21345 A | right 564325 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  13: left 23451 A | right 564321 A   => PROVED
+step  14: left 23456 A | right 543216 A   => PROVED
+step  15: left 213243 B2 | right 56453 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  16: left 213245 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 56435 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  17: left 213452 B (a=1 z=2 z'=3 l0=W) | right 56432 A   => PROVED
+step  18: left 213456 A | right 54326 A   => PROVED
+step  19: left 234561 A | right 54321 A   => PROVED
+step  20: left 2132435 X | right 5645 B (a=1 z=2 z'=3 l0=W)
+step  21: left 2132453 B2 | right 5643 A
+step  22: left 2132456 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 5436 A   => PROVED
+step  23: left 2134562 B (a=1 z=2 z'=3 l0=W) | right 5432 A   => PROVED
+step  24: left 21324354 X | right 564 A
+step  25: left 21324356 X | right 546 A
+step  26: left 21324563 B2 | right 543 A
+step  27: left 213243546 X | right 56 A
+step  28: left 213243564 X | right 54 A
+step  29: left 2132435465 X | right 5 A
+SUMMARY A6 w2: 30 steps; Theorem 19.3 applies to 12: [8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 22, 23]; (H) holds wherever needed: True
+step   0: left 2 A | right 675645342312 X
+step   1: left 21 A | right 67564534231 X
+step   2: left 23 A | right 67564534213 X
+step   3: left 213 A | right 6756453423 X
+step   4: left 231 A | right 6756453421 X
+step   5: left 234 A | right 6756453214 X
+step   6: left 2132 B (a=1 z=2 z'=3 l0=W) | right 675645342 X
+step   7: left 2134 A | right 675645324 X
+step   8: left 2341 A | right 675645321 X
+step   9: left 2345 A | right 675643215 B2
+step  10: left 21324 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 67564534 X
+step  11: left 21342 B (a=1 z=2 z'=3 l0=W) | right 67564532 X
+step  12: left 21345 A | right 67564325 B2
+step  13: left 23451 A | right 67564321 C (w_<=b = 6756: a=1 z=2 z'=3 l0=W)   => PROVED
+step  14: left 23456 A | right 67543216 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  15: left 213243 B2 | right 6756453 X
+step  16: left 213245 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 6756435 B2
+step  17: left 213452 B (a=1 z=2 z'=3 l0=W) | right 6756432 C (w_<=b = 6756: a=1 z=2 z'=3 l0=W)   => PROVED
+step  18: left 213456 A | right 6754326 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  19: left 234561 A | right 6754321 A   => PROVED
+step  20: left 234567 A | right 6543217 A   => PROVED
+step  21: left 2132435 X | right 675645 B2
+step  22: left 2132453 B2 | right 675643 C (w_<=b = 6756: a=1 z=2 z'=3 l0=W)
+step  23: left 2132456 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 675436 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  24: left 2134562 B (a=1 z=2 z'=3 l0=W) | right 675432 A   => PROVED
+step  25: left 2134567 A | right 654327 A   => PROVED
+step  26: left 2345671 A | right 654321 A   => PROVED
+step  27: left 21324354 X | right 67564 C (w_<=b = 6756: a=1 z=2 z'=3 l0=W)
+step  28: left 21324356 X | right 67546 B (a=1 z=2 z'=3 l0=W)
+step  29: left 21324563 B2 | right 67543 A
+step  30: left 21324567 C (w_<=b = 2132: a=1 z=2 z'=3 l0=W) | right 65437 A   => PROVED
+step  31: left 21345672 B (a=1 z=2 z'=3 l0=W) | right 65432 A   => PROVED
+step  32: left 213243546 X | right 6756 B (a=1 z=2 z'=3 l0=W)
+step  33: left 213243564 X | right 6754 A
+step  34: left 213243567 X | right 6547 A
+step  35: left 213245673 B2 | right 6543 A
+step  36: left 2132435465 X | right 675 A
+step  37: left 2132435467 X | right 657 A
+step  38: left 2132435674 X | right 654 A
+step  39: left 21324354657 X | right 67 A
+step  40: left 21324354675 X | right 65 A
+step  41: left 213243546576 X | right 6 A
+SUMMARY A7 w2: 42 steps; Theorem 19.3 applies to 12: [13, 14, 17, 18, 19, 20, 23, 24, 25, 26, 30, 31]; (H) holds wherever needed: True
+step   0: left 1 A | right 124321 B2
+step   1: left 12 A | right 12432 B (a=2 z=3 z'=4 l0=1)   => PROVED
+step   2: left 123 A | right 1243 A   => PROVED
+step   3: left 124 A | right 1234 A   => PROVED
+step   4: left 1234 A | right 124 A   => PROVED
+step   5: left 1243 A | right 123 A   => PROVED
+step   6: left 12342 B (a=2 z=3 z'=4 l0=1) | right 12 A   => PROVED
+step   7: left 123421 B2 | right 1 A
+SUMMARY D4 w1: 8 steps; Theorem 19.3 applies to 6: [1, 2, 3, 4, 5, 6]; (H) holds wherever needed: True
+step   0: left 3 A | right 324123 B2
+step   1: left 32 A | right 32412 B (a=2 z=3 z'=4 l0=1)   => PROVED
+step   2: left 321 A | right 3241 A   => PROVED
+step   3: left 324 A | right 3214 A   => PROVED
+step   4: left 3214 A | right 324 A   => PROVED
+step   5: left 3241 A | right 321 A   => PROVED
+step   6: left 32142 B (a=2 z=3 z'=4 l0=1) | right 32 A   => PROVED
+step   7: left 321423 B2 | right 3 A
+SUMMARY D4 w3: 8 steps; Theorem 19.3 applies to 6: [1, 2, 3, 4, 5, 6]; (H) holds wherever needed: True
+step   0: left 1 A | right 12354321 X
+step   1: left 12 A | right 1235432 B2
+step   2: left 123 A | right 123543 B (a=3 z=4 z'=5 l0=2)   => PROVED
+step   3: left 1234 A | right 12354 A   => PROVED
+step   4: left 1235 A | right 12345 A   => PROVED
+step   5: left 12345 A | right 1235 A   => PROVED
+step   6: left 12354 A | right 1234 A   => PROVED
+step   7: left 123453 B (a=3 z=4 z'=5 l0=2) | right 123 A   => PROVED
+step   8: left 1234532 B2 | right 12 A
+step   9: left 12345321 X | right 1 A
+SUMMARY D5 w1: 10 steps; Theorem 19.3 applies to 6: [2, 3, 4, 5, 6, 7]; (H) holds wherever needed: True
+step   0: left 1 A | right 1234654321 X
+step   1: left 12 A | right 123465432 X
+step   2: left 123 A | right 12346543 B2
+step   3: left 1234 A | right 1234654 B (a=4 z=5 z'=6 l0=3)   => PROVED
+step   4: left 12345 A | right 123465 A   => PROVED
+step   5: left 12346 A | right 123456 A   => PROVED
+step   6: left 123456 A | right 12346 A   => PROVED
+step   7: left 123465 A | right 12345 A   => PROVED
+step   8: left 1234564 B (a=4 z=5 z'=6 l0=3) | right 1234 A   => PROVED
+step   9: left 12345643 B2 | right 123 A
+step  10: left 123456432 X | right 12 A
+step  11: left 1234564321 X | right 1 A
+SUMMARY D6 w1: 12 steps; Theorem 19.3 applies to 6: [3, 4, 5, 6, 7, 8]; (H) holds wherever needed: True
+step   0: left 1 A | right 123457654321 X
+step   1: left 12 A | right 12345765432 X
+step   2: left 123 A | right 1234576543 X
+step   3: left 1234 A | right 123457654 B2
+step   4: left 12345 A | right 12345765 B (a=5 z=6 z'=7 l0=4)   => PROVED
+step   5: left 123456 A | right 1234576 A   => PROVED
+step   6: left 123457 A | right 1234567 A   => PROVED
+step   7: left 1234567 A | right 123457 A   => PROVED
+step   8: left 1234576 A | right 123456 A   => PROVED
+step   9: left 12345675 B (a=5 z=6 z'=7 l0=4) | right 12345 A   => PROVED
+step  10: left 123456754 B2 | right 1234 A
+step  11: left 1234567543 X | right 123 A
+step  12: left 12345675432 X | right 12 A
+step  13: left 123456754321 X | right 1 A
+SUMMARY D7 w1: 14 steps; Theorem 19.3 applies to 6: [4, 5, 6, 7, 8, 9]; (H) holds wherever needed: True
+step   0: left 1 A | right 6543245613452431 X
+step   1: left 13 A | right 654324561345243 X
+step   2: left 134 A | right 65432456134524 X
+step   3: left 1342 A | right 6543245613452 X
+step   4: left 1345 A | right 6543245613425 X
+step   5: left 13425 A | right 654324561345 X
+step   6: left 13452 A | right 654324561342 X
+step   7: left 13456 A | right 654324513426 X
+step   8: left 134254 B (a=3 z=4 z'=5 l0=2) | right 65432456134 X
+step   9: left 134256 A | right 65432451346 X
+step  10: left 134562 A | right 65432451342 X
+step  11: left 1342543 B2 | right 6543245613 X
+step  12: left 1342546 C (w_<=b = 134254: a=3 z=4 z'=5 l0=2) | right 6543245136 X
+step  13: left 1342564 B (a=3 z=4 z'=5 l0=2) | right 6543245134 X
+step  14: left 13425431 X | right 654324561 X
+step  15: left 13425436 X | right 654324516 X
+step  16: left 13425463 B2 | right 654324513 X
+step  17: left 13425465 B2 | right 654324135 X
+step  18: left 134254316 X | right 65432456 X
+step  19: left 134254361 X | right 65432451 X
+step  20: left 134254365 X | right 65432415 B2
+step  21: left 134254653 X | right 65432413 B2
+step  22: left 1342543165 X | right 6543245 B2
+step  23: left 1342543651 X | right 6543241 C (w_<=b = 654324: a=3 z=4 z'=5 l0=2)
+step  24: left 1342543654 X | right 6543214 B (a=3 z=4 z'=5 l0=2)
+step  25: left 13425431654 X | right 654324 B (a=3 z=4 z'=5 l0=2)
+step  26: left 13425436541 X | right 654321 A
+step  27: left 13425436542 X | right 654312 A
+step  28: left 134254316542 X | right 65432 A
+step  29: left 134254316543 X | right 65423 A
+step  30: left 134254365421 X | right 65431 A
+step  31: left 1342543165423 X | right 6543 A
+step  32: left 1342543165432 X | right 6542 A
+step  33: left 13425431654234 X | right 654 A
+step  34: left 134254316542345 X | right 65 A
+step  35: left 1342543165423456 X | right 6 A
+SUMMARY E6 w1: 36 steps; Theorem 19.3 applies to 0: []; (H) holds wherever needed: True
+step   0: left 6 A | right 1345624534132456 X
+step   1: left 65 A | right 134562453413245 X
+step   2: left 654 A | right 13456245341324 X
+step   3: left 6542 A | right 1345624534132 X
+step   4: left 6543 A | right 1345624534123 X
+step   5: left 65423 A | right 134562453413 X
+step   6: left 65432 A | right 134562453412 X
+step   7: left 65431 A | right 134562453421 X
+step   8: left 654231 A | right 13456245341 X
+step   9: left 654234 B (a=3 z=4 z'=5 l0=2) | right 13456245314 X
+step  10: left 654312 A | right 13456245342 X
+step  11: left 6542314 B (a=3 z=4 z'=5 l0=2) | right 1345624534 X
+step  12: left 6542341 C (w_<=b = 654234: a=3 z=4 z'=5 l0=2) | right 1345624531 X
+step  13: left 6542345 B2 | right 1345624315 X
+step  14: left 65423143 B2 | right 134562453 X
+step  15: left 65423145 B2 | right 134562435 X
+step  16: left 65423451 X | right 134562431 X
+step  17: left 65423456 X | right 134524316 X
+step  18: left 654231435 X | right 13456245 B2
+step  19: left 654231453 X | right 13456243 B2
+step  20: left 654231456 X | right 13452436 X
+step  21: left 654234561 X | right 13452431 X
+step  22: left 6542314354 X | right 1345624 B (a=3 z=4 z'=6 l0=2)
+step  23: left 6542314356 X | right 1345246 C (w_<=b = 134524: a=3 z=4 z'=5 l0=2)
+step  24: left 6542314563 X | right 1345243 B2
+step  25: left 65423143542 X | right 134562 A
+step  26: left 65423143546 X | right 134526 A
+step  27: left 65423143564 X | right 134524 B (a=3 z=4 z'=5 l0=2)
+step  28: left 654231435426 X | right 13456 A
+step  29: left 654231435462 X | right 13452 A
+step  30: left 654231435465 X | right 13425 A
+step  31: left 6542314354265 X | right 1345 A
+step  32: left 6542314354652 X | right 1342 A
+step  33: left 65423143542654 X | right 134 A
+step  34: left 654231435426543 X | right 13 A
+step  35: left 6542314354265431 X | right 1 A
+SUMMARY E6 w6: 36 steps; Theorem 19.3 applies to 0: []; (H) holds wherever needed: True
+step   0: left 6 A | right 645346234512346 X
+step   1: left 64 A | right 64534623451234 X
+step   2: left 643 A | right 6453462345123 X
+step   3: left 645 A | right 6453462341235 X
+step   4: left 6432 A | right 645346234512 X
+step   5: left 6435 A | right 645346234125 X
+step   6: left 6453 A | right 645346234123 X
+step   7: left 64321 A | right 64534623451 X
+step   8: left 64325 A | right 64534623415 X
+step   9: left 64352 A | right 64534623412 X
+step  10: left 64354 B (a=2 z=3 z'=4 l0=1) | right 64534623124 X
+step  11: left 643215 A | right 6453462345 X
+step  12: left 643251 A | right 6453462341 X
+step  13: left 643254 B (a=2 z=3 z'=5 l0=1) | right 6453462314 X
+step  14: left 643542 C (w_<=b = 64354: a=2 z=3 z'=4 l0=1) | right 6453462312 X
+step  15: left 643546 B2 | right 6453423126 X
+step  16: left 6432154 B (a=2 z=3 z'=6 l0=1) | right 645346234 X
+step  17: left 6432541 C (w_<=b = 643254: a=2 z=3 z'=5 l0=1) | right 645346231 X
+step  18: left 6432543 B2 | right 645346213 X
+step  19: left 6432546 B2 | right 645342316 X
+step  20: left 6435462 X | right 645342312 X
+step  21: left 64321543 B2 | right 64534623 X
+step  22: left 64321546 B2 | right 64534236 X
+step  23: left 64325431 X | right 64534621 X
+step  24: left 64325436 X | right 64534216 B2
+step  25: left 64325461 X | right 64534231 X
+step  26: left 64325463 X | right 64534213 B2
+step  27: left 643215432 X | right 6453462 X
+step  28: left 643215436 X | right 6453426 B2
+step  29: left 643215463 X | right 6453423 B2
+step  30: left 643254361 X | right 6453421 C (w_<=b = 64534: a=2 z=3 z'=4 l0=1)
+step  31: left 643254364 X | right 6453214 B (a=2 z=3 z'=4 l0=1)
+step  32: left 6432154326 X | right 645346 B2
+step  33: left 6432154362 X | right 645342 C (w_<=b = 64534: a=2 z=3 z'=4 l0=1)
+step  34: left 6432154364 X | right 645324 B (a=2 z=3 z'=4 l0=1)
+step  35: left 6432543641 X | right 645321 A
+step  36: left 6432543645 X | right 643215 A
+step  37: left 64321543264 X | right 64534 B (a=2 z=3 z'=4 l0=1)
+step  38: left 64321543642 X | right 64532 A
+step  39: left 64321543645 X | right 64325 A
+step  40: left 64325436451 X | right 64321 A
+step  41: left 643215432643 X | right 6453 A
+step  42: left 643215432645 X | right 6435 A
+step  43: left 643215436452 X | right 6432 A
+step  44: left 6432154326435 X | right 645 A
+step  45: left 6432154326453 X | right 643 A
+step  46: left 64321543264354 X | right 64 A
+step  47: left 643215432643546 X | right 6 A
+SUMMARY D6 w6: 48 steps; Theorem 19.3 applies to 0: []; (H) holds wherever needed: True
+step   0: left 5 A | right 4352341235 X
+step   1: left 53 A | right 435234123 X
+step   2: left 532 A | right 43523412 X
+step   3: left 534 A | right 43523124 X
+step   4: left 5321 A | right 4352341 X
+step   5: left 5324 A | right 4352314 B2
+step   6: left 5342 A | right 4352312 B2
+step   7: left 53214 A | right 435234 B2
+step   8: left 53241 A | right 435231 C (w_<=b = 43523: a=2 z=3 z'=4 l0=1)   => PROVED
+step   9: left 53243 B (a=2 z=3 z'=4 l0=1) | right 435213 B (a=2 z=3 z'=4 l0=1)   => PROVED
+step  10: left 532143 B (a=2 z=3 z'=5 l0=1) | right 43523 B (a=2 z=3 z'=4 l0=1)   => PROVED
+step  11: left 532431 C (w_<=b = 53243: a=2 z=3 z'=4 l0=1) | right 43521 A   => PROVED
+step  12: left 532435 B2 | right 43215 A
+step  13: left 5321432 B2 | right 4352 A
+step  14: left 5321435 B2 | right 4325 A
+step  15: left 5324351 X | right 4321 A
+step  16: left 53214325 X | right 435 A
+step  17: left 53214352 X | right 432 A
+step  18: left 532143253 X | right 43 A
+step  19: left 5321432534 X | right 4 A
+SUMMARY D5 w5: 20 steps; Theorem 19.3 applies to 4: [8, 9, 10, 11]; (H) holds wherever needed: True
+step   0: left 3 A | right 345234123 X
+step   1: left 32 A | right 34523412 X
+step   2: left 34 A | right 34523124 X
+step   3: left 321 A | right 3452341 X
+step   4: left 324 A | right 3452314 B2
+step   5: left 342 A | right 3452312 B2
+step   6: left 345 A | right 3423125 X
+step   7: left 3214 A | right 345234 B2
+step   8: left 3241 A | right 345231 C (w_<=b = 34523: a=1 z=2 z'=4 l0=W)   => PROVED
+step   9: left 3243 B (a=1 z=2 z'=3 l0=W) | right 345213 B (a=1 z=2 z'=4 l0=W)   => PROVED
+step  10: left 3245 A | right 342315 C (w_<=b = 3423: a=1 z=2 z'=3 l0=W)   => PROVED
+step  11: left 3452 A | right 342312 B2
+step  12: left 32143 B (a=1 z=2 z'=4 l0=W) | right 34523 B (a=1 z=2 z'=4 l0=W)   => PROVED
+step  13: left 32145 A | right 34235 C (w_<=b = 3423: a=1 z=2 z'=3 l0=W)   => PROVED
+step  14: left 32431 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 34521 A   => PROVED
+step  15: left 32435 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 34215 A   => PROVED
+step  16: left 32451 A | right 34231 C (w_<=b = 3423: a=1 z=2 z'=3 l0=W)   => PROVED
+step  17: left 32453 B (a=1 z=2 z'=3 l0=W) | right 34213 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  18: left 321432 B2 | right 3452 A
+step  19: left 321435 C (w_<=b = 32143: a=1 z=2 z'=4 l0=W) | right 3425 A   => PROVED
+step  20: left 321453 B (a=1 z=2 z'=4 l0=W) | right 3423 B (a=1 z=2 z'=3 l0=W)   => PROVED
+step  21: left 324351 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 3421 A   => PROVED
+step  22: left 324354 B2 | right 3214 A
+step  23: left 3214325 X | right 345 A
+step  24: left 3214352 B2 | right 342 A
+step  25: left 3214354 B2 | right 324 A
+step  26: left 3243541 X | right 321 A
+step  27: left 32143254 X | right 34 A
+step  28: left 32143542 X | right 32 A
+step  29: left 321432543 X | right 3 A
+SUMMARY A5 w3: 30 steps; Theorem 19.3 applies to 12: [8, 9, 10, 12, 13, 14, 15, 16, 17, 19, 20, 21]; (H) holds wherever needed: True
+step   0: left 3 A | right 456345234123 X
+step   1: left 32 A | right 45634523412 X
+step   2: left 34 A | right 45634523124 X
+step   3: left 321 A | right 4563452341 X
+step   4: left 324 A | right 4563452314 X
+step   5: left 342 A | right 4563452312 X
+step   6: left 345 A | right 4563423125 X
+step   7: left 3214 A | right 456345234 X
+step   8: left 3241 A | right 456345231 X
+step   9: left 3243 B (a=1 z=2 z'=3 l0=W) | right 456345213 X
+step  10: left 3245 A | right 456342315 X
+step  11: left 3452 A | right 456342312 X
+step  12: left 3456 A | right 453423126 X
+step  13: left 32143 B (a=1 z=2 z'=4 l0=W) | right 45634523 X
+step  14: left 32145 A | right 45634235 X
+step  15: left 32431 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 45634521 X
+step  16: left 32435 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 45634215 B2
+step  17: left 32451 A | right 45634231 X
+step  18: left 32453 B (a=1 z=2 z'=3 l0=W) | right 45634213 B2
+step  19: left 32456 A | right 45342316 X
+step  20: left 34562 A | right 45342312 X
+step  21: left 321432 B2 | right 4563452 X
+step  22: left 321435 C (w_<=b = 32143: a=1 z=2 z'=4 l0=W) | right 4563425 B2
+step  23: left 321453 B (a=1 z=2 z'=4 l0=W) | right 4563423 B2
+step  24: left 321456 A | right 4534236 X
+step  25: left 324351 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 4563421 C (w_<=b = 45634: a=1 z=2 z'=4 l0=W)   => PROVED
+step  26: left 324354 B2 | right 4563214 B (a=1 z=2 z'=4 l0=W)
+step  27: left 324356 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 4534216 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)   => PROVED
+step  28: left 324561 A | right 4534231 X
+step  29: left 324563 B (a=1 z=2 z'=3 l0=W) | right 4534213 B2
+step  30: left 3214325 X | right 456345 B2
+step  31: left 3214352 B2 | right 456342 C (w_<=b = 45634: a=1 z=2 z'=4 l0=W)
+step  32: left 3214354 B2 | right 456324 B (a=1 z=2 z'=4 l0=W)
+step  33: left 3214356 C (w_<=b = 32143: a=1 z=2 z'=4 l0=W) | right 453426 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)   => PROVED
+step  34: left 3214563 B (a=1 z=2 z'=4 l0=W) | right 453423 B2
+step  35: left 3243541 X | right 456321 A
+step  36: left 3243546 X | right 453216 A
+step  37: left 3243561 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 453421 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)   => PROVED
+step  38: left 3243564 B2 | right 453214 B (a=1 z=2 z'=3 l0=W)
+step  39: left 32143254 X | right 45634 B (a=1 z=2 z'=4 l0=W)
+step  40: left 32143256 X | right 45346 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)
+step  41: left 32143542 X | right 45632 A
+step  42: left 32143546 X | right 45326 A
+step  43: left 32143562 B2 | right 45342 C (w_<=b = 4534: a=1 z=2 z'=3 l0=W)
+step  44: left 32143564 B2 | right 45324 B (a=1 z=2 z'=3 l0=W)
+step  45: left 32435461 X | right 45321 A
+step  46: left 32435465 X | right 43215 A
+step  47: left 321432543 X | right 4563 A
+step  48: left 321432546 X | right 4536 A
+step  49: left 321432564 X | right 4534 B (a=1 z=2 z'=3 l0=W)
+step  50: left 321435462 X | right 4532 A
+step  51: left 321435465 X | right 4325 A
+step  52: left 324354651 X | right 4321 A
+step  53: left 3214325436 X | right 456 A
+step  54: left 3214325463 X | right 453 A
+step  55: left 3214325465 X | right 435 A
+step  56: left 3214354652 X | right 432 A
+step  57: left 32143254365 X | right 45 A
+step  58: left 32143254653 X | right 43 A
+step  59: left 321432543654 X | right 4 A
+SUMMARY A6 w3: 60 steps; Theorem 19.3 applies to 4: [25, 27, 33, 37]; (H) holds wherever needed: True
+step   0: left 3 A | right 567456345234123 X
+step   1: left 32 A | right 56745634523412 X
+step   2: left 34 A | right 56745634523124 X
+step   3: left 321 A | right 5674563452341 X
+step   4: left 324 A | right 5674563452314 X
+step   5: left 342 A | right 5674563452312 X
+step   6: left 345 A | right 5674563423125 X
+step   7: left 3214 A | right 567456345234 X
+step   8: left 3241 A | right 567456345231 X
+step   9: left 3243 B (a=1 z=2 z'=3 l0=W) | right 567456345213 X
+step  10: left 3245 A | right 567456342315 X
+step  11: left 3452 A | right 567456342312 X
+step  12: left 3456 A | right 567453423126 X
+step  13: left 32143 B (a=1 z=2 z'=4 l0=W) | right 56745634523 X
+step  14: left 32145 A | right 56745634235 X
+step  15: left 32431 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 56745634521 X
+step  16: left 32435 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 56745634215 X
+step  17: left 32451 A | right 56745634231 X
+step  18: left 32453 B (a=1 z=2 z'=3 l0=W) | right 56745634213 X
+step  19: left 32456 A | right 56745342316 X
+step  20: left 34562 A | right 56745342312 X
+step  21: left 34567 A | right 56453423127 X
+step  22: left 321432 B2 | right 5674563452 X
+step  23: left 321435 C (w_<=b = 32143: a=1 z=2 z'=4 l0=W) | right 5674563425 X
+step  24: left 321453 B (a=1 z=2 z'=4 l0=W) | right 5674563423 X
+step  25: left 321456 A | right 5674534236 X
+step  26: left 324351 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 5674563421 X
+step  27: left 324354 B2 | right 5674563214 X
+step  28: left 324356 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 5674534216 X
+step  29: left 324561 A | right 5674534231 X
+step  30: left 324563 B (a=1 z=2 z'=3 l0=W) | right 5674534213 X
+step  31: left 324567 A | right 5645342317 X
+step  32: left 345672 A | right 5645342312 X
+step  33: left 3214325 X | right 567456345 X
+step  34: left 3214352 B2 | right 567456342 X
+step  35: left 3214354 B2 | right 567456324 X
+step  36: left 3214356 C (w_<=b = 32143: a=1 z=2 z'=4 l0=W) | right 567453426 X
+step  37: left 3214563 B (a=1 z=2 z'=4 l0=W) | right 567453423 X
+step  38: left 3214567 A | right 564534237 X
+step  39: left 3243541 X | right 567456321 X
+step  40: left 3243546 X | right 567453216 B2
+step  41: left 3243561 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 567453421 X
+step  42: left 3243564 B2 | right 567453214 B2
+step  43: left 3243567 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 564534217 X
+step  44: left 3245671 A | right 564534231 X
+step  45: left 3245673 B (a=1 z=2 z'=3 l0=W) | right 564534213 X
+step  46: left 32143254 X | right 56745634 X
+step  47: left 32143256 X | right 56745346 X
+step  48: left 32143542 X | right 56745632 X
+step  49: left 32143546 X | right 56745326 B2
+step  50: left 32143562 B2 | right 56745342 X
+step  51: left 32143564 B2 | right 56745324 B2
+step  52: left 32143567 C (w_<=b = 32143: a=1 z=2 z'=4 l0=W) | right 56453427 X
+step  53: left 32145673 B (a=1 z=2 z'=4 l0=W) | right 56453423 X
+step  54: left 32435461 X | right 56745321 C (w_<=b = 56745: a=1 z=2 z'=4 l0=W)
+step  55: left 32435465 X | right 56743215 B (a=1 z=2 z'=4 l0=W)
+step  56: left 32435467 X | right 56453217 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  57: left 32435671 C (w_<=b = 3243: a=1 z=2 z'=3 l0=W) | right 56453421 X
+step  58: left 32435674 B2 | right 56453214 B2
+step  59: left 321432543 X | right 5674563 X
+step  60: left 321432546 X | right 5674536 B2
+step  61: left 321432564 X | right 5674534 B2
+step  62: left 321432567 X | right 5645347 X
+step  63: left 321435462 X | right 5674532 C (w_<=b = 56745: a=1 z=2 z'=4 l0=W)
+step  64: left 321435465 X | right 5674325 B (a=1 z=2 z'=4 l0=W)
+step  65: left 321435467 X | right 5645327 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  66: left 321435672 B2 | right 5645342 X
+step  67: left 321435674 B2 | right 5645324 B2
+step  68: left 324354651 X | right 5674321 A
+step  69: left 324354657 X | right 5643217 A
+step  70: left 324354671 X | right 5645321 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  71: left 324354675 X | right 5643215 B (a=1 z=2 z'=3 l0=W)
+step  72: left 3214325436 X | right 567456 B2
+step  73: left 3214325463 X | right 567453 C (w_<=b = 56745: a=1 z=2 z'=4 l0=W)
+step  74: left 3214325465 X | right 567435 B (a=1 z=2 z'=4 l0=W)
+step  75: left 3214325467 X | right 564537 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  76: left 3214325674 X | right 564534 B2
+step  77: left 3214354652 X | right 567432 A
+step  78: left 3214354657 X | right 564327 A
+step  79: left 3214354672 X | right 564532 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  80: left 3214354675 X | right 564325 B (a=1 z=2 z'=3 l0=W)
+step  81: left 3243546571 X | right 564321 A
+step  82: left 3243546576 X | right 543216 A
+step  83: left 32143254365 X | right 56745 B (a=1 z=2 z'=4 l0=W)
+step  84: left 32143254367 X | right 56457 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  85: left 32143254653 X | right 56743 A
+step  86: left 32143254657 X | right 56437 A
+step  87: left 32143254673 X | right 56453 C (w_<=b = 5645: a=1 z=2 z'=3 l0=W)
+step  88: left 32143254675 X | right 56435 B (a=1 z=2 z'=3 l0=W)
+step  89: left 32143546572 X | right 56432 A
+step  90: left 32143546576 X | right 54326 A
+step  91: left 32435465761 X | right 54321 A
+step  92: left 321432543654 X | right 5674 A
+step  93: left 321432543657 X | right 5647 A
+step  94: left 321432543675 X | right 5645 B (a=1 z=2 z'=3 l0=W)
+step  95: left 321432546573 X | right 5643 A
+step  96: left 321432546576 X | right 5436 A
+step  97: left 321435465762 X | right 5432 A
+step  98: left 3214325436547 X | right 567 A
+step  99: left 3214325436574 X | right 564 A
+step 100: left 3214325436576 X | right 546 A
+step 101: left 3214325465763 X | right 543 A
+step 102: left 32143254365476 X | right 56 A
+step 103: left 32143254365764 X | right 54 A
+step 104: left 321432543654765 X | right 5 A
+SUMMARY A7 w3: 105 steps; Theorem 19.3 applies to 0: []; (H) holds wherever needed: True

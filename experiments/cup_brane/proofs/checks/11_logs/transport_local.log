@@ -1,0 +1,46 @@
+== E6_W1_14_piece_7-10-11-14_mon
+RESULT E6_W1_14_piece_7-10-11-14_mon.json [transport]: components equal to N_T 66, different 0, not divisible 0  [10s]
+== E6_W6_14_piece_8-9-10-14_mon
+RESULT E6_W6_14_piece_8-9-10-14_mon.json [transport]: components equal to N_T 66, different 0, not divisible 0  [9s]
+== E7_W7_15_piece_9-10-11-15_mon
+RESULT E7_W7_15_piece_9-10-11-15_mon.json [transport]: components equal to N_T 66, different 0, not divisible 0  [11s]
+== A3_W1_12121122_mon_dotted_R3
+RESULT A3_W1_12121122_mon_dotted_R3.json [transport]: components equal to N_T 370, different 0, not divisible 0  [16s]
+== A3_W1_12212322_mon_dotted_R3
+RESULT A3_W1_12212322_mon_dotted_R3.json [transport]: components equal to N_T 360, different 0, not divisible 0  [19s]
+== A3_W1_12321322_mon_dotted_R3
+RESULT A3_W1_12321322_mon_dotted_R3.json [transport]: components equal to N_T 352, different 0, not divisible 0  [17s]
+== A3_W1_12221322_mon_dotted_R3
+RESULT A3_W1_12221322_mon_dotted_R3.json [transport]: components equal to N_T 424, different 0, not divisible 0  [20s]
+== A3_W1_12212122_mon_dotted_R3
+RESULT A3_W1_12212122_mon_dotted_R3.json [transport]: components equal to N_T 386, different 0, not divisible 0  [27s]
+== A3_W1_12221122_mon_dotted_R3
+RESULT A3_W1_12221122_mon_dotted_R3.json [transport]: components equal to N_T 450, different 0, not divisible 0  [25s]
+== E6_W1_14_piece_6-12-13-14_mon
+RESULT E6_W1_14_piece_6-12-13-14_mon.json [transport]: components equal to N_T 62, different 0, not divisible 0  [12s]
+== E6_W6_14_piece_7-11-13-14_mon
+RESULT E6_W6_14_piece_7-11-13-14_mon.json [transport]: components equal to N_T 62, different 0, not divisible 0  [11s]
+== E7_W7_15_piece_8-12-14-15_mon
+RESULT E7_W7_15_piece_8-12-14-15_mon.json [transport]: components equal to N_T 62, different 0, not divisible 0  [14s]
+== A7_W4_15_piece_6-11-12-15_mon
+RESULT A7_W4_15_piece_6-11-12-15_mon.json [transport]: components equal to N_T 54, different 0, not divisible 0  [11s]
+== D6_W6_13_piece_7-11-12-13_mon
+RESULT D6_W6_13_piece_7-11-12-13_mon.json [transport]: components equal to N_T 42, different 0, not divisible 0  [4s]
+== A3_W1_1221122_mon_dotted_R3
+RESULT A3_W1_1221122_mon_dotted_R3.json [transport]: components equal to N_T 153, different 0, not divisible 0  [6s]
+== A3_W1_1122112_mon_dotted_R3
+RESULT A3_W1_1122112_mon_dotted_R3.json [transport]: components equal to N_T 163, different 0, not divisible 0  [5s]
+== A3_W1_1221322_mon_dotted_R3
+RESULT A3_W1_1221322_mon_dotted_R3.json [transport]: components equal to N_T 149, different 0, not divisible 0  [5s]
+== A3_W1_1322132_mon_dotted_R3
+RESULT A3_W1_1322132_mon_dotted_R3.json [transport]: components equal to N_T 155, different 0, not divisible 0  [4s]
+== A3_W2_2112211_dotted_R3
+RESULT A3_W2_2112211_dotted_R3.json [transport]: components equal to N_T 153, different 0, not divisible 0  [7s]
+== A3_W2_2132213_dotted_R3
+RESULT A3_W2_2132213_dotted_R3.json [transport]: components equal to N_T 117, different 0, not divisible 0  [3s]
+== A3_W2_2211221_dotted_R3
+RESULT A3_W2_2211221_dotted_R3.json [transport]: components equal to N_T 163, different 0, not divisible 0  [5s]
+== A3_W2_2213221_dotted_R3
+RESULT A3_W2_2213221_dotted_R3.json [transport]: components equal to N_T 121, different 0, not divisible 0  [4s]
+== D6_W6_6432154326435_piece_6-7-10-11-12-13
+RESULT D6_W6_6432154326435_piece_6-7-10-11-12-13.json [transport]: components equal to N_T 238, different 0, not divisible 0  [23s]
