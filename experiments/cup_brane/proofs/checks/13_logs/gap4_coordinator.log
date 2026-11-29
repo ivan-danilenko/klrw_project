@@ -1,0 +1,24 @@
+=== A 3 1 12232122
+A3 red 1 12232122: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [8s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [14s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [14s]
+  generator stats: {}
+=== A 2 2 21112211
+A2 red 2 21112211: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [7s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [12s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [12s]
+  generator stats: {}
+=== A 2 2 21121211
+A2 red 2 21121211: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [8s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [14s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [14s]
+  generator stats: {}
+=== A 2 2 21212211
+A2 red 2 21212211: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [6s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [12s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [12s]
+  generator stats: {}

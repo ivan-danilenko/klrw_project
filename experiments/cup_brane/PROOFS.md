@@ -735,8 +735,11 @@ mover; (C5) 08 Conjecture 11.2 (a transport term at the step after a cyclic pref
 the five words of 08's Observation 11.1 this term comes out of 13's division by itself (13 §3.3); (C2), (C2′) on the `H⁺`, `H⁺'` divisions are
 subsumed by Conjecture T, whose transport formula is exact, with quotient `N_T^mon`, at the `E`-type N
 pieces and at the six length-8 words of 11's list where `H⁺` fails (11 §4.5); four of 08's ten `H⁺`
-failures (`12232122`, `21112211`, `21121211`, `21212211`) are in neither 11's nor 13's word lists, so
-the transport formula has not been run on them.
+failures (`12232122`, `21112211`, `21121211`, `21212211`) are in neither 11's nor 13's word lists; they
+were run afterwards through 13's recursion (whole cubes, red strand = first letter, `A_3` resp. `A_2`;
+log `proofs/checks/13_logs/gap4_coordinator.log`, 2026-11-29): every division is exact, `d² = 0` at all
+256 vertices, no non-tree term of `r`-degree ≤ 2 and no non-monotone term, and no cyclic element is used.
+The quotient was not compared with the stored `N_T^mon` of these words.
 *Not covered by any rule:* link graphs with two cycles (2 instances in 08's data), 6-cycles (none),
 tadpoles (123 records in homological degree −1, 08 §10; one failure of the recursion, above).
 
