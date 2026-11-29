@@ -1,0 +1,10 @@
+# watchdog: sage -python R21b_onestep.py | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 14:17:00
+[    0.0s] brane: 96 vertices, 452 components
+[    0.0s] summands mapped to brane vertices: 100; states agree: 100
+[    0.1s] vertices with cancelled summands: 24
+[    0.1s] candidate pivot vertex pairs (brane component between two such vertices, h down by 1): 34
+[    0.2s] pairs of surviving summands: d_min = restricted brane component exactly (Laurent ring): 390
+[    0.2s]   corrected: changed 2, created (no brane component) 48, removed (d_min = 0) 15; total 65
+[    0.2s]   stored components by (corrected?, Laurent exponents): {'uncorrected, polynomial': 247, 'uncorrected, negative exponent': 143, 'corrected, negative exponent': 42, 'corrected, polynomial': 8}
+[    0.2s]   corrections NOT explained by a candidate pivot pair (support test of the one-step formula): 0 []
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

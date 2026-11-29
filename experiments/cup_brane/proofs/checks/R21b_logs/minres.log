@@ -1,0 +1,18 @@
+# watchdog: sage -python R21b_minres.py | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 14:16:57
+[    0.0s] loaded: 100 summands (by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}), 440 components, 524 basis terms, 50 distinct states
+[    0.0s] A. idempotents g_a: single state and g*g = g over the Laurent ring: True (failures 0)
+[    0.0s]    idempotents: {'e_s': 60, 'two terms': 20, 'one term (a crossing word)': 20}
+[    0.2s] B. components x: a -> b lower h by 1, lie in e_{s_a} A e_{s_b}, g_a x = x = x g_b (Laurent): True (failures 0)
+[    0.7s] C. d^2 = 0: over the Laurent ring True (non-zero at 0 places), at parameters 1 True (0 places); 1899 paths of length 2
+[    0.8s] D. parameter degrees: 10 parameters, rank 10 in a grading group of rank 11
+[    0.8s]    components homogeneous for the full multigrading: True (inhomogeneous 0); idempotent terms not of degree 0: 0
+[    0.8s]    q-degrees of the components: {1: 440}; potential inconsistencies: 0; Delta_q - h (should be constant): {0: 100}
+[    0.8s] E. Laurent exponents in the components: min {'r_2': -3, 't_2_1': -1, 't_2_3': -1, 'u_2': -1}, max {'r_2': 2, 't_2_1': 1, 't_2_3': 1, 'u_2': 2}
+[    0.8s]    component terms with a negative exponent: 187; idempotent terms with a negative exponent: 40; terms with dots: 0
+[    0.8s]    rescaling the summands by Laurent monomials can make every component polynomial in each parameter: {'r_1': True, 'r_2': True, 'r_3': True, 't_1_2': True, 'u_1': True, 't_2_1': True, 't_2_3': True, 'u_2': True, 't_3_2': True, 'u_3': True}
+[    1.1s] F. dim (g_a A g_a)_0 at parameters 1 over all summands: {1: 100}
+[    1.1s]    components x with x*y*g_a != 0 for some y of degree -1 (i.e. isomorphisms): 0 of 440 (440 components with (e_b A e_a)_{-1} = 0; 0 test elements)
+[    1.1s]    minimal q-degree of a braid s_b -> s_a over the component pairs (a -> b): {1: 440}
+[    1.1s]    sanity of the basis routine: dim (e A e)_{-1} from W2 2 2 1 3 W2 to W2 2 1 2 3 W2 = 1; dim (e A e)_{-2} at W2 2 2 1 3 W2 = 1; dim (e A e)_0 there = 5
+[    1.1s]    klrw basis-product cache: 3067 entries
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

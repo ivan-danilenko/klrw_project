@@ -1,0 +1,8 @@
+# watchdog: sage -python R21b_minres.py --neg | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 14:07:33
+[    0.0s] loaded: 100 summands (by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}), 440 components, 524 basis terms, 50 distinct states
+[    0.0s] NEGATIVE CONTROL: component 6 -> 0 doubled
+[    0.0s] A. idempotents g_a: single state and g*g = g over the Laurent ring: True (failures 0)
+[    0.0s]    summands with g = e_s: 80; with a two-term idempotent: 20
+[    0.2s] B. components x: a -> b lower h by 1, lie in e_{s_a} A e_{s_b}, g_a x = x = x g_b (Laurent): True (failures 0)
+[    0.7s] C. d^2 = 0: over the Laurent ring False (non-zero at 5 places), at parameters 1 False (5 places); 1899 paths of length 2
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.27 GB
