@@ -1,0 +1,54 @@
+# watchdog: sage -python 22_brane.py D 5 1 --workers 2 --worker-mem-gb 2 --bound 4 --negctrl --h0 module | mem limit 12.0 GB | timeout 7200 s | start 2026-11-29 12:01:32
+== D5_w1: cartan ['D', 5], kL = 1, kR = 1, 8 elements, 10 weights (envelopes), 10 adjacent pairs, 44 pairs J_m < J_k, 2^8 = 256 vertices per envelope; chains: canonical
+   poset: p1(1) p2(2) p3(3) p4(4) p5(5) p6(3) p7(2) p8(1)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 18}
+   envelopes: d_k^2 = 0 at 2560 sources (all one-stack sub-cubes, all mixed) [17s]
+   module maps: 10 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 9, '-1': 1} [0s]
+   precomputed the envelope differentials at 2560 sources [0s, peak 0.74 GB]
+   lift S_2 -> S_1 (order 1): 1176 terms [81s in the worker]; systems so far 255, max unknowns 548 [81s, peak 0.74 GB]
+   lift S_3 -> S_2 (order 1): 768 terms [54s in the worker]; systems so far 510, max unknowns 548 [135s, peak 0.75 GB]
+   lift S_4 -> S_3 (order 1): 640 terms [51s in the worker]; systems so far 1020, max unknowns 1001 [186s, peak 0.75 GB]
+   lift S_6 -> S_4 (order 1): 640 terms [50s in the worker]; systems so far 1530, max unknowns 1001 [235s, peak 0.75 GB]
+   lift S_7 -> S_6 (order 1): 1164 terms [63s in the worker]; systems so far 2040, max unknowns 1001 [298s, peak 0.76 GB]
+   lift S_8 -> S_7 (order 1): 1538 terms [87s in the worker]; systems so far 2295, max unknowns 1001 [348s, peak 0.76 GB]
+   lift S_9 -> S_8 (order 1): 2201 terms [148s in the worker]; systems so far 2550, max unknowns 2027 [446s, peak 0.76 GB]
+   order 1 done: 10 pairs [446s]
+   lift S_3 -> S_1 (order 2): 784 terms [76s in the worker]; systems so far 2742, max unknowns 2027 [522s, peak 0.76 GB]
+   lift S_4 -> S_2 (order 2): 624 terms [59s in the worker]; systems so far 2949, max unknowns 2027 [581s, peak 0.77 GB]
+   lift S_5 -> S_2 (order 2): 560 terms [52s in the worker]; systems so far 3314, max unknowns 2027 [633s, peak 0.77 GB]
+   lift S_7 -> S_5 (order 2): 660 terms [64s in the worker]; systems so far 3690, max unknowns 2027 [697s, peak 0.77 GB]
+   lift S_8 -> S_6 (order 2): 1141 terms [86s in the worker]; systems so far 3904, max unknowns 2027 [743s, peak 0.78 GB]
+   lift S_9 -> S_7 (order 2): 1835 terms [128s in the worker]; systems so far 4123, max unknowns 2027 [825s, peak 0.78 GB]
+   order 2 done: 9 pairs [825s]
+   lift S_4 -> S_1 (order 3): 536 terms [73s in the worker]; systems so far 4269, max unknowns 2027 [898s, peak 0.78 GB]
+   lift S_3 -> S_0 (order 3): 838 terms [114s in the worker]; systems so far 4429, max unknowns 2027 [939s, peak 0.78 GB]
+   lift S_6 -> S_2 (order 3): 256 terms [51s in the worker]; systems so far 4636, max unknowns 2027 [989s, peak 0.78 GB]
+   lift S_7 -> S_3 (order 3): 256 terms [58s in the worker]; systems so far 4732, max unknowns 2027 [1021s, peak 0.78 GB]
+   lift S_8 -> S_4 (order 3): 561 terms [65s in the worker]; systems so far 4866, max unknowns 2027 [1055s, peak 0.79 GB]
+   lift S_8 -> S_5 (order 3): 617 terms [65s in the worker]; systems so far 5000, max unknowns 2027 [1086s, peak 0.79 GB]
+   lift S_9 -> S_6 (order 3): 1041 terms [107s in the worker]; systems so far 5162, max unknowns 2027 [1162s, peak 0.79 GB]
+   order 3 done: 8 pairs [1162s]
+   lift S_5 -> S_0 (order 4): 471 terms [81s in the worker]; systems so far 5269, max unknowns 2027 [1243s, peak 0.79 GB]
+   lift S_6 -> S_1 (order 4): 260 terms [51s in the worker]; systems so far 5436, max unknowns 2027 [1294s, peak 0.79 GB]
+   lift S_9 -> S_4 (order 4): 427 terms [65s in the worker]; systems so far 5592, max unknowns 2027 [1359s, peak 0.80 GB]
+   order 4 done: 7 pairs [1377s]
+   lift S_7 -> S_1 (order 5): 48 terms [25s in the worker]; systems so far 5698, max unknowns 2027 [1402s, peak 0.80 GB]
+   lift S_6 -> S_0 (order 5): 231 terms [61s in the worker]; systems so far 5735, max unknowns 2027 [1438s, peak 0.80 GB]
+   lift S_9 -> S_3 (order 5): 197 terms [37s in the worker]; systems so far 5806, max unknowns 2027 [1475s, peak 0.80 GB]
+   order 5 done: 4 pairs [1475s]
+   lift S_9 -> S_2 (order 6): 46 terms [29s in the worker]; systems so far 5833, max unknowns 2027 [1512s, peak 0.80 GB]
+   order 6 done: 3 pairs [1512s]
+   order 7 done: 2 pairs [1524s]
+   lift: 40 components non-zero of 44 pairs; 5842 local systems (5412 skipped: zero right-hand side), max unknowns 2027, max equations 3782 [1526s, peak 0.80 GB]
+   restore + rescale: 29951 gluing terms; envelope monomials: 9 non-trivial; max exponent per parameter {'r_1': 2, 'r_2': 4, 'r_3': 8, 't_1_2': 4, 'u_1': 7, 't_2_1': 7, 't_2_3': 5, 't_3_2': 6, 't_3_4': 4, 't_3_5': 4, 't_4_3': 1, 't_5_3': 1} [5s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 2560 of 2560 sources [516s, peak 0.88 GB]
+   negative control (one coefficient of S_5 -> S_0 at ['p1', 'p7'] -> ['p1', 'p2', 'p3', 'p5', 'p7'] doubled): detected
+   H_0 test (module complex, parameters 1) at (W1, V1, V2, V3, V5, V4, V3, V2, V1, W1) [the class of L]: exact in degrees > 0: True; dim H_0 = 1
+   H_0 test (module complex, parameters 1) at (V1, W1, V2, V3, V5, V3, V2, V1, W1, V4): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (W1, V1, V1, W1, V4, V2, V2, V3, V3, V5): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V1, V2, V1, W1, W1, V5, V3, V2, V3, V4): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (W1, V1, V2, V2, V1, W1, V3, V4, V3, V5): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test: PASS (L class: exact, dim 1: True; 4 other classes: exact, H_0 = 0: True) [21s]
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_D5_w1.json.gz: 2560 projectives, 33683 entries, 11008 envelope terms + 29951 gluing terms; 0.3 MB (gzip) [1s]
+== D5_w1: SUCCESS in 2088s (peak 1.19 GB); gluing terms by order {'order1': 11319, 'order2': 7667, 'order3': 4625, 'order4': 2423, 'order5': 548, 'order6': 91, 'order7': 16}
+# watchdog: exit 0 after 2096 s, peak resident memory of the process tree 5.26 GB
