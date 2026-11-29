@@ -1,0 +1,193 @@
+{
+ "tag": "D4_vpar_edges_1-0_7-6",
+ "case": [
+  "D",
+  4,
+  1
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": 1,
+ "edges": [
+  [
+   1,
+   0
+  ],
+  [
+   7,
+   6
+  ]
+ ],
+ "started": "2026-11-29 11:01:41",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "6": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "7": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 8,
+ "n_elements": 6,
+ "n_pairs": 27,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "5->3": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "5->4": {
+   "p": "p3",
+   "word": [
+    2,
+    3,
+    4
+   ],
+   "scalar": "-1"
+  },
+  "6->5": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "7->6": {
+   "p": "p6",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 5,
+   "mids": [
+    3,
+    4
+   ],
+   "bottom": 2,
+   "elements": [
+    "p4",
+    "p3"
+   ],
+   "how": "cancel exactly",
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 556
+ },
+ "components_nonzero": 2,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 512,
+   "sources_total": 512,
+   "passed": true,
+   "sample": null
+  }
+ },
+ "status": "SUCCESS",
+ "seconds": 9.6,
+ "peak_gb": 0.44,
+ "timing": {
+  "envelopes": 1.5,
+  "modmaps": 0.1,
+  "lift": 4.2,
+  "restore": 0.1,
+  "verify": 3.3
+ },
+ "stats": {
+  "t_rhs": 2.2157862186431885,
+  "t_piece": 1.0815210342407227,
+  "col_products": 1485,
+  "t_cols": 5.965332508087158,
+  "systems": 126,
+  "unknowns": 2575,
+  "t_solve": 1.476980209350586,
+  "tier2": 54,
+  "max_unknowns": 140,
+  "max_rows": 360,
+  "col_cache_hits": 1090,
+  "tier1": 72,
+  "_last_unknowns": 1,
+  "terms_order1": 556,
+  "zero_rhs": 0,
+  "components": 2
+ }
+}

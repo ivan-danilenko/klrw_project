@@ -1,0 +1,31 @@
+# watchdog: sage -python 22_brane.py A 4 2 --chains 15_data/brane_A4_w2_canon.json --tag A4_w2_canon --formal min:22_data/brane_A4_w2_canon.json.gz --negctrl --h0 module | mem limit 12.0 GB | timeout 3600 s | start 2026-11-29 11:39:17
+== A4_w2_canon_formal_min: cartan ['A', 4], kL = 2, kR = 3, 6 elements, 10 weights (envelopes), 12 adjacent pairs, 40 pairs J_m < J_k, 2^6 = 64 vertices per envelope; chains: brane_A4_w2_canon.json
+   poset: p1(2) p2(1) p3(3) p4(2) p5(4) p6(3)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 18}
+   envelopes: d_k^2 = 0 at 640 sources (all one-stack sub-cubes, all mixed) [2s]
+   lambda_min(S_1 -> S_0) = r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_4*u_3  (start r_2^2*r_3^2*t_2_1^2*t_2_3^2*t_3_2*t_3_4*u_3)
+   lambda_min(S_2 -> S_1) = t_2_3*u_2*u_3  (start t_2_3*u_2*u_3)
+   lambda_min(S_3 -> S_1) = r_3^2*u_2*t_3_4*u_3  (start r_3^2*u_2*t_3_4*u_3)
+   lambda_min(S_4 -> S_2) = r_3^2*u_2*t_3_4*u_3  (start r_3^2*u_2*t_3_4*u_3)
+   lambda_min(S_4 -> S_3) = -t_2_3*u_2*u_3  (start -t_2_3*u_2*u_3)
+   lambda_min(S_5 -> S_3) = u_2*t_3_2*u_3  (start u_2*t_3_2*u_3)
+   lambda_min(S_6 -> S_4) = u_3  (start t_2_3*u_3)
+   lambda_min(S_7 -> S_4) = u_2*t_3_2*u_3  (start u_2*t_3_2*u_3)
+   lambda_min(S_7 -> S_5) = t_2_3*u_2*u_3  (start t_2_3*u_2*u_3)
+   lambda_min(S_8 -> S_6) = u_2*t_3_2*u_3  (start u_2*t_3_2*u_3)
+   lambda_min(S_8 -> S_7) = -u_3  (start -t_2_3*u_3)
+   lambda_min(S_9 -> S_8) = r_2^2*t_2_1*u_2*u_3  (start r_2^2*t_2_1*u_2*u_3)
+   module maps: 12 generators c*rho_p, all non-zero on H_0; 3 squares commute on H_0 ({'cancel exactly': 3}); scalars {'1': 12} [0s]
+   lift S_9 -> S_6 (order 2): 187 terms; systems so far 1435, max unknowns 126 [32s, peak 0.75 GB]
+   lift: 34 components non-zero of 40 pairs; 1728 local systems (1106 skipped: zero right-hand side), max unknowns 126, max equations 263 [62s, peak 1.02 GB]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 640 of 640 sources [1s, peak 1.02 GB]
+   negative control (one coefficient of S_4 -> S_3 at ['p2'] -> ['p6'] doubled): detected
+   H_0 test (module complex, parameters 1) at (W2, V2, V3, V1, V2, V4, V3, W3) [the class of L]: exact in degrees > 0: True; dim H_0 = 1
+   H_0 test (module complex, parameters 1) at (V4, V1, V3, V2, W2, W3, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (W2, V4, V3, V2, V3, W3, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V2, W2, V3, W3, V3, V4, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V4, V1, V2, V3, V2, W2, W3, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test: PASS (L class: exact, dim 1: True; 4 other classes: exact, H_0 = 0: True) [3s]
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_A4_w2_canon_formal_min.json.gz: 640 projectives, 5467 entries, 2056 envelope terms + 3890 gluing terms; 0.0 MB (gzip) [0s]
+== A4_w2_canon_formal_min: SUCCESS in 68s (peak 1.08 GB); gluing terms by order {'order1': 1734, 'order2': 1265, 'order3': 557, 'order4': 119}
+# watchdog: exit 0 after 78 s, peak resident memory of the process tree 1.08 GB

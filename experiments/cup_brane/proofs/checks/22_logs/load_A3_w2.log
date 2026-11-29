@@ -1,0 +1,16 @@
+# watchdog: sage -python 22_load.py 22_data/brane_A3_w2.json.gz --negctrl --klrw | mem limit 12.0 GB | timeout 900 s | start 2026-11-29 10:26:31
+brane_A3_w2.json.gz: ['A', 3, 2], 96 projectives, 457 entries, 471 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [0s]
+D^2 = 0 over Q[r,t,u] from the file alone: PASS at 96 of 96 sources [0s]
+negative control (one gluing coefficient 66 -> 52 doubled): detected
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_load.py", line 200, in <module>
+    dict(sorted((int(str(g)) if str(g).lstrip("-").isdigit() else str(g), r) for g, r in C.component_rank_iter())), time.time() - t0))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'str' and 'int'
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 22_load.py 22_data/brane_A3_w2.json.gz --negctrl --klrw | mem limit 12.0 GB | timeout 900 s | start 2026-11-29 10:26:39
+brane_A3_w2.json.gz: ['A', 3, 2], 96 projectives, 457 entries, 471 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [0s]
+D^2 = 0 over Q[r,t,u] from the file alone: PASS at 96 of 96 sources [1s]
+negative control (one gluing coefficient 66 -> 52 doubled): detected
+klrw KLRWPerfectComplex built (constructor asserts d^2 = 0): ranks by homological degree {'0': 1, '8*d_{h}': 1, '6*d_{h}': 12, '5*d_{h}': 19, '3*d_{h}': 19, '7*d_{h}': 5, '2*d_{h}': 12, '4*d_{h}': 22, 'd_{h}': 5} [0s]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

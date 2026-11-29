@@ -1,0 +1,28 @@
+# watchdog: sage -python 22_klrw_ops.py 22_data/brane_A2_w1.json.gz --braid --glue=../../glue/data/A2_w1.json | mem limit 4.0 GB | timeout 600 s | start 2026-11-29 10:52:19
+== brane_A2_w1.json.gz: KLRWPerfectComplex with 12 projectives
+OK   shift C[1, 0] and its differential                           ShiftedKLRWPerfectComplex [0s]
+Finding weight poset
+OK   Hom(cup, cap) homology (link homology of the unknot)         1 + q^-2 + q^-4 [0s]
+   the EXISTING CODE's brane ../../glue/data/A2_w1.json, over ZZ with inverted parameters
+(4*d_{h}, 1) (3*d_{h}, 3) (2*d_{h}, 4) (d_{h}, 3) (0, 1)
+-- W1 W2 (V1, V2) 1
+-- W1 W2 (V2,) 1
+-- W1 W2 (V2, V1) 1
+-- W1 W2 (V1,) 1
+-- W1 W2 () 1
+Making (2,0) block
+Making (3,1) block
+Making (4,2) block
+Making (3,0) block
+Making (4,1) block
+Making (4,0) block
+2
+2 5
+0 0 1
+{1: 8}
+Done:  8
+Repeated:  0
+OK   BraidingFunctor(1) (the two red strands crossed), over ZZ    48 projectives [1s]
+Finding weight poset
+OK   Hom(braided cup, cap) homology (unknot with one crossing)    {'lambda': 0, 'lambda*': t*q^3 + t*q + t*q^-1} [0s]
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.24 GB

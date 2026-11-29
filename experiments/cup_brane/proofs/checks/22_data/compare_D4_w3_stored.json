@@ -1,0 +1,114 @@
+{
+ "ours": "22_data/brane_D4_w3_stored.json.gz",
+ "stored": "15_data/brane_D4_w3.json",
+ "edges": {
+  "1->0": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "r_2^2*r_3^2*t_2_1*t_2_3*t_2_4*t_3_2^2",
+   "stored_monomial": "r_2^2*r_3^2*t_2_1*t_2_4*t_3_2^2"
+  },
+  "2->1": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "r_2^2*t_2_1*t_2_4*u_3",
+   "stored_monomial": "r_2^2*t_2_1*t_2_4*u_3"
+  },
+  "3->2": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "t_2_3*u_3",
+   "stored_monomial": "t_2_3*u_3"
+  },
+  "4->2": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "t_2_3*u_3",
+   "stored_monomial": "t_2_3*u_3"
+  },
+  "5->3": {
+   "same_braid": true,
+   "ratio_scalar": "-1",
+   "ours_monomial": "t_2_3*u_3",
+   "stored_monomial": "t_2_3*u_3"
+  },
+  "5->4": {
+   "same_braid": true,
+   "ratio_scalar": "-1",
+   "ours_monomial": "t_2_3*u_3",
+   "stored_monomial": "t_2_3*u_3"
+  },
+  "6->5": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "t_2_3*u_3",
+   "stored_monomial": "u_3"
+  },
+  "7->6": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "r_2^2*t_2_1*t_2_4*u_3",
+   "stored_monomial": "r_2^2*t_2_1*t_2_4"
+  }
+ },
+ "squares": [
+  {
+   "top": 5,
+   "mids": [
+    3,
+    4
+   ],
+   "bottom": 2,
+   "ratio_of_path_ratios": "1",
+   "equal": true
+  }
+ ],
+ "homotopy": {
+  "1->0": {
+   "ok": true,
+   "terms": 30,
+   "msg": "h has 30 terms; direct re-check: pass"
+  },
+  "2->1": {
+   "ok": true,
+   "terms": 8,
+   "msg": "h has 8 terms; direct re-check: pass"
+  },
+  "3->2": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "4->2": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "5->3": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "5->4": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "6->5": {
+   "ok": true,
+   "terms": 24,
+   "msg": "h has 24 terms; direct re-check: pass"
+  },
+  "7->6": {
+   "ok": true,
+   "terms": 47,
+   "msg": "h has 47 terms; direct re-check: pass"
+  }
+ },
+ "summary": {
+  "same_generators": true,
+  "same_square_invariants": true,
+  "first_order_homotopic": true,
+  "seconds": 3
+ }
+}

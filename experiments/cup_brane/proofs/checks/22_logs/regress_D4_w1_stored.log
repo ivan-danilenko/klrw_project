@@ -1,0 +1,56 @@
+# watchdog: sage -python 22_brane.py D 4 1 --chains 15_data/brane_D4_w1.json --tag D4_w1_stored --negctrl --h0 module | mem limit 12.0 GB | timeout 3600 s | start 2026-11-29 10:30:43
+== D4_w1_stored: cartan ['D', 4], kL = 1, kR = 1, 6 elements, 8 weights (envelopes), 8 adjacent pairs, 27 pairs J_m < J_k, 2^6 = 64 vertices per envelope; chains: brane_D4_w1.json
+   poset: p1(1) p2(2) p3(3) p4(4) p5(2) p6(1)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 14}
+   envelopes: d_k^2 = 0 at 512 sources (all one-stack sub-cubes, all mixed) [1s]
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 7, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 254 terms; systems so far 63, max unknowns 140 [4s, peak 0.36 GB]
+   lift S_2 -> S_1 (order 1): 160 terms; systems so far 126, max unknowns 140 [5s, peak 0.38 GB]
+   lift S_3 -> S_2 (order 1): 128 terms; systems so far 189, max unknowns 140 [7s, peak 0.41 GB]
+   lift S_4 -> S_2 (order 1): 128 terms; systems so far 252, max unknowns 140 [9s, peak 0.43 GB]
+   lift S_5 -> S_3 (order 1): 128 terms; systems so far 315, max unknowns 140 [10s, peak 0.46 GB]
+   lift S_5 -> S_4 (order 1): 128 terms; systems so far 378, max unknowns 140 [12s, peak 0.49 GB]
+   lift S_6 -> S_5 (order 1): 230 terms; systems so far 441, max unknowns 140 [13s, peak 0.51 GB]
+   lift S_7 -> S_6 (order 1): 302 terms; systems so far 504, max unknowns 140 [16s, peak 0.55 GB]
+   lift S_7 -> S_1 (order 5): 8 terms; systems so far 995, max unknowns 140 [47s, peak 0.97 GB]
+   lift: 24 components non-zero of 27 pairs; 995 local systems (725 skipped: zero right-hand side), max unknowns 140, max equations 360 [47s, peak 0.99 GB]
+   restore + rescale: 3052 gluing terms; envelope monomials: 7 non-trivial; max exponent per parameter {'r_1': 2, 'r_2': 4, 't_1_2': 3, 'u_1': 5, 't_2_1': 4, 't_2_3': 3, 't_2_4': 3, 't_3_2': 1, 't_4_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 512 of 512 sources [2s, peak 1.01 GB]
+   negative control (one coefficient of S_4 -> S_1 at ['p2', 'p6'] -> ['p3', 'p5', 'p6'] doubled): detected
+   H_0 test (module complex, parameters 1) at (W1, V1, V2, V4, V3, V2, V1, W1) [the class of L]: exact in degrees > 0: True; dim H_0 = 1
+   H_0 test (module complex, parameters 1) at (V3, V4, V2, V1, V2, V1, W1, W1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (W1, V2, V3, V2, V1, W1, V4, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V1, W1, W1, V1, V4, V2, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V4, V2, V1, V1, W1, W1, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test: PASS (L class: exact, dim 1: True; 4 other classes: exact, H_0 = 0: True) [2s]
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_D4_w1_stored.json.gz: 512 projectives, 4235 entries, 1632 envelope terms + 3052 gluing terms; 0.0 MB (gzip) [0s]
+== D4_w1_stored: SUCCESS in 52s (peak 1.03 GB); gluing terms by order {'order1': 1458, 'order2': 820, 'order3': 478, 'order4': 83, 'order5': 16}
+# watchdog: exit 0 after 61 s, peak resident memory of the process tree 1.02 GB
+# watchdog: sage -python 22_compare.py 22_data/brane_D4_w1_stored.json.gz 15_data/brane_D4_w1.json | mem limit 12.0 GB | timeout 3600 s | start 2026-11-29 10:31:44
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 7, '-1': 1} [0s]
+== brane_D4_w1_stored.json.gz vs brane_D4_w1.json
+   S_1 -> S_0 (p = p1): same braid True; ours 1*r_1^2*r_2^2*t_1_2^2*t_2_1*t_2_3*t_2_4, stored 1*r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4
+   S_2 -> S_1 (p = p2): same braid True; ours 1*r_2^2*u_1*t_2_3*t_2_4, stored 1*r_2^2*u_1*t_2_3*t_2_4
+   S_3 -> S_2 (p = p3): same braid True; ours 1*u_1*t_2_1, stored 1*u_1*t_2_1
+   S_4 -> S_2 (p = p4): same braid True; ours 1*u_1*t_2_1, stored 1*u_1*t_2_1
+   S_5 -> S_3 (p = p4): same braid True; ours 1*u_1*t_2_1, stored -1*u_1*t_2_1
+   S_5 -> S_4 (p = p3): same braid True; ours -1*u_1*t_2_1, stored 1*u_1*t_2_1
+   S_6 -> S_5 (p = p5): same braid True; ours 1*u_1*t_2_1, stored 1*u_1
+   S_7 -> S_6 (p = p6): same braid True; ours 1*r_2^2*u_1*t_2_1*t_2_3*t_2_4, stored 1*r_2^2*t_2_3*t_2_4
+   square S_5 -> {S_3, S_4} -> S_2: ratio of the path ratios 1 (1 = equal invariants)
+   first order S_1 -> S_0: g_pipeline - (1) g_stored = d h - h d at parameters 1: True (h has 30 terms; direct re-check: pass)
+   first order S_2 -> S_1: g_pipeline - (1) g_stored = d h - h d at parameters 1: True (h has 8 terms; direct re-check: pass)
+   first order S_3 -> S_2: g_pipeline - (1) g_stored = d h - h d at parameters 1: True (h has 0 terms; direct re-check: pass)
+   first order S_4 -> S_2: g_pipeline - (1) g_stored = d h - h d at parameters 1: True (h has 0 terms; direct re-check: pass)
+   first order S_5 -> S_3: g_pipeline - (-1) g_stored = d h - h d at parameters 1: True (h has 0 terms; direct re-check: pass)
+   first order S_5 -> S_4: g_pipeline - (-1) g_stored = d h - h d at parameters 1: True (h has 0 terms; direct re-check: pass)
+   first order S_6 -> S_5: g_pipeline - (1) g_stored = d h - h d at parameters 1: True (h has 36 terms; direct re-check: pass)
+   first order S_7 -> S_6: g_pipeline - (1) g_stored = d h - h d at parameters 1: True (h has 59 terms; direct re-check: pass)
+SUMMARY: generators on the same braid: True; square invariants equal: True; every first-order component homotopic to a scalar multiple of the stored one: True [2s]
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.30 GB
+# watchdog: sage -python 22_load.py 22_data/brane_D4_w1_stored.json.gz --negctrl --klrw | mem limit 12.0 GB | timeout 3600 s | start 2026-11-29 10:31:49
+brane_D4_w1_stored.json.gz: ['D', 4, 1], 512 projectives, 4235 entries, 4684 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [0s]
+D^2 = 0 over Q[r,t,u] from the file alone: PASS at 512 of 512 sources [26s]
+negative control (one gluing coefficient 498 -> 428 doubled): detected
+klrw KLRWPerfectComplex built (constructor asserts d^2 = 0): ranks by homological degree {'4*d_{h}': 63, '10*d_{h}': 22, '3*d_{h}': 43, '2*d_{h}': 22, '7*d_{h}': 78, '5*d_{h}': 78, '8*d_{h}': 63, '12*d_{h}': 1, 'd_{h}': 7, '0': 1, '6*d_{h}': 84, '9*d_{h}': 43, '11*d_{h}': 7} [0s]
+# watchdog: exit 0 after 32 s, peak resident memory of the process tree 0.65 GB

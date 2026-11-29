@@ -1,0 +1,90 @@
+# watchdog: sage -python 22_klrw_ops.py 22_data/brane_A3_w2.json.gz --braid | mem limit 12.0 GB | timeout 2400 s | start 2026-11-29 11:44:42
+== brane_A3_w2.json.gz: KLRWPerfectComplex with 96 projectives
+OK   shift C[1, 0] and its differential                           ShiftedKLRWPerfectComplex [0s]
+Finding weight poset
+OK   Hom(cup, cap) homology (link homology of the unknot)         1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0s]
+   rebuilt over ZZ with inverted parameters (as standard_ebranes; every coefficient is an integer)
+(8*d_{h}, 1) (7*d_{h}, 5) (6*d_{h}, 12) (5*d_{h}, 19) (4*d_{h}, 22) (3*d_{h}, 19) (2*d_{h}, 12) (d_{h}, 5) (0, 1)
+-- W2 W2 (V2, V1, V3, V2) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V1, V3, V2) 1
+-- W2 W2 (V1, V2, V3, V2) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V2, V3, V2) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V3, V2, V1, V2) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V2, V1, V2) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V2, V3, V1, V2) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V2, V2, V1, V3) 1
+-- W2 W2 (V2, V1, V3) 1
+-- W2 W2 (V2, V1, V2, V3) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V1, V3) 1
+-- W2 W2 (V1, V2, V3) 1
+-- W2 W2 (V2, V3) 1
+-- W2 W2 (V3, V2, V1) 1
+-- W2 W2 (V2, V1) 1
+-- W2 W2 (V2, V3, V1) 1
+-- W2 W2 (V2, V3, V2, V1) 1
+>>>Correcting the differential!<<<
+-- W2 W2 (V2, V2, V3, V1) 1
+-- W2 W2 (V1, V2) 1
+-- W2 W2 (V1, V2, V2) 1
+-- W2 W2 (V2, V2) 1
+-- W2 W2 (V2, V2, V1) 1
+-- W2 W2 (V3, V2, V2, V1) 1
+-- W2 W2 (V3, V2, V2) 1
+-- W2 W2 (V1, V3, V2, V2) 1
+-- W2 W2 (V3, V1, V2, V2) 1
+-- W2 W2 (V3, V2) 1
+-- W2 W2 (V2, V2, V3) 1
+-- W2 W2 (V1, V2, V2, V3) 1
+-- W2 W2 (V3, V1, V2) 1
+-- W2 W2 (V1,) 1
+-- W2 W2 (V2,) 1
+-- W2 W2 (V3,) 1
+-- W2 W2 (V3, V1) 1
+-- W2 W2 () 1
+Making (2,0) block
+Making (3,1) block
+Making (4,2) block
+Making (5,3) block
+Making (6,4) block
+Making (7,5) block
+Making (8,6) block
+Making (3,0) block
+Making (4,1) block
+Making (5,2) block
+Making (6,3) block
+Making (7,4) block
+Making (8,5) block
+Making (4,0) block
+Making (5,1) block
+Making (6,2) block
+Making (7,3) block
+Making (8,4) block
+Making (5,0) block
+Making (6,1) block
+Making (7,2) block
+Making (8,3) block
+Making (6,0) block
+Making (7,1) block
+Making (8,2) block
+Making (7,0) block
+Making (8,1) block
+Making (8,0) block
+4  
+9   36 
+6   38  72 
+2   15  47  73 
+0   0   3   27  64 
+0   0   2   12  33  40 
+0   0   0   0   2   7   9  
+{1: 291, 2: 1}
+Done:  293
+Repeated:  1
+OK   BraidingFunctor(1) (the two red strands crossed), over ZZ    1536 projectives [74s]
+OK   Hom(braided cup, cap) homology (unknot with one crossing)    {'lambda': t^2*q^6 + t^2*q^4 + 2*t^2*q^2 + t^2 + t^2*q^-2, 'lambda*': t^2*q^6 + t^2*q^4 + 2*t^2*q^2 + t^2 + t^2*q^-2} [0s]

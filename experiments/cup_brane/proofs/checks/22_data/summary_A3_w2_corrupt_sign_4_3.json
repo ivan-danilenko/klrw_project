@@ -1,0 +1,150 @@
+{
+ "tag": "A3_w2_corrupt_sign_4_3",
+ "case": [
+  "A",
+  3,
+  2
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 10:48:33",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 6,
+ "n_elements": 4,
+ "n_pairs": 14,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->1": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->3": {
+   "p": "p2",
+   "word": [
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "5->4": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 4,
+   "mids": [
+    2,
+    3
+   ],
+   "bottom": 1,
+   "elements": [
+    "p3",
+    "p2"
+   ],
+   "how": "cancel exactly",
+   "inv": "-1"
+  }
+ ],
+ "status": "FAILED",
+ "seconds": 0.9,
+ "peak_gb": 0.36,
+ "timing": {
+  "envelopes": 0.0,
+  "modmaps": 0.0
+ },
+ "stats": {
+  "t_rhs": 0.1837315559387207,
+  "_last_unknowns": 1,
+  "t_piece": 0.15766072273254395,
+  "col_products": 368,
+  "t_cols": 0.25890517234802246,
+  "systems": 113,
+  "unknowns": 416,
+  "max_unknowns": 18,
+  "max_rows": 29,
+  "t_solve": 0.26836276054382324,
+  "tier2": 94,
+  "col_cache_hits": 48,
+  "tier1": 18,
+  "terms_order1": 167,
+  "zero_rhs": 10,
+  "terms_order2": 40
+ },
+ "failure": {
+  "stage": "lift",
+  "hypothesis": "the module composites cancel on H_0 (order 2 at the empty vertex)",
+  "message": "[stage lift] hypothesis violated: the module composites cancel on H_0 (order 2 at the empty vertex) -- S_4 -> S_1 (order 2) at the source U = [] (|U| = 0, state (V3, V1, V2, W2, V2, W2)): the right-hand side is not in the image (complete ansatz, 1 unknowns)",
+  "data": {
+   "pair": [
+    4,
+    1
+   ],
+   "order": 2,
+   "U": [],
+   "unknowns": 1
+  }
+ }
+}

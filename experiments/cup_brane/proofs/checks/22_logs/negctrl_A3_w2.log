@@ -1,0 +1,46 @@
+# watchdog: sage -python 22_negctrl.py A 3 2 | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 10:48:29
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+== A3_w2_corrupt_dot_1_0: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: canonical
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   NEGATIVE CONTROL: generator of S_1 -> S_0 replaced by x_p * rho_p (zero on H_0)
+== A3_w2_corrupt_dot_1_0: PIPELINE FAILED after 0s: [stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_1 -> S_0 (p = p1): the generator lies in the image of d_m at e_0
+CONTROL generator x_p*rho_p (zero on H_0) at 1->0               -> FAILED as required: stage modmaps; hypothesis: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) [0s]
+== A3_w2_corrupt_zero_4_2: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: canonical
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   NEGATIVE CONTROL: generator of S_4 -> S_2 replaced by 0
+== A3_w2_corrupt_zero_4_2: PIPELINE FAILED after 0s: [stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_4 -> S_2 (p = p3): the generator lies in the image of d_m at e_0
+CONTROL generator 0 at 4->2                                     -> FAILED as required: stage modmaps; hypothesis: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) [0s]
+   NEGATIVE CONTROL: generator of S_4 -> S_2 replaced by 1*psi(1, 3, 2, 4, 3, 2)
+== A3_w2_corrupt_braid_4_2: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: canonical
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   NEGATIVE CONTROL: generator of S_4 -> S_2 replaced by 1*psi(1, 3, 2, 4, 3, 2)
+== A3_w2_corrupt_braid_4_2: PIPELINE FAILED after 0s: [stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_4 -> S_2 (p = p3): the generator lies in the image of d_m at e_0
+CONTROL generator = another braid of the degree at 4->2         -> FAILED as required: stage modmaps; hypothesis: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) [0s]
+== A3_w2_corrupt_sign_4_3: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: canonical
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   NEGATIVE CONTROL: scalar of S_4 -> S_3 flipped
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 6} [0s]
+   lift S_1 -> S_0 (order 1): 32 terms; systems so far 15, max unknowns 9 [0s, peak 0.36 GB]
+   lift S_2 -> S_1 (order 1): 24 terms; systems so far 30, max unknowns 9 [0s, peak 0.36 GB]
+   lift S_3 -> S_1 (order 1): 24 terms; systems so far 45, max unknowns 9 [0s, peak 0.36 GB]
+   lift S_4 -> S_2 (order 1): 24 terms; systems so far 60, max unknowns 11 [0s, peak 0.36 GB]
+   lift S_4 -> S_3 (order 1): 24 terms; systems so far 75, max unknowns 11 [1s, peak 0.36 GB]
+   lift S_5 -> S_4 (order 1): 39 terms; systems so far 90, max unknowns 18 [1s, peak 0.36 GB]
+== A3_w2_corrupt_sign_4_3: PIPELINE FAILED after 1s: [stage lift] hypothesis violated: the module composites cancel on H_0 (order 2 at the empty vertex) -- S_4 -> S_1 (order 2) at the source U = [] (|U| = 0, state (V3, V1, V2, W2, V2, W2)): the right-hand side is not in the image (complete ansatz, 1 unknowns)
+CONTROL square scalar flipped at 4->3                           -> FAILED as required: stage lift; hypothesis: the module composites cancel on H_0 (order 2 at the empty vertex) [1s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 32 terms; systems so far 15, max unknowns 8 [0s, peak 0.36 GB]
+   lift: 1 components non-zero of 1 pairs; 15 local systems (0 skipped: zero right-hand side), max unknowns 8, max equations 24 [0s, peak 0.36 GB]
+CONTROL (positive) generator r_2^2*t_2_1*t_2_3*rho_p of 1->0 lifted over Q[r,t,u]: True, lifted: 32 terms
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+CONTROL lambda/r_2 at 1->0 over Q[r,t,u] -> FAILED as required (the generator is a module map Delta_k -> Delta_m (20 (H-mod)(c)) (S_1 -> S_0 (order 1) at the source U = ['p1'] (|U| = 1, state (W2, V2, V1, V3, V2, W2)): the right-hand side is not in the image (complete ansatz, 5 unknowns)))
+NEGATIVE CONTROLS: 5 of 5 detected
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.21 GB

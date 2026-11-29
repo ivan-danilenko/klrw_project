@@ -1,0 +1,16 @@
+# watchdog: sage -python 22_brane.py A 3 2 --levels 1:3 --piece 5 | mem limit 3.0 GB | timeout 300 s | start 2026-11-29 10:55:15
+== A3_w2_levels1-3_piece5: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 4 weights (envelopes), 4 adjacent pairs, 5 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: canonical
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 8}
+   envelopes: d_k^2 = 0 at 57 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 4 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 3, '-1': 1} [0s]
+   lift S_2 -> S_1 (order 1): 23 terms; systems so far 14, max unknowns 9 [0s, peak 0.36 GB]
+   lift S_3 -> S_1 (order 1): 23 terms; systems so far 28, max unknowns 9 [0s, peak 0.36 GB]
+   lift S_4 -> S_2 (order 1): 17 terms; systems so far 38, max unknowns 11 [0s, peak 0.36 GB]
+   lift S_4 -> S_3 (order 1): 17 terms; systems so far 48, max unknowns 11 [0s, peak 0.36 GB]
+   lift: 4 components non-zero of 5 pairs; 48 local systems (11 skipped: zero right-hand side), max unknowns 11, max equations 23 [0s, peak 0.36 GB]
+   restore + rescale: 80 gluing terms; envelope monomials: 3 non-trivial; max exponent per parameter {'t_2_1': 1, 't_2_3': 1, 'u_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 57 of 57 sources [0s, peak 0.36 GB]
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_A3_w2_levels1-3_piece5.json.gz: 57 projectives, 184 entries, 104 envelope terms + 80 gluing terms; 0.0 MB (gzip) [0s]
+== A3_w2_levels1-3_piece5: SUCCESS in 1s (peak 0.36 GB); gluing terms by order {'order1': 80}
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.26 GB

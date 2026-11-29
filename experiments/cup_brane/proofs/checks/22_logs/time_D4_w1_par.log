@@ -1,0 +1,17 @@
+# watchdog: sage -python 22_brane.py D 4 1 --no-save --tag D4_w1_par --workers 4 | mem limit 12.0 GB | timeout 900 s | start 2026-11-29 10:46:35
+== D4_w1_par: cartan ['D', 4], kL = 1, kR = 1, 6 elements, 8 weights (envelopes), 8 adjacent pairs, 27 pairs J_m < J_k, 2^6 = 64 vertices per envelope; chains: canonical
+   poset: p1(1) p2(2) p3(3) p4(4) p5(2) p6(1)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 14}
+   envelopes: d_k^2 = 0 at 512 sources (all one-stack sub-cubes, all mixed) [1s]
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 7, '-1': 1} [0s]
+   precomputed the envelope differentials at 512 sources [0s, peak 0.38 GB]
+   order 1 done: 8 pairs [7s]
+   order 2 done: 7 pairs [14s]
+   order 3 done: 6 pairs [19s]
+   order 4 done: 3 pairs [21s]
+   order 5 done: 2 pairs [23s]
+   lift: 24 components non-zero of 27 pairs; 995 local systems (725 skipped: zero right-hand side), max unknowns 140, max equations 360 [23s, peak 0.39 GB]
+   restore + rescale: 3052 gluing terms; envelope monomials: 7 non-trivial; max exponent per parameter {'r_1': 2, 'r_2': 4, 't_1_2': 3, 'u_1': 5, 't_2_1': 4, 't_2_3': 3, 't_2_4': 3, 't_3_2': 1, 't_4_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 512 of 512 sources [14s, peak 0.40 GB]
+== D4_w1_par: SUCCESS in 39s (peak 0.40 GB); gluing terms by order {'order1': 1458, 'order2': 820, 'order3': 478, 'order4': 83, 'order5': 16}
+# watchdog: exit 0 after 42 s, peak resident memory of the process tree 1.57 GB

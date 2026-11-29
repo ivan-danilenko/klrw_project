@@ -1,0 +1,157 @@
+{
+ "tag": "A2_w1",
+ "case": [
+  "A",
+  2,
+  1
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 10:49:50",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 3,
+ "n_elements": 2,
+ "n_pairs": 3,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [],
+ "gluing_terms_by_order": {
+  "order1": 10,
+  "order2": 2
+ },
+ "components_nonzero": 3,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 12,
+   "sources_total": 12,
+   "passed": true,
+   "sample": null
+  },
+  "negctrl_term_doubled_detected": true,
+  "h0": [
+   {
+    "state": "(W1, V1, V2, W2)",
+    "is_L_class": true,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 1,
+    "error": ""
+   },
+   {
+    "state": "(V1, W1, V2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W1, V2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, V1, W1, W2)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, W1, W2, V2)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W1, W2, V1, V2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W1, W2, V2, V1)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   }
+  ]
+ },
+ "file": {
+  "projectives": 12,
+  "entries": 24,
+  "terms": {
+   "envelope": 12,
+   "gluing": 12
+  },
+  "bytes": 1548
+ },
+ "status": "SUCCESS",
+ "seconds": 0.7,
+ "peak_gb": 0.36,
+ "timing": {
+  "envelopes": 0.0,
+  "modmaps": 0.0,
+  "lift": 0.0,
+  "restore": 0.0,
+  "verify": 0.0,
+  "h0": 0.3
+ },
+ "stats": {
+  "t_rhs": 0.0033957958221435547,
+  "_last_unknowns": 1,
+  "t_piece": 0.0015609264373779297,
+  "col_products": 10,
+  "t_cols": 0.002136707305908203,
+  "systems": 8,
+  "unknowns": 10,
+  "max_unknowns": 2,
+  "max_rows": 3,
+  "t_solve": 0.013827323913574219,
+  "tier2": 8,
+  "terms_order1": 10,
+  "zero_rhs": 2,
+  "terms_order2": 2,
+  "components": 3
+ }
+}

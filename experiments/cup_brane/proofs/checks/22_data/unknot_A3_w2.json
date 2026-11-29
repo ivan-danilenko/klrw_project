@@ -1,0 +1,27 @@
+{
+ "pipeline": {
+  "path": "22_data/brane_A3_w2.json.gz",
+  "poincare": "1 + q^-2 + 2*q^-4 + q^-6 + q^-8",
+  "chain_ranks": {
+   "(0, -2)": 1,
+   "(0, 0)": 1,
+   "(0, -8)": 1,
+   "(0, -6)": 1,
+   "(0, -4)": 2
+  }
+ },
+ "qdim": "q^4 + q^2 + 2 + q^-2 + q^-4",
+ "existing": {
+  "path": "../../glue/data/A3_w2.json",
+  "poincare": "1 + q^-2 + 2*q^-4 + q^-6 + q^-8",
+  "chain_ranks": {
+   "(0, -8)": 1,
+   "(0, 0)": 1,
+   "(0, -2)": 1,
+   "(0, -6)": 1,
+   "(0, -4)": 2
+  }
+ },
+ "equal_existing": true,
+ "equal_qdim_up_to": "q^-4"
+}

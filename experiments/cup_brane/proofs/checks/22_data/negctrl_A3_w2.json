@@ -1,0 +1,40 @@
+[
+ {
+  "control": "generator x_p*rho_p (zero on H_0) at 1->0",
+  "detected": true,
+  "stage": "modmaps",
+  "hypothesis": "the module map rho_p is non-zero on H_0 (20 (H-mod)(c))",
+  "message": "[stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_1 -> S_0 (p = p1): the generator lies in the image of d_m at e_0"
+ },
+ {
+  "control": "generator 0 at 4->2",
+  "detected": true,
+  "stage": "modmaps",
+  "hypothesis": "the module map rho_p is non-zero on H_0 (20 (H-mod)(c))",
+  "message": "[stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_4 -> S_2 (p = p3): the generator lies in the image of d_m at e_0"
+ },
+ {
+  "control": "generator = another braid of the degree at 4->2",
+  "detected": true,
+  "stage": "modmaps",
+  "hypothesis": "the module map rho_p is non-zero on H_0 (20 (H-mod)(c))",
+  "message": "[stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_4 -> S_2 (p = p3): the generator lies in the image of d_m at e_0"
+ },
+ {
+  "control": "square scalar flipped at 4->3",
+  "detected": true,
+  "stage": "lift",
+  "hypothesis": "the module composites cancel on H_0 (order 2 at the empty vertex)",
+  "message": "[stage lift] hypothesis violated: the module composites cancel on H_0 (order 2 at the empty vertex) -- S_4 -> S_1 (order 2) at the source U = [] (|U| = 0, state (V3, V1, V2, W2, V2, W2)): the right-hand side is not in the image (complete ansatz, 1 unknowns)"
+ },
+ {
+  "control": "positive: lambda = r_2^2*t_2_1*t_2_3 at 1->0, over Q[r,t,u]",
+  "lifted": true,
+  "msg": "lifted: 32 terms"
+ },
+ {
+  "control": "lambda/r_2 at 1->0 over Q[r,t,u]",
+  "detected": true,
+  "msg": "the generator is a module map Delta_k -> Delta_m (20 (H-mod)(c)) (S_1 -> S_0 (order 1) at the source U = ['p1'] (|U| = 1, state (W2, V2, V1, V3, V2, W2)): the right-hand side is not in the image (complete ansatz, 5 unknowns))"
+ }
+]

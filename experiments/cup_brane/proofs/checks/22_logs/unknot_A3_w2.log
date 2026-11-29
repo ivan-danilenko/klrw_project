@@ -1,0 +1,119 @@
+# watchdog: sage -python 22_unknot.py 22_data/brane_A3_w2.json.gz ../../glue/data/A3_w2.json | mem limit 12.0 GB | timeout 1200 s | start 2026-11-29 10:27:42
+Finding weight poset
+pipeline brane brane_A3_w2.json.gz (polynomial ring, from its file): Hom(cup, cap) chain ranks by (t, q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; total rank 6 [1s]
+quantum dimension of the representation (sum over the weights mu of q^(2(rho, mu))): q^4 + q^2 + 2 + q^-2 + q^-4
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1019, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8808)
+  File "sage/misc/weak_dict.pyx", line 709, in sage.misc.weak_dict.WeakValueDictionary.__getitem__ (build/cythonized/sage/misc/weak_dict.c:5777)
+KeyError: ((<class 'klrw.klrw_algebra.KLRWAlgebra'>, Rational Field, 0   2   0   
+W1  W2  W3  
+□   □   □
+|   |   |
+◯---◯---◯
+V1  V2  V3  
+1   2   1   , True, True, True, True, 'degrevlex', True), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1019, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8808)
+  File "sage/misc/weak_dict.pyx", line 709, in sage.misc.weak_dict.WeakValueDictionary.__getitem__ (build/cythonized/sage/misc/weak_dict.c:5777)
+KeyError: ((<class 'klrw.klrw_algebra.KLRWAlgebra'>,), (('base_R', Rational Field), ('dot_algebra_order', 'degrevlex'), ('dot_scaling', True), ('edge_scaling', True), ('invertible_parameters', True), ('quiver_data', 0   2   0   
+W1  W2  W3  
+□   □   □
+|   |   |
+◯---◯---◯
+V1  V2  V3  
+1   2   1   ), ('vertex_scaling', True), ('warnings', True)))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1019, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8808)
+  File "sage/misc/weak_dict.pyx", line 709, in sage.misc.weak_dict.WeakValueDictionary.__getitem__ (build/cythonized/sage/misc/weak_dict.c:5777)
+KeyError: ((<class 'klrw.dot_algebra.KLRWUpstairsDotsAlgebra_invertible_parameters'>, Rational Field, 0   2   0   
+W1  W2  W3  
+□   □   □
+|   |   |
+◯---◯---◯
+V1  V2  V3  
+1   2   1   ), (('invertible_parameters', True), ('order', 'degrevlex')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "sage/structure/category_object.pyx", line 857, in sage.structure.category_object.CategoryObject.getattr_from_category (build/cythonized/sage/structure/category_object.c:10728)
+KeyError: '_R'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_unknot.py", line 132, in <module>
+    C2, D2 = glue_complex(sys.argv[2])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_unknot.py", line 62, in glue_complex
+    K = KLRWAlgebra(QQ, DD, dot_scaling=True, edge_scaling=True, vertex_scaling=True, invertible_parameters=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 321, in sage.misc.classcall_metaclass.ClasscallMetaclass.__call__ (build/cythonized/sage/misc/classcall_metaclass.c:3209)
+  File "sage/misc/cachefunc.pyx", line 1024, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8936)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py", line 293, in __classcall_private__
+    return super().__classcall__(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/cachefunc.pyx", line 1024, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8936)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 1113, in __classcall__
+    return super().__classcall__(cls, *args, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 597, in __classcall__
+    instance = typecall(cls, *args, **options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 472, in sage.misc.classcall_metaclass.typecall (build/cythonized/sage/misc/classcall_metaclass.c:3663)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py", line 337, in __init__
+    dots_algebra = KLRWDotsAlgebra(
+                   ^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 321, in sage.misc.classcall_metaclass.ClasscallMetaclass.__call__ (build/cythonized/sage/misc/classcall_metaclass.c:3209)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/dot_algebra.py", line 137, in __classcall_private__
+    return KLRWUpstairsDotsAlgebra_invertible_parameters(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 321, in sage.misc.classcall_metaclass.ClasscallMetaclass.__call__ (build/cythonized/sage/misc/classcall_metaclass.c:3209)
+  File "sage/misc/cachefunc.pyx", line 1024, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8936)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 1113, in __classcall__
+    return super().__classcall__(cls, *args, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 597, in __classcall__
+    instance = typecall(cls, *args, **options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 472, in sage.misc.classcall_metaclass.typecall (build/cythonized/sage/misc/classcall_metaclass.c:3663)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/dot_algebra.py", line 174, in __init__
+    self.variables = {
+                     ^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/dot_algebra.py", line 178, in <dictcomp>
+    self(name),
+    ^^^^^^^^^^
+  File "sage/structure/parent.pyx", line 900, in sage.structure.parent.Parent.__call__ (build/cythonized/sage/structure/parent.c:13639)
+  File "sage/structure/coerce_maps.pyx", line 164, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_ (build/cythonized/sage/structure/coerce_maps.c:7339)
+  File "sage/structure/coerce_maps.pyx", line 159, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_ (build/cythonized/sage/structure/coerce_maps.c:7231)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/polynomial/laurent_polynomial_ring.py", line 781, in _element_constructor_
+    if P is self.polynomial_ring():
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/polynomial/laurent_polynomial_ring_base.py", line 467, in polynomial_ring
+    return self._R
+           ^^^^^^^
+  File "sage/structure/category_object.pyx", line 851, in sage.structure.category_object.CategoryObject.__getattr__ (build/cythonized/sage/structure/category_object.c:10648)
+  File "sage/structure/category_object.pyx", line 866, in sage.structure.category_object.CategoryObject.getattr_from_category (build/cythonized/sage/structure/category_object.c:10812)
+  File "sage/cpython/getattr.pyx", line 358, in sage.cpython.getattr.getattr_from_other_class (build/cythonized/sage/cpython/getattr.c:4610)
+AttributeError: 'RationalField_with_category' object has no attribute '_SageObject__custom_name'
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.35 GB
+# watchdog: sage -python 22_unknot.py 22_data/brane_A3_w2.json.gz ../../glue/data/A3_w2.json | mem limit 12.0 GB | timeout 1200 s | start 2026-11-29 10:28:08
+Finding weight poset
+pipeline brane brane_A3_w2.json.gz (polynomial ring, from its file): Hom(cup, cap) chain ranks by (t, q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; total rank 6 [1s]
+quantum dimension of the representation (sum over the weights mu of q^(2(rho, mu))): q^4 + q^2 + 2 + q^-2 + q^-4
+existing code's brane A3_w2.json (glue/glue.py = standard_ebranes re-implemented, Laurent ring): chain ranks {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [1s]
+COMPARISON: pipeline = existing code: True; pipeline = quantum dimension (t^0): False
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.36 GB
+# watchdog: sage -python 22_unknot.py 22_data/brane_A3_w2.json.gz ../../glue/data/A3_w2.json | mem limit 12.0 GB | timeout 1200 s | start 2026-11-29 10:29:04
+Finding weight poset
+pipeline brane brane_A3_w2.json.gz (polynomial ring, from its file): Hom(cup, cap) chain ranks by (t, q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; total rank 6 [1s]
+quantum dimension of the representation (sum over the weights mu of q^(2(rho, mu))): q^4 + q^2 + 2 + q^-2 + q^-4
+existing code's brane A3_w2.json (glue/glue.py = standard_ebranes re-implemented, Laurent ring): chain ranks {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [1s]
+COMPARISON: pipeline = existing code: True; pipeline = quantum dimension: False; up to an overall monomial: q^-4
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.34 GB

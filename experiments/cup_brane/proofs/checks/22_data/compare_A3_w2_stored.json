@@ -1,0 +1,92 @@
+{
+ "ours": "22_data/brane_A3_w2_stored.json.gz",
+ "stored": "15_data/brane_A3_w2.json",
+ "edges": {
+  "1->0": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "r_2^2*t_2_1*t_2_3",
+   "stored_monomial": "r_2^2*t_2_1*t_2_3"
+  },
+  "2->1": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "u_2",
+   "stored_monomial": "u_2"
+  },
+  "3->1": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "u_2",
+   "stored_monomial": "u_2"
+  },
+  "4->2": {
+   "same_braid": true,
+   "ratio_scalar": "-1",
+   "ours_monomial": "u_2",
+   "stored_monomial": "u_2"
+  },
+  "4->3": {
+   "same_braid": true,
+   "ratio_scalar": "-1",
+   "ours_monomial": "u_2",
+   "stored_monomial": "u_2"
+  },
+  "5->4": {
+   "same_braid": true,
+   "ratio_scalar": "1",
+   "ours_monomial": "u_2",
+   "stored_monomial": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 4,
+   "mids": [
+    2,
+    3
+   ],
+   "bottom": 1,
+   "ratio_of_path_ratios": "1",
+   "equal": true
+  }
+ ],
+ "homotopy": {
+  "1->0": {
+   "ok": true,
+   "terms": 2,
+   "msg": "h has 2 terms; direct re-check: pass"
+  },
+  "2->1": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "3->1": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "4->2": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "4->3": {
+   "ok": true,
+   "terms": 0,
+   "msg": "h has 0 terms; direct re-check: pass"
+  },
+  "5->4": {
+   "ok": true,
+   "terms": 5,
+   "msg": "h has 5 terms; direct re-check: pass"
+  }
+ },
+ "summary": {
+  "same_generators": true,
+  "same_square_invariants": true,
+  "first_order_homotopic": true,
+  "seconds": 0
+ }
+}

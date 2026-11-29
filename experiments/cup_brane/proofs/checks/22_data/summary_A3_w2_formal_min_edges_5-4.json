@@ -1,0 +1,106 @@
+{
+ "tag": "A3_w2_formal_min_edges_5-4",
+ "case": [
+  "A",
+  3,
+  2
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": 1,
+ "edges": [
+  [
+   5,
+   4
+  ]
+ ],
+ "started": "2026-11-29 11:33:17",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 6,
+ "n_elements": 4,
+ "n_pairs": 14,
+ "formal": {
+  "source": "min:22_data/brane_A3_w2.json.gz",
+  "lambdas": {
+   "5->4": "1"
+  }
+ },
+ "module_maps": {
+  "5->4": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [],
+ "gluing_terms_by_order": {
+  "order1": 35
+ },
+ "components_nonzero": 1,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 96,
+   "sources_total": 96,
+   "passed": true,
+   "sample": null
+  }
+ },
+ "status": "SUCCESS",
+ "seconds": 0.7,
+ "peak_gb": 0.36,
+ "timing": {
+  "envelopes": 0.1,
+  "lambda_min": 0.1,
+  "modmaps": 0.0,
+  "lift": 0.1,
+  "verify": 0.0
+ },
+ "stats": {
+  "t_rhs": 0.04730820655822754,
+  "_last_unknowns": 1,
+  "t_piece": 0.022083044052124023,
+  "col_products": 51,
+  "col_cache_hits": 40,
+  "t_cols": 0.04194521903991699,
+  "systems": 23,
+  "unknowns": 91,
+  "max_unknowns": 16,
+  "max_rows": 25,
+  "t_solve": 0.1063077449798584,
+  "tier2": 21,
+  "tier1": 2,
+  "terms_order1": 35,
+  "zero_rhs": 0,
+  "components": 1
+ }
+}

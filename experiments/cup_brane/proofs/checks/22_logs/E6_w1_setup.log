@@ -1,0 +1,5 @@
+# watchdog: sage -python 22_brane.py E 6 1 --levels 3:13 --stop-after setup | mem limit 3.0 GB | timeout 600 s | start 2026-11-29 10:59:21
+== E6_w1_levels3-13: cartan ['E', 6], kL = 1, kR = 6, 16 elements, 21 weights (envelopes), 30 adjacent pairs, 183 pairs J_m < J_k, 2^16 = 65536 vertices per envelope; chains: canonical
+   poset: p1(1) p2(3) p3(4) p4(2) p5(5) p6(4) p7(3) p8(1) p9(6) p10(5) p11(4) p12(2) p13(3) p14(4) p15(5) p16(6)
+   stack-word regimes (2 per envelope): {'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 30, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 12}
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.27 GB

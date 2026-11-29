@@ -1,0 +1,23 @@
+{
+ "pipeline": {
+  "path": "22_data/brane_A2_w1.json.gz",
+  "poincare": "1 + q^-2 + q^-4",
+  "chain_ranks": {
+   "(0, -2)": 1,
+   "(0, -4)": 1,
+   "(0, 0)": 1
+  }
+ },
+ "qdim": "q^2 + 1 + q^-2",
+ "existing": {
+  "path": "../../glue/data/A2_w1.json",
+  "poincare": "1 + q^-2 + q^-4",
+  "chain_ranks": {
+   "(0, -4)": 1,
+   "(0, 0)": 1,
+   "(0, -2)": 1
+  }
+ },
+ "equal_existing": true,
+ "equal_qdim_up_to": "q^-2"
+}

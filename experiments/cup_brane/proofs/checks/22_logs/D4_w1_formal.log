@@ -1,0 +1,35 @@
+# watchdog: sage -python 22_brane.py D 4 1 --chains 15_data/brane_D4_w1.json --tag D4_w1_stored --formal min:22_data/brane_D4_w1_stored.json.gz --negctrl --h0 module | mem limit 12.0 GB | timeout 3600 s | start 2026-11-29 11:38:06
+== D4_w1_stored_formal_min: cartan ['D', 4], kL = 1, kR = 1, 6 elements, 8 weights (envelopes), 8 adjacent pairs, 27 pairs J_m < J_k, 2^6 = 64 vertices per envelope; chains: brane_D4_w1.json
+   poset: p1(1) p2(2) p3(3) p4(4) p5(2) p6(1)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 14}
+   envelopes: d_k^2 = 0 at 512 sources (all one-stack sub-cubes, all mixed) [2s]
+   lambda_min(S_1 -> S_0) = r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4  (start r_1^2*r_2^2*t_1_2^2*t_2_1*t_2_3*t_2_4)
+   lambda_min(S_2 -> S_1) = r_2^2*u_1*t_2_3*t_2_4  (start r_2^2*u_1*t_2_3*t_2_4)
+   lambda_min(S_3 -> S_2) = u_1*t_2_1  (start u_1*t_2_1)
+   lambda_min(S_4 -> S_2) = u_1*t_2_1  (start u_1*t_2_1)
+   lambda_min(S_5 -> S_3) = u_1*t_2_1  (start u_1*t_2_1)
+   lambda_min(S_5 -> S_4) = -u_1*t_2_1  (start -u_1*t_2_1)
+   lambda_min(S_6 -> S_5) = u_1  (start u_1*t_2_1)
+   lambda_min(S_7 -> S_6) = r_2^2*t_2_3*t_2_4  (start r_2^2*u_1*t_2_1*t_2_3*t_2_4)
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 8} [0s]
+   lift S_1 -> S_0 (order 1): 229 terms; systems so far 242, max unknowns 107 [4s, peak 0.36 GB]
+   lift S_2 -> S_1 (order 1): 160 terms; systems so far 305, max unknowns 107 [5s, peak 0.37 GB]
+   lift S_3 -> S_2 (order 1): 128 terms; systems so far 368, max unknowns 107 [5s, peak 0.38 GB]
+   lift S_4 -> S_2 (order 1): 128 terms; systems so far 431, max unknowns 107 [6s, peak 0.39 GB]
+   lift S_5 -> S_3 (order 1): 128 terms; systems so far 494, max unknowns 107 [6s, peak 0.39 GB]
+   lift S_5 -> S_4 (order 1): 128 terms; systems so far 557, max unknowns 107 [7s, peak 0.40 GB]
+   lift S_6 -> S_5 (order 1): 210 terms; systems so far 620, max unknowns 107 [8s, peak 0.42 GB]
+   lift S_7 -> S_6 (order 1): 283 terms; systems so far 683, max unknowns 107 [11s, peak 0.47 GB]
+   lift S_5 -> S_0 (order 4): 45 terms; systems so far 1168, max unknowns 107 [41s, peak 0.80 GB]
+   lift: 24 components non-zero of 27 pairs; 1196 local systems (703 skipped: zero right-hand side), max unknowns 107, max equations 282 [47s, peak 0.84 GB]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 512 of 512 sources [0s, peak 0.84 GB]
+   negative control (one coefficient of S_4 -> S_1 at ['p2', 'p6'] -> ['p3', 'p4', 'p6'] doubled): detected
+   H_0 test (module complex, parameters 1) at (W1, V1, V2, V4, V3, V2, V1, W1) [the class of L]: exact in degrees > 0: True; dim H_0 = 1
+   H_0 test (module complex, parameters 1) at (V3, V4, V2, V1, V2, V1, W1, W1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (W1, V2, V3, V2, V1, W1, V4, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V1, W1, W1, V1, V4, V2, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V4, V2, V1, V1, W1, W1, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test: PASS (L class: exact, dim 1: True; 4 other classes: exact, H_0 = 0: True) [2s]
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_D4_w1_stored_formal_min.json.gz: 512 projectives, 4236 entries, 1632 envelope terms + 2995 gluing terms; 0.0 MB (gzip) [0s]
+== D4_w1_stored_formal_min: SUCCESS in 52s (peak 0.86 GB); gluing terms by order {'order1': 1394, 'order2': 823, 'order3': 508, 'order4': 88, 'order5': 16}
+# watchdog: exit 0 after 61 s, peak resident memory of the process tree 0.86 GB

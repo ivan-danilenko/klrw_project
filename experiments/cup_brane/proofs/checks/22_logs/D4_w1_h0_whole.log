@@ -1,0 +1,19 @@
+# watchdog: sage -python 22_brane.py D 4 1 --chains 15_data/brane_D4_w1.json --tag D4_w1_h0whole --no-save --h0 whole --h0-classes 12 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 11:03:22
+== D4_w1_h0whole: cartan ['D', 4], kL = 1, kR = 1, 6 elements, 8 weights (envelopes), 8 adjacent pairs, 27 pairs J_m < J_k, 2^6 = 64 vertices per envelope; chains: brane_D4_w1.json
+   poset: p1(1) p2(2) p3(3) p4(4) p5(2) p6(1)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 14}
+   envelopes: d_k^2 = 0 at 512 sources (all one-stack sub-cubes, all mixed) [1s]
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 7, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 254 terms; systems so far 63, max unknowns 140 [3s, peak 0.36 GB]
+   lift S_2 -> S_1 (order 1): 160 terms; systems so far 126, max unknowns 140 [5s, peak 0.38 GB]
+   lift S_3 -> S_2 (order 1): 128 terms; systems so far 189, max unknowns 140 [6s, peak 0.40 GB]
+   lift S_4 -> S_2 (order 1): 128 terms; systems so far 252, max unknowns 140 [8s, peak 0.42 GB]
+   lift S_5 -> S_3 (order 1): 128 terms; systems so far 315, max unknowns 140 [9s, peak 0.45 GB]
+   lift S_5 -> S_4 (order 1): 128 terms; systems so far 378, max unknowns 140 [11s, peak 0.47 GB]
+   lift S_6 -> S_5 (order 1): 230 terms; systems so far 441, max unknowns 140 [13s, peak 0.52 GB]
+   lift S_7 -> S_6 (order 1): 302 terms; systems so far 504, max unknowns 140 [15s, peak 0.55 GB]
+   lift S_6 -> S_0 (order 5): 8 terms; systems so far 990, max unknowns 140 [46s, peak 0.94 GB]
+   lift: 24 components non-zero of 27 pairs; 995 local systems (725 skipped: zero right-hand side), max unknowns 140, max equations 360 [48s, peak 0.95 GB]
+   restore + rescale: 3052 gluing terms; envelope monomials: 7 non-trivial; max exponent per parameter {'r_1': 2, 'r_2': 4, 't_1_2': 3, 'u_1': 5, 't_2_1': 4, 't_2_3': 3, 't_2_4': 3, 't_3_2': 1, 't_4_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 512 of 512 sources [3s, peak 1.00 GB]
+# watchdog: KILLED: timeout 1800 s after 1802 s, peak resident memory of the process tree 3.31 GB

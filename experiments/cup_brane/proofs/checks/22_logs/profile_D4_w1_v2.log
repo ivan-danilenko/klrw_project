@@ -1,0 +1,95 @@
+# watchdog: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/prof.py D 4 1 | mem limit 12.0 GB | timeout 900 s | start 2026-11-29 10:41:32
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 7, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 254 terms; systems so far 63, max unknowns 140 [7s, peak 0.41 GB]
+   lift S_2 -> S_1 (order 1): 160 terms; systems so far 126, max unknowns 140 [10s, peak 0.44 GB]
+   lift S_3 -> S_2 (order 1): 128 terms; systems so far 189, max unknowns 140 [13s, peak 0.47 GB]
+   lift S_4 -> S_2 (order 1): 128 terms; systems so far 252, max unknowns 140 [17s, peak 0.50 GB]
+   lift S_5 -> S_3 (order 1): 128 terms; systems so far 315, max unknowns 140 [20s, peak 0.52 GB]
+   lift S_5 -> S_4 (order 1): 128 terms; systems so far 378, max unknowns 140 [24s, peak 0.55 GB]
+   lift S_6 -> S_5 (order 1): 230 terms; systems so far 441, max unknowns 140 [27s, peak 0.58 GB]
+   lift S_7 -> S_6 (order 1): 302 terms; systems so far 504, max unknowns 140 [32s, peak 0.63 GB]
+   lift S_3 -> S_0 (order 3): 101 terms; systems so far 822, max unknowns 140 [63s, peak 0.83 GB]
+   lift: 24 components non-zero of 27 pairs; 995 local systems (725 skipped: zero right-hand side), max unknowns 140, max equations 360 [92s, peak 0.97 GB]
+lift time 92.17576217651367 {'col_products': 8734, 'systems': 995, 'unknowns': 11319, 'max_unknowns': 140, 'max_rows': 360, 'col_cache_hits': 2585, 'terms_order1': 1458, 'zero_rhs': 725, 'terms_order2': 820, 'terms_order3': 478, 'terms_order4': 83, 'terms_order5': 16, 'terms_order6': 0}
+         174126217 function calls (160993845 primitive calls) in 89.445 seconds
+
+   Ordered by: internal time
+   List reduced from 300 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+3628356/1966791    9.898    0.000   56.015    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:619(_right_action_of_s_iter_)
+3420632/365776    8.008    0.000   54.331    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:175(_act_on_bases_iter_)
+  3516738    6.883    0.000    9.460    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:271(position_for_new_s_from_right)
+  5431642    4.582    0.000    9.998    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:160(__getitem__)
+  5535367    3.916    0.000    8.237    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:313(_element_constructor_)
+  1813728    3.631    0.000    4.057    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:220(find_intersection)
+  5657596    2.861    0.000    3.510    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1204(_from_dict)
+  2512549    2.346    0.000    3.962    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1106(_monomial)
+  1889015    2.305    0.000    2.754    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:247(intersections_with_given_strand)
+ 23910928    2.109    0.000    2.109    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:54(word)
+  3592025    2.014    0.000    2.014    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:370(find_position_on_other_side)
+1999519/277811    1.980    0.000   68.098    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1032(sum)
+875208/862864    1.861    0.000   56.641    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:164(_act_on_base_in_bimodule_iter_)
+       27    1.751    0.065   92.161    3.413 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py:548(_lift_pair)
+  7812535    1.655    0.000    2.136    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_state.py:41(__getitem__)
+  3243143    1.650    0.000    1.692    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_state.py:53(act_by_s)
+802480/101638    1.546    0.000   72.412    0.001 /Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py:51(_product_from_product_on_basis_iter_)
+ 20927365    1.197    0.000    1.204    0.000 {built-in method builtins.isinstance}
+   542180    1.126    0.000    6.074    0.000 /Users/marco/Documents/-research/klrw_project/klrw/gradings.py:130(crossing_grading)
+  1512716    1.122    0.000    2.044    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:195(intersection_colors)
+  2512549    1.119    0.000    5.081    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/categories/poor_man_map.py:241(__call__)
+   447462    1.100    0.000    3.129    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:43(__init__)
+   542180    1.075    0.000    2.380    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/sets/finite_enumerated_set.py:140(__contains__)
+  1870887    1.048    0.000    7.674    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:592(KLRWmonomial)
+389670/48979    1.015    0.000   72.637    0.001 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1054(linear_combination)
+
+
+         174126217 function calls (160993845 primitive calls) in 89.445 seconds
+
+   Ordered by: cumulative time
+   List reduced from 300 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001   92.175   92.175 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py:495(lift)
+       27    1.751    0.065   92.161    3.413 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py:548(_lift_pair)
+389208/48517    0.185    0.000   72.661    0.001 /Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py:38(_product_from_product_on_basis_multiply)
+389670/48979    1.015    0.000   72.637    0.001 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1054(linear_combination)
+802942/102100    0.282    0.000   72.448    0.001 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1078(<genexpr>)
+802480/101638    1.546    0.000   72.412    0.001 /Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py:51(_product_from_product_on_basis_iter_)
+339459/44337    0.899    0.000   69.015    0.002 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:753(product_on_basis)
+1999519/277811    1.980    0.000   68.098    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1032(sum)
+4007301/556211    0.986    0.000   67.692    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1051(<genexpr>)
+1813728/983279    0.853    0.000   58.307    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:609(right_multiply_by_s)
+875208/862864    1.861    0.000   56.641    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:164(_act_on_base_in_bimodule_iter_)
+3628356/1966791    9.898    0.000   56.015    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:619(_right_action_of_s_iter_)
+185791/179217    0.105    0.000   54.806    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:171(_act_on_bases_)
+3420632/365776    8.008    0.000   54.331    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:175(_act_on_bases_iter_)
+    11319    0.089    0.000   41.541    0.004 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py:632(_base_col)
+    13474    0.288    0.000   12.878    0.001 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/20_modmaps.py:86(piece)
+  5431642    4.582    0.000    9.998    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:160(__getitem__)
+  3516738    6.883    0.000    9.460    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:271(position_for_new_s_from_right)
+  5535367    3.916    0.000    8.237    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:313(_element_constructor_)
+    45278    1.011    0.000    8.123    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:479(braid_degree)
+  1870887    1.048    0.000    7.674    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_algebra.py:592(KLRWmonomial)
+   542180    1.126    0.000    6.074    0.000 /Users/marco/Documents/-research/klrw_project/klrw/gradings.py:130(crossing_grading)
+15077/14499    0.012    0.000    5.449    0.000 /Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py:99(_act_)
+15077/14499    0.030    0.000    5.438    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1155(sum_of_terms)
+50611/48933    0.034    0.000    5.402    0.000 /Users/marco/Documents/-research/klrw_project/klrw/bimodule_monoid.py:104(_act_iter_)
+  2512549    1.119    0.000    5.081    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/categories/poor_man_map.py:241(__call__)
+   463698    0.281    0.000    4.563    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py:1098(__classcall__)
+   463698    0.577    0.000    4.282    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py:573(__classcall__)
+  1813728    3.631    0.000    4.057    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:220(find_intersection)
+  2512549    2.346    0.000    3.962    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1106(_monomial)
+  5657596    2.861    0.000    3.510    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/combinat/free_module.py:1204(_from_dict)
+   447462    1.100    0.000    3.129    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:43(__init__)
+  1889015    2.305    0.000    2.754    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:247(intersections_with_given_strand)
+   542180    1.075    0.000    2.380    0.000 /opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/sets/finite_enumerated_set.py:140(__contains__)
+    13223    0.378    0.000    2.365    0.000 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/20_modmaps.py:55(braids)
+  7812535    1.655    0.000    2.136    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_state.py:41(__getitem__)
+ 23910928    2.109    0.000    2.109    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:54(word)
+  1512716    1.122    0.000    2.044    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:195(intersection_colors)
+  3592025    2.014    0.000    2.014    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:370(find_position_on_other_side)
+   447462    0.887    0.000    1.840    0.000 /Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py:554(check_minimality)
+
+
+# watchdog: exit 0 after 102 s, peak resident memory of the process tree 0.98 GB

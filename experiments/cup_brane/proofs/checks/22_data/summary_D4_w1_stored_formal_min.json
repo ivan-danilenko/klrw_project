@@ -1,0 +1,260 @@
+{
+ "tag": "D4_w1_stored_formal_min",
+ "case": [
+  "D",
+  4,
+  1
+ ],
+ "chains": "brane_D4_w1.json",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 11:38:09",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "6": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "7": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 8,
+ "n_elements": 6,
+ "n_pairs": 27,
+ "formal": {
+  "source": "min:22_data/brane_D4_w1_stored.json.gz",
+  "lambdas": {
+   "1->0": "r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4",
+   "2->1": "r_2^2*u_1*t_2_3*t_2_4",
+   "3->2": "u_1*t_2_1",
+   "4->2": "u_1*t_2_1",
+   "5->3": "u_1*t_2_1",
+   "5->4": "-u_1*t_2_1",
+   "6->5": "u_1",
+   "7->6": "r_2^2*t_2_3*t_2_4"
+  }
+ },
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "5->3": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "5->4": {
+   "p": "p3",
+   "word": [
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "6->5": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "7->6": {
+   "p": "p6",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 5,
+   "mids": [
+    3,
+    4
+   ],
+   "bottom": 2,
+   "elements": [
+    "p4",
+    "p3"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 1394,
+  "order2": 823,
+  "order3": 508,
+  "order4": 88,
+  "order5": 16
+ },
+ "components_nonzero": 24,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 512,
+   "sources_total": 512,
+   "passed": true,
+   "sample": null
+  },
+  "negctrl_term_doubled_detected": true,
+  "h0": [
+   {
+    "state": "(W1, V1, V2, V4, V3, V2, V1, W1)",
+    "is_L_class": true,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 1,
+    "error": ""
+   },
+   {
+    "state": "(V3, V4, V2, V1, V2, V1, W1, W1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W1, V2, V3, V2, V1, W1, V4, V1)",
+    "is_L_class": false,
+    "class_size": 17,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, W1, W1, V1, V4, V2, V3, V2)",
+    "is_L_class": false,
+    "class_size": 5,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V4, V2, V1, V1, W1, W1, V2, V3)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   }
+  ]
+ },
+ "file": {
+  "projectives": 512,
+  "entries": 4236,
+  "terms": {
+   "envelope": 1632,
+   "gluing": 2995
+  },
+  "bytes": 37812
+ },
+ "status": "SUCCESS",
+ "seconds": 51.9,
+ "peak_gb": 0.86,
+ "timing": {
+  "envelopes": 1.5,
+  "lambda_min": 0.6,
+  "modmaps": 0.0,
+  "lift": 47.0,
+  "verify": 0.4,
+  "h0": 2.0
+ },
+ "stats": {
+  "t_rhs": 23.45266556739807,
+  "_last_unknowns": 1,
+  "t_piece": 5.951035499572754,
+  "col_products": 4458,
+  "col_cache_hits": 1638,
+  "t_cols": 14.569081783294678,
+  "systems": 1196,
+  "unknowns": 6096,
+  "max_unknowns": 107,
+  "max_rows": 282,
+  "t_solve": 2.7178213596343994,
+  "tier2": 525,
+  "tier1": 644,
+  "terms_order1": 1394,
+  "zero_rhs": 703,
+  "terms_order2": 823,
+  "terms_order3": 508,
+  "terms_order4": 88,
+  "terms_order5": 16,
+  "terms_order6": 0,
+  "components": 24
+ }
+}

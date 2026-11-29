@@ -1,0 +1,136 @@
+{
+ "tag": "A3_w2_levels1-3_piece5",
+ "case": [
+  "A",
+  3,
+  2
+ ],
+ "chains": "canonical",
+ "piece": 5,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 10:55:19",
+ "regimes": {
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ]
+ },
+ "n_envelopes": 4,
+ "n_elements": 4,
+ "n_pairs": 5,
+ "module_maps": {
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->1": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->3": {
+   "p": "p2",
+   "word": [
+    2,
+    3
+   ],
+   "scalar": "-1"
+  }
+ },
+ "squares": [
+  {
+   "top": 4,
+   "mids": [
+    2,
+    3
+   ],
+   "bottom": 1,
+   "elements": [
+    "p3",
+    "p2"
+   ],
+   "how": "cancel exactly",
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 80
+ },
+ "components_nonzero": 4,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 57,
+   "sources_total": 57,
+   "passed": true,
+   "sample": null
+  }
+ },
+ "file": {
+  "projectives": 57,
+  "entries": 184,
+  "terms": {
+   "envelope": 104,
+   "gluing": 80
+  },
+  "bytes": 2947
+ },
+ "status": "SUCCESS",
+ "seconds": 0.7,
+ "peak_gb": 0.36,
+ "timing": {
+  "envelopes": 0.0,
+  "modmaps": 0.1,
+  "lift": 0.3,
+  "restore": 0.0,
+  "verify": 0.0
+ },
+ "stats": {
+  "t_rhs": 0.04221034049987793,
+  "_last_unknowns": 1,
+  "t_piece": 0.0478515625,
+  "col_products": 182,
+  "t_cols": 0.11649012565612793,
+  "systems": 48,
+  "unknowns": 206,
+  "max_unknowns": 11,
+  "max_rows": 23,
+  "t_solve": 0.08845353126525879,
+  "tier2": 36,
+  "col_cache_hits": 24,
+  "tier1": 12,
+  "terms_order1": 80,
+  "zero_rhs": 11,
+  "terms_order2": 0,
+  "components": 4
+ }
+}

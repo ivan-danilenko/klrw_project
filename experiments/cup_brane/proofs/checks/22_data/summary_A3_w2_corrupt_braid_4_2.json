@@ -1,0 +1,55 @@
+{
+ "tag": "A3_w2_corrupt_braid_4_2",
+ "case": [
+  "A",
+  3,
+  2
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 10:48:33",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 6,
+ "n_elements": 4,
+ "n_pairs": 14,
+ "status": "FAILED",
+ "seconds": 0.0,
+ "peak_gb": 0.35,
+ "timing": {
+  "envelopes": 0.0
+ },
+ "stats": {},
+ "failure": {
+  "stage": "modmaps",
+  "hypothesis": "the module map rho_p is non-zero on H_0 (20 (H-mod)(c))",
+  "message": "[stage modmaps] hypothesis violated: the module map rho_p is non-zero on H_0 (20 (H-mod)(c)) -- edge S_4 -> S_2 (p = p3): the generator lies in the image of d_m at e_0",
+  "data": {}
+ }
+}

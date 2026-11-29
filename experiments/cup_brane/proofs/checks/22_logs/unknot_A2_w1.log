@@ -1,0 +1,14 @@
+# watchdog: sage -python 22_unknot.py 22_data/brane_A2_w1.json.gz ../../glue/data/A2_w1.json | mem limit 4.0 GB | timeout 600 s | start 2026-11-29 10:49:50
+Finding weight poset
+pipeline brane brane_A2_w1.json.gz (polynomial ring, from its file): Hom(cup, cap) chain ranks by (t, q) {}; homology Poincare polynomial 0; total rank 0 [1s]
+quantum dimension of the representation (sum over the weights mu of q^(2(rho, mu))): q^2 + 1 + q^-2
+existing code's brane A2_w1.json (glue/glue.py = standard_ebranes re-implemented, Laurent ring): chain ranks {}; homology Poincare polynomial 0 [0s]
+COMPARISON: pipeline = existing code: True; pipeline = quantum dimension: False; up to an overall monomial: None
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.25 GB
+# watchdog: sage -python 22_unknot.py 22_data/brane_A2_w1.json.gz ../../glue/data/A2_w1.json | mem limit 4.0 GB | timeout 600 s | start 2026-11-29 10:50:10
+Finding weight poset
+pipeline brane brane_A2_w1.json.gz (polynomial ring, from its file): Hom(cup, cap) chain ranks by (t, q) {(0, -4): 1, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + q^-4; total rank 3 [1s]
+quantum dimension of the representation (sum over the weights mu of q^(2(rho, mu))): q^2 + 1 + q^-2
+existing code's brane A2_w1.json (glue/glue.py = standard_ebranes re-implemented, Laurent ring): chain ranks {(0, -4): 1, (0, -2): 1, (0, 0): 1}; homology Poincare polynomial 1 + q^-2 + q^-4 [0s]
+COMPARISON: pipeline = existing code: True; pipeline = quantum dimension: False; up to an overall monomial: q^-2
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.24 GB
