@@ -1,0 +1,28 @@
+word 321432543 (type A5, red 3): length 9, multiplicities {3: 3, 2: 2, 1: 1, 4: 2, 5: 1}, cyclic: False
+  vertices 512, components 3232, non-divisible components in the recursion: 0, d^2 != 0 at 0 places
+  degree inconsistencies 0; Delta_q - h values {0: 512}
+  WARNING: corner of dim 170 at (V2, V4, V1, V2, W3, V3, V3, V5, V4, V3) not split and not visibly local: [(T - 17, 1), (T - 15, 1), (T - 13, 1), (T - 11, 1), (T - 9, 1), (T - 7, 1), (T - 6, 1), (T - 5, 1), (T - 12, 2), (T - 1, 2), (T^2 - 17*T - 44, 1), (T^2 - 16*T + 67, 1)]
+  WARNING: corner of dim 468 at (V2, V4, V2, W3, V3, V1, V3, V5, V4, V3) not split and not visibly local: [(T - 15, 1), (T - 14, 1), (T - 13, 1), (T - 7, 1), (T - 6, 1), (T + 6, 1), (T^2 - 16*T - 44, 1), (T^2 - 15*T - 96, 1), (T^3 - 21*T^2 + 192*T + 1196, 1), (T^3 - 10*T^2 - 65*T - 91, 1)]
+  WARNING: corner of dim 100 at (V2, V4, W3, V3, V2, V1, V3, V5, V4, V3) not split and not visibly local: [(T - 26, 1), (T - 16, 1), (T - 13, 1), (T - 7, 1), (T - 6, 1), (T - 3, 1), (T - 9, 2), (T^3 - 23*T^2 + 401*T - 2674, 1)]
+  WARNING: corner of dim 128 at (V3, V1, V3, W3, V2, V4, V2, V5, V4, V3) not split and not visibly local: [(T - 12, 1), (T - 11, 1), (T - 3, 1), (T - 2, 1), (T + 2, 1), (T + 9, 1), (T^2 - 3*T + 74, 1)]
+  WARNING: corner of dim 170 at (V3, V2, V3, V1, V3, W3, V2, V4, V5, V4) not split and not visibly local: [(T - 40, 1), (T - 35, 1), (T - 29, 1), (T - 28, 1), (T - 21, 1), (T - 17, 1), (T, 1), (T + 7, 1), (T + 8, 1), (T + 14, 1), (T + 19, 1), (T^2 - 18*T + 25, 1), (T^2 - 13*T - 318, 1)]
+  WARNING: corner of dim 120 at (V3, V2, V3, V2, V3, W3, V1, V4, V5, V4) not split and not visibly local: [(T - 19, 1), (T - 6, 1), (T - 5, 1), (T + 1, 1), (T + 2, 1), (T + 3, 1), (T + 4, 1), (T + 13, 1), (T + 22, 1), (T^2 + 14*T + 52, 1), (T^2 + 15*T - 267, 1), (T^2 + 17*T - 9, 1)]
+  WARNING: corner of dim 278 at (V3, V2, V3, V3, W3, V2, V1, V4, V5, V4) not split and not visibly local: [(T - 18, 1), (T - 12, 1), (T - 1, 1), (T + 6, 1), (T + 12, 1), (T + 18, 1), (T + 20, 1), (T + 44, 1), (T^2 - 19*T - 176, 1), (T^2 - 3*T - 34, 1), (T^2 + 8*T - 93, 1), (T^2 + 22*T + 30, 1)]
+     3600.02 real      3544.67 user        54.87 sys
+          1661173760  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              189882  page reclaims
+                  15  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                  10  voluntary context switches
+               46237  involuntary context switches
+            11252977  instructions retired
+             5301341  cycles elapsed
+             1196272  peak memory footprint

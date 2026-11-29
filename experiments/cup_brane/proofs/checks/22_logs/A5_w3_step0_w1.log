@@ -4,3 +4,4 @@
    stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
    envelopes: d_k^2 = 0 at 10240 sources (all one-stack sub-cubes, all mixed) [98s]
    module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [5s]
+# watchdog: KILLED: resident memory 12.17 GB > 12.0 GB after 2564 s, peak resident memory of the process tree 12.17 GB

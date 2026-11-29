@@ -50,6 +50,8 @@
   minimal model not computed (dense `E_0` splitting too large); triple-colour stacks not run. §7.2: D_5 ω_1 killed at 12.7 GB
   in the type search (vertex level linear); sl_6 ω_2 not attempted. **Round 2 reported.** If resumed: replace `21_top`'s
   dense structure-constant caches by R21's pairing ranks + nil-Hecke divided-power idempotents, then rerun §7.1 / §7.2.
+* Round 3: lazy bounded caches done (memory fixed); sl_6 ω_3 stack vertex-linear, minimal model timed out (1 h, 1.7 GB).
+  Undecided: (a)–(d). Next: divided-power pre-splitting + pairing ranks (§8.2).
   Not attempted: D_5 ω_1, sl_6 ω_2 (memory; the pipeline is `21_dual.py FILE --nogen --rec`, ~1.4 GB for 640 vertices).
   If resumed: (1) a combinatorial model of the types (test the Crawley-Boevey canonical-basis guess, §6 item 2);
   (2) prove Koszulity of the cup along BLPW's standard-module route (§6 item 1(c)); (3) D_5 ω_1 / a cyclic word.
@@ -633,6 +635,44 @@ over ℚ fails to construct, a sage error inside klrw.)
 * **Guess 2 (`t^z·H^*(products of flag varieties)`).** **Refuted** (R21 §B.4). D_4 ω_1 has 8 types with `t(1+s)(1+s²)²` (in the
   table: `8 × t^1·[1,1,2,2,1,1]`); sl_4 ω_2 and sl_5 ω_2 are consistent with it. Every Ext polynomial is palindromic in `s`.
   The shift `z_T` and the degree `deg_s` satisfy `z_T + 2 deg_s ≤ top` (observation).
+
+## 8. Round 3: is the minimal model linear beyond multiplicity two? (appended)
+
+*Engineering.* `21_top.Lin.mul` now computes products of basis elements lazily and caches them sparsely, with a bounded cache
+(`KOSZUL21_MAXCACHE`). There are no dense structure constants any more. The sl_4 ω_2 numbers are unchanged (exact, parameters 1).
+Two further steps were **not done**: R21's pairing-rank multiplicities, and splitting off the nil-Hecke divided-power idempotents
+before the `E_0` splitting. `21_env.py` now runs exactly over ℚ at parameters 1.
+
+### 8.1 (a) Triple-colour minuscule stacks
+
+**sl_6 ω_3, `321432543`** (log `21_logs/env_A5_r3_321432543.log`) **[computed, partial]**:
+* Colour multiplicities `{3: 3, 2: 2, 4: 2, 1: 1, 5: 1}`; the word is cycle-free.
+* Tree formula: 512 vertices, 3232 components, `d² = 0` exactly.
+* **Vertex-linear:** `Δ_q = h` at all 512 vertices. So every component has `q`-degree 1, as in the multiplicity-two cases.
+* The minimal model was not obtained (see the update below).
+
+*Update:* the run **timed out at 1 h** while splitting `E_0` (exact over ℚ), with peak memory only **1.66 GB**. The lazy caches fixed
+the memory problem; the bottleneck is now time. Splitting states with a block `333` costs `O(d²)` klrw products for `dim E_0 = d`.
+**Minimal model: undecided.** D_5 ω_5 `532143253`: not run (same structure, slower).
+
+### 8.2 (b)–(d)
+
+Not attempted in this round.
+
+*What would decide them.*
+1. Speed up the decomposition. Split off the nil-Hecke divided-power idempotent of every block of `k` adjacent equal colours
+   first (`P(c^k) = [k]!·P(c^{(k)})`), and split only the remaining corner. Then take multiplicities by R21's pairing ranks
+   instead of per-vertex splitting.
+2. *Local test for (b)* (designed, not run). On a vertex-linear cube, linearity of the minimal model is equivalent to: for every
+   type `T` and every internal degree `a ≠ h + s_T`, the rank of the top differential cancels all summands at `(T, a)`. That is
+   one rank computation per block `(T, a)` with off-diagonal summands. The rest is given by the alternating formula of §7.4.
+   This needs the types and isomorphisms only for the types that occur off the diagonal, and only on the vertices carrying them.
+   It shows linearity of the minimal model of the piece computed. It says nothing about vertices outside the piece, and on a
+   truncated cube the boundary degrees are not meaningful.
+3. *(c)* needs the same speed-up. The non-minuscule envelopes are not vertex-linear (`Δ_q − h ∈ {0, −2}` for `2132213`), so the
+   question is whether the summands' shifts compensate.
+4. *(d)* `22_data/brane_D5_w1.json.gz`, `brane_A5_w2.json.gz` (loader `22_load.py`). The D_5 ω_1 type search ran out of memory
+   before the lazy caches (§7.2). It should now fit in memory; time is untested.
 
 ## Status
 

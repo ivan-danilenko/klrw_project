@@ -102,7 +102,7 @@ def main(t, rank, red, wspec, seed=11):
     lin = Counter(int(deg[v].ordinary_grading()) - h[v] for v in verts)
     log("  degree inconsistencies %d; Delta_q - h values %s" % (incons, dict(lin)))
     ctx = _Ctx(S.KLRW, ct)
-    res = TOP.run_core(ctx, verts, st_of, h, deg, comps, seed=seed, fname="env_%s%s_%d_%s" % (t, rank, red, "".join(map(str, w))))
+    res = TOP.run_core(ctx, verts, st_of, h, deg, comps, seed=seed, p=0, fname="env_%s%s_%d_%s" % (t, rank, red, "".join(map(str, w))))
     return res
 
 

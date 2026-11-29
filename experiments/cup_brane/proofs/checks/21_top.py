@@ -39,6 +39,7 @@ from sage.all import GF, matrix, PolynomialRing, vector  # noqa: E402
 from klrw.stable_envelopes import braid_from_marked_state  # noqa: E402
 
 RHO = 4
+MAXCACHE = int(os.environ.get('KOSZUL21_MAXCACHE', '2000000'))
 
 
 def colstate(st):
@@ -142,20 +143,29 @@ class Lin:
         return out
 
     def mul(self, x, y, s, t, u, m1, m2):
-        """x in (e_s A e_t)_{m1}, y in (e_t A e_u)_{m2} as GF(p) lists"""
+        """x in (e_s A e_t)_{m1}, y in (e_t A e_u)_{m2} as lists; products of basis elements computed lazily, cached
+        sparsely, cache bounded (cleared above MAXCACHE entries) -- round 3: no dense structure constants"""
+        e1 = self.basis(s, t, m1)[0]
+        e2 = self.basis(t, u, m2)[0]
         n_out = len(self.basis(s, u, m1 + m2)[0])
         out = [self.F(0)] * n_out
         nzx = [(i, a) for i, a in enumerate(x) if a]
         nzy = [(j, b) for j, b in enumerate(y) if b]
         if not nzx or not nzy:
             return out
-        P = self.prod_basis(s, t, u, m1, m2)
+        if len(self._prod) > MAXCACHE:
+            self._prod.clear()
         for i, a in nzx:
             for j, b in nzy:
+                key = (s, t, u, m1, m2, i, j)
+                pr = self._prod.get(key)
+                if pr is None:
+                    v = self.vec(e1[i] * e2[j], s, u, m1 + m2)
+                    pr = [(k, c) for k, c in enumerate(v) if c]
+                    self._prod[key] = pr
                 ab = a * b
-                for k, c in enumerate(P[(i, j)]):
-                    if c:
-                        out[k] += ab * c
+                for k, c in pr:
+                    out[k] += ab * c
         return out
 
 
