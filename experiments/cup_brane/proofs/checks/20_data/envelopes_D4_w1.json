@@ -1,0 +1,6056 @@
+{
+ "case": "D4_w1",
+ "envelopes": {
+  "0": {
+   "left": [],
+   "right": [
+    "p6",
+    "p5",
+    "p4",
+    "p3",
+    "p2",
+    "p1"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 0,
+     "h0_total": 0
+    },
+    "formal": {
+     "nonexact": 5,
+     "dsq_fail": 0,
+     "h0_classes": 5,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(V1, W1, V1, W1, V3, V4, V2, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V3, V2, V4, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V1, V1, V2, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V4, V3, V2, V1, W1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V2, V1, W1, V1, W1, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V2, V1, W1, W1, V4, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V4, V2, V2, V1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V4, V3, V1, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(V4, V2, V1, W1, W1, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V3, V2, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V2, V3, V2, V1, W1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V2, V1, W1, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V2, V1, W1, V1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V1, V2, V4, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V3, V2, V2, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V3, V2, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V1, V2, V3, V2, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, V1, V4, V2, V1, W1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, V1, W1, W1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V4, V3, V2, V1, W1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V3, V2, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V3, V2, V1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V1, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V4, V2, V1, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V1, V2, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, V1, W1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V3, V2, V1, W1, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V2, V4, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V4, V2, V1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V1, W1, W1, V2, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "1": {
+   "left": [
+    "p1"
+   ],
+   "right": [
+    "p6",
+    "p5",
+    "p4",
+    "p3",
+    "p2"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 0,
+     "h0_total": 0
+    },
+    "formal": {
+     "nonexact": 1,
+     "dsq_fail": 0,
+     "h0_classes": 1,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(W1, V1, W1, V1, V4, V2, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V4, V2, V1, V1, W1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V3, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V3, V2, V1, W1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V1, V3, V2, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V2, V1, W1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V1, W1, W1, V4, V2, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, V1, W1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V3, V2, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, V1, W1, V3, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V3, V2, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, W1, W1, V1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V4, V3, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V1, W1, W1, V2, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V2, V4, V2, V1, W1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V4, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, W1, V4, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V3, V2, V1, W1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V2, V1, V1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V3, V2, V2, V1, W1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V3, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V2, V4, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V2, V3, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V2, V1, V3, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V1, V2, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V4, V2, V1, W1, W1, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V1, V1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V2, V4, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V2, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "2": {
+   "left": [
+    "p1",
+    "p2"
+   ],
+   "right": [
+    "p6",
+    "p5",
+    "p4",
+    "p3"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 1,
+     "h0_total": 2
+    },
+    "formal": {
+     "nonexact": 1,
+     "dsq_fail": 0,
+     "h0_classes": 1,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(W1, W1, V3, V4, V2, V1, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V4, V2, V1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V4, V1, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V1, V4, V2, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V1, W1, V2, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V4, V2, V1, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V4, V2, V1, W1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V3, V2, V2, V1, W1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 2,
+      "h0_graded": {
+       "1": 1,
+       "3": 1
+      }
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V1, W1, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V2, V1, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V1, V4, V2, V1, W1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V1, W1, W1, V3, V2, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V1, W1, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, W1, V1, W1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V3, V2, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V1, V2, V1, W1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, W1, V3, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V2, V1, W1, W1, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V1, V2, V1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V4, V3, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V2, V3, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, V3, V2, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V1, V2, V2, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V3, V2, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, W1, V1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V2, V1, V1, W1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V2, V4, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V3, V2, V1, W1, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V1, W1, V3, V2, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "3": {
+   "left": [
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "right": [
+    "p6",
+    "p5",
+    "p4"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 3,
+     "h0_total": 5
+    },
+    "formal": {
+     "nonexact": 3,
+     "dsq_fail": 0,
+     "h0_classes": 3,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(W1, V1, V3, V2, V1, W1, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, V4, V2, V1, W1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V1, V2, V1, W1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V1, V2, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V2, V2, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V3, V2, V1, W1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 1,
+      "h0_graded": {
+       "1": 1
+      }
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(V3, V2, V1, W1, W1, V4, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V3, V2, V1, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 2,
+      "h0_graded": {
+       "0": 1,
+       "2": 1
+      }
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(V3, V1, V4, V2, V1, W1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V1, V2, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V3, V2, V2, V1, W1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 2,
+      "h0_graded": {
+       "0": 1,
+       "2": 1
+      }
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V2, V4, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, V3, V4, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V4, V3, V2, V1, W1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V3, V2, V1, W1, W1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V4, V2, V1, W1, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, V2, V1, W1, W1, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V2, V2, V1, W1, W1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, W1, W1, V3, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V2, V1, W1, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V4, V2, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V1, V1, W1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V2, V1, W1, W1, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V1, V4, V3, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V3, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V3, V2, V2, V1, W1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V1, V2, V4, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "4": {
+   "left": [
+    "p1",
+    "p2",
+    "p4"
+   ],
+   "right": [
+    "p6",
+    "p5",
+    "p3"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 2,
+     "h0_total": 5
+    },
+    "formal": {
+     "nonexact": 2,
+     "dsq_fail": 0,
+     "h0_classes": 2,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(W1, V4, V2, V1, V1, W1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V4, V3, V1, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V3, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V3, V2, V1, W1, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V2, V1, W1, W1, V3, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V4, V3, V2, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V4, V2, V1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V4, V2, V1, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V1, V1, V3, V2, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V3, V2, V1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V2, V2, V1, W1, W1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V2, V2, V1, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V2, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V2, V1, W1, V1, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, W1, V3, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 1,
+      "h0_graded": {
+       "0": 1
+      }
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(V2, V2, V1, V1, W1, W1, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V1, V4, V2, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V3, V2, V2, V1, W1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V3, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V2, V4, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V4, V2, V2, V1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, V1, W1, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V1, V2, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V4, V2, V1, V1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V1, V4, V2, V1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V2, V1, W1, V4, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V2, V4, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V3, V2, V1, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V3, V2, V2, V1, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 4,
+      "h0_graded": {
+       "-1": 1,
+       "1": 2,
+       "3": 1
+      }
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V3, V2, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "5": {
+   "left": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "right": [
+    "p6",
+    "p5"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 0,
+     "h0_total": 0
+    },
+    "formal": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 0,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(V1, V2, V4, V3, V2, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V3, V2, V1, W1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V3, V2, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V4, V2, V1, W1, W1, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V4, V3, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, V3, V2, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V2, V2, V1, W1, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V4, V3, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V3, V2, V4, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V2, V2, V3, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V3, V2, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, V3, V4, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V1, V2, V1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V3, V2, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V1, V2, V1, W1, W1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V3, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V4, V2, V1, V1, W1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V2, V4, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V2, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V3, V2, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V2, V1, V2, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V4, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, W1, V1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V1, V3, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V1, V2, V4, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V1, V2, V3, V2, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, W1, V3, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V3, V2, V1, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V3, V4, V2, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "6": {
+   "left": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5"
+   ],
+   "right": [
+    "p6"
+   ],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 0,
+     "h0_total": 0
+    },
+    "formal": {
+     "nonexact": 1,
+     "dsq_fail": 0,
+     "h0_classes": 1,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(V2, V4, V2, V1, V1, W1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V2, V4, V1, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V2, V1, W1, W1, V4, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V4, V2, V1, V1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V2, V1, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V2, V2, V1, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V2, V1, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V3, V2, V1, V1, W1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, V3, V4, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V1, W1, V2, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V1, V2, V2, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V2, V1, V3, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V3, V1, V4, V2, V1, W1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, V1, W1, W1, V3, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V4, V2, V1, W1, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V2, V4, V2, V1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V4, V2, V1, W1, W1, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, V2, V1, W1, W1, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V3, V2, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, V1, W1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V2, V1, W1, V1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V2, V1, V1, W1, W1, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V4, V2, V1, V1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V1, V3, V2, V2, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V2, V1, V2, V4, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, W1, V4, V3, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V4, V2, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V2, V2, V1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V4, V2, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V3, V2, V2, V1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  },
+  "7": {
+   "left": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6"
+   ],
+   "right": [],
+   "nstates": 5040,
+   "tested": 30,
+   "summary": {
+    "one": {
+     "nonexact": 0,
+     "dsq_fail": 0,
+     "h0_classes": 0,
+     "h0_total": 0
+    },
+    "formal": {
+     "nonexact": 2,
+     "dsq_fail": 0,
+     "h0_classes": 2,
+     "h0_total": 0
+    }
+   },
+   "rows": [
+    {
+     "state": "(V1, W1, W1, V2, V2, V3, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V4, V2, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V3, V2, V1, W1, V4, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V1, V2, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V4, V2, V1, V2, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V2, V1, V1, W1, W1, V3, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V3, V2, V2, V1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, W1, V4, V3, V2, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V2, V3, V2, V1, W1, W1, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V4, V2, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, W1, V1, W1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V1, V1, W1, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V2, V1, V1, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V4, V2, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, V1, W1, W1, V2, V4, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V1, W1, V3, V4, V2, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V1, V2, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V2, V4, V2, V1, W1, V1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V1, V4, V2, V1, V3, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V3, V2, V1, W1, W1, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V2, V1, W1, W1, V4, V3, V1, V2)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, W1, V3, V1, V2, V2, V4, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V4, V2, V1, W1, V2, V1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, W1, V4, V2, V2, V3, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(W1, V1, V2, V1, W1, V3, V2, V4)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V3, V1, V2, V4, V2, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(V4, V3, V2, V2, V1, V1, W1, W1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": false,
+      "failing": [
+       1
+      ],
+      "dsq": true,
+      "vdim": -1
+     }
+    },
+    {
+     "state": "(W1, W1, V4, V2, V1, V1, V2, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V2, V1, V2, V1, W1, W1, V3)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    },
+    {
+     "state": "(V4, V3, V2, V2, V1, W1, W1, V1)",
+     "ranks": [
+      4,
+      24,
+      60,
+      80,
+      60,
+      24,
+      4
+     ],
+     "one": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     },
+     "formal": {
+      "exact_pos": true,
+      "failing": [],
+      "dsq": true,
+      "vdim": 0
+     }
+    }
+   ]
+  }
+ }
+}

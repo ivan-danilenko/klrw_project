@@ -1,0 +1,5 @@
+== A4_w2_canon: module complex, 5040 states, 378 classes tested, levels {0: 0, 1: 1, 2: 2, 3: 2, 4: 3, 5: 3, 6: 4, 7: 4, 8: 5, 9: 6}
+   (W2, V2, V3, V1, V2, V4, V3, W3)                   {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 1, 'h0_graded': {0: 1}}}
+SUMMARY A4_w2_canon module complex [one]: classes non-exact at some l >= 1: 0; phi^2 != 0 mod relations: 0; H_0 != 0 at 1 classes: [('(W2, V2, V3, V1, V2, V4, V3, W3)', 1, {0: 1})]
+[185s]
+DONE

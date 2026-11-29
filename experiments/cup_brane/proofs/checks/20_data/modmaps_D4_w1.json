@@ -1,0 +1,1339 @@
+{
+ "case": "D4_w1",
+ "placement": {
+  "terms_violating": 0,
+  "inconsistent": [],
+  "potentials": {
+   "0": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "1": [
+    2,
+    2,
+    0,
+    0,
+    4,
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "2": [
+    2,
+    4,
+    0,
+    0,
+    5,
+    0,
+    0,
+    3,
+    4,
+    0,
+    4,
+    -1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "3": [
+    2,
+    4,
+    0,
+    0,
+    7,
+    0,
+    0,
+    5,
+    4,
+    0,
+    5,
+    -2,
+    -1,
+    0,
+    0,
+    3
+   ],
+   "4": [
+    2,
+    4,
+    0,
+    0,
+    7,
+    0,
+    0,
+    5,
+    5,
+    0,
+    4,
+    -2,
+    -1,
+    0,
+    0,
+    3
+   ],
+   "5": [
+    2,
+    4,
+    0,
+    0,
+    9,
+    0,
+    0,
+    7,
+    5,
+    0,
+    5,
+    -3,
+    -2,
+    0,
+    0,
+    4
+   ],
+   "6": [
+    2,
+    5,
+    0,
+    0,
+    10,
+    0,
+    0,
+    9,
+    6,
+    0,
+    6,
+    -4,
+    -2,
+    0,
+    0,
+    5
+   ],
+   "7": [
+    3,
+    7,
+    0,
+    0,
+    12,
+    0,
+    0,
+    10,
+    8,
+    0,
+    8,
+    -4,
+    -2,
+    0,
+    0,
+    6
+   ]
+  }
+ },
+ "formal": {
+  "hom": {
+   "0->1": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "0->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "0->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "0->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "0->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "0->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -5
+   },
+   "0->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -6
+   },
+   "1->0": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4*psi(1,)"
+   },
+   "1->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "1->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "1->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "1->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "1->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "1->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -5
+   },
+   "2->0": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "2->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_2^2*u_1*t_2_3*t_2_4*psi(1, 2)"
+   },
+   "2->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "2->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "2->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "2->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "2->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "3->0": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "3->1": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "3->2": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*t_2_1*psi(1, 2, 3)"
+   },
+   "3->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "3->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "3->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "3->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "4->0": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "4->1": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "4->2": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*t_2_1*psi(1, 2, 3, 4)"
+   },
+   "4->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "4->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "4->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "4->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "5->0": {
+    "dimV0": 14,
+    "dimI0": 14,
+    "rankV0": 14,
+    "dimKer": 14,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "5->1": {
+    "dimV0": 7,
+    "dimI0": 7,
+    "rankV0": 7,
+    "dimKer": 7,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "5->2": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "rel": "below",
+    "dl": 2
+   },
+   "5->3": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "-u_1*t_2_1*psi(1, 2, 3, 4)"
+   },
+   "5->4": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*t_2_1*psi(2, 3, 4)"
+   },
+   "5->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "5->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "6->0": {
+    "dimV0": 34,
+    "dimI0": 34,
+    "rankV0": 34,
+    "dimKer": 34,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 5
+   },
+   "6->1": {
+    "dimV0": 7,
+    "dimI0": 7,
+    "rankV0": 7,
+    "dimKer": 7,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "6->2": {
+    "dimV0": 7,
+    "dimI0": 7,
+    "rankV0": 7,
+    "dimKer": 7,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "6->3": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "6->4": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "6->5": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*psi(1, 2, 3, 4, 5)"
+   },
+   "6->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "7->0": {
+    "dimV0": 34,
+    "dimI0": 34,
+    "rankV0": 34,
+    "dimKer": 34,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 6
+   },
+   "7->1": {
+    "dimV0": 34,
+    "dimI0": 34,
+    "rankV0": 34,
+    "dimKer": 34,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 5
+   },
+   "7->2": {
+    "dimV0": 14,
+    "dimI0": 14,
+    "rankV0": 14,
+    "dimKer": 14,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "7->3": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "7->4": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "7->5": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "7->6": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_2^2*t_2_3*t_2_4*psi(1, 2, 3, 4, 5, 6)"
+   }
+  },
+  "composites": {
+   "2->0": {
+    "mids": [
+     1
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "3->1": {
+    "mids": [
+     2
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "4->1": {
+    "mids": [
+     2
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "5->2": {
+    "mids": [
+     3,
+     4
+    ],
+    "single_nonzero_mod_image": [
+     true,
+     true
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": true,
+    "image_size": 0
+   },
+   "6->3": {
+    "mids": [
+     5
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "6->4": {
+    "mids": [
+     5
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "7->5": {
+    "mids": [
+     6
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   }
+  },
+  "seconds": 23
+ },
+ "one": {
+  "hom": {
+   "0->1": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "0->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "0->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "0->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "0->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "0->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -5
+   },
+   "0->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -6
+   },
+   "1->0": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_1^2*r_2^2*t_1_2^2*t_2_3*t_2_4*psi(1,)"
+   },
+   "1->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "1->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "1->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "1->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "1->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "1->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -5
+   },
+   "2->0": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "2->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_2^2*u_1*t_2_3*t_2_4*psi(1, 2)"
+   },
+   "2->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "2->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "2->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "2->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "2->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "3->0": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "3->1": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "3->2": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*t_2_1*psi(1, 2, 3)"
+   },
+   "3->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "3->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "3->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "3->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "4->0": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "4->1": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "4->2": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*t_2_1*psi(1, 2, 3, 4)"
+   },
+   "4->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "4->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "4->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "4->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "5->0": {
+    "dimV0": 14,
+    "dimI0": 14,
+    "rankV0": 14,
+    "dimKer": 14,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "5->1": {
+    "dimV0": 8,
+    "dimI0": 8,
+    "rankV0": 8,
+    "dimKer": 8,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "5->2": {
+    "dimV0": 3,
+    "dimI0": 2,
+    "rankV0": 3,
+    "dimKer": 3,
+    "dimHom": 1,
+    "rel": "below",
+    "dl": 2
+   },
+   "5->3": {
+    "dimV0": 3,
+    "dimI0": 2,
+    "rankV0": 3,
+    "dimKer": 3,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "-u_1*t_2_1*psi(1, 2, 3, 4)"
+   },
+   "5->4": {
+    "dimV0": 3,
+    "dimI0": 2,
+    "rankV0": 3,
+    "dimKer": 3,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*t_2_1*psi(2, 3, 4)"
+   },
+   "5->6": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "5->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "6->0": {
+    "dimV0": 34,
+    "dimI0": 34,
+    "rankV0": 34,
+    "dimKer": 34,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 5
+   },
+   "6->1": {
+    "dimV0": 14,
+    "dimI0": 14,
+    "rankV0": 14,
+    "dimKer": 14,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "6->2": {
+    "dimV0": 14,
+    "dimI0": 14,
+    "rankV0": 14,
+    "dimKer": 14,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "6->3": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "6->4": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "6->5": {
+    "dimV0": 2,
+    "dimI0": 1,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_1*psi(1, 2, 3, 4, 5)"
+   },
+   "6->7": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "7->0": {
+    "dimV0": 34,
+    "dimI0": 34,
+    "rankV0": 34,
+    "dimKer": 34,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 6
+   },
+   "7->1": {
+    "dimV0": 34,
+    "dimI0": 34,
+    "rankV0": 34,
+    "dimKer": 34,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 5
+   },
+   "7->2": {
+    "dimV0": 14,
+    "dimI0": 14,
+    "rankV0": 14,
+    "dimKer": 14,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "7->3": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "7->4": {
+    "dimV0": 4,
+    "dimI0": 4,
+    "rankV0": 4,
+    "dimKer": 4,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "7->5": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "7->6": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_2^2*t_2_3*t_2_4*psi(1, 2, 3, 4, 5, 6)"
+   }
+  },
+  "composites": {
+   "2->0": {
+    "mids": [
+     1
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "3->1": {
+    "mids": [
+     2
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "4->1": {
+    "mids": [
+     2
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "5->2": {
+    "mids": [
+     3,
+     4
+    ],
+    "single_nonzero_mod_image": [
+     true,
+     true
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": true,
+    "image_size": 0
+   },
+   "6->3": {
+    "mids": [
+     5
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 6
+   },
+   "6->4": {
+    "mids": [
+     5
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 6
+   },
+   "7->5": {
+    "mids": [
+     6
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   }
+  },
+  "seconds": 12
+ }
+}

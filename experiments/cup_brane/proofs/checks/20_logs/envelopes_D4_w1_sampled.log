@@ -1,0 +1,32 @@
+S_0: left [] right ['p6', 'p5', 'p4', 'p3', 'p2', 'p1']; 5040 states, 30 classes tested
+   (V1, W1, V3, V2, V4, V2, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (W1, V2, V4, V3, V1, V2, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V4, V1, V2, V3, V2, V1, W1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V2, V4, V3, V2, V1, W1, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (W1, V4, V2, V3, V2, V1, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_0: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 0, 'h0_total': 0}, 'formal': {'nonexact': 5, 'dsq_fail': 0, 'h0_classes': 5, 'h0_total': 0}} [41s]
+S_1: left ['p1'] right ['p6', 'p5', 'p4', 'p3', 'p2']; 5040 states, 30 classes tested
+   (V3, V2, V4, V2, V1, W1, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_1: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 0, 'h0_total': 0}, 'formal': {'nonexact': 1, 'dsq_fail': 0, 'h0_classes': 1, 'h0_total': 0}} [35s]
+S_2: left ['p1', 'p2'] right ['p6', 'p5', 'p4', 'p3']; 5040 states, 30 classes tested
+   (V4, V3, V2, V2, V1, W1, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 2, 'h0_graded': {'1': 1, '3': 1}}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_2: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 1, 'h0_total': 2}, 'formal': {'nonexact': 1, 'dsq_fail': 0, 'h0_classes': 1, 'h0_total': 0}} [29s]
+S_3: left ['p1', 'p2', 'p3'] right ['p6', 'p5', 'p4']; 5040 states, 30 classes tested
+   (V4, V2, V3, V2, V1, W1, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 1, 'h0_graded': {'1': 1}}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V4, V2, V3, V2, V1, V1, W1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 2, 'h0_graded': {'0': 1, '2': 1}}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V4, V3, V2, V2, V1, W1, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 2, 'h0_graded': {'0': 1, '2': 1}}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_3: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 3, 'h0_total': 5}, 'formal': {'nonexact': 3, 'dsq_fail': 0, 'h0_classes': 3, 'h0_total': 0}} [24s]
+S_4: left ['p1', 'p2', 'p4'] right ['p6', 'p5', 'p3']; 5040 states, 30 classes tested
+   (V4, V2, V1, W1, V3, V2, V1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 1, 'h0_graded': {'0': 1}}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V4, V3, V2, V2, V1, V1, W1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 4, 'h0_graded': {'-1': 1, '1': 2, '3': 1}}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_4: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 2, 'h0_total': 5}, 'formal': {'nonexact': 2, 'dsq_fail': 0, 'h0_classes': 2, 'h0_total': 0}} [25s]
+S_5: left ['p1', 'p2', 'p3', 'p4'] right ['p6', 'p5']; 5040 states, 30 classes tested
+  SUMMARY S_5: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 0, 'h0_total': 0}, 'formal': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 0, 'h0_total': 0}} [28s]
+S_6: left ['p1', 'p2', 'p3', 'p4', 'p5'] right ['p6']; 5040 states, 30 classes tested
+   (V4, V1, V3, V2, V2, V1, W1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_6: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 0, 'h0_total': 0}, 'formal': {'nonexact': 1, 'dsq_fail': 0, 'h0_classes': 1, 'h0_total': 0}} [29s]
+S_7: left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] right []; 5040 states, 30 classes tested
+   (V3, V1, V2, V4, V2, V1, W1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V4, V3, V2, V2, V1, V1, W1, W1)                 ranks [4, 24, 60, 80, 60, 24, 4] {'one': {'exact_pos': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact_pos': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+  SUMMARY S_7: {'one': {'nonexact': 0, 'dsq_fail': 0, 'h0_classes': 0, 'h0_total': 0}, 'formal': {'nonexact': 2, 'dsq_fail': 0, 'h0_classes': 2, 'h0_total': 0}} [57s]
+DONE

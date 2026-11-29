@@ -1,0 +1,33 @@
+== A3_w2: module complex, 180 states, 54 classes tested, levels {0: 0, 1: 1, 2: 2, 3: 2, 4: 3, 5: 4}
+   (W2, V2, V3, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 1, 'h0_graded': {0: 1}}, 'formal': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': -1}}
+   (W2, V1, V2, V3, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': -1}}
+   (W2, V3, V1, V2, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': -1}}
+   (W2, V3, V2, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': -1}}
+   (V2, W2, V3, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': -1}}
+   (V1, V2, W2, V3, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [2], 'complex_ok': True, 'vdim': -1}}
+   (V3, V2, W2, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [2], 'complex_ok': True, 'vdim': -1}}
+   (V3, V1, V2, W2, V2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [2, 3], 'complex_ok': True, 'vdim': -1}}
+   (V2, V3, V1, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [4], 'complex_ok': True, 'vdim': -1}}
+   (V1, V2, V3, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [2, 3, 4], 'complex_ok': True, 'vdim': -1}}
+   (V3, V1, V2, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [2, 3, 4], 'complex_ok': True, 'vdim': -1}}
+   (V3, V2, V1, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [2, 3, 4], 'complex_ok': True, 'vdim': -1}}
+SUMMARY A3_w2 module complex [one]: classes non-exact at some l >= 1: 0; phi^2 != 0 mod relations: 0; H_0 != 0 at 1 classes: [('(W2, V2, V3, V1, V2, W2)', 1, {0: 1})]
+SUMMARY A3_w2 module complex [formal]: classes non-exact at some l >= 1: 7; phi^2 != 0 mod relations: 0; H_0 != 0 at 12 classes: [('(W2, V2, V3, V1, V2, W2)', -1, None), ('(W2, V1, V2, V3, V2, W2)', -1, None), ('(W2, V3, V1, V2, V2, W2)', -1, None), ('(W2, V3, V2, V1, V2, W2)', -1, None), ('(V2, W2, V3, V1, V2, W2)', -1, None), ('(V1, V2, W2, V3, V2, W2)', -1, None), ('(V3, V2, W2, V1, V2, W2)', -1, None), ('(V3, V1, V2, W2, V2, W2)', -1, None), ('(V2, V3, V1, V2, W2, W2)', -1, None), ('(V1, V2, V3, V2, W2, W2)', -1, None), ('(V3, V1, V2, V2, W2, W2)', -1, None), ('(V3, V2, V1, V2, W2, W2)', -1, None)]
+[5s]
+== A3_w2: whole brane, 96 vertices
+   (W2, V2, V3, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 1}, 'formal': {'exact': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (W2, V1, V2, V3, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (W2, V3, V1, V2, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (W2, V3, V2, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1], 'dsq': True, 'vdim': -1}}
+   (V2, W2, V3, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': True, 'failing': [], 'dsq': True, 'vdim': -1}}
+   (V1, V2, W2, V3, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1, 2, 3], 'dsq': True, 'vdim': -1}}
+   (V3, V2, W2, V1, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1, 2, 3], 'dsq': True, 'vdim': -1}}
+   (V3, V1, V2, W2, V2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1, 2, 3, 4], 'dsq': True, 'vdim': -1}}
+   (V2, V3, V1, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [4], 'dsq': True, 'vdim': -1}}
+   (V1, V2, V3, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1, 2, 3, 4], 'dsq': True, 'vdim': -1}}
+   (V3, V1, V2, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1, 2, 3, 4], 'dsq': True, 'vdim': -1}}
+   (V3, V2, V1, V2, W2, W2)                           {'one': {'exact': True, 'failing': [], 'dsq': True, 'vdim': 0}, 'formal': {'exact': False, 'failing': [1, 2, 3, 4], 'dsq': True, 'vdim': -1}}
+SUMMARY A3_w2 whole brane [one]: classes non-exact in degrees > 0: 0 (degrees []); D^2 != 0: 0; H_0 != 0 at 1 classes: [('(W2, V2, V3, V1, V2, W2)', 1)]
+SUMMARY A3_w2 whole brane [formal]: classes non-exact in degrees > 0: 11 (degrees [1, 2, 3, 4]); D^2 != 0: 0; H_0 != 0 at 12 classes: [('(W2, V2, V3, V1, V2, W2)', -1), ('(W2, V1, V2, V3, V2, W2)', -1), ('(W2, V3, V1, V2, V2, W2)', -1), ('(W2, V3, V2, V1, V2, W2)', -1), ('(V2, W2, V3, V1, V2, W2)', -1), ('(V1, V2, W2, V3, V2, W2)', -1), ('(V3, V2, W2, V1, V2, W2)', -1), ('(V3, V1, V2, W2, V2, W2)', -1), ('(V2, V3, V1, V2, W2, W2)', -1), ('(V1, V2, V3, V2, W2, W2)', -1), ('(V3, V1, V2, V2, W2, W2)', -1), ('(V3, V2, V1, V2, W2, W2)', -1)]
+[15s]
+DONE

@@ -1,0 +1,2 @@
+first_D5_w1_s0.json (generator / t_3_2): local lift over Q[r,t,u]: True; 1522 terms; d G + G d = 0 at 256/256 sources [106s, {'fixed': 1, 'systems': 255, 'unknowns': 18686, 'max_unknowns': 693}]
+first_D5_w1_s0.json: local lift over Q[r,t,u]: True; 1735 terms; d G + G d = 0 at 256/256 sources [17s, {'fixed': 1, 'systems': 255, 'unknowns': 20775, 'max_unknowns': 714}]

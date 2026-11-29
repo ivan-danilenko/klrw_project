@@ -1,0 +1,42 @@
+== A3_w2, mode formal: 6 envelopes, 12 stored components
+TASK A: homological placement |U2| - |U| = order - 1 violated by 0 terms; components with non-constant or inconsistent degree offset: []
+   S_1 -> S_0  order 1  |J_k| = 1 -> |J_m| = 0  hdev {0: 29}  one offset: True
+   S_2 -> S_0  order 2  |J_k| = 2 -> |J_m| = 0  hdev {0: 21}  one offset: True
+   S_2 -> S_1  order 1  |J_k| = 2 -> |J_m| = 1  hdev {0: 24}  one offset: True
+   S_3 -> S_0  order 2  |J_k| = 2 -> |J_m| = 0  hdev {0: 20}  one offset: True
+   S_3 -> S_1  order 1  |J_k| = 2 -> |J_m| = 1  hdev {0: 24}  one offset: True
+   S_4 -> S_0  order 3  |J_k| = 3 -> |J_m| = 0  hdev {0: 8}  one offset: True
+   S_4 -> S_2  order 1  |J_k| = 3 -> |J_m| = 2  hdev {0: 24}  one offset: True
+   S_4 -> S_3  order 1  |J_k| = 3 -> |J_m| = 2  hdev {0: 24}  one offset: True
+   S_5 -> S_1  order 3  |J_k| = 4 -> |J_m| = 1  hdev {0: 8}  one offset: True
+   S_5 -> S_2  order 2  |J_k| = 4 -> |J_m| = 2  hdev {0: 20}  one offset: True
+   S_5 -> S_3  order 2  |J_k| = 4 -> |J_m| = 2  hdev {0: 21}  one offset: True
+   S_5 -> S_4  order 1  |J_k| = 4 -> |J_m| = 3  hdev {0: 29}  one offset: True
+   Hom(D_1, D_0) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = r_2^2*t_2_1*t_2_3*psi(1,): module map True, non-zero mod image True
+   Hom(D_2, D_1) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_2*psi(1, 2): module map True, non-zero mod image True
+   Hom(D_3, D_1) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_2*psi(1, 2, 3): module map True, non-zero mod image True
+   Hom(D_4, D_1) [below, dl = 2]: dim V0 1, image 0, Hom 1
+   Hom(D_4, D_2) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = -u_2*psi(2, 3): module map True, non-zero mod image True
+   Hom(D_4, D_3) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_2*psi(1, 2, 3): module map True, non-zero mod image True
+   Hom(D_5, D_4) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = 1*psi(1, 2, 3, 4): module map True, non-zero mod image True
+   composites S_2 -> S_0 via [1]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+   composites S_3 -> S_0 via [1]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+   composites S_4 -> S_1 via [2, 3]: each non-zero mod image [True, True]; sum = 0 mod image True; sum = 0 exactly True
+   composites S_5 -> S_2 via [4]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+   composites S_5 -> S_3 via [4]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+SUMMARY A3_w2 mode formal: (relation, l_k - l_m, dim Hom) -> number of pairs: {('above', -4, 0): 1, ('above', -3, 0): 2, ('above', -2, 0): 5, ('above', -1, 0): 6, ('adjacent', 1, 1): 6, ('below', 2, 0): 4, ('below', 2, 1): 1, ('below', 3, 0): 2, ('below', 4, 0): 1, ('incomparable', 0, 0): 2} [0s]
+== A3_w2, mode one: 6 envelopes, 12 stored components
+   Hom(D_1, D_0) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = r_2^2*t_2_1*t_2_3*psi(1,): module map True, non-zero mod image True
+   Hom(D_2, D_1) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_2*psi(1, 2): module map True, non-zero mod image True
+   Hom(D_3, D_1) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_2*psi(1, 2, 3): module map True, non-zero mod image True
+   Hom(D_4, D_1) [below, dl = 2]: dim V0 2, image 1, Hom 1
+   Hom(D_4, D_2) [adjacent, dl = 1]: dim V0 2, image 1, Hom 1; G(0->0) = -u_2*psi(2, 3): module map True, non-zero mod image True
+   Hom(D_4, D_3) [adjacent, dl = 1]: dim V0 2, image 1, Hom 1; G(0->0) = u_2*psi(1, 2, 3): module map True, non-zero mod image True
+   Hom(D_5, D_4) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = 1*psi(1, 2, 3, 4): module map True, non-zero mod image True
+   composites S_2 -> S_0 via [1]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+   composites S_3 -> S_0 via [1]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+   composites S_4 -> S_1 via [2, 3]: each non-zero mod image [True, True]; sum = 0 mod image True; sum = 0 exactly True
+   composites S_5 -> S_2 via [4]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+   composites S_5 -> S_3 via [4]: each non-zero mod image [False]; sum = 0 mod image True; sum = 0 exactly False
+SUMMARY A3_w2 mode one: (relation, l_k - l_m, dim Hom) -> number of pairs: {('above', -4, 0): 1, ('above', -3, 0): 2, ('above', -2, 0): 5, ('above', -1, 0): 6, ('adjacent', 1, 1): 6, ('below', 2, 0): 4, ('below', 2, 1): 1, ('below', 3, 0): 2, ('below', 4, 0): 1, ('incomparable', 0, 0): 2} [0s]
+DONE

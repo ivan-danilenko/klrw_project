@@ -1,0 +1,62 @@
+case A3_w2 ['A', 3] stack words: ['2:2', '2:23', '2:21', '2:213', '2:2132']
+word 2 red 2: 2 states, 2 classes
+  (W2, V2)                                 ranks [1, 1] | one: exact>0 True d2 True vdim 0
+  (V2, W2)                                 ranks [1, 1] | one: exact>0 True d2 True vdim 1 H0 {'0': 1}
+  negative control (top vertex removed, h = 0): NOT detected
+  SUMMARY word 2 red 2: non-exact classes {'one': 0, 'rand': 0}; H0 (params = 1) non-zero at 1 classes: [('(V2, W2)', {'0': 1})] [0s]
+word 23 red 2: 6 states, 4 classes
+  (W2, V2, V3)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 0
+  (W2, V3, V2)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V3)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 0
+  (V3, V2, W2)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 1 H0 {'0': 1}
+  negative control (top vertex removed, h = 1): detected
+  SUMMARY word 23 red 2: non-exact classes {'one': 0, 'rand': 0}; H0 (params = 1) non-zero at 1 classes: [('(V3, V2, W2)', {'0': 1})] [0s]
+word 21 red 2: 6 states, 4 classes
+  (W2, V2, V1)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 0
+  (W2, V1, V2)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V1)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 0
+  (V1, V2, W2)                             ranks [1, 2, 1] | one: exact>0 True d2 True vdim 1 H0 {'0': 1}
+  negative control (top vertex removed, h = 1): detected
+  SUMMARY word 21 red 2: non-exact classes {'one': 0, 'rand': 0}; H0 (params = 1) non-zero at 1 classes: [('(V1, V2, W2)', {'0': 1})] [0s]
+word 213 red 2: 24 states, 8 classes
+  (W2, V2, V3, V1)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (W2, V1, V3, V2)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (W2, V3, V2, V1)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (W2, V1, V2, V3)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V3, V1)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (V3, V2, W2, V1)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (V1, V2, W2, V3)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 0
+  (V1, V3, V2, W2)                         ranks [1, 3, 3, 1] | one: exact>0 True d2 True vdim 1 H0 {'0': 1}
+  negative control (top vertex removed, h = 2): detected
+  SUMMARY word 213 red 2: non-exact classes {'one': 0, 'rand': 0}; H0 (params = 1) non-zero at 1 classes: [('(V1, V3, V2, W2)', {'0': 1})] [0s]
+word 2132 red 2: 60 states, 27 classes
+  (W2, V2, V3, V1, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V1, V2, V2, V3)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V1, V2, V3, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V2, V3, V2, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V3, V1, V2, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V3, V2, V2, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V3, V2, V1, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V2, V2, V3, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (W2, V2, V1, V2, V3)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V3, V1, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V3, V2, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V2, V3, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, W2, V1, V2, V3)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V1, V2, W2, V2, V3)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V1, V2, W2, V3, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V3, V2, W2, V2, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V3, V2, W2, V1, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, V2, W2, V3, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V1, V2, V2, W2, V3)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, V3, V2, W2, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V3, V1, V2, W2, V2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V3, V2, V2, W2, V1)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, V1, V2, W2, V3)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V2, V3, V1, V2, W2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 1 H0 {'0': 1}
+  (V1, V2, V3, V2, W2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V3, V1, V2, V2, W2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  (V3, V2, V1, V2, W2)                     ranks [2, 8, 12, 8, 2] | one: exact>0 True d2 True vdim 0
+  negative control (top vertex removed, h = 3): detected
+  SUMMARY word 2132 red 2: non-exact classes {'one': 0, 'rand': 0}; H0 (params = 1) non-zero at 1 classes: [('(V2, V3, V1, V2, W2)', {'0': 1})] [1s]
+DONE

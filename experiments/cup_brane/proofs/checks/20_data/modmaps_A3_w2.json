@@ -1,0 +1,777 @@
+{
+ "case": "A3_w2",
+ "placement": {
+  "terms_violating": 0,
+  "inconsistent": [],
+  "potentials": {
+   "0": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "1": [
+    0,
+    2,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2,
+    0,
+    2,
+    3,
+    0,
+    0,
+    3,
+    0,
+    -1,
+    0,
+    2
+   ],
+   "3": [
+    0,
+    2,
+    0,
+    3,
+    3,
+    0,
+    0,
+    2,
+    0,
+    -1,
+    0,
+    2
+   ],
+   "4": [
+    0,
+    2,
+    0,
+    3,
+    5,
+    0,
+    0,
+    3,
+    0,
+    -2,
+    0,
+    3
+   ],
+   "5": [
+    0,
+    3,
+    0,
+    4,
+    6,
+    0,
+    0,
+    4,
+    0,
+    -2,
+    0,
+    4
+   ]
+  }
+ },
+ "formal": {
+  "hom": {
+   "0->1": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "0->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "0->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "0->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "0->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "1->0": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_2^2*t_2_1*t_2_3*psi(1,)"
+   },
+   "1->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "1->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "1->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "1->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "2->0": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "2->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_2*psi(1, 2)"
+   },
+   "2->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "2->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "2->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "3->0": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "3->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_2*psi(1, 2, 3)"
+   },
+   "3->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "3->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "3->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "4->0": {
+    "dimV0": 5,
+    "dimI0": 5,
+    "rankV0": 5,
+    "dimKer": 5,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "4->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "rel": "below",
+    "dl": 2
+   },
+   "4->2": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "-u_2*psi(2, 3)"
+   },
+   "4->3": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_2*psi(1, 2, 3)"
+   },
+   "4->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "5->0": {
+    "dimV0": 5,
+    "dimI0": 5,
+    "rankV0": 5,
+    "dimKer": 5,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "5->1": {
+    "dimV0": 5,
+    "dimI0": 5,
+    "rankV0": 5,
+    "dimKer": 5,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "5->2": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "5->3": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "5->4": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "1*psi(1, 2, 3, 4)"
+   }
+  },
+  "composites": {
+   "2->0": {
+    "mids": [
+     1
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "3->0": {
+    "mids": [
+     1
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "4->1": {
+    "mids": [
+     2,
+     3
+    ],
+    "single_nonzero_mod_image": [
+     true,
+     true
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": true,
+    "image_size": 0
+   },
+   "5->2": {
+    "mids": [
+     4
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "5->3": {
+    "mids": [
+     4
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   }
+  },
+  "seconds": 0
+ },
+ "one": {
+  "hom": {
+   "0->1": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "0->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "0->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "0->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "0->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -4
+   },
+   "1->0": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "r_2^2*t_2_1*t_2_3*psi(1,)"
+   },
+   "1->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "1->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "1->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "1->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -3
+   },
+   "2->0": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "2->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_2*psi(1, 2)"
+   },
+   "2->3": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "2->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "2->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "3->0": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "3->1": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_2*psi(1, 2, 3)"
+   },
+   "3->2": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "incomparable",
+    "dl": 0
+   },
+   "3->4": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "3->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -2
+   },
+   "4->0": {
+    "dimV0": 5,
+    "dimI0": 5,
+    "rankV0": 5,
+    "dimKer": 5,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "4->1": {
+    "dimV0": 2,
+    "dimI0": 1,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 1,
+    "rel": "below",
+    "dl": 2
+   },
+   "4->2": {
+    "dimV0": 2,
+    "dimI0": 1,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "-u_2*psi(2, 3)"
+   },
+   "4->3": {
+    "dimV0": 2,
+    "dimI0": 1,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "u_2*psi(1, 2, 3)"
+   },
+   "4->5": {
+    "dimV0": 0,
+    "dimI0": 0,
+    "dimHom": 0,
+    "nV0": 0,
+    "rel": "above",
+    "dl": -1
+   },
+   "5->0": {
+    "dimV0": 5,
+    "dimI0": 5,
+    "rankV0": 5,
+    "dimKer": 5,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 4
+   },
+   "5->1": {
+    "dimV0": 5,
+    "dimI0": 5,
+    "rankV0": 5,
+    "dimKer": 5,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 3
+   },
+   "5->2": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "5->3": {
+    "dimV0": 2,
+    "dimI0": 2,
+    "rankV0": 2,
+    "dimKer": 2,
+    "dimHom": 0,
+    "rel": "below",
+    "dl": 2
+   },
+   "5->4": {
+    "dimV0": 1,
+    "dimI0": 0,
+    "rankV0": 1,
+    "dimKer": 1,
+    "dimHom": 1,
+    "gen_in_V0": true,
+    "gen_is_map": true,
+    "gen_nonzero_mod_image": true,
+    "rel": "adjacent",
+    "dl": 1,
+    "gen": "1*psi(1, 2, 3, 4)"
+   }
+  },
+  "composites": {
+   "2->0": {
+    "mids": [
+     1
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "3->0": {
+    "mids": [
+     1
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "4->1": {
+    "mids": [
+     2,
+     3
+    ],
+    "single_nonzero_mod_image": [
+     true,
+     true
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": true,
+    "image_size": 0
+   },
+   "5->2": {
+    "mids": [
+     4
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   },
+   "5->3": {
+    "mids": [
+     4
+    ],
+    "single_nonzero_mod_image": [
+     false
+    ],
+    "sum_zero_mod_image": true,
+    "sum_zero_exactly": false,
+    "image_size": 2
+   }
+  },
+  "seconds": 0
+ }
+}

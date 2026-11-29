@@ -1,0 +1,52 @@
+== D5_w1, mode formal: 10 envelopes, 40 stored components
+TASK A: homological placement |U2| - |U| = order - 1 violated by 0 terms; components with non-constant or inconsistent degree offset: []
+   S_1 -> S_0  order 1  |J_k| = 1 -> |J_m| = 0  hdev {0: 752}  one offset: True
+   S_2 -> S_0  order 2  |J_k| = 2 -> |J_m| = 0  hdev {0: 680}  one offset: True
+   S_2 -> S_1  order 1  |J_k| = 2 -> |J_m| = 1  hdev {0: 736}  one offset: True
+   S_3 -> S_0  order 3  |J_k| = 3 -> |J_m| = 0  hdev {0: 616}  one offset: True
+   S_3 -> S_1  order 2  |J_k| = 3 -> |J_m| = 1  hdev {0: 636}  one offset: True
+   S_3 -> S_2  order 1  |J_k| = 3 -> |J_m| = 2  hdev {0: 720}  one offset: True
+   S_4 -> S_0  order 4  |J_k| = 4 -> |J_m| = 0  hdev {0: 458}  one offset: True
+   S_4 -> S_1  order 3  |J_k| = 4 -> |J_m| = 1  hdev {0: 516}  one offset: True
+   S_4 -> S_2  order 2  |J_k| = 4 -> |J_m| = 2  hdev {0: 560}  one offset: True
+   S_4 -> S_3  order 1  |J_k| = 4 -> |J_m| = 3  hdev {0: 640}  one offset: True
+   S_5 -> S_0  order 4  |J_k| = 4 -> |J_m| = 0  hdev {0: 462}  one offset: True
+   S_5 -> S_1  order 3  |J_k| = 4 -> |J_m| = 1  hdev {0: 548}  one offset: True
+   S_5 -> S_2  order 2  |J_k| = 4 -> |J_m| = 2  hdev {0: 608}  one offset: True
+   S_5 -> S_3  order 1  |J_k| = 4 -> |J_m| = 3  hdev {0: 640}  one offset: True
+   S_6 -> S_0  order 5  |J_k| = 5 -> |J_m| = 0  hdev {0: 199}  one offset: True
+   S_6 -> S_1  order 4  |J_k| = 5 -> |J_m| = 1  hdev {0: 248}  one offset: True
+   S_6 -> S_2  order 3  |J_k| = 5 -> |J_m| = 2  hdev {0: 256}  one offset: True
+   S_6 -> S_4  order 1  |J_k| = 5 -> |J_m| = 4  hdev {0: 640}  one offset: True
+   S_6 -> S_5  order 1  |J_k| = 5 -> |J_m| = 4  hdev {0: 640}  one offset: True
+   S_7 -> S_0  order 6  |J_k| = 6 -> |J_m| = 0  hdev {0: 42}  one offset: True
+   S_7 -> S_1  order 5  |J_k| = 6 -> |J_m| = 1  hdev {0: 48}  one offset: True
+   S_7 -> S_3  order 3  |J_k| = 6 -> |J_m| = 3  hdev {0: 256}  one offset: True
+   S_7 -> S_4  order 2  |J_k| = 6 -> |J_m| = 4  hdev {0: 560}  one offset: True
+   S_7 -> S_5  order 2  |J_k| = 6 -> |J_m| = 4  hdev {0: 608}  one offset: True
+   S_7 -> S_6  order 1  |J_k| = 6 -> |J_m| = 5  hdev {0: 720}  one offset: True
+   S_8 -> S_0  order 7  |J_k| = 7 -> |J_m| = 0  hdev {0: 8}  one offset: True
+   S_8 -> S_2  order 5  |J_k| = 7 -> |J_m| = 2  hdev {0: 48}  one offset: True
+   S_8 -> S_3  order 4  |J_k| = 7 -> |J_m| = 3  hdev {0: 248}  one offset: True
+   S_8 -> S_4  order 3  |J_k| = 7 -> |J_m| = 4  hdev {0: 516}  one offset: True
+   S_8 -> S_5  order 3  |J_k| = 7 -> |J_m| = 4  hdev {0: 548}  one offset: True
+   S_8 -> S_6  order 2  |J_k| = 7 -> |J_m| = 5  hdev {0: 636}  one offset: True
+   S_8 -> S_7  order 1  |J_k| = 7 -> |J_m| = 6  hdev {0: 736}  one offset: True
+   S_9 -> S_1  order 7  |J_k| = 8 -> |J_m| = 1  hdev {0: 8}  one offset: True
+   S_9 -> S_2  order 6  |J_k| = 8 -> |J_m| = 2  hdev {0: 42}  one offset: True
+   S_9 -> S_3  order 5  |J_k| = 8 -> |J_m| = 3  hdev {0: 199}  one offset: True
+   S_9 -> S_4  order 4  |J_k| = 8 -> |J_m| = 4  hdev {0: 458}  one offset: True
+   S_9 -> S_5  order 4  |J_k| = 8 -> |J_m| = 4  hdev {0: 462}  one offset: True
+   S_9 -> S_6  order 3  |J_k| = 8 -> |J_m| = 5  hdev {0: 616}  one offset: True
+   S_9 -> S_7  order 2  |J_k| = 8 -> |J_m| = 6  hdev {0: 680}  one offset: True
+   S_9 -> S_8  order 1  |J_k| = 8 -> |J_m| = 7  hdev {0: 752}  one offset: True
+   Hom(D_1, D_0) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_2*t_3_4*t_3_5*psi(1,): module map True, non-zero mod image True
+   Hom(D_2, D_1) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = r_2^2*r_3^2*u_1*t_2_3^2*t_3_4*t_3_5*psi(1, 2): module map True, non-zero mod image True
+   Hom(D_3, D_2) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = r_3^2*u_1*t_2_1*t_3_4*t_3_5*psi(1, 2, 3): module map True, non-zero mod image True
+   Hom(D_4, D_3) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_1*t_2_1*t_3_2*psi(1, 2, 3, 4): module map True, non-zero mod image True
+   Hom(D_5, D_3) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_1*t_2_1*t_3_2*psi(1, 2, 3, 4, 5): module map True, non-zero mod image True
+   Hom(D_6, D_3) [below, dl = 2]: dim V0 1, image 0, Hom 1
+   Hom(D_6, D_4) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = -u_1*t_2_1*t_3_2*psi(1, 2, 3, 4, 5): module map True, non-zero mod image True
+   Hom(D_6, D_5) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_1*t_2_1*t_3_2*psi(2, 3, 4, 5): module map True, non-zero mod image True
+   Hom(D_7, D_6) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = u_1*t_2_1*psi(1, 2, 3, 4, 5, 6): module map True, non-zero mod image True
+   Hom(D_8, D_7) [adjacent, dl = 1]: dim V0 1, image 0, Hom 1; G(0->0) = r_3^2*u_1*t_3_4*t_3_5*psi(1, 2, 3, 4, 5, 6, 7): module map True, non-zero mod image True

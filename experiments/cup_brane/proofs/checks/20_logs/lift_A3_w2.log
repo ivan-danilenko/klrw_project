@@ -1,0 +1,20 @@
+== A3_w2: lifting the module maps (parameters 1), vertex by vertex
+   S_1 -> S_0 (order 1): 32 terms (stored: 33) [0s]
+   S_2 -> S_1 (order 1): 24 terms (stored: 24) [0s]
+   S_3 -> S_1 (order 1): 24 terms (stored: 24) [0s]
+   S_4 -> S_2 (order 1): 24 terms (stored: 24) [0s]
+   S_4 -> S_3 (order 1): 24 terms (stored: 24) [0s]
+   S_5 -> S_4 (order 1): 39 terms (stored: 31) [0s]
+   S_2 -> S_0 (order 2): 21 terms (stored: 21) [0s]
+   S_3 -> S_0 (order 2): 19 terms (stored: 20) [1s]
+   S_4 -> S_1 (order 2): 0 terms (stored: 0) [1s]
+   S_5 -> S_2 (order 2): 22 terms (stored: 20) [1s]
+   S_5 -> S_3 (order 2): 20 terms (stored: 21) [1s]
+   S_4 -> S_0 (order 3): 8 terms (stored: 8) [1s]
+   S_5 -> S_1 (order 3): 8 terms (stored: 8) [1s]
+   S_5 -> S_0 (order 4): 0 terms (stored: 0) [1s]
+local systems: {'fixed': 6, 'systems': 159, 'unknowns': 506, 'max_unknowns': 18}; time 1s
+CHECK D^2 = 0 at parameters 1 on every component, every source: True (0 defects) [0s]
+negative control (one coefficient of S_4 -> S_3 doubled): detected
+POLYNOMIAL brane (Laurent monomials restored, S_k rescaled by p^(|J_k| M), M = {'u_2': 1}): D^2 = 0 over Q[r, t, u]: True (0 defects) [0s]
+DONE
