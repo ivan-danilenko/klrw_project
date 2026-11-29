@@ -401,8 +401,11 @@ Exact statements and counts: `PROOFS.md` §2.9, §2½ (16–20), §3 (the 16–2
     (below) — computed, nothing beyond 17 Lemma 1.1 proved.
   * *Non-triviality of the class:* that `G(∅ → ∅)` is not null-homotopic needs the emptiness of the `H_0` span in the degree of `G`
     (computed at every step examined, not proved); proved is only `G(∅ → ∅) ≠ 0`.
-  * Beyond multiplicity 2 nothing of this is proved. Fronts `proofs/21_koszul_route.md` (a direct Koszul-type resolution) and
-    `proofs/22_pipeline.md` (a pipeline producing a verified resolution from the module maps) are in progress.
+  * Beyond multiplicity 2 nothing of this is proved. Front `proofs/22_pipeline.md` (a pipeline producing a verified resolution
+    from the module maps) builds whole branes, gluing maps of all orders included, up to `sl_6 ω_2` and `D_5 ω_1` (components up
+    to order 7), but runs out of memory at the first-order gluing map of step 0 for `sl_6 ω_3` and `D_5 ω_5`, the two smallest
+    cases with a colour three times in a stack. Front `proofs/21_koszul_route.md` (a direct Koszul-type resolution, which would
+    bypass gluing maps altogether) is decided only for multiplicity at most 2. See `proofs/STATUS.md`, rows 21 and 22.
 * **Two or more twins, or no free linker** (`proofs/17_many_twins.md`; **computed, not refereed**; counts `PROOFS.md` §3).
   * *Proved* (17 Lemma 1.1): when `p` has two or more twins, the arc to its consecutive twin never has a free linker.
   * *The normalisation:* an edge with bare coefficient 1 exists at none of the words tested (at the actual stack words: none

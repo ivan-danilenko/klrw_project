@@ -16,8 +16,11 @@ gluing maps of the steps in classes A/B/C). 19 and the parts of 18 written after
 on are entered in **Tier 1, section 2.9**; the rest of 14–19 stays in section 2½. Fronts `proofs/17` (two or more twins, or no
 free linker; done, not refereed) and `proofs/20` (a module-level description of the cup brane; refereed in `proofs/R20_referee.md`:
 no fatal error, four repairable and eight cosmetic points, all repaired; revised) are entered in sections 2½, 3 and 4 (C10);
-`proofs/21` (a direct Koszul-type resolution; first round done, referee pass and second round in progress) and `proofs/22` (a
-pipeline producing a verified resolution from the module maps; in progress) are not entered.
+`proofs/21` (a direct Koszul-type resolution; three rounds done, round 1 refereed in `proofs/R21_referee.md` and repaired:
+the minimal model is linear, hence the Koszul complex of the simple module, in the four computed cases with every colour at most
+twice in a stack; undecided beyond that) and `proofs/22` (a pipeline producing a verified resolution from the module maps: whole
+branes up to `sl_6 ω_2` and `D_5 ω_1`; fails on memory at step 0 of `sl_6 ω_3` and `D_5 ω_5`; not refereed) are not entered;
+their state is in `proofs/STATUS.md`.
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
   in the write-up named) and has passed one independent referee pass by a separate agent inside
