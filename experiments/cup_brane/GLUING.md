@@ -350,13 +350,16 @@ the report are post-referee (not refereed). Exact statements and counts: `PROOFS
     (forced). At higher order the statement depends on choices. "Root support in a suitable gauge" remains open.
   * *What holds:* at first order, N exists and is unique at 109 distinct components computed.
 
-## 7. Update 2026-11-29: one null-homotopy per step (pointer to `proofs/16`, `18`, `19`; fronts `17`, `20`, `21` in progress)
+## 7. Update 2026-11-29: one null-homotopy per step (pointer to `proofs/16`, `18`, `19`; fronts `17`, `20`; `21`, `22` in progress)
 
 `proofs/16_one_stack.md` was refereed in `proofs/R16_referee.md` (no fatal error) and repaired; parts written after the report
 are post-referee (not refereed). `proofs/18_gluing_mult2.md` was refereed in `proofs/R18_referee.md` (no fatal error; four
-repairable points) and revised after it; its post-referee parts are not refereed. `proofs/19_div_star_F1.md` is finished and
-**not refereed**. Exact statements and counts: `PROOFS.md` §2½ (16, 18, 19), §3 (the 16/18/19 rows), C10 (the update item).
-Notation of §§5–6.
+repairable points) and revised after it. `proofs/19_div_star_F1.md` and the parts of 18 written after R18 were refereed in
+`proofs/R19_referee.md` (no fatal and no repairable error; 8 cosmetic points, applied). **The chain 14 → 18 → 19 behind the
+gluing maps below is now Tier 1** (`PROOFS.md` §2.9, Theorems 24–28: one referee pass by a separate agent inside the project;
+nobody outside has checked it). Fronts `proofs/17_many_twins.md` and `proofs/20_module_level.md` are finished and **not refereed**
+(a referee pass of 20 is in progress). Exact statements and counts: `PROOFS.md` §2.9, §2½ (16–20), §3 (the 16–20 rows), C10 (the
+update item). Notation of §§5–6.
 
 * **The picture.** By 14's reduction (§6), an adjacent gluing component is two one-stack data, one per stack: an X-datum for the
   left stack `J·p` and a Y-datum for the right stack `K′·p`, each an edge `R` and a homotopy `H` with `RF + [d, H] ≃ (monomial)·x_p`.
@@ -367,36 +370,77 @@ Notation of §§5–6.
   dot lemma is a recursion of such null-homotopies over the twin slots of the prefix. The relation (★) behind `h` is proved when
   the prefix at the slot is multiplicity-free (refereed argument) and, post-referee, for all of multiplicity ≤ 2 (18 Prop. 3.0).
 * **Proved.** (16, refereed) the splitting; the recursion through slots without twin; the identity behind the 2-cell at a twin
-  slot. (18, refereed) the edge is an exact division for every one-twin stack word with a free linker, and a free linker always
-  exists in this range; any one-stack data assemble to an anti-chain gluing map with `G(∅ → ∅) ≠ 0`; the recursion through a twin
-  slot given (★) and one local statement (18 Theorem 4.4, which is what 16's computations compute). (18, post-referee, not
-  refereed) class C — no twin at `p`, one twin pair in the prefix — needs no local statement at all (18 Cor. 4.6′); the
-  `(a p)`-terms of `G(∅ → ∅)` vanish (18 Remark 6.2). (19, not refereed) the local statement **(Div\*) in the family F1** (one twin
-  pair in the stack word, at the top slot): 16's Rule D and Rule X are correct there (19 Theorem 19.1).
-* **Steps with a proved gluing map** (multiplicity ≤ 2; classes of the two stack words: A = no twin at `p`, prefix
-  multiplicity-free; B = F1; C as above). Anti-chain with `G(∅ → ∅) ≠ 0`:
-  * *both words in {A, C}* — by 18 alone (refereed, plus the post-referee Cor. 4.6′ when a word is in class C): `sl_4 ω_2` 4 of 6,
+  slot. (18, refereed in R18; Tier 1) the edge is an exact division for every one-twin stack word with a free linker, and a free
+  linker always exists in this range; any one-stack data assemble to an anti-chain gluing map with `G(∅ → ∅) ≠ 0`; the recursion
+  through a twin slot given (★) and one local statement (18 Theorem 4.4, which is what 16's computations compute). (18, written
+  after R18, refereed in R19; Tier 1) (★) for every one-twin word of multiplicity ≤ 2, hence 06's Conjecture H for multiplicity ≤ 2
+  (18 Prop. 3.0, Cor. 3.0′); class C — no twin at `p`, one twin pair in the prefix — needs no local statement at all (18 Cor. 4.6′).
+  (18, not refereed) the `(a p)`-terms of `G(∅ → ∅)` vanish (18 Remark 6.2). (19, refereed in R19; Tier 1) the local statement
+  **(Div\*) in the family F1** (one twin pair in the stack word, at the top slot): 16's Rule D and Rule X are correct there (19
+  Theorem 19.1); there also Rule X′ = Rule X (19 Lemma 2.6′, the referee's proof, not independently refereed).
+* **Steps with a proved gluing map — refereed, Tier 1** (`PROOFS.md` §2.9, Theorem 28(c); multiplicity ≤ 2; classes of the two
+  stack words: A = no twin at `p`, prefix multiplicity-free; B = F1; C as above; 12's default chains, so `p` is outermost in both
+  stacks). Anti-chain with `G(∅ → ∅) ≠ 0`:
+  * *both words in {A, C}* — by 18 alone (R18, and Cor. 4.6′, R19, when a word is in class C): `sl_4 ω_2` 4 of 6,
     `sl_5 ω_2` 6 of 12, `sl_6 ω_2` 6 of 20, `sl_7 ω_2` 6 of 30, `sl_8 ω_2` 6 of 42, `D_4 ω_1`, `D_4 ω_3` 4 of 8, `D_5 ω_1` 4 of 10,
     `D_6 ω_1` 4 of 12, `D_7 ω_1` 4 of 14, `D_5 ω_5` 2 of 20, `sl_6 ω_3` 8 of 30, `sl_7 ω_3` 4 of 60;
-  * *both words in {A, B, C}* — by 19 Theorem 19.3 (not refereed; modulo refereed results of 18; a class-B word needs only
-    (Div)_X on the left, (Div)_Y on the right): `sl_4 ω_2` 6 of 6, `sl_5 ω_2` 10, `sl_6 ω_2` 12, `sl_7 ω_2` 12, `sl_8 ω_2` 12,
+  * *both words in {A, B, C}* — by 19 Theorem 19.3 (R19: correct, modulo the refereed results of 18 and 14 Prop. 1.1; a class-B
+    word needs only (Div)_X on the left, (Div)_Y on the right): `sl_4 ω_2` 6 of 6, `sl_5 ω_2` 10, `sl_6 ω_2` 12, `sl_7 ω_2` 12, `sl_8 ω_2` 12,
     `D_4 ω_1`, `D_4 ω_3` 6 each, `D_5 ω_1`, `D_6 ω_1`, `D_7 ω_1` 6 each, `D_5 ω_5` 4, `sl_6 ω_3` 12, `sl_7 ω_3` 4; none in `E_6 ω_1`,
-    `E_6 ω_6`, `D_6 ω_6`, `sl_8 ω_3`. Per-step lists: 19 §7; recomputed by `proofs/checks/F18_coverage.py`.
+    `E_6 ω_6`, `D_6 ω_6`, `sl_8 ω_3`. Per-step lists: 19 §7 and `PROOFS.md` §2.9; recomputed by `proofs/checks/F18_coverage.py`
+    and by the referee's own classifier (R19, 17 cases).
+  * *What "proved" means here:* the map `G` of 18 Prop. 5.2 is an anti-chain map and `G(∅ → ∅) ≠ 0`; that it is not
+    null-homotopic (the `H_0` span) is computed, not proved; the envelopes are in the sign convention of `PROOFS.md` Prop. 6 (the
+    passage to 12's global-numbering signs is a vertex coboundary, computed only); everything is over the polynomial ring.
 * **Open.**
   * *Twin slots whose prefix contains a twin pair* (classes B2, X): (Div\*) there — computed with 16's rules on every word tried,
     not proved; and, for (Div) itself in the tree world, the transfer for linked prefix twin pairs (16's (A2)) and the
     divisibility of `ω` at the upper twin slots when a prefix has two or more twin pairs. ((★) there: 18 Prop. 3.0(b), post-referee.)
     Smallest cases: `213243` (`sl_5 ω_2` step 11), `342312` (`sl_5 ω_2` step 0), `124321` (`D_4 ω_1` step 0).
-  * *Two twins* (`sl_6 ω_3` step 0, `D_5 ω_5` steps 1, 18, …) and *one twin without a free linker* (`D_5 ω_5` steps 0, 19): front 17.
+  * *Two twins* (`sl_6 ω_3` step 0, `D_5 ω_5` steps 1, 18, …) and *one twin without a free linker* (`D_5 ω_5` steps 0, 19): front 17
+    (below) — computed, nothing beyond 17 Lemma 1.1 proved.
   * *Non-triviality of the class:* that `G(∅ → ∅)` is not null-homotopic needs the emptiness of the `H_0` span in the degree of `G`
     (computed at every step examined, not proved); proved is only `G(∅ → ∅) ≠ 0`.
-  * Beyond multiplicity 2 nothing of this is proved. Fronts `proofs/20_module_level.md` (a module-level description of the cup
-    brane) and `proofs/21_koszul_route.md` (a direct Koszul-type resolution) are in progress.
+  * Beyond multiplicity 2 nothing of this is proved. Fronts `proofs/21_koszul_route.md` (a direct Koszul-type resolution) and
+    `proofs/22_pipeline.md` (a pipeline producing a verified resolution from the module maps) are in progress.
+* **Two or more twins, or no free linker** (`proofs/17_many_twins.md`; **computed, not refereed**; counts `PROOFS.md` §3).
+  * *Proved* (17 Lemma 1.1): when `p` has two or more twins, the arc to its consecutive twin never has a free linker.
+  * *The normalisation:* an edge with bare coefficient 1 exists at none of the words tested (at the actual stack words: none
+    among strand-monotone edges); the admissible bare coefficients form
+    the monomial ideal generated by `ν_z = e_z/t_{c(z),c}`, `z` over the linkers of that arc with exactly one twin (17 Conjecture N):
+    exact on all 90 minuscule-type words of the campaigns (exhaustive scans at `D_5 ω_5` step 0 and `sl_6 ω_3` step 0) and at 50 of the
+    56 actual stack words tested; it fails for three twins (4 words) and for nested arcs (2 `E_6` words, fitted by a recursive
+    Conjecture N′), and predicts nothing when every linker has two twins.
+  * *Construction:* the edge, its division homotopy `k` and the homotopy `H` by local lifting (`17_lift.py`; the method works for any
+    multiplicity; computed at the two smallest steps, the edge and `k` also at 16 campaign words); at
+    `sl_6 ω_3` step 0 the stored true edge is `−ν_8·R_{ν_6}`, and the two generators give homotopic edges. A closed formula,
+    **Rule E** (two twins, non-nested; signs fitted), is exact on 90 minuscule-type words and 28 actual stack words (21 not used in
+    fitting), and fails outside its scope (12-letter words: 856 of 2048 sources).
+  * *Gluing components outside the normal form N:* at `sl_6 ω_3` step 0 the ported component passes `D² = 0` (64 sampled sources)
+    and the `H_0` test; at `D_5 ω_5` step 0, where N does not exist (§6), it passes `D² = 0` at 12 sampled sources, the `H_0` test
+    not completed.
+  * *Open:* three twins; nested arcs; a formula for the division homotopy `k`; proofs of Rule E and of Conjecture N.
+* **The module-level picture** (`proofs/20_module_level.md`; **computed, not refereed; a referee pass is in progress**).
+  * *With invertible parameters* (Laurent ring, or any non-zero parameter values — the same dimensions, 20 Lemma 1.1, proved):
+    every one-stack cube is a projective resolution of a simple module, every envelope `S_J` a resolution of a standard-type module
+    `Δ_J = H_0(S_J)`; `Hom(Δ_k, Δ_m)` in the brane degree is one-dimensional exactly for adjacent pairs (spanned by `G(∅ → ∅)`, one
+    term `λρ_p`) and incomparable squares, zero otherwise; the cup brane is the unique twisted complex (up to gauge and envelope
+    rescaling) with these module maps, i.e. a **BGG-type resolution of a simple module `L`** (one-dimensional at each state
+    `W_L w W_R`, `w` a linear extension of the poset). Computed on `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` (both chain sets):
+    46 one-stack words, all or sampled envelope classes, all pairs of the 5 branes, the 47 first-order records and `D_5 ω_5` step 0
+    for the module maps; exactness of the module complex on `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`.
+  * *Rebuilding the brane:* a per-vertex lift from the module maps alone (the comparison theorem made effective) rebuilds 5 whole
+    branes with `D² = 0` exactly over `ℚ[r,t,u]`.
+  * *Over the polynomial ring* (where the stored branes live) the envelopes and the brane have torsion homology in positive degrees
+    (e.g. `sl_4 ω_2` `S_1`, a class killed by `u_2`); the bare move `ρ_p` is never a module map, and the least normalisation making it
+    one is 12's `λ` at 44 of 47 records, smaller at 3 (`D_5 ω_1` step 0, `D_5 ω_5` steps 2, 17), where it lifts to a chain map.
+  * *Conjectured* (20 Conjecture 7.2): this holds over the Laurent ring for every minuscule `(g, ω_k)`; the one genuinely new input a
+    proof needs is that the one-stack homology has no torsion at the discriminant (06 §9 gives exactness after inverting it).
 * **Computed (16).** Rule D (an explicit `H_div`, one twin; σ gives the other side) exact on 25 + 13 + 46 words, also as
   reimplemented from the text by the referee and by a fresh reader; the whole component built without solver passes
   `D² = 0` and the `H_0` test at all 64 steps of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2` (all sources),
   among them the failing steps `sl_6 ω_2` step 0 and `D_5 ω_1` step 0 of 12, and also at `sl_5 ω_2` `S_9→S_8` with the type-II data
   chain (all sources) and `sl_6 ω_3` step 2 (sampled) **[verified]**. Not run as whole steps: `D_5 ω_5` step 3, `sl_7 ω_2` step 0 (memory).
-* **Not covered.** Two twins (`sl_6 ω_3` step 0, `D_5 ω_5` steps 1, 18, …) and one twin without a free linker (`D_5 ω_5` steps 0,
-  19): front `proofs/17_many_twins.md`, in progress (not refereed). 16's reading of the higher components is a shape
-  observation only.
+* **Not covered by a proof.** Two twins (`sl_6 ω_3` step 0, `D_5 ω_5` steps 1, 18, …) and one twin without a free linker
+  (`D_5 ω_5` steps 0, 19): front `proofs/17_many_twins.md`, done, computed only (above). 16's reading of the higher components is a
+  shape observation only.

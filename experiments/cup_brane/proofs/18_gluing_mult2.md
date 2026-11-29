@@ -2,6 +2,14 @@
 
 ## REVISION NOTES (after the referee report `R18_referee.md`; fixer, 2026-11-29)
 
+* **After the referee report `R19_referee.md`** (2026-11-29; R19 refereed 19 and the post-referee additions of this file; no fatal
+  and no repairable error): Prop. 3.0(a), (b), (c), Cor. 3.0′, Lemma 4.2(a), (b), (c), the revised Prop. 3.6, Prop. 4.3, the revised
+  Thm. 4.4 and Cor. 4.6′ were re-derived by hand and found correct (Prop. 3.0(b) and (★) for `h_H` also computed on 8 new (M2)
+  words, Conjecture H at every twin slot of 6 words). One cosmetic point in this file, **C8** (a garbled phrase in Step 2 of the
+  proof of Prop. 3.0(b), `{B_p, α}`), applied; the status labels of these statements updated. Not covered by R19 and still
+  not refereed: Remark 6.2, and Thm. 18.2 (c′), (f) and the restated (d), (e) as separately stated (they restate Cor. 4.6′, Prop.
+  3.0, the results of §3 and Cor. 4.6 / Thm. 4.4). No other change.
+
 Status after the revision: refereed once (R18: no fatal error, four repairable points R1–R4, nine cosmetic C1–C9), then
 revised. Statements marked **[post-referee]** are new or have rewritten proofs and are **not refereed**. No statement was
 renumbered; new statements carry new numbers (Def. 3.0, Prop. 3.0, Cor. 3.0′, Cor. 4.6′, Remark 6.2). Own checks:
@@ -111,7 +119,7 @@ coefficient; with normalised `R` the pair `(R, μH_div − 1⊗K)` is not a datu
   quotient `R` is an anti-chain map. Cases: no twin (`N = 0`, `R = Ψ`); twin with free linker; twin without
   free linker (no linker at all is excluded by the pairing identity at `a` and `m`; linkers but none free by the pairing
   identity at the linkers as well, Lemma 2.1). **[proved, §2]**
-* **(L2) Division homotopy.** `RF + [d_L, H_div] = Q` on `C_L` with an explicit `H_div`. **[partly proved, §3; existence computed; in F1 proved in 19 Thm 19.1, not refereed]**
+* **(L2) Division homotopy.** `RF + [d_L, H_div] = Q` on `C_L` with an explicit `H_div`. **[partly proved, §3; existence computed; in F1 proved in 19 Thm 19.1, refereed in R19]**
 * **(L3) Dot lemma.** `[d′, K] = μ c_0` on `C(w′)`. **[proved for multiplicity-free prefixes, §4; for ≤ 1 prefix twin pair modulo (Div*), §4.3; for one prefix twin pair and no twin at the top slot without (Div*), Cor. 4.6′ (post-referee); computed otherwise]**
 * **(L4) Assembly.** Through 14 Prop. 1.1 (signs of R14_15) and the two-stack tensor structure. **[proved, §5]**
 * **(L5) Non-triviality.** `G(∅ → ∅) ≠ 0` **[proved, §6]** and not null-homotopic **[computed elsewhere, not proved]**.
@@ -341,7 +349,7 @@ every source of the 43 words of `F18_factor.py`.]
 Def. 6.2 for `w`, `G′` 06 Def. 6.2 for `w′`, and `E := diag(G′⊗1, 1⊗G′)` (`G′⊗1` on `C_R`, `1⊗G′` on `C_L`).
 (a) **[proved; the argument of R18 §C, R1, written out]** If `w′` is multiplicity-free, then `G = [[ζ, −r_cÊ],[0, 1]]`, and
     (★) holds with `h = −r_cÊ`.
-(b) **[proved post-referee; not refereed]** In general `G = E·Γ_H` (first `E`, then `Γ_H`), `Γ_H := [[ζ, h_H],[0, 1]]`, and
+(b) **[proved post-referee (after R18); refereed in R19: correct]** In general `G = E·Γ_H` (first `E`, then `Γ_H`), `Γ_H := [[ζ, h_H],[0, 1]]`, and
     (★) holds with `h = h_H`.
 (c) `h_H` satisfies (E); if `w′` is multiplicity-free, `h_H = −r_cÊ`.
 
@@ -376,8 +384,9 @@ pairs of labels (slots of `I`) inverted in both factors. Positions (06 §6.1): i
 A pair inverted in both factors has a strand moved by each, i.e. it is `{X_p, Y}` with `p ∈ F′`, `X_p ∈ {A_p, B_p}`,
 `Y ∈ {A_q, B_q : q ∈ T} ∪ {α, β}`, both on the same side of `W`. *Negative side:* `{A_p, A_q}` is inverted in the first factor iff
 `a_p < a_q < b_p`, in the second iff `a_q < b_p < b_q`: both iff `p < q`. `{A_p, β}`: the same with `q = m̂`: iff `a_p < a < b_p`.
-*Positive side:* `{B_p, B_q}`: first iff `a_p < b_q < b_p`, second iff `a_q < a_p < b_q`: both iff `q < p`. `{B_p, α}`: would need
-`a < a_p < m < b_p`: never. Different pairs have different colours (M2), so `q_{ℓℓ′} ≠ 1` only for adjacent colours. Hence
+*Positive side:* `{B_p, B_q}`: first iff `a_p < b_q < b_p`, second iff `a_q < a_p < b_q`: both iff `q < p`. `{B_p, α}`: inverted in
+the first factor iff `a_p < m < b_p`: never (`b_p < m`). *(First version: "would need `a < a_p < m < b_p`"; R19 C8.)*
+Different pairs have different colours (M2), so `q_{ℓℓ′} ≠ 1` only for adjacent colours. Hence
 `W = ∏ q_{a_p a_q} (p ∈ F′, q ∈ T, p < q linked) · ∏ q_{a_p a} (p ∈ F′ linked to m̂) · ∏ q_{b_p b_q} (p ∈ F′, q ∈ T, q < p linked)`.
 
 *Step 3 (the link forest).* Let `Λ` be the graph on `𝔓′(I) ⊔ {m̂}` with an edge for every linked couple. Its vertices have pairwise
@@ -431,7 +440,7 @@ two children): `d_ΦG = Gd` (sanity), `h_H` = 06's implementation, `G = E·Γ_H`
 **0 failures**. Controls (on the 18 words with a pair linked to the root): `h = −r_cÊ` alone fails the factorisation at 1–64
 and (★) at 3–192 sources; flipping the sign of every forest term fails (★) at the same numbers.
 
-**Corollary 3.0′ [post-referee; not refereed].** 06 Conjecture H holds for every word in which every colour occurs at most
+**Corollary 3.0′ [post-referee (after R18); refereed in R19: correct].** 06 Conjecture H holds for every word in which every colour occurs at most
 twice: at every slot the one-step map `Γ` of 06 §7.2 satisfies (★), and `G = Γ^{(1)}⋯Γ^{(m)}` is 06 Def. 6.2. *Proof.* At a slot
 with `N = 0` the conjectured `h` is `0` and (★) reads `Φ = F` (no tree of the slot contains a pair with it, and its move crosses no
 strand of its colour); at a slot with `N = 1` it is Prop. 3.0(b) for the prefix ending there; the product formula follows by
@@ -543,7 +552,7 @@ degree (every klrw braid × every monomial), `R` the edge of Theorem 2.8, solved
 ### 3.6 Round 3: (Div*) — one null-homotopy of `Q̃`
 
 **Proposition 3.6 (the edge and both one-sided homotopies are one null-homotopy) [proved given (★) and (E); R18: correct
-with the two hypotheses added; (a), (b) revised post-referee for R3].** Let `u = u′·n` satisfy (M2), let `n` have one twin `a`
+with the two hypotheses added; (a), (b) revised post-referee for R3; R19: correct as revised].** Let `u = u′·n` satisfy (M2), let `n` have one twin `a`
 and a free linker, let `h` satisfy (★) at `n` and (E) (e.g. `h = h_H`, Prop. 3.0), `Γ = [[ζ, h],[0,1]] : Cone(Φ_n) → C(u)`, `R`
 the edge of Theorem 2.8, `Q = Q_n`, `δQ := ζ^{−1}(Q − Q^τ)` (`τ`: `x_a ↔ x_n`; a polynomial, Lemma 4.2), `e` the `x_n`-coefficient
 of `Q`.
@@ -569,7 +578,7 @@ the family F1 below occurring in `sl_4 ω_2 … sl_7 ω_2`, `D_4 ω_1`, `D_4 ω_
 source, `checks/18_logs/div_F1.log`; `Z = eh`, `zeh_F1.log`) and on the 13 words of §4.3; R18 found it solvable in the complete
 ansatz on five further F1 words (D_4 ω_4, sl_8 ω_2 ×2, D_5 ω_5, E_6 ω_1). *After this file:* `19_div_star_F1.md` Theorem 19.1
 proves (Div*) for every F1 word satisfying its local hypothesis (H) (which every F1 stack word of a minuscule poset satisfies,
-19 Lemma 1.1), with 16's Rule D, Rule X and `c = 0` [proved in 19, **not refereed**]. Beyond F1 (twin slots whose prefix has a
+19 Lemma 1.1), with 16's Rule D, Rule X and `c = 0` [proved in 19; refereed in R19: correct]. Beyond F1 (twin slots whose prefix has a
 twin pair) (Div*) remains open.
 
 **The suggested routes, examined.**
@@ -593,18 +602,18 @@ twin pair) (Div*) remains open.
 3. *The smallest family (route (c)).* **Family F1**: `p` has one twin and the prefix is otherwise multiplicity-free (both linkers are
    then free, `d′ = δ₀`, `G′ = 1`, `h = −r_cÊ`, Rule D has no completion terms). (Div*) in F1 is the four local rules D1–D4 of
    16 §3.1 on `C_L`, Rule X (X1–X4, valid there) on `C_R`, and `Z = eh`; a term-by-term proof was **not** completed here (it is
-   19 Theorem 19.1, not refereed). **Coverage [corrected after R18, point R4].** Classes per stack word `w = w′·p`:
+   19 Theorem 19.1, refereed in R19). **Coverage [corrected after R18, point R4].** Classes per stack word `w = w′·p`:
    * **A** — `p` without twin, `w′` multiplicity-free: one-stack data proved (Theorem 2.8(a), Prop. 4.1).
    * **B** — family F1 at `p`: the edge is Theorem 2.8(b), the dot lemma for `c_0` on the multiplicity-free `w′` is Prop. 4.1, and
      the only missing piece is the one-sided division homotopy of the side on which the word occurs: **(Div)_X** for the left
      stack `J·p` (X-datum, on `C_R`), **(Div)_Y** for the right stack `K′·p` (Y-datum, on `C_L`). Neither `Z = (δQ)·h` nor the
      full (Div*) is needed (Prop. 5.2 uses only the X-datum of the left and the Y-datum of the right stack). Both are proved in
-     19 Theorem 19.1 (b), (c) [not refereed].
+     19 Theorem 19.1 (b), (c) [refereed in R19].
    * **C** — `p` without twin, `w′` with exactly one twin pair `(y, b)`: **proved with no (Div*) at all** (Cor. 4.6′,
      post-referee, the argument of R18 R4: the twin-slot coefficient `γ_b` of the dot-lemma expansion vanishes).
    (Round 3 had C "needs (Div*) in F1 at that pair (Cor. 4.6)" and so put it in the third column; R18 showed `γ_b = 0`.)
 
-   | case | steps | both stacks in {A, C}: gluing map **proved** anti-chain (Thm 18.2, Cor. 4.6′) | both stacks in {A, B, C}: proved **modulo (Div)_X / (Div)_Y in F1** (= proved via 19 Thm 19.1, not refereed) |
+   | case | steps | both stacks in {A, C}: gluing map **proved** anti-chain (Thm 18.2, Cor. 4.6′) | both stacks in {A, B, C}: proved **modulo (Div)_X / (Div)_Y in F1** (= proved via 19 Thm 19.1, refereed in R19) |
    |---|---|---|---|
    | `sl_4 ω_2` | 6 | 4 (steps 1–4) | 6 (all) |
    | `sl_5 ω_2` | 12 | **6** (1, 4, 5, 7, 8, 9) | 10 (1–10) |
@@ -678,7 +687,7 @@ Over `A[Δ^{−1}]` (06 §9: `Δ = ∏_c∏_{i<j}(x_{c,i} − x_{c,j})²` is cen
 `Γ^{−1} = [[ζ^{−1}, −ζ^{−1}h],[0, 1]]`.
 
 **Lemma 4.2 (conjugated dots) [proved given (★) and (E); R18: the general formula correct, hypothesis (E) added (R2); part (c)
-post-referee, replacing the round-2 "in particular" (R3)].** Let `h` satisfy (★) and (E). Let `f` be a polynomial in `x_n`, `x_a`
+post-referee, replacing the round-2 "in particular" (R3); R19: (a)–(c) correct].** Let `h` satisfy (★) and (E). Let `f` be a polynomial in `x_n`, `x_a`
 and in symmetric functions of the dots of each other colour of `u′` (labelled, at the source).
 (a) `f` is a chain endomorphism of `Cone(Φ_n)`, and `Γ^{−1}fΓ = f·id + δf·h` (the second term in the block `C_R → C_L`, `δf` at the
 source), `δf := ζ^{−1}(f − f^τ)` (a polynomial), `f^τ` = `f` with `x_a ↔ x_n`. Hence `Γ^{−1}fΓ` is a polynomial chain
@@ -711,7 +720,7 @@ Checked: `X_n = x_n − h` is a chain map at every source, `x_n + h` fails at 8�
 (`F18_star.py`, `h = h_H`): `x_n − h`, `x_a + h`, `Q + (δQ)h` chain maps on `21342`, `12132`, `2132`, `675645`, `432432`, controls
 `Q`, `Q − (δQ)h`, `x_n + h` fail at half the sources.
 
-**Proposition 4.3 (the one-stack data of a twin slot, packaged) [proved; R18: correct; `e·h` replaced by `(δQ)·h` post-referee,
+**Proposition 4.3 (the one-stack data of a twin slot, packaged) [proved; R18: correct; R19: correct as revised; `e·h` replaced by `(δQ)·h` post-referee,
 R3].** With `𝔯 := R` in the block `C_L → C_R` and `𝔥 := diag(H^X, H^Y)`:
 `[D, 𝔯 + 𝔥] = [[FR + [d_R, H^X], Z],[0, RF + [d_L, H^Y]]]`, `Z := FH^Y + H^XF`. Hence **(Div)_X ∧ (Div)_Y ∧ `Z = (δQ)·h` ⟺
 `Q̃ = [D, 𝔯 + 𝔥]`** (`Z = e·h` under the pairing identity at `n`). *Proof.* Block multiplication; `d_LR + Rd_R = 0` (Theorem 2.8). ∎
@@ -719,7 +728,8 @@ R3].** With `𝔯 := R` in the block `C_L → C_R` and `𝔥 := diag(H^X, H^Y)`:
 statement that a certain cycle vanishes.)
 
 **Theorem 4.4 (recursion through a twin slot) [proved, given (★), (E), (i), (ii); R18: correct; statement adjusted post-referee
-for R3 and C3 — under the pairing identity at `n` it is the refereed statement, with the polynomiality clause made explicit].**
+for R3 and C3 — under the pairing identity at `n` it is the refereed statement, with the polynomiality clause made explicit;
+the revised statement re-checked in R19: correct].**
 Let `f` be a polynomial in `x_a, x_n` and symmetric functions of the dots of the other colours, symmetric in `x_a, x_n` (so `f` is
 central on `C(u)`), and `γ_n` a scalar such that `g := f − γ_nQ_n` contains no `x_n`; then `g` is central on `C(u′)` (`x_a` is the
 only dot of colour `c(n)` there). (For a linear form `f` and `Q_n` linear in `x_n` — the pairing identity at `n`, Lemma 4.2(c) —
@@ -773,7 +783,7 @@ multiplicity-free (Prop. 3.0(a), (c); this is the argument R18 found missing, R1
 Prop. 4.1); below `b`, Prop. 4.1. The coefficients are those of the triangular expansion, polynomial after multiplication by `μ`. ∎
 With two or more twin pairs, (ii) at the upper twin slots is open (computed exact by 16 in all its cases).
 
-**Corollary 4.6′ (class C needs no (Div*)) [proved post-referee; not refereed; the argument is R18's, point R4].** Let `w = w′·p`
+**Corollary 4.6′ (class C needs no (Div*)) [proved post-referee (after R18); refereed in R19: correct; the argument is R18's, point R4].** Let `w = w′·p`
 satisfy the pairing identity at every slot, let `p` have no twin and `w′` have exactly one twin pair `(y, b)` and be otherwise
 multiplicity-free (class C). Let `c_0 := Q_p − e_px_p` (`Q_p = P_p = q_{pℓ}` is one linear factor, `ℓ` the unique inner strand with
 `q_{pℓ} ≠ 1`, by the pairing identity at `p`).
@@ -912,7 +922,8 @@ divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the
 0. **(★) beyond F1** — round 1 claimed it for (M2) without proof (R18, R1). *Now:* proved in F1 (Prop. 3.0(a), the referee's
    argument) and for all (M2) one-twin words with `h = h_H` (Prop. 3.0(b)), **post-referee, not refereed**. Until that proof is
    refereed, every use of Prop. 3.1, Cor. 3.2, Prop. 3.6, Lemma 4.2, Prop. 4.3, Thm 4.4 and (d) at a twin slot whose prefix has a
-   twin pair is conditional on it.
+   twin pair is conditional on it. *(After R19: Prop. 3.0(b) refereed, correct; so this item is closed as far as one referee
+   pass goes.)*
 1. **The one-stack homotopies at a twin slot** (Prop. 3.6, Prop. 4.3). *At the top slot `p` of a stack word* with a twin only one
    side is needed: (Div)_X for the left stack `J·p`, (Div)_Y for the right stack `K′·p` (Prop. 5.2 uses the X-datum of the left and
    the Y-datum of the right stack). *At the outer slot `b` of a prefix twin pair* the full (Div*) — hypothesis (i) of Theorem 4.4, a
@@ -923,7 +934,7 @@ divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the
    the intertwiner world), Prop. 3.6 (reformulations). Open here: the second division (3.2) (`M mod ζ` has exchange terms), and the
    compatibility `Z = (δQ)h` (a cycle that must vanish); routes through `Cone(Φ_n)` with prefix-natural homotopies are obstructed
    (§3.6). Computed: (Div) on both sides (complete ansatz, 17 words), `Z = eh` for 16's Rule D / X′ (13 words), and 16's 106/106.
-   **In F1 it is proved in 19 (Theorem 19.1, for every F1 word satisfying (H); not refereed).** Smallest open case after 19: a twin
+   **In F1 it is proved in 19 (Theorem 19.1, for every F1 word satisfying (H); refereed in R19).** Smallest open case after 19: a twin
    slot whose prefix contains one twin pair (class B2 at the top slot, e.g. `213243`, `342312`).
 2. **Transfer intertwiner → tree world** of the homotopies of (3.1), (3.2) for prefixes with **linked** twin pairs (16's attached
    swaps (A2); `18_t1.py`). Not attempted further in round 2. ((★) itself does not need this transfer: Prop. 3.0(b).)
@@ -936,8 +947,9 @@ divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the
 
 ## 8. Status (README format)
 
-*Updated after R18.* "Refereed" = passed R18 (with the repairs listed in the REVISION NOTES); "post-referee" = new or rewritten
-after R18, **not refereed**.
+*Updated after R18, and after R19.* "Refereed" = passed R18 (with the repairs listed in the REVISION NOTES); "post-referee" = new or
+rewritten after R18. *After R19:* the post-referee items marked "R19" below passed one referee pass in R19 (correct; one cosmetic
+point, C8); the others are still **not refereed**.
 
 **Proved completely and refereed** (inputs: the relations, (F1), (F1′), (F3), 06 Props. 3.2–3.5, 4.2–4.4, Def./Thm. 6.2, Lemma
 5.0, 05 Prop. 3.3, 14 Props. 1.1 (main statement), 3.1, Theorem 9; each step cites them):
@@ -958,19 +970,20 @@ beyond F1 by the post-referee part (b)):
 * Prop. 3.1, Cor. 3.2 (only (★) needed); Prop. 3.6; Lemma 4.2 (a), (b) with `Q̃ = Q + (δQ)·h` (R3); Prop. 4.3; **Theorem 4.4**
   (given also (i), (ii); statement adjusted for R3, C3); Corollary 4.6 (modulo (i) at one slot); Theorem 18.2 (d), (e).
 
-**Proved post-referee, not refereed:**
+**Proved post-referee** (after R18):
 * **Prop. 3.0(b), (c)**: `G(w) = diag(G′⊗1, 1⊗G′)·Γ_H` and (★) for 06 Conjecture H's `h_H`, every (M2) one-twin word;
-  **Corollary 3.0′**: 06 Conjecture H for every word in which every colour occurs at most twice.
-* Lemma 4.2(c) (`δQ = e` under the pairing identity at `n`; the counterexamples are computed).
-* **Corollary 4.6′** (class C: dot lemma with no (Div*), `K = Σ_{j≠b}νγ_jY_j`; R18's argument written out) and Theorem 18.2
-  (c′); the corrected coverage table (§3.6).
-* Remark 6.2 (`R^X(∅ → {p})` is exactly the bare move).
-* Theorem 18.2 (f).
+  **Corollary 3.0′**: 06 Conjecture H for every word in which every colour occurs at most twice. — *R19: correct.*
+* Lemma 4.2(c) (`δQ = e` under the pairing identity at `n`; the counterexamples are computed). — *R19: correct.*
+* **Corollary 4.6′** (class C: dot lemma with no (Div*), `K = Σ_{j≠b}νγ_jY_j`; R18's argument written out) — *R19: correct* — and
+  Theorem 18.2 (c′) (not separately checked); the corrected coverage table (§3.6) (its lists reproduced by R19's classifier).
+* The revised Prop. 3.6, Prop. 4.3, Thm. 4.4 (`Q̃ = Q + (δQ)·h`) — *R19: correct.*
+* Remark 6.2 (`R^X(∅ → {p})` is exactly the bare move). — **not refereed**.
+* Theorem 18.2 (f). — not separately checked (a restatement of Prop. 3.0).
 
 **Proved assuming:** Theorem 18.1 assuming the one-stack homotopies (items 1–3 of §7) — i.e. Theorem 18.1 ⇐ (Div) on the side
 of each twin + (Dot), and its non-triviality ⇐ the `H_0`-span emptiness. For the steps with both stack words in {A, C}: proved
-(Thm 18.2 (a)–(c′); uses the post-referee Cor. 4.6′ when a word is in class C). With both in {A, B, C}: proved given (Div)_X /
-(Div)_Y in F1, which 19 Theorem 19.1 proves (not refereed).
+(Thm 18.2 (a)–(c′); uses the post-referee Cor. 4.6′, refereed in R19, when a word is in class C). With both in {A, B, C}: proved
+given (Div)_X / (Div)_Y in F1, which 19 Theorem 19.1 proves (refereed in R19).
 
 **Verified only by computation** (own scripts, exact over `ℚ`, negative controls in every test):
 * L1 ingredients (a)–(f) on all one-twin words of `sl_7 ω_2` (20), `D_6 ω_1` (8), `D_4 ω_3` (4), both linkers each (§2.5).

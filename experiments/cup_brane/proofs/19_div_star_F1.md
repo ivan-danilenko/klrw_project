@@ -2,7 +2,16 @@
 
 ## REVISION NOTES (2026-11-29, after the referee report R18 on 18 and the revision of 18; not a referee pass of 19)
 
-**19 itself is not refereed.** Its mathematics (§§1–6, Theorems 19.1, 19.2, the proof of 19.3) is unchanged. What changed:
+* **2026-11-29, after the referee report `R19_referee.md`** (one referee pass by a separate agent of the project: no fatal and
+  no repairable error, 8 cosmetic points C1–C8, 3 strengthenings S1–S3). C1–C7 applied in this file, C8 in 18: (C1) (H)(ii) is
+  now stated for the inner linker `z` only (§1.2; R19 S3 and its four test words); (C2) wording of Lemma 2.7 (S1); (C3) Rule X′ =
+  Rule X in F1 upgraded from computed to proved — new **Lemma 2.6′**, the referee's argument (R19 §B.1 item 13), checked line by
+  line by the fixer, *proof supplied by the referee, not independently refereed* (§§1.4, 2.6, 9); (C4) new **Remark 2.4′** (R19 S1,
+  computed on 5 words); (C5) notation in the second bullet below; (C6) what `19_local.py` does and does not check (§§3, 8, RESUME
+  NOTES); (C7) Theorem 19.3 cites 18 Cor. 4.6′ for class C. Status labels updated to "R19: correct". No other change of the
+  mathematics; nothing renumbered (the new numbers are 2.4′, 2.6′). The bullets below are the revision after R18, before R19.
+
+**19 itself is not refereed** (before R19). Its mathematics (§§1–6, Theorems 19.1, 19.2, the proof of 19.3) is unchanged. What changed:
 * **Citations of 18.** 18 has now passed one referee pass by a separate agent of the project (`R18_referee.md`: no fatal
   error) and was revised (`18_gluing_mult2.md`, REVISION NOTES). The six results Theorem 19.3 uses — 18 Prop. 4.1, Thm. 4.4,
   Prop. 4.5, Cor. 4.6, Prop. 5.2, Prop. 6.1 — were all judged correct by R18; none of their proofs was rewritten in the revision
@@ -12,8 +21,9 @@
 * **Hypotheses added to 18 by the revision, checked where 19 uses them** (Thm. 19.3, class C, at the twin slot `b`, word `w_{≤b}`):
   (★) — 18 R1: (★) is proved when the prefix at the twin slot is multiplicity-free (18 Prop. 3.0(a)); **in F1 the prefix at the
   twin slot is multiplicity-free, so (★) is proved there** (with `h = −r_cÊ`, the `h` of §1.4, where 19 already derives (★) from 06
-  Thm. 6.2 in the same way). (E), exchange shape — 18 R2: `−r_cÊ` is one bracket of the exchange `(a b)`, no two strands of one colour
-  crossing. `Q̃ = Q + (δQ)·h` — 18 R3: (H) implies the pairing identity at the twin slot (`P` is cubic in `x_n`, §1.3), so
+  Thm. 6.2 in the same way). (E), exchange shape — 18 R2: `−r_cÊ` is one bracket of the exchange `(y b)` at the twin slot `b`
+  (i.e. 19's `(a n)` for the word `w_{≤b}`), no two strands of one colour crossing *(first written "`(a b)`", which mixed the
+  notations of Theorem 19.1 and of class C; R19 C5)*. `Q̃ = Q + (δQ)·h` — 18 R3: (H) implies the pairing identity at the twin slot (`P` is cubic in `x_n`, §1.3), so
   `δQ = e` (18 Lemma 4.2(c)) and the `Q̃ = [[Q, e·h],[0, Q]]` of Theorem 19.1 (e) is exactly hypothesis (i) of the revised 18 Thm.
   4.4. 18 Thm. 4.4's `γ_n`: a scalar (the coefficient of `Q_b` in the triangular expansion, `Q_b` linear in `x_b`).
 * **Coverage (§7) brought into line with 18's corrected table** (R18 R4): a column "of which proved without 19" (both stack words in
@@ -31,14 +41,16 @@
   word satisfying (H) (§1.2), by the bracket calculus of 06 §3 + the dictionary (Lemma 2.5) + one identity per
   (equation, state of `a, z, z′`, target, bijection) (§§4–6). Consequences: Theorem 19.2 (one-stack data of F1 words) and
   Theorem 19.3 (gluing maps of the steps with both stacks in the classes A/B/C) **[proved, modulo 18's results
-  named there — refereed in R18 since; see REVISION NOTES]**. 19 itself is not refereed.
+  named there — refereed in R18 since; see REVISION NOTES]**. 19 was refereed in R19 (no error; 8 cosmetic points, applied).
 * **Findings.** (1) In F1 the division edge of 18 Thm. 2.8 is **not** the bare move: `R = β(I→I+n;1) + R₁`,
-  `R₁(I) = −r_c λ ε_a ε_z [x]_{I→I−a+z+n}` for `a ∈ I ∌ z` (Prop. 2.4). (2) Rule D and Rule X (= Rule X′ in F1, computed)
+  `R₁(I) = −r_c λ ε_a ε_z [x]_{I→I−a+z+n}` for `a ∈ I ∌ z` (Prop. 2.4). (2) Rule D and Rule X (= Rule X′ in F1: computed, and
+  after R19 proved by the referee's argument, Lemma 2.6′)
   are correct in every F1 configuration satisfying (H) — no counterexample, no correction. (3) `c = 0` works. (4) The
   products `X3·X^ψ`, `X4·X^ψ` vanish identically (§6).
 * **Checks (all exact, own scripts, negative controls):** closed forms (`19_closed.py`), dictionary (`19_dict.py`), weight
-  table (`19_wtable.py`, 75 rows on 49 words), proof model without the algebra (`19_engine.py`, 49 words), the 98 local
-  identities symbolically (`19_local.py`), the assembled `[D,𝔨] = Q̃` in the KLRW algebra (`19_assembled.py`: 33 words,
+  table (`19_wtable.py`, 75 rows on 49 words), proof model without the algebra (`19_engine.py`, 49 words; it derives the
+  contributions from the label positions), the arithmetic of the 98 local identities with the contributions as transcribed
+  from the text (`19_local.py`, symbolic; it does not re-derive the contributions — R19 C6), the assembled `[D,𝔨] = Q̃` in the KLRW algebra (`19_assembled.py`: 33 words,
   `2132`, `2312` and 28 words not among 18's 26, incl. `E_6`, `D_6`, `D_7`, `sl_8`), coverage (`19_coverage.py`).
 * Scripts: `checks/19_*.py`; logs `checks/19_logs/`. Nothing running at hand-back.
 
@@ -75,13 +87,22 @@ we write `ε_s := ε_s(I)` and `σ_{st} := ε_sε_t`. `A := [a∈I]`, `Z := [z�
 ### 1.2 The hypothesis (H)
 
 **(H)** (i) Among the slots `a < y < n` there are exactly two, `z < z′`, of colour adjacent to `c` (the *linkers*);
-(ii) both are *free*: `c(z), c(z′) ≠ k`, and no slot `y < z` (resp. `y < z′`) other than `a` has colour equal or adjacent
-to `c(z)` (resp. `c(z′)`); (iii) among the slots `y < a` and the red strand `W`, exactly one strand `ℓ₀` has `q_{aℓ₀} ≠ 1`
+(ii) the inner linker `z` is *free*: `c(z) ≠ k`, and no slot `y < z` other than `a` has colour equal or adjacent to `c(z)`;
+(iii) among the slots `y < a` and the red strand `W`, exactly one strand `ℓ₀` has `q_{aℓ₀} ≠ 1`
 (06 Def. 3.4): either `ℓ₀ = W` (then `c = k`) or `ℓ₀ = y₀`, a slot with `c(y₀) ∼ c` (then `c ≠ k`).
 
+*(Revised after R19, C1/S3.)* The first version required in (ii) that `z′` be free as well. That clause is never used: no term
+raises `z′`, and no weight below contains a pair `{z′, ℓ}` with `ℓ` not moved by the other factor (R19 §B.1 item 14). The referee
+found Theorem 19.1 exact on four words violating it [computed by the referee, `checks/R19_logs/violate.log`, `violate2.log`]:
+`42132`, `21432` (A_4, red 2; `z′` not free), `12342` (D_4, red 4; `c(z′) = k`), and `42312` (A_4, red 2), where only the
+*outer* linker is free — there the free linker plays the role of `z` with `z > z′`, and the sign bookkeeping of the text, which
+assumes `z < z′`, would have to be redone, so that case is computed only. (i) and (iii) are needed (R19: with three linkers, (b),
+(c) fail in every state; without (iii) Rule D, Rule X are not defined).
+
 *Consequences used below.* The slots of colour adjacent to `c` are exactly `y₀` (if any), `z`, `z′` (no slot follows `n`);
-`c(z) ≁ c(z′)` (by (ii) for `z′`); `q_{zℓ} = 1` for every strand `ℓ` inner to `z` other than `β` (the strand of `a`), and the same
-for `z′`; the strands `ℓ` with `q_{nℓ} ≠ 1` are `a, ℓ₀, z, z′`.
+`c(z) ≁ c(z′)` (two neighbours of `c` in the Dynkin forest are never adjacent, and `c(z) ≠ c(z′)` since in F1 every colour other
+than `c` occurs once; R19 §B.1 item 1; first version: "by (ii) for `z′`"); `q_{zℓ} = 1` for every strand `ℓ` inner to `z`
+other than `β` (the strand of `a`) (first version: "and the same for `z′`"); the strands `ℓ` with `q_{nℓ} ≠ 1` are `a, ℓ₀, z, z′`.
 
 **Lemma 1.1 [proved].** Every F1 stack word of a minuscule poset (more generally: every F1 word satisfying the pairing
 identity `δ_{c(j),k} + A_j − 2N_j = 1` at `j = a, n` and at the linkers) satisfies (H).
@@ -102,7 +123,8 @@ identity `δ_{c(j),k} + A_j − 2N_j = 1` at `j = a, n` and at the linkers) sati
     ζ := x_a − x_n,   ζ′ := x_n − x_a = −ζ;   P := r_c² p_n q_n q′_n,   q_4 := t′q_n + t q′_a.
 
 By (H) and 06 Def. 3.4: `P = ∏_{ℓ≠n} q_{nℓ}` (the bigon of `n`, 14 §0), `P_a = p_a` (the bigon of `a` with everything inner to it),
-`P_z = q_a`, `P_{z′} = q′_a` (bigons of the linkers, 18 §2.1). We write `r := r_c`.
+`P_z = q_a` (the bigon of the free linker, 18 §2.1; `P_{z′}` is not used, and equals `q′_a` when `z′` is free too). We write
+`r := r_c`.
 
 **Definition 1.2.** `Q := ⌊P/ζζ′⌋_{x_n}` (Euclidean division in `x_n`; 14 §0, 16 Def. 1.2), `e` := its `x_n`-coefficient
 (16 Def. 1.2 as repaired after R16).
@@ -123,12 +145,14 @@ By (L0)–(L1) below, `e = −r²λtt′` and `Q = −r²(λt q′_n + tt′ p_a
   That the division is exact is 18 Thm. 2.8; in F1 it is re-proved here with an explicit quotient (Prop. 2.4).
 * `H^Y := ` Rule D (16 §3.1 with R16's repair: `e` as in Def. 1.2; in F1 there are no completion terms, as `u′` has no twin
   pair). `H^X := ` Rule X (16 §3.2, its four terms X1–X4 with 16's signs). They are listed in bracket form in §2.6.
-  *Rule X′* (`εσ(Rule D)ε`, 16 §3.2′) coincides with Rule X at every source of every F1 word tested [computed: 45 words,
-  `19_closed.py` (f); and in the assembled check, `19_assembled.py`]; the theorem is stated and proved for Rule X.
+  *Rule X′* (`εσ(Rule D)ε`, 16 §3.2′) coincides with Rule X at every source of every F1 word satisfying (H) **[proved: Lemma
+  2.6′ — proof supplied by the referee (R19 §B.1 item 13), not independently refereed]** [also computed: 45 words, `19_closed.py`
+  (f); in the assembled check, `19_assembled.py`; by the referee with an own σ on 18 words, `R19_logs/sigma.log`]; the theorem is
+  stated and proved for Rule X. *(First version: "verified only by computation"; R19 C3.)*
 
 ### 1.5 The statement
 
-**Theorem 19.1 [proved].** Let `u = u′·n` be an F1 word satisfying (H). Then:
+**Theorem 19.1 [proved; R19: correct].** Let `u = u′·n` be an F1 word satisfying (H). Then:
 (a) `Ψ − d_Lk + kd_R ∈ ζ′·Hom(C_L, C_R)` with quotient `R = R^ψ + R₁`, where `R^ψ(I) = β(I→I+n; 1)` (the bare move of `n`,
     klrw basis braid) and `R₁(I) = −rλσ_{az}[x]_{I→I−a+z+n}` if `a ∈ I ∌ z`, `0` otherwise; `d_LR + Rd_R = 0`.
 (b) (Div)_Y: `RF + d_LH^Y + H^Yd_L = Q·id` on `C_L`.
@@ -241,6 +265,14 @@ by neither move of `j`, so no pair is moved by both factors) and the signs `ε_j
 `d_L, d_R` (Lemma 2.1 (c): `d_L, d_R` do not relabel). Then `ζ′(d_LR + Rd_R) = d_LΨ + Ψd_R − d_L²k + d_Lkd_R − d_Lkd_R + kd_R² = 0`
 (`d_L² = 0 = d_R²`: `PROOFS` Thm. 5, the colours of `u′` being distinct), and `ζ′` is cancelled (F1′). ∎
 
+**Remark 2.4′ (more general form; R19, strengthening S1) [computed on 5 words by the referee, `checks/R19_logs/edge_general.log`;
+not proved here].** For every F1 word with a free linker `z` — without (H)(i), (iii) — the closed form of Prop. 2.4 holds with
+`λ` replaced by the divided difference `δP_a := (P_a(x_n) − P_a(x_a))/ζ′` (`P_a` the bigon of `a` with everything inner to it;
+under (H), `δP_a = λ`): `R = R^ψ + R₁`, `R₁(I) = −r·δP_a·σ_{az}[x]_{I→I−a+z+n}` for `a ∈ I ∌ z`, `0` otherwise. The referee's
+words: `12342` (D_4, red 2), `21342` (D_4, red 2), `42312` (A_4, red 2), `123452` (D_5, red 2), `1231` (A_3, red 1) — one or three
+linkers, `deg P_a = 2`, inner linker not free; `R^ψ` alone fails. R19 observes that the proof above uses (H) only through the
+freeness of `z` (in the case `j = a` the two paths carry `P_a(x_β)` and `P_a(x_α)`); that argument is not written out here.
+
 ### 2.5 The dictionary
 
 The klrw basis braid `β(I→J; σ)` of 01 Def. B.10 (`PROOFS` §1.4) is the insertion-sort word: for `p = 1, …, N` the strand that
@@ -309,6 +341,36 @@ with `q_4^{(1,0)} = t`, `q_4^{(0,1)} = t′`, `q_4^{(1,1)} = q_4 = t′q_n + tq�
 with `q_3^{(0,0)} = q_4`, `q_3^{(0,1)} = t`, `q_3^{(1,0)} = t′` (16's `q_3`). The rules of 16 (`checks/16_rules.py`, `16_sigma1.py`) and
 these tables agree at every source (`19_closed.py` (e), (f)).
 
+**Lemma 2.6′ (Rule X′ = Rule X in F1) [proved after R19 — proof supplied by the referee (R19 §B.1 item 13, strengthening S2),
+checked line by line by the fixer, not independently refereed; computed: 45 words, `19_closed.py` (f); referee: own σ, 18 words,
+`R19_logs/sigma.log`].** Let `u` be an F1 word satisfying (H), σ the signed mirror ∘ transpose of 16 §3.2′, and `ε` a vertex
+sign with `σ(d) = εdε` (16's Rule X′ is `εσ(H^Y)ε`, `H^Y` = Rule D). Then `εσ(H^Y)ε = H^X` (Rule X) at every source of `C_R`.
+*Proof.* (1) *σ on brackets.* σ is an anti-automorphism `e_KAe_L → e_{L^c}Ae_{K^c}` fixing `r, t, u` (16 §3.2′; relation by
+relation, (R2) goes to its other half and the two sides of each (R4) relation acquire the same sign), extended to `𝒜` (σ fixes
+`ζ²`). By 06 Lemma 2.1(a) it sends `ψ ↦ ψ′` at a crossing of different colours and `φ ↦ −φ′` at a crossing of one colour
+(`′` = the mirrored letter). Mirroring sends `std K` to `std K^c` and `(L, τ)` to `(L^c, τ)`, and a reduced word read backwards
+and mirrored is reduced; relabelling the strands by their slots at the new source, `σ(f·[τ]_{K→L}) = (−1)^{#cc(τ)} f^τ·[τ]_{L^c→K^c}`
+(`τ ∈ {1, x}`; `f^τ` as in Lemma 2.1 (c); `#cc(τ) = 1` if `α, β` cross in `[τ]_{K→L}`, else `0`). Among the brackets of Rule D,
+`#cc = 1` exactly for `B_3`, `B_4`. Under `x`: `ζ′ ↦ ζ`, `p_a ↔ p_n`, `q_a ↔ q_n`, `q′_a ↔ q′_n`, and `q_4^{(Z,Z′)}` is invariant (L3).
+(2) *Vertex signs.* The `δ₀`-components of `D` are `(−1)^{#{i∈I:i>j}}m_j(I)` (Lemma 2.3, `PROOFS` Prop. 2), and
+`σ(m_j(I)) = (−1)^{N_j}m_j(I^c + j)` (the move of `j` crosses the `N_j` earlier slots of its colour once each). So `σ(d) = εdε`
+forces `ε(J)ε(J + j) = (−1)^{n−j+N_j}`, i.e. `ε(J) = ±(−1)^{Σ_{i∈J}(n−i+N_i)}` (R16's closed form); the `δ₀`-components connect the
+cube, so this holds up to a global sign, which cancels in `εσ(·)ε`. A Rule D term at `K ∈ C_L` raising `s ∈ {a, z}` goes to a term
+at `I′ := (K + s)^c ∈ C_R` raising `s`, and its sign `ε_s(K)` becomes `ε(I′)ε(I′ + s)ε_s(K) = (−1)^{n−s+N_s}(−1)^{n−s}ε_s(I′) = ε_s(I′)`
+(`N_a = N_z = 0`; `ε_s` on `C_R` counts `n`).
+(3) *States and presence.* Let `(A, Z, Z′)` be the state of `I′`. For `s = a`: `A = 0` and `K` has the state `(0, 1−Z, 1−Z′)`; for
+`s = z`: `Z = 0` and `K` has `(1−A, 0, 1−Z′)`. By the presence table of Rule D, at `I′` there are: `σ(D1)` iff `A = 0`; `σ(D4)` iff
+`A = 0`, `¬(Z ∧ Z′)` (the condition of X3); `σ(D2)` iff `Z = 0`, `Z′ = 1`; `σ(D3)` iff `A = 1`, `Z = 0` (the condition of X4).
+(4) *`[x]`-terms.* `σ(D4)` gives `−r q_4^{(1−Z,1−Z′)}ε_aζ^{−1}B^X_3`, and `q_4^{(1−Z,1−Z′)} = q_3^{(Z,Z′)}`: X3's `[x]`-term. `σ(D3)` gives
+`−rλq′_n^{1−Z′}ε_zζ^{−1}B^X_4`: X4's `[x]`-term.
+(5) *`Y_a`-terms (`A = 0`).* Rule X′: `(e/λ)ε_a` (`σ(D1)`) `− r²q_3^{(Z,Z′)}q_n^Zq′_n^{Z′}ε_aζ^{−1}` (`σ(D4)`, if `¬(Z∧Z′)`); Rule X:
+`(e/λ)ε_a` (X1, if `Z = Z′`) `− r²q_3^{(Z,Z′)}q_a^Zq′_a^{Z′}ε_aζ^{−1}` (X3, if `¬(Z∧Z′)`). The difference is `0` for `(Z,Z′) = (0,0), (1,1)`;
+for `(0,1)` it is `ε_a(e/λ − r²tζ^{−1}(q′_n − q′_a)) = ε_a(e/λ + r²tt′) = 0`, and for `(1,0)` the same with `(q, t′)` ((L2), (L4)).
+(6) *`Y_z`-terms (`Z = 0`).* Rule X′: `(e/t)ε_z` (`σ(D2)`, if `Z′ = 1`) `− r²λq′_a^{1−Z′}q′_n^{Z′}ε_zζ^{−1}` (`σ(D3)`, if `A = 1`); Rule X:
+`(e/t)ε_z` (X2, if `A ≠ Z′`) `− r²λq′_n^{1−Z′}q′_a^{Z′}ε_zζ^{−1}` (X4, if `A = 1`). For `A = 0` both sides are `(e/t)ε_z[Z′ = 1]`; for
+`A = 1` the difference is `∓ε_z(e/t + r²λt′) = 0` (`Z′ = 0`, resp. `1`; (L2), (L4)).
+(7) In F1 Rule D consists of D1–D4 (§1.4, no completion terms), so every term on either side has been compared. ∎
+
 **Table W [proved; each row checked from the label positions at every source of 49 F1 words, `19_wtable.py`].** The
 products of two brackets used in §§4–6 (Lemma 2.1 (a); "counted" = the pairs with `ord_s = ord_{s″} ≠ ord_{s′}`). Sources
 `I ∈ C_L` unless marked `R`; `ρ := [x]_{I→I−a+z+n}` (the bracket of `R₁`); `j̄` = the linker other than `j`; `[j̄] := [j̄ ∈ I]`.
@@ -362,8 +424,10 @@ of the same kind (the table's last column names the counted pairs; 19_wtable.py 
 
 **Lemma 2.7 (spectator lemma) [proved].** Let `T` be one of the terms D1–D4 (on `C_L`) or X1–X4 (on `C_R`), raising the slot
 `s ∈ {a, z}`, let `I` be a source and `j ∈ I∖{s, n}` a mover such that
- (S1) `T` is present at `I` and at `I−j`, with the same coefficient and the same dictionary data (true whenever `j ∉ {a,z,z′}`:
-      presence, coefficients and bigon factors depend only on the states of `a, z, z′`);
+ (S1) `T` is present at `I` and at `I−j`, with the same coefficient up to its Koszul sign `ε_s` (at `I−j` the coefficient differs by
+      `(−1)^{[j>s]}`; the proof treats the signs separately) and the same dictionary data (true whenever `j ∉ {a,z,z′}`:
+      presence, coefficients and bigon factors depend only on the states of `a, z, z′`) *(first version: "with the same
+      coefficient"; R19 C2)*;
  (S2) for every label `ℓ` moved by `T` with `q_{jℓ} ≠ 1`, the pair `{j, ℓ}` is not counted in either order of composition.
 Then `ε_j(I)L_j(I)·T(I−j) + T(I)·ε_j(I+s)L_j(I+s) = 0`. (S2) holds for every `j ∉ {a, z, z′, n}`; so **spectators cancel out of
 `[d, H]` entirely**, and the only movers that need attention are `a, z, z′`.
@@ -389,7 +453,11 @@ listed in §5. Every other (term, mover) pair with mover in `{a, z, z′}` is co
 
 All identities are polynomial (or rational in `ζ`) identities in `x_a, x_n, x_z, x_{z′}, π` and the parameters; each is checked
 symbolically by `checks/19_local.py` (generic symbols; with a negative control per identity: flipping the sign of any one
-contribution makes it fail), log `checks/19_logs/local.log`: **98 identities, 0 failures, all controls detected**.
+contribution makes it fail), log `checks/19_logs/local.log`: **98 identities, 0 failures, all controls detected**. *What this
+checks (R19 C6):* `19_local.py` re-adds the contributions **as transcribed from the text** (weights, signs and pull-backs as written
+in §§4–6), so it checks the arithmetic of each identity, not the derivation of its contributions. The derivation — every product
+computed from the label positions — is checked by the proof model `19_engine.py` (§8), and independently by the referee's
+`R19_model.py` (R19 §D: exactly the text's 79 cells with exactly the text's contributions).
 
 * **(L0)** `S(X) := p(X)(tX + s x_z)(t′X + s′x_{z′}) = s₃X³ + s₂X² + …` with `s₃ = λtt′`, `s₂ = tt′π + λt′s x_z + λts′x_{z′}`;
   `P = r²S(x_n)`. The quotient of a cubic `S(X)` by `(X − x_a)²` is `s₃X + 2s₃x_a + s₂`, so `P = (x_n − x_a)²·r²(s₃x_n + 2s₃x_a + s₂)
@@ -575,7 +643,7 @@ This completes the proof of Theorem 19.1.
 
 ## 7. Consequences
 
-**Theorem 19.2 (one-stack data of an F1 word) [proved, not refereed; uses 18 Prop. 4.1 (refereed in R18, unchanged)].** Let `u = u′·n` be
+**Theorem 19.2 (one-stack data of an F1 word) [proved; R19: correct; uses 18 Prop. 4.1 (refereed in R18, unchanged)].** Let `u = u′·n` be
 an F1 word satisfying (H) and the pairing identity at every slot of `u′`. Let `μ` be the least monomial with `μγ_j(c_0)`
 polynomial for all `j` (16 Prop. 1.4; `c_0 := Q − e x_n` is a central linear form on `C(u′)`, 16 Def. 1.2) and `K := Σ_jμγ_jY_j`
 (18 Prop. 4.1: `[d′, K] = μc_0`). Then `(R, H^Y := μH^Y_div − 1⊗K)` is a Y-datum and `(R, H^X := μH^X_div + K⊗1)` an X-datum of
@@ -584,9 +652,10 @@ normalisation `μ` (16 Def. 1.3): `μRF + [d_L, H^Y] = μe·x_n` on `C_L`, `μFR
 *Proof.* Theorem 19.1 (b), (c); `[d_L, 1⊗K] = 1⊗[d′,K] = μc_0` and `[d_R, K⊗1] = −[d′,K]⊗1 = −μc_0` (`d_L = 1⊗d′`, `d_R = −d′⊗1`; adding a
 far strand is a homomorphism). ∎
 
-**Theorem 19.3 (adjacent gluing maps) [proved, not refereed; modulo 18 Prop. 4.1, Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2,
+**Theorem 19.3 (adjacent gluing maps) [proved; R19: correct, modulo 18 Prop. 4.1, Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2,
 Prop. 6.1 — refereed in R18 (correct; after the revision of 18, Thm. 4.4 and Cor. 4.6 carry the hypotheses (★) and (E) at the twin
-slot, which hold here, see the proof) — and 14 Prop. 1.1 (refereed, R14_15)].** Let `S_{J′} → S_J` be an adjacent step of a minuscule cup brane
+slot, which hold here, see the proof; the revised Thm. 4.4 re-checked in R19) — for class C alternatively 18 Cor. 4.6′ (R19:
+correct) — and 14 Prop. 1.1 (refereed, R14_15)].** Let `S_{J′} → S_J` be an adjacent step of a minuscule cup brane
 with 12's default chains (so `p` is outermost in the left stack word `J·p` and in the right stack word `K′·p`; envelopes in the
 sign convention of `PROOFS` Prop. 6), and let each of the two stack words `w = w′·p` be of one of the classes
 * **A**: `p` has no twin, `w′` multiplicity-free;
@@ -599,7 +668,8 @@ anti-chain map `S_{J′} → S_J`, and `G(∅ → ∅) ≠ 0`.
 * class C: `R = Ψ_p`, `F = Φ_p` (no twin: the move of `p` crosses no strand of its colour, and no tree with mover `j < p` contains
   a pair `(·, p)`), `RF = FR = P_p = Q_p` (06 Prop. 3.5; `P_p` is one linear factor by the pairing identity), `H^Y = −1⊗K`,
   `H^X = K⊗1` with `[d′, K] = μc_0` on `C(w′)` from **18 Cor. 4.6**, whose hypothesis (i) at `b` is Theorem 19.1 (e) for the F1
-  word `w_{≤b}` (which satisfies (H) by Lemma 1.1).
+  word `w_{≤b}` (which satisfies (H) by Lemma 1.1) — **or from 18 Cor. 4.6′**, which needs no hypothesis (i): since `γ_b = 0`,
+  (i) enters Cor. 4.6 only through the vanishing summand `γ_b𝔨_b` (the cleaner citation; see the Remark below; R19 C7).
 *Proof.* *Hypotheses of the cited results.* Every stack word of a minuscule poset satisfies the pairing identity at every slot
 (09 Prop. 2.2 / 14 Def. 3.2; checked for every word used, `19_coverage.py`), so 18 Prop. 4.1 applies to the multiplicity-free
 prefixes. For class C: `w′` satisfies (M2) and has exactly one twin pair; `w_{≤b}` is an F1 word (its only pair is `(y,b)`, `b` its
@@ -617,7 +687,8 @@ the data entering it are `(μ_XR, H^X)` and `(μ_YR, H^Y)` (the edge carries the
 
 *Remark (after the revision of 18; not used above).* For class C the detour through Theorem 19.1 (e) is not needed: the twin-slot
 coefficient `γ_b` of the expansion of `c_0` vanishes and the dot-lemma homotopy is the Koszul sum `Σ_{j≠b}μγ_jY_j` on the tree cube
-of `w′` (18 Cor. 4.6′, R18's argument, post-referee and not refereed). So the steps with both words in {A, C} do not depend on 19.
+of `w′` (18 Cor. 4.6′, R18's argument, written post-R18; refereed in R19: correct). So the steps with both words in {A, C} do not
+depend on 19.
 
 *Not proved:* that `G(∅→∅)` is not null-homotopic (the `H_0`-span emptiness of 18 §6; computed elsewhere).
 
@@ -641,10 +712,11 @@ checked for every class-B word and for `w_{≤b}` of every class-C word — it h
 *(Revised after R18; see REVISION NOTES.)* The first seven rows reproduce 18's corrected coverage table (18 §3.6, after R18 R4):
 its column "modulo (Div)_X / (Div)_Y in F1" — 6, 10, 12, 12, 6, 6, 6 (round 3 of 18 called it "modulo (Div*) in F1") — is the
 column "Theorem 19.3 applies", which is now "proved, modulo the refereed results of 18 named in Theorem 19.3, and 19 itself (not
-refereed)"; its column "proved" — 4, 6, 6, 6, 4, 4, 4 (round 3 of 18 had 4 throughout; R18 added the steps with a class-C word) — is
-the last column here, which does not use 19 (class A: 18 Prop. 4.1; class C: 18 Cor. 4.6′, post-referee). The steps that need 19
-are exactly those with a class-B word on at least one side. The last column was computed by `checks/F18_coverage.py` (logs
-`F18_logs/coverage.log`, `coverage_more.log`), which also reproduces the "applies" lists. The other steps need (Div*) at a twin slot
+refereed)" [after R19: 19 refereed, correct]; its column "proved" — 4, 6, 6, 6, 4, 4, 4 (round 3 of 18 had 4 throughout; R18 added
+the steps with a class-C word) — is the last column here, which does not use 19 (class A: 18 Prop. 4.1; class C: 18 Cor. 4.6′,
+post-R18, refereed in R19). The steps that need 19 are exactly those with a class-B word on at least one side. The last column was
+computed by `checks/F18_coverage.py` (logs `F18_logs/coverage.log`, `coverage_more.log`), which also reproduces the "applies" lists;
+R19's own classifier reproduces every "applies" list and every "both in {A, C}" list on the 17 cases (`R19_logs/coverage.log`). The other steps need (Div*) at a twin slot
 whose prefix has a twin pair (class B2) or more than one prefix pair (class X) — not treated here.
 
 ## 8. Checks
@@ -657,7 +729,7 @@ All exact over `ℚ(r, t, u)` / `ℚ[r,t,u]`; own scripts; logs in `checks/19_lo
 | `19_dict.py` | Lemma 2.5 in the KLRW algebra, every source; control: bigon factor dropped | 0 failures; controls fail wherever the factor is `≠ 1` | `dict.log` |
 | `19_wtable.py` | Table W from the label positions, every row at every source | 75 rows, 0 mismatches on 49 words | `wtable.log` |
 | `19_engine.py` | proof model: all maps in bracket form (dictionary), products by Lemma 2.1 (a) from positions, no KLRW algebra; (Div)_Y, (Div)_X, `Z = eh` at every source; controls: sign of each of D1–D4, X1–X4 flipped, `R₁` dropped | exact on 49 F1 words (sl_4…sl_8 ω_2, D_4…D_7 ω_1, D_4 ω_3, E_6 ω_1/ω_6, D_6 ω_6, sl_8 ω_3); every control fails | `engine_F1.log` |
-| `19_local.py` | the identities (L0)–(L4) and every component identity of §§4–6, symbolically (sympy, generic symbols); control: each contribution's sign flipped | 98 identities, 0 failures; all controls detected | `local.log` |
+| `19_local.py` | the identities (L0)–(L4) and every component identity of §§4–6, symbolically (sympy, generic symbols), **with the contributions as transcribed from the text**: it checks the arithmetic, not the derivation of the contributions (that is `19_engine.py`; R19 C6); control: each contribution's sign flipped | 98 identities, 0 failures; all controls detected | `local.log` |
 | `19_assembled.py` | `[D, 𝔨] = Q̃` in the KLRW algebra (06_lib tree formula) at every vertex of `C(u)`, closed forms of §2; `d_LR + Rd_R = 0`; controls: each of D1–D4, X1–X4 flipped, `R₁` dropped, `e·h` dropped; and with Rule X′ in place of Rule X | **exact** on 33 words: `2132`, `2312`, three more of 18's 26 (`213452`, `5643215`, `123543`), and **28 not among them**: `D_6 ω_1` (`1234564`, `1234654`), `sl_8 ω_2` (`6756`, `67546`, `675436`, `6754326`, `67543216`, `21345672`), `E_6 ω_1/ω_6` (`134254`, `654324`, `1342564`, `6543214`, `654234`, `134524`, `1345624`, `6542314`), `D_6 ω_6` (`64534`, `64354`, `643254`, `645324`, `6453214`), `D_7 ω_1` (`12345675`, `12345765`), `sl_8 ω_3` (`3243`, `32143`, `56745`, `321453`, `567435`); every control fails at every word (e.g. `2132`: D1 12, D2 10, D3 8, D4 8, X1 6, X2 5, X3 7, X4 4, no `R₁` 9, no `eh` 4 of 16 vertices); Rule X′ in place of Rule X: exact | `assembled.log`, `assembled_8.log` |
 | `19_coverage.py` | classes per step, (H) and the pairing identity | table of §7 | `coverage.log` |
 
@@ -672,14 +744,20 @@ Thm. 9, 01 Def. B.10, the tree formula):
 * Lemmas 2.1–2.3, 2.5, 2.7, Table W; Proposition 2.4 (the edge of an F1 word in closed form, exact division, anti-chain).
 * **Theorem 19.1: (Div*) for every F1 word satisfying (H)**, with 16's Rule D, Rule X and `c = 0`: (Div)_Y, (Div)_X and
   `F H^Y + H^X F = e·h`. In particular 16's Rule D (in F1: D1–D4, no completion) and Rule X are correct in every F1 configuration
-  satisfying (H) — there is no counterexample to correct.
+  satisfying (H) — there is no counterexample to correct. ((H)(ii) only for the inner linker since R19, C1.)
+* *Refereed in R19* (no fatal or repairable error; cosmetic points C1–C7 applied here): all of the above, and Theorems 19.2, 19.3 below.
+* *After R19, proof supplied by the referee, not independently refereed:* **Lemma 2.6′** (Rule X′ = Rule X in F1; R19 S2).
 
-**Proved assuming results of 18 (refereed in R18; revised after it — the hypotheses added there hold in F1, see REVISION NOTES):**
-Theorem 19.2 (18 Prop. 4.1), Theorem 19.3 (18 Prop. 4.1, Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2, Prop. 6.1; and 14 Prop. 1.1,
-refereed): the gluing maps of the steps in the table of §7 are anti-chain maps with `G(∅→∅) ≠ 0`. **19 itself is not refereed.**
+**Proved assuming results of 18 (refereed in R18; revised after it — the hypotheses added there hold in F1, see REVISION NOTES;
+the revised Thm. 4.4 and Cor. 4.6′ re-checked in R19):** Theorem 19.2 (18 Prop. 4.1), Theorem 19.3 (18 Prop. 4.1, Thm. 4.4, Prop.
+4.5, Cor. 4.6 or Cor. 4.6′, Prop. 5.2, Prop. 6.1; and 14 Prop. 1.1, refereed): the gluing maps of the steps in the table of §7 are
+anti-chain maps with `G(∅→∅) ≠ 0`. 19 was refereed in R19 (correct, modulo these results of 18).
 
-**Verified only by computation:** Rule X′ = Rule X in F1 (45 words; not needed for Theorem 19.1); `h` = 11's transport row in F1 (it
-is proved to be 06 Def. 6.2's block, which is what (★) needs); the `H_0` non-triviality of `G(∅→∅)` (elsewhere).
+**Verified only by computation:** Remark 2.4′ (the edge for every F1 word with a free linker, `λ ↦ δP_a`; 5 words, by the
+referee); Theorem 19.1 on the four words violating the first version's (H)(ii) for `z′` (by the referee; for `42312` with `z > z′`
+the text's proof does not apply as written); `h` = 11's transport row in F1 (it is proved to be 06 Def. 6.2's block, which is what
+(★) needs); the `H_0` non-triviality of `G(∅→∅)` (elsewhere). *(Rule X′ = Rule X in F1 was listed here before R19; it is now
+Lemma 2.6′.)*
 
 **Remarks / corrections.**
 * In F1 the division edge is not the bare move: the hand-over terms of `ζ′^{−1}(−rX − d_Lk + kd_R)` cancel except at the mover `a`,
@@ -691,7 +769,7 @@ is proved to be 06 Def. 6.2's block, which is what (★) needs); the `H_0` non-t
   come from: `q_4^{(Z,Z′)}` and `q_3^{(Z,Z′)}` are divided differences of the linker bigons (§2.6).
 * Not treated: twin slots whose prefix has a twin pair (classes B2, X of the coverage), where 16's completion terms (A1), (A2) and
   the transfer through `G′` (18 §3 (ii)) enter. (After R18, (★) is available there too — 18 Prop. 3.0(b) with 06 Conjecture H's
-  `h_H`, post-referee and not refereed — but (Div*) itself is open there.)
+  `h_H`, written post-R18 and refereed in R19 — but (Div*) itself is open there.)
 
 **Scripts** (`proofs/checks/`, `sage -python` except `19_local.py`, plain `python3`): `19_lib.py` (closed forms, Rule D, Rule X,
 access to the reference code), `19_closed.py`, `19_dict.py`, `19_engine.py`, `19_wtable.py`, `19_local.py`, `19_assembled.py`,
