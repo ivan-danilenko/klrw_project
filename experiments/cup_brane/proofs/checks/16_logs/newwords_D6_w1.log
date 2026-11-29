@@ -1,0 +1,7 @@
+  123465432   red 1 (new): Rule D fails at 0 of 256, Rule X' fails at 0 of 256 [15.4s]
+  12346543    red 1 (new): Rule D fails at 0 of 128, Rule X' fails at 0 of 128 [5.5s]
+  1234654     red 1 (new): Rule D fails at 0 of 64, Rule X' fails at 0 of 64 [2.3s]
+  1234564     red 1 (new): Rule D fails at 0 of 64, Rule X' fails at 0 of 64 [1.4s]
+  12345643    red 1 (new): Rule D fails at 0 of 128, Rule X' fails at 0 of 128 [3.4s]
+  123456432   red 1 (new): Rule D fails at 0 of 256, Rule X' fails at 0 of 256 [10.2s]
+SUMMARY D6 w1: 6 one-twin words (6 new); Rule D exact 6, Rule X' exact 6 (new: 6, 6)

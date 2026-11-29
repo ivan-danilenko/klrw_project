@@ -1,0 +1,27 @@
+brane_D5_w1:1->0 p=p1 J=[] counts={'AB': 128, 'BC': 160, 'BBY': 684, 'p_exchanged_BBY': 80, 'p_exchanged_BC': 32}
+   Y: word 12354321 red 1 N=1 mu0=r_2^2*r_3^2*t_2_3^2*t_3_2*t_3_4*t_3_5 nR=160 nH=684 tensorR=(0, {}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_1^2*r_2^2*r_3^2*t_1_2^2*u_1*t_2_3^2*t_3_2*t_3_4*t_3_5'] [7.2s]
+   X: word 1 red 1 N=0 mu0=-r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_2*t_3_4*t_3_5 nR=1 nH=0 tensorR=(127, {1: [-1], 0: [1]}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_1^2*r_2^2*r_3^2*t_1_2^2*u_1*t_2_3^2*t_3_2*t_3_4*t_3_5'] [0.0s]
+brane_D5_w1:2->1 p=p2 J=['p1'] counts={'AB': 128, 'BBX': 64, 'BC': 160, 'BBY': 528, 'p_exchanged_BBY': 80, 'p_exchanged_BC': 32}
+   Y: word 1235432 red 1 N=1 mu0=r_3^2*u_1*t_3_4*t_3_5 nR=80 nH=264 tensorR=(64, {1: [-1]}, 0) tensorH=(63, {1: [-1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_2^2*r_3^2*u_1*t_2_1*t_2_3^2*t_3_4*t_3_5'] [2.3s]
+   X: word 12 red 1 N=0 mu0=-r_2^2*r_3^2*u_1*t_2_3^2*t_3_4*t_3_5 nR=2 nH=1 tensorR=(126, {1: [-1], 0: [1]}, 0) tensorH=(63, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_2^2*r_3^2*u_1*t_2_1*t_2_3^2*t_3_4*t_3_5'] [0.0s]
+brane_D5_w1:3->2 p=p3 J=['p1', 'p2'] counts={'AB': 128, 'BBX': 128, 'BC': 160, 'BBY': 368, 'p_exchanged_BBY': 80, 'p_exchanged_BC': 32}
+   Y: word 123543 red 1 N=1 mu0=u_1*t_2_1 nR=40 nH=92 tensorR=(96, {1: [-1], 0: [1]}, 0) tensorH=(93, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_3^2*u_1*t_2_1*t_3_2*t_3_4*t_3_5'] [0.4s]
+   X: word 123 red 1 N=0 mu0=-r_3^2*u_1*t_2_1*t_3_4*t_3_5 nR=4 nH=4 tensorR=(124, {1: [-1], 0: [1]}, 0) tensorH=(93, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_3^2*u_1*t_2_1*t_3_2*t_3_4*t_3_5'] [0.0s]
+brane_D5_w1:4->3 p=p4 J=['p1', 'p2', 'p3'] counts={'AB': 128, 'BBX': 192, 'BC': 128, 'BBY': 192}
+   Y: word 12354 red 1 N=0 mu0=-u_1*t_2_1*t_3_2 nR=16 nH=24 tensorR=(112, {1: [-1], 0: [1]}, 0) tensorH=(98, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-u_1*t_2_1*t_3_2*t_4_3'] [0.1s]
+   X: word 1234 red 1 N=0 mu0=-u_1*t_2_1*t_3_2 nR=8 nH=12 tensorR=(120, {1: [-1], 0: [1]}, 0) tensorH=(105, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-u_1*t_2_1*t_3_2*t_4_3'] [0.0s]
+brane_D5_w1 5->3: skipped (chains)
+brane_D5_w1:6->4 p=p5 J=['p1', 'p2', 'p3', 'p4'] counts={'AB': 128, 'BBX': 192, 'BC': 128, 'BBY': 192}
+   Y: word 1235 red 1 N=0 mu0=u_1*t_2_1*t_3_2 nR=8 nH=12 tensorR=(120, {1: [-1], 0: [1]}, 0) tensorH=(105, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['u_1*t_2_1*t_3_2*t_5_3'] [0.0s]
+   X: word 12345 red 1 N=0 mu0=u_1*t_2_1*t_3_2 nR=16 nH=24 tensorR=(112, {1: [-1], 0: [1]}, 0) tensorH=(98, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['u_1*t_2_1*t_3_2*t_5_3'] [0.1s]
+brane_D5_w1 6->5: skipped (chains)
+brane_D5_w1:7->6 p=p6 J=['p1', 'p2', 'p3', 'p4', 'p5'] counts={'AB': 160, 'BBX': 336, 'p_exchanged_BBX': 80, 'BC': 128, 'BBY': 128, 'p_exchanged_AB': 32}
+   Y: word 123 red 1 N=0 mu0=r_3^2*u_1*t_2_1*t_3_4*t_3_5 nR=4 nH=4 tensorR=(124, {1: [-1], 0: [1]}, 0) tensorH=(93, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['r_3^2*u_1*t_2_1*t_3_2*t_3_4*t_3_5'] [0.0s]
+   X: word 123453 red 1 N=1 mu0=-u_1*t_2_1 nR=40 nH=84 tensorR=(96, {1: [-1], 0: [1]}, 0) tensorH=(93, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['r_3^2*u_1*t_2_1*t_3_2*t_3_4*t_3_5'] [0.8s]
+brane_D5_w1:8->7 p=p7 J=['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] counts={'AB': 160, 'BBX': 488, 'p_exchanged_BBX': 80, 'BC': 128, 'BBY': 64, 'p_exchanged_AB': 32}
+   Y: word 12 red 1 N=0 mu0=r_2^2*r_3^2*u_1*t_2_3^2*t_3_4*t_3_5 nR=2 nH=1 tensorR=(126, {1: [-1], 0: [1]}, 0) tensorH=(63, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['r_2^2*r_3^2*u_1*t_2_1*t_2_3^2*t_3_4*t_3_5'] [0.0s]
+   X: word 1234532 red 1 N=1 mu0=-r_3^2*u_1*t_3_4*t_3_5 nR=80 nH=244 tensorR=(64, {1: [-1]}, 0) tensorH=(63, {1: [-1]}, 0) R-anti-bad=0 H-nondiag=0 b=['r_2^2*r_3^2*u_1*t_2_1*t_2_3^2*t_3_4*t_3_5'] [1.5s]
+brane_D5_w1:9->8 p=p8 J=['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'] counts={'AB': 160, 'BBX': 644, 'p_exchanged_BBX': 80, 'BC': 128, 'p_exchanged_AB': 32}
+   Y: word 1 red 1 N=0 mu0=r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_4*t_3_5 nR=1 nH=0 tensorR=(127, {1: [-1], 0: [1]}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['r_1^2*r_2^2*r_3^2*t_1_2^2*u_1*t_2_3^2*t_3_4*t_3_5'] [0.0s]
+   X: word 12345321 red 1 N=1 mu0=-r_2^2*r_3^2*t_2_3^2*t_3_4*t_3_5 nR=160 nH=644 tensorR=(0, {}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['r_1^2*r_2^2*r_3^2*t_1_2^2*u_1*t_2_3^2*t_3_4*t_3_5'] [6.3s]
+wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/16_data/onestack_brane_D5_w1.json

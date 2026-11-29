@@ -1,0 +1,4 @@
+first_A5_w3_s2 p=p4 J=['p1'] counts={'AB': 256, 'BBX': 128, 'BC': 320, 'BBY': 904, 'p_exchanged_BBY': 200, 'p_exchanged_BC': 64}
+   Y: word 34523124 red 3 N=1 mu0=r_3^2*t_3_2*u_3 nR=160 nH=452 tensorR=(128, {1: [-1]}, 0) tensorH=(124, {1: [-1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_3^2*r_4^2*t_3_2*u_3*t_4_3^2*t_4_5'] [5.3s]
+   X: word 34 red 3 N=0 mu0=-r_3^2*r_4^2*t_3_2*u_3*t_4_3*t_4_5 nR=2 nH=1 tensorR=(254, {1: [-1], 0: [1]}, 0) tensorH=(127, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_3^2*r_4^2*t_3_2*u_3*t_4_3^2*t_4_5'] [0.0s]
+wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/16_data/onestack_first_A5_w3_s2.json

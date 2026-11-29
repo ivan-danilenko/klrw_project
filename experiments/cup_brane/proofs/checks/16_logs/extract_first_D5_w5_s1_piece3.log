@@ -1,0 +1,4 @@
+first_D5_w5_s1_piece3 p=p2 J=['p1'] counts={'AB': 130, 'BBX': 37, 'BBY': 551, 'BC': 79, 'p_exchanged_BBY': 202, 'p_exchanged_BC': 33}
+   Y: word 435234123 red 4 N=2 mu0=-r_2^2*r_4^2*t_2_1*t_2_3*t_4_3*u_4*u_5 nR=66 nH=447 tensorR=(9, {1: [-1]}, 0) tensorH=(9, {1: [-1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_2^2*r_3^4*r_4^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_3_5*t_4_3*u_4*u_5'] [3.4s]
+   X: word 53 red 5 N=0 mu0=-r_2^2*r_3^4*r_4^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_4_3*u_4*u_5 nR=2 nH=1 tensorR=(128, {1: [-1], 0: [1]}, 0) tensorH=(36, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_2^2*r_3^4*r_4^2*t_2_1*t_2_3*t_3_2^2*t_3_4^2*t_3_5*t_4_3*u_4*u_5'] [0.0s]
+wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/16_data/onestack_first_D5_w5_s1_piece3.json

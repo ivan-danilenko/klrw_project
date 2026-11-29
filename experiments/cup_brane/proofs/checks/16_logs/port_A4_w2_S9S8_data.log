@@ -1,0 +1,1 @@
+step 0 (p=p6, J=['p1', 'p2', 'p3', 'p4', 'p5']): words X 213243 (N=1) / Y 3 (N=0), lam=r_2^2*t_2_1*u_2*u_3, mu=r_2^2*r_3^2*t_2_1*t_3_2^2*t_3_4*u_2, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 172; negctrl detected, other sign fails: True [3.4s]

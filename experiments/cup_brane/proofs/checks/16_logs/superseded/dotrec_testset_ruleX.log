@@ -1,0 +1,67 @@
+  Y 34231       red 3 N=0 M=u_3*t_2_3: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 16; datum fails at 0 sources [0.4s]
+  Y 45342       red 4 N=0 M=u_4*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 16; datum fails at 0 sources [0.3s]
+  Y 453421      red 4 N=0 M=u_4*t_2_3*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [0.4s]
+  Y 4325431     red 4 N=0 M=u_4*t_2_3*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 64; datum fails at 0 sources [1.4s]
+  Y 124321      red 1 N=1 M=r_2^2*t_2_3*t_2_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [1.3s]
+  Y 321423      red 3 N=1 M=r_2^2*t_2_1*t_2_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [1.2s]
+  Y 321432      red 3 N=1 M=r_3^2*u_3*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [1.3s]
+  Y 342312      red 3 N=1 M=r_3^2*u_3*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [1.1s]
+  Y 432543      red 4 N=1 M=r_4^2*u_4*t_4_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [0.8s]
+  Y 1235432     red 1 N=1 M=r_3^2*u_1*t_3_4*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 64; datum fails at 0 sources [4.0s]
+  Y 4325143     red 4 N=1 M=r_4^2*u_4*t_4_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 64; datum fails at 0 sources [3.8s]
+  Y 12354321    red 1 N=1 M=r_2^2*r_3^2*t_2_3^2*t_3_4*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 128; datum fails at 0 sources [12.1s]
+  Y 34523124    red 3 N=1 M=r_3^2*u_3*t_3_2: dot lemma on C(w'): [d,K] = M c0 fails at 48 (R->L block at 48) of 128; datum fails at 48 sources [10.6s]
+  Y 34523412    red 3 N=1 M=r_3^2*u_3*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 28 (R->L block at 0) of 128; datum fails at 28 sources [10.7s]
+  Y 43215324    red 4 N=1 M=r_3^2*t_3_2*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 28 (R->L block at 28) of 128; datum fails at 28 sources [11.5s]
+  Y 43215342    red 4 N=1 M=r_3^2*u_4*t_3_4*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 128; datum fails at 0 sources [10.7s]
+  Y 43251432    red 4 N=1 M=r_3^2*r_4^2*u_4*t_3_4^2*t_4_5: dot lemma on C(w'): [d,K] = M c0 fails at 38 (R->L block at 28) of 128; datum fails at 38 sources [10.2s]
+  Y 5432651432  red 5 N=1 M=r_3^2*r_4^2*r_5^2*u_5*t_3_4^2*t_4_5^2*t_5_6: dot lemma on C(w'): [d,K] = M c0 fails at 242 (R->L block at 116) of 512; datum fails at 242 sources [177.0s]
+  X 21324       red 2 N=0 M=u_2*t_3_2: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 16; datum fails at 0 sources [0.3s]
+  X 213245      red 2 N=0 M=u_2*t_3_2*t_4_3: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [0.4s]
+  X 2314235     red 2 N=0 M=u_2*t_3_2*t_4_3: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 64; datum fails at 0 sources [1.5s]
+  X 123421      red 1 N=1 M=r_2^2*t_2_3*t_2_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [12.1s]
+  X 213243      red 2 N=1 M=r_2^2*u_2*t_2_1: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 12 sources [1.1s]
+  X 231423      red 2 N=1 M=r_2^2*u_2*t_2_1: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 12 sources [0.9s]
+  X 321423      red 3 N=1 M=r_2^2*t_2_1*t_2_4: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 32; datum fails at 0 sources [0.7s]
+  X 1234532     red 1 N=1 M=r_3^2*u_1*t_3_4*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 64; datum fails at 0 sources [2.5s]
+  X 2314523     red 2 N=1 M=r_2^2*u_2*t_2_1: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 64; datum fails at 24 sources [3.2s]
+  X 12345321    red 1 N=1 M=r_2^2*r_3^2*t_2_3^2*t_3_4*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 128; datum fails at 0 sources [9.4s]
+  X 23145234    red 2 N=1 M=r_2^2*r_3^2*u_2*t_2_1*t_3_2^2: dot lemma on C(w'): [d,K] = M c0 fails at 38 (R->L block at 28) of 128; datum fails at 56 sources [15.3s]
+  X 53214325    red 5 N=1 M=r_3^2*t_3_2*t_3_4: dot lemma on C(w'): [d,K] = M c0 fails at 28 (R->L block at 28) of 128; datum fails at 28 sources [9.7s]
+  X 53214352    red 5 N=1 M=r_3^2*u_5*t_3_4*t_3_5: dot lemma on C(w'): [d,K] = M c0 fails at 0 (R->L block at 0) of 128; datum fails at 48 sources [15.6s]
+  X 231456234   red 2 N=1 M=r_2^2*r_3^2*u_2*t_2_1*t_3_2^2: dot lemma on C(w'): [d,K] = M c0 fails at 76 (R->L block at 56) of 256; datum fails at 112 sources [34.2s]
+  X 2314562345  red 2 N=1 M=r_2^2*r_3^2*r_4^2*u_2*t_2_1*t_3_2^2*t_4_3^2: dot lemma on C(w'): [d,K] = M c0 fails at 242 (R->L block at 116) of 512; datum fails at 303 sources [141.8s]
+SUMMARY dotrec: 33 words with twins in the prefix, datum exact 20, dot lemma exact 24
+   Y 34231        dot lemma ok  datum EXACT
+   Y 45342        dot lemma ok  datum EXACT
+   Y 453421       dot lemma ok  datum EXACT
+   Y 4325431      dot lemma ok  datum EXACT
+   Y 124321       dot lemma ok  datum EXACT
+   Y 321423       dot lemma ok  datum EXACT
+   Y 321432       dot lemma ok  datum EXACT
+   Y 342312       dot lemma ok  datum EXACT
+   Y 432543       dot lemma ok  datum EXACT
+   Y 1235432      dot lemma ok  datum EXACT
+   Y 4325143      dot lemma ok  datum EXACT
+   Y 12354321     dot lemma ok  datum EXACT
+   Y 34523124     dot lemma FAILS 48 (R->L 48)  datum fails 48
+   Y 34523412     dot lemma FAILS 28 (R->L 0)  datum fails 28
+   Y 43215324     dot lemma FAILS 28 (R->L 28)  datum fails 28
+   Y 43215342     dot lemma ok  datum EXACT
+   Y 43251432     dot lemma FAILS 38 (R->L 28)  datum fails 38
+   Y 5432651432   dot lemma FAILS 242 (R->L 116)  datum fails 242
+   X 21324        dot lemma ok  datum EXACT
+   X 213245       dot lemma ok  datum EXACT
+   X 2314235      dot lemma ok  datum EXACT
+   X 123421       dot lemma ok  datum EXACT
+   X 213243       dot lemma ok  datum fails 12
+   X 231423       dot lemma ok  datum fails 12
+   X 321423       dot lemma ok  datum EXACT
+   X 1234532      dot lemma ok  datum EXACT
+   X 2314523      dot lemma ok  datum fails 24
+   X 12345321     dot lemma ok  datum EXACT
+   X 23145234     dot lemma FAILS 38 (R->L 28)  datum fails 56
+   X 53214325     dot lemma FAILS 28 (R->L 28)  datum fails 28
+   X 53214352     dot lemma ok  datum fails 48
+   X 231456234    dot lemma FAILS 76 (R->L 56)  datum fails 112
+   X 2314562345   dot lemma FAILS 242 (R->L 116)  datum fails 303

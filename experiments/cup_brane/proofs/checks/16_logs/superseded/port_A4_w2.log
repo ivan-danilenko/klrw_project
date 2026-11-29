@@ -1,0 +1,13 @@
+step 0 (p=p1): not covered (prefix with twins: the dot lemma needs the 2-cells (not cove)
+step 1 (p=p2): not covered (prefix with twins: the dot lemma needs the 2-cells (not cove)
+step 2 (p=p3, J=['p1']): words X 23 (N=0) / Y 34213 (N=1), lam=r_3^2*t_3_4*u_2*u_3, mu=u_2, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 148; negctrl detected, other sign fails: True [1.8s]
+step 3 (p=p3, J=['p1', 'p2']): words X 213 (N=0) / Y 3423 (N=1), lam=r_3^2*t_3_4*u_2*u_3, mu=u_2, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 148; negctrl detected, other sign fails: True [0.7s]
+step 4 (p=p2, J=['p1', 'p3']): words X 231 (N=0) / Y 3421 (N=0), lam=t_2_3*u_2*u_3, mu=t_2_3*u_2*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 112; negctrl detected, other sign fails: True [0.6s]
+step 5 (p=p5, J=['p1', 'p3']): words X 234 (N=0) / Y 3214 (N=0), lam=t_3_2*u_2*u_3, mu=t_3_2*u_2*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 112; negctrl detected, other sign fails: True [0.7s]
+step 6 (p=p4, J=['p1', 'p2', 'p3']): words X 2132 (N=1) / Y 342 (N=0), lam=u_3, mu=r_2^2*t_2_1*u_2*u_3, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 140; negctrl detected, other sign fails: True [0.7s]
+step 7 (p=p5, J=['p1', 'p2', 'p3']): words X 2134 (N=0) / Y 324 (N=0), lam=t_3_2*u_2*u_3, mu=t_3_2*u_2*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 112; negctrl detected, other sign fails: True [0.4s]
+step 8 (p=p2, J=['p1', 'p3', 'p5']): words X 2341 (N=0) / Y 321 (N=0), lam=t_2_3*u_2*u_3, mu=t_2_3*u_2*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 112; negctrl detected, other sign fails: True [0.8s]
+step 9 (p=p5): not covered (prefix with twins: the dot lemma needs the 2-cells (not cove)
+step 10 (p=p4, J=['p1', 'p2', 'p3', 'p5']): words X 21342 (N=1) / Y 32 (N=0), lam=u_3, mu=r_2^2*t_2_1*u_2*u_3, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 140; negctrl detected, other sign fails: True [0.5s]
+step 11 (p=p6): not covered (prefix with twins: the dot lemma needs the 2-cells (not cove)
+SUMMARY A4 w2: 12 steps, covered 8, pass 8, H_0 non-trivial 8

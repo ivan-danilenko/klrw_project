@@ -1,0 +1,50 @@
+== 15_data/brane_D4_w3.json
+  2->0   order 2 movers ['p1', 'p2'] root True terms 151
+        mover regions: [(('BC', 'AB'), 51), (('BC', 'AC'), 32), (('AC', 'AB'), 20), (('BB', 'BC'), 12), (('BB', 'AB'), 10), (('AB', 'AB'), 8), (('BB', 'AC'), 8), (('BC', 'BC'), 8), (('BB', 'BB'), 2)]
+        other moves (class, mover exchanged): [(('Y', True), 91), (('none', False), 32), (('Y', False), 28)]
+  3->0   order 3 movers ['p1', 'p2', 'p4'] root True terms 102
+        mover regions: [(('BC', 'AC', 'AB'), 18), (('AC', 'AC', 'AB'), 12), (('BC', 'AC', 'AC'), 12), (('AC', 'AB', 'AB'), 5), (('BC', 'AB', 'AC'), 5), (('BC', 'AC', 'BC'), 5), (('AB', 'AC', 'AB'), 4), (('AB', 'BC', 'AB'), 4), (('AC', 'BC', 'AB'), 4), (('BC', 'AB', 'AB'), 4), (('BB', 'AC', 'AC'), 4), (('BB', 'BC', 'AC'), 4), (('BC', 'BC', 'AB'), 4), (('BC', 'BC', 'AC'), 4), (('AB', 'AB', 'AB'), 2), (('BB', 'AC', 'AB'), 2), (('BB', 'AB', 'AC'), 2), (('BC', 'AB', 'BC'), 2), (('BB', 'AC', 'BC'), 2), (('BC', 'BC', 'BC'), 2), (('BB', 'BC', 'BC'), 1)]
+        other moves (class, mover exchanged): [(('Y', True), 78), (('none', False), 16), (('Y', False), 8)]
+  3->1   order 2 movers ['p2', 'p4'] root True terms 112
+        mover regions: [(('BC', 'AB'), 36), (('AC', 'AB'), 20), (('BC', 'AC'), 20), (('AB', 'AB'), 8), (('BB', 'AB'), 8), (('BB', 'AC'), 8), (('BC', 'BC'), 8), (('BB', 'BC'), 4)]
+        other moves (class, mover exchanged): [(('Y', True), 50), (('none', False), 32), (('Y', False), 16), (('X', False), 8), (('mixed', True), 6)]
+  4->0   order 3 movers ['p1', 'p2', 'p3'] root True terms 101
+        mover regions: [(('BC', 'AC', 'AB'), 18), (('AC', 'AC', 'AB'), 12), (('BC', 'AC', 'AC'), 12), (('AC', 'AB', 'AB'), 5), (('AC', 'AB', 'BC'), 5), (('BC', 'AC', 'BC'), 5), (('AB', 'AC', 'AB'), 4), (('AB', 'BC', 'AB'), 4), (('AC', 'BC', 'AB'), 4), (('BC', 'AB', 'AB'), 4), (('BB', 'AC', 'AC'), 4), (('BC', 'AB', 'BC'), 4), (('BC', 'BC', 'AB'), 4), (('BC', 'BC', 'AC'), 4), (('AB', 'AB', 'AB'), 2), (('AB', 'AB', 'BC'), 2), (('AB', 'BC', 'BC'), 2), (('BB', 'AC', 'AB'), 2), (('BB', 'BC', 'AC'), 2), (('BC', 'BC', 'BC'), 2)]
+        other moves (class, mover exchanged): [(('Y', True), 77), (('none', False), 16), (('Y', False), 8)]
+  4->1   order 2 movers ['p2', 'p3'] root True terms 116
+        mover regions: [(('BC', 'AB'), 36), (('AC', 'AB'), 20), (('BC', 'AC'), 20), (('AB', 'AB'), 8), (('AB', 'BC'), 8), (('BB', 'AB'), 8), (('BB', 'BC'), 8), (('BC', 'BC'), 8)]
+        other moves (class, mover exchanged): [(('Y', True), 50), (('none', False), 32), (('Y', False), 16), (('mixed', True), 10), (('X', False), 8)]
+  5->0   order 4 movers ['p1', 'p2', 'p3', 'p4'] root True terms 46
+        mover regions: [(('BC', 'AC', 'AC', 'AB'), 6), (('BC', 'AC', 'AB', 'AC'), 6), (('AC', 'AC', 'AC', 'AB'), 5), (('AC', 'AC', 'AB', 'AC'), 5), (('BC', 'AC', 'AC', 'AC'), 5), (('AB', 'AC', 'AC', 'AB'), 2), (('AB', 'AC', 'AB', 'AC'), 2), (('AC', 'BC', 'AC', 'AB'), 2), (('AC', 'BC', 'AB', 'AC'), 2), (('BB', 'AC', 'AC', 'AC'), 2), (('BC', 'BC', 'AC', 'AC'), 2), (('AB', 'BC', 'AC', 'AB'), 1), (('AB', 'BC', 'AB', 'AC'), 1), (('BB', 'AC', 'AC', 'AB'), 1), (('BB', 'AC', 'AB', 'AC'), 1), (('BB', 'BC', 'AC', 'AC'), 1), (('BC', 'BC', 'AC', 'AB'), 1), (('BC', 'BC', 'AB', 'AC'), 1)]
+        other moves (class, mover exchanged): [(('Y', True), 26), (('none', False), 12), (('Y', False), 8)]
+  5->1   order 3 movers ['p2', 'p3', 'p4'] root True terms 48
+        mover regions: [(('BC', 'AC', 'AB'), 12), (('BC', 'AB', 'AC'), 12), (('AC', 'AC', 'AB'), 8), (('AC', 'AB', 'AC'), 8), (('BC', 'AC', 'AC'), 8)]
+        other moves (class, mover exchanged): [(('none', False), 24), (('Y', False), 16), (('X', False), 8)]
+  6->0   order 5 movers ['p1', 'p2', 'p3', 'p4', 'p5'] root True terms 8
+        mover regions: [(('AC', 'AC', 'AC', 'AC', 'AB'), 2), (('AC', 'AB', 'AC', 'AC', 'AC'), 2), (('BC', 'AC', 'AC', 'AC', 'AC'), 2), (('BC', 'AC', 'AC', 'AC', 'AB'), 1), (('BC', 'AB', 'AC', 'AC', 'AC'), 1)]
+        other moves (class, mover exchanged): [(('none', False), 6), (('Y', False), 2)]
+  6->2   order 3 movers ['p3', 'p4', 'p5'] root True terms 48
+        mover regions: [(('AC', 'BC', 'AB'), 12), (('BC', 'AC', 'AB'), 12), (('AC', 'AC', 'AB'), 8), (('AC', 'BC', 'AC'), 8), (('BC', 'AC', 'AC'), 8)]
+        other moves (class, mover exchanged): [(('none', False), 24), (('X', False), 16), (('Y', False), 8)]
+  6->3   order 2 movers ['p3', 'p5'] root True terms 116
+        mover regions: [(('BC', 'AB'), 24), (('BC', 'BB'), 20), (('AC', 'AB'), 16), (('BC', 'AC'), 16), (('AB', 'AA'), 12), (('AB', 'BB'), 12), (('BC', 'AA'), 12), (('AC', 'BB'), 4)]
+        other moves (class, mover exchanged): [(('X', True), 50), (('none', False), 32), (('X', False), 16), (('mixed', True), 10), (('Y', False), 8)]
+  6->4   order 2 movers ['p4', 'p5'] root True terms 112
+        mover regions: [(('BC', 'AB'), 24), (('BC', 'BB'), 20), (('AC', 'AB'), 16), (('BC', 'AC'), 16), (('BC', 'AA'), 12), (('AC', 'BB'), 8), (('AB', 'AA'), 4), (('AB', 'BB'), 4), (('AB', 'AB'), 4), (('AC', 'AA'), 4)]
+        other moves (class, mover exchanged): [(('X', True), 50), (('none', False), 32), (('X', False), 16), (('Y', False), 8), (('mixed', True), 6)]
+  7->1   order 5 movers ['p2', 'p3', 'p4', 'p5', 'p6'] root True terms 8
+        mover regions: [(('AC', 'AC', 'AC', 'AC', 'AB'), 2), (('AC', 'AC', 'AC', 'BC', 'AC'), 2), (('BC', 'AC', 'AC', 'AC', 'AC'), 2), (('AC', 'AC', 'AC', 'BC', 'AB'), 1), (('BC', 'AC', 'AC', 'AC', 'AB'), 1)]
+        other moves (class, mover exchanged): [(('none', False), 6), (('X', False), 2)]
+  7->2   order 4 movers ['p3', 'p4', 'p5', 'p6'] root True terms 44
+        mover regions: [(('AC', 'AC', 'AC', 'AB'), 4), (('AC', 'BC', 'AC', 'AB'), 4), (('AC', 'BC', 'AC', 'AC'), 4), (('BC', 'AC', 'AC', 'AB'), 4), (('BC', 'AC', 'AC', 'AC'), 4), (('AC', 'BC', 'AC', 'BB'), 3), (('BC', 'AC', 'AC', 'BB'), 3), (('AC', 'AC', 'AC', 'BB'), 2), (('AC', 'BC', 'AB', 'AB'), 2), (('AC', 'BC', 'AC', 'AA'), 2), (('BC', 'AC', 'AB', 'AB'), 2), (('BC', 'AC', 'AC', 'AA'), 2), (('AC', 'AC', 'AB', 'AA'), 1), (('AC', 'AC', 'AB', 'BB'), 1), (('AC', 'BC', 'AB', 'AA'), 1), (('AC', 'BC', 'AB', 'BB'), 1), (('BC', 'AC', 'AB', 'AA'), 1), (('BC', 'AC', 'AB', 'BB'), 1), (('AC', 'AC', 'AB', 'AB'), 1), (('AC', 'AC', 'AC', 'AA'), 1)]
+        other moves (class, mover exchanged): [(('X', True), 24), (('none', False), 12), (('X', False), 8)]
+  7->3   order 3 movers ['p3', 'p5', 'p6'] root True terms 99
+        mover regions: [(('AC', 'AC', 'AB'), 8), (('BC', 'AC', 'AB'), 8), (('BC', 'AC', 'AC'), 8), (('BC', 'AB', 'AA'), 6), (('BC', 'AB', 'BB'), 6), (('BC', 'AC', 'BB'), 6), (('AB', 'AB', 'AA'), 4), (('AB', 'AB', 'BB'), 4), (('AC', 'AC', 'BB'), 4), (('BC', 'AB', 'AB'), 4), (('BC', 'AC', 'AA'), 4), (('BC', 'BB', 'AB'), 4), (('BC', 'BB', 'AC'), 4), (('AB', 'AA', 'AB'), 3), (('AB', 'BB', 'AB'), 3), (('BC', 'AA', 'AB'), 3), (('AC', 'AB', 'AA'), 2), (('AC', 'AB', 'BB'), 2), (('AB', 'AA', 'BB'), 2), (('AC', 'BB', 'AB'), 2), (('BC', 'AA', 'BB'), 2), (('AB', 'AA', 'AC'), 2), (('AB', 'BB', 'AC'), 2), (('BC', 'AA', 'AC'), 2), (('AC', 'AB', 'AB'), 2), (('AC', 'AC', 'AA'), 2)]
+        other moves (class, mover exchanged): [(('X', True), 75), (('none', False), 16), (('X', False), 8)]
+  7->4   order 3 movers ['p4', 'p5', 'p6'] root True terms 102
+        mover regions: [(('AC', 'AC', 'AB'), 8), (('BC', 'AC', 'AB'), 8), (('BC', 'AC', 'AC'), 8), (('BC', 'AB', 'AA'), 6), (('BC', 'AB', 'BB'), 6), (('BC', 'AC', 'BB'), 6), (('AC', 'AB', 'AA'), 4), (('AC', 'AB', 'BB'), 4), (('AC', 'AC', 'BB'), 4), (('AC', 'BB', 'AB'), 4), (('BC', 'AB', 'AB'), 4), (('BC', 'AC', 'AA'), 4), (('BC', 'BB', 'AB'), 4), (('BC', 'BB', 'AC'), 4), (('AB', 'AB', 'AB'), 4), (('AB', 'AB', 'AA'), 3), (('BC', 'AA', 'AB'), 3), (('AB', 'AA', 'AB'), 2), (('AB', 'AB', 'BB'), 2), (('AB', 'BB', 'AB'), 2), (('BC', 'AA', 'BB'), 2), (('AC', 'AA', 'AB'), 2), (('BC', 'AA', 'AC'), 2), (('AC', 'AB', 'AB'), 2), (('AC', 'AC', 'AA'), 2), (('AB', 'AA', 'BB'), 1), (('AC', 'AA', 'BB'), 1)]
+        other moves (class, mover exchanged): [(('X', True), 78), (('none', False), 16), (('X', False), 8)]
+  7->5   order 2 movers ['p5', 'p6'] root True terms 147
+        mover regions: [(('BC', 'AB'), 26), (('BB', 'AB'), 18), (('BC', 'BB'), 18), (('AC', 'AB'), 16), (('BC', 'AC'), 16), (('AB', 'BB'), 10), (('BC', 'AA'), 9), (('AB', 'AA'), 8), (('AC', 'BB'), 8), (('AA', 'BB'), 4), (('AA', 'AB'), 4), (('AB', 'AB'), 4), (('AC', 'AA'), 4), (('BB', 'BB'), 2)]
+        other moves (class, mover exchanged): [(('X', True), 91), (('none', False), 32), (('X', False), 24)]
+  TOTAL by (order, class of the other moves): {(2, 'X'): 263, (2, 'Y'): 267, (2, 'mixed'): 32, (2, 'none'): 192, (3, 'X'): 193, (3, 'Y'): 195, (3, 'none'): 112, (4, 'X'): 32, (4, 'Y'): 34, (4, 'none'): 24, (5, 'X'): 2, (5, 'Y'): 2, (5, 'none'): 12}

@@ -1,0 +1,115 @@
+2132 (first_A5_w2_s6), prefix multiplicity-free:
+  2132 red 2: a=1 z=2 z'=3 y=None  R F + [d_L, H_div] = Q fails at 0 of 8 sources [0.1s]
+     negative control (sign of D1 flipped): fails at 6 sources
+     negative control (sign of D2 flipped): fails at 5 sources
+     negative control (sign of D3 flipped): fails at 4 sources
+     negative control (sign of D4 flipped): fails at 7 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+12342 (brane_D4_w1:6->5), prefix multiplicity-free:
+  12342 red 1: a=2 z=3 z'=4 y=None  R F + [d_L, H_div] = Q fails at 0 of 16 sources [0.1s]
+     negative control (sign of D1 flipped): fails at 12 sources
+     negative control (sign of D2 flipped): fails at 10 sources
+     negative control (sign of D3 flipped): fails at 8 sources
+     negative control (sign of D4 flipped): fails at 14 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+32142 (brane_D4_w3:6->5), prefix multiplicity-free:
+  32142 red 3: a=2 z=3 z'=4 y=None  R F + [d_L, H_div] = Q fails at 0 of 16 sources [0.1s]
+     negative control (sign of D1 flipped): fails at 12 sources
+     negative control (sign of D2 flipped): fails at 10 sources
+     negative control (sign of D3 flipped): fails at 8 sources
+     negative control (sign of D4 flipped): fails at 14 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+21342 (first_A5_w2_s11), prefix multiplicity-free:
+  21342 red 2: a=1 z=2 z'=3 y=None  R F + [d_L, H_div] = Q fails at 0 of 16 sources [0.2s]
+     negative control (sign of D1 flipped): fails at 12 sources
+     negative control (sign of D2 flipped): fails at 10 sources
+     negative control (sign of D3 flipped): fails at 8 sources
+     negative control (sign of D4 flipped): fails at 14 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+213243 (first_A4_w2_S9S8_data), prefix with twins:
+  213243 red 2: a=3 z=5 z'=4 y=1  R F + [d_L, H_div] = Q fails at 12 of 32 sources (first: [4, 6]) [0.5s]
+     negative control (sign of D1 flipped): fails at 28 sources
+     negative control (sign of D2 flipped): fails at 22 sources
+     negative control (sign of D3 flipped): fails at 22 sources
+     negative control (sign of D4 flipped): fails at 30 sources
+     negative control (sign of A1 flipped): fails at 12 sources
+     negative control (sign of A2 flipped): fails at 12 sources
+123421 (brane_D4_w1:7->6), prefix with twins:
+  123421 red 1: a=1 z=2 z'=5 y=None  R F + [d_L, H_div] = Q fails at 0 of 32 sources [0.4s]
+     negative control (sign of D1 flipped): fails at 24 sources
+     negative control (sign of D2 flipped): fails at 20 sources
+     negative control (sign of D3 flipped): fails at 16 sources
+     negative control (sign of D4 flipped): fails at 28 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+321423 (brane_D4_w3:7->6), prefix with twins:
+  321423 red 3: a=1 z=2 z'=5 y=None  R F + [d_L, H_div] = Q fails at 0 of 32 sources [0.3s]
+     negative control (sign of D1 flipped): fails at 24 sources
+     negative control (sign of D2 flipped): fails at 20 sources
+     negative control (sign of D3 flipped): fails at 16 sources
+     negative control (sign of D4 flipped): fails at 28 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+123453 (brane_D5_w1:7->6), prefix multiplicity-free:
+  123453 red 1: a=3 z=4 z'=5 y=None  R F + [d_L, H_div] = Q fails at 0 of 32 sources [0.4s]
+     negative control (sign of D1 flipped): fails at 24 sources
+     negative control (sign of D2 flipped): fails at 20 sources
+     negative control (sign of D3 flipped): fails at 16 sources
+     negative control (sign of D4 flipped): fails at 28 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+231423 (first_A5_w2_s14), prefix with twins:
+  231423 red 2: a=2 z=4 z'=5 y=1  R F + [d_L, H_div] = Q fails at 12 of 32 sources (first: [5, 6]) [0.5s]
+     negative control (sign of D1 flipped): fails at 28 sources
+     negative control (sign of D2 flipped): fails at 22 sources
+     negative control (sign of D3 flipped): fails at 22 sources
+     negative control (sign of D4 flipped): fails at 30 sources
+     negative control (sign of A1 flipped): fails at 12 sources
+     negative control (sign of A2 flipped): fails at 12 sources
+213452 (first_A5_w2_s16), prefix multiplicity-free:
+  213452 red 2: a=1 z=2 z'=3 y=None  R F + [d_L, H_div] = Q fails at 0 of 32 sources [0.3s]
+     negative control (sign of D1 flipped): fails at 24 sources
+     negative control (sign of D2 flipped): fails at 20 sources
+     negative control (sign of D3 flipped): fails at 16 sources
+     negative control (sign of D4 flipped): fails at 28 sources
+     negative control (sign of A1 flipped): fails at 0 sources
+     negative control (sign of A2 flipped): fails at 0 sources
+1234532 (brane_D5_w1:8->7), prefix with twins:
+  1234532 red 1: a=2 z=3 z'=6 y=None  R F + [d_L, H_div] = Q fails at 0 of 64 sources [1.2s]
+2314523 (first_A5_w2_s18), prefix with twins:
+  2314523 red 2: a=2 z=4 z'=6 y=1  R F + [d_L, H_div] = Q fails at 24 of 64 sources (first: [6, 7]) [1.2s]
+12345321 (brane_D5_w1:9->8), prefix with twins:
+  12345321 red 1: a=1 z=2 z'=7 y=None  R F + [d_L, H_div] = Q fails at 0 of 128 sources [2.7s]
+23145234 (first_A6_w2_s24), prefix with twins:
+  23145234 red 2: a=4 z=5 z'=7 y=2  R F + [d_L, H_div] = Q fails at 48 of 128 sources (first: [7, 8]) [3.7s]
+53214325 (first_D5_w5_s16), prefix with twins:
+  53214325 red 5: a=1 z=2 z'=6 y=None  R F + [d_L, H_div] = Q fails at 0 of 128 sources [3.0s]
+53214352 (first_D5_w5_s17), prefix with twins:
+  53214352 red 5: a=3 z=4 z'=6 y=2  R F + [d_L, H_div] = Q fails at 48 of 128 sources (first: [6, 8]) [3.3s]
+231456234 (first_A6_w2_s28), prefix with twins:
+  231456234 red 2: a=4 z=5 z'=8 y=2  R F + [d_L, H_div] = Q fails at 96 of 256 sources (first: [8, 9]) [9.6s]
+2314562345 (first_A6_w2_s29), prefix with twins:
+  2314562345 red 2: a=5 z=6 z'=9 y=4  R F + [d_L, H_div] = Q fails at 192 of 512 sources (first: [9, 10]) [26.6s]
+SUMMARY: 18 words; exact: 11; covered: 18
+   2132         mf     EXACT
+   12342        mf     EXACT
+   32142        mf     EXACT
+   21342        mf     EXACT
+   213243       twins  fails 12/32
+   123421       twins  EXACT
+   321423       twins  EXACT
+   123453       mf     EXACT
+   231423       twins  fails 12/32
+   213452       mf     EXACT
+   1234532      twins  EXACT
+   2314523      twins  fails 24/64
+   12345321     twins  EXACT
+   23145234     twins  fails 48/128
+   53214325     twins  EXACT
+   53214352     twins  fails 48/128
+   231456234    twins  fails 96/256
+   2314562345   twins  fails 192/512

@@ -1,0 +1,2 @@
+step 2 (p=p4, J=['p1']): words X 34 (N=0) / Y 34523124 (N=1), lam=r_3^2*r_4^2*t_3_2*t_4_3*t_4_5*u_3, mu=r_3^2*t_3_2*u_3, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 206; negctrl None, other sign fails: True [251.4s]
+SUMMARY A5 w3: 1 steps, covered 1, pass 1, H_0 non-trivial 1

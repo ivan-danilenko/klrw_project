@@ -1,0 +1,27 @@
+brane_A4_w2:1->0 p=p1 J=[] counts={'AB': 32, 'BC': 40, 'p_exchanged_BBY': 24, 'BBY': 108, 'p_exchanged_BC': 8}
+   Y: word 321432 red 3 N=1 mu0=r_3^2*u_2*t_3_4*u_3 nR=40 nH=108 tensorR=(0, {}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_2^2*r_3^2*t_2_1*t_2_3^2*u_2*t_3_4*u_3'] [0.7s]
+   X: word 2 red 2 N=0 mu0=-r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_4*u_3 nR=1 nH=0 tensorR=(31, {1: [-1], 0: [1]}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_2^2*r_3^2*t_2_1*t_2_3^2*u_2*t_3_4*u_3'] [0.0s]
+brane_A4_w2:2->1 p=p3 J=['p1'] counts={'AB': 32, 'BBX': 16, 'BC': 40, 'p_exchanged_BBY': 20, 'BBY': 60, 'p_exchanged_BC': 8}
+   Y: word 32143 red 3 N=1 mu0=-u_2 nR=20 nH=30 tensorR=(16, {1: [-1]}, 0) tensorH=(14, {1: [-1]}, 0) R-anti-bad=0 H-nondiag=0 b=['r_3^2*u_2*t_3_2*t_3_4*u_3'] [0.1s]
+   X: word 23 red 2 N=0 mu0=r_3^2*u_2*t_3_4*u_3 nR=2 nH=1 tensorR=(30, {1: [-1], 0: [1]}, 0) tensorH=(15, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['r_3^2*u_2*t_3_2*t_3_4*u_3'] [0.0s]
+brane_A4_w2:3->2 p=p5 J=['p1', 'p3'] counts={'AB': 32, 'BBX': 32, 'BC': 32, 'BBY': 16}
+   Y: word 3214 red 3 N=0 mu0=-u_2*t_3_2*u_3 nR=8 nH=4 tensorR=(24, {1: [-1], 0: [1]}, 0) tensorH=(12, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-u_2*t_3_2*u_3*t_4_3'] [0.0s]
+   X: word 234 red 2 N=0 mu0=-u_2*t_3_2*u_3 nR=4 nH=4 tensorR=(28, {1: [-1], 0: [1]}, 0) tensorH=(21, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-u_2*t_3_2*u_3*t_4_3'] [0.0s]
+brane_A4_w2 4->1: skipped (chains)
+brane_A4_w2 5->2: skipped (chains)
+brane_A4_w2:5->4 p=p3 J=['p1', 'p2'] counts={'AB': 32, 'BBX': 16, 'BC': 40, 'p_exchanged_BBY': 20, 'BBY': 60, 'p_exchanged_BC': 8}
+   Y: word 3243 red 3 N=1 mu0=u_2 nR=10 nH=15 tensorR=(24, {1: [-1], 0: [1]}, 0) tensorH=(21, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_3^2*u_2*t_3_2*t_3_4*u_3'] [0.0s]
+   X: word 213 red 2 N=0 mu0=-r_3^2*u_2*t_3_4*u_3 nR=4 nH=2 tensorR=(28, {1: [-1], 0: [1]}, 0) tensorH=(14, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-r_3^2*u_2*t_3_2*t_3_4*u_3'] [0.0s]
+brane_A4_w2:6->3 p=p2 J=['p1', 'p3', 'p5'] counts={'AB': 32, 'BBX': 16, 'BC': 32, 'BBY': 32}
+   Y: word 321 red 3 N=0 mu0=-t_2_3*u_2*u_3 nR=4 nH=4 tensorR=(28, {1: [-1], 0: [1]}, 0) tensorH=(21, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-t_1_2*t_2_3*u_2*u_3'] [0.0s]
+   X: word 2341 red 2 N=0 mu0=-t_2_3*u_2*u_3 nR=8 nH=4 tensorR=(24, {1: [-1], 0: [1]}, 0) tensorH=(12, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-t_1_2*t_2_3*u_2*u_3'] [0.1s]
+brane_A4_w2 6->5: skipped (chains)
+brane_A4_w2 7->5: skipped (chains)
+brane_A4_w2 8->6: skipped (chains)
+brane_A4_w2:8->7 p=p5 J=['p1', 'p2', 'p3', 'p4'] counts={'AB': 32, 'BBX': 32, 'BC': 32, 'BBY': 16}
+   Y: word 34 red 3 N=0 mu0=-u_2*t_3_2*u_3 nR=2 nH=1 tensorR=(30, {1: [-1], 0: [1]}, 0) tensorH=(15, {1: [-1], 0: [1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-u_2*t_3_2*u_3*t_4_3'] [0.0s]
+   X: word 21324 red 2 N=0 mu0=-u_2*t_3_2*u_3 nR=16 nH=16 tensorR=(16, {1: [-1]}, 0) tensorH=(12, {1: [-1]}, 0) R-anti-bad=0 H-nondiag=0 b=['-u_2*t_3_2*u_3*t_4_3'] [0.1s]
+brane_A4_w2:9->8 p=p6 J=['p1', 'p2', 'p3', 'p4', 'p5'] counts={'AB': 50, 'BBX': 104, 'p_exchanged_BBX': 38, 'BC': 32, 'p_exchanged_AB': 18}
+   Y: word 3 red 3 N=0 mu0=r_2^2*r_3^2*t_2_1*u_2*t_3_2^2*t_3_4 nR=1 nH=0 tensorR=(31, {1: [-1], 0: [1]}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['r_2^2*r_3^2*t_2_1*u_2*t_3_2^2*t_3_4*u_3'] [0.0s]
+   X: word 213243 red 2 N=1 mu0=-r_2^2*t_2_1*u_2*u_3 nR=50 nH=104 tensorR=(0, {}, 0) tensorH=(0, {}, 0) R-anti-bad=0 H-nondiag=0 b=['r_2^2*r_3^2*t_2_1*u_2*t_3_2^2*t_3_4*u_3'] [0.6s]
+wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/16_data/onestack_brane_A4_w2.json

@@ -1,0 +1,7 @@
+step 0 (p=p1, J=[]): words X 2 (N=0) / Y 2312 (N=1), lam=r_2^2*t_2_1*t_2_3, mu=1, s_X=-1: d G + G d = 0 at 16/16 sources; H_0 non-trivial: True; terms 33; negctrl detected, other sign fails: True [1.2s]
+step 1 (p=p2, J=['p1']): words X 21 (N=0) / Y 231 (N=0), lam=u_2, mu=u_2, s_X=+1: d G + G d = 0 at 16/16 sources; H_0 non-trivial: True; terms 24; negctrl detected, other sign fails: True [0.1s]
+step 2 (p=p3, J=['p1']): words X 23 (N=0) / Y 213 (N=0), lam=u_2, mu=u_2, s_X=+1: d G + G d = 0 at 16/16 sources; H_0 non-trivial: True; terms 24; negctrl detected, other sign fails: True [0.1s]
+step 3 (p=p3, J=['p1', 'p2']): words X 213 (N=0) / Y 23 (N=0), lam=u_2, mu=u_2, s_X=+1: d G + G d = 0 at 16/16 sources; H_0 non-trivial: True; terms 24; negctrl detected, other sign fails: True [0.0s]
+step 4 (p=p2, J=['p1', 'p3']): words X 231 (N=0) / Y 21 (N=0), lam=u_2, mu=u_2, s_X=+1: d G + G d = 0 at 16/16 sources; H_0 non-trivial: True; terms 24; negctrl detected, other sign fails: True [0.0s]
+step 5 (p=p4, J=['p1', 'p2', 'p3']): words X 2132 (N=1) / Y 2 (N=0), lam=1, mu=r_2^2*t_2_1*t_2_3, s_X=-1: d G + G d = 0 at 16/16 sources; H_0 non-trivial: True; terms 31; negctrl detected, other sign fails: True [0.1s]
+SUMMARY A3 w2: 6 steps, covered 6, pass 6, H_0 non-trivial 6

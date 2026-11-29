@@ -1,0 +1,19 @@
+== 15_data/brane_A5_w2.json
+  non-root 11->0 order 6: 11 terms, 0 with the gauge motif
+  non-root 11->1 order 5: 28 terms, 22 with the gauge motif
+  non-root 11->2 order 4: 138 terms, 48 with the gauge motif
+  non-root 12->4 order 3: 27 terms, 12 with the gauge motif
+  non-root 12->7 order 2: 24 terms, 24 with the gauge motif
+  non-root 13->2 order 5: 16 terms, 12 with the gauge motif
+  non-root 13->7 order 3: 24 terms, 12 with the gauge motif
+  non-root 13->9 order 2: 114 terms, 40 with the gauge motif
+  non-root 14->2 order 6: 8 terms, 0 with the gauge motif
+  non-root 14->4 order 5: 31 terms, 18 with the gauge motif
+  non-root 14->6 order 4: 83 terms, 34 with the gauge motif
+  non-root 4->1 order 2: 108 terms, 40 with the gauge motif
+  non-root 6->0 order 4: 86 terms, 39 with the gauge motif
+  non-root 7->1 order 3: 16 terms, 12 with the gauge motif
+  non-root 7->3 order 2: 24 terms, 24 with the gauge motif
+  non-root 9->0 order 5: 30 terms, 17 with the gauge motif
+  non-root 9->3 order 3: 27 terms, 12 with the gauge motif
+  non-root 9->4 order 2: 48 terms, 48 with the gauge motif

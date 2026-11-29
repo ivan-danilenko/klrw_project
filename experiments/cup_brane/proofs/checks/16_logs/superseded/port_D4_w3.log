@@ -1,0 +1,9 @@
+step 0 (p=p1): not covered (prefix with twins: the dot lemma needs the 2-cells (not cove)
+step 1 (p=p2, J=['p1']): words X 32 (N=0) / Y 32412 (N=1), lam=r_2^2*t_2_1*t_2_4*u_3, mu=u_3, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 164; negctrl detected, other sign fails: True [2.7s]
+step 2 (p=p3, J=['p1', 'p2']): words X 321 (N=0) / Y 3241 (N=0), lam=t_2_3*u_3, mu=t_2_3*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 128; negctrl detected, other sign fails: True [0.8s]
+step 3 (p=p4, J=['p1', 'p2']): words X 324 (N=0) / Y 3214 (N=0), lam=t_2_3*u_3, mu=t_2_3*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 128; negctrl detected, other sign fails: True [1.0s]
+step 4 (p=p4, J=['p1', 'p2', 'p3']): words X 3214 (N=0) / Y 324 (N=0), lam=t_2_3*u_3, mu=t_2_3*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 128; negctrl detected, other sign fails: True [0.7s]
+step 5 (p=p3, J=['p1', 'p2', 'p4']): words X 3241 (N=0) / Y 321 (N=0), lam=t_2_3*u_3, mu=t_2_3*u_3, s_X=+1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 128; negctrl detected, other sign fails: True [1.0s]
+step 6 (p=p5, J=['p1', 'p2', 'p3', 'p4']): words X 32142 (N=1) / Y 32 (N=0), lam=u_3, mu=r_2^2*t_2_1*t_2_4*u_3, s_X=-1: d G + G d = 0 at 64/64 sources; H_0 non-trivial: True; terms 156; negctrl detected, other sign fails: True [0.9s]
+step 7 (p=p6): not covered (prefix with twins: the dot lemma needs the 2-cells (not cove)
+SUMMARY D4 w3: 8 steps, covered 6, pass 6, H_0 non-trivial 6

@@ -1,0 +1,20 @@
+== 15_data/brane_A3_w2.json
+  2->0   order 2 movers ['p1', 'p3'] root True terms 21
+        mover regions: [(('AC', 'AB'), 5), (('BC', 'AC'), 5), (('BC', 'AB'), 4), (('AB', 'AB'), 2), (('BB', 'AC'), 2), (('BC', 'BC'), 2), (('BB', 'BC'), 1)]
+        other moves (class, mover exchanged): [(('Y', True), 11), (('none', False), 8), (('Y', False), 2)]
+  3->0   order 2 movers ['p1', 'p2'] root True terms 20
+        mover regions: [(('AC', 'AB'), 5), (('BC', 'AC'), 5), (('BC', 'AB'), 4), (('AB', 'AB'), 2), (('AB', 'BC'), 2), (('BC', 'BC'), 2)]
+        other moves (class, mover exchanged): [(('Y', True), 10), (('none', False), 8), (('Y', False), 2)]
+  4->0   order 3 movers ['p1', 'p2', 'p3'] root True terms 8
+        mover regions: [(('AC', 'AC', 'AB'), 2), (('AC', 'AB', 'AC'), 2), (('BC', 'AC', 'AC'), 2), (('BC', 'AC', 'AB'), 1), (('BC', 'AB', 'AC'), 1)]
+        other moves (class, mover exchanged): [(('none', False), 6), (('Y', False), 2)]
+  5->1   order 3 movers ['p2', 'p3', 'p4'] root True terms 8
+        mover regions: [(('AC', 'AC', 'AB'), 2), (('AC', 'BC', 'AC'), 2), (('BC', 'AC', 'AC'), 2), (('AC', 'BC', 'AB'), 1), (('BC', 'AC', 'AB'), 1)]
+        other moves (class, mover exchanged): [(('none', False), 6), (('X', False), 2)]
+  5->2   order 2 movers ['p2', 'p4'] root True terms 20
+        mover regions: [(('AC', 'AB'), 4), (('BC', 'AC'), 4), (('BC', 'BB'), 3), (('AB', 'AA'), 2), (('AB', 'BB'), 2), (('BC', 'AB'), 2), (('BC', 'AA'), 2), (('AC', 'BB'), 1)]
+        other moves (class, mover exchanged): [(('X', True), 10), (('none', False), 8), (('X', False), 2)]
+  5->3   order 2 movers ['p3', 'p4'] root True terms 21
+        mover regions: [(('AC', 'AB'), 4), (('BC', 'AC'), 4), (('BC', 'BB'), 3), (('AC', 'BB'), 2), (('BC', 'AB'), 2), (('BC', 'AA'), 2), (('AB', 'AA'), 1), (('AB', 'BB'), 1), (('AB', 'AB'), 1), (('AC', 'AA'), 1)]
+        other moves (class, mover exchanged): [(('X', True), 11), (('none', False), 8), (('X', False), 2)]
+  TOTAL by (order, class of the other moves): {(2, 'X'): 25, (2, 'Y'): 25, (2, 'none'): 32, (3, 'X'): 2, (3, 'Y'): 2, (3, 'none'): 12}

@@ -1,0 +1,6 @@
+step 10 (p=p5, J=['p1', 'p2', 'p3', 'p4']): words X 21324 (N=0) / Y 4534 (N=1), lam=r_4^2*t_3_2*t_4_5*u_2*u_4, mu=t_3_2*u_2, s_X=-1: d G + G d = 0 at 256/256 sources; H_0 non-trivial: True; terms 656; negctrl None, other sign fails: True [25.0s]
+step 11 (p=p4, J=['p1', 'p2', 'p3', 'p5']): words X 21342 (N=1) / Y 4532 (N=0), lam=t_3_4*u_4, mu=r_2^2*t_2_1*t_3_4*u_2*u_4, s_X=-1: d G + G d = 0 at 256/256 sources; H_0 non-trivial: True; terms 624; negctrl None, other sign fails: True [29.0s]
+step 12 (p=p7, J=['p1', 'p2', 'p3', 'p5']): words X 21345 (N=0) / Y 4325 (N=0), lam=t_3_2*t_4_3*u_2*u_4, mu=t_3_2*t_4_3*u_2*u_4, s_X=+1: d G + G d = 0 at 256/256 sources; H_0 non-trivial: True; terms 512; negctrl None, other sign fails: True [31.0s]
+step 13 (p=p2, J=['p1', 'p3', 'p5', 'p7']): words X 23451 (N=0) / Y 4321 (N=0), lam=t_2_3*t_3_4*u_2*u_4, mu=t_2_3*t_3_4*u_2*u_4, s_X=+1: d G + G d = 0 at 256/256 sources; H_0 non-trivial: True; terms 512; negctrl None, other sign fails: True [26.9s]
+step 14 (p=p6, J=['p1', 'p2', 'p3', 'p4', 'p5']): words X 213243 (N=1) / Y 453 (N=0), lam=r_2^2*t_2_1*u_2*u_4, mu=r_2^2*r_3^2*t_2_1*t_3_2^2*u_2*u_4, s_X=-1: d G + G d = 0 at 256/256 sources; H_0 non-trivial: True; terms 752; negctrl None, other sign fails: True [31.7s]
+SUMMARY A5 w2: 5 steps, covered 5, pass 5, H_0 non-trivial 5
