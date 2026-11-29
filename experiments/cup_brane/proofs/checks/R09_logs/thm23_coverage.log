@@ -1,0 +1,20 @@
+('A', 3, 2) unique-colour steps 4 ; multiplicity-free blocks: 4 ['J={p1} p=p2', 'J={p1} p=p3', 'J={p1,p2} p=p3', 'J={p1,p3} p=p2']
+('A', 4, 2) unique-colour steps 6 ; multiplicity-free blocks: 4 ['J={p1,p3} p=p2', 'J={p1,p3} p=p5', 'J={p1,p2,p3} p=p5', 'J={p1,p3,p5} p=p2']
+('D', 4, 1) unique-colour steps 4 ; multiplicity-free blocks: 4 ['J={p1,p2} p=p3', 'J={p1,p2} p=p4', 'J={p1,p2,p3} p=p4', 'J={p1,p2,p4} p=p3']
+('D', 4, 3) unique-colour steps 4 ; multiplicity-free blocks: 4 ['J={p1,p2} p=p3', 'J={p1,p2} p=p4', 'J={p1,p2,p3} p=p4', 'J={p1,p2,p4} p=p3']
+('A', 5, 2) unique-colour steps 8 ; multiplicity-free blocks: 4 ['J={p1,p3,p5} p=p2', 'J={p1,p3,p5} p=p7', 'J={p1,p2,p3,p5} p=p7', 'J={p1,p3,p5,p7} p=p2']
+('D', 5, 1) unique-colour steps 4 ; multiplicity-free blocks: 4 ['J={p1,p2,p3} p=p4', 'J={p1,p2,p3} p=p5', 'J={p1,p2,p3,p4} p=p5', 'J={p1,p2,p3,p5} p=p4']
+('A', 5, 3) unique-colour steps 12 ; multiplicity-free blocks: 0 []
+('D', 5, 5) unique-colour steps 4 ; multiplicity-free blocks: 0 []
+('A', 6, 2) unique-colour steps 10 ; multiplicity-free blocks: 4 ['J={p1,p3,p5,p7} p=p2', 'J={p1,p3,p5,p7} p=p9', 'J={p1,p2,p3,p5,p7} p=p9', 'J={p1,p3,p5,p7,p9} p=p2']
+--- further cases
+('D', 6, 1) 10 elements 12 adjacent steps; unique-colour 4 ; Thm 2.3 steps 4
+('D', 7, 1) 12 elements 14 adjacent steps; unique-colour 4 ; Thm 2.3 steps 4
+('E', 6, 1) 16 elements 36 adjacent steps; unique-colour 0 ; Thm 2.3 steps 0
+('E', 6, 6) 16 elements 36 adjacent steps; unique-colour 0 ; Thm 2.3 steps 0
+('E', 7, 7) 27 elements 84 adjacent steps; unique-colour 0 ; Thm 2.3 steps 0
+('A', 7, 2) 12 elements 42 adjacent steps; unique-colour 12 ; Thm 2.3 steps 4
+('A', 6, 3) 12 elements 60 adjacent steps; unique-colour 20 ; Thm 2.3 steps 0
+('A', 7, 1) 7 elements 7 adjacent steps; unique-colour 7 ; Thm 2.3 steps 7
+('D', 6, 6) 15 elements 48 adjacent steps; unique-colour 8 ; Thm 2.3 steps 0
+('A', 7, 3) 15 elements 105 adjacent steps; unique-colour 30 ; Thm 2.3 steps 0

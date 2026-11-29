@@ -1,0 +1,36 @@
+case A3 omega_2
+  step 0 J=- p=p1 |K'|=3: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 7/8, repaired sign 4/8
+  step 1 J=p1 p=p2 |K'|=2: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 6/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 2, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 2, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 2, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 2}
+  step 2 J=p1 p=p3 |K'|=2: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 6/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 2, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 2, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 2, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 2}
+  step 3 J=p1,p2 p=p3 |K'|=1: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 4/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 2, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 2, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 2, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 2}
+  step 4 J=p1,p3 p=p2 |K'|=1: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 4/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 2, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 2, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 2, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 2}
+  step 5 J=p1,p2,p3 p=p4 |K'|=0: a->b'' defect at 4/8 sources; b'->c defect: 09 sign 0/8, repaired sign 0/8
+SUMMARY A3 w2: {'X bad': 1, 'Y09 bad': 5, 'Yrep bad': 1, 'steps': 6}
+case D4 omega_1
+  step 0 J=- p=p1 |K'|=5: a->b'' defect at 0/32 sources; b'->c defect: 09 sign 31/32, repaired sign 16/32
+  step 1 J=p1 p=p2 |K'|=4: a->b'' defect at 0/32 sources; b'->c defect: 09 sign 30/32, repaired sign 16/32
+  step 2 J=p1,p2 p=p3 |K'|=3: a->b'' defect at 0/32 sources; b'->c defect: 09 sign 28/32, repaired sign 0/32
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 8, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 8, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 8, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 8}
+  step 3 J=p1,p2 p=p4 |K'|=3: a->b'' defect at 0/32 sources; b'->c defect: 09 sign 28/32, repaired sign 0/32
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 8, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 8, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 8, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 8}
+  step 4 J=p1,p2,p3 p=p4 |K'|=2: a->b'' defect at 0/32 sources; b'->c defect: 09 sign 24/32, repaired sign 0/32
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 8, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 8, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 8, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 8}
+  step 5 J=p1,p2,p4 p=p3 |K'|=2: a->b'' defect at 0/32 sources; b'->c defect: 09 sign 24/32, repaired sign 0/32
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 8, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 8, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 8, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 8}
+  step 6 J=p1,p2,p3,p4 p=p5 |K'|=1: a->b'' defect at 16/32 sources; b'->c defect: 09 sign 16/32, repaired sign 0/32
+  step 7 J=p1,p2,p3,p4,p5 p=p6 |K'|=0: a->b'' defect at 16/32 sources; b'->c defect: 09 sign 0/32, repaired sign 0/32
+SUMMARY D4 w1: {'X bad': 2, 'Y09 bad': 7, 'Yrep bad': 2, 'steps': 8}
+case A4 omega_1
+  step 0 J=- p=p1 |K'|=3: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 7/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 4, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 4}
+  step 1 J=p1 p=p2 |K'|=2: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 6/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 2, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 2, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 2, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 2}
+  step 2 J=p1,p2 p=p3 |K'|=1: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 4/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 2, 'R = (1)P_X + (1)P_Y, |U_Y| odd': 2, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 2, 'R = (-1)P_X + (-1)P_Y, |U_Y| odd': 2}
+  step 3 J=p1,p2,p3 p=p4 |K'|=0: a->b'' defect at 0/8 sources; b'->c defect: 09 sign 0/8, repaired sign 0/8
+      (d), lam = mu = 1, G_AB = sigma rho^X, G_BC = sigma rho^Y: {'R = (1)P_X + (-1)P_Y, |U_Y| even': 4, 'R = (-1)P_X + (1)P_Y, |U_Y| even': 4}
+SUMMARY A4 w1: {'X bad': 0, 'Y09 bad': 3, 'Yrep bad': 0, 'steps': 4}

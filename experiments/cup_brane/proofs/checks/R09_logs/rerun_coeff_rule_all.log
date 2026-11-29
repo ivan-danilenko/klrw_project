@@ -1,0 +1,66 @@
+case A1_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0  e_X=u_1 e_Y=u_1 | (i) {'1': 1}  (ii) {'1': 1} | rule True
+  -> 1 / 1 adjacent steps satisfy lambda e_X = mu e_Y
+case A2_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0  e_X=u_1 e_Y=t_1_2 | (i) {'t_1_2*u_2': 2}  (ii) {'u_1*u_2': 2} | rule True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0  e_X=t_2_1 e_Y=u_2 | (i) {'u_1*u_2': 2}  (ii) {'t_2_1*u_1': 2} | rule True
+  -> 2 / 2 adjacent steps satisfy lambda e_X = mu e_Y
+case A3_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0  e_X=u_1 e_Y=t_1_2 | (i) {'t_1_2*t_2_3*u_3': 4}  (ii) {'t_2_3*u_1*u_3': 4} | rule True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0  e_X=t_2_1 e_Y=t_2_3 | (i) {'t_2_3*u_1*u_3': 4}  (ii) {'t_2_1*u_1*u_3': 4} | rule True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=u_3 | (i) {'t_2_1*u_1*u_3': 4}  (ii) {'t_2_1*t_3_2*u_1': 4} | rule True
+  -> 3 / 3 adjacent steps satisfy lambda e_X = mu e_Y
+case A4_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0  e_X=u_1 e_Y=t_1_2 | (i) {'t_1_2*t_2_3*t_3_4*u_4': 8}  (ii) {'t_2_3*t_3_4*u_1*u_4': 8} | rule True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0  e_X=t_2_1 e_Y=t_2_3 | (i) {'t_2_3*t_3_4*u_1*u_4': 8}  (ii) {'t_2_1*t_3_4*u_1*u_4': 8} | rule True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_4 | (i) {'t_2_1*t_3_4*u_1*u_4': 8}  (ii) {'t_2_1*t_3_2*u_1*u_4': 8} | rule True
+  S_4 -> S_3  p=p4 (c4)  N_X=0 N_Y=0  e_X=t_4_3 e_Y=u_4 | (i) {'t_2_1*t_3_2*u_1*u_4': 8}  (ii) {'t_2_1*t_3_2*t_4_3*u_1': 8} | rule True
+  -> 4 / 4 adjacent steps satisfy lambda e_X = mu e_Y
+case A5_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0  e_X=u_1 e_Y=t_1_2 | (i) {'t_1_2*t_2_3*t_3_4*t_4_5*u_5': 16}  (ii) {'t_2_3*t_3_4*t_4_5*u_1*u_5': 16} | rule True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0  e_X=t_2_1 e_Y=t_2_3 | (i) {'t_2_3*t_3_4*t_4_5*u_1*u_5': 16}  (ii) {'t_2_1*t_3_4*t_4_5*u_1*u_5': 16} | rule True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_4 | (i) {'t_2_1*t_3_4*t_4_5*u_1*u_5': 16}  (ii) {'t_2_1*t_3_2*t_4_5*u_1*u_5': 16} | rule True
+  S_4 -> S_3  p=p4 (c4)  N_X=0 N_Y=0  e_X=t_4_3 e_Y=t_4_5 | (i) {'t_2_1*t_3_2*t_4_5*u_1*u_5': 16}  (ii) {'t_2_1*t_3_2*t_4_3*u_1*u_5': 16} | rule True
+  S_5 -> S_4  p=p5 (c5)  N_X=0 N_Y=0  e_X=t_5_4 e_Y=u_5 | (i) {'t_2_1*t_3_2*t_4_3*u_1*u_5': 16}  (ii) {'t_2_1*t_3_2*t_4_3*t_5_4*u_1': 16} | rule True
+  -> 5 / 5 adjacent steps satisfy lambda e_X = mu e_Y
+case A6_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=0  e_X=u_1 e_Y=t_1_2 | (i) {'t_1_2*t_2_3*t_3_4*t_4_5*t_5_6*u_6': 32}  (ii) {'t_2_3*t_3_4*t_4_5*t_5_6*u_1*u_6': 32} | rule True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=0  e_X=t_2_1 e_Y=t_2_3 | (i) {'t_2_3*t_3_4*t_4_5*t_5_6*u_1*u_6': 32}  (ii) {'t_2_1*t_3_4*t_4_5*t_5_6*u_1*u_6': 32} | rule True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_4 | (i) {'t_2_1*t_3_4*t_4_5*t_5_6*u_1*u_6': 32}  (ii) {'t_2_1*t_3_2*t_4_5*t_5_6*u_1*u_6': 32} | rule True
+  S_4 -> S_3  p=p4 (c4)  N_X=0 N_Y=0  e_X=t_4_3 e_Y=t_4_5 | (i) {'t_2_1*t_3_2*t_4_5*t_5_6*u_1*u_6': 32}  (ii) {'t_2_1*t_3_2*t_4_3*t_5_6*u_1*u_6': 32} | rule True
+  S_5 -> S_4  p=p5 (c5)  N_X=0 N_Y=0  e_X=t_5_4 e_Y=t_5_6 | (i) {'t_2_1*t_3_2*t_4_3*t_5_6*u_1*u_6': 32}  (ii) {'t_2_1*t_3_2*t_4_3*t_5_4*u_1*u_6': 32} | rule True
+  S_6 -> S_5  p=p6 (c6)  N_X=0 N_Y=0  e_X=t_6_5 e_Y=u_6 | (i) {'t_2_1*t_3_2*t_4_3*t_5_4*u_1*u_6': 32}  (ii) {'t_2_1*t_3_2*t_4_3*t_5_4*t_6_5*u_1': 32} | rule True
+  -> 6 / 6 adjacent steps satisfy lambda e_X = mu e_Y
+case A3_w2
+  S_1 -> S_0  p=p1 (c2)  N_X=0 N_Y=1  e_X=u_2 e_Y=r_2^2*t_2_1*t_2_3*u_2 | (i) {'r_2^2*t_2_1*t_2_3': 7}  (ii) {'1': 8} | rule True
+  S_2 -> S_1  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_3 -> S_1  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_4 -> S_2  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_4 -> S_3  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_5 -> S_4  p=p4 (c2)  N_X=1 N_Y=0  e_X=r_2^2*t_2_1*t_2_3*u_2 e_Y=u_2 | (i) {'1': 8}  (ii) {'r_2^2*t_2_1*t_2_3': 8} | rule True
+  -> 6 / 6 adjacent steps satisfy lambda e_X = mu e_Y
+case A4_w2
+  S_1 -> S_0  p=p1 (c2)  N_X=0 N_Y=1  e_X=u_2 e_Y=r_2^2*t_2_1*t_2_3^2 | (i) {'r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_2*t_3_4^2*u_3^2': 23}  (ii) {'r_3^2*t_3_2*t_3_4^2*u_2*u_3^2': 29} | rule True
+  S_2 -> S_1  p=p3 (c3)  N_X=0 N_Y=1  e_X=t_3_2 e_Y=r_3^2*t_3_2*t_3_4*u_3 | (i) {'r_3^2*t_3_4*u_2*u_3': 28}  (ii) {'u_2': 32} | rule True
+  S_3 -> S_2  p=p5 (c4)  N_X=0 N_Y=0  e_X=t_4_3 e_Y=t_4_3 | (i) {'t_3_2*u_2*u_3': 32}  (ii) {'t_3_2*u_2*u_3': 32} | rule True
+  S_4 -> S_1  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'r_3*t_2_3*t_3_4*u_2*u_3': 30}  (ii) {'r_3*t_2_3*t_3_4*u_2*u_3': 30} | rule True
+  S_5 -> S_2  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'r_3*t_2_3*t_3_4*u_2*u_3': 32}  (ii) {'r_3*t_2_3*t_3_4*u_2*u_3': 32} | rule True
+  S_5 -> S_4  p=p3 (c3)  N_X=0 N_Y=1  e_X=t_3_2 e_Y=r_3^2*t_3_2*t_3_4*u_3 | (i) {'r_3^2*t_3_4*u_2*u_3': 28}  (ii) {'u_2': 32} | rule True
+  S_6 -> S_3  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'r_3*t_2_3*t_3_4*u_2*u_3': 32}  (ii) {'r_3*t_2_3*t_3_4*u_2*u_3': 32} | rule True
+  S_6 -> S_5  p=p5 (c4)  N_X=0 N_Y=0  e_X=t_4_3 e_Y=t_4_3 | (i) {'t_3_2*u_2*u_3': 32}  (ii) {'t_3_2*u_2*u_3': 32} | rule True
+  S_7 -> S_5  p=p4 (c2)  N_X=1 N_Y=0  e_X=r_2^2*t_2_1*t_2_3*u_2 e_Y=t_2_3 | (i) {'u_3': 32}  (ii) {'r_2^2*t_2_1*u_2*u_3': 32} | rule True
+  S_8 -> S_6  p=p4 (c2)  N_X=1 N_Y=0  e_X=r_2^2*t_2_1*t_2_3*u_2 e_Y=t_2_3 | (i) {'r_2*t_2_1*u_3': 32}  (ii) {'r_2^3*t_2_1^2*u_2*u_3': 32} | rule True
+  S_8 -> S_7  p=p5 (c4)  N_X=0 N_Y=0  e_X=t_4_3 e_Y=t_4_3 | (i) {'r_2*t_2_1*t_3_2*u_2*u_3': 26}  (ii) {'r_2*t_2_1*t_3_2*u_2*u_3': 26} | rule True
+  S_9 -> S_8  p=p6 (c3)  N_X=1 N_Y=0  e_X=r_3^2*t_3_2^2*t_3_4 e_Y=u_3 | (i) {'r_2^2*t_2_1*u_2*u_3': 26}  (ii) {'r_2^2*r_3^2*t_2_1*t_3_2^2*t_3_4*u_2': 26} | rule True
+  -> 12 / 12 adjacent steps satisfy lambda e_X = mu e_Y
+case D4_w1
+  S_1 -> S_0  p=p1 (c1)  N_X=0 N_Y=1  e_X=u_1 e_Y=r_1^2*t_1_2^2*u_1 | (i) {'r_1^2*r_2^2*t_1_2^2*t_2_1*t_2_3*t_2_4': 24}  (ii) {'r_2^2*t_2_1*t_2_3*t_2_4': 29} | rule True
+  S_2 -> S_1  p=p2 (c2)  N_X=0 N_Y=1  e_X=t_2_1 e_Y=r_2^2*t_2_1*t_2_3*t_2_4 | (i) {'r_2^2*t_2_3*t_2_4*u_1': 28}  (ii) {'u_1': 32} | rule True
+  S_3 -> S_2  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_2 | (i) {'t_2_1*u_1': 32}  (ii) {'t_2_1*u_1': 32} | rule True
+  S_4 -> S_2  p=p4 (c4)  N_X=0 N_Y=0  e_X=t_4_2 e_Y=t_4_2 | (i) {'t_2_1*u_1': 32}  (ii) {'t_2_1*u_1': 32} | rule True
+  S_5 -> S_3  p=p4 (c4)  N_X=0 N_Y=0  e_X=t_4_2 e_Y=t_4_2 | (i) {'t_2_1*u_1': 32}  (ii) {'t_2_1*u_1': 32} | rule True
+  S_5 -> S_4  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_2 | (i) {'t_2_1*u_1': 32}  (ii) {'t_2_1*u_1': 32} | rule True
+  S_6 -> S_5  p=p5 (c2)  N_X=1 N_Y=0  e_X=r_2^2*t_2_1*t_2_3*t_2_4 e_Y=t_2_1 | (i) {'u_1': 32}  (ii) {'r_2^2*t_2_3*t_2_4*u_1': 32} | rule True
+  S_7 -> S_6  p=p6 (c1)  N_X=1 N_Y=0  e_X=r_1^2*t_1_2^2*u_1 e_Y=u_1 | (i) {'r_2^2*t_2_1*t_2_3*t_2_4*u_1': 26}  (ii) {'r_1^2*r_2^2*t_1_2^2*t_2_1*t_2_3*t_2_4*u_1': 26} | rule True
+  -> 8 / 8 adjacent steps satisfy lambda e_X = mu e_Y
+ALL OK

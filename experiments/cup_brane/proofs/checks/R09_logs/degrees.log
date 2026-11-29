@@ -1,0 +1,269 @@
+case D6 omega_1: 10 elements, kL 1 kR 1: p1:1 p2:2 p3:3 p4:4 p5:5 p6:6 p7:4 p8:3 p9:2 p10:1
+  J=-                            p=p1   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=3 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p4   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4                  p=p6   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5               p=p6   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p6               p=p5   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=3 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p10  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+SUMMARY D6 w1: Prop 2.2 degree identity + vertex independence 12/12 steps; Thm 7.1(c) 4/4 unique-colour steps
+  [0.8s]
+case D5 omega_5: 10 elements, kL 5 kR 4: p1:5 p2:3 p3:2 p4:1 p5:4 p6:3 p7:2 p8:5 p9:3 p10:4
+  J=-                            p=p1   c=5 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=3 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2                        p=p5   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p4   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3                     p=p5   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p5                     p=p3   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p4   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p5                  p=p6   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p6   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5,p6               p=p4   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p5,p6               p=p8   c=5 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p8   c=5 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5,p6,p8            p=p4   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=5 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8         p=p7   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=3 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p10  c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+SUMMARY D5 w5: Prop 2.2 degree identity + vertex independence 20/20 steps; Thm 7.1(c) 4/4 unique-colour steps
+  [0.6s]
+case A5 omega_3: 9 elements, kL 3 kR 3: p1:3 p2:2 p3:1 p4:4 p5:3 p6:2 p7:5 p8:4 p9:3
+  J=-                            p=p1   c=3 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p4   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2                        p=p4   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p4                        p=p2   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p4                        p=p7   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3                     p=p4   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p4                     p=p3   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4                     p=p5   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p4                     p=p7   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p4,p7                     p=p2   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p7   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4,p5                  p=p3   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4,p5                  p=p7   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4,p7                  p=p3   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4,p7                  p=p5   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p6   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p7   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p7               p=p5   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p4,p5,p7               p=p3   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4,p5,p7               p=p8   c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p7            p=p6   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7            p=p8   c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p4,p5,p7,p8            p=p3   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7,p8         p=p6   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=3 N_X=2 N_Y=0  degree identity True  vertex-independent True
+SUMMARY A5 w3: Prop 2.2 degree identity + vertex independence 30/30 steps; Thm 7.1(c) 12/12 unique-colour steps
+  [0.7s]
+case A6 omega_2: 10 elements, kL 2 kR 5: p1:2 p2:1 p3:3 p4:2 p5:4 p6:3 p7:5 p8:4 p9:6 p10:5
+  J=-                            p=p1   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1                           p=p3   c=3 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=3 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p3                        p=p2   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p3                        p=p5   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p4   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p5   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p3,p5                     p=p2   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p3,p5                     p=p7   c=5 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=4 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p4   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p7   c=5 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p3,p5,p7                  p=p2   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p3,p5,p7                  p=p9   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5               p=p6   c=3 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p7   c=5 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5,p7               p=p4   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5,p7               p=p9   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p3,p5,p7,p9               p=p2   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=5 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7            p=p6   c=3 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7            p=p9   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p5,p7,p9            p=p4   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p9   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p7,p9         p=p6   c=3 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p6,p7,p9      p=p8   c=4 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p10  c=5 N_X=1 N_Y=0  degree identity True  vertex-independent True
+SUMMARY A6 w2: Prop 2.2 degree identity + vertex independence 30/30 steps; Thm 7.1(c) 10/10 unique-colour steps
+  [1.0s]
+case E6 omega_1: 16 elements, kL 1 kR 6: p1:1 p2:3 p3:4 p4:2 p5:5 p6:4 p7:3 p8:1 p9:6 p10:5 p11:4 p12:2 p13:3 p14:4 p15:5 p16:6
+  J=-                            p=p1   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=3 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=4 N_X=0 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p4   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p5   c=5 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=5 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p4   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p9   c=6 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p6   c=4 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p9   c=6 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5,p9               p=p4   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p9   c=6 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p9            p=p6   c=4 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p9   c=6 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p9         p=p7   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p9         p=p10  c=5 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=6 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9      p=p8   c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9      p=p10  c=5 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p9,p10     p=p7   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p10  c=5 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9,p10  p=p8   c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9,p10  p=p11  c=4 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10 p=p11  c=4 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9,p10,p11 p=p8   c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9,p10,p11 p=p12  c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11 p=p12  c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11 p=p13  c=3 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9,p10,p11,p12 p=p8   c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12 p=p13  c=3 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13 p=p12  c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13 p=p14  c=4 N_X=3 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14 p=p15  c=5 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15 p=p16  c=6 N_X=1 N_Y=0  degree identity True  vertex-independent True
+SUMMARY E6 w1: Prop 2.2 degree identity + vertex independence 36/36 steps; Thm 7.1(c) 0/0 unique-colour steps
+  [5.1s]
+case E6 omega_6: 16 elements, kL 6 kR 1: p1:6 p2:5 p3:4 p4:2 p5:3 p6:1 p7:4 p8:3 p9:5 p10:4 p11:2 p12:6 p13:5 p14:4 p15:3 p16:1
+  J=-                            p=p1   c=6 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=5 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=4 N_X=0 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p4   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p5   c=3 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=3 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p4   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5                  p=p6   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p6   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p7   c=4 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p5,p6               p=p4   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=4 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7            p=p6   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7            p=p9   c=5 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p9   c=5 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7,p9         p=p6   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7,p9         p=p12  c=6 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=5 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9      p=p8   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9      p=p12  c=6 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p7,p9,p12     p=p6   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p10  c=4 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p12  c=6 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p9,p12  p=p8   c=3 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10 p=p11  c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10 p=p12  c=6 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p12 p=p10  c=4 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11 p=p12  c=6 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p12 p=p11  c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p12 p=p13  c=5 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12 p=p13  c=5 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p12,p13 p=p11  c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13 p=p14  c=4 N_X=3 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14 p=p15  c=3 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15 p=p16  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+SUMMARY E6 w6: Prop 2.2 degree identity + vertex independence 36/36 steps; Thm 7.1(c) 0/0 unique-colour steps
+  [5.6s]
+case E7 omega_7: 27 elements, kL 7 kR 7: p1:7 p2:6 p3:5 p4:4 p5:2 p6:3 p7:1 p8:4 p9:3 p10:5 p11:4 p12:2 p13:6 p14:5 p15:4 p16:3 p17:1 p18:7 p19:6 p20:5 p21:4 p22:2 p23:3 p24:4 p25:5 p26:6 p27:7
+  J=-                            p=p1   c=7 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=6 N_X=0 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=5 N_X=0 N_Y=4  degree identity True  vertex-independent True
+  J=p1,p2,p3                     p=p4   c=4 N_X=0 N_Y=5  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p5   c=2 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4                  p=p6   c=3 N_X=0 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p6   c=3 N_X=0 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p6               p=p5   c=2 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p6               p=p7   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6            p=p8   c=4 N_X=1 N_Y=4  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p6,p7            p=p5   c=2 N_X=0 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7         p=p8   c=4 N_X=1 N_Y=4  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8         p=p7   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8         p=p10  c=5 N_X=1 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p9   c=3 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8      p=p10  c=5 N_X=1 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8,p10     p=p7   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8,p10     p=p13  c=6 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9   p=p10  c=5 N_X=1 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p10  p=p9   c=3 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p10  p=p13  c=6 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8,p10,p13 p=p7   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8,p10,p13 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10 p=p11  c=4 N_X=2 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10 p=p13  c=6 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p10,p13 p=p9   c=3 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p10,p13 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p8,p10,p13,p18 p=p7   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11 p=p12  c=2 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11 p=p13  c=6 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p13 p=p11  c=4 N_X=2 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p13 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p10,p13,p18 p=p9   c=3 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12 p=p13  c=6 N_X=1 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13 p=p12  c=2 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13 p=p14  c=5 N_X=2 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p13,p18 p=p11  c=4 N_X=2 N_Y=3  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13 p=p14  c=5 N_X=2 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p14 p=p12  c=2 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p14 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p18 p=p12  c=2 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p18 p=p14  c=5 N_X=2 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14 p=p15  c=4 N_X=3 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p18 p=p14  c=5 N_X=2 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p14,p18 p=p12  c=2 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p14,p18 p=p19  c=6 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15 p=p16  c=3 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p18 p=p15  c=4 N_X=3 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p18 p=p19  c=6 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p13,p14,p18,p19 p=p12  c=2 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16 p=p17  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p18 p=p16  c=3 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p18 p=p19  c=6 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p18,p19 p=p15  c=4 N_X=3 N_Y=2  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17 p=p18  c=7 N_X=1 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18 p=p17  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18 p=p19  c=6 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p18,p19 p=p16  c=3 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p18,p19 p=p20  c=5 N_X=3 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18 p=p19  c=6 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19 p=p17  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19 p=p20  c=5 N_X=3 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p18,p19,p20 p=p16  c=3 N_X=2 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19 p=p20  c=5 N_X=3 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19,p20 p=p17  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19,p20 p=p21  c=4 N_X=4 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20 p=p21  c=4 N_X=4 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19,p20,p21 p=p17  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19,p20,p21 p=p22  c=2 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21 p=p22  c=2 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21 p=p23  c=3 N_X=3 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p18,p19,p20,p21,p22 p=p17  c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22 p=p23  c=3 N_X=3 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p23 p=p22  c=2 N_X=2 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23 p=p24  c=4 N_X=5 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24 p=p25  c=5 N_X=4 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25 p=p26  c=6 N_X=3 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25,p26 p=p27  c=7 N_X=2 N_Y=0  degree identity True  vertex-independent True
+SUMMARY E7 w7: Prop 2.2 degree identity + vertex independence 84/84 steps; Thm 7.1(c) 0/0 unique-colour steps
+  [108.4s]

@@ -1,0 +1,7 @@
+  ['A', 2] word 12121 red 1: 320 identities, 0 failures
+  ['A', 2] word 1121 red 1: 112 identities, 0 failures
+  ['A', 2] word 2122 red 2: 112 identities, 0 failures
+  ['A', 3] word 21322 red 2: 320 identities, 0 failures
+  ['D', 4] word 123421 red 1: 864 identities, 0 failures
+  ['A', 2] word 12112 red 1: 320 identities, 0 failures
+TOTAL failures: 0

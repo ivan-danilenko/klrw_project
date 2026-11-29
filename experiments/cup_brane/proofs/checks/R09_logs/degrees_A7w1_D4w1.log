@@ -1,0 +1,21 @@
+case A7 omega_1: 7 elements, kL 1 kR 7: p1:1 p2:2 p3:3 p4:4 p5:5 p6:6 p7:7
+  J=-                            p=p1   c=1 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1                           p=p2   c=2 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2                        p=p3   c=3 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3                     p=p4   c=4 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4                  p=p5   c=5 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5               p=p6   c=6 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4,p5,p6            p=p7   c=7 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+SUMMARY A7 w1: Prop 2.2 degree identity + vertex independence 7/7 steps; Thm 7.1(c) 7/7 unique-colour steps
+  [0.5s]
+case D4 omega_1: 6 elements, kL 1 kR 1: p1:1 p2:2 p3:3 p4:4 p5:2 p6:1
+  J=-                            p=p1   c=1 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1                           p=p2   c=2 N_X=0 N_Y=1  degree identity True  vertex-independent True
+  J=p1,p2                        p=p3   c=3 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2                        p=p4   c=4 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3                     p=p4   c=4 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p4                     p=p3   c=3 N_X=0 N_Y=0  degree identity True  vertex-independent True  | 7.1(c) bigons True
+  J=p1,p2,p3,p4                  p=p5   c=2 N_X=1 N_Y=0  degree identity True  vertex-independent True
+  J=p1,p2,p3,p4,p5               p=p6   c=1 N_X=1 N_Y=0  degree identity True  vertex-independent True
+SUMMARY D4 w1: Prop 2.2 degree identity + vertex independence 8/8 steps; Thm 7.1(c) 4/4 unique-colour steps
+  [0.1s]

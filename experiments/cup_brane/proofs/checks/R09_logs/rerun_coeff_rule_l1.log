@@ -1,0 +1,9 @@
+case A3_w2__l1
+  S_1 -> S_0  p=p1 (c2)  N_X=0 N_Y=1  e_X=u_2 e_Y=r_2^2*t_2_1*t_2_3*u_2 | (i) {'r_2^2*t_2_1*t_2_3': 8}  (ii) {'1': 8} | rule True
+  S_2 -> S_1  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_3 -> S_1  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_4 -> S_2  p=p2 (c1)  N_X=0 N_Y=0  e_X=t_1_2 e_Y=t_1_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_4 -> S_3  p=p3 (c3)  N_X=0 N_Y=0  e_X=t_3_2 e_Y=t_3_2 | (i) {'u_2': 8}  (ii) {'u_2': 8} | rule True
+  S_5 -> S_4  p=p4 (c2)  N_X=1 N_Y=0  e_X=r_2^2*t_2_1*t_2_3*u_2 e_Y=u_2 | (i) {'1': 8}  (ii) {'r_2^2*t_2_1*t_2_3': 8} | rule True
+  -> 6 / 6 adjacent steps satisfy lambda e_X = mu e_Y
+ALL OK

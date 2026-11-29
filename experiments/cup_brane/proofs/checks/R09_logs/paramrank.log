@@ -1,0 +1,11 @@
+A3 w2: 10 parameters r_1 r_2 r_3 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 u_3; rank of degree vectors 10; grading group rank 12
+D4 w1: 14 parameters r_1 r_2 r_3 r_4 t_1_2 u_1 t_2_1 t_2_3 t_2_4 u_2 t_3_2 u_3 t_4_2 u_4; rank of degree vectors 14; grading group rank 16
+A4 w2: 14 parameters r_1 r_2 r_3 r_4 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 t_3_4 u_3 t_4_3 u_4; rank of degree vectors 14; grading group rank 16
+D4 w3: 14 parameters r_1 r_2 r_3 r_4 t_1_2 u_1 t_2_1 t_2_3 t_2_4 u_2 t_3_2 u_3 t_4_2 u_4; rank of degree vectors 14; grading group rank 16
+A5 w2: 18 parameters r_1 r_2 r_3 r_4 r_5 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 t_3_4 u_3 t_4_3 t_4_5 u_4 t_5_4 u_5; rank of degree vectors 18; grading group rank 20
+D5 w1: 18 parameters r_1 r_2 r_3 r_4 r_5 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 t_3_4 t_3_5 u_3 t_4_3 u_4 t_5_3 u_5; rank of degree vectors 18; grading group rank 20
+A5 w3: 18 parameters r_1 r_2 r_3 r_4 r_5 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 t_3_4 u_3 t_4_3 t_4_5 u_4 t_5_4 u_5; rank of degree vectors 18; grading group rank 20
+D5 w5: 18 parameters r_1 r_2 r_3 r_4 r_5 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 t_3_4 t_3_5 u_3 t_4_3 u_4 t_5_3 u_5; rank of degree vectors 18; grading group rank 20
+D6 w1: 22 parameters r_1 r_2 r_3 r_4 r_5 r_6 t_1_2 u_1 t_2_1 t_2_3 u_2 t_3_2 t_3_4 u_3 t_4_3 t_4_5 t_4_6 u_4 t_5_4 u_5 t_6_4 u_6; rank of degree vectors 22; grading group rank 24
+E6 w1: 22 parameters r_1 r_2 r_3 r_4 r_5 r_6 t_1_3 u_1 t_2_4 u_2 t_3_1 t_3_4 u_3 t_4_2 t_4_3 t_4_5 u_4 t_5_4 t_5_6 u_5 t_6_5 u_6; rank of degree vectors 22; grading group rank 24
+E7 w7: 26 parameters r_1 r_2 r_3 r_4 r_5 r_6 r_7 t_1_3 u_1 t_2_4 u_2 t_3_1 t_3_4 u_3 t_4_2 t_4_3 t_4_5 u_4 t_5_4 t_5_6 u_5 t_6_5 t_6_7 u_6 t_7_6 u_7; rank of degree vectors 26; grading group rank 28

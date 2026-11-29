@@ -1,0 +1,9 @@
+('A', 3, 2) step 1 q p1 : control G0 = -h d_J({q}->empty): span generators 2 ; detected in span: True
+('A', 3, 2) step 1 q p4 : control G0 = -h d_J({q}->empty): span generators 2 ; detected in span: True
+('A', 3, 2) step 1 q p3 : control G0 = -h d_J({q}->empty): span generators 1 ; detected in span: True
+('D', 4, 1) step 3 q p1 : control G0 = -h d_J({q}->empty): span generators 2 ; detected in span: True
+('D', 4, 1) step 3 q p2 : control G0 = -h d_J({q}->empty): span generators 2 ; detected in span: True
+('D', 4, 1) step 3 q p6 : control G0 = -h d_J({q}->empty): span generators 2 ; detected in span: True
+('A', 4, 2) step 4 q p1 : control G0 = -h d_J({q}->empty): span generators 1 ; detected in span: True
+('A', 4, 2) step 4 q p3 : control G0 = -h d_J({q}->empty): span generators 2 ; detected in span: True
+('A', 4, 2) step 4 q p6 : control G0 = -h d_J({q}->empty): span generators 1 ; detected in span: True

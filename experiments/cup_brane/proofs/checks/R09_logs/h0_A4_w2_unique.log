@@ -1,0 +1,6 @@
+step 1 J=p1 p=p2 (blocks multiplicity-free: False): G(empty->empty) not in span -> True (span of 0 generators); control (null-homotopic) detected in span: n/a
+step 4 J=p1,p3 p=p2 (blocks multiplicity-free: True): G(empty->empty) not in span -> True (span of 0 generators); control (null-homotopic) detected in span: n/a
+step 5 J=p1,p3 p=p5 (blocks multiplicity-free: True): G(empty->empty) not in span -> True (span of 0 generators); control (null-homotopic) detected in span: n/a
+step 7 J=p1,p2,p3 p=p5 (blocks multiplicity-free: True): G(empty->empty) not in span -> True (span of 0 generators); control (null-homotopic) detected in span: n/a
+step 8 J=p1,p3,p5 p=p2 (blocks multiplicity-free: True): G(empty->empty) not in span -> True (span of 0 generators); control (null-homotopic) detected in span: n/a
+step 9 J=p1,p2,p3,p4 p=p5 (blocks multiplicity-free: False): G(empty->empty) not in span -> True (span of 0 generators); control (null-homotopic) detected in span: n/a

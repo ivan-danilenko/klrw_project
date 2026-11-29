@@ -1,0 +1,11 @@
+case A6 omega_2 (10 elements; kL 2 kR 5): p1:2 p2:1 p3:3 p4:2 p5:4 p6:3 p7:5 p8:4 p9:6 p10:5
+mode thm, sample None, seed 7, chains default
+step 13: pass  J=p1,p3,p5,p7 p=p2 c=1 mult=1 mfJ=True mfK=True  chains X ['p1'] Y ['p4', 'p6', 'p8', 'p10'] unique=True  lam=t_2_3*t_3_4*t_4_5*u_2*u_5 mu=t_2_3*t_3_4*t_4_5*u_2*u_5 cX=['t_2_1*t_2_3*t_3_4*t_4_5*u_5'] cY=['t_2_1*t_3_4*t_4_5*u_2*u_5', 't_2_1*t_3_2*t_4_5*u_2*u_5', 't_2_1*t_3_2*t_4_3*u_2*u_5', 't_2_1*t_3_2*t_4_3*t_5_4*u_2']  sources 1024 failures 0  homogeneous True  [21.0s]
+    negative controls detected: {'flip one (iii) sign': True, 'drop last chain element': True}
+step 14: pass  J=p1,p3,p5,p7 p=p9 c=6 mult=1 mfJ=True mfK=True  chains X ['p7', 'p5', 'p3', 'p1'] Y ['p10'] unique=True  lam=t_3_2*t_4_3*t_5_4*u_2*u_5 mu=t_3_2*t_4_3*t_5_4*u_2*u_5 cX=['t_3_2*t_4_3*t_5_6*u_2*u_5', 't_3_2*t_4_5*t_5_6*u_2*u_5', 't_3_4*t_4_5*t_5_6*u_2*u_5', 't_2_3*t_3_4*t_4_5*t_5_6*u_5'] cY=['t_3_2*t_4_3*t_5_4*t_5_6*u_2']  sources 1024 failures 0  homogeneous True  [20.0s]
+    negative controls detected: {'flip one (iii) sign': True, 'drop last chain element': True}
+step 18: pass  J=p1,p2,p3,p5,p7 p=p9 c=6 mult=1 mfJ=True mfK=True  chains X ['p7', 'p5', 'p3', 'p1'] Y ['p10'] unique=True  lam=t_3_2*t_4_3*t_5_4*u_2*u_5 mu=t_3_2*t_4_3*t_5_4*u_2*u_5 cX=['t_3_2*t_4_3*t_5_6*u_2*u_5', 't_3_2*t_4_5*t_5_6*u_2*u_5', 't_3_4*t_4_5*t_5_6*u_2*u_5', 't_2_3*t_3_4*t_4_5*t_5_6*u_5'] cY=['t_3_2*t_4_3*t_5_4*t_5_6*u_2']  sources 1024 failures 0  homogeneous True  [22.0s]
+    negative controls detected: {'flip one (iii) sign': True, 'drop last chain element': True}
+step 19: pass  J=p1,p3,p5,p7,p9 p=p2 c=1 mult=1 mfJ=True mfK=True  chains X ['p1'] Y ['p4', 'p6', 'p8', 'p10'] unique=True  lam=t_2_3*t_3_4*t_4_5*u_2*u_5 mu=t_2_3*t_3_4*t_4_5*u_2*u_5 cX=['t_2_1*t_2_3*t_3_4*t_4_5*u_5'] cY=['t_2_1*t_3_4*t_4_5*u_2*u_5', 't_2_1*t_3_2*t_4_5*u_2*u_5', 't_2_1*t_3_2*t_4_3*u_2*u_5', 't_2_1*t_3_2*t_4_3*t_5_4*u_2']  sources 1024 failures 0  homogeneous True  [20.1s]
+    negative controls detected: {'flip one (iii) sign': True, 'drop last chain element': True}
+SUMMARY A6 w2 mode thm: {'pass': 4}
