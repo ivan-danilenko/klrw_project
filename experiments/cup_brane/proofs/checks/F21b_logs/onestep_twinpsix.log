@@ -1,0 +1,31 @@
+# watchdog: sage -python F21b_onestep.py --twin psix | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 15:38:56
+[    0.0s] twin idempotent e1 = r^{-1} x_i psi_i
+[    0.1s] brane: 96 vertices, 452 components (Laurent objects)
+[    0.2s] cancelled summands built: 32 ({'Serre vertex, complement of the survivor': 16, 'twin vertex (2 summands)': 8}); idempotent / orthogonality failures: 0
+[    1.6s] brane in summand form: 132 summands, 646 non-zero components; d^2 = 0 in summand form: True
+[    1.7s] isomorphism components between cancelled summands: 20; possible sources Y: 18, targets X: 18, both: 4 [('S@k0{p2,p3,p4}', 'h=3'), ('S@k1{p2,p3}', 'h=3'), ('S@k4{p1,p3}', 'h=5'), ('S@k4{p1,p4}', 'h=5')]; neither: 0
+[    1.7s]    twin summands: as Y only 8, as X only 8, both 0
+[    1.7s]    assignment 0: |Y| = 14 != |X| = 18, skipped
+[    1.7s]    assignment 1: |Y| = 15 != |X| = 17, skipped
+[    1.7s]    assignment 2: |Y| = 15 != |X| = 17, skipped
+[    2.0s]    assignment 3 (ambiguous summands used as Y: ['S@k0{p2,p3,p4}', 'S@k1{p2,p3}']): pivots 14 (non-zero correction products 62), all cancelled eliminated False, d'^2 = 0 True; = stored d_min: 431 components agree, 12 differ [(32, 34), (32, 36), (51, 34), (51, 36), (72, 34), (72, 36)]; reversed greedy order: other pairing True, same result False
+[    2.0s]    assignment 4: |Y| = 15 != |X| = 17, skipped
+[    2.1s]    assignment 5 (ambiguous summands used as Y: ['S@k0{p2,p3,p4}', 'S@k4{p1,p3}']): pivots 16 (non-zero correction products 76), all cancelled eliminated True, d'^2 = 0 True; = stored d_min: 431 components agree, 14 differ [(104, 58), (104, 61), (104, 89), (104, 90), (105, 104), (105, 110)]; reversed greedy order: other pairing False, same result True
+[    2.2s]    assignment 6 (ambiguous summands used as Y: ['S@k1{p2,p3}', 'S@k4{p1,p3}']): pivots 16 (non-zero correction products 83), all cancelled eliminated True, d'^2 = 0 True; = stored d_min: 419 components agree, 36 differ [(32, 34), (32, 36), (34, 15), (34, 18), (34, 25), (34, 26)]; reversed greedy order: other pairing False, same result True
+[    2.2s]    assignment 7: |Y| = 17 != |X| = 15, skipped
+[    2.2s]    assignment 8: |Y| = 15 != |X| = 17, skipped
+[    2.2s]    assignment 9 (ambiguous summands used as Y: ['S@k0{p2,p3,p4}', 'S@k4{p1,p4}']): pivots 16 (non-zero correction products 72), all cancelled eliminated True, d'^2 = 0 True; = stored d_min: 440 components agree, 0 differ []; reversed greedy order: other pairing False, same result True
+[    2.3s]    assignment 10 (ambiguous summands used as Y: ['S@k1{p2,p3}', 'S@k4{p1,p4}']): pivots 16 (non-zero correction products 79), all cancelled eliminated True, d'^2 = 0 True; = stored d_min: 428 components agree, 22 differ [(32, 34), (32, 36), (34, 15), (34, 18), (34, 25), (34, 26)]; reversed greedy order: other pairing False, same result True
+[    2.3s]    assignment 11: |Y| = 17 != |X| = 15, skipped
+[    2.4s]    assignment 12 (ambiguous summands used as Y: ['S@k4{p1,p3}', 'S@k4{p1,p4}']): pivots 14 (non-zero correction products 76), all cancelled eliminated False, d'^2 = 0 True; = stored d_min: 420 components agree, 32 differ [(32, 34), (32, 36), (34, 15), (34, 18), (36, 15), (36, 18)]; reversed greedy order: other pairing True, same result False
+[    2.4s]    assignment 13: |Y| = 17 != |X| = 15, skipped
+[    2.4s]    assignment 14: |Y| = 17 != |X| = 15, skipped
+[    2.4s]    assignment 15: |Y| = 18 != |X| = 14, skipped
+[    2.4s] role assignments reproducing the stored d_min exactly over the Laurent ring: 1
+[    2.4s] assignment 9: pivots 16, by kind {('Serre', 'twin'): 8, ('twin', 'Serre'): 8}, by origin {'envelope, delta0': 12, 'gluing, order 1': 4}; cross components g_{Y_i} d g_{X_j} (i != j): 0
+[    2.4s] one-step formula d_SS - d_SX U d_YS (U = diag(u_i)): 65 non-zero correction products; pairs with a non-zero correction: 65 {'created': 48, 'removed': 15, 'changed': 2}
+[    2.4s] one-step formula = stored d_min exactly over the Laurent ring: 455 pairs agree, 0 disagree []
+[    2.5s] twin summands: 16; number of brane summands with an isomorphism component to/from it: {1: 2, 2: 4, 3: 6, 4: 4}
+[    2.5s]    partners by (kind, status): {('Serre', 'cancelled'): 20, ('Serre', 'survivor'): 24}
+[    2.5s]    twin summands whose only partner is the cancelled one: 2
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.30 GB

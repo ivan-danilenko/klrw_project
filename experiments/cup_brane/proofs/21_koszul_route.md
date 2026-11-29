@@ -6,7 +6,8 @@
   reproduced in §4.4); §0, Prop. 2.3 (now for all n), §4.2′ "Consequence" restated; the BGS-from-memory citation replaced by
   MOS Prop. 17 + Lemma 4.4(b).
 * **R2** (literature): the ω_1 block **is Koszul** by BLPW, *Hypertoric category O*, arXiv:1010.2001, Lemma 8.25 (the
-  algebra of BLPW 2010 Def. 3.1 with A1 deleted); "Koszulity proved only in the cyclotomic case" corrected in §0, §5, Status.
+  algebra of BLPW 2010 Def. 3.1 with A1 deleted; *after R21b:* the `sl_{n+1}` ω_1 block only, over any field of
+  characteristic 0 with non-zero parameters; cite v5); "Koszulity proved only in the cyclotomic case" corrected in §0, §5, Status.
   Webster's hypothesis is (✠) (not (‡)); Cor. 4.7 needs (†). Aganagic §5.4 does discuss the equivariant parameters, as a choice of
   chamber (not as a deformation). "The only grading with parameters in degree 0" holds only among gradings induced by (F2).
   The BLPW 2010 obstruction is A1, not the polarization.
@@ -23,6 +24,30 @@
 * **New (R21):** `B_2` is spanned by products of arrows in all four computed cases with repeated colours (checked by R21; in 21
   only for sl_4 ω_2). Cosmetic points C4 (a field is needed for "local/minimal/Ext"), C7 (type offsets are not invariants), C8
   ("not minimal once a colour repeats" is a generalisation from three cases), C9 (the "Reading" paragraph of Prop. 2.3) applied.
+
+## REVISION NOTES (after R21b, the referee report `R21b_referee.md` on §7; fixer, 2026-11-29; marked "[revised after R21b]")
+
+* **Applied (§§0–7, Status).** H1: §7.4 cancellation rule replaced (pairs with offsets `{±2, ±1}` or `{±1, 0}`; 12 / 16
+  summands at ±2 in D_4 ω_1 / sl_5 ω_2; two D_4 ω_1 blocks with no diagonal summand; clarifying parenthesis in §2.2).
+  H2: alternating formula = consequence of linearity + Euler characteristic, not equivalent, not a closed form. H3: §7.2 D_5 ω_1
+  counts are "idempotents found", lower bounds at 4 states (corners of dim 253). H4: §7.3 rewritten ring by ring (Laurent:
+  `d² = 0`, idempotents, (H2); not `ℚ[r,t,u]`; exact with `H_0 = L` over ℚ at parameters 1 and what follows; minimality;
+  homotopy equivalence by the elimination lemma or the comparison theorem; "dots enter through the corrections" removed).
+  H5: "6 types only as divided powers" and "forced" corrected. H6: every BLPW statement restricted to `sl_{n+1}` ω_1, over a
+  field of characteristic 0 with non-zero parameters, v5 cited (§0, §4.4, §5 twice, Status, R2 above; convention line in §2.1).
+  H7: errors 9–13 (§7.1, §7.3), C3 (§3.1), C4 (Prop. 2.1, 2.2, §0, Remark 1.2, §5), Prop. 2.3 header, §4.2′ "Consequence"
+  replaced. Also: §6 "where `r^{±1}`, dots … come from" and §6 item 1(b) (offsets ±2) corrected.
+* **New computation** (`checks/F21b_onestep.py`, logs `checks/F21b_logs/onestep_{main,twinpsix,neg}.log`, 7 s, 0.3 GB): the
+  values of the stored minimal complex are recomputed from the brane over the Laurent ring without 21_top / 21_minres. The
+  one-step formula reproduces all 455 pairs (440 stored components + 15 removed) exactly; 65 corrections (2 changed, 48
+  created, 15 removed), 0 cross components, pivots = 12 envelope δ₀ moves + 4 order-1 gluing components (confirms the
+  author's unrefereed claim). Found beyond R21b: the elimination is **not unique even with the survivors fixed** (four role
+  assignments of four ambiguous Serre summands, four different complexes, the stored one among them); 14 of the 16 twin
+  summands have isomorphism components to 2–4 brane summands; "82 correction products" is decomposition-dependent (72 here).
+  Also: the D_5 ω_1 memory figure of §7.2 was wrong too (13.0 GB maximum resident set, not 12.7).
+* **Not applied (outside the fixer's remit: author's scripts and §8):** fixing `21_types.py` to test all blocks; CRT splitting
+  in `21_top.primitive_idempotents`; the docstring of `21_exact.py` (§7.3 now says what that script does); §8.1 (same splitter
+  warnings, 7) and §8.2 item 2 (alternating formula) — both flagged from §7.2 / §7.4 instead.
 
 ## RESUME NOTES (keep up to date; saved after every result)
 
@@ -79,6 +104,10 @@
   types; D_4 ω_1 calibration complete (124 / 1018 / 554). Coverage not certified on the new cases. 1221122 killed (4.1 GB, no
   result); (b), D_5 ω_5 not run. No process left running. If resumed: (1) a coverage certificate or distance-three probes;
   (2) fix the memory of 1221122 (stream the smaller side); (3) (b) on a truncated cube; (4) a second seed/prime.
+* **Round 5 (§10).** `--cert` added (Lemma 10.1: rigorous upper bound on missing summands per vertex). Sharp on sl_4 ω_2 (96/96),
+  not sharp on D_4 ω_1 (artefact deficit 1 at 32 vertices: `1_t·A` is a proper quotient of `g_tA` for some types). D_5 ω_1 seed 23 /
+  p 134217689: identical to round 4; certificate equality at 1909/2560. Batch `21_logs/round5_batch.sh` running: sl_6 ω_2 (seed 23,
+  cert), D_5 ω_5 `532143253` (cert), sl_6 ω_3 (seed 23, cert). (b), 1221122 not started.
 
 ## 0. Summary
 
@@ -89,8 +118,10 @@
   resolve a module of the degenerate algebra, the polynomial brane is not linear in any such grading, and over `R_pol` the
   algebra is not generated in degree 1 **[proved for ω_1]**. (4) The Koszulity theorems in the literature (Webster, arXiv:1409.4461
   Thm. 5.5) are for the **cyclotomic** tensor product algebra; the cup is resolved over the non-cyclotomic one, for which only a
-  criterion is available **[literature, verified]**. *[Revised after R21: wrong for ω_1 — the ω_1 block is Koszul by BLPW, arXiv:1010.2001, Lemma 8.25; beyond ω_1 no Koszulity theorem for the non-cyclotomic algebra is known.]* (5) No closed combinatorial formula for the types and `B^!` beyond ω_1.
-* **Positive findings.** With generic parameters (equivalently over the Laurent ring; `q`-grading, which is the only grading
+  criterion is available **[literature, verified]**. *[Revised after R21: wrong for ω_1 — the ω_1 block is Koszul by BLPW, arXiv:1010.2001, Lemma 8.25; beyond ω_1 no Koszulity theorem for the non-cyclotomic algebra is known.]* *[Precision after R21b: this is the `sl_{n+1}` ω_1 block of §2.1 (not the `D_n` ω_1 branes of §2.2, §7.2), and it is Koszul **over any field of characteristic 0 with non-zero parameters** (BLPW at parameters 1, a real arrangement; transport by 20 Lemma 1.1, which needs (H1); Koszulity is invariant under field extension) — nothing over `ℚ[r,t,u]`, and over the Laurent ring "Koszul" has no meaning (`B_0` is not semisimple); cite arXiv:1010.2001v5, which corrects the proof of Lemma 8.25.]* (5) No closed combinatorial formula for the types and `B^!` beyond ω_1.
+* **Positive findings.** With generic parameters (a field with non-zero numerical parameters; *[revised after R21 C4 / R21b:]*
+  by 20 Lemma 1.1 the dimensions are those at parameters 1 and, gradewise, those over the Laurent ring, but "indecomposable /
+  minimal / `dim Ext`" are statements over a field, not over the Laurent ring; `q`-grading, which is the only grading
   with parameters in degree 0 *among those induced by (F2)* [Revised after R21]):
   * ω_1, all `n`: the I-brane is the minimal **linear** resolution of the cup; the basic algebra is a hypertoric-type quiver
     algebra (orientations of `W_1–1–⋯–n–W_n`, the BLPW algebra of `n+1` generic hyperplanes without the boundedness relation),
@@ -111,7 +142,7 @@
     components restrict to isomorphisms and degree-2 maps.]*
 * **Verdict.** *[Revised after R21]* (i) Generic parameters: viable **for the cup module**: its minimal resolution is linear, hence is
   the Koszul complex of the basic algebra (Lemma 4.4) — proved for ω_1, exact computation (R21) for sl_4 ω_2, D_4 ω_1, D_4 ω_3,
-  sl_5 ω_2; Koszulity of the algebra beyond ω_1 is untested, and "closed form" is so far a restatement, since `B` and `B^!` are
+  sl_5 ω_2; Koszulity of the algebra beyond `sl_{n+1}` ω_1 (BLPW, over a field, §5) is untested, and "closed form" is so far a restatement, since `B` and `B^!` are
   only computed (≤ 143 types). Original wording: the cup is (computationally) a Koszul module, and its resolution in closed form
   is the Koszul complex of the basic algebra; what is missing is a combinatorial model of the basic algebra and of `B^!e_cover`
   (done for ω_1) and a proof of Koszulity (routes in §6). (ii) Polynomial parameters: not in the classical sense; obtain the
@@ -147,7 +178,7 @@ is isomorphic, by a rescaling of generators that is homogeneous for the full mul
 standard KLRW algebra (`r = t = u = 1`): `ψ_{cc} ↦ ψ_{cc}/r_c` removes `r` (`PROOFS.md` §1.1, last line), on a forest
 the dots can be rescaled by `λ_c` with `λ_c/λ_{c'} = −t_{c'c}/t_{cc'}` so that `Q_{cc'} ∝ x_c − x_{c'}` and the crossings absorb
 the rest, and the red–black crossings absorb `u`; the braid constants `r t`, `r u` follow. So "Koszul with the parameters
-switched on" over `R` or generic `κ` is the Koszulity question for the standard (non-cyclotomic) KLRW algebra in its
+switched on" over generic `κ` (over `R` only in the gradewise sense of 20 Lemma 1.1(b): "Koszul" needs a field, R21b §E) is the Koszulity question for the standard (non-cyclotomic) KLRW algebra in its
 `q`-grading; the parameters only re-enter as the monomials forced by the multidegree (as in `02` Cor. 6.4(c)). The genuine
 deformation is the passage to the polynomial ring `R_pol`, where the parameters may vanish (§3).
 
@@ -155,11 +186,14 @@ deformation is the passage to the polynomial ring `R_pol`, where the parameters 
 
 ### 2.1 ω_1
 
-Notation of `02`: labels `0 = W_1, 1, …, n, n+1 = W_n`, edges `x = 0..n` (the pairs `{x, x+1}`), order bits `o_x(s)`.
+(Throughout, a bare "ω_1" means the `sl_{n+1}` ω_1 setting of `02`, colours `1..n`; the `D_n` ω_1 branes of §2.2, §7.2 are
+always written with their type.) Notation of `02`: labels `0 = W_1, 1, …, n, n+1 = W_n`, edges `x = 0..n` (the pairs `{x, x+1}`), order bits `o_x(s)`.
 For a vertex `v = (k; A, C)` write `b(v) = o(e_v) ∈ {0,1}^{n+1}`.
 
-**Proposition 2.1 (the basic algebra of the ω_1 block) [proved, from `02` Lemmas 2.3, 2.6 and Prop. 6.1].** Over `R` or
-generic `κ`, in the `q`-grading:
+**Proposition 2.1 (the basic algebra of the ω_1 block) [proved, from `02` Lemmas 2.3, 2.6 and Prop. 6.1].** Over a field `κ`
+with non-zero parameters (generic `κ`), in the `q`-grading. *[R21 C4, applied after R21b: "over `R` or generic `κ`" before;
+"local" and the classification of the indecomposables are statements over a field; over the Laurent ring `R` only the
+gradewise dimension statements transfer, 20 Lemma 1.1(b).]*
 1. `P_s ≅ P_{s'}` (by a homogeneous isomorphism of degree 0) iff `o(s) = o(s')`; `End(P_s) = e(s)Ae(s) = S = κ[x_1..x_n]`
    (dots in degree 2), so every `P_s` is indecomposable, and the indecomposable projectives of the block up to shift
    are `P_b`, `b ∈ {0,1}^{n+1} ∖ {0…0}` (`2^{n+1} − 1` of them).
@@ -183,7 +217,9 @@ span `S_1 e_b`. The kernel of `B_1 ⊗_{B_0} B_1 → B_2` is spanned by the list
 basis element `a_{bb''}`; 2-cycles map to `Q_x e_b ∈ S_1`). ∎ (That `B` is *presented* by these quadratic relations is not
 needed below; it is consistent with the computations of Prop. 2.3.)
 
-**Proposition 2.2 (the ω_1 I-brane is the minimal linear resolution) [proved].** For every `n ≥ 1`, over `R` or generic `κ`:
+**Proposition 2.2 (the ω_1 I-brane is the minimal linear resolution) [proved].** For every `n ≥ 1`, over a field `κ` with
+non-zero parameters (generic `κ`; *[R21 C4, applied after R21b]* items 1 and 2 do not depend on the ring, but "minimal" and
+`dim Ext` in item 3 need a field; over the Laurent ring `R` only gradewise statements are available, 20 Lemma 1.1(b)):
 1. every term of the formula flips exactly one edge (`b(w) = b(v) ⊕ e_x`), so every component is a Laurent monomial times
    the arrow `a_{b(v)b(w)}` of `B_1`; no component is an isomorphism;
 2. `Δ_q(v) = hdeg(v) + n + 1` for every vertex;
@@ -202,8 +238,10 @@ indecomposables of Prop. 2.1 lie in the radical, so the resolution is minimal, a
 the bijection: `o_x = 0` forces `x+1 ∈ A` (possible iff `x < k`) or `x ∈ C` (iff `x > k`); so `b_k = 1`, and `b` and `k` determine
 `A, C`. Then `hdeg = 2·#{x<k : b_x = 1} + z(b)`. ∎ Checked: `21_omega1.py` (a), (b), `n ≤ 7` (log `21_logs/omega1_abd_n7.log`).
 
-**Proposition 2.3 (the terms are the quadratic dual; the differential is the Koszul differential) [computed, `n ≤ 4`; shape
-`n ≤ 7`].** (`21_omega1.py`, logs `21_logs/omega1_full_n4.log`, `omega1_abd_n7.log`.)
+**Proposition 2.3 (the terms are the quadratic dual; the differential is the Koszul differential) [(1), (2′): proved for every
+`n` (Prop. 2.2 + Lemma 4.4), computed for `n ≤ 4` resp. `n = 2, 3`; (2): computed, `n ≤ 7`; (3): computed, `n ≤ 4`, superseded
+by BLPW 2012 Lemma 8.25 (§5)].** *[Header revised after R21b; it read "[computed, `n ≤ 4`; shape `n ≤ 7`]".]* (`21_omega1.py`,
+logs `21_logs/omega1_full_n4.log`, `omega1_abd_n7.log`.)
 1. With `K_h = ⋂_{i+j=h−2} V^{⊗i} ⊗ R ⊗ V^{⊗j}` (`V = B_1`, `R` the quadratic relations of Prop. 2.1(2), generic rational
    parameters), `dim e_b K_h e_{1…1}` equals the table of Prop. 2.2(3) for every `b` and `h`, `n ≤ 4`. `dim K = dim B^! =
    8, 48, 256, 1280 = (n+1)4^n` for `n = 1..4`. *Negative control:* without the 2-cycle relations the spaces collapse
@@ -295,7 +333,8 @@ being unique; D_4 ω_3 gives exactly the numbers of D_4 ω_1 (triality), with al
 96 vertices off the diagonal), D_4 ω_1 `{0: 774, ±1: 116, ±2: 6}` (102 of 512 vertices), sl_5 ω_2 `{0: 972, ±1: 148, ±2: 8}`
 (128 of 640 vertices). The off-diagonal summands come in `±` pairs (quantum-number multiplicities `q + q^{−1}`,
 `q² + 2 + q^{−2}` of divided powers), **all of them cancel**, each against a summand of the neighbouring degree with offset one
-closer to 0, and the remaining cancellations are forced by that count (D_4 ω_1: `2(6 + 110 + 6 + 110) = 464`). So "the
+closer to 0 (as pairs: every cancelling pair has offsets `{±2, ±1}` or `{±1, 0}`; in D_4 ω_1 two blocks have no diagonal summand
+at all, §7.4), and the remaining cancellations are forced by that count (D_4 ω_1: `2(6 + 110 + 6 + 110) = 464`). So "the
 minimal model is linear" is equivalent here to "every off-diagonal summand of a vertex projective cancels".
 
 So **in all three cases with repeated colours the iterated cone is far from minimal (about half of the summands cancel) and
@@ -309,7 +348,9 @@ branes (positivity holds), and found `B_2` spanned by products of arrows in all 
 
 ## 3. Task B — what the components of the differential are
 
-**3.1 The grading.** By Remark 1.1 the only grading in which the parameters have degree 0 is the `q`-grading (up to
+**3.1 The grading.** By Remark 1.1, *among the gradings induced by functionals on the (F2) grading group* (R21 C3, applied after
+R21b: inner regradings, which shift the idempotents, also give the parameters degree 0, and §2.2 uses one — the type offsets),
+the only grading in which the parameters have degree 0 is the `q`-grading (up to
 functionals vanishing on all generators), and in it every stored brane is linear *at the level of the vertex projectives*:
 `Δ_q(v) = h(v) + const` at every vertex of every brane computed (ω_1: proved, Prop. 2.2(2); sl_4 ω_2, D_4 ω_1, sl_5 ω_2:
 computed, §2.2). So every component is an element of `q`-degree exactly 1 of `e_vAe_w`.
@@ -381,12 +422,13 @@ Not checked here: that `eAe` is generated in degree 1 in degree 2 (switched off 
 *Observation:* the term counts by `h` are palindromic in all cases (sl_4 ω_2 `1,6,10,24,18,24,10,6,1`; table of §2.2; ω_1:
 `Σ_b t^{z(b)}[|b|]_{t²}` is palindromic of degree `2n`).
 
-*Consequence* *[Revised after R21: now by Lemma 4.4 below, no hypothesis of degree-1 generation or quadraticity needed; the BGS citation was from memory and added an unchecked hypothesis — BGS Thm. 2.10.1 is for Koszul rings, the general diagonal-Ext statement is MOS Prop. 17]* **[computed + literature, from memory]**: the minimal resolution of the cup is linear (§2.2), hence (BGS 1996
-§2; Mazorchuk–Ovsienko–Stroppel 2009; a module with a linear minimal resolution over a graded algebra generated in degree 1
-with semisimple degree 0 is resolved by its Koszul complex, whose terms are the diagonal Ext = the quadratic dual) it **is** the
-Koszul complex `B ⊗_{B_0} K_• e_cover`, with the Koszul differential (`k ↦ Σ a ⊗ (a^*⌟k)`, one arrow at a time). The Koszul
-complex was not built and tested for exactness independently; its exactness follows from its identification with the minimal
-model of the brane, which is a resolution (`15` §5, `D² = 0` exact; resolution of the simple: expected, `02` Thm. 8.1 for ω_1).
+*Consequence* **[computed + Lemma 4.4]** *(replaced after R21b; the earlier version paraphrased BGS 1996 from memory and added
+an unchecked hypothesis, degree-1 generation)*: the minimal resolution of the cup is linear (§2.2), hence by Lemma 4.4(b) — which
+needs neither generation in degree 1 nor quadraticity — it **is** the Koszul complex `B ⊗_{B_0} K_• e_cover`, with the Koszul
+differential (`k ↦ Σ a ⊗ (a^*⌟k)`, one arrow at a time). (The general statement "diagonal Ext = quadratic dual" is
+Mazorchuk–Ovsienko–Stroppel 2009, Prop. 17; BGS Thm. 2.10.1 is for Koszul rings only.) The Koszul complex was not built and
+tested for exactness independently; it is exact because it is isomorphic to the minimal model of the brane, and the brane is a
+resolution of `L` (front 20 §5: the D_4 ω_1 and sl_5 ω_2 branes are exact in positive degrees with `H_0 = L`, at parameters 1).
 
 *The whole block* (`21_block.py`, all 180 states of the block decomposed) **[computed]**: 288 summands, **34 types — exactly
 the 34 types of the cup's minimal resolution**. So `e = 1` up to Morita equivalence, `B` above is the full basic algebra of the
@@ -425,7 +467,8 @@ Neither part needs `B` generated in degree 1 or quadratic. (a) is Mazorchuk–Ov
 linearity computed in §2.2 — they test the code, not the mathematics; (ii) wherever the minimal resolution of the cup is linear
 and positivity holds — ω_1 (proved, Prop. 2.2; all `n`, so Prop. 2.3(1), (2′) hold for every `n`) and sl_4 ω_2, D_4 ω_1, D_4 ω_3,
 sl_5 ω_2 (computed; exact over ℚ by R21) — **the cup's minimal resolution is the Koszul complex `B ⊗ K_• e_cover` with the Koszul
-differential**; (iii) not shown: Koszulity of `B` (other simples) beyond ω_1 (where it holds by BLPW 2012 Lemma 8.25),
+differential**; (iii) not shown: Koszulity of `B` (other simples) beyond `sl_{n+1}` ω_1 (where it holds by BLPW 2012 Lemma 8.25,
+over any field of characteristic 0 with non-zero parameters; not for `D_n` ω_1),
 quadraticity of `B`, generation in degree 1 beyond degree 2 (R21: `B_2` is generated by arrows in all four cases).
 
 ## 5. Task D — literature
@@ -456,7 +499,13 @@ Read for this front (text extracted from the arXiv PDFs or HTML; quotations para
   *[Revised after R21: the obstruction is A1, not the polarization; and BLPW, *Hypertoric category O*, Adv. Math. 231 (2012),
   arXiv:1010.2001, proof of Thm. 8.24 / **Lemma 8.25** (read by the referee), proves that the A1-deleted algebra is **Koszul** (Koszul
   dual the finite-dimensional extended algebra), with `e_αAe_β` free of rank one over the centre. So the ω_1 basic algebra `B` is
-  Koszul by the literature, and Prop. 2.3(3) is superseded.]*
+  Koszul by the literature, and Prop. 2.3(3) is superseded.]* *[Precision after R21b §E. (1) This is the **`sl_{n+1}` ω_1**
+  block of §2.1 (through the identification Prop. 2.1(3), checked by R21); the `D_n` ω_1 branes of §2.2, §7.2 are **not**
+  covered. (2) Hypotheses: BLPW need a real (rational) arrangement — take parameters 1; transport to other non-zero
+  parameters by 20 Lemma 1.1(a), which needs (H1); Koszulity is invariant under field extension. So the statement is: the
+  `sl_{n+1}` ω_1 block is Koszul **over any field of characteristic 0 with non-zero parameters**. It gives nothing over
+  `ℚ[r,t,u]`, and over the Laurent ring "Koszul" has no meaning (`B_0` is not semisimple). (3) Cite arXiv:1010.2001v5, which
+  corrects the proof of Lemma 8.25 (R21 §A).]*
 * **[literature, read through a tool summary of the ar5iv HTML; statements not checked line by line]** M. Aganagic, *Knot
   categorification from mirror symmetry, Part II: Lagrangians*, arXiv:2105.06039. §1.2.4, §5.4: the algebra `A` of the left
   thimbles and the algebra `A^∨` of the right thimbles (vanishing cycles) are "related by Koszul duality", `A^∨ = A^!`, via the
@@ -477,10 +526,13 @@ Read for this front (text extracted from the arXiv PDFs or HTML; quotations para
   and Coulomb categories O*, arXiv:1611.06541: abstract read only (a Koszul duality functor, an equivalence for Nakajima quiver
   varieties and smooth hypertoric varieties).
 
-*What applies with the parameters switched on.* Over `R` or generic `κ` the deformed algebra is the standard one (Remark
-1.2), so every statement above applies verbatim in the `q`-grading, with parameters reinserted by degree. None of the papers
+*What applies with the parameters switched on.* Over generic `κ` the deformed algebra is the standard one (Remark
+1.2), so every statement above applies verbatim in the `q`-grading, with parameters reinserted by degree. *[After R21b: over a
+field; over the Laurent ring `R` only gradewise dimension statements transfer (20 Lemma 1.1(b)), and Koszulity is not defined
+there.]* None of the papers
 read treats the polynomial deformation (parameters allowed to vanish). **The gap for this project:** the Koszulity theorem
-in the literature is for the cyclotomic `T^λ`; the cup brane lives over the non-cyclotomic `T̃^λ` (black strands left of
+in the literature is for the cyclotomic `T^λ` *(and, for `sl_{n+1}` ω_1 only, BLPW 2012 Lemma 8.25 above, over a field;
+annotation added after R21b)*; the cup brane lives over the non-cyclotomic `T̃^λ` (black strands left of
 `W_L` occur, e.g. `2 3 1 2 W2 W2` in the sl_4 ω_2 brane), for which only Webster's criterion (Thm. 2.19) is available. The
 computations of §2.2 test the non-cyclotomic statement for the cup directly.
 
@@ -516,7 +568,10 @@ restrict to arrows and nothing else). *[Revised after R21: false as a general st
 exchange component is one arrow between indecomposable vertex projectives. The homotopy-freedom remark is provable: in a linear
 minimal model with positivity, degree-0 homotopies sit in normalised degree −1 and vanish, so every homotopy of the brane involves
 the contractible part (R21 §C).]* Under (b), Gaussian elimination of the 16 cancelling pairs adds zig-zag terms
-`−d_{•X}(d_{YX})^{−1}d_{Y•}`; this is where `r^{±1}`, dots and the large spaces of null-homotopic gluing maps come from — the
+`−d_{•X}(d_{YX})^{−1}d_{Y•}`; ~~this is where `r^{±1}`, dots and the large spaces of null-homotopic gluing maps come from~~
+*[revised after R21b: computed for sl_4 ω_2 (§7.3), the minimal complex has **no dots**, and its negative Laurent exponents come
+mostly from the Serre idempotents, not from the zig-zag terms; the explicit minimal complex is not unique either (four
+eliminations, §7.3)]* — the
 minimal model is unique up to isomorphism, the iterated cone is not. The "cyclic corrections" of the tree formula (words
 where it fails, `03`, `08`) have no counterpart in the Koszul presentation, which is defined uniformly; but no cyclic case
 was computed here (no stored brane), so whether the cup is Koszul there is untested.
@@ -525,8 +580,9 @@ was computed here (no stored brane), so whether the cup is Koszul there is untes
 1. *Koszulity of the cup* (linear minimal resolution) over the non-cyclotomic algebra with minuscule red strands. Routes:
    (a) Webster's criterion (arXiv:1409.4461 Thm. 2.19) for `pO_g`, i.e. `D^b(pO_g) → D pO_g` an equivalence for the relevant
    quiver variety; (b) from the brane: it is a resolution (gluing theorems of fronts 14–19 + exactness, front 20), its vertex
-   projectives decompose with summands only at positions `h, h ± 1`, the basic algebra is positively graded with semisimple
-   degree 0 (geometric: Webster's Thm. 4.6 + purity), and the off-diagonal summands (`h ± 1`, adjacent twins) cancel; the
+   projectives decompose with summands only at positions `h, h ± 1` *(and `h ± 2` in D_4 ω_1 and sl_5 ω_2, §7.4; correction
+   after R21b)*, the basic algebra is positively graded with semisimple
+   degree 0 (geometric: Webster's Thm. 4.6 + purity), and the off-diagonal summands (`h ± 1`, `h ± 2`, divided powers) cancel; the
    computations here say that this is exactly what happens; (c) directly: write down `B` and `B^!` and prove exactness of the
    Koszul complex (as BLPW do for hypertoric algebras through standard modules and cube resolutions — the analogue of the
    stable envelopes; the BLPW route "standard objects have linear cube resolutions ⇒ Koszul" is the most promising, since
@@ -551,15 +607,17 @@ the recursion of `13` §6 on cyclic ones); `d² = 0` checked exactly on the whol
 §2.2 (`21_top.run_core`).
 
 **Results so far.** Neither (a) nor (b) was decided: the minimal model was not computed for any single envelope.
-* **(b) Cyclic words** (the 8 length-7 classes of `13_data/list_regress_first.txt`).
+* **(b) Cyclic words** (the 8 length-7 classes of `13_data/list_regress_first.txt`). *[Revised after R21b: the two words
+  tested are cyclic **and not minuscule**, so they test (c) (non-minuscule) as much as (b); neither Webster's theorem nor the
+  cup setting suggests linearity for them.]*
   * `1221122` (A_2, red 2; log `21_logs/env_A2_r2_1221122.log`) and `2132213` (A_3, red 2; `env_A3_r2_2132213.log`). In both,
-    the recursion is exact on the whole cube (128 vertices; 681 resp. 609 components, 0 non-divisible components), and
-    `d² = 0` holds exactly.
+    the recursion runs through on the whole cube with no non-divisible component (128 vertices; 681 resp. 609 components,
+    0 non-divisible components; "exact" here means exact arithmetic, not acyclicity), and `d² = 0` holds exactly.
   * At the vertex level neither envelope is linear: `Δ_q − h` takes the 12 values `−10 … 1` for `1221122`, and `{0, −2}` (64
     vertices each) for `2132213`.
   * Whether the *minimal model* is linear is **not decided**. The decomposition step failed in both cases:
     * `1221122` has states with four adjacent strands of one colour. Their degree-0 endomorphism algebras have dimension in the
-      thousands, and the run was killed at 12.5 GB.
+      thousands, and the run was killed (maximum resident set 12 787 187 712 bytes ≈ 12.8 GB, `time` output in the log).
     * `2132213` (a colour three times) did not finish the splitting in 30 min CPU and was stopped.
     * The method splits `(e_sAe_s)_0` with dense structure constants. That is too slow beyond two twins per colour. What would
       make it feasible: split off the nil-Hecke divided-power idempotents of adjacent blocks first, or use R21's pairing-rank
@@ -576,22 +634,62 @@ the recursion of `13` §6 on cyclic ones); `d² = 0` checked exactly on the whol
 
 * **D_5 ω_1** (`21_dual.py --nogen --rec`, log `21_logs/dual_D5_w1.log`) **[computed, partial]**:
   * 2560 vertices and 29 754 components. Every component lowers `h` by 1, the degrees are consistent, and **`Δ_q = h` holds at
-    all 2560 vertices** (linear at the vertex level).
-  * 1408 states, 1172 of them with non-trivial `End_{≤0}`. Primitive idempotents per state:
-    `{1: 240, 2: 384, 3: 258, 4: 330, 5: 32, 6: 138, 8: 26}`.
-  * The run was **killed at 12.7 GB** during the identification of types (43 min CPU), so the minimal model is **not computed**.
-    The cause is the dense, unbounded cache of basis-product structure constants in `21_top.Lin`.
+    all 2560 vertices** (linear at the vertex level only: in every computed case about half of the summands of a
+    vertex-linear brane sit off the diagonal before cancellation, R21b §D).
+  * 1408 states, 1172 of them with non-trivial `End_{≤0}`. *[Revised after R21b]* Orthogonal idempotents **found** per state
+    (number of idempotents: number of states): `{1: 240, 2: 384, 3: 258, 4: 330, 5: 32, 6: 138, 8: 26}` — **incomplete at 4
+    states**: the log has 4 warnings "corner of dim 253 … not split and not visibly local" (states `1 3 3 1 W1 2 4 5 2 W1`,
+    `2 5 4 2 W1 1 3 3 1 W1`, `W1 1 3 3 1 W1 2 5 4 2`, `W1 2 4 5 2 W1 1 3 3 1`; the minimal polynomials of the test elements have
+    4–8 distinct factors, so these corners are not local and the idempotents returned there are not primitive). At these 4
+    states the counts are lower bounds for the number of summands. Cause: `21_top.primitive_idempotents` splits with a random
+    element only if *all* factors of its minimal polynomial are linear; a CRT splitting along any coprime factorisation would
+    work (not done). The same warnings occur in the sl_6 ω_3 run of §8.1 (7 of them in `env_A5_r3_321432543.log`).
+  * The run was **killed** during the identification of types (maximum resident set 13 025 067 008 bytes ≈ 13.0 GB, 2614 s;
+    `time` output in the log), so the minimal model is **not computed**. The cause is the dense, unbounded cache of
+    basis-product structure constants in `21_top.Lin`.
 * **sl_6 ω_2:** not attempted (larger than D_5 ω_1).
 * To finish both, the type search must use R21's pairing-rank method with bounded caches.
 
 ### 7.3 An explicit minimal resolution for sl_4 ω_2
 
-`21_minres.py` (log `21_logs/minres_A3_w2.log`, data `21_data/minres_A3_w2.json`) **[computed, exact over ℚ at parameters 1]**.
-*Setting:* exact arithmetic at parameters 1. By front 20 Lemma 1.1 this is equivalent to generic parameters and, gradewise, to the
-Laurent ring. Every saved term carries the Laurent monomial forced by its multidegree (field `laurent`; the solve is asserted
-integral), so the Laurent version is read off term by term. The Laurent lift was not re-verified separately: `d² = 0` for it
-follows from homogeneity and 20 Lemma 1.1(b). (A direct Laurent computation was attempted: klrw's invertible-parameter algebra
-over ℚ fails to construct, a sage error inside klrw.)
+`21_minres.py` (log `21_logs/minres_A3_w2.log`, data `21_data/minres_A3_w2.json`) **[computed, exact; checked independently
+by R21b and F21b — the ring is stated for each claim]**. *[Revised after R21b.]*
+*Setting:* the construction runs in exact arithmetic over ℚ at parameters 1. Every saved term carries the Laurent monomial
+forced by its multidegree (field `laurent`; the solve is asserted integral). (A direct Laurent computation was attempted:
+klrw's invertible-parameter algebra fails to construct, `AttributeError … '_R'`, over ℚ and over ℤ. `21_exact.py`, whose
+docstring says "over the Laurent ring", in fact runs at parameters 1 and stops in its own exact solve, `ValueError: matrix
+equation has no solutions`, `21_logs/exact_A3_w2.log`; it is a failed attempt and produced nothing that is used here.)
+What is established, ring by ring:
+* **Over the Laurent ring `ℚ[params^{±1}]`** (checked directly by the referee: `checks/R21b_minres.py`, log
+  `R21b_logs/minres.log`, negative control `minres_neg.log`): every `g_a` is an idempotent on one state; every component lies
+  in `g_aAg_b` and lowers `h` by 1; **`d² = 0`** (0 of 1899 paths of length 2 non-zero); every component is homogeneous for the
+  full multigrading, the degrees come from a consistent potential with `Δ_q = h`, idempotents have degree 0, and the 10
+  parameter degrees are independent (so (H2) of 20 Lemma 1.1 holds for this complex).
+* **Not over `ℚ[r,t,u]`.** The idempotents are 60 × `e_s`, 20 × `(r_2x)^{−1}ψψψ` and 20 × `e_s − (r_2x)^{−1}ψψψ` with
+  `x ∈ {u_2, t_21, t_23}`, so they need `(r_2u_2)^{−1}`, `(r_2t_21)^{−1}`, `(r_2t_23)^{−1}`. The components have exponents
+  `r_2^{−3…2}`, `t_21^{±1}`, `t_23^{±1}`, `u_2^{−1…2}` (187 component terms and 40 idempotent terms with a negative exponent). A
+  diagonal rescaling of the summands by Laurent monomials can make all components polynomial, but not the idempotents (they
+  are invariant under it). So the complex is defined over any ring in which `r_2, u_2, t_21, t_23` are invertible, and not over
+  `ℚ[r,t,u]`.
+* **Exactness and `H_0 = L`, over ℚ at parameters 1** (`checks/R21b_exact.py`, Singular, all 180 states of the block, all
+  degrees; log `R21b_logs/exact.log`; negative controls: one component doubled breaks `d² = 0` at 180/180 states,
+  `exact_neg.log`; `Φ_8` dropped gives `H_7 ≠ 0` at 180/180): `H_h = 0` for `h = 1…8`, and `H_0` is one-dimensional at
+  `W2 2 1 3 2 W2` and `W2 2 3 1 2 W2` and zero at every other state. `H_0` is a quotient of `P_0 = Ae_{W2 2 3 1 2 W2}`, whose
+  `End_0` is one-dimensional, so it has a simple top; and `H_0` is simple, because the crossing `1 ↔ 3` between the two states
+  is invertible (`ψ² = 1`). So `H_0 = top(P_0) = L`, the module of 20 §5. Consequences:
+  * over every field `κ ⊇ ℚ` with non-zero parameters `c` the same dimensions hold (over `κ̄` the specialised complex is
+    isomorphic to the one at parameters 1 by 20 Lemma 1.1(a), and ranks are invariant under field extension); an isomorphism
+    of complexes `C_c ≅ C_1` over `κ` itself needs (H1), e.g. `κ` algebraically closed; over ℚ with arbitrary non-zero values
+    only the numerical statements transfer;
+  * over the Laurent ring, gradewise (20 Lemma 1.1(b), with (H2) verified above): exact in degrees `h ≥ 1`, with `H_0 = L_R`
+    free of rank one over `R` at the two states — a resolution of `L_R`, which is not a simple module.
+
+  The same acyclicity also follows from 20 §5 (the brane is exact with `H_0 = L`, at parameters 1, reproduced by R20) through
+  the homotopy equivalence below.
+* **Minimality** (R21b_minres F, parameters 1): `dim (g_aAg_a)_0 = 1` for all 100 summands, and for every component `a → b`
+  every braid `s_b → s_a` has `q`-degree `≥ 1`, so `(e_{s_b}Ae_{s_a})_{−1} = 0` and no component is invertible. Together with
+  exactness: the stored complex **is** the minimal projective resolution of `L` (over ℚ at parameters 1; over any field ⊇ ℚ with
+  non-zero parameters by the first consequence above).
 * **Summands.** Each summand is `A·g` for an explicit primitive idempotent `g` of `(e_sAe_s)_0`, where `s` is a state of the brane
   (`alg.py`'s two-red-strand algebra):
   * `g = e_s` at the 60 indecomposable vertices;
@@ -602,11 +700,23 @@ over ℚ fails to construct, a sage error inside klrw.)
 * **Construction.** The brane in summand form has 132 summands and 658 components. Gaussian elimination cancels the 16 pivots
   (each a component that is an isomorphism `c'_Y λ c_X`, with inverse `λ^{−1}c'_Xc_Y`). The comparison maps
   `G : min → brane` and `F : brane → min` are tracked throughout.
-* **Checks (all exact).**
+* **Checks (all exact, parameters 1; author's run).**
   * `d_min² = 0`;
   * `d_brane² = 0` in summand form;
-  * `G` and `F` are chain maps, and `F∘G = id_min`, so the two complexes are homotopy equivalent (the elimination lemma);
+  * `G` and `F` are chain maps, and `F∘G = id_min`;
   * negative control: one component doubled breaks both `d² = 0` and the chain-map property.
+* **Homotopy equivalence with the brane** *[revised after R21b: `F∘G = id_min` alone only says that the minimal complex is a
+  retract]*. Two arguments:
+  * *Elimination lemma.* Gaussian elimination of a component that is an isomorphism replaces a complex by a homotopy
+    equivalent one, with an explicit homotopy `G∘F ≃ id_brane` (not computed here). Its hypotheses hold: `d²_brane = 0` in
+    summand form (checked), and every pivot is invertible — the run checks `d·u = g_Y`; since `(g_XAg_X)_0 = κg_X`, `u·d` is an
+    idempotent of `κg_X`, non-zero because `d = d(u·d)`, hence `u·d = g_X` (F21b, with its own idempotents at the twin
+    vertices, checks both identities for its pivots over the Laurent ring).
+  * *Comparison theorem.* Both complexes are bounded complexes of projectives resolving `L` (the minimal one by R21b_exact
+    above, the brane by 20 §5 and R20, with the same `H_0`), so they are homotopy equivalent.
+
+  Both arguments work at parameters 1 over ℚ (and over any field with non-zero parameters); since all data are homogeneous
+  ((H2)), the statement transfers gradewise to the Laurent ring.
 * **Size.**
 
   | | summands | components | basis terms |
@@ -615,22 +725,55 @@ over ℚ fails to construct, a sage error inside klrw.)
   | iterated cone | 96 vertex projectives = 132 summands | 452 (658 between summands) | — |
 
 * **Formula or elimination?** **By formula** in this case:
-  * all 16 pivots are components of the brane itself: 12 envelope-internal δ₀ moves and 4 order-1 gluing components;
+  * all 16 pivots are components of the brane itself: 12 envelope-internal δ₀ moves and 4 order-1 gluing components
+    (confirmed by F21b, which classifies the pivots by origin: 12 tree-formula terms without pairs, 4 gluing components with
+    `|J_k| − |J_m| = 1`);
   * no component goes from one pivot's source to another pivot's target. So the pivot matrix is block-diagonal, and the
     reduction is the one-step formula `d_min = d_SS − d_{S,X}·U·d_{Y,S}`, `U = diag(λ_i^{−1}c'_{X_i}c_{Y_i})`, with no iterated zig-zags;
-  * 82 correction products are non-zero. These are where dots and `r^{±1}`-type coefficients enter the minimal complex.
+  * ~~82 correction products are non-zero. These are where dots and `r^{±1}`-type coefficients enter the minimal complex.~~
+    *[Revised after R21b and F21b]* The net effect on the surviving summands: **65 pairs `(a, b)` get a non-zero correction**
+    (2 components changed, 48 created, 15 removed; one non-zero correction product each); the other 390 stored components are
+    the brane's components restricted to the summands, Laurent monomials included (R21b_onestep). The author's "82" counts the
+    non-zero products of the sequential run, including updates of components to or from summands eliminated later; it
+    depends on the decomposition (72 with the idempotents of F21b) and is not an invariant. The stored complex has **no dots**
+    (0 of 524 basis terms), and the negative Laurent exponents do not come from the corrections: 143 of the 390 uncorrected
+    components carry them already (through the Serre idempotents), as do 42 of the 50 corrected ones.
+  * **The values, recomputed** (`checks/F21b_onestep.py`, logs `F21b_logs/onestep_main.log`, `onestep_twinpsix.log`, negative
+    control `onestep_neg.log`; nothing of 21_top / 21_minres used, products over the Laurent ring). Cancelled summands: the
+    complements `e_v − g_a` at the 16 Serre vertices that keep one summand, and the nil-Hecke idempotents
+    `r_2^{−1}x_iψ_i`, `e − r_2^{−1}x_iψ_i` (or `r_2^{−1}ψ_ix_i`, `e − r_2^{−1}ψ_ix_i`: same results) at the 8 adjacent-twin vertices.
+    With the pivots found there and inverses `u_i` solved exactly (`p_iu_i = g_Y`, `u_ip_i = g_X` over the Laurent ring), there
+    are 0 cross components, and **the one-step formula reproduces all 440 stored components and the 15 removed ones exactly
+    over the Laurent ring** (455 of 455 pairs; with one `u_i` doubled, 1 pair disagrees).
+  * **The elimination is not unique, even with the survivors fixed** (F21b). Four of the cancelled Serre summands (two in
+    `h = 3`, two in `h = 5`) have isomorphism components both to a cancelled twin summand below and from one above, so each can
+    serve as pivot source or target. Of the role assignments with as many sources as targets, four eliminate all 32 cancelled
+    summands; all four give complexes with `d² = 0`, and they differ from the stored one in 0, 14, 22 and 36 components. The
+    stored complex is the one of these four that the author's greedy order picked. (Isomorphic, by uniqueness of minimal
+    resolutions; the explicit components depend on the choice.)
 
   Whether the pivots stay independent in larger cases is untested.
 
 ### 7.4 Combinatorics of the types
 
 `21_types.py` (pure Python on the stored data; log `21_logs/types.log`, table `21_data/types.json`) **[computed]**.
-* **A closed form for the terms, given decomposition numbers.** For every type `T` and degree `h`,
+* **The alternating formula — a consequence of linearity, not a closed form** *[revised after R21b]*. For every type `T` and
+  degree `h`,
   `mult_min(T, h) = Σ_{h'} (−1)^{h−h'} #{summands of P_{v} of type T at position h + s_T, h(v) = h'}`.
-  This holds for all 34 / 124 / 143 types of sl_4 ω_2, D_4 ω_1 and sl_5 ω_2. It is the Euler characteristic of the block
-  `(T, position)` and is equivalent to linearity. So the terms of the cup's resolution are the alternating sums of the graded
-  decomposition numbers `[P_v : P_T⟨a⟩]` of the cube vertices. This is a closed form exactly to the extent that these numbers
-  are (they are canonical-basis-type data, not computed here by formula).
+  * *What it is.* Fix a block `(T, a)` and put `h = a − s_T`; let `N(h')` be the number of brane summands of the block in
+    degree `h'` and `M(h')` the minimal multiplicities. The Euler characteristic of a block is invariant under homotopy
+    equivalence, `Σ_{h'} (−1)^{h'} N(h') = Σ_{h'} (−1)^{h'} M(h')`, so the formula `M(h) = Σ_{h'} (−1)^{h−h'} N(h')` holds iff
+    `Σ_{h'≠h} (−1)^{h'} M(h') = 0`. Linearity (`M` concentrated at `h' = h`) implies this; the converse fails (e.g.
+    `M(h+1) = M(h+2) = 1`). So the formula is **implied by** linearity (with Euler-characteristic invariance), **not equivalent**
+    to it, and it is not a test of linearity.
+  * *What was checked.* `21_types.py` compares it only on rows with non-zero minimal multiplicity, so it does not test the
+    off-diagonal blocks. R21b (`checks/R21b_types.py`, log `R21b_logs/types.log`) checked all 88 / 459 / 512 blocks of sl_4 ω_2,
+    D_4 ω_1, sl_5 ω_2: the minimal multiplicity is concentrated on the diagonal and equals the alternating sum — which is the
+    linearity of §2.2 again.
+  * *Status.* A computed consistency check that follows from linearity; not a theorem with independent content, and **not a
+    closed form**: it needs the graded decomposition numbers `[P_v : P_T⟨a⟩]` of the cube vertices and the offsets `s_T`, which
+    come from the minimal model itself or from the positivity normalisation. (§8.2 item 2 uses it; that use is legitimate only
+    after the off-diagonal blocks have been shown to cancel and `s_T` has been fixed independently.)
 * **Which vertices survive.** By the offsets of their summands, the vertices are:
 
   | | only diagonal summands | with off-diagonal summands |
@@ -639,15 +782,41 @@ over ℚ fails to construct, a sage error inside klrw.)
   | D_4 ω_1 | 182 `(0)`, 140 `(0,0)`, 72 `(0,0,0)`, 16 `(0,0,0,0)` | 56 `(−1,1)`, 20 `(−1,0,1)`, 20 `(−1,−1,1,1)`, 6 `(−2,0,0,2)` |
   | sl_5 ω_2 | 228, 172, 88, 24 (same shapes) | 68 `(−1,1)`, 24 `(−1,0,1)`, 28 `(−1,−1,1,1)`, 8 `(−2,0,0,2)` |
 
-  The off-diagonal summands come in `±` pairs and all cancel. **The rule "every off-diagonal summand cancels, against a diagonal
-  summand of the same type and position one degree away" is the complete description of the cancellation in all three cases**
-  (§2.2). Together with the alternating formula it gives the terms. Which particular diagonal summand is cancelled is a choice
-  of basis. In sl_4 ω_2 it is forced (the 16 pivots of §7.3 are independent), and it is always a Serre summand adjacent to an
-  adjacent-twin vertex.
+  The off-diagonal summands come in `±` pairs at each vertex, and all of them cancel (that is linearity). *[Revised after R21b:
+  the rule stated here before — "every off-diagonal summand cancels, against a diagonal summand of the same type and position
+  one degree away", called the complete description in all three cases — is **false for D_4 ω_1 and sl_5 ω_2**.]* What holds
+  (R21b_types):
+  * Normalised offsets of all summands: sl_4 ω_2 `{0: 116, ±1: 8}`; D_4 ω_1 `{0: 774, ±1: 116, ±2: 6}`; sl_5 ω_2
+    `{0: 972, ±1: 148, ±2: 8}`.
+  * Cancelling partners lie in one block, one homological degree apart, so their offsets differ by 1. The summands at offset
+    ±2 (**12** in D_4 ω_1, **16** in sl_5 ω_2) can therefore cancel only against summands at ±1 (there is no offset ±3), and only
+    the remaining ±1 summands (220 resp. 280) cancel against diagonal ones: every cancelling pair has offsets `{±2, ±1}` or
+    `{±1, 0}`. This is the wording of §2.2 ("against a summand one degree away whose offset is one closer to 0"), read as a
+    statement about the pairs; in each block the ranks of the top complex are forced by the counts once linearity holds.
+  * Totals: `2(12 + 220) = 464` and `2(16 + 280) = 592` cancelled summands — not the `2·244 = 488` and `2·312 = 624` that
+    "against a diagonal summand" would give.
+  * D_4 ω_1 has two blocks `(T, a)` **without any diagonal summand**, of shapes `{+1: 1, +2: 1}` and `{−2: 1, −1: 1}`; there
+    the two off-diagonal summands cancel against each other.
+  * For sl_4 ω_2, where all offsets are 0 or ±1, every off-diagonal summand does cancel against a diagonal one.
+
+  Which summands are cancelled is a choice. In sl_4 ω_2 the choice of §7.3 cancels exactly one Serre summand at each of 16
+  Serre vertices and both summands at each of the 8 twin vertices, and nothing else; the cancelled Serre summands sit at
+  vertices adjacent to twin vertices. ~~In sl_4 ω_2 it is forced (the 16 pivots of §7.3 are independent)~~ *[revised after R21b:
+  **found, not forced**]*: independence of the pivots (no cross components) is not uniqueness of the choice. In 12 of the 14
+  cancelling blocks there are 2–4 diagonal Serre summands for 1–2 twin summands, so the counts do not force which Serre summand
+  cancels (R21b_types); nor do the components: with the stored survivors, their complements and either nil-Hecke splitting
+  at the twin vertices (the decomposition of F21b), 14 of the 16 twin summands have isomorphism
+  components with 2–4 summands of the brane, 24 of these incidences being with summands that survive in the stored complex, and
+  only 2 twin summands have a unique partner (F21b_onestep). Even with the survivors fixed, four eliminations are possible
+  (§7.3).
 * **Types as words (sl_4 ω_2, the whole block = 34 types).**
   * 22 are whole vertex projectives (a state up to commutation).
-  * 6 occur only as divided powers. They are labelled by the adjacent-twin state with `2 2 → 2^{(2)}`, e.g. `2^{(2)} W2 1 3 W2`.
+  * 6 never occur as a whole vertex projective; they occur **both** as divided powers at the twin vertices (labelled by the
+    adjacent-twin state with `2 2 → 2^{(2)}`, e.g. `2^{(2)} W2 1 3 W2`) **and** as Serre summands. Since every twin summand
+    cancels, they survive in the minimal resolution only through their Serre realisations. *[Revised after R21b: "6 occur only as
+    divided powers" was wrong.]*
   * 6 occur in the brane only as summands of Serre-type states (`2 1 2`, `2 W2 2`, …).
+  * Realisations of the 34 types: `{whole: 22, Serre + twin: 6, Serre only: 6}` (R21b_types).
   * The full list with Ext polynomials is in the log.
 * **Guess 1 (canonical-basis count), tested by counts only.**
   * ω_1: `2^{n+1} − 1` types against `dim U^-_θ(A_{n+2}) = 2^{n+1}`: a match after removing one element.
@@ -804,8 +973,6 @@ vertices) is entirely in the contractible part. This is consistent with the weig
 of `V(ω_2)` (so the cyclotomic image of the envelope is 0) — an expectation, not checked. So for `2132213` the question
 "renormalised offsets vs genuine failure" has the answer **neither: the minimal model (on 41 types) is 0, trivially linear**.
 
-## Status
-
 ### 9.5 (d) whole cups from the verified round-22 branes **[computed, mod p; coverage not certified]**
 
 *Coverage calibration on D_4 ω_1* (`brane22 22_data/brane_D4_w1_stored.json.gz --probes near --near2`; log
@@ -862,9 +1029,47 @@ everywhere; self-checks 20/20, 48/48; logs `21_logs/probe22_A5_w2_near.log` (5 m
 * **Conjectural (supported):** the minimal models of the cups D_5 ω_1, sl_6 ω_2 and of the sl_6 ω_3 envelope are linear.
 * **Failed / not run:** `1221122` (memory, no result), (b), D_5 ω_5, the one-step reduction question of (d), a second seed.
 
-## Status
+## 10. Round 5 (appended): a coverage certificate, D_5 ω_5, second specialisation
 
-**Proved** (from `02` and the standing facts, no computer):
+### 10.1 The coverage certificate
+
+*The suggested test `Σ_{T,k} m_{T,k}(s)² = dim End(P_s)_0` is not valid.* With complete coverage it fails whenever a type occurs
+at two shifts: `Hom(P_T⟨k⟩, P_{T′}⟨k′⟩)_0 = Hom(P_T, P_{T′})_{k′−k}` contributes for `k′ > k`. Counterexample: sl_4 ω_2, state
+`1 W2 2 2 W2 3` = `P′⟨1⟩ ⊕ P′⟨−1⟩`, so `Σ m² = 2`, but `dim E_0 = 5` (§2.2 table; coverage there is complete). The correct
+identity is `Σ_{T,k} m_{T,k}(s)² · f_T = dim E_0(s)/rad E_0(s)` [proved: graded Krull–Schmidt, `E_0/rad = ∏ M_{m_{T,k}}(residue field)`],
+with `f_T = 1` for the probe types. It needs `rad E_0`, i.e. structure constants or a faithful trace form, which is the cost the
+probes avoid. **Not computed.**
+
+*What was implemented (`21_probe.py --cert`).* For a vertex `v`, the summands `c′·g_tA⟨−m⟩` of the right module `e_vA` found
+by the probes contribute `Σ_{T,m} m_T(v,m)·dim (g_tAe_v)_m` to `dim (e_vAe_v)_0`, and a missing summand `g_0A` contributes at
+least 1 (it contains `g_0`). The script computes `S_T(v,m) = dim span{1_t.x : x ∈ (e_tAe_v)_m} ≤ dim (g_tAe_v)_m` (maximum over
+the probes of one type) and compares:
+
+> **Lemma 10.1 [proved].** `dim (e_vAe_v)_0 ≥ Σ_{T,m} m_T(v,m)·S_T(v,m)`, and the number of missing summands at `v` is at most the
+> difference `def(v)`. Equality certifies that the probe types exhaust `P_v`. (Mod-p rank drops only lower the right side.)
+
+*Calibration.*
+* sl_4 ω_2 (`--probes near --cert`, log `21_logs/cert_A3_w2.log`): **equality at 96 of 96 vertices** — complete, certified.
+* D_4 ω_1 (`--probes near --near2 --cert`, log `21_logs/cert_D4_w1.log`): equality at 480 of 512 vertices; `def = 1` at 32 vertices
+  (states of `dim E_0 = 9`, e.g. `W1 3 4 2 W1 1 2 1`), total 32. Coverage is known complete here (124 types, 1018 summands = R21).
+  So the deficit is an artefact: **for some types the map `g_tA → V`, `a ↦ 1_t.a`, is not injective** (`1_t·A` is a proper quotient
+  of `g_tA`). This is a structural fact about the polynomial representation, not a missing type. The certificate is therefore
+  sufficient but not sharp: its deficits are upper bounds, not evidence of missing types.
+
+*D_5 ω_1* (`brane22 22_data/brane_D5_w1.json.gz --probes near --near2 --cert --seed 23 --p 134217689`; log
+`21_logs/cert_D5_w1_s23.log`, data `21_data/cert_D5_w1_s23.json`; 3 min): **equality at 1909 of 2560 vertices** (coverage
+certified there); total deficit 1297 (at most 11 at a vertex, e.g. `W1 3 5 3 2 W1 1 4 2 1`, `dim E_0 = 22`). So at most 1297
+summands (against 7238 found) can be missing, and on D_4 the analogous deficit was entirely artefact. **Not decided** whether
+anything is missing.
+
+### 10.2 Second specialisation
+
+D_5 ω_1 with seed 23 and `p = 134217689` (same run as 10.1): **identical to round 4** (seed 11, `p = 268435399`): 1556 probes,
+all linear, 427 types, 7238 brane summands, 2762 minimal, terms by `h` identical.
+
+sl_6 ω_2 with seed 23 and `p = 134217689` (`brane22 22_data/brane_A5_w2.json.gz --probes near --near2 --cert`; log
+`21_logs/cert_A5_w2_s23.log`; 6 min, 2.1 GB): **identical to round 4**: 2184 probes, all linear, 557 types, 11309 brane
+summands, 4261 minimal. Certificate: equality at 3037 of 3840 vertices, total deficit 1571 (at most 11 at a vertex).
 
 ## Status
 
@@ -887,19 +1092,35 @@ everywhere; self-checks 20/20, 48/48; logs `21_logs/probe22_A5_w2_near.log` (5 m
   the Koszul spaces (an explicit isomorphism with the Koszul complex).
 
 **Literature** (§5): Koszulity known for the *cyclotomic* minuscule `T^λ` (Webster, arXiv:1409.4461 Thm. 5.5), not for the
-non-cyclotomic algebra over which the cup is resolved. *[Revised after R21: except ω_1, whose block is Koszul by BLPW 2012 Lemma 8.25.]*
+non-cyclotomic algebra over which the cup is resolved. *[Revised after R21: except ω_1, whose block is Koszul by BLPW 2012 Lemma 8.25.]* *[Precision after R21b: `sl_{n+1}` ω_1 only (not `D_n` ω_1), over any field of characteristic 0 with non-zero parameters (parameters 1 + 20 Lemma 1.1(a) with (H1) + field extension); nothing over `ℚ[r,t,u]` or "over the Laurent ring"; arXiv:1010.2001v5.]*
 
 **Conjectured**: the cup is Koszul (linear minimal resolution) over the non-cyclotomic algebra for every minuscule pair,
 and the brane's minimal model is the Koszul complex; types ↔ a canonical basis for the Crawley-Boevey quiver of the block;
 ~~Ext polynomials = shifted cohomology of products of partial flag varieties~~ **[refuted, R21 §B.4; withdrawn]**.
 
 **Round 2:**
-* *Computed:* the exact minimal resolution of sl_4 ω_2 (§7.3: 100 summands, 440 components, homotopy equivalent to the brane;
+* *Computed:* ~~the exact minimal resolution of sl_4 ω_2 (§7.3: 100 summands, 440 components, homotopy equivalent to the brane;
   checks exact; the reduction is a one-step formula); the alternating decomposition-number formula for the terms and the survival
-  pattern (§7.4).
+  pattern (§7.4).~~ *[Restated after R21b, with the ring of each claim:]*
+  * an explicit minimal projective resolution of the sl_4 ω_2 cup (§7.3; 100 summands, 440 components): a complex **over the
+    Laurent ring** (`d² = 0` and the idempotents checked there, R21b_minres), **not over `ℚ[r,t,u]`** (the Serre idempotents need
+    `(r_2u_2)^{−1}`, `(r_2t_21)^{−1}`, `(r_2t_23)^{−1}`); **exact with `H_0 = L` over ℚ at parameters 1** (R21b_exact, all 180
+    states, all degrees), hence numerically over every field ⊇ ℚ with non-zero parameters (an isomorphism of complexes with
+    the one at parameters 1 only under (H1)) and
+    gradewise over the Laurent ring (resolving `L_R`); minimal (no invertible component, `End_0 = κ`); homotopy equivalent to the
+    brane (elimination lemma, or comparison theorem — `F∘G = id` alone is only a retraction); its values are given by the
+    one-step formula, recomputed exactly over the Laurent ring (F21b_onestep: 455/455 pairs, 65 corrected); the explicit
+    complex depends on choices (four eliminations with the same survivors);
+  * the survival pattern of §7.4 (cancelling pairs have offsets `{±2, ±1}` or `{±1, 0}`; D_4 ω_1 has blocks without a
+    diagonal summand); the alternating formula of §7.4 is a consequence of linearity, checked on all blocks by R21b — not an
+    independent result and not a closed form.
 * *Refuted:* the Ext-polynomial shape (R3).
-* *Open:* linearity for triple colours and cyclic words (§7.1: recursion exact, minimal model not computed); D_5 ω_1, sl_6 ω_2
+* *Open:* linearity for triple colours and cyclic words (§7.1: recursion without non-divisible components, minimal model not computed); D_5 ω_1, sl_6 ω_2
   minimal models (§7.2); the canonical-basis count guess (§7.4).
+* *Corrected after R21b:* §7.4 "every off-diagonal summand cancels against a diagonal one" (false for D_4 ω_1, sl_5 ω_2);
+  "6 types only as divided powers" (they also occur as Serre summands); "forced" (found, not forced); §7.2 D_5 ω_1 idempotent
+  counts (lower bounds at 4 states); §7.3 "dots and `r^{±1}` enter through the corrections" (no dots; exponents mostly from
+  the idempotents).
 
 **Not done / failed**: no closed combinatorial description of the types and of `B^!` beyond ω_1; the Koszul complex was not
 built and tested for exactness independently of the brane (its terms were compared, its exactness is inherited from the
