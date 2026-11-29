@@ -1,0 +1,7 @@
+== D4_w1: module complex, 5040 states, 324 classes tested, levels {0: 0, 1: 1, 2: 2, 3: 3, 4: 3, 5: 4, 6: 5, 7: 6}
+   (W1, V1, V2, V4, V3, V2, V1, W1)                   {'one': {'exact': True, 'failing': [], 'complex_ok': True, 'vdim': 1, 'h0_graded': {0: 1}}}
+SUMMARY D4_w1 module complex [one]: classes non-exact at some l >= 1: 0; phi^2 != 0 mod relations: 0; H_0 != 0 at 1 classes: [('(W1, V1, V2, V4, V3, V2, V1, W1)', 1, {0: 1})]
+[154s]
+DONE
+
+[R20_guard] exit 0, finished, 171 s, peak RSS 1.07 GB

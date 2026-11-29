@@ -1,0 +1,7 @@
+S_1: left ['p1'] right ['p4', 'p2', 'p3']; base state (V2, W2, V3, V1, V2, W2) = ('p1', 'WL', 'p3', 'p2', 'p4', 'WR')
+[formal] multidegree of z: (0, 0, 0, 0, 2, 0, 0, 0, 0, 1, 0, 4); dim C_i(g) = {0: 3, 1: 4}; rank d_i = {1: 3}; dim H_i(g) = {0: 0, 1: 1}; z = x_p4 m_p1 - x_p1 m_p4 is a cycle: True
+S_1: left ['p1'] right ['p4', 'p2', 'p3']; base state (V2, W2, V3, V1, V2, W2) = ('p1', 'WL', 'p3', 'p2', 'p4', 'WR')
+[one] multidegree of z: (0, 0, 0, 0, 2, 0, 0, 0, 0, 1, 0, 4); dim C_i(g) = {0: 11, 1: 19, 2: 9, 3: 1}; rank d_i = {1: 11, 2: 8, 3: 1}; dim H_i(g) = {0: 0, 1: 0, 2: 0, 3: 0}; z = x_p4 m_p1 - x_p1 m_p4 is a cycle: True
+DONE
+
+[R20_guard] exit 0, finished, 4 s, peak RSS 0.18 GB

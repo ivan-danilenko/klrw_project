@@ -1,0 +1,61 @@
+== A3_w2 [formal]: 12 components; placement violations: []
+   Hom(D_1, D_0) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = r_2^2*t_2_1*t_2_3 * psi(1,) (1 term): map True, non-zero True; gen/v is a module map: {'r_2': False, 't_2_1': False, 't_2_3': False}
+   Hom(D_2, D_1) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = u_2 * psi(1, 2) (1 term): map True, non-zero True; gen/v is a module map: {'u_2': False}
+   Hom(D_3, D_1) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = u_2 * psi(1, 2, 3) (1 term): map True, non-zero True; gen/v is a module map: {'u_2': False}
+   Hom(D_4, D_1) [below2]: dim V0 1, image 0, Hom 1
+   Hom(D_4, D_2) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = -u_2 * psi(2, 3) (1 term): map True, non-zero True; gen/v is a module map: {'u_2': False}
+   Hom(D_4, D_3) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = u_2 * psi(1, 2, 3) (1 term): map True, non-zero True; gen/v is a module map: {'u_2': False}
+   Hom(D_5, D_4) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = 1 * psi(1, 2, 3, 4) (1 term): map True, non-zero True; gen/v is a module map: {}
+SUMMARY Hom [formal]: {('above', 0): 14, ('adjacent', 1): 6, ('below2', 0): 4, ('below2', 1): 1, ('below3', 0): 2, ('below4', 0): 1, ('incomparable', 0): 2}
+   composite 2->0 via [1]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   composite 3->0 via [1]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   composite 4->1 via [2, 3]: each non-zero mod image [True, True]; sum zero mod image True; sum zero exactly True
+   composite 5->2 via [4]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   composite 5->3 via [4]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   Hom complex S_1 -> S_0 (order 1, stored True): raise 0: dim X 61, H 1; raise 1: dim X 6, H 0
+   Hom complex S_2 -> S_0 (order 2, stored True): raise 0: dim X 125, H 0; raise 1: dim X 26, H 0; raise 2: dim X 0, H 0
+   Hom complex S_2 -> S_1 (order 1, stored True): raise 0: dim X 24, H 1; raise 1: dim X 0, H 0
+   Hom complex S_3 -> S_0 (order 2, stored True): raise 0: dim X 125, H 0; raise 1: dim X 26, H 0; raise 2: dim X 0, H 0
+   Hom complex S_3 -> S_1 (order 1, stored True): raise 0: dim X 24, H 1; raise 1: dim X 0, H 0
+   Hom complex S_4 -> S_0 (order 3, stored True): raise 1: dim X 83, H 0; raise 2: dim X 9, H 0; raise 3: dim X 0, H 0
+   Hom complex S_4 -> S_1 (order 2, stored False): raise 0: dim X 33, H 1; raise 1: dim X 0, H 0; raise 2: dim X 0, H 0
+   Hom complex S_4 -> S_2 (order 1, stored True): raise 0: dim X 24, H 1; raise 1: dim X 0, H 0
+   Hom complex S_4 -> S_3 (order 1, stored True): raise 0: dim X 24, H 1; raise 1: dim X 0, H 0
+   Hom complex S_5 -> S_0 (order 4, stored False): raise 2: dim X 9, H 0; raise 3: dim X 0, H 0; raise 4: dim X 0, H 0
+   Hom complex S_5 -> S_1 (order 3, stored True): raise 1: dim X 83, H 0; raise 2: dim X 9, H 0; raise 3: dim X 0, H 0
+   Hom complex S_5 -> S_2 (order 2, stored True): raise 0: dim X 125, H 0; raise 1: dim X 26, H 0; raise 2: dim X 0, H 0
+   Hom complex S_5 -> S_3 (order 2, stored True): raise 0: dim X 125, H 0; raise 1: dim X 26, H 0; raise 2: dim X 0, H 0
+   Hom complex S_5 -> S_4 (order 1, stored True): raise 0: dim X 61, H 1; raise 1: dim X 6, H 0
+[formal done in 2s]
+== A3_w2 [one]: 12 components; placement violations: []
+   Hom(D_1, D_0) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = r_2^2*t_2_1*t_2_3 * psi(1,) (1 term): map True, non-zero True; gen/v is a module map: {}
+   Hom(D_2, D_1) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = u_2 * psi(1, 2) (1 term): map True, non-zero True; gen/v is a module map: {}
+   Hom(D_3, D_1) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = u_2 * psi(1, 2, 3) (1 term): map True, non-zero True; gen/v is a module map: {}
+   Hom(D_4, D_1) [below2]: dim V0 2, image 1, Hom 1
+   Hom(D_4, D_2) [adjacent]: dim V0 2, image 1, Hom 1; G(0->0) = -u_2 * psi(2, 3) (1 term): map True, non-zero True; gen/v is a module map: {}
+   Hom(D_4, D_3) [adjacent]: dim V0 2, image 1, Hom 1; G(0->0) = u_2 * psi(1, 2, 3) (1 term): map True, non-zero True; gen/v is a module map: {}
+   Hom(D_5, D_4) [adjacent]: dim V0 1, image 0, Hom 1; G(0->0) = 1 * psi(1, 2, 3, 4) (1 term): map True, non-zero True; gen/v is a module map: {}
+SUMMARY Hom [one]: {('above', 0): 14, ('adjacent', 1): 6, ('below2', 0): 4, ('below2', 1): 1, ('below3', 0): 2, ('below4', 0): 1, ('incomparable', 0): 2}
+   composite 2->0 via [1]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   composite 3->0 via [1]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   composite 4->1 via [2, 3]: each non-zero mod image [True, True]; sum zero mod image True; sum zero exactly True
+   composite 5->2 via [4]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   composite 5->3 via [4]: each non-zero mod image [False]; sum zero mod image True; sum zero exactly False
+   Hom complex S_1 -> S_0 (order 1, stored True): raise 0: dim X 66, H 1; raise 1: dim X 7, H 0
+   Hom complex S_2 -> S_0 (order 2, stored True): raise 0: dim X 137, H 0; raise 1: dim X 28, H 0; raise 2: dim X 0, H 0
+   Hom complex S_2 -> S_1 (order 1, stored True): raise 0: dim X 60, H 1; raise 1: dim X 7, H 0
+   Hom complex S_3 -> S_0 (order 2, stored True): raise 0: dim X 137, H 0; raise 1: dim X 28, H 0; raise 2: dim X 0, H 0
+   Hom complex S_3 -> S_1 (order 1, stored True): raise 0: dim X 60, H 1; raise 1: dim X 7, H 0
+   Hom complex S_4 -> S_0 (order 3, stored True): raise 1: dim X 87, H 0; raise 2: dim X 9, H 0; raise 3: dim X 0, H 0
+   Hom complex S_4 -> S_1 (order 2, stored False): raise 0: dim X 91, H 1; raise 1: dim X 12, H 0; raise 2: dim X 0, H 0
+   Hom complex S_4 -> S_2 (order 1, stored True): raise 0: dim X 60, H 1; raise 1: dim X 7, H 0
+   Hom complex S_4 -> S_3 (order 1, stored True): raise 0: dim X 60, H 1; raise 1: dim X 7, H 0
+   Hom complex S_5 -> S_0 (order 4, stored False): raise 2: dim X 9, H 0; raise 3: dim X 0, H 0; raise 4: dim X 0, H 0
+   Hom complex S_5 -> S_1 (order 3, stored True): raise 1: dim X 87, H 0; raise 2: dim X 9, H 0; raise 3: dim X 0, H 0
+   Hom complex S_5 -> S_2 (order 2, stored True): raise 0: dim X 137, H 0; raise 1: dim X 28, H 0; raise 2: dim X 0, H 0
+   Hom complex S_5 -> S_3 (order 2, stored True): raise 0: dim X 137, H 0; raise 1: dim X 28, H 0; raise 2: dim X 0, H 0
+   Hom complex S_5 -> S_4 (order 1, stored True): raise 0: dim X 66, H 1; raise 1: dim X 7, H 0
+[one done in 1s]
+DONE
+
+[R20_guard] exit 0, finished, 6 s, peak RSS 0.30 GB

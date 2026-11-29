@@ -1,0 +1,14 @@
+[one] lift done: {'systems': 149, 'max_unknowns': 18}; terms per component {(1, 0): 32, (2, 0): 23, (2, 1): 33, (3, 0): 20, (3, 1): 28, (4, 0): 7, (4, 1): 6, (4, 2): 27, (4, 3): 27, (5, 1): 7, (5, 2): 20, (5, 3): 18, (5, 4): 38} [1s]
+[one] D^2 = 0 at parameters 1 (coordinates): True (0 defects)
+[one] Laurent monomials restored, order-n components times M^n, M = {'r_2': 1, 't_2_1': 1, 't_2_3': 1, 'u_2': 1}: D^2 = 0 exactly over R_pol: True (0 defects)
+   first order (1, 0): rebuilt over R_pol G(0->0) = r_2^3*t_2_1^2*t_2_3^2*u_2*E_(V2, W2, V3, V1, V2, W2)*s1*E_(W2, V2, V3, V1, V2, W2) ; stored r_2^2*t_2_1*t_2_3*E_(V2, W2, V3, V1, V2, W2)*s1*E_(W2, V2, V3, V1, V2, W2)
+   first order (2, 1): rebuilt over R_pol G(0->0) = r_2*t_2_1*t_2_3*u_2^2*E_(V3, V2, W2, V1, V2, W2)*s1*s2*E_(V2, W2, V3, V1, V2, W2) ; stored u_2*E_(V3, V2, W2, V1, V2, W2)*s1*s2*E_(V2, W2, V3, V1, V2, W2)
+   first order (3, 1): rebuilt over R_pol G(0->0) = r_2*t_2_1*t_2_3*u_2^2*E_(V1, V2, W2, V3, V2, W2)*s1*s2*s3*E_(V2, W2, V3, V1, V2, W2) ; stored u_2*E_(V1, V2, W2, V3, V2, W2)*s1*s2*s3*E_(V2, W2, V3, V1, V2, W2)
+   first order (4, 2): rebuilt over R_pol G(0->0) = -r_2*t_2_1*t_2_3*u_2^2*E_(V3, V1, V2, W2, V2, W2)*s2*s3*E_(V3, V2, W2, V1, V2, W2) ; stored -u_2*E_(V3, V1, V2, W2, V2, W2)*s2*s3*E_(V3, V2, W2, V1, V2, W2)
+   first order (4, 3): rebuilt over R_pol G(0->0) = r_2*t_2_1*t_2_3*u_2^2*E_(V3, V1, V2, W2, V2, W2)*s1*s2*s3*E_(V1, V2, W2, V3, V2, W2) ; stored u_2*E_(V3, V1, V2, W2, V2, W2)*s1*s2*s3*E_(V1, V2, W2, V3, V2, W2)
+   first order (5, 4): rebuilt over R_pol G(0->0) = r_2*t_2_1*t_2_3*u_2*E_(V2, V3, V1, V2, W2, W2)*s1*s2*s3*s4*E_(V3, V1, V2, W2, V2, W2) ; stored E_(V2, V3, V1, V2, W2, W2)*s1*s2*s3*s4*E_(V3, V1, V2, W2, V2, W2)
+[formal] lift done: {'systems': 145, 'max_unknowns': 16}; terms per component {(1, 0): 32, (2, 0): 21, (2, 1): 24, (3, 0): 19, (3, 1): 24, (4, 0): 8, (4, 2): 24, (4, 3): 24, (5, 1): 8, (5, 2): 21, (5, 3): 19, (5, 4): 34} [0s]
+[formal] D^2 = 0 exactly over R_pol for the lift with the stored generators: True (0 defects)
+DONE
+
+[R20_guard] exit 0, finished, 6 s, peak RSS 0.30 GB

@@ -1,0 +1,11 @@
+first_A4_w2_s0.json [formal]: G(0->0) has 1 term(s) r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_4*u_3*psi(1,); dim V0 1, image 0, Hom 1; module map True, non-zero True
+   bare diagram: Hom 0, module map False
+   exhaustive over 216 divisors of lambda = r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_4*u_3: admissible set is an up-set True; minimal elements: ['r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_4*u_3']; lambda / minimal = ['1']
+first_A4_w2_s0.json [one]: G(0->0) has 1 term(s) r_2^2*r_3^2*t_2_1*t_2_3^2*t_3_4*u_3*psi(1,); dim V0 1, image 0, Hom 1; module map True, non-zero True
+first_A4_w2_s1.json [formal]: G(0->0) has 1 term(s) t_2_3*u_2*u_3*psi(1, 2); dim V0 1, image 0, Hom 1; module map True, non-zero True
+   bare diagram: Hom 0, module map False
+   exhaustive over 8 divisors of lambda = t_2_3*u_2*u_3: admissible set is an up-set True; minimal elements: ['t_2_3*u_2*u_3']; lambda / minimal = ['1']
+first_A4_w2_s1.json [one]: G(0->0) has 1 term(s) t_2_3*u_2*u_3*psi(1, 2); dim V0 1, image 0, Hom 1; module map True, non-zero True
+DONE
+
+[R20_guard] exit 0, finished, 8 s, peak RSS 0.36 GB

@@ -1,0 +1,5 @@
+15_data/brane_A3_w2.json states 180 classes 54 ; class of (W2, V2, V1, V3, V2, W2) has 2 states: ['(W2, V2, V1, V3, V2, W2)', '(W2, V2, V3, V1, V2, W2)']
+15_data/brane_D4_w1.json states 5040 classes 324 ; class of (W1, V1, V2, V4, V3, V2, V1, W1) has 2 states: ['(W1, V1, V2, V3, V4, V2, V1, W1)', '(W1, V1, V2, V4, V3, V2, V1, W1)']
+15_data/brane_A4_w2.json states 5040 classes 378 ; class of (W2, V2, V3, V1, V2, V4, V3, W3) has 5 states: ['(W2, V2, V1, V3, V2, V4, V3, W3)', '(W2, V2, V1, V3, V4, V2, V3, W3)', '(W2, V2, V3, V1, V2, V4, V3, W3)', '(W2, V2, V3, V1, V4, V2, V3, W3)', '(W2, V2, V3, V4, V1, V2, V3, W3)']
+
+[R20_guard] exit 0, finished, 4 s, peak RSS 0.23 GB

@@ -1,0 +1,9 @@
+S_1 -> S_0: 12's lambda = r_2^2*t_2_1*t_2_3; ideal of admissible normalisations I = (r_2^2*t_2_1*t_2_3); per one-element vertex: ['1', '1', '1', 'r_2^2*t_2_1*t_2_3'] 
+S_2 -> S_1: 12's lambda = u_2; ideal of admissible normalisations I = (u_2); per one-element vertex: ['1', '1', 'u_2', '1'] 
+S_3 -> S_1: 12's lambda = u_2; ideal of admissible normalisations I = (u_2); per one-element vertex: ['1', '1', 'u_2', '1'] 
+S_4 -> S_2: 12's lambda = -u_2; ideal of admissible normalisations I = (u_2); per one-element vertex: ['1', '1', 'u_2', '1'] 
+S_4 -> S_3: 12's lambda = u_2; ideal of admissible normalisations I = (u_2); per one-element vertex: ['1', 'u_2', '1', '1'] 
+S_5 -> S_4: 12's lambda = 1; ideal of admissible normalisations I = (1); per one-element vertex: ['1', '1', '1', '1'] 
+DONE
+
+[R20_guard] exit 0, finished, 4 s, peak RSS 0.24 GB

@@ -1,0 +1,7 @@
+first_D5_w1_s0.json [formal]: G(0->0) has 1 term(s) r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_2*t_3_4*t_3_5*psi(1,); dim V0 1, image 0, Hom 1; module map True, non-zero True
+   bare diagram: Hom 0, module map False
+   1944 divisors > limit; descent through all admissible single divisions (2 monomials tested): minimal admissible monomials ['r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_4*t_3_5']; lambda / minimal = ['t_3_2']
+first_D5_w1_s0.json [one]: G(0->0) has 1 term(s) r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_2*t_3_4*t_3_5*psi(1,); dim V0 1, image 0, Hom 1; module map True, non-zero True
+DONE
+
+[R20_guard] exit 0, finished, 4 s, peak RSS 0.23 GB

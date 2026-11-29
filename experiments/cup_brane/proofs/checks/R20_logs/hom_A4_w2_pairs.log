@@ -1,0 +1,23 @@
+== A4_w2 [formal]: 33 components; placement violations: []
+SUMMARY Hom [formal]: {}
+   Hom complex S_4 -> S_0 (order 2, stored True): raise 0: dim X 2318, H 0; raise 1: dim X 478, H 0; raise 2: dim X 28, H 0
+   Hom complex S_7 -> S_0 (order 4, stored True): raise 2: dim X 286, H 0; raise 3: dim X 10, H 0; raise 4: dim X 0, H 0
+   Hom complex S_7 -> S_4 (order 2, stored True): raise 0: dim X 1605, H 0; raise 1: dim X 294, H 0; raise 2: dim X 9, H 0
+   Hom complex S_8 -> S_5 (order 2, stored True): raise 0: dim X 551, H 1; raise 1: dim X 48, H 0; raise 2: dim X 0, H 0
+   Hom complex S_9 -> S_4 (order 4, stored True): raise 2: dim X 286, H 0; raise 3: dim X 10, H 0; raise 4: dim X 0, H 0
+   Hom complex S_9 -> S_6 (order 2, stored True): raise 0: dim X 2003, H 0; raise 1: dim X 398, H 0; raise 2: dim X 24, H 0
+   Hom complex S_9 -> S_7 (order 2, stored True): raise 0: dim X 2318, H 0; raise 1: dim X 478, H 0; raise 2: dim X 28, H 0
+[formal done in 61s]
+== A4_w2 [one]: 33 components; placement violations: []
+SUMMARY Hom [one]: {}
+   Hom complex S_4 -> S_0 (order 2, stored True): raise 0: dim X 2809, H 0; raise 1: dim X 584, H 0; raise 2: dim X 35, H 0
+   Hom complex S_7 -> S_0 (order 4, stored True): raise 2: dim X 297, H 0; raise 3: dim X 10, H 0; raise 4: dim X 0, H 0
+   Hom complex S_7 -> S_4 (order 2, stored True): raise 0: dim X 2239, H 0; raise 1: dim X 414, H 0; raise 2: dim X 15, H 0
+   Hom complex S_8 -> S_5 (order 2, stored True): raise 0: dim X 1398, H 1; raise 1: dim X 216, H 0; raise 2: dim X 9, H 0
+   Hom complex S_9 -> S_4 (order 4, stored True): raise 2: dim X 297, H 0; raise 3: dim X 10, H 0; raise 4: dim X 0, H 0
+   Hom complex S_9 -> S_6 (order 2, stored True): raise 0: dim X 2377, H 0; raise 1: dim X 486, H 0; raise 2: dim X 33, H 0
+   Hom complex S_9 -> S_7 (order 2, stored True): raise 0: dim X 2809, H 0; raise 1: dim X 584, H 0; raise 2: dim X 35, H 0
+[one done in 39s]
+DONE
+
+[R20_guard] exit 0, finished, 111 s, peak RSS 1.39 GB

@@ -1,0 +1,60 @@
+brane_A3_w2.json: 180 states, 54 classes
+   class (W2, W2, V2, V1, V3, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, W2, W2, V2, V2, V1) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, W2, W2, V2, V1, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, W2, V2, V1, V2, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V3, W2, W2, V2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, W2, W2, V2, V2, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, W2, W2, V2, V3, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, W2, V2, V2, V1, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, W2, V2, V3, V2, V1) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V1, V3, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V1, W2, V2, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, W2, V2, V1, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V3, W2, V2, V1) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, W2, V2, W2, V2, V1) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, W2, V2, V1, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, W2, V2, W2, V2, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, W2, V2, V3, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V2, V1, V3, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, W2, V2, V2, V1, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V1, V2, V3, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V3, W2, V2, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, W2, V2, V2, V3, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V3, V2, V1, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (W2, V2, V1, V3, V2, W2) done: {'one': 'exact>0', 'formal': [('(W2, V2, V1, V3, V2, W2)', [1])]}
+   class (V3, W2, V2, V1, V2, W2) done: {'one': 'exact>0', 'formal': [('(V3, W2, V2, V1, V2, W2)', [1])]}
+   class (V1, V3, W2, V2, V2, W2) done: {'one': 'exact>0', 'formal': [('(V1, V3, W2, V2, V2, W2)', [1])]}
+   class (V1, W2, V2, V3, V2, W2) done: {'one': 'exact>0', 'formal': [('(V1, W2, V2, V3, V2, W2)', [1])]}
+   class (V2, V1, V3, W2, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V1, W2, W2, V2, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, W2, W2, V2, V1, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V3, W2, W2, V2, V1) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, W2, V2, V1, V3, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V1, W2, V2, V3, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V3, W2, V2, V1, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V1, V3, W2, V2, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, V2, W2, W2, V2, V1) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, V2, V1, W2, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V2, W2, W2, V2, V3) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V2, V3, W2, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V2, V1, V3, W2, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, V2, W2, V2, V1, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V2, W2, V2, V3, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V3, V2, V1, W2, V2, W2) done: {'one': 'exact>0', 'formal': [('(V3, V2, V1, W2, V2, W2)', [1, 2, 3])]}
+   class (V1, V2, V3, W2, V2, W2) done: {'one': 'exact>0', 'formal': [('(V1, V2, V3, W2, V2, W2)', [1, 2, 3])]}
+   class (V3, V2, V2, V1, W2, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V1, V2, V3, W2, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V3, V2, W2, W2, V2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V2, V2, V3, W2, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V2, V3, V2, V1, W2, W2) done: {'one': 'exact>0', 'formal': 'exact>0'}
+   class (V1, V3, V2, W2, V2, W2) done: {'one': 'exact>0', 'formal': [('(V1, V3, V2, W2, V2, W2)', [1, 2, 3, 4])]}
+   class (V2, V1, V3, V2, W2, W2) done: {'one': 'exact>0', 'formal': [('(V2, V1, V3, V2, W2, W2)', [4])]}
+   class (V3, V2, V1, V2, W2, W2) done: {'one': 'exact>0', 'formal': [('(V3, V2, V1, V2, W2, W2)', [1, 2, 3, 4])]}
+   class (V1, V3, V2, V2, W2, W2) done: {'one': 'exact>0', 'formal': [('(V1, V3, V2, V2, W2, W2)', [1, 2, 3, 4])]}
+   class (V1, V2, V3, V2, W2, W2) done: {'one': 'exact>0', 'formal': [('(V1, V2, V3, V2, W2, W2)', [1, 2, 3, 4])]}
+WHOLE BRANE [one]: classes non-exact in degrees >= 1: 0 (degrees []); H_0 != 0 at 1 classes: [('(W2, V2, V1, V3, V2, W2)', 1, '1')]
+WHOLE BRANE [formal]: classes non-exact in degrees >= 1: 11 (degrees [1, 2, 3, 4]); H_0 != 0 at 12 classes: 
+DONE
+
+[R20_guard] exit 0, finished, 20 s, peak RSS 0.40 GB

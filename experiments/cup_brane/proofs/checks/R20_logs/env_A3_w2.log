@@ -1,0 +1,16 @@
+brane_A3_w2.json: 180 states, 54 classes
+S_0 (left [], right ['p4', 'p2', 'p3', 'p1']) [one]: classes non-exact in degrees >= 1: 0 []; H_0 != 0 at 3 classes [('(W2, V2, V1, V3, V2, W2)', 1, '1'), ('(V2, V1, V3, W2, V2, W2)', 1, 'q'), ('(V2, V1, V3, V2, W2, W2)', 1, 'q^2')]; euler mismatches 0
+S_0 (left [], right ['p4', 'p2', 'p3', 'p1']) [formal]: classes non-exact in degrees >= 1: 12 [1]; H_0 != 0 at 0 classes ; euler mismatches 0
+S_1 (left ['p1'], right ['p4', 'p2', 'p3']) [one]: classes non-exact in degrees >= 1: 0 []; H_0 != 0 at 8 classes [('(V2, V1, V3, W2, V2, W2)', 1, '1'), ('(V3, V2, V1, W2, V2, W2)', 1, 'q'), ('(V1, V2, V3, W2, V2, W2)', 1, 'q'), ('(V1, V3, V2, W2, V2, W2)', 1, 'q^2'), ('(V2, V1, V3, V2, W2, W2)', 1, 'q'), ('(V3, V2, V1, V2, W2, W2)', 1, 'q^2'), ('(V1, V3, V2, V2, W2, W2)', 2, 'q + q^3'), ('(V1, V2, V3, V2, W2, W2)', 1, 'q^2')]; euler mismatches 0
+S_1 (left ['p1'], right ['p4', 'p2', 'p3']) [formal]: classes non-exact in degrees >= 1: 8 [1]; H_0 != 0 at 0 classes ; euler mismatches 0
+S_2 (left ['p1', 'p3'], right ['p4', 'p2']) [one]: classes non-exact in degrees >= 1: 0 []; H_0 != 0 at 5 classes [('(V3, V2, V1, W2, V2, W2)', 1, '1'), ('(V1, V3, V2, W2, V2, W2)', 1, 'q'), ('(V3, V2, V1, V2, W2, W2)', 1, 'q'), ('(V1, V3, V2, V2, W2, W2)', 2, '1 + q^2'), ('(V1, V2, V3, V2, W2, W2)', 1, 'q')]; euler mismatches 0
+S_2 (left ['p1', 'p3'], right ['p4', 'p2']) [formal]: classes non-exact in degrees >= 1: 5 [1]; H_0 != 0 at 0 classes ; euler mismatches 0
+S_3 (left ['p1', 'p2'], right ['p4', 'p3']) [one]: classes non-exact in degrees >= 1: 0 []; H_0 != 0 at 5 classes [('(V1, V2, V3, W2, V2, W2)', 1, '1'), ('(V1, V3, V2, W2, V2, W2)', 1, 'q'), ('(V3, V2, V1, V2, W2, W2)', 1, 'q'), ('(V1, V3, V2, V2, W2, W2)', 2, '1 + q^2'), ('(V1, V2, V3, V2, W2, W2)', 1, 'q')]; euler mismatches 0
+S_3 (left ['p1', 'p2'], right ['p4', 'p3']) [formal]: classes non-exact in degrees >= 1: 5 [1]; H_0 != 0 at 0 classes ; euler mismatches 0
+S_4 (left ['p1', 'p2', 'p3'], right ['p4']) [one]: classes non-exact in degrees >= 1: 0 []; H_0 != 0 at 5 classes [('(V1, V3, V2, W2, V2, W2)', 1, '1'), ('(V2, V1, V3, V2, W2, W2)', 1, 'q'), ('(V3, V2, V1, V2, W2, W2)', 1, '1'), ('(V1, V3, V2, V2, W2, W2)', 2, 'q^-1 + q'), ('(V1, V2, V3, V2, W2, W2)', 1, '1')]; euler mismatches 0
+S_4 (left ['p1', 'p2', 'p3'], right ['p4']) [formal]: classes non-exact in degrees >= 1: 5 [1]; H_0 != 0 at 0 classes ; euler mismatches 0
+S_5 (left ['p1', 'p2', 'p3', 'p4'], right []) [one]: classes non-exact in degrees >= 1: 0 []; H_0 != 0 at 1 classes [('(V2, V1, V3, V2, W2, W2)', 1, '1')]; euler mismatches 0
+S_5 (left ['p1', 'p2', 'p3', 'p4'], right []) [formal]: classes non-exact in degrees >= 1: 4 [1]; H_0 != 0 at 0 classes ; euler mismatches 0
+DONE
+
+[R20_guard] exit 0, finished, 26 s, peak RSS 0.34 GB
