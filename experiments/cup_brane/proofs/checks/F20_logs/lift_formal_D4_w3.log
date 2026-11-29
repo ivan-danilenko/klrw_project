@@ -1,0 +1,37 @@
+== D4_w3: per-vertex lift DIRECTLY over Q[r,t,u] from the stored generators (12's lambda)
+   S_1 -> S_0 (order 1): 225 terms (stored: 188) [4s]
+   S_2 -> S_1 (order 1): 160 terms (stored: 164) [5s]
+   S_6 -> S_5 (order 1): 178 terms (stored: 156) [6s]
+   S_5 -> S_3 (order 1): 128 terms (stored: 128) [7s]
+   S_5 -> S_4 (order 1): 128 terms (stored: 128) [8s]
+   S_7 -> S_6 (order 1): 255 terms (stored: 178) [11s]
+   S_3 -> S_2 (order 1): 128 terms (stored: 128) [12s]
+   S_4 -> S_2 (order 1): 128 terms (stored: 128) [12s]
+   S_2 -> S_0 (order 2): 161 terms (stored: 143) [16s]
+   S_6 -> S_3 (order 2): 114 terms (stored: 116) [17s]
+   S_6 -> S_4 (order 2): 129 terms (stored: 112) [19s]
+   S_5 -> S_2 (order 2): 0 terms (stored: 0) [19s]
+   S_7 -> S_5 (order 2): 172 terms (stored: 139) [22s]
+   S_3 -> S_1 (order 2): 120 terms (stored: 112) [23s]
+   S_4 -> S_1 (order 2): 108 terms (stored: 116) [25s]
+   S_6 -> S_2 (order 3): 48 terms (stored: 48) [26s]
+   S_5 -> S_1 (order 3): 48 terms (stored: 48) [27s]
+   S_7 -> S_3 (order 3): 101 terms (stored: 99) [30s]
+   S_7 -> S_4 (order 3): 110 terms (stored: 102) [32s]
+   S_3 -> S_0 (order 3): 103 terms (stored: 102) [36s]
+   S_4 -> S_0 (order 3): 102 terms (stored: 101) [39s]
+   S_6 -> S_1 (order 4): 0 terms (stored: 0) [40s]
+   S_5 -> S_0 (order 4): 45 terms (stored: 46) [42s]
+   S_7 -> S_2 (order 4): 40 terms (stored: 44) [44s]
+   S_6 -> S_0 (order 5): 8 terms (stored: 8) [45s]
+   S_7 -> S_1 (order 5): 8 terms (stored: 8) [47s]
+   S_7 -> S_0 (order 6): 0 terms (stored: 0) [47s]
+local systems: {'fixed': 8, 'systems': 1076, 'unknowns': 5592, 'max_unknowns': 107}; time 47s
+first-order generators G(0->0) of the lift = the stored ones: True
+D^2 = 0 EXACTLY over Q[r,t,u] (every pair, every source): True (0 defects) [0s]
+negative control (one coefficient of S_6 -> S_0 at source [] doubled): detected (6 defects)
+terms per component: {'1->0': 225, '2->0': 161, '2->1': 160, '3->0': 103, '3->1': 120, '3->2': 128, '4->0': 102, '4->1': 108, '4->2': 128, '5->0': 45, '5->1': 48, '5->3': 128, '5->4': 128, '6->0': 8, '6->2': 48, '6->3': 114, '6->4': 129, '6->5': 178, '7->1': 8, '7->2': 40, '7->3': 101, '7->4': 110, '7->5': 172, '7->6': 255}
+total 48s
+DONE
+
+[R20_guard] exit 0, finished, 59 s, peak RSS 0.87 GB

@@ -1,0 +1,13 @@
+[R20_guard] F20_logs/lift_formal_D4_w3.log 0 finished 59s peak 0.87 GB
+[R20_guard] F20_logs/lift_formal_A4_w2_canon.log 0 finished 73s peak 1.11 GB
+[R20_guard] F20_logs/env_D4_w3_S0.log 0 finished 503s peak 4.06 GB
+[R20_guard] F20_logs/env_D4_w3_S1.log 0 finished 312s peak 2.99 GB
+[R20_guard] F20_logs/env_D4_w3_S2.log 0 finished 279s peak 2.81 GB
+[R20_guard] F20_logs/env_D4_w3_S3.log 0 finished 249s peak 2.49 GB
+[R20_guard] F20_logs/env_D4_w3_S4.log 0 finished 241s peak 2.44 GB
+[R20_guard] F20_logs/env_D4_w3_S5.log 0 finished 233s peak 2.53 GB
+[R20_guard] F20_logs/env_D4_w3_S6.log 0 finished 249s peak 2.61 GB
+[R20_guard] F20_logs/env_D4_w3_S7.log 0 finished 358s peak 3.77 GB
+[R20_guard] F20_logs/lift_formal_D4_w1.log 0 finished 49s peak 0.87 GB
+[R20_guard] F20_logs/lift_formal_A4_w2.log 0 finished 65s peak 1.15 GB
+F20_batch all finished

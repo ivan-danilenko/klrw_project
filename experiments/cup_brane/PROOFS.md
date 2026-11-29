@@ -14,9 +14,10 @@ in `proofs/R18_referee.md` (no fatal error) and revised after it, and `proofs/19
 gluing maps of the steps in classes A/B/C). 19 and the parts of 18 written after R18 were refereed in `proofs/R19_referee.md`
 (no fatal and no repairable error; 8 cosmetic points, applied). The statements of 14, 18, 19 that the gluing theorem 19.3 rests
 on are entered in **Tier 1, section 2.9**; the rest of 14–19 stays in section 2½. Fronts `proofs/17` (two or more twins, or no
-free linker; done, not refereed) and `proofs/20` (a module-level description of the cup brane; done, not refereed, a referee pass
-in progress) are entered in sections 2½, 3 and 4 (C10); `proofs/21` (a direct Koszul-type resolution) and `proofs/22` (a pipeline
-producing a verified resolution from the module maps) are in progress and not entered.
+free linker; done, not refereed) and `proofs/20` (a module-level description of the cup brane; refereed in `proofs/R20_referee.md`:
+no fatal error, four repairable and eight cosmetic points, all repaired; revised) are entered in sections 2½, 3 and 4 (C10);
+`proofs/21` (a direct Koszul-type resolution; first round done, referee pass and second round in progress) and `proofs/22` (a
+pipeline producing a verified resolution from the module maps; in progress) are not entered.
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
   in the write-up named) and has passed one independent referee pass by a separate agent inside
@@ -24,8 +25,8 @@ producing a verified resolution from the module maps) are in progress and not en
   project has checked any of it.
 * **Proved, not yet refereed** (section 2½): a written proof that no referee has read. (Since 2026-11-29
   section 2½ also keeps the statements of 09, 10, 12, refereed in R09_12, and of 08, 11, refereed in R08_11, and the
-  refereed statements of 14, 16, 18 that are not entered in section 2.9; their entries say which passed that pass and which
-  proofs were written or rewritten after it.)
+  refereed statements of 14, 16, 18 that are not entered in section 2.9, and those of 20, refereed in R20; their entries say
+  which passed that pass and which proofs were written or rewritten after it.)
 * **Tier 2 — finite exact computation.** True in the listed cases only. Statements about the
   algebra are relative to the `klrw` implementation, itself only verified by computation (first
   row of section 3); combinatorial ones are relative to the pure-Python scripts named.
@@ -62,7 +63,7 @@ generator for the adjacent gluing maps and the normal form N (09, 10, 12).
   * uniqueness and existence of N for higher components (`sl_5 ω_2`, `sl_6 ω_2`);
   * root support of the higher components in N at order 2 (`sl_5 ω_2`, `sl_6 ω_2`).
 *Added 2026-11-29 (16, refereed in R16 and repaired; 18, refereed in R18 and revised; 19 and 18's post-R18 parts, refereed in
-R19; 17, 20 not refereed).*
+R19; 17 not refereed; 20 refereed in R20 and revised).*
 * *Proved:*
   * (16, refereed) the splitting of a one-stack homotopy into a division part and a dot lemma; the recursion of the dot lemma
     through slots without twin; the identity behind the 2-cell at a twin slot;
@@ -80,12 +81,17 @@ R19; 17, 20 not refereed).*
 * *Computed:* explicit one-stack homotopies (16's Rule D and its σ-mirror Rule X′) on 25 + 13 + 46 one-twin words; the whole
   gluing component built without solver at 64 adjacent steps of six cases. (17) For two or more twins or no free linker: no edge
   with bare coefficient 1, the admissible normalisations a monomial ideal (Conjecture N; 90 of 90 minuscule-type words), edges by
-  local lifting for any multiplicity, a closed Rule E for `N ≤ 2` (90 + 28 words). (20) With invertible parameters the envelopes
-  are resolutions of standard-type modules and the cup brane is a BGG-type resolution of a simple module, `Hom` of rank ≤ 1, the
-  brane unique up to gauge (5 branes); over the polynomial ring the envelopes and the brane have torsion homology.
+  local lifting for any multiplicity, a closed Rule E for `N ≤ 2` (90 + 28 words). (20, refereed in R20) With invertible
+  parameters the envelopes are resolutions of standard-type modules: completely for 3 of the 5 branes, sampled for one, not
+  computed for one. The module complex is a BGG-type resolution of a module `L` that is simple over a field and free of rank
+  one per state over the Laurent ring (`sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`). `Hom` has rank ≤ 1, and the brane is unique up to gauge within the twisted
+  complexes indexed by the order ideals (5 branes). The brane is rebuilt from its module maps by a per-vertex lift over the
+  Laurent ring, and directly over `ℚ[r,t,u]` with 12's normalisation (5 branes, no argument for the descent). Over the
+  polynomial ring the envelopes and the `sl_4 ω_2` brane have torsion homology.
 * *Open:* **(Div\*)** at twin slots whose prefix contains a twin pair (computed with 16's Rule D and Rule X′ in every case tried,
   section 3; not proved); proofs for two or more twins and no free linker (17: Conjecture N, Rule E); non-triviality of the class
-  of `G` (the `H_0` span); (H-mod) over the Laurent ring (20 Conjecture 7.2).
+  of `G` (the `H_0` span); (H-mod) over the Laurent ring for multiplicity ≤ 2 (20 Conjecture 7.2, restated after R20; the
+  general minuscule case is only an expectation, 20 Expectation 7.3) and the descent to `ℚ[r,t,u]`.
 *Numbering:* Lemma 1 – Proposition 8 keep their old numbers (other files cite them); new ones from 9.
 
 ---
@@ -779,7 +785,8 @@ beyond its hypothesis; Rule D not implementable from the text as written; overst
 day; the convention is that of the 08–15 entries above. 18 was refereed in `proofs/R18_referee.md` and revised; its additions
 written after R18 were refereed, together with 19, in `proofs/R19_referee.md` (no fatal and no repairable error, 8 cosmetic
 points, applied). The statements of 14, 18, 19 that Theorem 19.3 rests on are now in Tier 1 (section 2.9); the entries below say
-which. 17 and 20 are finished and not refereed (a referee pass of 20 is in progress). Notation of the 14 entry; in addition `Q := ⌊P/ζζ'⌋_{x_m} = e·x_m + c_0`
+which. 17 is finished and not refereed. 20 was refereed in `proofs/R20_referee.md` (no fatal error; four repairable points,
+eight cosmetic ones and two strengthenings) and revised. Notation of the 14 entry; in addition `Q := ⌊P/ζζ'⌋_{x_m} = e·x_m + c_0`
 with **`e` the `x_m`-coefficient of `Q`** (16's convention, `= (−1)^N` times 14's `e`), `R` a rightward edge (anti-chain
 `C_L → C_R`, bare move coefficient 1), `h` the transport row of Conjecture T at the last slot, (★) `Φ = ζF + hd_L − d_Rh`;
 (Div) `RF + [d_L, H_div] = Q` on `C_L`, (Div)_X `FR + [d_R, H^X_div] = Q` on `C_R`; (M2) = every colour at most twice in the
@@ -869,21 +876,33 @@ stack word.*
     bijections), nor any strand-monotone one at the 56 actual stack words tested (section 3).
   Everything else of 17 is computed (section 3) or conjectured (section 4, C10).
 
-* **20** (`20_module_level.md`; **done, not refereed; a referee pass, `R20`, is in progress**). A test of (H-mod): the envelopes are
+* **20** (`20_module_level.md`; **refereed: `R20`**, no fatal error; repairable R1–R4: the "polynomial rebuild" of 20 §6 was
+  not the brane, the lift's success was not backed by computed vanishing outside `sl_4 ω_2`, the list "what a theorem needs" was
+  incomplete, and the `D_5 ω_5` step-0 sentence was overstated; cosmetic C1–C8; **revised**). A test of (H-mod): the envelopes are
   resolutions of standard-type modules `Δ_J = H_0(S_J)`, and the cup brane is the total complex of resolutions of a strict complex
-  of the `Δ`'s. *Proved:*
-  * *Lemma 1.1:* since the parameter degrees are linearly independent (09 Lemma 2.3), for every algebraically closed `κ ⊇ ℚ` and
-    every `c ∈ (κ^×)^{params}` there is a graded algebra isomorphism `A_c ≅ A_1` carrying every complex built from homogeneous
-    elements (envelopes, gluing maps) at `c` to the one at parameters 1; over the Laurent ring `ℚ[params^{±1}]` every multidegree
-    piece is the piece of parameters 1 in the class of that degree. So "parameters 1", "generic non-zero parameters" and "the Laurent
-    ring" give the same dimensions; only the polynomial ring differs.
-  * *Prop. 7.1* (standard obstruction theory): for complexes of projectives on a finite poset with a length function, if the
-    Hom-complex homology vanishes at raise `n − 1` (every pair of order `n ≥ 2`) and at raise `n − 2` (`n ≥ 3`) in the relevant degree,
-    a twisted complex with given first-order components (order-2 equations solvable) exists, and any two whose first-order
-    components are homotopic to the given ones are related by a gauge `exp(h)` that is the identity on the diagonal.
-  * The strictness of the module-level complex is automatic once the brane exists (20 §3.3); the solvability criterion of 20's
-    per-vertex lift is the comparison theorem (20 §6).
-  The module-level picture itself is computed (section 3) and conjectured (section 4, C10, 20 Conjecture 7.2).
+  of the `Δ`'s.
+
+  *Passed the referee pass* (correct as written; hypotheses and class made explicit after R20, wording only):
+  * *Lemma 1.1:* the parameter degrees are linearly independent (09 Lemma 2.3). Assume **(H1)** the unit group of the field `κ` is
+    divisible (e.g. `κ` algebraically closed) and **(H2)** the data are homogeneous for the full multigrading `G`. Then for every
+    `c ∈ (κ^×)^{params}` there is a graded algebra isomorphism `A_c ≅ A_1` carrying every complex built from such elements
+    (envelopes, gluing maps) at `c` to the one at parameters 1. Over the Laurent ring `ℚ[params^{±1}]` (only (H2) needed) every
+    multidegree piece is the piece of parameters 1 in the class of that degree. So "parameters 1", "generic non-zero parameters"
+    and "the Laurent ring" give the same dimensions, and so does every non-zero rational specialisation, since ranks are
+    invariant under field extension; only the polynomial ring differs. (H1) is needed as an isomorphism statement: for
+    `sl_4 ω_2`, `G/Λ = ℤ² ⊕ (ℤ/2)⁴` (R20). Not covered: `ℚ[r,t,u]`, vanishing parameters, data homogeneous for `q` only.
+  * *Prop. 7.1* (standard obstruction theory). Setting: twisted complexes **indexed by the order ideals** (components only for
+    `J_m ⊊ J_k`) and homogeneous of the brane's degrees, built from complexes of projectives on a finite poset with a length
+    function. If the Hom-complex homology vanishes at raise `n − 1` (every pair of order `n ≥ 2`) and at raise `n − 2` (`n ≥ 3`)
+    in the relevant degree, then a twisted complex with given first-order components (order-2 equations solvable) exists. Any
+    two whose first-order components are homotopic to the given ones are related by a gauge `exp(h)` that is the identity on
+    the diagonal. The vanishing is automatic at raise ≥ 1 if the *target* envelopes are resolutions. Uniqueness up to envelope
+    rescaling needs in addition non-zero path composites on every square (20 §4).
+  * The strictness of the module-level complex is automatic once the brane exists (20 §3.3).
+
+  *Corrected as R20 prescribes (C8):* the solvability criterion of 20's per-vertex lift is a **sufficient** condition,
+  exactness of the target envelope (the comparison theorem; 20 §6). The first version had "exactly". The module-level picture
+  itself is computed (section 3) and conjectured (section 4, C10: 20 Conjecture 7.2 as restated, Expectation 7.3).
 
 ---
 
@@ -971,11 +990,11 @@ stack word.*
 | *17.* Existence by local lifting, any multiplicity (`17_lift.py`): the edge with bare coefficient `ν`, the division homotopy `k` (`νΨ = ζ'R + d_Lk − kd_R`) and `H`, each re-checked by direct composition at every source | `D_5 ω_5` step 0 (`ν = r_3²t_32t_34`: `R` 800 terms 512/512, `k` 704 terms 512/512); `sl_6 ω_3` step 0 (both generators: `R` 528 terms 256/256, `k` 1182 resp. 1406 terms); the stored true edge of `sl_6 ω_3` step 0 equals `−r_2²t_21t_23·R_{ν=r_4²t_43t_45}` at all 256 sources, and the two generators give homotopic edges; full lifts on 16 minuscule-type words and `R` at `D_6 ω_6` step 6 R (4224 terms, 2048/2048); `R̃F ≃ νQ` ((Div) with the normalisation) at the two steps, 512/512 and 256/256, control `νQ → νe x_m` fails | klrw, 17 §2 |
 | *17.* Rule E (closed formula for the edge, 13 term types; `N ≤ 2`, non-nested; signs fitted across words): `d_LR + Rd_R = 0` at every source | `D_5` length 10 `N = 1`: 24/24 (12 not used in fitting); `D_5` length 9 `N = 2` 24/24 and `A_5` length 9 `N = 2` 42/42 (signs fitted on these 66); actual stack words ≤ 11 letters 28/28, 21 not used in fitting (`sl_7 ω_3`, `D_6 ω_6`, `E_6 ω_1`); equal to the lifted edge at `D_5 ω_5` step 0 (512/512), homotopic to the stored edge at `sl_6 ω_3` step 0; **fails** outside its scope: 12-letter words `sl_7 ω_3` step 59 L, `D_6 ω_6` step 6 R, 856 of 2048 sources | klrw, 17 §3 (`17_rule_e_formula.py`) |
 | *17.* Ports to the two-stack envelopes (16's port, 12's `check_all`) | `sl_6 ω_3` step 0 (where 12's rule fails): `D² = 0` at 64 of 64 sampled sources (of 512), `H_0` non-trivial, controls detected. `D_5 ω_5` step 0 (where no N exists): one-stack Y-datum exact at 512/512, two-stack `D² = 0` at 12/12 sampled sources (of 1024), the other `s_X` fails; the `H_0` test did not complete (twice). So a gluing component outside 10's normal form exists there, on the sampled sources; its non-triviality is pending | klrw, 17 §4 |
-| *20 (not refereed; R20 in progress).* With parameters 1 (= any non-zero parameter values = the Laurent ring, 20 Lemma 1.1): every one-stack cube is exact in degrees > 0, with `H_0` one-dimensional only at the class of `e_∅` (a simple module, dots acting by 0); every two-stack envelope is exact in degrees > 0 | one-stack: 46 stack words of `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` (both chain sets), all classes of states; envelopes: `sl_4 ω_2` all 6 at all 54 classes, `D_4 ω_1` 8 × 30 random classes (240), `sl_5 ω_2` (dump chains) 10 × 20 (200) | Singular, exact over ℚ; 20 §§1.2–1.3 |
-| *20.* **Over `ℚ[r,t,u]` the envelopes are not resolutions** (`H_1 ≠ 0`, torsion that dies with parameters 1): two stacks — `sl_4 ω_2` `S_1` at `e_∅`, a Tor class (`Tor_1^{R_pol}(H_0C(2), H_0C(213))`) annihilated by `u_2`, `dim H_1 = 1` in its multidegree, checked twice; one stack — every word with a repeated colour (e.g. `2132`, red 2) | `sl_4 ω_2`: every envelope non-exact at some classes (`S_0` 12, `S_1` 8, `S_2`–`S_4` 5, `S_5` 4); `D_4 ω_1` 7 of 8, `sl_5 ω_2` 5 of 10 envelopes (sampled classes); one-stack: all 46 words, failing exactly for those with a repeated colour | Singular and finite linear algebra (`20_counterexample.py`); 20 §§1.2–1.4 |
-| *20.* Module maps: in the brane degree `Hom(Δ_k, Δ_m)` is one-dimensional exactly for adjacent pairs and incomparable squares and `0` otherwise; at every first-order record `G(∅ → ∅)` is one term `λρ_p`, a module map spanning that `Hom`; over `ℚ[r,t,u]` the bare `ρ_p` is never a module map, and the least monomial `λ_min` making it one (decided at the vertex `{p}` alone) is 12's `λ` at 44 of 47 records and smaller at `D_5 ω_1` step 0 (`λ/t_32`), `D_5 ω_5` steps 2, 17 (`λ/t_34`, `λ/t_35`), where it lifts to a chain map; at `D_5 ω_5` step 0 the module map exists and is unique up to scalar (chain-level lift not obtained) | all ordered pairs of 5 branes (`sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` with both chain sets), formal parameters and parameters 1; the 47 first-order records of 15's data; `D_5 ω_5` step 0; `D_5 ω_1` partially | klrw, exact over ℚ; 20 §§2–3 |
-| *20.* The brane at module level: every ambiguity group (pairs of order ≥ 2) is 0 and every obstruction group is 0 except at the incomparable squares, where the module composite vanishes; so the brane is unique up to gauge and envelope rescaling, and all non-uniqueness of 15 §5.3 is gauge. With parameters 1 the strict module complex is exact except at `ℓ = 0`, `H_0 = L` simple, one-dimensional at each state `W_L w W_R` (`w` a linear extension of `P`: 2, 2, 5 states), `q`-degree 0 — a BGG-type resolution; over `ℚ[r,t,u]` it is not exact (7, 24, 36 classes) and the whole `sl_4 ω_2` brane has torsion homology in degrees 1–4 (11 classes) | Hom complexes: the 5 branes, formal and parameters 1 (ranks mod p; a vanishing mod p is one over ℚ); module complex: `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2` (both chain sets), all classes | klrw, Singular; 20 §§4–5 |
-| *20.* Per-vertex lift of the whole brane from the module maps alone (the comparison theorem made effective; at parameters 1, then rescaled): `D² = 0` exactly over `ℚ[r,t,u]`, control detected | 5 whole branes (`sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` both chain sets; 1–58 s each); single first-order components over `ℚ[r,t,u]` directly: `sl_5 ω_2` steps 0, 1, `D_5 ω_1` step 0 (with `λ/t_32`), `D_5 ω_5` steps 2, 17 | klrw; 20 §6 |
+| *20 (refereed in R20, revised).* With parameters 1 (= any non-zero parameter values = the Laurent ring, 20 Lemma 1.1): every one-stack cube is exact in degrees > 0, with `H_0` only at the class of `e_∅` (one-dimensional per state and simple over a field, free of rank one per state over the Laurent ring; dots acting by 0); the two-stack envelopes are exact in degrees > 0 where computed | one-stack: 46 stack words of `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` (both chain sets), all classes of states. Envelopes: **all envelopes at all classes** for `sl_4 ω_2` (6 × 54; reproduced by R20), `D_4 ω_1` (8 × 324, by R20; 20 had 240 sampled pairs), `D_4 ω_3` (8 × 324, by the fixer after R20, `F20_env.py`); **sampled** for `sl_5 ω_2` with the dump chains (200 of 3780 pairs); **not computed** for `sl_5 ω_2` with the canonical chains | Singular, exact over ℚ; Euler-characteristic control (R20, fixer); 20 §§1.2–1.3; `R20_env.py`, `F20_env.py` |
+| *20.* **Over `ℚ[r,t,u]` the envelopes are not resolutions** (`H_1 ≠ 0`, torsion that dies with parameters 1): two stacks — `sl_4 ω_2` `S_1` at `e_∅`, a Tor class (`Tor_1^{R_pol}(H_0C(2), H_0C(213))`) annihilated by `u_2`, `dim H_1 = 1` in its multidegree, checked twice, and reproduced by R20 on an envelope built by hand; one stack — exactly the 16 of the 46 words tested that repeat a colour (e.g. `2132`, red 2; the repeated colour need not be the red one) | `sl_4 ω_2`: every envelope non-exact at some classes (`S_0` 12, `S_1` 8, `S_2`–`S_4` 5, `S_5` 4; reproduced by R20); `D_4 ω_1` 7 of 8, `sl_5 ω_2` 5 of 10 envelopes (sampled classes); one-stack: all 46 words, failing exactly for the 16 with a repeated colour | Singular and finite linear algebra (`20_counterexample.py`, `R20_counter.py`); 20 §§1.2–1.4 |
+| *20.* Module maps: in the brane degree `Hom(Δ_k, Δ_m)` is one-dimensional exactly for adjacent pairs and incomparable squares and `0` otherwise, and on each square both path composites are non-zero. At every first-order record `G(∅ → ∅)` is one term `λρ_p`, a module map spanning that `Hom`. Over `ℚ[r,t,u]` the bare `ρ_p` is a module map at none of the 47 records, but not "never": at `sl_4 ω_2` `S_5→S_4`, `λ = 1` (R20). The least monomial `λ_min` making it one, decided at the vertex `{p}` alone and least among the divisors of `λ`, is 12's `λ` at 44 of 47 records. It is smaller at `D_5 ω_1` step 0 (`λ/t_32`) and `D_5 ω_5` steps 2, 17 (`λ/t_34`, `λ/t_35`), where it lifts to a chain map. *R20:* the ideal `{f ∈ ℚ[r,t,u] : fρ_p is a module map}` is **principal, `= (λ_min)`, over all of `ℚ[r,t,u]`** at 10 steps (`sl_4 ω_2` ×6, `sl_5 ω_2` s0, `D_5 ω_1` s0, `D_5 ω_5` s2, s17). At `D_5 ω_5` step 0 the module map exists and is unique up to scalar; **no chain-level map in 12's normalisation is known** (20's lift stopped; 17's component outside N: `D² = 0` at 12 of 12 sampled sources, `H_0` test not completed) | all ordered pairs of 5 branes (`sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` with both chain sets), formal parameters and parameters 1 (reproduced by R20 for `sl_4 ω_2`, all 30 pairs); the 47 first-order records of 15's data (R20: 3 reproduced); `D_5 ω_5` step 0; `D_5 ω_1` partially | klrw, exact over ℚ; 20 §§2–3; `R20_first.py`, `R20_lambda.py` |
+| *20.* The brane at module level: every ambiguity group (pairs of order ≥ 2) is 0 and every obstruction group is 0 except at the incomparable squares, where the module composite vanishes. So the brane is unique up to gauge and envelope rescaling **within the twisted complexes indexed by the order ideals, in the brane's degrees** (20 Prop. 7.1), and all non-uniqueness of 15 §5.3 is gauge. *R20:* in `sl_4 ω_2` the gauge spaces of order ≥ 2 are empty, so the higher components are literally unique. With parameters 1 the strict module complex is exact except at `ℓ = 0`, with `H_0 = L` one-dimensional at each state `W_L w W_R` (`w` a linear extension of `P`: 2, 2, 5 states, the whole `ψ² = 1` class, R20), simple over a field (free of rank one per state over the Laurent ring), `q`-degree 0: a BGG-type resolution. Over `ℚ[r,t,u]` the module complex is not exact (7, 24, 36 classes), and the whole `sl_4 ω_2` brane has torsion homology in degrees 1–4 (11 classes). For `D_4 ω_1`, `sl_5 ω_2` only the module complex was computed over `ℚ[r,t,u]`; it is not quasi-isomorphic to the brane there | Hom complexes: the 5 branes, formal and parameters 1 (ranks mod p, so a vanishing mod p is one over ℚ; over ℚ by R20 for `sl_4 ω_2`, all 14 pairs, and `sl_5 ω_2`, 7 pairs); module complex: `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2` (both chain sets), all classes (`sl_4` whole brane and `D_4 ω_1` module complex reproduced by R20) | klrw, Singular; 20 §§4–5; R20 §§B.5, B.7 |
+| *20 (corrected after R20, R1/R2).* Per-vertex lift of the whole brane from the module maps alone (the comparison theorem made effective). (i) At parameters 1, Laurent monomials restored: the brane is **rebuilt over the Laurent ring** (up to gauge), `D² = 0` by composition, control detected. The first version's "`D² = 0` exactly over `ℚ[r,t,u]`" referred to the complexes rescaled by `M^n`. Their first-order components are `M·λρ_p`, and `M` depends on the particular solutions, so they are **not the brane**. (ii) **Directly over `ℚ[r,t,u]`** from 12's `λρ_p`: `D² = 0` exactly over `ℚ[r,t,u]`, control detected; gauge-equivalent to the stored brane by 20 Prop. 7.1 and the computed vanishing. (iii) *Sufficient condition* of solvability (exactness of the target envelopes at parameters 1) computed completely only for `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`. Elsewhere, and in all of (ii), where the condition fails, the success is verified only after the fact | (i) 5 whole branes (`sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2` both chain sets; 1–58 s each). (ii) whole branes: `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2` dump (R20, `R20_lift.py`), all five, including `D_4 ω_3` and `sl_5 ω_2` canonical (the fixer, 20's own `Lifter`, `F20_lift.py`); single first-order components: `sl_5 ω_2` steps 0, 1, `D_5 ω_1` step 0 (with `λ/t_32`), `D_5 ω_5` steps 2, 17. Not run: `D_5 ω_1`, `sl_6 ω_2` whole branes; `D_5 ω_5` step 0 (stopped). No argument for the descent `R_L → ℚ[r,t,u]` | klrw; 20 §§6, 6.1, 6.2; R20 §B.6 |
 | Cyclic local pieces: all tree terms present (solver's normal form); single-cycle rule fits 95 of 101 components | 32 pieces of `D_6`, `E_6`, `A_7 ω_4`. *(Superseded by the rows on `N_T^mon` above: the single-cycle rule misses four families, 08 §7.)* | klrw, `NOTES.md` §6 |
 | Identity N (07 §5.5) | 7 words in `A_2`, `A_3`, `D_4` | own engine, 07 |
 
@@ -1024,7 +1043,19 @@ progress).* All under C10 unless said.
 * **New (17, computed):** Conjecture N (normalisation of the edge for two or more twins, or no free linker), Conjecture N′
   (recursive), 17 Conjecture 5.3, Rule E. **New (20, computed):** (H-mod) in the form of 20 §7 and Conjecture 7.2.
 * **Refuted (20):** (H-mod) over the polynomial ring as first stated — the envelopes are not resolutions of modules over
-  `ℚ[r,t,u]` (torsion `H_1`), nor is the brane; "some first-order components are zero on `H_0`" (none is).
+  `ℚ[r,t,u]` (torsion `H_1`), nor is the `sl_4 ω_2` brane; "some first-order components are zero on `H_0`" (none is).
+* **After R20 (20 refereed, revised).**
+  * *Restated:* 20 Conjecture 7.2 is now restricted to **multiplicity ≤ 2, over the Laurent ring**. The general minuscule
+    case is 20 **Expectation 7.3**, for which there is no computed evidence beyond first-order `Hom` at 47 records.
+  * *Withdrawn:*
+    * "5 whole branes rebuilt over `ℚ[r,t,u]`" by rescaling: the rescaled complexes are not the brane;
+    * "solvability is exactly the exactness of the target envelope": it is a sufficient condition;
+    * "a coordinate restriction" at `D_5 ω_5` step 0;
+    * "`L` simple over the Laurent ring": `L` is free of rank one per state there, and simple over a field;
+    * "the bare `ρ_p` is never a module map": it is one at `sl_4 ω_2` `S_5→S_4`.
+  * *New computed (R20 and the fixer):* the whole branes lift directly over `ℚ[r,t,u]` with 12's `λ` (5 of 5); the ideal of
+    admissible normalisations is principal, `(λ_min)`, at 10 steps; all envelopes of `D_4 ω_1` and `D_4 ω_3` are exact at
+    parameters 1 at all classes.
 
 **C1′ (tree formula; replaces C1).** For every word (any simply-laced `Γ`, any red colour) without
 cyclic configuration — equivalently (Theorem 17) avoiding T, B, N — the tree formula satisfies
@@ -1226,8 +1257,8 @@ maps are far from unique even over the polynomial algebra (`GLUING.md` §3). In 
 by division, `proofs/14_gluing_division.md`, and 15, gluing data beyond the range of the rule, `proofs/15_gluing_data.md`,
 finished, refereed in R14_15 and repaired; 16, the one-stack ingredients, refereed in R16 and repaired; 18, the gluing maps for
 multiplicity ≤ 2, refereed in R18 and revised; 19, (Div\*) in F1, and 18's post-R18 additions, refereed in R19 — the gluing chain
-14 → 18 → 19 is in Tier 1, section 2.9; fronts 17 and 20 finished, not refereed (a referee pass of 20 in progress); 21, 22 in
-progress — see the last item of this list).*
+14 → 18 → 19 is in Tier 1, section 2.9; front 17 finished, not refereed; front 20 refereed in R20 and revised; 21 (first round
+done, referee pass and second round in progress) and 22 in progress — see the last item of this list).*
 Notation of section 2½ (09). Known: the square picture, the edges as renormalised intertwiners and the
 coefficient rule `λe_X = μe_Y` (computed; its monomial part proved, 09 Prop. 2.2); every higher component
 is fixed up to gauge by the adjacent ones (computed, 33 pairs); for a moving colour that occurs once a
@@ -1339,7 +1370,7 @@ conjectures:
   *Rule M3* lowers by one the `a`-role of an element that is also the inner linker of an interlaced spectator pair.
   *Evidence:* section 3 (the referee tested 6 new components); M3 has 4 positive components and is a candidate.
 * ***Update 2026-11-29 (16, refereed in R16 and repaired; 18, refereed in R18 and revised, its post-R18 additions refereed in R19;
-  19 refereed in R19; 17 finished, not refereed; 20 finished, referee pass R20 in progress; 21, 22 in progress).*** The gluing
+  19 refereed in R19; 17 finished, not refereed; 20 refereed in R20 and revised; 21, 22 in progress).*** The gluing
   component of an adjacent step is, by 14 Prop. 1.1 and 18 Prop. 5.2 (Tier 1, section 2.9, Theorem 27), assembled from
   two one-stack data; each is an edge `R` (exact division: proved under (M2), 18 Theorem 2.8, refereed) and a homotopy
   `H = νH_div − 1⊗K` (Y side; `νH_div + K⊗1` on the X side; division part + dot lemma, 16 §1), the edge carrying the
@@ -1395,30 +1426,62 @@ conjectures:
     sources) and `H_0`; `D_5 ω_5` step 0, where no N exists, has a gluing component outside N on the 12 sampled sources (`H_0` test not
     completed). *Open:* a formula for `k`; `N = 3`; arcs without one-twin linker; proofs of Rule E and of Conjecture N. Whether
     `G_AC ≠ 0` is forced there is undecided.
-  * **The module-level picture (front 20, done, not refereed; a referee pass, R20, is in progress).** *(H-mod), in the form 20's
-    evidence supports* (20 §7; parameters invertible — the Laurent ring, or any field with non-zero parameter values, which give the
-    same dimensions by 20 Lemma 1.1, section 2½): (a) every one-stack cube is a projective resolution of a simple module `L_w`
-    (one-dimensional at each state of the class of `e_∅`, dots acting by 0); (b) every envelope `S_J` resolves
-    `Δ_J = Ind(L_{w_L} ⊠ L_{w_R})`; (c) in the brane degree `Hom(Δ_k, Δ_m)` is one-dimensional exactly for adjacent pairs (spanned by
-    `G(∅→∅) = λρ_p`) and incomparable squares, zero otherwise; (d) the cup brane is the unique twisted complex, up to gauge and
-    envelope rescaling, whose first-order components induce these maps; (e) the strict complex `⊕_{ℓ=j}Δ_k → ⊕_{ℓ=j−1}Δ_m` is exact
-    except at `ℓ = 0`, where `H_0 = L` is simple (one-dimensional at each state `W_L w W_R`, `w` a linear extension of `P`) — a
-    BGG-type resolution of `L` by the `Δ`'s. *Computed* (section 3): (a) on 46 one-stack words of `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`,
-    `sl_5 ω_2`; (b) on all envelopes of `sl_4 ω_2` and 240 resp. 200 sampled (envelope, class) pairs of `D_4 ω_1`, `sl_5 ω_2`; (c) on
-    all pairs of 5 branes, 47 first-order records and `D_5 ω_5` step 0; (d) on the 5 branes; (e) on `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`
-    (both chain sets); the brane rebuilt from the module maps alone by a per-vertex lift, 5 whole branes, `D² = 0` exactly over
-    `ℚ[r,t,u]`. *Over the polynomial ring* (where the stored branes live) (a), (b), (e) are **false**: the envelopes have torsion
-    `H_1` (`sl_4 ω_2` `S_1`, annihilated by `u_2`; every one-stack word with a repeated colour), and the brane has torsion homology
-    in degrees 1–4 (`sl_4 ω_2`); (c) holds with the normalisation `λ_min` forced at `H_0` (12's `λ` at 44 of 47 records, smaller at
-    3), and (d) holds in the cases computed, because the torsion misses the relevant degrees. **20 Conjecture 7.2:** (a), (b), (c), (e)
-    hold over the Laurent ring for every minuscule `(g, ω_k)`; then (d) follows from 20 Prop. 7.1 and the brane is the BGG-type
-    resolution of `L`. *What a theorem needs* (20 §7): over the Laurent ring (1) one-stack exactness `H_{>0}(C(w)) = 0` — 06 Cor. 9.4
-    gives it after localising at the discriminant `Δ` for multiplicity ≤ 2 (Theorem 23); what remains is that `H_{>0}` has no
-    `Δ`-torsion, the only genuinely new vanishing statement; (2) exactness of induction (freeness of `A` over the separated
-    subalgebra, from (F1); for two red strands section 2½); (3) `Hom(Δ_{J'}, Δ_J)` of rank one in the gluing degree; (4)
-    `Hom(Δ_k, Δ_m) = 0` for non-square pairs of order 2 (only to get strictness for free). Over `ℚ[r,t,u]` there is no resolution
-    statement to use: one needs the vanishing of the specific Hom-complex groups (true in the cases computed), or one works over the
-    Laurent ring and rescales.
+  * **The module-level picture (front 20; refereed in R20 — no fatal error; four repairable and eight cosmetic points, all
+    repaired — revised).**
+    * *(H-mod), in the form 20's evidence supports* (20 §7; parameters invertible: the Laurent ring, or any field with non-zero
+      parameter values, which give the same dimensions by 20 Lemma 1.1, section 2½):
+      * (a) every one-stack cube of a stack word is a projective resolution of `L_w`. `L_w` is concentrated on the class of
+        `e_∅`, with dots acting by 0. It is free of rank one per state over the Laurent ring, and one-dimensional per state and
+        simple over a field;
+      * (b) every envelope `S_J` resolves `Δ_J = Ind(L_{w_L} ⊠ L_{w_R})`;
+      * (c) in the brane degree `Hom(Δ_k, Δ_m)` is one-dimensional exactly for adjacent pairs (spanned by `G(∅→∅) = λρ_p`) and
+        incomparable squares (with both path composites non-zero), and zero otherwise;
+      * (d) the cup brane is the unique twisted complex, up to gauge and envelope rescaling, **among those indexed by the order
+        ideals in the brane's degrees**, whose first-order components induce these maps;
+      * (e) the strict complex `⊕_{ℓ=j}Δ_k → ⊕_{ℓ=j−1}Δ_m` is exact except at `ℓ = 0`, where `H_0 = L` is concentrated on the
+        states `W_L w W_R`, `w` a linear extension of `P`: free of rank one per state over the Laurent ring, simple over a field.
+        This is a BGG-type resolution of `L` by the `Δ`'s.
+    * *Computed* (section 3):
+      * (a) on 46 one-stack words of `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `sl_5 ω_2`;
+      * (b) on all envelopes at all classes of `sl_4 ω_2`, `D_4 ω_1` (R20) and `D_4 ω_3` (fixer), on 200 of 3780 sampled pairs of
+        `sl_5 ω_2` (dump), and not at all for `sl_5 ω_2` (canonical);
+      * (c) on all pairs of 5 branes, 47 first-order records and `D_5 ω_5` step 0;
+      * (d) on the 5 branes;
+      * (e) on `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2` (both chain sets);
+      * the brane rebuilt from the module maps alone by a per-vertex lift, **over the Laurent ring** (5 branes) and **directly
+        over `ℚ[r,t,u]`** with 12's `λ` (5 branes; three by R20, all five by the fixer with 20's code), `D² = 0` exactly. The
+        first version's "rebuilt over `ℚ[r,t,u]`" by rescaling the Laurent lift with `M^n` gave a different object, not the
+        brane (R20 R1).
+    * *The lift's success* is predicted by computed vanishing (exactness of the target envelopes, a sufficient condition) only
+      for `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3` at parameters 1. Elsewhere, and in every direct `ℚ[r,t,u]` lift, it is verified only
+      after the fact.
+    * *Over the polynomial ring* (where the stored branes live):
+      * (a), (b), (e) are **false**. The envelopes have torsion `H_1` (`sl_4 ω_2` `S_1`, annihilated by `u_2`; the 16 of the 46
+        one-stack words tested that repeat a colour). The `sl_4 ω_2` brane has torsion homology in degrees 1–4; for `D_4 ω_1`,
+        `sl_5 ω_2` only the module complex was computed;
+      * (c) holds with the normalisation `λ_min` forced at `H_0`: 12's `λ` at 44 of 47 records and smaller at 3; the ideal of
+        admissible normalisations is principal, `(λ_min)`, at 10 steps (R20). The bare `ρ_p` can itself be the module map
+        (`sl_4 ω_2` `S_5→S_4`, `λ = 1`);
+      * (d) holds in the five cases by the computed vanishing of the Hom-complex groups over `ℚ[r,t,u]`; no argument explains
+        it.
+    * **20 Conjecture 7.2 (restated after R20).** For minuscule `(g, ω_k)` with every colour at most twice in `P`, (a), (b),
+      (c), (e) hold over the Laurent ring. Then (d) follows from 20 Prop. 7.1, and the brane is the BGG-type resolution of `L`.
+      **20 Expectation 7.3:** the same for every minuscule `(g, ω_k)`. It is an expectation only, with no computed evidence
+      beyond first-order `Hom` at 47 records (including `sl_6 ω_3`, `D_5 ω_5`).
+    * *What a theorem needs* (20 §7, list completed after R20). Over the Laurent ring:
+      1. one-stack exactness `H_{>0}(C(w)) = 0`. For multiplicity ≤ 2, 06 Cor. 9.4 gives it after localising at the discriminant
+         `Δ` (Theorem 23), and what remains is that `H_{>0}` has no `Δ`-torsion. Beyond multiplicity 2 the localised statement
+         itself is unproved (it needs 06's comparison map), and cyclic stacks have no tree cube;
+      2. exactness of induction (freeness of `A` over the separated subalgebra, from (F1); for two red strands section 2½);
+      3. `Hom(Δ_{J'}, Δ_J)` of rank one in the gluing degree;
+      4. `Hom(Δ_k, Δ_m) = 0` for non-square pairs of order 2 (only to get strictness for free);
+      5. on each square, `Hom` of rank one with both path composites non-zero;
+      6. the class of twisted complexes: indexed by the order ideals, in the brane's degrees;
+      7. non-triviality of the first-order classes.
+
+      Over `ℚ[r,t,u]` there is no resolution statement to use. One needs the vanishing of the specific Hom-complex groups (true
+      in the five cases) and the existence of the lift with `λ_min`. **The descent from the Laurent ring to `ℚ[r,t,u]` has no
+      argument**; the rescaling of 20 §6 is not one.
   * *Status of 09 Conjecture R and 14 Conjecture 6.4(a) after 18:* for one twin with a free linker and (M2) the explicit division
     edge is exact and anti-chain — **proved** (18 Theorem 2.8, refereed in R18). That it is homotopic to the true `G_AB/λ`, `G_BC/μ`
     is still computed only (14: equal term by term at 25 of 34; 16 §2: every stored component splits through such data).

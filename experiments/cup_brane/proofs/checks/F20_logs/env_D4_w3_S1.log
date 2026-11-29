@@ -1,0 +1,5 @@
+brane_D4_w3.json: 5040 states, 324 classes (all tested)
+S_1 (left ['p1'], right ['p6', 'p5', 'p3', 'p4', 'p2']) [one]: 324 classes; non-exact in degrees >= 1 at 0 []; d^2 failures 0; singular errors 0; H_0 != 0 at 6 classes [('(V3, V2, V1, V4, V2, W3, V3, W3)', 1, '1'), ('(V2, V1, V3, V4, V2, W3, V3, W3)', 1, 'q'), ('(V2, V1, V4, V2, V3, W3, V3, W3)', 1, 'q^2'), ('(V2, V1, V4, V2, V3, V3, W3, W3)', 2, 'q + q^3'), ('(V2, V1, V3, V4, V2, V3, W3, W3)', 1, 'q^2'), ('(V3, V2, V1, V4, V2, V3, W3, W3)', 1, 'q')]; euler mismatches 0
+DONE
+
+[R20_guard] exit 0, finished, 312 s, peak RSS 2.99 GB
