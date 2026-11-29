@@ -1,0 +1,4 @@
+  length-2 paths: 980; quadratic relations: 425; eBe generated in degree 1 up to degree 2: True
+  dim K_h (all endpoints, h >= 1) = {1: 180, 2: 425, 3: 452, 4: 353, 5: 156, 6: 55, 7: 12, 8: 1}
+  e_T K_h e_cover == multiplicities of the minimal resolution, all types: True []
+  negative control (2-cycle relations dropped): agreement False

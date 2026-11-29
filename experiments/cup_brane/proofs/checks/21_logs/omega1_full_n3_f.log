@@ -1,0 +1,25 @@
+n=1: 4 vertices, 4 terms; terms flipping != 1 edge: 0; terms with o(v)=o(w): 0; Delta_q - hdeg values: {2: 4}; symbols in vertex-degree differences: ['e0', 'q']
+n=1 (b): Ext table = t^z(b) (1 + t^2 + ... + t^(2(|b|-1))) for all 3 orientations: True (total 4 = (n+1)2^n = 4)
+    Ext^*(L, L) (b = 1..1): {0: 1, 2: 1}
+n=1 (d): v -> (o(v), j) bijective onto {(b, j): 0 <= j < |b|}; terms obeying the Koszul shape: 4/4; I-brane term set == Koszul pair set: True (4 pairs)
+n=1 (c): dim K_h (all endpoints) = {0: 3, 1: 4, 2: 1}; paths ending at 1..1 agree with the I-brane table: True
+n=1 (e): numerical Koszul identity H_B(t) H_{B^!}(-t) = 1 up to t^6: True
+n=1 (c) NEGATIVE CONTROL (no 2-cycle relations): dim K_h (all endpoints) = {0: 3, 1: 4}; paths ending at 1..1 agree with the I-brane table: False
+n=2: 12 vertices, 24 terms; terms flipping != 1 edge: 0; terms with o(v)=o(w): 0; Delta_q - hdeg values: {3: 12}; symbols in vertex-degree differences: ['e0', 'e1', 'e2', 'q']
+n=2 (b): Ext table = t^z(b) (1 + t^2 + ... + t^(2(|b|-1))) for all 7 orientations: True (total 12 = (n+1)2^n = 12)
+    Ext^*(L, L) (b = 1..1): {0: 1, 2: 1, 4: 1}
+n=2 (d): v -> (o(v), j) bijective onto {(b, j): 0 <= j < |b|}; terms obeying the Koszul shape: 24/24; I-brane term set == Koszul pair set: True (24 pairs)
+n=2 (c): dim K_h (all endpoints) = {0: 7, 1: 18, 2: 16, 3: 6, 4: 1}; paths ending at 1..1 agree with the I-brane table: True
+n=2 (e): numerical Koszul identity H_B(t) H_{B^!}(-t) = 1 up to t^8: True
+n=2 (f): I-brane path vectors outside K_h: 0; groups (b, h) with dependent path vectors: 0
+n=2 (f) NEGATIVE CONTROL (one coefficient doubled): I-brane path vectors outside K_h: 4; groups (b, h) with dependent path vectors: 0
+n=2 (c) NEGATIVE CONTROL (no 2-cycle relations): dim K_h (all endpoints) = {0: 7, 1: 18, 2: 12}; paths ending at 1..1 agree with the I-brane table: False
+n=3: 32 vertices, 96 terms; terms flipping != 1 edge: 0; terms with o(v)=o(w): 0; Delta_q - hdeg values: {4: 32}; symbols in vertex-degree differences: ['e0', 'e1', 'e2', 'e3', 'q']
+n=3 (b): Ext table = t^z(b) (1 + t^2 + ... + t^(2(|b|-1))) for all 15 orientations: True (total 32 = (n+1)2^n = 32)
+    Ext^*(L, L) (b = 1..1): {0: 1, 2: 1, 4: 1, 6: 1}
+n=3 (d): v -> (o(v), j) bijective onto {(b, j): 0 <= j < |b|}; terms obeying the Koszul shape: 96/96; I-brane term set == Koszul pair set: True (96 pairs)
+n=3 (c): dim K_h (all endpoints) = {0: 15, 1: 56, 2: 83, 3: 64, 4: 29, 5: 8, 6: 1}; paths ending at 1..1 agree with the I-brane table: True
+n=3 (e): numerical Koszul identity H_B(t) H_{B^!}(-t) = 1 up to t^10: True
+n=3 (f): I-brane path vectors outside K_h: 0; groups (b, h) with dependent path vectors: 0
+n=3 (f) NEGATIVE CONTROL (one coefficient doubled): I-brane path vectors outside K_h: 4; groups (b, h) with dependent path vectors: 0
+n=3 (c) NEGATIVE CONTROL (no 2-cycle relations): dim K_h (all endpoints) = {0: 15, 1: 56, 2: 72, 3: 32}; paths ending at 1..1 agree with the I-brane table: False
