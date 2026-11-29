@@ -1,0 +1,65 @@
+675645 (A7 red 6) prefix pairs [(1, 4)], linked to (a,n): [(1, 4)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 4, star 12; forest signs flipped: star 12
+6756453423 (A7 red 6) prefix pairs [(1, 4), (3, 6), (5, 8)], linked to (a,n): [(5, 8)] | Thm6.2 fails 0; h_H vs 06 0/512; G = E.Gamma_H fails 0/1024; (star) h_H fails 0/512 | controls: -r E^ only: factor 64, star 192; forest signs flipped: star 192
+timeout 900 sage -python F18_factor.py A 7 6 675645 6756453423  24.15s user 0.66s system 92% cpu 26.941 total
+132132 (A4 red 2) prefix pairs [(1, 4), (2, 5)], linked to (a,n): [(1, 4), (2, 5)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 7, star 19; forest signs flipped: star 19
+432432 (A4 red 2) prefix pairs [(1, 4), (2, 5)], linked to (a,n): [(2, 5)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 4, star 12; forest signs flipped: star 12
+324342 (A4 red 2) prefix pairs [(1, 4), (3, 5)], linked to (a,n): [(1, 4)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 4, star 12; forest signs flipped: star 12
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F18_factor.py", line 92, in <module>
+    run(t, n, red, parse_word(w))
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F18_factor.py", line 23, in run
+    O = One([t, n], red, word)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F18_lib.py", line 33, in __init__
+    self.S = S = L6.Setup(ct, red, tuple(word), base=QQ)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/06_lib.py", line 44, in __init__
+    self.KLRW = make_algebra(ct, P, base=base)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/../../cupbrane.py", line 69, in make_algebra
+    DD[NodeInFramedQuiver(c)] += 1
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/framed_dynkin.py", line 266, in __setitem__
+    assert node in self.quiver.vertices()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+412341 (A4 red 3) prefix pairs [(1, 5)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+12132 (A3 red 2) prefix pairs [(1, 3)], linked to (a,n): [(1, 3)] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 2, star 6; forest signs flipped: star 6
+532532 (A5 red 2) prefix pairs [(1, 4), (2, 5)], linked to (a,n): [(2, 5)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 4, star 12; forest signs flipped: star 12
+54325432 (A5 red 2) prefix pairs [(1, 5), (2, 6), (3, 7)], linked to (a,n): [(3, 7)] | Thm6.2 fails 0; h_H vs 06 0/128; G = E.Gamma_H fails 0/256; (star) h_H fails 0/128 | controls: -r E^ only: factor 16, star 48; forest signs flipped: star 48
+34234532 not (M2) with one twin at the top: skipped
+23451234 (A7 red 2) prefix pairs [(1, 6), (2, 7)], linked to (a,n): [(2, 7)] | Thm6.2 fails 0; h_H vs 06 0/128; G = E.Gamma_H fails 0/256; (star) h_H fails 0/128 | controls: -r E^ only: factor 16, star 48; forest signs flipped: star 48
+3423453 not (M2) with one twin at the top: skipped
+11422 (A4 red 4) prefix pairs [(1, 2)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+1233442 (A4 red 1) prefix pairs [(3, 4), (5, 6)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/64; G = E.Gamma_H fails 0/128; (star) h_H fails 0/64 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+132321 (A4 red 4) prefix pairs [(2, 4), (3, 5)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+14134 (A4 red 4) prefix pairs [(1, 3)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+143321 (A4 red 1) prefix pairs [(3, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+2332 (A4 red 3) prefix pairs [(2, 3)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/8; G = E.Gamma_H fails 0/16; (star) h_H fails 0/8 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+23442 (A4 red 2) prefix pairs [(3, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+243314 (A4 red 2) prefix pairs [(3, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+314212 (A4 red 1) prefix pairs [(2, 5)], linked to (a,n): [(2, 5)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 4, star 12; forest signs flipped: star 12
+34314 (A4 red 2) prefix pairs [(1, 3)], linked to (a,n): [(1, 3)] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 2, star 6; forest signs flipped: star 6
+414122 (A4 red 1) prefix pairs [(1, 3), (2, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+424121 (A4 red 2) prefix pairs [(1, 3), (2, 5)], linked to (a,n): [(2, 5)] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 4, star 12; forest signs flipped: star 12
+1143234 (D4 red 4) prefix pairs [(1, 2), (4, 6)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/64; G = E.Gamma_H fails 0/128; (star) h_H fails 0/64 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+142234 (D4 red 1) prefix pairs [(3, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+21421 (D4 red 2) prefix pairs [(1, 4)], linked to (a,n): [(1, 4)] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 2, star 6; forest signs flipped: star 6
+2233 (D4 red 2) prefix pairs [(1, 2)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/8; G = E.Gamma_H fails 0/16; (star) h_H fails 0/8 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+2323 (D4 red 2) prefix pairs [(1, 3)], linked to (a,n): [(1, 3)] | Thm6.2 fails 0; h_H vs 06 0/8; G = E.Gamma_H fails 0/16; (star) h_H fails 0/8 | controls: -r E^ only: factor 1, star 3; forest signs flipped: star 3
+241431 (D4 red 1) prefix pairs [(2, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+3232 (D4 red 3) prefix pairs [(1, 3)], linked to (a,n): [(1, 3)] | Thm6.2 fails 0; h_H vs 06 0/8; G = E.Gamma_H fails 0/16; (star) h_H fails 0/8 | controls: -r E^ only: factor 1, star 3; forest signs flipped: star 3
+32424 (D4 red 1) prefix pairs [(2, 4)], linked to (a,n): [(2, 4)] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 2, star 6; forest signs flipped: star 6
+334114 (D4 red 4) prefix pairs [(1, 2), (4, 5)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+424313 (D4 red 1) prefix pairs [(1, 3)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+4312412 (D4 red 3) prefix pairs [(1, 5), (3, 6)], linked to (a,n): [(1, 5), (3, 6)] | Thm6.2 fails 0; h_H vs 06 0/64; G = E.Gamma_H fails 0/128; (star) h_H fails 0/64 | controls: -r E^ only: factor 14, star 38; forest signs flipped: star 38
+434311 (D4 red 4) prefix pairs [(1, 3), (2, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+13531 (D5 red 2) prefix pairs [(2, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+15335 (D5 red 4) prefix pairs [(3, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+2211 (D5 red 1) prefix pairs [(1, 2)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/8; G = E.Gamma_H fails 0/16; (star) h_H fails 0/8 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+45511 (D5 red 2) prefix pairs [(2, 3)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+5214321 (D5 red 5) prefix pairs [(2, 6)], linked to (a,n): [(2, 6)] | Thm6.2 fails 0; h_H vs 06 0/64; G = E.Gamma_H fails 0/128; (star) h_H fails 0/64 | controls: -r E^ only: factor 8, star 24; forest signs flipped: star 24
+52445 (D5 red 1) prefix pairs [(3, 4)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+5445 (D5 red 2) prefix pairs [(2, 3)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/8; G = E.Gamma_H fails 0/16; (star) h_H fails 0/8 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+54524 (D5 red 2) prefix pairs [(1, 3)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/16; G = E.Gamma_H fails 0/32; (star) h_H fails 0/16 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0
+421324 (D4 red 4) prefix pairs [(2, 5)], linked to (a,n): [] | Thm6.2 fails 0; h_H vs 06 0/32; G = E.Gamma_H fails 0/64; (star) h_H fails 0/32 | controls: -r E^ only: factor 0, star 0; forest signs flipped: star 0

@@ -1,0 +1,13 @@
+2132 (A3 red 2), prefix pairs []: z=2 (free): R(0) = bare move True; z=3 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False
+213243 (A4 red 2), prefix pairs [(1, 4)]: z=4 (not free): R(0) = bare move False; z=5 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False
+21342 (A4 red 2), prefix pairs []: z=2 (free): R(0) = bare move True; z=3 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False
+421324 (D4 red 4), prefix pairs [(2, 5)]: z=2 (free): R(0) = bare move True; z=5 (not free): R(0) = bare move False | control Psi(0) = zeta' bare (no k): False
+675645 (A7 red 6), prefix pairs [(1, 4)]: z=4 (not free): R(0) = bare move False; z=5 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False
+6756453423 (A7 red 6), prefix pairs [(1, 4), (3, 6), (5, 8)]: z=8 (not free): R(0) = bare move False; z=9 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False
+432432 (A4 red 2), prefix pairs [(1, 4), (2, 5)]: z=5 (not free): R(0) = bare move False | control Psi(0) = zeta' bare (no k): False
+324342 (A4 red 2), prefix pairs [(1, 4), (3, 5)]: z=4 (not free): R(0) = bare move False | control Psi(0) = zeta' bare (no k): False
+54325432 (A5 red 2), prefix pairs [(1, 5), (2, 6), (3, 7)]: z=7 (not free): R(0) = bare move False | control Psi(0) = zeta' bare (no k): False
+123421 (D4 red 1), prefix pairs [(2, 5)]: z=2 (free): R(0) = bare move True; z=5 (not free): R(0) = bare move False | control Psi(0) = zeta' bare (no k): False
+12342 (D4 red 1), prefix pairs []: z=3 (free): R(0) = bare move True; z=4 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False
+1234654321 (D6 red 1), prefix pairs [(2, 9), (3, 8), (4, 7)]: z=2 (free): R(0) = bare move True; z=9 (not free): R(0) = bare move False | control Psi(0) = zeta' bare (no k): False
+21342 (D4 red 2), prefix pairs []: z=2 (free): R(0) = bare move True; z=3 (free): R(0) = bare move True; z=4 (free): R(0) = bare move True | control Psi(0) = zeta' bare (no k): False

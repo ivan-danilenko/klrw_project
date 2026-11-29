@@ -1,12 +1,37 @@
 # 19 — (Div*) in the family F1, by term-by-term computation
 
+## REVISION NOTES (2026-11-29, after the referee report R18 on 18 and the revision of 18; not a referee pass of 19)
+
+**19 itself is not refereed.** Its mathematics (§§1–6, Theorems 19.1, 19.2, the proof of 19.3) is unchanged. What changed:
+* **Citations of 18.** 18 has now passed one referee pass by a separate agent of the project (`R18_referee.md`: no fatal
+  error) and was revised (`18_gluing_mult2.md`, REVISION NOTES). The six results Theorem 19.3 uses — 18 Prop. 4.1, Thm. 4.4,
+  Prop. 4.5, Cor. 4.6, Prop. 5.2, Prop. 6.1 — were all judged correct by R18; none of their proofs was rewritten in the revision
+  (Prop. 4.5: one sentence corrected, R18 C6; Thm. 4.4: statement adjusted for R18 R3, and under the pairing identity at the twin
+  slot it is the refereed statement). Theorem 19.2 uses 18 Prop. 4.1 (refereed, unchanged). So Theorems 19.2, 19.3 are now
+  "modulo refereed results of 18" instead of "modulo unrefereed results".
+* **Hypotheses added to 18 by the revision, checked where 19 uses them** (Thm. 19.3, class C, at the twin slot `b`, word `w_{≤b}`):
+  (★) — 18 R1: (★) is proved when the prefix at the twin slot is multiplicity-free (18 Prop. 3.0(a)); **in F1 the prefix at the
+  twin slot is multiplicity-free, so (★) is proved there** (with `h = −r_cÊ`, the `h` of §1.4, where 19 already derives (★) from 06
+  Thm. 6.2 in the same way). (E), exchange shape — 18 R2: `−r_cÊ` is one bracket of the exchange `(a b)`, no two strands of one colour
+  crossing. `Q̃ = Q + (δQ)·h` — 18 R3: (H) implies the pairing identity at the twin slot (`P` is cubic in `x_n`, §1.3), so
+  `δQ = e` (18 Lemma 4.2(c)) and the `Q̃ = [[Q, e·h],[0, Q]]` of Theorem 19.1 (e) is exactly hypothesis (i) of the revised 18 Thm.
+  4.4. 18 Thm. 4.4's `γ_n`: a scalar (the coefficient of `Q_b` in the triangular expansion, `Q_b` linear in `x_b`).
+* **Coverage (§7) brought into line with 18's corrected table** (R18 R4): a column "of which proved without 19" (both stack words in
+  {A, C}; 18 Cor. 4.6′ — class C needs no (Div*)) is added; the text under the table is corrected (18's "proved" column is 4, 6, 6, 6,
+  4, 4, 4, not 4 throughout). All numbers recomputed by `checks/F18_coverage.py` (logs `F18_logs/coverage.log`,
+  `coverage_more.log`); the per-step lists of Theorem 19.3 are unchanged.
+* **Remarks added, not used in any proof:** by 18 Cor. 4.6′ (post-referee, not refereed) class C words need no Theorem 19.1 at all;
+  by 18 Remark 6.2 (post-referee) the `(a p)`-terms of 18 Prop. 6.1 vanish, consistent with Prop. 2.4 here. Notation (18 C8): in
+  Theorem 19.3, `μ` is 18 Prop. 5.2's gluing coefficient, while `μ_X, μ_Y` (Theorem 19.2's `μ`) are the dot-lemma monomials; the edges
+  entering 18 Prop. 5.2 are `μ_XR`, `μ_YR` (a datum "of normalisation `μ`", 16 Def. 1.3).
+
 ## RESUME NOTES (keep at the top; updated after every component)
 
 * **State: complete.** Theorem 19.1 ((Div*) in F1: the edge, (Div)_Y, (Div)_X, `Z = e·h`) **[proved]** for every F1
   word satisfying (H) (§1.2), by the bracket calculus of 06 §3 + the dictionary (Lemma 2.5) + one identity per
   (equation, state of `a, z, z′`, target, bijection) (§§4–6). Consequences: Theorem 19.2 (one-stack data of F1 words) and
-  Theorem 19.3 (gluing maps of the steps with both stacks in the classes A/B/C) **[proved, modulo 18's unrefereed results
-  named there]**.
+  Theorem 19.3 (gluing maps of the steps with both stacks in the classes A/B/C) **[proved, modulo 18's results
+  named there — refereed in R18 since; see REVISION NOTES]**. 19 itself is not refereed.
 * **Findings.** (1) In F1 the division edge of 18 Thm. 2.8 is **not** the bare move: `R = β(I→I+n;1) + R₁`,
   `R₁(I) = −r_c λ ε_a ε_z [x]_{I→I−a+z+n}` for `a ∈ I ∌ z` (Prop. 2.4). (2) Rule D and Rule X (= Rule X′ in F1, computed)
   are correct in every F1 configuration satisfying (H) — no counterexample, no correction. (3) `c = 0` works. (4) The
@@ -28,8 +53,9 @@ The proof is a direct computation: every map of the problem is written as a comb
 06 §6.1 with rational coefficients in `ζ = x_a − x_n` (Lemmas 2.2–2.5), products are computed by the product rule
 (06 Prop. 3.5) in an endpoint form (Lemma 2.1), spectator slots drop out by a Koszul-sign lemma (Lemma 2.7), and what
 remains is, for each of the 8 states of `(a, z, z′)` on each side, a short list of polynomial identities (§§3–6).
-As a consequence the adjacent gluing maps of 18's coverage table "proved modulo (Div*) in F1" are proved to be
-anti-chain maps (Theorem 19.3), up to the unrefereed results of 18 that the assembly uses.
+As a consequence the adjacent gluing maps of 18's coverage table "proved modulo (Div*) in F1" (after R18: "modulo
+(Div)_X / (Div)_Y in F1") are proved to be anti-chain maps (Theorem 19.3), up to the results of 18 that the assembly uses
+(refereed in R18).
 
 ## 1. Setting, hypotheses, statement
 
@@ -90,7 +116,8 @@ By (L0)–(L1) below, `e = −r²λtt′` and `Q = −r²(λt q′_n + tt′ p_a
   `h(I) = ε(I,{(a,n)})(−r)[x]_{I→I−n+a}` for `a ∉ I`, `0` for `a ∈ I`. By 06 Thm. 6.2 (refereed, Tier 1) `d_ΦG = Gd`, whose
   `C_R → C_L` block is (★) `Φ_n = ζF + hd_L − d_Rh` (`d_Φ = d_L` on `C_L` and `= d_R` on `C_R` except for the component `Φ_n`,
   since no two strands of one colour cross in any other move). This is the `h` of 18 §§3.6, 4.3 (18 Prop. 4.5's proof:
-  `h = −r_cÊ`), and it equals 11's transport row [computed, `19_closed.py` (d)].
+  `h = −r_cÊ`; it is 18 Prop. 3.0(a), the argument R18 found missing in 18 and supplied — the same as here), and it equals 11's
+  transport row [computed, `19_closed.py` (d)].
 * `R : C_L → C_R` the division edge of 14 Def. 3.2 / 18 Def. 2.0 with the innermost free linker `z`:
   `R := ζ′^{−1}(Ψ − d_Lk + kd_R)`, `Ψ(I) = 𝒟(std I → std(I+n))`, `k = −rκ_z`, `κ_z(I) = ε_z(I)[x]_{I→I+z+n}` (`z ∉ I`).
   That the division is exact is 18 Thm. 2.8; in F1 it is re-proved here with an explicit quotient (Prop. 2.4).
@@ -548,7 +575,7 @@ This completes the proof of Theorem 19.1.
 
 ## 7. Consequences
 
-**Theorem 19.2 (one-stack data of an F1 word) [proved, using 18 Prop. 4.1 (proved in 18, not refereed)].** Let `u = u′·n` be
+**Theorem 19.2 (one-stack data of an F1 word) [proved, not refereed; uses 18 Prop. 4.1 (refereed in R18, unchanged)].** Let `u = u′·n` be
 an F1 word satisfying (H) and the pairing identity at every slot of `u′`. Let `μ` be the least monomial with `μγ_j(c_0)`
 polynomial for all `j` (16 Prop. 1.4; `c_0 := Q − e x_n` is a central linear form on `C(u′)`, 16 Def. 1.2) and `K := Σ_jμγ_jY_j`
 (18 Prop. 4.1: `[d′, K] = μc_0`). Then `(R, H^Y := μH^Y_div − 1⊗K)` is a Y-datum and `(R, H^X := μH^X_div + K⊗1)` an X-datum of
@@ -557,8 +584,9 @@ normalisation `μ` (16 Def. 1.3): `μRF + [d_L, H^Y] = μe·x_n` on `C_L`, `μFR
 *Proof.* Theorem 19.1 (b), (c); `[d_L, 1⊗K] = 1⊗[d′,K] = μc_0` and `[d_R, K⊗1] = −[d′,K]⊗1 = −μc_0` (`d_L = 1⊗d′`, `d_R = −d′⊗1`; adding a
 far strand is a homomorphism). ∎
 
-**Theorem 19.3 (adjacent gluing maps) [proved, modulo 18 Prop. 4.1, Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2, Prop. 6.1 — proved
-in 18, not refereed — and 14 Prop. 1.1 (refereed, R14_15)].** Let `S_{J′} → S_J` be an adjacent step of a minuscule cup brane
+**Theorem 19.3 (adjacent gluing maps) [proved, not refereed; modulo 18 Prop. 4.1, Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2,
+Prop. 6.1 — refereed in R18 (correct; after the revision of 18, Thm. 4.4 and Cor. 4.6 carry the hypotheses (★) and (E) at the twin
+slot, which hold here, see the proof) — and 14 Prop. 1.1 (refereed, R14_15)].** Let `S_{J′} → S_J` be an adjacent step of a minuscule cup brane
 with 12's default chains (so `p` is outermost in the left stack word `J·p` and in the right stack word `K′·p`; envelopes in the
 sign convention of `PROOFS` Prop. 6), and let each of the two stack words `w = w′·p` be of one of the classes
 * **A**: `p` has no twin, `w′` multiplicity-free;
@@ -575,36 +603,49 @@ anti-chain map `S_{J′} → S_J`, and `G(∅ → ∅) ≠ 0`.
 *Proof.* *Hypotheses of the cited results.* Every stack word of a minuscule poset satisfies the pairing identity at every slot
 (09 Prop. 2.2 / 14 Def. 3.2; checked for every word used, `19_coverage.py`), so 18 Prop. 4.1 applies to the multiplicity-free
 prefixes. For class C: `w′` satisfies (M2) and has exactly one twin pair; `w_{≤b}` is an F1 word (its only pair is `(y,b)`, `b` its
-last slot) satisfying (H) (Lemma 1.1); Theorem 19.1 (e) gives 18 Thm. 4.4 (i) at `b` with the `h` of (★) (§1.4); 18 Thm. 4.4 (ii)
+last slot) satisfying (H) (Lemma 1.1); Theorem 19.1 (e) gives 18 Thm. 4.4 (i) at `b` with the `h` of (★) (§1.4) *(hypotheses of the
+revised 18 Thm. 4.4 at `b`: (★) holds because the prefix `w_{<b}` at the twin slot is multiplicity-free — 18 Prop. 3.0(a), §1.4 here;
+`h = −r_cÊ` has exchange shape (E); and since (H) gives the pairing identity at `b`, `δQ_b = e_b` (18 Lemma 4.2(c)), so 18's
+`Q̃ = Q_b + (δQ_b)h` is the `Q̃` of Theorem 19.1 (e); `γ_b` is the scalar coefficient of `Q_b`)*; 18 Thm. 4.4 (ii)
 at `b` is 18 Prop. 4.5 (`w_{<b}` multiplicity-free, `K_g` Koszul with scalar coefficients by 18 Prop. 4.1); the slots of `w′` above `b`
 have no twin (`Γ = id`, `𝔨 = Ψ`); so 18 Cor. 4.6 gives `K`. *One-stack data.* Class A, C: `μRF + [d_L, −1⊗K] = μQ_p − μc_0 = μe·x_p`
 and `μFR + [d_R, K⊗1] = μe·x_p`, `R = Ψ_p` anti-chain (18 Thm. 2.8 (a): naturality, 06 Prop. 4.2). Class B: Theorem 19.2. In all
 classes the normalisation `α = μ_Xe_X`, `β = μ_Ye_Y` is a non-zero monomial up to sign. *Assembly.* 18 Prop. 5.2 (hypotheses:
-`p` outermost in both stacks — 12's default chains, R14_15; `α, β ≠ 0`), which rests on 14 Prop. 1.1 (main statement, refereed).
+`p` outermost in both stacks — 12's default chains, R14_15; `α, β ≠ 0`), which rests on 14 Prop. 1.1 (main statement, refereed);
+the data entering it are `(μ_XR, H^X)` and `(μ_YR, H^Y)` (the edge carries the normalisation; 18 C8).
 *Non-vanishing.* 18 Prop. 6.1. ∎
+
+*Remark (after the revision of 18; not used above).* For class C the detour through Theorem 19.1 (e) is not needed: the twin-slot
+coefficient `γ_b` of the expansion of `c_0` vanishes and the dot-lemma homotopy is the Koszul sum `Σ_{j≠b}μγ_jY_j` on the tree cube
+of `w′` (18 Cor. 4.6′, R18's argument, post-referee and not refereed). So the steps with both words in {A, C} do not depend on 19.
 
 *Not proved:* that `G(∅→∅)` is not null-homotopic (the `H_0`-span emptiness of 18 §6; computed elsewhere).
 
 **Coverage** (`checks/19_coverage.py`, log `19_logs/coverage.log`: every step of the case, classes of both stack words, (H)
 checked for every class-B word and for `w_{≤b}` of every class-C word — it holds in all of them):
 
-| case | steps | Theorem 19.3 applies | steps |
-|---|---|---|---|
-| `sl_4 ω_2` | 6 | **6** | all |
-| `sl_5 ω_2` | 12 | **10** | 1–10 |
-| `sl_6 ω_2` | 20 | **12** | 4–13, 15, 16 |
-| `sl_7 ω_2` | 30 | **12** | 8, 9, 11–14, 16–19, 22, 23 |
-| `sl_8 ω_2` | 42 | **12** | 13, 14, 17–20, 23–26, 30, 31 |
-| `D_4 ω_1`, `D_4 ω_3` | 8 each | **6** each | 1–6 |
-| `D_5 ω_1`, `D_6 ω_1`, `D_7 ω_1` | 10, 12, 14 | **6** each | 2–7; 3–8; 4–9 |
-| `D_5 ω_5` | 20 | 4 | 8–11 |
-| `sl_6 ω_3` | 30 | 12 | 8–10, 12–17, 19–21 |
-| `sl_7 ω_3` | 60 | 4 | 25, 27, 33, 37 |
-| `E_6 ω_1`, `E_6 ω_6`, `D_6 ω_6`, `sl_8 ω_3` | 36, 36, 48, 105 | 0 | (no step has both stack words in A/B/C) |
+| case | steps | Theorem 19.3 applies | steps | of which proved without 19 (both words in {A, C}; 18 Thm. 18.2 (c), (c′)) |
+|---|---|---|---|---|
+| `sl_4 ω_2` | 6 | **6** | all | 4 (1–4) |
+| `sl_5 ω_2` | 12 | **10** | 1–10 | 6 (1, 4, 5, 7, 8, 9) |
+| `sl_6 ω_2` | 20 | **12** | 4–13, 15, 16 | 6 (4, 8, 9, 12, 13, 15) |
+| `sl_7 ω_2` | 30 | **12** | 8, 9, 11–14, 16–19, 22, 23 | 6 (8, 13, 14, 18, 19, 22) |
+| `sl_8 ω_2` | 42 | **12** | 13, 14, 17–20, 23–26, 30, 31 | 6 (13, 19, 20, 25, 26, 30) |
+| `D_4 ω_1`, `D_4 ω_3` | 8 each | **6** each | 1–6 | 4 each (2–5) |
+| `D_5 ω_1`, `D_6 ω_1`, `D_7 ω_1` | 10, 12, 14 | **6** each | 2–7; 3–8; 4–9 | 4 each (3–6; 4–7; 5–8) |
+| `D_5 ω_5` | 20 | 4 | 8–11 | 2 (8, 11) |
+| `sl_6 ω_3` | 30 | 12 | 8–10, 12–17, 19–21 | 8 (8, 10, 13–16, 19, 21) |
+| `sl_7 ω_3` | 60 | 4 | 25, 27, 33, 37 | 4 (all four) |
+| `E_6 ω_1`, `E_6 ω_6`, `D_6 ω_6`, `sl_8 ω_3` | 36, 36, 48, 105 | 0 | (no step has both stack words in A/B/C) | 0 |
 
-The first seven rows reproduce 18's column "proved modulo (Div*) in F1" (6/6, 10/12, 12/20, 12/30, 6/8, 6/8, 6/10), which is
-now "proved modulo 18's unrefereed assembly results". The other steps need (Div*) at a twin slot whose prefix has a twin pair
-(class B2) or more than one prefix pair (class X) — not treated here.
+*(Revised after R18; see REVISION NOTES.)* The first seven rows reproduce 18's corrected coverage table (18 §3.6, after R18 R4):
+its column "modulo (Div)_X / (Div)_Y in F1" — 6, 10, 12, 12, 6, 6, 6 (round 3 of 18 called it "modulo (Div*) in F1") — is the
+column "Theorem 19.3 applies", which is now "proved, modulo the refereed results of 18 named in Theorem 19.3, and 19 itself (not
+refereed)"; its column "proved" — 4, 6, 6, 6, 4, 4, 4 (round 3 of 18 had 4 throughout; R18 added the steps with a class-C word) — is
+the last column here, which does not use 19 (class A: 18 Prop. 4.1; class C: 18 Cor. 4.6′, post-referee). The steps that need 19
+are exactly those with a class-B word on at least one side. The last column was computed by `checks/F18_coverage.py` (logs
+`F18_logs/coverage.log`, `coverage_more.log`), which also reproduces the "applies" lists. The other steps need (Div*) at a twin slot
+whose prefix has a twin pair (class B2) or more than one prefix pair (class X) — not treated here.
 
 ## 8. Checks
 
@@ -633,9 +674,9 @@ Thm. 9, 01 Def. B.10, the tree formula):
   `F H^Y + H^X F = e·h`. In particular 16's Rule D (in F1: D1–D4, no completion) and Rule X are correct in every F1 configuration
   satisfying (H) — there is no counterexample to correct.
 
-**Proved assuming results of 18 that are proved there but not refereed:** Theorem 19.2 (18 Prop. 4.1), Theorem 19.3 (18 Prop. 4.1,
-Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2, Prop. 6.1; and 14 Prop. 1.1, refereed): the gluing maps of the steps in the table of §7 are
-anti-chain maps with `G(∅→∅) ≠ 0`.
+**Proved assuming results of 18 (refereed in R18; revised after it — the hypotheses added there hold in F1, see REVISION NOTES):**
+Theorem 19.2 (18 Prop. 4.1), Theorem 19.3 (18 Prop. 4.1, Thm. 4.4, Prop. 4.5, Cor. 4.6, Prop. 5.2, Prop. 6.1; and 14 Prop. 1.1,
+refereed): the gluing maps of the steps in the table of §7 are anti-chain maps with `G(∅→∅) ≠ 0`. **19 itself is not refereed.**
 
 **Verified only by computation:** Rule X′ = Rule X in F1 (45 words; not needed for Theorem 19.1); `h` = 11's transport row in F1 (it
 is proved to be 06 Def. 6.2's block, which is what (★) needs); the `H_0` non-triviality of `G(∅→∅)` (elsewhere).
@@ -643,12 +684,14 @@ is proved to be 06 Def. 6.2's block, which is what (★) needs); the `H_0` non-t
 **Remarks / corrections.**
 * In F1 the division edge is not the bare move: the hand-over terms of `ζ′^{−1}(−rX − d_Lk + kd_R)` cancel except at the mover `a`,
   where the two paths carry the different bigons `p_a`, `p_n` (Prop. 2.4). 18 Prop. 6.1's "bare move plus terms of the bijection
-  `(a p)`" is consistent (at `∅` the correction vanishes).
+  `(a p)`" is consistent (at `∅` the correction vanishes; after R18, 18 Remark 6.2 shows the `(a p)`-terms vanish for every (M2)
+  one-twin word with a free linker).
 * The dictionary needs the bigon factors of Lemma 2.5 (the basis braids D3, D4, X3, X4 are not `ζ^{∓1}`-multiples of a bracket
   plus `r` times the other bracket in general); this is where 16's case distinctions `q(a,z′)` vs `1` in D3 and the shape of `q_4`, `q_3`
   come from: `q_4^{(Z,Z′)}` and `q_3^{(Z,Z′)}` are divided differences of the linker bigons (§2.6).
 * Not treated: twin slots whose prefix has a twin pair (classes B2, X of the coverage), where 16's completion terms (A1), (A2) and
-  the transfer through `G′` (18 §3 (ii)) enter.
+  the transfer through `G′` (18 §3 (ii)) enter. (After R18, (★) is available there too — 18 Prop. 3.0(b) with 06 Conjecture H's
+  `h_H`, post-referee and not refereed — but (Div*) itself is open there.)
 
 **Scripts** (`proofs/checks/`, `sage -python` except `19_local.py`, plain `python3`): `19_lib.py` (closed forms, Rule D, Rule X,
 access to the reference code), `19_closed.py`, `19_dict.py`, `19_engine.py`, `19_wtable.py`, `19_local.py`, `19_assembled.py`,

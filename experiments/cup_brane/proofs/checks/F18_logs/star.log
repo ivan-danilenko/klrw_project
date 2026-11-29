@@ -1,0 +1,60 @@
+21342 (D4 red 2): (star) for h_H fails 0/16; deg_{x_n} P = 4; pairing identity at n: False; deg_{x_n} Q = 2
+   Q(empty) = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1*x_2_1 - r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1^2 - 2*r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1*x_2_2 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1*x_2_2 - 3*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2^2 - r_2^2*t_1_2*t_2_4*u_2*t_3_2*x_1_1*x_3_1 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_2_1*x_3_1 - 2*r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_2_2*x_3_1 - r_2^2*t_1_2*t_2_3*u_2*t_4_2*x_1_1*x_4_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_2_1*x_4_1 - 2*r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_2_2*x_4_1 - r_2^2*t_2_1*u_2*t_3_2*t_4_2*x_3_1*x_4_1
+   deltaQ(empty) = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+   e1(empty) = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1 | e2(empty) = -r_2^2*t_2_1*t_2_3*t_2_4*u_2 | deltaQ = e1: False
+   Q + (deltaQ) h         chain endomorphism of C(u): fails at 0/32 sources
+   Q + e1 h               chain endomorphism of C(u): fails at 16/32 sources
+   Q + e2 h               chain endomorphism of C(u): fails at 16/32 sources
+   NEG Q                  chain endomorphism of C(u): fails at 16/32 sources
+   NEG Q - (deltaQ) h     chain endomorphism of C(u): fails at 16/32 sources
+   x_n - h                chain endomorphism of C(u): fails at 0/32 sources
+   x_a + h                chain endomorphism of C(u): fails at 0/32 sources
+   NEG x_n + h            chain endomorphism of C(u): fails at 16/32 sources
+12132 (A3 red 2): (star) for h_H fails 0/16; deg_{x_n} P = 4; pairing identity at n: False; deg_{x_n} Q = 2
+   Q(empty) = -r_2^2*t_1_2^2*t_2_3*u_2*x_1_1*x_1_2 - r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_1*x_2_1 - r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_2*x_2_1 - r_2^2*t_2_1^2*t_2_3*u_2*x_2_1^2 - 2*r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_1*x_2_2 - 2*r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_2*x_2_2 - 2*r_2^2*t_2_1^2*t_2_3*u_2*x_2_1*x_2_2 - 3*r_2^2*t_2_1^2*t_2_3*u_2*x_2_2^2 - r_2^2*t_1_2*t_2_1*u_2*t_3_2*x_1_1*x_3_1 - r_2^2*t_1_2*t_2_1*u_2*t_3_2*x_1_2*x_3_1 - r_2^2*t_2_1^2*u_2*t_3_2*x_2_1*x_3_1 - 2*r_2^2*t_2_1^2*u_2*t_3_2*x_2_2*x_3_1
+   deltaQ(empty) = -r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_1 - r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_2 - 2*r_2^2*t_2_1^2*t_2_3*u_2*x_2_1 - 2*r_2^2*t_2_1^2*t_2_3*u_2*x_2_2 - r_2^2*t_2_1^2*u_2*t_3_2*x_3_1
+   e1(empty) = -r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_1 - r_2^2*t_1_2*t_2_1*t_2_3*u_2*x_1_2 - 2*r_2^2*t_2_1^2*t_2_3*u_2*x_2_2 - r_2^2*t_2_1^2*u_2*t_3_2*x_3_1 | e2(empty) = -r_2^2*t_2_1^2*t_2_3*u_2 | deltaQ = e1: False
+   Q + (deltaQ) h         chain endomorphism of C(u): fails at 0/32 sources
+   Q + e1 h               chain endomorphism of C(u): fails at 16/32 sources
+   Q + e2 h               chain endomorphism of C(u): fails at 16/32 sources
+   NEG Q                  chain endomorphism of C(u): fails at 16/32 sources
+   NEG Q - (deltaQ) h     chain endomorphism of C(u): fails at 16/32 sources
+   x_n - h                chain endomorphism of C(u): fails at 0/32 sources
+   x_a + h                chain endomorphism of C(u): fails at 0/32 sources
+   NEG x_n + h            chain endomorphism of C(u): fails at 16/32 sources
+2132 (A3 red 2): (star) for h_H fails 0/8; deg_{x_n} P = 3; pairing identity at n: True; deg_{x_n} Q = 1
+   Q(empty) = -r_2^2*t_1_2*t_2_3*u_2*x_1_1 - r_2^2*t_2_1*t_2_3*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*u_2*x_2_2 - r_2^2*t_2_1*u_2*t_3_2*x_3_1
+   deltaQ(empty) = -r_2^2*t_2_1*t_2_3*u_2
+   e1(empty) = -r_2^2*t_2_1*t_2_3*u_2 | e2(empty) = -r_2^2*t_2_1*t_2_3*u_2 | deltaQ = e1: True
+   Q + (deltaQ) h         chain endomorphism of C(u): fails at 0/16 sources
+   Q + e1 h               chain endomorphism of C(u): fails at 0/16 sources
+   Q + e2 h               chain endomorphism of C(u): fails at 0/16 sources
+   NEG Q                  chain endomorphism of C(u): fails at 8/16 sources
+   NEG Q - (deltaQ) h     chain endomorphism of C(u): fails at 8/16 sources
+   x_n - h                chain endomorphism of C(u): fails at 0/16 sources
+   x_a + h                chain endomorphism of C(u): fails at 0/16 sources
+   NEG x_n + h            chain endomorphism of C(u): fails at 8/16 sources
+675645 (A7 red 6): (star) for h_H fails 0/32; deg_{x_n} P = 3; pairing identity at n: True; deg_{x_n} Q = 1
+   Q(empty) = -r_5^2*t_4_5*t_5_6^2*x_4_1 - r_5^2*t_5_4*t_5_6^2*x_5_1 - 2*r_5^2*t_5_4*t_5_6^2*x_5_2 - r_5^2*t_5_4*t_5_6*t_6_5*x_6_1 - r_5^2*t_5_4*t_5_6*t_6_5*x_6_2
+   deltaQ(empty) = -r_5^2*t_5_4*t_5_6^2
+   e1(empty) = -r_5^2*t_5_4*t_5_6^2 | e2(empty) = -r_5^2*t_5_4*t_5_6^2 | deltaQ = e1: True
+   Q + (deltaQ) h         chain endomorphism of C(u): fails at 0/64 sources
+   Q + e1 h               chain endomorphism of C(u): fails at 0/64 sources
+   Q + e2 h               chain endomorphism of C(u): fails at 0/64 sources
+   NEG Q                  chain endomorphism of C(u): fails at 32/64 sources
+   NEG Q - (deltaQ) h     chain endomorphism of C(u): fails at 32/64 sources
+   x_n - h                chain endomorphism of C(u): fails at 0/64 sources
+   x_a + h                chain endomorphism of C(u): fails at 0/64 sources
+   NEG x_n + h            chain endomorphism of C(u): fails at 32/64 sources
+432432 (A4 red 2): (star) for h_H fails 0/32; deg_{x_n} P = 3; pairing identity at n: True; deg_{x_n} Q = 1
+   Q(empty) = -r_2^2*t_2_3^2*u_2*x_2_1 - 2*r_2^2*t_2_3^2*u_2*x_2_2 - r_2^2*t_2_3*u_2*t_3_2*x_3_1 - r_2^2*t_2_3*u_2*t_3_2*x_3_2
+   deltaQ(empty) = -r_2^2*t_2_3^2*u_2
+   e1(empty) = -r_2^2*t_2_3^2*u_2 | e2(empty) = -r_2^2*t_2_3^2*u_2 | deltaQ = e1: True
+   Q + (deltaQ) h         chain endomorphism of C(u): fails at 0/64 sources
+   Q + e1 h               chain endomorphism of C(u): fails at 0/64 sources
+   Q + e2 h               chain endomorphism of C(u): fails at 0/64 sources
+   NEG Q                  chain endomorphism of C(u): fails at 32/64 sources
+   NEG Q - (deltaQ) h     chain endomorphism of C(u): fails at 32/64 sources
+   x_n - h                chain endomorphism of C(u): fails at 0/64 sources
+   x_a + h                chain endomorphism of C(u): fails at 0/64 sources
+   NEG x_n + h            chain endomorphism of C(u): fails at 32/64 sources

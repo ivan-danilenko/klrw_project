@@ -1,0 +1,101 @@
+step   0: left 2            A  | right 2312           B  
+step   1: left 21           A  | right 231            A  
+step   2: left 23           A  | right 213            A  
+step   3: left 213          A  | right 23             A  
+step   4: left 231          A  | right 21             A  
+step   5: left 2132         B  | right 2              A  
+SUMMARY A3 w2 (kL 2, kR 2): 6 steps | both A: 4 [1, 2, 3, 4] | both in {A,C}: 4 [1, 2, 3, 4] | both in {A,B,C}: 6 [0, 1, 2, 3, 4, 5] | class-C words: 0 | issues: none
+step   0: left 2            A  | right 342312         B2 
+step   1: left 21           A  | right 34231          C  R C 34231: pair (1, 4), gamma_b = 0, expansion ok True
+step   2: left 23           A  | right 34213          B  
+step   3: left 213          A  | right 3423           B  
+step   4: left 231          A  | right 3421           A  
+step   5: left 234          A  | right 3214           A  
+step   6: left 2132         B  | right 342            A  
+step   7: left 2134         A  | right 324            A  
+step   8: left 2341         A  | right 321            A  
+step   9: left 21324        C  | right 34             A  L C 21324: pair (1, 4), gamma_b = 0, expansion ok True
+step  10: left 21342        B  | right 32             A  
+step  11: left 213243       B2 | right 3              A  
+SUMMARY A4 w2 (kL 2, kR 3): 12 steps | both A: 4 [4, 5, 7, 8] | both in {A,C}: 6 [1, 4, 5, 7, 8, 9] | both in {A,B,C}: 10 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] | class-C words: 2 | issues: none
+step   0: left 2            A  | right 45342312       X  
+step   1: left 21           A  | right 4534231        X  
+step   2: left 23           A  | right 4534213        B2 
+step   3: left 213          A  | right 453423         B2 
+step   4: left 231          A  | right 453421         C  R C 453421: pair (1, 4), gamma_b = 0, expansion ok True
+step   5: left 234          A  | right 453214         B  
+step   6: left 2132         B  | right 45342          C  R C 45342: pair (1, 4), gamma_b = 0, expansion ok True
+step   7: left 2134         A  | right 45324          B  
+step   8: left 2341         A  | right 45321          A  
+step   9: left 2345         A  | right 43215          A  
+step  10: left 21324        C  | right 4534           B  L C 21324: pair (1, 4), gamma_b = 0, expansion ok True
+step  11: left 21342        B  | right 4532           A  
+step  12: left 21345        A  | right 4325           A  
+step  13: left 23451        A  | right 4321           A  
+step  14: left 213243       B2 | right 453            A  
+step  15: left 213245       C  | right 435            A  L C 213245: pair (1, 4), gamma_b = 0, expansion ok True
+step  16: left 213452       B  | right 432            A  
+step  17: left 2132435      X  | right 45             A  
+step  18: left 2132453      B2 | right 43             A  
+step  19: left 21324354     X  | right 4              A  
+SUMMARY A5 w2 (kL 2, kR 4): 20 steps | both A: 4 [8, 9, 12, 13] | both in {A,C}: 6 [4, 8, 9, 12, 13, 15] | both in {A,B,C}: 12 [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16] | class-C words: 4 | issues: none
+step   0: left 2            A  | right 5645342312     X  
+step   1: left 21           A  | right 564534231      X  
+step   2: left 23           A  | right 564534213      X  
+step   3: left 213          A  | right 56453423       X  
+step   4: left 231          A  | right 56453421       X  
+step   5: left 234          A  | right 56453214       B2 
+step   6: left 2132         B  | right 5645342        X  
+step   7: left 2134         A  | right 5645324        B2 
+step   8: left 2341         A  | right 5645321        C  R C 5645321: pair (1, 4), gamma_b = 0, expansion ok True
+step   9: left 2345         A  | right 5643215        B  
+step  10: left 21324        C  | right 564534         B2 L C 21324: pair (1, 4), gamma_b = 0, expansion ok True
+step  11: left 21342        B  | right 564532         C  R C 564532: pair (1, 4), gamma_b = 0, expansion ok True
+step  12: left 21345        A  | right 564325         B  
+step  13: left 23451        A  | right 564321         A  
+step  14: left 23456        A  | right 543216         A  
+step  15: left 213243       B2 | right 56453          C  R C 56453: pair (1, 4), gamma_b = 0, expansion ok True
+step  16: left 213245       C  | right 56435          B  L C 213245: pair (1, 4), gamma_b = 0, expansion ok True
+step  17: left 213452       B  | right 56432          A  
+step  18: left 213456       A  | right 54326          A  
+step  19: left 234561       A  | right 54321          A  
+step  20: left 2132435      X  | right 5645           B  
+step  21: left 2132453      B2 | right 5643           A  
+step  22: left 2132456      C  | right 5436           A  L C 2132456: pair (1, 4), gamma_b = 0, expansion ok True
+step  23: left 2134562      B  | right 5432           A  
+step  24: left 21324354     X  | right 564            A  
+step  25: left 21324356     X  | right 546            A  
+step  26: left 21324563     B2 | right 543            A  
+step  27: left 213243546    X  | right 56             A  
+step  28: left 213243564    X  | right 54             A  
+step  29: left 2132435465   X  | right 5              A  
+SUMMARY A6 w2 (kL 2, kR 5): 30 steps | both A: 4 [13, 14, 18, 19] | both in {A,C}: 6 [8, 13, 14, 18, 19, 22] | both in {A,B,C}: 12 [8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 22, 23] | class-C words: 6 | issues: none
+step   0: left 1            A  | right 124321         B2 
+step   1: left 12           A  | right 12432          B  
+step   2: left 123          A  | right 1243           A  
+step   3: left 124          A  | right 1234           A  
+step   4: left 1234         A  | right 124            A  
+step   5: left 1243         A  | right 123            A  
+step   6: left 12342        B  | right 12             A  
+step   7: left 123421       B2 | right 1              A  
+SUMMARY D4 w1 (kL 1, kR 1): 8 steps | both A: 4 [2, 3, 4, 5] | both in {A,C}: 4 [2, 3, 4, 5] | both in {A,B,C}: 6 [1, 2, 3, 4, 5, 6] | class-C words: 0 | issues: none
+step   0: left 3            A  | right 324123         B2 
+step   1: left 32           A  | right 32412          B  
+step   2: left 321          A  | right 3241           A  
+step   3: left 324          A  | right 3214           A  
+step   4: left 3214         A  | right 324            A  
+step   5: left 3241         A  | right 321            A  
+step   6: left 32142        B  | right 32             A  
+step   7: left 321423       B2 | right 3              A  
+SUMMARY D4 w3 (kL 3, kR 3): 8 steps | both A: 4 [2, 3, 4, 5] | both in {A,C}: 4 [2, 3, 4, 5] | both in {A,B,C}: 6 [1, 2, 3, 4, 5, 6] | class-C words: 0 | issues: none
+step   0: left 1            A  | right 12354321       X  
+step   1: left 12           A  | right 1235432        B2 
+step   2: left 123          A  | right 123543         B  
+step   3: left 1234         A  | right 12354          A  
+step   4: left 1235         A  | right 12345          A  
+step   5: left 12345        A  | right 1235           A  
+step   6: left 12354        A  | right 1234           A  
+step   7: left 123453       B  | right 123            A  
+step   8: left 1234532      B2 | right 12             A  
+step   9: left 12345321     X  | right 1              A  
+SUMMARY D5 w1 (kL 1, kR 1): 10 steps | both A: 4 [3, 4, 5, 6] | both in {A,C}: 4 [3, 4, 5, 6] | both in {A,B,C}: 6 [2, 3, 4, 5, 6, 7] | class-C words: 0 | issues: none
