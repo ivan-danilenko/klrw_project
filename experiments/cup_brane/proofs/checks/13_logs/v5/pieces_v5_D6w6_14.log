@@ -1,0 +1,98 @@
+=== 08_data/pieces08/D6w6_14__4-6-8-10-11-14.json
+D6 red 6 64321543264354: piece D6w6_14__4-6-8-10-11-14.json, 357 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [28s]
+  d^2 on the 357 sources: 0 vertices with d^2 != 0  [60s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [60s]
+  vs stored D6w6_14__4-6-8-10-11-14.json: equal components 2110, different 0, difference in span(kernel, dim 0): True  [60s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_14__4-7-10-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__4-7-10-12-13-14.json, 554 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: {14: 11}  [77s]
+  d^2 on the 554 sources: 2 vertices with d^2 != 0  [173s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [173s]
+  vs stored D6w6_14__4-7-10-12-13-14.json: equal components 3825, different 3, difference in span(kernel, dim 0): False  [174s]
+  generator stats: {'ruleH copies (pair)': 12, 'cyclic elements': 6}
+=== 08_data/pieces08/D6w6_14__4-7-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__4-7-12-13-14.json, 191 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [21s]
+  d^2 on the 191 sources: 0 vertices with d^2 != 0  [41s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [41s]
+  vs stored D6w6_14__4-7-12-13-14.json: equal components 1004, different 0, difference in span(kernel, dim 0): True  [41s]
+  generator stats: {'ruleH copies (pair)': 4, 'cyclic elements': 2}
+=== 08_data/pieces08/D6w6_14__4-7-8-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__4-7-8-12-13-14.json, 345 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [50s]
+  d^2 on the 345 sources: 0 vertices with d^2 != 0  [112s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [113s]
+  vs stored D6w6_14__4-7-8-12-13-14.json: equal components 2298, different 0, difference in span(kernel, dim 0): True  [113s]
+  generator stats: {'ruleH copies (pair)': 8, 'cyclic elements': 4}
+=== 08_data/pieces08/D6w6_14__5-7-11-12-13.json
+D6 red 6 64321543264354: piece D6w6_14__5-7-11-12-13.json, 127 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [3s]
+  d^2 on the 127 sources: 0 vertices with d^2 != 0  [10s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [10s]
+  vs stored D6w6_14__5-7-11-12-13.json: equal components 510, different 0, difference in span(kernel, dim 0): True  [10s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_14__5-7-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__5-7-12-13-14.json, 161 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [13s]
+  d^2 on the 161 sources: 0 vertices with d^2 != 0  [25s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [25s]
+  vs stored D6w6_14__5-7-12-13-14.json: equal components 736, different 0, difference in span(kernel, dim 0): True  [26s]
+  generator stats: {'ruleH copies (pair)': 4, 'cyclic elements': 2}
+=== 08_data/pieces08/D6w6_14__6-8-10-11-14.json
+D6 red 6 64321543264354: piece D6w6_14__6-8-10-11-14.json, 165 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [14s]
+  d^2 on the 165 sources: 0 vertices with d^2 != 0  [29s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [29s]
+  vs stored D6w6_14__6-8-10-11-14.json: equal components 815, different 0, difference in span(kernel, dim 0): True  [29s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_14__7-10-11-12-13.json
+D6 red 6 64321543264354: piece D6w6_14__7-10-11-12-13.json, 169 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [7s]
+  d^2 on the 169 sources: 0 vertices with d^2 != 0  [24s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [24s]
+  vs stored D6w6_14__7-10-11-12-13.json: equal components 776, different 0, difference in span(kernel, dim 0): True  [24s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_14__7-11-12-13.json
+D6 red 6 64321543264354: piece D6w6_14__7-11-12-13.json, 59 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [2s]
+  d^2 on the 59 sources: 0 vertices with d^2 != 0  [5s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [5s]
+  vs stored D6w6_14__7-11-12-13.json: equal components 204, different 0, difference in span(kernel, dim 0): True  [5s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_14__7-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__7-12-13-14.json, 71 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [8s]
+  d^2 on the 71 sources: 0 vertices with d^2 != 0  [12s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [12s]
+  vs stored D6w6_14__7-12-13-14.json: equal components 277, different 0, difference in span(kernel, dim 0): True  [12s]
+  generator stats: {'ruleH copies (pair)': 2, 'cyclic elements': 1}
+=== 08_data/pieces08/D6w6_14__7-8-9-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__7-8-9-12-13-14.json, 448 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [71s]
+  d^2 on the 448 sources: 0 vertices with d^2 != 0  [160s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [161s]
+  vs stored D6w6_14__7-8-9-12-13-14.json: equal components 3091, different 0, difference in span(kernel, dim 0): True  [161s]
+  generator stats: {'ruleH copies (pair)': 12, 'cyclic elements': 6}
+=== 08_data/pieces08/D6w6_14__7-9-10-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__7-9-10-12-13-14.json, 718 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: {14: 11}  [131s]
+  d^2 on the 718 sources: 2 vertices with d^2 != 0  [273s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [273s]
+  vs stored D6w6_14__7-9-10-12-13-14.json: equal components 4940, different 3, difference in span(kernel, dim 0): False  [274s]
+  generator stats: {'ruleH copies (pair)': 16, 'cyclic elements': 8}
+=== 08_data/pieces08/D6w6_14__7-9-12-13-14.json
+D6 red 6 64321543264354: piece D6w6_14__7-9-12-13-14.json, 246 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [35s]
+  d^2 on the 246 sources: 0 vertices with d^2 != 0  [70s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [70s]
+  vs stored D6w6_14__7-9-12-13-14.json: equal components 1295, different 0, difference in span(kernel, dim 0): True  [71s]
+  generator stats: {'ruleH copies (pair)': 6, 'cyclic elements': 3}
+=== 08_data/pieces08/D6w6_14__8-10-11-14.json
+D6 red 6 64321543264354: piece D6w6_14__8-10-11-14.json, 65 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'}  [0s]
+   non-divisible components by step: none  [5s]
+  d^2 on the 65 sources: 0 vertices with d^2 != 0  [8s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [8s]
+  vs stored D6w6_14__8-10-11-14.json: equal components 241, different 0, difference in span(kernel, dim 0): True  [8s]
+  generator stats: {}

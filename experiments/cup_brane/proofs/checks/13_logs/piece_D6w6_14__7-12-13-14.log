@@ -1,0 +1,5 @@
+D6 red 6 64321543264354: piece D6w6_14__7-12-13-14.json, 71 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm'}  [0s]
+   non-divisible components by step: none  [4s]
+  d^2 on the 71 sources: 0 vertices with d^2 != 0  [6s]
+  vs stored D6w6_14__7-12-13-14.json: equal components 277, different 0, difference in span(kernel, dim 0): True  [6s]
+  generator stats: {'ruleH copies': 2, 'cyclic elements': 1}

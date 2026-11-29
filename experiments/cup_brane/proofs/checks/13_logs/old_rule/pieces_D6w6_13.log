@@ -1,0 +1,24 @@
+=== 08_data/pieces08/D6w6_13__5-7-11-12-13.json
+D6 red 6 6432154326435: piece D6w6_13__5-7-11-12-13.json, 123 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [4s]
+  d^2 on the 123 sources: 0 vertices with d^2 != 0  [14s]
+  vs stored D6w6_13__5-7-11-12-13.json: equal components 489, different 0, difference in span(kernel, dim 0): True  [14s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_13__7-11-12-13.json
+D6 red 6 6432154326435: piece D6w6_13__7-11-12-13.json, 56 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [2s]
+  d^2 on the 56 sources: 0 vertices with d^2 != 0  [5s]
+  vs stored D6w6_13__7-11-12-13.json: equal components 193, different 0, difference in span(kernel, dim 0): True  [5s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_13__7-8-11-12-13.json
+D6 red 6 6432154326435: piece D6w6_13__7-8-11-12-13.json, 106 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [5s]
+  d^2 on the 106 sources: 0 vertices with d^2 != 0  [16s]
+  vs stored D6w6_13__7-8-11-12-13.json: equal components 486, different 0, difference in span(kernel, dim 0): True  [16s]
+  generator stats: {}
+=== 08_data/pieces08/D6w6_13__7-9-11-12-13.json
+D6 red 6 6432154326435: piece D6w6_13__7-9-11-12-13.json, 195 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [7s]
+  d^2 on the 195 sources: 0 vertices with d^2 != 0  [26s]
+  vs stored D6w6_13__7-9-11-12-13.json: equal components 919, different 0, difference in span(kernel, dim 0): True  [26s]
+  generator stats: {}

@@ -1,0 +1,108 @@
+## beyond8_v6.jsonl: 28 words, 28 pass
+## beyond9_v6.jsonl: 72 words, 69 pass
+   A3 red 1 112211221: FAIL: nondiv {'9': 13}; d2 15; differs from stored (kernel 32)  stats {'cyclic elements': 6, 'ruleH copies (pair)': 8, 'ruleH copies (free)': 4}
+   A3 red 2 221122112: FAIL: nondiv {'9': 13}; d2 15; differs from stored (kernel 32)  stats {'cyclic elements': 6, 'ruleH copies (pair)': 8, 'ruleH copies (free)': 4}
+   A3 red 2 221322132: FAIL: nondiv {'9': 17}; d2 21; differs from stored (kernel 28)  stats {'cyclic elements': 6, 'ruleH copies (pair)': 8, 'ruleH copies (free)': 4}
+## len10_v6.jsonl: 8 words, 2 pass
+   A3 red 1 1122112211: FAIL: nondiv {'9': 26, '10': 34}; d2 47  stats {'cyclic elements': 24, 'ruleH copies (pair)': 32, 'ruleH copies (free)': 24}
+   A3 red 1 1221122112: FAIL: nondiv {'10': 42}; d2 33  stats {'ruleH copies (pair)': 32, 'cyclic elements': 20, 'ruleH copies (free)': 12, 'T_other terms': 4}
+   A2 red 1 1221122112: FAIL: nondiv {'10': 42}; d2 33  stats {'ruleH copies (pair)': 32, 'cyclic elements': 20, 'ruleH copies (free)': 12, 'T_other terms': 4}
+   A3 red 2 2112211221: FAIL: nondiv {'10': 42}; d2 33  stats {'ruleH copies (pair)': 32, 'cyclic elements': 20, 'ruleH copies (free)': 12, 'T_other terms': 4}
+   A2 red 2 2112211221: FAIL: nondiv {'10': 42}; d2 33  stats {'ruleH copies (pair)': 32, 'cyclic elements': 20, 'ruleH copies (free)': 12, 'T_other terms': 4}
+   A3 red 2 2213221312: FAIL: nondiv {'10': 70}; d2 63  stats {'cyclic elements': 24, 'ruleH copies (pair)': 32, 'ruleH copies (free)': 16}
+## pieces_v6_A7w4_16.log: 10 pieces, 10 pass
+   A7w4_16__3-6-10-12-15-16.json: PASS  (vs stored: 3644 equal, 0 differ)
+   A7w4_16__3-6-12-15-16.json: PASS  (vs stored: 1292 equal, 0 differ)
+   A7w4_16__6-11-12-15.json: PASS  (vs stored: 266 equal, 0 differ)
+   A7w4_16__6-12-14-15-16.json: PASS  (vs stored: 1647 equal, 0 differ)
+   A7w4_16__6-12-15-16.json: PASS  (vs stored: 330 equal, 0 differ)
+   A7w4_16__6-8-11-12-13-15.json: PASS  (vs stored: 2970 equal, 0 differ)
+   A7w4_16__6-8-12-14-15-16.json: PASS  (vs stored: 7380 equal, 0 differ)
+   A7w4_16__6-8-12-15-16.json: PASS  (vs stored: 1647 equal, 0 differ)
+   A7w4_16__6-8-9-12-15-16.json: PASS  (vs stored: 5709 equal, 0 differ)
+   A7w4_16__6-9-12-15-16.json: PASS  (vs stored: 1292 equal, 0 differ)
+## pieces_v6_D6w6_14.log: 14 pieces, 12 pass
+   D6w6_14__4-6-8-10-11-14.json: PASS  (vs stored: 2110 equal, 0 differ)
+   D6w6_14__4-7-10-12-13-14.json: FAIL nondiv {14: 11} d2 2 fam 0/0  (vs stored: 3825 equal, 3 differ)
+   D6w6_14__4-7-12-13-14.json: PASS  (vs stored: 1004 equal, 0 differ)
+   D6w6_14__4-7-8-12-13-14.json: PASS  (vs stored: 2298 equal, 0 differ)
+   D6w6_14__5-7-11-12-13.json: PASS  (vs stored: 510 equal, 0 differ)
+   D6w6_14__5-7-12-13-14.json: PASS  (vs stored: 736 equal, 0 differ)
+   D6w6_14__6-8-10-11-14.json: PASS  (vs stored: 815 equal, 0 differ)
+   D6w6_14__7-10-11-12-13.json: PASS  (vs stored: 776 equal, 0 differ)
+   D6w6_14__7-11-12-13.json: PASS  (vs stored: 204 equal, 0 differ)
+   D6w6_14__7-12-13-14.json: PASS  (vs stored: 277 equal, 0 differ)
+   D6w6_14__7-8-9-12-13-14.json: PASS  (vs stored: 3091 equal, 0 differ)
+   D6w6_14__7-9-10-12-13-14.json: FAIL nondiv {14: 11} d2 2 fam 0/0  (vs stored: 4940 equal, 3 differ)
+   D6w6_14__7-9-12-13-14.json: PASS  (vs stored: 1295 equal, 0 differ)
+   D6w6_14__8-10-11-14.json: PASS  (vs stored: 241 equal, 0 differ)
+## pieces_v6_D6w6_15.log: 12 pieces, 10 pass
+   D6w6_15__3-6-8-11-14-15.json: PASS  (vs stored: 1890 equal, 0 differ)
+   D6w6_15__4-7-10-12-13-14.json: FAIL nondiv {14: 11} d2 2 fam 0/0  (vs stored: 3825 equal, 3 differ)
+   D6w6_15__4-7-12-13-14-15.json: FAIL nondiv {14: 11, 15: 14} d2 2 fam 0/0  (vs stored: 4616 equal, 18 differ)
+   D6w6_15__4-7-12-13-14.json: PASS  (vs stored: 1004 equal, 0 differ)
+   D6w6_15__7-11-12-13.json: PASS  (vs stored: 204 equal, 0 differ)
+   D6w6_15__7-12-13-14.json: PASS  (vs stored: 277 equal, 0 differ)
+   D6w6_15__7-8-11-12-13.json: PASS  (vs stored: 515 equal, 0 differ)
+   D6w6_15__7-8-9-12-13-14.json: PASS  (vs stored: 3091 equal, 0 differ)
+   D6w6_15__7-9-12-13-14.json: PASS  (vs stored: 1295 equal, 0 differ)
+   D6w6_15__8-10-11-12-14-15.json: PASS  (vs stored: 3045 equal, 0 differ)
+   D6w6_15__8-10-11-14.json: PASS  (vs stored: 249 equal, 0 differ)
+   D6w6_15__8-11-14-15.json: PASS  (vs stored: 315 equal, 0 differ)
+## pieces_v6_E6w1_15.log: 15 pieces, 12 pass
+   E6w1_15__1-7-11-12-14-15.json: FAIL nondiv {15: 12} d2 2 fam 0/0  (vs stored: 3907 equal, 8 differ)
+   E6w1_15__2-6-11-12-15.json: PASS  (vs stored: 489 equal, 0 differ)
+   E6w1_15__4-7-11-12-14-15.json: FAIL nondiv {15: 7} d2 2 fam 0/0  (vs stored: 3524 equal, 13 differ)
+   E6w1_15__4-7-11-14-15.json: PASS  (vs stored: 1206 equal, 0 differ)
+   E6w1_15__5-7-11-14-15.json: PASS  (vs stored: 875 equal, 0 differ)
+   E6w1_15__5-7-8-11-14-15.json: PASS  (vs stored: 2864 equal, 16 differ; gauge freedom of the piece, kernel vectors not stored)
+   E6w1_15__6-11-12-15.json: PASS  (vs stored: 193 equal, 0 differ)
+   E6w1_15__6-12-13-14-15.json: PASS  (vs stored: 1610 equal, 0 differ)
+   E6w1_15__6-12-13-14.json: PASS  (vs stored: 288 equal, 0 differ)
+   E6w1_15__7-10-11-13-14-15.json: PASS  (vs stored: 3274 equal, 0 differ)
+   E6w1_15__7-10-11-14.json: PASS  (vs stored: 253 equal, 0 differ)
+   E6w1_15__7-11-12-14-15.json: FAIL nondiv {15: 6} d2 1 fam 0/0  (vs stored: 1650 equal, 4 differ)
+   E6w1_15__7-11-13-14-15.json: PASS  (vs stored: 1468 equal, 0 differ)
+   E6w1_15__7-11-14-15.json: PASS  (vs stored: 342 equal, 0 differ)
+   E6w1_15__7-8-11-13-14-15.json: PASS  (vs stored: 5416 equal, 11 differ; gauge freedom of the piece, kernel vectors not stored)
+## pieces_v6_E6w1_16.log: 15 pieces, 11 pass
+   E6w1_16__4-7-11-12-14-15.json: FAIL nondiv {15: 7} d2 2 fam 0/0  (vs stored: 3524 equal, 13 differ)
+   E6w1_16__4-7-11-14-15.json: PASS  (vs stored: 1206 equal, 0 differ)
+   E6w1_16__5-7-11-14-15.json: PASS  (vs stored: 875 equal, 0 differ)
+   E6w1_16__5-7-8-11-14-15.json: PASS  (vs stored: 2864 equal, 16 differ; gauge freedom of the piece, kernel vectors not stored)
+   E6w1_16__6-11-12-14-15.json: PASS  (vs stored: 874 equal, 0 differ)
+   E6w1_16__6-11-12-15.json: PASS  (vs stored: 193 equal, 0 differ)
+   E6w1_16__6-12-13-14-15.json: PASS  (vs stored: 1610 equal, 0 differ)
+   E6w1_16__6-12-13-14.json: PASS  (vs stored: 288 equal, 0 differ)
+   E6w1_16__7-10-11-14.json: PASS  (vs stored: 253 equal, 0 differ)
+   E6w1_16__7-11-12-14-15-16.json: FAIL nondiv {15: 19, 16: 3} d2 2 fam 0/0  (vs stored: 5058 equal, 10 differ)
+   E6w1_16__7-11-12-14-15.json: FAIL nondiv {15: 6} d2 1 fam 0/0  (vs stored: 1650 equal, 4 differ)
+   E6w1_16__7-11-13-14-15.json: PASS  (vs stored: 1468 equal, 0 differ)
+   E6w1_16__7-11-14-15.json: PASS  (vs stored: 342 equal, 0 differ)
+   E6w1_16__7-8-10-11-13-14.json: PASS  (vs stored: 3900 equal, 0 differ)
+   E6w1_16__7-8-11-13-14-15.json: incomplete
+## pieces_v6_E7w7_16.log: 15 pieces, 12 pass
+   E7w7_16__10-11-12-14-15-16.json: FAIL nondiv {16: 13} d2 2 fam 0/0  (vs stored: 6323 equal, 9 differ)
+   E7w7_16__10-11-12-15-16.json: FAIL nondiv {16: 6} d2 1 fam 0/0  (vs stored: 1650 equal, 4 differ)
+   E7w7_16__10-11-14-15-16.json: PASS  (vs stored: 1468 equal, 0 differ)
+   E7w7_16__10-11-15-16.json: PASS  (vs stored: 342 equal, 0 differ)
+   E7w7_16__5-10-11-12-15-16.json: FAIL nondiv {16: 7} d2 2 fam 0/0  (vs stored: 3524 equal, 13 differ)
+   E7w7_16__5-10-11-15-16.json: PASS  (vs stored: 1206 equal, 0 differ)
+   E7w7_16__5-6-10-11-15-16.json: PASS  (vs stored: 2574 equal, 0 differ)
+   E7w7_16__6-10-11-14-15-16.json: PASS  (vs stored: 3018 equal, 0 differ)
+   E7w7_16__6-10-11-15-16.json: PASS  (vs stored: 875 equal, 0 differ)
+   E7w7_16__8-11-12-14-16.json: PASS  (vs stored: 1148 equal, 0 differ)
+   E7w7_16__8-11-12-16.json: PASS  (vs stored: 193 equal, 0 differ)
+   E7w7_16__8-12-13-14-15.json: PASS  (vs stored: 1315 equal, 0 differ)
+   E7w7_16__8-12-14-15.json: PASS  (vs stored: 288 equal, 0 differ)
+   E7w7_16__9-10-11-14-15.json: PASS  (vs stored: 1050 equal, 0 differ)
+   E7w7_16__9-10-11-15.json: PASS  (vs stored: 253 equal, 0 differ)
+## pieces_v6_E7w7_17.log: 8 pieces, 7 pass
+   E7w7_17__10-11-12-15-16.json: FAIL nondiv {16: 6} d2 1 fam 0/0  (vs stored: 1650 equal, 4 differ)
+   E7w7_17__10-11-14-15-16.json: PASS  (vs stored: 1468 equal, 0 differ)
+   E7w7_17__10-11-15-16.json: PASS  (vs stored: 342 equal, 0 differ)
+   E7w7_17__5-10-11-15-16.json: PASS  (vs stored: 1206 equal, 0 differ)
+   E7w7_17__6-10-11-15-16.json: PASS  (vs stored: 875 equal, 0 differ)
+   E7w7_17__8-11-12-16.json: PASS  (vs stored: 193 equal, 0 differ)
+   E7w7_17__8-12-14-15.json: PASS  (vs stored: 288 equal, 0 differ)
+   E7w7_17__9-10-11-15.json: PASS  (vs stored: 253 equal, 0 differ)

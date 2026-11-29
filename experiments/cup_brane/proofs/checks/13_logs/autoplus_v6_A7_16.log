@@ -1,0 +1,6 @@
+A7 red 4 4321543265437654: autoplus from step 15: 3 tops; closure cap 300  [0s]
+  closure: 138 vertices (complete: True)  [53s]
+   non-divisible components by step: none  [0s]
+  d^2 on the 138 sources: 0 vertices with d^2 != 0  [28s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [28s]
+  generator stats: {'ruleH copies (pair)': 2, 'cyclic elements': 1}

@@ -1,0 +1,10 @@
+=== 08_data/pieces08/E7w7_17__10-11-12-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__10-11-12-15-16.json, 288 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'on', 'inb_mode': 'jplace'}  [0s]
+   non-divisible components by step: none  [52s]
+  d^2 on the 288 sources: 0 vertices with d^2 != 0  [91s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [91s]
+  vs stored E7w7_17__10-11-12-15-16.json: equal components 1654, different 0, difference in span(kernel, dim 0): True  [91s]
+  generator stats: {'T_other terms': 1, 'ruleH copies (free)': 6, 'cyclic elements': 3}
+=== 08_data/pieces08/E7w7_17__10-11-14-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__10-11-14-15-16.json, 244 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'on', 'inb_mode': 'jplace'}  [0s]
+   non-divisible components by step: {16: 4}  [55s]

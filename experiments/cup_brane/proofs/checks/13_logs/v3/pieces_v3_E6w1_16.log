@@ -1,0 +1,8 @@
+=== 08_data/pieces08/E6w1_16__4-7-11-12-14-15.json
+E6 red 1 1342543165423456: piece E6w1_16__4-7-11-12-14-15.json, 498 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'on', 'inb_mode': 'jplace'}  [0s]
+   non-divisible components by step: {15: 7}  [90s]
+  d^2 on the 498 sources: 2 vertices with d^2 != 0  [180s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [180s]
+  vs stored E6w1_16__4-7-11-12-14-15.json: equal components 3524, different 13, difference in span(kernel, dim 0): False  [181s]
+  generator stats: {'ruleH copies (free)': 8, 'cyclic elements': 4, 'T_other terms': 1}
+=== 08_data/pieces08/E6w1_16__4-7-11-14-15.json

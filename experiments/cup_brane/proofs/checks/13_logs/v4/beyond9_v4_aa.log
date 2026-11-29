@@ -1,0 +1,11 @@
+opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'on', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul'} tree_steps True
+A3 red 1 112211211    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 4621 diff 0 kernel 0 gauge_ok True | {} [84.6s]
+A3 red 1 112211212    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 4784 diff 9 kernel 16 gauge_ok True | {'cyclic elements': 2, 'T_other terms': 1} [74.1s]
+A3 red 1 112211213    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 3868 diff 0 kernel 0 gauge_ok True | {} [41.1s]
+A3 red 1 112211221    cyclic steps [7, 8, 9] nondiv {9: 13} d2bad 15 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 4684 diff 25 kernel 32 gauge_ok False | {'cyclic elements': 6, 'ruleH copies (pair)': 8, 'ruleH copies (free)': 4} [55.0s]
+A3 red 1 112211222    cyclic steps [7, 8, 9] nondiv {9: 5} d2bad 10 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 4144 diff 23 kernel 142 gauge_ok False | {'cyclic elements': 6, 'T_other terms': 1} [51.3s]
+A3 red 1 112211223    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 3676 diff 8 kernel 2 gauge_ok True | {'cyclic elements': 2} [36.7s]
+A3 red 1 112211231    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 3868 diff 0 kernel 0 gauge_ok True | {} [44.2s]
+A3 red 1 112211232    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 4020 diff 9 kernel 2 gauge_ok True | {'cyclic elements': 2} [35.8s]
+A3 red 1 112211233    cyclic steps [7, 8, 9] nondiv {} d2bad 0 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 3244 diff 0 kernel 0 gauge_ok True | {} [18.9s]
+A3 red 1 122112211    cyclic steps [7, 8, 9] nondiv {9: 7} d2bad 12 NTfam(low,nonmon) (0, 0) | vs N_T^mon: eq 4670 diff 33 kernel 32 gauge_ok False | {'ruleH copies (pair)': 8, 'cyclic elements': 6, 'ruleH copies (free)': 2, 'T_other terms': 1} [72.2s]

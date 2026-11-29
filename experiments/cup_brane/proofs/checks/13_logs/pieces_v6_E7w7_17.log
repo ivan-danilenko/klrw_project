@@ -1,0 +1,56 @@
+=== 08_data/pieces08/E7w7_17__10-11-12-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__10-11-12-15-16.json, 288 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: {16: 6}  [56s]
+  d^2 on the 288 sources: 1 vertices with d^2 != 0  [104s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [104s]
+  vs stored E7w7_17__10-11-12-15-16.json: equal components 1650, different 4, difference in span(kernel, dim 0): False  [104s]
+  generator stats: {'ruleH copies (free)': 6, 'cyclic elements': 3}
+=== 08_data/pieces08/E7w7_17__10-11-14-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__10-11-14-15-16.json, 244 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [68s]
+  d^2 on the 244 sources: 0 vertices with d^2 != 0  [121s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [121s]
+  vs stored E7w7_17__10-11-14-15-16.json: equal components 1468, different 0, difference in span(kernel, dim 0): True  [122s]
+  generator stats: {'ruleH copies (free)': 4, 'cyclic elements': 2, 'T_other terms': 1}
+=== 08_data/pieces08/E7w7_17__10-11-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__10-11-15-16.json, 86 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [18s]
+  d^2 on the 86 sources: 0 vertices with d^2 != 0  [27s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [27s]
+  vs stored E7w7_17__10-11-15-16.json: equal components 342, different 0, difference in span(kernel, dim 0): True  [27s]
+  generator stats: {'ruleH copies (free)': 2, 'cyclic elements': 1}
+=== 08_data/pieces08/E7w7_17__5-10-11-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__5-10-11-15-16.json, 224 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [51s]
+  d^2 on the 224 sources: 0 vertices with d^2 != 0  [87s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [87s]
+  vs stored E7w7_17__5-10-11-15-16.json: equal components 1206, different 0, difference in span(kernel, dim 0): True  [87s]
+  generator stats: {'ruleH copies (free)': 4, 'cyclic elements': 2}
+=== 08_data/pieces08/E7w7_17__6-10-11-15-16.json
+E7 red 7 76542314354265431: piece E7w7_17__6-10-11-15-16.json, 162 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [35s]
+  d^2 on the 162 sources: 0 vertices with d^2 != 0  [62s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [62s]
+  vs stored E7w7_17__6-10-11-15-16.json: equal components 875, different 0, difference in span(kernel, dim 0): True  [62s]
+  generator stats: {'cyclic elements': 2, 'ruleH copies (free)': 2}
+=== 08_data/pieces08/E7w7_17__8-11-12-16.json
+E7 red 7 76542314354265431: piece E7w7_17__8-11-12-16.json, 56 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [3s]
+  d^2 on the 56 sources: 0 vertices with d^2 != 0  [6s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [6s]
+  vs stored E7w7_17__8-11-12-16.json: equal components 193, different 0, difference in span(kernel, dim 0): True  [6s]
+  generator stats: {}
+=== 08_data/pieces08/E7w7_17__8-12-14-15.json
+E7 red 7 76542314354265431: piece E7w7_17__8-12-14-15.json, 74 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [6s]
+  d^2 on the 74 sources: 0 vertices with d^2 != 0  [12s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [12s]
+  vs stored E7w7_17__8-12-14-15.json: equal components 288, different 0, difference in span(kernel, dim 0): True  [12s]
+  generator stats: {}
+=== 08_data/pieces08/E7w7_17__9-10-11-15.json
+E7 red 7 76542314354265431: piece E7w7_17__9-10-11-15.json, 67 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'}  [0s]
+   non-divisible components by step: none  [5s]
+  d^2 on the 67 sources: 0 vertices with d^2 != 0  [8s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [8s]
+  vs stored E7w7_17__9-10-11-15.json: equal components 253, different 0, difference in span(kernel, dim 0): True  [9s]
+  generator stats: {}

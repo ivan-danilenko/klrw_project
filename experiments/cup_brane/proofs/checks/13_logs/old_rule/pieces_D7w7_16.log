@@ -1,0 +1,12 @@
+=== 08_data/pieces08/D7w7_16__4-8-13-14-16.json
+D7 red 7 7543216543275436: piece D7w7_16__4-8-13-14-16.json, 152 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [9s]
+  d^2 on the 152 sources: 0 vertices with d^2 != 0  [29s]
+  vs stored D7w7_16__4-8-13-14-16.json: equal components 704, different 0, difference in span(kernel, dim 0): True  [29s]
+  generator stats: {}
+=== 08_data/pieces08/D7w7_16__8-13-14-16.json
+D7 red 7 7543216543275436: piece D7w7_16__8-13-14-16.json, 56 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [3s]
+  d^2 on the 56 sources: 0 vertices with d^2 != 0  [8s]
+  vs stored D7w7_16__8-13-14-16.json: equal components 193, different 0, difference in span(kernel, dim 0): True  [8s]
+  generator stats: {}

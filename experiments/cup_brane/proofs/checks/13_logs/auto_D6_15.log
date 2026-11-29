@@ -1,0 +1,5 @@
+D6 red 6 643215432643546: 0 tops []; closure cap 250; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform'}  [0s]
+  closure: 0 vertices (complete: True)  [0s]
+   non-divisible components by step: none  [0s]
+  d^2 on the 0 sources: 0 vertices with d^2 != 0  [0s]
+  generator stats: {}

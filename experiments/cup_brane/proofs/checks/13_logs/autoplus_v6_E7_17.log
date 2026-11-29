@@ -1,0 +1,6 @@
+E7 red 7 76542314354265431: autoplus from step 15: 8 tops; closure cap 150  [0s]
+  closure: 150 vertices (complete: False)  [67s]
+   non-divisible components by step: none  [32s]
+  d^2 on the 150 sources: 0 vertices with d^2 != 0  [106s]
+  N_T^mon family: components with non-tree terms of r-degree <= 2: 0, with non-monotone terms: 0  [107s]
+  generator stats: {'ruleH copies (free)': 6, 'cyclic elements': 3}

@@ -1,0 +1,20 @@
+== 12211221 opt dots_at:src
+   non-divisible components by step: none  [6s]
+== 22132213 opt dots_at:src
+   non-divisible components by step: {8: 8}  [2s]
+== 12211221 opt dots_at:s1
+   non-divisible components by step: none  [6s]
+== 22132213 opt dots_at:s1
+   non-divisible components by step: {8: 8}  [2s]
+== 12211221 opt flip:dot
+   non-divisible components by step: {8: 6}  [5s]
+== 22132213 opt flip:dot
+   non-divisible components by step: {8: 8}  [2s]
+== 12211221 opt flip:H
+   non-divisible components by step: {8: 12}  [5s]
+== 22132213 opt flip:H
+   non-divisible components by step: none  [2s]
+== 12211221 opt ruleH:0
+   non-divisible components by step: {8: 12}  [6s]
+== 22132213 opt ruleH:0
+   non-divisible components by step: none  [2s]

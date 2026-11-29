@@ -1,0 +1,2 @@
+opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'handover', 'inb_mode': 'jplace', 'ruleH_sign': 'koszul', 'T_sign': 'delta'} tree_steps True
+A2 red 1 1221122112   cyclic steps [7, 8, 9, 10] nondiv {10: 42} d2bad 33 NTfam(low,nonmon) (0, 0) | no reference | {'ruleH copies (pair)': 32, 'cyclic elements': 20, 'ruleH copies (free)': 12, 'T_other terms': 4} [249.4s]

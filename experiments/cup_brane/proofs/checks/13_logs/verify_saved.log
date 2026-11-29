@@ -1,0 +1,6 @@
+saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/13_data/rec_A3_W1_12211221.json (1855 terms, non-divisible {})  [16s]
+saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/13_data/rec_A3_W2_22132213.json (1595 terms, non-divisible {})  [7s]
+saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/13_data/rec_A3_W1_112211212.json (4960 terms, non-divisible {})  [70s]
+rec_A3_W1_12211221.json                         1855 terms; d^2 = 0: True (10322 products); homogeneous (klrw grading): True; dots True; u False; monotone True; all 1816 tree terms present: True
+rec_A3_W2_22132213.json                         1595 terms; d^2 = 0: True (7596 products); homogeneous (klrw grading): True; dots True; u False; monotone True; all 1536 tree terms present: True
+rec_A3_W1_112211212.json                        4960 terms; d^2 = 0: True (34004 products); homogeneous (klrw grading): True; dots True; u False; monotone True; all 4732 tree terms present: True

@@ -1,0 +1,18 @@
+=== 08_data/pieces08/A7w4_15__4-6-11-12-15.json
+A7 red 4 432154326543765: piece A7w4_15__4-6-11-12-15.json, 160 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [13s]
+  d^2 on the 160 sources: 0 vertices with d^2 != 0  [25s]
+  vs stored A7w4_15__4-6-11-12-15.json: equal components 651, different 0, difference in span(kernel, dim 0): True  [25s]
+  generator stats: {}
+=== 08_data/pieces08/A7w4_15__6-11-12-14-15.json
+A7 red 4 432154326543765: piece A7w4_15__6-11-12-14-15.json, 251 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [18s]
+  d^2 on the 251 sources: 0 vertices with d^2 != 0  [50s]
+  vs stored A7w4_15__6-11-12-14-15.json: equal components 1210, different 0, difference in span(kernel, dim 0): True  [50s]
+  generator stats: {}
+=== 08_data/pieces08/A7w4_15__6-11-12-15.json
+A7 red 4 432154326543765: piece A7w4_15__6-11-12-15.json, 72 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [5s]
+  d^2 on the 72 sources: 0 vertices with d^2 != 0  [9s]
+  vs stored A7w4_15__6-11-12-15.json: equal components 255, different 0, difference in span(kernel, dim 0): True  [9s]
+  generator stats: {}

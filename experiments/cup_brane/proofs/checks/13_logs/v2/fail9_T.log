@@ -1,0 +1,10 @@
+opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform', 'T_other': 'on'} tree_steps True
+A3 red 1 132213212    cyclic steps [7, 8, 9] nondiv {} d2bad 0 | vs N_T^mon: eq 4060 diff 13 kernel 4 gauge_ok True | {'cyclic elements': 2, 'T_other terms': 1} [68.5s]
+A3 red 1 112211221    cyclic steps [7, 8, 9] nondiv {9: 13} d2bad 15 | vs N_T^mon: eq 4684 diff 25 kernel 32 gauge_ok False | {'cyclic elements': 6, 'ruleH copies (pair)': 8, 'ruleH copies (free)': 4} [71.2s]
+A3 red 2 213221332    cyclic steps [7, 8, 9] nondiv {9: 17} d2bad 22 | vs N_T^mon: eq 4114 diff 31 kernel 26 gauge_ok False | {'ruleH copies (pair)': 8, 'cyclic elements': 4} [55.7s]
+A3 red 1 132213221    cyclic steps [7, 8, 9] nondiv {9: 7} d2bad 8 | vs N_T^mon: eq 3886 diff 25 kernel 4 gauge_ok False | {'cyclic elements': 4, 'ruleH copies (free)': 2} [42.2s]
+A3 red 2 221122112    cyclic steps [7, 8, 9] nondiv {9: 13} d2bad 15 | vs N_T^mon: eq 4684 diff 25 kernel 32 gauge_ok False | {'cyclic elements': 6, 'ruleH copies (pair)': 8, 'ruleH copies (free)': 4} [73.2s]
+A3 red 2 221122121    cyclic steps [7, 8, 9] nondiv {} d2bad 0 | vs N_T^mon: eq 4784 diff 9 kernel 16 gauge_ok True | {'cyclic elements': 2, 'T_other terms': 1} [58.8s]
+A3 red 1 132213232    cyclic steps [7, 8, 9] nondiv {} d2bad 0 | vs N_T^mon: eq 4060 diff 13 kernel 4 gauge_ok True | {'cyclic elements': 2, 'T_other terms': 1} [60.7s]
+A3 red 1 122112221    cyclic steps [7, 8, 9] nondiv {9: 25} d2bad 30 | no reference | {'ruleH copies (pair)': 12, 'cyclic elements': 6} [60.1s]
+A3 red 2 211221112    cyclic steps [7, 8, 9] nondiv {9: 25} d2bad 30 | no reference | {'ruleH copies (pair)': 12, 'cyclic elements': 6} [56.6s]

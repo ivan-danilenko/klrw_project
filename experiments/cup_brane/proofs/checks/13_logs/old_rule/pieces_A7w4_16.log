@@ -1,0 +1,32 @@
+=== 08_data/pieces08/A7w4_16__3-6-10-12-15-16.json
+A7 red 4 4321543265437654: piece A7w4_16__3-6-10-12-15-16.json, 513 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: {16: 11}  [146s]
+  d^2 on the 513 sources: 2 vertices with d^2 != 0  [255s]
+  vs stored A7w4_16__3-6-10-12-15-16.json: equal components 3639, different 5, difference in span(kernel, dim 0): False  [255s]
+  generator stats: {'ruleH copies': 8, 'cyclic elements': 4}
+=== 08_data/pieces08/A7w4_16__3-6-12-15-16.json
+A7 red 4 4321543265437654: piece A7w4_16__3-6-12-15-16.json, 242 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: none  [31s]
+  d^2 on the 242 sources: 0 vertices with d^2 != 0  [55s]
+  vs stored A7w4_16__3-6-12-15-16.json: equal components 1292, different 0, difference in span(kernel, dim 0): True  [55s]
+  generator stats: {'ruleH copies': 4, 'cyclic elements': 2}
+=== 08_data/pieces08/A7w4_16__6-11-12-15.json
+A7 red 4 4321543265437654: piece A7w4_16__6-11-12-15.json, 75 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform'}  [0s]
+   non-divisible components by step: none  [4s]
+  d^2 on the 75 sources: 0 vertices with d^2 != 0  [7s]
+  vs stored A7w4_16__6-11-12-15.json: equal components 266, different 0, difference in span(kernel, dim 0): True  [7s]
+  generator stats: {}
+=== 08_data/pieces08/A7w4_16__6-12-14-15-16.json
+A7 red 4 4321543265437654: piece A7w4_16__6-12-14-15-16.json, 309 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform'}  [0s]
+   non-divisible components by step: none  [48s]
+  d^2 on the 309 sources: 0 vertices with d^2 != 0  [91s]
+  vs stored A7w4_16__6-12-14-15-16.json: equal components 1647, different 0, difference in span(kernel, dim 0): True  [91s]
+  generator stats: {'ruleH copies (pair)': 6, 'cyclic elements': 3}
+=== 08_data/pieces08/A7w4_16__6-12-15-16.json
+A7 red 4 4321543265437654: piece A7w4_16__6-12-15-16.json, 84 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform'}  [0s]
+   non-divisible components by step: none  [12s]
+  d^2 on the 84 sources: 0 vertices with d^2 != 0  [17s]
+  vs stored A7w4_16__6-12-15-16.json: equal components 330, different 0, difference in span(kernel, dim 0): True  [17s]
+  generator stats: {'ruleH copies (pair)': 2, 'cyclic elements': 1}
+=== 08_data/pieces08/A7w4_16__6-8-11-12-13-15.json
+A7 red 4 4321543265437654: piece A7w4_16__6-8-11-12-13-15.json, 545 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1, 'ruleH_mode': 'uniform'}  [0s]

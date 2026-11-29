@@ -1,0 +1,12 @@
+E7 red 7 7654231435426543: piece E7w7_16__10-11-15-16.json, 86 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm'}  [0s]
+   non-divisible components by step: {16: 4}  [7s]
+     step 16: {10,11,15,16} -> {4,6,8}
+     step 16: {10,11,15,16} -> {3,4,6}
+     step 16: {10,11,15,16} -> {3,4,8}
+     step 16: {10,11,15,16} -> {3,6,8}
+  d^2 on the 86 sources: 1 vertices with d^2 != 0  [11s]
+  vs stored E7w7_16__10-11-15-16.json: equal components 339, different 3, difference in span(kernel, dim 0): False  [11s]
+      diff {10,11,15,16} -> {3,4,6} sigma (3 10)(4 11)(6 16) : (-1) * t_5_4 * t_4_3 * t_3_4 * r_5 * r_4 * r_3
+      diff {10,11,15,16} -> {3,4,8} sigma (3 10)(4 15)(8 11)(9 16) : (-1) * t_5_4 * t_4_5 * t_4_3 * t_3_4 * r_5 * r_3 * r_4^2
+      diff {10,11,15,16} -> {4,6,8} sigma (4 15)(6 16)(8 11) : (-1) * t_3_4 * r_3 * t_4_5^2 * r_4^2
+  generator stats: {'cyclic elements': 1}

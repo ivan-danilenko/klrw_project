@@ -1,0 +1,3 @@
+=== 08_data/pieces08/E7w7_16__10-11-12-14-15-16.json
+E7 red 7 7654231435426543: piece E7w7_16__10-11-12-14-15-16.json, 770 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm', 'ruleHu': 'arc', 'ruleHu_sign': -1}  [0s]
+   non-divisible components by step: {16: 22}  [294s]

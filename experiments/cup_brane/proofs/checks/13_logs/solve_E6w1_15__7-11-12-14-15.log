@@ -1,0 +1,18 @@
+E6 red 1 134254316542345: failing components at step 15: 6 (other steps: {})  [51s]
+   not divisible: {7,11,12,14,15} -> {3,4,6,10}
+   not divisible: {7,11,12,14,15} -> {2,4,6,10}
+   not divisible: {7,11,12,14,15} -> {2,3,4,5}
+   not divisible: {7,11,12,14,15} -> {2,3,4,10}
+   not divisible: {7,11,12,14,15} -> {2,3,6,10}
+   not divisible: {7,11,12,14,15} -> {2,3,4,6}
+dh: 185 components, 116 candidates  [415s]
+touched components: 336  [427s]
+eps candidates: 214  [432s]
+system 3406 x 330: rank 329, augmented 330: not solvable  [521s]
+generated cyclic elements (components at the failing sources):
+  gen  {7,11,12,14,15} -> {2,3,5,6,12}     sigma (2 7)(3 14)(5 10 15)(6 11)   len 16  (x_5_2 - x_5_3) * t_5_4 * t_4_5 * t_4_3 * t_3_4 * r_3 * r_5^2 * r_4^2
+  gen  {7,11,12,14,15} -> {2,3,6,10,12}    sigma (2 7)(3 11 6 14)(10 15)      len 13  (-1) * (x_5_2 - x_5_3) * t_4_3 * t_3_4 * r_5 * r_3 * t_4_5^2 * r_4^3
+  gen  {7,11,12,14,15} -> {2,3,6,10,12}    sigma (2 7)(3 14 6 11)(10 15)      len 13  (x_5_2 - x_5_3) * t_4_3 * t_3_4 * r_5 * r_3 * t_4_5^2 * r_4^3
+  gen  {7,11,12,14,15} -> {2,3,6,10,12}    sigma (2 7)(3 14)(6 11)(10 15)     len 14  (-1) * (x_5_2 - x_5_3) * t_4_5 * t_3_4 * r_5 * r_3 * r_4^2 * (-t_3_4*t_4_5*x_3_2 - t_3_4*t_4_5*x_3_3 + t_4_3*t_5_4*x_5_1 + t_4_3*t_5_4*x_5_3)
+configurations at the failing sources:
+  {7,11,12,14,15}: arc (10,15) Q ((10, 15), (2, 7), (3, 14), (6, 11)) links [((10, 15), (3, 14)), ((10, 15), (6, 11)), ((2, 7), (3, 14)), ((2, 7), (6, 11))]

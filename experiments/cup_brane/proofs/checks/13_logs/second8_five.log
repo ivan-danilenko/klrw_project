@@ -1,0 +1,20 @@
+A3 red 1 12211221: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm'}  [0s]
+   non-divisible components by step: none  [5s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [10s]
+  vs stored A3_W1_12211221_mon_dotted_R3.json: equal components 1820, different 6, difference in span(kernel, dim 1): True  [10s]
+  generator stats: {'ruleH copies': 2, 'cyclic elements': 1}
+A3 red 1 11221122: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm'}  [0s]
+   non-divisible components by step: none  [4s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [7s]
+  vs stored A3_W1_11221122_mon_dotted_R3.json: equal components 1710, different 4, difference in span(kernel, dim 1): True  [7s]
+  generator stats: {'cyclic elements': 1}
+A3 red 2 21122112: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm'}  [0s]
+   non-divisible components by step: none  [5s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [10s]
+  vs stored A3_W2_21122112_mon_dotted_R3.json: equal components 1820, different 6, difference in span(kernel, dim 1): True  [10s]
+  generator stats: {'ruleH copies': 2, 'cyclic elements': 1}
+A3 red 1 13221322: cube, 256 vertices; opts {'cyclic': True, 'dots_at': 'kiss', 'inbetween': True, 'ruleH': True, 'flip': set(), 'max_b1': 1, 'arc_term': 'jm'}  [0s]
+   non-divisible components by step: none  [4s]
+  d^2 on the 256 sources: 0 vertices with d^2 != 0  [8s]
+  vs stored A3_W1_13221322_mon_dotted_R3.json: equal components 1548, different 6, difference in span(kernel, dim 1): True  [8s]
+  generator stats: {'cyclic elements': 1}
