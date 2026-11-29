@@ -1,0 +1,198 @@
+word 2132 (A3 red 2): a=1 z=2 z'=3 linkers [2, 3] free {2: True, 3: True}
+  sigma(d) = eps d eps: 0 of 36 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/8 sources
+  Rule X' = Rule X: differ at 0/8 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 8 of 36 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 8/8 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 5/8 sources
+  CONTROL no eps: sigma(d) = eps d eps: 26 of 36 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 8/8 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 4/8 sources
+word 32453 (A6 red 3): a=1 z=2 z'=3 linkers [2, 3] free {2: True, 3: True}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 52 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 6/16 sources
+word 45634 (A6 red 4): a=1 z=2 z'=4 linkers [2, 4] free {2: True, 4: True}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 48 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 6/16 sources
+word 324563 (A6 red 3): a=1 z=2 z'=3 linkers [2, 3] free {2: True, 3: True}
+  sigma(d) = eps d eps: 0 of 208 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/32 sources
+  Rule X' = Rule X: differ at 0/32 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 32 of 208 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 20/32 sources
+  CONTROL no eps: sigma(d) = eps d eps: 136 of 208 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 16/32 sources
+word 456324 (A6 red 4): a=1 z=2 z'=4 linkers [2, 4] free {2: True, 4: True}
+  sigma(d) = eps d eps: 0 of 208 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/32 sources
+  Rule X' = Rule X: differ at 0/32 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 32 of 208 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 20/32 sources
+  CONTROL no eps: sigma(d) = eps d eps: 128 of 208 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 16/32 sources
+word 3214563 (A6 red 3): a=1 z=2 z'=4 linkers [2, 4] free {2: True, 4: True}
+  sigma(d) = eps d eps: 0 of 480 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/64 sources
+  Rule X' = Rule X: differ at 0/64 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 64 of 480 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 64/64 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 40/64 sources
+  CONTROL no eps: sigma(d) = eps d eps: 256 of 480 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 64/64 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 24/64 sources
+word 4563214 (A6 red 4): a=1 z=2 z'=4 linkers [2, 4] free {2: True, 4: True}
+  sigma(d) = eps d eps: 0 of 480 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/64 sources
+  Rule X' = Rule X: differ at 0/64 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 64 of 480 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 64/64 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 40/64 sources
+  CONTROL no eps: sigma(d) = eps d eps: 256 of 480 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 64/64 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 24/64 sources
+word 786547 (A8 red 7): a=1 z=2 z'=3 linkers [2, 3] free {2: True, 3: True}
+  sigma(d) = eps d eps: 0 of 208 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/32 sources
+  Rule X' = Rule X: differ at 0/32 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 32 of 208 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 20/32 sources
+  CONTROL no eps: sigma(d) = eps d eps: 136 of 208 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 16/32 sources
+word 7654234 (E7 red 7): a=4 z=5 z'=6 linkers [5, 6] free {5: True, 6: True}
+  sigma(d) = eps d eps: 0 of 480 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/64 sources
+  Rule X' = Rule X: differ at 0/64 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 64 of 480 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 64/64 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 40/64 sources
+  CONTROL no eps: sigma(d) = eps d eps: 272 of 480 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 64/64 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 32/64 sources
+word 63243 (A6 red 3): a=2 z=3 z'=4 linkers [3, 4] free {3: True, 4: True}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 52 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 8/16 sources
+word 234153 (D5 red 1): a=2 z=3 z'=5 linkers [3, 5] free {3: True, 5: True}
+  sigma(d) = eps d eps: 0 of 208 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/32 sources
+  Rule X' = Rule X: differ at 0/32 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 32 of 208 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 20/32 sources
+  CONTROL no eps: sigma(d) = eps d eps: 128 of 208 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 12/32 sources
+word 632453 (A6 red 3): a=2 z=3 z'=4 linkers [3, 4] free {3: True, 4: True}
+  sigma(d) = eps d eps: 0 of 208 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/32 sources
+  Rule X' = Rule X: differ at 0/32 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 32 of 208 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 20/32 sources
+  CONTROL no eps: sigma(d) = eps d eps: 136 of 208 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 32/32 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 12/32 sources
+word 76542314 (E7 red 7): a=4 z=5 z'=6 linkers [5, 6] free {5: True, 6: True}
+  sigma(d) = eps d eps: 0 of 1088 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/128 sources
+  Rule X' = Rule X: differ at 0/128 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 128 of 1088 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 128/128 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 80/128 sources
+  CONTROL no eps: sigma(d) = eps d eps: 672 of 1088 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 128/128 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 48/128 sources
+word 42132 (A4 red 2): a=2 z=3 z'=4 linkers [3, 4] free {3: True, 4: False}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 52 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 8/16 sources
+word 21432 (A4 red 2): a=1 z=2 z'=4 linkers [2, 4] free {2: True, 4: False}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 48 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 6/16 sources
+word 42312 (A4 red 2): a=2 z=4 z'=3 linkers [3, 4] free {3: False, 4: True}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 52 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 12/16 sources
+word 12342 (D4 red 4): a=2 z=3 z'=4 linkers [3, 4] free {3: True, 4: False}
+  sigma(d) = eps d eps: 0 of 88 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+  Rule X' = Rule X: differ at 0/16 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 16 of 88 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 10/16 sources
+  CONTROL no eps: sigma(d) = eps d eps: 52 of 88 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 16/16 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 8/16 sources
+word 21342 (D4 red 2): a=1 z=2 z'=None linkers [2, 3, 4] free {2: True, 3: True, 4: True}
+  sigma(d) = eps d eps: 0 of 92 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/16 sources
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_sigma.py", line 122, in <module>
+    main([t, rank], red, word)
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_sigma.py", line 116, in main
+    nbX = sum(1 for I in CR if RL.add(W, (1, W.ruleX(I)), (-1, sH.get(I, {}))))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_sigma.py", line 116, in <genexpr>
+    nbX = sum(1 for I in CR if RL.add(W, (1, W.ruleX(I)), (-1, sH.get(I, {}))))
+                                             ^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_lib.py", line 209, in ruleX
+    q3 = tp * self.q(I, n, z) + t * self.q(I, a, zp)
+         ~~~^~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'sage.rings.polynomial.multi_polynomial_libsingular.MPolynomial_libsingular'
+  EXIT 1 D 4 2 21342
+word 123456786 (D8 red 1): a=6 z=7 z'=8 linkers [7, 8] free {7: True, 8: True}
+  sigma(d) = eps d eps: 0 of 2432 components differ, 0 extra
+  sigma(R) = eps R eps: fails at 0/256 sources
+  Rule X' = Rule X: differ at 0/256 sources
+  CONTROL no same-colour sign: sigma(d) = eps d eps: 256 of 2432 components differ, 0 extra
+  CONTROL no same-colour sign: sigma(R) = eps R eps: fails at 256/256 sources
+  CONTROL no same-colour sign: Rule X' = Rule X: differ at 160/256 sources
+  CONTROL no eps: sigma(d) = eps d eps: 1344 of 2432 components differ, 0 extra
+  CONTROL no eps: sigma(R) = eps R eps: fails at 256/256 sources
+  CONTROL no eps: Rule X' = Rule X: differ at 128/256 sources
+DONE

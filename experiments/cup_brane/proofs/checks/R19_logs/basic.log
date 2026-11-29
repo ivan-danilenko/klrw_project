@@ -1,0 +1,16 @@
+  (L0) e = -r^2 lam t t'                       OK
+  (L0) deg rho <= 1                            OK
+  (L1) Q = -r^2 Phi(n,a,a)                     OK
+  (L1) Q = -r^2 Phi(a,n,a)                     OK
+  (L1) Q = -r^2 Phi(a,a,n)                     OK
+  (L2) p                                       OK
+  (L2) q                                       OK
+  (L2) q'                                      OK
+  (L3) qa q'a - qn q'n = -zeta' q4             OK
+  (L3) q4 symmetric                            OK
+  (L4) e/lam                                   OK
+  (L4) e/t                                     OK
+  cons. 1                                      OK
+  cons. 2                                      OK
+  delta Q = e                                  OK
+  CONTROL Q = -r^2 Phi(n,n,a) must FAIL        OK

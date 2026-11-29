@@ -1,0 +1,7 @@
+# R19_conjH.py: (*) with own h_H at every twin slot (and Phi_k = F_k at some slots without twin)
+WORD 4231213 (D5 red 3): k=5 (twin 2) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=6 (twin 4) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=7 (twin 3) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing
+WORD 3243642 (D6 red 6): k=4 (twin 1) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=5 (no twin) Phi_k = F_k: 0 failing ; k=6 (twin 3) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=7 (twin 2) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing
+WORD 1213243 (A4 red 1): k=3 (twin 1) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=4 (no twin) Phi_k = F_k: 0 failing ; k=5 (twin 2) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=6 (no twin) Phi_k = F_k: 0 failing ; k=7 (twin 4) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing
+WORD 21321 (A3 red 2): k=4 (twin 1) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=5 (twin 2) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing
+WORD 3456345 (E6 red 4): k=5 (twin 1) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=6 (twin 2) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=7 (twin 3) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing
+WORD 4512345 (A5 red 3): k=6 (twin 1) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing ; k=7 (twin 2) (*) with h_H: 0 failing; G = E Gamma_H (RL): 0 failing

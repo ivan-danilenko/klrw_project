@@ -1,0 +1,94 @@
+model y0: slots ['y0', 'a', 'z', 'j1', 'zp', 'j2', 'j3', 'n']; Q = -r**2*(lam*s*tp*x_z + lam*sp*t*x_zp + 2*lam*t*tp*x_a + lam*t*tp*x_n + pi*t*tp*x_y0) ; e = -lam*r**2*t*tp
+(Div)_Y: failing sources 0 of 128
+(Div)_X: failing sources 0 of 128
+Z = e h: failing sources 0 of 128
+cells (equation, state, target, bijection) with non-spectator contributions: 79
+  X 000 I            [1] : X1.La, X3.La, Xpsi.Rpsi
+  X 000 I            [x] : X3.La, Xpsi.Rpsi
+  X 001 I            [1] : X2.Lz, X3.La, Xpsi.Rpsi
+  X 001 I            [x] : X3.La, Xpsi.Rpsi
+  X 001 I+a-zp       [1] : Lzp.X1, Lzp.X3, X3.Lzp, cTzp.Rpsi
+  X 001 I+a-zp       [x] : Lzp.X3, X3.Lzp, cTzp.Rpsi
+  X 001 I+z-zp       [1] : X2.Lzp, cTzp.R1
+  X 010 I            [1] : X3.La, Xpsi.Rpsi, cTz.R1
+  X 010 I            [x] : X3.La, Xpsi.Rpsi
+  X 010 I+a-z        [1] : Lz.X1, Lz.X3, X3.Lz, cTz.Rpsi
+  X 010 I+a-z        [x] : Lz.X3, X3.Lz, cTz.Rpsi
+  X 011 I            [1] : Lz.X2, X1.La, Xpsi.Rpsi, cTz.R1
+  X 011 I            [x] : Xpsi.Rpsi
+  X 011 I+a-z        [1] : Lz.X3, X1.Lz, cTz.Rpsi
+  X 011 I+a-z        [x] : Lz.X3, cTz.Rpsi
+  X 011 I+a-zp       [1] : Lzp.X3, X1.Lzp, cTzp.Rpsi
+  X 011 I+a-zp       [x] : Lzp.X3, cTzp.Rpsi
+  X 100 I            [1] : La.X1, La.X3, X2.Lz, X4.Lz, Xpsi.Rpsi
+  X 100 I            [x] : La.X3, X4.Lz, Xpsi.Rpsi
+  X 100 I+z-a        [1] : X2.La, X4.La, Xpsi.R1
+  X 100 I+z-a        [x] : X4.La, Xpsi.R1
+  X 101 I            [1] : La.X3, X4.Lz, Xpsi.Rpsi
+  X 101 I            [x] : La.X3, X4.Lz, Xpsi.Rpsi
+  X 101 I+z-a        [1] : La.X2, X4.La, Xpsi.R1
+  X 101 I+z-a        [x] : X4.La, Xpsi.R1
+  X 101 I+z-zp       [1] : Lzp.X2, Lzp.X4, X4.Lzp
+  X 101 I+z-zp       [x] : Lzp.X4, X4.Lzp
+  X 110 I            [1] : La.X3, Lz.X2, Lz.X4, Xpsi.Rpsi
+  X 110 I            [x] : La.X3, Lz.X4, Xpsi.Rpsi
+  X 111 I            [1] : La.X1, Lz.X4, Xpsi.Rpsi
+  X 111 I            [x] : Lz.X4, Xpsi.Rpsi
+  Y 000 I            [1] : D1.La, D2.Lz, D3.Lz, Rpsi.Xpsi
+  Y 000 I            [x] : D3.Lz, Rpsi.Xpsi
+  Y 001 I            [1] : D1.La, D3.Lz, D4.La, Rpsi.Xpsi
+  Y 001 I            [x] : D3.Lz, D4.La, Rpsi.Xpsi
+  Y 001 I+a-zp       [1] : D1.Lzp, D4.Lzp, Lzp.D1, Rpsi.cTzp
+  Y 001 I+a-zp       [x] : D4.Lzp, Rpsi.cTzp
+  Y 001 I+z-zp       [1] : D3.Lzp, Lzp.D2, Lzp.D3
+  Y 001 I+z-zp       [x] : D3.Lzp, Lzp.D3
+  Y 010 I            [1] : D1.La, D4.La, Lz.D2, Lz.D3, Rpsi.Xpsi
+  Y 010 I            [x] : D4.La, Lz.D3, Rpsi.Xpsi
+  Y 010 I+a-z        [1] : D1.Lz, D4.Lz, Lz.D1, Rpsi.cTz
+  Y 010 I+a-z        [x] : D4.Lz, Rpsi.cTz
+  Y 011 I            [1] : D1.La, D4.La, Lz.D3, Rpsi.Xpsi
+  Y 011 I            [x] : D4.La, Lz.D3, Rpsi.Xpsi
+  Y 011 I+a-z        [1] : D1.Lz, D4.Lz, Lz.D1, Lz.D4, Rpsi.cTz
+  Y 011 I+a-z        [x] : D4.Lz, Lz.D4, Rpsi.cTz
+  Y 011 I+a-zp       [1] : D1.Lzp, D4.Lzp, Lzp.D1, Lzp.D4, Rpsi.cTzp
+  Y 011 I+a-zp       [x] : D4.Lzp, Lzp.D4, Rpsi.cTzp
+  Y 100 I            [1] : D2.Lz, La.D1, R1.cTz, Rpsi.Xpsi
+  Y 100 I            [x] : Rpsi.Xpsi
+  Y 100 I+z-a        [1] : D2.La, La.D2, La.D3, R1.Xpsi
+  Y 100 I+z-a        [x] : La.D3, R1.Xpsi
+  Y 101 I            [1] : La.D1, La.D4, R1.cTz, Rpsi.Xpsi
+  Y 101 I            [x] : La.D4, Rpsi.Xpsi
+  Y 101 I+z-a        [1] : La.D3, R1.Xpsi
+  Y 101 I+z-a        [x] : La.D3, R1.Xpsi
+  Y 101 I+z-zp       [1] : Lzp.D2, R1.cTzp
+  Y 110 I            [1] : La.D1, La.D4, Lz.D2, Rpsi.Xpsi
+  Y 110 I            [x] : La.D4, Rpsi.Xpsi
+  Y 111 I            [1] : La.D1, La.D4, Rpsi.Xpsi
+  Y 111 I            [x] : La.D4, Rpsi.Xpsi
+  Z 000 I+a-n        [1] : X1.Xpsi, X3.Xpsi, Xpsi.D1
+  Z 000 I+a-n        [x] : X1.Xpsi, X3.Xpsi, Xpsi.D1
+  Z 000 I+z-n        [1] : Xpsi.D2, Xpsi.D3
+  Z 000 I+z-n        [x] : Xpsi.D2, Xpsi.D3
+  Z 001 I+a+z-zp-n   [x] : X2.cTzp, cTzp.D2
+  Z 001 I+a-n        [1] : X3.Xpsi, Xpsi.D1, Xpsi.D4
+  Z 001 I+a-n        [x] : X2.cTz, X3.Xpsi, Xpsi.D1, Xpsi.D4
+  Z 001 I+z-n        [1] : X2.Xpsi, Xpsi.D3
+  Z 001 I+z-n        [x] : X2.Xpsi, Xpsi.D3
+  Z 010 I+a-n        [1] : X3.Xpsi, Xpsi.D1, Xpsi.D4
+  Z 010 I+a-n        [x] : X3.Xpsi, Xpsi.D1, Xpsi.D4, cTz.D2
+  Z 011 I+a-n        [1] : X1.Xpsi, Xpsi.D1, Xpsi.D4
+  Z 011 I+a-n        [x] : X1.Xpsi, Xpsi.D1, Xpsi.D4
+  Z 100 I+z-n        [1] : X2.Xpsi, X4.Xpsi, Xpsi.D2
+  Z 100 I+z-n        [x] : X2.Xpsi, X4.Xpsi, Xpsi.D2
+  Z 101 I+z-n        [1] : X4.Xpsi
+  Z 101 I+z-n        [x] : X4.Xpsi
+controls:
+  D1 flipped: (Div)_Y fails 128, Z fails 64
+  D2 flipped: (Div)_Y fails 96, Z fails 64
+  D3 flipped: (Div)_Y fails 96, Z fails 32
+  D4 flipped: (Div)_Y fails 96, Z fails 32
+  X1 flipped: (Div)_X fails 96, Z fails 32
+  X2 flipped: (Div)_X fails 80, Z fails 32
+  X3 flipped: (Div)_X fails 112, Z fails 0
+  X4 flipped: (Div)_X fails 64, Z fails 0
+  R1 dropped: (Div)_Y fails 32, (Div)_X fails 80

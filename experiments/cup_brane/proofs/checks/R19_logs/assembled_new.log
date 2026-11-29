@@ -1,0 +1,361 @@
+=== A 6 3 32453
+word 32453 (A6, red 3): n=5 a=1 linkers=[2, 3] free={2: True, 3: True} z=2 z'=3 lam=u_3 Pa_deg=1
+  e = -r_3^2*t_3_2*t_3_4*u_3 ; deg_{x_n} Q = 1 ; Q(empty) = -r_3^2*t_2_3*t_3_4*u_3*x_2_1 - r_3^2*t_3_2*t_3_4*u_3*x_3_1 - 2*r_3^2*t_3_2*t_3_4*u_3*x_3_2 - r_3^2*t_3_2*u_3*t_4_3*x_4_1
+  delta Q (at the empty+n vertex) = -r_3^2*t_3_2*t_3_4*u_3 ; equals e: True
+  vertices 32 (C_L 16, C_R 16)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 4
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 16, (d) 8
+  CONTROL D2 flipped: failing sources (b) 12, (d) 8
+  CONTROL D3 flipped: failing sources (b) 12, (d) 4
+  CONTROL D4 flipped: failing sources (b) 12, (d) 4
+  CONTROL X1 flipped: failing sources (c) 12, (d) 4
+  CONTROL X2 flipped: failing sources (c) 10, (d) 4
+  CONTROL X3 flipped: failing sources (c) 14, (d) 0
+  CONTROL X4 flipped: failing sources (c) 8, (d) 0
+  CONTROL R_1 dropped: failing (b) 4, (c) 10, LR 8
+  CONTROL (delta Q) h dropped from RHS: failing (d) 8
+  time 1.4s
+=== A 6 4 45634
+word 45634 (A6, red 4): n=5 a=1 linkers=[2, 4] free={2: True, 4: True} z=2 z'=4 lam=u_4 Pa_deg=1
+  e = -r_4^2*t_4_3*t_4_5*u_4 ; deg_{x_n} Q = 1 ; Q(empty) = -r_4^2*t_3_4*t_4_5*u_4*x_3_1 - r_4^2*t_4_3*t_4_5*u_4*x_4_1 - 2*r_4^2*t_4_3*t_4_5*u_4*x_4_2 - r_4^2*t_4_3*u_4*t_5_4*x_5_1
+  delta Q (at the empty+n vertex) = -r_4^2*t_4_3*t_4_5*u_4 ; equals e: True
+  vertices 32 (C_L 16, C_R 16)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 4
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 16, (d) 8
+  CONTROL D2 flipped: failing sources (b) 12, (d) 8
+  CONTROL D3 flipped: failing sources (b) 12, (d) 4
+  CONTROL D4 flipped: failing sources (b) 12, (d) 4
+  CONTROL X1 flipped: failing sources (c) 12, (d) 4
+  CONTROL X2 flipped: failing sources (c) 10, (d) 4
+  CONTROL X3 flipped: failing sources (c) 14, (d) 0
+  CONTROL X4 flipped: failing sources (c) 8, (d) 0
+  CONTROL R_1 dropped: failing (b) 4, (c) 10, LR 8
+  CONTROL (delta Q) h dropped from RHS: failing (d) 8
+  time 1.7s
+=== A 6 3 324563
+word 324563 (A6, red 3): n=6 a=1 linkers=[2, 3] free={2: True, 3: True} z=2 z'=3 lam=u_3 Pa_deg=1
+  e = -r_3^2*t_3_2*t_3_4*u_3 ; deg_{x_n} Q = 1 ; Q(empty) = -r_3^2*t_2_3*t_3_4*u_3*x_2_1 - r_3^2*t_3_2*t_3_4*u_3*x_3_1 - 2*r_3^2*t_3_2*t_3_4*u_3*x_3_2 - r_3^2*t_3_2*u_3*t_4_3*x_4_1
+  delta Q (at the empty+n vertex) = -r_3^2*t_3_2*t_3_4*u_3 ; equals e: True
+  vertices 64 (C_L 32, C_R 32)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 8
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 32, (d) 16
+  CONTROL D2 flipped: failing sources (b) 24, (d) 16
+  CONTROL D3 flipped: failing sources (b) 24, (d) 8
+  CONTROL D4 flipped: failing sources (b) 24, (d) 8
+  CONTROL X1 flipped: failing sources (c) 24, (d) 8
+  CONTROL X2 flipped: failing sources (c) 20, (d) 8
+  CONTROL X3 flipped: failing sources (c) 28, (d) 0
+  CONTROL X4 flipped: failing sources (c) 16, (d) 0
+  CONTROL R_1 dropped: failing (b) 8, (c) 20, LR 16
+  CONTROL (delta Q) h dropped from RHS: failing (d) 16
+  time 3.4s
+=== A 6 4 456324
+word 456324 (A6, red 4): n=6 a=1 linkers=[2, 4] free={2: True, 4: True} z=2 z'=4 lam=u_4 Pa_deg=1
+  e = -r_4^2*t_4_3*t_4_5*u_4 ; deg_{x_n} Q = 1 ; Q(empty) = -r_4^2*t_3_4*t_4_5*u_4*x_3_1 - r_4^2*t_4_3*t_4_5*u_4*x_4_1 - 2*r_4^2*t_4_3*t_4_5*u_4*x_4_2 - r_4^2*t_4_3*u_4*t_5_4*x_5_1
+  delta Q (at the empty+n vertex) = -r_4^2*t_4_3*t_4_5*u_4 ; equals e: True
+  vertices 64 (C_L 32, C_R 32)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 8
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 32, (d) 16
+  CONTROL D2 flipped: failing sources (b) 24, (d) 16
+  CONTROL D3 flipped: failing sources (b) 24, (d) 8
+  CONTROL D4 flipped: failing sources (b) 24, (d) 8
+  CONTROL X1 flipped: failing sources (c) 24, (d) 8
+  CONTROL X2 flipped: failing sources (c) 20, (d) 8
+  CONTROL X3 flipped: failing sources (c) 28, (d) 0
+  CONTROL X4 flipped: failing sources (c) 16, (d) 0
+  CONTROL R_1 dropped: failing (b) 8, (c) 20, LR 16
+  CONTROL (delta Q) h dropped from RHS: failing (d) 16
+  time 3.4s
+=== A 6 3 3214563
+word 3214563 (A6, red 3): n=7 a=1 linkers=[2, 4] free={2: True, 4: True} z=2 z'=4 lam=u_3 Pa_deg=1
+  e = -r_3^2*t_3_2*t_3_4*u_3 ; deg_{x_n} Q = 1 ; Q(empty) = -r_3^2*t_2_3*t_3_4*u_3*x_2_1 - r_3^2*t_3_2*t_3_4*u_3*x_3_1 - 2*r_3^2*t_3_2*t_3_4*u_3*x_3_2 - r_3^2*t_3_2*u_3*t_4_3*x_4_1
+  delta Q (at the empty+n vertex) = -r_3^2*t_3_2*t_3_4*u_3 ; equals e: True
+  vertices 128 (C_L 64, C_R 64)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 16
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 64, (d) 32
+  CONTROL D2 flipped: failing sources (b) 48, (d) 32
+  CONTROL D3 flipped: failing sources (b) 48, (d) 16
+  CONTROL D4 flipped: failing sources (b) 48, (d) 16
+  CONTROL X1 flipped: failing sources (c) 48, (d) 16
+  CONTROL X2 flipped: failing sources (c) 40, (d) 16
+  CONTROL X3 flipped: failing sources (c) 56, (d) 0
+  CONTROL X4 flipped: failing sources (c) 32, (d) 0
+  CONTROL R_1 dropped: failing (b) 16, (c) 40, LR 32
+  CONTROL (delta Q) h dropped from RHS: failing (d) 32
+  time 7.3s
+=== A 6 4 4563214
+word 4563214 (A6, red 4): n=7 a=1 linkers=[2, 4] free={2: True, 4: True} z=2 z'=4 lam=u_4 Pa_deg=1
+  e = -r_4^2*t_4_3*t_4_5*u_4 ; deg_{x_n} Q = 1 ; Q(empty) = -r_4^2*t_3_4*t_4_5*u_4*x_3_1 - r_4^2*t_4_3*t_4_5*u_4*x_4_1 - 2*r_4^2*t_4_3*t_4_5*u_4*x_4_2 - r_4^2*t_4_3*u_4*t_5_4*x_5_1
+  delta Q (at the empty+n vertex) = -r_4^2*t_4_3*t_4_5*u_4 ; equals e: True
+  vertices 128 (C_L 64, C_R 64)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 16
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 64, (d) 32
+  CONTROL D2 flipped: failing sources (b) 48, (d) 32
+  CONTROL D3 flipped: failing sources (b) 48, (d) 16
+  CONTROL D4 flipped: failing sources (b) 48, (d) 16
+  CONTROL X1 flipped: failing sources (c) 48, (d) 16
+  CONTROL X2 flipped: failing sources (c) 40, (d) 16
+  CONTROL X3 flipped: failing sources (c) 56, (d) 0
+  CONTROL X4 flipped: failing sources (c) 32, (d) 0
+  CONTROL R_1 dropped: failing (b) 16, (c) 40, LR 32
+  CONTROL (delta Q) h dropped from RHS: failing (d) 32
+  time 5.5s
+=== A 8 7 786547
+word 786547 (A8, red 7): n=6 a=1 linkers=[2, 3] free={2: True, 3: True} z=2 z'=3 lam=u_7 Pa_deg=1
+  e = -r_7^2*t_7_6*t_7_8*u_7 ; deg_{x_n} Q = 1 ; Q(empty) = -r_7^2*t_6_7*t_7_8*u_7*x_6_1 - r_7^2*t_7_6*t_7_8*u_7*x_7_1 - 2*r_7^2*t_7_6*t_7_8*u_7*x_7_2 - r_7^2*t_7_6*u_7*t_8_7*x_8_1
+  delta Q (at the empty+n vertex) = -r_7^2*t_7_6*t_7_8*u_7 ; equals e: True
+  vertices 64 (C_L 32, C_R 32)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 8
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 32, (d) 16
+  CONTROL D2 flipped: failing sources (b) 24, (d) 16
+  CONTROL D3 flipped: failing sources (b) 24, (d) 8
+  CONTROL D4 flipped: failing sources (b) 24, (d) 8
+  CONTROL X1 flipped: failing sources (c) 24, (d) 8
+  CONTROL X2 flipped: failing sources (c) 20, (d) 8
+  CONTROL X3 flipped: failing sources (c) 28, (d) 0
+  CONTROL X4 flipped: failing sources (c) 16, (d) 0
+  CONTROL R_1 dropped: failing (b) 8, (c) 20, LR 16
+  CONTROL (delta Q) h dropped from RHS: failing (d) 16
+  time 2.5s
+=== E 7 7 7654234
+word 7654234 (E7, red 7): n=7 a=4 linkers=[5, 6] free={5: True, 6: True} z=5 z'=6 lam=t_4_5 Pa_deg=1
+  e = -r_4^2*t_4_2*t_4_3*t_4_5 ; deg_{x_n} Q = 1 ; Q(empty) = -r_4^2*t_2_4*t_4_3*t_4_5*x_2_1 - r_4^2*t_3_4*t_4_2*t_4_5*x_3_1 - r_4^2*t_4_2*t_4_3*t_4_5*x_4_1 - 2*r_4^2*t_4_2*t_4_3*t_4_5*x_4_2 - r_4^2*t_4_2*t_4_3*t_5_4*x_5_1
+  delta Q (at the empty+n vertex) = -r_4^2*t_4_2*t_4_3*t_4_5 ; equals e: True
+  vertices 128 (C_L 64, C_R 64)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 16
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 64, (d) 32
+  CONTROL D2 flipped: failing sources (b) 48, (d) 32
+  CONTROL D3 flipped: failing sources (b) 48, (d) 16
+  CONTROL D4 flipped: failing sources (b) 48, (d) 16
+  CONTROL X1 flipped: failing sources (c) 48, (d) 16
+  CONTROL X2 flipped: failing sources (c) 40, (d) 16
+  CONTROL X3 flipped: failing sources (c) 56, (d) 0
+  CONTROL X4 flipped: failing sources (c) 32, (d) 0
+  CONTROL R_1 dropped: failing (b) 16, (c) 40, LR 32
+  CONTROL (delta Q) h dropped from RHS: failing (d) 32
+  time 7.9s
+=== A 6 3 63243
+word 63243 (A6, red 3): n=5 a=2 linkers=[3, 4] free={3: True, 4: True} z=3 z'=4 lam=u_3 Pa_deg=1
+  e = -r_3^2*t_3_2*t_3_4*u_3 ; deg_{x_n} Q = 1 ; Q(empty) = -r_3^2*t_2_3*t_3_4*u_3*x_2_1 - r_3^2*t_3_2*t_3_4*u_3*x_3_1 - 2*r_3^2*t_3_2*t_3_4*u_3*x_3_2 - r_3^2*t_3_2*u_3*t_4_3*x_4_1
+  delta Q (at the empty+n vertex) = -r_3^2*t_3_2*t_3_4*u_3 ; equals e: True
+  vertices 32 (C_L 16, C_R 16)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 4
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 16, (d) 8
+  CONTROL D2 flipped: failing sources (b) 12, (d) 8
+  CONTROL D3 flipped: failing sources (b) 12, (d) 4
+  CONTROL D4 flipped: failing sources (b) 12, (d) 4
+  CONTROL X1 flipped: failing sources (c) 12, (d) 4
+  CONTROL X2 flipped: failing sources (c) 10, (d) 4
+  CONTROL X3 flipped: failing sources (c) 14, (d) 0
+  CONTROL X4 flipped: failing sources (c) 8, (d) 0
+  CONTROL R_1 dropped: failing (b) 4, (c) 10, LR 8
+  CONTROL (delta Q) h dropped from RHS: failing (d) 8
+  time 1.0s
+=== D 5 1 234153
+word 234153 (D5, red 1): n=6 a=2 linkers=[3, 5] free={3: True, 5: True} z=3 z'=5 lam=t_3_2 Pa_deg=1
+  e = -r_3^2*t_3_2*t_3_4*t_3_5 ; deg_{x_n} Q = 1 ; Q(empty) = -r_3^2*t_2_3*t_3_4*t_3_5*x_2_1 - r_3^2*t_3_2*t_3_4*t_3_5*x_3_1 - 2*r_3^2*t_3_2*t_3_4*t_3_5*x_3_2 - r_3^2*t_3_2*t_3_5*t_4_3*x_4_1 - r_3^2*t_3_2*t_3_4*t_5_3*x_5_1
+  delta Q (at the empty+n vertex) = -r_3^2*t_3_2*t_3_4*t_3_5 ; equals e: True
+  vertices 64 (C_L 32, C_R 32)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 8
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 32, (d) 16
+  CONTROL D2 flipped: failing sources (b) 24, (d) 16
+  CONTROL D3 flipped: failing sources (b) 24, (d) 8
+  CONTROL D4 flipped: failing sources (b) 24, (d) 8
+  CONTROL X1 flipped: failing sources (c) 24, (d) 8
+  CONTROL X2 flipped: failing sources (c) 20, (d) 8
+  CONTROL X3 flipped: failing sources (c) 28, (d) 0
+  CONTROL X4 flipped: failing sources (c) 16, (d) 0
+  CONTROL R_1 dropped: failing (b) 8, (c) 20, LR 16
+  CONTROL (delta Q) h dropped from RHS: failing (d) 16
+  time 3.5s
+=== A 6 3 632453
+word 632453 (A6, red 3): n=6 a=2 linkers=[3, 4] free={3: True, 4: True} z=3 z'=4 lam=u_3 Pa_deg=1
+  e = -r_3^2*t_3_2*t_3_4*u_3 ; deg_{x_n} Q = 1 ; Q(empty) = -r_3^2*t_2_3*t_3_4*u_3*x_2_1 - r_3^2*t_3_2*t_3_4*u_3*x_3_1 - 2*r_3^2*t_3_2*t_3_4*u_3*x_3_2 - r_3^2*t_3_2*u_3*t_4_3*x_4_1
+  delta Q (at the empty+n vertex) = -r_3^2*t_3_2*t_3_4*u_3 ; equals e: True
+  vertices 64 (C_L 32, C_R 32)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 8
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 32, (d) 16
+  CONTROL D2 flipped: failing sources (b) 24, (d) 16
+  CONTROL D3 flipped: failing sources (b) 24, (d) 8
+  CONTROL D4 flipped: failing sources (b) 24, (d) 8
+  CONTROL X1 flipped: failing sources (c) 24, (d) 8
+  CONTROL X2 flipped: failing sources (c) 20, (d) 8
+  CONTROL X3 flipped: failing sources (c) 28, (d) 0
+  CONTROL X4 flipped: failing sources (c) 16, (d) 0
+  CONTROL R_1 dropped: failing (b) 8, (c) 20, LR 16
+  CONTROL (delta Q) h dropped from RHS: failing (d) 16
+  time 3.6s
+=== E 7 7 76542314
+word 76542314 (E7, red 7): n=8 a=4 linkers=[5, 6] free={5: True, 6: True} z=5 z'=6 lam=t_4_5 Pa_deg=1
+  e = -r_4^2*t_4_2*t_4_3*t_4_5 ; deg_{x_n} Q = 1 ; Q(empty) = -r_4^2*t_2_4*t_4_3*t_4_5*x_2_1 - r_4^2*t_3_4*t_4_2*t_4_5*x_3_1 - r_4^2*t_4_2*t_4_3*t_4_5*x_4_1 - 2*r_4^2*t_4_2*t_4_3*t_4_5*x_4_2 - r_4^2*t_4_2*t_4_3*t_5_4*x_5_1
+  delta Q (at the empty+n vertex) = -r_4^2*t_4_2*t_4_3*t_4_5 ; equals e: True
+  vertices 256 (C_L 128, C_R 128)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 32
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 128, (d) 64
+  CONTROL D2 flipped: failing sources (b) 96, (d) 64
+  CONTROL D3 flipped: failing sources (b) 96, (d) 32
+  CONTROL D4 flipped: failing sources (b) 96, (d) 32
+  CONTROL X1 flipped: failing sources (c) 96, (d) 32
+  CONTROL X2 flipped: failing sources (c) 80, (d) 32
+  CONTROL X3 flipped: failing sources (c) 112, (d) 0
+  CONTROL X4 flipped: failing sources (c) 64, (d) 0
+  CONTROL R_1 dropped: failing (b) 32, (c) 80, LR 64
+  CONTROL (delta Q) h dropped from RHS: failing (d) 64
+  time 18.8s
+=== A 8 2 213456782
+word 213456782 (A8, red 2): n=9 a=1 linkers=[2, 3] free={2: True, 3: True} z=2 z'=3 lam=u_2 Pa_deg=1
+  e = -r_2^2*t_2_1*t_2_3*u_2 ; deg_{x_n} Q = 1 ; Q(empty) = -r_2^2*t_1_2*t_2_3*u_2*x_1_1 - r_2^2*t_2_1*t_2_3*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*u_2*x_2_2 - r_2^2*t_2_1*u_2*t_3_2*x_3_1
+  delta Q (at the empty+n vertex) = -r_2^2*t_2_1*t_2_3*u_2 ; equals e: True
+  vertices 512 (C_L 256, C_R 256)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 64
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 256, (d) 128
+  CONTROL D2 flipped: failing sources (b) 192, (d) 128
+  CONTROL D3 flipped: failing sources (b) 192, (d) 64
+  CONTROL D4 flipped: failing sources (b) 192, (d) 64
+  CONTROL X1 flipped: failing sources (c) 192, (d) 64
+  CONTROL X2 flipped: failing sources (c) 160, (d) 64
+  CONTROL X3 flipped: failing sources (c) 224, (d) 0
+  CONTROL X4 flipped: failing sources (c) 128, (d) 0
+  CONTROL R_1 dropped: failing (b) 64, (c) 160, LR 128
+  CONTROL (delta Q) h dropped from RHS: failing (d) 128
+  time 34.7s
+=== D 8 1 123456786
+word 123456786 (D8, red 1): n=9 a=6 linkers=[7, 8] free={7: True, 8: True} z=7 z'=8 lam=t_6_5 Pa_deg=1
+  e = -r_6^2*t_6_5*t_6_7*t_6_8 ; deg_{x_n} Q = 1 ; Q(empty) = -r_6^2*t_5_6*t_6_7*t_6_8*x_5_1 - r_6^2*t_6_5*t_6_7*t_6_8*x_6_1 - 2*r_6^2*t_6_5*t_6_7*t_6_8*x_6_2 - r_6^2*t_6_5*t_6_8*t_7_6*x_7_1 - r_6^2*t_6_5*t_6_7*t_8_6*x_8_1
+  delta Q (at the empty+n vertex) = -r_6^2*t_6_5*t_6_7*t_6_8 ; equals e: True
+  vertices 512 (C_L 256, C_R 256)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 64
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 256, (d) 128
+  CONTROL D2 flipped: failing sources (b) 192, (d) 128
+  CONTROL D3 flipped: failing sources (b) 192, (d) 64
+  CONTROL D4 flipped: failing sources (b) 192, (d) 64
+  CONTROL X1 flipped: failing sources (c) 192, (d) 64
+  CONTROL X2 flipped: failing sources (c) 160, (d) 64
+  CONTROL X3 flipped: failing sources (c) 224, (d) 0
+  CONTROL X4 flipped: failing sources (c) 128, (d) 0
+  CONTROL R_1 dropped: failing (b) 64, (c) 160, LR 128
+  CONTROL (delta Q) h dropped from RHS: failing (d) 128
+  time 22.2s
+=== D 8 1 123456876
+word 123456876 (D8, red 1): n=9 a=6 linkers=[7, 8] free={7: True, 8: True} z=7 z'=8 lam=t_6_5 Pa_deg=1
+  e = -r_6^2*t_6_5*t_6_7*t_6_8 ; deg_{x_n} Q = 1 ; Q(empty) = -r_6^2*t_5_6*t_6_7*t_6_8*x_5_1 - r_6^2*t_6_5*t_6_7*t_6_8*x_6_1 - 2*r_6^2*t_6_5*t_6_7*t_6_8*x_6_2 - r_6^2*t_6_5*t_6_8*t_7_6*x_7_1 - r_6^2*t_6_5*t_6_7*t_8_6*x_8_1
+  delta Q (at the empty+n vertex) = -r_6^2*t_6_5*t_6_7*t_6_8 ; equals e: True
+  vertices 512 (C_L 256, C_R 256)
+  h=-rEhat=G-block                                 failing sources: 0
+  (a) zeta'R = Psi - dLk + kdR                     failing sources: 0
+  (a) dL R + R dR = 0                              failing sources: 0
+  CONTROL (a) without R_1: division fails at       failing sources: 64
+  (b) (Div)_Y                                      failing sources: 0
+  (c) (Div)_X                                      failing sources: 0
+  (d) Z = dQ h                                     failing sources: 0
+  (e) [D,k] = Qtilde (sources failing)             failing sources: 0
+  CONTROL D1 flipped: failing sources (b) 256, (d) 128
+  CONTROL D2 flipped: failing sources (b) 192, (d) 128
+  CONTROL D3 flipped: failing sources (b) 192, (d) 64
+  CONTROL D4 flipped: failing sources (b) 192, (d) 64
+  CONTROL X1 flipped: failing sources (c) 192, (d) 64
+  CONTROL X2 flipped: failing sources (c) 160, (d) 64
+  CONTROL X3 flipped: failing sources (c) 224, (d) 0
+  CONTROL X4 flipped: failing sources (c) 128, (d) 0
+  CONTROL R_1 dropped: failing (b) 64, (c) 160, LR 128
+  CONTROL (delta Q) h dropped from RHS: failing (d) 128
+  time 22.5s
+DONE

@@ -1,0 +1,80 @@
+word 3214563 (A6 red 3):
+  Lemma 2.3(a) d_L, d_R = sum eps_j [1]            failing sources: 0
+  Lemma 2.3(b) F closed form                       failing sources: 0
+  CONTROL Lemma 2.3(b) with -c_j                   failing sources: 24
+  Lemma 2.5 (Psi)                                  failing sources: 0
+  Lemma 2.5 (Phi)                                  failing sources: 0
+  Lemma 2.5 (D3)                                   failing sources: 0
+  Lemma 2.5 (D4)                                   failing sources: 0
+  Lemma 2.5 (X3)                                   failing sources: 0
+  Lemma 2.5 (X4)                                   failing sources: 0
+  CONTROL Lemma 2.5 (Psi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (Phi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (D3) bigon factor dropped      failing sources: 8
+  CONTROL Lemma 2.5 (D4) bigon factor dropped      failing sources: 24
+  CONTROL Lemma 2.5 (X3) bigon factor dropped      failing sources: 24
+  CONTROL Lemma 2.5 (X4) bigon factor dropped      failing sources: 8
+word 76542314 (E7 red 7):
+  Lemma 2.3(a) d_L, d_R = sum eps_j [1]            failing sources: 0
+  Lemma 2.3(b) F closed form                       failing sources: 0
+  CONTROL Lemma 2.3(b) with -c_j                   failing sources: 48
+  Lemma 2.5 (Psi)                                  failing sources: 0
+  Lemma 2.5 (Phi)                                  failing sources: 0
+  Lemma 2.5 (D3)                                   failing sources: 0
+  Lemma 2.5 (D4)                                   failing sources: 0
+  Lemma 2.5 (X3)                                   failing sources: 0
+  Lemma 2.5 (X4)                                   failing sources: 0
+  CONTROL Lemma 2.5 (Psi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (Phi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (D3) bigon factor dropped      failing sources: 16
+  CONTROL Lemma 2.5 (D4) bigon factor dropped      failing sources: 48
+  CONTROL Lemma 2.5 (X3) bigon factor dropped      failing sources: 48
+  CONTROL Lemma 2.5 (X4) bigon factor dropped      failing sources: 16
+word 234153 (D5 red 1):
+  Lemma 2.3(a) d_L, d_R = sum eps_j [1]            failing sources: 0
+  Lemma 2.3(b) F closed form                       failing sources: 0
+  CONTROL Lemma 2.3(b) with -c_j                   failing sources: 12
+  Lemma 2.5 (Psi)                                  failing sources: 0
+  Lemma 2.5 (Phi)                                  failing sources: 0
+  Lemma 2.5 (D3)                                   failing sources: 0
+  Lemma 2.5 (D4)                                   failing sources: 0
+  Lemma 2.5 (X3)                                   failing sources: 0
+  Lemma 2.5 (X4)                                   failing sources: 0
+  CONTROL Lemma 2.5 (Psi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (Phi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (D3) bigon factor dropped      failing sources: 4
+  CONTROL Lemma 2.5 (D4) bigon factor dropped      failing sources: 12
+  CONTROL Lemma 2.5 (X3) bigon factor dropped      failing sources: 12
+  CONTROL Lemma 2.5 (X4) bigon factor dropped      failing sources: 4
+word 632453 (A6 red 3):
+  Lemma 2.3(a) d_L, d_R = sum eps_j [1]            failing sources: 0
+  Lemma 2.3(b) F closed form                       failing sources: 0
+  CONTROL Lemma 2.3(b) with -c_j                   failing sources: 12
+  Lemma 2.5 (Psi)                                  failing sources: 0
+  Lemma 2.5 (Phi)                                  failing sources: 0
+  Lemma 2.5 (D3)                                   failing sources: 0
+  Lemma 2.5 (D4)                                   failing sources: 0
+  Lemma 2.5 (X3)                                   failing sources: 0
+  Lemma 2.5 (X4)                                   failing sources: 0
+  CONTROL Lemma 2.5 (Psi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (Phi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (D3) bigon factor dropped      failing sources: 4
+  CONTROL Lemma 2.5 (D4) bigon factor dropped      failing sources: 12
+  CONTROL Lemma 2.5 (X3) bigon factor dropped      failing sources: 12
+  CONTROL Lemma 2.5 (X4) bigon factor dropped      failing sources: 4
+word 123456876 (D8 red 1):
+  Lemma 2.3(a) d_L, d_R = sum eps_j [1]            failing sources: 0
+  Lemma 2.3(b) F closed form                       failing sources: 0
+  CONTROL Lemma 2.3(b) with -c_j                   failing sources: 96
+  Lemma 2.5 (Psi)                                  failing sources: 0
+  Lemma 2.5 (Phi)                                  failing sources: 0
+  Lemma 2.5 (D3)                                   failing sources: 0
+  Lemma 2.5 (D4)                                   failing sources: 0
+  Lemma 2.5 (X3)                                   failing sources: 0
+  Lemma 2.5 (X4)                                   failing sources: 0
+  CONTROL Lemma 2.5 (Psi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (Phi) bigon factor dropped     failing sources: 0
+  CONTROL Lemma 2.5 (D3) bigon factor dropped      failing sources: 32
+  CONTROL Lemma 2.5 (D4) bigon factor dropped      failing sources: 96
+  CONTROL Lemma 2.5 (X3) bigon factor dropped      failing sources: 96
+  CONTROL Lemma 2.5 (X4) bigon factor dropped      failing sources: 32

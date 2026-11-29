@@ -1,0 +1,89 @@
+=== A 5 2 3125312
+word 3125312 (A5 red 2): twin (a,m)=(3, 7), prefix pairs [(1, 5), (2, 6)], linked to root [(1, 5), (2, 6)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 14
+  CONTROL (*) with -r_c Ehat only                      failing sources: 38
+  CONTROL (*) forest signs flipped                     failing sources: 38
+=== A 5 1 2453423
+word 2453423 (A5 red 1): twin (a,m)=(4, 7), prefix pairs [(1, 6), (2, 5)], linked to root [(1, 6), (2, 5)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 14
+  CONTROL (*) with -r_c Ehat only                      failing sources: 38
+  CONTROL (*) forest signs flipped                     failing sources: 38
+=== D 5 3 4231213
+word 4231213 (D5 red 3): twin (a,m)=(3, 7), prefix pairs [(2, 5), (4, 6)], linked to root [(2, 5)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 8
+  CONTROL (*) with -r_c Ehat only                      failing sources: 24
+  CONTROL (*) forest signs flipped                     failing sources: 24
+=== D 5 4 1325352
+word 1325352 (D5 red 4): twin (a,m)=(3, 7), prefix pairs [(2, 5), (4, 6)], linked to root [(2, 5)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 8
+  CONTROL (*) with -r_c Ehat only                      failing sources: 24
+  CONTROL (*) forest signs flipped                     failing sources: 24
+=== A 5 2 32513421
+word 32513421 (A5 red 2): twin (a,m)=(4, 8), prefix pairs [(1, 5), (2, 7)], linked to root [(2, 7)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 16
+  CONTROL (*) with -r_c Ehat only                      failing sources: 48
+  CONTROL (*) forest signs flipped                     failing sources: 48
+=== E 6 2 54324263
+word 54324263 (E6 red 2): twin (a,m)=(3, 8), prefix pairs [(2, 5), (4, 6)], linked to root [(2, 5)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 16
+  CONTROL (*) with -r_c Ehat only                      failing sources: 48
+  CONTROL (*) forest signs flipped                     failing sources: 48
+=== D 6 2 61463545
+word 61463545 (D6 red 2): twin (a,m)=(6, 8), prefix pairs [(1, 4), (3, 7)], linked to root [(3, 7)], largest hanging tree 2
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 16
+  CONTROL (*) with -r_c Ehat only                      failing sources: 48
+  CONTROL (*) forest signs flipped                     failing sources: 48
+=== D 6 6 32436426
+word 32436426 (D6 red 6): twin (a,m)=(5, 8), prefix pairs [(1, 4), (2, 7), (3, 6)], linked to root [(3, 6)], largest hanging tree 3
+  own G(w) = 06_lib.G_formula_row                      failing sources: 0
+  own h_H = 06_lib.step_formula_row block              failing sources: 0
+  block C_L: G(w) = 1(x)G'                             failing sources: 0
+  block RR: G(w) = zeta (G'(x)1)                       failing sources: 0
+  block RL: G(w)_RL = (G'(x)1) h_H  [Prop 3.0(b)]      failing sources: 0
+  (*) with h_H                                         failing sources: 0
+  CONTROL RL block with -r_c Ehat only                 failing sources: 16
+  CONTROL (*) with -r_c Ehat only                      failing sources: 48
+  CONTROL (*) forest signs flipped                     failing sources: 48
+DONE

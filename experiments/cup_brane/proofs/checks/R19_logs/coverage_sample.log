@@ -1,0 +1,32 @@
+# sample steps, verbose
+  step 1: L 21(red 2) A | R 34231(red 3) C [w_<=b=3423 (H) True a=1 z=2 z'=3 l0=W; gamma_b=0 True, remainder free of x_y,x_b True]
+  step 2: L 23(red 2) A | R 34213(red 3) B [(H) True a=1 z=2 z'=3 l0=W]
+  step 3: L 213(red 2) A | R 3423(red 3) B [(H) True a=1 z=2 z'=3 l0=W]
+  step 6: L 2132(red 2) B [(H) True a=1 z=2 z'=3 l0=W] | R 342(red 3) A
+  step 9: L 21324(red 2) C [w_<=b=2132 (H) True a=1 z=2 z'=3 l0=W; gamma_b=0 True, remainder free of x_y,x_b True] | R 34(red 3) A
+  step 10: L 21342(red 2) B [(H) True a=1 z=2 z'=3 l0=W] | R 32(red 3) A
+  step 11: L 213243(red 2) other | R 3(red 3) A
+A4 w2: 12 steps; Thm 19.3 applies (both in A/B/C): 10 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; of which both in {A,C}: 6 [1, 4, 5, 7, 8, 9]; problems: none
+  step 8: L 3241(red 3) A | R 345231(red 3) C [w_<=b=34523 (H) True a=1 z=2 z'=4 l0=W; gamma_b=0 True, remainder free of x_y,x_b True]
+  step 9: L 3243(red 3) B [(H) True a=1 z=2 z'=3 l0=W] | R 345213(red 3) B [(H) True a=1 z=2 z'=4 l0=W]
+  step 12: L 32143(red 3) B [(H) True a=1 z=2 z'=4 l0=W] | R 34523(red 3) B [(H) True a=1 z=2 z'=4 l0=W]
+  step 17: L 32453(red 3) B [(H) True a=1 z=2 z'=3 l0=W] | R 34213(red 3) B [(H) True a=1 z=2 z'=3 l0=W]
+  step 20: L 321453(red 3) B [(H) True a=1 z=2 z'=4 l0=W] | R 3423(red 3) B [(H) True a=1 z=2 z'=3 l0=W]
+  step 21: L 324351(red 3) C [w_<=b=3243 (H) True a=1 z=2 z'=3 l0=W; gamma_b=0 True, remainder free of x_y,x_b True] | R 3421(red 3) A
+  step 22: L 324354(red 3) other | R 3214(red 3) A
+A5 w3: 30 steps; Thm 19.3 applies (both in A/B/C): 12 [8, 9, 10, 12, 13, 14, 15, 16, 17, 19, 20, 21]; of which both in {A,C}: 8 [8, 10, 13, 14, 15, 16, 19, 21]; problems: none
+  step 8: L 53241(red 5) A | R 435231(red 4) C [w_<=b=43523 (H) True a=2 z=3 z'=4 l0=1; gamma_b=0 True, remainder free of x_y,x_b True]
+  step 9: L 53243(red 5) B [(H) True a=2 z=3 z'=4 l0=1] | R 435213(red 4) B [(H) True a=2 z=3 z'=4 l0=1]
+  step 10: L 532143(red 5) B [(H) True a=2 z=3 z'=5 l0=1] | R 43523(red 4) B [(H) True a=2 z=3 z'=4 l0=1]
+  step 11: L 532431(red 5) C [w_<=b=53243 (H) True a=2 z=3 z'=4 l0=1; gamma_b=0 True, remainder free of x_y,x_b True] | R 43521(red 4) A
+  step 12: L 532435(red 5) other | R 43215(red 4) A
+D5 w5: 20 steps; Thm 19.3 applies (both in A/B/C): 4 [8, 9, 10, 11]; of which both in {A,C}: 2 [8, 11]; problems: none
+  step 3: L 1234(red 1) A | R 1234654(red 1) B [(H) True a=4 z=5 z'=6 l0=3]
+  step 4: L 12345(red 1) A | R 123465(red 1) A
+  step 5: L 12346(red 1) A | R 123456(red 1) A
+  step 8: L 1234564(red 1) B [(H) True a=4 z=5 z'=6 l0=3] | R 1234(red 1) A
+  step 9: L 12345643(red 1) other | R 123(red 1) A
+D6 w1: 12 steps; Thm 19.3 applies (both in A/B/C): 6 [3, 4, 5, 6, 7, 8]; of which both in {A,C}: 4 [4, 5, 6, 7]; problems: none
+  step 25: L 324351(red 3) C [w_<=b=3243 (H) True a=1 z=2 z'=3 l0=W; gamma_b=0 True, remainder free of x_y,x_b True] | R 4563421(red 4) C [w_<=b=45634 (H) True a=1 z=2 z'=4 l0=W; gamma_b=0 True, remainder free of x_y,x_b True]
+  step 27: L 324356(red 3) C [w_<=b=3243 (H) True a=1 z=2 z'=3 l0=W; gamma_b=0 True, remainder free of x_y,x_b True] | R 4534216(red 4) C [w_<=b=4534 (H) True a=1 z=2 z'=3 l0=W; gamma_b=0 True, remainder free of x_y,x_b True]
+A6 w3: 60 steps; Thm 19.3 applies (both in A/B/C): 4 [25, 27, 33, 37]; of which both in {A,C}: 4 [25, 27, 33, 37]; problems: none

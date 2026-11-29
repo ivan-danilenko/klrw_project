@@ -1,0 +1,114 @@
+word 42132 (A4, red 2): a=2 linkers=[3, 4] free={3: True, 4: False} z=3 z'=4 lam=u_2
+  deg_{x_n} P = 3, deg_{x_n} Q = 1, e = -r_2^2*t_2_1*t_2_3*u_2
+  delta Q = e at every source: True ; delta Q = -r_2^2*t_2_1*t_2_3*u_2
+  (a) closed-form R: division fails at sources by state {}; anti-chain fails at 0
+  (b) failing components by source state: none
+  (c) failing components by source state: none
+  (d) failing components by source state: none
+  LR failing components by source state: none
+word 21432 (A4, red 2): a=1 linkers=[2, 4] free={2: True, 4: False} z=2 z'=4 lam=u_2
+  deg_{x_n} P = 3, deg_{x_n} Q = 1, e = -r_2^2*t_2_1*t_2_3*u_2
+  delta Q = e at every source: True ; delta Q = -r_2^2*t_2_1*t_2_3*u_2
+  (a) closed-form R: division fails at sources by state {}; anti-chain fails at 0
+  (b) failing components by source state: none
+  (c) failing components by source state: none
+  (d) failing components by source state: none
+  LR failing components by source state: none
+word 21342 (D4, red 2): a=1 linkers=[2, 3, 4] free={2: True, 3: True, 4: True} z=2 z'=3 lam=u_2
+  deg_{x_n} P = 4, deg_{x_n} Q = 2, e = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+  delta Q = e at every source: False ; delta Q = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+  (a) closed-form R: division fails at sources by state {}; anti-chain fails at 0
+  (b) failing components by source state: {'000': 4, '100': 4, '010': 4, '001': 7, '110': 2, '101': 6, '011': 5, '111': 2}
+  (c) failing components by source state: {'000': 4, '100': 5, '010': 5, '001': 8, '110': 2, '101': 7, '011': 7, '111': 2}
+  (d) failing components by source state: {'000': 3, '100': 2, '010': 2, '001': 7, '011': 1}
+  LR failing components by source state: none
+    example (b) state 000 diag: [] -> [] : (r_2
+    example (b) state 000 off: [4] -> [1] : (r_2
+    example (b) state 001 diag: [3] -> [3] : (r_2
+    example (b) state 001 off: [3] -> [2] : (r_2
+    example (b) state 010 diag: [2] -> [2] : (r_2
+    example (b) state 010 off: [2, 4] -> [1, 4] : (r_2
+    example (b) state 011 diag: [2, 3] -> [2, 3] : (r_2
+    example (b) state 011 off: [2, 3, 4] -> [1, 3, 4] : (-r_
+    example (b) state 100 diag: [1] -> [1] : (r_2
+    example (b) state 100 off: [1, 4] -> [2, 4] : (-r_
+    example (b) state 101 diag: [1, 3] -> [1, 3] : (r_2
+    example (b) state 101 off: [1, 3] -> [1, 2] : (r_2
+    example (b) state 110 diag: [1, 2] -> [1, 2] : (r_2
+    example (b) state 111 diag: [1, 2, 3] -> [1, 2, 3] : (r_2
+    example (c) state 000 diag: [5] -> [5] : (r_2
+    example (c) state 000 off: [4, 5] -> [1, 5] : (r_2
+    example (c) state 001 diag: [3, 5] -> [3, 5] : (-r_
+    example (c) state 001 off: [3, 5] -> [1, 5] : (-r_
+    example (c) state 010 diag: [2, 5] -> [2, 5] : (r_2
+    example (c) state 010 off: [2, 5] -> [1, 5] : (-r_
+    example (c) state 011 diag: [2, 3, 5] -> [2, 3, 5] : (-2*
+    example (c) state 011 off: [2, 3, 5] -> [1, 3, 5] : (r_2
+    example (c) state 100 diag: [1, 5] -> [1, 5] : (-r_
+    example (c) state 100 off: [1, 5] -> [2, 5] : (-r_
+    example (c) state 101 diag: [1, 3, 5] -> [1, 3, 5] : (r_2
+    example (c) state 101 off: [1, 3, 5] -> [2, 3, 5] : (-2*
+    example (c) state 110 diag: [1, 2, 5] -> [1, 2, 5] : (r_2
+    example (c) state 111 diag: [1, 2, 3, 5] -> [1, 2, 3, 5] : (r_2
+    example (d) state 000 off: [5] -> [2] : (-r_
+    example (d) state 001 off: [3, 5] -> [1, 2] : (2*r
+    example (d) state 010 off: [2, 5] -> [1, 2] : (r_2
+    example (d) state 011 off: [2, 3, 5] -> [1, 2, 3] : (-r_
+    example (d) state 100 off: [1, 5] -> [1, 2] : (2*r
+word 21342 (D4, red 2): a=1 linkers=[2, 3, 4] free={2: True, 3: True, 4: True} z=2 z'=4 lam=u_2
+  deg_{x_n} P = 4, deg_{x_n} Q = 2, e = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+  delta Q = e at every source: False ; delta Q = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+  (a) closed-form R: division fails at sources by state {}; anti-chain fails at 0
+  (b) failing components by source state: {'000': 4, '100': 4, '010': 4, '001': 7, '110': 2, '101': 6, '011': 5, '111': 2}
+  (c) failing components by source state: {'000': 4, '100': 5, '010': 5, '001': 8, '110': 2, '101': 7, '011': 7, '111': 2}
+  (d) failing components by source state: {'000': 3, '100': 2, '010': 2, '001': 7, '011': 1}
+  LR failing components by source state: none
+    example (b) state 000 diag: [] -> [] : (r_2
+    example (b) state 000 off: [3] -> [1] : (r_2
+    example (b) state 001 diag: [4] -> [4] : (r_2
+    example (b) state 001 off: [4] -> [2] : (r_2
+    example (b) state 010 diag: [2] -> [2] : (r_2
+    example (b) state 010 off: [2, 3] -> [1, 3] : (r_2
+    example (b) state 011 diag: [2, 4] -> [2, 4] : (r_2
+    example (b) state 011 off: [2, 3, 4] -> [1, 3, 4] : (-r_
+    example (b) state 100 diag: [1] -> [1] : (r_2
+    example (b) state 100 off: [1, 3] -> [2, 3] : (-r_
+    example (b) state 101 diag: [1, 4] -> [1, 4] : (r_2
+    example (b) state 101 off: [1, 4] -> [1, 2] : (r_2
+    example (b) state 110 diag: [1, 2] -> [1, 2] : (r_2
+    example (b) state 111 diag: [1, 2, 4] -> [1, 2, 4] : (r_2
+    example (c) state 000 diag: [5] -> [5] : (r_2
+    example (c) state 000 off: [3, 5] -> [1, 5] : (r_2
+    example (c) state 001 diag: [4, 5] -> [4, 5] : (-r_
+    example (c) state 001 off: [4, 5] -> [1, 5] : (-r_
+    example (c) state 010 diag: [2, 5] -> [2, 5] : (r_2
+    example (c) state 010 off: [2, 5] -> [1, 5] : (-r_
+    example (c) state 011 diag: [2, 4, 5] -> [2, 4, 5] : (-2*
+    example (c) state 011 off: [2, 4, 5] -> [1, 4, 5] : (r_2
+    example (c) state 100 diag: [1, 5] -> [1, 5] : (-r_
+    example (c) state 100 off: [1, 5] -> [2, 5] : (-r_
+    example (c) state 101 diag: [1, 4, 5] -> [1, 4, 5] : (r_2
+    example (c) state 101 off: [1, 4, 5] -> [2, 4, 5] : (-2*
+    example (c) state 110 diag: [1, 2, 5] -> [1, 2, 5] : (r_2
+    example (c) state 111 diag: [1, 2, 4, 5] -> [1, 2, 4, 5] : (r_2
+    example (d) state 000 off: [5] -> [2] : (-r_
+    example (d) state 001 off: [4, 5] -> [1, 2] : (2*r
+    example (d) state 010 off: [2, 5] -> [1, 2] : (r_2
+    example (d) state 011 off: [2, 4, 5] -> [1, 2, 4] : (-r_
+    example (d) state 100 off: [1, 5] -> [1, 2] : (2*r
+word 12342 (D4, red 2): a=2 linkers=[3, 4] free={3: True, 4: True} z=3 z'=4 lam=None
+  deg_{x_n} P = 4, deg_{x_n} Q = 2, e = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+  delta Q = e at every source: False ; delta Q = -r_2^2*t_1_2*t_2_3*t_2_4*u_2*x_1_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_1 - 2*r_2^2*t_2_1*t_2_3*t_2_4*u_2*x_2_2 - r_2^2*t_2_1*t_2_4*u_2*t_3_2*x_3_1 - r_2^2*t_2_1*t_2_3*u_2*t_4_2*x_4_1
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_violate.py", line 83, in <module>
+    main([t, rank], red, word, z, zp)
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_violate.py", line 31, in main
+    Rm = {I: W.R_closed(I) for I in CL}
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_violate.py", line 31, in <dictcomp>
+    Rm = {I: W.R_closed(I) for I in CL}
+             ^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_lib.py", line 164, in R_closed
+    coef = -self.r * self.lam * self.eps(I, a) * self.eps(I, z)
+           ~~~~~~~~^~~~~~~~~~
+TypeError: unsupported operand type(s) for *: 'sage.rings.polynomial.multi_polynomial_libsingular.MPolynomial_libsingular' and 'NoneType'

@@ -1,0 +1,10 @@
+12342 D4 red 2 (linkers [3, 4], free {3: True, 4: True}, z=3, deg P_a = 2): R = R^psi + R_1: division fails at 0/16 sources, anti-chain fails at 0
+12342 D4 red 2 (linkers [3, 4], free {3: True, 4: True}, z=3, deg P_a = 2): CONTROL R = R^psi: division fails at 4/16 sources, anti-chain fails at 8
+21342 D4 red 2 (linkers [2, 3, 4], free {2: True, 3: True, 4: True}, z=2, deg P_a = 1): R = R^psi + R_1: division fails at 0/16 sources, anti-chain fails at 0
+21342 D4 red 2 (linkers [2, 3, 4], free {2: True, 3: True, 4: True}, z=2, deg P_a = 1): CONTROL R = R^psi: division fails at 4/16 sources, anti-chain fails at 8
+42312 A4 red 2 (linkers [3, 4], free {3: False, 4: True}, z=4, deg P_a = 1): R = R^psi + R_1: division fails at 0/16 sources, anti-chain fails at 0
+42312 A4 red 2 (linkers [3, 4], free {3: False, 4: True}, z=4, deg P_a = 1): CONTROL R = R^psi: division fails at 4/16 sources, anti-chain fails at 8
+123452 D5 red 2 (linkers [3], free {3: True}, z=3, deg P_a = 2): R = R^psi + R_1: division fails at 0/32 sources, anti-chain fails at 0
+123452 D5 red 2 (linkers [3], free {3: True}, z=3, deg P_a = 2): CONTROL R = R^psi: division fails at 8/32 sources, anti-chain fails at 16
+1231 A3 red 1 (linkers [2], free {2: True}, z=2, deg P_a = 1): R = R^psi + R_1: division fails at 0/8 sources, anti-chain fails at 0
+1231 A3 red 1 (linkers [2], free {2: True}, z=2, deg P_a = 1): CONTROL R = R^psi: division fails at 2/8 sources, anti-chain fails at 4

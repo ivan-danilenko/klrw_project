@@ -1,0 +1,26 @@
+word 42312 (A4, red 2): a=2 linkers=[3, 4] free={3: False, 4: True} z=4 z'=3 lam=u_2
+  deg_{x_n} P = 3, deg_{x_n} Q = 1, e = -r_2^2*t_2_1*t_2_3*u_2
+  delta Q = e at every source: True ; delta Q = -r_2^2*t_2_1*t_2_3*u_2
+  (a) closed-form R: division fails at sources by state {}; anti-chain fails at 0
+  (b) failing components by source state: none
+  (c) failing components by source state: none
+  (d) failing components by source state: none
+  LR failing components by source state: none
+word 12342 (D4, red 4): a=2 linkers=[3, 4] free={3: True, 4: False} z=3 z'=4 lam=t_2_1
+  deg_{x_n} P = 3, deg_{x_n} Q = 1, e = -r_2^2*t_2_1*t_2_3*t_2_4
+  delta Q = e at every source: True ; delta Q = -r_2^2*t_2_1*t_2_3*t_2_4
+  (a) closed-form R: division fails at sources by state {}; anti-chain fails at 0
+  (b) failing components by source state: none
+  (c) failing components by source state: none
+  (d) failing components by source state: none
+  LR failing components by source state: none
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_violate.py", line 83, in <module>
+    main([t, rank], red, word, z, zp)
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_violate.py", line 16, in main
+    W = RL.F1Word(ct, red, word, z=z, zp=zp)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R19_lib.py", line 32, in __init__
+    assert len(same) == 1, "not one twin"
+           ^^^^^^^^^^^^^^
+AssertionError: not one twin
