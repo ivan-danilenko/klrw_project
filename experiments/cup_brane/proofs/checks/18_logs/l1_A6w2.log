@@ -1,0 +1,81 @@
+case A 6 2 (maxlen 99)
+step 0 side R
+  5645342312 red 5 a=7 linkers=[8, 9] free=[9] (a)0
+     z=8(not free): {'b_basis=bracket': 256, 'd_Phi_world': 512, 'e_transfer_exact': 384, 'e_transfer_mod': 384, 'f_tree_div': 512, 'negctrl_sign': 512}
+     z=9(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 10}  [60.5s]
+step 2 side R
+  564534213 red 5 a=5 linkers=[6, 7] free=[7] (a)0
+     z=6(not free): {'b_basis=bracket': 128, 'd_Phi_world': 256, 'e_transfer_exact': 192, 'e_transfer_mod': 192, 'f_tree_div': 256, 'negctrl_sign': 256}
+     z=7(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 9}  [19.2s]
+step 3 side R
+  56453423 red 5 a=5 linkers=[6, 7] free=[7] (a)0
+     z=6(not free): {'b_basis=bracket': 64, 'd_Phi_world': 128, 'e_transfer_exact': 96, 'e_transfer_mod': 96, 'f_tree_div': 128, 'negctrl_sign': 128}
+     z=7(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 8}  [8.2s]
+step 5 side R
+  56453214 red 5 a=3 linkers=[4, 5] free=[5] (a)0
+     z=4(not free): {'b_basis=bracket': 64, 'd_Phi_world': 128, 'e_transfer_exact': 96, 'e_transfer_mod': 96, 'f_tree_div': 128, 'negctrl_sign': 128}
+     z=5(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 8}  [5.1s]
+step 6 side L
+  2132 red 2 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 4}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 4}  [0.1s]
+step 7 side R
+  5645324 red 5 a=3 linkers=[4, 5] free=[5] (a)0
+     z=4(not free): {'b_basis=bracket': 32, 'd_Phi_world': 64, 'e_transfer_exact': 48, 'e_transfer_mod': 48, 'f_tree_div': 64, 'negctrl_sign': 64}
+     z=5(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 7}  [1.8s]
+step 9 side R
+  5643215 red 5 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 7}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 7}  [1.4s]
+step 10 side R
+  564534 red 5 a=3 linkers=[4, 5] free=[5] (a)0
+     z=4(not free): {'b_basis=bracket': 16, 'd_Phi_world': 32, 'e_transfer_exact': 24, 'e_transfer_mod': 24, 'f_tree_div': 32, 'negctrl_sign': 32}
+     z=5(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}  [0.7s]
+step 11 side L
+  21342 red 2 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}  [0.2s]
+step 12 side R
+  564325 red 5 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}  [0.5s]
+step 15 side L
+  213243 red 2 a=3 linkers=[4, 5] free=[5] (a)0
+     z=4(not free): {'b_basis=bracket': 16, 'd_Phi_world': 32, 'e_transfer_exact': 24, 'e_transfer_mod': 24, 'f_tree_div': 32, 'negctrl_sign': 32}
+     z=5(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}  [0.7s]
+step 16 side R
+  56435 red 5 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}  [0.2s]
+step 17 side L
+  213452 red 2 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}  [2.3s]
+step 20 side R
+  5645 red 5 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 4}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 4}  [0.1s]
+step 21 side L
+  2132453 red 2 a=3 linkers=[4, 5] free=[5] (a)0
+     z=4(not free): {'b_basis=bracket': 32, 'd_Phi_world': 64, 'e_transfer_exact': 48, 'e_transfer_mod': 48, 'f_tree_div': 64, 'negctrl_sign': 64}
+     z=5(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 7}  [1.8s]
+step 23 side L
+  2134562 red 2 a=1 linkers=[2, 3] free=[2, 3] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 7}
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 7}  [1.4s]
+step 24 side L
+  21324354 red 2 a=5 linkers=[6, 7] free=[7] (a)0
+     z=6(not free): {'b_basis=bracket': 64, 'd_Phi_world': 128, 'e_transfer_exact': 96, 'e_transfer_mod': 96, 'f_tree_div': 128, 'negctrl_sign': 128}
+     z=7(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 8}  [6.7s]
+step 26 side L
+  21324563 red 2 a=3 linkers=[4, 5] free=[5] (a)0
+     z=4(not free): {'b_basis=bracket': 64, 'd_Phi_world': 128, 'e_transfer_exact': 96, 'e_transfer_mod': 96, 'f_tree_div': 128, 'negctrl_sign': 128}
+     z=5(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 8}  [4.9s]
+step 28 side L
+  213243564 red 2 a=5 linkers=[6, 7] free=[7] (a)0
+     z=6(not free): {'b_basis=bracket': 128, 'd_Phi_world': 256, 'e_transfer_exact': 192, 'e_transfer_mod': 192, 'f_tree_div': 256, 'negctrl_sign': 256}
+     z=7(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 9}  [19.8s]
+step 29 side L
+  2132435465 red 2 a=7 linkers=[8, 9] free=[9] (a)0
+     z=8(not free): {'b_basis=bracket': 256, 'd_Phi_world': 512, 'e_transfer_exact': 384, 'e_transfer_mod': 384, 'f_tree_div': 512, 'negctrl_sign': 512}
+     z=9(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 10}  [61.9s]

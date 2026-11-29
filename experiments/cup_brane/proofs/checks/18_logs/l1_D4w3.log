@@ -1,0 +1,17 @@
+case D 4 3 (maxlen 99)
+step 0 side R
+  324123 red 3 a=1 linkers=[2, 5] free=[2] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}
+     z=5(not free): {'b_basis=bracket': 16, 'd_Phi_world': 32, 'e_transfer_exact': 24, 'e_transfer_mod': 24, 'f_tree_div': 32, 'negctrl_sign': 32}  [0.6s]
+step 1 side R
+  32412 red 3 a=2 linkers=[3, 4] free=[3, 4] (a)0
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}
+     z=4(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}  [0.2s]
+step 6 side L
+  32142 red 3 a=2 linkers=[3, 4] free=[3, 4] (a)0
+     z=3(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}
+     z=4(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 5}  [0.1s]
+step 7 side L
+  321423 red 3 a=1 linkers=[2, 5] free=[2] (a)0
+     z=2(free): {'b_basis=bracket': 0, 'c_Koszul': 0, 'd_Phi_world': 0, 'e_transfer_exact': 0, 'e_transfer_mod': 0, 'f_tree_div': 0, 'f_R_antichain': 0, 'negctrl_sign': 6}
+     z=5(not free): {'b_basis=bracket': 16, 'd_Phi_world': 32, 'e_transfer_exact': 24, 'e_transfer_mod': 24, 'f_tree_div': 32, 'negctrl_sign': 32}  [0.4s]

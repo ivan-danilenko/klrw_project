@@ -1,0 +1,26 @@
+# 18_l2check.py: complete-ansatz existence of H_div (Y side on C_L, X side on C_R); negctrl = RF ~ 2Q
+  32412 red 3 (prefix pairs []): Y: solvable=True (unknowns 69, rows 249), negctrl(2Q) solvable=False | X: solvable=True (unknowns 69, rows 237), negctrl(2Q) solvable=False [1s]
+  32142 red 3 (prefix pairs []): Y: solvable=True (unknowns 69, rows 249), negctrl(2Q) solvable=False | X: solvable=True (unknowns 69, rows 237), negctrl(2Q) solvable=False [1s]
+  324123 red 3 (prefix pairs [(2, 5)]): Y: solvable=True (unknowns 88, rows 425), negctrl(2Q) solvable=False | X: solvable=True (unknowns 88, rows 389), negctrl(2Q) solvable=False [6s]
+  321423 red 3 (prefix pairs [(2, 5)]): Y: solvable=True (unknowns 88, rows 425), negctrl(2Q) solvable=False | X: solvable=True (unknowns 88, rows 389), negctrl(2Q) solvable=False [6s]
+  2132 red 2 (prefix pairs []): Y: solvable=True (unknowns 31, rows 90), negctrl(2Q) solvable=False | X: solvable=True (unknowns 31, rows 84), negctrl(2Q) solvable=False [1s]
+  5645 red 2 (prefix pairs []): Y: solvable=True (unknowns 16, rows 40), negctrl(2Q) solvable=True | X: solvable=True (unknowns 16, rows 40), negctrl(2Q) solvable=True [1s]
+  21342 red 2 (prefix pairs []): Y: solvable=True (unknowns 65, rows 211), negctrl(2Q) solvable=False | X: solvable=True (unknowns 65, rows 199), negctrl(2Q) solvable=False [1s]
+  56435 red 2 (prefix pairs []): Y: solvable=True (unknowns 34, rows 96), negctrl(2Q) solvable=True | X: solvable=True (unknowns 34, rows 96), negctrl(2Q) solvable=True [1s]
+  564325 red 2 (prefix pairs []): Y: solvable=True (unknowns 72, rows 226), negctrl(2Q) solvable=True | X: solvable=True (unknowns 72, rows 226), negctrl(2Q) solvable=True [7s]
+  213452 red 2 (prefix pairs []): Y: solvable=True (unknowns 136, rows 487), negctrl(2Q) solvable=False | X: solvable=True (unknowns 136, rows 463), negctrl(2Q) solvable=False [7s]
+  564534 red 2 (prefix pairs [(1, 4)]): Y: solvable=True (unknowns 321, rows 937), negctrl(2Q) solvable=True | X: solvable=True (unknowns 321, rows 937), negctrl(2Q) solvable=True [8s]
+  213243 red 2 (prefix pairs [(1, 4)]): Y: solvable=True (unknowns 97, rows 528), negctrl(2Q) solvable=False | X: solvable=True (unknowns 97, rows 488), negctrl(2Q) solvable=False [6s]
+  1234654 red 1 (prefix pairs []): Y: solvable=True (unknowns 300, rows 1278), negctrl(2Q) solvable=False | X: solvable=True (unknowns 300, rows 1230), negctrl(2Q) solvable=False [94s]
+  1234564 red 1 (prefix pairs []): Y: solvable=True (unknowns 300, rows 1278), negctrl(2Q) solvable=False | X: solvable=True (unknowns 300, rows 1230), negctrl(2Q) solvable=False [94s]
+  A 6 2 5643215: timeout/error
+  2134562 red 2 (prefix pairs []): Y: solvable=True (unknowns 284, rows 1110), negctrl(2Q) solvable=False | X: solvable=True (unknowns 284, rows 1062), negctrl(2Q) solvable=False [84s]
+# done
+# second batch: right stack words of sl_7 omega_2 with red k_R = 5 (the red-2 lines above for 5645, 56435, 564325, 564534, 5643215 used a wrong red colour and are void)
+  5645 red 5 (prefix pairs []): Y: solvable=True (unknowns 31, rows 90), negctrl(2Q) solvable=False | X: solvable=True (unknowns 31, rows 84), negctrl(2Q) solvable=False [1s]
+  56435 red 5 (prefix pairs []): Y: solvable=True (unknowns 65, rows 211), negctrl(2Q) solvable=False | X: solvable=True (unknowns 65, rows 199), negctrl(2Q) solvable=False [1s]
+  564325 red 5 (prefix pairs []): Y: solvable=True (unknowns 136, rows 487), negctrl(2Q) solvable=False | X: solvable=True (unknowns 136, rows 463), negctrl(2Q) solvable=False [6s]
+  564534 red 5 (prefix pairs [(1, 4)]): Y: solvable=True (unknowns 97, rows 528), negctrl(2Q) solvable=False | X: solvable=True (unknowns 97, rows 488), negctrl(2Q) solvable=False [6s]
+  5643215 red 5 (prefix pairs []): Y: solvable=True (unknowns 284, rows 1110), negctrl(2Q) solvable=False | X: solvable=True (unknowns 284, rows 1062), negctrl(2Q) solvable=False [87s]
+  5645324 red 5 (prefix pairs [(1, 4)]): Y: solvable=True (unknowns 198, rows 1153), negctrl(2Q) solvable=False | X: solvable=True (unknowns 198, rows 1073), negctrl(2Q) solvable=False [81s]
+# done2

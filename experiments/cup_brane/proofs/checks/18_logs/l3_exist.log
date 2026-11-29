@@ -1,0 +1,18 @@
+# 18_l3check.py: dot lemma [d',K] = mu c0 on C(w'), complete ansatz; mu = least monomial of the expansion; negctrl mu/v ('prefix pairs' printed = pairs of w' not containing its last slot)
+  32412 red 3 (prefix pairs []): mu = u_3 ; [d',K] = mu c0 solvable=True (unknowns 32) ; mu/v solvable: u_3:False [1s]
+  32142 red 3 (prefix pairs []): mu = u_3 ; [d',K] = mu c0 solvable=True (unknowns 32) ; mu/v solvable: u_3:False [1s]
+  324123 red 3 (prefix pairs []): mu = -r_2^2*t_2_1*t_2_4 ; [d',K] = mu c0 solvable=True (unknowns 199) ; mu/v solvable: r_2:False t_2_1:False t_2_4:False [2s]
+  321423 red 3 (prefix pairs []): mu = -r_2^2*t_2_1*t_2_4 ; [d',K] = mu c0 solvable=True (unknowns 199) ; mu/v solvable: r_2:False t_2_1:False t_2_4:False [2s]
+  2132 red 2 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 12) ; mu/v solvable:  [1s]
+  21342 red 2 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 24) ; mu/v solvable:  [1s]
+  213452 red 2 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 48) ; mu/v solvable:  [1s]
+  213243 red 2 (prefix pairs [(1, 4)]): mu = -r_2^2*t_2_1*u_2 ; [d',K] = mu c0 solvable=True (unknowns 197) ; mu/v solvable: r_2:False t_2_1:False u_2:False [2s]
+  5645 red 5 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 12) ; mu/v solvable:  [1s]
+  56435 red 5 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 24) ; mu/v solvable:  [1s]
+  564325 red 5 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 48) ; mu/v solvable:  [1s]
+  564534 red 5 (prefix pairs [(1, 4)]): mu = -r_5^2*t_5_6*u_5 ; [d',K] = mu c0 solvable=True (unknowns 197) ; mu/v solvable: r_5:False t_5_6:False u_5:False [2s]
+  1234654 red 1 (prefix pairs []): mu = u_1*t_2_1*t_3_2 ; [d',K] = mu c0 solvable=True (unknowns 192) ; mu/v solvable: u_1:False t_2_1:False t_3_2:False [7s]
+  1234564 red 1 (prefix pairs []): mu = u_1*t_2_1*t_3_2 ; [d',K] = mu c0 solvable=True (unknowns 192) ; mu/v solvable: u_1:False t_2_1:False t_3_2:False [7s]
+  2134562 red 2 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 96) ; mu/v solvable:  [6s]
+  5643215 red 5 (prefix pairs []): mu = 1 ; [d',K] = mu c0 solvable=True (unknowns 96) ; mu/v solvable:  [6s]
+# done

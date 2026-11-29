@@ -1,0 +1,480 @@
+# 18 — The adjacent gluing maps of the cup brane when every colour occurs at most twice in each stack
+
+## RESUME NOTES (keep at the top; updated after every lemma)
+
+* **State (round 1 finished except the logs named below):** §§2–7 written.
+  * **L1 proved** (§2, Theorem 2.8): exact division for every one-twin (M2) word with a free linker (exists in the minuscule
+    range, Lemma 2.1), via the intertwiner prefix world (Koszul homotopy of the free linker) and an exact transfer lemma
+    through `G′` (Lemma 2.6). Checked (own code) on sl_7 ω_2 (20 words), D_6 ω_1 (8), D_4 ω_3 (4), negative controls (§2.5).
+  * **L2 partly proved** (§3): exact identity, reformulation (Cor. 3.2), first division in the intertwiner world (Prop. 3.3),
+    leftward division (Prop. 3.4); the second division (3.2) and the transfer for linked prefix pairs are open. Existence of
+    `H_div` in the complete ansatz computed on new words (`l2_exist.log`).
+  * **L3** proved for multiplicity-free prefixes (Prop. 4.1); **16 Lemma 3.3's hypothesis `[h,g] = 0` is false** — corrected
+    identity in §4 (`18_hg.py`). Dot-lemma existence + criterion computed on new words (`l3_exist.log`).
+  * **L4 proved** (§5, Prop. 5.2, Prop. 6 sign convention). **L5**: `G(∅→∅) ≠ 0` proved; `H_0` span emptiness not proved.
+  * Theorem as proved: §7 (Theorem 18.2) with the exact list of gaps.
+* **If resumed:** (1) the second division (3.2): find `E″` (start from `checks/18_l2explore.py … M`, which prints `M mod ζ`);
+  (2) the conjugation formula for linked prefix pairs (compare `18_t1.py` failures with 16's (A2)); (3) the identity
+  `γ_n(FH^Y_div + H^X_divF) = −g_a h` of §4; (4) a degree proof of the `H_0` span emptiness.
+* **Scripts / logs:** `checks/18_*.py`, `checks/18_logs/`. Heavy jobs one at a time, with `timeout`.
+
+---
+
+## 0. Setting and notation
+
+Everything as in `PROOFS.md` §1, `README_FOR_PROVERS.md`, 14 §0, 16 §0 (first-then products; `[d, X] = dX + Xd`).
+
+*One stack.* A stack word `w = w′·m` (innermost first, `m` the last slot), red colour `k`, `c = c(m)`,
+`Same = {a < m : c(a) = c}`, `N = |Same|`. `C(w) = Cone(F : C_R → C_L)`, `C_L = 1 ⊗ C(w′)` (`m ∉ I`), `C_R = C(w′) ⊗ 1`
+(`m ∈ I`), `d_L = 1 ⊗ d′`, `d_R = −d′ ⊗ 1` (05 Prop. 3.3). `Ψ(I) = 𝒟(std I → std(I ∪ m))` (`I ∈ C_L`), the rightward
+natural move. `ζ = ∏_{a∈Same}(x_a − x_m)`, `ζ′ = (−1)^N ζ`. `P = ∏_{y ≠ m} q_{my}`, `Q = ⌊P/ζζ′⌋_{x_m} = e x_m + c_0`.
+
+*Hypothesis (M2):* every colour occurs at most twice in `w`. Then `N ≤ 1`, and every pair of equal colours in `w′` is
+a *prefix pair* `(y, b)`, `y < b`, of a colour `≠ c` if `N = 1`.
+
+*Free linker* (14 Def. 3.2, made independent of minuscule-ness): for `N = 1`, `Same = {a}`, a slot `z` with
+`a < z < m`, `c(z) ∼ c`, `c(z) ≠ k`, and no slot `y < z`, `y ≠ a`, with `c(y) = c(z)` or `c(y) ∼ c(z)`;
+equivalently the bigon of `z` with everything inner to it is `P_z = q_{za}`.
+
+## 1. The theorem and the lemmas (statements)
+
+**Theorem 18.1 (target).** Let every colour occur at most twice in each stack word of an adjacent step
+`S_{J′} → S_J` (`J′ = J ⊔ {p}`), with `p` outermost in the left stack of `S_{J′}` and in the right stack of `S_J`.
+Then the map `G = λR^X + μR^Y + λH^X + μH^Y` (`R` by exact division with the explicit `k`, `H = μH_div − 1 ⊗ K`,
+`λ, μ` the explicit monomials) is an anti-chain map `S_{J′} → S_J` and its component `G(∅ → ∅)` is not
+null-homotopic (over the polynomial algebra).
+
+* **(L1) Division.** Under (M2) with `N = 1` and a free linker `z`, `Ψ − d_L k + k d_R ∈ ζ′·Hom(C_L, C_R)`; the
+  quotient `R` is an anti-chain map. Cases: no twin (`N = 0`, `R = Ψ`); twin with free linker; twin without
+  free linker (no linker at all is excluded by the pairing identity at `a` and `m`; linkers but none free by the pairing
+  identity at the linkers as well, Lemma 2.1). **[proved, §2]**
+* **(L2) Division homotopy.** `RF + [d_L, H_div] = Q` on `C_L` with an explicit `H_div`. **[partly proved, §3; existence computed]**
+* **(L3) Dot lemma.** `[d′, K] = μ c_0` on `C(w′)`. **[proved for multiplicity-free prefixes, §4; computed otherwise]**
+* **(L4) Assembly.** Through 14 Prop. 1.1 (signs of R14_15) and the two-stack tensor structure. **[proved, §5]**
+* **(L5) Non-triviality.** `G(∅ → ∅) ≠ 0` **[proved, §6]** and not null-homotopic **[computed elsewhere, not proved]**.
+
+(Proofs and status: below, filled in lemma by lemma.)
+
+## 2. L1: the rightward edge by exact division  **[proved]**
+
+Throughout this section `w = w′·m` satisfies (M2) and `N = 1`, `Same = {a}`. The strand starting at the slot `m` of
+`I ∈ C_L` (far left) is called `α`, the strand starting at the slot `a` is called `β`. All brackets are those of 06 §6.1:
+`[τ]_{I→J} = 𝒟(std I → τ^{−1}·std J)` (φ at every crossing of two black strands of one colour, ψ otherwise),
+with all polynomial coefficients written at the source (06 Prop. 3.3). "Modulo `ζ′`" means: modulo the right
+`A`-submodule `ζ′·e_IAe_K` (a polynomial at the source times an element), componentwise.
+
+**Two worlds.** Besides the tree prefix complex `(C′, d′)` (`d′²= 0` by Theorem 9) we use the *intertwiner prefix
+complex* `(C′_Φ, d′_Φ)` (06 Def. 4.1, `d′_Φ² = 0` by 06 Prop. 4.3), on the same cube, and its extensions
+`d_{Φ,L} = 1 ⊗ d′_Φ` on `C_L`, `d_{Φ,R} = −d′_Φ ⊗ 1` on `C_R` (the `−` is the Koszul sign of `m`: 06's sign
+`(−1)^{#{i∈I:i>j}}` contains `m > j`). The two are related by the comparison map `G′ : C′_Φ → C′` of 06 Def. 6.2 for
+the word `w′` (every colour at most twice in `w′`): `d′_Φ G′ = G′ d′` (06 Thm. 6.2, first-then products). Hence
+`(1⊗G′)d_L = d_{Φ,L}(1⊗G′)` and `(G′⊗1)d_R = d_{Φ,R}(G′⊗1)`.
+
+**Definition 2.0.** `X(I) := [(a m)]_{I → I∪m}` (`I ∈ C_L`): the *hand-over* — `α` ends in the slot `a`, `β` in the slot `m`,
+no other strand moves. For a slot `z` with `a < z < m` put, for `I ∈ C_L`,
+`κ_z(I) := ε_z(I)·[(a m)]_{I → I∪{z,m}}` if `z ∉ I` and `κ_z(I) := 0` if `z ∈ I`, with `ε_z(I) = (−1)^{#{i∈I : i>z}}`; and
+`k := −r_c κ_z`. (This is 14 Def. 3.2; see Remark 2.7 for the bracket versus the klrw basis braid.)
+
+### 2.1 Linkers
+
+**Lemma 2.1 (free linkers exist) [proved].** Let `w` satisfy (M2), `N = 1`, and let the pairing identity
+`δ_{c(j),k} + A_j − 2N_j = 1` (`A_j` = number of slots `y < j` with `c(y) ∼ c(j)`, `N_j` = number with `c(y) = c(j)`) hold
+at `j = a`, at `j = m` and at the linkers. Then (a) there are exactly two *linkers* (slots `a < z < m` with `c(z) ∼ c`);
+(b) at least one of them is free; a linker without an earlier slot of its own colour is free.
+In particular this holds for every stack word of a minuscule poset in which every colour occurs at most twice (the
+pairing identity is the minuscule identity of 09 Prop. 2.2 / 14 Def. 3.2: it only counts slots of equal or adjacent
+colour, which are comparable in the heap, so it does not depend on the linear extension).
+
+*Proof.* (a) `N_a = 0` (by (M2) `c` occurs only at `a, m`), so `δ_{c,k} + A_a = 1`; `N_m = 1`, so `δ_{c,k} + A_m = 3`;
+`A_m − A_a` is the number of linkers, `= 2`. (b) Let `z` be a linker with `N_z = 0`. Then `δ_{c(z),k} + A_z = 1` and
+`A_z ≥ 1` (`a < z`, `c(a) = c ∼ c(z)`), so `A_z = 1`, `c(z) ≠ k`, and `a` is the only earlier slot of equal or adjacent
+colour: `z` is free. It remains to exclude that both linkers `z < z′` have an earlier slot of their own colour. If
+`c(z) = c(z′)`, then by (M2) `z` has none. Otherwise let `ẑ < z`, `ẑ′ < z′` with `c(ẑ) = c(z)`, `c(ẑ′) = c(z′)`. `ẑ` is not
+between `a` and `m` (it would be a third linker, or equal to `z′`, which has another colour), so `ẑ < a`; likewise
+`ẑ′ < a`. Then `A_a ≥ 2`, contradicting `A_a = 1 − δ_{c,k}`. ∎
+
+So the case "twin, no linker at all" does not occur when the pairing identity holds at `a` and `m`; in the minuscule
+range of this file the three cases of the brief reduce to two: no twin, or one twin with a free linker. (Concretely:
+`sl_n ω_2`, box `(2,c)` with twin `(1,c−1)`: the linker `(1,c)` is free (its colour `c+1` occurs next at `(2,c+1)`, later);
+`D_n ω_1`, second occurrence of `c ≤ n−3`: the linkers are the two occurrences of `c+1`, the first one is free; for
+`c = n−2` both linkers `n−1, n` are free. The computations of §2.5 list the free linkers of every word.)
+
+### 2.2 The hand-over modulo `ζ′`
+
+**Lemma 2.2 [proved].** `Ψ = ζ′·Ψ^ψ − r_c X` with `Ψ^ψ := D_1ψD_2`, where `Ψ = D_1 g D_2` is a reduced word of `Ψ(I)` and `g`
+its letter crossing `α` and `β`. In particular `Ψ ≡ −r_c X` modulo `ζ′`.
+
+*Proof.* `α` crosses every other strand once; the only one of its colour is `β` (N = 1), and at that crossing `α` is
+on the left; so `g = φ = (x_α − x_β)ψ − r_c` (README; dots at the source of `g`). `D_1` crosses `α` only with strands of
+other colours or `W` and does not touch `β`, so `(x_α − x_β)` slides to the source ((R1), (R2)), where it is
+`x_m − x_a = ζ′`. The word `D_1D_2` read without the crossing moves `α` from the far left to the place of `β` and then
+`β` to the far right; it inverts exactly the pairs `{α, y}`, `y` between `α` and `β`, and `{β, y}`, `y` right of `β`, once
+each, so it is a reduced word of the bijection `(a m)`, without a crossing of two strands of one colour (the strands of
+colour `≠ c` do not move): `D_1D_2 = X(I)` (06 Prop. 3.2). ∎
+
+**Lemma 2.3 (naturality modulo `ζ′`) [proved].** (a) For every element `b` of the algebra of `w′` between two states,
+`(1⊗b)Ψ = Ψ(b⊗1)`. (b) `ζ′` commutes with `1⊗b` and `b⊗1`. (c) `e_IAe_K/ζ′e_IAe_K` is a free module over the domain
+`R[x]/(x_m − x_a)` (`x` = the dots of the source state); hence `r_c` and every polynomial in the source dots that is not
+divisible by `x_m − x_a` act injectively on it. (d) Consequently `(1⊗b)X ≡ X(b⊗1)` modulo `ζ′` for every `b`.
+
+*Proof.* (a) is 06 Prop. 4.2 with left and right exchanged (the proof is the same, generator by generator; 14
+Prop. 2.1 and R14_15 §B.1, via the anti-involution "read upside down", which preserves (R1)–(R4) and sends `φ ↦ −φ`).
+(b) `x_m` is the dot of a spectator strand; `x_a` is the dot of the only strand of colour `c` of `w′`, which slides
+through every generator of the algebra of `w′` ((R1), (R2)). (c) (F1)(ii): `e_IAe_K` is free over `R[x]` with basis
+the klrw braids. (d) By Lemma 2.2 and (a), (b): `r_c((1⊗b)X − X(b⊗1)) = ζ′((1⊗b)Ψ^ψ − Ψ^ψ(b⊗1))` (using (b) to move `ζ′`),
+which is `0` modulo `ζ′`; cancel `r_c` by (c). ∎
+
+### 2.3 The intertwiner world
+
+**Lemma 2.4 (Koszul homotopy of one slot; 09 Prop. 8.2) [proved].** For a slot `z` of `w′` let
+`Y_z(I) := ε_z(I)·𝒟(std I → std(I ∪ z))` for `z ∉ I`, `0` for `z ∈ I`. Then on `C′_Φ`
+`d′_Φ Y_z + Y_z d′_Φ = P_z·id`, `P_z := ∏_{y<z} q_{zy}·q_{zW}` (labelled, 06 Def. 3.4). The same holds on `C_L` for `1⊗Y_z`
+with `d_{Φ,L}`, and on `C_R` for `Y_z^R(I) := ε_z(I)𝒟(std I → std(I∪z))` (`ε_z` counting `m ∈ I`) with `d_{Φ,R}`.
+
+*Proof.* From `I ∌ z`: the term with mover `i ∈ I` of `d′_ΦY_z` is `(−1)^{n_i}ε_z(I∖i)·Φ_i(I)Ψ_z(I∖i)`, that of `Y_zd′_Φ` is
+`ε_z(I)(−1)^{n_i+[z>i]}·Ψ_z(I)Φ_i(I∪z)` (`n_i = #{j∈I: j>i}`). `Φ_i` inverts `{i,y}` (`y<i`), `{i,W}`; `Ψ_z` inverts `{z,y}`
+(`y<z`), `{z,W}`; the only candidate for a pair inverted by both factors is `{i,z}`, inverted by `Φ_i` iff `z<i` and by
+`Ψ_z` iff `i<z`; so both products are `𝒟(std I → std((I∖i)∪z))` (06 Prop. 3.5), and the signs differ by
+`(−1)^{[i>z]+[z>i]} = −1`. The term `i = z` of `Y_zd′_Φ` is `Ψ_z(I)Φ_z(I∪z) = P_z e_I` (every pair inverted by `Ψ_z` is
+inverted back), sign `ε_z(I)² = 1`. From `I ∋ z`: only `Φ_z(I)Ψ_z(I∖z) = P_z`, sign `(−1)^{n_z}ε_z(I∖z) = 1`. On `C_L`
+nothing changes (`m ∉ I`, `α` a spectator); on `C_R`, `ε_z` and `d_{Φ,R}` both acquire the sign of `m`, which cancels. ∎
+
+**Lemma 2.5 (division in the intertwiner world) [proved].** Let `z` be a free linker, so `P_z = q_{za}`. Then
+`X ≡ d_{Φ,L}κ_z − κ_z d_{Φ,R}` modulo `ζ′`, hence `Ψ − d_{Φ,L}k + k d_{Φ,R} ≡ 0` modulo `ζ′`.
+
+*Proof.* *Step 1: `(1⊗Y_z)·X = P_z·κ_z`.* For `z ∉ I` the product `Ψ_z(I)·X(I∪z)` is, by 06 Prop. 3.5, the bracket
+`[(a m)]_{I→I∪{z,m}}` times the `q` of the pairs inverted in both factors. Positions (`pos_I(s) = ±s`): `Ψ_z` moves `z` from
+`−z` to `+z` and inverts it with the strands of the slots `< z` and with `W`, not with `α` (at `−m`, outside); `X` moves
+`α` from `−m` to `pos_I(a)` and `β` from `pos_I(a)` to `+m`. `{z,β}` is inverted by both (`a < z`, and `+z` lies between
+`pos(a)` and `+m`); `{z,α}` is not inverted by `Ψ_z`. So the product is `q_{zβ}·[(a m)] = q_{za}[(a m)]`, and with the signs
+`(1⊗Y_z)X = P_zκ_z` (the labels of `z` and `β` at the source are `z`, `a`). For `z ∈ I` both sides vanish.
+*Step 2.* By Lemma 2.4, `P_z X = (d_{Φ,L}(1⊗Y_z) + (1⊗Y_z)d_{Φ,L})X`. By Lemma 2.3(d) with `b` the components of `d′_Φ`,
+`d_{Φ,L}X ≡ X(d′_Φ⊗1) = −Xd_{Φ,R}`, and `1⊗Y_z` preserves `ζ′·A` (Lemma 2.3(b)). So
+`P_zX ≡ d_{Φ,L}(P_zκ_z) − P_zκ_zd_{Φ,R}`. The labelled polynomial `P_z` slides through the brackets of `d_{Φ,L}`
+(06 Prop. 3.3): `d_{Φ,L}P_z = P_zd_{Φ,L}`. Hence `P_z·(X − d_{Φ,L}κ_z + κ_zd_{Φ,R}) ≡ 0`; `P_z = t_{c(z)c}x_z + t_{c,c(z)}x_a`
+is not divisible by `x_m − x_a`, so Lemma 2.3(c) cancels it. The second statement follows with Lemma 2.2. ∎
+
+### 2.4 Transfer to the tree world
+
+**Lemma 2.6 (κ intertwines `G′`) [proved].** For a free linker `z`, exactly (not only modulo `ζ′`):
+`(1⊗G′)·κ_z = κ_z·(G′⊗1)` as families `C_L → C_R`.
+
+*Proof.* Recall `G′(V) = Σ_{F⊆𝔓′(V)} ε(V,F)γ_F(V)[σ_F]_{V→V_F}` (06 Def. 6.2 for `w′`; `𝔓′(V)` = prefix pairs `p = (a_p,b_p)` with
+`a_p ∉ V ∋ b_p`; on `C_L`, `C_R` the strand `m` is a spectator and, being the largest slot, does not change `ε`). No prefix
+pair contains `a` or `m` (they are the only slots of colour `c`), and no prefix pair has `b_p = z` (`z` is free).
+*`z ∈ I`.* `κ_z(I) = 0`; on the left, `z ∈ I_F` for every `F` (`z` is not a `b_p`), so `κ_z(I_F) = 0`.
+*`z ∉ I`.* Left side: `Σ_{F⊆𝔓′(I)} ε(I,F)ε_z(I_F)γ_F(I)[σ_F]_{I→I_F}[(a m)]_{I_F→I_F∪{z,m}}`, where only `F` with `z ∉ I_F` contribute,
+i.e. `F ∌ (z, z″)` if `z` is the inner slot of a prefix pair `(z,z″)`. Right side:
+`Σ_{F⊆𝔓′(I∪{z,m})} ε_z(I)ε(I∪{z,m},F)[(a m)]_{I→I∪{z,m}}·γ_F(I∪{z,m})[σ_F]`; and `𝔓′(I∪{z,m}) = 𝔓′(I) ∖ {(z,z″)}` (the pair
+`(z,z″)` is no longer available once `z` is up; no pair has `b_p ∈ {z, m}`). So both sums run over the same `F`, with the
+same target `I_F ∪ {z,m}` and the same total bijection `τ = (a m)σ_F` (disjoint supports). Term by term:
+* *signs:* with `ρ_z` = right multiplication by `ξ_z` in the exterior algebra of 06 §6.1, `ε_z(V) = ⟨ξ_{V∪z}, ρ_zξ_V⟩`, and
+  `θ_F` (a product of derivations with `θ_pξ_z = 0`) commutes with `ρ_z`; so
+  `ε(I,F)ε_z(I_F) = ⟨ξ_{I_F∪z}, ρ_zθ_Fξ_I⟩ = ⟨ξ_{I_F∪z}, θ_Fρ_zξ_I⟩ = ε_z(I)ε(I∪z,F)`, and `m` (largest, in no pair) does not
+  change `ε`;
+* *coefficients:* `γ_F(V) = ∏_F(−r_p)·∏_{p∉F, b_p∈V} z_p·∏_{links in F}Q^{RL}` involves only dots of slots of prefix pairs
+  (colours `≠ c`), and `b_p ∈ I∪{z,m} ⟺ b_p ∈ I`; pulled back to the source through `κ_z` (a bracket; labelled dots slide,
+  06 Prop. 3.3; `τ` fixes these slots) it is the same polynomial as `γ_F(I)`;
+* *diagrams:* by 06 Prop. 3.5 both products are `𝒟(std I → τ^{−1}std(I_F∪{z,m}))` times the `q` of the pairs inverted in
+  both factors, and there are none. Positions: `α: −m → pos(a)`, `β: pos(a) → +m`, `z: −z → +z` (in `κ_z`);
+  `A_p: −a_p → −b_p`, `B_p: +b_p → +a_p` (strands of `p ∈ F`, in `[σ_F]`). A doubly inverted pair consists of a strand of
+  `F` and one of `{α, β, z}`. Left product (`[σ_F]` first): `{A_p,α}` — `α` stays left of `A_p` throughout; `{A_p,β}` —
+  first factor iff `a ∉ I`, `a_p < a < b_p`, second iff `a ∉ I`, `a > b_p`; `{A_p,z}` — first iff `a_p < z < b_p`, second
+  iff `b_p < z`; `{B_p,α}` — never; `{B_p,β}` — first iff `a ∈ I`, `a_p < a < b_p`, second iff `a ∉ I` or `a < a_p`; `{B_p,z}` — `z` is
+  left of `W` during the first factor: never. Right product (`κ_z` first): `{α,A_p}` — first iff `a ∈ I` or `a < a_p`,
+  second iff `a ∉ I`, `a_p < a < b_p`; `{α,B_p}` — first iff `a ∈ I`, `a > b_p`, second iff `a ∈ I`, `a_p < a < b_p`;
+  `{β, A_p}`, `{β,B_p}` — `β` is at the far right during the second factor: never in the second; `{z,A_p}` — second never
+  (`z` right of `W`); `{z,B_p}` — first iff `b_p < z`, second iff `a_p < z < b_p`. In every line the two conditions are
+  incompatible. ∎
+
+**Remark 2.7.** `κ_z(I)` is the bracket; it equals the klrw basis braid of `(a m)` used in 14 Def. 3.2, since no two
+strands of one colour cross in it (`α, β` do not; `z` crosses only slots `< z`, none of its colour; the other strands do
+not move), so every letter of a reduced word is a `ψ` and 06 Prop. 3.2 applies. (Checked: column (b) of §2.5.)
+
+**Theorem 2.8 (L1) [proved].** Let `w = w′·m` satisfy (M2).
+(a) If `N = 0`: `R := Ψ` (the bare move, no crossing of equal colours) is an anti-chain map `C_L → C_R`.
+(b) If `N = 1` and `z` is a free linker: `Ψ − d_Lk + kd_R ∈ ζ′·Hom(C_L, C_R)` (componentwise in the klrw basis with dots at
+the source), and the quotient `R` is an anti-chain map, `d_LR + Rd_R = 0`. Moreover `(1⊗G′)R = R_Φ(G′⊗1)`, where
+`R_Φ := ζ′^{−1}(Ψ − d_{Φ,L}k + kd_{Φ,R})`.
+(c) By Lemma 2.1 (b) applies to every one-twin stack word of a minuscule poset satisfying (M2).
+
+*Proof.* (a) Naturality (Lemma 2.3(a)) with `b` the components of `d′`: `d_LΨ = (1⊗d′)Ψ = Ψ(d′⊗1) = −Ψd_R`.
+(b) Put `T := X − d_Lκ_z + κ_zd_R` (tree world). By Lemma 2.3(d) (with `b` the components of `G′`), Lemma 2.6 and the
+intertwining relations of §2 (first paragraph):
+`(1⊗G′)T ≡ X(G′⊗1) − d_{Φ,L}(1⊗G′)κ_z + (1⊗G′)κ_zd_R = (X − d_{Φ,L}κ_z + κ_zd_{Φ,R})(G′⊗1) ≡ 0` modulo `ζ′` (Lemma 2.5).
+`1⊗G′` is `<_c`-triangular with diagonal `ζ′_I = ∏_{p prefix pair, b_p∈I} z_p` (06 Def. 6.2, Lemma 5.0(a)), a product of
+differences of dots of colours `≠ c`, not divisible by `x_m − x_a`; its off-diagonal entries preserve `ζ′A` (Lemma 2.3(b)).
+By well-founded induction along `<_c` (as in 06 Prop. 5.1) and Lemma 2.3(c), `T_{IK} ≡ 0` for all `I, K`. By Lemma 2.2,
+`Ψ − d_Lk + kd_R = ζ′Ψ^ψ − r_cT ∈ ζ′A`. The quotient is anti-chain by 14 Prop. 3.1, whose missing hypothesis `d′² = 0`
+(R14_15 §B.1) holds by Theorem 9. The last statement: multiply `ζ′R` by `1⊗G′` and use Lemma 2.6 and the intertwining
+relations; cancel `ζ′` (F1′). ∎
+
+*Where the hypotheses are used.* (M2) for `w′`: the comparison map `G′` (06 Thm. 6.2) and Lemma 2.6 (no pair of colour `c`
+in the prefix; `z` is not the outer slot of a pair). `N = 1`: Lemma 2.2 (one crossing of equal colour in `Ψ`), Lemma 2.3(b)
+(`x_a` central). Freeness of `z`: `P_z = q_{za}` in Lemma 2.5 and "no pair with `b_p = z`" in Lemma 2.6. The pairing identity is
+used only in Lemma 2.1 (existence of a free linker). *What happens without a free linker* (outside the minuscule range):
+the argument gives `P_zX ≡ d_{Φ,L}(q_{za}κ_z) − …`, i.e. the identity for `(P_z/q_{za})·X`, which is not the hand-over;
+14 §3.4 item 2 (D_5 ω_5, multiplicity 3) is such a case, and there no `k` of the shape exists.
+
+### 2.5 Checks of §2 (`checks/18_l1.py`, own implementation from the definitions above; logs `checks/18_logs/l1_*.log`)
+
+For every one-twin stack word of the case and **every** linker `z` (free or not), at every source of `C_L` (resp. `C_R` for
+(c)): (a) Lemma 2.2 modulo `ζ′`; (b) Remark 2.7; (c) Lemma 2.4 on both halves; (d) Lemma 2.5; (e) Lemma 2.6 exactly;
+(f) Theorem 2.8(b) (division exact and `R` anti-chain); negative control: `k` with its sign flipped at `∅`.
+
+| case (all steps, both stacks) | one-twin words | (word, free linker) | (a)–(f) pass | non-free linkers: (f) fails | neg. control detected | log |
+|---|---|---|---|---|---|---|
+| `sl_7 ω_2` (`A_6`, 10 elements) | 20 (4–10 letters) | 28 | 28/28 | 12/12 | 40/40 | `l1_A6w2.log` |
+| `D_6 ω_1` (10 elements) | 8 (7–10 letters) | 10 | 10/10 | 6/6 | 16/16 | `l1_D6w1.log` |
+| `D_4 ω_3` | 4 | 6 | 6/6 | 2/2 | 8/8 | `l1_D4w3.log` |
+
+(Also `2312` (red 2) and `124321` (red 1): all pass.) In every word a free linker exists (Lemma 2.1); where both linkers are
+free (`2132`, `5643215`, `1234654`, …) both pass; a non-free linker fails at (b) (its twin is crossed: the basis braid is not
+the bracket), (d), (e) and (f) — so freeness is necessary for this `k`, not only for the proof. Lemma 2.6 holds **exactly**
+in all 44 free cases (e.g. `D_6` `1234654321`, where `z = 2` is the inner slot of the prefix pair `(2, 9)` — the case
+`F ∌ (z, z″)` of the proof).
+
+## 3. L2: the division homotopy  **[partly proved; existence computed]**
+
+Notation of §2; in addition `h` is any family `C_R → C_L` with (★) `Φ = ζF + hd_L − d_Rh` (for (M2) it exists and is
+explicit: PROOFS §2.3 Theorem 13(c),(d), 06 Thm. 6.2 / Rem. 5.3), `Q′ := ⌊P/ζ′⌋_{x_m}`, `ρ′ := P − ζ′Q′ = P|_{x_m=x_a}`,
+`ρ := P − ζζ′Q` (central on `C_L`: symmetric in the dots of every colour `≠ c`, and of colour `c` only `x_a`, `x_m` occur,
+both central for `1⊗A′`).
+
+**Proposition 3.1 (exact identity) [proved].** On `C_L`: `ζRF = RΦ − [d_L, Rh]`, `ζ′RΦ = P − [d_L, kΦ]`, hence
+`ζζ′RF = P − [d_L, ζ′Rh + kΦ]`.
+
+*Proof.* Multiply (★) by `R` on the left: `ζRF = RΦ − Rhd_L + Rd_Rh = RΦ − Rhd_L − d_LRh` (Theorem 2.8: `Rd_R = −d_LR`).
+Multiply `ζ′R = Ψ − d_Lk + kd_R` by `Φ` on the right: `ΨΦ = P` (06 Prop. 3.5: every pair `{m,y}` is inverted twice), and
+`d_RΦ = −Φd_L` (naturality of `Φ`, 06 Prop. 4.2), so `ζ′RΦ = P − d_LkΦ − kΦd_L`. `ζ, ζ′` commute with `d_L` (Lemma 2.3(b)). ∎
+(This is 14 §4.1's identity `ζζ′RF = P − [d_L, Ψh + ζkF]` in another arrangement; the two differ by `[d_L, [d_L, kh]]`-type
+terms, which vanish.)
+
+**Corollary 3.2 (reformulation of (Div)) [proved].** There is an `H_div` with `RF + [d_L, H_div] = Q` iff `ρ` has a
+null-homotopy `E` on `C_L` (`[d_L, E] = ρ`) with `E ≡ ζ′Rh + kΦ` modulo `ζζ′`; then `H_div = (ζ′Rh + kΦ − E)/(ζζ′)`.
+*Proof.* "If": `ζζ′(RF − Q) = ρ − [d_L, ζ′Rh + kΦ] = −ζζ′[d_L, H_div]`; cancel `ζζ′` (F1′). "Only if": `E := ζ′Rh + kΦ − ζζ′H_div`. ∎
+
+So (Div) is a statement about one central element `ρ` of the form `ρ = r_c²·[P_aP_zq_{az′} + (x_m − x_a)·∂_{x_m}P/r_c²|_{x_m=x_a}]`
+(by Lemma 2.1(a) the strands with a non-trivial bigon with `m` are `a` (`q = r_c²`), the strands inner to `a` and `W` (product
+`P_a`, the inner bigon of `a`), and the two linkers `z, z′`), which lies in the ideal `(P_a, P_z)`. In the intertwiner world
+`P_a`, `P_z` are null-homotopic by the Koszul homotopies `Y_a`, `Y_z` (Lemma 2.4) and labelled polynomials commute with
+`d_{Φ,L}`, so there `ρ = [d_{Φ,L}, A_aY_a + A_zY_z]` with explicit polynomial `A_a, A_z`. The content of (Div) is the
+congruence modulo `ζζ′`. It splits into two first-order divisions (`ζ = −ζ′`):
+
+    RΦ = Q′ − [d_L, H′_1]           with H′_1 = (kΦ − E′)/ζ′,  [d_L, E′] = ρ′,  E′ ≡ kΦ  (mod ζ′),          (3.1)
+    RF = Q − [d_L, H_div]           with H_div = (M − E″)/ζ,  M := H′_1 + Rh,  [d_L, E″] = ρ″ := Q′|_{x_m=x_a},  E″ ≡ M (mod ζ).   (3.2)
+
+(Indeed `Q′ = ζQ + ρ″`, and Prop. 3.1 gives `ζRF = Q′ − [d_L, M]` once (3.1) holds.)
+
+**Proposition 3.3 (the first division in the intertwiner world) [proved].** Let `w` satisfy (M2), `N = 1`, a free linker
+`z`, the other linker `z′`, and the pairing identity at `a` and `m`. In the intertwiner prefix world (`d_{Φ,L}, d_{Φ,R}`,
+`R_Φ` of Theorem 2.8(b)) put `E′ := r_c²P_aq_{az′}·(1⊗Y_z)`. Then `[d_{Φ,L}, E′] = ρ′` and `E′ ≡ kΦ` modulo `ζ′`; hence
+`R_ΦΦ = Q′ − [d_{Φ,L}, (kΦ − E′)/ζ′]` with a polynomial homotopy. If `w′` is multiplicity-free, the two worlds coincide
+(`d′ = d′_Φ`, `G′ = 1`) and (3.1) holds in the tree world with this `E′`.
+
+*Proof.* `ρ′ = r_c²P_aP_zq_{az′}` (list of bigons above, `x_m := x_a`), and `[d_{Φ,L}, fY_z] = fP_z` for a labelled
+polynomial `f` (Lemma 2.4, 06 Prop. 3.3). For the congruence: `kΦ = −r_cκ_zΦ`, and by 06 Prop. 3.5 `κ_z(I)Φ(I∪{z,m})` is
+`ε_z(I)·Π·[τ]_{I→I∪z}` with `τ` = (`α` ends in slot `a`, `β` in slot `m`, `z` raised) and `Π` the product of `q_{βy}` over the
+unaffected strands `y` strictly between `pos(a)` and `+m` in `std(I∪{z,m})` (`β` passes them in `κ_z` and back in `Φ`; the pairs
+`{β,α}`, `{β,z}` are inverted only once). A reduced word of `[τ]` is `Ψ_z(I)` followed by the exchange of `α` and `β`, in which
+`β` passes the set `S` of strands strictly between `α` and `β`, then crosses `α` (a `φ`, `α` on the left), then `α` passes `S`.
+Resolving `φ = (x_α − x_β)ψ − r_c` as in Lemma 2.2 gives `[τ] ≡ −r_c·∏_{y∈S}q_{βy}·Ψ_z(I)` modulo `ζ′`. Counting (`a ∉ I`: `Π`
+collects all strands inner to `a`, `W`, and `z′` if `z′ ∈ I`; `S` contributes `z′` if `z′ ∉ I`; `a ∈ I`: `Π` gives `z′` if `z′ ∈ I`,
+`S` the strands inner to `a`, `W`, and `z′` if `z′ ∉ I`) yields `Π·∏_S = P_aq_{az′}` (labels at the source, `x_β = x_a`). So
+`kΦ ≡ r_c²P_aq_{az′}Y_z = E′`. Division by `ζ′` is then exact and the displayed identity follows from Prop. 3.1 in the
+intertwiner world (whose proof uses only (★)-free ingredients: `ΨΦ = P`, naturality, `R_Φ` anti-chain). ∎
+
+**Proposition 3.4 (the leftward division in the intertwiner world) [proved].** With `h_Φ(I) := −r_c ε_a(I∖m)[(a m)]_{I→(I∖m)∪a}`
+for `I ∈ C_R`, `a ∉ I` (`0` if `a ∈ I`), `Φ − h_Φd_{Φ,L} + d_{Φ,R}h_Φ ∈ ζ·A`; the quotient `F_Φ` is a chain map.
+*Proof.* The mirror image of §2 with the twin `a` in place of the free linker: `Φ ≡ −r_cX′` modulo `ζ` (`X′` the leftward
+hand-over, as Lemma 2.2); `X′` is natural modulo `ζ` (as Lemma 2.3(d)); `X′·(1⊗Y_a) = P_a(x_α)·ε_a[(a m)]` (the strand `α′` from
+slot `m` passes, in `X′`, the strands inner to `a` and `W`, which `Y_a` makes it pass again), `P_a(x_α) ≡ P_a(x_a)`; the Koszul
+identity `[d_{Φ,L}, Y_a] = P_a` (Lemma 2.4, no freeness needed) at the target of `X′` and cancellation of `P_a ≢ 0` (mod `ζ`)
+give `X′ ≡ Ê d_{Φ,L} − d_{Φ,R}Ê` with `Ê = ε_a[(a m)]`. ∎ (Computed exact at `2312`, `124321`, `342312`, `checks/18_l2explore.py`;
+the opposite sign fails at every source.)
+
+*Checks of Props. 3.3, 3.4* (`checks/18_l2explore.py WORD explore`, log `checks/18_logs/l2_phi_props.log`; own code): on the
+new words `324123`, `32142` (D_4 ω_3, red 3), `213243` (sl_7 ω_2 left, red 2), `564534`, `56435` (sl_7 ω_2 right, red 5),
+`1234654` (D_6 ω_1, red 1) — three of them with a prefix twin pair — `R_Φ` and `F_Φ` are exact divisions at every source, the
+opposite sign of `h_Φ` fails at every source (16–64), and `E′ ≡ kΦ` modulo `ζ′` at every source of `C_L`.
+
+**Where the proof of (Div) stops.** (i) *Second division (3.2).* `M` modulo `ζ` is **not** a Koszul combination: at `2132`
+(red 2) it has, besides identity-bijection terms `r_c²t_{23}P_aY_z`, `r_c²t_{21}q_{az′}Y_a`, … (which match three of the four
+terms of `ρ″ = r_c²[lc_aP_zq_{az′} + t_{c,c(z)}P_aq_{az′} + t_{c,c(z′)}P_aP_z]`), exchange terms `(a m)` with `z` or `a` raised
+(log of `18_l2explore.py … M`). A closed `E″` was not found; 16's Rule D (D1–D4 + completion) is such a solution in the computed
+cases, but no derivation of it from (3.2) is given here. (ii) *Transfer.* For a prefix with twin pairs, (3.1) and (3.2) in the
+tree world need the conjugates `(1⊗G′)^{−1}T(1⊗G′)` of the intertwiner-world homotopies to be polynomial. For a single prefix
+pair, or several pairwise **unlinked** ones, the conjugate of a labelled dot is explicit: `X_b = x_b + ε r_p[σ_p]`,
+`X_y = x_y − ε r_p[σ_p]` (`p = (y,b)`, on the vertices `y ∉ I ∋ b`; hand computation for one pair, checked exactly on `124321`,
+`342312`, `12354321`); this is 16's dot completion (A1). For **linked** prefix pairs it fails (`43251432`: 8 sources per
+pair; `5645342312`: 32–56) — the missing terms are 16's attached swaps (A2) (`checks/18_t1.py`). So the tree-world statement
+reduces to the intertwiner-world one by an explicit conjugation only for unlinked prefix pairs.
+
+**Computation 3.5 (existence of `H_div`, complete ansatz; independent of Rule D).** `checks/18_l2check.py`: the equation
+`d_LH + Hd_L = Q − RF` on `C_L` (and `d_RH + Hd_R = Q − FR` on `C_R`) with `H` ranging over **all** homogeneous elements of the
+degree (every klrw braid × every monomial), `R` the edge of Theorem 2.8, solved exactly over `ℚ`; negative control `RF ≃ 2Q`
+(which would mean `Q ≃ 0`). Log `checks/18_logs/l2_exist.log`.
+
+## 4. L3: the dot lemma  **[proved for multiplicity-free prefixes; a hypothesis of 16 Lemma 3.3 is false, corrected]**
+
+**Proposition 4.1 [proved] (16 §3.3, 12 Thm. 2.3, made explicit).** Let `u` be a word without repeated colour satisfying the
+pairing identity at every slot (e.g. the prefix `w′` of a stack word whose only repeated colour is `c(m)`). Then every slot
+`j` has `N_j = 0`, `P_j = e_jx_j + (linear form in the dots inner to j)` with `e_j` a monomial, the `P_j` are triangular, and every
+linear form `f` in the dots is `f = Σ_jγ_jP_j` uniquely with `γ_j ∈ ℚ(r,t,u)`. If `μ` is a monomial with every `μγ_j` polynomial,
+`K := Σ_j μγ_jY_j` satisfies `[d′, K] = μf·id` on `C(u)`.
+*Proof.* `d′ = δ₀ = d′_Φ` (no pairs; no crossing of equal colours). Lemma 2.4 gives `[d′, Y_j] = P_j`, and `P_j` (pairing:
+`A_j + δ = 1`) is one linear factor; labelled polynomials commute with `d′_Φ`. ∎ For `f = c_0` of the next slot this is the
+dot lemma (Dot) with the least `μ` = lcm of the denominators (16 Prop. 1.4, which is therefore **proved** in this case:
+"if" by this proposition; "only if" is not claimed).
+
+**With twin slots in the prefix** the recursion of 16 §3.0 needs, at each twin slot `n` of `w′`, the full one-stack data of
+`w_{≤n}` (edge: Theorem 2.8; both division homotopies: L2, open) and the 2-cell of 16 Lemma 3.3.
+
+**Correction to 16 Lemma 3.3.** Its hypothesis `[h, g] = 0` fails in every case where the lemma is needed. Every term of the
+transport row `h` (multiplicity ≤ 2: every forest hangs from the arc `(a_n, n)`) sends the strand of slot `a_n` to slot `n` and
+that of `n` to `a_n`; a central linear form `g` on `C(u′)` is symmetric in the dots of each colour `≠ c(n)` (these commute with
+the exchanges of the forest pairs) and contains `g_a x_{a_n}`. Hence **`hg − gh = g_a·h·(x_{a_n} − x_n)|_{target} = −g_aζh`**
+[proved; computed: `checks/18_hg.py`, `[h, x_a] = h·(x_a − x_m)|_tgt` at all 4 / 16 / 8 non-commuting components of `2312`,
+`124321`, `32142`]. In the recursion `g = f − γ_nQ_n` has `g_a = −(x_{a_n}`-coefficient of `f`) (the constant term of `Q_n` contains
+`2e_nx_{a_n}`, 14 §4.3 example), which is non-zero whenever `f` involves the colour `c(n)`. *Corrected statement:* with
+`ω := hA + Bh`, `ζ(BF_n − F_nA) = −g_aζh − (d_Rω + ωd_L)`; so if `ω` is divisible by `ζ`, `κ_n := −ζ^{−1}ω` solves
+`d_Rκ_n + κ_nd_L = BF_n − F_nA + g_a h`, i.e. the block equation of the recursion **up to `g_a h`**. The block equation of
+16 §3.0 is `d_Rκ_n + κ_nd_L = BF_n − F_nA − γ_n(F_nH^Y_{n,div} + H^X_{n,div}F_n)`; 16's computations (106/106) with
+`κ_n = −ζ^{−1}ω` therefore say that `γ_n(F_nH^Y_{n,div} + H^X_{n,div}F_n) = −g_a h` in those cases — an identity between the
+division homotopies and the transport row which is **not proved** (it is needed to make the recursion a proof).
+
+**Computation 4.2 (dot lemma and the criterion of 16 Prop. 1.4, complete ansatz) [computed].** `checks/18_l3check.py` (own
+implementation: abstract renormalised bigons `Q_j = ⌊P_j/ζ_jζ′_j⌋`, triangular expansion `c_0 = Σγ_jQ_j`, least `μ`; then
+`[d′, K] = μc_0·id` on all of `C(w′)`, `K` over all homogeneous elements of the degree; negative controls `μ/v` for every variable
+`v | μ`), log `checks/18_logs/l3_exist.log`, the 16 words of Computation 3.5 except `5645324`: **solvable with the predicted `μ` at
+16/16**, unsolvable with `μ/v` at **18/18** controls (the 8 words with `μ ≠ 1`). Among them the four words whose prefix has a twin
+pair (`324123`, `321423`, `213243`, `564534`), where Prop. 4.1 does not apply; e.g. `324123`: `μ = r_2²t_21t_24`,
+`213243`: `μ = r_2²t_21u_2`, `1234654`: `μ = u_1t_21t_32`. (For the multiplicity-free prefixes `μ = 1` occurs often: `c_0` is then
+already a polynomial combination of the `P_j`.)
+
+## 5. L4: assembly  **[proved, in the sign convention of PROOFS Prop. 6]**
+
+Write the envelopes as `S_J = X_J ⊠ C(K′·p)` and `S_{J′} = C(J·p) ⊠ Y_{K′}` with `d(x⊗y) = (−1)^{|y|}d_1x⊗y + x⊗d_2y`
+(PROOFS Prop. 6; `|·|` = homological degree = number of elements up). Then `a = C_L(J·p) ⊠ Y`, `b′ = C_R(J·p) ⊠ Y`,
+`b″ = X ⊠ C_L(K′·p)`, `c = X ⊠ C_R(K′·p)`; `b′` and `b″` have the same strands, and since `d_R = −d_J ⊗ 1` on `C_R(J·p)` (05 Prop. 3.3)
+the differentials differ exactly in the sign of the `d_J`-part: `ι := (−1)^{|U∩J|}·id` satisfies `d_{b′}ι = ιd_{b″}` (this is
+R14_15's `ι`, found there by propagation).
+
+**Lemma 5.1 (tensor extension) [proved].** For a map `T` of the right factor, `1⊗T` (no sign) satisfies
+`[d, 1⊗T] = 1⊗[d_2, T]` (`[d,X] = dX + Xd` for odd `T`, `dX − Xd` for even `T`); for a map `T` of odd homological degree of
+the left factor, `T̃ := (−1)^{|U_Y|}T⊗1` satisfies `[d, T̃] = [d_1,T]⊗1` (no sign; an even map), and for even `T` the map `T⊗1`
+(no sign) satisfies `dT̃ − T̃d = (d_1T − Td_1)⊗1`. *Proof.* Far-apart diagrams commute ((R1)); the `d_1`-components carry
+`(−1)^{|U_Y|}`, which is unchanged by a left-factor map and changes by `−1` under an odd right-factor map; in each case the
+`d_2`-terms cancel or vanish by this sign, and the `d_1`-terms combine as stated. ∎
+
+**Proposition 5.2 [proved].** Let `(R^X, H^X)` be one-stack X-data of `J·p` (`d_LR^X + R^Xd_R = 0`, `F^XR^X + [d_R, H^X] = α x_m`
+on `C_R`) and `(R^Y, H^Y)` Y-data of `K′·p` (`R^YF^Y + [d_L, H^Y] = β x_m` on `C_L`), `α, β ≠ 0` monomials up to sign, `g` their
+gcd, `λ = β/g`, `μ = −α/g`. Put `G_AB := (−1)^{|U_Y|}(R^X⊗1)ι`, `G_BC := ι(1⊗R^Y)`, `G_BB := λ(−1)^{|U_Y|}(H^X⊗1)ι + μ ι(1⊗H^Y)`. Then
+`G := λG_AB + μG_BC + G_BB` (no `A → C` part) is an anti-chain map `S_{J′} → S_J`.
+*Proof.* By Lemma 5.1, `G_AB` and `G_BC` are anti-chain (`ι` intertwines `d_{b′}`, `d_{b″}`), and with `F^X_{2st} = (−1)^{|U_Y|}F^X⊗1`,
+`F^Y_{2st} = 1⊗F^Y`: `F^X_{2st}G_AB + [d, λ^{−1}·X-part of G_BB] = (α x_m⊗1)ι`, `G_BCF^Y_{2st} + [d, μ^{−1}·Y-part] = ι(1⊗βx_m)`. These are
+14 Def. 1.0 with `x_pι`; 14 Prop. 1.1 (main statement, confirmed in R14_15 §B.1; hypotheses: `p` outermost in both stacks,
+`α, β ≠ 0`) gives the claim. ∎ (12's envelopes use the exterior signs of the global numbering; they differ from Prop. 6's by a
+vertex coboundary — PROOFS Prop. 6 note, computed — which transports `G`. 16 §3.5's relative sign `s_X = (−1)^{N_X+N_Y}` is
+the sign of `α` relative to `e_X` (`Q_m` has leading coefficient `(−1)^N e`, R14_15 cosmetic point).)
+
+So **Theorem 18.1 follows from one-stack data**: the edges (Theorem 2.8, proved) and the two homotopies with
+`α = ±M_Xe_X`, `β = ±M_Ye_Y` (L2 + L3).
+
+## 6. L5: non-triviality  **[first half proved; second half computed]**
+
+**Proposition 6.1 [proved].** `G(∅ → ∅) = ±λ·R^X(∅ → {p}) ⊗ 1`, and in the klrw basis `R^X(∅ → {p})` is the bare move of `p`
+(coefficient 1) plus terms of the bijection `(a p)`. Hence `G(∅ → ∅) ≠ 0`.
+*Proof.* At `∅` only `G_AB` has a component `∅ → ∅`. If `N_X = 0`, `R^X = Ψ` is the bare move. If `N_X = 1`: `d_L(∅) = 0`, so
+`ζ′R(∅) = Ψ(∅) + kd_R(∅) = ζ′Ψ^ψ(∅) − r_cX(∅) − r_cκ_z(∅)d_R({z,p})` (Lemma 2.2); `Ψ^ψ(∅)` is the bare move (only `p` moves; unique
+reduced word, PROOFS Lemma 1), while `X(∅)` and `κ_z(∅)d_R({z,p} → {p})` (no prefix pair has `b = z`, so only the move of `z`)
+have the bijection `(a p)`. Distinct bijections give linearly independent basis elements (F1). ∎
+
+*Not null-homotopic.* By 12 §0's criterion it suffices that the `H_0`-span `Σ_{|w′|=1}e_∅Ae_{w′}d_J(w′,∅)` in the degree of `G`
+is empty; this was found at every step examined (R09_12: all steps of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `sl_8 ω_1`; 16 §3.5:
+`H_0` test positive at all 64 steps of six cases) [computed]. A degree proof (the `ε_{k W}`- and `ε_{cc′}`-components of the
+homotopy degree; e.g. a homotopy component `∅ → {j}` with `c(j) = k_L`, `j ∈ J`, needs a `u_{k_L}` in `λ`) covers only some `j`;
+the general emptiness is **not proved**. No new two-stack run was made here (memory: 10–30 GB per 1024-vertex envelope, 16 RESUME
+NOTES; a parallel agent computes).
+
+## 7. What is proved: the theorem with its exact hypotheses
+
+**Theorem 18.2 [proved].** Let `S_{J′} → S_J` be an adjacent step of a cup brane with tree-formula envelopes (sign convention
+of PROOFS Prop. 6), `p` outermost in the left stack `J·p` of `S_{J′}` and in the right stack `K′·p` of `S_J`, and let every colour
+occur at most twice in both stack words.
+(a) *Edges.* On each side the rightward edge `R` exists by exact division: `R = Ψ` if `p` has no twin, `R = ζ′^{−1}(Ψ − d_Lk + kd_R)`
+with 14's `k` for any free linker if it has one; a free linker exists whenever the pairing identity holds at the twin, at `p`
+and at the linkers, in particular for every minuscule stack word in this range (`sl_n ω_2`, `ω_{n−2}`, the vector
+representation of `so_{2n}`, all of `D_4`, and the (M2) stacks of other minuscule posets). `R` is an anti-chain map
+`C_L → C_R` and `(1⊗G′)R = R_Φ(G′⊗1)` (Theorem 2.8, Lemma 2.1).
+(b) *Assembly.* For any one-stack homotopies `H^X` (on `C_R(J·p)`, `F^XR^X + [d_R,H^X] = αx_p`) and `H^Y` (on `C_L(K′·p)`,
+`R^YF^Y + [d_L,H^Y] = βx_p`), `α, β ≠ 0`, the map `G` of Prop. 5.2 is an anti-chain map `S_{J′} → S_J` and `G(∅→∅) ≠ 0` (Prop. 6.1).
+(c) *Homotopies, proved cases.* If `p` has no twin on a side and the prefix of that stack word is multiplicity-free, the
+homotopy of that side is the Koszul one: `H = −1⊗K` (`H_div = 0`, Prop. 4.1, least `μ` explicit). If both sides are of this
+kind, (a)–(c) give the whole gluing component (this is 12 Thm. 2.3 re-derived; the new content is (a) and (b)).
+(d) *Homotopies, partial.* For a side with a twin, the identity `ζζ′RF = P − [d_L, ζ′Rh + kΦ]` holds, (Div) is equivalent to a
+congruence for a null-homotopy of the central remainder `ρ` (Cor. 3.2), and in the intertwiner prefix world the first of the two
+divisions (3.1) is exact with an explicit Koszul homotopy (Prop. 3.3), as is the leftward division (Prop. 3.4).
+
+**Not proved** (exact list of what remains for Theorem 18.1):
+1. **(Div), second division (3.2)** — a null-homotopy `E″` of `ρ″` congruent to `M = H′_1 + Rh` modulo `ζ` — on both sides
+   (`C_L` for Y, `C_R` for X), for every one-twin stack word; also for multiplicity-free prefixes. Computed: an `H_div` exists in the
+   complete ansatz on every word tested (Computation 3.5); 16's Rule D / X′ are explicit solutions (16 §3.1–3.2′, computed).
+2. **Transfer intertwiner → tree world** for prefixes with twin pairs: polynomiality of the `G′`-conjugates of the
+   intertwiner-world homotopies. Explicit (16's dot completion (A1)) for unlinked prefix pairs; **fails** for linked prefix pairs
+   (attached swaps (A2) needed; `18_t1.py`).
+3. **Dot lemma through twin slots**: the recursion of 16 §3.0 needs items 1–2 at every twin slot of the prefix and the identity
+   `γ_n(F_nH^Y_{n,div} + H^X_{n,div}F_n) = −g_a h` (§4; 16 Lemma 3.3's hypothesis `[h,g] = 0` is false). Computed: Computation 4.2.
+4. **`H_0` non-triviality**: emptiness of the `H_0` span in the degree of `G` in general (computed at the steps examined).
+5. The translation of Prop. 5.2 from Prop. 6's sign convention to 12's global-numbering exterior signs (a vertex coboundary,
+   computed, PROOFS Prop. 6 note).
+
+*Results of Computation 3.5* (`l2_exist.log`; every line: Y side on `C_L` and X side on `C_R`):
+
+| case | words (red) | prefix twin pair | `H_div` exists (Y / X) | negative control `RF ≃ 2Q` |
+|---|---|---|---|---|
+| `D_4 ω_3` | `32412`, `32142`, `324123`, `321423` (3) | in the last two | 4/4, 4/4 | unsolvable 8/8 |
+| `sl_7 ω_2`, left stacks | `2132`, `21342`, `213452`, `213243`, `2134562` (2) | in `213243` | 5/5, 5/5 | unsolvable 10/10 |
+| `sl_7 ω_2`, right stacks | `5645`, `56435`, `564325`, `564534`, `5643215`, `5645324` (5) | in `564534`, `5645324` | 6/6, 6/6 | unsolvable 12/12 |
+| `D_6 ω_1` | `1234654`, `1234564` (1) | — | 2/2, 2/2 | unsolvable 4/4 |
+
+(Unknowns: 31–321 per equation; the first batch ran the sl_7 right-stack words with the wrong red colour 2 — those lines are
+marked void in the log; with red 2 the negative control is solvable there, as it should be for a word violating the pairing
+identity.) So (Div) holds on both sides on all 17 words (17 one-twin stack words of length ≤ 7 of three cases outside 14/16's case lists; the short ones — `2132`, `21342`, `213243`, `32142`, `324123`, … — also occur in smaller cases and in 16's test set, 16 also ran its Rule D on `1234654`, `1234564`, `2134562`, `16_logs/newwords_*.log`; the `sl_7 ω_2` right stacks `5645`–`5643215` with red 5 are in no log of 14/16), including five with a prefix twin pair; together with
+Theorem 2.8 this is an independent check of 16's claim that the division homotopy exists, but it checks existence only — not
+Rule D.
+
+## 8. Status (README format)
+
+**Proved completely** (inputs: the relations, (F1), (F1′), (F3), 06 Props. 3.2–3.5, 4.2–4.4, Def./Thm. 6.2, Lemma 5.0, 05 Prop. 3.3,
+14 Props. 1.1 (main statement), 3.1, Theorem 9; each step cites them):
+* Lemma 2.1 (exactly two linkers; a free linker exists under the pairing identity; all (M2) minuscule stack words).
+* Lemmas 2.2–2.6, Theorem 2.8: **L1** — the rightward edge is an exact division for every (M2) one-twin word with a free linker,
+  for every free linker; anti-chain; intertwines `G′` with the intertwiner-world edge. (Previously computed only: 14 §3.3, 68/70.)
+* Prop. 3.1, Cor. 3.2 (exact identity, reformulation of (Div)); Props. 3.3, 3.4 (intertwiner world: first division, leftward
+  division).
+* Prop. 4.1 (dot lemma for multiplicity-free prefixes; 16 Prop. 1.4 "if" in that case); the identity `hg − gh = −g_aζh` and the
+  corrected form of 16 Lemma 3.3 (§4).
+* Lemma 5.1, Prop. 5.2 (**L4**, assembly, in Prop. 6's sign convention); Prop. 6.1 (`G(∅→∅) ≠ 0`).
+* Theorem 18.2 (§7).
+
+**Proved assuming:** Theorem 18.1 assuming the one-stack homotopies (items 1–3 of §7) — i.e. Theorem 18.1 ⇐ (Div) on both sides
++ (Dot), and its non-triviality ⇐ the `H_0`-span emptiness.
+
+**Verified only by computation** (own scripts, exact over `ℚ`, negative controls in every test):
+* L1 ingredients (a)–(f) on all one-twin words of `sl_7 ω_2` (20), `D_6 ω_1` (8), `D_4 ω_3` (4), both linkers each (§2.5).
+* Props. 3.3, 3.4 on 6 new words (§3); existence of `H_div` on both sides for 17 words (Computation 3.5); dot lemma with the
+  least `μ` and its sharpness for 16 words (Computation 4.2).
+* `[h, x_a] = h(x_a − x_m)|_tgt` (`18_hg.py`); the conjugated dot `X_b = x_b + εr[σ_p]` for unlinked prefix pairs and its failure
+  for linked ones (`18_t1.py`).
+
+**Failed attempts / corrections.**
+* 16 Lemma 3.3 is stated under `[h, g] = 0`, which never holds when the lemma is needed (§4); corrected identity given.
+* A direct transfer of everything through `G′` by conjugating labelled dots works only for unlinked prefix pairs (§3).
+* The second division (3.2): `M mod ζ` contains exchange terms, so no Koszul `E″` exists in the naive form; not resolved.
+* A degree proof of the `H_0`-span emptiness covers only some homotopy components (§6).
+
+**Scripts** (`proofs/checks/`, `sage -python`): `18_lib.py` (one stack: `C_L, C_R`, both worlds, `Ψ`, `X`, `κ_z`, `k`, `Y_z`, `G′`,
+division), `18_l1.py` (L1, modes word / `case`), `18_l2explore.py` (Props. 3.3, 3.4; `M mod ζ`), `18_l2check.py` + `18_l2_batch.sh`,
+`18_l2_batch2.sh` (Computation 3.5), `18_l3check.py` + `18_l3_batch.sh` (Computation 4.2), `18_hg.py` (§4), `18_t1.py` (§3).
+Logs: `checks/18_logs/l1_{A6w2,D6w1,D4w3}.log`, `l2_phi_props.log`, `l2_exist.log`, `l3_exist.log`.
