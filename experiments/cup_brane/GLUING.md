@@ -349,3 +349,37 @@ the report are post-referee (not refereed). Exact statements and counts: `PROOFS
   * *Root support:* the non-root components of `sl_5 ω_2` (and `sl_6 ω_2`) are non-zero in N already at order 2
     (forced). At higher order the statement depends on choices. "Root support in a suitable gauge" remains open.
   * *What holds:* at first order, N exists and is unique at 109 distinct components computed.
+
+## 7. Update 2026-11-29: one null-homotopy per step (pointer to `proofs/16`, `18`; front `17` in progress)
+
+`proofs/16_one_stack.md` was refereed in `proofs/R16_referee.md` (no fatal error) and repaired; parts written after the report
+are post-referee (not refereed). `proofs/18_gluing_mult2.md` is **not refereed and still in progress**. Exact statements and
+counts: `PROOFS.md` §2½ (16, 18), §3 (the 16/18 rows), C10 (the update item). Notation of §§5–6.
+
+* **The picture.** By 14's reduction (§6), an adjacent gluing component is two one-stack data, one per stack: an edge `R` and a
+  homotopy `H` with `RF + [d, H] ≃ (monomial)·x_p`. 16 splits `H` into a *division part* `H_div` (`RF + [d, H_div] = Q`, the
+  renormalised bigon `Q = ⌊P/ζζ'⌋`) and a *dot lemma* for its constant term `c_0` on the prefix. 18 shows that, when every colour
+  occurs at most twice in each stack, the edge and the two division homotopies of a twin slot are **one null-homotopy of a
+  single chain endomorphism `Q̃ = Q + e·h`** of that stack's cube (a "stable envelope" of one stack; `h` the transport row), and
+  that the dot lemma is a recursion of such null-homotopies over the twin slots of the prefix.
+* **Proved.** (16, refereed) the splitting; the recursion through slots without twin; the identity behind the 2-cell at a twin
+  slot. (18, not refereed) the edge is an exact division for every one-twin stack word with a free linker, and a free linker
+  always exists in this range; any one-stack data assemble to an anti-chain gluing map with `G(∅ → ∅) ≠ 0`; the recursion
+  through a twin slot given one local statement (18 Theorem 4.4, which is what 16's computations compute). So in the seven cases
+  of 18's coverage table the gluing maps are proved outright exactly where 12 Thm. 2.3 applies (4 steps per case), and
+  otherwise only modulo:
+* **Open: (Div\*)** — at each twin slot, a null-homotopy of `Q̃` whose edge block is `R`; equivalently (Div) on both sides plus
+  the identity `F H^Y_div + H^X_div F = e·h` (16's (Θ)). **[verified]** with 16's explicit rules on 50 words and on all 26 words of
+  the smallest family F1 (one twin, otherwise multiplicity-free prefix), no counterexample; not proved even in F1 (e.g. `2132`).
+  With it, every step of `sl_4 ω_2`, and 10/12, 12/20, 12/30, 6/8, 6/8, 6/10 steps of `sl_5 ω_2`, `sl_6 ω_2`, `sl_7 ω_2`,
+  `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1` would be proved (18's coverage). Further open for the rest of the multiplicity-≤ 2 range: the
+  transfer for linked prefix twin pairs, a divisibility at the upper twin slots, and (for non-null-homotopy) the emptiness of
+  the `H_0` span.
+* **Computed (16).** Rule D (an explicit `H_div`, one twin; σ gives the other side) exact on 25 + 13 + 46 words, also as
+  reimplemented from the text by the referee and by a fresh reader; the whole component built without solver passes
+  `D² = 0` and the `H_0` test at all 64 steps of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2` (all sources),
+  among them the failing steps `sl_6 ω_2` step 0 and `D_5 ω_1` step 0 of 12, and also at `sl_5 ω_2` `S_9→S_8` with the type-II data
+  chain (all sources) and `sl_6 ω_3` step 2 (sampled) **[verified]**. Not run as whole steps: `D_5 ω_5` step 3, `sl_7 ω_2` step 0 (memory).
+* **Not covered.** Two twins (`sl_6 ω_3` step 0, `D_5 ω_5` steps 1, 18, …) and one twin without a free linker (`D_5 ω_5` steps 0,
+  19): front `proofs/17_many_twins.md`, in progress (not refereed). 16's reading of the higher components is a shape
+  observation only.

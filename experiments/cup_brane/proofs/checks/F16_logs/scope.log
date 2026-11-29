@@ -1,0 +1,20 @@
+SUMMARY A3 w2: 6 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 6, excluded 0
+SUMMARY A4 w2: 12 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 12, excluded 0
+SUMMARY D4 w1: 8 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 8, excluded 0
+SUMMARY D4 w3: 8 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 8, excluded 0
+SUMMARY D5 w1: 10 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 10, excluded 0
+SUMMARY A5 w2: 20 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 20, excluded 0
+SUMMARY A5 w3: 30 steps; N_X or N_Y >= 2: 2; N_X, N_Y <= 1: covered 28, excluded 0
+step 0 (left 5, right 4352341235): EXCLUDED: Y: no free linker; Y: prefix slots with two earlier twins [9]
+step 19 (left 5321432534, right 4): EXCLUDED: X: no free linker; X: prefix slots with two earlier twins [9]
+SUMMARY D5 w5: 20 steps; N_X or N_Y >= 2: 2; N_X, N_Y <= 1: covered 16, excluded 2
+SUMMARY A6 w2: 30 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 30, excluded 0
+step 1 (left 32, right 45634523412): EXCLUDED: Y: prefix slots with two earlier twins [9]
+step 3 (left 321, right 4563452341): EXCLUDED: Y: prefix slots with two earlier twins [9]
+step 53 (left 3214325436, right 456): EXCLUDED: X: prefix slots with two earlier twins [9]
+step 57 (left 32143254365, right 45): EXCLUDED: X: prefix slots with two earlier twins [9]
+SUMMARY A6 w3: 60 steps; N_X or N_Y >= 2: 8; N_X, N_Y <= 1: covered 48, excluded 4
+SUMMARY D6 w1: 12 steps; N_X or N_Y >= 2: 0; N_X, N_Y <= 1: covered 12, excluded 0
+A 5 3 [(0, 'Y', '345234123', 2), (29, 'X', '321432543', 2)]
+D 5 5 [(1, 'Y', '435234123', 2), (18, 'X', '532143253', 2)]
+A 6 3 [(0, 'Y', '456345234123', 2), (2, 'Y', '45634523124', 2), (4, 'Y', '4563452314', 2), (7, 'Y', '456345234', 2), (47, 'X', '321432543', 2), (54, 'X', '3214325463', 2), (58, 'X', '32143254653', 2), (59, 'X', '321432543654', 2)]

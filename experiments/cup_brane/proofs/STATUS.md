@@ -1,7 +1,8 @@
 # Proof effort: state of play
 
 Last updated 2026-11-29 (previous update 2026-11-27; rows 08, 11 after the referee report `R08_11` and its
-repair; rows 14, 15 after the referee report `R14_15` and its repair; row 16 brought up to date). `README_FOR_PROVERS.md` is the brief every
+repair; rows 14, 15 after the referee report `R14_15` and its repair; row 16 after the referee report `R16` and its
+repair; rows 17, 18 added, both in progress). `README_FOR_PROVERS.md` is the brief every
 prover and referee was given. The results are collected, with their exact hypotheses and status, in
 `../PROOFS.md` (updated on this date from the write-ups 08–13: proved statements in its §2½, computations
 in §3, conjectures in §4); `../NOTES.md` and `../GLUING.md` carry "Update" notes pointing here.
@@ -30,7 +31,9 @@ file back; it says nothing about correctness.
 | 13 | `13_recursion.md` | the recursion after a cyclic step as a formula (generator v6): all first-step and all 28 second-step cubes, 69/72 third-step cubes, 2/8 of length 10, 74/89 pieces beyond the thresholds, the whole `sl_8 ω_4` poset; three failing configuration types (several pair choices, a cycle through a block, a tadpole) | **done, not refereed.** Nothing new proved. Corrects the sign of 11's `11_transport_cyc.py` (`δ`, Def. 2.5′). One piece (`E6w1_16__7-8-11-13-14-15`) was still running at hand-over and is not counted |
 | 14 | `14_gluing_division.md` | the gluing maps by division: an adjacent gluing component in square form = an X- and a Y-datum (two one-stack problems) through `Kos(x_p)` (Prop. 1.1); rightward edges by exact division (one twin, free linker); closed formula for the normalisations `λ, μ`; the (iii) component is a dot lemma, not a division | **refereed (`R14_15`: no fatal error; sign error in the Koszul reformulation of Prop. 1.1; missing hypotheses in Props. 1.1 (`p` outermost, `α, β ≠ 0`) and 3.1 (`d'² = 0`); Cor. 1.2 overstated; §4.2's conclusion overstated), revised.** Passed the referee pass (with the repairs of hypotheses/wording): Prop. 1.1 main statement, Cor. 1.2 as the reduction (existence of the dot homotopy = 12 Thm. 2.3 for multiplicity-free blocks, computed otherwise), Prop. 2.1 (given (★)), Prop. 3.1, Lemmas 4.1 (sign `(−1)^{N_j}` corrected), 5.1, the ideal statement of §4.2 (only Koszul-form homotopies excluded). Post-referee: Lemma 1.0′ (`ι = (−1)^{|U∩J|}`) and the corrected Koszul clause (`χ_1` chain, `χ_2` anti-chain), checked at 8 components by `F14_prop11.py` (5 new) and at 12 by the referee. Computed: edges by division 68/70, `λ, μ` 110/114, "`c_0` not null-homotopic" at two words only (`124321`, and `324123` by the referee); no full generator (the (iii) component is not obtained by division) |
 | 15 | `15_gluing_data.md` | gluing data beyond the range of 12's rule: a hom-space solver for gluing maps in the normal form N of 10; N at first order at 109 distinct components; rules A (attached swaps) and M3 for 12's generator; whole branes at all orders | **refereed (`R14_15`: data re-verify; two logical gaps — mod-p inconsistency / kernels used as statements over ℚ, and "unique in the sense of 10" without the `H_0` argument; Rule A's degree filter unstated; non-root claim overstated beyond order 2; §5.3 misreported; no logs for `D_5 ω_5` step 0), revised.** Proved: nothing of substance; post-referee Lemma 1.2′ (kernel 0 + not null-homotopic ⇒ unique in 10's sense). Exact over ℚ after the revision: no N at `D_5 ω_5` step 0 (12's chains, degree of `λ` and 5 enlargements, ≤ 8 dots, 5 linker conventions, a class with `(i)(∅) ≠ 0`; rerun with logs, certificates, plus the referee's), every higher component of `sl_5 ω_2` in all conventions and `sl_6 ω_2` `S_2→S_0` (N not unique, not always existing), the `H_0` test at all 123 first-order records. Rule A (with the degree filter) and M3: computed rules; the referee's implementation passes 6 new components (`sl_8 ω_2`, `sl_7 ω_3`). Root support fails in N at order 2 (`sl_5 ω_2`, `sl_6 ω_2`); at higher order not meaningful. Counts corrected (123 records / 109 distinct, not 131); stale loader log replaced |
-| 16 | `16_one_stack.md` | the one-stack ingredients of a gluing map: the rightward edge and the null-homotopy of the renormalised bigon | **in progress** |
+| 16 | `16_one_stack.md` | the one-stack ingredients of a gluing map: the splitting of the homotopy into a division part (Div) and a dot lemma; the true components of 15's data split this way (83 components); the dot-lemma criterion (Prop. 1.4, computed); Rule D (explicit division homotopy, one twin) and Rule X′ = its σ-mirror; the recursive dot lemma with a 2-cell; the solver-free generator, `D² = 0` at 64 whole steps of six cases | **refereed (`R16`: no fatal error; Lemma 3.3 conditional — its hypothesis `[h,g] = 0` holds iff `γ_n = 0` — and used beyond it, the computed recursion resting on an unproved identity; Rule D not implementable from the text (sign of `e`, scope of (A2)); generator scope incomplete; interpretations of §§4–5 overstated; counts and labels), revised.** Passed the referee pass: the splitting of §1, the recursion through slots without twin, Lemma 3.3(a) (the identity), §3.2′(c). Post-referee: Lemma 3.3(b)–(d) (from 18 §4 and R16 §E: `[h,g] = 0 ⟺ γ_n = 0`; the 2-cell works iff (Θ) `F H^Y_div + H^X_div F = e·h`, computed on 50 words, not proved), the centrality argument in §3.0. Rule D's text repaired; reimplemented from the revised text by a fresh reader (`F16_ruled.py`): equal to the code at every source of the 25 test words and the referee's 13 new words. Referee's independent tests entered (13 new Rule D words, 143/143 dot-lemma tests, σ on 38 words with a closed form of `ε`, port reruns, default-chain words). Scope: prefix slots with two earlier twins excluded (`D_5 ω_5` steps 0, 19; `sl_7 ω_3` steps 1, 3, 53, 57) |
+| 17 | `17_many_twins.md` | the one-stack ingredients when the moving element has two or more twins, or no free linker | **in progress** |
+| 18 | `18_gluing_mult2.md` | the adjacent gluing maps when every colour occurs at most twice in each stack: edges by exact division (proved), assembly and `G(∅→∅) ≠ 0` (proved), the recursion of the dot lemma through a twin slot as a transfer through `Γ` (Theorem 4.4, proved; replaces 16 Lemma 3.3), everything reduced to the local statement (Div*) at the twin slots (open; computed) | **in progress, not refereed** (rounds 1–3 written; round 3 corrected its own Prop. 3.1) |
 
 ## What remains
 
@@ -42,8 +45,9 @@ file back; it says nothing about correctness.
    Corollary 11.2, the written-out step (a) of 12 Theorem 2.3; the existence paragraph of 08 Proposition 1.4;
    11 Lemma 4.5″ (bubble sort = basis braid), Lemma 5.4 (the referee's Lemma R.1, written into 11) and
    Corollary 5.5; 14 Lemma 1.0′ (`ι = (−1)^{|U∩J|}`) and the corrected Koszul clause of 14 Prop. 1.1 (the
-   proved statements of 14 and 15 were refereed in `R14_15_referee.md`); 15 Lemma 1.2′. 13 proves nothing new of
-   substance. (d) Computational counts that disagree inside the
+   proved statements of 14 and 15 were refereed in `R14_15_referee.md`); 15 Lemma 1.2′; 16 Lemma 3.3(b)–(d) and the
+   centrality argument of 16 §3.0 (the rest of 16 was refereed in `R16_referee.md`). 13 proves nothing new of
+   substance. (c′) 18 (whole file, not refereed; in progress) and 17 (in progress). (d) Computational counts that disagree inside the
    write-ups: 08 length 9 and 11's length-7 transport log are resolved by R08_11 (counts corrected in 08; the
    log completed by the referee, 91 of 91); 09 Thm. 2.1 / Obs. 8.4 and 10 Rule 8.1 by R09_12; open: 13 ("33
    second-step cubes" count the five words of 11 §4.8 twice, and "cyclic elements occur in 9" of the 28
@@ -61,11 +65,23 @@ file back; it says nothing about correctness.
    `D_6` poset and `E_7` beyond slot 18. A structural gauge condition replacing 08's G beyond the
    thresholds (pure pair-4-cycles). No statement about cyclic words beyond 08 Props. 1.3, 1.4 is proved.
 4. **Gluing (C10).** Fronts 14 and 15 are finished, refereed (`R14_15`) and revised; front 16 (the one-stack
-   ingredients: rightward edge and dot homotopy, on the reduction of 14 Prop. 1.1) is in progress.
-   *Open from 14, 15:*
-   * the rightward edge with two twins, or with one twin and no free linker (`sl_6 ω_3` step 0, `D_5 ω_5` step 0), and
-     whether `G_AC ≠ 0` is forced there;
-   * a formula for the (iii) component (the dot lemma for `c_0`; 14 Conj. 6.4(c));
+   ingredients) is finished, refereed (`R16`) and revised; fronts 17 (two twins, no free linker) and 18 (gluing for
+   multiplicity ≤ 2) are in progress.
+   *Open from 16, 18 (the main open statement of the gluing front):*
+   * **(Div\*)** (18 §§3.6, 7): at each one-twin slot of an (M2) stack word, a null-homotopy of `Q̃ = Q + e·h` with edge
+     block `R`; equivalently (Div) on both sides and 16's identity (Θ) `F H^Y_div + H^X_div F = e·h`. Computed (16's Rule D,
+     Rule X′) on 50 words and all 26 words of the family F1, not proved even in F1 (`2132`, `2312`). With it, 18's theorem
+     gives the gluing maps at every step whose stack words have (M2) and at most one prefix twin pair; further needed beyond:
+     the transfer for linked prefix twin pairs, the divisibility of `ω` at upper twin slots, and (for non-triviality) the
+     emptiness of the `H_0` span;
+   * a proof of 16's Rule D (it would give (Div)), of the σ-self-duality of the division edge, of the dot-lemma criterion
+     (16 Prop. 1.4; "if" proved for multiplicity-free prefixes, 18 Prop. 4.1);
+   * whole-step runs of the generator at `D_5 ω_5` step 3 and `sl_7 ω_2` step 0 (memory);
+   * referee passes for 17 and 18 once they are finished, and for the post-referee parts of 16 (Lemma 3.3(b)–(d)).
+   *Open from 14, 15 (and 17, in progress):*
+   * the rightward edge with two twins, or with one twin and no free linker (`sl_6 ω_3` steps 0, 29, `D_5 ω_5` steps 0, 1, 18,
+     19, eight steps of `sl_7 ω_3`; front 17), and whether `G_AC ≠ 0` is forced there;
+   * a formula for the (iii) component (the dot lemma for `c_0`; 14 Conj. 6.4(c)) beyond the range of 16's recursion;
    * the Koszul twists that identify the X-/Y-data with one-stack data literally (14 §1);
    * the Koszul property of the intertwiner cube (needed to turn 14 §4.2 into "strictly more null-homotopic
      elements");

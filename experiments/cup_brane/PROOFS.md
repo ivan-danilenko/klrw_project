@@ -8,6 +8,10 @@ were refereed in `proofs/R09_12_referee.md`, those of 08 and 11 in `proofs/R08_1
 were repaired (2026-11-29); 13 is not refereed. Also on 2026-11-29: the write-ups `proofs/14` (gluing by division)
 and `proofs/15` (gluing data beyond 12's rule), refereed together in `proofs/R14_15_referee.md` and repaired
 (proved statements in section 2½, computations in section 3, conjectures and refutations in section 4, under C10).
+Also on 2026-11-29: `proofs/16` (the one-stack ingredients of a gluing map), refereed in `proofs/R16_referee.md` and
+repaired, and `proofs/18` (the adjacent gluing maps when every colour occurs at most twice in each stack), **not
+refereed and still in progress**; front `proofs/17` (two twins, no free linker) is in progress and not entered here
+except as open problems (section 4, C10).
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
   in the write-up named) and has passed one independent referee pass by a separate agent inside
@@ -51,6 +55,17 @@ generator for the adjacent gluing maps and the normal form N (09, 10, 12).
   * the existence of N (10 Conjecture 9.1) at `D_5 ω_5` step 0;
   * uniqueness and existence of N for higher components (`sl_5 ω_2`, `sl_6 ω_2`);
   * root support of the higher components in N at order 2 (`sl_5 ω_2`, `sl_6 ω_2`).
+*Added 2026-11-29 (16, refereed in R16 and repaired; 18, not refereed, in progress).*
+* *Proved:*
+  * (16, refereed) the splitting of a one-stack homotopy into a division part and a dot lemma; the recursion of the dot lemma
+    through slots without twin; the identity behind the 2-cell at a twin slot;
+  * (18, **not refereed**) when every colour occurs at most twice in each stack: the rightward edge is an exact division for
+    every one-twin stack word with a free linker (a free linker always exists there); the assembly of a gluing map from any
+    one-stack homotopies, with `G(∅ → ∅) ≠ 0`; the recursion of 16 through a twin slot, given one local statement.
+* *Computed:* explicit one-stack homotopies (16's Rule D and its σ-mirror Rule X′) on 25 + 13 + 46 one-twin words; the whole
+  gluing component built without solver at 64 adjacent steps of six cases.
+* *Open:* that local statement, **(Div\*)** of 18 (computed with 16's Rule D and Rule X′ in every case tried, section 3; not
+  proved), on which the gluing theorem for multiplicity ≤ 2 now hinges; two twins and no free linker (front 17, in progress).
 *Numbering:* Lemma 1 – Proposition 8 keep their old numbers (other files cite them); new ones from 9.
 
 ---
@@ -604,6 +619,67 @@ every crossing of `m` with a twin); `ζ' = ∏_{a<m, c(a)=c(m)}(x_m − x_a)`; `
   kernel 0 and the normalised anti-chain `G ∈ M_N` is not null-homotopic (12's `H_0` criterion), then the class of `G`
   has exactly one representative in N (10's sense).
 
+*From the write-ups 16 and 18 (2026-11-29). 16 was refereed in `proofs/R16_referee.md` (no fatal error; its Lemma 3.3 used
+beyond its hypothesis; Rule D not implementable from the text as written; overstated interpretations) and repaired the same
+day; the convention is that of the 08–15 entries above. **18 is not refereed and still in progress** (rounds 1–3 written; the
+entries below are its Status section as of 2026-11-29). Notation of the 14 entry; in addition `Q := ⌊P/ζζ'⌋_{x_m} = e·x_m + c_0`
+with **`e` the `x_m`-coefficient of `Q`** (16's convention, `= (−1)^N` times 14's `e`), `R` a rightward edge (anti-chain
+`C_L → C_R`, bare move coefficient 1), `h` the transport row of Conjecture T at the last slot, (★) `Φ = ζF + hd_L − d_Rh`;
+(Div) `RF + [d_L, H_div] = Q` on `C_L`, (Div)_X `FR + [d_R, H^X_div] = Q` on `C_R`; (M2) = every colour at most twice in the
+stack word.*
+
+* **16** (`16_one_stack.md` §§1, 3; refereed: `R16`, no fatal error; repaired).
+
+  *Passed the referee pass* (repairs of wording, notation or citation only):
+  * *The splitting (16 §1):* `H^Y = μH_div − 1⊗K` with (Div) and `[d', K] = μc_0` on `C(w')` is a Y-datum
+    (`μRF + [d_L, H^Y] = μe·x_m`); given (Div), a Y-datum with normalisation `μ` exists iff `μc_0 ≃ 0` on `C_L`, for every edge
+    homotopic to `R` as well. (The sign of `e` was left open in the first version and fixed after R16.)
+  * *The recursion through slots without twin (16 §3.0):* at a slot `n` with `N_n = 0`, `R_n = Ψ_n`, `H_{n,div} = 0` and the 2-cell
+    vanishes (naturality of `X_n = Φ_n`); so for a multiplicity-free prefix the dot lemma is the Koszul one (= 12 Thm. 2.3). The
+    centrality of `g = f − γ_nQ_n` (a small gap noted by R16) is now argued in the text.
+  * *16 Lemma 3.3(a):* at a twin slot `n` (twin `a`, `ζ = x_a − x_n`), for `K_g` a null-homotopy of a central `g` on the prefix,
+    `A = 1⊗K_g`, `B = K_g⊗1`, `ω = hA + Bh`: `ζ(BF_n − F_nA) = (hg − gh) − (d_Rω + ωd_L)`, given (★).
+  * *16 §3.2′(c):* formal: if `σ(d) = εdε`, the division edge is σ-self-dual and Rule D holds, then `εσ(H_div)ε` satisfies (Div)_X.
+
+  ***Post-referee*** (written after R16, not refereed; from 18 §4 and R16 §E):
+  * *16 Lemma 3.3(b)–(d):* under (M2), `hg − gh = −g_aζh` (`g_a` the `x_a`-coefficient); in the recursion `g_a = −γ_ne`, so the
+    first version's hypothesis `[h, g] = 0` holds **iff `γ_n = 0`** (15 of the 50 twin levels of 16's computations; R16). The
+    2-cell `κ_n = −ζ^{-1}ω` (if `ω` is divisible by `ζ`) solves the recursion's block when `γ_n = 0`, and when `γ_n ≠ 0` **iff**
+    (Θ) `F_nH^Y_{n,div} + H^X_{n,div}F_n = e·h` — computed, not proved (section 3). The first version applied the lemma at all
+    twin levels and called the `γ_n`-part harmless; that was false (R16 point 1). So 16's recursion is a proof through slots
+    without twin and through twin slots with `γ_n = 0` (given the divisibility of `ω`, checked in every run), and otherwise it is
+    18 Theorem 4.4 below, given (Div) on both sides and (Θ) at that slot.
+
+* **18** (`18_gluing_mult2.md`; **not refereed; in progress**). *Proved there* (18 §8, inputs listed there: the relations, (F1),
+  (F1′), (F3), 06 Props. 3.2–3.5, 4.2–4.4, Def./Thm. 6.2, Lemma 5.0, 05 Prop. 3.3, 14 Props. 1.1 (main statement), 3.1, Theorem 9):
+  * *Lemma 2.1:* if the pairing identity holds at the twin `a`, at `m` and at the linkers, `(a, m)` has exactly two linkers and at
+    least one is free; this holds for every (M2) stack word of a minuscule poset.
+  * *Theorem 2.8 (edges):* under (M2) with one twin and any free linker `z`, `Ψ − d_Lk + kd_R ∈ ζ'·Hom(C_L, C_R)` for 14's `k`, the
+    quotient `R` is anti-chain, and `(1⊗G')R = R_Φ(G'⊗1)` (via the intertwiner prefix world, Lemmas 2.2–2.6). Previously computed
+    only (14 §3.3, 68 of 70; the 2 others have no free linker and violate (M2)).
+  * *Prop. 3.1* (corrected in 18's round 3; the round-1 form was false), *Cor. 3.2*: `ζζ'RF = P − [d_L, W♯]`,
+    `W♯ = ζ'Rh + kΦ − 2ζ'kF`, and (Div) ⟺ a null-homotopy of the central remainder `ρ = P − ζζ'Q` congruent to `W♯` modulo `ζζ'`;
+    *Props. 3.3, 3.4:* the first of the two divisions into which (Div) splits, and the leftward division, in the intertwiner
+    world; *Prop. 3.6:* (Div*) reformulated (one null-homotopy of `Q̃` ⟺ a null-homotopy of `Q` on `Cone(Φ_n)` with polynomial
+    `Γ`-conjugate).
+  * *Prop. 4.1:* the dot lemma for multiplicity-free prefixes (Koszul; the "if" half of 16 Prop. 1.4 there).
+  * *Lemma 4.2:* with `Γ = [[ζ, h],[0,1]] : Cone(Φ_n) → C(u)`, `Γ^{-1}fΓ = f + δf·h` (`δf = ζ^{-1}(f − f^τ)`), so `Q̃ := Q + e·h` is a
+    chain endomorphism of the tree cube. *Prop. 4.3:* (Div) ∧ (Div)_X ∧ (Θ) ⟺ `[D, R + diag(H^X_div, H^Y_div)] = Q̃`.
+    **Theorem 4.4:** if (i) some `𝔨_n` has `[D, 𝔨_n] = Q̃` and (ii) `ω` is divisible by `ζ`, then
+    `K_f = γ_n𝔨_n + [[−B, −ζ^{-1}ω],[0, A]]` is a polynomial null-homotopy of `f` on `C(u)` — this is what 16's recursion
+    computes. *Prop. 4.5:* `ω = 0` for a multiplicity-free prefix. *Cor. 4.6:* the dot lemma for prefixes with at most one twin
+    pair, modulo (i) at that pair.
+  * *Lemma 5.1, Prop. 5.2 (assembly):* for any one-stack data `(R^X, H^X)`, `(R^Y, H^Y)` with `α, β ≠ 0`, `G = λG_AB + μG_BC + G_BB`
+    is an anti-chain map `S_{J'} → S_J` (Prop. 6's sign convention). *Prop. 6.1:* `G(∅ → ∅) ≠ 0`.
+  * ***Theorem 18.2*** (the combination; 18 §7): for an adjacent step with `p` outermost in both stacks and (M2) in both stack
+    words, (a) the edges exist by exact division, (b) any one-stack homotopies assemble to an anti-chain `G` with
+    `G(∅→∅) ≠ 0`, (c) where `p` has no twin on a side and the prefix is multiplicity-free the homotopy is Koszul (both sides of
+    this kind: 12 Thm. 2.3 re-derived; 4 steps per case in 18's coverage table), (e) the dot lemma through one twin slot holds
+    modulo (Div*) there, (d) the partial results on (Div) above.
+  * *Proved assuming:* the gluing theorem 18.1 (the explicit `G` is anti-chain and `G(∅→∅) ≠ 0`) for multiplicity ≤ 2, assuming
+    **(Div*)** at every twin slot used, the transfer for linked prefix twin pairs and the divisibility of `ω` when a prefix has
+    two or more twin pairs (section 4, C10); not null-homotopic assuming in addition the emptiness of the `H_0` span.
+
 ---
 
 ## 3. Tier 2: finite exact computation
@@ -670,6 +746,17 @@ every crossing of `m` with a twin); `ζ' = ∏_{a<m, c(a)=c(m)}(x_m − x_a)`; `
 | Whole branes in N, all orders (Massey equation exact at every source) | `sl_4 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1` (every component unique; support = root pairs); `sl_5 ω_2` (two chain choices), `sl_6 ω_2` (78 non-zero components). 10's Rule 8.3 holds on the five branes it was tested on | klrw, 15 §5 |
 | Higher components of N, exact over ℚ in all seven linker conventions (stored lower components): **not unique** (Xin5 kernel 1 at `sl_5 ω_2` `7→4` dump chains, `6→2` canonical; kernels independent of the lower components), **not existing** in Xin5 (`4→0` dump, `3→0`, `9→6`, `9→7` canonical; `sl_6 ω_2` `2→0` in every linker convention, a 5-dimensional `mono` family) | all higher components of both `sl_5 ω_2` branes and `sl_6 ω_2` `S_2→S_0`; the other `sl_6 ω_2` components mod `p` only | klrw, 15 §5.3, `F14_massey_exact.py`; R14_15 §E.5 |
 | Non-root higher components in N are non-zero **at order 2** (forced: unique, with non-zero right-hand side from the unique first-order N) | `sl_5 ω_2`: `8→5` (dump), `4→1`, `8→4` (canonical); `sl_6 ω_2`: `4→1`, `7→3`, `9→4`, `12→7`, `13→9` (mod `p`). At order 4 (`sl_5 ω_2`) they depend on choices in non-unique lower components | klrw, 15 §5 |
+| *16 (refereed, R16).* The true first-order components split through one-stack data (converse of 14 Prop. 1.1): no `G_AC`, no mixed and no `G_BB` term moving `p` alone; tensor structure with the Koszul sign of the far block; the 166 one-stack data (Y and X) satisfy their equations on the one-stack cube | 83 components with `p` outermost (19 others skipped) of `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`, `sl_6 ω_2`, `sl_6 ω_3`, `D_5 ω_5`, `sl_7 ω_2`: **64 571** classified klrw terms (AB 11 002, BC 11 195, BB^X 20 922, BB^Y 21 452; the first version's "72 607" was wrong). *Independently:* the referee's recount from the JSON alone (0 not split; same AB, BC) | klrw, 16 §2; R16 §D.1 |
+| *16.* Dot-lemma criterion (16 Prop. 1.4): `f·id` is null-homotopic over `ℚ[r,t,u]` iff every coefficient `γ_j` of `f = Σγ_jQ_j` is a polynomial (complete homogeneous ansatz) | **160** distinct tests on 9 words (`sl_4`, `D_4`, `sl_5`, `D_4 ω_3`, `D_5` with a prefix twin pair), 27 of them decided by degree alone (the first version counted 163 lines, with 3 duplicates). *Independently:* the referee's own solver, 143 of 143 on 5 new prefixes (`E_6 ω_1` ×2, `D_6 ω_6`, `sl_8 ω_3`, `sl_9 ω_2`; 20 decided by degree); 18's own implementation, 16 words, sharp at 18 of 18 controls `μ/v`. The "if" half is proved for multiplicity-free prefixes (18 Prop. 4.1, section 2½, not refereed) | klrw, 16 §1; R16 §D.4; 18 Comp. 4.2 |
+| *16.* **Rule D** (16 §3.1: the division homotopy `H_div` on `C_L` for one twin — four primary terms D1–D4, dot completion (A1), attached swaps (A2) on the (A1)-children only, `e` the `x_m`-coefficient of `Q`): (Div) exact at every source | 25 of 25 one-twin Y words of 16's test set (19 not used for fitting; incl. the failing steps of 12 with the data chains) and 46 further words of `D_6 ω_1`, `sl_7 ω_3`, `sl_8 ω_2`. *Independently:* the referee's implementation from the text (with the two repairs of R16) equals 16's code term by term at every source of the 25; **13 new words** chosen by the referee (`E_6 ω_1` ×3, `E_6 ω_6`, `D_6 ω_6` ×4, `D_7 ω_1`, `sl_8 ω_3` ×2, `sl_9 ω_2` ×2; ≤ 10 letters, ≤ 4 interlacings) and the 3 default-chain words of the failing steps (`43523412`, `43523124`, `5645342312`) exact, every sign flip detected; a second reimplementation from the revised text by a separate reader (F16) equals 16's code at every source of the 25 + 13 words. Read literally, the first version's text failed (with 14's `e`: 8 of 8 sources of `2132`; with (A2) on all terms: 9 of the 25 words) | klrw, 16 §3.1; R16 §§B.3, D.2, D.7; `F16_fresh_cmp.py` |
+| *16.* σ on one stack (mirror ∘ transpose): `σ(d) = εdε`, the division edge σ-self-dual, **Rule X′** `H^X_div := εσ(H_div)ε` satisfies (Div)_X (16's Rule X proper only 11 of 18, failing on interlaced X words) | 40 of 40 one-twin words of the test set. *Independently* (R16): 25 + 13 words (incl. the 13 new ones): all four statements, σ an anti-automorphism on products of components, and the closed form `ε(I) = (−1)^{Σ_{i∈I}(m−i+N_i)}` (38/38; proved by hand for the `δ₀` terms only); the two-twin edge of `345234123` σ-self-dual at 256/256 | klrw, 16 §3.2′; R16 §§B.3, D.5, D.8 |
+| *16, 18.* The identity **(Θ)** `F H^Y_div + H^X_div F = e·h` (`C_R → C_L`, 16's Rule D and Rule X′, 11's transport row `h`), equivalently `Z = e·h` (18) — needed for 16's recursion at twin slots with `γ_n ≠ 0` (section 2½, 16 Lemma 3.3(d)), and the last part of (Div*) (C10) | the referee (R16 §E): at every source of `C_R` of **41 words** (the 25 test words, the 13 new words, the 3 default-chain words; directly on 9, on all via the equivalent `Ξ = ζ(Θ − e·h) = 0`), opposite sign fails at half of the sources; 18: 13 words (9 of them not among the 41: `2312`, `32412`, `324123`, `213243`, `5645`, `564534`, `5645324`, `1234654`, `12346543`), `H^X_div` negated or 0 fails at 16/16; in all, 50 words | klrw, 16 §3.4; R16 §E; 18 §4.3 (`zeh.log`) |
+| *16.* Solver-free full one-stack data (edge + homotopy with the least normalisation; dot lemma by 16's recursion with the 2-cell `−ζ^{-1}(hA + Bh)` at every twin slot) | 106 of 106 `N ≤ 1` problems of the test set, with **50 twin levels, 35 of them with `γ_n ≠ 0`** (there the success is evidence for (Θ), not a use of 16 Lemma 3.3; R16 checked `g_a = −γ_ne` at all 50); 73 of 73 words with multiplicity-free prefix by the simpler Koszul formula. *Independently* (R16): the default-chain words `43523124` (128 sources) and `5645342312` (512) | klrw, 16 §§3.3–3.4; R16 §§D.3, D.7 |
+| *16.* The generator in 12's two-stack envelopes, solver-free (`G = (−1)^{N_X+N_Y}λ(R^X, H^X) + μ(R^Y, H^Y)`): `D² = 0` by direct composition (12's `check_all`), `H_0` non-trivial, negative controls | whole steps at all sources: `sl_4 ω_2` 6/6, `sl_5 ω_2` 12/12 (+ `S_9→S_8` with the data's type-II chain), `D_4 ω_1` 8/8, `D_4 ω_3` 8/8, `D_5 ω_1` 10/10, `sl_6 ω_2` 20/20 — including the failing steps 1–4 of 12 §7; `sl_6 ω_3` step 2 on 64 sampled sources. Not run (memory): `D_5 ω_5` step 3, `sl_7 ω_2` step 0. Outside the scope: `N ≥ 2`, no free linker, prefix slots with two earlier twins (`D_5 ω_5` steps 0, 19; `sl_7 ω_3` steps 1, 3, 53, 57). *Independently:* the referee's reruns of 4 cases identical; Rule X instead of X′ fails at 12/64 (new control) | klrw, 16 §§3.5–3.6; R16 §D.6 |
+| *16.* Higher components, shapes only (coefficients not compared): `A→C` terms in every root higher component (108), in none of the 3 non-root order-2 components of `sl_5 ω_2`; 6 of the 8 order-2 non-root components (`sl_5 ω_2` 3, `sl_6 ω_2` 5) consist of terms of the shape of the linker-gauge homotopy of one edge, 2 only partly (≈ 26 % of the terms of root components have that shape too). The interpretations of 16 §4 are conjectural (R16) | stored branes of 15 | Python on 15's data, 16 §4; R16 §B.5 |
+| *16.* At the two-twin step `sl_6 ω_3` step 0 (`345234123`) the **stored representative** `G_BC/μ₀` of the edge is not polynomial (144 of 528 coefficients; `435234123`: 15 of 66; the missing factors are the colour-4 part of `μ₀`). A statement about that representative, not about the homotopy class (R16) | 2 words | klrw, 16 §5; R16 §B.5 |
+| *18 (not refereed, in progress).* Ingredients of 18 Theorem 2.8 (edge by exact division; the bracket = basis braid; Koszul homotopies; division in the intertwiner world; `κ_z` intertwines `G'` exactly), for every free linker; non-free linkers fail | all one-twin stack words of `sl_7 ω_2` (20 words, 28 pairs (word, free linker)), `D_6 ω_1` (8, 10), `D_4 ω_3` (4, 6); non-free linkers fail at 12/12, 6/6, 2/2 | klrw, 18 §2.5 |
+| *18.* (Div) on both sides in the complete ansatz (existence of `H_div`, independent of Rule D); 18 Prop. 3.1 corrected (the round-1 form fails at every source of `2132`, `2312`, `124321`); (Div*) for 16's data on the family F1 (one twin, otherwise multiplicity-free prefix) | 17 words; 5 words; all 26 F1 stack words of `sl_4 ω_2 … sl_7 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1`. Coverage: gluing map proved modulo (Div*) in F1 at 6/6, 10/12, 12/20, 12/30, 6/8, 6/8, 6/10 steps of these seven cases; proved outright at 4 steps of each | klrw, 18 §§3.5–3.6 (`l2_exist.log`, `prop31_corrected.log`, `div_F1.log`, `zeh_F1.log`, `coverage.log`) |
 | Cyclic local pieces: all tree terms present (solver's normal form); single-cycle rule fits 95 of 101 components | 32 pieces of `D_6`, `E_6`, `A_7 ω_4`. *(Superseded by the rows on `N_T^mon` above: the single-cycle rule misses four families, 08 §7.)* | klrw, `NOTES.md` §6 |
 | Identity N (07 §5.5) | 7 words in `A_2`, `A_3`, `D_4` | own engine, 07 |
 
@@ -697,6 +784,12 @@ intertwiner square of 09, Conjectures 9.1, 9.2 of 10, Conjectures 6.1, 6.2, 2.4 
 * **Settled in part:** 09's Conjecture R, by an explicit `k` for one twin with a free linker (computed, 68/70). It is
   false or needs new shapes for two twins (computed).
 * **New:** Conjecture 6.4 of 14; Rules A and M3 of 15 (computed rules).
+*Changes of 2026-11-29 (from 16, after R16, and from 18, not refereed, in progress).* All under C10.
+* **New:** (Div\*) of 18, with its part (Θ) of 16; 16's Rule D, Rule X′ and Prop. 1.4 (the dot-lemma criterion).
+* **Settled in part (proved in 18, not refereed):** 09's Conjecture R and 14 Conj. 6.4(a) as far as the existence of the exact
+  division edge goes, for one twin with a free linker under (M2).
+* **Corrected:** 16 Lemma 3.3 as first stated covered only the twin levels with `γ_n = 0`; 16's interpretations of the
+  higher components and of the two-twin edge were overstated (R16). Nothing refuted.
 
 **C1′ (tree formula; replaces C1).** For every word (any simply-laced `Γ`, any red colour) without
 cyclic configuration — equivalently (Theorem 17) avoiding T, B, N — the tree formula satisfies
@@ -891,7 +984,8 @@ higher homology (06 §9). Likewise the homology of the I-brane over `R` (02). Op
 maps are far from unique even over the polynomial algebra (`GLUING.md` §3). In progress: 09, 10.
 *Update 2026-11-29 (09, 10, 12 finished, their proved statements refereed in R09_12 and repaired; 14, the gluing maps
 by division, `proofs/14_gluing_division.md`, and 15, gluing data beyond the range of the rule, `proofs/15_gluing_data.md`,
-finished, refereed in R14_15 and repaired; front 16 (the one-stack ingredients) in progress).*
+finished, refereed in R14_15 and repaired; 16, the one-stack ingredients, refereed in R16 and repaired; fronts 17 and 18 in
+progress — see the last item of this list).*
 Notation of section 2½ (09). Known: the square picture, the edges as renormalised intertwiners and the
 coefficient rule `λe_X = μe_Y` (computed; its monomial part proved, 09 Prop. 2.2); every higher component
 is fixed up to gauge by the adjacent ones (computed, 33 pairs); for a moving colour that occurs once a
@@ -1002,6 +1096,41 @@ conjectures:
 
   *Rule M3* lowers by one the `a`-role of an element that is also the inner linker of an interlaced spectator pair.
   *Evidence:* section 3 (the referee tested 6 new components); M3 has 4 positive components and is a candidate.
+* ***Update 2026-11-29 (16, refereed in R16 and repaired; 18, not refereed, in progress; 17 in progress).*** The gluing
+  component of an adjacent step is, by 14 Prop. 1.1 and 18 Prop. 5.2 (section 2½), assembled from two one-stack data; each is an
+  edge `R` (exact division: proved under (M2), 18 Theorem 2.8, not refereed) and a homotopy `H = μH_div − 1⊗K` (division part +
+  dot lemma, 16 §1). Under (M2) the two homotopies of a twin slot and its edge combine into **one null-homotopy of a single
+  chain endomorphism `Q̃ = Q + e·h`** of the stack cube (18 Prop. 4.3 / 3.6), and the dot lemma is a recursion of such
+  null-homotopies over the twin slots of the prefix (18 Theorem 4.4).
+  * **(Div\*) (18 §§3.6, 7; the statement on which the gluing theorem for multiplicity ≤ 2 now hinges).** At every one-twin slot
+    `n` of an (M2) stack word (free linker `z`, edge `R_n` of 18 Theorem 2.8) there is a null-homotopy `𝔨_n` of `Q̃_n = Q_n + e_n·h_n`
+    on `C(w_{≤n})` whose block `C_L → C_R` is `R_n`. Equivalently: (Div) on `C_L`, (Div)_X on `C_R` and
+    `F H^Y_div + H^X_div F = e·h` up to `d_Rc + cd_L` (18 Prop. 3.6). *Evidence:* 16's Rule D and Rule X′ give it with `c = 0`
+    on every word tried — (Θ) on 50 words, (Div) on both sides on the 25 + 13 + 40 words of section 3, all 26 F1 words (18) —
+    no counterexample. *Proved of it:* the edge; the first and the leftward division in the intertwiner world (18 Props. 3.3,
+    3.4); `Θ − e·h` is a cycle (R16 §E). *Obstructed:* routes through `Cone(Φ_n)` with prefix-natural homotopies (18 §3.6:
+    8/8 non-divisible exchange coefficients at `2132`, `2312`). *Smallest open case:* family F1 (one twin, the prefix otherwise
+    multiplicity-free), e.g. `2132`, `2312`, where (Div*) is the four local rules D1–D4, Rule X and `Z = e·h`. *If proved*, with 18
+    Theorem 18.2 it gives the gluing component, anti-chain with `G(∅→∅) ≠ 0`, at every adjacent step where both stack words
+    have (M2) and every prefix has at most one twin pair (18 Cor. 4.6; 18's coverage: 6/6, 10/12, 12/20, 12/30, 6/8, 6/8,
+    6/10 steps of `sl_4 ω_2 … sl_7 ω_2`, `D_4 ω_1`, `D_4 ω_3`, `D_5 ω_1` already need it only in F1); beyond one prefix twin pair
+    also needed: the transfer for linked prefix pairs (16's (A2); 18 §3) and the divisibility of `ω` at the upper twin slots
+    (computed in all of 16's runs). Non-null-homotopy needs in addition the emptiness of the `H_0` span (computed at every step
+    examined, not proved).
+  * **16 Rule D, Rule X′** (computed rules for `H_div`, `H^X_div`, one twin; section 3) and **16 Prop. 1.4** (the dot-lemma
+    criterion) — conjectured for every one-twin step of a minuscule cup brane, resp. every stack word. Rule D (+ completion)
+    would prove (Div); a proof is open ("short", 16 RESUME NOTES; 18 §3: no derivation from the second division found).
+  * **Two twins, and one twin without free linker (front 17, in progress, not refereed).** Not covered by 16 or 18. Two twins:
+    `sl_6 ω_3` steps 0, 29, `D_5 ω_5` steps 1, 18, `sl_7 ω_3` steps 0, 2, 4, 7, 47, 54, 58, 59; no free linker: `D_5 ω_5` steps 0,
+    19 (12's default chains; `proofs/checks/F16_logs/scope.log`). Smallest cases: `sl_6 ω_3` step 0 (`345234123`) and `D_5 ω_5`
+    step 0 (`4352341235`). Also not covered by 16's recursion: prefix slots with two earlier twins (`D_5 ω_5` steps 0, 19,
+    `sl_7 ω_3` steps 1, 3, 53, 57). 17
+    reports (in progress): for `N ≥ 2` the consecutive arc never has a free linker (17 Lemma 1.1, proved there), an edge exists
+    only with its bare coefficient in a monomial ideal (computed at the two smallest cases), and edge and division homotopy exist
+    by local lifting there (computed). Whether `G_AC ≠ 0` is forced there is undecided.
+  * *Status of 09 Conjecture R and 14 Conjecture 6.4(a) after 18:* for one twin with a free linker and (M2) the explicit division
+    edge is exact and anti-chain — **proved** (18 Theorem 2.8, not refereed). That it is homotopic to the true `G_AB/λ`, `G_BC/μ`
+    is still computed only (14: equal term by term at 25 of 34; 16 §2: every stored component splits through such data).
 
 ---
 
@@ -1025,7 +1154,10 @@ conjectures:
   presentation — 09 Thm. 7.1, Prop. 8.2, Cor. 11.2, 12 Lemma 1.1, Thm. 2.3. *14 (R14_15):* formal homological algebra —
   14 Prop. 1.1 with its Koszul clause and Lemma 1.0′ (the sign rule of `formula.py`, Prop. 6); the presentation and
   (F1′) — 14 Props. 2.1 (given (★)), 3.1 (injectivity of `ζ'·`); polynomial algebra — 14 Lemma 4.1 and the ideal
-  statement of 14 §4.2; combinatorial — 14 Lemma 5.1; linear algebra — 15 Lemma 1.2′.
+  statement of 14 §4.2; combinatorial — 14 Lemma 5.1; linear algebra — 15 Lemma 1.2′. *16 (R16), 18 (not refereed):*
+  formal homological algebra — the splitting of 16 §1, 18 Lemma 5.1, Prop. 5.2, Prop. 4.3, Theorem 4.4 (given Lemma 4.2); the
+  presentation and (F1′) — 16 Lemma 3.3, 18 Lemmas 2.2–2.6, Theorem 2.8 (with 06 Thm. 6.2), Lemma 4.2, Prop. 4.5;
+  combinatorial — 18 Lemma 2.1.
 * **Tier 2** would have to be redone by verified code; every `klrw`-based row rests on the unproved
   identification of Definition A.1 with `klrw`.
 * **Fixed definitions:** §1.1 with its signs; `β` = 01 Def. B.10 (other reduced words only where
