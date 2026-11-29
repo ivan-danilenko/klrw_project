@@ -3,7 +3,7 @@
 ## RESUME NOTES (keep at the top; updated after every result)
 
 * **State: round 1 finished** (2026-11-29). §§0–8 written; every quoted number has a log in `checks/14_logs/`. One
-  long run (complete ansatz at sl_6 ω_3 step 0) was still running at hand-over, no result (see below).
+  long run (complete ansatz at sl_6 ω_3 step 0) hit its 3500 s timeout while building the ansatz: no result.
 * **Main results.**
   1. *Reduction* [proved, Prop. 1.1]: an adjacent gluing component in square form (`G_AC = 0`) is the composite of two
      one-stack maps through the Koszul complex of `x_p`; the edges `G_AB, G_BC` are the rightward edges `R` of the stacks
@@ -28,7 +28,7 @@
 * **No full solver-free generator**: the (iii) component has no formula (open), so the brief's direct-composition tests
   (a)–(c) were run only for the pieces (edges, normalisation, coefficients), not for a whole division generator.
 * **Background runs (check the logs):** `14_logs/redge_full_A5w3_s0.log` (complete ansatz, anti-chain edge with `(ii)` at
-  sl_6 ω_3 step 0; still running at hand-over), `14_logs/hsolve_A5w2_s0.log` (done: solvable), `14_logs/hsolve_D5w1_s0_pred.log`
+  sl_6 ω_3 step 0; timed out after 3500 s without output — inconclusive), `14_logs/hsolve_A5w2_s0.log` (done: solvable), `14_logs/hsolve_D5w1_s0_pred.log`
   (done: solvable), `14_logs/cmp_edge_all.log` (done).  Only the first may still be running.  Rerun commands: §8.
 * **Next (if resumed):** (a) edges for two twins / no free linker (decide whether `G_AC ≠ 0` is forced); (b) the (iii)
   component as `Σ μγ_q (1⊗(R_q+H_q))^{ext}` + division part + exchange corrections (§5.3), tested by direct composition;
@@ -232,7 +232,7 @@ sources) — exactly 10 §2.4's residual gauge between the inner- and outer-link
    ansatz. Confirmed directly (`14_check12_bc.py A 5 3 0`, log `check12_bc_A5w3_s0.log`): 12's map has no `A → C`
    component and the `b' → c` part of `d_{J'}G + Gd_J` is non-zero at 16 of 24 sampled sources, so **12's `G_BC` is
    already not an anti-chain map at this step** (its failure there is not only in the (iii) part). The complete-ansatz
-   test of existence is the pending run.
+   test of existence timed out (3500 s, still enumerating the basis): inconclusive.
 2. **One twin, no free linker:** D_5 ω_5 step 0 right stack `4352341235` (`a = 3`, linkers `5, 9` both of colour 3,
    which occurs at `2` inside). Here, too, the structured ansatz contains no anti-chain `R` with `(ii)` at the base
    vertex (log `redge_D5w5_s0.log`), and no `k` term has an admissible degree (`khom2_D5w5_s0.log`).
@@ -481,7 +481,7 @@ validated on 68; the sign `−(−1)^{#{i∈I: i>z}}` likewise.
 
 **Failed / open (smallest counterexamples).**
 1. *Rightward edge with two twins:* `2132132` (A_3 red 2, complete ansatz, no `k`); minuscule: sl_6 ω_3 step 0 right stack
-   `345234123` (no anti-chain `R` with `(ii)` in the structured ansatz; complete-ansatz run: see RESUME NOTES).
+   `345234123` (no anti-chain `R` with `(ii)` in the structured ansatz; the complete-ansatz run timed out).
 2. *One twin, no free linker:* D_5 ω_5 step 0 right stack `4352341235` (linkers `5, 9` of colour 3 with inner colour-3
    slots).
 3. *The (iii) component as a formula:* the natural division candidates fail (4.2); the expansion of 4.3 gives the leading
