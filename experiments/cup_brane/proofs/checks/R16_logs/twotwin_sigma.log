@@ -1,0 +1,2 @@
+onestack_first_A5_w3_s0.json: Y word 345234123 red 3 N=2: R~ on 256 sources; anti-chain defects 0; sigma(d)=eps d eps: 0 bad 0 incons; eps sigma(R~) eps != R~ at 0 sources (+0 outside); without eps: 140 [10.5s]
+onestack_first_D5_w5_s1_piece3.json: Y word 435234123 red 4 N=2: R~ on 37 sources; anti-chain defects 0; sigma(d)=eps d eps: 0 bad 0 incons; eps sigma(R~) eps != R~ at 37 sources (+37 outside); without eps: 37 [3.2s]

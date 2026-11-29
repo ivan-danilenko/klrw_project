@@ -1,0 +1,6 @@
+onestack_first_A5_w3_s0.json: Y word 345234123 N=2 mu0=-1*{'r_2': 2, 'r_4': 2, 't_2_1': 1, 't_2_3': 1, 't_4_3': 1, 't_4_5': 1}: 528 terms, 144 not divisible by mu0
+   missing factors: [((('r_4', 2), ('t_4_3', 1), ('t_4_5', 1)), 64), ((('r_4', 1), ('t_4_5', 1)), 48), ((('r_4', 1), ('t_4_3', 1)), 32)]
+   by source size: [(1, 2), (2, 13), (3, 34), (4, 46), (5, 34), (6, 13), (7, 2)]  with dots: 0
+onestack_first_D5_w5_s1_piece3.json: Y word 435234123 N=2 mu0=-1*{'r_2': 2, 'r_4': 2, 't_2_1': 1, 't_2_3': 1, 't_4_3': 1, 'u_4': 1, 'u_5': 1}: 66 terms, 15 not divisible by mu0
+   missing factors: [((('r_4', 2), ('t_4_3', 1), ('u_4', 1)), 7), ((('r_4', 1), ('t_4_3', 1)), 6), ((('r_4', 1), ('u_4', 1)), 2)]
+   by source size: [(1, 2), (2, 13)]  with dots: 0

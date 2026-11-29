@@ -1,0 +1,7 @@
+  xi 43523412 red 4: [h,Q] != 0 at 64, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 128 sources of C_R
+     Theta = F H^Y_div + H^X_div F = e h fails at 0; [h, x_a] = -zeta h fails at 0 (e = -r_2^2*t_2_1*t_2_3^2)
+  xi 43523124 red 4: [h,Q] != 0 at 64, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 128 sources of C_R
+     Theta = F H^Y_div + H^X_div F = e h fails at 0; [h, x_a] = -zeta h fails at 0 (e = -r_4^2*u_4*t_4_3^2)
+  xi 5645342312 red 5: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 512 sources of C_R
+     Theta = F H^Y_div + H^X_div F = e h fails at 0; [h, x_a] = -zeta h fails at 0 (e = -r_2^2*t_2_1*t_2_3^2)
+SUMMARY xi: words with Xi != 0: 0

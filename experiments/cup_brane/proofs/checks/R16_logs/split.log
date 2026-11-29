@@ -1,0 +1,10 @@
+components with p outermost: 83 (skipped, p not outermost: 19); not split: 0
+   AB   0                 9954
+   AB   X    p exchanged  1048
+   BB   X                 20795
+   BB   X    p exchanged  5059
+   BB   Y                 20511
+   BB   Y    p exchanged  7047
+   BC   0                 9870
+   BC   Y    p exchanged  1325
+total terms: 75609

@@ -1,0 +1,26 @@
+2132        A3 red 2: a=1 z=2 z'=3  fails at 0 of 8  (A1 terms 0, A2 terms 0) [0.1s]  negctrl D1:8 D2:6 D3:6 D4:6
+3243        A4 red 3: a=1 z=2 z'=3  fails at 0 of 8  (A1 terms 0, A2 terms 0) [0.1s]  negctrl D1:8 D2:6 D3:6 D4:6
+3423        A4 red 3: a=1 z=2 z'=3  fails at 0 of 8  (A1 terms 0, A2 terms 0) [0.0s]  negctrl D1:8 D2:6 D3:6 D4:6
+4534        A5 red 4: a=1 z=2 z'=3  fails at 0 of 8  (A1 terms 0, A2 terms 0) [0.1s]  negctrl D1:8 D2:6 D3:6 D4:6
+32143       A4 red 3: a=1 z=2 z'=4  fails at 0 of 16  (A1 terms 0, A2 terms 0) [0.1s]  negctrl D1:16 D2:12 D3:12 D4:12
+12432       D4 red 1: a=2 z=3 z'=4  fails at 0 of 16  (A1 terms 0, A2 terms 0) [0.2s]  negctrl D1:16 D2:12 D3:12 D4:12
+32142       D4 red 3: a=2 z=3 z'=4  fails at 0 of 16  (A1 terms 0, A2 terms 0) [0.2s]  negctrl D1:16 D2:12 D3:12 D4:12
+34213       A4 red 3: a=1 z=2 z'=3  fails at 0 of 16  (A1 terms 0, A2 terms 0) [0.1s]  negctrl D1:16 D2:12 D3:12 D4:12
+45324       A5 red 4: a=1 z=2 z'=3  fails at 0 of 16  (A1 terms 0, A2 terms 0) [0.1s]  negctrl D1:16 D2:12 D3:12 D4:12
+321432      A4 red 3: a=2 z=3 z'=5  fails at 8 of 32  (A1 terms 4, A2 terms 2) [0.6s]  negctrl D1:32 D2:26 D3:24 D4:24 A1:12 A2:8
+342312      A4 red 3: a=3 z=5 z'=4  fails at 8 of 32  (A1 terms 4, A2 terms 2) [0.5s]  negctrl D1:32 D2:26 D3:24 D4:24 A1:12 A2:8
+124321      D4 red 1: a=1 z=2 z'=5  fails at 0 of 32  (A1 terms 0, A2 terms 0) [0.4s]  negctrl D1:32 D2:24 D3:24 D4:24
+321423      D4 red 3: a=1 z=2 z'=5  fails at 0 of 32  (A1 terms 0, A2 terms 0) [0.3s]  negctrl D1:32 D2:24 D3:24 D4:24
+123543      D5 red 1: a=3 z=4 z'=5  fails at 0 of 32  (A1 terms 0, A2 terms 0) [0.5s]  negctrl D1:32 D2:24 D3:24 D4:24
+432543      A5 red 4: a=2 z=3 z'=5  fails at 8 of 32  (A1 terms 4, A2 terms 2) [0.5s]  negctrl D1:32 D2:26 D3:24 D4:24 A1:12 A2:8
+453214      A5 red 4: a=1 z=2 z'=3  fails at 0 of 32  (A1 terms 0, A2 terms 0) [0.3s]  negctrl D1:32 D2:24 D3:24 D4:24
+1235432     D5 red 1: a=2 z=3 z'=6  fails at 0 of 64  (A1 terms 0, A2 terms 0) [1.2s]  negctrl D1:64 D2:48 D3:48 D4:48
+4325143     A5 red 4: a=2 z=3 z'=6  fails at 16 of 64  (A1 terms 8, A2 terms 4) [1.3s]  negctrl D1:64 D2:52 D3:48 D4:48 A1:24 A2:16
+12354321    D5 red 1: a=1 z=2 z'=7  fails at 0 of 128  (A1 terms 0, A2 terms 0) [3.1s]  negctrl D1:128 D2:96 D3:96 D4:96
+43251432    A5 red 4: a=3 z=5 z'=7  fails at 32 of 128  (A1 terms 20, A2 terms 14) [4.2s]  negctrl D1:128 D2:104 D3:96 D4:96 A1:48 A2:36
+34523412    A5 red 3: a=4 z=7 z'=5  fails at 32 of 128  (A1 terms 20, A2 terms 14) [5.1s]  negctrl D1:128 D2:104 D3:96 D4:96 A1:48 A2:36
+34523124    A5 red 3: a=2 z=3 z'=5  fails at 32 of 128  (A1 terms 20, A2 terms 14) [3.8s]  negctrl D1:128 D2:104 D3:96 D4:96 A1:48 A2:36
+43215342    D5 red 4: a=3 z=4 z'=6  fails at 32 of 128  (A1 terms 16, A2 terms 8) [3.5s]  negctrl D1:128 D2:104 D3:96 D4:96 A1:48 A2:32
+43215324    D5 red 4: a=1 z=2 z'=6  fails at 0 of 128  (A1 terms 0, A2 terms 0) [3.4s]  negctrl D1:128 D2:96 D3:96 D4:96
+5432651432  A6 red 5: a=4 z=7 z'=9  fails at 128 of 512  (A1 terms 84, A2 terms 62) [36.9s]  negctrl D1:512 D2:416 D3:384 D4:384 A1:192 A2:144
+SUMMARY testset opts {'neg': '1'}: 25 words, exact 16

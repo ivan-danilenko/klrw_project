@@ -1,0 +1,2 @@
+step 0 (p=p1, J=[]): words X 1 (N=0) / Y 12354321 (N=1), lam=r_1^2*r_2^2*r_3^2*t_1_2^2*t_2_3^2*t_3_4*t_3_5, mu=r_2^2*r_3^2*t_2_3^2*t_3_4*t_3_5, s_X=-1: d G + G d = 0 at 256/256 sources; H_0 non-trivial: True; terms 972; negctrl None, other sign fails: True [35.2s]
+SUMMARY D5 w1: 1 steps, covered 1, pass 1, H_0 non-trivial 1

@@ -1,0 +1,27 @@
+  xi 13425465 red 1: [h,Q] != 0 at 64, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 128 sources of C_R
+  xi 13425465 red 1: [h,Q] != 0 at 64, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 64 of 128 sources of C_R
+  xi 134254365 red 1: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 134254365 red 1: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+  xi 1342543165 red 1: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 512 sources of C_R
+  xi 1342543165 red 1: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 256 of 512 sources of C_R
+  xi 6543245136 red 6: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 512 sources of C_R
+  xi 6543245136 red 6: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 256 of 512 sources of C_R
+  xi 64534213 red 6: [h,Q] != 0 at 64, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 128 sources of C_R
+  xi 64534213 red 6: [h,Q] != 0 at 64, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 64 of 128 sources of C_R
+  xi 643215432 red 6: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 643215432 red 6: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+  xi 645346213 red 6: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 645346213 red 6: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+  xi 6432154362 red 6: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 512 sources of C_R
+  xi 6432154362 red 6: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 256 of 512 sources of C_R
+  xi 1234567543 red 1: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 512 sources of C_R
+  xi 1234567543 red 1: [h,Q] != 0 at 256, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 256 of 512 sources of C_R
+  xi 321432564 red 3: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 321432564 red 3: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+  xi 567456324 red 5: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 567456324 red 5: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+  xi 213243564 red 2: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 213243564 red 2: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+  xi 786756435 red 7: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) + [h,Q] != 0 at 0 of 256 sources of C_R
+  xi 786756435 red 7: [h,Q] != 0 at 128, Xi = zeta(F H^Y_div + H^X_div F) - [h,Q] != 0 at 128 of 256 sources of C_R
+SUMMARY xi: words with Xi != 0: 0

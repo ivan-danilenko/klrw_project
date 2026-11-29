@@ -1,0 +1,30 @@
+D 6 6 64534   # new a=2 linkers=[3, 4] free=[3, 4] pairs=[(2, 5)] interlaced=[] full=False
+D 6 6 645346   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 6), (2, 5)] interlaced=[] full=False
+D 6 6 64534623   # new a=4 linkers=[5, 7] free=[7] pairs=[(1, 6), (2, 5), (4, 8)] interlaced=[((1, 6), (4, 8)), ((2, 5), (4, 8))] full=False
+D 6 6 6453462312   # new a=7 linkers=[8, 9] free=[9] pairs=[(1, 6), (2, 5), (4, 8), (7, 10)] interlaced=[((1, 6), (4, 8)), ((2, 5), (4, 8)), ((4, 8), (7, 10))] full=False
+D 6 6 64354   # new a=2 linkers=[3, 4] free=[3, 4] pairs=[(2, 5)] interlaced=[] full=True
+D 6 6 643254   # new a=2 linkers=[3, 5] free=[3, 5] pairs=[(2, 6)] interlaced=[] full=True
+D 6 6 6453423   # new a=4 linkers=[5, 6] free=[6] pairs=[(2, 5), (4, 7)] interlaced=[((2, 5), (4, 7))] full=False
+D 6 6 645342312   # new a=6 linkers=[7, 8] free=[8] pairs=[(2, 5), (4, 7), (6, 9)] interlaced=[((2, 5), (4, 7)), ((4, 7), (6, 9))] full=False
+D 6 6 6453423126   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 10), (2, 5), (4, 7), (6, 9)] interlaced=[((2, 5), (4, 7)), ((4, 7), (6, 9))] full=True
+D 6 6 643546   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 6), (2, 5)] interlaced=[] full=True
+D 6 6 6432154   # new a=2 linkers=[3, 6] free=[3, 6] pairs=[(2, 7)] interlaced=[] full=True
+D 6 6 645346213   # new a=4 linkers=[5, 7] free=[7] pairs=[(1, 6), (2, 5), (4, 9)] interlaced=[((1, 6), (4, 9)), ((2, 5), (4, 9))] full=True
+D 6 6 6432543   # new a=3 linkers=[4, 6] free=[4] pairs=[(2, 6), (3, 7)] interlaced=[((2, 6), (3, 7))] full=True
+D 6 6 645342316   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 9), (2, 5), (4, 7)] interlaced=[((2, 5), (4, 7))] full=True
+D 6 6 6432546   # new a=1 linkers=[2, 6] free=[2] pairs=[(1, 7), (2, 6)] interlaced=[] full=True
+D 6 6 64321543   # new a=3 linkers=[4, 7] free=[4] pairs=[(2, 7), (3, 8)] interlaced=[((2, 7), (3, 8))] full=True
+D 6 6 64534236   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 8), (2, 5), (4, 7)] interlaced=[((2, 5), (4, 7))] full=True
+D 6 6 64321546   # new a=1 linkers=[2, 7] free=[2] pairs=[(1, 8), (2, 7)] interlaced=[] full=True
+D 6 6 64534216   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 8), (2, 5)] interlaced=[] full=True
+D 6 6 64325436   # new a=1 linkers=[2, 6] free=[2] pairs=[(1, 8), (2, 6), (3, 7)] interlaced=[((2, 6), (3, 7))] full=True
+D 6 6 64534213   # new a=4 linkers=[5, 6] free=[6] pairs=[(2, 5), (4, 8)] interlaced=[((2, 5), (4, 8))] full=True
+D 6 6 64325463   # new a=3 linkers=[4, 6] free=[4] pairs=[(1, 7), (2, 6), (3, 8)] interlaced=[((1, 7), (3, 8)), ((2, 6), (3, 8))] full=True
+D 6 6 643215432   # new a=4 linkers=[5, 8] free=[5] pairs=[(2, 7), (3, 8), (4, 9)] interlaced=[((2, 7), (3, 8)), ((2, 7), (4, 9)), ((3, 8), (4, 9))] full=True
+D 6 6 6453426   # new a=1 linkers=[2, 5] free=[2] pairs=[(1, 7), (2, 5)] interlaced=[] full=True
+D 6 6 643215436   # new a=1 linkers=[2, 7] free=[2] pairs=[(1, 9), (2, 7), (3, 8)] interlaced=[((2, 7), (3, 8))] full=True
+D 6 6 643215463   # new a=3 linkers=[4, 7] free=[4] pairs=[(1, 8), (2, 7), (3, 9)] interlaced=[((1, 8), (3, 9)), ((2, 7), (3, 9))] full=True
+D 6 6 6453214   # new a=2 linkers=[3, 4] free=[3, 4] pairs=[(2, 7)] interlaced=[] full=True
+D 6 6 6432154326   # new a=1 linkers=[2, 7] free=[2] pairs=[(1, 10), (2, 7), (3, 8), (4, 9)] interlaced=[((2, 7), (3, 8)), ((2, 7), (4, 9)), ((3, 8), (4, 9))] full=True
+D 6 6 6432154362   # new a=4 linkers=[5, 8] free=[5] pairs=[(1, 9), (2, 7), (3, 8), (4, 10)] interlaced=[((1, 9), (4, 10)), ((2, 7), (3, 8)), ((2, 7), (4, 10)), ((3, 8), (4, 10))] full=True
+D 6 6 645324   # new a=2 linkers=[3, 4] free=[3, 4] pairs=[(2, 6)] interlaced=[] full=True

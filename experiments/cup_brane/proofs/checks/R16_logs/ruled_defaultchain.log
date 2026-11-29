@@ -1,0 +1,4 @@
+43523412    D5 red 4: a=4 z=7 z'=5  fails at 0 of 128  (A1 terms 16, A2 terms 0) [4.6s]  negctrl D1:128 D2:96 D3:96 D4:96 A1:48
+43523124    D5 red 4: a=1 z=2 z'=5  fails at 0 of 128  (A1 terms 0, A2 terms 0) [3.1s]  negctrl D1:128 D2:96 D3:96 D4:96
+5645342312  A6 red 5: a=7 z=9 z'=8  fails at 0 of 512  (A1 terms 84, A2 terms 20) [32.6s]  negctrl D1:512 D2:384 D3:384 D4:384 A1:192 A2:64
+SUMMARY R16_logs/defaultchain_list.txt opts {'a2only': '1', 'neg': '1'}: 3 words, exact 3

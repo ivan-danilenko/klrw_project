@@ -1,0 +1,6 @@
+D 7 1 12345765   # new a=5 linkers=[6, 7] free=[6, 7] pairs=[(5, 8)] interlaced=[] full=False
+D 7 1 123457654   # new a=4 linkers=[5, 8] free=[5] pairs=[(4, 9), (5, 8)] interlaced=[] full=False
+D 7 1 1234576543   # new a=3 linkers=[4, 9] free=[4] pairs=[(3, 10), (4, 9), (5, 8)] interlaced=[] full=False
+D 7 1 12345675   # new a=5 linkers=[6, 7] free=[6, 7] pairs=[(5, 8)] interlaced=[] full=True
+D 7 1 123456754   # new a=4 linkers=[5, 8] free=[5] pairs=[(4, 9), (5, 8)] interlaced=[] full=True
+D 7 1 1234567543   # new a=3 linkers=[4, 9] free=[4] pairs=[(3, 10), (4, 9), (5, 8)] interlaced=[] full=True

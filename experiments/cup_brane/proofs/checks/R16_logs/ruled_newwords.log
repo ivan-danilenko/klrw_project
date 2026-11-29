@@ -1,0 +1,14 @@
+13425465    E6 red 1: a=5 z=7 z'=6  fails at 0 of 128  (A1 terms 16, A2 terms 0) [4.1s]  negctrl D1:128 D2:96 D3:96 D4:96 A1:48
+134254365   E6 red 1: a=5 z=8 z'=6  fails at 0 of 256  (A1 terms 32, A2 terms 0) [11.6s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96
+1342543165  E6 red 1: a=5 z=9 z'=6  fails at 0 of 512  (A1 terms 64, A2 terms 0) [33.8s]  negctrl D1:512 D2:384 D3:384 D4:384 A1:192
+6543245136  E6 red 6: a=1 z=2 z'=7  fails at 0 of 512  (A1 terms 0, A2 terms 0) [18.8s]  negctrl D1:512 D2:384 D3:384 D4:384
+64534213    D6 red 6: a=4 z=6 z'=5  fails at 0 of 128  (A1 terms 16, A2 terms 0) [4.6s]  negctrl D1:128 D2:96 D3:96 D4:96 A1:48
+643215432   D6 red 6: a=4 z=5 z'=8  fails at 0 of 256  (A1 terms 40, A2 terms 8) [9.3s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96 A2:32
+645346213   D6 red 6: a=4 z=7 z'=5  fails at 0 of 256  (A1 terms 32, A2 terms 0) [11.6s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96
+6432154362  D6 red 6: a=4 z=5 z'=8  fails at 0 of 512  (A1 terms 80, A2 terms 16) [27.3s]  negctrl D1:512 D2:384 D3:384 D4:384 A1:192 A2:64
+1234567543  D7 red 1: a=3 z=4 z'=9  fails at 0 of 512  (A1 terms 0, A2 terms 0) [25.5s]  negctrl D1:512 D2:384 D3:384 D4:384
+321432564   A7 red 3: a=4 z=7 z'=5  fails at 0 of 256  (A1 terms 40, A2 terms 8) [15.3s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96 A2:32
+567456324   A7 red 5: a=4 z=7 z'=5  fails at 0 of 256  (A1 terms 40, A2 terms 8) [11.6s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96 A2:32
+213243564   A8 red 2: a=5 z=7 z'=6  fails at 0 of 256  (A1 terms 40, A2 terms 8) [11.3s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96 A2:32
+786756435   A8 red 7: a=5 z=7 z'=6  fails at 0 of 256  (A1 terms 40, A2 terms 8) [10.9s]  negctrl D1:256 D2:192 D3:192 D4:192 A1:96 A2:32
+SUMMARY R16_logs/newwords_list.txt opts {'a2only': '1', 'neg': '1'}: 13 words, exact 13
