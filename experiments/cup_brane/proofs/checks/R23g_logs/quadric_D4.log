@@ -1,0 +1,23 @@
+# watchdog: sage -python R23g_quadric.py 4 --tmax 300 | mem limit 4.0 GB | timeout 900 s | start 2026-11-30 07:42:02
+model D_4: 124 triples; per cell {'-4': 8, '-3': 16, '-2': 30, '-1': 55, '+1': 1, '+2': 2, '+3': 4, '+4': 8}
+model terms by h: [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1], total 554, 11 distinct Ext polynomials
+model by dim K: [8, 24, 33, 24, 25, 9, 1]
+cell +1: |J|=0, found 1 (model 1), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 1, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (1 comps) keys: True
+cell +2: |J|=1, found 2 (model 2), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 2, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (2 comps) keys: True
+cell +3: |J|=2, found 4 (model 4), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 4, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (4 comps) keys: True
+cell +4: |J|=3, found 8 (model 8), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 8, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (8 comps) keys: True
+cell -4: |J|=3, found 8 (model 8), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 8, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (8 comps) keys: True
+cell -3: |J|=4, found 16 (model 16), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 16, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (16 comps) keys: True
+cell -2: |J|=5, found 30 (model 30), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 30, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (30 comps) keys: True
+cell -1: |J|=6, found 55 (model 55), unfinished 0, max stratum dim 6, duplicate K 0, identified with exactly one model triple: 55, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (55 comps) keys: True
+ALL CELLS OK
+total 1s
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.24 GB

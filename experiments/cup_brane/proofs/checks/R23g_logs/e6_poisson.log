@@ -1,0 +1,23 @@
+# watchdog: sage -python R23g_e6.py --poisson | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 07:47:52
+E6 omega_1: dim V = 27, relations True, 36 positive roots; geometry: 27 fixed points
+  chart  0 (dim cell  0): 16 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2]}; Jacobian ranks [16, 16, 16]; non-zero brackets 0 [1s]
+  chart  0 (dim cell  0) CONTROL: 17 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2], 'Xc': [2]}; Jacobian ranks [17, 17, 17]; non-zero brackets 48 [2s]
+  chart  5 (dim cell  4): 16 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2]}; Jacobian ranks [16, 16, 16]; non-zero brackets 0 [3s]
+  chart  5 (dim cell  4) CONTROL: 17 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2], 'Xc': [2]}; Jacobian ranks [17, 17, 17]; non-zero brackets 48 [4s]
+  chart 12 (dim cell  8): 16 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2]}; Jacobian ranks [16, 16, 16]; non-zero brackets 0 [5s]
+  chart 12 (dim cell  8) CONTROL: 17 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2], 'Xc': [2]}; Jacobian ranks [17, 17, 17]; non-zero brackets 48 [5s]
+  chart 20 (dim cell 11): 16 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2]}; Jacobian ranks [16, 16, 16]; non-zero brackets 0 [6s]
+  chart 20 (dim cell 11) CONTROL: 17 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2], 'Xc': [2]}; Jacobian ranks [17, 17, 17]; non-zero brackets 48 [7s]
+  chart 26 (dim cell 16): 16 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2]}; Jacobian ranks [16, 16, 16]; non-zero brackets 0 [8s]
+  chart 26 (dim cell 16) CONTROL: 17 coefficient functions, z-degrees {'D1': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2, 3, 4], 'D6': [1, 2], 'D5': [1, 2, 3], 'D2': [1, 2], 'Xc': [2]}; Jacobian ranks [17, 17, 17]; non-zero brackets 48 [9s]
+A5: T^*Gr(3,6), functions in C^6 (GT, positive control): dim V = 6, relations True, 15 positive roots; geometry: 20 fixed points
+  chart  0 (dim cell  0): 9 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1]}; Jacobian ranks [9, 9, 9]; non-zero brackets 0 [9s]
+  chart  0 (dim cell  0) CONTROL: 10 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1], 'Xc': [1]}; Jacobian ranks [10, 10, 10]; non-zero brackets 27 [9s]
+  chart  7 (dim cell  4): 9 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1]}; Jacobian ranks [9, 9, 9]; non-zero brackets 0 [9s]
+  chart  7 (dim cell  4) CONTROL: 10 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1], 'Xc': [1]}; Jacobian ranks [10, 10, 10]; non-zero brackets 27 [9s]
+  chart 13 (dim cell  6): 9 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1]}; Jacobian ranks [9, 9, 9]; non-zero brackets 0 [9s]
+  chart 13 (dim cell  6) CONTROL: 10 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1], 'Xc': [1]}; Jacobian ranks [10, 10, 10]; non-zero brackets 27 [9s]
+  chart 19 (dim cell  9): 9 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1]}; Jacobian ranks [9, 9, 9]; non-zero brackets 0 [9s]
+  chart 19 (dim cell  9) CONTROL: 10 coefficient functions, z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1], 'Xc': [1]}; Jacobian ranks [10, 10, 10]; non-zero brackets 27 [9s]
+total 9s
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.33 GB

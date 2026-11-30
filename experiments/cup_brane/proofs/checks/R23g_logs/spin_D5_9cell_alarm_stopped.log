@@ -1,0 +1,2 @@
+# watchdog: sage -python R23g_spin.py --cells 14 --tmax 1500 --conormal | mem limit 4.0 GB | timeout 3600 s | start 2026-11-30 08:03:21
+# stopped by the referee at 08:16 (alarm-based version, no output after 12 min CPU; restarted with --fork)

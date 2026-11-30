@@ -1,0 +1,32 @@
+D6_w1: 26 has 1624 types (29 Ext classes); 23 has 1624 components, 1624 with IP (29 classes)
+   23's (codim, IP) multiset is a sub-multiset of 26's: True; classes where 23 exceeds 26: none
+   dims K: 26 [12, 60, 161, 252, 253, 237, 313, 234, 86, 15, 1]
+           23 [12, 60, 161, 252, 253, 237, 313, 234, 86, 15, 1]
+   dims where 23's count equals 26's: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+     dim 0: all 23 components have IP: True; Ext classes equal: True
+     dim 1: all 23 components have IP: True; Ext classes equal: True
+     dim 2: all 23 components have IP: True; Ext classes equal: True
+     dim 3: all 23 components have IP: True; Ext classes equal: True
+     dim 4: all 23 components have IP: True; Ext classes equal: True
+     dim 5: all 23 components have IP: True; Ext classes equal: True
+     dim 6: all 23 components have IP: True; Ext classes equal: True
+     dim 7: all 23 components have IP: True; Ext classes equal: True
+     dim 8: all 23 components have IP: True; Ext classes equal: True
+     dim 9: all 23 components have IP: True; Ext classes equal: True
+     dim 10: all 23 components have IP: True; Ext classes equal: True
+D5_w5: 26 has 1630 types (33 Ext classes); 23 has 1479 components, 1354 with IP (26 classes)
+   23's (codim, IP) multiset is a sub-multiset of 26's: True; classes where 23 exceeds 26: none
+   dims K: 26 [16, 80, 170, 206, 315, 288, 255, 165, 108, 26, 1]
+           23 [16, 80, 170, 206, 315, 288, 242, 128, 34, 0, 0]
+   dims where 23's count equals 26's: [0, 1, 2, 3, 4, 5]
+     dim 0: all 23 components have IP: True; Ext classes equal: True
+     dim 1: all 23 components have IP: True; Ext classes equal: True
+     dim 2: all 23 components have IP: True; Ext classes equal: True
+     dim 3: all 23 components have IP: True; Ext classes equal: True
+     dim 4: all 23 components have IP: True; Ext classes equal: True
+     dim 5: all 23 components have IP: True; Ext classes equal: True
+A6_w3 (sl_7 omega_3): 26 has 7914 types (49 Ext classes); 23 has 3574 components, 3565 with IP (36 classes)
+   23's (codim, IP) multiset is a sub-multiset of 26's: True; classes where 23 exceeds 26: none
+   dims K: 26 [35, 210, 455, 903, 1193, 1374, 1338, 1062, 736, 394, 171, 42, 1]
+           23 [32, 177, 365, 640, 752, 718, 527, 278, 82, 3, 0, 0, 0]
+   dims where 23's count equals 26's: []

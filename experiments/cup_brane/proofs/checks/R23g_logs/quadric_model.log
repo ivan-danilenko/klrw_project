@@ -1,0 +1,13 @@
+model D_4: 124 triples; per cell {'-4': 8, '-3': 16, '-2': 30, '-1': 55, '+1': 1, '+2': 2, '+3': 4, '+4': 8}
+model terms by h: [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1], total 554, 11 distinct Ext polynomials
+model by dim K: [8, 24, 33, 24, 25, 9, 1]
+model D_5: 449 triples; per cell {'-5': 16, '-4': 32, '-3': 60, '-2': 110, '-1': 200, '+1': 1, '+2': 2, '+3': 4, '+4': 8, '+5': 16}
+model terms by h: [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1], total 2854, 18 distinct Ext polynomials
+model by dim K: [10, 40, 81, 90, 73, 91, 51, 12, 1]
+model D_6: 1624 triples; per cell {'-6': 32, '-5': 64, '-4': 120, '-3': 220, '-2': 400, '-1': 725, '+1': 1, '+2': 2, '+3': 4, '+4': 8, '+5': 16, '+6': 32}
+model terms by h: [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1], total 14020, 29 distinct Ext polynomials
+model by dim K: [12, 60, 161, 252, 253, 237, 313, 234, 86, 15, 1]
+23 thr_D6_w1.json: terms equal: True; Ext multiset equal: True
+26 terms_D6_w1.json keys: ['case', 'ntypes', 'cover', 'cover_type', 'hmax', 'types', 'terms_by_h']
+26 terms: [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1] ; equal to mine: True
+26 Ext multiset (1624 types) equal to my model's: True

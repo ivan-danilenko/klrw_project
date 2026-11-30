@@ -1,0 +1,21 @@
+# watchdog: sage -python R23g_e6.py --cells 8 9 10 11 12 13 14 15 16 --tmax 600 --conormal | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 07:55:57
+   conormal (T^*_K X in Lambda): 64 of 64; distinct K (full ideals): 64; control (duality shifted) passes 1 of 40
+E6 cell 8 (dim 6): found 64, predicted 64, 23 found 64, unfinished strata 0, max stratum dim 16, duplicate K 0 [6s]
+   conormal (T^*_K X in Lambda): 60 of 60; distinct K (full ideals): 60; control (duality shifted) passes 1 of 40
+E6 cell 9 (dim 6): found 60, predicted 60, 23 found 60, unfinished strata 0, max stratum dim 16, duplicate K 0 [5s]
+   conormal (T^*_K X in Lambda): 120 of 120; distinct K (full ideals): 120; control (duality shifted) passes 1 of 40
+E6 cell 10 (dim 7): found 120, predicted 120, 23 found 120, unfinished strata 0, max stratum dim 16, duplicate K 0 [9s]
+   conormal (T^*_K X in Lambda): 110 of 110; distinct K (full ideals): 110; control (duality shifted) passes 1 of 40
+E6 cell 11 (dim 7): found 110, predicted 110, 23 found 110, unfinished strata 0, max stratum dim 16, duplicate K 0 [9s]
+   conormal (T^*_K X in Lambda): 220 of 220; distinct K (full ideals): 220; control (duality shifted) passes 1 of 40
+E6 cell 12 (dim 8): found 220, predicted 220, 23 found 220, unfinished strata 0, max stratum dim 16, duplicate K 0 [16s]
+   conormal (T^*_K X in Lambda): 220 of 220; distinct K (full ideals): 220; control (duality shifted) passes 1 of 40
+E6 cell 13 (dim 8): found 220, predicted 220, 23 found 220, unfinished strata 0, max stratum dim 16, duplicate K 0 [16s]
+   conormal (T^*_K X in Lambda): 200 of 200; distinct K (full ideals): 200; control (duality shifted) passes 1 of 40
+E6 cell 14 (dim 8): found 200, predicted 200, 23 found 200, unfinished strata 0, max stratum dim 16, duplicate K 0 [15s]
+   conormal (T^*_K X in Lambda): 404 of 404; distinct K (full ideals): 404; control (duality shifted) passes 1 of 40
+E6 cell 15 (dim 9): found 404, predicted 404, 23 found 404, unfinished strata 0, max stratum dim 16, duplicate K 0 [31s]
+   conormal (T^*_K X in Lambda): 400 of 400; distinct K (full ideals): 400; control (duality shifted) passes 1 of 40
+E6 cell 16 (dim 9): found 400, predicted 400, 23 found 400, unfinished strata 0, max stratum dim 16, duplicate K 0 [29s]
+total 136s
+# watchdog: exit 0 after 138 s, peak resident memory of the process tree 0.34 GB

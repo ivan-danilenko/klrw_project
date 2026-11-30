@@ -1,0 +1,59 @@
+# watchdog: sage -python R23g_e6.py --cells 17 --tmax 1200 | mem limit 4.0 GB | timeout 2700 s | start 2026-11-30 07:49:44
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1970, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:13868)
+KeyError: (('', None, None, False), ())
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: Error raised calling singular function
+Exception ignored in: 'sage.libs.singular.function.LibraryCallHandler.handle_call'
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/polynomial/multi_polynomial_ideal.py", line 559, in _groebner_basis_libsingular
+    S = groebner(self)
+        ^^^^^^^^^^^^^^
+RuntimeError: Error raised calling singular function
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1970, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:13868)
+KeyError: (('', None, None, False), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R23g_e6.py", line 251, in <module>
+    pcol = [gab[r_, kpt] for r_ in range(dW)]
+
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R23g_e6.py", line 233, in main
+    comps, unf, maxdim = DEC.decompose_cell(Rb, cellv, list(Rb.gens()[len(T):]), eqs, wt, 16, tmax=tmax)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R23g_decomp.py", line 72, in decompose_cell
+    if I.is_one():
+       ^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/categories/monoids.py", line 291, in is_one
+    return self == self.parent().one()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/structure/richcmp.pyx", line 273, in sage.structure.richcmp.slot_tp_richcompare (build/cythonized/sage/structure/richcmp.c:4371)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/polynomial/multi_polynomial_ideal.py", line 4150, in __richcmp__
+    or self.groebner_basis().is_in_cache()):
+       ^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/cachefunc.pyx", line 1975, in sage.misc.cachefunc.CachedMethodCaller.__call__ (build/cythonized/sage/misc/cachefunc.c:14004)
+  File "sage/misc/cachefunc.pyx", line 1851, in sage.misc.cachefunc.CachedMethodCaller._instance_call (build/cythonized/sage/misc/cachefunc.c:13452)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/qqbar_decorators.py", line 98, in wrapper
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/polynomial/multi_polynomial_ideal.py", line 4680, in groebner_basis
+    gb = self._groebner_basis_libsingular("groebner", deg_bound=deg_bound, mult_bound=mult_bound, *args, **kwds)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/libs/singular/standard_options.py", line 143, in wrapper
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/rings/polynomial/multi_polynomial_ideal.py", line 559, in _groebner_basis_libsingular
+    S = groebner(self)
+        ^^^^^^^^^^^^^^
+  File "sage/libs/singular/function.pyx", line 1304, in sage.libs.singular.function.SingularFunction.__call__ (build/cythonized/sage/libs/singular/function.cpp:21963)
+  File "sage/libs/singular/function.pyx", line 1490, in sage.libs.singular.function.call_function (build/cythonized/sage/libs/singular/function.cpp:23974)
+RuntimeError: error in Singular function call 'groebner':
+`basering` is undefined
+error occurred in or before standard.lib::groebner line 871: `  def P=basering;`
+# watchdog: exit 1 after 1230 s, peak resident memory of the process tree 0.45 GB

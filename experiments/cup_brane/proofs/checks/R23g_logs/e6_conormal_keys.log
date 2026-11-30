@@ -1,0 +1,54 @@
+# watchdog: sage -python R23g_e6.py --cells 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 --tmax 600 --conormal | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 07:58:35
+   conormal (T^*_K X in Lambda): 1 of 1; distinct K (full ideals): 1; control (duality shifted) passes 1 of 1
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (1 distinct of 1)
+E6 cell 0 (dim 0): found 1, predicted 1, 23 found 1, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+   conormal (T^*_K X in Lambda): 2 of 2; distinct K (full ideals): 2; control (duality shifted) passes 1 of 2
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (2 distinct of 2)
+E6 cell 1 (dim 1): found 2, predicted 2, 23 found 2, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+   conormal (T^*_K X in Lambda): 4 of 4; distinct K (full ideals): 4; control (duality shifted) passes 1 of 4
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (4 distinct of 4)
+E6 cell 2 (dim 2): found 4, predicted 4, 23 found 4, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+   conormal (T^*_K X in Lambda): 8 of 8; distinct K (full ideals): 8; control (duality shifted) passes 1 of 8
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (8 distinct of 8)
+E6 cell 3 (dim 3): found 8, predicted 8, 23 found 8, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+   conormal (T^*_K X in Lambda): 16 of 16; distinct K (full ideals): 16; control (duality shifted) passes 1 of 16
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (16 distinct of 16)
+E6 cell 4 (dim 4): found 16, predicted 16, 23 found 16, unfinished strata 0, max stratum dim 16, duplicate K 0 [3s]
+   conormal (T^*_K X in Lambda): 16 of 16; distinct K (full ideals): 16; control (duality shifted) passes 1 of 16
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (16 distinct of 16)
+E6 cell 5 (dim 4): found 16, predicted 16, 23 found 16, unfinished strata 0, max stratum dim 16, duplicate K 0 [3s]
+   conormal (T^*_K X in Lambda): 32 of 32; distinct K (full ideals): 32; control (duality shifted) passes 1 of 32
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (32 distinct of 32)
+E6 cell 6 (dim 5): found 32, predicted 32, 23 found 32, unfinished strata 0, max stratum dim 16, duplicate K 0 [4s]
+   conormal (T^*_K X in Lambda): 32 of 32; distinct K (full ideals): 32; control (duality shifted) passes 1 of 32
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (32 distinct of 32)
+E6 cell 7 (dim 5): found 32, predicted 32, 23 found 32, unfinished strata 0, max stratum dim 16, duplicate K 0 [4s]
+   conormal (T^*_K X in Lambda): 64 of 64; distinct K (full ideals): 64; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (64 distinct of 64)
+E6 cell 8 (dim 6): found 64, predicted 64, 23 found 64, unfinished strata 0, max stratum dim 16, duplicate K 0 [7s]
+   conormal (T^*_K X in Lambda): 60 of 60; distinct K (full ideals): 60; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (60 distinct of 60)
+E6 cell 9 (dim 6): found 60, predicted 60, 23 found 60, unfinished strata 0, max stratum dim 16, duplicate K 0 [6s]
+   conormal (T^*_K X in Lambda): 120 of 120; distinct K (full ideals): 120; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (120 distinct of 120)
+E6 cell 10 (dim 7): found 120, predicted 120, 23 found 120, unfinished strata 0, max stratum dim 16, duplicate K 0 [10s]
+   conormal (T^*_K X in Lambda): 110 of 110; distinct K (full ideals): 110; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (110 distinct of 110)
+E6 cell 11 (dim 7): found 110, predicted 110, 23 found 110, unfinished strata 0, max stratum dim 16, duplicate K 0 [9s]
+   conormal (T^*_K X in Lambda): 220 of 220; distinct K (full ideals): 220; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (220 distinct of 220)
+E6 cell 12 (dim 8): found 220, predicted 220, 23 found 220, unfinished strata 0, max stratum dim 16, duplicate K 0 [17s]
+   conormal (T^*_K X in Lambda): 220 of 220; distinct K (full ideals): 220; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (220 distinct of 220)
+E6 cell 13 (dim 8): found 220, predicted 220, 23 found 220, unfinished strata 0, max stratum dim 16, duplicate K 0 [16s]
+   conormal (T^*_K X in Lambda): 200 of 200; distinct K (full ideals): 200; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (199 distinct of 200)
+E6 cell 14 (dim 8): found 200, predicted 200, 23 found 200, unfinished strata 0, max stratum dim 16, duplicate K 0 [18s]
+   conormal (T^*_K X in Lambda): 404 of 404; distinct K (full ideals): 404; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (404 distinct of 404)
+E6 cell 15 (dim 9): found 404, predicted 404, 23 found 404, unfinished strata 0, max stratum dim 16, duplicate K 0 [35s]
+   conormal (T^*_K X in Lambda): 400 of 400; distinct K (full ideals): 400; control (duality shifted) passes 1 of 40
+   keys (fixed points, dim K) = 23's (ip_E6_cells0_16.json): True (398 distinct of 400)
+E6 cell 16 (dim 9): found 400, predicted 400, 23 found 400, unfinished strata 0, max stratum dim 16, duplicate K 0 [34s]
+total 172s
+# watchdog: exit 0 after 174 s, peak resident memory of the process tree 0.39 GB

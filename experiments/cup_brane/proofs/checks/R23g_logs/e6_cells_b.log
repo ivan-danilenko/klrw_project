@@ -1,0 +1,12 @@
+# watchdog: sage -python R23g_e6.py --cells 8 9 10 11 12 13 14 15 16 --tmax 600 | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 07:48:32
+E6 cell 8 (dim 6): found 64, predicted 64, 23 found 64, unfinished strata 0, max stratum dim 16, duplicate K 0 [3s]
+E6 cell 9 (dim 6): found 60, predicted 60, 23 found 60, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+E6 cell 10 (dim 7): found 120, predicted 120, 23 found 120, unfinished strata 0, max stratum dim 16, duplicate K 0 [4s]
+E6 cell 11 (dim 7): found 110, predicted 110, 23 found 110, unfinished strata 0, max stratum dim 16, duplicate K 0 [4s]
+E6 cell 12 (dim 8): found 220, predicted 220, 23 found 220, unfinished strata 0, max stratum dim 16, duplicate K 0 [8s]
+E6 cell 13 (dim 8): found 220, predicted 220, 23 found 220, unfinished strata 0, max stratum dim 16, duplicate K 0 [8s]
+E6 cell 14 (dim 8): found 200, predicted 200, 23 found 200, unfinished strata 0, max stratum dim 16, duplicate K 0 [7s]
+E6 cell 15 (dim 9): found 404, predicted 404, 23 found 404, unfinished strata 0, max stratum dim 16, duplicate K 0 [15s]
+E6 cell 16 (dim 9): found 400, predicted 400, 23 found 400, unfinished strata 0, max stratum dim 16, duplicate K 0 [14s]
+total 66s
+# watchdog: exit 0 after 68 s, peak resident memory of the process tree 0.31 GB

@@ -1,0 +1,26 @@
+# watchdog: sage -python R23g_etatest.py | mem limit 4.0 GB | timeout 2400 s | start 2026-11-30 08:06:03
+Q^10: keys 1609 (mine) / 1609 (23); keys with equal IP multisets: 1609 of 1609
+Gr(3,6) singular pairs (2778), recursion of 23_etarec.eta vs round 6, by factor (vars, dim): [97s]
+   ((4, 3),): {'agree': 604, 'refused: ValueError': 1300, 'refused: AssertionError': 2}
+   ((6, 4),): {'agree': 235, 'refused: AssertionError': 5, 'refused: ValueError': 192}
+   ((6, 5),): {'refused: ValueError': 8}
+   ((7, 5),): {'refused: ValueError': 120}
+   ((8, 5),): {'refused: ValueError': 200}
+   ((8, 7),): {'refused: ValueError': 72}
+   ((9, 5),): {'agree': 20}
+   ((9, 8),): {'refused: ValueError': 20}
+   total: {'agree': 859, 'refused: ValueError': 1912, 'refused: AssertionError': 7}
+# watchdog: exit 0 after 101 s, peak resident memory of the process tree 0.41 GB
+# watchdog: sage -python R23g_etatest.py | mem limit 4.0 GB | timeout 2400 s | start 2026-11-30 08:07:57
+Q^10: keys 1609 (mine) / 1609 (23); keys with equal IP multisets: 1609 of 1609
+Gr(3,6) singular pairs (2778), recursion of 23_etarec.eta vs round 6, by factor (vars, dim): [152s]
+   ((4, 3),): {'whole cone: agree': 604, 'factor-wise: agree': 1906, 'whole cone: refused ValueError': 1300, 'whole cone: refused AssertionError': 2}
+   ((6, 4),): {'whole cone: agree': 235, 'factor-wise: agree': 432, 'whole cone: refused AssertionError': 5, 'whole cone: refused ValueError': 192}
+   ((6, 5),): {'whole cone: refused ValueError': 8, 'factor-wise: agree': 8}
+   ((7, 5),): {'whole cone: refused ValueError': 120, 'factor-wise: refused ValueError': 120}
+   ((8, 5),): {'whole cone: refused ValueError': 200, 'factor-wise: refused ValueError': 200}
+   ((8, 7),): {'whole cone: refused ValueError': 72, 'factor-wise: refused ValueError': 72}
+   ((9, 5),): {'whole cone: agree': 20, 'factor-wise: agree': 20}
+   ((9, 8),): {'whole cone: refused ValueError': 20, 'factor-wise: refused ValueError': 20}
+   total: {'whole cone: agree': 859, 'factor-wise: agree': 2366, 'whole cone: refused ValueError': 1912, 'whole cone: refused AssertionError': 7, 'factor-wise: refused ValueError': 412}
+# watchdog: exit 0 after 156 s, peak resident memory of the process tree 0.44 GB

@@ -1,0 +1,31 @@
+# watchdog: sage -python R23g_spin.py --cells 0 1 2 3 4 5 6 7 8 9 10 11 12 13 --tmax 600 --conormal | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 08:02:53
+D5 cell +++++ (index 0, dim 0): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 1, predicted 1, 23 found 1; unfinished strata 0; max stratum dim 10; distinct K 1; by dim K [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; conormal 1 [0s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell +++-- (index 1, dim 1): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 2, predicted 2, 23 found 2; unfinished strata 0; max stratum dim 10; distinct K 2; by dim K [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]; conormal 2 [0s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell ++-+- (index 2, dim 2): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 4, predicted 4, 23 found 4; unfinished strata 0; max stratum dim 10; distinct K 4; by dim K [1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]; conormal 4 [0s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell ++--+ (index 3, dim 3): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 8, predicted 8, 23 found 8; unfinished strata 0; max stratum dim 10; distinct K 8; by dim K [1, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0]; conormal 8 [0s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell +-++- (index 4, dim 3): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 8, predicted 8, 23 found 8; unfinished strata 0; max stratum dim 10; distinct K 8; by dim K [1, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0]; conormal 8 [0s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell +-+-+ (index 5, dim 4): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 16, predicted 16, 23 found 16; unfinished strata 0; max stratum dim 10; distinct K 16; by dim K [1, 4, 6, 4, 1, 0, 0, 0, 0, 0, 0]; conormal 16 [1s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell -+++- (index 6, dim 4): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 16, predicted 16, 23 found 16; unfinished strata 0; max stratum dim 10; distinct K 16; by dim K [1, 4, 6, 4, 1, 0, 0, 0, 0, 0, 0]; conormal 16 [1s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell +--++ (index 7, dim 5): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 30, predicted 30, 23 found 30; unfinished strata 0; max stratum dim 10; distinct K 30; by dim K [1, 5, 8, 9, 6, 1, 0, 0, 0, 0, 0]; conormal 30 [1s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell -++-+ (index 8, dim 5): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 32, predicted 32, 23 found 32; unfinished strata 0; max stratum dim 10; distinct K 32; by dim K [1, 5, 10, 10, 5, 1, 0, 0, 0, 0, 0]; conormal 32 [1s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell +---- (index 9, dim 6): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 55, predicted 55, 23 found 55; unfinished strata 0; max stratum dim 10; distinct K 55; by dim K [1, 6, 12, 9, 18, 8, 1, 0, 0, 0, 0]; conormal 55 [1s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell -+-++ (index 10, dim 6): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 60, predicted 60, 23 found 60; unfinished strata 0; max stratum dim 10; distinct K 60; by dim K [1, 6, 13, 17, 15, 7, 1, 0, 0, 0, 0]; conormal 60 [1s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell -+--- (index 11, dim 7): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 110, predicted 110, 23 found 110; unfinished strata 0; max stratum dim 10; distinct K 110; by dim K [1, 7, 18, 21, 27, 26, 9, 1, 0, 0, 0]; conormal 110 [3s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell --+++ (index 12, dim 7): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 110, predicted 110, 23 found 110; unfinished strata 0; max stratum dim 10; distinct K 110; by dim K [1, 7, 15, 26, 29, 21, 10, 1, 0, 0, 0]; conormal 110 [3s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+D5 cell --+-- (index 13, dim 8): equations 10 (z-degrees {'D1': [1], 'D2': [1, 2], 'D3': [1, 2, 3], 'D4': [1, 2], 'D5': [1, 2]}); found 202, predicted 202, 23 found 202; unfinished strata 0; max stratum dim 10; distinct K 202; by dim K [1, 8, 21, 31, 49, 41, 38, 12, 1, 0, 0]; conormal 202 [5s]
+   keys = 23's keys (ip_Dspin_5_combined.json): True; mine not in 23's: 0; 23's not in mine: 0
+total 18s
+# watchdog: exit 0 after 20 s, peak resident memory of the process tree 0.27 GB

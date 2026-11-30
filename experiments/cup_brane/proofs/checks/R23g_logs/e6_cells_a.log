@@ -1,0 +1,20 @@
+# watchdog: sage -python R23g_e6.py --cells 0 1 2 3 4 5 6 7 --tmax 300 | mem limit 4.0 GB | timeout 1500 s | start 2026-11-30 07:48:13
+E6 cell 0 (dim 0): found 1, predicted 1, 23 found 1, unfinished strata 0, max stratum dim 16, duplicate K 0 [1s]
+E6 cell 1 (dim 1): found 2, predicted 2, 23 found 2, unfinished strata 0, max stratum dim 16, duplicate K 0 [1s]
+E6 cell 2 (dim 2): found 4, predicted 4, 23 found 4, unfinished strata 0, max stratum dim 16, duplicate K 0 [1s]
+E6 cell 3 (dim 3): found 8, predicted 8, 23 found 8, unfinished strata 0, max stratum dim 16, duplicate K 0 [1s]
+E6 cell 4 (dim 4): found 16, predicted 16, 23 found 16, unfinished strata 0, max stratum dim 16, duplicate K 0 [1s]
+E6 cell 5 (dim 4): found 16, predicted 16, 23 found 16, unfinished strata 0, max stratum dim 16, duplicate K 0 [1s]
+E6 cell 6 (dim 5): found 32, predicted 32, 23 found 32, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+E6 cell 7 (dim 5): found 32, predicted 32, 23 found 32, unfinished strata 0, max stratum dim 16, duplicate K 0 [2s]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R23g_e6.py", line 247, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R23g_e6.py", line 220, in main
+    R, T, a, bb, z, D, scale = chart(M, kpt, K0, funcs_E6)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R23g_e6.py", line 107, in chart
+    b0 = Mg.W[kpt]
+         ~~~~^^^^^
+IndexError: list index out of range
+# watchdog: exit 1 after 14 s, peak resident memory of the process tree 0.29 GB

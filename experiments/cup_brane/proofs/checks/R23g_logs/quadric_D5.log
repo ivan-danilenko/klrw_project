@@ -1,0 +1,27 @@
+# watchdog: sage -python R23g_quadric.py 5 --tmax 600 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 07:42:10
+model D_5: 449 triples; per cell {'-5': 16, '-4': 32, '-3': 60, '-2': 110, '-1': 200, '+1': 1, '+2': 2, '+3': 4, '+4': 8, '+5': 16}
+model terms by h: [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1], total 2854, 18 distinct Ext polynomials
+model by dim K: [10, 40, 81, 90, 73, 91, 51, 12, 1]
+cell +1: |J|=0, found 1 (model 1), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 1, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (1 comps) keys: True
+cell +2: |J|=1, found 2 (model 2), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 2, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (2 comps) keys: True
+cell +3: |J|=2, found 4 (model 4), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 4, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (4 comps) keys: True
+cell +4: |J|=3, found 8 (model 8), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 8, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (8 comps) keys: True
+cell +5: |J|=4, found 16 (model 16), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 16, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (16 comps) keys: True
+cell -5: |J|=4, found 16 (model 16), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 16, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (16 comps) keys: True
+cell -4: |J|=5, found 32 (model 32), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 32, triples used twice: 0 [0s]
+    keys = model keys: True; keys = 23's (32 comps) keys: True
+cell -3: |J|=6, found 60 (model 60), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 60, triples used twice: 0 [1s]
+    keys = model keys: True; keys = 23's (60 comps) keys: True
+cell -2: |J|=7, found 110 (model 110), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 110, triples used twice: 0 [1s]
+    keys = model keys: True; keys = 23's (110 comps) keys: True
+cell -1: |J|=8, found 200 (model 200), unfinished 0, max stratum dim 8, duplicate K 0, identified with exactly one model triple: 200, triples used twice: 0 [2s]
+    keys = model keys: True; keys = 23's (200 comps) keys: True
+ALL CELLS OK
+total 5s
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.24 GB
