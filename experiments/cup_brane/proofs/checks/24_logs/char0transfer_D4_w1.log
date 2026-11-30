@@ -1,0 +1,8 @@
+# watchdog: sage -python 24_char0transfer.py D4_w1 | mem limit 4.0 GB | timeout 600 s | start 2026-11-30 03:09:34
+D4_w1: 288 vertex states; 21 types 124 (mod 134217689, char-0 certified at vertex states); 23 simples 124 (characters at all 5040 states, mod 2147483647)
+  (gamma) vertex characters of the r8 types = those of the R21c-certified round-6 types (as sets; round 6 stores one row per probe, 298 rows): True (124 distinct / 124 types)
+  (alpha) orientation +1: every 21 type matches exactly one 23 simple by its vertex character, bijectively: True (unmatched 21 types 0; 23 simples with a non-unique vertex character 0)
+  (beta) q = 1: rank of the 124 x 288 matrix of vertex characters = 124 (full: True)
+  every 23 simple is non-zero at some vertex state: True
+SUMMARY D4_w1: alpha True, beta True
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.20 GB

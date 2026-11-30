@@ -1,0 +1,19 @@
+# watchdog: sage -python 24_vertexchambers.py A3_w2 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 03:09:42
+[    0s] A3_w2 (A_3): 96 vertices, 56 distinct vertex states, 34 types
+[    0s] support states per type (vertex states closed under invertible crossings): min 1, max 24, total distinct 160; distinct steadiness vectors 22
+[    0s] (1) types with no black strand left of W_L on S_T: 6; right of W_R: 6; both: [8]  (|W/W_P| = 6)
+[    0s]     Ext multiset of the T^- candidates = that of the T^+ candidates: True
+[    0s] (2) types vertex-steady for some generic xi (exact LP): 33 of 34; extra: 1   [C(g, omega) of 24 s7: 33]
+[    0s] (3) |W| = 24 chamber representatives by BFS
+[    0s]     LPs needed for mixed (type, chamber) pairs: 4; case (c) (V not constant on a Weyl chamber): 4 [(9, 33), (10, 12), (13, 28), (14, 29)]
+[    0s]     |V_{C_w}| over the 24 chambers: {6: 18, 7: 6}; equal to |W/W_P| = 6 in every chamber: False
+[    0s]     distinct V_{C_w}: 24 (|W| = 24); cup [8] in all: True
+[    0s]     union over chambers: 33; = LP union (2): True
+[    0s]     chambers whose Ext multiset = the T^+ (Schubert) multiset: 18 of 24 distinct sets
+[    0s] (3') settled chambers (no case (c), |V| = 6): 14 of 24; Ext multiset = Schubert in all settled: True; union of their V (a LOWER bound for the chamber types): 29; chambers with case (c): 4 (number of (c)-types per such chamber: {1: 4})
+[    0s]     upper bound for |V_xi| on the unsettled chambers (|(a)| + |(c)|): {7: 10}
+[    0s]     chamber C_+ (xi_i > 0) keeps the T^- candidates: True
+[    0s]     chamber -C_+ keeps the T^+ candidates: True
+[    0s] (4) 2000 random generic xi: V_xi = V of its Weyl chamber in all but 99
+[    0s] SUMMARY A3_w2: types 34; T+/T- candidates 6/6; union (some xi) 33 [24 s7: 33]; all chambers |V| = 6: False; constant on Weyl chambers: False; distinct 24; random mismatches 99
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.19 GB

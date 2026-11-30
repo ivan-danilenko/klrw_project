@@ -1,5 +1,60 @@
 # 24 — What the literature proves about Koszulity of the cup's algebra and about the geometric model (Conjecture 23.2.1)
 
+## REVISION NOTES (after R24b, the referee report `R24b_referee.md`; fixer = round 3, 2026-11-30; changed text marked "[after R24b]")
+
+All items of R24b's repair list (§10 there, 1–9) are applied; I decline none. Two go further than asked (E1, E2). Sources
+re-read for this round from fresh arXiv TeX (session scratchpad, never executed): Brundan 2305.05122 §11, Webster
+1611.06541 v2026-08 (`lem:E-filtration` and the data before it, l. 2630), 1409.4461 (proof of `alg-bla`), KIHRT 1309.3796
+(`fin-dim`, `tilde-iso`), Khovanov–Lauda 0803.4121 §3.
+* **E1 (finiteness of the resolution) — now derived, not assumed** (new Lemma 24.23, §8.3). `pd_{T̃} L ≤ gl.dim T^+ +
+  ℓ(0) < ∞`: Brundan's Lemma 11.1 (`step`) applied to Webster's graded triangular basis bounds `pd_{T̃} T^+` (in Brundan's
+  terms `T^+` is a Δ-layer of the maximal weight), KIHRT `fin-dim` gives `gl.dim T^+ < ∞`, and a change-of-rings inequality
+  does the rest. The referee's route (Thm. 11.6 = `birdie`) I checked against the TeX: it needs every Cartan algebra `A_β`
+  of the triangular basis to have finite graded global dimension; for Webster's basis `A_β` is the steadied quotient of the
+  Levi datum of the stratum `β` (spanned by `ι_β(A̲_0)`), and I could not verify this. So `birdie` is **not** used, and
+  "`gl.dim T̃_ν < ∞`" stays [open]; it is not needed. Lemma 24.21: finiteness by Lemma 24.23; (SD) stated up to shift (the
+  shift is forced, R24b §2.2.6); the referee's shorter proof (R24b §2.2.7: self-duality ⇒ the multiplicity table is
+  symmetric under `h ↦ 2N − h`; positivity then gives linearity) added as the main proof. Conjecture 24.22 needs no
+  finiteness hypothesis.
+* **E2 (all chambers; mod p → characteristic 0).** "Verified in all chambers (20 000 random `ξ`)" is replaced by R24b's
+  exact enumeration of all 62 / 3300 / 3300 regions (`checks/R24b_regions.py`): `|Irr T^ξ| = |W/W_P|` in every region,
+  quotient constant on Weyl chambers, exactly `|W|` quotients, unions 33 / 113 / 131. New §6.5 writes the reduction-mod-p
+  argument in full. Its general input — linear independence of the characteristic-0 characters of the simple `T̃`-modules —
+  is a theorem for KLR algebras (Khovanov–Lauda, arXiv:0803.4121, Thm. 3.17) but I found it for `T̃` in none of the sources
+  read: **[open]**. For sl_4 ω_2 and D_4 ω_1 it is bypassed. Lemma 24.24 and `checks/24_char0transfer.py` use 21's vertex
+  data, which are certified in characteristic 0, and two finite checks. They show that the mod-p characters used by
+  R24b are the characteristic-0 ones. So (†b)_ξ for every chamber, the `|W|` quotients and the unions 33 / 113 hold in
+  characteristic 0 **[proved, given computations]**. sl_5 ω_2: mod p only (no characteristic-0 certificate exists in the
+  project). Cor. 24.17.2, §0, §6.1 Remark, §6.3, Status relabelled.
+* **E3** (Lemma 24.14(3), §6.3, Remark 24.8): 1611.06541 *asserts* (†) "for the ADE quiver case in [Webqui, Th. 5.1]"
+  (l. 2630 of the v2026-08 TeX), for its arbitrary `ξ`; the cited proof gives (†a), and (†b) only for the tensor-product
+  chamber (and its opposite by symmetry). My round-2 wording "in none of the sources read" is corrected to "claimed, not
+  proved".
+* **E4** (Lemma 24.14(1)): the proof of 1409.4461 `alg-bla` is, in the source's words, "only a sketch" (checked in the TeX).
+* **E5, E8** (Lemma 24.12): it characterises the loadings that *split* unsteadily; `I^ξ` also contains idempotents isomorphic
+  to them; a sentence on the `∞`-strand; the sign convention against 1409.4461 §5.1.
+* **E6** (§6.3): the Levi datum splits into unframed factors (automatic) and one framed factor; only the framed factor needs
+  the pO check.
+* **E7** (§8.2 (b1)): "Strong form" relabelled [heuristic]; R24b's remark (`T̃` is not Gorenstein over its centre) added.
+* **E9** (Lemma 24.18): the stabiliser parabolic is renamed `Q_J`.
+* §8.2 (c): `S ↪ ∇_S` stated. Prop. 24.19: the shift `⟨2N⟩` is forced by Prop. 24.6 (R24b §2.1), recorded.
+* §8.3, Conj. 24.22, Status: R24b's independent confirmation of (SD) for sl_4 ω_2 (all 180 states, fibre criterion, its
+  own `⋆`, no Singular), (SD) at sampled states for D_4 ω_1 and sl_5 ω_2, and palindromic Ext polynomials in all three
+  cases — each labelled "computed by R24b". The sentence "Not tested for D_4 ω_1" is withdrawn.
+* **Brundan's numbering.** R24 was wrong and the round-2 text right: `previousl` is Lemma 7.2 and 7.3 is Corollary
+  `previousc` (R24b §3, from the TeX counters; I re-checked: one theorem counter per section).
+* **New data** (21 §13, the sl_6 ω_3 cup, computed by front 21 in round 8; Status, Prop. 24.6, §7). There are 1120 types.
+  The 39 types of `Irr T^±` have exactly the Schubert Ext polynomials of `Gr(3,6)`, a confirmation of Prop. 24.6 on new
+  data. Every Ext polynomial is symmetric about `h = 9`. **Chamber count, against §7's 883 (on record since round 2):**
+  `checks/24_vertexchambers.py` uses the vertex-state supports of the 1120 types. Exactly **883** types are steady for
+  some generic `ξ`, and **237** are unsteady for every `ξ`. Since vertex states form a subset of each support, 883 is
+  an upper bound for the number of chamber types and the 237 are extra types **[computed; characteristic 0]**. 92 of
+  the 720 Weyl chambers are settled by the vertex data, and they give a lower bound of 393. The same method gives 33 /
+  113 / 473 for sl_4 ω_2 / D_4 ω_1 / sl_6 ω_2, which is `C(g, ω)` in each case and the exact answer where it is known.
+  **Agreement.**
+* One precision (not a disagreement) to R24b §2.2.7: (SD) *implies* the symmetry of the multiplicity table; the symmetry is
+  its numerical shadow, and I do not claim the converse.
+
 ## REVISION NOTES (after R24, the referee report `R24_referee.md`; fixer = the round-2 agent, 2026-11-30; changed text marked "[after R24]")
 
 All ten items of R24 §7 are applied; I agree with every point. Brundan arXiv:2305.05122 §7 I read myself this round (TeX
@@ -30,6 +85,25 @@ the cup + positivity) that would give linearity at *every* type (§8).
 
 ## RESUME NOTES (keep up to date; saved after every finished item)
 
+* **Round 3 (after R24b), 2026-11-30, fixer.** Read README_FOR_PROVERS, R24b in full, 24 in full, 21 §13. Fresh TeX
+  (session scratchpad, never executed): Brundan 2305.05122 (§11 "Homological dimensions": `step` = Lemma 11.1, `birdie` =
+  Thm. 11.6; Def. 1.1 `raspberries`), Webster 1611.06541 v2026-08 (`lem:E-filtration` and the data before it),
+  Khovanov–Lauda 0803.4121 (Thm. 3.17), KIHRT 1309.3796 (`fin-dim`). **Prediction for `checks/24_vertexchambers.py`,
+  recorded 03:20 before its first run on sl_6 ω_3:** from the vertex-state supports of 21's 1120 types, every generic `ξ`
+  keeps exactly 20 types, the kept set is constant on each of the 720 Weyl chambers (720 distinct sets), and the union is
+  **883** — the number `C(sl_6, ω_3)` already on record in §7 (prediction of 2026-11-30, round 2).
+* 03:40 computations DONE. `24_vertexchambers.py` (logs `24_logs/vertexchambers_{A3_w2,D4_w1,A5_w2,A5_w3}.log`): union
+  33 / 113 / 473 / **883** = `C(g, ω)` in all four (exact LP); the per-chamber part of the prediction failed for a
+  reason of method (vertex states see too little of a support; also in sl_4 ω_2, where the full answer is known) — 14 / 84 /
+  100 / 92 Weyl chambers settled. `24_char0transfer.py` (logs `24_logs/char0transfer_{A3_w2,D4_w1}.log`): (α), (β), (γ)
+  hold. Finiteness (E1): derived from Brundan Lemma 11.1 (`step`), not from `birdie`. Next: the text repairs.
+* 04:10 **Round 3 DONE.** All R24b repairs applied (REVISION NOTES after R24b); new: Lemma 24.23 (finite pd), §6.5
+  (mod p → char 0, Lemma 24.24, Cor. 24.25), §7 vertex-data comparison (883 agrees as the upper bound), §8.3 R24b evidence,
+  Status "Round 3". If resumed: (1) the characteristic-0 certificate for the sl_5 ω_2 cup (21's round-8 pipeline + trace
+  test on `22_data/brane_A4_w2_canon.json.gz`) would make Cor. 24.25 cover it; (2) characters of the sl_6 ω_3 simples
+  at non-vertex states would close `393 ≤ |𝒞| ≤ 883`; (3) R24b's all-state (SD) runs for D_4 ω_1 / sl_5 ω_2 (≈10.5 h each);
+  (4) (LI) for `T̃` from KIHRT `tilde-SS` + Khovanov–Lauda 3.17; (5) finite global dimension of Webster's Cartan algebras
+  `A_β` (would give `gl.dim T̃_ν < ∞` via `birdie`).
 * **Round 2 (after R24), 2026-11-30.** Part A (R24 repairs, all ten items + Lemma 24.11 note) DONE 01:45. Part B in
   progress: see the round-2 notes at the end of this list.
 
@@ -84,16 +158,23 @@ Labels: **[lit]** theorem in the literature (citation), **[proved]** full argume
   automorphism of `T̃`.
 * *Koszulity of `T^ξ`* holds for every chamber, and with it linearity of the cup's resolution at all types of `T^ξ`,
   **given one hypothesis (†b)_ξ** (Theorem 24.16): the stability-dependent half of Webster's (†). The stability-free half
-  (†a) and (✠) are proved in 1409.4461. (†b)_ξ is equivalent to `|Irr T^ξ| = |W/W_P|` (Lemma 24.15), which R24's data
-  verify in all 24 / 192 / 120 chambers of sl_4 ω_2 / D_4 ω_1 / sl_5 ω_2; in general it is reduced to one check in
-  Webster's framework (§6.3).
+  (†a) and (✠) are proved in 1409.4461. (†b)_ξ is equivalent to `|Irr T^ξ| = |W/W_P|` (Lemma 24.15). *[After R24b
+  (E2):]* R24b's exact enumeration of all 62 / 3300 / 3300 regions verifies this for every generic `ξ` of sl_4 ω_2 /
+  D_4 ω_1 / sl_5 ω_2, with characters computed mod p. For sl_4 ω_2 and D_4 ω_1 these characters are the
+  characteristic-0 ones (Lemma 24.24, §6.5), so (†b)_ξ holds there in characteristic 0 for every `ξ` **[proved, given
+  computations]**. sl_5 ω_2: mod p only. In general (†b)_ξ is reduced to one check in Webster's framework (§6.3).
 * *Counts* (§7): the chamber types number `C(g, ω) = Σ_{μ∈Wω} |W|/|W_{J(μ)}|` (33 of 34, 131 of 143, 113 of 124, …,
   44 929 of 97 301 for `Λ⁴ℂ⁸`, 732 949 of 15 302 509 for `E_7`): the chamber route covers a fraction that falls fast.
+  *[After R24b:]* for sl_6 ω_3 the vertex-state supports of the 1120 types computed in 21 §13 give exactly 883 types
+  that are steady for some `ξ` and 237 that are unsteady for every `ξ`, which agrees with the prediction 883
+  (`checks/24_vertexchambers.py`; 883 is an upper bound, §7).
 * *Extra types* (§8): intersections of translated Schubert varieties (sl_4 ω_2: `ℙ^1 × ℙ^1` = Schubert divisor ∩ opposite
   divisor; its state has a colour-2 strand outside each red strand, hence is unsteady for every `ξ`). Linearity at **every**
   type would follow from positivity and a Calabi–Yau/self-duality property of the cup (Prop. 24.19, Lemma 24.21); the
   self-duality `RHom_{T̃}(L, T̃) ≅ L^⋆⟨−8⟩[−8]` is **computed** (exact over ℚ) for sl_4 ω_2 (§8.3) and conjectured in general
-  (Conjecture 24.22).
+  (Conjecture 24.22). *[After R24b:]* The finiteness of the resolution, which Lemma 24.21 needs, is now proved for
+  every minuscule pair (Lemma 24.23). R24b confirmed (SD) for sl_4 ω_2 by an independent method at all 180 states. It
+  also found (SD) at every sampled state of D_4 ω_1 and sl_5 ω_2 (2 + 96 and 5 + 32 states).
 
 **Round 1:**
 
@@ -339,7 +420,9 @@ needed, and through a Morita argument "under (†)" that was not the clean one.]
      applied to `V = Â1_j = i^*(A1_j)`, which has a Δ-flag by `workout` and `previousc` there (`i^*` sends Δ-flags to
      Δ-flags, and `Δ̂(b) = Δ(b)`). Then `D(Â) → D(A)` is fully faithful. (Numbering, from the counters of the TeX source:
      §7 = "Truncation to upper sets", `workout` = Lemma 7.1, `previousl` = Lemma 7.2, `previousc` = Cor. 7.3, `mercedes` =
-     Lemma 7.4 — the lemma Webster cites. R24 calls `previousl` "Lemma 7.3"; the content is the same.)
+     Lemma 7.4 — the lemma Webster cites. R24 calls `previousl` "Lemma 7.3"; the content is the same. *[After R24b:
+     R24b confirmed these numbers from the TeX counters, which have one theorem counter per section. R24's "7.3" was a
+     slip.]*)
    * Orientation: Brundan's axiom reads `X(s, t) ≠ ∅ ⇒ ṡ > ṫ`, while 1611.06541 has `X(σ, τ) ≠ ∅ ⇒ β_τ ≥ β_σ`; so Brundan's
      weight poset is the *opposite* of the Kirwan–Ness order. Brundan's `Â` kills the idempotents of a Brundan-lower set,
      i.e. of a KN-upper set, which is exactly `I_{>β}` (the set `{γ : γ ≯ β}` is KN-downward closed). At `β = 0`, the unique
@@ -385,6 +468,15 @@ R24's data (Lemma 24.3, Application) the offsets of 21 are exactly `c^{sd}` (con
 self-dual normalisation the computed minimal resolutions of sl_4 ω_2, sl_5 ω_2, D_4 ω_1 have `j = h` at the 11 / 19 / 15
 types of Prop. 24.6 — and in fact at every computed type (`nonlinear_types = {}` in all three `21_data/top_*.json`), so
 linearity itself is no test of the proposition; the normalisation and the type sets are.
+
+*New data test [computed by front 21, round 8, 21 §13.5; recorded after R24b].* For the **sl_6 ω_3** cup (1120 types,
+coverage certified at every vertex, characteristic 0 at every vertex state), the types supported only on states with no
+black strand left of `W_L` (resp. right of `W_R`) are 20 and 20, with the cover in both. By Prop. 24.1 these are
+`Irr T^+` and `Irr T^-` (39 types). The multiset of their Ext polynomials is exactly the Schubert multiset
+`{t^{codim X_w} IP(X_w; t²)}` of `Gr(3,6)`, for `Irr T^+` and again for `Irr T^-`. All 39 are linear in the self-dual
+normalisation (in fact all 1120 are). This confirms Prop. 24.6 and Cor. 24.7's prediction on data that did not exist
+when they were written. (Observed there too: every Ext polynomial is `t^{h_0}·(palindromic in t²)`, symmetric about
+`h = 9 = N`.)
 
 | case | types | covered by Prop. 24.6 (`2|W/W_P| − 1`) |
 |---|---|---|
@@ -439,7 +531,11 @@ unconditionally — (†′) for ξ is needed only for the Koszulity input, via 
     by `G_w`-equivariant reflection isomorphisms (Lusztig, Maffei, Nakajima; not re-read here). All Weyl chambers occur as
     GIT chambers because every positive root is `≤ v = ω + ω^*`.
 * *Status of (†).* 1611.06541's introduction states (†) "is proven in cases (1) and (2) in [Webqui]". I checked
-  1409.4461 Thm. 5.1 only for the standard stability.
+  1409.4461 Thm. 5.1 only for the standard stability. *[After R24b (E3): 1611.06541 also states, l. 2630 of the
+  v2026-08 TeX, "It's shown that (†) holds for the ADE quiver case in [Webqui, Th. 5.1]", in a section where `ξ` is
+  arbitrary. The cited proof gives (†a) for every stability. It gives (†b) only for the tensor-product chamber (and its
+  opposite by symmetry). So for the other chambers (†b)_ξ is claimed in the literature but not proved there; see Lemma
+  24.14(3).]*
 * *Expected outcome.* On the Coulomb side `Irr(A/I_ξ)` should be the Schubert types of `B_{w(ξ)}`. The union would be
   **all `W`-translates of Schubert varieties** — exactly the types found in 23 §1, all but 1 / 11 / 12 types of
   sl_4 ω_2 / D_4 ω_1 / sl_5 ω_2. The remaining "extra" types are the genuinely non-cyclotomic part. No theorem in the
@@ -630,9 +726,15 @@ a summand of an induction `M_1 ∘ M_2` with `|M_1| >_c |M_2|` (preorder by the 
 `ξ·d ≠ 0` for every `0 < d ≤ v` (`d ∈ ℕ^I`).
 
 **Lemma 24.12 (the steadiness condition) [proved; it is R24's model, §3.3 there].** For generic `ξ`, a state
-`s = (a | W_L | b | W_R | c)` (black words `a, b, c`) is unsteady iff
+`s = (a | W_L | b | W_R | c)` (black words `a, b, c`) *splits unsteadily* (has a horizontal slice whose loading is
+`i_1 ∘ i_2` with `|i_1| >_c |i_2|`) iff
 (i) some non-empty initial segment `a'` of `a` has `ξ·wt(a') < 0`, or (ii) some non-empty final segment `c'` of `c` has
-`ξ·wt(c') > 0`.
+`ξ·wt(c') > 0`. *[After R24b (E5): the first version said "is unsteady iff". 1209.2463 §2.6 defines unsteadiness for
+projective modules, and `T̃e(s)` can be unsteady without `s` splitting. Example: `(1 3 | W_L …) ≅ (3 1 | W_L …)` through
+an invertible crossing of non-adjacent colours. When `ξ_3 < 0 < ξ_1 + ξ_3`, the second state splits and the first does
+not. Since `I_c` is generated by the split idempotents (Definition below), it contains such isomorphic idempotents, and
+nothing downstream changes. In this section "unsteady state" means "splits unsteadily". For supports this makes no
+difference, because `e(s)M ≅ e(s')M` for isomorphic idempotents.]*
 
 *Proof.*
 1. For `0 < d < (v, 1)`: `c(d) = ξ·d + √−1·|d|` with `|d| > 0` the number of strands, so `arg c(d)` is strictly decreasing in
@@ -642,11 +744,16 @@ a summand of an induction `M_1 ∘ M_2` with `|M_1| >_c |M_2|` (preorder by the 
    black–black ghosts sit on their strands (the KLRW limit of 1209.2463 Thm. 3.5 / 1409.4461 §5.1). A slice of `s` splits as
    `i_1 ∘ i_2` (all strands and ghosts of `i_1` left of those of `i_2`) iff either the `∞`-strand is in `i_2` — then all red
    strands are in `i_2`'s region and `i_1` is an initial black segment left of `W_L` — or it is in `i_1`, and then `i_2` is a
-   final black segment right of `W_R`.
+   final black segment right of `W_R`. *[After R24b (E5):]* the real `∞`-strand crosses black strands invertibly,
+   because it interacts with them only through its ghosts, the red strands (R24b §3, against 1209.2463). So where it
+   is drawn among the black strands does not matter, and the two cases above are all the splittings.
 3. In the first case `d_1 = wt(a')`; in the second `d_1 = (v, 1) − wt(c')` and `ξ·d_1 = −ξ·wt(c')`. Since `I_c` is generated
    by the idempotents of the unsteady slices, step 1 gives (i) or (ii). ∎
 
 *Consequences.* `ξ ∈ −C_+`: (i) holds for every non-empty `a`, (ii) never — the quotient is `T^+`; `ξ ∈ C_+`: `T^-`.
+*[After R24b (E8): sign convention.]* Here `ξ ∈ −C_+` gives `T^+`, while 1409.4461 §5.1 says that "positive powers of
+the determinant characters" give `T^λ`. The two sign conventions for `ξ` differ by `ξ ↦ −ξ`. Both chambers `±C_+` are
+treated here, so nothing depends on which convention is Webster's.
 
 **Definition.** `T^ξ := T̃/I^ξ`, `I^ξ` = the two-sided ideal generated by the `e(s)`, `s` unsteady. Write
 `Irr T^ξ = {T : e(s)L_T = 0 for all unsteady s}`. Since `e(s) = Σ` (primitive idempotents of the types `T` with
@@ -656,6 +763,15 @@ a summand of an induction `M_1 ∘ M_2` with `|M_1| >_c |M_2|` (preorder by the 
 arrangement than the Weyl arrangement (e.g. `α_1 + α_3` for sl_4 ω_2). Nevertheless:
 * [computed by R24, `R24_chambers.py`] among 20 000 random `ξ` there are exactly `|W|` = 24 / 192 / 120 distinct
   quotients for sl_4 ω_2 / D_4 ω_1 / sl_5 ω_2;
+* **[computed by R24b, exhaustive; after R24b (E2)]** `checks/R24b_regions.py` (logs `R24b_logs/regions_{A3_w2,D4_w1,
+  A4_w2}.log`; exact rational arithmetic, sage `HyperplaneArrangements`) enumerates **every** region of the common
+  refinement of the steadiness arrangement (all prefix and suffix weights; 11 / 35 / 35 hyperplanes with the roots) and
+  the Weyl arrangement: 62 / 3300 / 3300 regions, one interior point each. Results: the quotient is constant on every Weyl
+  chamber; there are exactly `|W|` = 24 / 192 / 120 distinct quotients; `|Irr T^ξ| = |W/W_P|` in every region; the cup
+  lies in every quotient. The characters used are 23's (`23_data/chars_*.json`, all states, mod `p = 2^31 − 1`). They
+  are the characteristic-0 characters for sl_4 ω_2 and D_4 ω_1 by Lemma 24.24 (§6.5). For sl_5 ω_2 they are only
+  mod p. So the first bullet is superseded and the second is proved in these three cases, in characteristic 0 for two of
+  them;
 * [expected, sketch] the set `Irr T^ξ` depends only on the Weyl chamber of `ξ`: restricted to the black strands left of
   `W_L`, a finite-dimensional `T̃`-module is an `R_β`-module, and for a simple `R_β`-module the convex hull of the prefix
   weights of its words is its Mirković–Vilonen polytope (Tingley–Webster, arXiv:1210.6921; recalled, not re-read), whose
@@ -708,6 +824,14 @@ no other algebra isomorphism between chamber quotients.
 2. Hence (✠) holds (`dagger-implies-maltese` uses only (†a): the simples are summands of the pure object `L`).
 3. (†b)_ξ for `ξ ∈ ±C_+` is Li's Lemma 8.2.1(4) (quoted in 1409.4461 §5.1). For the other chambers it is in none of the
    sources read (1409.4461, 1611.06541, 1806.07519, 2203.12429 — KWWY's `thm:O-steady` is for the standard character).
+   *[Corrected after R24b (E3):]* "in none of the sources read" should read **claimed, not proved**. 1611.06541 states (l.
+   2630, v2026-08 TeX) "It's shown that (†) holds for the ADE quiver case in [Webqui, Th. 5.1]" for its fixed but
+   arbitrary `ξ`. The cited proof (1409.4461 `alg-bla`) gives (†a). It gives (†b) only for the tensor-product chamber,
+   through Li 8.2.1(4), and for the opposite chamber by symmetry (`τ` and Lemma 24.15, or Li for the reversed datum).
+
+*[After R24b (E4):]* item 1 rests on a proof that the source itself calls "only a sketch": "This is sufficiently similar to
+the proof of Proposition `prop-L` that we only give a sketch" (1409.4461, proof of `alg-bla`, read in the TeX). The sketch
+includes the descent from `p^*𝓜` (a summand of some `L_𝐢` on the larger datum) to `𝓜`. I did not fill in the details.
 
 **Lemma 24.15 [proved, from the cited theorems].** Let `U_ξ` be the set of types whose `pO`-simple has `ξ`-unstable singular
 support, and `N_ξ` the set of types killed in `T^ξ` (= types `T` with `e(s)L_T ≠ 0` for some unsteady `s` = types whose
@@ -753,9 +877,18 @@ recalled, not re-read].
 
 *Status of (†b)_ξ.*
 * `ξ ∈ ±C_+`: Li (lit). Theorem 24.16 then re-proves Theorems 24.4–24.5 and Prop. 24.6.
-* **[computed, by R24's data]** For sl_4 ω_2, D_4 ω_1, sl_5 ω_2, **in every chamber** `|Irr T^ξ| = |W/W_P|` (6 / 8 / 10 for
+* ~~**[computed, by R24's data]** For sl_4 ω_2, D_4 ω_1, sl_5 ω_2, **in every chamber** `|Irr T^ξ| = |W/W_P|` (6 / 8 / 10 for
   each of the 20 000 random `ξ`, `R24_logs/chambers.log`); by Lemma 24.15 this *is* (†b)_ξ. (Characters computed mod
-  `p ≈ 2^31`; that they agree with characteristic 0 is assumed, as everywhere in 21–23.)
+  `p ≈ 2^31`; that they agree with characteristic 0 is assumed, as everywhere in 21–23.)~~ *[Replaced after R24b (E2):]*
+  **[computed by R24b, exhaustive]** For sl_4 ω_2, D_4 ω_1, sl_5 ω_2 `|Irr T^ξ| = |W/W_P|` (6 / 8 / 10) in **every** one
+  of the 62 / 3300 / 3300 regions of the refined arrangement (`checks/R24b_regions.py`, §6.1 Remark); by Lemma 24.15 this
+  is (†b)_ξ for every generic `ξ`. **Characteristic:** for sl_4 ω_2 and D_4 ω_1 the characters used are those of
+  characteristic 0 (Lemma 24.24, `checks/24_char0transfer.py`), so (†b)_ξ holds there in characteristic 0 for every
+  generic `ξ` **[proved, given computations]**. For sl_5 ω_2 the statement is mod p. It passes to characteristic 0 given
+  (LI) of §6.5, or given a characteristic-0 certificate of the kind Lemma 24.24 uses (not done).
+* **[computed, vertex data; after R24b]** For sl_6 ω_2 and sl_6 ω_3, `checks/24_vertexchambers.py` (§7) settles 100 of 720
+  and 92 of 720 Weyl chambers. In each settled chamber `|Irr T^ξ| = |W/W_P|` = 15 / 20 for every generic `ξ` in it, in
+  characteristic 0, and the Ext multiset is the Schubert multiset. The other chambers are not decided by vertex data.
 * **[expected, reduced]** In general. 1611.06541's Proposition after (†′) derives (†′) from its Conjecture `cuspidal`. Read
   closely, the only use of the conjecture in the (†b)-part of that proof is: the simple `M'` on the Levi datum
   `(G_β, 𝕍_β)` produced by `lem:unstable-induce` (from Kempf's optimal cocharacter, `⟨ξ, β⟩ > 0`) is a summand of an
@@ -764,6 +897,14 @@ recalled, not re-read].
   for which (†a) is again 1409.4461 Thm. 5.1 (Prop. `prop-L` when unframed). **Not checked here:** that `M'` lies in the
   pre-category O of the Levi datum (singular support in its relative precore, `𝕋`-regular), so that (†a) applies to it.
   If it does, (†b)_ξ — and with it Theorem 24.16 — holds for every chamber and every minuscule pair.
+  *[Sharpened after R24b (E6), following R24b §4.3, which reads the same proof.]* For the framed group,
+  `(G_β, 𝕍_β) = ∏_{k≠0}` (unframed ADE datum on `V_{•,k}`) × (framed datum on `V_{•,0}`, same framing `W`, tensor-product
+  flavour). On the unframed factors (†a) holds for **every** simple equivariant D-module: finitely many orbits, connected
+  stabilisers, and every IC sheaf is a Lusztig sheaf in finite type [lit, Lusztig; recalled, not re-read]. So the only
+  unchecked point is that the **framed** factor of `M'` is `𝕋`-regular with singular support in its relative precore. The
+  inclusion `T^*𝕍_β ∩ precore(V) ⊆ precore(𝕍_β)` is immediate. What is missing is a singular-support estimate for the
+  hyperbolic restriction that produces `M'`. Also used, as by Webster: the chamber of `kβ' + β''` indexes an idempotent in
+  `I'_φ`. **[open]**
 
 *How `T^ξ` is related to `T^+` (the question asked).*
 1. **Actual isomorphism** `T^ξ ≅ T^{w_0ξ}` by `τ` (Theorem 24.13(d)) [proved]. No other symmetry of `T̃` does it: the
@@ -785,13 +926,100 @@ recalled, not re-read].
 
 **Corollary 24.17.** Let `𝒞 := ∪_ξ Irr T^ξ` (the *chamber types*).
 1. [proved, assuming (†b)_ξ for all chambers] The cup's minimal resolution is linear at every type in `𝒞`.
-2. [proved, given R24's finite computation of (†b)_ξ, done mod p] For sl_4 ω_2, D_4 ω_1, sl_5 ω_2 the resolution is linear
-   at all 33 / 113 / 131 chamber types (of 34 / 124 / 143). For sl_4 ω_2 this leaves exactly one type, §8.
+2. ~~[proved, given R24's finite computation of (†b)_ξ, done mod p]~~ *[Relabelled after R24b (E2).]* For sl_4 ω_2 and
+   D_4 ω_1: **[proved, given computations, in characteristic 0]** — R24b's exhaustive enumeration of all regions
+   (`R24b_regions.py`) together with Lemma 24.24 (`24_char0transfer.py`) gives (†b)_ξ for every generic `ξ` in
+   characteristic 0, and then Theorem 24.16 gives linearity at all 33 / 113 chamber types (of 34 / 124). For sl_5 ω_2:
+   **[proved, given R24b's exhaustive computation, which is mod p, and (LI) of §6.5]** — (†b)_ξ for every `ξ` and
+   linearity at every characteristic-0 chamber type (10 per chamber). That these number 131 (of 143) in characteristic 0
+   needs, in addition, a bijection of simples that preserves supports (§6.5, step 3). Without (LI) the statement concerns
+   the mod-p characters only. For sl_4 ω_2 this leaves exactly one type, §8. (Linearity at *all* types of these three cups is computed directly anyway — 21; the point here is the proof.)
 3. [proved in type A, given (†b)_ξ and Cor. 24.7's chain; expected in general; computed in the three cases] For
    `T ∈ Irr T^ξ` the Ext polynomials form the Schubert multiset `{t^{codim X_w} IP(X_w)}` of `G/P` — those of the
    Schubert varieties of one Borel. That the Borel is `B_ξ` and that the type `T` corresponds to the translated Schubert
    variety `w X_v` with that polynomial is the geometric model (23 §§1–4) [computed]. This is Conjecture 23.2.1(iii) for
    all `K_T` that are `W`-translates of Schubert varieties.
+
+### 6.5 From mod p to characteristic 0 *[new after R24b (E2)]*
+
+*Setting.* `T̃_ℤ` is the KLRW algebra over `ℤ` at parameters 1; for `κ = ℚ` or `F_p`, `T̃_κ = T̃_ℤ ⊗ κ` is the algebra of the
+project over `κ` at generic parameters (21 Remark 1.2, §1.1). By the basis theorem (F1) every `e(s)T̃_ℤe(t)` is a free
+`ℤ`-module of finite rank in each degree. Fix the block `ν`, which has finitely many states. For a finite-dimensional graded
+module `M`, put `ch(M) := (dim_q e(s)M)_s ∈ ℤ[q^{±1}]^{states}`. Graded simple modules are finite-dimensional: `T̃_κ` is a
+finitely generated module over the non-negatively graded central subalgebra `Z_κ` of colour-symmetric polynomials in the
+dots (F1), with `(Z_κ)_0 = κ`; graded Nakayama gives `Z_+S ≠ S`, so `Z_+S = 0` for a simple `S`, and `S` is a module over
+the finite-dimensional algebra `T̃/Z_+T̃` [proved, standard]. Simples of `T̃_ℚ` are absolutely irreducible (base-change
+paragraph of Theorem 24.2). `Irr_0`, `Irr_p` denote the graded simples up to shift in characteristic 0 and `p`;
+`Irr_0 T^ξ`, `Irr_p T^ξ` those with `ξ`-steady support.
+
+**Step 1 (reduction mod p) [proved, standard].** Let `S ∈ Irr_0` and `p` a prime. Choose a homogeneous `v ≠ 0` in `S` and
+put `S_ℤ := T̃_{ℤ_(p)}v`. Only finitely many degrees `k` have `(T̃_ℤ)_k v ≠ 0` (as `S` is finite-dimensional), and each
+`(e(s)T̃_ℤe(t))_k` is finitely generated. So `S_ℤ` is a finitely generated, torsion-free, hence free graded
+`ℤ_(p)`-module, `T̃`-stable, spanning `S` (as `S` is simple). `S̄ := S_ℤ/pS_ℤ` is a graded `T̃_{F_p}`-module with
+`ch(S̄) = ch(S)`. Writing its graded composition factors as `ch(S) = Σ_{U∈Irr_p} d_{S,U}(q) ch(U)` with `d_{S,U} ∈ ℕ[q^{±1}]`
+gives `supp U ⊆ supp S` whenever `d_{S,U} ≠ 0`. In particular every composition factor of a `ξ`-steady `S` is `ξ`-steady.
+
+**Step 2 (the general argument; R24b §4.4).** Fix a generic `ξ`. Step 1 gives a `ℚ(q)`-linear map
+`D_ξ : ℚ(q)^{Irr_0 T^ξ} → ℚ(q)^{Irr_p T^ξ}` with `ch_0 = ch_p ∘ D_ξ` on `Irr_0 T^ξ`. Assume
+> **(LI)** the characters `ch(S)`, `S ∈ Irr_0` (one per shift class), are linearly independent over `ℚ(q)`.
+
+Then `D_ξ` is injective, so `|Irr_0 T^ξ| ≤ |Irr_p T^ξ|`. If a mod-p computation gives `|Irr_p T^ξ| = |W/W_P|`, then
+Lemma 24.15 (a characteristic-0 statement, `≥`) gives `|Irr_0 T^ξ| = |W/W_P|`, i.e. (†b)_ξ in characteristic 0, and Theorem
+24.16 applies at `ξ`.
+*Status of (LI).* For KLR algebras this is Khovanov–Lauda, arXiv:0803.4121, **Thm. 3.17** ("The character map
+`ch: G_0(R(ν)) → ℤ[q,q^{−1}]Seq(ν)` is injective"; read in the TeX; over the paper's arbitrary ground field). For `T̃` I found
+it in none of the sources read (1309.3796, 1611.06541, 1409.4461, 2305.05122) — **[open in the sources read]**. One would
+expect to prove it from the standard stratification (KIHRT `tilde-SS`: simples are heads of standardisations of KLR-type
+simples) by a unitriangularity argument that reduces it to Khovanov–Lauda 3.17 **[expected; not carried out]**.
+
+**Step 3 (what the counts need).** Injectivity of every `D_ξ` gives (†b)_ξ, but not the number of chamber types
+`|∪_ξ Irr_0 T^ξ|`. For that one needs a bijection `Irr_0 ↔ Irr_p` that preserves supports, e.g. decomposition numbers
+`d_{S,U} = q^{a}δ_{U,U_S}`. Lemma 24.24 gives exactly this where the project has characteristic-0 data at vertex states.
+
+**Lemma 24.24 (transfer of characters) [proved; its inputs (a), (b), (α), (β) are computations].** Let `𝒱` be a set of
+states and `ch_𝒱` the restriction of characters to `𝒱`. Let `p` be a prime. Suppose:
+(a) there is a list of `N := |Irr_0|` "types" `T` with Laurent-polynomial vectors `ch_𝒱(T)` and a bijection
+    `Irr_0 → {types}`, `S ↦ T_S`, with `ch_𝒱(S) = q^{a_S}ch_𝒱(T_S)`;
+(b) a list `𝒰` containing every element of `Irr_p`, with the characters `ch(U)` at **all** states;
+(α) the vectors `ch_𝒱(T)` and `ch_𝒱(U)`, `U ∈ 𝒰`, agree up to shifts under a bijection `T ↦ U_T`;
+(β) the `ch_𝒱(U)`, `U ∈ 𝒰`, are linearly independent over `ℚ(q)`.
+Then for every `S ∈ Irr_0` the reduction `S̄` is `U_{T_S}` up to shift, `S ↦ U_{T_S}` is a bijection `Irr_0 → Irr_p`, and
+`ch(S) = q^{b}ch(U_{T_S})` at **every** state. In particular `supp S = supp U_{T_S}`, and every statement about supports
+computed from `𝒰` holds in characteristic 0.
+*Proof.* By Step 1, `Σ_U d_{S,U}ch_𝒱(U) = ch_𝒱(S)`. By (a) and (α), `ch_𝒱(S) = q^{b}ch_𝒱(U_{T_S})`. By (β), `d_{S,U} =
+q^{b}δ_{U,U_{T_S}}`. So `S̄` has a single composition factor, `S̄ ≅ U_{T_S}⟨b⟩`, and `ch(S) = ch(S̄) = q^{b}ch(U_{T_S})`.
+The map is a composite of two bijections. ∎
+
+*Where (a) comes from* [computed + proved; R21c §B.4, 21 §11.5]. `𝒱` is the set of vertex states of the cup brane, and the
+types are 21's. At every vertex state the exact `ℚ`-rank of the trace form (parameters 1) equals the mod-p rank and
+`Σ_T m_T(s)²` (R21c, logs `R21c_logs/char0_{A3_w2,D4_w1}.log`, `p = 268435399`, round-6 types; the round-8 types used
+below have the same vertex characters, check (γ) of `24_char0transfer.py`). Lifting idempotents over `ℤ_p`, every computed type `T`
+lifts to a graded projective `P̂_T` over `T̃_{ℤ_p}`. The rank equality at a vertex state where `T` occurs makes
+`P̂_T ⊗ ℚ_p ≅ P_{S_T}⟨a_T⟩` indecomposable. The map `T ↦ S_T` is injective. Suppose `S_T = S_{T'}` for `T ≠ T'`. The graded `Hom`-spaces between `P̂_T` and `P̂_{T'}` are
+free over `ℤ_p` and specialise to both characteristics. So `dim_q Hom(P_T, P_{T'}) = q^{δ}dim_q End(P_T)` and
+`dim_q Hom(P_{T'}, P_T) = q^{−δ}dim_q End(P_T)`, with `End(P_T)_0 ∋ id`. In the positive normalisation one of the two
+spaces then has a non-zero component of degree `≤ 0`, which contradicts the positivity computed mod p (21 §12.1;
+Lemma 24.3's application). Webster's count gives `|Irr_0| = N`: KIHRT `tilde-iso`, 1.3(3), equal to the computed number
+of types. So `T ↦ S_T` is a bijection. Finally, `T̃e(s) ⊗ ℚ_p = ⊕_T P_{S_T}⟨a_T⟩^{m_T(s)}` at every vertex state, and
+the graded multiplicity of `P_S` in `T̃e(s)` is `dim_q e(s)S` (since `End S = κ`). So
+`ch_𝒱(S_T) = q^{±a_T}ch_𝒱(T)`, which is (a).
+*Where (b) comes from* [computed, 23]: `23_data/chars_{A3_w2,D4_w1}.json` — 34 / 124 simples mod `p = 2^31 − 1`,
+characters at all 180 / 5040 states. The list is complete because its length equals Webster's count (KIHRT `tilde-iso`,
+whose statement has no hypothesis on the characteristic of the ground field).
+*Computation* (`checks/24_char0transfer.py`, logs `24_logs/char0transfer_{A3_w2,D4_w1}.log`, a few seconds): (α) every
+one of the 34 / 124 round-8 types matches exactly one of 23's simples by its normalised vertex character, bijectively
+(56 / 288 vertex states); (β) the 34 × 56 and 124 × 288 matrices of vertex characters at `q = 1` have full rank 34 / 124
+(a dependence over `ℚ(q)` would kill every maximal minor at `q = 1`); (γ) the round-8 vertex characters are those of the
+R21c-certified round-6 types; and every one of 23's simples is non-zero at some vertex state.
+
+**Corollary 24.25 [proved, given the computations named].** For sl_4 ω_2 and D_4 ω_1 the supports of the characteristic-0
+simples are those in `23_data/chars_*.json`. Hence R24b's exhaustive enumeration (`R24b_regions.py`) holds in
+characteristic 0, for every generic `ξ`. Then `|Irr T^ξ| = |W/W_P|`, which is (†b)_ξ. `Irr T^ξ` depends only on the Weyl
+chamber, there are `|W|` = 24 / 192 distinct quotients, and the chamber types number 33 / 113 (of 34 / 124). By Theorem
+24.16, the cup's minimal resolution is linear at these 33 / 113 types; this is a proof, not a computation of the
+resolution.
+For sl_5 ω_2, input (a) is missing: 21 has no characteristic-0 certificate for this cup. A run of 21's round-8 pipeline
+on `22_data/brane_A4_w2_canon.json.gz`, with the trace-form test, would supply it (cheap; not done here).
 
 ## 7. How many types are chamber types (B2, counts)
 
@@ -801,12 +1029,14 @@ recalled, not re-read].
 Hence the number of distinct `W`-translates of Schubert varieties is
 `C(g, ω) = Σ_{μ ∈ Wω} |W| / |W_{J(μ)}|`.
 
-*Proof.* (a) The stabiliser of `X_v` in `G` is a parabolic `P_J ⊇ B`, with `i ∈ J` iff `P_i X_v = X_v` iff `s_i v ≤ v` in
-`W/W_P` (Demazure); for the minimal representative with weight `μ`, `s_iv < v` iff `⟨μ, α_i^∨⟩ < 0` and `s_i v ∈ vW_P` iff
-`⟨μ, α_i^∨⟩ = 0` (minuscule: `s_iμ = μ − ⟨μ, α_i^∨⟩α_i`, and going down in weight is going up in Bruhat order). And
-`ẇ ∈ P_J ⟺ w ∈ W_J`. (b) `X_{v'} = w^{-1}X_v` is stable under `B` and `w^{-1}Bw`, hence under the parabolic `P ⊇ B` they
-generate. `w^{-1}Bw ⊆ P` is `P`-conjugate to `B`, say `w^{-1}Bw = pBp^{-1}`; then `p^{-1}ẇ^{-1} ∈ N_G(B) = B`, so
-`ẇ^{-1} ∈ P`, hence `X_v = wX_{v'} = X_{v'}` and `v = v'`. Then sum `|W/Stab|` over `v`. ∎
+*Proof.* *[After R24b (E9): the stabiliser parabolics are now called `Q_J`, `Q`, so that `P = P_ω` keeps its meaning.]*
+(a) The stabiliser of `X_v` in `G` is a parabolic `Q_J ⊇ B`, with `i ∈ J` iff `Q_i X_v = X_v` (`Q_i` the minimal
+parabolic of `i`) iff `s_i v ≤ v` in `W/W_P` (Demazure); for the minimal representative with weight `μ`, `s_iv < v` iff
+`⟨μ, α_i^∨⟩ < 0` and `s_i v ∈ vW_P` iff `⟨μ, α_i^∨⟩ = 0` (minuscule: `s_iμ = μ − ⟨μ, α_i^∨⟩α_i`, and going down in weight is
+going up in Bruhat order). And `ẇ ∈ Q_J ⟺ w ∈ W_J`. (b) `X_{v'} = w^{-1}X_v` is stable under `B` and `w^{-1}Bw`, hence
+under the parabolic `Q ⊇ B` they generate. `w^{-1}Bw ⊆ Q` is `Q`-conjugate to `B`, say `w^{-1}Bw = pBp^{-1}` with
+`p ∈ Q`; then `p^{-1}ẇ^{-1} ∈ N_G(B) = B`, so `ẇ^{-1} ∈ Q`, hence `X_v = wX_{v'} = X_{v'}` and `v = v'`. Then sum
+`|W/Stab|` over `v`. ∎
 
 *Computation* (`checks/24_chambercount.py`, log `checks/24_logs/chambercount.log`; prediction 33 / 131 / 113 recorded in the
 script before the run — confirmed; `#types` recomputed with R24's `R24_counts.count`):
@@ -830,6 +1060,29 @@ script before the run — confirmed; `#types` recomputed with R24's `R24_counts.
 * `C(g, ω)` = number of distinct `W`-translates of Schubert varieties [proved, Lemma 24.18].
 * `|𝒞| = C(g, ω)` [computed for the three exact cases: R24's unions 33 / 113 / 131 — bold]; [expected] in general (it needs
   the types of `T^ξ` to be the Schubert varieties of `B_ξ` in the geometric model, and equal translates to be equal types).
+  *[After R24b:]* the three unions are now exhaustive over all regions (R24b), and in characteristic 0 for 33 / 113
+  (Cor. 24.25).
+* **sl_6 ω_2 and sl_6 ω_3 against the vertex data of 21 [computed; recorded after R24b].** The prediction `C(sl_6, ω_3) =
+  883` has been on record in this table since round 2. The minimal model of the sl_6 ω_3 cup was computed afterwards
+  (21 §13, 1120 types). `checks/24_vertexchambers.py` (logs `24_logs/vertexchambers_{A3_w2,D4_w1,A5_w2,A5_w3}.log`)
+  takes, for every type `T`, the vertex states carrying `T` and closes them under invertible crossings. This gives a
+  subset `S_T` of `supp L_T` (the multiplicities at vertex states are the characteristic-0 ones, 21 §13.6). `T` is
+  *vertex-steady* for `ξ` if `S_T` has no `ξ`-unsteady state (Lemma 24.12), and `V_ξ := {T vertex-steady}` contains
+  `Irr T^ξ`.
+  * *Union (exact LP over ℚ, every `ξ` at once):* the types vertex-steady for some generic `ξ` number **33 / 113 / 473 /
+    883** for sl_4 ω_2 / D_4 ω_1 / sl_6 ω_2 / sl_6 ω_3. This is `C(g, ω)` in all four cases, and it equals the exact
+    union where that is known (sl_4 ω_2, D_4 ω_1). So for sl_6 ω_3 **at least 237 types are extra** (they are unsteady
+    for every `ξ`) and **at most 883 are chamber types**: the prediction 883 is attained by the upper bound.
+  * *Per Weyl chamber (all 720, exact):* vertex states see too little of some supports, already in sl_4 ω_2, where 10 of
+    the 24 chambers stay undecided (the full-state answer is known there). A chamber is *settled* if `V_ξ` has
+    `|W/W_P|` elements for every `ξ` in it; then `Irr T^ξ = V_ξ` in characteristic 0, by `Irr ⊆ V` and Lemma 24.15's
+    `≥`. Settled: 14 / 84 / 100 / 92 chambers. In every settled chamber the Ext multiset of `V_ξ` is the Schubert
+    multiset. The settled chambers give lower bounds 29 / 105 / 252 / **393** for `|𝒞|`. In the undecided chambers the
+    vertex data bound `|V_ξ|` by 7 / ≤ 11 / ≤ 22 / ≤ 30.
+  * *My additional prediction for this run (RESUME NOTES, before the run): every chamber settled, union 883.* The union
+    part is confirmed; the per-chamber part failed, for the method's reason above, not the mathematics'.
+  * So for sl_6 ω_3: **`393 ≤ |𝒞| ≤ 883`, with 883 the prediction**, in characteristic 0. Closing the gap needs the
+    characters of the 1120 simples at non-vertex states.
 * For sl_n ω_2 the chamber types are exactly 23's model components with at most one parallel class of size `≥ 2`
   (`checks/24_extraA.py`, log `24_logs/extraA.log`, n = 4..7: model 34 / 143 / 561 / 2122, of which 33 / 131 / 473 / 1611).
 * For ω_1 of `sl_{n+1}` every type is a chamber type (the coordinate subspaces of `ℙ^n` are translated Schubert varieties),
@@ -886,6 +1139,12 @@ j ≥ h`. If it is non-zero, (CY_S) gives `Ext^{2N−h}(S, L⟨2N − j⟩) ≠ 
 `2N − j ≥ 2N − h`, i.e. `j ≤ h`. So `j = h`. ∎
 
 No self-duality of `S` is used — only positivity, twice, and the shift `(2N, 2N)` being diagonal.
+*[After R24b (§2.1 there), which checked every inequality, the shifts and the normalisation:]* the proof uses only the
+dimension equalities in (CY_S), with no naturality, and no finite global dimension (all Ext groups involved are
+finite-dimensional, since minimal resolutions are by finitely generated projectives). **The diagonal shift is forced,
+not assumed.** Suppose (CY_S) held with `L⟨m⟩` in place of `L⟨2N⟩`. Take `S = L` and `h = j = 0`; this gives
+`Ext^{2N}(L, L⟨m⟩) ≠ 0`. Linearity at the type of `L`, which is a theorem by Prop. 24.6 since `L ∈ Irr T^+`, then forces
+`m = 2N`.
 
 **Corollary 24.20 (a second proof of the linearity in Prop. 24.6, without Koszulity of `T^±`) [proved, from lit].** For
 `S ∈ Irr T^+`, (CY_S) holds: KIHRT 1309.3796 Prop. `serre` (the Serre functor of the perfect complexes of `T^λ` is the full
@@ -906,8 +1165,16 @@ Two routes, both **[expected]**:
   `Ext^i_𝒜(L, 𝒜) = 0` for `i ≠ 2N` for the finite-dimensional `L`, `Ext^{2N}_𝒜(L, 𝒜) ≅ L^∨`, and (CY) holds in
   `D(𝒜-mod)` (given finite projective dimension of `L`). Missing: that Ext between weight (GT) modules computed in the
   weight category `≅ T̃-mod_nil` (KTWWY `co:tilde-main`) equals Ext in `𝒜-mod` — plausible from flatness of `𝒜` over the
-  Gelfand–Tsetlin subalgebra (local cohomology of torsion modules vanishes), not checked. Strong form: then
-  `RHom_{T̃}(L, T̃) ≅ L^⊛[−2N]`, i.e. **the minimal resolution is self-dual**, `Hom_{T̃}(P_•, T̃)^⋆ ≅ P_{2N−•}⟨2N⟩`.
+  Gelfand–Tsetlin subalgebra (local cohomology of torsion modules vanishes), not checked. ~~Strong form: then
+  `RHom_{T̃}(L, T̃) ≅ L^⊛[−2N]`, i.e. **the minimal resolution is self-dual**, `Hom_{T̃}(P_•, T̃)^⋆ ≅ P_{2N−•}⟨2N⟩`.~~
+  *[Relabelled after R24b (E7):]* **[heuristic]** "Strong form: then `RHom_{T̃}(L, T̃) ≅ L^⊛[−2N]`" does **not** follow.
+  `T̃` is not a weight module, so a statement in the weight category says nothing directly about `RHom_{T̃}(−, T̃)`. The
+  Calabi–Yau statement in `D(𝒜-mod)` also needs `pd_𝒜 L < ∞` over the singular `𝒜`. *Remark (R24b §2.2, recorded):*
+  `T̃_ν` is free of finite rank over its central ring `Z` of colour-symmetric polynomials in the dots (Krull dimension
+  `|ν|`, 4 for sl_4 ω_2). So `RHom_{T̃}(L, Hom_Z(T̃, Z)) = RHom_Z(L, Z)` is concentrated in degree `|ν|`, while (SD) puts
+  `RHom_{T̃}(L, T̃)` in degree `2N` (8 for sl_4 ω_2). Hence `Hom_Z(T̃, Z) ∉ add T̃`: `T̃` is not a Gorenstein `Z`-order, and
+  (SD) is not a formal consequence of a Frobenius structure over the centre. This is consistent with (b1), where `2N` is
+  the dimension of the Coulomb branch and `|ν|` that of its Gelfand–Tsetlin subalgebra.
 * *(b2) Cyclotomic approximation.* `T̃ ≈ T^{(Nλ_0, ω, ω^*)}` for large `N` (KIHRT's functor `r_N`, full, faithful in
   bounded degree), whose Serre functor on perfect complexes is the full twist (KIHRT `serre`), which fixes the cup up to
   `⟨2N⟩[2N]` by the ribbon/pitchfork relations of KIHRT's tangle invariant. Missing: perfectness of `L` over
@@ -920,7 +1187,8 @@ chamber `ξ` that is minimal among the non-zero strata, and `Â := T̃/I_U` with
 set, so `Â` is homologically embedded: Brundan §7 as in Theorem 24.4). Let `e` be the idempotent of the stratum `β`,
 `S = L_T` a simple of that stratum, `N = eS` (simple over `eÂe`), and `∇_S := Hom_{eÂe}(eÂ, N)`. If `eÂ` is projective over
 `eÂe` (standard stratification), then `RHom_Â(L, ∇_S) = RHom_{eÂe}(eÂ ⊗_Â L, N) = 0` because `eL = 0`; and
-`e(∇_S/S) = 0`. So `Ext^h_{T̃}(L, S) ≅ Ext^{h−1}_{T^ξ}(L, ∇_S/S)`, and linearity at `S` reduces, given Theorem 24.16, to the
+`e(∇_S/S) = 0`. *[After R24b:]* this uses `S ↪ ∇_S`. The adjunction gives a map `S → ∇_S` that is non-zero because
+`eS = N ≠ 0`, and it is injective because `S` is simple. So `Ext^h_{T̃}(L, S) ≅ Ext^{h−1}_{T^ξ}(L, ∇_S/S)`, and linearity at `S` reduces, given Theorem 24.16, to the
 grading of the `T^ξ`-module `∇_S/S` (it must be "linear" for the Koszul algebra `T^ξ`). Which stratum `L_Q` lies in, and the
 grading of `∇_Q/L_Q`, I have not computed.
 
@@ -932,21 +1200,85 @@ through non-zero components). For `Q`, all `j` are even. Positivity gives `j ≥
 (CY) supplies (Prop. 24.19).
 
 **Summary for sl_4 ω_2.** Linearity of the whole resolution is: a theorem at 11 types (Prop. 24.6); a theorem at 33 types
-given (†b)_ξ for the 24 chambers, which R24's finite computation verifies (mod p); open at the single type `Q =
+given (†b)_ξ for the 24 chambers, which R24's finite computation verifies (mod p) *[after R24b: exhaustively over all 62
+regions and in characteristic 0, Cor. 24.25]*; open at the single type `Q =
 K_{12|34}`, where (CY_Q) suffices (Prop. 24.19): `Ext^h(L, L_Q⟨j⟩)^* ≅ Ext^{8−h}(L_Q⟨j⟩, L⟨8⟩)` for all `h, j`. (CY_Q)
 follows from the self-duality (SD) of §8.3, which is *computed* for sl_4 ω_2 but not proved.
 
 ### 8.3 The minimal resolution of the sl_4 ω_2 cup is self-dual [computed, exact over ℚ]
 
-**Lemma 24.21 (self-duality ⇒ (CY) ⇒ linear everywhere) [proved].** Let `P_• → L` be the minimal resolution (finite, by
-finitely generated graded projectives, length `2N`). Suppose
-> **(SD)** `Ext^i_{T̃}(L, T̃) = 0` for `i ≠ 2N`, and the right module `R := Ext^{2N}_{T̃}(L, T̃)` satisfies `R^⋆ ≅ L⟨−2N⟩`
+**Lemma 24.23 (the cup has finite projective dimension) [proved, from the literature; new after R24b (E1)].** For every
+simply-laced `g` and minuscule `ω`, `pd_{T̃} L ≤ gl.dim T^+ + ℓ(0) < ∞`, where `ℓ(0)` is the length of the longest chain
+in the (finite) poset of Kirwan–Ness strata of the standard stability. Hence the minimal graded projective resolution
+`P_• → L` is **finite**, of length `pd L`, by finitely generated projectives.
 
-(`⋆` = the flip anti-involution, turning right modules into left ones). Then (CY) holds for every finite-dimensional graded
-`Y`, and hence (Prop. 24.19) the resolution is linear at every type.
+*Proof.*
+1. *A graded triangular basis.* Let `A` be Webster's algebra `A_{I'_φ}` for the tensor-product flavour and a stability
+   `ξ ∈ −C_+`. It is Morita equivalent to `T̃` with `A/I_{>0} ↔ T^+` (Theorem 24.4, steps 1–3); projective dimension is a
+   Morita invariant. 1611.06541 `lem:E-filtration`: "The data above define a graded triangular basis" in the sense of
+   Brundan's Def. 1.1 (`raspberries`), with special idempotents all `e(σ)`, weight poset `Λ` = the KN strata (`σ ↦ β_σ`),
+   `H(σ, σ')` a basis of `ι_β(A̲_0)`, and `X`, `Y` the elements `stand(σ, β')^{(⋆)}`. `Λ` is finite, since the block has
+   finitely many idempotents. Brundan's order is the opposite of Webster's (24.4 step 4), so the semistable stratum `0`
+   is Brundan-**maximal**.
+2. *`T^+` is a Δ-layer.* In Brundan's notation `A_{≥0}` is the quotient of `A` by the idempotents `e_μ` with `μ ≱ 0`,
+   i.e. by all `e(σ)` with `β_σ ≠ 0`. That ideal is `I_{>0}` (it contains `E_β` for `β ≠ 0`, and conversely
+   `e(σ) ∈ E_{β_σ}`), so `A_{≥0} = A/I_{>0} = T^+`. As a left module, `A_{≥0} = ⊕_{β_σ = 0} A_{≥0}1̄_σ =
+   j^0_!(⊕_σ A_0 1̄_σ)`, the standardisation of a finitely generated projective `A_0`-module. So it is a **Δ-layer of type
+   0** (Brundan Def. `defup`).
+3. *Its projective dimension.* Brundan, arXiv:2305.05122, **Lemma 11.1** (`step`; numbering from the TeX counters, one
+   counter per section): "the graded projective dimension of a Δ-layer of type `λ` is `≤ ℓ(λ)`", with `ℓ(λ)` the maximal
+   length of a descending chain from `λ`. Its proof uses only `gym` and `bggproj`, i.e. the triangular basis; the
+   Noetherian and global-dimension hypotheses of that section enter only from Lemma 11.2 on. So `pd_A T^+ ≤ ℓ(0) < ∞`.
+4. *`T^+` has finite global dimension.* KIHRT 1309.3796 Prop. `fin-dim`, proof: if all `λ_i` are minuscule, "`T^λ-mod`
+   is a highest weight category. Any highest weight category with finitely many simples has finite homological
+   dimension". Here `λ = (ω, ω^*)`, both minuscule.
+5. *Change of rings.* `L` is a `T^+`-module (Prop. 24.1). Take a graded projective `T^+`-resolution
+   `0 → Q_n → ⋯ → Q_0 → L → 0` with `n ≤ gl.dim T^+`. Each `Q_i` is a summand of a sum of shifts of `T^+`, so
+   `pd_A Q_i ≤ pd_A T^+`. Dimension shifting along the resolution (Weibel Ex. 4.1.2(1), as in Brundan's proof of `step`)
+   gives `pd_A L ≤ n + pd_A T^+`.
+6. *The minimal resolution.* `T̃_ν` is Noetherian (finite over its central polynomial ring, F1) and locally
+   finite-dimensional and bounded below, so `L` has a minimal graded projective resolution by finitely generated
+   projectives (projective covers: Brundan Lemma `tech1`). Every graded projective resolution is the minimal one plus a
+   contractible complex, so the minimal one has length `pd L`. ∎
 
-*Proof.* `Hom_{T̃}(P_•, T̃)` is a complex of finitely generated projective right modules with cohomology `R` in degree `2N`
-only, i.e. a projective resolution of `R[−2N]`. For finite-dimensional `Y`, `Hom(P_h, Y) = Hom(P_h, T̃) ⊗_{T̃} Y`, so
+*The route R24b suggested, and why it is not used.* Brundan's **Thm. 11.6** (`birdie`): "Assume `A` is unital, both left
+and right graded Noetherian, and that each `A_λ` has finite graded global dimension. Then `A` has finite graded global
+dimension." `T̃_ν` is unital and Noetherian. But Webster's Cartan algebras `A_β = ē_βA_{≥β}ē_β` (spanned by `ι_β(A̲_0)`,
+the steadied quotient of the Levi datum of `β`) would all need finite global dimension. For `β = 0` this is `T^+`
+(item 4). For `β ≠ 0` they are built from the steadied quotients of the unframed factors (semicuspidal-type quotients of
+finite-type KLR algebras) and of the framed factor, and I have not verified this. So **`gl.dim T̃_ν < ∞` stays [open]**.
+Only `pd L < ∞` is needed, and Lemma 24.23 proves it.
+
+*Consequence for (SD).* With `P_•` finite of length `ℓ`, graded Nakayama gives `Ext^ℓ(L, T̃) ≠ 0`: the last map has image
+in the radical, so its dual has a non-zero cokernel. So (SD) forces `ℓ = 2N` (R24b §2.2.1). For sl_4 ω_2 the computed
+resolution has length 8 = 2N.
+
+**Lemma 24.21 (self-duality ⇒ (CY) ⇒ linear everywhere) [proved].** *[Revised after R24b (E1): finiteness is Lemma
+24.23, not an assumption; (SD) up to shift; R24b's shorter proof is now the main proof.]* Let `P_• → L` be the minimal
+resolution (finite, by finitely generated graded projectives: Lemma 24.23). Suppose
+> **(SD)** `Ext^i_{T̃}(L, T̃) = 0` for `i ≠ 2N`, and the right module `R := Ext^{2N}_{T̃}(L, T̃)` satisfies `R^⋆ ≅ L⟨k⟩` for
+> some `k ∈ ℤ`
+
+(`⋆` = the flip anti-involution, turning right modules into left ones). Then `k = −2N`, (CY) holds for every
+finite-dimensional graded `Y`, and the resolution is linear at every type.
+
+*The shift is forced (R24b §2.2.6).* `R` is the cokernel of the last map of the complex `Hom_{T̃}(P_•, T̃)`, which is a
+minimal complex. So `Hom(P_{2N}, T̃)` is the projective cover of `R`, and `Hom(P_{2N}, T̃)^⋆` that of `R^⋆ ≅ L⟨k⟩`.
+`Hom(P_T⟨j⟩, T̃)^⋆ ≅ P_{T^⋆}⟨−j⟩`, where `T^⋆` is the type of `L_T^⊛` (`= T` in the self-dual normalisation, R24 §3.1).
+So `P_{2N} = P_L⟨−k⟩`. Linearity at the type of `L` (Prop. 24.6, as `L ∈ Irr T^+`) gives `−k = 2N`.
+
+*Proof of linearity (R24b §2.2.7; no Tor, no Ext adjunction, and no positivity of the resolutions of the other simples).*
+Write `P_h = ⊕_{T,j} P_T⟨j⟩^{m_{h,T,j}}`. By (SD) and finiteness, `Q_• := Hom_{T̃}(P_{2N−•}, T̃)^⋆` is a projective
+resolution of `R^⋆ ≅ L⟨−2N⟩`. It is minimal: its components are `⋆` of compositions with radical maps, hence radical.
+By uniqueness of minimal resolutions `Q_• ≅ P_•⟨−2N⟩`, and comparing summands gives
+`m_{h,T,j} = m_{2N−h,T^⋆,2N−j}`. Positivity of the resolution of `L` (Theorem 24.2, self-dual normalisation) gives
+`m_{h,T,j} ≠ 0 ⇒ j ≥ h`. Applied to the right-hand side, `m_{h,T,j} ≠ 0 ⇒ 2N − j ≥ 2N − h`. So `j = h`. ∎ In the
+normalisation of 24 every `T^⋆ = T` (computed, R24 §3.1), so (SD) makes the multiplicity table symmetric under
+`(h, j) ↦ (2N − h, 2N − j)`. That symmetry is the numerical shadow of (SD); the converse is not claimed.
+
+*Second proof of (CY) (the round-2 proof, kept; checked line by line by R24b §2.2).* `Hom_{T̃}(P_•, T̃)` is a complex
+of finitely generated projective right modules with cohomology `R` in degree `2N` only (finiteness: Lemma 24.23), i.e. a
+projective resolution of `R[−2N]`. For finite-dimensional `Y`, `Hom(P_h, Y) = Hom(P_h, T̃) ⊗_{T̃} Y`, so
 `Ext^h(L, Y) ≅ Tor^{T̃}_{2N−h}(R, Y)`. By the graded tensor–Hom adjunction, `Tor_k(R, Y)^* ≅ Ext^k(Y, R^∨)` with `R^∨ =
 Hom_κ(R, κ)` as a left module, and `R^∨ = (R^⋆)^⊛ = L^⊛⟨2N⟩ ≅ L⟨2N⟩` (the cup's character is palindromic about 0, R24 §3.1;
 `c_L = 0`). So `Ext^h(L, Y)^* ≅ Ext^{2N−h}(Y, L⟨2N⟩)`. ∎
@@ -970,12 +1302,66 @@ itself the computed (linear) one — but it identifies the mechanism: by Lemma 2
 pair would make the whole resolution linear, extra types included*, using only positivity (Theorem 24.2). (SD) is exactly
 what route (b1) predicts (the quantised Coulomb branch is Gorenstein of dimension `2N`, and `L` is finite-dimensional).
 
-**Conjecture 24.22 [expected; computed for sl_4 ω_2].** For every minuscule pair, `RHom_{T̃}(L, T̃) ≅ (L⟨−2N⟩)^⋆[−2N]`:
-the minimal resolution of the cup is self-dual. (By Lemma 24.21 it implies linearity at every type.) Not tested for
-D_4 ω_1, sl_5 ω_2 (5040 states each; the corresponding exactness check of the original complexes was itself not finished in
-23, `23_logs/exactD_D4_w1_r6_stopped_overlap.log`).
+**Independent confirmation and new evidence [computed by R24b; recorded after R24b].**
+* *Method (R24b §2.3).* R24b uses a fibre criterion: its Lemma R1, proved there, on bounded complexes of free modules
+  over the dot polynomial ring `S_s` of a state. It has its own implementation of `⋆` (`⋆⋆ = id` and
+  anti-multiplicativity on 300 random pairs of basis elements with dots) and exact linear algebra over `ℚ`, without
+  Singular (`checks/R24b_sdfiber.py`).
+* *sl_4 ω_2, all 180 states* (log `R24b_logs/sdfiber_A3_w2.log`). For both the original and the dual complex, 178
+  states are acyclic and the two cup states give `[1,4,6,4,1]`. The internal degrees are 0, …, 8 for the original and
+  −8, …, 0 for the dual. Hence `Ext^i(L, T̃) = 0` for `i ≠ 8` and `R^⋆ ≅ L⟨−8⟩`: **(SD) is confirmed by a second, independent
+  method**, which also re-proves that 23's complex resolves `L`. The negative controls fire (`…_neg.log`). R24b also
+  reran `24_selfdual.py` verbatim: identical output and an identical dual complex (`R24b_logs/rerun24_selfdual_A3_w2.log`).
+* *D_4 ω_1* (complex `23_data/kosz_D4_w1.json`, `2N = 12`). Both cup states give `[1,6,15,20,15,6,1]`, in degrees
+  0, …, 12 for the original and −12, …, 0 for the dual (`R24b_logs/sdfiber_D4_w1_cup.log`). **96 random states**: all
+  acyclic for both complexes (`…_s11…s16.log`).
+* *sl_5 ω_2* (complex `23_data/kosz_A4_w2.json`, `2N = 12`). All **5 cup states** give the same pattern
+  (`…_A4_w2_cup.log`), and **32 random states** are acyclic for both complexes (`…_s21.log`, `…_s22.log`).
+* R24b's caveat: for D_4 ω_1 and sl_5 ω_2 the dual's homology is `Ext(L, T̃)^⋆` only where the original complex is known
+  to be a resolution, which is shown only at the states tested. So these two cases are **evidence, not proof**. A run over
+  all 5040 states (about 10.5 h each in chunks of 16) would prove (SD) for both (R24b repair item 8; not done here).
+* *The numerical shadow of (SD) in all three exact cases* (`checks/R24b_palin.py`, log `R24b_logs/palin.log`, from 21's
+  mod-p tables). In the self-dual normalisation every one of the 34 / 143 / 124 types is linear, and its multiplicity
+  table is symmetric under `h ↦ 2N − h` (the Ext polynomials are palindromic about `t^N`). *Further case, from 21 §13.3
+  (computed by front 21):* sl_6 ω_3, 1120 types, every Ext polynomial symmetric about `h = 9 = N`, consistent with (SD) for
+  the first cup with a colour three times.
+
+**Conjecture 24.22 [expected; computed for sl_4 ω_2 by two independent methods; supported at sampled states of D_4 ω_1 and
+sl_5 ω_2 (R24b)].** For every minuscule pair, `RHom_{T̃}(L, T̃) ≅ (L⟨−2N⟩)^⋆[−2N]`:
+the minimal resolution of the cup is self-dual. (By Lemma 24.21 it implies linearity at every type.) *[After R24b:]* no
+finiteness hypothesis is needed (Lemma 24.23), and "up to shift" suffices (Lemma 24.21). The round-2 sentence "Not tested
+for D_4 ω_1, sl_5 ω_2" is out of date and withdrawn; see the evidence above.
 
 ## Status
+
+**Round 3 (after R24b) — new or relabelled.**
+* *Proved (from the literature, hypotheses checked in the TeX):* **Lemma 24.23**, `pd_{T̃} L < ∞` for every minuscule
+  pair (Brundan 2305.05122 Lemma 11.1 `step` + Webster 1611.06541 `lem:E-filtration` + KIHRT `fin-dim`). Hence
+  the finiteness in Lemma 24.21 and Conj. 24.22 is **derived, not assumed**. Not proved: `gl.dim T̃_ν < ∞` (Brundan Thm.
+  11.6 `birdie` would give it, but needs finite global dimension of every Cartan algebra `A_β`, unverified) **[open]**.
+* *Proved:* Lemma 24.21 in its revised form: (SD) up to shift; the shift is forced; R24b's short proof. Steps 1–3 of
+  §6.5 (reduction mod p; injectivity of `D_ξ` given (LI)) and Lemma 24.24 (transfer, given (a), (b), (α), (β)).
+* *Proved, given computations, in characteristic 0 (Cor. 24.25):* for sl_4 ω_2 and D_4 ω_1, (†b)_ξ for **every**
+  generic `ξ`, `|W|` quotients, chamber types 33 / 113, and linearity there by Theorem 24.16. Inputs: R24b's exhaustive
+  regions (`R24b_regions.py`) + 21/R21c's characteristic-0 vertex certificates + `24_char0transfer.py`.
+* *Mod p only:* the same for sl_5 ω_2 (R24b's exhaustive regions, 131 chamber types). It passes to characteristic 0 given
+  **(LI)** (linear independence of the characteristic-0 characters of simple `T̃`-modules), which is **[open in the sources
+  read]** (the KLR case is Khovanov–Lauda Thm. 3.17), or given a characteristic-0 certificate (not done).
+* *Computed (vertex data of 21, characteristic 0):* sl_6 ω_2 / sl_6 ω_3. The types steady for some `ξ` number exactly
+  473 / **883** = `C(g, ω)`, with 88 / **237** extra types that are proved unsteady for every `ξ`. Chamber types: 252 ≤
+  `|𝒞|` ≤ 473 and **393 ≤ `|𝒞|` ≤ 883**. 100 / 92 Weyl chambers are settled, and in each `(†b)_ξ` holds with the Schubert
+  Ext multiset (`24_vertexchambers.py`). **The §7 prediction 883 agrees with the data** (as the upper bound; the lower
+  bound needs characters at non-vertex states).
+* *Computed by R24b (independent):* (SD) for sl_4 ω_2 at all 180 states by a second method; (SD) at both cup states and 96
+  random states of D_4 ω_1, and at all 5 cup states and 32 random states of sl_5 ω_2 (evidence, not proof); multiplicity
+  tables symmetric under `h ↦ 2N − h` in all three exact cases.
+* *Computed by front 21, round 8 (21 §13), recorded here:* the sl_6 ω_3 cup. There are 1120 types. The 39 types of
+  `Irr T^±` have exactly the Schubert Ext polynomials of `Gr(3,6)`, for each Borel, which **confirms Prop. 24.6 / Cor.
+  24.7 on new data**. Every Ext polynomial is symmetric about `h = 9`.
+* *Lit, corrected:* (†b)_ξ for chambers other than `±C_+` is **claimed** in 1611.06541 (l. 2630) but not proved in the
+  cited source (E3); 1409.4461 `alg-bla`'s proof is a sketch (E4).
+* *Open, unchanged:* (†b)_ξ for general chambers (the framed-factor singular-support step, §6.3); (CY)/(SD) over `T̃` in
+  general; (LI) for `T̃`; `gl.dim T̃_ν < ∞`.
 
 **Round 2 (after R24) — new.**
 * *Proved:* Lemma 24.12 (steadiness condition for every stability); Theorem 24.13 (every chamber quotient is homologically
@@ -986,7 +1372,9 @@ D_4 ω_1, sl_5 ω_2 (5040 states each; the corresponding exactness check of the 
 * *Proved assuming (†b)_ξ:* Theorem 24.16 (Koszulity of `T^ξ`, linearity at `Irr T^ξ`, graded Morita equivalence with
   `T^+` — the last using BGS 2.5.2 as recalled); Cor. 24.17.1. In type A also `Φ_ξ(L) = L` and the Schubert Ext multiset.
 * *Proved given a finite computation (R24's, mod p):* linearity at 33 / 113 / 131 types of sl_4 ω_2 / D_4 ω_1 / sl_5 ω_2.
-* *Proved:* Lemma 24.21 (self-dual resolution (SD) ⇒ (CY) ⇒ linear at every type, by positivity).
+  *[After R24b: exhaustive (R24b) and, for 33 / 113, in characteristic 0 (Cor. 24.25); see Round 3.]*
+* *Proved:* Lemma 24.21 (self-dual resolution (SD) ⇒ (CY) ⇒ linear at every type, by positivity). *[After R24b: the
+  finiteness it assumed is now Lemma 24.23.]*
 * *Computed (exact over ℚ):* (SD) for sl_4 ω_2 — the `⋆`-dual of the minimal resolution is a resolution of `L⟨−8⟩`
   (`24_selfdual.py`); Conjecture 24.22 ((SD) for every minuscule pair) is the proposed route to the extra types.
 * *Computed:* chamber-type counts `C(g, ω)` for all minuscule pairs incl. `Λ⁴ℂ⁸`, D_6 half-spin, E_6, E_7 (§7 table);

@@ -1,0 +1,19 @@
+# watchdog: sage -python 24_vertexchambers.py A5_w3 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 03:10:16
+[    2s] A5_w3 (A_5): 10240 vertices, 6240 distinct vertex states, 1120 types
+[   19s] support states per type (vertex states closed under invertible crossings): min 4, max 31470, total distinct 490440; distinct steadiness vectors 286
+[   19s] (1) types with no black strand left of W_L on S_T: 20; right of W_R: 20; both: [358]  (|W/W_P| = 20)
+[   19s]     Ext multiset of the T^- candidates = that of the T^+ candidates: True
+[   25s] (2) types vertex-steady for some generic xi (exact LP): 883 of 1120; extra: 237   [C(g, omega) of 24 s7: 883]
+[   25s] (3) |W| = 720 chamber representatives by BFS
+[   36s]     LPs needed for mixed (type, chamber) pairs: 1796; case (c) (V not constant on a Weyl chamber): 1796 [(6, 167), (6, 490), (19, 490), (19, 811), (21, 73)]
+[   36s]     |V_{C_w}| over the 720 chambers: {20: 312, 21: 166, 24: 30, 22: 130, 23: 36, 25: 30, 26: 16}; equal to |W/W_P| = 20 in every chamber: False
+[   36s]     distinct V_{C_w}: 720 (|W| = 720); cup [358] in all: True
+[   36s]     union over chambers: 883; = LP union (2): True
+[   36s]     chambers whose Ext multiset = the T^+ (Schubert) multiset: 312 of 720 distinct sets
+[   36s] (3') settled chambers (no case (c), |V| = 20): 92 of 720; Ext multiset = Schubert in all settled: True; union of their V (a LOWER bound for the chamber types): 393; chambers with case (c): 464 (number of (c)-types per such chamber: {2: 96, 3: 60, 1: 84, 4: 34, 5: 56, 7: 26, 6: 66, 8: 32, 9: 10})
+[   36s]     upper bound for |V_xi| on the unsettled chambers (|(a)| + |(c)|): {23: 80, 21: 90, 26: 74, 22: 144, 27: 54, 28: 24, 25: 72, 29: 52, 24: 24, 30: 14}
+[   36s]     chamber C_+ (xi_i > 0) keeps the T^- candidates: True
+[   36s]     chamber -C_+ keeps the T^+ candidates: True
+[   42s] (4) 2000 random generic xi: V_xi = V of its Weyl chamber in all but 464
+[   42s] SUMMARY A5_w3: types 1120; T+/T- candidates 20/20; union (some xi) 883 [24 s7: 883]; all chambers |V| = 20: False; constant on Weyl chambers: False; distinct 720; random mismatches 464
+# watchdog: exit 0 after 47 s, peak resident memory of the process tree 0.63 GB
