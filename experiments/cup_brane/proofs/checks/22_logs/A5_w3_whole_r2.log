@@ -484,3 +484,56 @@
 == A5_w3: cartan ['A', 5], kL = 3, kR = 3, 9 elements, 20 weights (envelopes), 30 adjacent pairs, 155 pairs J_m < J_k, 2^9 = 512 vertices per envelope; chains: canonical
    poset: p1(3) p2(2) p3(1) p4(4) p5(3) p6(2) p7(5) p8(4) p9(3)
    stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
+   envelopes: d_k^2 = 0 at 10240 sources (all one-stack sub-cubes, all mixed) [131s]
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [3s]
+   precomputed the envelope differentials at 10240 sources [0s, peak 1.19 GB]
+   order 1: 30 of 30 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 2: 36 of 36 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 3: 31 of 31 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 4: 24 of 24 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 5: 16 of 16 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 6: 10 of 10 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 7: 5 of 5 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 8: 2 of 2 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   order 9: 1 of 1 pairs read from the checkpoint 22_data/ckpt_A5_w3
+   lift: 141 components non-zero of 155 pairs; 0 local systems (0 skipped: zero right-hand side), max unknowns 0, max equations 0 [10s, peak 1.63 GB]
+   restore + rescale: 277219 gluing terms; envelope monomials: 19 non-trivial; max exponent per parameter {'r_2': 5, 'r_3': 8, 'r_4': 5, 't_1_2': 1, 't_2_1': 4, 't_2_3': 4, 't_3_2': 6, 't_3_4': 6, 'u_3': 6, 't_4_3': 5, 't_4_5': 4, 't_5_4': 1} [51s]
+      verify: 28 of 160 remaining source blocks done, 0 defects [395s]
+      verify: 38 of 160 remaining source blocks done, 0 defects [707s]
+      verify: 44 of 160 remaining source blocks done, 0 defects [1020s]
+      verify: 55 of 160 remaining source blocks done, 0 defects [1320s]
+      verify: 59 of 160 remaining source blocks done, 0 defects [1630s]
+      verify: 66 of 160 remaining source blocks done, 0 defects [1988s]
+      verify: 72 of 160 remaining source blocks done, 0 defects [2292s]
+      verify: 76 of 160 remaining source blocks done, 0 defects [2637s]
+      verify: 81 of 160 remaining source blocks done, 0 defects [2942s]
+      verify: 86 of 160 remaining source blocks done, 0 defects [3253s]
+      verify: 90 of 160 remaining source blocks done, 0 defects [3569s]
+      verify: 97 of 160 remaining source blocks done, 0 defects [3894s]
+      verify: 102 of 160 remaining source blocks done, 0 defects [4211s]
+      verify: 105 of 160 remaining source blocks done, 0 defects [4528s]
+      verify: 108 of 160 remaining source blocks done, 0 defects [4838s]
+      verify: 114 of 160 remaining source blocks done, 0 defects [5239s]
+      verify: 121 of 160 remaining source blocks done, 0 defects [5746s]
+      verify: 125 of 160 remaining source blocks done, 0 defects [6076s]
+      verify: 130 of 160 remaining source blocks done, 0 defects [6440s]
+      verify: 137 of 160 remaining source blocks done, 0 defects [6842s]
+      verify: 142 of 160 remaining source blocks done, 0 defects [7142s]
+      verify: 145 of 160 remaining source blocks done, 0 defects [7484s]
+      verify: 148 of 160 remaining source blocks done, 0 defects [7864s]
+      verify: 153 of 160 remaining source blocks done, 0 defects [9292s]
+      verify: 154 of 160 remaining source blocks done, 0 defects [9758s]
+      verify: 155 of 160 remaining source blocks done, 0 defects [10063s]
+      verify: 156 of 160 remaining source blocks done, 0 defects [10485s]
+      verify: 158 of 160 remaining source blocks done, 0 defects [10797s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 10240 of 10240 sources [10917s, peak 2.34 GB]
+   negative control (one coefficient of S_10 -> S_1 at ['p1', 'p2', 'p6', 'p7', 'p8'] -> ['p1', 'p2', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9'] doubled): detected
+   H_0 test (module complex, parameters 1) at (W3, V3, V2, V4, V3, V5, V1, V4, V2, V3, W3) [the class of L]: exact in degrees > 0: True; dim H_0 = 1
+   H_0 test (module complex, parameters 1) at (V3, W3, V1, V2, V4, V3, W3, V2, V5, V3, V4): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V2, V3, V3, W3, V4, V3, W3, V4, V2, V1, V5): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (V3, V5, V4, V2, V1, V3, V2, V3, W3, W3, V4): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (module complex, parameters 1) at (W3, W3, V1, V2, V3, V5, V4, V3, V4, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test: PASS (L class: exact, dim 1: True; 4 other classes: exact, H_0 = 0: True) [227s]
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_A5_w3.json.gz: 10240 projectives, 232710 entries, 52208 envelope terms + 277219 gluing terms; 2.9 MB (gzip) [10s]
+== A5_w3: SUCCESS in 11351s (peak 3.45 GB); gluing terms by order {'order1': 44180, 'order2': 66524, 'order3': 68224, 'order4': 38751, 'order5': 10747, 'order6': 1142, 'order7': 24, 'order8': 3}
+# watchdog: exit 0 after 11373 s, peak resident memory of the process tree 8.63 GB

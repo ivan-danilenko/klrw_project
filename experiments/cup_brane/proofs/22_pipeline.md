@@ -663,6 +663,29 @@ average, against 2432–2776 terms of 2.8–4.3 letters for `S_1 … S_18` [comp
 column products `ψ_b · d_0(U2 → w)` are the costliest (that this is the *cause* of the slowness is a plausible
 reading, not measured separately); all other pairs are 3–10× cheaper.
 
+### R2.5a The whole sl_6 ω_3 brane: finished [computed; added by the coordinator, 2026-11-30]
+
+The resume run of R2.5 completed the lift: 155 pairs `J_m < J_k`, 141 non-zero components, orders up to 8, 6709 local
+systems (at most 620 unknowns), 7553 s on top of the 8520 s of orders 1–3 (3 workers, peak 1.8 GB in the parent). After
+`restore + rescale` the brane has 277 219 gluing terms and is polynomial (19 envelopes carry a non-trivial monomial;
+largest exponent 8, of `r_3`). The first attempt at the final check was killed by the watchdog at 12.03 GB (3 forked
+workers plus the parent; nothing was lost, every component was checkpointed). The check was made resumable
+(`--verify-workers N`; with `--checkpoint DIR` the source blocks that passed are recorded in
+`DIR/verify_passed_<fingerprint>.jsonl`, the fingerprint being the sha256 of the checkpoint files and of the list of
+sources) and rerun with 2 workers (`checks/22_batch_round2_verify.sh`):
+
+* `D² = 0` over `ℚ[r,t,u]` at **10 240 of 10 240 sources** (exact klrw products, no specialisation), 10 917 s;
+* negative control (one coefficient of `S_10 → S_1` doubled): detected;
+* `H_0` test (module complex, parameters 1): at the class of `L` exact in degrees `> 0` with `dim H_0 = 1`; at 4 other
+  classes exact with `H_0 = 0`;
+* saved `checks/22_data/brane_A5_w3.json.gz` (10 240 projectives, 232 710 entries, 52 208 envelope terms and 277 219
+  gluing terms; by order 44 180, 66 524, 68 224, 38 751, 10 747, 1142, 24, 3), summary `22_data/summary_A5_w3.json`;
+  11 351 s for this run, peak of the process tree 8.63 GB. Log `checks/22_logs/A5_w3_whole_r2.log`.
+
+This is the first whole brane with a colour three times in a stack. As for the other branes, "verified" means
+`D² = 0` at every source plus the `H_0` test at 5 state classes at parameters 1; it is not a proof of exactness at every
+state or at generic parameters. Not yet checked: the saved file by the independent loader (`22_load.py --check all`).
+
 ### R2.6 What remains
 
 * **The irreducible cost is now klrw's multiplication**, not memory or linear algebra: per first-order step-0 component
