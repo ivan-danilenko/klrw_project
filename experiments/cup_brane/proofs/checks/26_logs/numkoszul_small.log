@@ -1,0 +1,5 @@
+[    0.0s] A3_w2: 34 types; entries of C'(-t)^{-1} up to t^10: negative coefficients 0; highest non-zero degree 8 (2N = 8); total sum over all columns 1668
+[    0.1s] D4_w1: 124 types; entries of C'(-t)^{-1} up to t^14: negative coefficients 0; highest non-zero degree 12 (2N = 12); total sum over all columns 38450
+[    1.9s] A4_w2: 143 types; entries of C'(-t)^{-1} up to t^14: negative coefficients 0; highest non-zero degree 12 (2N = 12); total sum over all columns 47972
+[    6.0s] A5_w2: 561 types; entries of C'(-t)^{-1} up to t^18: negative coefficients 0; highest non-zero degree 16 (2N = 16); total sum over all columns 1220409
+[    3.9s] D5_w1: 449 types; entries of C'(-t)^{-1} up to t^18: negative coefficients 0; highest non-zero degree 16 (2N = 16); total sum over all columns 817462

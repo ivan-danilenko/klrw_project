@@ -1,0 +1,8 @@
+[    0.0s] A5_w2: 561 types (561 whole-state classes + 0 non-monomial), 561 states involved, dim G/P = 8, hmax 18
+[    0.7s] Gram matrix of the states up to q^18: lowest exponent 0
+[    1.1s] positivity in the balanced normalisation: C'_0 = identity: True; symmetric: True; negative coefficients: 0; arrows (q^1 entries, ordered pairs) 5766, all <= 1: True
+[    1.2s] cover state W2 2 1 3 2 4 3 5 4 W4: whole: True; its class: [118]
+[    1.4s] Ext polynomials from (26.6): negative coefficients 0; non-zero beyond h = 2N: 0; types with E_U = 0: 0
+[    1.4s] terms by h: [1, 15, 42, 118, 207, 367, 481, 619, 573, 619, 481, 367, 207, 118, 42, 15, 1]; total summands 4273
+[    1.5s] VALIDATION (type by type, round-5 labels; model t^codim IP(K_T) = the KLRW Ext data of 23 section 0): 0 of 561 types differ; labels used 561
+[    2.1s] CONTROLS: (a) cover replaced by type 214: negative coefficients 0; (b) without the sign (-1)^h: negative 1296; (c) type 214 shifted by q: C'_0 = I still: True, negative coefficients 1319, changed types 530

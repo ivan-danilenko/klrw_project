@@ -1,0 +1,12 @@
+[    0.0s] A5_w3: 1251 whole normal forms (26_dfs.py); 24 bijections per pair; predicted simples 1120
+[    0.0s] invariant buckets: 985; sizes {1: 776, 2: 152, 3: 57}
+[    0.0s] exact tests inside buckets: 275 (isomorphic 248, negative exponent 0)
+[    0.0s] RESULT A5_w3: isomorphism classes of whole states 1003; simples of the block (predicted) 1120; deficit 117
+[    0.0s] CHECK against 26_whole classes: 1003 of my classes map to exactly one class there; classes there 1003
+# watchdog: python3 26_isocount.py A5_w3 | mem limit 3.0 GB | timeout 7200 s | start 2026-11-30 02:55:39
+[    0.0s] A5_w3: 1251 whole normal forms (26_dfs.py); 24 bijections per pair; predicted simples 1120
+[    0.1s] exact wholeness filter: 1251 of 1251 H_loc normal forms are whole (0 are not)
+[    0.1s] invariant buckets: 985; sizes {1: 776, 2: 152, 3: 57}
+[    0.1s] exact tests inside buckets: 275 (isomorphic 248, negative exponent 0)
+[    0.1s] RESULT A5_w3: isomorphism classes of whole states 1003; simples of the block (predicted) 1120; deficit 117
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

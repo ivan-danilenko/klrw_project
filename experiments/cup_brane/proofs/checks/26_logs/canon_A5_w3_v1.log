@@ -1,0 +1,18 @@
+# watchdog: python3 26_canon.py A5_w3 | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 02:22:32
+[    0.0s] A5_w3: 1003 whole-state classes; predicted number of simples 1120
+[   26.1s] block states with lo(G_ss) = 0 by [q^0] G_ss: {1: 96484, 2: 74748, 3: 59900, 4: 47982, 5: 21320, 6: 16492, 7: 6912, 8: 2844, 10: 672, 12: 40}; candidates (commutation classes, q0 >= 2): 4250
+[   33.6s] pairings [q^0]<b_T, m_s>: 1003 known x 4250 candidates
+[   34.8s]    10 new classes so far
+[   35.9s]    20 new classes so far
+[   37.2s]    30 new classes so far
+[   38.3s]    40 new classes so far
+[   39.6s]    50 new classes so far
+[   41.1s]    60 new classes so far
+[   42.5s]    70 new classes so far
+[   44.0s]    80 new classes so far
+[   45.5s]    90 new classes so far
+[   47.0s]    100 new classes so far
+[   48.5s]    110 new classes so far
+[   49.6s] RESULT A5_w3: whole classes used 1003, new (non-monomial) classes found 117, total 1120; predicted 1120: EQUAL
+[   49.6s] candidates with d(s) > 0 left: 0
+# watchdog: exit 0 after 50 s, peak resident memory of the process tree 3.25 GB

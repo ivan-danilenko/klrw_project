@@ -1,0 +1,7 @@
+# watchdog: python3 26_isocount.py E6_w1 | mem limit 3.0 GB | timeout 7200 s | start 2026-11-30 03:19:48
+[    0.4s] E6_w1: 91007 whole normal forms (26_dfs.py); 6912 bijections per pair; predicted simples 50604
+[  632.3s] exact wholeness filter: 89314 of 91007 H_loc normal forms are whole (1693 are not)
+[  635.5s] invariant buckets: 38468; sizes {1: 18787, 2: 8044, 3: 5764, 4: 1659, 5: 1153, 6: 1355, 7: 319, 8: 436, 9: 334, 10: 138, 11: 86, 12: 170, 13: 47, 14: 42, 15: 30, 16: 53, 17: 28, 18: 8, 21: 8, 34: 7}
+[ 1071.8s] exact tests inside buckets: 67944 (isomorphic 49263, negative exponent 0)
+[ 1071.8s] RESULT E6_w1: isomorphism classes of whole states 40051; simples of the block (predicted) 50604; deficit 10553
+# watchdog: exit 0 after 1074 s, peak resident memory of the process tree 0.51 GB

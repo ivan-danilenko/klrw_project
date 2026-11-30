@@ -1,0 +1,5 @@
+[    0.0s] D5_w1: content (2, 2, 2, 1, 1) (8 black strands), colours {1: 2, 2: 2, 3: 2, 4: 1, 5: 1}, reds W1 W1; predicted number of simples 449
+[    0.9s] block: 226800 states; whole states 47932; by run pattern {(): 12728, (2,): 19580, (2, 2): 13104, (2, 2, 2): 2520}
+[    3.0s] commutation classes 562; isomorphism classes 449 (pairs with lo < 0: 0; non-transitive pairs: 0)
+[    3.0s] RESULT D5_w1: whole-state classes 449, predicted 449: EQUAL
+[    3.4s] classes by number of commutation classes: {1: 348, 2: 89, 3: 12}; with an ordinary (run-free) whole state: 96; by maximal run length of a member: {2: 353, 1: 96}

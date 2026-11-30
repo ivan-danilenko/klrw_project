@@ -1,0 +1,24 @@
+# watchdog: python3 26_canon.py D5_w5 | mem limit 3.0 GB | timeout 7200 s | start 2026-11-30 03:09:45
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_canon.py", line 180, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_canon.py", line 91, in main
+    d = json.load(open(os.path.join(HERE, "26_data", "whole_%s.json" % name)))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_data/whole_D5_w5.json'
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 26_canon.py D5_w5 | mem limit 3.0 GB | timeout 7200 s | start 2026-11-30 03:09:56
+[    0.0s] D5_w5: 1554 whole-state classes; predicted number of simples 1630
+[  228.6s] block states with lo(G_ss) = 0 by [q^0] G_ss: {1: 289212, 2: 229044, 3: 160212, 4: 174660, 5: 134550, 6: 127710, 7: 18504, 8: 52248, 10: 37752, 11: 10692, 12: 8916, 16: 1842, 20: 240}; candidates (commutation classes, q0 >= 2): 9574
+[  345.2s] pairings [q^0]<b_T, m_s>: 1554 known x 9574 candidates
+[  345.2s] candidates with d(s) > 0 (not explained by the whole classes): 584
+[  345.6s]    10 new classes so far
+[  345.9s]    20 new classes so far
+[  346.2s]    30 new classes so far
+[  346.6s]    40 new classes so far
+[  346.9s]    50 new classes so far
+[  347.2s]    60 new classes so far
+[  347.6s]    70 new classes so far
+[  347.8s] RESULT D5_w5: whole classes used 1554, new (non-monomial) classes found 76, total 1630; predicted 1630: EQUAL
+[  347.8s] candidates with d(s) > 0 left: 0
+# watchdog: exit 0 after 348 s, peak resident memory of the process tree 1.18 GB

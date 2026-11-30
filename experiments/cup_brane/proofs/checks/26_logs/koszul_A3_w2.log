@@ -1,0 +1,18 @@
+[    0.1s] A3_w2: 34 types (whole states), 180 arrow pairs from [q^1] C', cover type 11
+[    0.2s] 1. idempotents g_T: {1: 12, 0: 22} (by number of runs); all idempotent over the Laurent ring [0s]
+[    0.5s] 2. arrows: 180; element degree 1 + o_T - o_U: non-zero there and one-dimensional at all but 0 []; non-zero in a lower degree at 0 [1s]
+[    1.5s]    980 products of 2-paths [2s]
+[    1.5s] 3. 2-paths 980, quadratic relations 425; rank of the products = [q^2]C' (dim B_2) at all pairs with paths except 0; pairs with B_2 != 0 but no 2-path: 0; sum dim B_2 = 555, sum of ranks = 555 [2s]
+[    1.7s]    K_2: 10 [2s]
+[    1.7s]    K_3: 24 [2s]
+[    1.8s]    K_4: 18 [2s]
+[    1.8s]    K_5: 24 [2s]
+[    1.8s]    K_6: 10 [2s]
+[    1.8s]    K_7: 6 [2s]
+[    1.9s]    K_8: 1 [2s]
+[    1.9s] 4. Koszul spaces at the cover: total 100; = the Ext polynomials of (26.6) for all (T, h): True; by h [1, 6, 10, 24, 18, 24, 10, 6, 1] [2s]
+[    2.0s]    Q from the arrow (9, 11) into the cover (6 candidates tried; fewest off-lattice arrows 0)
+[    2.0s]    Laurent monomials by a potential: 0 arrows not in the parameter lattice; non-trivial on 115 of 180
+[    2.1s] 5. Koszul complex: 100 summands, 432 components; d^2 = 0 over the Laurent ring: True (non-zero at 0), at parameters 1: True (0) [2s]
+[    2.1s]    negative control (component (46, 30) doubled): d^2 non-zero at 8 targets (Laurent), 8 (parameters 1)
+[    2.2s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_data/kosz26_A3_w2.json [2s]

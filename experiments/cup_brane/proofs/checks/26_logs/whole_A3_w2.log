@@ -1,0 +1,5 @@
+[    0.0s] A3_w2: content (1, 2, 1) (4 black strands), colours {1: 1, 2: 2, 3: 1}, reds W2 W2; predicted number of simples 34
+[    0.0s] block: 180 states; whole states 132; by run pattern {(): 72, (2,): 60}
+[    0.0s] commutation classes 34; isomorphism classes 34 (pairs with lo < 0: 0; non-transitive pairs: 0)
+[    0.0s] RESULT A3_w2: whole-state classes 34, predicted 34: EQUAL
+[    0.0s] classes by number of commutation classes: {1: 34}; with an ordinary (run-free) whole state: 22; by maximal run length of a member: {2: 12, 1: 22}

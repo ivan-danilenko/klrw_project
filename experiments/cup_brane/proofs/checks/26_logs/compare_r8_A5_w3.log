@@ -1,0 +1,26 @@
+# watchdog: python3 26_compare_r8.py | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 02:28:13
+[    4.6s] Cartan matrix of the 1120 classes rebuilt (up to q^22)
+[    5.7s] front 21: 1120 types; 10240 vertices, 6240 distinct vertex states
+[    8.1s] decomposing 3264 commutation classes of vertex states
+[    9.0s]    200 / 3264 classes
+[    9.9s]    400 / 3264 classes
+[   10.6s]    600 / 3264 classes
+[   11.3s]    800 / 3264 classes
+[   12.0s]    1000 / 3264 classes
+[   12.7s]    1200 / 3264 classes
+[   13.3s]    1400 / 3264 classes
+[   14.0s]    1600 / 3264 classes
+[   14.9s]    1800 / 3264 classes
+[   15.6s]    2000 / 3264 classes
+[   16.4s]    2200 / 3264 classes
+[   17.1s]    2400 / 3264 classes
+[   17.9s]    2600 / 3264 classes
+[   18.6s]    2800 / 3264 classes
+[   19.4s]    3000 / 3264 classes
+[   20.3s]    3200 / 3264 classes
+[   20.6s]    3264 / 3264 classes
+[   20.6s] level algorithm: residual non-zero in degrees <= 0 at 0 classes (must be 0)
+[   20.7s] distinct footprints: mine 1120, front 21 1120
+[   20.7s] RESULT: front-21 types matched to a 26 class by the full vertex footprint: 1120 / 1120; of these with equal Ext polynomial: 1120
+[   20.7s] matched front-21 types that are non-monomial classes in 26: 117 (expected 117)
+# watchdog: exit 0 after 21 s, peak resident memory of the process tree 1.70 GB

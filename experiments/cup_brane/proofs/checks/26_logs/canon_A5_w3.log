@@ -1,0 +1,33 @@
+# watchdog: python3 26_canon.py A5_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-11-30 03:07:05
+[    0.0s] A5_w3: 1003 whole-state classes; predicted number of simples 1120
+[   30.4s] block states with lo(G_ss) = 0 by [q^0] G_ss: {1: 96484, 2: 74748, 3: 59900, 4: 47982, 5: 21320, 6: 16492, 7: 6912, 8: 2844, 10: 672, 12: 40}; candidates (commutation classes, q0 >= 2): 4250
+[   49.5s] pairings [q^0]<b_T, m_s>: 1003 known x 4250 candidates
+[   51.9s]    10 new classes so far
+[   54.6s]    20 new classes so far
+[   57.0s]    30 new classes so far
+[   59.5s]    40 new classes so far
+[   62.1s]    50 new classes so far
+[   65.0s]    60 new classes so far
+[   67.1s]    70 new classes so far
+[   69.9s]    80 new classes so far
+[   72.8s]    90 new classes so far
+# watchdog: KILLED: resident memory 3.02 GB > 3.0 GB after 74 s, peak resident memory of the process tree 3.02 GB
+# watchdog: python3 26_canon.py A5_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-11-30 03:08:33
+[    0.0s] A5_w3: 1003 whole-state classes; predicted number of simples 1120
+[   26.3s] block states with lo(G_ss) = 0 by [q^0] G_ss: {1: 96484, 2: 74748, 3: 59900, 4: 47982, 5: 21320, 6: 16492, 7: 6912, 8: 2844, 10: 672, 12: 40}; candidates (commutation classes, q0 >= 2): 4250
+[   42.9s] pairings [q^0]<b_T, m_s>: 1003 known x 4250 candidates
+[   42.9s] candidates with d(s) > 0 (not explained by the whole classes): 962
+[   43.4s]    10 new classes so far
+[   43.9s]    20 new classes so far
+[   44.3s]    30 new classes so far
+[   44.7s]    40 new classes so far
+[   45.2s]    50 new classes so far
+[   45.6s]    60 new classes so far
+[   45.9s]    70 new classes so far
+[   46.3s]    80 new classes so far
+[   46.7s]    90 new classes so far
+[   47.1s]    100 new classes so far
+[   47.6s]    110 new classes so far
+[   47.9s] RESULT A5_w3: whole classes used 1003, new (non-monomial) classes found 117, total 1120; predicted 1120: EQUAL
+[   47.9s] candidates with d(s) > 0 left: 0
+# watchdog: exit 0 after 48 s, peak resident memory of the process tree 0.59 GB

@@ -1,0 +1,12 @@
+# watchdog: python3 26_canon_dfs.py A5_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-11-30 03:26:55
+[    0.0s] A5_w3: 1003 whole classes (26_isocount), simples 1120, deficit 117
+[    0.3s] normal forms with 1..2 H_loc pairs missed by exactly one: 5811
+[    0.7s] candidates (lo(G_ss) = 0, [q^0] G_ss >= 2): 4164; by q0 {2: 1340, 4: 870, 3: 876, 5: 414, 6: 412, 7: 104, 10: 60, 8: 88}
+[    2.5s]    summand search 2000 / 4164 (23990 exact tests)
+[    4.8s]    summand search 4000 / 4164 (52194 exact tests)
+[    4.9s] summand search done: 53534 exact tests
+[    4.9s] candidates not explained by the whole classes: 954
+[   19.4s]    50 new classes
+[   26.0s]    100 new classes
+[   26.7s] RESULT A5_w3: whole 1003 + complements 117 = 1120; simples 1120: EQUAL; active candidates with d(s) > 0 left: 0
+# watchdog: exit 0 after 27 s, peak resident memory of the process tree 0.06 GB

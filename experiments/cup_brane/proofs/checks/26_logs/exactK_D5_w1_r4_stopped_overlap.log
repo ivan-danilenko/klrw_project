@@ -1,0 +1,3 @@
+# watchdog: sage -python 26_exactK.py D5_w1 26_data/kosz26_D5_w1.json --states random:4 | mem limit 6.0 GB | timeout 7200 s | start 2026-11-30 03:05:27
+[    1.6s] D5_w1: 2854 summands (by h {0: 1, 1: 12, 2: 52, 3: 105, 4: 145, 5: 279, 6: 316, 7: 352, 8: 330, 9: 352, 10: 316, 11: 279, 12: 145, 13: 105, 14: 52, 15: 12, 16: 1}); 6 states (support of L: 2); rank Lambda = 8
+# stopped by me at 03:15:39: no state finished after 9 min; a second heavy job (26_canon D5_w5, 1.1 GB) was running; to be rerun alone

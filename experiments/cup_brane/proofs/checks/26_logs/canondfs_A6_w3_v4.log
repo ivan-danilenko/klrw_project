@@ -1,0 +1,62 @@
+# watchdog: python3 26_canon_dfs.py A6_w3 | mem limit 2.0 GB | timeout 7200 s | start 2026-11-30 04:02:42
+[    0.1s] A6_w3: 6636 whole classes (26_isocount), simples 7914, deficit 1278
+[    5.7s] normal forms with 1..2 H_loc pairs missed by exactly one: 91562
+[   13.9s] candidates (lo(G_ss) = 0, [q^0] G_ss >= 2): 58320; by q0 {2: 12098, 4: 10794, 3: 8258, 6: 7204, 7: 3384, 8: 3242, 5: 4938, 10: 2732, 9: 2000, 11: 744, 14: 978, 12: 712, 16: 154, 13: 330, 20: 114, 15: 180, 18: 224, 17: 144, 19: 90}
+[   23.3s]    summand search 2000 / 58320 (75661 exact tests)
+[   41.0s]    summand search 4000 / 58320 (245734 exact tests)
+[   55.1s]    summand search 6000 / 58320 (377519 exact tests)
+[   64.4s]    summand search 8000 / 58320 (465077 exact tests)
+[   73.0s]    summand search 10000 / 58320 (546429 exact tests)
+[   84.1s]    summand search 12000 / 58320 (654165 exact tests)
+[   92.5s]    summand search 14000 / 58320 (731611 exact tests)
+[  111.3s]    summand search 16000 / 58320 (910615 exact tests)
+[  128.6s]    summand search 18000 / 58320 (1076867 exact tests)
+[  136.5s]    summand search 20000 / 58320 (1147340 exact tests)
+[  154.3s]    summand search 22000 / 58320 (1314500 exact tests)
+[  172.7s]    summand search 24000 / 58320 (1486433 exact tests)
+[  188.4s]    summand search 26000 / 58320 (1635345 exact tests)
+[  196.9s]    summand search 28000 / 58320 (1713563 exact tests)
+[  214.4s]    summand search 30000 / 58320 (1878959 exact tests)
+[  231.1s]    summand search 32000 / 58320 (2041984 exact tests)
+[  246.0s]    summand search 34000 / 58320 (2186805 exact tests)
+[  261.5s]    summand search 36000 / 58320 (2331006 exact tests)
+[  274.2s]    summand search 38000 / 58320 (2461775 exact tests)
+[  292.3s]    summand search 40000 / 58320 (2644121 exact tests)
+[  303.1s]    summand search 42000 / 58320 (2751353 exact tests)
+[  314.1s]    summand search 44000 / 58320 (2858148 exact tests)
+[  321.6s]    summand search 46000 / 58320 (2931263 exact tests)
+[  333.0s]    summand search 48000 / 58320 (3046596 exact tests)
+[  351.3s]    summand search 50000 / 58320 (3230786 exact tests)
+[  366.5s]    summand search 52000 / 58320 (3385341 exact tests)
+[  379.4s]    summand search 54000 / 58320 (3511896 exact tests)
+[  387.1s]    summand search 56000 / 58320 (3588048 exact tests)
+[  393.8s]    summand search 58000 / 58320 (3652163 exact tests)
+[  394.8s] summand search done: 3662358 exact tests
+[  394.8s] candidates not explained by the whole classes: 14944
+[  397.5s]    50 new classes
+[  399.8s]    100 new classes
+[  401.7s]    150 new classes
+[  404.0s]    200 new classes
+[  406.2s]    250 new classes
+[  408.1s]    300 new classes
+[  410.1s]    350 new classes
+[  411.8s]    400 new classes
+[  413.6s]    450 new classes
+[  415.6s]    500 new classes
+[  417.2s]    550 new classes
+[  418.7s]    600 new classes
+[  420.2s]    650 new classes
+[  421.8s]    700 new classes
+[  423.2s]    750 new classes
+[  424.7s]    800 new classes
+[  426.7s]    850 new classes
+[  427.9s]    900 new classes
+[  429.6s]    950 new classes
+[  430.9s]    1000 new classes
+[  432.0s]    1050 new classes
+[  433.2s]    1100 new classes
+[  434.5s]    1150 new classes
+[  435.6s]    1200 new classes
+[  436.9s]    1250 new classes
+[  437.4s] RESULT A6_w3: whole 6636 + complements 1278 = 7914; simples 7914: EQUAL; active candidates with d(s) > 0 left: 0
+# watchdog: exit 0 after 438 s, peak resident memory of the process tree 0.79 GB

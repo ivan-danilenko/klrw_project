@@ -1,0 +1,23 @@
+# watchdog: sage -python 26_koszul.py D4_w1 | mem limit 6.0 GB | timeout 3000 s | start 2026-11-30 02:46:09
+[    0.1s] D4_w1: 124 types (whole states), 948 arrow pairs from [q^1] C', cover type 36
+[    0.2s] 1. idempotents g_T: {2: 24, 1: 53, 0: 47} (by number of runs); all idempotent over the Laurent ring [0s]
+[   62.8s] 2. arrows: 948; element degree 1 + o_T - o_U: non-zero there and one-dimensional at all but 0 []; non-zero in a lower degree at 0 [63s]
+[   75.6s]    7526 products of 2-paths [76s]
+[   75.7s] 3. 2-paths 7526, quadratic relations 3565; rank of the products = [q^2]C' (dim B_2) at all pairs with paths except 0; pairs with B_2 != 0 but no 2-path: 0; sum dim B_2 = 3961, sum of ranks = 3961 [76s]
+[   75.8s]    K_2: 26 [76s]
+[   75.9s]    K_3: 35 [76s]
+[   75.9s]    K_4: 83 [76s]
+[   76.0s]    K_5: 76 [76s]
+[   76.2s]    K_6: 94 [76s]
+[   76.3s]    K_7: 76 [76s]
+[   76.4s]    K_8: 83 [76s]
+[   76.5s]    K_9: 35 [77s]
+[   76.6s]    K_10: 26 [77s]
+[   76.7s]    K_11: 9 [77s]
+[   76.7s]    K_12: 1 [77s]
+[   76.7s] 4. Koszul spaces at the cover: total 554; = the Ext polynomials of (26.6) for all (T, h): True; by h [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1] [77s]
+[   77.0s]    Laurent monomials by a potential: 0 arrows not in the parameter lattice; non-trivial on 630 of 948
+[   77.5s] 5. Koszul complex: 554 summands, 3888 components; d^2 = 0 over the Laurent ring: True (non-zero at 0), at parameters 1: True (0) [77s]
+[   77.9s]    negative control (component (245, 155) doubled): d^2 non-zero at 14 targets (Laurent), 14 (parameters 1)
+[   78.1s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_data/kosz26_D4_w1.json [78s]
+# watchdog: exit 0 after 112 s, peak resident memory of the process tree 3.27 GB

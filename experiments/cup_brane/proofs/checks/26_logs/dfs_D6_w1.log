@@ -1,0 +1,3 @@
+# watchdog: python3 26_dfs.py D6_w1 | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 02:31:59
+[    0.2s] D6_w1: whole normal forms (H_loc) 2352; DFS nodes 40227; by run pattern {(): 193, (2,): 662, (2, 2): 901, (2, 2, 2): 500, (2, 2, 2, 2): 96}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

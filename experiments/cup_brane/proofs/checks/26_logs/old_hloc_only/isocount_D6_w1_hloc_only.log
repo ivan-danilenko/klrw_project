@@ -1,0 +1,6 @@
+# watchdog: python3 26_isocount.py D6_w1 | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 02:35:23
+[    0.0s] D6_w1: 2352 whole normal forms (26_dfs.py); 16 bijections per pair; predicted simples 1624
+[    0.0s] invariant buckets: 1567; sizes {1: 1016, 2: 388, 3: 106, 4: 50, 6: 7}
+[    0.1s] exact tests inside buckets: 914 (isomorphic 728, negative exponent 0)
+[    0.1s] RESULT D6_w1: isomorphism classes of whole states 1624; simples of the block (predicted) 1624; deficit 0
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

@@ -1,0 +1,19 @@
+# watchdog: sage -python 26_koszul3.py A5_w3 | mem limit 6.0 GB | timeout 10800 s | start 2026-11-30 03:35:09
+[    0.0s] A5_w3: 1120 types (1003 whole, 117 complements), cover 258
+[    5.4s]    combinatorial: 13772 arrow pairs, sum [q^2]C' = 89202 [5s]
+[    7.4s] 1. whole idempotents: 1003 (runs of length 3 among them: 147) [7s]
+[   11.7s]    20 complements [12s]
+[   19.3s]    40 complements [19s]
+[   24.7s]    60 complements [25s]
+[   31.2s]    80 complements [31s]
+[   38.0s]    100 complements [38s]
+[   45.9s] 2. complement idempotents g_U = g_s - sum eps_T: 117; failed checks {} [46s]
+[   69.1s]    2000 arrows [69s]
+[   93.4s]    4000 arrows [93s]
+[  112.8s]    6000 arrows [113s]
+[  135.9s]    8000 arrows [136s]
+[  154.3s]    10000 arrows [154s]
+[  172.0s]    12000 arrows [172s]
+[  214.5s] 3. arrows 13772 of 13772 pairs (none found at 0) [214s]
+[  434.7s]    20000 products [435s]
+# stopped by me (03:44) at 5.0 GB and growing ~30 KB per product (klrw cached methods); restarted with cache clearing

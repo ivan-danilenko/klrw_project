@@ -1,0 +1,12 @@
+# watchdog: python3 26_canon.py A5_w2 --drop 40 --seed 3 | mem limit 3.0 GB | timeout 3600 s | start 2026-11-30 03:09:28
+[    0.0s] A5_w2: 561 whole-state classes; predicted number of simples 561
+[    0.0s] VALIDATION MODE: dropping 40 whole classes (seed 3)
+[    5.8s] block states with lo(G_ss) = 0 by [q^0] G_ss: {1: 47932, 2: 35640, 3: 20592, 4: 18304, 6: 3936}; candidates (commutation classes, q0 >= 2): 1383
+[    7.0s] pairings [q^0]<b_T, m_s>: 521 known x 1383 candidates
+[    7.0s] candidates with d(s) > 0 (not explained by the whole classes): 282
+[    7.0s]    10 new classes so far
+[    7.1s]    20 new classes so far
+[    7.1s] RESULT A5_w2: whole classes used 521, new (non-monomial) classes found 27, total 548; predicted 561: DIFFERENT
+[    7.1s] candidates with d(s) > 0 left: 0
+[    7.2s] VALIDATION: dropped 40, rediscovered 27 new classes, each equal to exactly one dropped class: 27
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.16 GB

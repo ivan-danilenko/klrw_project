@@ -1,0 +1,7 @@
+# watchdog: python3 26_whole.py run A5_w3 | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 02:19:35
+[    0.0s] A5_w3: content (1, 2, 3, 2, 1) (9 black strands), colours {1: 1, 2: 2, 3: 3, 4: 2, 5: 1}, reds W3 W3; predicted number of simples 1120
+[    8.9s] block: 831600 states; whole states 96484; by run pattern {(): 11324, (2,): 34616, (2, 2): 27864, (2, 2, 2): 7392, (2, 2, 3): 2520, (2, 3): 6720, (3,): 6048}
+[   13.6s] commutation classes 1251; isomorphism classes 1003 (pairs with lo < 0: 0; non-transitive pairs: 0)
+[   13.6s] RESULT A5_w3: whole-state classes 1003, predicted 1120: DIFFERENT
+[   14.5s] classes by number of commutation classes: {1: 803, 3: 48, 2: 152}; with an ordinary (run-free) whole state: 144; by maximal run length of a member: {3: 147, 2: 712, 1: 144}
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.42 GB

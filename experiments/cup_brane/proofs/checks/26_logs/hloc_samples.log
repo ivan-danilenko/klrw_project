@@ -1,0 +1,12 @@
+D5_w5: 400 of 2216 H_loc normal forms sampled (seed 7), 48 bijections each: exactly whole 400, NOT whole 0
+D5_w5: 200 random states violating H_loc: exactly whole 0 (must be 0), not whole 200
+D6_w1: 400 of 2352 H_loc normal forms sampled (seed 7), 16 bijections each: exactly whole 400, NOT whole 0
+D6_w1: 200 random states violating H_loc: exactly whole 0 (must be 0), not whole 200
+A6_w3: 400 of 9614 H_loc normal forms sampled (seed 7), 144 bijections each: exactly whole 400, NOT whole 0
+A6_w3: 200 random states violating H_loc: exactly whole 0 (must be 0), not whole 200
+D6_w6: 400 of 46027 H_loc normal forms sampled (seed 7), 3456 bijections each: exactly whole 393, NOT whole 7
+D6_w6: 200 random states violating H_loc: exactly whole 0 (must be 0), not whole 200
+E6_w1: 400 of 91007 H_loc normal forms sampled (seed 7), 6912 bijections each: exactly whole 390, NOT whole 10
+E6_w1: 200 random states violating H_loc: exactly whole 0 (must be 0), not whole 200
+A7_w4: 400 of 120683 H_loc normal forms sampled (seed 7), 3456 bijections each: exactly whole 399, NOT whole 1
+A7_w4: 200 random states violating H_loc: exactly whole 0 (must be 0), not whole 200

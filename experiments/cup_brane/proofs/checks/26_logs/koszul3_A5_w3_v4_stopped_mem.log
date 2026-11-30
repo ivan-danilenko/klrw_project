@@ -1,0 +1,19 @@
+# watchdog: sage -python 26_koszul3.py A5_w3 | mem limit 6.0 GB | timeout 10800 s | start 2026-11-30 03:52:08
+[    0.0s] A5_w3: 1120 types (1003 whole, 117 complements), cover 258
+[    5.5s]    combinatorial: 13772 arrow pairs, sum [q^2]C' = 89202 [5s]
+[    7.3s] 1. whole idempotents: 1003 (runs of length 3 among them: 147) [7s]
+[   11.4s]    20 complements [11s]
+[   18.8s]    40 complements [19s]
+[   24.4s]    60 complements [24s]
+[   30.9s]    80 complements [31s]
+[   37.7s]    100 complements [38s]
+[   45.0s] 2. complement idempotents g_U = g_s - sum eps_T: 117; failed checks {} [45s]
+[   67.2s]    2000 arrows [67s]
+[   89.9s]    4000 arrows [90s]
+[  110.2s]    6000 arrows [110s]
+[  135.8s]    8000 arrows [136s]
+[  158.0s]    10000 arrows [158s]
+[  179.3s]    12000 arrows [179s]
+[  228.0s] 3. arrows 13772 of 13772 pairs (none found at 0) [228s]
+[  443.1s]    20000 products [443s]
+# stopped by me (04:05): memory still grows ~35 KB per product (not the stored vectors); replaced by the split run (3 parts + assemble)

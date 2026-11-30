@@ -1,0 +1,9 @@
+# watchdog: python3 26_terms.py A5_w3 --controls | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 02:26:19
+[    0.1s] A5_w3: 1120 types (1003 whole-state classes + 117 non-monomial), 1120 states involved, dim G/P = 9, hmax 20
+[    4.5s] Gram matrix of the states up to q^20: lowest exponent 0
+[    6.4s] positivity in the balanced normalisation: C'_0 = identity: True; symmetric: True; negative coefficients: 0; arrows (q^1 entries, ordered pairs) 13772, all <= 1: True
+[    6.5s] cover state W3 3 2 1 4 3 2 5 4 3 W3: whole: True; its class: [258]
+[    7.7s] Ext polynomials from (26.6): negative coefficients 0; non-zero beyond h = 2N: 0; types with E_U = 0: 0
+[    7.7s] terms by h: [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; total summands 12366
+[   11.5s] CONTROLS: (a) cover replaced by type 194: negative coefficients 0; (b) without the sign (-1)^h: negative 2661; (c) type 194 shifted by q: C'_0 = I still: True, negative coefficients 4893, changed types 1120
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 1.07 GB

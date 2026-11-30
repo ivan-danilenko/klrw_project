@@ -1,0 +1,35 @@
+# watchdog: python3 26_canon_dfs.py A6_w3 | mem limit 3.0 GB | timeout 7200 s | start 2026-11-30 03:28:05
+[    0.1s] A6_w3: 6636 whole classes (26_isocount), simples 7914, deficit 1278
+[    8.3s] normal forms with 1..2 H_loc pairs missed by exactly one: 91562
+[   20.7s] candidates (lo(G_ss) = 0, [q^0] G_ss >= 2): 58320; by q0 {2: 12098, 4: 10794, 3: 8258, 6: 7204, 7: 3384, 8: 3242, 5: 4938, 10: 2732, 9: 2000, 11: 744, 14: 978, 12: 712, 16: 154, 13: 330, 20: 114, 15: 180, 18: 224, 17: 144, 19: 90}
+[   35.8s]    summand search 2000 / 58320 (75661 exact tests)
+[   63.7s]    summand search 4000 / 58320 (245734 exact tests)
+[   83.6s]    summand search 6000 / 58320 (377519 exact tests)
+[   97.3s]    summand search 8000 / 58320 (465077 exact tests)
+[  110.0s]    summand search 10000 / 58320 (546429 exact tests)
+[  126.3s]    summand search 12000 / 58320 (654165 exact tests)
+[  138.2s]    summand search 14000 / 58320 (731611 exact tests)
+[  164.5s]    summand search 16000 / 58320 (910615 exact tests)
+[  188.9s]    summand search 18000 / 58320 (1076867 exact tests)
+[  199.7s]    summand search 20000 / 58320 (1147340 exact tests)
+[  224.5s]    summand search 22000 / 58320 (1314500 exact tests)
+[  249.9s]    summand search 24000 / 58320 (1486433 exact tests)
+[  272.1s]    summand search 26000 / 58320 (1635345 exact tests)
+[  284.2s]    summand search 28000 / 58320 (1713563 exact tests)
+[  308.4s]    summand search 30000 / 58320 (1878959 exact tests)
+[  332.8s]    summand search 32000 / 58320 (2041984 exact tests)
+[  354.6s]    summand search 34000 / 58320 (2186805 exact tests)
+[  376.6s]    summand search 36000 / 58320 (2331006 exact tests)
+[  396.4s]    summand search 38000 / 58320 (2461775 exact tests)
+[  420.9s]    summand search 40000 / 58320 (2644121 exact tests)
+[  437.5s]    summand search 42000 / 58320 (2751353 exact tests)
+[  454.1s]    summand search 44000 / 58320 (2858148 exact tests)
+[  465.8s]    summand search 46000 / 58320 (2931263 exact tests)
+[  483.8s]    summand search 48000 / 58320 (3046596 exact tests)
+[  510.6s]    summand search 50000 / 58320 (3230786 exact tests)
+[  534.4s]    summand search 52000 / 58320 (3385341 exact tests)
+[  552.3s]    summand search 54000 / 58320 (3511896 exact tests)
+[  563.8s]    summand search 56000 / 58320 (3588048 exact tests)
+[  573.5s]    summand search 58000 / 58320 (3652163 exact tests)
+[  575.0s] summand search done: 3662358 exact tests
+[  575.0s] candidates not explained by the whole classes: 14944

@@ -1,0 +1,6 @@
+A3_w2: 180 states; (whole, H_loc): {(True, True): 132, (False, False): 48}; examples {'(True, True)': 'W2 W2 1 2 2 3', '(False, False)': 'W2 W2 1 2 3 2'}
+D4_w1: 5040 states; (whole, H_loc): {(True, True): 2104, (False, False): 2936}; examples {'(True, True)': 'W1 W1 1 1 2 2 3 4', '(False, False)': 'W1 W1 1 1 2 3 2 4'}
+A4_w2: 5040 states; (whole, H_loc): {(True, True): 2104, (False, False): 2936}; examples {'(True, True)': 'W2 W3 1 2 2 3 3 4', '(False, False)': 'W2 W3 1 2 2 3 4 3'}
+A5_w2: 226800 states; (whole, H_loc): {(True, True): 47932, (False, False): 178868}; examples {'(True, True)': 'W2 W4 1 2 2 3 3 4 4 5', '(False, False)': 'W2 W4 1 2 2 3 3 4 5 4'}
+D5_w1: 226800 states; (whole, H_loc): {(True, True): 47932, (False, False): 178868}; examples {'(True, True)': 'W1 W1 1 1 2 2 3 3 4 5', '(False, False)': 'W1 W1 1 1 2 2 3 4 3 5'}
+A5_w3: 831600 states; (whole, H_loc): {(True, True): 96484, (False, False): 735116}; examples {'(True, True)': 'W3 W3 1 2 2 3 3 3 4 4 5', '(False, False)': 'W3 W3 1 2 2 3 3 3 4 5 4'}
