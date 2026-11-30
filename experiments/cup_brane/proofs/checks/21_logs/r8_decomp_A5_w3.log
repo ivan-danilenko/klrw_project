@@ -1,0 +1,23 @@
+# watchdog: sage -python 21_r8cup.py decompose 22_data/brane_A5_w3.json.gz --dir 21_data/r8/A5_w3 --workers 6 | mem limit 12.0 GB | timeout 7200 s | start 2026-11-30 01:41:55
+brane_A5_w3.json.gz: 10240 vertices, 6240 distinct vertex states, 3264 commutation classes [11s]
+decomposition: 40 done earlier, 3224 to do, workers 6
+  1/3224: W3 1 4 3 2 3 W3 4 5 2 3 rank tau 3, classes [(1, 6), (1, 6), (1, 12)] [0.1s; total 12s]
+  201/3224: W3 3 2 1 2 4 3 W3 5 3 4 rank tau 4, classes [(1, 6), (1, 6), (1, 6), (1, 6)] [0.1s; total 37s]
+  401/3224: W3 4 2 4 3 W3 5 3 1 2 3 rank tau 14, classes [(1, 1), (1, 1), (1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (1, 2), (1, 4), (1, 4), (2, 2)] [0.7s; total 50s]
+  601/3224: 1 3 W3 2 3 5 4 W3 3 2 4 rank tau 5, classes [(1, 1), (1, 2), (1, 3), (1, 6), (1, 12)] [0.1s; total 61s]
+  801/3224: 2 2 3 W3 1 4 3 W3 3 4 5 rank tau 8, classes [(1, 1), (1, 1), (1, 2), (1, 2), (1, 3), (1, 3), (1, 6), (1, 6)] [0.3s; total 72s]
+  1001/3224: 2 3 4 3 W3 2 1 4 W3 3 5 rank tau 3, classes [(1, 6), (1, 6), (1, 12)] [0.1s; total 79s]
+  1201/3224: 3 W3 2 3 2 W3 3 4 5 4 1 rank tau 8, classes [(1, 3), (1, 3), (1, 3), (1, 3), (1, 3), (1, 3), (1, 3), (1, 3)] [0.2s; total 91s]
+  1401/3224: 3 2 1 2 W3 3 4 3 5 4 W3 rank tau 6, classes [(1, 3), (1, 3), (1, 3), (1, 3), (1, 6), (1, 6)] [0.1s; total 100s]
+  1601/3224: 3 3 2 3 W3 1 4 2 5 4 W3 rank tau 28, classes [(1, 1), (2, 1), (1, 1), (1, 1), (2, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (1, 2), (2, 1), (2, 1)] [1.9s; total 110s]
+  1801/3224: 3 5 3 1 2 3 W3 4 2 4 W3 rank tau 76, classes [(4, 1), (1, 1), (1, 1), (6, 1), (1, 2), (1, 2), (2, 2), (4, 1)] [3.0s; total 127s]
+  2001/3224: 4 1 3 W3 2 4 3 5 3 W3 2 rank tau 8, classes [(1, 1), (1, 1), (1, 2), (1, 2), (1, 3), (1, 3), (1, 6), (1, 6)] [0.3s; total 136s]
+  2201/3224: 4 3 W3 2 2 3 W3 4 5 3 1 rank tau 2, classes [(1, 12), (1, 12)] [0.1s; total 151s]
+  2401/3224: 4 5 2 3 W3 4 3 3 W3 2 1 rank tau 6, classes [(1, 2), (1, 2), (1, 2), (1, 2), (1, 8), (1, 8)] [0.2s; total 167s]
+  2601/3224: 5 W3 3 4 1 2 3 W3 4 3 2 rank tau 5, classes [(1, 3), (1, 3), (1, 6), (1, 6), (1, 6)] [0.1s; total 183s]
+  2801/3224: 5 2 4 1 W3 3 2 3 3 W3 4 rank tau 14, classes [(2, 2), (1, 2), (1, 2), (1, 2), (1, 2), (2, 2), (1, 4), (1, 4)] [0.4s; total 194s]
+  3001/3224: 5 4 W3 3 1 2 W3 3 4 3 2 rank tau 7, classes [(1, 1), (1, 2), (1, 2), (1, 3), (1, 4), (1, 6), (1, 6)] [0.3s; total 204s]
+  3201/3224: 5 4 3 W3 2 3 4 W3 3 2 1 rank tau 1, classes [(1, 24)] [0.0s; total 214s]
+  3224/3224: 5 4 3 W3 4 3 W3 2 3 1 2 rank tau 5, classes [(1, 1), (1, 1), (1, 4), (1, 6), (1, 12)] [0.1s; total 214s]
+decomposition finished: 3224 states, 0 not ok; worker time 1215s [214s]
+# watchdog: exit 0 after 220 s, peak resident memory of the process tree 4.97 GB

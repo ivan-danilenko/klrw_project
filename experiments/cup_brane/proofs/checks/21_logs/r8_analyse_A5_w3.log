@@ -1,0 +1,73 @@
+# watchdog: python3 21_r8analyse.py 22_data/brane_A5_w3.json.gz 21_data/r8/A5_w3 --stack 21_data/r6_missing_A5_w3_321432543_s23.json F21c_data/states_A5_w3_321432543.json.gz --out 21_data/r8_types_A5_w3.json | mem limit 12.0 GB | timeout 1800 s | start 2026-11-30 01:52:13
+brane_A5_w3.json.gz: 10240 vertices, 6240 distinct states, 3264 commutation classes; 3264 decompositions stored (all complete: True); 1120 types stored
+(1) distinct footprints 1120 of 1120 types
+    TRACE CERTIFICATE sum_T m_T(v)^2 = rank tau(s(v)): 10240 of 10240 vertices (total deficit 0; vertices with a deficit 0)
+    LAMBDA-RANK CERTIFICATE sum_T m_T(v) r_T = dim Vbar = 24: 10240 of 10240 vertices
+    summands per vertex (all types): total 56438, min 1, max 24; rank tau total 68234
+(2) MINIMAL MODEL: 1120 types; with several offsets 0; without survivors 0; brane summands 56438 -> minimal 12366
+    terms by h from 0: [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; palindromic True
+    offsets c_T = a - h: {0: 355, 1: 494, 2: 188, 3: 59, 4: 20, 5: 4}
+    types with all survivors in one homological degree (one-offset test empty): 20
+    distinct Ext polynomials: 22
+      t^0 [(0, 1), (2, 1), (4, 2), (6, 3), (8, 3), (10, 3), (12, 3), (14, 2), (16, 1), (18, 1)] : 1
+      t^1 [(0, 1), (2, 2), (4, 4), (6, 5), (8, 6), (10, 5), (12, 4), (14, 2), (16, 1)] : 20
+      t^1 [(0, 1), (2, 5), (4, 12), (6, 19), (8, 22), (10, 19), (12, 12), (14, 5), (16, 1)] : 1
+      t^2 [(0, 1), (2, 2), (4, 3), (6, 4), (8, 4), (10, 3), (12, 2), (14, 1)] : 30
+      t^2 [(0, 1), (2, 3), (4, 6), (6, 8), (8, 8), (10, 6), (12, 3), (14, 1)] : 1
+      t^2 [(0, 1), (2, 4), (4, 8), (6, 11), (8, 11), (10, 8), (12, 4), (14, 1)] : 30
+      t^3 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 2), (10, 1), (12, 1)] : 12
+      t^3 [(0, 1), (2, 3), (4, 5), (6, 6), (8, 5), (10, 3), (12, 1)] : 114
+      t^4 [(0, 1), (2, 2), (4, 3), (6, 3), (8, 2), (10, 1)] : 142
+      t^4 [(0, 1), (2, 3), (4, 4), (6, 4), (8, 3), (10, 1)] : 30
+      t^4 [(0, 1), (2, 4), (4, 7), (6, 7), (8, 4), (10, 1)] : 20
+      t^5 [(0, 1), (2, 1), (4, 2), (6, 1), (8, 1)] : 30
+      t^5 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 1)] : 120
+      t^5 [(0, 1), (2, 2), (4, 3), (6, 2), (8, 1)] : 2
+      t^5 [(0, 1), (2, 3), (4, 4), (6, 3), (8, 1)] : 72
+      t^6 [(0, 1), (2, 1), (4, 1), (6, 1)] : 30
+      t^6 [(0, 1), (2, 2), (4, 2), (6, 1)] : 204
+      t^6 [(0, 1), (2, 3), (4, 3), (6, 1)] : 1
+      t^7 [(0, 1), (2, 1), (4, 1)] : 120
+      t^7 [(0, 1), (2, 2), (4, 1)] : 30
+      t^8 [(0, 1), (2, 1)] : 90
+      t^9 [(0, 1)] : 20
+    Lambda-ranks of the types: {1: 48, 2: 88, 3: 144, 4: 83, 6: 320, 8: 45, 12: 248, 24: 144}
+    cover (survivor in h = 0): type 358, probe W3 3 2 1 4 3 2 5 4 3 W3, Ext {0: 1, 2: 1, 4: 2, 6: 3, 8: 3, 10: 3, 12: 3, 14: 2, 16: 1, 18: 1}
+(3) PER ENVELOPE: k (|J|): types with survivors / brane summands / minimal / by h (from) / one offset / offsets = cup offsets
+     0 (0): 354 / 4056 / 520 / [1, 20, 45, 87, 107, 107, 87, 45, 20, 1] (from 0) / True / True
+     1 (1): 404 / 3471 / 587 / [1, 15, 51, 106, 138, 137, 85, 43, 10, 1] (from 1) / True / True
+     2 (2): 430 / 2826 / 618 / [1, 15, 57, 111, 149, 138, 99, 37, 10, 1] (from 2) / True / True
+     3 (2): 430 / 2826 / 618 / [1, 15, 57, 111, 149, 138, 99, 37, 10, 1] (from 2) / True / True
+     4 (3): 430 / 2826 / 618 / [1, 19, 56, 97, 133, 143, 93, 56, 19, 1] (from 3) / True / True
+     5 (3): 457 / 2347 / 651 / [1, 9, 51, 123, 170, 158, 93, 39, 6, 1] (from 3) / True / True
+     6 (3): 430 / 2826 / 618 / [1, 19, 56, 97, 133, 143, 93, 56, 19, 1] (from 3) / True / True
+     7 (4): 457 / 2347 / 651 / [1, 11, 46, 108, 155, 154, 117, 47, 11, 1] (from 4) / True / True
+     8 (4): 457 / 2347 / 651 / [1, 15, 58, 117, 177, 150, 80, 38, 14, 1] (from 4) / True / True
+     9 (4): 457 / 2347 / 651 / [1, 11, 46, 108, 155, 154, 117, 47, 11, 1] (from 4) / True / True
+    10 (5): 457 / 2347 / 651 / [1, 11, 47, 117, 154, 155, 108, 46, 11, 1] (from 5) / True / True
+    11 (5): 457 / 2347 / 651 / [1, 14, 38, 80, 150, 177, 117, 58, 15, 1] (from 5) / True / True
+    12 (5): 457 / 2347 / 651 / [1, 11, 47, 117, 154, 155, 108, 46, 11, 1] (from 5) / True / True
+    13 (6): 430 / 2826 / 618 / [1, 19, 56, 93, 143, 133, 97, 56, 19, 1] (from 6) / True / True
+    14 (6): 457 / 2347 / 651 / [1, 6, 39, 93, 158, 170, 123, 51, 9, 1] (from 6) / True / True
+    15 (6): 430 / 2826 / 618 / [1, 19, 56, 93, 143, 133, 97, 56, 19, 1] (from 6) / True / True
+    16 (7): 430 / 2826 / 618 / [1, 10, 37, 99, 138, 149, 111, 57, 15, 1] (from 7) / True / True
+    17 (7): 430 / 2826 / 618 / [1, 10, 37, 99, 138, 149, 111, 57, 15, 1] (from 7) / True / True
+    18 (8): 404 / 3471 / 587 / [1, 10, 43, 85, 137, 138, 106, 51, 15, 1] (from 8) / True / True
+    19 (9): 354 / 4056 / 520 / [1, 20, 45, 87, 107, 107, 87, 45, 20, 1] (from 9) / True / True
+    sum of the envelope minimal models 12366, cup 12366; P1' type by type (sum_k envelope survivors = cup survivors, position by position): 1120 of 1120 types
+    duality J -> J^c (|J| + |J'| = 9, same types / brane / minimal counts, reversed h-sequence): 20 envelopes paired: [(0, 19), (1, 18), (2, 16), (3, 17), (4, 13), (5, 14), (6, 15), (7, 10), (8, 11), (9, 12)]; unpaired: []
+(4) STACK r6_missing_A5_w3_321432543_s23.json: 354 types, minimal 520, by h [1, 20, 45, 87, 107, 107, 87, 45, 20, 1]
+    envelope 19: stack vertex states found as (envelope state minus the right red strand): 512 of 512; homological degree shift Counter({9: 512})
+    envelope 19 vs the stack, type by type: 354 of 354 stack types matched to exactly one cup type by the footprint on envelope 19; survivors equal (h shifted by |J| = 9, one offset shift per type): 354; cup types with survivors in envelope 19: 354; problems []
+    envelope 0 vs the stack: multisets of Ext polynomials (with h) equal: True (354 vs 354 types)
+(5) types supported (at vertex states) only on steady states: 20; only on costeady states: 20; both: 1 ([358])
+    steady (T^+ candidates): 20 types; Ext multiset = Schubert multiset {t^codim IP(X_w; t^2)} of G/P (20 varieties): True
+      their offsets c_T: {0: 19, 1: 1}
+    costeady (T^- candidates): 20 types; Ext multiset = Schubert multiset {t^codim IP(X_w; t^2)} of G/P (20 varieties): True
+      their offsets c_T: {0: 19, 1: 1}
+(5b) vertex characters of the types: {'one centre': 1120}
+     offsets in the self-dual normalisation c_T - k_T (all types with one centre): {0: 1120}
+     steady types: c_T - k_T {0: 20}
+     costeady types: c_T - k_T {0: 20}
+(6) wrote 21_data/r8_types_A5_w3.json (1120 types)
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.45 GB

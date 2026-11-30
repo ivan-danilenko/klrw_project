@@ -1,0 +1,9 @@
+# watchdog: sage -python 21_r8cup.py check 22_data/brane_A5_w3.json.gz --n 400 --klrw 40 --vbn 30 | mem limit 12.0 GB | timeout 3600 s | start 2026-11-30 01:41:05
+brane_A5_w3.json.gz: 10240 vertices, 232710 entries, 6240 distinct states; Delta_q - h values {0: 10240}; envelopes 20 [3s]
+  D^2 = 0 on V (compiled operators, random polynomial at 400 random sources): 0 failures
+  negative control (one coefficient of entry 9842 -> 5528 doubled): detected
+  compiler vs klrw elements (21_probe.PR.compile) on 40 random entries: 0 mismatches
+  Vbar self-check: 30 random (element, polynomial) pairs; reduce(f.x) != reduce(f).x: 0; Lambda-linearity failures: 0
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+check done [8s]
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.85 GB

@@ -1,0 +1,50 @@
+# watchdog: sage -python 21_r8cup.py report 22_data/brane_A5_w2.json.gz --dir 21_data/r8/A5_w2 | mem limit 12.0 GB | timeout 1800 s | start 2026-11-30 01:39:39
+561 types stored, 561 distinct footprints
+decompositions complete (sum size^2 = rank tau, every idempotent of residue field kappa): 1244 of 1244 classes
+TRACE CERTIFICATE: sum_T m_T(v)^2 = rank tau(s(v)) at 3840 of 3840 vertices; deficits at 0 (total 0), inconsistent 0
+LAMBDA-RANK CERTIFICATE: sum_T m_T(v) r_T = dim Vbar = 8 at 3840 of 3840 vertices; deficits 0, inconsistent 0
+MINIMAL MODEL: 561 types (0 with several offsets, 0 without survivors); brane summands 11325 -> minimal 4273; by h from 0: [1, 15, 42, 118, 207, 367, 481, 619, 573, 619, 481, 367, 207, 118, 42, 15, 1]; palindromic True
+  Ext polynomials t^h0 [(h - h0, mult)] : count
+     t^0 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 3), (10, 2), (12, 2), (14, 1), (16, 1)] : 1
+     t^1 [(0, 1), (2, 2), (4, 3), (6, 4), (8, 4), (10, 3), (12, 2), (14, 1)] : 15
+     t^2 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 2), (10, 1), (12, 1)] : 6
+     t^2 [(0, 1), (2, 2), (4, 3), (6, 3), (8, 3), (10, 2), (12, 1)] : 20
+     t^2 [(0, 1), (2, 3), (4, 5), (6, 6), (8, 5), (10, 3), (12, 1)] : 15
+     t^3 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 2), (10, 1)] : 15
+     t^3 [(0, 1), (2, 2), (4, 3), (6, 3), (8, 2), (10, 1)] : 60
+     t^3 [(0, 1), (2, 3), (4, 4), (6, 4), (8, 3), (10, 1)] : 12
+     t^3 [(0, 1), (2, 4), (4, 7), (6, 7), (8, 4), (10, 1)] : 1
+     t^4 [(0, 1), (2, 1), (4, 1), (6, 1), (8, 1)] : 6
+     t^4 [(0, 1), (2, 1), (4, 2), (6, 1), (8, 1)] : 15
+     t^4 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 1)] : 62
+     t^4 [(0, 1), (2, 2), (4, 3), (6, 2), (8, 1)] : 1
+     t^4 [(0, 1), (2, 3), (4, 4), (6, 3), (8, 1)] : 30
+     t^5 [(0, 1), (2, 1), (4, 1), (6, 1)] : 30
+     t^5 [(0, 1), (2, 2), (4, 2), (6, 1)] : 102
+     t^6 [(0, 1), (2, 1), (4, 1)] : 80
+     t^6 [(0, 1), (2, 2), (4, 1)] : 15
+     t^7 [(0, 1), (2, 1)] : 60
+     t^8 [(0, 1)] : 15
+  offsets a - h of the types: {'0': 242, '1': 257, '2': 55, '3': 7}
+  types whose survivors lie in one homological degree (one-offset test empty): 15
+PER ENVELOPE (minimal model of the envelope alone, internal components): k: types / brane / minimal / by h / one offset with the cup's offset
+   0 (|J| = 0): 200 / 952 / 256 / from h=0 [1, 14, 29, 55, 58, 55, 29, 14, 1] / one offset True, = cup offset True
+   1 (|J| = 1): 220 / 841 / 277 / from h=1 [1, 11, 37, 58, 74, 54, 33, 8, 1] / one offset True, = cup offset True
+   2 (|J| = 2): 220 / 841 / 277 / from h=2 [1, 14, 32, 59, 65, 59, 32, 14, 1] / one offset True, = cup offset True
+   3 (|J| = 2): 235 / 708 / 292 / from h=2 [1, 10, 38, 71, 75, 63, 25, 8, 1] / one offset True, = cup offset True
+   4 (|J| = 3): 235 / 708 / 292 / from h=3 [1, 8, 35, 63, 80, 62, 35, 7, 1] / one offset True, = cup offset True
+   5 (|J| = 3): 244 / 597 / 301 / from h=3 [1, 10, 38, 75, 87, 51, 29, 9, 1] / one offset True, = cup offset True
+   6 (|J| = 4): 225 / 837 / 281 / from h=4 [1, 14, 33, 59, 67, 59, 33, 14, 1] / one offset True, = cup offset True
+   7 (|J| = 4): 244 / 597 / 301 / from h=4 [1, 8, 27, 70, 89, 70, 27, 8, 1] / one offset True, = cup offset True
+   8 (|J| = 4): 244 / 597 / 301 / from h=4 [1, 11, 42, 67, 59, 67, 42, 11, 1] / one offset True, = cup offset True
+   9 (|J| = 5): 235 / 708 / 292 / from h=5 [1, 7, 35, 62, 80, 63, 35, 8, 1] / one offset True, = cup offset True
+  10 (|J| = 5): 244 / 597 / 301 / from h=5 [1, 9, 29, 51, 87, 75, 38, 10, 1] / one offset True, = cup offset True
+  11 (|J| = 6): 220 / 841 / 277 / from h=6 [1, 14, 32, 59, 65, 59, 32, 14, 1] / one offset True, = cup offset True
+  12 (|J| = 6): 235 / 708 / 292 / from h=6 [1, 8, 25, 63, 75, 71, 38, 10, 1] / one offset True, = cup offset True
+  13 (|J| = 7): 220 / 841 / 277 / from h=7 [1, 8, 33, 54, 74, 58, 37, 11, 1] / one offset True, = cup offset True
+  14 (|J| = 8): 200 / 952 / 256 / from h=8 [1, 14, 29, 55, 58, 55, 29, 14, 1] / one offset True, = cup offset True
+  sum over envelopes of the envelope minimal models: 4273 (cup minimal model 4273)
+  types with sum_k (envelope k survivors) = cup survivors, position by position: 561 of 561
+report [4s]
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.39 GB
+A 21_data/r8/A5_w2: 561 types; B 21_data/r6_missing_A5_w2_s23.json: 561 types; common footprints 561; minimal models equal (positions relative to the footprint) 561; only in A 0, only in B 0

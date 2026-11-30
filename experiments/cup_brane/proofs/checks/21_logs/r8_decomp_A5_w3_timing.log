@@ -1,0 +1,7 @@
+# watchdog: sage -python 21_r8cup.py decompose 22_data/brane_A5_w3.json.gz --dir 21_data/r8/A5_w3 --workers 1 --limit 40 | mem limit 12.0 GB | timeout 3600 s | start 2026-11-30 01:41:23
+brane_A5_w3.json.gz: 10240 vertices, 6240 distinct vertex states, 3264 commutation classes [12s]
+decomposition: 0 done earlier, 40 to do, workers 1
+  1/40: W3 W3 3 4 5 2 3 4 1 2 3 rank tau 1, classes [(1, 24)] [0.0s; total 12s]
+  40/40: W3 1 4 3 2 W3 3 4 5 2 3 rank tau 5, classes [(1, 3), (1, 3), (1, 6), (1, 6), (1, 6)] [0.1s; total 21s]
+decomposition finished: 40 states, 0 not ok; worker time 9s [21s]
+# watchdog: exit 0 after 26 s, peak resident memory of the process tree 0.88 GB

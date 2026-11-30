@@ -249,6 +249,31 @@ All items of R21c §H were applied; none was declined. Text changes (§H.1–H.5
     State for a successor: positivity and characteristic 0 settled (computed) for the four large cases. Open: Koszulity of the
     basic algebras `B′` (other simples), quadraticity / generation in degree 1 (needs products, not only dimensions);
     exactness of the cup branes at all states (22 checks 5) and of the envelopes; the stack coincidence; sl_8 ω_4 and `1221122`.
+* **Round 8 (2026-11-30, new agent): the whole sl_6 ω_3 cup (§13).** Input `22_data/brane_A5_w3.json.gz` (10 240 vertices).
+  New script `checks/21_r8cup.py` (no klrw products; brane compiled from the file; restricted probes, §13.1): decompose `Ē(s)`
+  at every vertex-state class, signature filter, local tests, probes only at candidate (state, shift) pairs. Data
+  `checks/21_data/r8/<case>/`, logs `checks/21_logs/r8_*.log`. Every heavy job under `22_watch.py --mem-gb 12`, one at a time.
+  * 01:40 — predictions recorded (§13.0). Validation done (§13.2): sl_4 ω_2, D_4 ω_1, **sl_6 ω_2** reproduce the known types,
+    totals, terms by `h`, per-envelope numbers of 23 §9.3, both certificates at every vertex (sl_6 ω_2: 40 s instead of
+    round 6's hour). Pool fix: no `maxtasksperchild` (a replaced fork worker deadlocked once; run killed, results kept).
+  * 01:41–01:52 — sl_6 ω_3 (p = 134217689, seed 23): `check` passes (D² = 0 on V at 400 sources, negative control,
+    compiler = klrw on 40 entries; `r8_check_A5_w3.log`); `decompose` 3264 / 3264 state classes complete (220 s, 4.97 GB,
+    6 workers; `r8_decomp_A5_w3.log`); `types` **1120 types** in 277 s (7.2 GB, 8 workers; `r8_types_A5_w3.log`); `report`
+    (`r8_report_A5_w3.log`) and `21_r8analyse.py` (`r8_analyse_A5_w3.log`): **trace and Λ-rank certificates 10240 / 10240;
+    56 438 brane summands → 12 366; every type one offset and with survivors; by h
+    `1,21,62,171,377,670,1028,1353,1678,1644,1678,…,1` (palindromic); cover = H^*(Gr(3,6)); envelopes 0, 19 = 354 / 4056 /
+    520 (19 type by type = the stack); P1′ 1120 / 1120; 20 + 20 − 1 steady/costeady types with Ext = Schubert IP multiset;
+    c_T = k_T (self-dual centre of the vertex characters) for all 1120.** Data file `21_data/r8_types_A5_w3.json`.
+  * 01:55–02:02 — negative controls (analyse `--drop-type 313 / 48`: deficits exactly at the type's vertices; `types
+    --drop-type 313`: re-found with one probe); validation logs rerun (`r8_validate_{A3_w2,D4_w1}.log`), `21_r8compare.py`:
+    sl_6 ω_2 561/561, D_4 ω_1 124/124 types identical to round 6; **positivity 0 violations of 1 254 400 pairs, 13 772 arrows,
+    (12.1) at all 6240² state pairs** (`r8_pos_A5_w3.log`, 490 s, 4.9 GB); **char 0: 6240/6240 states, 10240/10240 vertices**
+    (`r8_char0_A5_w3.log`, 69 s). §§13.1–13.9 written.
+  * 02:13 — second prime (p = 268435399, seed 11; `r8_secondprime_A5_w3.log`, 636 s): D² = 0 on V at all 10 240 sources,
+    1120 types, certificates 10240/10240, **type by type identical to the first run** (`r8_compare_primes_A5_w3.log`). Entered
+    in §13.3. **Round 8 finished; no process of mine left running.** State for a successor: §13 complete (predictions §13.0
+    all confirmed, §13.8). Open: 23's P1 per envelope (data in `21_data/r8_types_A5_w3.json`), Koszulity of `B′`, exactness
+    of the brane; the same pipeline should run unchanged on the D_5 ω_5 cup once front 22 has its whole brane.
 
 ## 0. Summary
 
@@ -297,6 +322,12 @@ All items of R21c §H were applied; none was declined. Text changes (§H.1–H.5
     at 5 states per brane). For the stacks the statement is "the envelope's minimal model is a linear complex", i.e. a linear
     minimal resolution of the envelope's `H_0` (a Koszul module) if the envelope is exact in positive degrees — not "the Koszul
     complex of a simple module": an envelope resolves a standard-type module (23), not a simple one.
+  * *[Round 8, §13.]* **The whole sl_6 ω_3 cup** (front 22's brane, 10 240 vertices; the first cup with a colour three times):
+    **1120 types** (= 23's prediction), coverage certified at every vertex, characteristic 0 at every vertex state; every
+    type one offset, positivity holds, so **the minimal model is linear: 56 438 → 12 366 summands**, palindromic, cover
+    `H^*(Gr(3,6))`; per envelope linear, the single stack reappears as envelopes 0 and 19, P1′ holds type by type; the 39
+    types of `Irr T^±` carry the Schubert `IP` polynomials of `Gr(3,6)`; `c_T = k_T` (Webster's normalisation) for all
+    types **[computed]**. New method: restricted probes (Lemmas 13.1–13.3), ~5 min instead of days.
 * **Verdict.** *[Revised after R21]* (i) Generic parameters: viable **for the cup module**: its minimal resolution is linear, hence is
   the Koszul complex of the basic algebra (Lemma 4.4) — proved for ω_1, exact computation (R21) for sl_4 ω_2, D_4 ω_1, D_4 ω_3,
   sl_5 ω_2; Koszulity of the algebra beyond `sl_{n+1}` ω_1 (BLPW, over a field, §5) is untested, and "closed form" is so far a restatement, since `B` and `B^!` are
@@ -1768,6 +1799,328 @@ linear in the §1 sense in characteristic 0 too.
 * *Not done:* Koszulity of `B′`, quadraticity, generation in degree 1; exactness of the envelopes; positivity for sl_8 ω_4 and
   `1221122` (their types are not known, §§11.6–11.7).
 
+## 13. Round 8: the sl_6 ω_3 cup
+
+Input: the whole cup brane of sl_6 ω_3 built and verified by front 22 (`checks/22_data/brane_A5_w3.json.gz`; 20 envelopes ×
+512 vertices = 10 240 projectives, 232 710 entries; `D² = 0` over `ℚ[r,t,u]` at every source; `H_0` test at 5 state classes;
+22 §R2.5a). Envelope 19 is the left stack `321432543` of the left red strand with the right red strand at the far right
+(right word empty); envelope 0 is its mirror (right stack `345234123`, left red at the far left). Script
+`checks/21_r8cup.py` (new; modes `check`, `decompose`, `types`, `report`), logs `checks/21_logs/r8_*.log`, data
+`checks/21_data/r8/<case>/` (`decomp.jsonl`, `types.jsonl`, `tested.jsonl`) and the per-type file of §13.7.
+
+### 13.0 Predictions, recorded 2026-11-30 01:40 — before any computation on the sl_6 ω_3 cup
+
+(The validation runs of §13.2 on sl_4 ω_2, D_4 ω_1 and sl_6 ω_2 had been made; nothing on `brane_A5_w3` had been run.)
+On record from other fronts (not adjusted): **1120 types** (23 §10; Webster's count of simples, all used by the cup only
+observed); linear at the **39 types of `Irr T^+ ∪ Irr T^-`** with Ext `t^{codim}IP(X_w)` and offsets = Webster's
+normalisation (24 Prop. 24.6, R24); total Ext palindromic, cover `H^*(Gr(3,6))` = `1,1,2,3,3,3,3,2,1,1` (analogy).
+My additional predictions:
+* **Q1** one offset per type for all types, and positivity of the regraded basic algebra (0 violations) — ~85%.
+* **Q2** total of the minimal model: **12 000 ± 1000 summands** (my extrapolation, not a model: the ratio (cup total) /
+  (extremal envelope) per envelope was 1.04, 1.08, 1.08, 1.11 in sl_4 ω_2, D_4 ω_1, sl_5 ω_2, sl_6 ω_2; with ~1.15 and the
+  extremal envelope 520: ≈ 12 000). **The model of 23 does not give the total**: it needs `IP(K_T)` of all 1120 components of
+  the zero fibre of `T^*Gr(3,6)`, of which only the 354 through one fixed point are known (23 §§10, 14.4). Terms by `h`
+  palindromic, `h = 0 … 18`.
+* **Q3** envelopes 19 and 0 each reproduce the single stack (`354` types, `520` summands, by `h` `1,20,45,87,107,107,87,45,20,1`,
+  from `h = |J|`): for envelope 19 because the algebra of states with the right red strand at the far right is the one-red
+  algebra (basis theorem), for envelope 0 by the mirror symmetry — ~90%.
+* **Q4** P1′ of front 23: the cup's minimal model is, type by type, the sum of the envelopes' minimal models (no cancellation
+  between envelopes) — ~85%; and the envelope data are symmetric under `J ↦` its dual (equal totals, reversed `h`-sequences),
+  as in sl_6 ω_2 — ~80%.
+* **Q5** every type has survivors (the cup uses all 1120 simples) — ~80%; the characteristic-0 test (exact ℚ-rank of the
+  trace form = rank mod p at every vertex state) passes — ~90%.
+
+### 13.1 Method: restricted probes, with the trace certificate at every vertex
+
+Rounds 4–6 probed every vertex class and then searched the deficit states; for 10 240 vertices that would cost days (§11.5:
+one hour for the 3840 vertices of sl_6 ω_2). Round 8 turns it around: **decompose first, probe only where a type can
+be.** Notation of §§9.1, 11.1, 12.0; all computations over `κ = GF(p)` at random non-zero parameter values.
+
+*Step 1 (decomposition).* For one state `s` per commutation class of the vertex states, `Ē(s)` is split by
+`21_rankcert.ebar_blocks` (§11.4): primitive idempotents with residue field `κ` (trace form of rank 1 on the corner),
+grouped into classes by the trace pairing, **accepted only if `Σ (class size)² = rank τ_s`** (`= dim E_0(s)/rad`, Lemma
+11.1). A class is one summand class `(T, k)` of `P_s`, its size the multiplicity `m_{T,k}(s)` (§11.4). The **signature** of a
+class `e` is the `q`-graded dimension of `V̄_s e` (`y`-degree `d` in `q`-degree `2d + δ(s)`), its **shape** the signature
+shifted to start in degree 0, `q_min(e)` its lowest degree; `dim V̄_s e` is the Λ-rank `r_T` (Lemma 11.3).
+
+**Lemma 13.1 (the signature is a type invariant) [proved].** Let `φ` be the residue functional of a type `T` at a state `t`
+(Lemma 11.4; from a class `e_T` of `Ē(t)`), `s` a state and `m ∈ ℤ`. If the pairing `(x, y) ↦ φ(xy)`, `x ∈ (e_tAe_s)_m`,
+`y ∈ (e_sAe_t)_{−m}`, is non-zero (i.e. `P_T⟨m⟩` is a summand of `P_s`, Lemma 9.1(a)), then `Ē(s)` has a class `e` with
+signature `q^m·σ(e_T)`; so the shape is an invariant of `T` and `m = q_min(e) − q_min(e_T)`.
+*Proof.* Let `g_t, g` be primitive idempotents of `E_0(t)`, `E_0(s)` lifting `e_T` and the class of the summand found, and
+`u = g_txg`, `u′ = gyg_t` with `φ(uu′) ≠ 0` (Lemma 9.1(a)). `(g_tAg_t)_0` is local with residue map `φ`, so `uu′` is a unit;
+`u′u ∈ (gAg)_0` is not nilpotent (`(u′u)^{n+1} = u′(uu′)^nu`, and `u(u′u)^{n+1}u′ = (uu′)^{n+2} ≠ 0`), hence a unit of the local
+ring `(gAg)_0`. Right multiplication by `u`, `u′` gives Λ-linear maps `Vg_t ⇄ Vg` (Lemma 11.0) of degrees `m`, `−m` whose
+composites are invertible, so `Vg_t ≅ Vg⟨m⟩` as graded Λ-modules and `V̄g_t ≅ V̄g` with the `q`-degree raised by `m`. Finally
+`ρ(g)` and the class idempotent `e` are idempotents of `Ē(s)` with the same image in `Ē(s)/rad`, hence conjugate by a unit of
+`Ē(s)`, which preserves the `y`-degree; so `dim_q V̄_s e = dim_q V̄_s ρ(g)`. ∎
+
+So the multiplicity of `T` at `(s, m)` vanishes unless `s` has a class of the shape of `T` with `q_min = q_min(e_T) + m`: the
+probe of `T` is computed only at these **candidate pairs**. (This is also verified *a posteriori*: an omitted non-zero
+multiplicity would make `Σ_found m² < rank τ` at its vertex, since every computed multiplicity is exact.)
+
+**Lemma 13.2 (one degree of `V̄` suffices) [proved].** Let `e` be a class at `s`, `d` a `y`-degree with
+`n_d := dim V̄_s^{(d)}e ≥ 1`, `g` a primitive idempotent of `E_0(s)` lifting `e`. Then for `z ∈ E_0(s)`:
+`φ_{e,d}(z) := tr_{V̄_s^{(d)}}(eze) = n_d · res_g(z)`, and `n_d ≤ 24 < p`. So Lemma 9.1(a)–(c) hold for `φ_{e,d}`. With `e = CR`,
+`RC = 1`, `R` the reduced echelon basis of the row space (its rows are homogeneous because `e` is block-diagonal in the
+`y`-degree): `φ_{e,d}(z) = Σ_{deg R_i = d} C_i(R_i·z)`.
+*Proof.* `V̄_s^{(d)}` is an `E_0(s)`-module (degree-0 elements preserve the `y`-degree). A trace is the sum of the traces on
+the composition factors, on which `rad E_0(s)` acts by 0; on the simple `S_e` (residue field `κ`, f = 1) `ēz̄ē = res_g(z)ē`, and on
+the others `ē` acts by 0; `[V̄_s^{(d)} : S_e] = dim V̄_s^{(d)}e = n_d`. Then as Lemma 11.4. ∎
+The script uses the degree with the fewest rows (ties: the lowest): the probes act on `n_d` vectors (1 for most classes)
+instead of `r_T` (up to 24).
+
+**Lemma 13.3 (local test) [proved].** Let `e_1` (at `s_1`) and `e_2` (at `s_2`) be classes of the same shape,
+`m = q_min(e_2) − q_min(e_1)`, `φ = φ_{e_1,d_1}`, `g_2 ∈ E_0(s_2)` a primitive idempotent with image `e_2`. The pairing
+`(x, y) ↦ φ(x g_2 y)`, `x ∈ (e_{s_1}Ae_{s_2})_m`, `y ∈ (e_{s_2}Ae_{s_1})_{−m}`, has rank 1 if `e_1` and `e_2` belong to the same
+type, else 0. In `V̄` it is computed by inserting `f ↦ f·e_2 = Σ_j C^{(2)}_j(f)R^{(2)}_j` after `x`; only the rows of `e_2` in
+the `y`-degree reached are needed, and that degree is `e_2`'s own `d_2` (equal shapes, same rule).
+*Proof.* A preimage `z ∈ E_0(s_2)` of `e_2` is idempotent modulo `ker ρ ⊂ rad E_0(s_2)` (Lemma 11.1(ii)), so a polynomial in
+`z` is an idempotent `g_2` with `ρ(g_2) = e_2`, primitive since `ρ` is injective on idempotents. The pairing lemma for the
+summand `Ag_2` of `Ae_{s_2}` gives rank = multiplicity of the type of `e_1` in `Ag_2` at shift `m` ∈ {0, 1}; if the types agree,
+the shift is the one of Lemma 13.1. ∎
+(Without the projection the test would only say "the type of `e_1` is *some* class of the group of `e_2`" — the first version
+of the script had this flaw; it was corrected before any run on sl_6 ω_3.)
+
+*Step 2 (type search, `21_r8cup.py types`).* A **group** is (commutation class of a vertex state, shape, `q_min`); the classes
+of a group are pairwise different types (same state, same shift). A group is **explained** when the multiset of its class
+sizes equals the multiset of the multiplicities of the found types there. Each round: (a) up to 12 unexplained, unmatched
+classes per shape are tested (Lemma 13.3) against the found types of equal size in their group; (b) the remaining ones of one
+shape are tested pairwise (no test within a group), and a greedy set of pairwise different types is accepted (classes of
+different shapes are different types by Lemma 13.1); (c) each accepted class is probed with `φ_{e,d}` at all candidate pairs
+of its shape outside explained groups (Lemma 13.1: a new type cannot sit in an explained group), and the multiplicities are
+recorded. The search stops when every group is explained; the trace certificate then holds by construction and is
+**recomputed from the stored rows alone** (`report`, and independently `21_r8analyse.py`). Checkpoints: `decomp.jsonl`,
+`types.jsonl`, `tested.jsonl` (append-only; rerunning the same command resumes).
+
+*Step 3 (minimal model).* Lemma 9.1(b), (c) with the whole brane; **per envelope** the same top-complex matrices restricted to
+the rows and columns of envelope `k`, whose entries are exactly its internal components (as `23_envprobe.py`): the minimal
+model of the envelope alone.
+
+*Implementation and checks.* No klrw product anywhere: the brane file is compiled directly into operators on `V`
+(`21_probe.PR`). `21_r8cup.py check`: `D² = 0` as operators on `V` (random polynomials; `V` is faithful) at random sources —
+400 here, all 10 240 in the second-prime run; a negative control (one coefficient doubled) is detected; the compiled operators
+equal `21_probe.PR.compile` of the klrw elements built by `22_load.py` on 40 random entries; the `V̄` self-checks of §11.1
+(`reduce(f·x) = reduce(f)·x`, Λ-linearity, grading) pass. Fork pools without worker replacement (a replaced worker deadlocked
+once in the sl_6 ω_2 validation; the results were already written).
+
+### 13.2 Validation on the cups with known answers **[computed, mod p = 134217689, seed 23]**
+
+| cup (brane file) | vertices / state classes / classes | types | brane → minimal; by `h` | certificates | per envelope; P1′ | time, memory |
+|---|---|---|---|---|---|---|
+| sl_4 ω_2 (`brane_A3_w2`) | 96 / 44 / 66 | **34** | 132 → **100**; `1,6,10,24,18,24,10,6,1` | 96/96 both | 16,17,17,17,17,16 with 23 §9.2's `h`-sequences; 34/34 | 1 s |
+| D_4 ω_1 (`brane_D4_w1_stored`) | 512 / 206 / — | **124** | 1018 → **554**; `1,9,26,35,83,76,94,76,83,35,26,9,1` | 512/512 both | 64,69,72,72,72,72,69,64 = 23 §9.2; 124/124 | 12 s |
+| sl_6 ω_2 (`brane_A5_w2`) | 3840 / 1244 / 4189 | **561** | 11325 → **4273**; = §11.5 | 3840/3840 both | 256 … 301 (all 15); 561/561 | 40 s, < 2 GB |
+
+All numbers are the known ones (§2.2, §11.5, 23 §§9.2–9.3). Moreover, type by type (`checks/21_r8compare.py`: normalised
+footprints and survivors): **sl_6 ω_2 561/561 types identical to round 6** (`r6_missing_A5_w2_s23.json`), **D_4 ω_1
+124/124 identical** to the round-6 run at the other prime (`r6_probe_D4_w1.json`, p = 268435399). Logs
+`21_logs/r8_validate_{A3_w2,D4_w1,A5_w2,A5_w2_report}.log`; data `21_data/r8/{A3_w2,D4_w1,A5_w2}/`. (The raw offsets
+`a − h` depend on the probe state chosen for a type — sl_4 ω_2 gave `{0: 34}` in a first run and `{0: 28, 1: 6}` after the
+search order changed; they are normalisations, §9.1. §13.5 uses the normalisation-free self-dual one.)
+
+### 13.3 The sl_6 ω_3 cup: types, certificate, minimal model **[computed, mod p = 134217689, seed 23; coverage certified]**
+
+Runs (each alone under `22_watch.py --mem-gb 12`): `check` (`r8_check_A5_w3.log`, 11 s, 0.85 GB); `decompose`
+(`r8_decomp_A5_w3.log`): 10 240 vertices, 6240 distinct states, **3264 commutation classes, all 3264 decompositions complete**
+(`Σ size² = rank τ`; `dim Ē ≤ 132`), 20 175 summand classes, 10 shapes; 220 s, 4.97 GB with 6 workers; `types`
+(`r8_types_A5_w3.log`): 44 rounds, 1120 probes, 277 s, 7.21 GB with 8 workers; `report` (`r8_report_A5_w3.log`) and the
+independent re-count `21_r8analyse.py` (`r8_analyse_A5_w3.log`). Data `21_data/r8/A5_w3/`, per-type file
+`21_data/r8_types_A5_w3.json` (§13.7).
+
+* **1120 types**, pairwise distinct (1120 distinct footprints; no probe of the search returned a known footprint). Search:
+  44 rounds, 583 local tests (292 matches), 8731 pairwise tests, 1120 probes; no inconsistency flagged (every computed
+  multiplicity matched a class of its group; equal ranks at all vertex states of a commutation class).
+* **Trace certificate `Σ_T m_T(v)² = rank τ(s(v))` at 10 240 of 10 240 vertices; Λ-rank certificate
+  `Σ_T m_T(v) r_T = dim V̄ = 24` at 10 240 of 10 240** (recomputed from the stored rows; `Σ_v rank τ = 68 234`).
+  *Negative controls* (`r8_negctrl_analyse_A5_w3.log`): dropping type 313 (992 brane summands) breaks the certificate at
+  exactly its 315 vertices, total deficit 2208 = its `Σ m²`; dropping type 48: 9 vertices, deficit 10. `types --drop-type 313`
+  (`r8_negctrl_types_A5_w3.log`) finds the missing type again with one probe (same probe state, 992 brane summands, same
+  survivors).
+* **Second prime** (`21_logs/r8_secondprime_A5_w3.sh`, p = 268435399, seed 11, other parameter values; log
+  `r8_secondprime_A5_w3.log`, 636 s, 5.57 GB; data `21_data/r8/A5_w3_p268435399_s11/`): `D² = 0` on `V` at **all 10 240
+  sources**; 3264/3264 decompositions complete; 1120 types; both certificates 10 240/10 240; and **type by type identical**
+  to the first run (`21_r8compare.py`, log `r8_compare_primes_A5_w3.log`: 1120 common normalised footprints, 1120 equal
+  minimal models), including every statement of §§13.4–13.5 (envelopes, stack, P1′, duality, steady types, `c_T = k_T`).
+* **Every type has survivors, and every type has a single offset `a − h`** (20 types have all survivors in one homological
+  degree, where the one-offset test is empty). Raw offsets (probe normalisation) `{0: 355, 1: 494, 2: 188, 3: 59, 4: 20,
+  5: 4}`; in the self-dual normalisation all are 0 (§13.5).
+* **Brane 56 438 summands → minimal model 12 366**, by `h = 0 … 18`:
+  `1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1` (**palindromic**).
+* **Cover** (the type with a survivor in `h = 0`, probe state `W3 3 2 1 4 3 2 5 4 3 W3`): `1 + t² + 2t⁴ + 3t⁶ + 3t⁸ + 3t¹⁰ +
+  3t¹² + 2t¹⁴ + t¹⁶ + t¹⁸ = H^*(Gr(3,6))`.
+* Λ-ranks `r_T` = 1, 2, 3, 4, 6, 8, 12, 24 for 48, 88, 144, 83, 320, 45, 248, 144 types.
+* **Ext polynomials** (`t^{h_0}·Σ mult·t^{h−h_0}`; 22 distinct), with their counts:
+
+| `h_0` | `Σ mult·t^{h−h_0}` (coefficients of `t^0, t^2, t^4, …`) | types |
+|---|---|---|
+| 0 | 1,1,2,3,3,3,3,2,1,1 (the cover) | 1 |
+| 1 | 1,2,4,5,6,5,4,2,1 | 20 |
+| 1 | 1,5,12,19,22,19,12,5,1 | 1 |
+| 2 | 1,2,3,4,4,3,2,1 | 30 |
+| 2 | 1,3,6,8,8,6,3,1 | 1 |
+| 2 | 1,4,8,11,11,8,4,1 | 30 |
+| 3 | 1,1,2,2,2,1,1 | 12 |
+| 3 | 1,3,5,6,5,3,1 | 114 |
+| 4 | 1,2,3,3,2,1 | 142 |
+| 4 | 1,3,4,4,3,1 | 30 |
+| 4 | 1,4,7,7,4,1 | 20 |
+| 5 | 1,1,2,1,1 | 30 |
+| 5 | 1,2,2,2,1 | 120 |
+| 5 | 1,2,3,2,1 | 2 |
+| 5 | 1,3,4,3,1 | 72 |
+| 6 | 1,1,1,1 | 30 |
+| 6 | 1,2,2,1 | 204 |
+| 6 | 1,3,3,1 | 1 |
+| 7 | 1,1,1 | 120 |
+| 7 | 1,2,1 | 30 |
+| 8 | 1,1 | 90 |
+| 9 | 1 | 20 |
+
+Every Ext polynomial is `t^{h_0}·(palindromic polynomial in t²)` with top degree `h_0 + 2·(length − 1) = 18 − h_0`, i.e. each is
+symmetric about `h = 9`. (So `Ext(L, L_T)` is "Poincaré-dual" type by type — an observation, as in the smaller cups.)
+
+### 13.4 Envelopes: the single stack inside the cup, P1′, duality **[computed, same run]**
+
+Minimal model of each envelope alone (top complex restricted to the envelope and its internal components; `h` counted in the
+cup, starting at `|J_k|`):
+
+| `k` | `|J|` | types | brane | minimal | by `h` from `|J|` | `k` | `|J|` | types | brane | minimal | by `h` from `|J|` |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 354 | 4056 | **520** | 1,20,45,87,107,107,87,45,20,1 | 19 | 9 | 354 | 4056 | **520** | 1,20,45,87,107,107,87,45,20,1 |
+| 1 | 1 | 404 | 3471 | 587 | 1,15,51,106,138,137,85,43,10,1 | 18 | 8 | 404 | 3471 | 587 | 1,10,43,85,137,138,106,51,15,1 |
+| 2 | 2 | 430 | 2826 | 618 | 1,15,57,111,149,138,99,37,10,1 | 16 | 7 | 430 | 2826 | 618 | 1,10,37,99,138,149,111,57,15,1 |
+| 3 | 2 | 430 | 2826 | 618 | 1,15,57,111,149,138,99,37,10,1 | 17 | 7 | 430 | 2826 | 618 | 1,10,37,99,138,149,111,57,15,1 |
+| 4 | 3 | 430 | 2826 | 618 | 1,19,56,97,133,143,93,56,19,1 | 13 | 6 | 430 | 2826 | 618 | 1,19,56,93,143,133,97,56,19,1 |
+| 5 | 3 | 457 | 2347 | 651 | 1,9,51,123,170,158,93,39,6,1 | 14 | 6 | 457 | 2347 | 651 | 1,6,39,93,158,170,123,51,9,1 |
+| 6 | 3 | 430 | 2826 | 618 | 1,19,56,97,133,143,93,56,19,1 | 15 | 6 | 430 | 2826 | 618 | 1,19,56,93,143,133,97,56,19,1 |
+| 7 | 4 | 457 | 2347 | 651 | 1,11,46,108,155,154,117,47,11,1 | 10 | 5 | 457 | 2347 | 651 | 1,11,47,117,154,155,108,46,11,1 |
+| 8 | 4 | 457 | 2347 | 651 | 1,15,58,117,177,150,80,38,14,1 | 11 | 5 | 457 | 2347 | 651 | 1,14,38,80,150,177,117,58,15,1 |
+| 9 | 4 | 457 | 2347 | 651 | 1,11,46,108,155,154,117,47,11,1 | 12 | 5 | 457 | 2347 | 651 | 1,11,47,117,154,155,108,46,11,1 |
+
+* **Every envelope's minimal model has one offset per type, equal to the type's offset in the cup** (all 20).
+* **The single stack reappears exactly.** Envelope 19 (left stack `321432543`, right red strand at the far right): its 512
+  vertex states are the stack's (21 §11.5, `F21c_data/states_A5_w3_321432543.json.gz`) with `W3` appended, `h` shifted by 9.
+  **354 / 354 stack types are matched to exactly one cup type by the footprint on envelope 19, and for all 354 the envelope
+  survivors are the stack survivors** (`h + 9`, one position shift per type); 4056 brane summands, 520 minimal, as in §11.5.
+  This compares two independent computations (other brane — 22's pipeline vs `13_lib`; other algebra — two red strands vs
+  one; other code; same prime). Envelope 0 (right stack `345234123` = the diagram automorphism `i ↦ 6 − i` of `321432543`,
+  mirrored; left red at the far left): the multiset of its 354 Ext polynomials equals the stack's.
+  *Why envelope 19 must agree* [proved, standard]: for states `s, s′` with the right red strand last, the basis theorem gives
+  `e_{sW}A_2e_{s′W} = e_sA_1e_{s′}` (no reduced diagram crosses a red strand that ends where it starts with nothing to its
+  right), compatibly with products, so the Homs between the envelope's projectives, hence its minimal model, are the stack's —
+  given that the two envelope differentials agree up to isomorphism (both are the tree formula; not compared entry by entry).
+* **P1′ (front 23) holds type by type**: for all 1120 types `Σ_k (envelope k survivors) = cup survivors`, position by position;
+  `Σ_k` envelope minimal models = 12 366 = the cup. So nothing cancels between envelopes after each is minimised.
+* **Duality**: the envelopes pair up as `(0,19), (1,18), (2,16), (3,17), (4,13), (5,14), (6,15), (7,10), (8,11), (9,12)`
+  (`|J| + |J′| = 9`), with equal numbers of types, brane and minimal summands and reversed `h`-sequences — all 20.
+* Per-type envelope data (brane and minimal multiplicities per envelope; the set of envelopes where a type survives =
+  front 23's fixed-point set `p_J ∈ K_T` under P1) are in the data file (§13.7) for front 23's matching. Statistics: 8612
+  (type, envelope) pairs with survivors, and **no type occurs in an envelope's brane without surviving there**; number of
+  envelopes per type 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18, 19, 20 for 20, 90, 120, 60, 180, 54, 120, 61, 122,
+  44, 32, 20, 90, 24, 30, 31, 20, 2 types; survivors per (type, envelope) 1, 2, 3, 4, 5, 6 in 5834, 2338, 40, 272, 120, 8
+  pairs (under P1 every smooth point `p_J` of `K_T` gives a single summand; the converse is not claimed).
+
+### 13.5 The 39 Schubert types; the self-dual normalisation **[computed + Prop. 24.1]**
+
+*Steady types.* Call a type **steady** if every vertex state at which it occurs has no black strand left of the first red
+strand, **costeady** if none has a black strand right of the last red strand (`21_r8analyse.py` (5)). Result: **20 steady,
+20 costeady, one both (the cover)** — 39 types.
+*They are `Irr T^+` and `Irr T^-`* [proved, given the computation]: a simple of `T^+` vanishes on every unsteady idempotent, so
+its type (it occurs in the brane, below) is steady; hence `Irr T^+ ⊆ {steady}`. All simples of the block occur in the brane:
+the block has exactly 1120 simples (Webster, 23 §10(a)), and the brane has 1120 pairwise non-isomorphic types. With
+`|Irr T^+| = |W/W_P| = 20` (Prop. 24.1) and 20 steady types, `Irr T^+ = {steady}`; likewise `Irr T^- = {costeady}`, and the
+intersection is the cover, as Prop. 24.1 says.
+*Ext polynomials.* The multiset of the Ext polynomials of the 20 steady types **equals** the Schubert multiset
+`{t^{codim X_w} IP(X_w; t²)}` of `Gr(3,6)` (20 Schubert varieties; `IP` from Kazhdan–Lusztig polynomials, `R24_types_test.schubert_ip`,
+imported read-only): codims and `IP` coefficients
+`0:(1,1,2,3,3,3,3,2,1,1)`, `1:(1,2,4,5,6,5,4,2,1)`, `2:(1,2,3,4,4,3,2,1)²`, `3:(1,1,2,2,2,1,1)²`, `3:(1,3,5,6,5,3,1)`,
+`4:(1,2,3,3,2,1)³`, `5:(1,1,2,1,1)`, `5:(1,2,2,2,1)²`, `6:(1,1,1,1)²`, `6:(1,2,2,1)`, `7:(1,1,1)²`, `8:(1,1)`, `9:(1)`;
+**the same for the 20 costeady types.** All 39 are linear (one offset), as Prop. 24.6 says.
+*Self-dual normalisation.* At a vertex state `s` the graded character of `L_T` is the multiset of shifts `m` with
+`P_T⟨m⟩ | Ae_s`. **For all 1120 types every vertex character is symmetric about one and the same centre `k_T`**, and
+**`c_T = k_T` for all 1120 types**: in the normalisation in which the vertex characters are bar-invariant (Webster's
+self-dual normalisation, as far as vertex states see it), every type has offset 0, i.e. `P_T⟨j⟩` occurs in `P_h` only for
+`j = h`. For the 39 types this is Prop. 24.6's normalisation statement; for all types it is front 23's `c_T = k_T` (23 §18.8,
+there with `k_T` from a whole state), now in a triple-colour cup. (Raw offsets `{0: 19, 1: 1}` on the steady types; the one
+with `c_T = 1` has `k_T = 1`.) *Why `k_T` is Webster's shift* [proved, given the existence of self-dual graded lifts of the
+simples (Webster, literature)]: the self-dual lift has a bar-invariant character at every state, in particular at the vertex
+states, and one non-zero symmetric character already fixes the shift; so `c_T − k_T` is the offset in Webster's
+normalisation. Only vertex states are used.
+
+### 13.6 Positivity, characteristic 0 **[computed]**
+
+*Positivity* (`F21c_positivity.py 22_data/brane_A5_w3.json.gz 21_data/r8_types_A5_w3.json --controls`, log
+`r8_pos_A5_w3.log`, data `21_data/r8_pos_A5_w3.json`; 490 s, 4.86 GB; method §12.1, unchanged script): `M` (6240 vertex
+states × 1120 types) has **full column rank**; interpolation exact (extra points 0, outside window 0, above bound 0); **(12.1) at
+all 6240 × 6240 pairs of vertex states at 3 fresh points: 0 mismatches of 116 812 800**; **POSITIVITY: 0 violations among all
+1 254 400 ordered pairs of types**, `End(P′_T)_{≤0} = κ` for all; `dim B′_1 ≤ 1` everywhere, **13 772 arrows**; `Σ dim B′_2 =
+89 202`, 2-paths 180 352, `dim B′_2(T,T′) ≤ #2-paths(T → T′)` at every pair; every type has in- and out-arrows (so each offset is
+the only one compatible with positivity, as in §12.1). Negative controls fire: offsets negated 75 743 violations, one offset
+±1: 22 / 22, R21c's path algebra 2.
+*Characteristic 0* (`F21c_char0stack.py … 134217689`, log `r8_char0_A5_w3.log`, data `21_data/r8_char0_A5_w3.json`; 69 s,
+1.48 GB; unchanged script, R21c's representation `V′` and Lemma 12.2): **certified ℚ-rank of the trace form at parameters 1 =
+rank over `F_{134217689}` at 6240 of 6240 vertex states; = my `Σ m²` at 10 240 of 10 240 vertices**; `dim Ē_ℚ = dim Ē_{F_p}` at
+all states; largest rank 132. By R21c §B.4 (§11.5) the decomposition matrix from `F_p` to characteristic 0 is a permutation
+matrix at every vertex state: **types, multiplicities and the one-offset minimal model hold in characteristic 0 at generic
+parameters**, and with the Cartan matrix determined by (12.1), positivity too.
+*Consequence* (Lemma 12.0): **the minimal model of the sl_6 ω_3 cup brane is linear in the sense of §1, over `F̄_p` and in
+characteristic 0 at generic parameters** **[computed]**; by Lemma 4.4(b) it is the Koszul complex `B′ ⊗ K_• e_cover` —
+provided the brane is a projective resolution of `L` (22 §R2.5a: `H_0` test at 5 state classes; [conjectured] in general).
+
+### 13.7 The per-type data file (for front 23)
+
+`checks/21_data/r8_types_A5_w3.json` (written by `21_r8analyse.py … --out`; 2.0 MB), format `"21-r8-types-v1"`, documented in
+its field `description`. Top level: `elements`, `ideals`, `levels` (copied from the brane file: the poset and the order ideal
+`J_k` of envelope `k`), `certificates`, `totals`, and `rows`, one per type:
+* `tid`; `probe` — a state `s_T` with `P_T | Ae_{s_T}` (token form: integers = black colours, `W3` = red; the commutation-class
+  representative where the type was found); `probe_class` — `size` (multiplicity there), `lam_rank` (`r_T`), `qsig`
+  (`q`-graded dimension of `V̄_{s_T}g_T`);
+* `surviving` — `[h, a, mult]`: `P_T⟨a⟩` occurs `mult` times in degree `h` of the cup's minimal model (= `dim Ext^h(L, L_T⟨a⟩)`);
+  `offset` (`a − h`, one value); `selfdual_shift` (`k_T` of §13.5; `offset − selfdual_shift = 0` for all); `ext` = `[h_0,
+  [[h − h_0, mult], …]]`;
+* `env` — `{k: {brane, surviving}}`: number of brane summands of type `T` in envelope `k`, and the minimal model of envelope
+  `k` alone (`h` counted in the cup); `fixed_points` — the `k` with envelope survivors, `fixed_point_ideals` — their `J_k`;
+* `steady`, `costeady` (§13.5: `Irr T^+`, `Irr T^-`); `spans` — `[v, m, rank]` (multiplicity of `P_T⟨m⟩` at vertex `v`; positions
+  `a = Δ(v) + m`, `Δ(v) = h(v)` here), from which the character of `L_T` at every vertex state can be read.
+The same file is the `ROWS` input of `F21c_positivity.py` and `F21c_char0stack.py` (it was used so in §13.6). The raw run
+data are `checks/21_data/r8/A5_w3/{decomp,types,tested}.jsonl` (`decomp`: for every state class the classes of `Ē(s)` with
+size, Λ-rank, signature and the rows `U`, `Cf` of the probe functional; `types`: the full probe output per type).
+
+### 13.8 The predictions (§13.0) against the outcome
+
+| prediction | outcome |
+|---|---|
+| 23 §10: **1120 types** | **confirmed**: 1120, certified at every vertex, characteristic 0 |
+| 24 Prop. 24.6: linear at the 39 types of `Irr T^±` | **confirmed** (all 1120 are linear) |
+| 24 / R24: their Ext = `t^{codim}IP(X_w)` of the Schubert varieties of `Gr(3,6)` | **confirmed**, as multisets, for `Irr T^+` and for `Irr T^-` (§13.5) |
+| 24: offsets = Webster's normalisation | **confirmed**: `c_T = k_T` for all 1120 types (§13.5) |
+| total Ext palindromic; cover `H^*(Gr(3,6))` = `1,1,2,3,3,3,3,2,1,1` | **confirmed** |
+| Q1 one offset per type; positivity | **confirmed** (0 of 1 254 400 pairs) |
+| Q2 total `12 000 ± 1000` (extrapolation; 23's model does not give it) | **12 366** — inside the range (point estimate 3% low) |
+| Q3 envelopes 0 and 19 = the stack (354 / 520 / `1,20,45,87,107,107,87,45,20,1`) | **confirmed**; envelope 19 type by type |
+| Q4 P1′ type by type; duality of the envelope data | **confirmed** (1120 / 1120; 20 / 20 envelopes) |
+| Q5 every type has survivors; characteristic 0 | **confirmed** (1120 / 1120; 6240 / 6240 states) |
+
+No prediction failed. Not predicted, observed: each type's Ext polynomial is symmetric about `h = 9` (§13.3); the brane has
+56 438 summands (4.6 per surviving summand; sl_6 ω_2: 2.7).
+
+### 13.9 Status of round 8
+
+* *Proved:* Lemma 13.1 (the signature of a summand class is a type invariant up to shift), Lemma 13.2 (a probe functional on one
+  `y`-degree of `V̄`), Lemma 13.3 (the local test `rank φ(x g_2 y) ∈ {0, 1}`); `Irr T^± = ` the steady / costeady types, given
+  the computed counts (§13.5); envelope 19's Homs are the stack's (basis theorem).
+* *Computed, mod p = 134217689 (seed 23), coverage certified at all 10 240 vertices (trace and Λ-rank certificates), in
+  characteristic 0 by the exact trace-form ranks at all 6240 vertex states:* the sl_6 ω_3 cup has **1120 types**, every one with
+  survivors and a single offset; positivity of the regraded basic algebra (0 violations; 13 772 arrows); hence **the minimal
+  model is linear in the §1 sense**: **12 366 summands**, by `h` `1,21,62,171,377,670,1028,1353,1678,1644,1678,…,21,1`
+  (palindromic), cover `H^*(Gr(3,6))`; Ext polynomials of all types (§13.3); per-envelope minimal models (all linear with the
+  cup's offsets; envelopes 0, 19 = the single stack; P1′ type by type; duality); the 39 Schubert types and their `IP`
+  polynomials; `c_T = k_T` for all types. Validation: sl_4 ω_2, D_4 ω_1, sl_6 ω_2 reproduced (the last two type by type).
+* *Not done:* front 23's P1 per envelope (hyperbolic stalks — needs the components of `Λ ⊂ T^*Gr(3,6)`; the data are in §13.7);
+  Koszulity of `B′` (other simples), quadraticity, generation in degree 1 (only the necessary inequality in degree 2 holds);
+  exactness of the brane beyond 22's `H_0` test; the D_5 ω_5 cup (no whole brane yet).
+
 ## Status
 
 **Proved** (from `02` and the standing facts, no computer):
@@ -1882,6 +2235,16 @@ branes (see the resume notes; *[after R21c: D_5 ω_1 and sl_6 ω_2 done in round
 * *Not done:* Koszulity of `B′` (other simples), quadraticity, generation in degree 1 (only a necessary inequality in degree 2
   holds); exactness of the envelopes; sl_8 ω_4 and `1221122` (types unknown, §§11.6–11.7).
 
+**Round 8 (§13; the sl_6 ω_3 cup):**
+* *Proved:* Lemmas 13.1–13.3 (signature of a summand class is a type invariant; one-degree probe functionals; exact local
+  test); `Irr T^±` = steady / costeady types given the counts.
+* *Computed (mod 134217689, coverage certified at all 10 240 vertices; characteristic 0 at all 6240 vertex states; second
+  prime §13.3):* **1120 types**, all with survivors and one offset; positivity (0 violations); **linear minimal model, 56 438 →
+  12 366 summands**, palindromic, cover `H^*(Gr(3,6))`; per envelope linear, envelopes 0 / 19 = the single stack (19 type by
+  type), P1′ type by type; the 39 types of `Irr T^±` have the Schubert `IP` polynomials; `c_T = k_T` for all. Validation on
+  sl_4 ω_2, D_4 ω_1, sl_6 ω_2 (type by type = round 6).
+* *Not done:* 23's P1 per envelope; Koszulity of `B′`; exactness of the brane beyond 22's `H_0` test.
+
 ## Scripts
 
 | script | what | run |
@@ -1898,6 +2261,9 @@ branes (see the resume notes; *[after R21c: D_5 ω_1 and sl_6 ω_2 done in round
 | `checks/F21c_char0stack.py` | §12.2: certified ℚ-ranks of the trace forms at parameters 1 vs the author's prime and `Σm²` (Artin-dot spanning set, cached integer generator matrices, Lemma 12.2) | `python3 F21c_char0stack.py STATES ROWS PRIME [--json F]` |
 | `checks/F21c_stackcompare.py` | §12.1 observation: colour refinement of two regraded arrow quivers | `python3 F21c_stackcompare.py POS1 POS2` |
 | `checks/F21c_dumpstates.py` | vertex states of an envelope in `21_probe.main_env` order (Sage, `13_lib` read-only) | `sage -python F21c_dumpstates.py TYPE RANK RED WORD OUT` |
+| `checks/21_r8cup.py` | §13: whole cup brane compiled to operators (no klrw products); `check` (D² = 0 on V, negative control, compiler vs klrw, V̄ self-checks); `decompose` (`Ē(s)` at every vertex-state class, signatures); `types` (restricted probes, local tests, resumable; `--drop-type N` negative control); `report` (certificates, minimal model, per envelope) | `sage -python 21_r8cup.py MODE BRANE --dir DIR [--workers W] [--p P --seed S]` |
+| `checks/21_r8analyse.py` | §13: independent re-count from the stored data (certificates, minimal model, envelopes, P1′, duality, stack comparison, steady types vs Schubert `IP`, self-dual shifts); per-type data file | `python3 21_r8analyse.py BRANE DIR [--stack ROWS STATES] [--out F] [--drop-type N]` |
+| `checks/21_r8compare.py` | §13: two runs on one brane, type by type (normalised footprints, survivors) | `python3 21_r8compare.py A B` |
 
 `21_dual.py` options: `--nogen` (skip the degree-2 generation check, needed for memory beyond sl_4 ω_2), `--rec` (Koszul spaces
 at the cover, recursive coordinates; the default intersection method expands full paths and is only usable for sl_4 ω_2),

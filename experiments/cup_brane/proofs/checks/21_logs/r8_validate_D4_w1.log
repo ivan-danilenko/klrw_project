@@ -1,0 +1,189 @@
+brane_D4_w1_stored.json.gz: 512 vertices, 4235 entries, 288 distinct states; Delta_q - h values {0: 512}; envelopes 8 [0s]
+  D^2 = 0 on V (compiled operators, random polynomial at 512 random sources): 0 failures
+  negative control (one coefficient of entry 463 -> 394 doubled): detected
+  compiler vs klrw elements (21_probe.PR.compile) on 30 random entries: 0 mismatches
+  Vbar self-check: 20 random (element, polynomial) pairs; reduce(f.x) != reduce(f).x: 0; Lambda-linearity failures: 0
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+check done [1s]
+brane_D4_w1_stored.json.gz: 512 vertices, 288 distinct vertex states, 206 commutation classes [0s]
+decomposition: 0 done earlier, 206 to do, workers 2
+  1/206: W1 W1 1 2 4 3 2 1 rank tau 1, classes [(1, 4)] [0.0s; total 0s]
+  201/206: 4 3 W1 1 2 2 1 W1 rank tau 2, classes [(1, 2), (1, 2)] [0.0s; total 1s]
+  206/206: 4 3 2 1 W1 2 1 W1 rank tau 3, classes [(1, 1), (1, 1), (1, 2)] [0.0s; total 1s]
+decomposition finished: 206 states, 0 not ok; worker time 1s [1s]
+brane_D4_w1_stored.json.gz: 512 vertices, 206 commutation classes of vertex states, 206 decompositions (not ok 0); 453 summand classes, 3 signature shapes [0s]
+found types loaded: 0; local tests loaded: 0 matched classes
+round 1: 433 unexplained groups; 0 local tests -> 0 matches; 36 candidates in 3 shapes, 198 pairwise tests (29 same); 23 new probes [0s]
+round 1: probing 23 new types (candidate pairs per probe: min 90, max 278, total 3778)
+  type 0 (probe 1 1 W1 2 3 4 2 W1, size 1, Lambda-rank 2, sig [[2, 1], [4, 1]]): brane 6 (offsets {1: 4, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 1 (probe 1 2 2 1 W1 3 4 W1, size 1, Lambda-rank 2, sig [[2, 1], [4, 1]]): brane 6 (offsets {1: 4, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 2 (probe 1 W1 2 W1 1 2 4 3, size 1, Lambda-rank 2, sig [[3, 1], [5, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 3 (probe 1 W1 2 2 1 W1 4 3, size 1, Lambda-rank 2, sig [[3, 1], [5, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 4 (probe W1 1 1 W1 2 4 3 2, size 1, Lambda-rank 2, sig [[4, 1], [6, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1), (11, 12, 1)]; ONE OFFSET [0s; total 0s]
+  type 6 (probe 1 W1 2 3 1 W1 2 4, size 1, Lambda-rank 4, sig [[3, 1], [5, 2], [7, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 7 (probe 1 W1 2 4 1 W1 2 3, size 1, Lambda-rank 4, sig [[3, 1], [5, 2], [7, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 5 (probe W1 1 2 2 1 W1 4 3, size 1, Lambda-rank 2, sig [[4, 1], [6, 1]]): brane 24 (offsets {1: 16, 0: 4, 2: 4}) -> minimal [(1, 2, 1), (3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1), (11, 12, 1)]; ONE OFFSET [0s; total 0s]
+  type 8 (probe 1 W1 W1 1 2 4 3 2, size 1, Lambda-rank 4, sig [[4, 1], [6, 2], [8, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 0s]
+  type 9 (probe 1 W1 2 3 W1 1 2 4, size 1, Lambda-rank 4, sig [[4, 1], [6, 2], [8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 11 (probe 1 2 4 3 2 1 W1 W1, size 1, Lambda-rank 4, sig [[4, 1], [6, 2], [8, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 0s]
+  type 10 (probe 1 W1 2 1 W1 4 3 2, size 1, Lambda-rank 4, sig [[4, 1], [6, 2], [8, 1]]): brane 8 (offsets {0: 8}) -> minimal [(2, 2, 1), (4, 4, 2), (6, 6, 2), (8, 8, 2), (10, 10, 1)]; ONE OFFSET [0s; total 0s]
+  type 12 (probe 1 W1 2 4 W1 1 2 3, size 1, Lambda-rank 4, sig [[4, 1], [6, 2], [8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 13 (probe 2 1 W1 W1 1 2 4 3, size 1, Lambda-rank 4, sig [[4, 1], [6, 2], [8, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 0s]
+  type 14 (probe W1 1 2 3 W1 1 2 4, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 15 (probe W1 1 2 4 W1 1 2 3, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 17 (probe 1 W1 2 3 4 2 1 W1, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 8 (offsets {0: 8}) -> minimal [(1, 1, 1), (3, 3, 1), (5, 5, 2), (7, 7, 2), (9, 9, 1), (11, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 16 (probe 1 W1 2 W1 1 4 3 2, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 6 (offsets {0: 6}) -> minimal [(3, 3, 1), (5, 5, 2), (7, 7, 2), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 18 (probe 1 2 1 W1 2 3 4 W1, size 1, Lambda-rank 1, sig [[1, 1]]): brane 7 (offsets {1: 5, 0: 1, 2: 1}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 19 (probe W1 1 2 1 W1 2 4 3, size 1, Lambda-rank 1, sig [[3, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 20 (probe 1 3 1 W1 2 4 2 W1, size 1, Lambda-rank 1, sig [[3, 1]]): brane 7 (offsets {1: 5, 0: 1, 2: 1}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 21 (probe 1 4 1 W1 2 3 2 W1, size 1, Lambda-rank 1, sig [[3, 1]]): brane 7 (offsets {1: 5, 0: 1, 2: 1}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 22 (probe 1 4 3 1 W1 2 2 W1, size 1, Lambda-rank 1, sig [[4, 1]]): brane 23 (offsets {2: 11, 1: 5, 3: 5, 0: 1, 4: 1}) -> minimal [(4, 6, 1), (6, 8, 1), (8, 10, 1)]; ONE OFFSET [0s; total 0s]
+round 2: 355 unexplained groups; 3 local tests -> 1 matches; 35 candidates in 3 shapes, 187 pairwise tests (24 same); 23 new probes [0s]
+round 2: probing 23 new types (candidate pairs per probe: min 68, max 234, total 3114)
+  type 24 (probe 1 2 4 1 W1 2 3 W1, size 1, Lambda-rank 2, sig [[4, 1], [6, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 23 (probe 1 2 3 1 W1 2 4 W1, size 1, Lambda-rank 2, sig [[4, 1], [6, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 25 (probe 1 W1 2 2 W1 1 4 3, size 1, Lambda-rank 2, sig [[4, 1], [6, 1]]): brane 14 (offsets {1: 10, 0: 2, 2: 2}) -> minimal [(3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1)]; ONE OFFSET [0s; total 0s]
+  type 26 (probe W1 1 2 2 W1 1 4 3, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 27 (probe 1 2 1 W1 3 4 2 W1, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 6 (offsets {0: 6}) -> minimal [(3, 3, 1), (5, 5, 2), (7, 7, 2), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 29 (probe 1 2 4 2 1 W1 3 W1, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 30 (probe 1 W1 3 2 1 W1 4 2, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 31 (probe 1 W1 4 2 1 W1 3 2, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 32 (probe 2 1 W1 3 W1 1 2 4, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 33 (probe 2 1 W1 3 2 1 W1 4, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 34 (probe 2 1 W1 4 W1 1 2 3, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 28 (probe 1 2 3 2 1 W1 4 W1, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 36 (probe W1 1 2 W1 1 4 3 2, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 8 (offsets {0: 8}) -> minimal [(2, 2, 1), (4, 4, 2), (6, 6, 2), (8, 8, 2), (10, 10, 1)]; ONE OFFSET [0s; total 0s]
+  type 37 (probe W1 1 2 3 4 2 1 W1, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 8 (offsets {0: 8}) -> minimal [(0, 0, 1), (2, 2, 1), (4, 4, 1), (6, 6, 2), (8, 8, 1), (10, 10, 1), (12, 12, 1)]; ONE OFFSET [0s; total 0s]
+  type 38 (probe 1 W1 2 3 4 2 W1 1, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 6 (offsets {0: 6}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 2), (8, 8, 1), (10, 10, 1)]; ONE OFFSET [0s; total 0s]
+  type 39 (probe 1 W1 3 2 W1 1 4 2, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 40 (probe 1 W1 4 2 W1 1 3 2, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 41 (probe 2 1 W1 3 2 W1 1 4, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 35 (probe 2 1 W1 4 2 1 W1 3, size 1, Lambda-rank 4, sig [[5, 1], [7, 2], [9, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 42 (probe 2 2 1 W1 3 4 1 W1, size 1, Lambda-rank 1, sig [[5, 1]]): brane 11 (offsets {1: 7, 0: 2, 2: 2}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 43 (probe W1 1 3 1 W1 2 4 2, size 1, Lambda-rank 1, sig [[5, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 45 (probe W1 1 2 W1 1 2 4 3, size 1, Lambda-rank 1, sig [[6, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 44 (probe W1 1 4 1 W1 2 3 2, size 1, Lambda-rank 1, sig [[5, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+round 3: 298 unexplained groups; 6 local tests -> 3 matches; 33 candidates in 3 shapes, 168 pairwise tests (24 same); 20 new probes [0s]
+round 3: probing 20 new types (candidate pairs per probe: min 43, max 207, total 2032)
+  type 46 (probe 1 W1 3 W1 1 2 4 2, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 47 (probe 3 1 W1 2 2 1 W1 4, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 12 (offsets {1: 10, 0: 1, 2: 1}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 48 (probe 1 W1 4 W1 1 2 3 2, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 49 (probe 4 1 W1 2 2 1 W1 3, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 12 (offsets {1: 10, 0: 1, 2: 1}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 50 (probe 2 W1 1 3 1 W1 2 4, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 52 (probe 2 1 W1 3 4 W1 1 2, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 4 (offsets {0: 4}) -> minimal [(4, 4, 1), (6, 6, 2), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 51 (probe 2 W1 1 4 1 W1 2 3, size 1, Lambda-rank 2, sig [[5, 1], [7, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 53 (probe 2 1 W1 3 4 2 1 W1, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 8 (offsets {0: 8}) -> minimal [(2, 2, 1), (4, 4, 2), (6, 6, 2), (8, 8, 2), (10, 10, 1)]; ONE OFFSET [0s; total 0s]
+  type 54 (probe 2 1 W1 4 2 W1 1 3, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 0s]
+  type 55 (probe 3 2 1 W1 W1 1 2 4, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 0s]
+  type 56 (probe 4 2 1 W1 W1 1 2 3, size 1, Lambda-rank 4, sig [[6, 1], [8, 2], [10, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 0s]
+  type 57 (probe W1 1 W1 2 4 3 2 1, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 8 (offsets {0: 8}) -> minimal [(1, 1, 1), (3, 3, 1), (5, 5, 2), (7, 7, 2), (9, 9, 1), (11, 11, 1)]; ONE OFFSET [0s; total 0s]
+  type 58 (probe 2 1 W1 3 4 2 W1 1, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 6 (offsets {0: 6}) -> minimal [(3, 3, 1), (5, 5, 2), (7, 7, 2), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 59 (probe W1 2 3 1 W1 2 4 1, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 60 (probe W1 2 4 1 W1 2 3 1, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 61 (probe W1 1 3 2 W1 1 4 2, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 62 (probe 3 2 1 W1 4 W1 1 2, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 0s]
+  type 63 (probe 3 2 1 W1 4 2 1 W1, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 0s]
+  type 65 (probe W1 1 3 4 1 W1 2 2, size 1, Lambda-rank 1, sig [[6, 1]]): brane 52 (offsets {1: 11, 0: 2, 3: 11, 2: 26, 4: 2}) -> minimal [(2, 4, 1), (4, 6, 2), (6, 8, 2), (8, 10, 2), (10, 12, 1)]; ONE OFFSET [0s; total 0s]
+  type 64 (probe 2 2 W1 1 3 4 1 W1, size 1, Lambda-rank 1, sig [[6, 1]]): brane 52 (offsets {2: 26, 1: 11, 3: 11, 0: 2, 4: 2}) -> minimal [(2, 4, 1), (4, 6, 2), (6, 8, 2), (8, 10, 2), (10, 12, 1)]; ONE OFFSET [0s; total 0s]
+round 4: 224 unexplained groups; 8 local tests -> 4 matches; 31 candidates in 3 shapes, 149 pairwise tests (6 same); 25 new probes [0s]
+round 4: probing 25 new types (candidate pairs per probe: min 18, max 175, total 2183)
+  type 66 (probe 1 3 2 1 W1 4 2 W1, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 67 (probe 3 1 W1 2 2 W1 1 4, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 10 (offsets {1: 8, 0: 1, 2: 1}) -> minimal [(3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1)]; ONE OFFSET [0s; total 1s]
+  type 68 (probe 1 W1 3 4 W1 1 2 2, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 6 (offsets {1: 4, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 69 (probe 1 4 2 1 W1 3 2 W1, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 71 (probe 2 2 1 W1 3 4 W1 1, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 6 (offsets {1: 4, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 70 (probe 4 1 W1 2 2 W1 1 3, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 10 (offsets {1: 8, 0: 1, 2: 1}) -> minimal [(3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1)]; ONE OFFSET [0s; total 1s]
+  type 73 (probe 3 W1 1 2 2 1 W1 4, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1), (11, 12, 1)]; ONE OFFSET [0s; total 1s]
+  type 72 (probe 2 W1 1 3 4 1 W1 2, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 32 (offsets {1: 24, 0: 4, 2: 4}) -> minimal [(1, 2, 1), (3, 4, 3), (5, 6, 4), (7, 8, 4), (9, 10, 3), (11, 12, 1)]; ONE OFFSET [0s; total 1s]
+  type 75 (probe W1 1 4 2 W1 1 3 2, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 76 (probe 4 2 1 W1 3 W1 1 2, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 77 (probe 4 2 1 W1 3 2 1 W1, size 1, Lambda-rank 4, sig [[7, 1], [9, 2], [11, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 78 (probe W1 W1 1 2 4 3 2 1, size 1, Lambda-rank 4, sig [[8, 1], [10, 2], [12, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 1s]
+  type 79 (probe W1 2 1 W1 4 3 2 1, size 1, Lambda-rank 4, sig [[8, 1], [10, 2], [12, 1]]): brane 8 (offsets {0: 8}) -> minimal [(2, 2, 1), (4, 4, 2), (6, 6, 2), (8, 8, 2), (10, 10, 1)]; ONE OFFSET [0s; total 1s]
+  type 80 (probe 2 4 3 2 1 W1 W1 1, size 1, Lambda-rank 4, sig [[8, 1], [10, 2], [12, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 1s]
+  type 81 (probe 3 2 1 W1 4 2 W1 1, size 1, Lambda-rank 4, sig [[8, 1], [10, 2], [12, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 74 (probe 4 W1 1 2 2 1 W1 3, size 1, Lambda-rank 2, sig [[6, 1], [8, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1), (11, 12, 1)]; ONE OFFSET [0s; total 1s]
+  type 82 (probe 4 3 2 1 W1 W1 1 2, size 1, Lambda-rank 4, sig [[8, 1], [10, 2], [12, 1]]): brane 1 (offsets {0: 1}) -> minimal [(6, 6, 1)]; ONE OFFSET [0s; total 1s]
+  type 83 (probe 4 2 1 W1 3 2 W1 1, size 1, Lambda-rank 4, sig [[8, 1], [10, 2], [12, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 84 (probe W1 3 2 1 W1 4 2 1, size 1, Lambda-rank 4, sig [[9, 1], [11, 2], [13, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 85 (probe W1 4 2 1 W1 3 2 1, size 1, Lambda-rank 4, sig [[9, 1], [11, 2], [13, 1]]): brane 4 (offsets {0: 4}) -> minimal [(3, 3, 1), (5, 5, 1), (7, 7, 1), (9, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 87 (probe 2 3 2 1 W1 4 1 W1, size 1, Lambda-rank 1, sig [[8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 88 (probe 2 4 2 1 W1 3 1 W1, size 1, Lambda-rank 1, sig [[8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 89 (probe W1 1 3 W1 1 2 4 2, size 1, Lambda-rank 1, sig [[8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 86 (probe W1 2 2 W1 1 4 3 1, size 1, Lambda-rank 1, sig [[8, 1]]): brane 23 (offsets {2: 11, 1: 5, 0: 1, 3: 5, 4: 1}) -> minimal [(4, 6, 1), (6, 8, 1), (8, 10, 1)]; ONE OFFSET [0s; total 1s]
+  type 90 (probe W1 1 4 W1 1 2 3 2, size 1, Lambda-rank 1, sig [[8, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+round 5: 141 unexplained groups; 8 local tests -> 4 matches; 20 candidates in 2 shapes, 94 pairwise tests (14 same); 12 new probes [1s]
+round 5: probing 12 new types (candidate pairs per probe: min 58, max 113, total 1191)
+  type 91 (probe W1 1 W1 1 2 4 3 2, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 92 (probe 1 4 3 2 1 W1 2 W1, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 94 (probe W1 2 W1 1 2 4 3 1, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 93 (probe 4 3 1 W1 2 2 1 W1, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 95 (probe 2 4 3 2 1 W1 1 W1, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 96 (probe 3 W1 1 2 2 W1 1 4, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 12 (offsets {1: 10, 0: 1, 2: 1}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 97 (probe 3 2 W1 1 4 1 W1 2, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 98 (probe 4 W1 1 2 2 W1 1 3, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 12 (offsets {1: 10, 0: 1, 2: 1}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 100 (probe 2 3 2 W1 1 4 1 W1, size 1, Lambda-rank 1, sig [[9, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 99 (probe 4 2 W1 1 3 1 W1 2, size 1, Lambda-rank 2, sig [[7, 1], [9, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 102 (probe W1 1 3 4 W1 1 2 2, size 1, Lambda-rank 1, sig [[9, 1]]): brane 11 (offsets {1: 7, 0: 2, 2: 2}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 101 (probe 2 4 2 W1 1 3 1 W1, size 1, Lambda-rank 1, sig [[9, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+round 6: 80 unexplained groups; 4 local tests -> 2 matches; 22 candidates in 2 shapes, 111 pairwise tests (22 same); 10 new probes [1s]
+round 6: probing 10 new types (candidate pairs per probe: min 28, max 71, total 538)
+  type 104 (probe W1 2 3 W1 1 2 4 1, size 1, Lambda-rank 2, sig [[8, 1], [10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 103 (probe 4 3 1 W1 2 2 W1 1, size 1, Lambda-rank 2, sig [[8, 1], [10, 1]]): brane 14 (offsets {1: 10, 0: 2, 2: 2}) -> minimal [(3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1)]; ONE OFFSET [0s; total 1s]
+  type 106 (probe W1 2 4 W1 1 2 3 1, size 1, Lambda-rank 2, sig [[8, 1], [10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 105 (probe 2 4 3 2 W1 1 1 W1, size 1, Lambda-rank 2, sig [[8, 1], [10, 1]]): brane 16 (offsets {1: 12, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1), (11, 12, 1)]; ONE OFFSET [0s; total 1s]
+  type 108 (probe 2 3 2 1 W1 4 W1 1, size 1, Lambda-rank 2, sig [[9, 1], [11, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 109 (probe 4 3 2 1 W1 2 1 W1, size 1, Lambda-rank 1, sig [[10, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 107 (probe 4 3 W1 1 2 2 1 W1, size 1, Lambda-rank 2, sig [[8, 1], [10, 1]]): brane 24 (offsets {1: 16, 0: 4, 2: 4}) -> minimal [(1, 2, 1), (3, 4, 1), (5, 6, 2), (7, 8, 2), (9, 10, 1), (11, 12, 1)]; ONE OFFSET [0s; total 1s]
+  type 110 (probe W1 2 3 2 W1 1 4 1, size 1, Lambda-rank 1, sig [[11, 1]]): brane 7 (offsets {1: 5, 0: 1, 2: 1}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 111 (probe W1 2 4 2 W1 1 3 1, size 1, Lambda-rank 1, sig [[11, 1]]): brane 7 (offsets {1: 5, 0: 1, 2: 1}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 112 (probe 4 3 2 W1 1 2 1 W1, size 1, Lambda-rank 1, sig [[11, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+round 7: 34 unexplained groups; 0 local tests -> 0 matches; 17 candidates in 2 shapes, 76 pairwise tests (15 same); 8 new probes [1s]
+round 7: probing 8 new types (candidate pairs per probe: min 6, max 39, total 279)
+  type 114 (probe 2 4 2 1 W1 3 W1 1, size 1, Lambda-rank 2, sig [[9, 1], [11, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 113 (probe W1 2 W1 1 4 3 2 1, size 1, Lambda-rank 2, sig [[9, 1], [11, 1]]): brane 6 (offsets {0: 6}) -> minimal [(3, 3, 1), (5, 5, 2), (7, 7, 2), (9, 9, 1)]; ONE OFFSET [0s; total 1s]
+  type 115 (probe W1 3 W1 1 2 4 2 1, size 1, Lambda-rank 2, sig [[9, 1], [11, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 117 (probe W1 4 W1 1 2 3 2 1, size 1, Lambda-rank 2, sig [[9, 1], [11, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+  type 116 (probe W1 3 4 1 W1 2 2 1, size 1, Lambda-rank 2, sig [[9, 1], [11, 1]]): brane 20 (offsets {1: 14, 0: 3, 2: 3}) -> minimal [(2, 3, 1), (4, 5, 2), (6, 7, 2), (8, 9, 2), (10, 11, 1)]; ONE OFFSET [0s; total 1s]
+  type 118 (probe W1 2 3 4 2 W1 1 1, size 1, Lambda-rank 2, sig [[10, 1], [12, 1]]): brane 6 (offsets {1: 4, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 119 (probe W1 3 2 W1 1 4 2 1, size 1, Lambda-rank 2, sig [[10, 1], [12, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 120 (probe W1 3 4 2 W1 1 2 1, size 1, Lambda-rank 1, sig [[13, 1]]): brane 7 (offsets {1: 5, 0: 1, 2: 1}) -> minimal [(4, 5, 1), (6, 7, 1), (8, 9, 1)]; ONE OFFSET [0s; total 1s]
+round 8: 9 unexplained groups; 0 local tests -> 0 matches; 9 candidates in 1 shapes, 36 pairwise tests (16 same); 3 new probes [1s]
+round 8: probing 3 new types (candidate pairs per probe: min 9, max 9, total 27)
+  type 122 (probe W1 4 2 W1 1 3 2 1, size 1, Lambda-rank 2, sig [[10, 1], [12, 1]]): brane 3 (offsets {0: 3}) -> minimal [(4, 4, 1), (6, 6, 1), (8, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 121 (probe W1 3 4 W1 1 2 2 1, size 1, Lambda-rank 2, sig [[10, 1], [12, 1]]): brane 6 (offsets {1: 4, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1)]; ONE OFFSET [0s; total 1s]
+  type 123 (probe 4 3 2 1 W1 2 W1 1, size 1, Lambda-rank 2, sig [[11, 1], [13, 1]]): brane 2 (offsets {0: 2}) -> minimal [(5, 5, 1), (7, 7, 1)]; ONE OFFSET [0s; total 1s]
+all classes of all vertex states are explained: 124 types
+types: 124 found [1s]
+124 types stored, 124 distinct footprints
+decompositions complete (sum size^2 = rank tau, every idempotent of residue field kappa): 206 of 206 classes
+TRACE CERTIFICATE: sum_T m_T(v)^2 = rank tau(s(v)) at 512 of 512 vertices; deficits at 0 (total 0), inconsistent 0
+LAMBDA-RANK CERTIFICATE: sum_T m_T(v) r_T = dim Vbar = 4 at 512 of 512 vertices; deficits 0, inconsistent 0
+MINIMAL MODEL: 124 types (0 with several offsets, 0 without survivors); brane summands 1018 -> minimal 554; by h from 0: [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1]; palindromic True
+  Ext polynomials t^h0 [(h - h0, mult)] : count
+     t^0 [(0, 1), (2, 1), (4, 1), (6, 2), (8, 1), (10, 1), (12, 1)] : 1
+     t^1 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 1), (10, 1)] : 8
+     t^1 [(0, 1), (2, 3), (4, 4), (6, 4), (8, 3), (10, 1)] : 1
+     t^2 [(0, 1), (2, 1), (4, 2), (6, 1), (8, 1)] : 1
+     t^2 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 1)] : 24
+     t^3 [(0, 1), (2, 1), (4, 1), (6, 1)] : 16
+     t^3 [(0, 1), (2, 2), (4, 2), (6, 1)] : 8
+     t^4 [(0, 1), (2, 1), (4, 1)] : 32
+     t^4 [(0, 1), (2, 2), (4, 1)] : 1
+     t^5 [(0, 1), (2, 1)] : 24
+     t^6 [(0, 1)] : 8
+  offsets a - h of the types: {'0': 77, '1': 43, '2': 4}
+  types whose survivors lie in one homological degree (one-offset test empty): 8
+PER ENVELOPE (minimal model of the envelope alone, internal components): k: types / brane / minimal / by h / one offset with the cup's offset
+   0 (|J| = 0): 55 / 152 / 64 / from h=0 [1, 8, 18, 10, 18, 8, 1] / one offset True, = cup offset True
+   1 (|J| = 1): 60 / 133 / 69 / from h=1 [1, 7, 16, 26, 12, 6, 1] / one offset True, = cup offset True
+   2 (|J| = 2): 63 / 112 / 72 / from h=2 [1, 7, 20, 21, 18, 4, 1] / one offset True, = cup offset True
+   3 (|J| = 3): 63 / 112 / 72 / from h=3 [1, 9, 15, 22, 15, 9, 1] / one offset True, = cup offset True
+   4 (|J| = 3): 63 / 112 / 72 / from h=3 [1, 9, 15, 22, 15, 9, 1] / one offset True, = cup offset True
+   5 (|J| = 4): 63 / 112 / 72 / from h=4 [1, 4, 18, 21, 20, 7, 1] / one offset True, = cup offset True
+   6 (|J| = 5): 60 / 133 / 69 / from h=5 [1, 6, 12, 26, 16, 7, 1] / one offset True, = cup offset True
+   7 (|J| = 6): 55 / 152 / 64 / from h=6 [1, 8, 18, 10, 18, 8, 1] / one offset True, = cup offset True
+  sum over envelopes of the envelope minimal models: 554 (cup minimal model 554)
+  types with sum_k (envelope k survivors) = cup survivors, position by position: 124 of 124
+report [0s]
+A 21_data/r8/D4_w1: 124 types; B 21_data/r6_probe_D4_w1.json: 124 types; common footprints 124; minimal models equal (positions relative to the footprint) 124; only in A 0, only in B 0

@@ -1,0 +1,16 @@
+A 21_data/r8/A5_w3: 1120 types; B 21_data/r8/A5_w3_p268435399_s11: 1120 types; common footprints 1120; minimal models equal (positions relative to the footprint) 1120; only in A 0, only in B 0
+    TRACE CERTIFICATE sum_T m_T(v)^2 = rank tau(s(v)): 10240 of 10240 vertices (total deficit 0; vertices with a deficit 0)
+    LAMBDA-RANK CERTIFICATE sum_T m_T(v) r_T = dim Vbar = 24: 10240 of 10240 vertices
+(2) MINIMAL MODEL: 1120 types; with several offsets 0; without survivors 0; brane summands 56438 -> minimal 12366
+    terms by h from 0: [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; palindromic True
+    sum of the envelope minimal models 12366, cup 12366; P1' type by type (sum_k envelope survivors = cup survivors, position by position): 1120 of 1120 types
+    duality J -> J^c (|J| + |J'| = 9, same types / brane / minimal counts, reversed h-sequence): 20 envelopes paired: [(0, 19), (1, 18), (2, 16), (3, 17), (4, 13), (5, 14), (6, 15), (7, 10), (8, 11), (9, 12)]; unpaired: []
+    envelope 19 vs the stack, type by type: 354 of 354 stack types matched to exactly one cup type by the footprint on envelope 19; survivors equal (h shifted by |J| = 9, one offset shift per type): 354; cup types with survivors in envelope 19: 354; problems []
+    envelope 0 vs the stack: multisets of Ext polynomials (with h) equal: True (354 vs 354 types)
+(5) types supported (at vertex states) only on steady states: 20; only on costeady states: 20; both: 1 ([360])
+    steady (T^+ candidates): 20 types; Ext multiset = Schubert multiset {t^codim IP(X_w; t^2)} of G/P (20 varieties): True
+    costeady (T^- candidates): 20 types; Ext multiset = Schubert multiset {t^codim IP(X_w; t^2)} of G/P (20 varieties): True
+(5b) vertex characters of the types: {'one centre': 1120}
+     offsets in the self-dual normalisation c_T - k_T (all types with one centre): {0: 1120}
+     steady types: c_T - k_T {0: 20}
+     costeady types: c_T - k_T {0: 20}
