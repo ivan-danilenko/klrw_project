@@ -1,5 +1,8 @@
 # Proof effort: state of play
 
+> **Session stopped 2026-11-30 about 10:35 PST on the owner's request. What was running, what is unfinished and how to resume: `RELAUNCH.md`.** Since the rows below were last edited: referee `R26b` found Theorem 26.12 of 26 to be a theorem after six repairs (report partial); the fibre exactness checks of 26 passed for `D_5 ω_1` and `sl_6 ω_2`; the `D_6 ω_6` type list of 26 came out incomplete (32 788 of 32 948); the fixer for `R27` had not started writing.
+
+
 Last updated 2026-11-29 (previous update 2026-11-27; rows 08, 11 after the referee report `R08_11` and its
 repair; rows 14, 15 after the referee report `R14_15` and its repair; row 16 after the referee report `R16` and its
 repair; row 18 after the referee report `R18` and its revision; rows 18, 19 after the referee report `R19` (on 19 and on 18's

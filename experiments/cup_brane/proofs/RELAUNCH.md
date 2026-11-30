@@ -42,8 +42,12 @@ The full state of every front is `STATUS.md` (one row per write-up); every write
    repairs; the missing §§10.3, 12′; the unreported failure of prediction P26.4 at `D_6 ω_6`, see item 3). Also from the
    referee: the `sl_7 ω_3` terms hold only given self-dual simples; building its 1278 complement idempotents would remove
    that condition.
-2. **Fixer for `R27`** (terms formula): Part A (text repairs) and Part B (a genuine canonical-basis computation for
-   `sl_6 ω_3`, the first case with complements) — state in the REVISION NOTES / RESUME NOTES of `27_terms_formula.md`.
+2. **Fixer for `R27`** (terms formula): had been started 20 minutes before the stop and had written nothing yet —
+   `27_terms_formula.md` is still the unrepaired version. To do from scratch: Part A, the repair list of `R27_referee.md`
+   (above all E1: the write-up's "quantum-group check" never computed a canonical basis; E2: split the theorem into the
+   coefficient formula and the unproved canonical-basis identification; E3: derive the normalisation from Webster
+   1309.3796 Prop. 7.5); Part B, a genuine canonical-basis computation, independent of fronts 26 and 21, for `sl_6 ω_3`
+   (the first case with complements), validated first against the referee's `checks/R27_cb.py` on the three small cups.
 3. **Front 26, queued jobs** (no live agent; write-up §§8.3, 10.3 and a final status still to be filled in from the logs):
    * exactness by the fibre criterion (`checks/26_fibre.py`): **`D_5 ω_1` done — 6 states, all exact, negative control
      detected** (`26_logs/fibre_D5_w1.log`); **`sl_6 ω_2` done — 7 states, all exact** (`26_logs/fibre_A5_w2.log`);
