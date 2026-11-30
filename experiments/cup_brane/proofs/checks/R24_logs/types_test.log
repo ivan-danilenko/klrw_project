@@ -1,0 +1,90 @@
+sanity: A3 KL polynomials occurring: [(1,), (1, 1)]
+sanity: D4 |W| = 192 ; KL polynomials occurring: [(1,), (1, 0, 1), (1, 1), (1, 1, 1), (1, 2), (1, 2, 1), (1, 3), (1, 4), (1, 4, 1), (1, 4, 3)]
+====================================================================================================
+A3_w2: 34 types, 180 states
+(4) labels: 34 of 34 types have a type number with the same representative state and the same computed Ext polynomial in 21_data/types.json; failures 0
+(1) |Irr T^+| = 6, |Irr T^-| = 6, |intersection| = 1 ['K[1|2|3|4]'], |union| = 11; cup (codim 0) = ['K[1|2|3|4]']
+    (for comparison) types whose representative state has the reds at the ends: left 6, right 12
+(2) dim G/P = 4, |W/W_P| = 6; Schubert (codim, IP): [(0, (1, 1, 2, 1, 1)), (1, (1, 2, 2, 1)), (2, (1, 1, 1)), (2, (1, 1, 1)), (3, (1, 1)), (4, (1,))]
+    Irr T^+ (codim, Ext/t^codim in t^2): [(0, (1, 1, 2, 1, 1)), (1, (1, 2, 2, 1)), (2, (1, 1, 1)), (2, (1, 1, 1)), (3, (1, 1)), (4, (1,))]
+    match T^+: True;  match T^-: True
+      T^+  K[1|234]               codim 2 ip [1, 1, 1]  probe W2 2 3 W2 2 1
+      T^+  K[1|23]                codim 3 ip [1, 1]  probe W2 2 W2 2 1 3
+      T^+  K[1|2]                 codim 4 ip [1]  probe W2 W2 2 1 3 2
+      T^+  K[1|2|34]              codim 1 ip [1, 2, 2, 1]  probe W2 2 1 3 W2 2
+      T^+  K[1|2|3]               codim 2 ip [1, 1, 1]  probe W2 2 1 W2 2 3
+      T^+  K[1|2|3|4]             codim 0 ip [1, 1, 2, 1, 1]  probe W2 2 1 3 2 W2
+      T^-  K[123|4]               codim 2 ip [1, 1, 1]  probe 3 2 W2 1 2 W2
+      T^-  K[12|3|4]              codim 1 ip [1, 2, 2, 1]  probe 2 3 1 W2 2 W2
+      T^-  K[1|2|3|4]             codim 0 ip [1, 1, 2, 1, 1]  probe W2 2 1 3 2 W2
+      T^-  K[23|4]                codim 3 ip [1, 1]  probe 3 1 2 W2 2 W2
+      T^-  K[2|3|4]               codim 2 ip [1, 1, 1]  probe 1 2 W2 3 2 W2
+      T^-  K[3|4]                 codim 4 ip [1]  probe 2 3 1 2 W2 W2
+(3) characters palindromic: non-palindromic (state, type) pairs 0; types without a common centre 0
+    (c_T, 2*centre of characters) distribution: {('c_T', 0, '2*centre', 0): 34}
+    c_T + centre: {'c_T + centre = 0.0': 34}
+    on Irr T^+ u Irr T^-: (c_T, 2*centre) -> {(0, 0): 11}
+====================================================================================================
+A4_w2: 143 types, 5040 states
+(4) labels: 143 of 143 types have a type number with the same representative state and the same computed Ext polynomial in 21_data/types.json; failures 0
+(1) |Irr T^+| = 10, |Irr T^-| = 10, |intersection| = 1 ['K[1|2|3|4|5]'], |union| = 19; cup (codim 0) = ['K[1|2|3|4|5]']
+    (for comparison) types whose representative state has the reds at the ends: left 10, right 29
+(2) dim G/P = 6, |W/W_P| = 10; Schubert (codim, IP): [(0, (1, 1, 2, 2, 2, 1, 1)), (1, (1, 2, 3, 3, 2, 1)), (2, (1, 1, 2, 1, 1)), (2, (1, 2, 2, 2, 1)), (3, (1, 1, 1, 1)), (3, (1, 2, 2, 1)), (4, (1, 1, 1)), (4, (1, 1, 1)), (5, (1, 1)), (6, (1,))]
+    Irr T^+ (codim, Ext/t^codim in t^2): [(0, (1, 1, 2, 2, 2, 1, 1)), (1, (1, 2, 3, 3, 2, 1)), (2, (1, 1, 2, 1, 1)), (2, (1, 2, 2, 2, 1)), (3, (1, 1, 1, 1)), (3, (1, 2, 2, 1)), (4, (1, 1, 1)), (4, (1, 1, 1)), (5, (1, 1)), (6, (1,))]
+    match T^+: True;  match T^-: True
+      T^+  K[1|2345]              codim 3 ip [1, 1, 1, 1]  probe W2 2 3 4 W3 3 2 1
+      T^+  K[1|234]               codim 4 ip [1, 1, 1]  probe W2 2 3 W3 3 2 1 4
+      T^+  K[1|23]                codim 5 ip [1, 1]  probe W2 2 W3 3 2 1 4 3
+      T^+  K[1|2]                 codim 6 ip [1]  probe W2 W3 3 2 1 4 3 2
+      T^+  K[1|2|345]             codim 2 ip [1, 2, 2, 2, 1]  probe W2 2 1 3 4 W3 3 2
+      T^+  K[1|2|34]              codim 3 ip [1, 2, 2, 1]  probe W2 2 1 3 W3 3 2 4
+      T^+  K[1|2|3]               codim 4 ip [1, 1, 1]  probe W2 2 1 W3 3 2 4 3
+      T^+  K[1|2|3|45]            codim 1 ip [1, 2, 3, 3, 2, 1]  probe W2 2 1 3 2 4 W3 3
+      T^+  K[1|2|3|4]             codim 2 ip [1, 1, 2, 1, 1]  probe W2 2 1 3 2 W3 3 4
+      T^+  K[1|2|3|4|5]           codim 0 ip [1, 1, 2, 2, 2, 1, 1]  probe W2 2 1 3 2 4 3 W3
+      T^-  K[1234|5]              codim 3 ip [1, 1, 1, 1]  probe 4 3 2 W2 1 2 3 W3
+      T^-  K[123|4|5]             codim 2 ip [1, 2, 2, 2, 1]  probe 3 2 W2 1 2 4 3 W3
+      T^-  K[12|3|4|5]            codim 1 ip [1, 2, 3, 3, 2, 1]  probe 2 3 1 W2 2 4 3 W3
+      T^-  K[1|2|3|4|5]           codim 0 ip [1, 1, 2, 2, 2, 1, 1]  probe W2 2 1 3 2 4 3 W3
+      T^-  K[234|5]               codim 4 ip [1, 1, 1]  probe 1 4 3 2 W2 2 3 W3
+      T^-  K[23|4|5]              codim 3 ip [1, 2, 2, 1]  probe 1 3 2 W2 4 2 3 W3
+      T^-  K[2|3|4|5]             codim 2 ip [1, 1, 2, 1, 1]  probe 1 2 W2 3 2 4 3 W3
+      T^-  K[34|5]                codim 5 ip [1, 1]  probe 4 2 3 1 2 W2 3 W3
+      T^-  K[3|4|5]               codim 4 ip [1, 1, 1]  probe 2 3 1 2 W2 4 3 W3
+      T^-  K[4|5]                 codim 6 ip [1]  probe 3 4 2 3 1 2 W2 W3
+(3) characters palindromic: non-palindromic (state, type) pairs 0; types without a common centre 0
+    (c_T, 2*centre of characters) distribution: {('c_T', 0, '2*centre', 0): 141, ('c_T', 1, '2*centre', 2): 1, ('c_T', -1, '2*centre', -2): 1}
+    c_T + centre: {'c_T + centre = 0.0': 141, 'c_T + centre = 2.0': 1, 'c_T + centre = -2.0': 1}
+    on Irr T^+ u Irr T^-: (c_T, 2*centre) -> {(0, 0): 19}
+====================================================================================================
+D4_w1: 124 types, 5040 states
+(4) labels: 124 of 124 types have a type number with the same representative state and the same computed Ext polynomial in 21_data/types.json; failures 0
+(1) |Irr T^+| = 8, |Irr T^-| = 8, |intersection| = 1 ['K[F|H|1234]'], |union| = 15; cup (codim 0) = ['K[F|H|1234]']
+    (for comparison) types whose representative state has the reds at the ends: left 8, right 43
+(2) dim G/P = 6, |W/W_P| = 8; Schubert (codim, IP): [(0, (1, 1, 1, 2, 1, 1, 1)), (1, (1, 1, 2, 2, 1, 1)), (2, (1, 2, 2, 2, 1)), (3, (1, 1, 1, 1)), (3, (1, 1, 1, 1)), (4, (1, 1, 1)), (5, (1, 1)), (6, (1,))]
+    Irr T^+ (codim, Ext/t^codim in t^2): [(0, (1, 1, 1, 2, 1, 1, 1)), (1, (1, 1, 2, 2, 1, 1)), (2, (1, 2, 2, 2, 1)), (3, (1, 1, 1, 1)), (3, (1, 1, 1, 1)), (4, (1, 1, 1)), (5, (1, 1)), (6, (1,))]
+    match T^+: True;  match T^-: True
+      T^+  K[F234|H+1|]           codim 6 ip [1]  probe W1 W1 1 2 4 3 2 1
+      T^+  K[F34|H+1+2|]          codim 5 ip [1, 1]  probe W1 1 W1 1 2 4 3 2
+      T^+  K[F4|H+1+2+3|]         codim 4 ip [1, 1, 1]  probe W1 1 2 W1 1 2 4 3
+      T^+  K[F|H+1+2+3+4|]        codim 3 ip [1, 1, 1, 1]  probe W1 1 2 3 W1 1 2 4
+      T^+  K[F|H+1+2+3-4|]        codim 3 ip [1, 1, 1, 1]  probe W1 1 2 4 W1 1 2 3
+      T^+  K[F|H+1+2|34]          codim 2 ip [1, 2, 2, 2, 1]  probe W1 1 2 3 4 W1 1 2
+      T^+  K[F|H+1|234]           codim 1 ip [1, 1, 2, 2, 1, 1]  probe W1 1 2 3 4 2 W1 1
+      T^+  K[F|H|1234]            codim 0 ip [1, 1, 1, 2, 1, 1, 1]  probe W1 1 2 3 4 2 1 W1
+      T^-  K[F234|H-1|]           codim 6 ip [1]  probe 1 2 4 3 2 1 W1 W1
+      T^-  K[F34|H-1-2|]          codim 5 ip [1, 1]  probe 2 4 3 2 1 W1 1 W1
+      T^-  K[F4|H-1-2-3|]         codim 4 ip [1, 1, 1]  probe 4 3 2 1 W1 2 1 W1
+      T^-  K[F|H-1-2-3+4|]        codim 3 ip [1, 1, 1, 1]  probe 3 2 1 W1 4 2 1 W1
+      T^-  K[F|H-1-2-3-4|]        codim 3 ip [1, 1, 1, 1]  probe 4 2 1 W1 3 2 1 W1
+      T^-  K[F|H-1-2|34]          codim 2 ip [1, 2, 2, 2, 1]  probe 2 1 W1 3 4 2 1 W1
+      T^-  K[F|H-1|234]           codim 1 ip [1, 1, 2, 2, 1, 1]  probe 1 2 4 3 2 W1 1 W1
+      T^-  K[F|H|1234]            codim 0 ip [1, 1, 1, 2, 1, 1, 1]  probe W1 1 2 3 4 2 1 W1
+(3) characters palindromic: non-palindromic (state, type) pairs 0; types without a common centre 0
+    (c_T, 2*centre of characters) distribution: {('c_T', 0, '2*centre', 0): 118, ('c_T', 1, '2*centre', 2): 4, ('c_T', -1, '2*centre', -2): 2}
+    c_T + centre: {'c_T + centre = 0.0': 118, 'c_T + centre = 2.0': 4, 'c_T + centre = -2.0': 2}
+    on Irr T^+ u Irr T^-: (c_T, 2*centre) -> {(0, 0): 15}
+====================================================================================================
+{'case': 'A3_w2', 'npos': 6, 'nneg': 6, 'inter': ['K[1|2|3|4]'], 'union': 11, 'match_pos': True, 'match_neg': True, 'nonpal': 0, 'nonuni': 0}
+{'case': 'A4_w2', 'npos': 10, 'nneg': 10, 'inter': ['K[1|2|3|4|5]'], 'union': 19, 'match_pos': True, 'match_neg': True, 'nonpal': 0, 'nonuni': 0}
+{'case': 'D4_w1', 'npos': 8, 'nneg': 8, 'inter': ['K[F|H|1234]'], 'union': 15, 'match_pos': True, 'match_neg': True, 'nonpal': 0, 'nonuni': 0}

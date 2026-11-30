@@ -1,0 +1,11 @@
+sl_4 w2  dim V =   6  2|W/W_P|-1 =  11   #types =      34   claimed in 24: 34   OK
+sl_5 w2  dim V =  10  2|W/W_P|-1 =  19   #types =     143   claimed in 24: 143   OK
+sl_6 w2  dim V =  15  2|W/W_P|-1 =  29   #types =     561   claimed in 24: 561   OK
+D_4 w1   dim V =   8  2|W/W_P|-1 =  15   #types =     124   claimed in 24: 124   OK
+D_5 w1   dim V =  10  2|W/W_P|-1 =  19   #types =     449   claimed in 24: 449   OK
+sl_6 w3  dim V =  20  2|W/W_P|-1 =  39   #types =    1120   claimed in 24: 1120   OK
+D_5 w5   dim V =  16  2|W/W_P|-1 =  31   #types =    1630   claimed in 24: 1630   OK
+sl_8 w4  dim V =  70  2|W/W_P|-1 = 139   #types =   97301   claimed in 24: 97301   OK
+D_6 w6   dim V =  32  2|W/W_P|-1 =  63   #types =   32948   claimed in 24: 32948   OK
+E_6 w1   dim V =  27  2|W/W_P|-1 =  53   #types =   50604   claimed in 24: 50604   OK
+E_7 w7   dim V =  56  2|W/W_P|-1 = 111   #types = 15302509   claimed in 24: None   
