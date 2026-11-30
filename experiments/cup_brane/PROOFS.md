@@ -22,7 +22,7 @@ of the simple module, in the four computed cases with every colour at most twice
 coverage of all summand types, every type sits at a single offset for the cups of `D_5 ω_1` and `sl_6 ω_2` and for the two
 smallest stacks with a colour three times; undecided at the cyclic threshold), `proofs/22` (a pipeline producing a verified
 resolution from the module maps: whole branes up to `sl_6 ω_2` and `D_5 ω_1`; step 0 of `sl_6 ω_3` and of `D_5 ω_5` verified;
-the whole `sl_6 ω_3` brane is lifted but its final check is not finished; not refereed) and `proofs/23` (a conjectural
+the whole `sl_6 ω_3` brane, the first with a colour three times in a stack, is built and verified; referee pass in progress) and `proofs/23` (a conjectural
 geometric model for the terms of the minimal resolution: components of a Gelfand-Tsetlin zero fibre in `T*(G/P_ω)`,
 hyperbolic stalks of their intersection cohomology sheaves; refereed twice, `proofs/R23_referee.md`, `proofs/R23b_referee.md`,
 no fatal error; nothing proved beyond `ω_1`) are not entered;
