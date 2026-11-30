@@ -1,0 +1,96 @@
+# watchdog: sage -python F22_unit.py | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 03:00:15
+== (a) checkpoint header
+== unit_ckpt1: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 31 terms; systems so far 15, max unknowns 9 [0s, peak 0.27 GB]
+   lift S_2 -> S_1 (order 1): 24 terms; systems so far 30, max unknowns 9 [0s, peak 0.27 GB]
+   lift S_3 -> S_1 (order 1): 24 terms; systems so far 45, max unknowns 9 [0s, peak 0.27 GB]
+   lift S_4 -> S_2 (order 1): 24 terms; systems so far 60, max unknowns 11 [0s, peak 0.27 GB]
+   lift S_4 -> S_3 (order 1): 24 terms; systems so far 75, max unknowns 11 [0s, peak 0.27 GB]
+   lift S_5 -> S_4 (order 1): 31 terms; systems so far 90, max unknowns 18 [0s, peak 0.27 GB]
+   lift: 12 components non-zero of 14 pairs; 147 local systems (71 skipped: zero right-hand side), max unknowns 18, max equations 29 [1s, peak 0.28 GB]
+   restore + rescale: 262 gluing terms; envelope monomials: 5 non-trivial; max exponent per parameter {'r_2': 2, 't_1_2': 1, 't_2_1': 1, 't_2_3': 1, 'u_2': 2, 't_3_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [0s, peak 0.28 GB]
+== unit_ckpt1: SUCCESS in 2s (peak 0.28 GB); gluing terms by order {'order1': 158, 'order2': 81, 'order3': 16}
+   14 checkpoint files; header keys ['ansatz', 'case', 'chains', 'code', 'format', 'gens', 'levels', 'mode', 'piece', 'solver']; piece None, levels None, code 591890945dc7d23e, solver modp (15_lib.solve_m
+== unit_ckpt2: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+   order 1: 6 of 6 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 2: 5 of 5 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 3: 2 of 2 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 4: 1 of 1 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   lift: 12 components non-zero of 14 pairs; 0 local systems (0 skipped: zero right-hand side), max unknowns 0, max equations 0 [0s, peak 0.28 GB]
+   restore + rescale: 262 gluing terms; envelope monomials: 5 non-trivial; max exponent per parameter {'r_2': 2, 't_1_2': 1, 't_2_1': 1, 't_2_3': 1, 'u_2': 2, 't_3_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [1s, peak 0.28 GB]
+== unit_ckpt2: SUCCESS in 1s (peak 0.28 GB); gluing terms by order {'order1': 158, 'order2': 81, 'order3': 16}
+   rerun: 14 components read from the checkpoint; same polynomial brane: True
+== unit_ckpt3_piece3: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 37 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+== unit_ckpt3_piece3: PIPELINE FAILED after 0s: [stage lift] hypothesis violated: the checkpoint was written by the same construction (case, chains, generators, mode, piece, levels, code version) -- /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz does not match this run in ['piece']
+   refused as expected: [stage lift] hypothesis violated: the checkpoint was written by the same construction (case, chains, generators, mode, piece, levels, code version) -- /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz does not match this run in ['piece
+== unit_ckpt4: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+== unit_ckpt4: PIPELINE FAILED after 0s: [stage lift] hypothesis violated: the checkpoint was written by the same construction (case, chains, generators, mode, piece, levels, code version) -- /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz does not match this run in ['code']
+   refused as expected: [stage lift] hypothesis violated: the checkpoint was written by the same construction (case, chains, generators, mode, piece, levels, code version) -- /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz does not match this run in ['code'
+== unit_ckpt5: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+   WARNING: checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz accepted with --ckpt-any-code (written by code 0000000000000000)
+   order 1: 6 of 6 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 2: 5 of 5 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 3: 2 of 2 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 4: 1 of 1 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   lift: 12 components non-zero of 14 pairs; 0 local systems (0 skipped: zero right-hand side), max unknowns 0, max equations 0 [0s, peak 0.28 GB]
+   restore + rescale: 262 gluing terms; envelope monomials: 5 non-trivial; max exponent per parameter {'r_2': 2, 't_1_2': 1, 't_2_1': 1, 't_2_3': 1, 'u_2': 2, 't_3_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [1s, peak 0.28 GB]
+== unit_ckpt5: SUCCESS in 1s (peak 0.28 GB); gluing terms by order {'order1': 158, 'order2': 81, 'order3': 16}
+== unit_ckpt6: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+== unit_ckpt6: PIPELINE FAILED after 0s: [stage lift] hypothesis violated: the checkpoint records code version, --piece and --levels (format 22-ckpt-v2) -- /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz is of the old format 22-ckpt-v1 (use --ckpt-any-code to accept it)
+   refused as expected: [stage lift] hypothesis violated: the checkpoint records code version, --piece and --levels (format 22-ckpt-v2) -- /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz is of the old format 22-ckpt-v1 (use --ckpt-any-code to accept it)
+== unit_ckpt7: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+   WARNING: checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit/g_1_0.json.gz accepted with --ckpt-any-code (written by code of format 22-ckpt-v1)
+   order 1: 6 of 6 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 2: 5 of 5 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 3: 2 of 2 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   order 4: 1 of 1 pairs read from the checkpoint /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/ckpt_unit
+   lift: 12 components non-zero of 14 pairs; 0 local systems (0 skipped: zero right-hand side), max unknowns 0, max equations 0 [0s, peak 0.29 GB]
+   restore + rescale: 262 gluing terms; envelope monomials: 5 non-trivial; max exponent per parameter {'r_2': 2, 't_1_2': 1, 't_2_1': 1, 't_2_3': 1, 'u_2': 2, 't_3_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [1s, peak 0.29 GB]
+== unit_ckpt7: SUCCESS in 1s (peak 0.29 GB); gluing terms by order {'order1': 158, 'order2': 81, 'order3': 16}
+== (b) verify_passed fingerprint
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [0s, peak 0.29 GB]
+   first parallel check: 1 record file(s), 6 blocks passed
+   verify: 6 of 6 source blocks already passed (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/verify_unit/verify_passed_6811d6a2bd9c361d.jsonl)
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [0s, peak 0.29 GB]
+      verify: 2 of 6 remaining source blocks done, 4 defects [0s]
+      verify: 3 of 6 remaining source blocks done, 5 defects [0s]
+      verify: 4 of 6 remaining source blocks done, 6 defects [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): FAIL (6 sources) at 96 of 96 sources [0s, peak 0.29 GB]
+   changed brane: [stage verify] hypothesis violated: D^2 = 0 over the polynomial ring -- defects at [(1, ['p1'], 1), (1, ['p2'], 1), (1, ['p3'], 1), (1, ['p4'], 1), (3, [], 1)]
+== (c) summary records the code version
+   summary run info: {"code": {"22_brane.py sha256": "591890945dc7d23e", "git HEAD": "3ae70bc"}, "solver": "modp (15_lib.solve_mod_p, lifted, checked exactly over QQ; Sage's solver as fallback)", "ansatz": {"bound": 0, "lead": false, "lead_rounds": 3}}
+RESULTS {"header_has_piece_levels_code": true, "rerun_reads_all": true, "rerun_same_brane": true, "piece_mismatch_refused": true, "other_code_refused": true, "other_code_accepted_with_flag": true, "old_format_refused": true, "old_format_accepted_with_flag": true, "second_check_same_file": true, "fingerprint_changes_with_term": true, "changed_brane_fails": true, "fingerprint_changes_with_code": true, "fingerprint_restored": true, "summary_has_run_info": true}
+ALL PASS
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.28 GB

@@ -1,0 +1,295 @@
+{
+ "tag": "D4_w1_r2lead",
+ "case": [
+  "D",
+  4,
+  1
+ ],
+ "chains": "brane_D4_w1.json",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-30 02:57:25",
+ "argv": [
+  "D",
+  "4",
+  "1",
+  "--chains",
+  "15_data/brane_D4_w1.json",
+  "--tag",
+  "D4_w1_r2lead",
+  "--negctrl",
+  "--h0",
+  "module",
+  "--lead",
+  "--bound",
+  "4"
+ ],
+ "run": {
+  "code": {
+   "22_brane.py sha256": "591890945dc7d23e",
+   "git HEAD": "3ae70bc"
+  },
+  "solver": "modp (15_lib.solve_mod_p, lifted, checked exactly over QQ; Sage's solver as fallback)",
+  "ansatz": {
+   "bound": 4,
+   "lead": true,
+   "lead_rounds": 3
+  }
+ },
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "6": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "7": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 8,
+ "n_elements": 6,
+ "n_pairs": 27,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "5->3": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "5->4": {
+   "p": "p3",
+   "word": [
+    2,
+    3,
+    4
+   ],
+   "scalar": "-1"
+  },
+  "6->5": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "7->6": {
+   "p": "p6",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 5,
+   "mids": [
+    3,
+    4
+   ],
+   "bottom": 2,
+   "elements": [
+    "p4",
+    "p3"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 1188,
+  "order2": 739,
+  "order3": 499,
+  "order4": 90,
+  "order5": 16
+ },
+ "components_nonzero": 24,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 512,
+   "sources_total": 512,
+   "passed": true,
+   "sample": null
+  },
+  "negctrl_term_doubled_detected": true,
+  "h0": [
+   {
+    "exact_pos": true,
+    "complex_ok": true,
+    "complete": true,
+    "ok": true,
+    "h0_dim_per_class_rep": 1,
+    "error": "",
+    "state": "(W1, V1, V2, V4, V3, V2, V1, W1)",
+    "is_L_class": true,
+    "class_size": 2
+   },
+   {
+    "exact_pos": true,
+    "complex_ok": true,
+    "complete": true,
+    "ok": true,
+    "h0_dim_per_class_rep": 0,
+    "error": "",
+    "state": "(V3, V4, V2, V1, V2, V1, W1, W1)",
+    "is_L_class": false,
+    "class_size": 2
+   },
+   {
+    "exact_pos": true,
+    "complex_ok": true,
+    "complete": true,
+    "ok": true,
+    "h0_dim_per_class_rep": 0,
+    "error": "",
+    "state": "(W1, V2, V3, V2, V1, W1, V4, V1)",
+    "is_L_class": false,
+    "class_size": 17
+   },
+   {
+    "exact_pos": true,
+    "complex_ok": true,
+    "complete": true,
+    "ok": true,
+    "h0_dim_per_class_rep": 0,
+    "error": "",
+    "state": "(V1, W1, W1, V1, V4, V2, V3, V2)",
+    "is_L_class": false,
+    "class_size": 5
+   },
+   {
+    "exact_pos": true,
+    "complex_ok": true,
+    "complete": true,
+    "ok": true,
+    "h0_dim_per_class_rep": 0,
+    "error": "",
+    "state": "(V4, V2, V1, V1, W1, W1, V2, V3)",
+    "is_L_class": false,
+    "class_size": 6
+   }
+  ],
+  "h0_negctrl_generator_zero_detected": true
+ },
+ "file": {
+  "projectives": 512,
+  "entries": 4057,
+  "terms": {
+   "envelope": 1632,
+   "gluing": 2647
+  },
+  "bytes": 35543
+ },
+ "status": "SUCCESS",
+ "seconds": 85.5,
+ "peak_gb": 0.79,
+ "timing": {
+  "envelopes": 2.1,
+  "modmaps": 0.1,
+  "lift": 46.5,
+  "restore": 0.3,
+  "verify": 33.2,
+  "h0": 2.7
+ },
+ "stats": {
+  "klrw_cache_clears": 3,
+  "t_rhs": 25.024736166000366,
+  "t_lead": 2.4980838298797607,
+  "_last_unknowns": 1,
+  "t_piece": 4.9825828075408936,
+  "col_products": 3023,
+  "t_cols": 12.563953161239624,
+  "systems": 1060,
+  "unknowns": 3526,
+  "max_unknowns": 60,
+  "max_rows": 124,
+  "t_solve": 0.1674487590789795,
+  "lead_fallback": 3,
+  "col_cache_hits": 503,
+  "tier0": 3,
+  "tierL0": 959,
+  "tierL1": 42,
+  "terms_order1": 1188,
+  "tierLb": 7,
+  "zero_rhs": 709,
+  "terms_order2": 739,
+  "terms_order3": 499,
+  "terms_order4": 90,
+  "terms_order5": 16,
+  "terms_order6": 0,
+  "components": 24
+ }
+}

@@ -1,0 +1,5 @@
+# watchdog: sage -python 22_load.py F22_data/neg/brane_neg_A3_w2_r2_drop1_4_2.json.gz --check all | mem limit 3.0 GB | timeout 1800 s | start 2026-11-30 02:41:06
+brane_neg_A3_w2_r2_drop1_4_2.json.gz: ['A', 3, 2], 96 projectives, 427 entries, 438 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [0s]
+shape (after R22): h = |J_k| + |U|, 2^4 distinct vertices per envelope, entries only S_k -> S_m with J_m a subset of J_k: PASS
+D^2 = 0 over Q[r,t,u] from the file alone: FAIL at 32 at 96 of 96 sources [0s]
+# watchdog: exit 2 after 3 s, peak resident memory of the process tree 0.00 GB

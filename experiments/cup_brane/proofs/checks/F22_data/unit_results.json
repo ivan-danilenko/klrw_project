@@ -1,0 +1,16 @@
+{
+ "header_has_piece_levels_code": true,
+ "rerun_reads_all": true,
+ "rerun_same_brane": true,
+ "piece_mismatch_refused": true,
+ "other_code_refused": true,
+ "other_code_accepted_with_flag": true,
+ "old_format_refused": true,
+ "old_format_accepted_with_flag": true,
+ "second_check_same_file": true,
+ "fingerprint_changes_with_term": true,
+ "changed_brane_fails": true,
+ "fingerprint_changes_with_code": true,
+ "fingerprint_restored": true,
+ "summary_has_run_info": true
+}

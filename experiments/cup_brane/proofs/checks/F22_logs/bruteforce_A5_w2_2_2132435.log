@@ -1,0 +1,10 @@
+# watchdog: sage -python F22_bruteforce.py A5_w2 2 2132435 --classes 5 --timeout 1200 | mem limit 3.0 GB | timeout 3000 s | start 2026-11-30 02:46:54
+== C(2132435), red 2: 10080 states, 324 classes; recursion: Supp H_0 = 14 states in 1 classes; testing 6 classes (all support classes + 5 random others)
+   (V5, V3, V4, V2, V3, V1, V2, W2)              ranks 512: exact in degrees >= 1 True, dim H_0 1 (recursion: 1) -> AGREES [7s]
+   (W2, V4, V3, V2, V3, V5, V2, V1)              ranks 512: exact in degrees >= 1 True, dim H_0 0 (recursion: 0) -> AGREES [5s]
+   (V3, V2, V5, V4, V3, V2, W2, V1)              ranks 512: exact in degrees >= 1 True, dim H_0 0 (recursion: 0) -> AGREES [6s]
+   (W2, V4, V2, V3, V5, V2, V1, V3)              ranks 512: exact in degrees >= 1 True, dim H_0 0 (recursion: 0) -> AGREES [6s]
+   (V2, W2, V4, V3, V2, V1, V5, V3)              ranks 512: exact in degrees >= 1 True, dim H_0 0 (recursion: 0) -> AGREES [5s]
+   (W2, V3, V5, V2, V2, V1, V3, V4)              ranks 512: exact in degrees >= 1 True, dim H_0 0 (recursion: 0) -> AGREES [6s]
+== brute force vs recursion on C(2132435): AGREE at every tested class
+# watchdog: exit 0 after 45 s, peak resident memory of the process tree 0.53 GB

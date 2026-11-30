@@ -1,0 +1,43 @@
+# watchdog: sage -python F22_rerun.py D 4 1 --chains 15_data/brane_D4_w1.json --tag D4_w1_r2lead --negctrl --h0 module --lead --bound 4 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 02:57:20
+== D4_w1_r2lead: cartan ['D', 4], kL = 1, kR = 1, 6 elements, 8 weights (envelopes), 8 adjacent pairs, 27 pairs J_m < J_k, 2^6 = 64 vertices per envelope; chains: brane_D4_w1.json
+   poset: p1(1) p2(2) p3(3) p4(4) p5(2) p6(1)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 14}
+   envelopes: d_k^2 = 0 at 512 sources (all one-stack sub-cubes, all mixed) [2s]
+   module maps: 8 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 7, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 189 terms; systems so far 70, max unknowns 60 [3s, peak 0.31 GB]
+   lift S_2 -> S_1 (order 1): 156 terms; systems so far 137, max unknowns 60 [4s, peak 0.32 GB]
+   lift S_3 -> S_2 (order 1): 128 terms; systems so far 200, max unknowns 60 [4s, peak 0.33 GB]
+   lift S_4 -> S_2 (order 1): 128 terms; systems so far 263, max unknowns 60 [5s, peak 0.34 GB]
+   lift S_5 -> S_3 (order 1): 128 terms; systems so far 326, max unknowns 60 [6s, peak 0.35 GB]
+   lift S_5 -> S_4 (order 1): 128 terms; systems so far 389, max unknowns 60 [6s, peak 0.36 GB]
+   lift S_6 -> S_5 (order 1): 156 terms; systems so far 453, max unknowns 60 [7s, peak 0.37 GB]
+   lift S_7 -> S_6 (order 1): 175 terms; systems so far 521, max unknowns 60 [9s, peak 0.40 GB]
+   lift S_5 -> S_0 (order 4): 46 terms; systems so far 1032, max unknowns 60 [40s, peak 0.70 GB]
+   lift: 24 components non-zero of 27 pairs; 1060 local systems (709 skipped: zero right-hand side), max unknowns 60, max equations 124 [46s, peak 0.75 GB]
+   restore + rescale: 2647 gluing terms; envelope monomials: 7 non-trivial; max exponent per parameter {'r_1': 2, 'r_2': 4, 't_1_2': 2, 'u_1': 4, 't_2_1': 2, 't_2_3': 2, 't_2_4': 2, 't_3_2': 1, 't_4_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 512 of 512 sources [33s, peak 0.77 GB]
+   negative control (one coefficient of S_4 -> S_1 at ['p1', 'p2', 'p3', 'p5'] -> ['p1', 'p2', 'p3', 'p5', 'p6'] doubled): detected
+   H_0 test (module complex, parameters 1) at (W1, V1, V2, V4, V3, V2, V1, W1) [the class of L]: exact in degrees > 0: True; dim H_0 = 1; verdicts complete: True
+   H_0 test (module complex, parameters 1) at (V3, V4, V2, V1, V2, V1, W1, W1): exact in degrees > 0: True; dim H_0 = 0; verdicts complete: True
+   H_0 test (module complex, parameters 1) at (W1, V2, V3, V2, V1, W1, V4, V1): exact in degrees > 0: True; dim H_0 = 0; verdicts complete: True
+   H_0 test (module complex, parameters 1) at (V1, W1, W1, V1, V4, V2, V3, V2): exact in degrees > 0: True; dim H_0 = 0; verdicts complete: True
+   H_0 test (module complex, parameters 1) at (V4, V2, V1, V1, W1, W1, V2, V3): exact in degrees > 0: True; dim H_0 = 0; verdicts complete: True
+   H_0 test: PASS (L class: exact, dim 1: True; 4 other classes: exact, H_0 = 0: True) [3s]
+   negative control of the H_0 test (generator S_5 -> S_4 replaced by 0): detected at the 2-th class scanned, (V3, V4, V2, V1, V2, V1, W1, W1) (complex check False, exact False, dim H_0 0)
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/F22_data/rerun/22_data/brane_D4_w1_r2lead.json.gz: 512 projectives, 4057 entries, 1632 envelope terms + 2647 gluing terms; 0.0 MB (gzip) [0s]
+== D4_w1_r2lead: SUCCESS in 86s (peak 0.79 GB); gluing terms by order {'order1': 1188, 'order2': 739, 'order3': 499, 'order4': 90, 'order5': 16}
+# watchdog: exit 0 after 96 s, peak resident memory of the process tree 0.80 GB
+projectives: 512 vs 512, identical (same order): True
+envelope entries: 1632 vs 1632, identical: True
+module maps identical: True; rescalings identical: True
+gluing entries: 2425 in all; identical 2425, differing 0
+IDENTICAL
+# watchdog: sage -python 22_load.py F22_data/rerun/22_data/brane_D4_w1_r2lead.json.gz --negctrl --klrw | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 02:58:56
+brane_D4_w1_r2lead.json.gz: ['D', 4, 1], 512 projectives, 4057 entries, 4279 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [1s]
+shape (after R22): h = |J_k| + |U|, 2^6 distinct vertices per envelope, entries only S_k -> S_m with J_m a subset of J_k: PASS
+code that produced the file: {"code": {"22_brane.py sha256": "591890945dc7d23e", "git HEAD": "3ae70bc"}, "solver": "modp (15_lib.solve_mod_p, lifted, checked exactly over QQ; Sage's solver as fallback)", "ansatz": {"bound": 4, "lead": true, "lead_rounds": 3}}
+D^2 = 0 over Q[r,t,u] from the file alone: PASS at 512 of 512 sources [36s]
+negative control (one gluing coefficient 295 -> 162 doubled): detected
+klrw KLRWPerfectComplex built (constructor asserts d^2 = 0): ranks by homological degree {'d_{h}': 7, '4*d_{h}': 63, '9*d_{h}': 43, '2*d_{h}': 22, '5*d_{h}': 78, '6*d_{h}': 84, '8*d_{h}': 63, '11*d_{h}': 7, '12*d_{h}': 1, '10*d_{h}': 22, '3*d_{h}': 43, '0': 1, '7*d_{h}': 78} [34s]
+klrw negative control: corrupted differential rejected by KLRWPerfectComplex's d^2 assertion
+# watchdog: exit 0 after 79 s, peak resident memory of the process tree 0.62 GB

@@ -1,0 +1,5 @@
+# watchdog: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/supcount.py D5_w1 A5_w2 A5_w3 | mem limit 6.0 GB | timeout 1800 s | start 2026-11-30 02:32:05
+D5_w1 states 226800 classes 1944 support classes 39 shuffled states 1022 [2s]
+A5_w2 states 226800 classes 2484 support classes 48 shuffled states 7154 [2s]
+A5_w3 states 831600 classes 9000 support classes 138 shuffled states 42966 [7s]
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.91 GB

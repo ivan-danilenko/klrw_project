@@ -1,0 +1,4 @@
+D5_w1 [rand]: H3 all_ok True (13 stack words); 1944 classes, 39 meet the supports of the Delta_k
+   modcx_D5_w1_rand_supp.json: 39 classes tested (39 in the support, 0 outside), all ok: True (39 ok); L class: [(True, 1)]; Lemma R3.4 cross-check: outside the support all Delta = 0: True, inside some Delta > 0: True; negctrl: None
+A5_w2 [rand]: H3 all_ok True (28 stack words); 2484 classes, 48 meet the supports of the Delta_k
+   modcx_A5_w2_rand_supp.json: 48 classes tested (48 in the support, 0 outside), all ok: True (48 ok); L class: [(True, 1)]; Lemma R3.4 cross-check: outside the support all Delta = 0: True, inside some Delta > 0: True; negctrl: None

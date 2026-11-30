@@ -1,0 +1,7 @@
+# watchdog: sage -python F22_modcx.py 22_data/brane_A2_w1.json.gz --spec one --negctrl | mem limit 8.0 GB | timeout 7200 s | start 2026-11-30 02:36:17
+== A2_w1: 3 envelopes, 2 first-order generators, levels [0, 1, 2]; spec one [0s]
+   12 states, 7 classes; the class of L (('L', 1, 2, 'R')) has 1 states [0s]
+   [1/7] class 2 ('L', 1, 2, 'R') (L): exact True, complex True, complete True, dim H_0 1, dims Delta by level {0: 1, 1: 0, 2: 0} OK [0s]
+== module complex A2_w1: PASS at 7 classes (all) [0s]
+== negative control (generator S_2 -> S_1 replaced by 0): detected at the 7-th class scanned, class 6 (2, 1, 'L', 'R') (complex True, exact False, dim H_0 0)
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

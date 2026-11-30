@@ -1,0 +1,89 @@
+# watchdog: sage -python F22_h3.py 22_data/brane_A5_w2.json.gz --spec one | mem limit 8.0 GB | timeout 7200 s | start 2026-11-30 02:29:20
+== A5_w2 (22_data/brane_A5_w2.json.gz): 15 envelopes, 28 distinct stack words (red, colours): ['2:2', '4:4', '2:21', '2:23', '4:43', '4:45', '2:213', '2:234', '4:432', '4:453', '2:2132', '2:2134', '2:2345', '4:4321', '4:4532', '4:4534', '2:21324', '2:21345', '4:45321', '4:45342', '2:213243', '2:213245', '4:453421', '4:453423', '2:2132435', '4:4534231', '2:21324354', '4:45342312']; spec one seed 1
+-- word 2, red 2
+   2 red 2 prefix 2            | cone True (F: 1) | candidates 2 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 2 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 4, red 4
+   4 red 4 prefix 4            | cone True (F: 1) | candidates 2 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 4 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 21, red 2
+   21 red 2 prefix 21           | cone True (F: 2) | candidates 3 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 21 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 23, red 2
+   23 red 2 prefix 23           | cone True (F: 2) | candidates 3 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 23 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 43, red 4
+   43 red 4 prefix 43           | cone True (F: 2) | candidates 3 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 43 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 45, red 4
+   45 red 4 prefix 45           | cone True (F: 2) | candidates 3 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 45 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 213, red 2
+   213 red 2 prefix 213          | cone True (F: 4) | candidates 4 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 213 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 234, red 2
+   234 red 2 prefix 234          | cone True (F: 4) | candidates 4 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 234 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 432, red 4
+   432 red 4 prefix 432          | cone True (F: 4) | candidates 4 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 432 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 453, red 4
+   453 red 4 prefix 453          | cone True (F: 4) | candidates 4 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 453 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 2132, red 2
+   2132 red 2 prefix 2132         | cone True (F: 12) | candidates 8 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 2132 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 2134, red 2
+   2134 red 2 prefix 2134         | cone True (F: 8) | candidates 10 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 3 states in 1 classes, dims [(1, 1)] | OK [0s, 0.33 GB]
+   => word 2134 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 3 states (1 classes), dims [1]
+-- word 2345, red 2
+   2345 red 2 prefix 2345         | cone True (F: 8) | candidates 5 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 2345 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 4321, red 4
+   4321 red 4 prefix 4321         | cone True (F: 8) | candidates 5 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 4321 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 4532, red 4
+   4532 red 4 prefix 4532         | cone True (F: 8) | candidates 10 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 3 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 4532 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 3 states (1 classes), dims [1]
+-- word 4534, red 4
+   4534 red 4 prefix 4534         | cone True (F: 12) | candidates 8 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 4534 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 21324, red 2
+   21324 red 2 prefix 21324        | cone True (F: 16) | candidates 12 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 5 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 21324 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 5 states (1 classes), dims [1]
+-- word 21345, red 2
+   21345 red 2 prefix 21345        | cone True (F: 16) | candidates 18 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 4 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 21345 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 4 states (1 classes), dims [1]
+-- word 45321, red 4
+   45321 red 4 prefix 45321        | cone True (F: 16) | candidates 18 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 4 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 45321 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 4 states (1 classes), dims [1]
+-- word 45342, red 4
+   45342 red 4 prefix 45342        | cone True (F: 16) | candidates 12 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 5 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 45342 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 5 states (1 classes), dims [1]
+-- word 213243, red 2
+   213243 red 2 prefix 213243       | cone True (F: 52) | candidates 28 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 5 states in 1 classes, dims [(1, 1)] | OK [0s, 0.34 GB]
+   => word 213243 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 5 states (1 classes), dims [1]
+-- word 213245, red 2
+   213245 red 2 prefix 213245       | cone True (F: 32) | candidates 35 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 9 states in 1 classes, dims [(1, 1)] | OK [0s, 0.35 GB]
+   => word 213245 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 9 states (1 classes), dims [1]
+-- word 453421, red 4
+   453421 red 4 prefix 453421       | cone True (F: 32) | candidates 35 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 9 states in 1 classes, dims [(1, 1)] | OK [0s, 0.35 GB]
+   => word 453421 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 9 states (1 classes), dims [1]
+-- word 453423, red 4
+   453423 red 4 prefix 453423       | cone True (F: 52) | candidates 28 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 5 states in 1 classes, dims [(1, 1)] | OK [0s, 0.35 GB]
+   => word 453423 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 5 states (1 classes), dims [1]
+-- word 2132435, red 2
+   2132435 red 2 prefix 2132435      | cone True (F: 64) | candidates 40 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 14 states in 1 classes, dims [(1, 1)] | OK [0s, 0.36 GB]
+   => word 2132435 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 14 states (1 classes), dims [1]
+-- word 4534231, red 4
+   4534231 red 4 prefix 4534231      | cone True (F: 64) | candidates 40 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 14 states in 1 classes, dims [(1, 1)] | OK [0s, 0.36 GB]
+   => word 4534231 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 14 states (1 classes), dims [1]
+-- word 21324354, red 2
+   21324354 red 2 prefix 21324354     | cone True (F: 212) | candidates 103 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 14 states in 1 classes, dims [(1, 1)] | OK [2s, 0.38 GB]
+   => word 21324354 red 2: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 14 states (1 classes), dims [1]
+-- word 45342312, red 4
+   45342312 red 4 prefix 45342312     | cone True (F: 212) | candidates 103 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 14 states in 1 classes, dims [(1, 1)] | OK [2s, 0.40 GB]
+   => word 45342312 red 4: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 14 states (1 classes), dims [1]
+== (A) separation: every envelope block of the file = (-1)^|U_R| iota_L(d_wL) + iota_R(d_wR): PASS (16776 envelope entries compared; 0 sources differ {} []) [0s]
+== A5_w2: H3 ESTABLISHED (every envelope exact in degrees >= 1 at every state) [6s, peak 0.41 GB]
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.38 GB

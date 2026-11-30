@@ -13,7 +13,12 @@ degree), every entry of the differential (klrw basis braid with the stored word,
       |U| <= 1) -- envelope differentials and gluing components together;
   (5) --klrw: klrw's own complex class KLRWPerfectComplex is built (its constructor asserts d^2 = 0 again, with klrw's
       matrix products);
-  (6) --negctrl: one coefficient doubled is detected by (4).
+  (6) --negctrl: one coefficient doubled is detected by (4);
+  (7) (after R22, G2) the shape: h = |J_k| + |U| for every projective, 2^N distinct vertices per envelope (whole
+      branes), every entry from S_k to S_m with J_m a subset of J_k (so the levels |J_k| filter the complex; this is
+      what the filtration lemma 3.1 of 22_pipeline.md uses).  Exit code 2 if (4) or (7) fails.
+  Not checked here: that the diagonal blocks are the tree-formula envelopes (F22_h3.py checks it against the one-stack
+  cubes).
 
 FILE FORMAT (format = "22-brane-v1"; gzipped JSON).  Top-level keys:
   case [type, rank, node]; cartan; kL, kR (colours of the left / right red strand); elements [[name, colour], ...]
@@ -125,6 +130,42 @@ def load(path, base=QQ, invertible=False):
     return dict(raw=raw, K=K, proj=proj, E=E, out=out, nterms=nterms, checked=checked)
 
 
+def check_shape(L):
+    """(after R22, G2) the shape that makes the levels a filtration (22_pipeline.md, Lemma 3.1): every projective
+    (k, U) has h = |J_k| + |U|, the vertices U of one envelope are distinct and, for a whole brane (piece null), there
+    are 2^N of them; every entry goes from S_k to S_m with J_m a subset of J_k (envelope entries when m = k, gluing
+    entries when J_m is a proper subset).  Returns a list of violations (empty = PASS)."""
+    raw, proj = L["raw"], L["proj"]
+    ideal = {int(k): frozenset(v) for k, v in raw["ideals"].items()}
+    level = {int(k): int(v) for k, v in raw["levels"].items()}
+    N = len(raw["elements"])
+    bad = []
+    seen = defaultdict(set)
+    for p in proj:
+        k = p["k"]
+        if k not in ideal or level[k] != len(ideal[k]):
+            bad.append("projective %d: envelope %s unknown or level != |J_k|" % (p["id"], k))
+            continue
+        if p["h"] != level[k] + len(p["U"]):
+            bad.append("projective %d: h = %d != |J_k| + |U| = %d" % (p["id"], p["h"], level[k] + len(p["U"])))
+        U = frozenset(p["U"])
+        if U in seen[k]:
+            bad.append("projective %d: vertex %s of S_%d occurs twice" % (p["id"], sorted(U), k))
+        seen[k].add(U)
+    whole = raw.get("piece") is None
+    if whole:
+        for k in ideal:
+            if k in seen and len(seen[k]) != 2 ** N:
+                bad.append("S_%d has %d vertices, not 2^%d" % (k, len(seen[k]), N))
+        if raw.get("level_interval") is None and set(seen) != set(ideal):
+            bad.append("envelopes without projectives: %s" % sorted(set(ideal) - set(seen)))
+    for (s, t) in L["E"]:
+        ks, kt = proj[s]["k"], proj[t]["k"]
+        if not ideal[kt] <= ideal[ks]:
+            bad.append("entry %d -> %d goes from S_%d to S_%d, J_m not a subset of J_k" % (s, t, ks, kt))
+    return bad
+
+
 def dsq_at(L, s, E=None):
     """the components of D^2 out of the source s that do not vanish (restricted to the envelope pairs listed in
     checked_pairs when the file holds only some orders / edges)"""
@@ -203,6 +244,12 @@ if __name__ == "__main__":
     log("%s: %s, %d projectives, %d entries, %d terms; braids start/end at the right states, every entry homogeneous of "
         "degree eq(target) - eq(source), h lowered by 1 [%.0fs]" % (os.path.basename(path), raw["case"], len(L["proj"]),
                                                                    len(L["E"]), L["nterms"], time.time() - t0))
+    shape_bad = check_shape(L)
+    log("shape (after R22): h = |J_k| + |U|, %s, entries only S_k -> S_m with J_m a subset of J_k: %s" % (
+        "2^%d distinct vertices per envelope" % len(raw["elements"]) if raw.get("piece") is None else "distinct vertices",
+        "PASS" if not shape_bad else "FAIL (%d) %s" % (len(shape_bad), shape_bad[:5])))
+    if "code" in raw:
+        log("code that produced the file: %s" % json.dumps(raw["code"]))
     t0 = time.time()
     n, bad = check(L, nsample)
     log("D^2 = 0 over Q[r,t,u] from the file alone: %s at %d of %d sources%s [%.0fs]" % (
@@ -235,5 +282,5 @@ if __name__ == "__main__":
             log("klrw negative control: corrupted differential ACCEPTED by KLRWPerfectComplex (its d^2 check did not fire)")
         except AssertionError:
             log("klrw negative control: corrupted differential rejected by KLRWPerfectComplex's d^2 assertion")
-    if bad:
+    if bad or shape_bad:
         sys.exit(2)

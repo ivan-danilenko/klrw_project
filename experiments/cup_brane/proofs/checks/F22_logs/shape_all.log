@@ -1,0 +1,23 @@
+# watchdog: sage -python F22_shape.py 22_data/brane_A2_w1.json.gz 22_data/brane_A3_w2.json.gz 22_data/brane_A3_w2_r2.json.gz 22_data/brane_A3_w2_r2lead.json.gz 22_data/brane_A3_w2_stored.json.gz 22_data/brane_A3_w2_formal_min.json.gz 22_data/brane_A4_w2_canon.json.gz 22_data/brane_A4_w2_canon_r2.json.gz 22_data/brane_A4_w2_canon_formal_min.json.gz 22_data/brane_A4_w2_dump.json.gz 22_data/brane_A4_w2_dump_r2.json.gz 22_data/brane_D4_w1_r2.json.gz 22_data/brane_D4_w1_r2lead.json.gz 22_data/brane_D4_w1_stored.json.gz 22_data/brane_D4_w1_stored_formal_min.json.gz 22_data/brane_D4_w3_r2.json.gz 22_data/brane_D4_w3_stored.json.gz 22_data/brane_D5_w1.json.gz 22_data/brane_A5_w2.json.gz 22_data/brane_A5_w3.json.gz | mem limit 4.0 GB | timeout 1200 s | start 2026-11-30 02:51:24
+brane_A2_w1.json.gz                      12 projectives, 24 entries: shape PASS
+brane_A3_w2.json.gz                      96 projectives, 457 entries: shape PASS
+brane_A3_w2_r2.json.gz                   96 projectives, 451 entries: shape PASS
+brane_A3_w2_r2lead.json.gz               96 projectives, 451 entries: shape PASS
+brane_A3_w2_stored.json.gz               96 projectives, 457 entries: shape PASS
+brane_A3_w2_formal_min.json.gz           96 projectives, 455 entries: shape PASS
+brane_A4_w2_canon.json.gz                640 projectives, 5548 entries: shape PASS
+brane_A4_w2_canon_r2.json.gz             640 projectives, 5398 entries: shape PASS
+brane_A4_w2_canon_formal_min.json.gz     640 projectives, 5467 entries: shape PASS
+brane_A4_w2_dump.json.gz                 640 projectives, 5593 entries: shape PASS
+brane_A4_w2_dump_r2.json.gz              640 projectives, 5470 entries: shape PASS
+brane_D4_w1_r2.json.gz                   512 projectives, 4103 entries: shape PASS
+brane_D4_w1_r2lead.json.gz               512 projectives, 4057 entries: shape PASS
+brane_D4_w1_stored.json.gz               512 projectives, 4235 entries: shape PASS
+brane_D4_w1_stored_formal_min.json.gz    512 projectives, 4236 entries: shape PASS
+brane_D4_w3_r2.json.gz                   512 projectives, 4103 entries: shape PASS
+brane_D4_w3_stored.json.gz               512 projectives, 4225 entries: shape PASS
+brane_D5_w1.json.gz                      2560 projectives, 33683 entries: shape PASS
+brane_A5_w2.json.gz                      3840 projectives, 56629 entries: shape PASS
+brane_A5_w3.json.gz                      10240 projectives, 232710 entries: shape PASS
+ALL PASS
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.24 GB

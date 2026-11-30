@@ -15,7 +15,8 @@ Stages (each fails LOUDLY with the stage and the hypothesis that was violated; n
   3. lift to all orders by the per-vertex algorithm of 20 section 6 at parameters 1 (= generic = Laurent ring,
      20 Lemma 1.1): one exact linear system over Q per (pair, source vertex); any particular solution;
   4. restore the Laurent monomial forced by the degree of every term, rescale the envelopes by monomials
-     (difference constraints, least per parameter) -> every coefficient polynomial;
+     (difference constraints per parameter: f = 0 on the top level, the largest feasible f_m below, i.e. the gluing
+     exponents as small as the constraints allow, then a common shift to f >= 0) -> every coefficient polynomial;
   5. verify D^2 = 0 EXACTLY over Q[r, t, u] (klrw products, no specialisation) at every source (or a stated sample),
      with negative controls; optional H_0 test in Singular (--h0);
   6. save 22_data/brane_<tag>.json.gz (format: 22_load.py docstring) and a summary 22_data/summary_<tag>.json.
@@ -35,7 +36,9 @@ Options
                                  Laurent exponents >= -M*n (n = order); on failure the complete ansatz (default 0: off)
   --formal SRC                   lift directly over Q[r,t,u] (formal parameters, exact multidegree) from lambda*rho_p, the
                                  lambdas read from SRC = a 22 file (its polynomial generators) or a 15 brane file (12's
-                                 lambda); SRC = min:FILE first descends to the least admissible divisor on every edge.
+                                 lambda); SRC = min:FILE first descends (greedily, single divisions) to a MINIMAL
+                                 admissible divisor on every edge (the least one only where the admissible set is
+                                 principal).
                                  Over Q[r,t,u] success is NOT guaranteed (torsion); a failure is reported, not hidden
   --max-order N                  only the components of order <= N (D^2 checked on those)
   --edges k->m,k'->m'            only these first-order components (implies --max-order 1)
@@ -58,6 +61,17 @@ Options
                                  solver as fallback, and to confirm before the complete ansatz is declared unsolvable)
   --stop-after STAGE             setup | envelopes | modmaps | lift
   --no-save                      do not write the brane file
+  --ckpt-any-code                (after R22) accept checkpoints written by another version of this file (or by the
+                                 old format 22-ckpt-v1, which recorded neither code, --piece nor --levels); default:
+                                 refuse them
+
+Recorded since R22 (22_pipeline.md, revision notes): every summary, brane file (key "code") and checkpoint header
+carries the code version (sha256 of this file, git HEAD), the solver (mod p / exact) and the ansatz options; the
+checkpoint header also --piece and --levels; the fingerprint of the verification checkpoints covers the code version
+and the serialised polynomial brane; the H_0 test needs a verdict for every degree, the complex check (CPLX) of every
+square, and no Singular error; with --negctrl and --h0 module the H_0 test is also run with one first-order generator
+replaced by 0 (must fail).  The round-1 files (22_data/brane_A3_w2.json.gz, *_stored, A4_w2_*, A5_w2, D5_w1,
+*_formal_min) were made with Sage's exact solver: reproduce them with --exact-solver.
 """
 import os
 import sys
@@ -94,6 +108,28 @@ def log(*a):
 def peak_gb():
     r = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
     return r / 1024.0 ** 3 if sys.platform == "darwin" else r / 1024.0 ** 2
+
+
+_CODE = None
+
+
+def code_version():
+    """(after R22, E3/G3/G4) the version of the code that produced a result: sha256 of this file (first 16 hex digits)
+    and the git HEAD of the repository (None if git is not available; the working tree may differ from HEAD, the
+    file hash is the precise record)"""
+    global _CODE
+    if _CODE is None:
+        import hashlib
+        import subprocess
+        with open(os.path.abspath(__file__), "rb") as fh:
+            sha = hashlib.sha256(fh.read()).hexdigest()[:16]
+        try:
+            git = subprocess.run(["git", "-C", os.path.dirname(os.path.abspath(__file__)), "rev-parse", "--short", "HEAD"],
+                                 capture_output=True, text=True, timeout=20).stdout.strip() or None
+        except Exception:
+            git = None
+        _CODE = {"22_brane.py sha256": sha, "git HEAD": git}
+    return dict(_CODE)
 
 
 class PipelineError(RuntimeError):
@@ -257,6 +293,15 @@ class Brane:
         self.dump_dir, self.dump_min = None, 10 ** 9      # diagnostics: save the large local systems (22_profile.py)
         self.exact_solver = False      # True: Sage's exact sparse solver over QQ for every local system (the old way)
         self.ckpt_dir = None           # --checkpoint DIR: every finished component is written there and reused
+        self.ckpt_any_code = False     # --ckpt-any-code: accept checkpoints of another code version / old format
+        self.verify_parallel_min = 1000    # the D^2 check uses worker processes (and verify_passed) above this many sources
+
+    def run_info(self):
+        """(after R22, E3) what a result depends on besides the input: code version, solver, ansatz options"""
+        return dict(code=code_version(),
+                    solver="exact (Sage solve_right over QQ)" if self.exact_solver else
+                    "modp (15_lib.solve_mod_p, lifted, checked exactly over QQ; Sage's solver as fallback)",
+                    ansatz=dict(bound=self.bound, lead=self.lead, lead_rounds=self.lead_rounds))
 
     def order(self, k, m):
         return self.level[k] - self.level[m]
@@ -737,12 +782,19 @@ class Brane:
                 self.stats["max_rows"], time.time() - t0, peak_gb()))
 
     # ----------------------------------------------------------------------------------- checkpoints (Round 2)
+    _CKPT_KEYS = ("case", "chains", "gens", "mode", "piece", "levels")      # must match (code too, unless --ckpt-any-code)
+
     def _ckpt_header(self):
-        """what a checkpointed component depends on: case, chains, generators and scalars, mode"""
-        return dict(format="22-ckpt-v1", case=list(self.case), chains={str(k): [list(l), list(r)] for k, (l, r) in
+        """what a checkpointed component depends on: case, chains, generators and scalars, mode, and (after R22, G3)
+        --piece, --levels and the code version; solver and ansatz are recorded for information (any solution of a
+        local system is admissible, so components of different solvers may be combined)"""
+        info = self.run_info()
+        return dict(format="22-ckpt-v2", case=list(self.case), chains={str(k): [list(l), list(r)] for k, (l, r) in
                                                                        sorted(self.chains.items())},
                     gens={"%d->%d" % km: [list(self.rho_b[km].word()), str(self.scal[km]), str(self.gen[km])]
-                          for km in sorted(self.rho_b)}, mode=self.sp.mode)
+                          for km in sorted(self.rho_b)}, mode=self.sp.mode,
+                    piece=self.piece, levels=None if self.levels is None else list(self.levels),
+                    code=info["code"]["22_brane.py sha256"], solver=info["solver"], ansatz=info["ansatz"])
 
     def _ckpt_path(self, k, m):
         return os.path.join(self.ckpt_dir, "g_%d_%d.json.gz" % (k, m))
@@ -761,9 +813,22 @@ class Brane:
         if not os.path.exists(path):
             return None
         rec = json.load(gzip.open(path, "rt"))
-        if rec["header"] != json.loads(json.dumps(self._ckpt_header())):
-            raise PipelineError("lift", "the checkpoint was written by the same construction (case, chains, generators)",
-                                "%s does not match this run" % path)
+        mine = json.loads(json.dumps(self._ckpt_header()))
+        theirs = rec["header"]
+        old = theirs.get("format") == "22-ckpt-v1"
+        if old and not self.ckpt_any_code:
+            raise PipelineError("lift", "the checkpoint records code version, --piece and --levels (format 22-ckpt-v2)",
+                                "%s is of the old format 22-ckpt-v1 (use --ckpt-any-code to accept it)" % path)
+        keys = ("case", "chains", "gens", "mode") if old else self._CKPT_KEYS
+        bad = [a for a in keys if theirs.get(a) != mine[a]]
+        if not old and theirs.get("code") != mine["code"] and not self.ckpt_any_code:
+            bad.append("code")
+        if bad:
+            raise PipelineError("lift", "the checkpoint was written by the same construction (case, chains, generators, "
+                                "mode, piece, levels, code version)", "%s does not match this run in %s" % (path, bad))
+        if old or theirs.get("code") != mine["code"]:
+            log("   WARNING: checkpoint %s accepted with --ckpt-any-code (written by code %s)" % (
+                path, "of format 22-ckpt-v1" if old else theirs.get("code")))
         return self._deser(k, m, [(U, [(U2, [(tuple(w), [(tuple(e), q) for e, q in cfs]) for w, cfs in terms])
                                        for U2, terms in row]) for U, row in rec["rows"]])
 
@@ -1367,7 +1432,9 @@ class Brane:
     # ============================================================================================ stage 4
     def restore_and_rescale(self):
         """Laurent monomial of every term (forced by degree), then envelope rescalings mu_k = p^{f_k}, f chosen by
-        difference constraints (exponent of every term >= 0, f as small as possible per parameter)"""
+        difference constraints per parameter: every exponent >= 0; f = 0 on the top level and, level by level
+        downwards, the LARGEST feasible f_m = min_k (f_k + low_km) (so the gluing exponents are as small as the
+        constraints allow given f_top = 0), then a common shift making every f_k >= 0 (22_pipeline.md section 1, stage 5)"""
         t0 = time.time()
         gr, Dalg, K = self.gr, self.Dalg, self.K
         npar = len(gr.pnames)
@@ -1480,24 +1547,19 @@ class Brane:
                 vs = keep + rng.sample(rest, max(0, nsample - len(keep)))
             sample[k] = vs
             nsrc += len(vs)
-        if workers > 1 and nsrc > 1000:
+        if workers > 1 and nsrc > self.verify_parallel_min:
             import multiprocessing as mp
-            import hashlib
             _BR = self
             jobs = []
             for k, vs in sample.items():
                 for i in range(0, len(vs), 64):
                     jobs.append((k, i, vs[i:i + 64]))
             # blocks that passed are recorded next to the lift checkpoint and skipped by a later run on the SAME
-            # brane (fingerprint: sha256 of the checkpoint files the brane was restored from, and the sample)
+            # brane.  Fingerprint (after R22, G4): sha256 of the code version and of the serialised polynomial brane
+            # that is checked (every envelope term and every gluing term), and of the sample
             vck, passed = None, set()
             if self.ckpt_dir and os.path.isdir(self.ckpt_dir):
-                h = hashlib.sha256()
-                for fn in sorted(os.listdir(self.ckpt_dir)):
-                    if fn.startswith("g_") and fn.endswith(".json.gz"):
-                        h.update(fn.encode())
-                        with open(os.path.join(self.ckpt_dir, fn), "rb") as fh:
-                            h.update(fh.read())
+                h = self.brane_fingerprint()
                 h.update(repr((nsample, seed, [(k, i, [sorted(U) for U in bl]) for k, i, bl in jobs])).encode())
                 vck = os.path.join(self.ckpt_dir, "verify_passed_%s.jsonl" % h.hexdigest()[:16])
                 if os.path.exists(vck):
@@ -1533,6 +1595,31 @@ class Brane:
         if bad:
             raise PipelineError("verify", "D^2 = 0 over the polynomial ring", "defects at %s" % bad[:5])
         return nsrc, tot
+
+    def brane_fingerprint(self):
+        """(after R22, G4) sha256 object over the code version and the serialised polynomial brane: every envelope
+        term at every source and every gluing term (braid word, dot/parameter exponents, coefficient), in a fixed
+        order.  A change of the code or of any term changes the fingerprint."""
+        import hashlib
+        h = hashlib.sha256()
+        h.update(repr(sorted(code_version().items())).encode())
+        names = list(self.Dalg.variable_names())
+
+        def ser(x):
+            return sorted((tuple(b.word()), tuple(e), str(q)) for b, cf in x for e, q in cf.iterator_exp_coeff())
+
+        def key(U):
+            return tuple(sorted(self.P.index[q] for q in U))
+        h.update(repr(names).encode())
+        for k in sorted(self.ideal):
+            for U in sorted(self.sources(k), key=key):
+                for U2, x in sorted(self.env[k].d(U).items(), key=lambda kv: key(kv[0])):
+                    h.update(repr((k, key(U), key(U2), ser(x))).encode())
+        for km in sorted(self.gp):
+            for U in sorted(self.gp[km], key=key):
+                for U2, x in sorted(self.gp[km][U].items(), key=lambda kv: key(kv[0])):
+                    h.update(repr((km, key(U), key(U2), ser(x))).encode())
+        return h
 
     def negative_control_term(self, seed=3):
         """double one coefficient of the polynomial brane; the D^2 check must fail at the affected sources"""
@@ -1578,27 +1665,83 @@ class Brane:
         test = [Lrep] + rng.sample(others, min(nclasses, len(others)))
         res = []
         for s in test:
-            if kind == "module":
-                scr, F0, off = MC.module_complex_script(br, s, "one", first, levels)
-                out = L20.run_singular(scr, timeout=3600)
-            else:
-                BC = MC.BraneComplex(br, None, self.sp)
-                E = L20.EComplex(BC, s)
-                out = L20.run_singular(L20.singular_script(E, "one"), timeout=3600)
-            exact = all(out["exact"].values())
-            res.append(dict(state=str(s), is_L_class=(s == Lrep), class_size=len(members[str(s)]), exact_pos=exact,
-                            h0_dim_per_class_rep=out["vdim"], error=out.get("singular_error", "")[:200]))
-            log("   H_0 test (%s complex, parameters 1) at %s%s: exact in degrees > 0: %s; dim H_0 = %s%s" % (
-                kind, s, " [the class of L]" if s == Lrep else "", exact, out["vdim"],
-                " ERROR " + out["singular_error"][:200] if "singular_error" in out else ""))
-        okL = res[0]["exact_pos"] and res[0]["h0_dim_per_class_rep"] == 1
-        okO = all(r["exact_pos"] and r["h0_dim_per_class_rep"] == 0 for r in res[1:])
+            r = self._h0_at(kind, s, br, first, levels)
+            r.update(state=str(s), is_L_class=(s == Lrep), class_size=len(members[str(s)]))
+            res.append(r)
+            log("   H_0 test (%s complex, parameters 1) at %s%s: exact in degrees > 0: %s; dim H_0 = %s; verdicts "
+                "complete: %s%s" % (kind, s, " [the class of L]" if s == Lrep else "", r["exact_pos"],
+                                    r["h0_dim_per_class_rep"], r["complete"], " ERROR " + r["error"] if r["error"] else ""))
+        okL = res[0]["ok"] and res[0]["h0_dim_per_class_rep"] == 1
+        okO = all(r["ok"] and r["h0_dim_per_class_rep"] == 0 for r in res[1:])
         self.timing["h0"] = time.time() - t0
         log("   H_0 test: %s (L class: exact, dim 1: %s; %d other classes: exact, H_0 = 0: %s) [%.0fs]" % (
             "PASS" if okL and okO else "FAIL", okL, len(res) - 1, okO, time.time() - t0))
         if not (okL and okO):
             raise PipelineError("h0", "the brane resolves the simple module L (20 (H-mod)(e))", json.dumps(res)[:500])
+        self._h0_ctx = (kind, br, first, levels, Lrep, test, others)
         return res
+
+    def _h0_at(self, kind, s, br, first, levels):
+        """one H_0 test at the state s (Singular, parameters 1).  After R22 (G5) a verdict counts only if Singular
+        returned an EXACT line for every degree that has one, a CPLX (resp. DSQ) line for every square and every
+        one of them true, a finite VDIM, and no error"""
+        MC = importlib.import_module("20_modcomplex")
+        if kind == "module":
+            scr, F0, off = MC.module_complex_script(br, s, "one", first, levels)
+            out = L20.run_singular(scr, timeout=3600)
+            lv = sorted(set(levels.values()))
+            want_exact = set(lv[1:])
+            want_cplx = set(j for j in lv if j >= lv[0] + 2)
+            cplx = {}
+            for line in out["raw"].splitlines():
+                w = line.split()
+                if len(w) == 3 and w[0] == "CPLX":
+                    cplx[int(w[1])] = (w[2] == "1")
+        else:
+            BC = MC.BraneComplex(br, None, self.sp)
+            E = L20.EComplex(BC, s)
+            out = L20.run_singular(L20.singular_script(E, "one"), timeout=3600)
+            rk = E.ranks()
+            want_exact = set(range(1, E.top + 1))          # the script prints an EXACT line for every h = 1 .. top
+            cplx = dict(out.get("dsq", {}))
+            want_cplx = set(h for h in range(1, E.top) if all(rk.get(x, 0) for x in (h - 1, h, h + 1)))
+        complete = set(out["exact"]) == want_exact and set(cplx) == want_cplx and out["vdim"] is not None
+        err = out.get("singular_error", "")[:200]
+        exact = complete and all(out["exact"].values())
+        ok = exact and all(cplx.values()) and not err and out["vdim"] >= 0
+        return dict(exact_pos=exact, complex_ok=all(cplx.values()), complete=complete, ok=ok,
+                    h0_dim_per_class_rep=out["vdim"], error=err)
+
+    def h0_negative_control(self, seed=7, cap=60):
+        """(after R22, repair 7) the H_0 test must be able to FAIL: one first-order generator (seeded choice) replaced
+        by 0.  A given generator is seen by the module complex only at a few classes (sl_4 omega_2: at 1-5 of the 54
+        classes, F22_logs), so the classes are scanned -- the tested ones first, then the others in a seeded order --
+        until the corrupted complex fails the test (not a complex, not exact, or the wrong dim H_0), at most `cap`
+        classes.  Returns True (detected), None (not detected within the cap: inconclusive) or raises if every
+        class was scanned without detection (the test would be blind to that generator)."""
+        kind, br, first, levels, Lrep, test, others = self._h0_ctx
+        rng = random.Random(seed)
+        km = rng.choice(sorted(first))
+        first2 = dict(first)
+        first2[km] = self.K.zero()
+        rest = [s for s in others if s not in test]
+        rng.shuffle(rest)
+        order = list(test) + rest
+        for i, s in enumerate(order[:cap]):
+            r = self._h0_at(kind, s, br, first2, levels)
+            if not (r["ok"] and r["h0_dim_per_class_rep"] == (1 if s == Lrep else 0)):
+                log("   negative control of the H_0 test (generator S_%d -> S_%d replaced by 0): detected at the %d-th "
+                    "class scanned, %s (complex check %s, exact %s, dim H_0 %s)" % (
+                        km[0], km[1], i + 1, s, r["complex_ok"], r["exact_pos"], r["h0_dim_per_class_rep"]))
+                return True
+        n = min(cap, len(order))
+        if n == len(order):
+            log("   negative control of the H_0 test (generator S_%d -> S_%d replaced by 0): NOT DETECTED at any of the %d "
+                "classes" % (km[0], km[1], n))
+            return False
+        log("   negative control of the H_0 test (generator S_%d -> S_%d replaced by 0): not detected within %d of %d "
+            "classes (inconclusive)" % (km[0], km[1], n, len(order)))
+        return None
 
     # ============================================================================================ save
     def labels_state(self, k, U):
@@ -1674,6 +1817,7 @@ class Brane:
             checked_pairs=sorted([list(km) for km in self.selected_pairs()]),
             projectives=projs, differential=diff,
             nterms=dict(nt), verification=verification,
+            code=self.run_info(),        # after R22 (E3): code version (sha256 of 22_brane.py, git HEAD), solver, ansatz
         )
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with gzip.open(path, "wt") as fh:
@@ -1689,7 +1833,8 @@ def run(argv):
     t, rank, node = argv[0], int(argv[1]), int(argv[2])
     opts = dict(chains="canonical", tag=None, check=None, piece=None, h0="none", negctrl=False, corrupt=None,
                 stop=None, save=True, allow_cyclic=False, env_sample=64, max_order=None, edges=None, h0_classes="4", workers=1, levels=None, worker_mem_gb=2.0, bound=0, formal=None,
-                lead=False, cache_entries=300000, vertex_log=None, exact_solver=False, checkpoint=None, verify_workers=None)
+                lead=False, cache_entries=300000, vertex_log=None, exact_solver=False, checkpoint=None, verify_workers=None,
+                ckpt_any_code=False)
     a = argv[3:]
     i = 0
     while i < len(a):
@@ -1745,6 +1890,8 @@ def run(argv):
             opts["edges"] = [tuple(int(z) for z in e.split("->")) for e in a[i + 1].split(",")]; i += 2
         elif o == "--h0-classes":
             opts["h0_classes"] = a[i + 1]; i += 2
+        elif o == "--ckpt-any-code":
+            opts["ckpt_any_code"] = True; i += 1
         else:
             raise SystemExit("unknown option %s (see the docstring)" % o)
     T0 = time.time()
@@ -1759,6 +1906,7 @@ def run(argv):
     B.lead = opts["lead"]
     B.exact_solver = opts["exact_solver"]
     B.ckpt_dir = opts["checkpoint"]
+    B.ckpt_any_code = opts["ckpt_any_code"]
     if opts["vertex_log"]:
         B.vlog = open(opts["vertex_log"], "a")       # appended (a resumed run continues the same log)
     B.cache_entries = opts["cache_entries"]
@@ -1777,7 +1925,8 @@ def run(argv):
     elif B.max_order is not None:
         B.tag += "_order%d" % B.max_order
     summary = dict(tag=B.tag, case=B.case, chains=B.chain_source, piece=B.piece, max_order=B.max_order,
-                   edges=opts["edges"], started=time.strftime("%Y-%m-%d %H:%M:%S"))
+                   edges=opts["edges"], started=time.strftime("%Y-%m-%d %H:%M:%S"),
+                   argv=list(argv), run=B.run_info())        # after R22 (E3): code version, solver, ansatz
     sumpath = os.path.join(HERE, "22_data", "summary_%s.json" % B.tag)
 
     def dump_summary(status, err=None):
@@ -1839,6 +1988,12 @@ def run(argv):
         elif opts["h0"] != "none":
             nc = opts["h0_classes"]
             verification["h0"] = B.h0_test(opts["h0"], nclasses=10 ** 9 if nc == "all" else int(nc))
+            if opts["negctrl"]:
+                verification["h0_negctrl_generator_zero_detected"] = B.h0_negative_control()
+                if verification["h0_negctrl_generator_zero_detected"] is False:
+                    raise PipelineError("h0", "negative control of the H_0 test detected",
+                                        "a module complex with one first-order generator 0 passed the H_0 test at "
+                                        "every class")
         nterms = Counter()
         for (k, m), G in B.gp.items():
             nterms["order%d" % B.order(k, m)] += sum(len(list(x)) for r in G.values() for x in r.values())

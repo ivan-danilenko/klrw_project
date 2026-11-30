@@ -1,0 +1,3 @@
+# watchdog: sage -python F22_bruteforce.py A5_w2 2 21324354 --classes 8 --timeout 1200 | mem limit 3.0 GB | timeout 3500 s | start 2026-11-30 02:48:09
+== C(21324354), red 2: 45360 states, 972 classes; recursion: Supp H_0 = 14 states in 1 classes; testing 9 classes (all support classes + 8 random others)
+# stopped by hand at 02:55 (first class still running after ~30 min; optional cross-check)

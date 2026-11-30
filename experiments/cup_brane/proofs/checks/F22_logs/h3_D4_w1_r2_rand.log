@@ -1,0 +1,35 @@
+# watchdog: sage -python F22_h3.py 22_data/brane_D4_w1_r2.json.gz --spec rand --seed 1 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 02:34:01
+== D4_w1_r2 (22_data/brane_D4_w1_r2.json.gz): 8 envelopes, 10 distinct stack words (red, colours): ['1:1', '1:12', '1:123', '1:124', '1:1234', '1:1243', '1:12342', '1:12432', '1:123421', '1:124321']; spec rand seed 1
+-- word 1, red 1
+   1 red 1 prefix 1            | cone True (F: 1) | candidates 2 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 1 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 12, red 1
+   12 red 1 prefix 12           | cone True (F: 2) | candidates 3 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 12 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 123, red 1
+   123 red 1 prefix 123          | cone True (F: 4) | candidates 4 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 123 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 124, red 1
+   124 red 1 prefix 124          | cone True (F: 4) | candidates 4 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 1 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 124 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 1 states (1 classes), dims [1]
+-- word 1234, red 1
+   1234 red 1 prefix 1234         | cone True (F: 8) | candidates 5 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 1234 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 1243, red 1
+   1243 red 1 prefix 1243         | cone True (F: 8) | candidates 5 in 2 classes | injective True, chain True, non-trivial tests 2 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 1243 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 12342, red 1
+   12342 red 1 prefix 12342        | cone True (F: 24) | candidates 10 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 12342 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 12432, red 1
+   12432 red 1 prefix 12432        | cone True (F: 24) | candidates 10 in 5 classes | injective True, chain True, non-trivial tests 5 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.26 GB]
+   => word 12432 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 123421, red 1
+   123421 red 1 prefix 123421       | cone True (F: 48) | candidates 12 in 4 classes | injective True, chain True, non-trivial tests 4 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.27 GB]
+   => word 123421 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+-- word 124321, red 1
+   124321 red 1 prefix 124321       | cone True (F: 48) | candidates 12 in 4 classes | injective True, chain True, non-trivial tests 4 (X=0 fails there) | Supp H_0: 2 states in 1 classes, dims [(1, 1)] | OK [0s, 0.27 GB]
+   => word 124321 red 1: C(w) EXACT in degrees >= 1 at every state; Supp H_0 = 2 states (1 classes), dims [1]
+== (A) separation: every envelope block of the file = (-1)^|U_R| iota_L(d_wL) + iota_R(d_wR): PASS (1632 envelope entries compared; 0 sources differ {} []) [0s]
+== D4_w1_r2: H3 ESTABLISHED (every envelope exact in degrees >= 1 at every state) [1s, peak 0.27 GB]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.27 GB
