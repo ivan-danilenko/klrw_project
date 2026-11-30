@@ -1,0 +1,16 @@
+# watchdog: python3 26_thresh.py D6_w6 --hmax 16 --types canonfast --threads 3 --out 26_data/terms_D6_w6.json.gz --resume | mem limit 1.0 GB | timeout 172800 s | start 2026-11-30 08:13:00
+[   92.8s] D6_w6: N = dim G/P = 15, levels h <= 16; 32788 types (22764 whole + 10024 complements; simples 32948); 32788 states
+[   95.5s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6 -> type 17033 (W6 2 1 4 6 6 4 3 3 3 2 5 5 4 4 6 W6)
+[   95.7s] level h = 1: terms 20 (types 20), negative entries 0; edge-filtered pairs 10627, exact pairs 64; max rss 0.40 GB [0s]
+[  103.3s] level h = 2: terms 224 (types 183), negative entries 0; edge-filtered pairs 840436, exact pairs 18671; max rss 0.42 GB [8s]
+[  120.3s] level h = 3: terms 1922 (types 1083), negative entries 0; edge-filtered pairs 6918004, exact pairs 220837; max rss 0.43 GB [17s]
+[  184.3s] level h = 4: terms 9846 (types 3487), negative entries 0; edge-filtered pairs 34643545, exact pairs 1468504; max rss 0.45 GB [64s]
+[  351.9s] level h = 5: terms 30028 (types 6645), negative entries 4; edge-filtered pairs 100770529, exact pairs 6336979; max rss 0.49 GB [167s]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_thresh.py", line 265, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_thresh.py", line 211, in main
+    assert neg == 0, "negative Ext coefficient: the types or the Cartan data are wrong"
+           ^^^^^^^^
+AssertionError: negative Ext coefficient: the types or the Cartan data are wrong
+# watchdog: exit 1 after 352 s, peak resident memory of the process tree 0.49 GB

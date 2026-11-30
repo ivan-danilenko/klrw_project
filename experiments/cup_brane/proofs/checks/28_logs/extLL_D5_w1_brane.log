@@ -1,0 +1,10 @@
+# watchdog: sage -python 28_extLL.py 22_data/brane_D5_w1.json.gz --brane | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 09:26:37
+[    0.3s] brane_D5_w1.json.gz: {"case": "D5_w1", "kind": "brane", "summands": 2560, "entries": 33683, "terms": 40959, "nontrivial_idempotents": 0, "by_h": [1, 9, 37, 93, 164, 227, 275, 311, 326, 311, 275, 227, 164, 93, 37, 9, 1], "types": null} [load 0.3s, max RSS 0.30 GB]
+[    0.6s] gradings (combinatorial degrees, propagation from the cover): inhomogeneous 0, unreached 0, inconsistent 0, linearity violations 0, brane eq mismatches 0 -> PASS; offsets o_T: {} [0.3s]
+[    0.7s] prediction P28.2: {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16
+Finding weight poset
+[    1.3s] klrw E-brane E_{Lambda[1]}: 2 cover states; summands at cover states: 10
+[    1.3s] parameters 1: Hom(P, L): 10 summands at cover states, 10 with g L != 0 (types ['None']); chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16; equals prediction: True [0.0s, 0 klrw products]
+[    1.3s] random point (seed 7): Hom(P, L): 10 summands at cover states, 10 with g L != 0 (types ['None']); chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16; equals prediction: True [0.0s, 0 klrw products]
+[    1.3s] total 1.3s, max RSS 0.42 GB
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.33 GB

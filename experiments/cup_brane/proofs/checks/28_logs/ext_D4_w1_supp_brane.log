@@ -1,0 +1,14 @@
+# watchdog: sage -python 28_hom.py 22_data/brane_D4_w1_stored.json.gz --brane proj W1 1 2 3 4 2 1 W1 --jmin -16 --jmax -8 --json 28_data/ext_D4_A4.jsonl | mem limit 4.0 GB | timeout 5400 s | start 2026-11-30 09:42:26
+[    0.1s] brane_D4_w1_stored.json.gz: {"case": "D4_w1", "kind": "brane", "summands": 512, "entries": 4235, "terms": 4684, "nontrivial_idempotents": 0, "by_h": [1, 7, 22, 43, 63, 78, 84, 78, 63, 43, 22, 7, 1], "types": null}
+[    0.5s] parameter point: all 1
+[    0.7s]   j = -16: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[    0.7s]   j = -15: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.7s]   j = -14: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.7s]   j = -13: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.8s]   j = -12: chain dims {12: 1} -> homology {12: 1} | state complex P^st: {12: 1} = P {12: 1} + Q {}: OK [0.0s, 0 products]
+[    0.8s]   j = -11: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.8s]   j = -10: chain dims {10: 3, 11: 11, 12: 8} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 25 products]
+[    0.8s]   j =  -9: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 25 products]
+[    1.3s]   j =  -8: chain dims {8: 5, 9: 27, 10: 68, 11: 80, 12: 34} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.4s, 583 products]
+[    1.3s] Ext^h(L, A e_u)_j at u = W1 1 2 3 4 2 1 W1, j in [-16, -8]: non-zero only at {-12: {12: 1}}; total chain dimension 237; adapter P^st = P + Q at every j: True [0.7s, 583 klrw products]
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

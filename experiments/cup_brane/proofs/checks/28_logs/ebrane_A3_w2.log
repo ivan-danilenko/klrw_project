@@ -1,0 +1,44 @@
+[    0.0s] kosz26_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 432, "terms": 432, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: all 1
+[    0.9s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['11']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.9s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] kosz26_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 432, "terms": 432, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: {'r_1': '3/4', 'r_2': '-2/7', 'r_3': '-6/5', 't_1_2': '-9/2', 'u_1': '-1/2', 't_2_1': '1', 't_2_3': '-9/4', 'u_2': '-1', 't_3_2': '-7', 'u_3': '-1/5'}
+[    0.9s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['11']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.9s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] kosz26_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 432, "terms": 432, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: all 1
+[    1.3s] klrw KLRWPerfectComplexToEbrane_Homset on P^st: chain ranks {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}, homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8
+[    1.3s] adapter: classes of Q (g acts by 0 at a cover state) {}; corrected {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; direct Hom(P, L) 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; equal: True [1.1s]
+[    0.0s] kosz_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 451, "terms": 451, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: all 1
+[    0.8s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['K[1|2|3|4]']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.8s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] kosz_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 451, "terms": 451, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: {'r_1': '3/4', 'r_2': '-2/7', 'r_3': '-6/5', 't_1_2': '-9/2', 'u_1': '-1/2', 't_2_1': '1', 't_2_3': '-9/4', 'u_2': '-1', 't_3_2': '-7', 'u_3': '-1/5'}
+[    0.8s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['K[1|2|3|4]']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.8s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] kosz_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 451, "terms": 451, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: all 1
+[    1.3s] klrw KLRWPerfectComplexToEbrane_Homset on P^st: chain ranks {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}, homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8
+[    1.3s] adapter: classes of Q (g acts by 0 at a cover state) {}; corrected {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; direct Hom(P, L) 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; equal: True [1.1s]
+[    0.0s] closed_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 438, "terms": 458, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: all 1
+[    0.8s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['28']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.8s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] closed_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 438, "terms": 458, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: {'r_1': '3/4', 'r_2': '-2/7', 'r_3': '-6/5', 't_1_2': '-9/2', 'u_1': '-1/2', 't_2_1': '1', 't_2_3': '-9/4', 'u_2': '-1', 't_3_2': '-7', 'u_3': '-1/5'}
+[    0.8s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['28']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.8s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] closed_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 438, "terms": 458, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.2s] parameter point: all 1
+[    1.5s] klrw KLRWPerfectComplexToEbrane_Homset on P^st: chain ranks {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}, homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8
+[    1.5s] adapter: classes of Q (g acts by 0 at a cover state) {}; corrected {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; direct Hom(P, L) 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; equal: True [1.3s]
+[    0.0s] brane_A3_w2.json.gz: {"case": "A3_w2", "kind": "brane", "summands": 96, "entries": 457, "terms": 471, "nontrivial_idempotents": 0, "by_h": [1, 5, 12, 19, 22, 19, 12, 5, 1], "types": null}
+[    0.2s] parameter point: all 1
+[    0.8s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['None']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.8s] summands at cover states killed by g (junk of the state complex): 0
+[    0.0s] brane_A3_w2.json.gz: {"case": "A3_w2", "kind": "brane", "summands": 96, "entries": 457, "terms": 471, "nontrivial_idempotents": 0, "by_h": [1, 5, 12, 19, 22, 19, 12, 5, 1], "types": null}
+[    0.2s] parameter point: {'r_1': '3/4', 'r_2': '-2/7', 'r_3': '-6/5', 't_1_2': '-9/2', 'u_1': '-1/2', 't_2_1': '1', 't_2_3': '-9/4', 'u_2': '-1', 't_3_2': '-7', 'u_3': '-1/5'}
+[    0.8s] Hom(P, L) [L = klrw E-brane]: 6 summands at cover states, 6 with g L != 0 (types ['None']); chain ranks by (t,q) {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [0.6s]
+[    0.8s] summands at cover states killed by g (junk of the state complex): 0

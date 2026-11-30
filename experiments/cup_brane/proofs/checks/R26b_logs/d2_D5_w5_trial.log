@@ -1,0 +1,7 @@
+# watchdog: sage -python R26b_d2.py 26_data/kosz26L_D5_w5.json.gz D 5 --sample 8 --seed 1 --nsandwich 20 | mem limit 6.0 GB | timeout 1200 s | start 2026-11-30 08:57:35
+[    2.2s] D5_w5: 20108 summands, 318706 components
+[    2.3s] sources: 8 (8 uniform from 20081 with h >= 2, + 0 of complement type); by h [(2, 1), (7, 2), (10, 1), (12, 2), (15, 2)]
+[   18.3s] RESULT d2: sources 8, 2-paths 2907, klrw basis products 1307: d^2 != 0 (over Q[params^{+-1}]) at 0 sources; stored idempotents of the sampled sources with g^2 != g: 0 (types checked 8)
+[   18.6s] RESULT sandwich/degree on 20 components: {'checked': 20}
+[   18.6s] CONTROL (component 3051 -> 1658 doubled): d^2 != 0 at 8 targets
+# watchdog: exit 0 after 22 s, peak resident memory of the process tree 1.10 GB

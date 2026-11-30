@@ -1,0 +1,14 @@
+# watchdog: sage -python 28_hom.py 26_data/kosz26_A4_w2.json proj W2 2 1 3 2 4 3 W3 --jmin -16 --jmax -8 --json 28_data/ext_D4_A4.jsonl | mem limit 4.0 GB | timeout 5400 s | start 2026-11-30 09:42:36
+[    0.1s] kosz26_A4_w2.json: {"case": "A4_w2", "kind": "minres", "summands": 692, "entries": 4847, "terms": 4847, "nontrivial_idempotents": 464, "by_h": [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1], "types": 143}
+[    0.4s] parameter point: all 1
+[    0.5s]   j = -16: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.1s, 0 products]
+[    0.5s]   j = -15: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.5s]   j = -14: chain dims {} -> homology {} | state complex P^st: {11: 4} = P {} + Q {11: 4}: OK [0.0s, 4 products]
+[    0.5s]   j = -13: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 4 products]
+[    0.5s]   j = -12: chain dims {12: 1} -> homology {12: 1} | state complex P^st: {9: 8, 11: 36, 12: 1} = P {12: 1} + Q {9: 8, 11: 36}: OK [0.0s, 76 products]
+[    0.5s]   j = -11: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 76 products]
+[    0.6s]   j = -10: chain dims {10: 1, 11: 10, 12: 9} -> homology {} | state complex P^st: {7: 12, 9: 84, 10: 20, 11: 160} = P {} + Q {7: 12, 9: 84, 10: 20, 11: 160}: OK [0.1s, 632 products]
+[    0.6s]   j =  -9: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 632 products]
+[    1.5s]   j =  -8: chain dims {8: 2, 9: 20, 10: 49, 11: 70, 12: 39} -> homology {} | state complex P^st: {5: 12, 7: 132, 8: 44, 9: 436, 10: 124, 11: 500} = P {} + Q {5: 12, 7: 132, 8: 44, 9: 436, 10: 124, 11: 500}: OK [0.9s, 3762 products]
+[    1.5s] Ext^h(L, A e_u)_j at u = W2 2 1 3 2 4 3 W3, j in [-16, -8]: non-zero only at {-12: {12: 1}}; total chain dimension 201; adapter P^st = P + Q at every j: True [1.1s, 3762 klrw products]
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

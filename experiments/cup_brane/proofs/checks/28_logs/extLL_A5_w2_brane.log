@@ -1,0 +1,10 @@
+# watchdog: sage -python 28_extLL.py 22_data/brane_A5_w2.json.gz --brane | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 09:26:44
+[    0.6s] brane_A5_w2.json.gz: {"case": "A5_w2", "kind": "brane", "summands": 3840, "entries": 56629, "terms": 72003, "nontrivial_idempotents": 0, "by_h": [1, 9, 38, 102, 201, 320, 438, 529, 564, 529, 438, 320, 201, 102, 38, 9, 1], "types": null} [load 0.6s, max RSS 0.36 GB]
+[    1.2s] gradings (combinatorial degrees, propagation from the cover): inhomogeneous 0, unreached 0, inconsistent 0, linearity violations 0, brane eq mismatches 0 -> PASS; offsets o_T: {} [0.6s]
+[    1.3s] prediction P28.2: {(0, -16): 1, (0, -14): 1, (0, -12): 2, (0, -10): 2, (0, -8): 3, (0, -6): 2, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + 2*q^-6 + 3*q^-8 + 2*q^-10 + 2*q^-12 + q^-14 + q^-16
+Finding weight poset
+[    2.0s] klrw E-brane E_{Lambda[2]}: 14 cover states; summands at cover states: 15
+[    2.0s] parameters 1: Hom(P, L): 15 summands at cover states, 15 with g L != 0 (types ['None']); chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 2, (0, -10): 2, (0, -8): 3, (0, -6): 2, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -16): 1, (0, -14): 1, (0, -12): 2, (0, -10): 2, (0, -8): 3, (0, -6): 2, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + 2*q^-6 + 3*q^-8 + 2*q^-10 + 2*q^-12 + q^-14 + q^-16; equals prediction: True [0.0s, 0 klrw products]
+[    2.0s] random point (seed 7): Hom(P, L): 15 summands at cover states, 15 with g L != 0 (types ['None']); chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 2, (0, -10): 2, (0, -8): 3, (0, -6): 2, (0, -4): 2, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -16): 1, (0, -14): 1, (0, -12): 2, (0, -10): 2, (0, -8): 3, (0, -6): 2, (0, -4): 2, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + 2*q^-4 + 2*q^-6 + 3*q^-8 + 2*q^-10 + 2*q^-12 + q^-14 + q^-16; equals prediction: True [0.0s, 0 klrw products]
+[    2.0s] total 2.0s, max RSS 0.47 GB
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.36 GB

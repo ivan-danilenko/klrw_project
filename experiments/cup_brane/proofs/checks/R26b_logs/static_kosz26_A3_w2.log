@@ -1,0 +1,10 @@
+# watchdog: python3 R26b_static.py 26_data/kosz26_A3_w2.json 26_data/terms_A3_w2.json | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 09:13:39
+[    0.0s] A3_w2: 100 summands, 432 components; terms file: 34 types, cover 11
+[    0.0s] S1 summands per (type,h) vs terms: mismatches 0, extra 0; by h [1, 6, 10, 24, 18, 24, 10, 6, 1] (total 100); types occurring 34 of 34; types whose Ext is not palindromic about h = 4: 0; end terms [(11, 0), (11, 8)] (cover 11)
+[    0.0s] S4' components whose ratio to the arrow of their type pair carries a NON-trivial Laurent monomial: 0 of 432 (0 = the generator matrices iota_h are the same rational matrices at every parameter point)
+[    0.0s] S2 component structure: failures {'label convention tgt->src (ok)': 0}
+[    0.0s] S3 basis keys with more than one Laurent monomial (or repeated): 0
+[    0.0s] S4 type pairs used as arrows: 180; all components proportional (rational x monomial) to one element per pair: True; terms per arrow element: {1: 180}
+[    0.0s] S5 (type, h >= 1) blocks: 85; blocks where iota_h is NOT injective: {'p=2147483647 one': 0, 'p=2147483647 random': 0, 'p=1000000007 one': 0, 'p=1000000007 random': 0}
+[    0.0s] RESULT static: S1 mismatches 0, S2 failures 0, S3 0, S5 non-injective 0
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

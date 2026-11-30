@@ -25,3 +25,31 @@ brane_A5_w3: slice 2/8, 1280 of 10240 sources [load 62s]
    871 of 1280 sources done, 0 bad [1864s]
    1042 of 1280 sources done, 0 bad [2466s]
    1219 of 1280 sources done, 0 bad [3074s]
+slice 2/8: D^2 = 0 from the file alone: PASS at 1280 sources [3613s]
+# watchdog: exit 0 after 3675 s, peak resident memory of the process tree 5.88 GB
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 3/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 07:33:17
+brane_A5_w3: slice 3/8, 1280 of 10240 sources [load 39s]
+   585 of 1280 sources done, 0 bad [643s]
+   877 of 1280 sources done, 0 bad [1243s]
+   1158 of 1280 sources done, 0 bad [1845s]
+   1246 of 1280 sources done, 0 bad [2489s]
+slice 3/8: D^2 = 0 from the file alone: PASS at 1280 sources [2656s]
+# watchdog: exit 0 after 2715 s, peak resident memory of the process tree 6.06 GB
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 4/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 08:18:32
+brane_A5_w3: slice 4/8, 1280 of 10240 sources [load 43s]
+   591 of 1280 sources done, 0 bad [644s]
+   869 of 1280 sources done, 0 bad [1250s]
+   1113 of 1280 sources done, 0 bad [1850s]
+   1234 of 1280 sources done, 0 bad [2456s]
+slice 4/8: D^2 = 0 from the file alone: PASS at 1280 sources [2793s]
+# watchdog: exit 0 after 2856 s, peak resident memory of the process tree 6.80 GB
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 5/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 09:06:09
+brane_A5_w3: slice 5/8, 1280 of 10240 sources [load 44s]
+   557 of 1280 sources done, 0 bad [644s]
+   845 of 1280 sources done, 0 bad [1249s]
+   1090 of 1280 sources done, 0 bad [1853s]
+   1225 of 1280 sources done, 0 bad [2479s]
+slice 5/8: D^2 = 0 from the file alone: PASS at 1280 sources [2925s]
+# watchdog: exit 0 after 2986 s, peak resident memory of the process tree 6.09 GB
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 6/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 09:55:54
+brane_A5_w3: slice 6/8, 1280 of 10240 sources [load 40s]

@@ -1,0 +1,19 @@
+# watchdog: sage -python R26b_full.py 26_data/kosz26L_D5_w5.json.gz D 5 --arrows --products --chunks 40 | mem limit 6.0 GB | timeout 21600 s | start 2026-11-30 09:40:22
+[   12.5s] RESULT idempotents: 1630 stored g_T, g^2 != g for 0
+[   27.0s]    2000 / 21354 arrows, failures {}
+[   41.7s]    4000 / 21354 arrows, failures {}
+[   56.0s]    6000 / 21354 arrows, failures {}
+[   73.1s]    8000 / 21354 arrows, failures {}
+[   87.1s]    10000 / 21354 arrows, failures {}
+[  102.4s]    12000 / 21354 arrows, failures {}
+[  118.3s]    14000 / 21354 arrows, failures {}
+[  134.7s]    16000 / 21354 arrows, failures {}
+[  151.0s]    18000 / 21354 arrows, failures {}
+[  166.3s]    20000 / 21354 arrows, failures {}
+[  212.1s] RESULT arrows: 21354 arrow elements (one per type pair); failures {}
+[  218.8s] 21354 arrows, 306628 2-paths, 40 chunks
+[  392.9s] chunk 1/40: 7666 products, 8524 klrw basis products so far
+[  575.0s] chunk 2/40: 7666 products, 17030 klrw basis products so far
+[  759.2s] chunk 3/40: 7666 products, 25639 klrw basis products so far
+[  935.3s] chunk 4/40: 7666 products, 34158 klrw basis products so far
+[ 1111.4s] chunk 5/40: 7666 products, 42688 klrw basis products so far

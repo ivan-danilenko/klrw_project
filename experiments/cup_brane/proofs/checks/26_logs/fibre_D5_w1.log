@@ -1,0 +1,16 @@
+# watchdog: sage -python 26_fibre.py D5_w1 26_data/kosz26_D5_w1.json.gz --states cup+random:4 --seed 1 --neg | mem limit 6.0 GB | timeout 21600 s | start 2026-11-30 08:12:57
+[    0.6s] NEGATIVE CONTROL (evaluated next to the real complex): component 1427 -> 916 doubled
+[    0.6s] D5_w1: kosz26_D5_w1.json.gz; 2854 summands (by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]), 27217 components, 4412 arrows; 6 states to test (2 cup states of 2); n = 8
+[  238.5s] state 1/6 W1 1 2 3 4 5 3 2 1 W1 [cup]: 35296 products; dim F_h [8, 56, 180, 372, 636, 948, 1184, 1280, 1296, 1280, 1184, 948, 636, 372, 180, 56, 8]; H(F_s) [1, 8, 28, 56, 70, 56, 28, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: True; H(F) = binom(n,k): resolution pattern [238s]
+[  238.5s]    negative control at this state: H(F_s) [1, 8, 28, 56, 70, 56, 28, 6, -1, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: False; detected
+[  457.5s] state 2/6 W1 1 2 3 5 4 3 2 1 W1 [cup]: 35296 products; dim F_h [8, 56, 180, 372, 636, 948, 1184, 1280, 1296, 1280, 1184, 948, 636, 372, 180, 56, 8]; H(F_s) [1, 8, 28, 56, 70, 56, 28, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: True; H(F) = binom(n,k): resolution pattern [457s]
+[  457.5s]    negative control at this state: H(F_s) [1, 8, 28, 56, 70, 56, 28, 6, -1, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: False; detected
+[  654.6s] state 3/6 2 4 1 3 5 1 3 W1 2 W1 [other]: 35296 products; dim F_h [8, 56, 180, 372, 636, 948, 1184, 1280, 1296, 1280, 1184, 948, 636, 372, 180, 56, 8]; H(F_s) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: True; EXACT (acyclic fibre) [654s]
+[  654.6s]    negative control at this state: H(F_s) [0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: False; detected
+[  870.2s] state 4/6 2 3 1 3 4 5 1 W1 2 W1 [other]: 35296 products; dim F_h [8, 56, 180, 372, 636, 948, 1184, 1280, 1296, 1280, 1184, 948, 636, 372, 180, 56, 8]; H(F_s) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: True; EXACT (acyclic fibre) [870s]
+[  870.2s]    negative control at this state: H(F_s) [0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: False; detected
+[ 1070.5s] state 5/6 1 4 5 3 2 1 3 2 W1 W1 [other]: 35296 products; dim F_h [8, 56, 180, 372, 636, 948, 1184, 1280, 1296, 1280, 1184, 948, 636, 372, 180, 56, 8]; H(F_s) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: True; EXACT (acyclic fibre) [1070s]
+[ 1070.5s]    negative control at this state: H(F_s) [0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: False; detected
+[ 1276.7s] state 6/6 5 3 2 1 2 1 3 W1 4 W1 [other]: 35296 products; dim F_h [8, 56, 180, 372, 636, 948, 1184, 1280, 1296, 1280, 1184, 948, 636, 372, 180, 56, 8]; H(F_s) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: True; EXACT (acyclic fibre) [1276s]
+[ 1276.7s]    negative control at this state: H(F_s) [0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0]; D^2 = 0: False; detected
+# watchdog: exit 0 after 1306 s, peak resident memory of the process tree 2.64 GB

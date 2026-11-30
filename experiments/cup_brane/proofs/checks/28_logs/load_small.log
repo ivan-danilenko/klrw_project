@@ -1,0 +1,47 @@
+[    0.0s] kosz26_A3_w2.json: {"case": "A3_w2", "kind": "minres", "summands": 100, "entries": 432, "terms": 432, "nontrivial_idempotents": 40, "by_h": [1, 6, 10, 24, 18, 24, 10, 6, 1], "types": 34}
+[    0.0s] source: 26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)
+[    0.0s] (1) every braid goes from the source state to the target state: PASS
+[    0.0s] (2) g^2 = g over the Laurent ring for the 12 distinct non-trivial idempotents: PASS
+[    0.1s] (3) entries in g_src A g_tgt (g a = a = a g) at 262 entries with a non-trivial idempotent: PASS
+[    0.5s] (4) d^2 = 0 over Q[params^{+-1}] at 99 sources: PASS [1004 klrw products so far]
+[    0.6s] (5a) combinatorial entry degrees (FastDegree, no klrw) = klrw's degrees at 432 entries: PASS
+[    0.6s] (5) gradings: inhomogeneous entries 0, summands not reached 0, inconsistent entries 0, linearity violations 0, brane eq mismatches 0; offsets o_T by value: {0: 22, 1: 12}
+[    0.7s] (6) klrw KLRWPerfectComplex of the state complex P^st built (constructor asserts d^2 = 0): ranks {'0': 1, '2*d_{h}': 10, '5*d_{h}': 24, 'd_{h}': 6, '3*d_{h}': 24, '8*d_{h}': 1, '7*d_{h}': 6, '6*d_{h}': 10, '4*d_{h}': 18} [0s]
+        3.17 real         2.73 user         0.30 sys
+           273678336  maximum resident set size
+FileNotFoundError: [Errno 2] No such file or directory: '26_data/kosz26L_D4_w1.json'
+        2.60 real         2.14 user         0.30 sys
+           248217600  maximum resident set size
+[    0.1s] kosz26_A4_w2.json: {"case": "A4_w2", "kind": "minres", "summands": 692, "entries": 4847, "terms": 4847, "nontrivial_idempotents": 464, "by_h": [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1], "types": 143}
+[    0.1s] source: 26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)
+[    0.2s] (1) every braid goes from the source state to the target state: PASS
+[    0.2s] (2) g^2 = g over the Laurent ring for the 88 distinct non-trivial idempotents: PASS
+[    0.4s] (3) entries in g_src A g_tgt (g a = a = a g) at 300 entries with a non-trivial idempotent: PASS
+[   10.3s] (4) d^2 = 0 over Q[params^{+-1}] at 300 sources: PASS [8679 klrw products so far]
+[   10.6s] (5a) combinatorial entry degrees (FastDegree, no klrw) = klrw's degrees at 4847 entries: PASS
+[   10.6s] (5) gradings: inhomogeneous entries 0, summands not reached 0, inconsistent entries 0, linearity violations 0, brane eq mismatches 0; offsets o_T by value: {0: 55, 1: 60, 2: 28}
+[   20.5s] (6) klrw KLRWPerfectComplex of the state complex P^st built (constructor asserts d^2 = 0): ranks {'4*d_{h}': 77, '11*d_{h}': 10, '9*d_{h}': 57, '3*d_{h}': 57, '5*d_{h}': 129, '10*d_{h}': 21, '0': 1, '2*d_{h}': 21, '8*d_{h}': 77, '12*d_{h}': 1, 'd_{h
+       24.80 real        24.29 user         0.36 sys
+           472252416  maximum resident set size
+[    0.1s] kosz26L_D4_w1.json.gz: {"case": "D4_w1", "kind": "minres", "summands": 554, "entries": 3888, "terms": 3888, "nontrivial_idempotents": 372, "by_h": [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1], "types": 124}
+[    0.1s] source: 26_koszul4.py (Koszul complex from whole states and complements over Q[params^{+-1}]; no brane)
+[    0.2s] (1) every braid goes from the source state to the target state: PASS
+[    0.2s] (2) g^2 = g over the Laurent ring for the 77 distinct non-trivial idempotents: PASS
+[    0.3s] (3) entries in g_src A g_tgt (g a = a = a g) at 300 entries with a non-trivial idempotent: PASS
+[    9.6s] (4) d^2 = 0 over Q[params^{+-1}] at 300 sources: PASS [8153 klrw products so far]
+[   10.0s] (5a) combinatorial entry degrees (FastDegree, no klrw) = klrw's degrees at 3888 entries: PASS
+[   10.0s] (5) gradings: inhomogeneous entries 0, summands not reached 0, inconsistent entries 0, linearity violations 0, brane eq mismatches 0; offsets o_T by value: {0: 47, 1: 53, 2: 24}
+[   17.9s] (6) klrw KLRWPerfectComplex of the state complex P^st built (constructor asserts d^2 = 0): ranks {'9*d_{h}': 35, '5*d_{h}': 76, '3*d_{h}': 35, '6*d_{h}': 94, '2*d_{h}': 26, '7*d_{h}': 76, 'd_{h}': 9, '8*d_{h}': 83, '11*d_{h}': 9, '4*d_{h}': 83, '10*
+       22.03 real        21.53 user         0.36 sys
+           443432960  maximum resident set size
+[    0.1s] kosz26_D4_w1.json: {"case": "D4_w1", "kind": "minres", "summands": 554, "entries": 3888, "terms": 3888, "nontrivial_idempotents": 372, "by_h": [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1], "types": 124}
+[    0.1s] source: 26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)
+[    0.1s] (1) every braid goes from the source state to the target state: PASS
+[    0.2s] (2) g^2 = g over the Laurent ring for the 77 distinct non-trivial idempotents: PASS
+[    0.3s] (3) entries in g_src A g_tgt (g a = a = a g) at 300 entries with a non-trivial idempotent: PASS
+[    9.9s] (4) d^2 = 0 over Q[params^{+-1}] at 300 sources: PASS [8153 klrw products so far]
+[   10.2s] (5a) combinatorial entry degrees (FastDegree, no klrw) = klrw's degrees at 3888 entries: PASS
+[   10.2s] (5) gradings: inhomogeneous entries 0, summands not reached 0, inconsistent entries 0, linearity violations 0, brane eq mismatches 0; offsets o_T by value: {0: 47, 1: 53, 2: 24}
+[   18.1s] (6) klrw KLRWPerfectComplex of the state complex P^st built (constructor asserts d^2 = 0): ranks {'d_{h}': 9, '9*d_{h}': 35, '11*d_{h}': 9, '2*d_{h}': 26, '5*d_{h}': 76, '7*d_{h}': 76, '8*d_{h}': 83, '10*d_{h}': 26, '3*d_{h}': 35, '4*d_{h}': 83, '0'
+       22.03 real        21.52 user         0.36 sys
+           443744256  maximum resident set size

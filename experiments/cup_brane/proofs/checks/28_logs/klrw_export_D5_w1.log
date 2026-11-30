@@ -1,0 +1,7 @@
+# watchdog: sage -python 28_hom.py 26_data/kosz26_D5_w1.json klrw_ebrane | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 09:42:55
+[    0.2s] kosz26_D5_w1.json: {"case": "D5_w1", "kind": "minres", "summands": 2854, "entries": 27217, "terms": 27217, "nontrivial_idempotents": 2360, "by_h": [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1], "types": 449}
+[    1.4s] parameter point: all 1
+Finding weight poset
+[  149.3s] klrw KLRWPerfectComplexToEbrane_Homset on P^st: chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1}, homology {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16
+[  149.3s] adapter: classes of Q (g acts by 0 at a cover state) {}; corrected {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16; direct Hom(P, L) 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16; equal: True [147.9s]
+# watchdog: exit 0 after 169 s, peak resident memory of the process tree 2.13 GB

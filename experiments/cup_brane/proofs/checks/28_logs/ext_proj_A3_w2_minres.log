@@ -1,0 +1,24 @@
+[    6.8s] Ext^h(L, A e_u)_j at u = W2 2 1 3 2 W2, j in [-12, 6]: non-zero only at {-8: {8: 1}} [6.6s, 31576 klrw products]
+        9.72 real         9.22 user         0.36 sys
+           376094720  maximum resident set size
+             1196272  peak memory footprint
+[    6.8s] Ext^h(L, A e_u)_j at u = W2 2 3 1 2 W2, j in [-12, 6]: non-zero only at {-8: {8: 1}} [6.6s, 31576 klrw products]
+        9.60 real         9.10 user         0.35 sys
+           379830272  maximum resident set size
+             1196272  peak memory footprint
+[    7.2s] Ext^h(L, A e_u)_j at u = W2 2 2 1 3 W2, j in [-12, 6]: non-zero only at {} [7.0s, 33249 klrw products]
+       10.05 real         9.55 user         0.36 sys
+           383008768  maximum resident set size
+             1196272  peak memory footprint
+[    4.9s] Ext^h(L, A e_u)_j at u = W2 1 2 3 2 W2, j in [-12, 6]: non-zero only at {} [4.7s, 23788 klrw products]
+        7.59 real         7.10 user         0.35 sys
+           361611264  maximum resident set size
+             1196272  peak memory footprint
+[    4.4s] Ext^h(L, A e_u)_j at u = 2 W2 1 3 2 W2, j in [-12, 6]: non-zero only at {} [4.2s, 20758 klrw products]
+        7.14 real         6.65 user         0.34 sys
+           336560128  maximum resident set size
+             1196272  peak memory footprint
+[    4.4s] Ext^h(L, A e_u)_j at u = W2 2 1 3 W2 2, j in [-12, 6]: non-zero only at {} [4.2s, 20758 klrw products]
+        7.20 real         6.71 user         0.34 sys
+           340033536  maximum resident set size
+             1196272  peak memory footprint

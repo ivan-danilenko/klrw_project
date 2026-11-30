@@ -1,0 +1,10 @@
+# watchdog: sage -python 28_extLL.py 26_data/kosz26_D5_w1.json | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 09:26:33
+[    0.2s] kosz26_D5_w1.json: {"case": "D5_w1", "kind": "minres", "summands": 2854, "entries": 27217, "terms": 27217, "nontrivial_idempotents": 2360, "by_h": [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1], "types": 449} [load 0.2s, max RSS 0.28 GB]
+[    0.4s] gradings (combinatorial degrees, propagation from the cover): inhomogeneous 0, unreached 0, inconsistent 0, linearity violations 0, brane eq mismatches 0 -> PASS; offsets o_T: {0: 96, 1: 163, 2: 142, 3: 48} [0.2s]
+[    0.4s] prediction P28.2: {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16
+Finding weight poset
+[    1.0s] klrw E-brane E_{Lambda[1]}: 2 cover states; summands at cover states: 10
+[    1.0s] parameters 1: Hom(P, L): 10 summands at cover states, 10 with g L != 0 (types ['136']); chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16; equals prediction: True [0.0s, 0 klrw products]
+[    1.0s] random point (seed 7): Hom(P, L): 10 summands at cover states, 10 with g L != 0 (types ['136']); chain ranks {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 1, (0, -8): 2, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + 2*q^-8 + q^-10 + q^-12 + q^-14 + q^-16; equals prediction: True [0.0s, 0 klrw products]
+[    1.0s] total 1.0s, max RSS 0.40 GB
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.40 GB

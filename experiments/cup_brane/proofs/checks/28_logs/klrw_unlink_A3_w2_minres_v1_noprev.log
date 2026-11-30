@@ -1,0 +1,10 @@
+# watchdog: sage -python 28_klrw_unknot.py 26_data/kosz26_A3_w2.json 22_data/brane_A3_w2.json.gz --unlink --only minres | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 09:34:56
+Finding weight poset
+[    1.3s] BRANE brane_A3_w2.json.gz (96 state projectives): klrw Hom(cup, cap): chain {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}, homology 1 + q^-2 + 2*q^-4 + q^-6 + q^-8 [1.2s]
+[    1.7s] MINRES kosz26_A3_w2.json (100 summands, exported as P^st): klrw Hom(P^st, cap): chain {(0, -8): 1, (0, -6): 1, (0, -4): 2, (0, -2): 1, (0, 0): 1}, homology 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; Q-classes {}; corrected 1 + q^-2 + 2*q^-4 + q^-6 + q^-8; = brane: True [0.4s]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/28_klrw_unknot.py", line 94, in <module>
+    hom2 = {tuple(int(x) for x in k.strip("()").split(",")): v for k, v in prev[-1]["unlink"]["brane"]["homology"].items()}
+                                                                           ~~~~^^^^
+IndexError: list index out of range
+# watchdog: exit 1 after 4 s, peak resident memory of the process tree 0.27 GB

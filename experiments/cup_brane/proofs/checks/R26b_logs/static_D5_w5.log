@@ -1,0 +1,9 @@
+# watchdog: python3 R26b_static.py 26_data/kosz26L_D5_w5.json.gz 26_data/terms_D5_w5.json | mem limit 6.0 GB | timeout 1800 s | start 2026-11-30 08:56:24
+[    2.0s] D5_w5: 20108 summands, 318706 components; terms file: 1630 types, cover 1312
+[    2.1s] S1 summands per (type,h) vs terms: mismatches 0, extra 0; by h [1, 26, 109, 211, 496, 773, 1312, 1567, 2253, 2103, 2406, 2103, 2253, 1567, 1312, 773, 496, 211, 109, 26, 1] (total 20108); types occurring 1630 of 1630; types whose Ext is not palindromic about h = 10: 0; end terms [(1312, 0), (1312, 20)] (cover 1312)
+[    5.9s] S2 component structure: failures {}
+[    5.9s] S3 basis keys with more than one Laurent monomial (or repeated): 0
+[    5.9s] S4 type pairs used as arrows: 21354; all components proportional (rational x monomial) to one element per pair: True; terms per arrow element: {1: 20684, 2: 458, 3: 174, 4: 12, 5: 26}
+[    8.5s] S5 (type, h >= 1) blocks: 9160; blocks where iota_h is NOT injective: {'p=2147483647 one': 0, 'p=2147483647 random': 0, 'p=1000000007 one': 0, 'p=1000000007 random': 0}
+[    8.5s] RESULT static: S1 mismatches 0, S2 failures 0, S3 0, S5 non-injective 0
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.88 GB

@@ -1,0 +1,6 @@
+# watchdog: sage -python 28_klrw_unknot.py 26_data/kosz26L_D4_w1.json.gz 22_data/brane_D4_w1_stored.json.gz | mem limit 6.0 GB | timeout 1800 s | start 2026-11-30 09:35:00
+Finding weight poset
+[   27.5s] BRANE brane_D4_w1_stored.json.gz (512 state projectives): klrw Hom(cup, cap): chain {(0, -12): 1, (0, -10): 1, (0, -8): 1, (0, -6): 2, (0, -4): 1, (0, -2): 1, (0, 0): 1}, homology 1 + q^-2 + q^-4 + 2*q^-6 + q^-8 + q^-10 + q^-12 [27.5s]
+[   37.5s] MINRES kosz26L_D4_w1.json.gz (554 summands, exported as P^st): klrw Hom(P^st, cap): chain {(0, -12): 1, (0, -10): 1, (0, -8): 1, (0, -6): 2, (0, -4): 1, (0, -2): 1, (0, 0): 1}, homology 1 + q^-2 + q^-4 + 2*q^-6 + q^-8 + q^-10 + q^-12; Q-classes {}; corrected 1 + q^-2 + q^-4 + 2*q^-6 + q^-8 + q^-10 + q^-12; = brane: True [10.0s]
+[   37.5s] max RSS 0.91 GB
+# watchdog: exit 0 after 45 s, peak resident memory of the process tree 0.91 GB

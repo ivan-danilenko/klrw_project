@@ -3,3 +3,30 @@
 [   66.6s] normal forms with 1..2 H_loc pairs missed by exactly one: 919675 {maxrss 0.20 GB}
 [   78.8s] candidates (lo(G_ss) = 0, [q^0] G_ss >= 2): 423332; by q0 {2: 59810, 3: 35224, 4: 56200, 5: 29248, 6: 40542, 7: 23786, 9: 19590, 10: 24410, 11: 14162, 24: 2188, 12: 12816, 8: 26420, 13: 7072, 20: 5338, 19: 4148, 15: 9096, 21: 4026, 26: 1988, 16: 5710, 14: 12340, 18: 8414, 22: 2686, 44: 176, 34: 1010, 17: 4224, 36: 808, 28: 1350, 32: 666, 27: 1242, 23: 1368, 48: 188, 38: 512, 25: 1468, 46: 122, 37: 168, 30: 1370, 33: 546, 53: 20, 39: 116, 50: 66, 58: 26, 29: 1016, 31: 266, 41: 130, 35: 158, 40: 140, 54: 68, 43: 118, 42: 316, 72: 28, 57: 42, 45: 22, 60: 14, 68: 52, 52: 208, 56: 32, 55: 10, 51: 4, 62: 24, 47: 4, 64: 10, 78: 2, 70: 8}; self-pairs with negative lowest exponent: 496343 {maxrss 0.28 GB}
 [  138.5s]    summand search: rows 4800 / 22764, 16840412 exact tests so far {maxrss 0.74 GB}
+[  184.0s]    summand search: rows 9600 / 22764, 35264507 exact tests so far {maxrss 0.79 GB}
+[  219.6s]    summand search: rows 14400 / 22764, 48830862 exact tests so far {maxrss 0.80 GB}
+[  271.3s]    summand search: rows 19200 / 22764, 71483595 exact tests so far {maxrss 0.84 GB}
+[  311.1s] summand search (edge-bound and sorted-thick filters, then exact): 86936189 exact tests of 9636729648 pairs, 2897482 non-zero {maxrss 0.91 GB}
+[  311.2s] candidates not explained by the whole classes: 221362 {maxrss 0.92 GB}
+[  330.4s]    500 new classes {maxrss 0.95 GB}
+[  345.9s]    1000 new classes {maxrss 0.96 GB}
+[  361.6s]    1500 new classes {maxrss 0.97 GB}
+[  376.3s]    2000 new classes {maxrss 0.97 GB}
+[  392.6s]    2500 new classes {maxrss 0.98 GB}
+[  412.0s]    3000 new classes {maxrss 0.98 GB}
+[  428.2s]    3500 new classes {maxrss 0.99 GB}
+[  438.8s]    4000 new classes {maxrss 0.99 GB}
+[  454.2s]    4500 new classes {maxrss 0.99 GB}
+[  469.7s]    5000 new classes {maxrss 1.00 GB}
+[  485.7s]    5500 new classes {maxrss 1.00 GB}
+[  499.1s]    6000 new classes {maxrss 1.00 GB}
+[  515.3s]    6500 new classes {maxrss 1.01 GB}
+[  528.6s]    7000 new classes {maxrss 1.01 GB}
+[  548.4s]    7500 new classes {maxrss 1.01 GB}
+[  568.0s]    8000 new classes {maxrss 1.02 GB}
+[  593.1s]    8500 new classes {maxrss 1.02 GB}
+[  625.2s]    9000 new classes {maxrss 1.02 GB}
+[  672.2s]    9500 new classes {maxrss 1.03 GB}
+[  697.6s]    10000 new classes {maxrss 1.03 GB}
+[  700.4s] RESULT D6_w6: whole 22764 + complements 10024 = 32788; simples 32948: DIFFERENT; active candidates with d(s) > 0 left: 38 {maxrss 1.03 GB}
+# watchdog: exit 0 after 711 s, peak resident memory of the process tree 1.13 GB
