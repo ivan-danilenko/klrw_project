@@ -25,7 +25,11 @@ resolution from the module maps: whole branes up to `sl_6 ω_2` and `D_5 ω_1`; 
 the whole `sl_6 ω_3` brane, the first with a colour three times in a stack, is built and verified; referee pass in progress) and `proofs/23` (a conjectural
 geometric model for the terms of the minimal resolution: components of a Gelfand-Tsetlin zero fibre in `T*(G/P_ω)`,
 hyperbolic stalks of their intersection cohomology sheaves; refereed twice, `proofs/R23_referee.md`, `proofs/R23b_referee.md`,
-no fatal error; nothing proved beyond `ω_1`) are not entered;
+no fatal error; nothing proved beyond `ω_1`), `proofs/24` (what the literature gives: positivity of the basic algebra and Koszulity of
+the cyclotomic quotients are theorems of Webster; refereed) and `proofs/25` (**self-duality of the cup, `RHom_A(L, A) ≅ D(L)[−2N]`
+up to a grading shift, and hence: the minimal resolution of the cup has length `2N` and is linear at every type, for every
+minuscule pair of a simply-laced Lie algebra in characteristic 0, the threshold cases included** — a theorem modulo the cited
+literature; refereed in `proofs/R25_referee.md`, no mathematical error found, repairs of citations in progress) are not entered;
 their state is in `proofs/STATUS.md`.
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or
