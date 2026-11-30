@@ -53,3 +53,6 @@ slice 5/8: D^2 = 0 from the file alone: PASS at 1280 sources [2925s]
 # watchdog: exit 0 after 2986 s, peak resident memory of the process tree 6.09 GB
 # watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 6/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 09:55:54
 brane_A5_w3: slice 6/8, 1280 of 10240 sources [load 40s]
+   577 of 1280 sources done, 0 bad [641s]
+   663 of 1280 sources done, 0 bad [1244s]
+   833 of 1280 sources done, 0 bad [1847s]

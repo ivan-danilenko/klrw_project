@@ -69,6 +69,11 @@
 * 10:27 round 6: minimal resolution, sl_5 support state, `j = −3, −2`: 0 (593 s, 1.27 GB; added to §3.5). The brane slice
   (expected ≫ 10 min, the brane being 12× slower on sl_5) was stopped by me (`…_brane_j-3-2_stopped.log`). **Nothing of mine
   runs any more.** Final report sent after this note.
+* Shutdown request (coordinator, after 10:27): checked with `ps` — no job of this front is running (no `28_*` process, no
+  waiting batch loop). The only unfinished piece is the stopped brane slice of round 6, optional. To rerun it alone:
+  `cd proofs/checks; python3 22_watch.py --mem-gb 4 --timeout 7200 --log 28_logs/extw_A4_w2_supp_brane_j-3-2.log -- sage
+  -python 28_hom.py 22_data/brane_A4_w2_canon.json.gz --brane proj "W2 2 1 3 2 4 3 W3" --jmin -3 --jmax -2 --json
+  28_data/ext_D4_A4_wide.jsonl` (expected: zero cohomology, as for the minimal resolution).
 
 ## 0. Predictions (recorded 2026-11-30 09:13:47, before any Hom / Ext computation of this front)
 

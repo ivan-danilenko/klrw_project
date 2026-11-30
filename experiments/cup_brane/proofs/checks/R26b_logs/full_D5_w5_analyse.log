@@ -1,0 +1,12 @@
+# watchdog: sage -python R26b_full.py 26_data/kosz26L_D5_w5.json.gz D 5 --analyse --terms 26_data/terms_D5_w5.json | mem limit 6.0 GB | timeout 10800 s | start 2026-11-30 10:32:09
+[    5.4s] loaded 91992 products of 306628 2-paths
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R26b_full.py", line 360, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R26b_full.py", line 356, in main
+    analyse(path, ct, tpath)
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R26b_full.py", line 209, in analyse
+    assert len(prod) == npaths
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError
+# watchdog: exit 1 after 7 s, peak resident memory of the process tree 0.93 GB

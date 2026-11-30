@@ -1,0 +1,75 @@
+# Relaunch notes (state saved 2026-11-30, about 10:35 PST)
+
+All agents and compute jobs of the session were stopped on the owner's request; everything is committed and pushed on
+branch `claude/youthful-ride-a6dudi`. This file says what was running, what is unfinished, and how to resume.
+The full state of every front is `STATUS.md` (one row per write-up); every write-up has RESUME NOTES at its top.
+
+## Standing decisions of the owner
+
+* The **minimal projective resolution of the cup** is the deliverable; stable envelopes, gluing maps and whole branes are
+  not the main target (2026-11-30). Purpose: explicit derived functors; any explicit representative will do.
+* Conjecture H (front 07) is paused.
+* Sub-agents run on Opus, a few at a time, and save their write-ups incrementally. Nothing under `klrw/` is modified;
+  the PDF in `experiments/` stays untracked; work only on this branch.
+* Rules for agents: write only inside `proofs/`; no commits by agents; no package installs; no `_local` in file names
+  (git-ignored) and no `.c` files (git-ignored; keep C sources as `.txt`); every job above about 1 GB runs alone under
+  `python3 proofs/checks/22_watch.py --mem-gb N --timeout S --log LOG -- CMD`.
+
+## Where the mathematics stands (one line each; details in STATUS.md)
+
+* **Theorem (25, refereed, modulo cited literature):** for every simply-laced minuscule pair the minimal resolution of the
+  cup has length `2N`, is linear at every type and is self-dual.
+* **Construction (26):** the minimal resolution as the Koszul complex built from the indecomposable projectives, the
+  degree-1 maps and their degree-2 products; explicit complexes with `d² = 0` over the Laurent ring through `D_5 ω_5`
+  (20 108 summands). Its main theorem (26.12) is **under referee** (`R26b`, unfinished, see below).
+* **Terms (27):** the `Ext` polynomial of a type is the coefficient of `[P_T]` in the invariant vector — a theorem after
+  two repairs; that `[P_T]` is Lusztig's canonical basis is unproved for the non-cyclotomic algebra and verified in three
+  small cups only. Fixer unfinished (see below).
+* **Using it (28, not refereed):** loader and derived Hom / Tor from the minimal resolutions, equal to the brane in every
+  test; no braided invariant yet (`klrw`'s braiding functor needs `glue/patches.py` and Gurobi — owner's decision whether
+  agents may apply the patch).
+* **Geometric model (23):** conjectural; verified type by type through `sl_6 ω_3`; no threshold case complete.
+
+## What was running when the session was stopped
+
+1. **Referee `R26b`** (Theorem 26.12, Prop. 26.13, the `D_5 ω_5` complex) — stopped at 10:32 with its verdicts written
+   in `R26b_referee.md`: **Theorem 26.12 is a theorem (modulo the literature behind 25 Cor. 25.7 and the two cited inputs)
+   after six repairs; no step of the proof fails**; the sentence "no positivity needed" is false; the step from the
+   Laurent ring to a field was missing and is closed by the referee's Lemma R26b.2; Prop. 26.13 holds after minor fixes.
+   `D_5 ω_5` checked with the referee's own code: all counts, `d² = 0` exactly at 460 sampled sources, all 21 354 arrows,
+   all 1630 idempotents. **Unfinished:** `d²` at all sources and the independent rank / Koszul recomputation (12 of 40
+   product chunks done; killed) — resume commands in the RESUME NOTES of the report. **Next: a fixer for `R26b`** (the six
+   repairs; the missing §§10.3, 12′; the unreported failure of prediction P26.4 at `D_6 ω_6`, see item 3). Also from the
+   referee: the `sl_7 ω_3` terms hold only given self-dual simples; building its 1278 complement idempotents would remove
+   that condition.
+2. **Fixer for `R27`** (terms formula): Part A (text repairs) and Part B (a genuine canonical-basis computation for
+   `sl_6 ω_3`, the first case with complements) — state in the REVISION NOTES / RESUME NOTES of `27_terms_formula.md`.
+3. **Front 26, queued jobs** (no live agent; write-up §§8.3, 10.3 and a final status still to be filled in from the logs):
+   * exactness by the fibre criterion (`checks/26_fibre.py`): **`D_5 ω_1` done — 6 states, all exact, negative control
+     detected** (`26_logs/fibre_D5_w1.log`); **`sl_6 ω_2` done — 7 states, all exact** (`26_logs/fibre_A5_w2.log`);
+     `sl_6 ω_3` was killed 67 min into its run — rerun:
+     `python3 22_watch.py --mem-gb 6 --timeout 21600 --log 26_logs/fibre_A5_w3.log -- sage -python 26_fibre.py A5_w3 26_data/kosz26L_A5_w3.json.gz --states cup+random:1 --ncup 1 --seed 1 --neg`
+     (from `proofs/checks`). None of these results is entered in the write-up yet.
+   * **`D_6 ω_6` (half-spin): the type list came out incomplete.** `26_canon_fast.py` found 22 764 whole-state classes +
+     10 024 complements = 32 788, against 32 948 simples (160 missing; `26_logs/canonfast_D6_w6.log`), and the terms run
+     then stopped with "negative Ext coefficient: the types or the Cartan data are wrong" (`26_logs/thresh_D6_w6.log`).
+     So the complement algorithm does not find every type at this threshold case. Not analysed, not in the write-up.
+     **This is a new open problem, not a finished computation.** No `D_6 ω_6` terms exist.
+4. **Loader check of the whole `sl_6 ω_3` brane file** (`checks/22_batch_loadcheck_A5_w3.sh`): slices 0–5 of 8 passed
+   (7680 of 10 240 sources, no defect; `22_data/loadcheck_brane_A5_w3.jsonl`); slice 6 was killed in progress. Rerunning
+   the script skips the finished slices. Low priority (the builder's own check passed at all sources).
+
+## Not running, by decision
+
+* Whole `D_5 ω_5` brane: stopped on cost (22 §R2.5b); one component checkpointed.
+* `E_6 ω_1`, `sl_8 ω_4` terms: not started.
+
+## Suggested order on relaunch
+
+1. Resume `R26b`; then a fixer for it. Enter the fibre results and the `D_6 ω_6` failure into 26; referee 26 §§7–12 fully.
+2. Resume the `R27` fixer (canonical-basis test with complements); referee its result.
+3. Referee 28; decide on the braiding test (patch file).
+4. Diagnose the 160 missing `D_6 ω_6` types (second-level complements? a type with multiplicity in a state projective?).
+5. Open questions to the owner, still unanswered: whether the `_local` files force-added earlier should be renamed;
+   whether the Gelfand–Tsetlin zero-fibre description is a known or expected statement; whether agents may apply
+   `glue/patches.py`.
