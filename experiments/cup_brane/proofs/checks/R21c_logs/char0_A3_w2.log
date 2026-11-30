@@ -1,0 +1,5 @@
+# watchdog: python3 R21c_char0.py 22_data/brane_A3_w2.json.gz 21_data/r6_probe_A3_w2.json 268435399 | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 19:52:28
+brane brane_A3_w2.json.gz: 96 vertices, 457 entries, 56 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 96}
+  state 1/56: dim E_0 2, dim Ebar 2, rank_Q 2, rank_Fp 2  [0s]
+CHAR0 brane_A3_w2.json.gz: 56 vertex states; rank over Q (parameters 1, exact) = rank over F_268435399 at 56 of 56 states (differ at 0); author's sum_found m^2 = rank_Fp at 96 of 96 vertices; ranks by value {1: 32, 2: 24}; max |Gram entry| 2  [0s]
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

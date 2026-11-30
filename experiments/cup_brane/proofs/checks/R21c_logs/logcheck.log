@@ -1,0 +1,33 @@
+# watchdog: python3 R21c_logcheck.py | mem limit 6.0 GB | timeout 600 s | start 2026-11-29 19:43:46
+== D5_w1 (21_data/r6_missing_D5_w1_s23.json, label brane_D5_w1.json.gz): 1578 rows, 449 types (22 from blocks); footprint groups with different normalised survivors 0, with different normalised spans 0
+   brane summands 7390 (sum of per-vertex ranks 7390 over 2560 vertices), minimal 2854; sum m^2 over all vertices 7690
+   minimal model by h from 0: [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]; palindromic True; Euler characteristic -138
+   non-linear types: stored flag 0, recomputed from survivors 0; types with survivors in ONE h: 10 (of which a single summand: 10); types with no survivor: 0
+   offsets a - h of the linear types: {-1: 2, 0: 210, 1: 159, 2: 68, 3: 10}
+   cover type (probe W1 1 2 3 4 5 3 2 1 W1): Ext = [(0, 1), (2, 1), (4, 1), (6, 1), (8, 2), (10, 1), (12, 1), (14, 1), (16, 1)]
+== A5_w2 (21_data/r6_missing_A5_w2_s23.json, label brane_A5_w2.json.gz): 2188 rows, 561 types (4 from blocks); footprint groups with different normalised survivors 0, with different normalised spans 0
+   brane summands 11325 (sum of per-vertex ranks 11325 over 3840 vertices), minimal 4273; sum m^2 over all vertices 11803
+   minimal model by h from 0: [1, 15, 42, 118, 207, 367, 481, 619, 573, 619, 481, 367, 207, 118, 42, 15, 1]; palindromic True; Euler characteristic -203
+   non-linear types: stored flag 0, recomputed from survivors 0; types with survivors in ONE h: 15 (of which a single summand: 15); types with no survivor: 0
+   offsets a - h of the linear types: {0: 228, 1: 205, 2: 103, 3: 25}
+   cover type (probe W2 2 1 3 2 4 3 5 4 W4): Ext = [(0, 1), (2, 1), (4, 2), (6, 2), (8, 3), (10, 2), (12, 2), (14, 1), (16, 1)]
+== D5_w5 (21_data/r6_missing_D5_w5_532143253.json, label env_D5_5_532143253): 1702 rows, 354 types (75 from blocks); footprint groups with different normalised survivors 0, with different normalised spans 0
+   brane summands 4056 (sum of per-vertex ranks 4056 over 512 vertices), minimal 520; sum m^2 over all vertices 5940
+   minimal model by h from 0: [1, 19, 54, 77, 109, 109, 77, 54, 19, 1]; palindromic True; Euler characteristic 0
+   non-linear types: stored flag 0, recomputed from survivors 0; types with survivors in ONE h: 230 (of which a single summand: 230); types with no survivor: 0
+   offsets a - h of the linear types: {-2: 2, -1: 4, 0: 150, 1: 111, 2: 58, 3: 19, 4: 8, 5: 2}
+   cover type (probe 3 5 2 3 4 1 2 3 5 W5): Ext = [(0, 1)]
+== A5_w3 (21_data/r6_missing_A5_w3_321432543_s23.json, label env_A5_3_321432543): 1886 rows, 354 types (58 from blocks); footprint groups with different normalised survivors 0, with different normalised spans 0
+   brane summands 4056 (sum of per-vertex ranks 4056 over 512 vertices), minimal 520; sum m^2 over all vertices 5940
+   minimal model by h from 0: [1, 20, 45, 87, 107, 107, 87, 45, 20, 1]; palindromic True; Euler characteristic 0
+   non-linear types: stored flag 0, recomputed from survivors 0; types with survivors in ONE h: 230 (of which a single summand: 230); types with no survivor: 0
+   offsets a - h of the linear types: {-3: 1, -1: 1, 0: 141, 1: 113, 2: 67, 3: 21, 4: 7, 5: 3}
+   cover type (probe 3 4 5 2 3 4 1 2 3 W3): Ext = [(0, 1)]
+== triple-colour stacks D5_w5 vs A5_w3
+   per-vertex summand counts: multisets equal True; per-vertex sum m^2 multisets equal True
+   per-vertex counts equal at the same vertex index: 32 of 512
+   probe states overlap: 0 (D5 rows 1702, A5 rows 1886); footprints overlap: 32
+   distinct Ext shapes (up to t^z): D5 5, A5 4; equal multisets False
+   multiset of brane summands per type equal: True
+   multiset of minimal summands per type equal: True;  D5 {1: 230, 2: 102, 3: 2, 4: 20};  A5 {1: 230, 2: 102, 3: 2, 4: 20}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

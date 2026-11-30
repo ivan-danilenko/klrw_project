@@ -1,0 +1,15 @@
+# watchdog: python3 R21c_stackcheck.py R21c_logs/env_D5_w5_532143253.json.gz 21_data/r6_missing_D5_w5_532143253.json --p 2147483629 --seed 99 --top 8 | mem limit 6.0 GB | timeout 5400 s | start 2026-11-29 21:38:08
+brane env_D5_w5_532143253.json.gz: 512 vertices, 3240 entries, 512 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 512}
+TRACE RANKS at p = 2147483629 (referee's V'): equal to the author's sum m^2 at 512 of 512 vertices; totals 5940 vs 5940  [56s]
+author's new types: 75, found at 46 states; checking the 8 states with most new types (30 new types)
+  [1/8] state 3 5 3 W5 5 3 2 1 4 2: classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 6  [80s]
+  [2/8] state 5 4 W5 5 3 2 1 3 2 3: classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 15  [105s]
+  [3/8] state 3 5 4 W5 5 3 2 1 3 2: classes [1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 19  [107s]
+  [4/8] state 5 4 1 W5 5 3 2 3 2 3: classes [1, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2], decomposition ok True; author's new types reproduced so far 19  [131s]
+  [5/8] state 5 3 W5 5 3 2 1 4 2 3: classes [1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 22  [133s]
+  [6/8] state 3 5 3 4 3 5 W5 2 1 2: classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 25  [161s]
+  [7/8] state 3 4 W5 5 3 2 1 3 2 5: classes [1, 1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 29  [167s]
+  [8/8] state 3 2 3 1 2 W5 5 3 4 5: classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], decomposition ok True; author's new types reproduced so far 32  [237s]
+  of the 30 new types found by the author at these states, reproduced: 30
+STACKCHECK: author's new types reproduced 32 of 75; distinct stored types matched 61 (identical survivors 61, different 0); class probes matching NO stored type 0  [237s]
+# watchdog: exit 0 after 238 s, peak resident memory of the process tree 1.32 GB

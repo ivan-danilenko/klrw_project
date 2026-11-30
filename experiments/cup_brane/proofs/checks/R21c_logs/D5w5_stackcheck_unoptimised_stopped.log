@@ -1,0 +1,4 @@
+# watchdog: python3 R21c_stackcheck.py R21c_logs/env_D5_w5_532143253.json.gz 21_data/r6_missing_D5_w5_532143253.json --p 2147483629 --seed 99 | mem limit 6.0 GB | timeout 3300 s | start 2026-11-29 21:05:03
+brane env_D5_w5_532143253.json.gz: 512 vertices, 3240 entries, 512 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 512}
+TRACE RANKS at p = 2147483629 (referee's V'): equal to the author's sum m^2 at 512 of 512 vertices; totals 5940 vs 5940  [86s]
+author's new types: 75, found at 46 states

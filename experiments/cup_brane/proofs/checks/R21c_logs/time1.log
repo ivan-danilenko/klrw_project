@@ -1,0 +1,19 @@
+# watchdog: python3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/time1.py | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 19:46:26
+brane brane_D5_w1.json.gz: 2560 vertices, 33683 entries, 1408 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 2560}
+load 0.659156322479248
+1 2 3 3 1 W1 2 4 5 W1 (('b', 1), ('b', 2), ('b', 3), ('b', 3), ('b', 1), ('r', 1), ('b', 2), ('b', 4), ('b', 5), ('r', 1))
+probe time 0.5547571182250977 20
+spans equal False
+mine ((4, 5, 1), (6, 7, 2), (8, 9, 2), (10, 11, 2), (12, 13, 1)) theirs [(6, 7, 1), (8, 9, 1), (10, 11, 1)]
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/time1.py | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 19:46:42
+brane brane_D5_w1.json.gz: 2560 vertices, 33683 entries, 1408 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 2560}
+load 0.6546428203582764
+1 2 3 3 1 W1 2 4 5 W1 (('b', 1), ('b', 2), ('b', 3), ('b', 3), ('b', 1), ('r', 1), ('b', 2), ('b', 4), ('b', 5), ('r', 1))
+probe time 0.3807852268218994 20
+spans equal False
+mine ((4, 5, 1), (6, 7, 2), (8, 9, 2), (10, 11, 2), (12, 13, 1)) theirs [(6, 7, 1), (8, 9, 1), (10, 11, 1)]
+stored distinct normalised span sets 449
+my type is a stored type: True
+stored survivors [(4, 5, 1), (6, 7, 2), (8, 9, 2), (10, 11, 2), (12, 13, 1)] probe 2 1 W1 3 3 1 W1 2 5 4 None
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

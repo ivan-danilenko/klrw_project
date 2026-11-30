@@ -1,0 +1,6 @@
+# watchdog: python3 R21c_char0.py 22_data/brane_D4_w1_stored.json.gz 21_data/r6_probe_D4_w1.json 268435399 | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 19:52:28
+brane brane_D4_w1_stored.json.gz: 512 vertices, 4235 entries, 288 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 512}
+  state 1/288: dim E_0 8, dim Ebar 3, rank_Q 2, rank_Fp 2  [0s]
+  state 201/288: dim E_0 2, dim Ebar 2, rank_Q 2, rank_Fp 2  [0s]
+CHAR0 brane_D4_w1_stored.json.gz: 288 vertex states; rank over Q (parameters 1, exact) = rank over F_268435399 at 288 of 288 states (differ at 0); author's sum_found m^2 = rank_Fp at 512 of 512 vertices; ranks by value {1: 90, 2: 110, 3: 58, 4: 26, 6: 4}; max |Gram entry| 4  [0s]
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

@@ -1,0 +1,12 @@
+# watchdog: python3 R21c_char0.py 22_data/brane_D5_w1.json.gz 21_data/r6_missing_D5_w1_s23.json 134217689 | mem limit 6.0 GB | timeout 3600 s | start 2026-11-29 20:04:20
+brane brane_D5_w1.json.gz: 2560 vertices, 33683 entries, 1408 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 2560}
+  state 1/1408: dim E_0 11, dim Ebar 4, rank_Q 2, rank_Fp 2  [1s]
+  state 201/1408: dim E_0 4, dim Ebar 4, rank_Q 4, rank_Fp 4  [2s]
+  state 401/1408: dim E_0 2, dim Ebar 2, rank_Q 2, rank_Fp 2  [2s]
+  state 601/1408: dim E_0 2, dim Ebar 2, rank_Q 2, rank_Fp 2  [3s]
+  state 801/1408: dim E_0 9, dim Ebar 4, rank_Q 2, rank_Fp 2  [4s]
+  state 1001/1408: dim E_0 3, dim Ebar 3, rank_Q 3, rank_Fp 3  [4s]
+  state 1201/1408: dim E_0 71, dim Ebar 13, rank_Q 8, rank_Fp 8  [4s]
+  state 1401/1408: dim E_0 2, dim Ebar 2, rank_Q 2, rank_Fp 2  [6s]
+CHAR0 brane_D5_w1.json.gz: 1408 vertex states; rank over Q (parameters 1, exact) = rank over F_134217689 at 1408 of 1408 states (differ at 0); author's sum_found m^2 = rank_Fp at 2560 of 2560 vertices; ranks by value {1: 236, 2: 384, 3: 258, 4: 302, 5: 32, 6: 148, 8: 30, 12: 14, 20: 4}; max |Gram entry| 8  [6s]
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.16 GB

@@ -1,0 +1,32 @@
+# watchdog: python3 R21c_cert.py 22_data/brane_D4_w1_stored.json.gz --probes vertex --vwin --vblocks --compare 21_data/r6_probe_D4_w1.json --seed 7 --p 2147483629 | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 21:36:25
+R21c_cert: brane_D4_w1_stored.json.gz, p = 2147483629, seed 7, probes vertex
+brane brane_D4_w1_stored.json.gz: 512 vertices, 4235 entries, 288 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 512}
+  Groebner self-test (e_j * monomial -> 0, normal forms Artin, r <= 4): 0 failures
+  relations of README_FOR_PROVERS in V' (psi^2, dot-crossing, braid with constants), all 2-/3-strand states: 1248 tests, 0 failures
+  d^2 = 0 in the referee's representation V' (opposite colour order): 512 sources tested, 0 failures
+  grading of V' (q-degree of y^e in V_s = 2|e| + delta(s)): 60 elements, 0 violations
+  trace forms of Vbar' at 288 states: dim E_0 (basis count) max 34; dim Ebar max 6; rank tau values {1: 90, 2: 110, 3: 58, 4: 26, 6: 4}  [0s]
+  probe states: 288 (vertex states 288)
+  288 probes -> 107 distinct types (footprints); probes of one footprint with different survivors: 0  [7s]
+CERT [probes vertex]: 107 types (0 non-linear; 8 with survivors in a single h, 0 with none), brane summands 900 -> minimal 492, by h [1, 9, 23, 35, 67, 72, 78, 72, 67, 35, 23, 9, 1] (palindromic True); trace certificate sum m^2 = rank tau at 440 of 512 vertices, deficits at 72 (total 118), found > rank at 0
+  deficit vertices (v, deficit, state): [(12, 1, 'W1 1 4 2 1 W1 3 2'), (13, 1, 'W1 1 3 2 1 W1 4 2'), (17, 2, 'W1 1 2 4 1 W1 2 3'), (19, 2, 'W1 1 2 3 1 W1 2 4'), (33, 2, 'W1 1 4 1 W1 2 3 2'), (35, 2, 'W1 1 3 1 W1 2 4 2'), (38, 2, 'W1 1 2 1 W1 2 4 3'), (54, 2, 'W1 1 4 W1 1 2 3 2'), (55, 2, 'W1 1 3 W1 1 2 4 2'), (56, 2, 'W1 1 2 W1 1 2 4 3'), (86, 1, 'W1 1 4 2 1 W1 3 2'), (87, 1, 'W1 1 3 2 1 W1 4 2'), (91, 2, 'W1 1 2 4 1 W1 2 3'), (93, 2, 'W1 1 2 3 1 W1 2 4'), (97, 2, '1 W1 4 1 W1 2 3 2'), (99, 2, '1 W1 3 1 W1 2 4 2'), (102, 2, '1 W1 2 1 W1 2 4 3'), (107, 2, 'W1 1 4 1 W1 2 3 2'), (109, 2, 'W1 1 3 1 W1 2 4 2'), (112, 2, 'W1 1 2 1 W1 2 4 3')]
+  type offsets a - h (one per linear type): {0: 97, 1: 10}
+    [1] state W1 1 2 4 1 W1 2 3: deficit 8, classes [1, 1, 1], decomposition ok True, new types 2 (total 109)  [0s]
+    [2] state W1 1 3 W1 1 2 4 2: deficit 4, classes [1, 1, 1, 1], decomposition ok True, new types 2 (total 111)  [0s]
+    [3] state 2 4 2 1 W1 3 1 W1: deficit 4, classes [1, 1, 1, 1], decomposition ok True, new types 2 (total 113)  [0s]
+    [4] state W1 1 2 W1 1 2 4 3: deficit 3, classes [1, 1, 1], decomposition ok True, new types 1 (total 114)  [0s]
+    [5] state 4 3 2 1 W1 2 1 W1: deficit 3, classes [1, 1, 1], decomposition ok True, new types 1 (total 115)  [0s]
+    [6] state W1 1 4 W1 1 2 3 2: deficit 2, classes [1, 1, 1, 1], decomposition ok True, new types 1 (total 116)  [1s]
+    [7] state 2 4 3 2 1 W1 1 W1: deficit 2, classes [1, 1], decomposition ok True, new types 1 (total 117)  [1s]
+    [8] state 2 3 2 1 W1 4 1 W1: deficit 2, classes [1, 1, 1, 1], decomposition ok True, new types 1 (total 118)  [1s]
+    [9] state 1 W1 2 W1 1 2 4 3: deficit 2, classes [1, 1], decomposition ok True, new types 1 (total 119)  [1s]
+    [10] state 1 W1 2 1 W1 2 4 3: deficit 2, classes [1, 1, 1], decomposition ok True, new types 1 (total 120)  [1s]
+    [11] state 1 4 1 W1 2 3 2 W1: deficit 2, classes [1, 1, 1, 1], decomposition ok True, new types 1 (total 121)  [1s]
+    [12] state 1 3 1 W1 2 4 2 W1: deficit 2, classes [1, 1, 1, 1], decomposition ok True, new types 1 (total 122)  [1s]
+    [13] state 4 1 W1 2 W1 1 2 3: deficit 1, classes [1, 1], decomposition ok True, new types 1 (total 123)  [1s]
+    [14] state 3 1 W1 2 W1 1 2 4: deficit 1, classes [1, 1], decomposition ok True, new types 1 (total 124)  [1s]
+CERT [probes vertex + Vbar' blocks]: 124 types (0 non-linear; 8 with survivors in a single h, 0 with none), brane summands 1018 -> minimal 554, by h [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1] (palindromic True); trace certificate sum m^2 = rank tau at 512 of 512 vertices, deficits at 0 (total 0), found > rank at 0
+  type offsets a - h (one per linear type): {-1: 2, 0: 112, 1: 10}
+COMPARE with r6_probe_D4_w1.json: stored types 124, referee's types 124, common (identical normalised spans) 124, of which with identical survivors 124; only stored 0, only referee 0
+total 8s
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.05 GB

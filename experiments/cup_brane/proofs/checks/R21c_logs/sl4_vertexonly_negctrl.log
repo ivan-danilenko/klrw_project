@@ -1,0 +1,22 @@
+# watchdog: python3 R21c_cert.py 22_data/brane_A3_w2.json.gz --probes vertex --blocks | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 19:42:49
+R21c_cert: brane_A3_w2.json.gz, p = 1000000007, seed 4242, probes vertex
+brane brane_A3_w2.json.gz: 96 vertices, 457 entries, 56 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 96}
+  Groebner self-test (e_j * monomial -> 0, normal forms Artin, r <= 4): 0 failures
+  relations of README_FOR_PROVERS in V' (psi^2, dot-crossing, braid with constants), all 2-/3-strand states: 564 tests, 0 failures
+  d^2 = 0 in the referee's representation V' (opposite colour order): 96 sources tested, 0 failures
+  trace forms of Vbar' at 56 states: dim E_0 (basis count) max 5; dim Ebar max 2; rank tau values {1: 32, 2: 24}  [0s]
+  probe states: 56 (vertex states 56)
+  56 probes -> 32 distinct types (footprints); probes of one footprint with different survivors: 0  [0s]
+CERT [probes vertex]: 32 types (0 non-linear; 6 with survivors in a single h, 0 with none), brane summands 128 -> minimal 96, by h [1, 6, 10, 22, 18, 22, 10, 6, 1] (palindromic True); trace certificate sum m^2 = rank tau at 92 of 96 vertices, deficits at 4 (total 4), found > rank at 0
+  deficit vertices (v, deficit, state): [(35, 1, '1 2 W2 2 W2 3'), (64, 1, '3 1 2 W2 2 W2'), (83, 1, '2 1 2 W2 3 W2'), (84, 1, '3 1 2 W2 2 W2')]
+  type offsets a - h (one per linear type): {0: 32}
+  --blocks: 3 deficit states
+    state 1 2 W2 2 W2 3: dim E_0 2, 2 primitive idempotents (corner check), 0 unsplit; regular trace rank 2
+      NEW TYPE: brane summands 2, minimal [(3, 3, 1), (5, 5, 1)], offsets {0: 2} LINEAR
+    state 2 1 2 W2 3 W2: dim E_0 2, 2 primitive idempotents (corner check), 0 unsplit; regular trace rank 2
+    state 3 1 2 W2 2 W2: dim E_0 2, 2 primitive idempotents (corner check), 0 unsplit; regular trace rank 2
+      NEW TYPE: brane summands 2, minimal [(3, 3, 1), (5, 5, 1)], offsets {0: 2} LINEAR
+CERT [probes vertex + regular-representation blocks]: 34 types (0 non-linear; 6 with survivors in a single h, 0 with none), brane summands 132 -> minimal 100, by h [1, 6, 10, 24, 18, 24, 10, 6, 1] (palindromic True); trace certificate sum m^2 = rank tau at 96 of 96 vertices, deficits at 0 (total 0), found > rank at 0
+  type offsets a - h (one per linear type): {0: 34}
+total 0s
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

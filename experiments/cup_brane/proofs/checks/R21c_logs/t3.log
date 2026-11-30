@@ -1,0 +1,4 @@
+# watchdog: python3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/t3.py | mem limit 6.0 GB | timeout 600 s | start 2026-11-29 21:04:47
+brane env_D5_w5_532143253.json.gz: 512 vertices, 3240 entries, 512 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 512}
+rank tau 72 classes [1, 1, 1, 1, 3, 3, 3, 3, 4, 4] ok True 7.3s
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.27 GB

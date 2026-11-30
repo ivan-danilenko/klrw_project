@@ -1,0 +1,4 @@
+# watchdog: python3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/t4.py | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 21:36:33
+brane env_D5_w5_532143253.json.gz: 512 vertices, 3240 entries, 512 distinct states; inhomogeneous entries 0, degree inconsistencies 0; Delta_q - h values {0: 512}
+one block probe (class size 1): 56.6s, spans 163, survivors ((5, 10, 1),)
+# watchdog: exit 0 after 61 s, peak resident memory of the process tree 0.32 GB
