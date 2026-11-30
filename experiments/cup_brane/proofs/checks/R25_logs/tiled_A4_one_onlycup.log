@@ -1,0 +1,33 @@
+# watchdog: sage -python R25_tiled.py 5 --only-cup --maxdeg 12 | mem limit 4.0 GB | timeout 5400 s | start 2026-11-30 04:28:09
+[    0.0s] sl_5 (omega_1, omega_4), N = 4, params one, field QQ, maxdeg 12
+[    2.2s] 360 states; cocycle associative and homogeneous (2000 random checks each)
+[    2.2s] 31 classes of states (= indecomposable projectives up to shift)
+[    2.2s] Irr T^+: 5, Irr T^-: 5, both: [[('L', 1, 2, 3, 4, 'R')]]
+[    2.2s] (T1) cup L = simple of class [('L', 1, 2, 3, 4, 'R')]
+[   58.6s]   [L] P_1: 5 summands, (class, shift) = [(0, 1), (9, 1), (10, 1), (12, 1), (20, 1)]; kernel non-zero at 1999 (state, degree) pairs (deg <= 12)
+# watchdog: sage -python R25_tiled.py 5 --only-cup --maxdeg 10 | mem limit 4.0 GB | timeout 5400 s | start 2026-11-30 04:31:04
+[    0.0s] sl_5 (omega_1, omega_4), N = 4, params one, field QQ, maxdeg 10
+[    2.2s] 360 states; cocycle associative and homogeneous (2000 random checks each)
+[    2.2s] 31 classes of states (= indecomposable projectives up to shift)
+[    2.2s] Irr T^+: 5, Irr T^-: 5, both: [[('L', 1, 2, 3, 4, 'R')]]
+[    2.2s] (T1) cup L = simple of class [('L', 1, 2, 3, 4, 'R')]
+[   22.5s]   [L] P_1: 5 summands, (class, shift) = [(0, 1), (9, 1), (10, 1), (12, 1), (20, 1)]; kernel non-zero at 1639 (state, degree) pairs (deg <= 10)
+[  117.3s]   [L] P_2: 11 summands, (class, shift) = [(1, 2), (2, 2), (4, 2), (8, 2), (11, 2), (13, 2), (14, 2), (16, 2), (21, 2), (22, 2), (26, 2)]; kernel non-zero at 1440 (state, degree) pairs (deg <= 10)
+[  243.6s]   [L] P_3: 15 summands, (class, shift) = [(0, 3), (3, 3), (5, 3), (6, 3), (9, 3), (10, 3), (12, 3), (15, 3), (17, 3), (18, 3), (20, 3), (23, 3), (24, 3), (27, 3), (29, 3)]; kernel non-zero at 1284 (state, degree) pairs (deg <= 10)
+[  320.2s]   [L] P_4: 16 summands, (class, shift) = [(1, 4), (2, 4), (4, 4), (7, 4), (8, 4), (11, 4), (13, 4), (14, 4), (16, 4), (19, 4), (21, 4), (22, 4), (25, 4), (26, 4), (28, 4), (30, 4)]; kernel non-zero at 1080 (state, degree) pairs (deg <= 10)
+[  350.2s]   [L] P_5: 15 summands, (class, shift) = [(0, 5), (3, 5), (5, 5), (6, 5), (9, 5), (10, 5), (12, 5), (15, 5), (17, 5), (18, 5), (20, 5), (23, 5), (24, 5), (27, 5), (29, 5)]; kernel non-zero at 919 (state, degree) pairs (deg <= 10)
+[  359.1s]   [L] P_6: 11 summands, (class, shift) = [(1, 6), (2, 6), (4, 6), (8, 6), (11, 6), (13, 6), (14, 6), (16, 6), (21, 6), (22, 6), (26, 6)]; kernel non-zero at 611 (state, degree) pairs (deg <= 10)
+[  360.6s]   [L] P_7: 5 summands, (class, shift) = [(0, 7), (9, 7), (10, 7), (12, 7), (20, 7)]; kernel non-zero at 252 (state, degree) pairs (deg <= 10)
+[  360.8s]   [L] P_8: 1 summands, (class, shift) = [(8, 8)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[  360.8s] (T1) length 8 (2N = 8); linear: True; top = one P_L<2N>: True; multiplicities symmetric h <-> 2N-h by class: True
+[  360.8s]      totals by h: [1, 5, 11, 15, 16, 15, 11, 5, 1]
+[  363.9s]   [L] resolution certified at all 360 states: True
+[  363.9s] (T2) Ext^*(L, A e(t)) for every state t (fibre cohomology, index -h)
+[  366.4s]   [L] Ext(S, A e(t)) non-zero (fibre) at 1 of 360 states; predicted-zero violations: 0
+[  366.4s]      at L's state L 1 2 3 4 R: fibre cohomology {(-8, -8): 1, (-7, -6): 4, (-6, -4): 6, (-5, -2): 4, (-4, 0): 1} (Koszul pattern in h = 2N-N..2N expected)
+[  366.4s]      Koszul pattern expected at L's state: {(-8, -8): 1, (-7, -6): 4, (-6, -4): 6, (-5, -2): 4, (-4, 0): 1}; got {(-8, -8): 1, (-7, -6): 4, (-6, -4): 6, (-5, -2): 4, (-4, 0): 1}; match: True
+[  366.4s]      other states with non-zero Ext(L, A e(t)): 0 (prediction 0)
+[  366.4s] (T3) Corollary 25.3 for every simple killed by e_- (resp. e_+): Ext^*(S, A e(t)) = 0 for t leftmost (resp. rightmost) black
+[  366.4s] (T3) violations of Cor. 25.3: 0; wrong-side non-zero counts per simple: []
+[  366.4s] ALL PASS
+# watchdog: exit 0 after 371 s, peak resident memory of the process tree 2.20 GB

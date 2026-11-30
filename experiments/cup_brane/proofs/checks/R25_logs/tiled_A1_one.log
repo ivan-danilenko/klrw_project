@@ -1,0 +1,40 @@
+[    0.0s] sl_2 (omega_1, omega_1), N = 1, params one, field QQ, maxdeg 8
+[    0.0s] 3 states; cocycle associative and homogeneous (2000 random checks each)
+[    0.0s] 3 classes of states (= indecomposable projectives up to shift)
+[    0.0s] Irr T^+: 2, Irr T^-: 2, both: [[('L', 1, 'R')]]
+[    0.0s] (T1) cup L = simple of class [('L', 1, 'R')]
+[    0.1s]   [L] P_1: 2 summands, (class, shift) = [(0, 1), (2, 1)]; kernel non-zero at 10 (state, degree) pairs (deg <= 8)
+[    0.1s]   [L] P_2: 1 summands, (class, shift) = [(1, 2)]; kernel non-zero at 0 (state, degree) pairs (deg <= 8)
+[    0.1s] (T1) length 2 (2N = 2); linear: True; top = one P_L<2N>: True; multiplicities symmetric h <-> 2N-h by class: True
+[    0.1s]      totals by h: [1, 2, 1]
+[    0.1s]   [L] resolution certified at all 3 states: True
+[    0.1s] (T2) Ext^*(L, A e(t)) for every state t (fibre cohomology, index -h)
+[    0.1s]   [L] Ext(S, A e(t)) non-zero (fibre) at 1 of 3 states; predicted-zero violations: 0
+[    0.1s]      at L's state L 1 R: fibre cohomology {(-2, -2): 1, (-1, 0): 1} (Koszul pattern in h = 2N-N..2N expected)
+[    0.1s]      Koszul pattern expected at L's state: {(-2, -2): 1, (-1, 0): 1}; got {(-2, -2): 1, (-1, 0): 1}; match: True
+[    0.1s]      other states with non-zero Ext(L, A e(t)): 0 (prediction 0)
+[    0.1s] (T3) Corollary 25.3 for every simple killed by e_- (resp. e_+): Ext^*(S, A e(t)) = 0 for t leftmost (resp. rightmost) black
+[    0.1s]   [S1-] P_1: 2 summands, (class, shift) = [(0, 1), (2, 1)]; kernel non-zero at 10 (state, degree) pairs (deg <= 8)
+[    0.2s]   [S1-] P_2: 1 summands, (class, shift) = [(1, 2)]; kernel non-zero at 0 (state, degree) pairs (deg <= 8)
+[    0.2s]   [S1-] resolution certified at all 3 states: True
+[    0.2s]   [S1-] Ext(S, A e(t)) non-zero (fibre) at 1 of 3 states; predicted-zero violations: 0
+[    0.2s]   [S1-] class ['L 1 R']: pd = 2; Ext non-zero at 1 states (1 of them with leftmost strand red: the control); of these, 0 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    0.2s]   [S1-]   non-zero at: ['L 1 R']
+[    0.2s]   [S2-] P_1: 1 summands, (class, shift) = [(1, 1)]; kernel non-zero at 0 (state, degree) pairs (deg <= 8)
+[    0.2s]   [S2-] resolution certified at all 3 states: True
+[    0.2s]   [S2-] Ext(S, A e(t)) non-zero (fibre) at 2 of 3 states; predicted-zero violations: 0
+[    0.2s]   [S2-] class ['1 L R']: pd = 1; Ext non-zero at 2 states (2 of them with leftmost strand red: the control); of these, 1 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    0.2s]   [S2-]   non-zero at: ['L R 1', 'L 1 R']
+[    0.2s]   [S0+] P_1: 1 summands, (class, shift) = [(1, 1)]; kernel non-zero at 0 (state, degree) pairs (deg <= 8)
+[    0.2s]   [S0+] resolution certified at all 3 states: True
+[    0.2s]   [S0+] Ext(S, A e(t)) non-zero (fibre) at 2 of 3 states; predicted-zero violations: 0
+[    0.2s]   [S0+] class ['L R 1']: pd = 1; Ext non-zero at 2 states (2 of them with rightmost strand red: the control); of these, 1 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    0.2s]   [S0+]   non-zero at: ['L 1 R', '1 L R']
+[    0.2s]   [S1+] P_1: 2 summands, (class, shift) = [(0, 1), (2, 1)]; kernel non-zero at 10 (state, degree) pairs (deg <= 8)
+[    0.2s]   [S1+] P_2: 1 summands, (class, shift) = [(1, 2)]; kernel non-zero at 0 (state, degree) pairs (deg <= 8)
+[    0.2s]   [S1+] resolution certified at all 3 states: True
+[    0.2s]   [S1+] Ext(S, A e(t)) non-zero (fibre) at 1 of 3 states; predicted-zero violations: 0
+[    0.2s]   [S1+] class ['L 1 R']: pd = 2; Ext non-zero at 1 states (1 of them with rightmost strand red: the control); of these, 0 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    0.2s]   [S1+]   non-zero at: ['L 1 R']
+[    0.2s] (T3) violations of Cor. 25.3: 0; wrong-side non-zero counts per simple: [0, 1, 1, 0]
+[    0.2s] ALL PASS

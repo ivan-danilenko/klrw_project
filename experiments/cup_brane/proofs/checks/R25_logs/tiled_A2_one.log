@@ -1,0 +1,62 @@
+[    0.0s] sl_3 (omega_1, omega_2), N = 2, params one, field QQ, maxdeg 10
+[    0.0s] 12 states; cocycle associative and homogeneous (2000 random checks each)
+[    0.0s] 7 classes of states (= indecomposable projectives up to shift)
+[    0.0s] Irr T^+: 3, Irr T^-: 3, both: [[('L', 1, 2, 'R')]]
+[    0.0s] (T1) cup L = simple of class [('L', 1, 2, 'R')]
+[    0.2s]   [L] P_1: 3 summands, (class, shift) = [(0, 1), (3, 1), (5, 1)]; kernel non-zero at 52 (state, degree) pairs (deg <= 10)
+[    0.3s]   [L] P_2: 4 summands, (class, shift) = [(1, 2), (2, 2), (4, 2), (6, 2)]; kernel non-zero at 48 (state, degree) pairs (deg <= 10)
+[    0.4s]   [L] P_3: 3 summands, (class, shift) = [(0, 3), (3, 3), (5, 3)]; kernel non-zero at 37 (state, degree) pairs (deg <= 10)
+[    0.5s]   [L] P_4: 1 summands, (class, shift) = [(2, 4)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    0.5s] (T1) length 4 (2N = 4); linear: True; top = one P_L<2N>: True; multiplicities symmetric h <-> 2N-h by class: True
+[    0.5s]      totals by h: [1, 3, 4, 3, 1]
+[    0.5s]   [L] resolution certified at all 12 states: True
+[    0.5s] (T2) Ext^*(L, A e(t)) for every state t (fibre cohomology, index -h)
+[    0.6s]   [L] Ext(S, A e(t)) non-zero (fibre) at 1 of 12 states; predicted-zero violations: 0
+[    0.6s]      at L's state L 1 2 R: fibre cohomology {(-4, -4): 1, (-3, -2): 2, (-2, 0): 1} (Koszul pattern in h = 2N-N..2N expected)
+[    0.6s]      Koszul pattern expected at L's state: {(-4, -4): 1, (-3, -2): 2, (-2, 0): 1}; got {(-4, -4): 1, (-3, -2): 2, (-2, 0): 1}; match: True
+[    0.6s]      other states with non-zero Ext(L, A e(t)): 0 (prediction 0)
+[    0.6s] (T3) Corollary 25.3 for every simple killed by e_- (resp. e_+): Ext^*(S, A e(t)) = 0 for t leftmost (resp. rightmost) black
+[    0.7s]   [S2-] P_1: 3 summands, (class, shift) = [(0, 1), (3, 1), (5, 1)]; kernel non-zero at 52 (state, degree) pairs (deg <= 10)
+[    0.8s]   [S2-] P_2: 4 summands, (class, shift) = [(1, 2), (2, 2), (4, 2), (6, 2)]; kernel non-zero at 48 (state, degree) pairs (deg <= 10)
+[    0.9s]   [S2-] P_3: 3 summands, (class, shift) = [(0, 3), (3, 3), (5, 3)]; kernel non-zero at 37 (state, degree) pairs (deg <= 10)
+[    1.0s]   [S2-] P_4: 1 summands, (class, shift) = [(2, 4)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    1.0s]   [S2-] resolution certified at all 12 states: True
+[    1.0s]   [S2-] Ext(S, A e(t)) non-zero (fibre) at 1 of 12 states; predicted-zero violations: 0
+[    1.0s]   [S2-] class ['L 1 2 R']: pd = 4; Ext non-zero at 1 states (1 of them with leftmost strand red: the control); of these, 0 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    1.0s]   [S2-]   non-zero at: ['L 1 2 R']
+[    1.1s]   [S5-] P_1: 3 summands, (class, shift) = [(2, 1), (4, 1), (6, 1)]; kernel non-zero at 56 (state, degree) pairs (deg <= 10)
+[    1.2s]   [S5-] P_2: 3 summands, (class, shift) = [(0, 2), (3, 2), (5, 2)]; kernel non-zero at 45 (state, degree) pairs (deg <= 10)
+[    1.2s]   [S5-] P_3: 1 summands, (class, shift) = [(2, 3)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    1.3s]   [S5-] resolution certified at all 12 states: True
+[    1.3s]   [S5-] Ext(S, A e(t)) non-zero (fibre) at 2 of 12 states; predicted-zero violations: 0
+[    1.3s]   [S5-] class ['1 L 2 R', '1 2 L R']: pd = 3; Ext non-zero at 2 states (2 of them with leftmost strand red: the control); of these, 1 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    1.3s]   [S5-]   non-zero at: ['L R 2 1', 'L 1 2 R']
+[    1.3s]   [S6-] P_1: 2 summands, (class, shift) = [(3, 1), (5, 1)]; kernel non-zero at 49 (state, degree) pairs (deg <= 10)
+[    1.4s]   [S6-] P_2: 1 summands, (class, shift) = [(2, 2)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    1.4s]   [S6-] resolution certified at all 12 states: True
+[    1.4s]   [S6-] Ext(S, A e(t)) non-zero (fibre) at 3 of 12 states; predicted-zero violations: 0
+[    1.4s]   [S6-] class ['2 1 L R']: pd = 2; Ext non-zero at 3 states (3 of them with leftmost strand red: the control); of these, 2 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    1.4s]   [S6-]   non-zero at: ['L R 1 2', 'L 1 R 2', 'L 1 2 R']
+[    1.5s]   [S0+] P_1: 3 summands, (class, shift) = [(1, 1), (2, 1), (4, 1)]; kernel non-zero at 56 (state, degree) pairs (deg <= 10)
+[    1.6s]   [S0+] P_2: 3 summands, (class, shift) = [(0, 2), (3, 2), (5, 2)]; kernel non-zero at 45 (state, degree) pairs (deg <= 10)
+[    1.6s]   [S0+] P_3: 1 summands, (class, shift) = [(2, 3)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    1.6s]   [S0+] resolution certified at all 12 states: True
+[    1.6s]   [S0+] Ext(S, A e(t)) non-zero (fibre) at 2 of 12 states; predicted-zero violations: 0
+[    1.6s]   [S0+] class ['L R 1 2', 'L 1 R 2']: pd = 3; Ext non-zero at 2 states (2 of them with rightmost strand red: the control); of these, 1 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    1.6s]   [S0+]   non-zero at: ['L 1 2 R', '2 1 L R']
+[    1.7s]   [S1+] P_1: 2 summands, (class, shift) = [(0, 1), (3, 1)]; kernel non-zero at 49 (state, degree) pairs (deg <= 10)
+[    1.8s]   [S1+] P_2: 1 summands, (class, shift) = [(2, 2)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    1.8s]   [S1+] resolution certified at all 12 states: True
+[    1.8s]   [S1+] Ext(S, A e(t)) non-zero (fibre) at 3 of 12 states; predicted-zero violations: 0
+[    1.8s]   [S1+] class ['L R 2 1']: pd = 2; Ext non-zero at 3 states (3 of them with rightmost strand red: the control); of these, 2 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    1.8s]   [S1+]   non-zero at: ['L 1 2 R', '1 L 2 R', '1 2 L R']
+[    1.8s]   [S2+] P_1: 3 summands, (class, shift) = [(0, 1), (3, 1), (5, 1)]; kernel non-zero at 52 (state, degree) pairs (deg <= 10)
+[    1.9s]   [S2+] P_2: 4 summands, (class, shift) = [(1, 2), (2, 2), (4, 2), (6, 2)]; kernel non-zero at 48 (state, degree) pairs (deg <= 10)
+[    2.0s]   [S2+] P_3: 3 summands, (class, shift) = [(0, 3), (3, 3), (5, 3)]; kernel non-zero at 37 (state, degree) pairs (deg <= 10)
+[    2.1s]   [S2+] P_4: 1 summands, (class, shift) = [(2, 4)]; kernel non-zero at 0 (state, degree) pairs (deg <= 10)
+[    2.1s]   [S2+] resolution certified at all 12 states: True
+[    2.1s]   [S2+] Ext(S, A e(t)) non-zero (fibre) at 1 of 12 states; predicted-zero violations: 0
+[    2.1s]   [S2+] class ['L 1 2 R']: pd = 4; Ext non-zero at 1 states (1 of them with rightmost strand red: the control); of these, 0 have the OTHER outer strand black (wrong-side control: the side in Cor. 25.3 matters iff some are non-zero)
+[    2.1s]   [S2+]   non-zero at: ['L 1 2 R']
+[    2.1s] (T3) violations of Cor. 25.3: 0; wrong-side non-zero counts per simple: [0, 1, 2, 1, 2, 0]
+[    2.1s] ALL PASS

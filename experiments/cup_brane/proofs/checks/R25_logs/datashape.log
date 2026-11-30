@@ -1,0 +1,16 @@
+top_A3_w2.json: N=4, types=34, length=8 (2N=8), totals by h=[1, 6, 10, 24, 18, 24, 10, 6, 1]
+   bottom=[(28, 1)], top=[(28, 1)], types not linear up to one shift=0, types with table offset != 0 (normalisation c_T): {}, types violating h<->2N-h symmetry=[]
+   PASS
+top_A4_w2.json: N=6, types=143, length=12 (2N=12), totals by h=[1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1]
+   bottom=[(133, 1)], top=[(133, 1)], types not linear up to one shift=0, types with table offset != 0 (normalisation c_T): {42: -1, 46: 1}, types violating h<->2N-h symmetry=[]
+   PASS
+top_D4_w1.json: N=6, types=124, length=12 (2N=12), totals by h=[1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1]
+   bottom=[(116, 1)], top=[(116, 1)], types not linear up to one shift=0, types with table offset != 0 (normalisation c_T): {0: -1, 2: 1, 4: -1, 19: 1, 30: 1, 62: 1}, types violating h<->2N-h symmetry=[]
+   PASS
+r8_types_A5_w3.json: N=9, types=1120, length=18, totals=[1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]
+   bottom=[(358, 1, [[0, 0, 1]])], top=[(358, 1, [[18, 18, 1]])]
+   types with selfdual_shift None: 0; non-linear in sd normalisation: 0; types violating h<->2N-h symmetry: 0 []
+   PASS
+minres_A3_w2.json: length 8; types at h=0: [28]; at h=8: [28]; states: ['W2 V2 V3 V1 V2 W2', 'W2 V2 V1 V3 V2 W2']
+   PASS
+ALL PASS
