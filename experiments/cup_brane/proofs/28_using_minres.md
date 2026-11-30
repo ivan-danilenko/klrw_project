@@ -60,6 +60,15 @@
   164 s); log kept as `28_logs/extw_D4_w1_supp_minres_v1_stopped_j0.log` (all `j ∈ [−16, −1]` finished there, P28.3 pattern).
   **Round 5 running** (`checks/28_batch_round5.sh`, prints ROUND5_DONE in `28_logs/batch_round5.out`): same runs with
   `j ≤ −2` (D_4) / `j ≤ −4` (sl_5), Tor `j ∈ [−4, 10]`; data `28_data/ext_D4_A4_wide.jsonl`, logs `28_logs/extw_*.log`.
+* 10:04 round 5, first two runs: D_4 ω_1 at `W1 1 2 3 4 2 1 W1`, `j ∈ [−16, −2]`: minimal and brane both `Ext^12_{−12} = κ`
+  only (minimal: chain dim 16 331, 185 s, 1.13 GB; brane: 25 917, 257 s, 2.06 GB). Remaining runs going.
+* 10:17 **round 5 done; P28.3, P28.4 hold for D_4 ω_1 and sl_5 ω_2** (§3.5 written): support / second support / inside /
+  outside states, random point, Tor; minimal = brane at both support states (sl_5: minimal 36 s, brane 421 s).
+  10:15 queued round 6 (`checks/28_batch_round6.sh`: sl_5 support state, slices `j = −3, −2`, minimal and brane; logs
+  `28_logs/extw_A4_w2_supp_*_j-3-2.log`); if it does not finish, §3.5 stands with `j ≤ −4` for sl_5.
+* 10:27 round 6: minimal resolution, sl_5 support state, `j = −3, −2`: 0 (593 s, 1.27 GB; added to §3.5). The brane slice
+  (expected ≫ 10 min, the brane being 12× slower on sl_5) was stopped by me (`…_brane_j-3-2_stopped.log`). **Nothing of mine
+  runs any more.** Final report sent after this note.
 
 ## 0. Predictions (recorded 2026-11-30 09:13:47, before any Hom / Ext computation of this front)
 
@@ -253,6 +262,31 @@ and up to 14 in `P_8`; it is a finite check, not a proof of vanishing for all `j
 **P28.4 holds**: in these windows `e_uP_•` is exact except `H_0 = e_uL`, for the minimal resolution and the brane alike.
 (This is a direct, degree-wise exactness check of the stored complex, independent of 26's coinvariant / fibre criteria.)
 
+### 3.5 D_4 ω_1 and sl_5 ω_2: `Ext^*(L, Ae_u)` and `Tor_*(e_uA, L)` (P28.3, P28.4; `2N = 12`) [computed; `28_data/ext_D4_A4_wide.jsonl`, `28_logs/extw_*.log`, batch `checks/28_batch_round5.sh`]
+
+Prediction (P28.3): `κ` at `(h, j) = (12, −12)` at support states, 0 elsewhere; (P28.4) `H_0 = κ` at `j = 0` at support states.
+Windows end at `j = −2` (D_4) / `−4` (sl_5): the slice `j = 0` of D_4 ω_1 did not finish in 6 min at 2 GB and was stopped
+(`…_v1_stopped_j0.log`, all `j ≤ −1` of that run as predicted).
+
+| case, `u` | kind | complex | window | non-zero cohomology | chain dim. | time, peak RSS |
+|---|---|---|---|---|---|---|
+| D_4 ω_1 `W1 1 2 3 4 2 1 W1` | support | minimal (26L) | `Ext`, `[−16, −2]` | `Ext^12_{−12} = κ` only | 16 331 | 185 s, 1.13 GB |
+| same | support | **brane** (`stored`) | `[−16, −2]` | `Ext^12_{−12} = κ` only | 25 917 | 257 s, 2.06 GB |
+| same | support | minimal, random point | `[−16, −4]` | `Ext^12_{−12} = κ` only | 4 607 | 28 s |
+| D_4 ω_1 `W1 1 2 4 3 2 1 W1` | support | minimal | `[−16, −4]` | `Ext^12_{−12} = κ` only | 4 607 | 25 s |
+| D_4 ω_1 `W1 2 1 3 4 2 1 W1` | inside, not in supp `L` | minimal | `[−16, −2]` | 0 | 9 678 | 88 s |
+| D_4 ω_1 `1 W1 2 3 4 2 1 W1` | black left of `W_L` | minimal | `[−16, −2]` | 0 | 6 824 | 40 s |
+| sl_5 ω_2 `W2 2 1 3 2 4 3 W3` | support | minimal (26) | `[−16, −4]` | `Ext^12_{−12} = κ` only | 5 521 | 36 s, 0.58 GB |
+| same, slices `j = −3, −2` (round 6) | support | minimal | `[−3, −2]` | 0 | 14 164 | 593 s, 1.27 GB |
+| same | support | **brane** (`canon`) | `[−16, −4]` | `Ext^12_{−12} = κ` only | 8 615 | 421 s, 0.65 GB |
+| sl_5 ω_2 `W2 1 2 3 2 4 3 W3` | inside, not in supp `L` | minimal | `[−16, −4]` | 0 | 2 980 | 15 s |
+| sl_5 ω_2 `2 W2 1 3 2 4 3 W3` | black left of `W_L` | minimal | `[−16, −4]` | 0 | 1 980 | 9 s |
+| D_4 ω_1 `W1 1 2 3 4 2 1 W1` | support | minimal | `Tor`, `[−4, 10]` | `H_0 = κ` at `j = 0` only | 16 331 | 33 s |
+| sl_5 ω_2 `W2 2 1 3 2 4 3 W3` | support | minimal | `Tor`, `[−4, 10]` | `H_0 = κ` at `j = 0` only | 19 685 | 49 s |
+
+**P28.3 and P28.4 hold for D_4 ω_1 and sl_5 ω_2** in every degree computed; minimal resolution = brane at both support
+states; the adapter identity `H(P^st) = H(P) ⊕ Q` holds at every `(h, j)` of every run.
+
 ## 4. Knot-homology functors: what klrw offers, what runs here, what the minimal resolution needs (Task 3)
 
 ### 4.1 How klrw computes link homology [read in `klrw/` (read-only)]
@@ -354,7 +388,7 @@ homotopy idempotents), which klrw does not have.
 | minimal: indecomposable summands / entries | 100 / 432 | 554 / 3888 | 692 / 4847 | 2854 / 27 217 | 4273 / 43 054 | 12 366 / 170 887 | 20 108 / 318 706 |
 | `Ext(L, L)` (load + compute), brane / minimal | 0.7 / 0.6 s | 0.8 / 0.7 s | 0.8 / 0.8 s | 1.3 / 1.0 s | 2.0 / 1.4 s | 6.2 / 3.7 s | — / 6.7 s (1.16 GB) |
 | `Hom(cup, cap)` in klrw, brane / minimal (adapter) | 1.2 / 0.4 s | 27.5 / 10 s | 35.9 / 12.7 s | brane export killed at 4 GB (R22) / **169 s, 2.13 GB** | not attempted / **231 s, 2.67 GB** | — | — |
-| `Ext(L, Ae_u)`, `j ∈ [−12, 6]`, sl_4: chain dim., time, brane / minimal | 15 351, 19 s / 12 409, 23 s | §3.3 | §3.3 | — | — | — | — |
+| `Ext(L, Ae_u)` at a support state: chain dim., time, brane / minimal | 15 351, 19 s / 12 409, 23 s (`j ≤ 6`) | 25 917, 257 s, 2.06 GB / 16 331, 185 s, 1.13 GB (`j ≤ −2`) | 8 615, 421 s / 5 521, 36 s (`j ≤ −4`) | — | — | — | — |
 
 The D_5 ω_1 and sl_6 ω_2 cells of the klrw row (`28_logs/klrw_export_{D5_w1,A5_w2}.log`): the whole minimal resolution is built as klrw's `KLRWPerfectComplex` (its constructor re-checks `d² = 0` with klrw's own matrix products, over the polynomial ring after the rescaling of §2) and klrw's `Hom(cup, cap)` gives `H^*(Q^8)`, `H^*(Gr(2,6))` — as far as 22 §4 records, the first klrw export of these two cups (22's D_5 ω_1 brane export died at 4 GB; sl_6 ω_2 was not attempted).
 
@@ -452,8 +486,9 @@ Cor. 25.7 (theorem modulo the cited literature, R25).
 * P28.2 (§3.2): `Ext^*(L, L) = H^*(G/P_ω)` for sl_4 ω_2, D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2, sl_6 ω_3, D_5 ω_5 (the last
   with no brane in existence), equal to the branes' values where they exist. **Holds.**
 * P28.3 (§3.3): `Ext^*(L, Ae_u)` degree by degree — sl_4 ω_2 at 6 states, `j ∈ [−12, 6]`, minimal = brane; D_4 ω_1 and
-  sl_5 ω_2 at support / inside / outside states (§3.5). **Holds** in every degree computed.
-* P28.4 (§3.4): `Tor_*(e_uA, L)`, sl_4 ω_2 (`j ∈ [−6, 16]`), minimal = brane: exact except `H_0 = e_uL`. **Holds.**
+  sl_5 ω_2 at support (minimal and brane) / inside / outside states (§3.5). **Holds** in every degree computed.
+* P28.4 (§§3.4–3.5): `Tor_*(e_uA, L)`, sl_4 ω_2 (`j ∈ [−6, 16]`, minimal = brane), D_4 ω_1 and sl_5 ω_2 (`j ∈ [−4, 10]`):
+  exact except `H_0 = e_uL`. **Holds.**
 * Adapter identity `H(P^st) = H(P) ⊕ Q` at every degree computed (§3.3); klrw's own unknot and unlink on the minimal
   resolution = on the brane (§4.3).
 * **No mismatch between the minimal resolution and the brane anywhere.**
@@ -470,3 +505,11 @@ Cor. 25.7 (theorem modulo the cited literature, R25).
 
 **Process note.** One run (09:28, klrw `P^st @ P^st` for sl_4 ω_2) was started outside the watchdog by mistake and killed by
 me at 3.7 GB; everything else above 1 GB ran alone under `22_watch.py`.
+
+**Scripts and data of this front** (all in `proofs/checks/`): `28_load.py` (loader, checks, klrw export), `28_hom.py` (Hom /
+tensor with idempotent summands; E-brane, `Ae_u`, `e_uA`; klrw route + adapter), `28_extLL.py` (Ext(L, L), large files),
+`28_klrw_unknot.py` (klrw's unknot / unlink on both inputs), `28_braidsize.py` (sizes of klrw's braided complexes),
+`28_env.py` (what klrw can do here); batches `28_batch_A3.sh`, `28_batch_extLL.sh`, `28_batch_unlink.sh`,
+`28_batch_ext_D4_A4.sh`, `28_batch_round{2,3,5,6}.sh` (`28_batch_round4.sh`: stopped and superseded by round 5); data
+`28_data/*.jsonl` (one JSON record per run: homology by degree, chain dimensions, adapter check, time, products); logs
+`28_logs/`.

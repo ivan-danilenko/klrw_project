@@ -1,0 +1,20 @@
+# watchdog: sage -python 28_hom.py 26_data/kosz26L_D4_w1.json.gz proj 1 W1 2 3 4 2 1 W1 --jmin -16 --jmax -2 --json 28_data/ext_D4_A4_wide.jsonl | mem limit 4.0 GB | timeout 7200 s | start 2026-11-30 10:05:59
+[    0.0s] kosz26L_D4_w1.json.gz: {"case": "D4_w1", "kind": "minres", "summands": 554, "entries": 3888, "terms": 3888, "nontrivial_idempotents": 372, "by_h": [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1], "types": 124}
+[    0.4s] parameter point: all 1
+[    0.4s]   j = -16: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.1s, 0 products]
+[    0.5s]   j = -15: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.5s]   j = -14: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.5s]   j = -13: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.5s]   j = -12: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 0 products]
+[    0.5s]   j = -11: chain dims {11: 1, 12: 1} -> homology {} | state complex P^st: {10: 12, 11: 7} = P {} + Q {10: 12, 11: 7}: OK [0.0s, 51 products]
+[    0.5s]   j = -10: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 51 products]
+[    0.7s]   j =  -9: chain dims {9: 1, 10: 8, 11: 15, 12: 8} -> homology {} | state complex P^st: {8: 32, 9: 14, 10: 100, 11: 49} = P {} + Q {8: 32, 9: 14, 10: 100, 11: 49}: OK [0.1s, 586 products]
+[    0.7s]   j =  -8: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 586 products]
+[    1.8s]   j =  -7: chain dims {7: 2, 8: 14, 9: 40, 10: 79, 11: 85, 12: 34} -> homology {} | state complex P^st: {6: 32, 7: 32, 8: 280, 9: 95, 10: 428, 11: 189} = P {} + Q {6: 32, 7: 32, 8: 280, 9: 95, 10: 428, 11: 189}: OK [1.2s, 3963 products]
+[    1.8s]   j =  -6: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 3963 products]
+[    8.3s]   j =  -5: chain dims {5: 2, 6: 17, 7: 68, 8: 177, 9: 291, 10: 370, 11: 307, 12: 104} -> homology {} | state complex P^st: {4: 32, 5: 32, 6: 280, 7: 240, 8: 1240, 9: 365, 10: 1308, 11: 539} = P {} + Q {4: 32, 5: 32, 6: 280, 7: 240, 8: 1240, 9: 365, 10: 1308, 11: 539}: OK [6.5s, 18750 products]
+[    8.4s]   j =  -4: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.0s, 18750 products]
+[   40.3s]   j =  -3: chain dims {3: 1, 4: 14, 5: 68, 6: 215, 7: 504, 8: 916, 9: 1175, 10: 1196, 11: 852, 12: 259} -> homology {} | state complex P^st: {2: 12, 3: 14, 4: 280, 5: 240, 6: 1240, 7: 976, 8: 3880, 9: 1045, 10: 3248, 11: 1274} = P {} + Q {2: 12, 3: 14, 4: 280, 5: 240, 6: 1240, 7: 976, 8: 3880, 9: 1045, 10: 3248, 11: 1274}: OK [31.9s, 66390 products]
+[   40.3s]   j =  -2: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.1s, 66390 products]
+[   40.3s] Ext^h(L, A e_u)_j at u = 1 W1 2 3 4 2 1 W1, j in [-16, -2]: non-zero only at {}; total chain dimension 6824; adapter P^st = P + Q at every j: True [40.0s, 66390 klrw products]
+# watchdog: exit 0 after 44 s, peak resident memory of the process tree 0.61 GB
