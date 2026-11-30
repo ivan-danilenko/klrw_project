@@ -1,0 +1,4 @@
+r6_probe_A3_w2.json: 34 types (distinct footprints with surviving summands)
+matched 34 types to distinct model components (duplicates 0, unmatched 0, non-linear rows 0)
+P1 Euler test per (type, envelope): 204 agree, 0 disagree
+sum_{T,a} |chi_k(T,a)| per envelope: {'12': 16, '13': 17, '23': 17, '14': 17, '24': 17, '34': 16}; total 100

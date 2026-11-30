@@ -1,0 +1,19 @@
+# watchdog: sage -python 21_probe.py env A 3 2 2 --probes near --near2 --tracecert --json 23_data/onered_A3_2.json | mem limit 8.0 GB | timeout 900 s | start 2026-11-29 17:39:20
+word 2 (A3, red 2): 2 vertices, 1 components, non-divisible 0; Delta_q - h values {0: 2}
+setup 0s
+extra probes at distance one: 0
+extra probes at distance two: 0
+vertex states 2, commutation classes (probes) 2
+  probe   1/2 2 W2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(0, 0, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe   2/2 W2 2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(1, 1, 1)]; offsets {0: 1} LINEAR  [0s]
+  CERTIFICATE dim(e_v A e_v)_0 = sum_T mult * dim span: equality at 2 of 2 vertices; total deficit 0; worst []
+env_A3_2_2: 2 probes, 0 with more than one surviving offset (non-linear)
+  distinct probe types (by footprint in the brane): 2; their summands in the brane 2, in the minimal model 2
+  Ext polynomials of the distinct probe types: t^h0 * [(h - h0, mult)] : count
+     t^0 [(0, 1)] : 1
+     t^1 [(0, 1)] : 1
+trace certificate: 2 vertex states, 2 commutation classes; dim Vbar = 1
+  state 1/2 W2 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 0s]
+TRACE CERTIFICATE env_A3_2_2: sum_found m^2 = dim E_0/rad at 2 of 2 vertices; vertices with a deficit 0 (total deficit 0); inconsistent (found > rank) 0
+total 0s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

@@ -11,6 +11,9 @@ Probe families (commutation classes, minus the classes already probed in CERT.js
   mirror  the images sigma(t) of the probes t of CERT.json, sigma = reverse the word and apply the diagram automorphism
           that exchanges the two red strands (type A: c -> n+1-c, W_k -> W_{n+1-k}; type D omega_1: identity).
 Each probe gives one type T(t) with its Ext polynomial and its envelope set (spans).  Output rows in the format of 21.
+[After R23 (R8):] 21_probe.py was being edited by another agent during the 16:44 run; the exact version used is not
+recoverable.  At the R23 revision (2026-11-29) its sha256 begins 60c0d0414445b118; rerunning with that version reproduces
+the stored rows only if the probe code path (Probe.run, canon_class) was unchanged, which was not checked.
 """
 import os
 import sys

@@ -1,0 +1,15 @@
+# watchdog: sage -python 23_gtchart.py A 2 4 34 | mem limit 8.0 GB | timeout 900 s | start 2026-11-29 17:40:34
+A_2_4_34: chart of dimension 8 (4 base: 4 repelling, 0 attracting), 4 equations
+minimal primes: 15 [0s]
+components of dimension 4 (Lagrangian) through p: 15
+  dim K 0 smooth at p: 1
+  dim K 1 smooth at p: 4
+  dim K 2 smooth at p: 4
+  dim K 3 SINGULAR at p: 1
+  dim K 3 smooth at p: 4
+  dim K 4 smooth at p: 1
+by dim K (all): [1, 4, 4, 5, 1]
+by dim K (smooth at p): [1, 4, 4, 4, 1]
+  singular: dim K 3, jac rank 0, K = ['a0_1*a1_0 - a0_0*a1_1']
+total 0s
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB

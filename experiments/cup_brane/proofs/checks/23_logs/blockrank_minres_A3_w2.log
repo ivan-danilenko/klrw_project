@@ -1,0 +1,3 @@
+types 0 <-> 1 swapped (R23 2.2). multiplicities (type, h): 86 compared, 0 differ []
+components: 440; outside the arrow blocks of the Koszul complex: 0
+blocks with fewer distinct rows/columns of non-zero entries than the Koszul rank: 0 of 376

@@ -1,0 +1,27 @@
+# watchdog: sage -python 23_gtchart.py A 2 5 45 | mem limit 8.0 GB | timeout 900 s | start 2026-11-29 17:40:41
+A_2_5_45: chart of dimension 12 (6 base: 6 repelling, 0 attracting), 6 equations
+minimal primes: 55 [1s]
+components of dimension 6 (Lagrangian) through p: 55
+  dim K 0 smooth at p: 1
+  dim K 1 smooth at p: 6
+  dim K 2 smooth at p: 9
+  dim K 3 SINGULAR at p: 3
+  dim K 3 smooth at p: 14
+  dim K 4 SINGULAR at p: 3
+  dim K 4 smooth at p: 9
+  dim K 5 SINGULAR at p: 3
+  dim K 5 smooth at p: 6
+  dim K 6 smooth at p: 1
+by dim K (all): [1, 6, 9, 17, 12, 9, 1]
+by dim K (smooth at p): [1, 6, 9, 14, 9, 6, 1]
+  singular: dim K 5, jac rank 0, K = ['a0_1*a1_0 - a0_0*a1_1']
+  singular: dim K 4, jac rank 1, K = ['a2_0', 'a0_1*a1_0 - a0_0*a1_1']
+  singular: dim K 5, jac rank 0, K = ['a0_1*a2_0 - a0_0*a2_1']
+  singular: dim K 5, jac rank 0, K = ['a1_1*a2_0 - a1_0*a2_1']
+  singular: dim K 3, jac rank 2, K = ['a0_1', 'a0_0', 'a1_1*a2_0 - a1_0*a2_1']
+  singular: dim K 3, jac rank 2, K = ['a1_1', 'a1_0', 'a0_1*a2_0 - a0_0*a2_1']
+  singular: dim K 3, jac rank 2, K = ['a2_1', 'a2_0', 'a0_1*a1_0 - a0_0*a1_1']
+  singular: dim K 4, jac rank 1, K = ['a2_1', 'a0_1*a1_0 - a0_0*a1_1']
+  singular: dim K 4, jac rank 0, K = ['a1_1*a2_0 - a1_0*a2_1', 'a0_1*a2_0 - a0_0*a2_1', 'a0_1*a1_0 - a0_0*a1_1']
+total 1s
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.23 GB

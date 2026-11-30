@@ -1,0 +1,18 @@
+# watchdog: sage -python 23_envprobe.py 22_data/brane_A5_w2.json.gz A 6 --rows 21_data/cert_A5_w2_s23.json --seed 23 --p 134217689 --workers 4 | mem limit 8.0 GB | timeout 3000 s | start 2026-11-29 17:37:03
+brane_A5_w2.json.gz: 3840 projectives, 56629 entries; degree check failures 0; Delta_q - h values {0: 3840}
+23_envprobe brane_A5_w2.json.gz: 557 probe types to run (one probe per footprint, probes T(t) only); setup 13s
+  50/557 probe types: P1 holds 50, fails 0, non-linear inside an envelope 0 [23s]
+  100/557 probe types: P1 holds 100, fails 0, non-linear inside an envelope 0 [30s]
+  150/557 probe types: P1 holds 150, fails 0, non-linear inside an envelope 0 [37s]
+  200/557 probe types: P1 holds 200, fails 0, non-linear inside an envelope 0 [44s]
+  250/557 probe types: P1 holds 250, fails 0, non-linear inside an envelope 0 [52s]
+  300/557 probe types: P1 holds 300, fails 0, non-linear inside an envelope 0 [59s]
+  350/557 probe types: P1 holds 350, fails 0, non-linear inside an envelope 0 [66s]
+  400/557 probe types: P1 holds 400, fails 0, non-linear inside an envelope 0 [75s]
+  450/557 probe types: P1 holds 450, fails 0, non-linear inside an envelope 0 [83s]
+  500/557 probe types: P1 holds 500, fails 0, non-linear inside an envelope 0 [92s]
+  550/557 probe types: P1 holds 550, fails 0, non-linear inside an envelope 0 [102s]
+  557/557 probe types: P1 holds 557, fails 0, non-linear inside an envelope 0 [103s]
+RESULT brane_A5_w2.json.gz: 557 probe types; P1 (all envelopes, rank level) holds for 557, fails for 0; envelopes non-linear for 0 types; ambiguous model keys resolved by the envelope data 0; envelope minimal summands of these types 4261
+total 103s
+# watchdog: exit 0 after 109 s, peak resident memory of the process tree 2.40 GB

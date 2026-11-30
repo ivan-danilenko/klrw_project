@@ -1,0 +1,3 @@
+# watchdog: sage -python 23_gtchart.py Dspin 5 ---+- --cell --json 23_data/gtchart_Dspin_5_pJ_cell.json | mem limit 8.0 GB | timeout 3600 s | start 2026-11-29 17:41:48
+Dspin_5_---+-_cell: chart of dimension 20 (10 base: 9 repelling, 1 attracting), 19 equations; base restricted to the cell
+# stopped by the author after 10 min CPU in minAssGTZ (to run the block-rank jobs); rerun with --alg char

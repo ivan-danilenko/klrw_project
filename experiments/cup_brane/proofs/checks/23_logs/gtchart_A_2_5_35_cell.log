@@ -1,0 +1,18 @@
+# watchdog: sage -python 23_gtchart.py A 2 5 35 --cell | mem limit 8.0 GB | timeout 900 s | start 2026-11-29 17:40:38
+A_2_5_35_cell: chart of dimension 12 (6 base: 5 repelling, 1 attracting), 7 equations; base restricted to the cell
+minimal primes: 30 [0s]
+components of dimension 6 (Lagrangian) through p over the cell: 30
+  dim K 0 smooth at p: 1
+  dim K 1 smooth at p: 5
+  dim K 2 smooth at p: 8
+  dim K 3 SINGULAR at p: 1
+  dim K 3 smooth at p: 8
+  dim K 4 SINGULAR at p: 1
+  dim K 4 smooth at p: 5
+  dim K 5 smooth at p: 1
+by dim K (all): [1, 5, 8, 9, 6, 1, 0]
+by dim K (smooth at p): [1, 5, 8, 8, 5, 1, 0]
+  singular: dim K 4, jac rank 1, K = ['a3_0', 'a0_1*a1_0 - a0_0*a1_1']
+  singular: dim K 3, jac rank 2, K = ['a3_1', 'a3_0', 'a0_1*a1_0 - a0_0*a1_1']
+total 1s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

@@ -1,0 +1,4 @@
+r6_probe_D4_w1.json: 124 types (distinct footprints with surviving summands)
+matched 124 types to distinct model components (duplicates 0, unmatched 0, non-linear rows 0)
+P1 Euler test per (type, envelope): 992 agree, 0 disagree
+sum_{T,a} |chi_k(T,a)| per envelope: {'+1': 64, '+2': 69, '+3': 72, '+4': 72, '-4': 72, '-3': 72, '-2': 69, '-1': 64}; total 554

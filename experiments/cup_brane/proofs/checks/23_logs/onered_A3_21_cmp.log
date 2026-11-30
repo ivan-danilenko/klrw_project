@@ -1,0 +1,5 @@
+onered_A3_21.json: computed 4 types (0 non-linear), 4 minimal summands; P2 predicts 4 types, 4 summands (components through p: 16)
+  t^0                                computed   1  predicted   1
+  t^1                                computed   2  predicted   2
+  t^2                                computed   1  predicted   1
+P2 AGREES (multiset of Ext polynomials)

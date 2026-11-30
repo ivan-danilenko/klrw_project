@@ -1,0 +1,26 @@
+D n=5: 449 components; BB/Kirwan check sum_p eta_{K,p} = t^{-dim K} IP(K): 0 failures
+predicted minimal resolutions of the standard modules Delta_J (P1):
+  p=+1     |J|= 0: 200 types (54 with more than one term),  256 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 11, 41, 58, 34, 58, 41, 11, 1]
+  p=+2     |J|= 1: 220 types (55 with more than one term),  277 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 10, 36, 62, 79, 50, 29, 9, 1]
+  p=+3     |J|= 2: 235 types (55 with more than one term),  292 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 10, 36, 73, 80, 62, 22, 7, 1]
+  p=+4     |J|= 3: 244 types (55 with more than one term),  301 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 11, 40, 69, 83, 60, 31, 5, 1]
+  p=+5     |J|= 4: 244 types (55 with more than one term),  301 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 14, 35, 64, 73, 64, 35, 14, 1]
+  p=-5     |J|= 4: 244 types (55 with more than one term),  301 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 14, 35, 64, 73, 64, 35, 14, 1]
+  p=-4     |J|= 5: 244 types (55 with more than one term),  301 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 5, 31, 60, 83, 69, 40, 11, 1]
+  p=-3     |J|= 6: 235 types (55 with more than one term),  292 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 7, 22, 62, 80, 73, 36, 10, 1]
+  p=-2     |J|= 7: 220 types (55 with more than one term),  277 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 9, 29, 50, 79, 62, 36, 10, 1]
+  p=-1     |J|= 8: 200 types (54 with more than one term),  256 summands; Ext^h(Delta_J, -) summands by h (h = 0..): [1, 11, 41, 58, 34, 58, 41, 11, 1]
+sum over all envelopes: 2854 summands (P1': = the cup's total iff no cancellation between envelopes); sum_J t^{|J|} Ext(Delta_J) by h: None
+cup total 2854, by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]
+distinct local shapes eta (normalised to lowest exponent 0): {((0, 1),): 1738, ((0, 1), (2, 1)): 380, ((0, 2),): 126, ((0, 1), (4, 1)): 30, ((0, 1), (6, 1)): 2, ((0, 1), (2, 2), (4, 1)): 6, ((0, 2), (2, 2)): 4}
+one-red prediction P2 (K with p_J in K, all fixed points of K below p_J in the Bruhat order):
+  p=+1     |J|= 0:   1 types,    1 summands, by h [1]; Ext classes {'t^0': 1}
+  p=+2     |J|= 1:   2 types,    2 summands, by h [1, 1]; Ext classes {'t^0': 1, 't^1': 1}
+  p=+3     |J|= 2:   4 types,    4 summands, by h [1, 2, 1]; Ext classes {'t^0': 1, 't^1': 2, 't^2': 1}
+  p=+4     |J|= 3:   8 types,    8 summands, by h [1, 3, 3, 1]; Ext classes {'t^0': 1, 't^1': 3, 't^2': 3, 't^3': 1}
+  p=+5     |J|= 4:  16 types,   16 summands, by h [1, 4, 6, 4, 1]; Ext classes {'t^0': 1, 't^1': 4, 't^2': 6, 't^3': 4, 't^4': 1}
+  p=-5     |J|= 4:  16 types,   16 summands, by h [1, 4, 6, 4, 1]; Ext classes {'t^0': 1, 't^1': 4, 't^2': 6, 't^3': 4, 't^4': 1}
+  p=-4     |J|= 5:  32 types,   32 summands, by h [1, 5, 10, 10, 5, 1]; Ext classes {'t^0': 1, 't^1': 5, 't^2': 10, 't^3': 10, 't^4': 5, 't^5': 1}
+  p=-3     |J|= 6:  60 types,   64 summands, by h [1, 7, 15, 18, 15, 7, 1]; Ext classes {'t^0': 1, 't^1': 6, 't^2': 13, 't^1 + t^3': 1, 't^3': 16, 't^4': 13, 't^2 + t^4': 2, 't^5': 6, 't^3 + t^5': 1, 't^6': 1}
+  p=-2     |J|= 7: 110 types,  128 summands, by h [1, 9, 26, 28, 28, 26, 9, 1]; Ext classes {'t^0': 1, 't^1': 7, 't^2': 18, 't^1 + t^3': 1, 't^3': 20, 't^2 + t^4': 7, 't^1 + t^5': 1, 't^4': 20, 't^5': 18, 't^6': 7, 't^3 + t^5': 7, 't^2 + t^6': 1, 't^7': 1, 't^4 + t^6': 1}
+  p=-1     |J|= 8: 200 types,  256 summands, by h [1, 11, 41, 58, 34, 58, 41, 11, 1]; Ext classes {'t^0': 1, 't^1': 8, 't^2': 24, 't^1 + t^3': 1, 't^3': 32, 't^2 + t^4': 8, 't^1 + t^5': 1, 't^4': 16, 't^3 + t^5': 24, 't^2 + t^6': 8, 't^1 + t^7': 1, 't^2 + 2t^4 + t^6': 1, 't^5': 32, 't^6': 24, 't^7': 8, 't^4 + t^6': 8, 't^8': 1, 't^3 + t^7': 1, 't^5 + t^7': 1}

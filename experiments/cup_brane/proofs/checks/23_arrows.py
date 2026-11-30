@@ -10,6 +10,10 @@ Compared with the number of arrows (dim B_1) computed in 21 section 2.2 (180, 11
 
     python3 23_arrows.py
 Pure Python.
+[After R23 (R8):] in type A the inclusion K' in K is tested on fixed-point sets.  This is exact for the rank-2 strata
+(R23 section 6): K(L', pi') in K(L, pi) iff N' in N and pi' is coarser than pi restricted to N', iff K'^T in K^T.  In type
+D the fixed-point proxy is false (the join J(Q_12, Q_34) is a divisor of Q^6 with the same fixed points); there the script
+uses the stated rule (all divisors), the 946 -> 948 bug fix of 23 section 5.
 """
 import os
 import itertools

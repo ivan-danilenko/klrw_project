@@ -1,0 +1,17 @@
+sl_2 w1                  #weights   2, dim G/P  1: sum P(nu + nu') =        3   known 3: AGREE
+sl_3 w1                  #weights   3, dim G/P  2: sum P(nu + nu') =        7   known 7: AGREE
+sl_4 w1                  #weights   4, dim G/P  3: sum P(nu + nu') =       15   known 15: AGREE
+sl_4 w2                  #weights   6, dim G/P  4: sum P(nu + nu') =       34   known 34: AGREE
+sl_5 w2                  #weights  10, dim G/P  6: sum P(nu + nu') =      143   known 143: AGREE
+sl_6 w2                  #weights  15, dim G/P  8: sum P(nu + nu') =      561   known 561: AGREE
+D_4 w1                   #weights   8, dim G/P  6: sum P(nu + nu') =      124   known 124: AGREE
+D_4 w4                   #weights   8, dim G/P  6: sum P(nu + nu') =      124   known 124: AGREE
+D_5 w1                   #weights  10, dim G/P  8: sum P(nu + nu') =      449   known 449: AGREE
+sl_7 w2                  #weights  21, dim G/P 10: sum P(nu + nu') =     2122   known 2122: AGREE
+sl_6 w3 (Gr(3,6))        #weights  20, dim G/P  9: sum P(nu + nu') =     1120   
+D_5 w5 (OGr(5,10))       #weights  16, dim G/P 10: sum P(nu + nu') =     1630   
+sl_8 w4 (Gr(4,8))        #weights  70, dim G/P 16: sum P(nu + nu') =    97301   
+E_6 w1 (Cayley plane)    #weights  27, dim G/P 16: sum P(nu + nu') =    50604   
+sl_7 w3 (Gr(3,7))        #weights  35, dim G/P 12: sum P(nu + nu') =     7914   
+D_6 w1                   #weights  12, dim G/P 10: sum P(nu + nu') =     1624   
+D_6 w6                   #weights  32, dim G/P 15: sum P(nu + nu') =    32948   
