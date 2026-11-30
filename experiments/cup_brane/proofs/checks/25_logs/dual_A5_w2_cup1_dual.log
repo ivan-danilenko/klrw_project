@@ -12,3 +12,25 @@
 [   38.9s]   * applied to 14000 components
 [   43.5s]   * applied to 16000 components
 [   49.2s]   * applied to 18000 components
+[   54.9s]   * applied to 20000 components
+[   60.2s]   * applied to 22000 components
+[   64.8s]   * applied to 24000 components
+[   69.6s]   * applied to 26000 components
+[   73.1s]   * applied to 28000 components
+[   79.7s]   * applied to 30000 components
+[   82.8s]   * applied to 32000 components
+[   86.9s]   * applied to 34000 components
+[   91.4s]   * applied to 36000 components
+[   97.5s]   * applied to 38000 components
+[  102.5s]   * applied to 40000 components
+[  107.5s]   * applied to 42000 components
+[  110.6s]   * applied to 44000 components
+[  116.9s]   * applied to 46000 components
+[  121.9s]   * applied to 48000 components
+[  126.5s]   * applied to 50000 components
+[  136.8s]   * applied to 52000 components
+[  145.4s]   * applied to 54000 components
+[  151.4s]   * applied to 56000 components
+[  152.1s] * applied to 56629 components (148.0s)
+[  152.2s] cup states (W_L w W_R, w a linear extension of P): 14
+[  152.2s] states to test: 1 (cup)
