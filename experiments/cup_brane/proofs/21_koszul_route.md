@@ -108,6 +108,10 @@
   not sharp on D_4 ω_1 (artefact deficit 1 at 32 vertices: `1_t·A` is a proper quotient of `g_tA` for some types). D_5 ω_1 seed 23 /
   p 134217689: identical to round 4; certificate equality at 1909/2560. Batch `21_logs/round5_batch.sh` running: sl_6 ω_2 (seed 23,
   cert), D_5 ω_5 `532143253` (cert), sl_6 ω_3 (seed 23, cert). (b), 1221122 not started.
+* **Round 5 finished.** sl_6 ω_2 seed 23: identical to round 4 (557 types, 4261 minimal, all linear); cert 3037/3840.
+  D_5 ω_5 stack: 1627 probes all linear, 279 types, 430 minimal; cert 163/512 (deficits ~½ dim E_0 at triple-colour states:
+  certificate uninformative there). sl_6 ω_3 seed 23: **stopped by me at 219 of 1828 probes** (context budget), all 219
+  linear; log `cert_A5_w3_321432543_s23.log`, rerun with `round5_batch.sh`'s last line. (b), 1221122: not run. No process left.
 
 ## 0. Summary
 
@@ -1070,6 +1074,21 @@ all linear, 427 types, 7238 brane summands, 2762 minimal, terms by `h` identical
 sl_6 ω_2 with seed 23 and `p = 134217689` (`brane22 22_data/brane_A5_w2.json.gz --probes near --near2 --cert`; log
 `21_logs/cert_A5_w2_s23.log`; 6 min, 2.1 GB): **identical to round 4**: 2184 probes, all linear, 557 types, 11309 brane
 summands, 4261 minimal. Certificate: equality at 3037 of 3840 vertices, total deficit 1571 (at most 11 at a vertex).
+
+### 10.3 D_5 ω_5 stack `532143253` **[computed, mod p, seed 11; coverage not certified]**
+
+`env D 5 5 532143253 --probes near --near2 --cert --workers 5` (log `21_logs/cert_D5_w5_532143253.log`, data
+`21_data/cert_D5_w5_532143253.json`; 33 min, 6.3 GB summed): tree formula, 512 vertices, 3240 components, 0 non-divisible,
+`Δ_q = h` everywhere; self-checks 30/30, 48/48. 512 + 694 + 473 = 1627 probes, **all linear**; 279 types (brane offsets per type
+spread over up to 11 values, as for sl_6 ω_3), 3554 brane summands, **430 minimal**, by `h`: `1, 19, 54, 72, 91, 90, 54, 35, 13, 1`.
+Certificate: equality at only 163 of 512 vertices, total deficit 7473; the largest deficits are about half of `dim E_0` at
+triple-colour states (e.g. `5 2 4 2 W5 5 3 1 3 3`: 1198 of 2396). This pattern suggests that `1_t·A` is far from `g_tA`
+for the divided-power types of `3^{(3)}`, so with triple colours the certificate is uninformative.
+
+### 10.4 Not done in round 5
+
+(b) the truncated threshold cube: not run (R13_referee.md not read). `1221122`: not rerun. The sl_6 ω_3 rerun with seed 23 is
+the last job of `21_logs/round5_batch.sh` (log `21_logs/cert_A5_w3_321432543_s23.log`); see the resume notes for its outcome.
 
 ## Status
 

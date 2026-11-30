@@ -259,6 +259,8 @@ class Probe:
         self._comp = {}
         self._basis = {}
         self._words = {}
+        self.want_span = False
+        self.vidx = {v: i for i, v in enumerate(verts)}
         self._mbd = {}
         self.knode = {}
         for v in verts:
@@ -328,6 +330,25 @@ class Probe:
         if kk not in self._comp:
             self._comp[kk] = self.P.compile(self.st[v], x)
         return self._comp[kk]
+
+    def span_dim(self, t, s, m):
+        """S = dim span{1_t . x : x in (e_t A e_s)_m} (sparse incremental echelon over monomials, mod p);
+        S <= dim (g_t A e_s)_m, with equality if g_t A -> V, a -> 1_t.a, is injective there (round 5 certificate)"""
+        P = self.P
+        pm = P.p
+        rows = {}       # leading monomial -> monic row (dict)
+        one = P.one()
+        for x in self.basis_iter(t, s, m):
+            f = P.act(t, x, one)
+            while f:
+                lead = max(f)
+                if lead not in rows:
+                    inv = pow(f[lead], pm - 2, pm)
+                    rows[lead] = {e: (c * inv) % pm for e, c in f.items()}
+                    break
+                c = f[lead]
+                f = P.add_into(dict(f), rows[lead], -c)
+        return len(rows)
 
     def const(self, f):
         return self.P.deg0(f)
@@ -403,9 +424,10 @@ class Probe:
                 r = len(piv)
                 if r:
                     cols = sorted(piv)
-                    data[(v, m)] = (keep, [Y[j] for j in cols], r)
+                    S = self.span_dim(t, s, m) if self.want_span else 0
+                    data[(v, m)] = (keep, [Y[j] for j in cols], r, S)
         blocks = defaultdict(lambda: defaultdict(list))
-        for (v, m), (_, _, r) in data.items():
+        for (v, m), (_, _, r, _) in data.items():
             blocks[self.dq[v] + m][self.h[v]].append((v, m))
         res = {}
         for a, byh in blocks.items():
@@ -443,6 +465,7 @@ class Probe:
                 res[(hh, a)] = (n0, mult)
         m0 = min(m for (v, m) in data) if data else 0
         self.last_footprint = tuple(sorted((repr(v), m - m0, data[(v, m)][2]) for (v, m) in data))
+        self.last_spans = [(self.vidx[v], m, data[(v, m)][2], data[(v, m)][3]) for (v, m) in data]
         return res
 
 
@@ -515,6 +538,58 @@ def vtest(pb, Nlist):
         log("  V (x) P in total degree %d: dims by h %s, homology %s" % (
             N, dict(sorted((hh, sum(len(bas[v][0]) for v in vs)) for hh, vs in byh.items())), hom))
     return out
+
+
+def certificate(pb, rows):
+    """round 5 coverage certificate: for every vertex v,
+        dim (e_v A e_v)_0  >=  sum over distinct probe types T, positions m of  mult_T(v, m) * S_T(v, m),
+    S_T(v, m) = dim span{1_t . (e_t A e_v)_m} <= dim (g_t A e_v)_m.  The true right-hand side (with dim (g_t A e_v)_m) is
+    the contribution of the found summands g_t A<-m> of e_v A to (e_v A e_v)_0, and a missing summand g_0 A adds at least
+    dim (g_0 A e_v)_0 >= 1.  So EQUALITY certifies that the found types exhaust P_v (and that S_T = dim g_tAe_v there)."""
+    best = {}
+    for r in rows:
+        fp = r["footprint"]
+        cur = best.setdefault(fp, {})
+        for (vi, m, rk, S) in r["spans"]:
+            # same type from several probes: same ranks (normalised footprint); positions may be shifted -> key by
+            # (vi, rank-pattern) is not needed: take, per vertex, the multiset {(m - m0, rk, S)} of the first probe,
+            # and the maximum S over probes of the same type at the same relative position
+            pass
+    # per type: relative positions; use the first probe of each footprint, S maximised over its duplicates
+    first = {}
+    for r in rows:
+        fp = r["footprint"]
+        sp = r["spans"]
+        if not sp:
+            continue
+        m0 = min(m for (_, m, _, _) in sp)
+        rel = {(vi, m - m0): (rk, S) for (vi, m, rk, S) in sp}
+        if fp not in first:
+            first[fp] = rel
+        else:
+            for kk, (rk, S) in rel.items():
+                if kk in first[fp]:
+                    rk0, S0 = first[fp][kk]
+                    first[fp][kk] = (rk0, max(S0, S))
+    rhs = defaultdict(int)
+    for fp, rel in first.items():
+        for (vi, mm), (rk, S) in rel.items():
+            rhs[vi] += rk * S
+    eq = deficit = 0
+    worst = []
+    for vi, v in enumerate(pb.verts):
+        s = pb.st[v]
+        lhs = BR.hom_dims(pb.E, colst_of(s), colst_of(s), 0)[0]
+        if lhs == rhs[vi]:
+            eq += 1
+        else:
+            deficit += lhs - rhs[vi]
+            worst.append((lhs - rhs[vi], lhs, " ".join(map(str, s))))
+            assert lhs > rhs[vi], "certificate inequality violated: %s %s %s" % (s, lhs, rhs[vi])
+    worst.sort(reverse=True)
+    log("  CERTIFICATE dim(e_v A e_v)_0 = sum_T mult * dim span: equality at %d of %d vertices; total deficit %d; "
+        "worst %s" % (eq, len(pb.verts), deficit, worst[:5]))
+    return eq, worst
 
 
 def summarise(res):
@@ -610,7 +685,7 @@ def _work(t):
     import hashlib
     res = _PB.run(t)
     fp = hashlib.md5(repr(_PB.last_footprint).encode()).hexdigest()[:16]
-    return t, res, fp
+    return t, res, (fp, _PB.last_spans)
 
 
 def analyse(pb, probes, label, out_json=None, workers=1):
@@ -628,16 +703,19 @@ def analyse(pb, probes, label, out_json=None, workers=1):
         surv, offs, allo = summarise(res)
         lin = len(offs) <= 1
         tot_in = sum(n0 for (n0, mm) in res.values())
-        fp = fpr
+        fp, spans = fpr
         rows.append(dict(probe=" ".join(map(str, t)), linear=lin, offsets=dict(offs), all_offsets=dict(allo),
-                         surviving=surv, summands_in_brane=tot_in, footprint=fp))
+                         surviving=surv, summands_in_brane=tot_in, footprint=fp,
+                         spans=spans if pb.want_span else None))
         log("  probe %3d/%d %s: brane summands %d (offsets a-h %s) -> minimal %s; offsets %s %s  [%.0fs]" % (
             k + 1, len(probes), " ".join(map(str, t)), tot_in, dict(allo),
             [(hh, a, mm) for (hh, a, mm) in surv], dict(offs), "LINEAR" if lin else "NOT LINEAR",
             time.time() - t0))
-        if out_json:
-            json.dump(dict(label=label, rows=rows), open(out_json, "w"), indent=1)
+        if out_json and (k % 100 == 99 or k == len(probes) - 1):
+            json.dump(dict(label=label, rows=rows), open(out_json, "w"))
     nl = [r for r in rows if not r["linear"]]
+    if pb.want_span:
+        certificate(pb, rows)
     log("%s: %d probes, %d with more than one surviving offset (non-linear)" % (label, len(rows), len(nl)))
     byfp = {}
     for r in rows:
@@ -823,5 +901,6 @@ if __name__ == "__main__":
     log("vertex states %d, commutation classes (probes) %d" % (len(set(pb.st.values())), len(probes)))
     out = a[a.index("--json") + 1] if "--json" in a else None
     nw = int(a[a.index("--workers") + 1]) if "--workers" in a else 1
+    pb.want_span = "--cert" in a
     analyse(pb, probes, label, out, workers=nw)
     log("total %.0fs" % (time.time() - t0))

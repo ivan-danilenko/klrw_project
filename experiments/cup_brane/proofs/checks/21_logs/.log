@@ -1,0 +1,32 @@
+# watchdog: sage -python 21_probe.py brane22 22_data/brane_A3_w2.json.gz cert_A3_w2_vertexonly --cert --workers 4 | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 15:26:40
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 840, in <module>
+    pb, label = main_brane22(a[1], a)
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 756, in main_brane22
+    Lb = LD22.load(path)
+         ^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_load.py", line 90, in load
+    raw = read(path)
+          ^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_load.py", line 61, in read
+    with op(path, "rt") as fh:
+         ^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '22_data/brane_A3_w2.json.gz cert_A3_w2_vertexonly'
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 21_probe.py brane22 22_data/brane_D4_w1_stored.json.gz cert_D4_w1_vertexonly --cert --workers 4 | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 15:26:43
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 840, in <module>
+    pb, label = main_brane22(a[1], a)
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/21_probe.py", line 756, in main_brane22
+    Lb = LD22.load(path)
+         ^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_load.py", line 90, in load
+    raw = read(path)
+          ^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_load.py", line 61, in read
+    with op(path, "rt") as fh:
+         ^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '22_data/brane_D4_w1_stored.json.gz cert_D4_w1_vertexonly'
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
