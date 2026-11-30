@@ -1,0 +1,2 @@
+# watchdog: sage -python R23c_gr36top.py | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 22:50:38
+# watchdog: KILLED: timeout 900 s after 902 s, peak resident memory of the process tree 0.33 GB

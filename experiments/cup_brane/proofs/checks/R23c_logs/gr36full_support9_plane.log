@@ -1,0 +1,5 @@
+# watchdog: sage -python R23c_gr36full.py --plane | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 23:12:34
+support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2']: plane section of the hypersurface part of the projection: 15 distinct irreducible factors, degrees [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2]  [602s]
+  factors identified: ['minor rows (0, 2) cols (0, 2)', 'UNKNOWN factor of degree 1', 'minor rows (0, 2) cols (0, 1)', 'UNKNOWN factor of degree 1', 'minor rows (1, 2) cols (0, 1)', 'UNKNOWN factor of degree 1', 'minor rows (0, 1) cols (0, 2)', 'minor rows (0, 2) cols (1, 2)', 'minor rows (1, 2) cols (0, 2)', 'minor rows (0, 1) cols (0, 1)', 'UNKNOWN factor of degree 1', 'minor rows (0, 1) cols (1, 2)', 'minor rows (1, 2) cols (1, 2)', 'det A with a2_0 = 0', 'det A']
+# watchdog: exit 0 after 604 s, peak resident memory of the process tree 0.77 GB
+# R23c note: the identification of factors in this run did not yet include the boundary c_e = 0; the 4 'UNKNOWN' linear factors are the boundary lines (gr36_lines.log: radical of the line eliminant = 23's 11 divisors x 4 boundary)

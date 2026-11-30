@@ -1,0 +1,440 @@
+# R23c — Referee report on round 3 of `23_minres_combinatorics.md` (REVISION NOTES after R23b, §14, §15, "[revised after R23b]" passages)
+
+## RESUME NOTES (referee; saved after every step)
+
+* 2026-11-29 22:30, start. Read README_FOR_PROVERS, 23 in full, R23 (summary), R23b (full). **Reviewed version: commit
+  `7ee8536` (round 3, 22:25; 1082 lines).** Line numbers below refer to that version (`git show 7ee8536:…`). From about
+  22:35 a round-4 agent appended a "ROUND 4" resume block and a §16 to the working file; **§16 is not reviewed here**.
+  Own scripts `checks/R23c_*.py`, logs and data `checks/R23c_logs/`.
+* 22:45 Step 1 (§14.3) done: `R23c_gkm.py`, `R23c_quivcheck.py`; isomorphism confirmed with a direct certificate.
+* 22:50–23:05 Step 2 (§14.4): timestamps; method read; `R23c_gr36.py` (smooth, toric, products), `R23c_gr36check.py`
+  (char-0 check of all 354), `R23c_gr36abs.py`, `R23c_toricg.py`, `R23c_gr36cmp.py`. Divisor count by elimination on a
+  random plane in the full chart (`R23c_gr36top.py`) killed at the 900 s limit; replaced by the same count on the quotient
+  torus of the full-support stratum (`R23c_gr36full.py --plane`, running at 23:18).
+* 23:15 Step 3 (§14.2): scripts read; `23_envvbar.py` rerun for both cases (identical results). Step 4 (§14.5, §15, §0,
+  E1–E9) read.
+* 23:35 The plane count on the quotient torus finished (11 + 4 boundary). Random-line completeness test on all 52
+  relevant supports (`R23c_gr36lines.py`) passed. D_5 `--strict` sample of 60 reproduced. **Report complete; no job of
+  mine is running.**
+* Housekeeping.
+  * Three logs carry an appended "R23c note": `gr36abs.log` is superseded by `gr36abs_all.log`;
+    `gr36full_support9_line.log` comes from an earlier `--line` version; in `gr36full_support9_plane.log` the
+    "UNKNOWN" factors are the boundary lines.
+  * `git status` shows `checks/23_koszulrep.py` and `23_minres_combinatorics.md` as modified. That is the round-4
+    agent (`--rel`, §16), not me. I edited no file outside `R23c_*`.
+  * My KLRW reruns (22:38–22:40) used the round-3 version of `23_koszulrep.py`; the seed-11 output is identical to the
+    stored dump.
+
+## Verdict in brief
+
+No fatal error. The three new numerical claims are **correct as computed**; I reproduced all of them, two of them with
+independent code:
+
+* **§14.3** (the quiver representation, sl_4 ω_2): **confirmed independently.** My own geometric model (different
+  localisation method, both small resolutions of the Schubert divisors) is isomorphic to `B^!e_L` up to one scalar per
+  arrow. I checked this by an explicit certificate: the scalars `λ ∈ GF(p)^*` are solved, the vertex matrices solved
+  linearly, they are unique and invertible, and every block is re-verified. It also holds for a second seed and prime.
+  The test in `23_quivrep.py` is a complete criterion. But "175 invariants" is a property of the chosen path basis, and
+  the "closed form of the differential" is the Koszul complex of 21 Lemma 4.4 with an **unknown** class `[λ]`: as stated in
+  round 3 it is not an explicit formula (E2 below).
+* **§14.4** (Gr(3,6) at 456): **confirmed.** The prediction (19:30:25) predates every Gr(3,6) chart run. The decomposition
+  method is sound. All 354 stored components are genuine components in characteristic 0: they are prime, absolutely
+  irreducible, distinct, of the stated dimension, and their conormals lie in Λ. Independent recounts without any primary
+  decomposition give the following, each identical to 23:
+  * all 230 smooth components;
+  * all 113 components of the form (coordinate space) × (T-orbit closure);
+  * every component with dim K ≤ 4;
+  * every component of hypersurface type in its support: the 10 of type D′ and det A = 0 (random-line eliminants on all
+    52 relevant supports).
+
+  So every class that occurs in 23's list is independently complete. Only a small residual class (non-toric, support of
+  size 8 or 9, dim 6–7) rests on 23's decomposition alone. All 354 local IH values were rechecked: the toric
+  g-polynomials with my own code, the two small resolutions by hand. The multiset match is far from automatic:
+  3.6·10⁸ multisets fit the same dimension vector and the same terms by h.
+* **§14.2** (rank-level gap): **correct, no circularity beyond the two disclosed joins.** I reran both `V̄` runs and
+  got identical results. Small inaccuracies only.
+* **§14.5** (D_5 ω_5): "consistent so far" is fair, but **"dimensions 0–6 complete" is not justified** (E1).
+* Status discipline: §0 was not brought up to date with round 3. A few R23b repairs (E2, E9) were applied only partly.
+  E3 (pin of `21_probe.py`) is honestly reported as open.
+
+## 1. §14.3 — the differential as a quiver representation (sl_4 ω_2)
+
+### 1.1 (a) Is the test sufficient? Yes — the test that the script performs (not the summary list) is a complete criterion
+
+Write `R^K`, `R^G` for the two representations: same vertices `(T, h)`, arrows `a : (s,h) → (t,h+1)`. Both are cyclic,
+generated by `v` at `(X, 0)`, which is one-dimensional.
+
+**Lemma.** `R^K ≅ R^G` up to rescaling the arrows ⟺ (i) a basis `{u^K_p = R^K_p v}` of `R^K` made of path vectors stays
+a basis `{u^G_p}` of `R^G`, and (ii) the structure constants `R_a u_p = Σ_q c_{a,p,q} u_q` satisfy
+`c^K_{a,p,q} = c^G_{a,p,q} λ_a λ_p / λ_q` for some `λ ∈ (F̄^*)^{arrows}`, where `λ_p = ∏_{b ∈ p} λ_b`.
+
+*Proof.* Suppose `g R^K_a = λ_a R^G_a g` with `g` invertible. Normalise `g(v) = v`; this is possible because the space at
+`(X, 0)` is one-dimensional. Then `g(u^K_p) = λ_p u^G_p`, so (i) holds, and comparing coefficients gives (ii).
+Conversely, define `g` by `u^K_p ↦ λ_p u^G_p`; then (i) makes it invertible and (ii) makes it intertwine. ∎
+
+The second step is a multiplicative system `∏_b λ_b^{E_{eb}} = r_e`. Over a divisible group it is solvable iff
+`∏ r_e^{y_e} = 1` for all `y` in the left kernel of `E` over ℤ (Smith form). `23_quivrep.py` implements exactly this.
+
+So "same pattern, same block ranks, cyclic" are only *necessary* conditions and are not needed. Two caveats:
+* `path_basis_compare` reports non-generation only at spaces that occur as targets. A non-zero space reached by no arrow
+  would be skipped silently. I checked cyclicity at every space (sum of the images of all incoming maps): both sides
+  are cyclic, so this is a latent weakness, not an error.
+* The scalars exist a priori only in `F̄_p^*`. My Smith-form computation shows that all elementary divisors are 1, so
+  `λ ∈ GF(p)^*`.
+
+**Independent direct certificate** (`R23c_quivcheck.py`; geometry from `R23c_gkm.py`):
+1. Path basis in a random order (seeds 1, 3).
+2. Explicit `λ` from the Smith form.
+3. Solve the linear system `g_{t,h+1}R^K_a = λ_a R^G_a g_{s,h}`, `g_{X,0} = 1`, for all vertex matrices at once.
+
+Result: **solution space of dimension 0 (unique), every `g_{T,h}` invertible, all 376 block equations re-verified**
+(`R23c_logs/quivcheck_A3_w2_l.log`).
+* Seed 5, `p = 1000000007` (KLRW dump regenerated with 23's script): also isomorphic (`quivcheck_A3_w2_s5.log`).
+* The stored dump is reproducible bit for bit (`koszulrep_A3_w2_s11_rerun.json` = `23_data/koszulrep_A3_w2.json`).
+
+### 1.2 (b) The "175 invariants"
+
+They are a ℤ-basis of the left kernel of `E` and complete for the solvability of *that* system. But their number is a
+property of the path basis: `175 = 321 − 146` (structure constants with non-zero exponent minus rank `E`). My random
+path bases give 187, 201, 208 independent relations; the rank of `E` is 146 every time. The correct statement is "the
+multiplicative system is consistent", not "175 invariants of the representation agree".
+
+**Uniqueness of `[λ]`.** The text checked only that the rank of the kernel equals 34. For "unique up to the trivial
+rescalings" one needs that the trivial rescalings span the kernel lattice (index 1) and that there is no torsion
+(elementary divisors 1). I checked both: rank 34, **index 1**, all elementary divisors 1. So the claim is right; its
+justification in the text is incomplete.
+
+### 1.3 (c) Was anything fitted?
+
+**Fitted:**
+* the 180 arrow scalars, 146 effective after the trivial rescalings. Their *existence* is the test.
+
+**Not fitted:**
+* *The geometric maps.* Each is the hypercohomology map of an explicit sheaf morphism:
+  * restriction/trace `π_*ℂ_{D̃} → π_*j_*ℂ_{S̃} → ℂ_S`; the retraction `π_{S*}ℂ_{S̃} → ℂ_S` is unique because
+    `Hom(ℂ_pt[−2], ℂ_S) = 0`;
+  * Gysin maps;
+  * `∫_E` and `[E]` for the μ-pairs, i.e. the base change `i^*π_*ℂ = H^*(E)`.
+
+  So as soon as each `Ext¹(IC, IC)` is one-dimensional, any non-zero choice is the generator up to a scalar, and the
+  scalar is absorbed by `λ`. The one-dimensionality of the geometric `Ext¹` is **assumed** (KL μ, purity), not proved
+  in round 3. (Round 4, §16, reports `dim Hom¹_Z = 1` on all 180 arrows; not reviewed here.)
+* *Signs and orientation conventions* (Euler classes, Gysin versus restriction direction): one scalar per arrow, absorbed.
+* *The matching of types to components*: by fixed sets, which is injective in type A.
+
+**Robustness test (mine).** With the *other* small resolution `D̃' = {(V, W) : V + ℂ^{ab} ⊂ W}`, the strict transforms
+change roles: the α-plane becomes a blow-up and the β-plane an isomorphism. The representation is again isomorphic to
+KLRW, and to the first geometric model.
+
+**Negative control (mine).** Replace the μ-map by integration over a T-curve of `D̃` that is not the exceptional fibre.
+This is detected: the path basis becomes dependent at `(D12, 5)`.
+
+Timeline: `23_quivrep.py` was last modified at 19:49 and its only log is from 20:50. Earlier variants cannot be
+excluded from the files, but the robustness test makes fitting of the geometric side moot.
+
+### 1.4 (d) Independent recomputation
+
+`R23c_gkm.py` is plain python with fractions and no GKM conditions. It restricts to a generic one-parameter subgroup:
+* `H^{2d}(Y) = V_d/V_{d−1}`, where `V_d` = the span of Chern monomials of weighted degree ≤ d evaluated at the fixed
+  points;
+* pull-back by restriction, push-forward by Atiyah–Bott;
+* fixed points and tangent weights written down from the explicit descriptions;
+* sub-multiset of tangent weights asserted for every inclusion.
+
+Results:
+* Betti numbers `Gr(2,4)` `[1,1,2,1,1]`, `D̃`, `D̃'` `[1,2,2,1]`, ℙ¹×ℙ¹ `[1,2,1]`, …;
+* 86 spaces, total dimension 100, and 376 non-zero blocks, exactly the KLRW pattern.
+
+The KLRW blocks were rebuilt from the stored dump by my own parser. All 376 ranks agree.
+
+### 1.5 (e) What the "closed form" adds
+
+`P_h = ⊕_T P_T ⊗ (B^!_h e_c)^*_T` with `d = Σ_α α ⊗ (α^∨ acting)^∨` is 21 Lemma 4.4. The same recipe gives a linear
+complex for **any** graded `B^!`-module, so the shape of the formula is Koszul duality, not geometry.
+
+**What the geometry adds** is the identification of the specific `B^!`-module `B^!e_c` with `⊕_T IH(K_T)`, the arrows
+acting by restriction, Gysin and μ-maps. Equivalently: the annihilator of the generator in the path algebra
+(degree-2 part `R^⊥ e_c` and all its consequences reaching the cover) is the geometric one. This is real content,
+strictly more than the dimensions (round 1) and the block ranks (§11).
+
+**What it does not add:**
+* *An explicit differential.* `[λ] ∈ (F^*)^{146}` is "shown to exist, not extracted". It depends on the normalisation
+  of the KLRW arrow elements, and can be absorbed into the choice of `α`. To write `d` down one still needs either
+  `λ` or the quadratic relations of `B` (§11(c), step 5).
+* *Anything about the columns `B^!e_{T'}`, `T' ≠` cover.* So "`B^! ≅ Ext^*(⊕IC)` as algebras" remains untested.
+
+The round-3 wording "Closed form of the differential … [computed]" and §15 "hence the differential … is the dual of the
+`Ext¹`-action" overstate this (E2). (Round 4, §16.1, reports `λ = ±1`, `d² = 0` and exactness over `A`. That would supply
+the missing explicit part; not reviewed here.)
+
+## 2. §14.4 — Gr(3,6) at 456 against the certified stack `321432543`
+
+### 2.1 (a) Was the prediction recorded before the chart run? Yes
+
+* `23_tripred.py` and `23_logs/tripred.log` both have mtime 19:30:25. Neither was modified later.
+* The first Gr(3,6) chart log is `gtchart_A_3_6_456_gtz_stopped.log` (19:34:55; started 19:30:55 per the resume notes).
+  No Gr(3,6) chart log exists before 19:30 (round 2: "not attempted").
+* The input `21_data/r6_missing_A5_w3_321432543_s23.json` dates from 17:49:59 and was committed in `39be485` (19:24).
+* Weakness: `tripred.log` has no in-file timestamp (no watchdog header), so the evidence is the file system only. Git
+  does not record mtimes; everything was committed together at 22:25.
+
+The prediction is a deterministic function of the certified data, so "before" matters only to exclude steering of the
+chart computation. The method changed many times after 19:30, with the target known (v1, v2, workers, `--minors-from`,
+`--char`, `--split`, `--csub`, chart 124). But the six final pieces **partition all strata**:
+* supports ≤ 7: 502 patterns;
+* support 8: 8 patterns, plus 64 minor strata;
+* support 9: 1022 minor strata, plus the generic one (part e), plus "only det A = 0" (part f).
+
+Every stratum is computed in full. No piece was selected by its outcome.
+
+### 2.2 (b) Soundness of `23_gtstrat2.py`
+
+* *Support strata.* Each T-stable component has a generic support, so the strata partition the components and nothing
+  is lost.
+* *Minor strata* (`--minors-from`, non-lazy in Gr(3,6)). They partition each support torus; the vanishing set `Z` runs
+  over all subsets of the non-monomial minors.
+* *Torus normalisation.* The test is "part of a basis of LAT", the lattice generated by all coordinate characters. That
+  is the character lattice of the torus acting effectively on the chart (the fibre characters are the negatives), so
+  the kernel is connected and components correspond bijectively.
+* *Linear elimination with unit coefficients* replaces the variety by the graph of a substitution. Correct.
+* *Splitting* `V(fg) = V(f) ∪ V(g)`. Correct, given the asserted bound dim ≤ 9 (`assert d == target` never fired).
+* *Deduplication across branches* is by the ideal of `K`. This is correct only if distinct components have distinct `K`,
+  i.e. if Λ is conic Lagrangian. That is unproved in general (gap G3). I checked that all 354 stored `K` have their
+  conormal in Λ, which supports it.
+* *Embedded or non-reduced pieces* cannot be counted: `minAssGTZ` returns minimal primes.
+* *Double counting across pieces* is impossible (partition). The merged list has 354 distinct ideals.
+* *Part f* (chart 124, `--only 6`). I checked that `a0_2` there is `p_123/p_124`, and that "support 8 without `a0_2`,
+  no minor vanishing" in chart 124 is exactly the stratum "full support, all 2-minors ≠ 0, det A = 0" of chart 456.
+* *GF(32003) versus characteristic 0.* Repaired by my check below.
+* *The merged file* `23_data/gr36_all_456.json` was assembled by hand; no script produces it. The 354th component was
+  entered with a `note` field. Repair R5.
+
+**My independent checks** (`R23c_gr36.py`, `R23c_gr36check.py`, `R23c_gr36abs.py`; own chart and GT equations
+`p_k(x_[m])`, k ≤ min(m,3)):
+
+| check | method | result | log |
+|---|---|---|---|
+| all 354 stored K are genuine char-0 components | lift the GB from GF(32003) by rational reconstruction (all coefficients are ±1); over ℚ: same dimension, `is_prime`; conormal `B = Σλ_i∇f_i` (3 random λ) makes every GT polynomial ≡ 0 mod `I_K`; negative controls (wrong scalar in a minor, wrong sign, wrong cubic) fail as they should | **354/354 pass, 354 distinct ideals** | `gr36check.log` |
+| absolute irreducibility | Singular `absPrimdecGTZ` (sum of conjugate counts; control `x²+y²` gives 2) | **all 124 singular K absolutely irreducible** | `gr36abs_all.log` |
+| smooth components | a smooth T-stable cone through 0 is a coordinate subspace; test all 512 conormals of coordinate subspaces | **230, by dim `[1,9,18,42,45,45,42,18,9,1]`, same supports as 23** | `gr36_recount.log` |
+| toric orbit closures | for every non-forest support: slice `a_F = 1` (totally unimodular), conormal fibre = cycle space / `a`; solve the zero-dimensional system in the quotient torus | **35 (dims 3: 9, 4: 18, 5: 8), same supports** | `gr36_recount.log` |
+| all components with dim K ≤ 4 | classification: for subgraphs of `K_{3,3}` no support has `r_S < d < |S|` with d ≤ 4, so coordinate + toric is everything | **`[1, 9, 18, 51, 63]` = 23** | `gr36_recount.log` |
+| (coordinate space) × (orbit closure) | bridgeless `S_0`, free set `F`, same solve | **113, by dim `[0,0,0,9,18,26,33,18,9,0]`, same (support, dim) multiset as 23's 113 binomial components** | `gr36_products.log` |
+| full-support divisors | moment-map reduction (`diag x = 0` on Λ, the linear GT equations), quotient torus of the full support, random plane, eliminate the fibre, factor | 15 irreducible curves: 23's 11 full-support divisors and the 4 boundary lines `c_e = 0` | `gr36full_support9_plane.log` |
+| hypersurface-type components, every support | `R23c_gr36lines.py`: for every support with `|S| ≥ r_S + 2`: random line in the quotient torus, eliminant `g(s)`; every root of `g` must lie on one of 23's 354 K or on the boundary | **52 supports × 2 seeds: all roots explained**; also `R23c_gr36full.py --line` (full support, 4 seeds; each size-8 support, 3 seeds): radical of `g` = product of 23's K | `gr36lines.log`, `gr36_lines.log`, `gr36full_support9_line.log` |
+
+So all 354 of 23's components fall into four classes, and **each class is reproduced as a complete list by my own
+code**:
+* 230 coordinate subspaces;
+* 113 products of a coordinate space and a T-orbit closure;
+* 11 non-binomial components of hypersurface type in their support: the 10 of type D′ and `{det A = 0}`.
+
+In particular the dimension-8 count (9 coordinate hyperplanes + 11 full-support divisors = 20) is complete. A
+component of Λ missed by both 23 and me would have to lie in the **residual class**:
+* non-toric (not a coordinate space times an orbit closure);
+* generic support of size 8 (rank 5) and dim K = 6, or the full support and dim K ∈ {6, 7}
+
+(subgraphs of `K_{3,3}` allow `r_S < dim K < |S| − 1` only there). 23's decomposition covers this class; mine does not.
+23 finds nothing there, and the KLRW count (354 types) leaves no room.
+
+### 2.3 (c) Local IH
+
+* **D′ = {det A′ = 0}**, `A′ = [[P,u],[wᵀ,0]]`. `det A′ = −wᵀ adj(P) u` is correct, and `R` is a rank-5 bundle over ℙ¹×ℙ¹
+  (`u ∈ L`: 1, `QL ⊂ M`: 3, `w ∈ M^⊥`: 1), birational onto D′. Fibres, worked out by hand:
+  * ℙ¹ over `{u≠0, Qu=0, w=0}` (dim 4), over `{u=0, w≠0, rk Q ≤ 1, im Q ⊂ w^⊥}` (dim 4) and over
+    `{u=w=0, Q invertible}` (dim 4);
+  * two ℙ¹ through a point over `{u=w=0, rk Q=1}` (dim 3);
+  * ℙ¹×ℙ¹ over 0.
+
+  There is also a ℙ¹ over `{u = 0, Q = 0, w ≠ 0}` (dim 2), which the text does not list. It lies in the closure of the
+  second locus, and its codimension 5 > 2, so smallness is unaffected. **Small: correct; stalk `(1+s)²`.** All ten
+  D′-type components have exactly this ideal (9: `a_e = 0` and det with `a_e = 0`; 1: `D′ × ℂ_{a2_0}`).
+* **{det A = 0}.** Resolution `{(A,ℓ) : ℓ ⊂ ker A}`: ℙ¹ over rank 1 (codim 3), ℙ² over 0 (codim 8). Small; stalk
+  `1+s+s²`. Correct.
+* **Toric g.** `R23c_toricg.py` builds the character cone `σ^∨ = cone(χ_e)` from the T-characters, not from the
+  binomials. It takes the fan cone `σ`, a cross-section polytope, and Stanley's `g` by my own recursion. Self-tests:
+  cones over ℙ¹×ℙ¹, ℙ¹×ℙ² give `1+s`, ℙ²×ℙ² gives `1+s+s²`, a simplicial cone gives 1; the other duality direction
+  would give `1+2s` for ℙ¹×ℙ². **All 113 binomial components: own g = 23's ℓ** (incl. the 10 of type `(1+s)²` and
+  `{rank A ≤ 1}`). Normalisation does not matter at the vertex: a finite birational map has one point over the vertex,
+  and `ν_*IC = IC`.
+* Isolated singularities (`23_stalkih.py`). The method is right: an affine cone with isolated singular point is a cone
+  over a smooth Y; BB at the coordinate points works because the characters are pairwise distinct, and the GB elements
+  are weight vectors; the primitive part in degrees `2k < dim K` is right.
+
+### 2.4 (d) How much does the multiset match say?
+
+* Own parser of the KLRW file (`R23c_gr36cmp.py`): 354 footprints, the Ext polynomial is the same in every row of a
+  footprint; 22 classes on both sides, 0 differing, 520 = 520.
+* With `x_d, y_d, z_d` = the number of components of dimension d with ℓ = `1+s`, `1+s+s²`, `(1+s)²` (all other
+  components smooth), the terms by h are `terms[h] − dims[h] = u_{h+2} + v_{h+4}`, where `u = x+y+2z` and `v = y+z`.
+* Counting non-negative tables:
+  * **3.58·10⁸ tables** have the same components by dimension *and* the same terms by h;
+  * **4.1·10¹⁶** have the same components by dimension and total 520.
+
+So the 22-class agreement carries much more than the aggregate vectors. A wrong model would have to reproduce the
+dimension vector (10 numbers) and the distribution of local IH types within each dimension.
+
+Limits:
+* Only multisets are compared, with no type-by-type bijection (a single envelope has no fixed-point labels; R23b E8).
+* For `J` = everything, η is the costalk, so this case does not test the hyperbolic-stalk part of P1.
+* It uses the passage one red → two red strands (P1 = P2 here), which is unproved (§9.5).
+
+### 2.5 How the full-support stratum was handled
+
+* A direct primary decomposition of the full-support stratum, with my reduction (8 variables), did not finish in
+  5 minutes (`gr36full_support9.log`). 23 had the same difficulty.
+* A random-plane elimination in the full chart (11 variables) was killed at 900 s (`gr36top.log`).
+* The same count on the 4-dimensional quotient torus works: with `diag x = 0` the fibre is the 4-dimensional circulation
+  space, polynomial in the torus coordinates. A random plane needs 602 s, a random line 0 s
+  (`gr36full_support9_plane.log`, `gr36_lines.log`).
+* Correction to my first attempt: on a line the restriction of an irreducible hypersurface splits into points, so only
+  root sets may be compared there. Only the plane count is a count of components (Bertini).
+
+## 3. §14.2 — the rank-level gap
+
+* **`23_envvbar.py`** has no circularity.
+  * The candidates are the model components with the same (fixed set read from the *vertex* summands, cup Ext), and
+    P1 is tested only after that selection.
+  * All 22 + 4 `V̄` types have exactly one candidate before P1 is used ("model candidates 1" in both logs), so for them
+    the test is a genuine rank-level test of P1.
+  * The per-envelope vertex multiplicities add up to the stored brane multiplicities (26/26 rows).
+  * **Rerun** with the same command: identical RESULT lines (`R23c_logs/envvbar_{A5_w2,D5_w1}_s23_rerun.log`).
+* **The linearity criterion was changed after a failure.** The first version required `a − h = s_T`, the stored offset;
+  the second requires one offset per class. The change is justified: the class found first is a copy of the same type
+  shifted by 2 in `a`, as the debug log `envvbar_D5_w1_s23_debug_a85f.log` shows. It is disclosed, but the text says
+  "the log of the first run was overwritten". It was not: both runs are in `envvbar_D5_w1_s23.log` (lines 1–46: the
+  RESULT line with "non-linear 1"; lines 47–93: the fixed run). Cosmetic (C2).
+* **`23_envprobe.py --strict`** stores an assignment only for types with one fitting candidate, and checks injectivity
+  within the run. Two of the 427 D_5 types have ambiguous keys (the two joins); for them uniqueness is decided by P1
+  itself. That is disclosed in §14.2 ("P1 used for the two Q⁸ joins (E2)").
+* **Union injectivity.** The claim "a bijection 449 ↔ 449" combines two runs (427 and 22), each injective, but
+  injectivity of the union was not checked at rank level. It follows from round 2 (`23_enveuler.py`: all 449 matched to
+  distinct components) and from the uniqueness of keys. Gap G4, minor.
+* The full 1.8–2.4 GB `--strict` probe runs were not rerun. A 60-type sample of D_5 (`--max 60`, one worker, 0.49 GB)
+  reproduces "60/60 unique, injective" (`envprobe_D5_w1_s23_strict_sample60.log`).
+
+## 4. §14.5 — D_5 ω_5
+
+* **"dimensions 0–6 complete and equal to the prediction" (§14.5, line 1049) is not justified.** The unfinished strata are:
+  * the generic Pfaffian stratum of the support without `a0_1`;
+  * the generic stratum and 4 more Pfaffian strata of the full support.
+
+  Their supports have 8 and 9 coordinates, whose characters have rank 5. A component there has dimension ≥ 5 (the
+  dimension of a T-orbit). The found data already contain support-8 components of dimension 5 and support-9
+  components of dimension 6. So only dimensions 0–4 are complete a priori. In dimensions 5–6 the found numbers equal
+  the prediction, but more components could still appear (E1).
+* **"Consistent so far" is fair as a necessary condition.** I checked that in no class of Ext polynomials does the number
+  of resolved components exceed the KLRW number. The deficit is 27 = 12 unfound + 15 unresolved, and it is compatible
+  dimension by dimension: dim 6: 8 missing = 8 unresolved; dim 7: 8 = 7 unresolved + 1 unfound; dim 8: 10; dim 9: 1.
+
+## 5. Status discipline (§0, §15) and the R23b repairs
+
+* **R23b E1** applied: §9.3 verdict point (4), §13 and the resume notes are restricted, and the gap is closed in §14.2.
+  But the unrevised sentence "So the cup's minimal resolution is, term by term, the direct sum of the minimal resolutions
+  of the Δ_J … a BGG resolution at the level of minimal models" (§9.3, line 645) still stands before its corrections.
+* **R23b E2** only partly applied. §0 table, §9.3(b) and the R3 note say "by fitting the P1 prediction". But §4
+  (line 360, "the per-envelope data separate them (§9.3(b)), as would the arrows") and §8 (line 490, "which the
+  envelope data separate") still say "separate" without the caveat. "As would the arrows" is a claim that was never
+  computed.
+* **R23b E3** is honestly reported as open (§14.2, §15). I confirm the hashes: working tree = `39be485` = `b591b800…`;
+  `49428d7` = `8c9b97ef…`; the version of the 16:44 run (`60c0d04…`) is stored nowhere. The docstring of
+  `23_probe.py` still suggests that the `60c0d04` version can be rerun ("rerunning with that version reproduces …").
+  Stale.
+* **R23b E4–E8** applied. In §10 the bold "**All ten agree.**" (line 736) is kept right after the revision explaining
+  that one of the ten is the rank-2 rule. Minor.
+* **R23b E9** partly applied. §10 line 750 still says "each cup's minimal resolution is the direct sum of those of its
+  standard modules".
+* **§0 not updated for round 3.** It has no row for sl_6 ω_3 (354/354, multiset) or D_5 ω_5 (342/354, partial). Its
+  "The differential (§6, conjectural)" paragraph does not mention §14.3.
+* **§13 "Not done / failed"** still lists the Gr(3,6) chart without marking it superseded by §14.4.
+* **§15 labels.**
+  * "(Task 3) … hence the differential … is the dual of the Ext¹-action" should say: up to an undetermined class
+    `[λ]`, at the level of `B^!e_L` only, with one-dimensional geometric `Ext¹` assumed.
+  * "Proved: local IH … given their ideals" mixes a proof with "the toric g theorem cited from memory". The toric
+    values are now independently recomputed, but the theorem is still cited, not read.
+  * The §14.4 heading should add "merged list assembled by hand".
+* **§14.4 Method** cites `gr36_part_{a,b,c,d2,e}.log`; the e-log is `gr36_part_e_generic_csub.log`. The first attempt of
+  part e in that log crashed with a `NameError` (`cvars`) before the successful rerun, and the script was edited at
+  21:52:48, between part d2 (21:48) and part e. Cosmetic, but the edit was not mentioned.
+
+## Errors and gaps, ranked
+
+1. **E1 (moderate; §14.5, line 1049, and §15 "D_5 ω_5 … consistent").** "Dimensions 0–6 complete" is wrong as a claim.
+   The unfinished strata can hold components of dimension ≥ 5. *Repair:* "dimensions 0–4 complete (every component in
+   an unfinished stratum has dimension ≥ 5, the rank of its support's characters); in dimensions 5–6 the numbers found so
+   far equal the prediction".
+2. **E2 (moderate; §14.3 "Closed form of the differential … [computed]", "In words: …"; §15 Task 3; §14.3 "General
+   statement").** The formula `d = Σ α ⊗ λ_α φ_α^∨` is the Koszul complex of 21 Lemma 4.4. It holds for `B^!e_L`
+   tautologically, and the same recipe gives a complex for any graded `B^!`-module. The computed content is the
+   identification of the module `B^!e_L` with the geometric representation, up to a class `[λ]` that was not determined.
+   *Repair:*
+   * relabel as "description of the coefficient blocks, `[λ]` not determined";
+   * state what is added and what is not (§1.5 above);
+   * restrict "the differential is the dual of the `Ext¹`-action" to "on `B^!e_L`, up to `[λ]`, assuming
+     `dim Ext¹(IC, IC) = 1`";
+   * if round 4's `λ = ±1` result stands, cite it as the explicit form.
+3. **E3 (minor; §14.3 bullet "isomorphism up to rescaling", "175 independent integer relations"; commit message).** "175"
+   is a property of the path basis (my bases: 187–208). *Repair:* "the multiplicative system (420 structure constants;
+   rank of the exponent matrix 146) is consistent".
+4. **G1 (minor; §14.3 "So the scalars are unique up to isomorphism").** Rank 34 = 34 does not show uniqueness. Also
+   needed: index 1 of the trivial rescalings in the kernel lattice, and elementary divisors 1 (no torsion). Both hold
+   (`R23c_quivcheck.py`). *Repair:* add them, citing the check.
+5. **G2 (minor; §14.4 status).** The text rests completeness entirely on one decomposition mod 32003. It is now
+   independently established for every class that occurs (coordinate, product-toric, hypersurface type), and all 354
+   components are genuine in char 0. Not covered by any independent check: the residual class of §2.2 (non-toric, support
+   of size 8 with dim 6, or full support with dim 6–7). *Repair:* cite this report; for a complete check, run plane and
+   3-space sections on those 10 supports.
+6. **G3 (minor; §14.4 Method).** Deduplication by `K` across `--split` branches assumes that distinct components have
+   distinct `K` (conic Lagrangian). *Repair:* state the assumption. Or deduplicate by the prime in a common set of
+   variables, i.e. undo the substitutions before comparing.
+7. **G4 (minor; §14.2 "a bijection fixed by P1").** Injectivity of the union of the 427- and 22-type assignments was not
+   checked at rank level. *Repair:* cite `23_enveuler.py` (round 2) for distinctness, or dump the assignments and check
+   the union.
+8. **G5 (minor; §0, §13, §4, §8, §9.3, §10).** Stale or partly repaired passages, listed in §5 above. *Repair:* as listed.
+9. **C1 (cosmetic).** `23_quivrep.py` checks non-generation only at spaces that are targets. Add a check over all
+   non-zero spaces.
+10. **C2 (cosmetic; §14.2).** "The log of the first run was overwritten" is false: it is in the same log.
+11. **C3 (cosmetic; §14.4 Method).** Log name of part e; the crash and the edit of `23_gtstrat2.py` at 21:52 are not
+    mentioned; there is no merge script for `gr36_all_456.json` (R5).
+
+## Repair list for a fixer
+
+* R1 (E1): §14.5 and §15 — "dims 0–4 complete; dims 5–6 equal so far".
+* R2 (E2): §14.3 "Closed form": relabel and add the content statement of §1.5; §15 Task 3 and §0 accordingly.
+* R3 (E3, G1): §14.3 — replace "175 invariants" by "the multiplicative system is consistent". Add "index 1, elementary
+  divisors 1, hence λ ∈ GF(p)^* and `[λ]` unique (R23c)".
+* R4 (G2, G3): §14.4 status. "354 genuine (char 0, absolutely irreducible); every class occurring is independently
+  complete (R23c); only the residual class (non-toric, support size 8 or 9, dim 6–7) rests on the decomposition mod 32003".
+  Name the Lagrangian assumption in the deduplication.
+* R5 (C3): add a merge script for `23_data/gr36_all_456.json`, including the hand-entered component from part f. Fix the
+  log name; mention the `NameError` rerun and the 21:52 edit.
+* R6 (G4): union injectivity for D_5 (cite round 2, or check it).
+* R7 (G5): §0 table rows for sl_6 ω_3 (354/354 multiset, certified KLRW, components mod 32003, rechecked in char 0) and
+  D_5 ω_5 (partial); §0 "The differential" paragraph; §4 line 360 and §8 line 490 (add "using P1"; drop "as would the
+  arrows" or mark it not done); §9.3 line 645 and §10 line 750 ("direct sum" → "filtered, associated graded"); §10
+  "All ten agree" → "nine with data, one with the rule"; §13 "Not done" item marked superseded; `23_probe.py` docstring
+  (the `60c0d04` version is not available).
+* R8 (C2): §14.2 — "the first run is in the same log (lines 1–46)".
+
+## What I verified independently (scripts `checks/R23c_*.py`, logs `checks/R23c_logs/`)
+
+| claim | script | result | log |
+|---|---|---|---|
+| geometric representation (own model, both small resolutions) | `R23c_gkm.py` | Betti numbers; 86 spaces, dim 100, 376 non-zero blocks | (stdout; used by the next row) |
+| `B^!e_L ≅ ⊕IH(K_T)` up to arrow scalars, direct certificate | `R23c_quivcheck.py` | unique invertible `g`, all blocks verified; `λ ∈ GF(p)`; kernel = trivial rescalings, index 1; resolution `W` also isomorphic; negative controls detected | `quivcheck_A3_w2_l.log` |
+| same, second seed and prime | `23_koszulrep.py --seed 5 --p 1000000007` + `R23c_quivcheck.py` | isomorphic | `koszulrep_A3_w2_s5_p1000000007.log`, `quivcheck_A3_w2_s5.log` |
+| stored KLRW dump reproducible | `23_koszulrep.py` (seed 11) | identical JSON | `koszulrep_A3_w2_s11_rerun.log` |
+| smooth, toric, dim ≤ 4 components of Gr(3,6)/456 | `R23c_gr36.py` | 230; 35; `[1,9,18,51,63]`; same supports as 23 | `gr36_recount.log` |
+| product-toric components | `R23c_gr36.py --products` | 113 = 23's binomial ones | `gr36_products.log` |
+| all 354 components genuine in char 0 | `R23c_gr36check.py` | 354/354 | `gr36check.log` |
+| absolute irreducibility | `R23c_gr36abs.py --all` | 124/124 | `gr36abs_all.log` |
+| toric local IH | `R23c_toricg.py` | 113/113 agree | `toricg_gr36.log` |
+| multiset match, accident count | `R23c_gr36cmp.py` | 22 classes equal; 3.58·10⁸ / 4.1·10¹⁶ tables | `gr36cmp.log` |
+| D′ and det A = 0 small resolutions | by hand (§2.3) | correct (one unlisted ℙ¹-locus, harmless) | — |
+| V̄-type rank-level P1 | rerun of `23_envvbar.py` | identical | `envvbar_A5_w2_s23_rerun.log`, `envvbar_D5_w1_s23_rerun.log` |
+| D_5 ω_5 partial consistency | inline check on 23's data | no class exceeds KLRW; deficit 27 = 12 + 15 | (§4) |
+| divisor count, full chart, random plane | `R23c_gr36top.py` | killed at 900 s (not completed) | `gr36top.log` |
+| full-support stratum, full decomposition | `R23c_gr36full.py` | stopped after 5 min (not completed) | `gr36full_support9.log` |
+| full-support divisors, plane in the quotient torus | `R23c_gr36full.py --plane` | 11 divisors of 23 + 4 boundary lines, nothing else | `gr36full_support9_plane.log` |
+| hypersurface-type completeness, all supports | `R23c_gr36lines.py`, `R23c_gr36full.py --line` | all eliminant roots explained by 23's K (104/104 and 31/31 runs) | `gr36lines.log`, `gr36_lines.log`, `gr36full_support9_line.log` |
+| strict probe matching, D_5 sample | rerun of `23_envprobe.py --strict --max 60` | 60/60 unique, injective | `envprobe_D5_w1_s23_strict_sample60.log` |

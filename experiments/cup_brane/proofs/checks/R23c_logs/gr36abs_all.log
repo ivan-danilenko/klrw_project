@@ -1,0 +1,6 @@
+# watchdog: sage -python R23c_gr36abs.py 23_data/gr36_all_456.json --all | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 22:49:28
+singular components tested (all): 124; number of absolute minimal primes: {1: 124} [1s]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.24 GB
+# watchdog: sage -python R23c_gr36abs.py 23_data/gr36_all_456.json --all | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 22:49:59
+singular components tested (all): 124; number of absolute minimal primes: {1: 124} [1s]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.24 GB

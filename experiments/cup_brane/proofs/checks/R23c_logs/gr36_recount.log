@@ -1,0 +1,46 @@
+# watchdog: sage -python R23c_gr36.py --compare 23_data/gr36_all_456.json | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 22:46:49
+supports with a non-toric, non-coordinate possibility in dim <= 4: 0
+TEST 1 (coordinate subspaces whose conormal lies in Lambda): 230; by dim K [1, 9, 18, 42, 45, 45, 42, 18, 9, 1]  [2s]
+TEST 2 (toric orbit closures, conormal in Lambda; supports up to size 9): 35; by dim K [0, 0, 0, 9, 18, 8, 0, 0, 0, 0]; positive-dimensional solution sets: 0  [3s]
+   toric: support ['a0_0', 'a0_1', 'a1_0', 'a1_1'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a2_0', 'a2_1'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a0_0', 'a0_2', 'a1_0', 'a1_2'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a0_0', 'a0_2', 'a2_0', 'a2_2'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_1', 'a1_2'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a2_1', 'a2_2'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a1_0', 'a1_1', 'a2_0', 'a2_1'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a1_0', 'a1_2', 'a2_0', 'a2_2'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a1_1', 'a1_2', 'a2_1', 'a2_2'] (|S| = 4, dim 3): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_1', 'a1_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a2_1', 'a2_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a1_0', 'a1_1', 'a2_0'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a1_0', 'a1_1', 'a2_1'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_2', 'a1_0', 'a1_2', 'a2_0'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_2', 'a1_0', 'a1_2', 'a2_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_1', 'a1_2', 'a2_1'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_1', 'a1_2', 'a2_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a2_0', 'a2_1', 'a2_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a1_0', 'a1_1', 'a1_2', 'a2_1', 'a2_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2'] (|S| = 5, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2'] (|S| = 6, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a2_0', 'a2_1', 'a2_2'] (|S| = 6, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a1_0', 'a1_1', 'a2_0', 'a2_1'] (|S| = 6, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_2', 'a1_0', 'a1_2', 'a2_0', 'a2_2'] (|S| = 6, dim 4): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_1', 'a1_2', 'a2_1', 'a2_2'] (|S| = 6, dim 4): 1 orbit(s)
+   toric: support ['a1_0', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2'] (|S| = 6, dim 4): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_0'] (|S| = 7, dim 5): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_1'] (|S| = 7, dim 5): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_2'] (|S| = 7, dim 5): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_1', 'a1_2', 'a2_1', 'a2_2'] (|S| = 7, dim 5): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_1', 'a2_2'] (|S| = 7, dim 5): 1 orbit(s)
+   toric: support ['a0_1', 'a0_2', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2'] (|S| = 7, dim 5): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_1', 'a2_2'] (|S| = 8, dim 5): 1 orbit(s)
+   toric: support ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2'] (|S| = 9, dim 5): 1 orbit(s)
+ALL components with dim K <= 4 (TEST 1 + TEST 2): [1, 9, 18, 51, 63]
+23's data: smooth components by dim [1, 9, 18, 42, 45, 45, 42, 18, 9, 1]; all by dim [1, 9, 18, 51, 63, 71, 75, 45, 20, 1]
+  smooth: same supports: True (mine 230, theirs 230)
+  toric (dim K = rank of the generic support): same multiset: True (mine 35, theirs 35)
+  23's components with dim K <= 4: [1, 9, 18, 51, 63]
+total 3s
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.24 GB

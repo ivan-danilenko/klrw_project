@@ -1,0 +1,15 @@
+# watchdog: sage -python R23c_gr36lines.py 23_data/gr36_all_456.json --seeds 1,2 | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 23:32:06
+  supports of size 0 done; results so far {}  [0s]
+  supports of size 1 done; results so far {}  [0s]
+  supports of size 2 done; results so far {}  [0s]
+  supports of size 3 done; results so far {}  [0s]
+  supports of size 4 done; results so far {}  [0s]
+  supports of size 5 done; results so far {}  [0s]
+  supports of size 6 done; results so far {'ok': 12}  [0s]
+  supports of size 7 done; results so far {'ok': 84}  [3s]
+  supports of size 8 done; results so far {'ok': 102}  [4s]
+  supports of size 9 done; results so far {'ok': 104}  [4s]
+supports tested (|S| >= rank + 2): 52, 2 seeds each; results {'ok': 104}
+23's components of hypersurface type (dim K = |S| - 1 > rank of S): 68, by dim [0, 0, 0, 0, 0, 18, 18, 21, 11, 0]
+total 4s
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.25 GB

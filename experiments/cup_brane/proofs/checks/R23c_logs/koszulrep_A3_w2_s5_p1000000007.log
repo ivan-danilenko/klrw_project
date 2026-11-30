@@ -1,0 +1,88 @@
+# watchdog: sage -python 23_koszulrep.py 15_data/brane_A3_w2.json R23c_logs/koszulrep_A3_w2_s5_p1000000007.json --seed 5 --p 1000000007 | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 22:37:54
+brane_A3_w2.json: 96 vertices, 452 components; components not lowering h by 1: 0; unreached: 0; degree inconsistencies: 0; Delta_q - h values: {0: 96}
+  distinct states: 56; states with End_{<0} != 0 or dim End_0 > 1: 24
+    1 2 W2 2 W2 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    1 W2 2 2 W2 3                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [4]
+    1 W2 2 3 2 W2                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [3, 5, 7]
+    1 W2 2 W2 2 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 1 2 W2 3 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 2 W2 1 3 W2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [6]
+    2 3 2 W2 1 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    2 W2 2 1 3 W2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [7]
+    2 W2 2 W2 1 3                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    3 1 2 W2 2 W2                End_{<=0} dims {0: 2} ; occurs at 2 vertices, h in [3, 5]
+    3 1 W2 2 2 W2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 2 vertices, h in [4, 6]
+    3 1 W2 2 W2 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    3 2 W2 2 W2 1                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    3 W2 2 1 2 W2                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [3, 5, 7]
+    3 W2 2 2 W2 1                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [4]
+    3 W2 2 W2 2 1                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [5]
+    W2 1 W2 2 3 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+    W2 2 1 2 W2 3                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [1, 3, 5]
+    W2 2 2 W2 1 3                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 2 vertices, h in [2, 4]
+    W2 2 3 2 W2 1                End_{<=0} dims {0: 2} ; occurs at 3 vertices, h in [1, 3, 5]
+    W2 2 W2 2 1 3                End_{<=0} dims {0: 2} ; occurs at 2 vertices, h in [3, 5]
+    W2 3 1 2 W2 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [1]
+    W2 3 1 W2 2 2                End_{<=0} dims {-2: 1, 0: 5} ; occurs at 1 vertices, h in [2]
+    W2 3 W2 2 1 2                End_{<=0} dims {0: 2} ; occurs at 1 vertices, h in [3]
+  primitive idempotents per state: {2: 24, 1: 32}
+  types (indecomposables up to shift) among the summands: 34
+  summands in the brane: 132; in the minimal resolution: 100 (cancelled 32)
+  top(d)^2 = 0: True
+  negative control (one top entry doubled): top(d)^2 non-zero at 1 places
+  blocks (type, position) with cancellation: 14
+    type 0 at position 3: summands by h {3: 3, 4: 1} -> minimal {3: 2} ; states {3: ['1 2 W2 2 W2 3', '1 W2 2 3 2 W2', 'W2 2 1 2 W2 3'], 4: ['1 W2 2 2 W2 3']}
+    type 0 at position 5: summands by h {4: 1, 5: 3} -> minimal {5: 2} ; states {4: ['1 W2 2 2 W2 3'], 5: ['1 W2 2 3 2 W2', '1 W2 2 W2 2 3', 'W2 2 1 2 W2 3']}
+    type 5 at position 3: summands by h {3: 3, 4: 1} -> minimal {3: 2} ; states {3: ['1 W2 2 3 2 W2', '3 1 2 W2 2 W2', '3 W2 2 1 2 W2'], 4: ['3 1 W2 2 2 W2']}
+    type 5 at position 5: summands by h {4: 1, 5: 4, 6: 1} -> minimal {5: 2} ; states {4: ['3 1 W2 2 2 W2'], 5: ['1 W2 2 3 2 W2', '3 1 2 W2 2 W2', '3 1 W2 2 W2 2', '3 W2 2 1 2 W2'], 6: ['3 1 W2 2 2 W2']}
+    type 5 at position 7: summands by h {6: 1, 7: 2} -> minimal {7: 1} ; states {6: ['3 1 W2 2 2 W2'], 7: ['1 W2 2 3 2 W2', '3 W2 2 1 2 W2']}
+    type 8 at position 5: summands by h {5: 2, 6: 1} -> minimal {5: 1} ; states {5: ['2 1 2 W2 3 W2', '2 3 2 W2 1 W2'], 6: ['2 2 W2 1 3 W2']}
+    type 8 at position 7: summands by h {6: 1, 7: 1} -> minimal {} ; states {6: ['2 2 W2 1 3 W2'], 7: ['2 W2 2 1 3 W2']}
+    type 16 at position 1: summands by h {1: 2, 2: 1} -> minimal {1: 1} ; states {1: ['W2 2 1 2 W2 3', 'W2 2 3 2 W2 1'], 2: ['W2 2 2 W2 1 3']}
+    type 16 at position 3: summands by h {2: 1, 3: 4, 4: 1} -> minimal {3: 2} ; states {2: ['W2 2 2 W2 1 3'], 3: ['2 W2 2 W2 1 3', 'W2 2 1 2 W2 3', 'W2 2 3 2 W2 1', 'W2 2 W2 2 1 3'], 4: ['W2 2 2 W2 1 3']}
+    type 16 at position 5: summands by h {4: 1, 5: 3} -> minimal {5: 2} ; states {4: ['W2 2 2 W2 1 3'], 5: ['W2 2 1 2 W2 3', 'W2 2 3 2 W2 1', 'W2 2 W2 2 1 3']}
+    type 21 at position 1: summands by h {1: 1, 2: 1} -> minimal {} ; states {1: ['W2 3 1 2 W2 2'], 2: ['W2 3 1 W2 2 2']}
+    type 21 at position 3: summands by h {2: 1, 3: 2} -> minimal {3: 1} ; states {2: ['W2 3 1 W2 2 2'], 3: ['W2 1 W2 2 3 2', 'W2 3 W2 2 1 2']}
+  types in the minimal resolution: 34; types occurring with more than one offset a-h: 0 
+  offsets s_T of the types (normalised position = a - s_T): {0: 34}
+  positivity in the normalised grading (Hom(P_T, P_T')_m = 0 for m < 0, = kappa delta_TT' for m = 0, m >= -4): True 
+  dim B_1 (normalised degree 1) between types of the minimal resolution: distribution {0: 976, 1: 180}
+    type  0 (rep. state 1 2 W2 2 W2 3, summand): (h, position, mult) = [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]
+    type  1 (rep. state 1 2 W2 2 W2 3, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type  2 (rep. state 1 2 W2 3 2 W2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type  3 (rep. state 1 2 W2 3 W2 2, whole projective): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type  4 (rep. state 1 2 W2 W2 2 3, whole projective): (h, position, mult) = [(4, 4, 1)]
+    type  5 (rep. state 1 W2 2 3 2 W2, summand): (h, position, mult) = [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]
+    type  6 (rep. state 1 W2 2 3 W2 2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type  7 (rep. state 1 W2 2 W2 2 3, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type  8 (rep. state 2 1 2 W2 3 W2, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type  9 (rep. state 2 1 W2 2 3 W2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type 10 (rep. state 2 3 1 2 W2 W2, whole projective): (h, position, mult) = [(4, 4, 1)]
+    type 11 (rep. state 2 3 1 W2 2 W2, whole projective): (h, position, mult) = [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]
+    type 12 (rep. state 2 3 2 W2 1 W2, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 13 (rep. state 2 3 W2 2 1 W2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type 14 (rep. state 2 W2 1 3 W2 2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 2), (6, 6, 1)]
+    type 15 (rep. state 2 W2 1 W2 2 3, whole projective): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 16 (rep. state 2 W2 2 1 3 W2, summand): (h, position, mult) = [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]
+    type 17 (rep. state 2 W2 3 W2 2 1, whole projective): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 18 (rep. state 2 W2 W2 2 1 3, whole projective): (h, position, mult) = [(4, 4, 1)]
+    type 19 (rep. state 3 1 2 W2 2 W2, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 20 (rep. state 3 1 2 W2 W2 2, whole projective): (h, position, mult) = [(4, 4, 1)]
+    type 21 (rep. state 3 1 W2 2 W2 2, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 22 (rep. state 3 2 W2 1 2 W2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type 23 (rep. state 3 2 W2 1 W2 2, whole projective): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 24 (rep. state 3 2 W2 2 W2 1, summand): (h, position, mult) = [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]
+    type 25 (rep. state 3 2 W2 W2 2 1, whole projective): (h, position, mult) = [(4, 4, 1)]
+    type 26 (rep. state 3 W2 2 1 W2 2, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type 27 (rep. state 3 W2 2 W2 2 1, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 28 (rep. state W2 2 1 3 2 W2, whole projective): (h, position, mult) = [(0, 0, 1), (2, 2, 1), (4, 4, 2), (6, 6, 1), (8, 8, 1)]
+    type 29 (rep. state W2 2 1 3 W2 2, whole projective): (h, position, mult) = [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]
+    type 30 (rep. state W2 2 1 W2 2 3, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type 31 (rep. state W2 2 3 W2 2 1, whole projective): (h, position, mult) = [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+    type 32 (rep. state W2 2 W2 2 1 3, summand): (h, position, mult) = [(3, 3, 1), (5, 5, 1)]
+    type 33 (rep. state W2 W2 2 1 3 2, whole projective): (h, position, mult) = [(4, 4, 1)]
+  arrows: 180 pairs, dims {1: 180} [1s]
+  relations: 425 [1s]
+  check: Koszul spaces at the cover = minimal-resolution multiplicities: True
+dumped Koszul spaces for h = 1..8; total 1s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

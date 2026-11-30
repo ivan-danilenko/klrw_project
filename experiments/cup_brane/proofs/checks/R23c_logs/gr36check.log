@@ -1,0 +1,14 @@
+# watchdog: sage -python R23c_gr36check.py 23_data/gr36_all_456.json | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 22:48:19
+  0 done [0s]
+  50 done [1s]
+  100 done [2s]
+  150 done [3s]
+  200 done [4s]
+  250 done [6s]
+  300 done [7s]
+  350 done [10s]
+components: 354; all checks passed: 354; failed: 0
+distinct ideals over QQ: 354
+by dim K: [1, 9, 18, 51, 63, 71, 75, 45, 20, 1]
+total 10s
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.23 GB

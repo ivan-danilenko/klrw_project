@@ -1,0 +1,2 @@
+# watchdog: sage -python R23c_gr36full.py | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 23:07:26
+# stopped by the referee at 23:12:34: the dimension (Groebner basis) of the full-support ideal did not finish in 5 min; replaced by --plane

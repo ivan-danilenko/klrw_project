@@ -1,0 +1,4 @@
+# watchdog: sage -python R23c_gr36.py --products --compare 23_data/gr36_all_456.json | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 23:03:54
+TEST 3 (coordinate space x T-orbit closure, conormal in Lambda): 113; by dim K [0, 0, 0, 9, 18, 26, 33, 18, 9, 0]; positive-dimensional solution sets 0  [7s]
+  vs 23's binomial (non-linear) components: same multiset of (support, dim): True (mine 113, theirs 113)
+# watchdog: exit 0 after 10 s, peak resident memory of the process tree 0.25 GB

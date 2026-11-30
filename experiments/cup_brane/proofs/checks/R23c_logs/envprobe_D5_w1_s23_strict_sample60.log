@@ -1,0 +1,9 @@
+# watchdog: sage -python 23_envprobe.py 22_data/brane_D5_w1.json.gz D 5 --rows 21_data/cert_D5_w1_s23.json --seed 23 --p 134217689 --workers 1 --strict --max 60 | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 23:32:15
+brane_D5_w1.json.gz: 2560 projectives, 33683 entries; degree check failures 0; Delta_q - h values {0: 2560}
+23_envprobe brane_D5_w1.json.gz: 60 probe types to run (one probe per footprint, probes T(t) only); setup 5s
+  50/60 probe types: P1 holds 50, fails 0, non-linear inside an envelope 0 [18s]
+  60/60 probe types: P1 holds 60, fails 0, non-linear inside an envelope 0 [20s]
+RESULT brane_D5_w1.json.gz: 60 probe types; P1 (all envelopes, rank level) holds for 60, fails for 0; envelopes non-linear for 0 types; ambiguous model keys resolved by the envelope data 0; envelope minimal summands of these types 323
+STRICT brane_D5_w1.json.gz: 60 of 60 probe types have exactly one fitting model candidate; the assignment of these types to components is injective: True
+total 20s
+# watchdog: exit 0 after 24 s, peak resident memory of the process tree 0.49 GB
