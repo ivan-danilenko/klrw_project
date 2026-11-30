@@ -28,8 +28,19 @@ link -> Y + hard Lefschetz for IH(Y)). ∎  Smooth cones (Zariski tangent space 
 t^(2r - d).  Each C_y is again a cone if some cocharacter of ker w_y is positive on the weights of its support (checked by a
 linear program at every step; the recursion stops with an error otherwise).
 
-    sage -python 23_etarec.py --test-gr36        validation: all 2778 singular (component, point) pairs of Gr(3,6) against
-                                                 round 6's eta (toric lemma 20.1, small resolutions), 23_data/gr36_eta.json
+    sage -python 23_etarec.py --test-gr36        validation of Lemma 23.1 itself: at all 2778 singular (component, point)
+                                                 pairs of Gr(3,6), the recursion eta() alone (no toric lemma, no small
+                                                 resolution) applied factor-wise (free directions by the smooth formula,
+                                                 eta() on each singular factor, Kuenneth) against round 6's eta (toric
+                                                 lemma 20.1, small resolutions), 23_data/gr36_eta.json.  Refusals of the
+                                                 recursion (ValueError / AssertionError: non-isolated fixed points, not a
+                                                 cone, ...) are caught and counted, not fatal; the result is
+                                                 agree / refused / DIFFER per factor kind (vars, dim).
+    sage -python 23_etarec.py --test-gr36 --whole-cone   the same, eta() applied to the whole local cone (free directions and
+                                                 all factors at once) instead of factor-wise.
+[After R23g (E1b): the round-7 version of --test-gr36 applied eta() to the whole local cone and stopped at the first
+refused pair (R23g_logs/etarec_test_gr36.log); the cited 8612/8612 validation was 23_ipcomp.py's pipeline, which at
+Gr(3,6) used no blow-up step.  Fixed in the R23g repair pass.]
 Computation over GF(32003).
 """
 import sys
@@ -558,27 +569,44 @@ def test_gr36():
         w[j] += 1
         w[pp[a_]] -= 1
         return tuple(w)
-    ok = Counter()
+    whole = "--whole-cone" in sys.argv
+    res = {}                       # factor kind -> Counter(agree / refused: <exception> / DIFFER)
     t0 = time.time()
     bad = []
     for q, r in enumerate(L):
         ci, p = r["comp"], r["point"]
         coords = r["free"] + [v for f in r["factors"] for v in f["vars"]]
         gens = [g for f in r["factors"] for g in f["gens"]]
+        kind = tuple((len(f["vars"]), int(f.get("dim", -1))) for f in r["factors"])
         W = {v: wt(v, p) for v in coords}
-        e = eta(coords, gens, W, lam6)
-        ref = Counter({int(k): v for k, v in E["comps"][str(ci)]["eta"][p]}) if isinstance(E["comps"][str(ci)]["eta"][p], list) else None
-        if ref is None:
-            ref = Counter({int(k): v for k, v in E["comps"][str(ci)]["eta"][p].items()})
-        good = (e == ref)
-        ok[good] += 1
-        if not good and len(bad) < 10:
-            bad.append((ci, p, sorted(e.items()), sorted(ref.items())))
-        if (q + 1) % 250 == 0:
-            print("  %d pairs, agree %d [%.0fs]" % (q + 1, ok[True], time.time() - t0))
+        ref = E["comps"][str(ci)]["eta"][p]
+        ref = Counter({int(k): v for k, v in (ref if isinstance(ref, list) else ref.items())})
+        try:
+            if whole:
+                e = eta(coords, gens, W, lam6)
+            else:                  # as 23_ipcomp.point_eta: smooth formula on the free directions, eta() per factor
+                e = smooth_eta_w([W[v] for v in r["free"]], lam6)
+                for f in r["factors"]:
+                    e = _tmul(e, eta(f["vars"], f["gens"], W, lam6))
+            out = "agree" if e == ref else "DIFFER"
+            if out == "DIFFER" and len(bad) < 10:
+                bad.append((ci, p, sorted(e.items()), sorted(ref.items())))
+        except (ValueError, AssertionError) as ex:          # the recursion refuses; it must not answer wrongly
+            out = "refused: " + type(ex).__name__
+        res.setdefault(kind, Counter())[out] += 1
+        if (q + 1) % 500 == 0:
+            print("  %d pairs [%.0fs]" % (q + 1, time.time() - t0))
             sys.stdout.flush()
-    print("Gr(3,6) singular pairs: recursion = round-6 eta at %d of %d; disagree %d [%.0fs]; recursion nodes %s" % (
-        ok[True], len(L), ok[False], time.time() - t0, dict(STATS)))
+    tot = Counter()
+    print("Gr(3,6) singular pairs (%d), Lemma 23.1 recursion %s vs round 6's eta, by singular factor (vars, dim): [%.0fs]" % (
+        len(L), "on the whole local cone" if whole else "factor-wise", time.time() - t0))
+    for k, v in sorted(res.items()):
+        print("   %s: %s" % (k, dict(v)))
+        tot.update(v)
+    print("   total: %s" % dict(tot))
+    print("   recursion nodes: %s" % dict(STATS))
+    print("RESULT: agree %d, refused %d, DIFFER %d (of %d)" % (
+        tot["agree"], sum(v for k, v in tot.items() if k.startswith("refused")), tot["DIFFER"], len(L)))
     for b in bad:
         print("   DIFF comp %d at %s: recursion %s, round 6 %s" % b)
 

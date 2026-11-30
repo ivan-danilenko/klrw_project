@@ -1,0 +1,19 @@
+# watchdog: sage -python 23_etarec.py --test-gr36 | mem limit 4.0 GB | timeout 1200 s | start 2026-11-30 08:41:25
+  500 pairs [12s]
+  1000 pairs [23s]
+  1500 pairs [34s]
+  2000 pairs [49s]
+  2500 pairs [63s]
+Gr(3,6) singular pairs (2778), Lemma 23.1 recursion factor-wise vs round 6's eta, by singular factor (vars, dim): [73s]
+   ((4, 3),): {'agree': 1906}
+   ((6, 4),): {'agree': 432}
+   ((6, 5),): {'agree': 8}
+   ((7, 5),): {'refused: ValueError': 120}
+   ((8, 5),): {'refused: ValueError': 200}
+   ((8, 7),): {'refused: ValueError': 72}
+   ((9, 5),): {'agree': 20}
+   ((9, 8),): {'refused: ValueError': 20}
+   total: {'agree': 2366, 'refused: ValueError': 412}
+   recursion nodes: {'blowup': 3382, 'smooth': 11724}
+RESULT: agree 2366, refused 412, DIFFER 0 (of 2778)
+# watchdog: exit 0 after 76 s, peak resident memory of the process tree 0.31 GB

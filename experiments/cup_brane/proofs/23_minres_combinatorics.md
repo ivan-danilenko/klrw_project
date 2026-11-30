@@ -182,6 +182,57 @@
   the readers `23_gr36eta.py`, `23_nowhole.py`, the docstring of `23_gr36local.py` and the path in R23f's `R23f_eta.py`
   (path string only) updated.
 
+## REVISION NOTES (after R23g, the referee report `R23g_referee.md` on round 7; fixer = the R23g repair agent, 2026-11-30 from 08:37; changed text marked "[after R23g]")
+
+Text repairs only, plus one script fix (`23_etarec.py --test-gr36`) and two small logs. §0 rewritten (round-7 state).
+* **R1 / E1a (the `D′` validation is 55/55, not 926/926).** Checked myself from the data (`23_data/ip_Dspin_5_noPD.json` vs
+  `ip_Dspin_5_cells0_9.json`, the same 999 components in the same order): 851 computed directly in both runs (identical IP), 20
+  completed by palindromicity in both (identical; non-`D′` bad points), **55 completed without the `D′` resolution and computed
+  directly with it: equal, 55/55**; 1 has an IP only with the resolution, 72 in neither. Corrected in §23.5, §24, resume note 07:04.
+  R23g G2 (the `D′` factor is recognised by monomial supports and dimension only) recorded in §23.5.
+* **R2 / E1b (no blow-up step had been validated on Gr(3,6)).** The 8612/8612 run cited (`ipcomp_A_3_6_validation.log`) has
+  recursion nodes `{toric: 2686, Dprime: 72, det: 20}`: round 6's toric lemma (imported) and the ported small resolutions, **no
+  blow-up**; it validates the pipeline and the port, not Lemma 23.1. Said so in §23.0, §23.2, §24 and the resume notes; "§23.3" →
+  §23.2. **Script fix:** `23_etarec.py --test-gr36` applied the recursion to the whole local cone and crashed at the first refused
+  pair (`R23g_logs/etarec_test_gr36.log`); it now applies Lemma 23.1 alone (no toric lemma, no small resolution) factor-wise, as
+  `23_ipcomp.py` does, catches refusals and reports agree / refused / DIFFER per factor kind (`--whole-cone`: old mode, no crash).
+  **Rerun** (`23_logs/etarec_test_gr36_afterR23g.log`, 76 s, 0.31 GB, watchdog): **agree 2366, refused 412, DIFFER 0 of 2778**
+  [computed, mod 32003] — agree: conifold 1906, `2×3` 432, `3×3` 20 (the 2358 isolated pairs) and the 8 toric cubic `(6,5)`
+  pairs; refused: `(7,5)` 120, `(8,5)` 200, `D′` 72, `det` 20; 3382 blow-ups. This reproduces **the referee's check**
+  (`R23g_etatest.py`, `R23g_logs/etatest.log`). *Small disagreement with the referee's wording* "2366 of 2366 isolated pairs":
+  2366 = 2358 isolated + 8 non-isolated toric pairs. With **the referee's Q^10 check** (recursion IP = the referee's own Lemma 4.2
+  IP for all 1609 distinct keys, i.e. all 1624 components as multisets per key) Lemma 23.1 is validated.
+* **R3 / E2 (Lemma 23.3).** Restated in §23.2: [proved] for one bad point with unknown stalk (others computed or proved). The
+  Hilbert-series "library" and the common-`ℓ` step are now labelled **[heuristic]**: the IH stalk is an invariant of the germ, not
+  of a Hilbert series, and in the E_6 run one key got two stalks (`ipcomp_E6.log`, "1 ambiguous"; by factor kind the only
+  candidate is (12 variables, dim 7, ten quadrics): binomial `ℓ = 1+3s+3s²+s³`, 7 completions, vs non-binomial `1+2s+2s²+s³`, 1).
+  **No reported IP used the library — checked myself:** in all 13 files `23_data/ip_*.json` every component with an IP is computed
+  directly at all fixed points or completed at exactly one bad point (field `completed.point`); none carries a pass-2 record
+  (fields `points`, `library`); "completed with library stalks" occurs in no `23_logs/ipcomp*.log`. Completed IPs are palindromic
+  by construction (R23g cosmetic): for them only `ℓ_0 = 1` and non-negativity are checks.
+* **R4 / E3 (D_6 ω_1: "confirmed", not "predicted").** §23.1, §24: front 26 computed 14 020 at 03:16–03:18 (P26.3, 03:19) and in its
+  round 1 (commit `daf787d`, 04:39:58) ran this front's `23_modelD.py` at n = 6 and observed that the 1624 Ext polynomials agree;
+  `pred_modelD_6.log` (04:48:01) recomputes that rule and predicts nothing. Round 7's content is geometric: the components of
+  `Λ ⊂ T^*Q^{10}` are exactly the §4 varieties, every cell as the per-cell formula says.
+* **R5 / E4 (silent de-duplication in `23_cells7.py`).** Documented in §23.0 (where it acts, which runs R23g's all-primes recount
+  covers, which not, and the assumption it shares with the sliced runs). Script not changed in this pass (one script fix allowed);
+  for the next round: count and log dropped primes, assert none in unsliced mode.
+* **R6 / E5 (purity in the partial cases).** §§23.2, 23.4–23.8, §24: "component of `Λ`" and the per-cell confirmations for E_6,
+  D_5 ω_5, sl_7 ω_3, sl_8 ω_4, D_6 ω_6 are **conditional on `Λ` pure of dimension `N` over the cells not run or not finished**.
+* **R7 / E6 (record of the predictions).** §23.0, §23.4, §24: "recorded 05:00:37 (self-stamped; `pred_cells.log` was rewritten
+  05:27:54, nothing committed before 07:27:54; consistent with the watchdog start lines)". **Q^6:** the formula's values were
+  written to a separate file `23_logs/pred_cells_Dq_4_validation.log` (08:41, labelled validation; 8/8 cells equal the 05:08 runs).
+  *Deviation:* I did not append to `pred_cells.log`, so that its mtime and content stay the record R23g dated. Future rounds:
+  commit prediction files before the runs.
+* **R8 / E7 (parallel jobs).** Recorded in §24 (from the watchdog lines of all round-7 logs).
+* **R8 (G3–G7, cosmetic).** Non-unique keys (Q^10 1609/1624, E_6 1906/1909) in §§23.1, 23.7; R23g's heuristic route G5 for the
+  per-cell count in §23.0; E_6 "by analogy" incl. `exp(zx)` vs `(1−zx)^{−1}` and R23g's Poisson check in §23.3; G3 (pairwise
+  isolation check) and the stabiliser condition at deeper levels in Lemma 23.1; G7 in §23.7; the D_6 ω_6 value `ℓ = 1+s²` for the
+  cone over Gr(2,5) in §23.7; finished-cell count 90 (68 after a logged prediction) in §23.4.
+* **R9 of R23f (G1, as text).** §20.4, §22, §24: irreducibility is over GF(p), not absolute, and characteristic 0 is not checked
+  for the 766 new Gr(3,6) components nor any round-7 component; evidence: R23f (mod 31991: identical keys for all 766, identical
+  ±1 Gröbner bases for 564), R23g (mod 31991: identical keys wherever compared), R23c (the 354 at `456` in characteristic 0).
+
 ## RESUME NOTES (keep up to date; saved after every result)
 
 * 2026-11-29, start. Read: README_FOR_PROVERS, 21 (resume notes, both revision blocks, §§0, 2, 4, 6, 7.3, 7.4, 9, 10),
@@ -431,7 +482,9 @@
     = predicted.
   * 05:20–06:05 hyperbolic stalks without hand-made resolutions: `23_etarec.py` (Lemma 23.1, blow-up recursion; toric
     lemma 20.1 first; round 6's det/D′ small resolutions ported for type A), driver `23_ipcomp.py`. **Validation: Gr(3,6)
-    η at 8612/8612 pairs and IP 1120/1120 = round 6, total 12366; Q^10 by the recursion = Lemma 4.2 (14020).** The recursion
+    η at 8612/8612 pairs and IP 1120/1120 = round 6, total 12366; Q^10 by the recursion = Lemma 4.2 (14020).** *[After R23g
+    (E1b): the Gr(3,6) run used the toric lemma and the ported resolutions only — no blow-up step; Lemma 23.1 itself was
+    validated on Gr(3,6) by R23g and by the fixed `--test-gr36` (2366 agree, 412 refused, 0 differ), see §23.2.]* The recursion
     cannot treat non-isolated non-toric singularities (deeper slices have too small a torus; it now refuses instead of
     answering). Lemma 23.3 (palindromic completion in a second chamber where the bad point is fully attracting) validated on
     Gr(3,6) with the small resolutions switched off (20/20 components equal to round 6).
@@ -457,7 +510,8 @@
     conormality check of all 1120 Gr(3,6) components (R23f G2).
   * 06:54 **R23f G2: all 1120 Gr(3,6) components conormal** (`23_logs/conormal_gr36_all.log`). 07:02 E_6 cells 0–16: IP for
     1833 of 1909 (85 by completion), 15797 summands over those → `23_data/thr_E6_w1.json` (07:02:12, partial). 07:04 Pfaffian `D′`
-    resolution validated against completion (926/926 equal). D_5 cells 0–9: IP 927 of 999, 7608 summands. 9-cell file merged
+    resolution validated against completion (~~926/926 equal~~ *[after R23g (E1a)]* 55/55 components with a `D′` point; the other
+    871 computed identically in both runs). D_5 cells 0–9: IP 927 of 999, 7608 summands. 9-cell file merged
     (pass 1 + rerun: 345). 10-cell at 07:05: 463 components (incremental record), supports 9–10 running.
   * 07:12–07:24 OGr(6,12) new cells of dims 5–9: 32, 64, 120, 220, 220, 404, 400 = predicted (sliced, verified); IP 1420/1460.
     Gr(3,7)/Gr(4,8) IP: 1837/1846 and 1410/1410. **07:24 cutoff: the D_5 10-cell (480 of 622) and Gr(3,7) 457 (608 of 708,
@@ -470,78 +524,86 @@
     substitutions); (2) small resolutions for the five untreated Pfaffian kinds (§23.5); (3) the D_5 9-cell strata
     (`23_data/cells7/Dspin_5_---+-.json`, field `unfinished`) and the D_5 10-cell supports 9–10 — that alone would complete
     D_5 ω_5's count; (4) characteristic 0 of the new components.
+* **R23g REPAIR PASS (2026-11-30 from 08:37; fixer of R23g; text repairs, no heavy computation).** Read README_FOR_PROVERS,
+  R23g in full, this file's REVISION NOTES, RESUME NOTES, §§0, 2, 9, 18.7, 20–24; 25 §0.0, 26 §§0, 1.4, 1.7, 7, 9, 10, 24 §5.
+  * 08:40 D′ counts checked from the data (55 / 851 / 20 / 1 / 72); library audit of all 13 `ip_*.json` (no pass-2 IP).
+  * 08:41 `23_etarec.py --test-gr36` fixed and rerun (`23_logs/etarec_test_gr36_afterR23g.log`: agree 2366, refused 412, DIFFER 0).
+    Q^6 per-cell values written as validation (`23_logs/pred_cells_Dq_4_validation.log`; 8/8 = the 05:08 runs).
+  * Block "REVISION NOTES (after R23g)" written; §0 rewritten; repairs in §§20.4, 22, 23.0–23.8, 24 marked "[after R23g]".
+  * **State at hand-back: no process of mine running**; nothing committed. If resumed: the next round's items are §0 "Open".
 
-## 0. Summary
+## 0. Summary *[rewritten after R23g: the state after round 7; supersedes the round-1–6 summary (in git, commit `b375490`, §0), whose statements stay, with their revision marks, in §§2–20]*
 
-**Model (Conjecture 2.1).** For the cup of a minuscule pair `(g, ω)` let `X = G/P_ω` (the minuscule flag variety,
-`N = dim X`), `M = T^*X` (the resolved Coulomb branch `\tilde W^{ω,ω^*}_0`, in which the cup is the zero section), and
-`Λ ⊂ M` the zero fibre of the Coulomb (Gelfand–Tsetlin) integrable system. Then `Λ` is a conic Lagrangian, so
-`Λ = ⋃_T T^*_{K_T}X` for finitely many irreducible `T`-stable `K_T ⊂ X`, and
+*Setting.* `g` simply laced, `ω` minuscule, `X = G/P_ω`, `N = dim X`; `A` the deformed KLRW algebra of the cup (reds `W_ω`,
+`W_{ω*}`, `N` black strands of content `ω + ω*`), non-zero parameters, characteristic 0; `L` the cup, `P_• → L` its minimal
+graded projective resolution. Labels: [thm] (with citation), [proved here], [computed] (field), [conj], [heur].
 
-* the indecomposable projective types `T` occurring in the minimal resolution of the cup are in bijection with the
-  components of `Λ`;
-* the envelopes `S_J` in which `P_T` occurs are exactly the `T`-fixed points `J ∈ K_T`; *[revised after R23: "occurs" means
-  in a vertex projective of `S_J`, equivalently in the minimal model of the single envelope `S_J` — not among the survivors
-  of an arbitrary minimal resolution of `L` (false for `minres_A3_w2.json`, R23 E1). With multiplicities:
-  `Σ_a|Σ_{v ∈ S_J}(−1)^{h(v)}[P_v : P_T⟨a⟩]| = ℓ_{K_T,p_J}(1)` (R23, `R23_local.py`); graded: the minimal model of `S_J` has the
-  terms `t^{N−|J|}η_{K_T,p_J}` (§9, P1, checked).]*
-* `Σ_h dim Ext^h(L, L_T) t^h = t^{codim K_T} · IP(K_T; t²)` (intersection cohomology Poincaré polynomial).
+**Now theorems elsewhere — no longer part of the conjecture.**
+* *Shape* [thm: 25 §0.0 = Thm 25.6 + Cor. 25.7, from cited literature; refereed R25]: `P_•` has length exactly `2N`, `P_0 = P_L`,
+  `P_{2N} = P_L⟨2N⟩`, is self-dual (CY) and **linear at every type** (Webster's positive normalisation): `P_h = ⊕_T P_T⟨h⟩^{e_{T,h}}`.
+* *Number of types* [thm, lit: Webster 1309.3796, as read by R23b; §10]: `dim (U(n⁻)⊗V(ω)⊗V(ω*))_0 = Σ_{ν,ν′}P(ν+ν′)`
+  indecomposable graded projectives up to shift. That every one occurs in `P_•`: [proved] for `ω_1`, [computed] wherever the
+  terms are known (26 §1.4, §10.2).
+* *Terms as an algorithm* [thm: 26 Thm 26.12, from Cor. 25.7, 21 Lemma 4.4, 24 Lemma 24.3, the basis theorem, Webster's count,
+  KIHRT Lemma 7.3; front 26 round 2, not yet refereed]: given a finite exact computation (idempotents of whole states and
+  complements with symmetric Cartan matrix `C′ ∈ I + qℕ[[q]]`, connected arrow quiver, exact products of arrows), `e_{T,h}` is
+  read off `[C′(−t)^{−1}]_{T,cover}` and the Koszul complex is `P_•`. Done: the six cups with colour multiplicities ≤ 2,
+  sl_6 ω_3 (12 366 summands), D_5 ω_5 (20 108, explicit complex), sl_7 ω_3 (191 770; given (S)); D_6 ω_6 running.
+So the geometric model is now a conjecture about **which** `P_T` occur, how often, and with which differential.
 
-So the term of the minimal resolution in degree `h` is `⊕_T P_T⟨h⟩ ⊗ IH^{h − codim K_T}(K_T)^*`.
+**Conjecture 2.1, current form (the geometric model after round 7; items 1, 4, 3 are the original (i), (ii), (iii), cited elsewhere
+as "Conjecture 23.2.1") [conj].** `Λ = {(V, x) ∈ T^*X : Δ_{ω_i}(g_z(x)) ≡ 1 ∀i}` (`Δ_{ω_i}` the
+highest-weight matrix coefficients; `Σ v_i = N` equations): type A (`x² = 0`) `g_z = 1 + zx`, i.e. all leading principal blocks of
+`x` nilpotent (the GT nilfibre, §2); type D `g_z = exp(zx)`, principal minors on the isotropic flags of §2 (`exp`, not
+`(1 − zx)^{−1}`: chosen by the KLRW match); E_6 ω_1 the same formula in `V(ω_1)`, **by analogy** (§23.3; completely integrable,
+R23g). (That this is BFN's Cartan is recalled, not checked: it is the definition.) Then:
+1. `Λ` is conic Lagrangian, pure of dimension `N`, `Λ = ⋃_T T^*_{K_T}X`; **types ↔ components** `T ↔ K_T`, by the fixed-point
+   dictionary (`T` occurs in the envelope `S_J` iff `p_J ∈ K_T`).
+2. **Per-cell count:** `#{K_T : p_max(K_T) = p_J} = dim (U(n⁻)⊗V(ω))_{μ_J}` (`p_max` the Bruhat-highest fixed point; summed
+   over `J` this is the number of types). A reason: [heur], R23g G5, §23.0.
+3. **Ext:** `Σ_h dim Ext^h(L, L_T) t^h = t^{codim K_T} IP(K_T; t²)`, i.e. `P_h = ⊕_T P_T⟨h⟩ ⊗ IH^{h − codim K_T}(K_T)^*`.
+4. **P1:** `Ext(Δ_J, L_T) = t^{N−|J|} η_{K_T, p_J}` (hyperbolic stalk at `p_J`). **P1′:** `P_•` is filtered by the envelopes, with
+   associated graded `⊕_J min(S_J)[|J|]` — given P1, equivalent to Kirwan/Braden's `Σ_p η_{K,p} = t^{−dim K}IP(K)` [thm].
+5. **Differential:** `B^!e_L ≅ ⊕_T IH_T(K_T)` as a representation of the quiver whose arrows are the generators of `Hom¹_Z`
+   between the `IH_T` (= `Ext¹(IC, IC)` under the full-faithfulness assumption of §16.2), up to one scalar per arrow; with
+   canonical restriction / Gysin maps the scalars are `±1` (Conj. 18.4 clauses 3–6).
+6. **Idempotents** (replaces the refuted "every type has a whole state", Conj. 18.4 cl. 2): `P_T = Ag_T`, `g_T` the divided-power
+   idempotent of a whole state **or a complement** `g_s − Σ_U ε_U` inside `Ag_s` (26 §1.7, refereed in R26 given positivity and
+   (S); built explicitly for sl_6 ω_3, D_5 ω_5). Whole states suffice in the six computed cups with colour multiplicities ≤ 2
+   and fail in all six with a colour ≥ 3 times [computed]. A rule `K_T ↦ g_T` is open.
 
-**Explicit combinatorics** (§3, §4): for `ω_1` of `sl_{n+1}` the `K` are the coordinate subspaces of `ℙ^n` (2^{n+1}−1);
-for `ω_2` of `sl_n` the closures of the rank-2 matroid strata of `Gr(2,n)` whose parallel classes of size ≥ 2 are pairwise
-*aligned* (one entirely before the other in `1 < 2 < ⋯ < n`); for `ω_1` of `D_n` iterated joins of a coordinate linear space
-and quadrics `{Σ_{j∈B} y_j y_{−j} = 0}` on *aligned* blocks `B`, with the fully vanishing indices before the blocks. In each case
-the IH polynomial has a closed formula (Lemma 3.3, Lemma 4.2).
+*Closed descriptions* of the `K_T`: coordinate subspaces (sl_{n+1} ω_1, proved), aligned rank-2 matroid strata (sl_n ω_2, §3.2),
+aligned joins of quadric cones (D_n ω_1, §4; computed for n ≤ 6), with closed IP formulas (Lemmas 3.3, 4.2); none beyond.
 
-**Evidence** (every statement [computed] with script and log in the sections below):
+**Evidence** (components of `Λ` mod 32003 unless "ℚ"; t.b.t. = type by type, labelled; "R" = reproduced by a referee with own code):
 
-| case | types: model / computed | summands: model / computed | how computed | result |
+| cup | components found / predicted | tested | R | field |
 |---|---|---|---|---|
-| sl_{n+1} ω_1 | 2^{n+1}−1 | Σ | 21 Prop. 2.2 (proved) | agrees for all n (§3.1, proof) |
-| sl_4 ω_2 | 34 / 34 | 100 / 100 | exact (21, R21) | type by type: fixed points and Ext polynomial |
-| sl_5 ω_2 | 143 / 143 | 692 / 692 | exact | type by type |
-| sl_6 ω_2 | 561 / 557 → **561** | 4273 / 4261 → **4273** | probes (21) + **targeted probes (23)**; *[after R23:]* **21 §11.5 certified 561** | the 4 missing types predicted, then found (independently also by 21 round 6) |
-| D_4 ω_1 | 124 / 124 | 554 / 554 | exact | type by type; terms by h equal |
-| D_5 ω_1 | 449 / ~~427~~ **449** | 2854 / ~~2762~~ **2854** | ~~probes (21)~~ *[revised after R23:]* 21 §11.5, coverage certified (2560/2560), seed 23, `p = 134217689` | **= the model**, type by type up to the pair of joins of E3, which the envelope data separate (§9.3(b); *after R23b:* by fitting the P1 prediction) |
-| *[after R23c (G5):]* sl_6 ω_3 stack `321432543` (one envelope, `J` everything) | 354 / 354 | 520 / 520 | KLRW certified (21 §11.5, seed 23, `p = 134217689`); components of Λ at `456` mod 32003 (§14.4), **all 354 rechecked in char 0 by R23c** | multiset of Ext polynomials equal (22 classes), predicted 19:30 before the chart run; no type-by-type labels |
-| *[after R23c (G5):]* D_5 ω_5 stack `532143253` (truncated envelope) | 354 / 342 found | 520 / — | KLRW certified (21 §11.5); chart of OGr(5,10) mod 32003, unfinished strata (§14.5) | partial: dims 0–4 complete and equal; no class exceeds the KLRW count |
-| *[round 6:]* **sl_6 ω_3 cup** (whole) | **1120 / 1120** | **12366 / 12366** | KLRW certified (21 §13, mod p, second prime, char 0); all components of `Λ` cell by cell mod 32003 (§20) | **type by type**: fixed points, P1 at all 8612 pairs, Ext |
+| sl_{n+1} ω_1 | `2^{n+1} − 1` | 1–4 [proved: 21 Prop. 2.2, §3.1, §9.1]; 5: 21 Prop. 2.3 | — | proof |
+| sl_4 ω_2 | 34 / 34 | Ext, P1 t.b.t. (94/94); quiver rep. (§14.3), explicit complex (§16.1) | R23; R23c (quiver) | ℚ; KLRW exact |
+| D_4 ω_1 | 124 / 124 | Ext, P1 t.b.t. (482/482); quiver rep. (§16.4) | R23; R23g | ℚ; quiver mod 8388287 |
+| sl_5 ω_2 | 143 / 143 | Ext, P1 t.b.t. (602/602); quiver rep. (§16.4) | R23 | ℚ; quiver mod 8388287 |
+| D_5 ω_1 | 449 / 449 | Ext, P1 t.b.t., rank level (the two `Q⁸` joins split only via P1) | R23; R23g | ℚ; KLRW mod 134217689 |
+| sl_6 ω_2 | 561 / 561 (4 predicted, then found) | Ext, P1 t.b.t., rank level | R23 | ℚ; KLRW mod 134217689 |
+| sl_6 ω_3 | 1120 / 1120 | Ext, P1 t.b.t. (all 8612 pairs); all conormal | R23f; R23c (354, char 0) | mod 32003; KLRW char 0 |
+| D_6 ω_1 | 1624 / 1624 (= §4 model) | Ext multiset = front 26's (29 classes, per `dim K`); no labels, no P1 | R23g (all, 14 020) | mod 32003; IP by Lemma 4.2 |
+| D_5 ω_5 | 1479 / 1630 | count (14/16 cells); Ext multiset = 26's for `dim K ≤ 5` (1075), ⊂ 26's above | R23g (dim ≤ 8) | mod 32003 |
+| sl_7 ω_3 | 3574 / 7914 | count (31/35 cells); Ext ⊂ 26's multiset (3565 with IP) | — | mod 32003 |
+| E_6 ω_1 | 1909 / 50 604 | count (17/27 cells); IP for 1833 | R23g (cells 0–16) | mod 32003 |
+| sl_8 ω_4 | 1410 / 89 387 new (+ Gr(4,7)'s) | count (11 new cells) | — | mod 32003 |
+| D_6 ω_6 | 2939 / 32 948 | count (21/32 cells); IP for 2774 | — | mod 32003 |
 
-The components of `Λ` were computed independently of the KLRW data (Singular, exact over ℚ): `T^*ℙ^2, T^*ℙ^3`: 7, 15;
-`T^*Gr(2,4), Gr(2,5), Gr(2,6)`: 34, 143, 561; `T^*Q^6, T^*Q^8`: 124, 449.
+In the five partial cases "component" presupposes purity of `Λ` over the cells not run (§23.2). Every finished cell equals the
+per-cell formula (90 in round 7, 68 of them after a self-stamped logged prediction, §23.4; Gr(3,6)'s 20 in round 6); wherever
+front 26's list exists, the found `(codim, IP)` are a sub-multiset of it.
 
-**Beyond the cup (the whole Koszul dual).** The arrows of the basic algebra (`Ext¹` between simples) are exactly those
-predicted by the Kazhdan–Lusztig μ-function of the IC sheaves `IC(K_T)` — 180, 1126, 948 arrows, pair by pair (sl_4 ω_2,
-sl_5 ω_2, D_4 ω_1) — and for every pair of types the total dimension of the Koszul space `e_T(B^!)e_c` equals the torus-
-localisation value of `dim Ext^*(IC(K_T), IC(K_c))`: all 1156, 20449, 15376 pairs; `dim B^! = 1668, 47972, 38450` (the last
-two predicted before they were computed). So the model is really `B^! ≅ Ext^*(⊕_T IC(K_T))` (numerically), with the cup
-`↦ ℂ_X[N]`. *[Revised after R23 (E4): these pair totals are not independent confirmations — they are equivalent to a
-KLRW-internal reciprocity (verified by R23 without the model) plus the multiplicity form of (ii) with its 6 / 90 / 72
-singular local-IH values; the localisation formula assumes equivariant formality / pointwise purity of the `IC(K_T)`. Read
-"`B^! ≅ Ext^*(⊕IC)`" as: consistent in total dimensions, not shown as algebras.]*
-**The differential** (§6, conjectural): dual to the restriction and Gysin maps between the `IH^*(K_T)`; for ω_1 this is
-exactly 21 Prop. 2.3(2) (computed there for n ≤ 7). *[Revised after R23c (G5, E2):]* computed status: the module `B^!e_L` is
-the geometric representation `⊕_T IH(K_T)` (arrows = generators of the one-dimensional `Ext¹`) up to one scalar per arrow —
-sl_4 ω_2 (§14.3, round 3; certified independently by R23c), D_4 ω_1 and sl_5 ω_2 with singular `K` (§§16.2, 16.4, round 4); for
-sl_4 ω_2 the scalars are explicit (`±1` with canonical KLRW arrows) and the resulting complex over the KLRW algebra is checked
-directly (`d² = 0` over the Laurent ring, exact, §16.1); all quadratic relations of `B^!` agree with the geometric Yoneda
-relations in all three cases (§§16.3, 16.5). Signs ~~explained~~ *[after R23e (E7):]* described on commuting squares only.
-*[Revised after R23d (E1, E2, E6):]* for D_4 ω_1 and sl_5 ω_2 the arrows are generators of `Hom¹_Z` of the `IH_T` (= `Ext¹`
-under the full-faithfulness **assumption** of §16.2, not proved); the sl_4 ω_2 complex of §16.1 is an **explicit (tabulated)
-complex, not a closed form** (idempotents copied from 21's elimination, 146 sign bits solved for); its `d² = 0` and exactness
-follow from 21 Lemma 4.4(b) and the module isomorphism, so they check the data, not the model; `d² = 0` alone fixes the
-scalar class (R23d). The relations agreement is implied by the module isomorphism (R23d (i)+(ii)); "as algebras" only for the
-quadratic parts. Round 5 (§18): explicit complexes for all three cases with representatives given by a rule (whole states),
-`λ = ±1` for canonically normalised maps. *[Revised after R23e (E8, E1): the whole state is a **characterisation** found from
-the characters (every type has one); the rule `K_T ↦ s_T` is open (§18.2, §21). The explicit complexes are minimal resolutions
-of `L` for sl_4 ω_2 and D_4 ω_1; for **sl_5 ω_2** `kosz_A4_w2.json` is a minimal complex with `d² = 0` over the Laurent ring and
-Koszul spaces = IH, **a resolution of `L` only if the sl_5 ω_2 brane resolves `L`** (front 22: not established; its fixer is
-working on it) — checked directly at 10 + 1 of 378 state classes.]*
-*[Round 6 (§20):]* **sl_6 ω_3, the first whole cup with a colour three times: the 1120 components of `Λ ⊂ T^*Gr(3,6)` (all
-of them, cell by cell) are in bijection with the 1120 types, and P1 holds at all 8612 (type, fixed point) pairs; `Ext(L, L_T) =
-t^{codim}IP(K_T)` for all 1120** (components mod 32003; KLRW certified, characteristic 0).
+**Open.** (a) A complete count at a threshold case (E_6, sl_8 ω_4, D_6 ω_6) and the rest of D_5 ω_5, sl_7 ω_3: blocked by the
+open Richardson strata of the big cells, for the referee's algorithm too (§23.7); IP at five Pfaffian-type singularities.
+(b) A labelled comparison beyond sl_6 ω_3 (keys `(K^T, dim K)` not unique: 1609/1624, 1906/1909). (c) A rule component ↦
+idempotent, state or complement (§21). (d) Signs beyond commuting squares (§18.5). (e) Characteristic 0 and absolute
+irreducibility of the mod-p components (§24). (f) Proofs — the plan of 24 §5: L1, L2, L6 [project / lit], L3 [expected], and
+two **open links**: L4b (the simple objects of `Perv_Λ(X)` are the `IC(K_T)`, one per component; needs `Λ` Lagrangian) and L5
+(full faithfulness, `Ext_A(L, L_T) ≅ Ext_{D^b_c(X)}(ℂ_X[N], IC(K_T))`, the crux); item 1 would follow from L2–L4b, item 3 from L5, L6.
 
 ## 1. Shape of the Ext polynomials in the exact cases [computed, from `21_data/types.json`; `23_fixed.py`]
 
@@ -560,7 +622,9 @@ Schubert divisors of `Gr(2,4)`: 5 of 6), and in §§3–4 `E(T)` is exactly `K_T
 
 ## 2. The model
 
-**Conjecture 2.1.** As stated in §0. Ingredients:
+**Conjecture 2.1.** As stated in §0. *[After R23g: §0 now gives its current form (items 1, 4, 3 = the original (i), (ii),
+(iii), plus the per-cell count, the differential and the idempotents); the round-1 wording, with R23's revision of (ii), is in
+git, commit `b375490`, §0.]* Ingredients:
 
 1. `M = T^*X`. For type A, `\overline W^{ω_k+ω_{n−k}}_0 ≅ \overline{O_{(2^k,1^{n−2k})}} ⊂ gl_n` (Mirković–Vybornov), resolved by
    `T^*Gr(k,n) → gl_n`, `(V, x) ↦ x` (`x(ℂ^n) ⊂ V ⊂ ker x`) [standard; used here only as a definition of `M`].
@@ -2066,6 +2130,8 @@ Setting: `g` simply laced, `ω` minuscule, `A` the deformed KLRW algebra of the 
 `Λ ⊂ T^*X` (§§0–4). Labels: [P] proved, [C] computed (cases named), [F] fitted (a free choice made to match data),
 [?] conjectural.
 
+*[After R23g: the current form of the whole conjecture, with what is now a theorem elsewhere (linearity, length `2N`, the terms
+as an algorithm) removed and clause 2 replaced by complements, is in §0; clause 1 now also holds for D_6 ω_1 as multisets (§23.1).]*
 **Conjecture 18.4.** The minimal projective resolution of the cup module `L` is
   `P_h = ⊕_T A g_T ⊗ IH^{h − codim K_T}(K_T)^*,   d = Σ_{arrows α: T' → T} ε_α · m_α · φ_α^∨ ⊗ α_{TT'}`,
 where
@@ -2362,7 +2428,9 @@ roots that occur):
   reproduced by R23f, `R23f_misc.py`, `R23f_logs/misc.log`]*: at 658 of the 2778 singular pairs all survivors sit in **one** degree with multiplicity ≥ 2 (`2t^e`, `4t^e`, …), which
   no shift of a stalk or costalk `ℓ(t^{±2})` (`ℓ_0 = 1`) can give; 414 more have a repeated degree.
 * **No failure of the model in the first whole cup with a colour three times.** Status: components mod 32003 (one prime; the 354
-  at `456` were lifted to characteristic 0 by R23c, the other 766 were not); KLRW side mod 134217689, second prime and
+  at `456` were lifted to characteristic 0 by R23c, the other 766 were not *[after R23g, R9 of R23f: nor checked absolutely
+  irreducible — they are primes over GF(32003); R23f's GF(31991) recomputation gives identical keys for all 766 and identical
+  ±1-coefficient Gröbner bases for 564: evidence, not proof; conormality of all 1120 was checked in round 7, §23.2]*); KLRW side mod 134217689, second prime and
   characteristic 0 (21 §13); hyperbolic stalks by Lemma 20.1 (cited toric local IH) and small resolutions; `λ` in one chamber.
   What remains conjectural: Conjecture 2.1 itself (why the zero fibre of the GT system governs the KLRW category), Lagrangian /
   conormal for all components (here: by construction of the cells every component is `N`-dimensional; conormality not checked
@@ -2435,7 +2503,9 @@ toric IC sheaves from the orbit stratification, given Braden's purity and the ci
 * Part A: R23e's corrected weights checked on all four monomial files (own code); round 5's natural weights fit sl_4 only.
 
 **Conjectural / conditional.** Conjecture 2.1 in general; sl_5 ω_2's explicit complex as a resolution of `L` (front 22's
-verdict for the `dump` brane pending, §18.3); the components mod one prime (766 new ones not lifted to characteristic 0).
+verdict for the `dump` brane pending, §18.3); the components mod one prime (766 new ones not lifted to characteristic 0
+*[after R23g, R9 of R23f: and not checked absolutely irreducible; evidence from R23f's second prime, see §20.4; G2 of R23f
+(conormality) done in round 7]*).
 
 *[After R23f (E1, E5):]* **Conjecture 18.4 clause 2 is refuted for sl_6 ω_3** (117 types without a whole state, §21; front 26,
 unrefereed; count confirmed by R23f) and is restricted to colour multiplicities ≤ 2; clause 1 holds type by type there. The
@@ -2493,9 +2563,29 @@ recorded instead of blocking; runner `23_cellrun7.sh`, one job at a time under t
   "`(AB)_{[m]}` nilpotent, `m = 1..n`, and `A_{[n−1]}B_{[n−1]}` nilpotent" (both inclusions; for D_5 the test timed out);
 * quadric Q^{2n−2} (D_n ω_1): the chart of `23_gtD.py` (round 1), equations "principal minors of `exp(zx) = 1 + zx + z²x²/2` on the
   isotropic flags are 1" written by the matrix determinant lemma as `2×2` determinants;
-* E_6 ω_1 (Cayley plane): `checks/23_e6.py`, §23.5.
+* E_6 ω_1 (Cayley plane): `checks/23_e6.py`, §23.3 *[after R23g: was "§23.5"]*.
 
-**Per-cell predictions [conjectural; recorded 05:00:37, `23_logs/pred_cells.log`, `checks/23_cellpred.py`].** By P2 (§9.2), the
+*[After R23g (E4): **a silent de-duplication.** `23_cells7.do_task` drops a prime whose projection `K` (reduced Gröbner basis)
+equals that of a prime already kept in the same stratum (`if any(o["K"] == gb for o in out): continue`), without a message.
+Distinct strata cannot share `K` (the generic support, and with `--minors-from` the generic minor pattern, of `K` determine the
+stratum); apart from primes that lie in another stratum (removed by the non-vanishing test) this is the only place where a
+prime of the target dimension is dropped. In an **unsliced** run it would hide an `N`-dimensional component
+of `Λ` that is not the conormal of its projection but shares `K` with `T^*_KX` — the count would then be too low and nothing
+would show it. A **sliced** run (`--slicefib`) counts only primes that pass the conormality test, i.e. only conormals, by
+construction (the slicing lemma of §23.2 is a statement about conormals). So both modes presuppose the Lagrangian clause of
+Conjecture 2.1 for the components over the cell (every `N`-dimensional component of `Λ` is a conormal, so distinct components
+have distinct `K`) — checked (conormality test) for the components found, not for components that might be missed.
+**Covered by R23g's recount with all primes kept (GF(31991), no duplicate `K` found):** Q^6, Q^8, Q^10 (all cells), E_6 cells
+0–16, the D_5 spinor cells of dimension ≤ 8. **Unsliced and not covered:** the ten Gr(3,7) cells `127 … 357` (1446 components),
+the D_5 9-cell (345) and the partial D_5 10-cell (480). Not changed in the script in this pass (next round: count and log
+dropped primes, assert none in unsliced mode).]*
+
+**Per-cell predictions [conjectural; recorded 05:00:37, `23_logs/pred_cells.log`, `checks/23_cellpred.py`].** *[After R23g
+(E6): the time 05:00:37 is **self-stamped** (first line of the log); the file was rewritten at 05:27:54 when the E_6 block was
+appended (mtime 05:27:59), and nothing was committed before 07:27:54. It is consistent with the watchdog start lines of the runs
+(Q^10 cells from 05:08:03, E_6 from 05:28:06, Gr(3,7) from 05:37:32). The formula has no free parameter and the cell code reads
+no KLRW data, so the agreement is independent all the same. Q^6 (`Dq_4`) is not in the log: validation only
+(`23_logs/pred_cells_Dq_4_validation.log`, written 08:41 after the runs; 8/8 cells equal).]* By P2 (§9.2), the
 types of the one-stack cube of the left word of `J` are the components `K ⊆ X_J` through `p_J`, i.e. exactly the `K` with
 `p_max(K) = p_J`; if every simple of that block occurs (as for the cup), their number is Webster's count for one red strand:
 > **`#{K : p_max(K) = p_J} = dim (U(n⁻) ⊗ V(ω))_{μ_J} = Σ_{ν ∈ wt V(ω)} P(ν − μ_J)`**
@@ -2503,6 +2593,13 @@ types of the one-stack cube of the left word of `J` are the components `K ⊆ X_
 Gr(2,4), Gr(2,5), Q^6, Q^8 (round 7 runs). **Status of the comparisons below:** a cell run *after* 05:00:37 tests a recorded
 prediction; the D_5 spinor cells of dimension ≤ 8 were run 04:50–04:58 (observed agreement only); the D_5 9-cell count 354 is
 round 2's prediction from the certified KLRW stack (§9.5, recorded 11-29 17:41).
+*[After R23g (1a, G5):]* *Well posed:* `p_max(K)` is unique (§20.0) and, in the minuscule case, the dominance-lowest weight of
+`K^T`; summed over `J` the formula is `Σ_{ν,ν′}P(ν+ν′)`, since every weight of `V(ω*)` has multiplicity 1 (R23g). *A reason*
+**[heuristic, R23g G5; not proved]:** over the chart at `p_J`, `Λ ∩ π^{−1}X°_J ⊇ Λ_J × ℂ^{att}` with `Λ_J ⊂ T^*X°_J` the sliced
+system (equality on the `N`-dimensional part is what the sliced runs use); `dim T^*X°_J = 2|J| = dim \bar W^ω_{μ_J}`, the BFN
+generalised slice with **one** red strand, whose GT zero fibre should have, by the main principle (components ↔ simples), as many
+components as Webster's one-red-strand count `dim(U(n⁻)⊗V(ω))_{μ_J}`; the sum over `J` is Webster's stratification of the
+two-red block by the weight `−μ_J` of the `V(ω*)` factor (the BB-cell ↔ `Δ_J` dictionary of §9.1). The two middle steps are open.
 
 **Hyperbolic stalks without hand-made resolutions.** Round 6 needed a small resolution for every non-toric singularity
 (`det`, `D′`). Round 7 uses one recursion for all:
@@ -2517,7 +2614,10 @@ Kirwan's BB decomposition of `IH` by purity, hard Lefschetz for `IH`].** Let `C 
 `IC(C)` at the vertex). Smooth cones end the recursion with `t^{2r−d}`.
 *Proof.* `π: Ĉ → C` the (weighted) blow-up of the vertex is an isomorphism off 0 with fibre `Y`; decomposition theorem:
 `π_*IC(Ĉ) = IC(C) ⊕ (skyscraper at 0)`, the skyscraper's graded dimension `= H^*(Y, IC(Ĉ)|_Y) − IC(C)_0` with `IC(Ĉ)|_Y = IC(Y)[1]`
-(`Ĉ` is locally `Y × line`; finite stabilisers lie in the connected torus and act trivially on cohomology), i.e.
+(`Ĉ` is locally `Y × line`; finite stabilisers lie in the connected torus and act trivially on cohomology *[after R23g:
+the finite groups `μ_m ⊂ ν(ℂ^*)` lie in `ker w_y`; they act trivially when they lie in its identity component, e.g. when `w_y`
+is primitive on the current torus — true at the first level, where the weights are roots; at deeper levels this is not
+argued here (gap, R23g; the agreements below show no effect)]*), i.e.
 `t^{−d}(IP_Y − ℓ)(t²)`. Hyperbolic localisation commutes with `π_*` (Braden), is additive, and on `Ĉ` is the sum over the fixed
 points over 0 (= `Y^T`, isolated as the weights are pairwise non-proportional), where `Ĉ ≅ C_y × (fibre line)` and `λ` acts on
 `C_y` through `λ_y` (the part of `λ` along `ν` acts on the fibres only). `IC(C)_0` = the link cohomology in degrees `< d` =
@@ -2526,7 +2626,14 @@ Braden. ∎ Every slice is checked to be a cone (a linear program finds a positi
 checked generic (non-zero on all weights and their differences); `IP_Y` is checked palindromic and all `η ≥ 0`.
 Implementation `checks/23_etarec.py`; driver `checks/23_ipcomp.py` (fixed points, `p_max` check, smoothness, local ideals at the
 singular points by elimination in the coordinates `p_ν/p_μ`, splitting into variable-disjoint factors, `η` by Lemma 23.1,
-`IP(K) = t^{dim K}Σ_μ η_{K,μ}`, terms by `h`). Validation: §23.1 (quadric cones) and Gr(3,6) (§23.3).
+`IP(K) = t^{dim K}Σ_μ η_{K,μ}`, terms by `h`). Validation: ~~§23.1 (quadric cones) and Gr(3,6) (§23.3)~~ *[after R23g (E1b):]*
+of Lemma 23.1 itself: Q^10 (904 blow-ups over quadric cones; recursion IP = Lemma 4.2 — mine for the total 14020, **R23g's for
+all 1609 keys**, §23.2) and Gr(3,6) **factor-wise, by R23g and by the fixed `23_etarec.py --test-gr36`**: agree at 2366 pairs
+(the 2358 isolated ones and the 8 toric cubic ones), refused at the 412 other non-isolated ones, never different
+(`23_logs/etarec_test_gr36_afterR23g.log`, `R23g_logs/etatest.log`). The round-7 Gr(3,6) run of `23_ipcomp.py` (8612/8612)
+used no blow-up step: it validates the pipeline, not this lemma (§23.2). *Implementation gap (R23g G3):* the isolation test in
+`eta` is pairwise; a point of `C` supported on three coordinates with pairwise proportional weights, but none on two of them,
+would escape it (no instance known).
 
 ### 23.1 D_6 ω_1 (`X = Q^{10}`, `N = 10`, 12 fixed points): **1624 components, the model of §4, 14020 summands** [computed mod 32003; IP proved from the identification]
 
@@ -2540,9 +2647,18 @@ singular points by elimination in the coordinates `p_ν/p_μ`, splitting into va
   holds for `n = 6`.** (The two joins of E3 are told apart by their ideals.)
 * **IP** by Lemma 4.2 (proved for the model varieties): **terms by `h`, `h = 0..20`:
   `1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1`; total 14020.**
-  Recorded in `23_data/thr_D6_w1.json` at 05:13:31. (The same rule's model count had been written to `23_logs/pred_modelD_6.log`
+  Recorded in `23_data/thr_D6_w1.json` at 05:13:31. ~~(The same rule's model count had been written to `23_logs/pred_modelD_6.log`
   at 04:48:01, before the cell runs; it agrees with front 26's round-1 number 14020 — so for D_6 ω_1 the two sides agree, the
-  geometric side now independently of the rule.)
+  geometric side now independently of the rule.)~~ *[After R23g (E3): **this confirms front 26's number; it predicts nothing.**
+  Front 26 computed 14 020 at 03:16–03:18 (P26.3, recorded 03:19) and, in its round 1 (commit `daf787d`, 04:39:58), itself ran
+  `23_modelD.py` at n = 6 and observed that the multiset of the 1624 Ext polynomials agrees. `pred_modelD_6.log` (04:48:01)
+  re-evaluates that rule. What round 7 adds is geometric: the components of `Λ ⊂ T^*Q^{10}` are exactly the §4 varieties, every
+  cell as the per-cell formula says (cells 05:08–05:12, identification 05:13). This upgrades front 26's observation to an
+  agreement of two independent computations — KLRW Cartan data of whole states against the components of `Λ`, no shared code
+  or data. It is an agreement of multisets (29 Ext classes; also per `dim K`, R23g `vs26.log`), not a labelled match: the keys
+  `(K^T, dim K)` separate only 1609 of the 1624 components (`ipcomp_Dq_6.log`). **Reproduced independently by R23g**
+  (`R23g_quadric.py`, GF(31991), minAssChar, all primes kept, own chart and own Lemma 4.2): 1624 components, every cell = model =
+  formula, each identified with exactly one model triple, 14 020, the same terms.]*
 * Singular factors: only cones over smooth quadrics `Q_B` (`|B| ≥ 2`) and their products — nothing new.
 
 **Lemma 23.2 (reduction to a smaller minuscule Schubert variety) [proved].** (a) Type A: let `X' = Gr(k, n−1) = {V ⊂ ℂ^{n−1}} ⊂
@@ -2566,23 +2682,40 @@ as expected from the Schubert variety `Q^8 ⊂ E_6/P_1`; a reduction lemma for E
 
 ### 23.2 Tools of round 7 for `IP`, conormality and cell size [proved / computed]
 
-**Lemma 23.3 (palindromic completion) [proved, from Kirwan/Braden as in Lemma 23.1].** Let `K` be a component and `p` a fixed
+**Lemma 23.3 (palindromic completion) [proved, from Kirwan/Braden as in Lemma 23.1, for one bad point — *after R23g (E2)*; the
+"library" part of the several-points extension is heuristic, see below].** Let `K` be a component and `p` a fixed
 point at which `η` cannot be computed. Choose a generic cocharacter `λ_p` positive on all chart weights at `p` (a linear
 program; `λ_p = 10^7 μ + λ`). Then `η^{λ_p}_{K,p}` = the stalk `t^{−dim K}ℓ_p(t²)` (the repelling set of `p` is `{p}`), which
 lives in degrees `< 0`, so `IP(K) = t^{dim K}Σ_q η^{λ_p}_{K,q}` has its coefficients in degrees `≥ dim K` from the other points
-alone, and palindromicity gives the rest (and `ℓ_p`). Several bad points: if each is made fully attracting (stalk) or fully
+alone, and palindromicity gives the rest (and `ℓ_p`). ~~Several bad points: if each is made fully attracting (stalk) or fully
 repelling (costalk `t^{dim K}ℓ(t^{−2})`) by one `λ` (linear program), and at most one stalk is unknown (others from a library of
 stalks obtained earlier, keyed by the Hilbert series of the factor and used only if all earlier instances agree), the same
 argument applies; with several bad points of one unknown class `ℓ`, `(n_att − n_rep)·ℓ` is determined. Checks: `ℓ_0 = 1`,
-non-negativity, palindromicity. *Validation:* Gr(3,6) with round 6's small resolutions switched off: the 20 components with one
+non-negativity, palindromicity.~~ *[After R23g (E2):]* **Several bad points [proved]:** if one `λ` (linear program) makes every
+bad point fully attracting (stalk) or fully repelling (costalk `t^{dim K}ℓ(t^{−2})`) and all their stalks but one are **known by
+proof** (Lemma 23.1, a small resolution), the same argument determines the unknown one. **[heuristic, not covered by the
+proof]** the two further steps of `23_ipcomp.multi_bad`: (a) stalks of other bad points taken from a *library* of earlier
+completions keyed by the Hilbert series of the singular factor (used if all earlier instances agreed) — the IH stalk is an
+invariant of the germ, not of a Hilbert series, and in the E_6 run one key received two different stalks (`ipcomp_E6.log`, "1
+ambiguous"; by factor kind the only candidate is (12 variables, dim 7, ten quadrics): binomial `ℓ = 1+3s+3s²+s³` against
+non-binomial `1+2s+2s²+s³`); (b) one common `ℓ` for several unknown points of one key (then `(n_att − n_rep)·ℓ` is determined,
+and `ℓ` iff `n_att ≠ n_rep`). **No reported IP used (a) or (b):** every completed IP in the 13 files `23_data/ip_*.json` is a
+one-bad-point completion, and pass 2 completed no component in any log (repair-pass audit; REVISION NOTES after R23g). Checks:
+`ℓ_0 = 1`, non-negativity; palindromicity is **no** check for a completed `IP` (it holds by construction; R23g).
+*Validation:* Gr(3,6) with round 6's small resolutions switched off: the 20 components with one
 `det`/`D′` point are completed with round 6's `IP` (`23_logs/ipcomp_A_3_6_completion_test.log`); the 31 components with two or
 more `D′` points are not reachable this way (no chamber with both points attracting, the stalk of `D′` never occurs alone).
 
 **What `23_ipcomp.py` computes, and its validation.** Per pair: smooth (`t^{2r−d}`), toric factor (Lemma 20.1), type-A `det`/`D′`
 (round 6's small resolutions, ported with weights of any rank), else Lemma 23.1; per component Lemma 23.3 where needed.
 **Gr(3,6): η at 8612/8612 pairs and IP for 1120/1120 components identical to round 6; total 12366** (`23_logs/ipcomp_A_3_6_validation.log`).
+*[After R23g (E1b): that run's recursion nodes are `{toric: 2686, Dprime: 72, det: 20}` — round 6's toric lemma (imported from
+`23_gr36eta.py`) and the ported small resolutions, **no blow-up step**. It validates the pipeline and the port, not Lemma 23.1;
+the earlier runs that did use the recursion had bugs, fixed at 06:31, and the revalidation after the fix was again this pipeline
+run (R23g). Lemma 23.1 itself is
+validated factor-wise (§23.0 after the lemma: 2366 agree, 412 refused, 0 differ; R23g and the fixed `--test-gr36`).]*
 **Q^10: IP for all 1624 by the recursion (904 blow-ups over non-toric quadric cones) gives exactly Lemma 4.2's terms
-(14020)** (`23_logs/ipcomp_Dq_6.log`). Limitation: Lemma 23.1 needs isolated fixed points of the stabiliser torus on every
+(14020)** (`23_logs/ipcomp_Dq_6.log`; *[after R23g]* per key: R23g, 1609/1609 keys equal to its own Lemma 4.2, `etatest.log`). Limitation: Lemma 23.1 needs isolated fixed points of the stabiliser torus on every
 projectivised slice; at non-isolated non-toric singularities the slices of slices have too small a torus (two coordinates
 with proportional weights both non-zero on the slice); the code then refuses (an explicit test), it does not guess. (An
 optional normal-form step, `ETAREC_NORMALIZE`, was not validated and is off.)
@@ -2591,7 +2724,11 @@ optional normal-form step, `ETAREC_NORMALIZE`, was not validated and is off.)
 replaced by `Σ_i s_i ∇f_i` (`f_i` generators of the prime `I(K)`, in the canonical fibre coordinates of the chart: type A `b_{i,j′}`
 dual to `a_{J_{j′},i}`, spinor `b_{ij}` to `a_{ij}`, quadric `b_j` to `a_{−j}`, E_6 `b_g` to `a_g` with the constant `⟨E_{−g},E_g⟩`),
 reduces to 0 modulo `I(K)` (`checks/23_conormal.py`). Since `dim T^*_KX = N` and `Λ` is pure of dimension `N`, this makes
-`T^*_KX` a component. Positive tests: 40/40 components in each of four chart types (Gr(3,6) cell 246, D_5 spinor −+−−−, Q^8 cell
+`T^*_KX` a component. *[After R23g (E5): "pure" is global — `≤ N` is computed only on the strata actually run. In the partial
+cases (E_6, D_5 ω_5, sl_7 ω_3, sl_8 ω_4, D_6 ω_6) a component of dimension `> N` with generic point over a cell not run or not
+finished (necessarily Bruhat-higher) could contain a found `T^*_KX`; so there "component of `Λ`" is **conditional on purity of `Λ`
+over the cells not run**. The test is an identity in `I(K)[s]`, equivalent to `T^*_KX ⊂ Λ` when `I(K)` is prime; it holds over
+GF(p) only, and primality is over GF(p), not absolute (R23g 4c).]* Positive tests: 40/40 components in each of four chart types (Gr(3,6) cell 246, D_5 spinor −+−−−, Q^8 cell
 −2, E_6 cell 12); **negative control (duality scrambled): 38–39 of 40 fail** (the passes are the point and the whole-chart
 components) (`23_logs/conormal_tests.log`).
 
@@ -2619,13 +2756,29 @@ top weights (`V(ω_3) = Λ²V(ω_1)`, `V(ω_4) = Λ³V(ω_1)`); `Δ_6, Δ_5` = t
 `V = exp(Σ_{g∈T_μ} a_g E_g)v_μ`, `T_μ` = the 16 roots with `⟨μ, g^∨⟩ = −1` (commuting), `x = Ad(exp(Σ a_gE_g))(Σ b_gE_{−g})`.
 Checks (`23_logs/e6_check.log`): **each `Δ_{ω_i} − 1` has non-zero `z`-coefficients exactly in degrees `1..v_i`** (16 equations,
 degrees 2–8 in `(a, b)`); all 27 cotangent fibres at fixed points lie in `Λ`; cell dimensions = heights of `ω_1 − μ`
-(antidominant `λ`, `⟨λ, α_i⟩ = −7^i`). The components found are `N`-dimensional and conormal (`23_conormal.py`, cell 12; and
+(antidominant `λ`, `⟨λ, α_i⟩ = −7^i`). *[After R23g (5, G6): the formula `Δ_{ω_i}(exp(zx)) ≡ 1` is the uniform one — in type A
+it is §2's (`exp(zx) = 1 + zx` as `x² = 0`), in type D §2's principal minors on the isotropic flag. In type D the choice `exp(zx)`
+rather than `(1 − zx)^{−1}` matters (`x² ≠ 0` on `T^*Q`) and is justified only by the KLRW match (D_4, D_5, and D_6 through front
+26); **E_6 inherits it by analogy.** Supporting it (R23g, `R23g_e6.py --poisson`, `R23g_logs/e6_poisson.log`): the 16
+coefficient functions **Poisson-commute and have Jacobian rank 16** at random points of 5 charts mod 31991 (controls: an extra
+corner coefficient fails 48/48), so the system is completely integrable on `T^*(E_6/P_1)` [computed by the referee]; this does
+not identify it with the BFN Cartan.]* The components found are `N`-dimensional and conormal (`23_conormal.py`, cell 12; and
 every component of a sliced cell, §23.2).
 
 ### 23.4 Per-cell counts against the recorded predictions (all computed mod 32003 from the geometry alone)
 
 Predictions: `23_logs/pred_cells.log` (05:00:37; E_6 05:27:54). Every run listed here started after its prediction was recorded,
 except the D_5 spinor cells of dimension ≤ 8 (04:50–04:58; observed agreement). "=" means equal to the prediction.
+*[After R23g (E6, E5, cosmetic): the time stamps are **self-stamped**, consistent with the watchdog start lines (§23.0). Count of
+finished cells compared: **90** — 68 run after their logged prediction (Q^10 12, Q^8 10, Gr(3,7) 11, Gr(4,8) 11, D_6 ω_6 7,
+E_6 17), the 14 small D_5 spinor cells (observed), and the 8 cells of Q^6 (validation; in no prediction log before the runs,
+`23_logs/pred_cells_Dq_4_validation.log`). In the **partial cases** (D_5 ω_5, sl_7 ω_3, D_6 ω_6, sl_8 ω_4, E_6) a cell's number
+is the number of `N`-dimensional components of `Λ` over the cell [computed]; that these are components of `Λ` is **conditional
+on purity of `Λ` over the cells not run or not finished** (§23.2). **Reproduced independently by R23g** (GF(31991), own
+decomposer, all primes kept; D_5 with another system of equations): all 12 cells of Q^10, E_6 cells 0–16, the 14 D_5 cells of
+dimension ≤ 8 — 43 cells, 4187 components, every cell equal, keys `(K^T, dim K)` equal to mine; and the right-hand side
+(own Kostant partition function) in every cell of all cases. Not rerun by R23g: the type-A cells of Gr(3,7)/Gr(4,8) and the
+spinor D_6 cells.]*
 
 | case | cells (dim: count) | status |
 |---|---|---|
@@ -2657,9 +2810,14 @@ coordinates" × "no Pfaffian / only Pfaffian 1 / only Pfaffian 4 vanishes" (each
 cone over Gr(2,5) (rank ≤ 2 skew `5×5`, 10 variables, five Pfaffians; `ℓ = 1 + s²`), both by Lemma 23.1; **new, non-isolated,
 treated**: Pfaffian `D′` = {rank ≤ 2 skew `5×5` with one zero entry} (9 variables, 5 quadrics, dim 6) — the cone over the Schubert
 divisor `Σ = {P ∩ ℂ³ ≠ 0} ⊂ Gr(2,5)`, small resolution `{(L, P) : L ⊂ P ∩ ℂ³}` (fibre `ℙ¹` over `Gr(2,3)`, codim 3),
-`IP_Σ = (1+s+s²)(1+s+s²+s³)`, `ℓ = 1+s+s²`, `η` by Lemma 23.1 (`23_etarec.spinor_pd_eta`); **validated: on the 926 components of
-cells 0–9 that have IP both with this resolution and by palindromic completion alone, the two agree for all 926**
-(`23_logs/ipcomp_Dspin_5_{noPD,cells0_9}.log`); **new, non-isolated, not treated**: (9,6) five quadrics + one cubic; (8,6) two
+`IP_Σ = (1+s+s²)(1+s+s²+s³)`, `ℓ = 1+s+s²`, `η` by Lemma 23.1 (`23_etarec.spinor_pd_eta`); ~~**validated: on the 926 components of
+cells 0–9 that have IP both with this resolution and by palindromic completion alone, the two agree for all 926**~~
+*[after R23g (E1a):]* **validated on 55 components: those whose only untreated point is a `D′` point get the same IP from the
+resolution and from palindromic completion, 55/55**; of the other components of cells 0–9 with IP in both runs, 851 are computed
+identically in both and 20 are completed (at non-`D′` points) in both, so they test nothing about `D′` (checked from
+`23_data/ip_Dspin_5_{noPD,cells0_9}.json`; R23g) (`23_logs/ipcomp_Dspin_5_{noPD,cells0_9}.log`). *Gap (R23g G2):* the `D′` factor
+is recognised by the monomial supports of its generators and `dim = 6` only, with no coefficient invariant (round 6 had the
+det/permanent test); the 55/55 agreement covers this in practice. **New, non-isolated, not treated**: (9,6) five quadrics + one cubic; (8,6) two
 quadrics (two Pfaffians of a skew `5×5` with two zero entries); (8,6) two quadrics + cubic; (9,7) two quadrics; (9,7) two quadrics
 + cubic — all of Pfaffian type, where deeper slices have too small a torus (Lemma 23.1) and no chamber makes all bad points
 fully attracting/repelling (Lemma 23.3).
@@ -2670,6 +2828,12 @@ fully attracting/repelling (Lemma 23.3).
 Lefschetz); 151 components not found (among them `X`, which adds its 16 cells). So the geometric side is **not yet comparable**
 with front 26's round-1 number 20108: what it gives is 12072 + (≥ 996) + (151 unfound components). `23_data/thr_D5_w5.json`
 (07:26:06; an earlier version 07:19:21 had 1478 components).
+*[After R23g:]* (i) The 1479 found are components of `Λ` given purity of `Λ` over the unfinished parts of the 9- and 10-cell (E5).
+(ii) **Comparison with front 26 (made by front 26 §9.2 and by R23g `vs26.log`, after my numbers were recorded):** my
+`(codim, IP)` multiset is a sub-multiset of front 26's 1630 types; for `dim K ≤ 5` (1075 components) the two are equal, Ext
+classes included. (iii) R23g reproduced the cells of dimension ≤ 8 (654) with the true fundamental matrix coefficients instead
+of the flag compressions, and in the 9-cell the supports ≤ 7 (288, equal to mine); its method also stalls on the support-8
+strata (G7).
 
 ### 23.6 sl_7 ω_3 (Gr(3,7), `N = 12`, 35 fixed points) [computed mod 32003]
 
@@ -2681,6 +2845,9 @@ components, §23.4); 457 (dim 10, predicted 708): **608** components (supports �
 toric kinds of Gr(3,6), `det`, `D′`, cones over smooth varieties (all treated); 9 components have bad points not reachable by
 Lemma 23.3 (two classes without library stalk, or no suitable chamber). **3574 of 7914 found; IP for 3565; over those, 46834
 summands**, terms by `h` in `23_data/thr_A6_w3.json` (07:26:06; partial: 4340 predicted components missing, among them `X`).
+*[After R23g:]* components of `Λ` given purity over the cells not run (E5); the ten unsliced new cells are not covered by any
+all-primes recount (§23.0, E4). Against front 26's 7914 types (R23g `vs26.log`): my 3565 `(codim, IP)` are a sub-multiset, no
+class exceeds 26's count; no dimension is complete.
 
 ### 23.7 The threshold cases: how far the cell method got [computed mod 32003]
 
@@ -2689,7 +2856,10 @@ summands**, terms by `h` in `23_data/thr_A6_w3.json` (07:26:06; partial: 4340 pr
   the toric kinds above plus a new toric kind (10 variables, dim 6, eight quadrics), cones over the smooth quadrics `Q^4`
   (6 variables) and `Q^6` (8 variables), the cone over Gr(2,5) — all treated; 76 components with Pfaffian-type non-isolated
   points untreated. Cell 17 (dim 10, 708 predicted): 527 components through support 7 in 84 s, then one support-8
-  stratum did not finish in 900 s (with and without slicing, and with `--zper`); stopped.
+  stratum did not finish in 900 s (with and without slicing, and with `--zper`); stopped. *[After R23g: the keys `(K^T, dim K)`
+  separate only 1906 of the 1909 components (`ipcomp_E6.log`; R23g: 199/200 in cell 14, 398/400 in cell 16), so a type-by-type
+  comparison with front 26 will need a finer invariant (the hyperbolic stalks, or the ideal). **R23g reproduced cells 0–16**
+  (1909, every cell; all conormal; keys equal) with its own 27-dimensional representation and chart, mod 31991.]*
 * **sl_8 ω_4** (`N = 16`, 70 cells): the 35 cells with `8 ∉ S` are Gr(4,7)'s 7914 components (Lemma 23.2; Gr(4,7)'s set is
   Gr(3,7)'s under the complement symmetry, itself incomplete, §23.6). New cells of dims 4–8 (11 cells): **1410 components,
   each cell = prediction**, IP for all 1410 (3 by completion), 14355 summands (`thr_A7_w4.json`, partial). The 24 new cells of
@@ -2697,7 +2867,10 @@ summands**, terms by `h` in `23_data/thr_A6_w3.json` (07:26:06; partial: 4340 pr
 * **D_6 ω_6** (`N = 15`, 32 cells): the 16 cells with `s_1 = +` are OGr(5,10)'s components (Lemma 23.2; §23.5: 1479 of 1630).
   New cells (`s_1 = −`) of dims 5–9 (7 cells): **32, 64, 120, 220, 220, 404, 400 = predicted (1460)**, sliced, all verified
   conormal, ≤ 3 min per cell; IP for 1420 of 1460. Together 2939 of 32948, IP for 2774, 27190 summands over those
-  (`thr_D6_w6.json`, 07:26:06, partial). The 9 new cells of dims 10–15 (29858 predicted) not run.
+  (`thr_D6_w6.json`, 07:26:06, partial). The 9 new cells of dims 10–15 (29858 predicted) not run. *[After R23g (cosmetic):
+  the completions here give `ℓ = 1 + s²` for the cone over Gr(2,5), the value Lemma 23.1 gives in D_5 — a consistency check.]*
+* *[After R23g (E5): in all three threshold cases the components found are components of `Λ` **given purity of `Λ` over the
+  cells not run**; the counts are counts of `N`-dimensional components over the cells run.]*
 * **Costs and what blocks.** Every cell of dimension ≤ 9 that was run finished, the type-A and E_6 ones in seconds to minutes
   (slicing: a cell of dimension `d` is a problem in `2d` variables, target `d`). The obstruction is always the same: the
   strata in which **all** coordinates of the cell (and, with refinement, all Plücker/Pfaffian minors) are non-zero, i.e. the
@@ -2705,7 +2878,10 @@ summands**, terms by `h` in `23_data/thr_A6_w3.json` (07:26:06; partial: 4340 pr
   base and as many fibre coordinates with all coordinates inverted, and the Gröbner/primary decompositions over GF(32003)
   did not finish in 10–50 min (D_5 9-cell: three such strata; D_5 10-cell, Gr(3,7) 457, E_6 17: one to several). Neither the
   per-coordinate Rabinowitsch variables (`--zper`) nor slicing removed the obstruction; type A's `C = AB` trick (`--csub`)
-  applies only to `Gr(k, 2k)`-type top charts. A full count at a threshold case was not reached.
+  applies only to `Gr(k, 2k)`-type top charts. A full count at a threshold case was not reached. *[After R23g (G7): these strata
+  are hard for the referee's method too (minAssChar without splitting, other prime; for D_5 the fundamental matrix coefficients
+  instead of flag compressions): E_6 cell 17 had a stratum over 20 min, and two support-8 strata of the D_5 9-cell did not
+  finish in 600 s each. The obstruction does not depend on the algorithm or the form of the equations.]*
 
 ### 23.8 Summary of the geometric predictions (blind; files `checks/23_data/thr_<case>.json`, time stamp inside)
 
@@ -2719,8 +2895,9 @@ summands**, terms by `h` in `23_data/thr_A6_w3.json` (07:26:06; partial: 4340 pr
 | E_6 ω_1 (Cayley plane) | 16 | 1909 / 50604 | 17 / 27 | 1833 | 15797 | `thr_E6_w1.json` (07:02:12) |
 
 All "complete cells" equal their recorded per-cell prediction; no cell contradicts the model. Only D_6 ω_1 is a complete
-geometric prediction of the terms. The partial totals are sums over the components found **with** IP; they are not
-predictions of the cup's totals.
+geometric ~~prediction~~ *[after R23g (E3): computation — a **confirmation** of front 26's 14 020, which was known first]* of the terms. The partial totals are sums over the components found **with** IP; they are not
+predictions of the cup's totals. *[After R23g (E5): in the partial rows "components" are components of `Λ` given purity of `Λ`
+over the cells not run or not finished.]*
 
 ## 24. Status of round 7
 
@@ -2729,23 +2906,55 @@ completion in a second chamber), Lemma 23.2 (reduction of the cells inside a sma
 spinor), the fibre-slicing lemma and the conormality criterion of §23.2 (all from standard facts: decomposition theorem,
 Braden, Kirwan, purity); the cell method for every minuscule `G/P` (§23.0, given `Λ` pure of dimension `N`; `≥ N` by Krull,
 `≤ N` computed); the Pfaffian-`D′` small resolution (cone over the Schubert divisor of Gr(2,5)).
+*[After R23g (E2, line-by-line):]* Lemma 23.3 is proved **for one bad point** (or several whose other stalks are proved); its
+library / common-`ℓ` extension is a **heuristic**, used for no reported IP. Lemma 23.1: proved, with one point not argued at
+deeper levels of the recursion (finite stabilisers in the identity component of the current torus); implementation: the
+isolation test is pairwise (G3).
 
 **Computed (mod 32003 unless said otherwise).**
 * **D_6 ω_1 complete: 1624 components, every cell as predicted, all equal to the §4 model varieties; 14020 summands, terms by
-  `h` as in §23.1** — the first new cup with a complete geometric prediction, made before reading any front-26 data for it (its
-  round-1 number 14020 was known; my rule-count `23_logs/pred_modelD_6.log` predates the cell runs).
+  `h` as in §23.1** — ~~the first new cup with a complete geometric prediction, made before reading any front-26 data for it (its
+  round-1 number 14020 was known; my rule-count `23_logs/pred_modelD_6.log` predates the cell runs)~~ *[after R23g (E3):]* a
+  **confirmation** of front 26's 14 020 (computed 03:16–03:18, recorded 03:19; front 26 had itself run the §4 rule at n = 6 by
+  04:39), now by an independent geometric computation of the components; multisets, not a labelled match. Reproduced by R23g.
 * Per-cell predictions (`dim (U(n⁻)⊗V(ω))_{μ_J}`): **every cell that finished agrees** — Q^6, Q^8, Q^10 (all cells), OGr(5,10)
   (14 small cells, observed), Gr(3,7) (11 new cells), Gr(4,8) (11 new cells), E_6 (17 cells), OGr(6,12) (new small cells,
-  §23.8); no counterexample.
+  §23.8); no counterexample. *[After R23g: 90 finished cells, 68 after a (self-stamped) logged prediction, 14 observed, Q^6's 8 a
+  validation; in the partial cases conditional on purity of `Λ` over the cells not run; 43 cells (4187 components) reproduced by
+  R23g, §23.4.]*
 * IP pipeline validated on Gr(3,6) (8612/8612 stalks, 1120/1120 IP = round 6) and Q^10 (= Lemma 4.2); conormality of all 1120
-  Gr(3,6) components (R23f G2); Pfaffian `D′` resolution = completion on 926/926 components.
-* Partial counts and terms for D_5 ω_5, sl_7 ω_3, sl_8 ω_4, E_6 ω_1, D_6 ω_6 (§§23.5–23.8).
+  Gr(3,6) components (R23f G2); Pfaffian `D′` resolution = completion on ~~926/926~~ **55/55** components *[after R23g (E1):
+  the Gr(3,6) pipeline run used no blow-up step; Lemma 23.1 itself: factor-wise on Gr(3,6) 2366 agree / 412 refused / 0 differ
+  (R23g, and the fixed `23_etarec.py --test-gr36`), on Q^10 1609/1609 keys = Lemma 4.2 (R23g); the `D′` count: 55 components
+  have a `D′` point, the other 871 were computed identically in both runs]*.
+* Partial counts and terms for D_5 ω_5, sl_7 ω_3, sl_8 ω_4, E_6 ω_1, D_6 ω_6 (§§23.5–23.8) *[after R23g: components given purity
+  of `Λ` over the cells not run (E5); comparison with front 26, made afterwards by front 26 / R23g: sub-multisets for D_5 ω_5 and
+  sl_7 ω_3, equal for D_5 ω_5 in `dim K ≤ 5` (1075)]*.
+* *[After R23g (E7): **parallel jobs**, from the watchdog lines of all round-7 logs. Several cell / IP jobs ran at the same time,
+  against the one-job rule: the D_5 9-cell rerun (`c7_Dspin_5_---+-_r2`, 05:26:59–06:22:01, killed by its 3300 s limit, peak
+  **1.11 GB**) overlapped with the E_6 cells 0–16, the ten Gr(3,7) cells, the Gr(3,7) 267 minor run (05:44–06:31), the E_6 17 run
+  (06:15–06:34) and several `23_ipcomp.py` runs; the D_5 10-cell (06:25:08–07:23:28) overlapped with the Gr(4,8) cells, Gr(3,7)
+  267 and 457 (06:34:56–07:23:28), the second E_6 17 run, the `23_ipcomp.py` runs of 06:54–07:11 and the D_6 ω_6 cells
+  (07:11–07:20). Limits: `23_cellrun7.sh` passes `--mem-gb 8`; the Gr(3,7)/Gr(4,8)/E_6 cells ran with 1.5–2 GB caps. Every
+  recorded peak is ≤ 1.11 GB; the three runs stopped by hand (D_5 10-cell, Gr(3,7) 457, E_6 17) have no peak line. Next round:
+  one heavy job at a time, `--mem-gb 4`.]*
+* *[After R23g (R9 of R23f, G1):]* All components of rounds 6–7 are primes **over GF(32003)**; neither characteristic 0 nor
+  absolute irreducibility (a prime over GF(p) may split over `F̄_p`) is checked, except the 354 at `456` (char 0, R23c). Evidence
+  of stability under a change of prime: R23f (GF(31991), identical keys for all 766 new Gr(3,6) components, identical
+  ±1-coefficient Gröbner bases for 564), R23g (GF(31991), identical keys wherever compared: Q^6, Q^8, Q^10, E_6 0–16, D_5 dims
+  ≤ 8). For Q^{10} the varieties `K` themselves are the §4 model varieties, defined over ℤ and absolutely irreducible (joins of a
+  linear space and quadric cones of rank ≥ 4); what is unchecked in characteristic 0 there is that their conormals are exactly
+  the components of `Λ` over ℚ (Q^6, Q^8: computed over ℚ in round 1 and by R23).
 
 **Not done / open.** The hard (bottom, cell point) Richardson strata of the large cells (D_5 9- and 10-cell, Gr(3,7) dims ≥ 10,
 E_6 dims ≥ 10, Gr(4,8) and OGr(6,12) dims ≥ 9); five non-isolated Pfaffian-type singularity kinds (D_5, E_6) without a
 resolution, hence components without `IP`; characteristic 0 / absolute irreducibility of the new components; the comparison
 with front 26 (to be made by the coordinator or the referee: my numbers are in the `thr_*.json` files, recorded before I read
 anything of front 26 for these cases — I read nothing of `26_whole_states.md` §7 ff. or `26_data/terms_*` at all).
+*[After R23g: the blind protocol was complied with (R23g 6b: no round-7 script reads `26_data`). The comparison has since been
+made — front 26 §9.2 (D_5 ω_5) and R23g `vs26.log` (D_5 ω_5, sl_7 ω_3, D_6 ω_1); see §0. Open in addition: the de-duplication
+of `23_cells7.py` (log / assert), a finer invariant than `(K^T, dim K)` for a labelled comparison, purity of `Λ` over the cells
+not run.]*
 
 | script (round 7) | what | run |
 |---|---|---|
@@ -2753,7 +2962,7 @@ anything of front 26 for these cases — I read nothing of `26_whole_states.md` 
 | `23_cells7.py`, `23_cellrun7.sh` | cell decomposition, all chart types, per-stratum limits, `--slicefib`, `--zsep`, `--zper`, `--csub` | `bash 23_cellrun7.sh "Dq 6" Dq_6 "" +1 …` |
 | `23_e6.py` | E_6 representation, chart, checks | `sage -python 23_e6.py --check --chart K` |
 | `23_quadglue.py` | Q^{2n−2}: identification with the §4 model, terms | `sage -python 23_quadglue.py 6 --out …` |
-| `23_etarec.py` | Lemma 23.1 recursion, toric lemma, det/`D′` and Pfaffian-`D′` resolutions | (module) |
+| `23_etarec.py` | Lemma 23.1 recursion, toric lemma, det/`D′` and Pfaffian-`D′` resolutions; *[after R23g]* `--test-gr36`: Lemma 23.1 alone, factor-wise, on the 2778 singular pairs of Gr(3,6), refusals counted | (module); `sage -python 23_etarec.py --test-gr36 [--whole-cone]` |
 | `23_ipcomp.py` | fixed points, `p_max`, smoothness, local ideals, `η`, Lemma 23.3, `IP`, terms | `sage -python 23_ipcomp.py CASE --out …` |
 | `23_conormal.py` | conormality test (R23f G2), controls | `sage -python 23_conormal.py CASE CELLFILE [--control-pairing]` |
 | `23_badfactors.py` | list untreated singular factors | `sage -python 23_badfactors.py CASE` |

@@ -1,0 +1,19 @@
+written 2026-11-30 08:41:25 in the R23g repair pass (E6/R7). NOT a prediction: the Q^6 cells (Dq_4) were run 05:08:03-05:08:34 (23_logs/c7_Dq_4_*.log), before this file existed; Dq_4 was not in pred_cells.log. Same script and formula as pred_cells.log (23_cellpred.py, unchanged). Validation only.
+Dq_4: 8 cells, predicted components per cell (|J|, cell, count), total 124
+    0  +1               1
+    1  +2               2
+    2  +3               4
+    3  +4               8
+    3  -4               8
+    4  -3              16
+    5  -2              30
+    6  -1              55
+found (c7_Dq_4_*.log, mod 32003):
+   Dq_4_+1_cell_char32003: 1 tasks; components with p_max = p: 1; unfinished tasks 0; errors 0
+   Dq_4_+2_cell_char32003: 2 tasks; components with p_max = p: 2; unfinished tasks 0; errors 0
+   Dq_4_+3_cell_char32003: 4 tasks; components with p_max = p: 4; unfinished tasks 0; errors 0
+   Dq_4_+4_cell_char32003: 8 tasks; components with p_max = p: 8; unfinished tasks 0; errors 0
+   Dq_4_-1_cell_char32003: 64 tasks; components with p_max = p: 55; unfinished tasks 0; errors 0
+   Dq_4_-2_cell_char32003: 32 tasks; components with p_max = p: 30; unfinished tasks 0; errors 0
+   Dq_4_-4_cell_char32003: 8 tasks; components with p_max = p: 8; unfinished tasks 0; errors 0
+   Dq_4_-3_cell_char32003: 16 tasks; components with p_max = p: 16; unfinished tasks 0; errors 0
