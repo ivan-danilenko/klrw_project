@@ -40,6 +40,21 @@ log = L.log
 P_ = 2147483647
 
 
+def clear_caches():
+    """23_laur's product cache and klrw's unbounded cached methods (as in 26_koszul3/4): klrw grows ~35 KB per product"""
+    L._PC.clear()
+    bs = L.K.KLRWBraid
+    for nm in ("find_state_on_other_side", "braids_with_left_state_by_right_state"):
+        try:
+            getattr(bs, nm).clear_cache()
+        except Exception:
+            pass
+    try:
+        L.K.clear_cache(verbose=False)
+    except Exception:
+        pass
+
+
 def main():
     a = sys.argv[1:]
     case, FILE = a[0], a[1]
@@ -146,10 +161,9 @@ def main():
                 rows.append(red)
                 nprod += 1
             prod[key] = rows
-            if nprod % 2000 < len(braids[key[0]]):
-                L._PC.clear()
-        L._PC.clear()
-        KZ._BR.clear()
+            if nprod % 500 < len(braids[key[0]]):
+                clear_caches()
+        clear_caches()
         def evaluate(compd):
             ranks, mats = {}, {}
             for h in range(1, H + 1):

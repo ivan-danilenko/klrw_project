@@ -6,3 +6,5 @@
 [   87.5s] 5. Koszul spaces at the cover: total 12366; = Ext of (26.6) for all (T, h): True; by h [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1] [87s]
 [  152.0s]    potential: Q from the arrow (256, 258) into the cover; arrows off the parameter lattice: 0; non-trivial monomials on 12122 of 13772 [152s]
 [  210.4s] 6. Koszul complex: 12366 summands, 170887 components; d^2 = 0 over the Laurent ring: True (non-zero at 0), at parameters 1: True (0); negative control (component (5269, 2652) doubled): non-zero at 17 (Laurent), 17 (parameters 1) [210s]
+[  229.0s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_data/kosz26L_A5_w3.json.gz [229s]
+# watchdog: exit 0 after 237 s, peak resident memory of the process tree 1.39 GB

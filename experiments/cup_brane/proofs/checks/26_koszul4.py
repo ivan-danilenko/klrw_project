@@ -158,6 +158,15 @@ def main():
                 yield {(b, tuple(de)): {ZP: QQ(1)}}
     KZ.L = L
     KZ.W = W
+    p0file = os.path.join(PARTDIR, "%s_part_0_of_%d.pkl" % (case, part[1]))
+    if part[0] > 0 and os.path.exists(p0file):
+        # parts k >= 1: the arrows of part 0 (identical computation) instead of recomputing idempotents and arrows
+        P0 = pickle.load(open(p0file, "rb"))
+        arrow = {tuple(int(x) for x in k.split("->")): L.parse(v) for k, v in P0["arrow_json"].items()}
+        assert set(arrow) == set(tuple(x) for x in P0["arrows"]) == set(apairs)
+        del P0
+        log("arrows of part 0 loaded: %d [%.0fs]" % (len(arrow), time.time() - t0))
+        return products(case, part, arrow, {"arrows": sorted(arrow)}, t0)
     g, off, rep = [None] * nT, [0] * nT, [None] * nT
     for T in range(nW):
         s = srcstate[T]
@@ -335,7 +344,14 @@ def main():
         dump["states"] = [L.json_state(S(r)) for r in rep]
         dump["PN"] = list(L.PN)
         clear_caches()
-    # ---------------------------------------------------------------- products of 2-paths (this part's share)
+    return products(case, part, arrow, dump, t0)
+
+
+def products(case, part, arrow, dump, t0):
+    """products of 2-paths over the Laurent ring (this part's share), saved with the part's dump"""
+    out_arrows = defaultdict(list)
+    for (T1, T2) in sorted(arrow):
+        out_arrows[T1].append(T2)
     prod = {}
     npr = 0
     for (T1, T2) in sorted(arrow):

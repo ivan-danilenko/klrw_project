@@ -31,7 +31,18 @@
   --hmax 16`, checkpoint `26_data/terms_D6_w6.json.gz.partial.gz` after every level); `26_batch_canon2.sh` (E_6 ω_1, then
   sl_8 ω_4 completions after D_6's); `26_batch_fibre.sh` (D_5 ω_1, sl_6 ω_2 now at 1 GB; sl_6 ω_3 after the Koszul batch).
   Fibre runs evaluate the negative control in the same run (`--neg`).
-* 05:52 **HANDED BACK while jobs run (results not yet entered in §§8.2, 8.3, 9, 10.3–10.5; §11 construction/costs and §12
+* 05:58 **resumed on the coordinator's request** (the hand-back at 05:52 was premature). sl_6 ω_3 Laurent complex done:
+  **`d² = 0` over the Laurent ring** (§8.2). The C kernel's source of record is now `checks/26_pairs_c_source.txt` (the
+  repository ignores `*.c`; `26_kern.lib()` copies it to the scratchpad and compiles it with `/usr/bin/clang -O3 -shared -fPIC`).
+  Memory rule: the 1 GB-capped D_6 ω_6 / E_6 ω_1 completions and the fibre runs (killed at 1 GB: `…_v1_killed_mem.log`) were
+  stopped; **all heavy jobs now run one at a time in `checks/26_batch_round2.sh`** (after the Koszul batch: types JSON for
+  D_5 ω_5; D_6 ω_6 completion `--mem-gb 8`; `26_f4.py D6_w6`; fibre D_5 ω_1, sl_6 ω_2, sl_6 ω_3 at 6 GB with in-run controls;
+  E_6 ω_1 and sl_8 ω_4 completions at 8 GB). **D_6 ω_6 terms: `checks/26_batch_d6terms.sh`** (waits for the completion; light
+  1 GB job while the main queue lives, otherwise 8 GB; checkpoint after every level; resumes itself). **Manual resume command:**
+  `cd proofs/checks; python3 22_watch.py --mem-gb 8 --timeout 172800 --log 26_logs/thresh_D6_w6.log -- python3 26_thresh.py
+  D6_w6 --hmax 16 --types canonfast --threads 3 --out 26_data/terms_D6_w6.json.gz --resume` (alone; checkpoint
+  `26_data/terms_D6_w6.json.gz.partial.gz`).
+* 05:52 (superseded) HANDED BACK while jobs run (results not yet entered in §§8.2, 8.3, 9, 10.3–10.5; §11 construction/costs and §12
   Status not yet written).** sl_6 ω_3 Laurent assembly: 13772 arrows, 180352 2-paths, rank = `[q^2]C′` everywhere, Koszul
   spaces = (26.6) (12366), potential with all arrows on the lattice; `d²` over the Laurent ring was running
   (`26_logs/koszul4_A5_w3_assemble.log`). D_6 ω_6 completion: three runs killed at the 1 GB cap (logs `…_v1/v2/v3/v4_killed_mem`;
@@ -786,7 +797,27 @@ model); by Theorem 26.12(d) both are minimal resolutions of `L`, hence isomorphi
 
 ### 8.2 `d² = 0` of the complexes with complements over the Laurent ring
 
+**sl_6 ω_3 [computed, exact over `ℚ[params^{±1}]`]** (`checks/26_koszul4.py`, logs `26_logs/koszul4_A5_w3_part{0,1,2}.log`,
+`…_assemble.log`, 05:52): the 117 complement idempotents rebuilt over the Laurent ring (all 435 multiplicities `c_T = 1`;
+`a_ib_j` a Laurent monomial times `g_T`; `g_U² = g_U`, `g_Uε = εg_U = 0` over the Laurent ring); 13772 arrows, all
+multidegree-homogeneous; 180352 products over the Laurent ring; 91150 relations, `rank = [q^2]C′` at every pair; Koszul spaces
+= (26.6) for all `(T, h)` (12366); potential: all arrows on the parameter lattice; **12366 summands, 170887 components, `d² = 0`
+over the Laurent ring and at parameters 1; negative control (one component doubled) non-zero at 17 targets.** Output
+`26_data/kosz26L_A5_w3.json.gz`. This closes round 1's open check (parameters 1 only).
+
 ### 8.3 Exactness at sampled states (fibre criterion)
+
+`checks/26_fibre.py` (R24b Lemma R1, proved there): at a state `s`, `F_s = e_sP_• ⊗_{S_s} κ` (all left dots set to 0) is
+computed from the dot-free basis braids `s → state(x)`, one klrw product `b·α` per (braid, arrow), ranks over `GF(2^31−1)`;
+`dim F_s(P_x) = rank_{S_s} e_sAg_x` is combinatorial (`Ae_t = Ag_t ⊗ F_t`). Acyclic `F_s` ⟺ `e_sP_•` exact; at cup states
+the pattern `binom(n, k)` is the resolution pattern (Lemma R1(b),(c), total dimensions only). The negative control (one
+component doubled) is evaluated in the same run at every state (`--neg`, products reused).
+* **D_4 ω_1** (`kosz26L_D4_w1.json.gz`; `26_logs/fibre_D4_w1.log`, `…_neg.log`): both cup states `H(F_s) = binom(6,k)`, six
+  random states acyclic, `D² = 0` everywhere; the control is detected at both states tested with it.
+* D_5 ω_1, sl_6 ω_2 (35 k / 46 k products per state), sl_6 ω_3 (330 k per state): the first attempts were killed at a 1 GB cap
+  (klrw's caches; `…_v1_killed_mem.log`); now with cache clearing, queued in `26_batch_round2.sh` at 6 GB, one at a time.
+  **Results pending at hand-back** (`26_logs/fibre_{D5_w1,A5_w2,A5_w3}.log`).
+* D_5 ω_5: ~1 M klrw products per state (21354 arrows × 48 braids), ≈ 3 h per state — not scheduled.
 
 ## 9. D_5 ω_5 — the first cup built with no brane at all (Task 2)
 
@@ -801,6 +832,41 @@ reproduced identically by `26_canon_fast.py`, §10.1). Everything over `ℚ[para
 4. the 306 628 products of 2-paths over the Laurent ring (6 parts: klrw's memory grows per product);
 5. assembly: relations, `rank = [q^2]C′`, Koszul spaces vs P26.3, Laurent monomials from a potential, `d² = 0` over the
    Laurent ring and at parameters 1, negative control.
+
+*State at hand-back (05:58):* step 1 done (1554 whole idempotents); **step 2 done: all 76 complement idempotents over the
+Laurent ring pass every check (329 multiplicities, all `c_T = 1`)** (`26_logs/koszul4_D5_w5_part0.log`); step 3 running
+(part 0); parts 1–5 reuse part 0's arrows (validated on D_4 ω_1: identical complex file). **Pending:** products, assembly
+(`d²`, Koszul spaces vs P26.3), and `26_data/types_D5_w5.json` for front 23 (`26_typesjson.py D5_w5`, run automatically by
+`26_batch_round2.sh` after the assembly). Independently checked already: the terms of P26.3 (20108, type by type,
+palindromic, cover = `P(OGr(5,10))`) by `26_thresh.py` (§10.1), (F1) to degree 1 and (F4) (`26_logs/f4_D5_w5.log`), all 16
+Schubert polynomials (`26_logs/schubert_validation.log`). The whole D_5 ω_5 brane is being built by the pipeline
+(`22_logs/D5_w5_whole.log`) and will give an independent check.
+
+## 12. Status (round 2; at hand-back, with jobs still running)
+
+**Proved** (from Cor. 25.7 [theorem mod lit., R25], 21 Lemma 4.4, 24 Lemma 24.3, the basis theorem, and [lit]: Webster's count of
+simples, KIHRT Lemma 7.3 for the cover):
+* Theorem 26.12: for a family satisfying (F1)–(F6) (finite exact computations), the brane-free Koszul complex is the minimal
+  resolution of `L`; (26.6) holds without any linearity hypothesis.
+* Prop. 26.13: `L^⊛ ≅ L`; for every type that occurs, `L_U^⊛ ≅ L_{U^⋆}` without shift and `E_{U,h} = E_{U^⋆,2N−h}`; whole types and
+  explicit complements are `⋆`-fixed; hence palindromic Ext type by type and (S) for those types.
+* The kernel's algorithm (exact DP over used-label masks) and the edge lower bound (§10.1).
+
+**Computed** (exact; scripts and logs in the sections):
+* (F4) for all eight families with a Cartan matrix and for sl_7 ω_3 (one component each).
+* sl_6 ω_3: per-envelope agreement with front 21 (8612/8612); **Laurent complex with complements, `d² = 0` over the Laurent ring**
+  (12366 summands, 170887 components; control detected).
+* sl_7 ω_3: **191 770 summands**, terms by `h` in §10.2; P26.4 holds (all types occur, parity, palindromic at `h = 11/13`, cover,
+  all 35 Schubert polynomials).
+* D_5 ω_5: complement idempotents over the Laurent ring (76, all checks pass); terms of P26.3 confirmed by a second program.
+* Fast completion reproduces round 1 identically (76, 117, 1278).
+
+**Pending at hand-back (queued, one heavy job at a time):** D_5 ω_5 products, assembly and types JSON; fibre checks for D_5 ω_1,
+sl_6 ω_2, sl_6 ω_3; D_6 ω_6 completion at 8 GB (first prediction of P26.4), then its (F1)/(F4) and the terms `h ≤ 16` (resumable,
+command in the RESUME NOTES); E_6 ω_1 and sl_8 ω_4 completions.
+
+**Not done / blocked.** Full threshold complexes (klrw products, §11); full D_6 ω_6 terms in-session (estimated ≥ a day of CPU at
+the measured kernel cost); E_6 ω_1 and sl_8 ω_4 terms (3–10× D_6); exactness at D_5 ω_5 states (≈ 3 h per state).
 
 ## 10. Terms at the thresholds without the Cartan matrix (Task 3)
 
@@ -887,4 +953,42 @@ palindromicity (Prop. 26.13).
 * Status: the terms are **proved** given the exact computation, Theorem 26.12(c) and the identification of the 1278 complements
   by Lemma 26.7 (positivity + (S) [lit]; no explicit idempotents for sl_7 ω_3); type-by-type palindromicity above `h = 13` is
   Prop. 26.13 (whole types proved; complements given (S)).
+
+## 11. The construction, updated (Task 4)
+
+**Construction 26.14** (supersedes 26.10; every step brane-free; by Theorem 26.12 its output is the minimal resolution of `L`
+as soon as the checks marked (F·) pass).
+1. **Types.** (a) Whole states: lexicographic normal forms with the necessary filter H_loc, then the exact test of Lemma 26.4
+   (`26_dfs.py`, `26_isocount.py`; or the kernel at threshold 0). (b) Isomorphism classes: Prop. 26.3 inside invariant
+   buckets. (c) Complements: Algorithm 26.9′ with the kernel (`26_canon_fast.py`). (d) **(F2)**: the number of classes equals
+   Webster's number of simples.
+2. **Cartan data in degrees ≤ 2 only** — this is all the complex needs: `[q^0]` (the multiplicities `c_T` of the complements),
+   `[q^1]C′` (arrows; (F1) to degree 1, **(F4)** connectivity; `26_f4.py`), `[q^2]C′` (the rank check). The kernel computes them
+   for all pairs whose edge bound allows the degree. The full column `E = C′(−t)^{−1}e_c` (`26_thresh.py`) is *not* needed
+   for the complex — by 21 Lemma 4.4(a) the Koszul recursion produces the terms itself — and serves as an independent check.
+3. **Idempotents** over `ℚ[params^{±1}]`: divided powers for whole types; `g_U = g_s − Σ_T ε_T` for complements, with
+   `ε_T = Σ b_j(M^{−1})_{ji}a_i` from degree-0 elements (`M` a matrix of Laurent monomials, `M = D_αM_0D_β`).
+4. **Arrows** `α_{TU} = g_Tψ_wg_U` (first basis element in degree `1 + o_T − o_U` with a non-zero sandwich) — **(F5)**; one
+   computation, shared by all parts of the product run.
+5. **Products of 2-paths** over the Laurent ring — **(F6)** — in parts (klrw's memory grows ~35 KB per product).
+6. **Koszul spaces** `K_he_c` by the first-two-letters recursion, the complex `P_h = ⊕_T P′_T⟨h⟩ ⊗ e_TK_he_c`, Laurent monomials
+   on the arrows from a potential, `d² = 0` over the Laurent ring (a check of steps 3–5), negative control.
+7. **Optional checks** of the computation: Koszul dims = (26.6); exactness at sampled states (fibre criterion, `26_fibre.py`).
+
+**Measured costs** (one job at a time on a machine shared with other heavy jobs; wall-clock):
+| step | sl_6 ω_3 | D_5 ω_5 | sl_7 ω_3 | D_6 ω_6 |
+|---|---|---|---|---|
+| strands; bijections per pair | 9+2; 24 | 10+2; 48 | 12+2; 144 | 15+2; 3456 |
+| types: whole / complements | 1003 / 117 | 1554 / 76 | 6636 / 1278 | 22764 / 10184 predicted |
+| 1(c) completion (kernel) | 1.3 s | 2.4 s | 28–43 s | summand search 12 min (87 M exact tests, 2.9 M hits); loop: see §10.3 |
+| 2 arrows / 2-paths (kernel, `26_f4.py`) | 13772 / 180352 | 21354 / 306628 | 132140 / 2 418 982 (40 s) | see §10.3 |
+| 3 complement idempotents (klrw, Laurent) | 117 in 27 s | 76 in 114 s | not run (1278) | not run |
+| 4 arrows (klrw) | 13772 in ~3 min | 21354 in ~8 min | est. 1–2 h | est. ≥ 1 day |
+| 5 products (klrw) | 180352 in 3 × 12–22 min | 306628 in 6 parts (§9) | est. 2.4 M × ≥ 10 ms ≈ 7 h + 40 parts | est. ≥ 2·10^7 × ≥ 20 ms ≈ 5 days; klrw hits Python's recursion limit on long braids at 17 strands (`26_logs/klrw_rate_D6.log`) |
+| 6 Koszul recursion + `d²` | 4 min | §9 | est. < 1 h | — |
+| terms via `26_thresh.py` (no complex) | 30 s (all `h`) | 84 s (all `h`) | 436 s (`h ≤ 13`) | §10.3 |
+
+So the brane-free *complex* is now limited by klrw products (steps 4–5), not by the combinatorics: types, Cartan data in degree
+≤ 2 and the terms are cheap up to sl_7 ω_3 and reachable (hours to a day) for D_6 ω_6. A dedicated product routine for
+"arrow × arrow" (both factors of degree ≤ 1 + offsets, short braids) would be the next step for the thresholds.
 

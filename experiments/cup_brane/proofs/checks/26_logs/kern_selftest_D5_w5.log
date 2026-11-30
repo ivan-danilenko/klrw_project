@@ -1,6 +1,6 @@
-# watchdog: python3 26_kern.py selftest D5_w5 2000 | mem limit 1.0 GB | timeout 900 s | start 2026-11-30 05:03:43
+# watchdog: python3 26_kern.py selftest D5_w5 2000 | mem limit 1.0 GB | timeout 600 s | start 2026-11-30 05:53:43
 [    0.0s] D5_w5: 1630 states of the types
-[    1.5s] kernel: 2000 pairs, threshold 12, 717.9 us per pair (wall, 4 threads)
-[    9.0s] reference (26_terms.Pairing, per pair): 3722 us per pair; series differ at 0 pairs, lowest exponent at 0
-[    9.0s] edge bound: violations (bound > lowest) 0; bound == lowest at 584 of 2000; mean gap 1.19
-# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.15 GB
+[    2.3s] kernel: 2000 pairs, threshold 12, 1085.7 us per pair (wall, 4 threads)
+[   12.8s] reference (26_terms.Pairing, per pair): 5288 us per pair; series differ at 0 pairs, lowest exponent at 0
+[   12.9s] edge bound: violations (bound > lowest) 0; bound == lowest at 584 of 2000; mean gap 1.19
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.14 GB

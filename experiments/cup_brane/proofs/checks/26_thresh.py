@@ -16,7 +16,8 @@ Checks: E_h >= 0 (a necessary condition), types with E_U = 0, palindromicity of 
 (Prop. 26.13), the cover's Ext polynomial = P(G/P) (Poincare polynomial of the minuscule flag variety, computed from the
 heap: the rank generating function of the order ideals), comparison with 26_data/terms_CASE.json where it exists.
 
-    python3 26_thresh.py CASE [--hmax H] [--threads 3] [--types canonfast|canon|canondfs|whole] [--out FILE]
+    python3 26_thresh.py CASE [--hmax H] [--threads 3] [--types canonfast|canon|canondfs|whole] [--out FILE] [--resume]
+    (--resume: continue from the checkpoint FILE.partial.gz written after every level)
 """
 import sys
 import os
@@ -126,7 +127,21 @@ def main():
     F = np.zeros((hmax + 1, nS), dtype=np.float64)
     F[0] = np.bincount(Mi, weights=Mv * E[0][Mj], minlength=nS)
     stats = []
-    for h in range(1, hmax + 1):
+    h_start = 1
+    if "--resume" in a and os.path.exists(out_path + ".partial.gz"):
+        ck = json.load(gzip.open(out_path + ".partial.gz", "rt"))
+        assert ck["case"] == name and ck["cover_type"] == c and len(ck["ext"]) == nT
+        done = ck["levels_done"]
+        for U in range(nT):
+            for hh in range(min(done, hmax) + 1):
+                E[hh, U] = ck["ext"][U][hh]
+        for hh in range(1, min(done, hmax) + 1):
+            F[hh] = np.bincount(Mi, weights=Mv * E[hh][Mj], minlength=nS)
+        stats = ck["level_stats"]
+        h_start = done + 1
+        log("RESUMED from %s: levels 0..%d loaded (terms by h %s)" % (os.path.basename(out_path) + ".partial.gz", done,
+                                                                    [int(x) for x in E[:done + 1].sum(axis=1)]))
+    for h in range(h_start, hmax + 1):
         t1 = time.time()
         z = np.zeros(nS, dtype=np.float64)
         npairs = 0

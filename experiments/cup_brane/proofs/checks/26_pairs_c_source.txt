@@ -1,0 +1,248 @@
+/*
+ 26 (round 2) -- C kernel for the series of Lemma 26.1 at scale (no KLRW product; pure combinatorics of the basis theorem).
+
+ For states s, t of one block (labels l = 0..L-1: black strands "i-th strand of colour c", then the two reds; class
+ cls[l] = colour or red), a colour-preserving bijection w: s -> t has degree deg(w) = sum over the pairs {x, y} of labels
+ whose order differs in s and t of D[cls x][cls y]  (D = -2 same black colour, 1 adjacent colours or W_k / k, 0 else).
+ We need, for a pair (s, t), the numbers of bijections with exponent e = deg(w) + sh[s] + sh[t] (sh = N_s, the run pairs)
+ for e <= thr, and the lowest exponent.
+
+ Algorithm (exact): the bijections are built by filling the target positions p = 0..L-1 of t from left to right with an
+ unused source label of the class of t_p.  When label y is placed, the pairs that become inverted are exactly {x, y} with x
+ still unused and pos_s(x) < pos_s(y); so the state of the computation is the set (bitmask) of used labels, and
+     inc(mask, y) = sum_{x unused after y, pos_s(x) < pos_s(y)} D[cls x][cls y]
+                  = popcount(U & before[y] & adj[y]) - 2 popcount(U & before[y] & same[y]).
+ Dynamic programming over the masks reachable layer by layer: a backward min-plus pass gives the exact lowest exponent and,
+ for every mask, the least completion; a forward pass with counts keeps only (mask, partial degree) with
+ partial + least completion + shifts <= thr (exact pruning).  Checked against the vectorised enumeration of 26_terms.Pairing
+ (26_thresh.py selftest).
+
+ Edge bound (cheap lower bound for the lowest exponent): for every class edge e = {k, k'} with D = 1,
+   deg(w) = sum_e [cross_e(w) - 2 lam_{k,e} inv_k(w) - 2 lam_{k',e} inv_{k'}(w)],   sum_e lam_{k,e} = 1,
+ and each bracket depends only on the restriction of w to the classes k, k' (two-letter subwords), so
+   min_w deg(w) >= sum_e T_e[subword_e(s)][subword_e(t)],  T_e = min over the restricted bijections (tabulated in python).
+
+ Source of record: proofs/checks/26_pairs_c_source.txt (the repository ignores *.c).  Compiled by 26_kern.lib():
+   /usr/bin/clang -O3 -shared -fPIC -o lib26pairs.dylib 26_pairs.c   (a copy of this text with suffix .c; no package installed)
+*/
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+#include <math.h>
+
+#define MAXL 24
+
+static inline int pc(uint32_t x) { return __builtin_popcount(x); }
+
+/* returns 0 on success, -1 if out of memory / capacity */
+int pair_series(int L, const int8_t *cls, const int8_t *D, int K,
+                const int8_t *pos, const int8_t *seq, const int32_t *sh,
+                int64_t npairs, const int32_t *pi, const int32_t *pj, const int32_t *thr,
+                int32_t eoff, int32_t outw, int32_t *emin_out, int64_t *out)
+{
+    const uint32_t FULL = (L >= 32) ? 0xffffffffu : ((1u << L) - 1u);
+    /* per-thread scratch, allocated once and reused (repeated malloc/free of large blocks made the resident size creep) */
+    static _Thread_local int32_t *idx = 0, *coff = 0;
+    static _Thread_local uint32_t *stamp = 0, *masks = 0, stampid = 0;
+    static _Thread_local int16_t *bwd = 0, *fwd = 0;
+    static _Thread_local int64_t *pool = 0;
+    static _Thread_local int curL = -1;
+    const size_t cap = 1 << 20, pcap = 1 << 22;
+    if (curL != L) {
+        free(idx); free(stamp);
+        idx = (int32_t *)malloc(sizeof(int32_t) * ((size_t)1 << L));
+        stamp = (uint32_t *)calloc((size_t)1 << L, sizeof(uint32_t));
+        stampid = 0;
+        curL = L;
+    }
+    if (!masks) {
+        masks = (uint32_t *)malloc(sizeof(uint32_t) * cap);
+        bwd = (int16_t *)malloc(sizeof(int16_t) * cap);
+        fwd = (int16_t *)malloc(sizeof(int16_t) * cap);
+        coff = (int32_t *)malloc(sizeof(int32_t) * cap);
+        pool = (int64_t *)malloc(sizeof(int64_t) * pcap);
+    }
+    if (!idx || !stamp || !masks || !bwd || !fwd || !coff || !pool) return -1;
+    uint32_t classmask[32];
+    memset(classmask, 0, sizeof(classmask));
+    for (int l = 0; l < L; l++) classmask[cls[l]] |= 1u << l;
+    uint32_t adj[MAXL], same[MAXL], before[MAXL];
+    for (int y = 0; y < L; y++) {
+        adj[y] = 0; same[y] = 0;
+        for (int k = 0; k < K; k++) {
+            int8_t d = D[k * K + cls[y]];
+            if (d == 1) adj[y] |= classmask[k];
+            else if (d == -2) same[y] |= classmask[k];
+        }
+    }
+    int layer_start[MAXL + 2];
+    for (int64_t q = 0; q < npairs; q++) {
+        const int8_t *ps = pos + (size_t)pi[q] * L;
+        const int8_t *st = seq + (size_t)pj[q] * L;
+        int shift = sh[pi[q]] + sh[pj[q]];
+        int T = thr[q];
+        for (int y = 0; y < L; y++) {
+            uint32_t b = 0;
+            for (int x = 0; x < L; x++) if (ps[x] < ps[y]) b |= 1u << x;
+            before[y] = b;
+        }
+        if (++stampid == 0) { memset(stamp, 0, sizeof(uint32_t) * ((size_t)1 << L)); stampid = 1; }
+        uint32_t sid = stampid;
+        /* enumerate layers */
+        size_t n = 0;
+        masks[n] = 0; idx[0] = 0; stamp[0] = sid; n = 1;
+        layer_start[0] = 0;
+        for (int p = 0; p < L; p++) {
+            layer_start[p + 1] = (int)n;
+            uint32_t cm = classmask[st[p]];
+            for (int a = layer_start[p]; a < layer_start[p + 1]; a++) {
+                uint32_t m = masks[a];
+                uint32_t free_ = cm & ~m;
+                while (free_) {
+                    int y = __builtin_ctz(free_); free_ &= free_ - 1;
+                    uint32_t m2 = m | (1u << y);
+                    if (stamp[m2] != sid) {
+                        if (n >= cap) return -1;
+                        stamp[m2] = sid; idx[m2] = (int32_t)n; masks[n++] = m2;
+                    }
+                }
+            }
+        }
+        layer_start[L + 1] = (int)n;
+        /* backward min */
+        for (int a = layer_start[L]; a < layer_start[L + 1]; a++) bwd[a] = 0;
+        for (int p = L - 1; p >= 0; p--) {
+            uint32_t cm = classmask[st[p]];
+            for (int a = layer_start[p]; a < layer_start[p + 1]; a++) {
+                uint32_t m = masks[a];
+                uint32_t free_ = cm & ~m;
+                int best = 1 << 14;
+                while (free_) {
+                    int y = __builtin_ctz(free_); free_ &= free_ - 1;
+                    uint32_t m2 = m | (1u << y);
+                    uint32_t U = FULL & ~m2 & before[y];
+                    int inc = pc(U & adj[y]) - 2 * pc(U & same[y]);
+                    int v = inc + bwd[idx[m2]];
+                    if (v < best) best = v;
+                }
+                bwd[a] = (int16_t)best;
+            }
+        }
+        int lowest = bwd[0] + shift;
+        emin_out[q] = lowest;
+        int64_t *o = out + (size_t)q * outw;
+        for (int e = 0; e < outw; e++) o[e] = 0;
+        if (lowest > T) continue;
+        /* forward min */
+        fwd[0] = 0;
+        for (int a = 1; a < (int)n; a++) fwd[a] = 1 << 14;
+        for (int p = 0; p < L; p++) {
+            uint32_t cm = classmask[st[p]];
+            for (int a = layer_start[p]; a < layer_start[p + 1]; a++) {
+                if (fwd[a] >= (1 << 14)) continue;
+                uint32_t m = masks[a];
+                uint32_t free_ = cm & ~m;
+                while (free_) {
+                    int y = __builtin_ctz(free_); free_ &= free_ - 1;
+                    uint32_t m2 = m | (1u << y);
+                    uint32_t U = FULL & ~m2 & before[y];
+                    int inc = pc(U & adj[y]) - 2 * pc(U & same[y]);
+                    int a2 = idx[m2];
+                    int v = fwd[a] + inc;
+                    if (v < fwd[a2]) fwd[a2] = (int16_t)v;
+                }
+            }
+        }
+        /* forward counts on alive masks: partial v in [fwd[a], T - shift - bwd[a]] */
+        size_t used = 0;
+        for (int a = 0; a < (int)n; a++) {
+            int hi = T - shift - bwd[a];
+            if (fwd[a] > hi) { coff[a] = -1; continue; }
+            int w = hi - fwd[a] + 1;
+            if (used + w > pcap) return -1;
+            coff[a] = (int32_t)used;
+            memset(pool + used, 0, sizeof(int64_t) * w);
+            used += w;
+        }
+        pool[coff[0]] = 1;            /* mask 0, partial 0 (fwd[0] = 0) */
+        for (int p = 0; p < L; p++) {
+            uint32_t cm = classmask[st[p]];
+            for (int a = layer_start[p]; a < layer_start[p + 1]; a++) {
+                if (coff[a] < 0) continue;
+                int lo = fwd[a], hi = T - shift - bwd[a];
+                uint32_t m = masks[a];
+                uint32_t free_ = cm & ~m;
+                while (free_) {
+                    int y = __builtin_ctz(free_); free_ &= free_ - 1;
+                    uint32_t m2 = m | (1u << y);
+                    int a2 = idx[m2];
+                    if (coff[a2] < 0) continue;
+                    uint32_t U = FULL & ~m2 & before[y];
+                    int inc = pc(U & adj[y]) - 2 * pc(U & same[y]);
+                    int lo2 = fwd[a2], hi2 = T - shift - bwd[a2];
+                    for (int v = lo; v <= hi; v++) {
+                        int64_t c = pool[coff[a] + v - lo];
+                        if (!c) continue;
+                        int v2 = v + inc;
+                        if (v2 < lo2 || v2 > hi2) continue;
+                        pool[coff[a2] + v2 - lo2] += c;
+                    }
+                }
+            }
+        }
+        int af = layer_start[L];
+        if (coff[af] >= 0) {
+            int lo = fwd[af], hi = T - shift - bwd[af];
+            for (int v = lo; v <= hi; v++) {
+                int e = v + shift - eoff;
+                if (e >= 0 && e < outw) o[e] += pool[coff[af] + v - lo];
+            }
+        }
+    }
+    return 0;
+}
+
+/* pairs (i, j) with ceil(edge bound) + sh_s[i] + sh_t[j] <= thr; returns their number (at most cap are stored) */
+int64_t edge_filter(int ne, const int32_t *tabsize, const int64_t *taboff, const double *tabs,
+                    const int32_t *wid_s, const int32_t *wid_t, const int32_t *sh_s, const int32_t *sh_t,
+                    int64_t ns, int64_t nt, int32_t thr, int32_t *oi, int32_t *oj, int64_t cap,
+                    int nr, const int16_t *inv_s, const int16_t *inv_t)
+{
+    /* optional (nr > 0): also require inv_s[i][r] >= inv_t[j][r] for every r (the sorted-thick summand test) */
+    int64_t cnt = 0;
+    for (int64_t i = 0; i < ns; i++) {
+        const int32_t *ws = wid_s + i * ne;
+        for (int64_t j = 0; j < nt; j++) {
+            const int32_t *wt = wid_t + j * ne;
+            if (nr > 0) {
+                const int16_t *a = inv_s + i * nr, *b2 = inv_t + j * nr;
+                int okk = 1;
+                for (int r = 0; r < nr; r++) if (a[r] < b2[r]) { okk = 0; break; }
+                if (!okk) continue;
+            }
+            double b = 0.0;
+            for (int e = 0; e < ne; e++) b += tabs[taboff[e] + (int64_t)ws[e] * tabsize[e] + wt[e]];
+            int64_t ib = (int64_t)ceil(b - 1e-9);      /* the true value is a multiple of 1/lcm(degrees) */
+            if (ib + sh_s[i] + sh_t[j] <= thr) {
+                if (cnt < cap) { oi[cnt] = (int32_t)i; oj[cnt] = (int32_t)j; }
+                cnt++;
+            }
+        }
+    }
+    return cnt;
+}
+
+/* edge lower bound: bound[q] = sum_e tab_e[wid[s][e]][wid[t][e]] (doubles; tables concatenated with offsets) */
+void edge_bound(int ne, const int32_t *tabsize, const int64_t *taboff, const double *tabs,
+                const int32_t *wid_s, const int32_t *wid_t, int64_t ns, int64_t nt, double *out)
+{
+    for (int64_t i = 0; i < ns; i++) {
+        const int32_t *ws = wid_s + i * ne;
+        for (int64_t j = 0; j < nt; j++) {
+            const int32_t *wt = wid_t + j * ne;
+            double b = 0.0;
+            for (int e = 0; e < ne; e++) b += tabs[taboff[e] + (int64_t)ws[e] * tabsize[e] + wt[e]];
+            out[i * nt + j] = b;
+        }
+    }
+}

@@ -36,12 +36,21 @@ _LOCK = threading.Lock()
 
 
 def lib():
+    """compile the C kernel once per source version.  The source of record is 26_pairs_c_source.txt (tracked; the repository
+    ignores *.c, so 26_pairs.c is only a convenience copy).  It is copied to the scratchpad as a .c file and compiled with the
+    system compiler:  /usr/bin/clang -O3 -shared -fPIC -o lib26pairs.dylib 26_pairs.c   (no package is installed; the conda
+    clang of the sage environment cannot link against this SDK, Apple's /usr/bin/clang can)."""
     global _LIB
     with _LOCK:
         if _LIB is None:
-            src = os.path.join(HERE, "26_pairs.c")
-            so = os.path.join(SCR, "lib26pairs_%d.dylib" % int(os.path.getmtime(src)))
+            import hashlib
+            txt = open(os.path.join(HERE, "26_pairs_c_source.txt")).read()
+            tag = hashlib.sha1(txt.encode()).hexdigest()[:12]
+            os.makedirs(SCR, exist_ok=True)
+            src = os.path.join(SCR, "26_pairs_%s.c" % tag)
+            so = os.path.join(SCR, "lib26pairs_%s.dylib" % tag)
             if not os.path.exists(so):
+                open(src, "w").write(txt)
                 subprocess.check_call(["/usr/bin/clang", "-O3", "-shared", "-fPIC", "-o", so, src])
             _LIB = ctypes.CDLL(so)
             P = ctypes.c_void_p

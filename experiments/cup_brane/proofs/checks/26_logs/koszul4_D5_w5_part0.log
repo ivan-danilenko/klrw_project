@@ -1,0 +1,12 @@
+# watchdog: sage -python 26_koszul4.py D5_w5 --part 0 6 | mem limit 6.5 GB | timeout 5400 s | start 2026-11-30 05:52:55
+[    0.0s] D5_w5: 1630 types (1554 whole, 76 complements), cover 1312
+[   27.9s]    combinatorial: 21354 arrow pairs, sum [q^2]C' = 145623 [28s]
+[   34.6s] 1. whole idempotents over the Laurent ring: 1554 (with a run of length 3: 315) [35s]
+[   51.1s]    20 complements [51s]
+[   68.4s]    40 complements [68s]
+[   95.5s]    60 complements [95s]
+[  113.9s] 2. complement idempotents over the Laurent ring: 76; multiplicities c_T used {1: 329}; failed checks {} [114s]
+[  159.4s]    2000 arrows [159s]
+[  206.2s]    4000 arrows [206s]
+[  255.8s]    6000 arrows [256s]
+[  306.5s]    8000 arrows [306s]
