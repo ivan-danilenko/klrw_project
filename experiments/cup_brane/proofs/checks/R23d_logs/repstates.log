@@ -1,0 +1,8 @@
+21 minres summands: (rule holds, idempotent kind): {(True, 'e_s'): 58, (True, 'Serre'): 36, (False, 'e_s'): 2, (False, 'Serre'): 4}
+types with a summand violating the rule: 5
+   D12 dim 3 [('W2 V2 V1 V3 W2 V2', 3, 5, 'e_s'), ('W2 V2 V1 V3 W2 V2', 3, 7, 'e_s'), ('W2 V2 V3 V1 W2 V2', 3, 1, 'e_s'), ('W2 V2 V3 V1 W2 V2', 3, 3, 'e_s'), ('W2 V2 V3 V1 W2 V2', 3, 5, 'e_s'), ('W2 V2 W2 V1 V3 V2', 1, 3, 'e_s')]
+   D14 dim 3 [('V3 V2 W2 V2 W2 V1', 1, 3, 'Serre'), ('V3 W2 V2 V1 V2 W2', 3, 3, 'Serre'), ('V3 W2 V2 V1 V2 W2', 3, 5, 'Serre'), ('V3 W2 V2 V1 V2 W2', 3, 7, 'Serre'), ('W2 V2 V3 V2 W2 V1', 3, 1, 'Serre'), ('W2 V2 V3 V2 W2 V1', 3, 5, 'Serre')]
+   D23 dim 3 [('V1 V2 W2 V2 W2 V3', 1, 3, 'Serre'), ('V1 W2 V2 V3 V2 W2', 3, 3, 'Serre'), ('V1 W2 V2 V3 V2 W2', 3, 5, 'Serre'), ('V1 W2 V2 V3 V2 W2', 3, 7, 'Serre'), ('W2 V2 V1 V2 W2 V3', 3, 1, 'Serre'), ('W2 V2 V1 V2 W2 V3', 3, 5, 'Serre')]
+   D24 dim 3 [('V1 W2 V2 V3 V2 W2', 3, 3, 'Serre'), ('V3 V1 V2 W2 V2 W2', 1, 3, 'Serre'), ('V3 V1 V2 W2 V2 W2', 1, 5, 'Serre'), ('V3 W2 V2 V1 V2 W2', 3, 5, 'Serre'), ('V3 W2 V2 V1 V2 W2', 3, 7, 'Serre'), ('W2 V3 V1 V2 W2 V2', 3, 1, 'Serre')]
+   D34 dim 3 [('V2 V3 V1 W2 V2 W2', 1, 5, 'e_s'), ('V2 W2 V1 V3 V2 W2', 3, 3, 'e_s'), ('V2 W2 V1 V3 V2 W2', 3, 5, 'e_s'), ('V2 W2 V1 V3 V2 W2', 3, 7, 'e_s'), ('V2 W2 V3 V1 V2 W2', 3, 1, 'e_s'), ('V2 W2 V3 V1 V2 W2', 3, 3, 'e_s')]
+distinct states per type in 21's minres: {2: 12, 4: 1, 3: 5, 1: 16}

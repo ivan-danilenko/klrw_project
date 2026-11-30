@@ -1,0 +1,12 @@
+# watchdog: sage -python R23d_relcheck.py D 4 23_data/koszulrep_D4_w1_p8388287.json | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 00:47:25
+[   39.1s] D 4: 124 modules (23_ihmod) [39s]
+[  107.0s] Hom^1_Z generators for the 948 arrows [107s]
+[  113.5s] pairs (T1, T3): 3214
+[  113.5s] KLRW-internal: Rperp <= annK on 3214, Rperp = annK on 3214; total dims Rperp 3961, annK 3961
+[  113.5s] geometric-internal: kerGeo <= kerRep on 3214, kerGeo = kerRep on 3214; total dims kerGeo 3961, kerRep 3961
+[  113.5s] dim Rperp = dim kerGeo on 3214 pairs
+[  113.5s] pairs where the cover column is not faithful in degree 2 (T1, T3, #paths, dim Rperp, dim annK): 0 []
+[  113.5s] pairs where the equivariant composites have fewer relations (T1, T3, #paths, dim kerGeo, dim kerRep): 0 []
+[  113.5s] => the relation test is implied by the module isomorphism on every pair: True
+[  113.5s] done [114s]
+# watchdog: exit 0 after 116 s, peak resident memory of the process tree 1.29 GB

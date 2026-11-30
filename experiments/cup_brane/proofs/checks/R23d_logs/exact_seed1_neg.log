@@ -1,0 +1,11 @@
+# watchdog: sage -python R23d_exact.py 23_data/closed_A3_w2.json --seed 1 --neg | mem limit 3.0 GB | timeout 3000 s | start 2026-11-30 00:19:30
+[    0.0s] parameter values: {'r_1': '-19', 'r_2': '9/8', 'r_3': '32/7', 't_1_2': '-1', 'u_1': '-26/7', 't_2_1': '-6', 't_2_3': '-39/2', 'u_2': '3', 't_3_2': '-36', 'u_3': '15/7'}
+[    0.0s] klrw normal form has the dots at the left end (psi * x_right produces the r-term): True
+[    0.0s] NEGATIVE CONTROL: component 6 -> 0 doubled
+[    0.0s] 180 states; summands by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}
+[   25.5s] Singular script exact_seed1_neg.sing (10.3 MB); running
+[   30.4s] states processed: 180 of 180
+[   30.4s] d^2 = 0 on the presented complexes: False (bad 180)
+[   30.4s] H_h = 0 for all h >= 1 at every state: False (non-exact states 180) [('1 2 2 3 W2 W2', [2, 0, 0, 0, 0, 0, 0, 0]), ('1 2 2 W2 3 W2', [2, 0, 0, 0, 0, 0, 0, 0]), ('1 2 2 W2 W2 3', [2, 0, 0, 0, 0, 0, 0, 0]), ('1 2 3 2 W2 W2', [2, 0, 0, 0, 0, 0, 0, 0])]
+[   30.4s] H_0 != 0 exactly at: {('W2 2 1 3 2 W2', 1): 1, ('W2 2 3 1 2 W2', 1): 1}
+# watchdog: exit 0 after 35 s, peak resident memory of the process tree 0.61 GB

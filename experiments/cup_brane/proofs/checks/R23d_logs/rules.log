@@ -1,0 +1,28 @@
+file closed_A3_w2.json
+idempotent kinds (kind, (word length, coeff, laurent) per term): count
+    ('e_s', ((0, '1', ()),)) 22
+    ('one-term Serre', ((3, '1', (('r_2', -1), ('t_2_1', -1))),)) 3
+    ('one-term Serre', ((3, '1', (('r_2', -1), ('t_2_3', -1))),)) 3
+    ('one-term Serre', ((3, '1', (('r_2', -1), ('u_2', -1))),)) 4
+    ('two-term Serre', ((0, '1', ()), (3, '-1', (('r_2', -1), ('u_2', -1))))) 2
+black strands between the reds = dim K_T: 34 / 34 (failures [])
+representative taken from the minres summand with h = codim K_T: 28 / 34; (h == codim, kind): {(True, 'one-term Serre'): 4, (False, 'one-term Serre'): 6, (True, 'e_s'): 22, (True, 'two-term Serre'): 2}
+   types with h != codim (name, codim, h, kind): [('C3_24', 3, 5, 'one-term Serre'), ('D24', 1, 3, 'one-term Serre'), ('C2_13', 3, 5, 'one-term Serre'), ('C4_13', 3, 5, 'one-term Serre'), ('D13', 1, 7, 'one-term Serre'), ('C1_24', 3, 5, 'one-term Serre')]
+lambda values: {'1': 105, '-1': 75}
+kappa over 90 unordered pairs: {'1': 47, '-1': 43}
+pairs with a single red-black crossing in both directions: 21; same red strand both ways: 21; kappa = -1 iff right red: 21; (side, kappa): {('left', '1'): 10, ('right', '-1'): 11}
+squares: 100; (sigma, eps, hol): {('1', '1', '-1'): 92, ('-1', '1', '1'): 8}
+   hol = -sigma*eps: 100 / 100
+   sigma = -1 squares (T1, T3, via; idempotent kinds of T1, T3, via):
+      C3_24 C3_14 ['A3', 'p34'] one-term Serre two-term Serre ['e_s', 'e_s']
+      C2_13 C1_23 ['B123', 'p12'] one-term Serre one-term Serre ['e_s', 'e_s']
+      C3_14 C3_24 ['A3', 'p34'] two-term Serre one-term Serre ['e_s', 'e_s']
+      C3_14 C4_13 ['p34', 'B134'] two-term Serre one-term Serre ['e_s', 'e_s']
+      C4_13 C3_14 ['p34', 'B134'] one-term Serre two-term Serre ['e_s', 'e_s']
+      C1_24 C1_23 ['A1', 'p12'] one-term Serre one-term Serre ['e_s', 'e_s']
+      C1_23 C2_13 ['B123', 'p12'] one-term Serre one-term Serre ['e_s', 'e_s']
+      C1_23 C1_24 ['A1', 'p12'] one-term Serre one-term Serre ['e_s', 'e_s']
+   Serre types: 12 (['C1_23', 'C1_24', 'C2_13', 'C2_14', 'C3_14', 'C3_24', 'C4_13', 'C4_23', 'D13', 'D14', 'D23', 'D24']); curve types among them: 8
+   squares with both ends Serre types: 16, of which sigma = -1: 8
+   squares with both ends Serre CURVE types: 16, of which sigma = -1: 8
+Laurent monomials of lambda: trivial on 73 arrows; 19 distinct non-trivial monomials; top: [((), 73), ((('t_2_1', -1), ('u_2', 1)), 20), ((('r_2', -2), ('t_2_1', -1), ('t_2_3', -1)), 13), ((('r_2', -1), ('t_2_1', -1)), 13)]

@@ -1,0 +1,27 @@
+# watchdog: sage -python R23d_relcheck.py A 4 23_data/koszulrep_A3_w2_p8388287.json --ext2 | mem limit 3.0 GB | timeout 1800 s | start 2026-11-30 00:46:48
+[    0.3s] A 4: 34 modules (23_ihmod) [0s]
+[    1.0s] Hom^1_Z generators for the 180 arrows [1s]
+[    4.4s] pairs (T1, T3): 414
+[    4.4s] KLRW-internal: Rperp <= annK on 414, Rperp = annK on 414; total dims Rperp 555, annK 555
+[    4.4s] geometric-internal: kerGeo <= kerRep on 414, kerGeo = kerRep on 414; total dims kerGeo 555, kerRep 555
+[    4.4s] dim Rperp = dim kerGeo on 414 pairs
+[    4.4s] pairs where the cover column is not faithful in degree 2 (T1, T3, #paths, dim Rperp, dim annK): 0 []
+[    4.4s] pairs where the equivariant composites have fewer relations (T1, T3, #paths, dim kerGeo, dim kerRep): 0 []
+[    4.4s] Ext^2 in the model (Hom_Z^{h=2} mod S_1 Hom^{h=0} + S_2 Hom^{h=-2}): pairs with Hom^{h=0} = (Q id or 0) and Hom^{h=-2} = 0: 414 of 414 (exceptions []); dim Ext^2_model = dim B^!_2 = #paths - dim Rperp on 414 (exceptions [])
+[    4.4s] => the relation test is implied by the module isomorphism on every pair: True
+[    4.4s] done [4s]
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.28 GB
+# watchdog: sage -python R23d_relcheck.py A 4 23_data/koszulrep_A3_w2_p8388287.json --ext2 --ext2-all | mem limit 3.0 GB | timeout 1800 s | start 2026-11-30 00:47:07
+[    0.3s] A 4: 34 modules (23_ihmod) [0s]
+[    1.1s] Hom^1_Z generators for the 180 arrows [1s]
+[    5.0s] pairs (T1, T3): 414
+[    5.0s] KLRW-internal: Rperp <= annK on 414, Rperp = annK on 414; total dims Rperp 555, annK 555
+[    5.0s] geometric-internal: kerGeo <= kerRep on 414, kerGeo = kerRep on 414; total dims kerGeo 555, kerRep 555
+[    5.0s] dim Rperp = dim kerGeo on 414 pairs
+[    5.0s] pairs where the cover column is not faithful in degree 2 (T1, T3, #paths, dim Rperp, dim annK): 0 []
+[    5.0s] pairs where the equivariant composites have fewer relations (T1, T3, #paths, dim kerGeo, dim kerRep): 0 []
+[    5.0s] Ext^2 in the model (Hom_Z^{h=2} mod S_1 Hom^{h=0} + S_2 Hom^{h=-2}): pairs with Hom^{h=0} = (Q id or 0) and Hom^{h=-2} = 0: 414 of 414 (exceptions []); dim Ext^2_model = dim B^!_2 = #paths - dim Rperp on 414 (exceptions [])
+[    5.5s] pairs WITHOUT length-2 paths (same codim parity): 166; Hom^{h=0} != (Q id / 0) or Hom^{h=-2} != 0: 0 []; Ext^2_model != 0: 0 []
+[    5.5s] => the relation test is implied by the module isomorphism on every pair: True
+[    5.5s] done [6s]
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.27 GB

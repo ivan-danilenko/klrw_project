@@ -1,0 +1,14 @@
+# watchdog: sage -python R23d_closed.py 23_data/closed_A3_w2.json | mem limit 3.0 GB | timeout 3000 s | start 2026-11-30 00:17:07
+[    0.0s] file closed_A3_w2.json: 100 summands, 438 components
+[    0.0s] 1. the 34 type idempotents: single state, g*g = g over Q[params^{+-1}] (klrw arithmetic, one clearing monomial): failures 0
+[    0.0s]    every summand of type T uses the idempotent of T: failures 0
+[    0.5s] 2. d^2 = 0 over Q[params^{+-1}]: 838 (source, target) pairs with a path of length 2, 1886 paths; non-zero at 0
+[    0.5s]    components x: a -> b with g_a x = x = x g_b (Laurent) and h(b) = h(a) - 1: failures 0
+[    0.7s] 3. dim (g_T A g_T)_0 at parameters 1 over the 34 types: {1: 34}; types with (g_T A g_T)_m != 0 for some m < 0: 0 {}
+[    0.8s] 4. pairwise non-isomorphism of the 34 projectives A g_T (all shifts k; products (g A g')_k (g' A g)_{-k} at parameters 1): ordered pairs with a non-zero product: 0 []; 48 products tested; widths of the k-ranges {-12: 2, -10: 24, -8: 126, -6: 310, -4: 376, -2: 242, 0: 42} [0s]
+[    0.8s] 5. multiplicities (21-type, h): 21's minres 100 summands, 86 (type, h) classes; 23's complex 100 summands, 86 classes; equal: True
+[    1.0s] 6. d^2 = 0 as equations in the 180 unknown arrow scalars (phi-entries recovered from the file): 1144 non-trivial scalar equations, by number of monomials {2: 1118, 3: 8, 4: 18}; satisfied by the stored lambda: 1144
+[    1.0s]    binomial equations -> multiplicative system: 1118 equations, rank 146 on 180 arrows (trivial rescalings: 34), elementary divisors {1: 146}; stored lambda satisfies 1118
+[    1.0s]    => d^2 = 0 alone fixes [lambda] modulo the trivial rescalings (up to the finite group given by the elementary divisors): True
+[    1.0s] done [1s]
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

@@ -1,0 +1,36 @@
+# watchdog: sage -python R23d_singular.py D 4 | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 00:50:09
+[    0.0s] D 4, p = 8388287: 124 components, 8 with a non-small resolution in 23_ihmod
+[   42.0s] 23's modules built (23_ihmod code) [42s]
+[   52.5s]       BM: generators of B^v (local IH at the vertex +1) in degrees [0, 2]
+[   52.5s]    K[F|H+1|234]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   58.3s]       BM: generators of B^v (local IH at the vertex -1) in degrees [0, 2]
+[   58.3s]    K[F|H-1|234]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   61.3s]       BM: generators of B^v (local IH at the vertex +2) in degrees [0, 2]
+[   61.3s]    K[F|H+2|134]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   64.3s]       BM: generators of B^v (local IH at the vertex -2) in degrees [0, 2]
+[   64.3s]    K[F|H-2|134]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   66.8s]       BM: generators of B^v (local IH at the vertex +3) in degrees [0, 2]
+[   66.8s]    K[F|H+3|124]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   69.2s]       BM: generators of B^v (local IH at the vertex -3) in degrees [0, 2]
+[   69.2s]    K[F|H-3|124]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   71.1s]       BM: generators of B^v (local IH at the vertex +4) in degrees [0, 2]
+[   71.1s]    K[F|H+4|123]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   73.0s]       BM: generators of B^v (local IH at the vertex -4) in degrees [0, 2]
+[   73.0s]    K[F|H-4|123]: my module Betti [1, 1, 2, 2, 1, 1], IP(K) [1, 1, 2, 2, 1, 1], 23's unit summand Betti [1, 1, 2, 2, 1, 1]
+[   74.7s]    K[F|H+1|234]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   77.2s]    K[F|H-1|234]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   80.7s]    K[F|H+2|134]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   82.5s]    K[F|H-2|134]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   85.7s]    K[F|H+3|124]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   87.8s]    K[F|H-3|124]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   91.3s]    K[F|H+4|123]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   93.3s]    K[F|H-4|123]: isomorphic to 23's unit summand (random degree-0 Z-maps both ways invertible mod S_+): True
+[   93.3s] ISOMORPHISM: 8 of 8 singular components
+[   93.8s]    negative control: mine K[F|H+1|234] vs 23's K[F|H+2|134]: random degree-0 map invertible: False
+[   94.1s]    negative control: mine K[F|H+2|134] vs 23's K[F|H+3|124]: random degree-0 map invertible: False
+[   94.5s]    negative control: mine K[F|H+3|124] vs 23's K[F|H+4|123]: random degree-0 map invertible: False
+[   95.1s]    negative control: mine K[F|H+4|123] vs 23's K[F|H-1|234]: random degree-0 map invertible: False
+[   95.1s] negative controls detected: 4 of 4
+[  503.5s] HOM^1 (own solver, my modules for the singular K): 556 ordered inclusion pairs with odd codim difference involving a singular K; (KLRW arrow?, dim): {(False, 0): 424, (True, 1): 132}; equal to 23_ihmod.hom on 23's modules: 556; equal to the KLRW prediction (1 on arrows, 0 otherwise): 556
+[  503.5s] done [503s]
+# watchdog: exit 0 after 506 s, peak resident memory of the process tree 0.97 GB
