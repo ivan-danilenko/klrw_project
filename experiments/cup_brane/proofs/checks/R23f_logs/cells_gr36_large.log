@@ -1,0 +1,6 @@
+# watchdog: bash R23f_logs/run_cells.sh 256 346 | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 03:30:17
+RESULT Gr(3,6) cell 256 (dim 7) over GF(31991): 110 components; strata 128; by dim K [1, 7, 15, 26, 29, 21, 10, 1, 0, 0]
+  smooth at the cell point: 92; p_max = cell point: 110 of 110; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 11s
+RESULT Gr(3,6) cell 346 (dim 7) over GF(31991): 110 components; strata 128; by dim K [1, 7, 15, 26, 29, 21, 10, 1, 0, 0]
+  smooth at the cell point: 92; p_max = cell point: 110 of 110; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 11s
+# watchdog: exit 0 after 29 s, peak resident memory of the process tree 0.27 GB

@@ -1,0 +1,22 @@
+components: 1120; sources: {'own': 564, '23 (cell 356)': 202, '23 (cell 456)': 354}
+G2: distinct component keys 1120, distinct type keys 1120, key multisets equal: True
+pairs 8612; geometric smooth pairs 5834; KLRW pairs with exactly one survivor 5834; sets equal: True
+G3 (own): 5834 hold, 0 fail
+relabellings of the 20 points by S_6 x <complement> preserving the key multiset (G2 passes): 16 of 1440
+   perm 123456 complement False: G3 hold/fail (5834, 0)
+   perm 123456 complement True: G3 hold/fail (782, 5052)
+   perm 123465 complement False: G3 hold/fail (3690, 2144)
+   perm 123465 complement True: G3 hold/fail (826, 5008)
+   perm 213456 complement False: G3 hold/fail (3690, 2144)
+   perm 213456 complement True: G3 hold/fail (826, 5008)
+   perm 213465 complement False: G3 hold/fail (2806, 3028)
+   perm 213465 complement True: G3 hold/fail (884, 4950)
+   perm 564312 complement False: G3 hold/fail (884, 4950)
+   perm 564312 complement True: G3 hold/fail (2806, 3028)
+   perm 564321 complement False: G3 hold/fail (826, 5008)
+   perm 564321 complement True: G3 hold/fail (3690, 2144)
+   perm 654312 complement False: G3 hold/fail (826, 5008)
+   perm 654312 complement True: G3 hold/fail (3690, 2144)
+   perm 654321 complement False: G3 hold/fail (782, 5052)
+   perm 654321 complement True: G3 hold/fail (5834, 0)
+colour flip tau on the KLRW data (key, Ext, per-envelope survivors transported): {(True, True): 1120}; fixed types: 104

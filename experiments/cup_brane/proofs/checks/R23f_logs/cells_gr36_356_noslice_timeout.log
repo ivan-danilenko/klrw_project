@@ -1,0 +1,2 @@
+# watchdog: bash R23f_logs/run_cells.sh 356 | mem limit 4.0 GB | timeout 1500 s | start 2026-11-30 03:30:50
+# watchdog: KILLED: timeout 1500 s after 1503 s, peak resident memory of the process tree 0.75 GB

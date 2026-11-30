@@ -1,0 +1,10 @@
+# watchdog: python3 R23f_partc.py | mem limit 2.5 GB | timeout 1800 s | start 2026-11-30 03:51:19
+states of the block: 831600
+(1) whole states (own criterion, runs of any length): 96484
+(2) commutation normal forms of whole states: 1251
+    buckets 1003 (40 reference states), pairs tested 296; isomorphism classes of whole states: 1003 (23 / 26 claim 1003; Webster's count of simples 1120)
+    map26: 117 types without a whole state
+(3) brane vertices 10240: (own whole criterion, 21's decomposition = one type with multiplicity F_s(1)): {(True, True): 1388, (False, False): 8852}
+    types with a whole vertex state: 270; of them in map26's list of 117: 0
+    26's whole members (whole by my criterion, does a brane vertex share the commutation class, same type as map26): {(True, 'no vertex in class'): 746, (True, 'vertex class', True): 257}
+# watchdog: exit 0 after 131 s, peak resident memory of the process tree 1.09 GB

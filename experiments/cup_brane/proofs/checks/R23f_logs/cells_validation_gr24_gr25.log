@@ -1,0 +1,34 @@
+# watchdog: bash R23f_logs/run_val.sh | mem limit 4.0 GB | timeout 1200 s | start 2026-11-30 03:27:10
+RESULT Gr(2,4) cell 12 (dim 0) over GF(31991): 1 components; strata 1; by dim K [1, 0, 0, 0, 0]
+  smooth at the cell point: 1; p_max = cell point: 1 of 1; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,4) cell 13 (dim 1) over GF(31991): 2 components; strata 2; by dim K [1, 1, 0, 0, 0]
+  smooth at the cell point: 2; p_max = cell point: 2 of 2; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,4) cell 14 (dim 2) over GF(31991): 4 components; strata 4; by dim K [1, 2, 1, 0, 0]
+  smooth at the cell point: 4; p_max = cell point: 4 of 4; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,4) cell 23 (dim 2) over GF(31991): 4 components; strata 4; by dim K [1, 2, 1, 0, 0]
+  smooth at the cell point: 4; p_max = cell point: 4 of 4; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,4) cell 24 (dim 3) over GF(31991): 8 components; strata 8; by dim K [1, 3, 3, 1, 0]
+  smooth at the cell point: 8; p_max = cell point: 8 of 8; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 1s
+RESULT Gr(2,4) cell 34 (dim 4) over GF(31991): 15 components; strata 16; by dim K [1, 4, 4, 5, 1]
+  smooth at the cell point: 14; p_max = cell point: 15 of 15; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 1s
+RESULT Gr(2,5) cell 12 (dim 0) over GF(31991): 1 components; strata 1; by dim K [1, 0, 0, 0, 0, 0, 0]
+  smooth at the cell point: 1; p_max = cell point: 1 of 1; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,5) cell 13 (dim 1) over GF(31991): 2 components; strata 2; by dim K [1, 1, 0, 0, 0, 0, 0]
+  smooth at the cell point: 2; p_max = cell point: 2 of 2; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,5) cell 14 (dim 2) over GF(31991): 4 components; strata 4; by dim K [1, 2, 1, 0, 0, 0, 0]
+  smooth at the cell point: 4; p_max = cell point: 4 of 4; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,5) cell 15 (dim 3) over GF(31991): 8 components; strata 8; by dim K [1, 3, 3, 1, 0, 0, 0]
+  smooth at the cell point: 8; p_max = cell point: 8 of 8; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 1s
+RESULT Gr(2,5) cell 23 (dim 2) over GF(31991): 4 components; strata 4; by dim K [1, 2, 1, 0, 0, 0, 0]
+  smooth at the cell point: 4; p_max = cell point: 4 of 4; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 0s
+RESULT Gr(2,5) cell 24 (dim 3) over GF(31991): 8 components; strata 8; by dim K [1, 3, 3, 1, 0, 0, 0]
+  smooth at the cell point: 8; p_max = cell point: 8 of 8; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 1s
+RESULT Gr(2,5) cell 25 (dim 4) over GF(31991): 16 components; strata 16; by dim K [1, 4, 6, 4, 1, 0, 0]
+  smooth at the cell point: 16; p_max = cell point: 16 of 16; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 2s
+RESULT Gr(2,5) cell 34 (dim 4) over GF(31991): 15 components; strata 16; by dim K [1, 4, 4, 5, 1, 0, 0]
+  smooth at the cell point: 14; p_max = cell point: 15 of 15; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 1s
+RESULT Gr(2,5) cell 35 (dim 5) over GF(31991): 30 components; strata 32; by dim K [1, 5, 8, 9, 6, 1, 0]
+  smooth at the cell point: 28; p_max = cell point: 30 of 30; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 3s
+RESULT Gr(2,5) cell 45 (dim 6) over GF(31991): 55 components; strata 64; by dim K [1, 6, 9, 17, 12, 9, 1]
+  smooth at the cell point: 46; p_max = cell point: 55 of 55; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 7s
+# watchdog: exit 0 after 85 s, peak resident memory of the process tree 0.25 GB

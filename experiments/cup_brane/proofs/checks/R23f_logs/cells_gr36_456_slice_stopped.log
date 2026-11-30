@@ -1,0 +1,10 @@
+# watchdog: sage -python R23f_cells.py 3 6 456 --slice --json R23f_data/slice_3_6_456.json | mem limit 4.0 GB | timeout 1500 s | start 2026-11-30 03:58:35
+  support size 0 done: 1 components so far [0s]
+  support size 1 done: 10 components so far [0s]
+  support size 2 done: 28 components so far [1s]
+  support size 3 done: 70 components so far [2s]
+  support size 4 done: 124 components so far [3s]
+  support size 5 done: 181 components so far [6s]
+  support size 6 done: 247 components so far [10s]
+  support size 7 done: 289 components so far [17s]
+# stopped by the referee at ~04:10 (stuck at support size 8, as round 3's plain method was); partial: 289 through support size 7 = round 3's part a

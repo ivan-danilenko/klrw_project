@@ -1,0 +1,4 @@
+types without a whole state: 117
+smooth ones by (dim K, #fixed points): [((1, 2), 38), ((2, 3), 4), ((2, 4), 12), ((3, 8), 1)], total 55
+T-curves among them: 38 of 90, by root height: [(1, 6), (2, 8), (3, 12), (4, 8), (5, 4)]
+(smooth at p_min, smooth at p_max): {(True, True): 81, (False, True): 16, (True, False): 16, (False, False): 4}

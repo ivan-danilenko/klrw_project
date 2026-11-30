@@ -1,0 +1,13 @@
+# watchdog: sage -python R23f_cells.py 3 6 356 --slice --json R23f_data/slice_3_6_356.json | mem limit 4.0 GB | timeout 2700 s | start 2026-11-30 03:56:52
+  support size 0 done: 1 components so far [0s]
+  support size 1 done: 9 components so far [0s]
+  support size 2 done: 27 components so far [1s]
+  support size 3 done: 59 components so far [1s]
+  support size 4 done: 98 components so far [3s]
+  support size 5 done: 138 components so far [4s]
+  support size 6 done: 172 components so far [6s]
+  support size 7 done: 192 components so far [7s]
+  support size 8 done: 202 components so far [9s]
+RESULT Gr(3,6) cell 356 (dim 8) over GF(31991): 202 components; strata 256; by dim K [1, 8, 18, 37, 44, 51, 28, 14, 1, 0]
+  smooth at the cell point: 152; p_max = cell point: 202 of 202; strata/primes of dim > N: 0; distinct primes with equal K: 0; total 9s
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.31 GB

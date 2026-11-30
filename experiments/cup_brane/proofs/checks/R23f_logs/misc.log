@@ -1,0 +1,4 @@
+singular pairs 2778; all survivors in one degree with multiplicity >= 2: 658; some repeated degree (not all in one): 414
+distinct fixed-point sets among the 1120 types: 1119; sets carried by 2+ types: [('all 20 points', 2)]
+distinct Ext polynomials: 22
+types by d = N - h_0: [20, 90, 150, 235, 224, 192, 126, 61, 21, 1]

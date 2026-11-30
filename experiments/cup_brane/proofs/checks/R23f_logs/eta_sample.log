@@ -1,0 +1,181 @@
+# watchdog: sage -python R23f_eta.py --per-kind 8 --chambers 6 --ext-sample --seed 11 --json R23f_data/eta_sample.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 03:43:07
+  type  550 (own, cell 256) at 256: toric rank<=1 2x2 (4, 3, (2,)) free 2 | t^9 eta = [(12, 1), (14, 1)] | KLRW [(12, 1), (14, 1)] | OK
+  type  337 (own, cell 346) at 134: toric rank<=1 2x2 (4, 3, (2,)) free 2 | t^9 eta = [(6, 1), (8, 1)] | KLRW [(6, 1), (8, 1)] | OK
+  type  875 (own, cell 156) at 145: toric rank<=1 2x2 (4, 3, (2,)) free 2 | t^9 eta = [(10, 1), (12, 1)] | KLRW [(10, 1), (12, 1)] | OK
+  type  795 (own, cell 256) at 124: toric rank<=1 2x2 (4, 3, (2,)) free 2 | t^9 eta = [(6, 2)] | KLRW [(6, 2)] | OK
+  type  337 (own, cell 346) at 235: toric rank<=1 2x2 (4, 3, (2,)) free 2 | t^9 eta = [(8, 1), (10, 1)] | KLRW [(8, 1), (10, 1)] | OK
+  type  766 (own, cell 256) at 236: toric rank<=1 2x2 (4, 3, (2,)) free 1 | t^9 eta = [(11, 2)] | KLRW [(11, 2)] | OK
+  type  827 (own, cell 345) at 123: toric rank<=1 2x2 (4, 3, (2,)) free 2 | t^9 eta = [(4, 1), (6, 1)] | KLRW [(4, 1), (6, 1)] | OK
+  type  595 (own, cell 146) at 134: toric rank<=1 2x2 (4, 3, (2,)) free 1 | t^9 eta = [(7, 1), (9, 1)] | KLRW [(7, 1), (9, 1)] | OK
+  type 1102 (own, cell 156) at 136: toric rank<=1 3x2 (6, 4, (2, 2, 2)) free 0 | t^9 eta = [(9, 1), (11, 1)] | KLRW [(9, 1), (11, 1)] | OK
+  type  289 (own, cell 256) at 126: toric rank<=1 3x2 (6, 4, (2, 2, 2)) free 2 | t^9 eta = [(7, 1), (9, 1)] | KLRW [(7, 1), (9, 1)] | OK
+  type 1036 (own, cell 256) at 235: toric rank<=1 3x2 (6, 4, (2, 2, 2)) free 1 | t^9 eta = [(10, 2)] | KLRW [(10, 2)] | OK
+  type  469 (own, cell 256) at 256: toric rank<=1 3x2 (6, 4, (2, 2, 2)) free 0 | t^9 eta = [(11, 1), (13, 1)] | KLRW [(11, 1), (13, 1)] | OK
+  type  410 (own, cell 346) at 245: toric rank<=1 2x3 (6, 4, (2, 2, 2)) free 1 | t^9 eta = [(10, 2)] | KLRW [(10, 2)] | OK
+  type  388 (own, cell 246) at 124: toric rank<=1 3x2 (6, 4, (2, 2, 2)) free 0 | t^9 eta = [(7, 2)] | KLRW [(7, 2)] | OK
+  type  812 (own, cell 256) at 246: toric rank<=1 3x2 (6, 4, (2, 2, 2)) free 1 | t^9 eta = [(12, 2)] | KLRW [(12, 2)] | OK
+  type  850 (own, cell 346) at 123: toric rank<=1 2x3 (6, 4, (2, 2, 2)) free 1 | t^9 eta = [(4, 1), (6, 1)] | KLRW [(4, 1), (6, 1)] | OK
+  type  211 (23, cell 456) at 135: toric (6, 5, (3,)) free 3 | t^9 eta = [(5, 3), (7, 3)] | KLRW [(5, 3), (7, 3)] | OK
+  type  211 (23, cell 456) at 246: toric (6, 5, (3,)) free 3 | t^9 eta = [(11, 3), (13, 3)] | KLRW [(11, 3), (13, 3)] | OK
+  type  211 (23, cell 456) at 245: toric (6, 5, (3,)) free 3 | t^9 eta = [(9, 3), (11, 3)] | KLRW [(9, 3), (11, 3)] | OK
+  type  211 (23, cell 456) at 145: toric (6, 5, (3,)) free 3 | t^9 eta = [(7, 3), (9, 3)] | KLRW [(7, 3), (9, 3)] | OK
+  type  211 (23, cell 456) at 146: toric (6, 5, (3,)) free 3 | t^9 eta = [(9, 3), (11, 3)] | KLRW [(9, 3), (11, 3)] | OK
+  type  211 (23, cell 456) at 235: toric (6, 5, (3,)) free 3 | t^9 eta = [(7, 3), (9, 3)] | KLRW [(7, 3), (9, 3)] | OK
+  type  211 (23, cell 456) at 136: toric (6, 5, (3,)) free 3 | t^9 eta = [(7, 3), (9, 3)] | KLRW [(7, 3), (9, 3)] | OK
+  type  211 (23, cell 456) at 236: toric (6, 5, (3,)) free 3 | t^9 eta = [(9, 3), (11, 3)] | KLRW [(9, 3), (11, 3)] | OK
+  type  801 (23, cell 456) at 245: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(8, 2), (10, 3)] | KLRW [(8, 2), (10, 3)] | OK
+  type  820 (23, cell 356) at 134: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(6, 2), (8, 3)] | KLRW [(6, 2), (8, 3)] | OK
+  type  193 (23, cell 456) at 136: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(8, 4), (10, 1)] | KLRW [(8, 4), (10, 1)] | OK
+  type  801 (23, cell 456) at 145: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(6, 2), (8, 3)] | KLRW [(6, 2), (8, 3)] | OK
+  type  152 (23, cell 456) at 246: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(8, 1), (10, 3), (12, 1)] | KLRW [(8, 1), (10, 3), (12, 1)] | OK
+  type  332 (23, cell 456) at 236: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(8, 2), (10, 3)] | KLRW [(8, 2), (10, 3)] | OK
+  type  120 (23, cell 456) at 346: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(10, 1), (12, 3), (14, 1)] | KLRW [(10, 1), (12, 3), (14, 1)] | OK
+  type  120 (23, cell 456) at 236: toric (7, 5, (2, 2)) free 2 | t^9 eta = [(8, 2), (10, 3)] | KLRW [(8, 2), (10, 3)] | OK
+  type  263 (23, cell 456) at 345: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(8, 1), (10, 3), (12, 1)] | KLRW [(8, 1), (10, 3), (12, 1)] | OK
+  type  489 (23, cell 456) at 356: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(12, 3), (14, 2)] | KLRW [(12, 3), (14, 2)] | OK
+  type  435 (23, cell 456) at 356: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(12, 3), (14, 2)] | KLRW [(12, 3), (14, 2)] | OK
+  type  590 (23, cell 356) at 236: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(10, 3), (12, 2)] | KLRW [(10, 3), (12, 2)] | OK
+  type  784 (23, cell 356) at 236: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(10, 3), (12, 2)] | KLRW [(10, 3), (12, 2)] | OK
+  type  973 (23, cell 356) at 125: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(4, 1), (6, 3), (8, 1)] | KLRW [(4, 1), (6, 3), (8, 1)] | OK
+  type  489 (23, cell 456) at 256: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(10, 3), (12, 2)] | KLRW [(10, 3), (12, 2)] | OK
+  type  515 (23, cell 456) at 245: toric (7, 5, (2, 2, 3)) free 2 | t^9 eta = [(8, 2), (10, 3)] | KLRW [(8, 2), (10, 3)] | OK
+  type 1074 (own, cell 256) at 126: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(7, 1), (9, 2), (11, 1)] | KLRW [(7, 1), (9, 2), (11, 1)] | OK
+  type  810 (own, cell 246) at 124: toric (8, 5, (2, 2, 2, 2, 2)) free 0 | t^9 eta = [(4, 1), (6, 2), (8, 1)] | KLRW [(4, 1), (6, 2), (8, 1)] | OK
+  type  501 (own, cell 346) at 123: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(3, 1), (5, 2), (7, 1)] | KLRW [(3, 1), (5, 2), (7, 1)] | OK
+  type  939 (own, cell 346) at 134: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(7, 2), (9, 2)] | KLRW [(7, 2), (9, 2)] | OK
+  type  940 (own, cell 256) at 125: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(7, 2), (9, 2)] | KLRW [(7, 2), (9, 2)] | OK
+  type 1095 (own, cell 256) at 123: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(3, 1), (5, 2), (7, 1)] | KLRW [(3, 1), (5, 2), (7, 1)] | OK
+  type 1095 (own, cell 256) at 126: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(7, 1), (9, 2), (11, 1)] | KLRW [(7, 1), (9, 2), (11, 1)] | OK
+  type  996 (own, cell 256) at 126: toric (8, 5, (2, 2, 2, 2, 2)) free 1 | t^9 eta = [(7, 1), (9, 2), (11, 1)] | KLRW [(7, 1), (9, 2), (11, 1)] | OK
+  type   52 (23, cell 456) at 345: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(9, 1), (11, 2), (13, 1)] | KLRW [(9, 1), (11, 2), (13, 1)] | OK
+  type   70 (23, cell 456) at 245: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(9, 2), (11, 2)] | KLRW [(9, 2), (11, 2)] | OK
+  type  424 (23, cell 456) at 356: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(11, 1), (13, 3)] | KLRW [(11, 1), (13, 3)] | OK
+  type  642 (23, cell 356) at 123: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(3, 1), (5, 2), (7, 1)] | KLRW [(3, 1), (5, 2), (7, 1)] | OK
+  type  266 (23, cell 456) at 456: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(11, 1), (13, 2), (15, 1)] | KLRW [(11, 1), (13, 2), (15, 1)] | OK
+  type  191 (23, cell 456) at 346: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(11, 3), (13, 1)] | KLRW [(11, 3), (13, 1)] | OK
+  type    3 (23, cell 456) at 234: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(5, 1), (7, 2), (9, 1)] | KLRW [(5, 1), (7, 2), (9, 1)] | OK
+  type  682 (23, cell 456) at 156: toric (8, 5, (2, 2, 2, 2, 2, 3)) free 1 | t^9 eta = [(9, 1), (11, 2), (13, 1)] | KLRW [(9, 1), (11, 2), (13, 1)] | OK
+  type  211 (23, cell 456) at 125: D' (8, 7, (3,)) free 1 | t^9 eta = [(3, 1), (5, 2), (7, 1)] | KLRW [(3, 1), (5, 2), (7, 1)] | OK
+  type 1094 (23, cell 356) at 123: D' (8, 7, (3,)) free 0 | t^9 eta = [(2, 1), (4, 2), (6, 1)] | KLRW [(2, 1), (4, 2), (6, 1)] | OK
+  type  211 (23, cell 456) at 123: D' (8, 7, (3,)) free 1 | t^9 eta = [(1, 1), (3, 2), (5, 1)] | KLRW [(1, 1), (3, 2), (5, 1)] | OK
+  type  450 (23, cell 456) at 134: D' (8, 7, (3,)) free 0 | t^9 eta = [(4, 2), (6, 2)] | KLRW [(4, 2), (6, 2)] | OK
+  type  784 (23, cell 356) at 123: D' (8, 7, (3,)) free 0 | t^9 eta = [(2, 1), (4, 2), (6, 1)] | KLRW [(2, 1), (4, 2), (6, 1)] | OK
+  type  263 (23, cell 456) at 235: D' (8, 7, (3,)) free 0 | t^9 eta = [(6, 2), (8, 2)] | KLRW [(6, 2), (8, 2)] | OK
+  type  335 (23, cell 456) at 134: D' (8, 7, (3,)) free 0 | t^9 eta = [(4, 1), (6, 2), (8, 1)] | KLRW [(4, 1), (6, 2), (8, 1)] | OK
+  type  590 (23, cell 356) at 123: D' (8, 7, (3,)) free 0 | t^9 eta = [(2, 1), (4, 2), (6, 1)] | KLRW [(2, 1), (4, 2), (6, 1)] | OK
+  type  733 (own, cell 246) at 124: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(6, 2), (8, 1)] | KLRW [(6, 2), (8, 1)] | OK
+  type  571 (own, cell 236) at 123: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(4, 1), (6, 1), (8, 1)] | KLRW [(4, 1), (6, 1), (8, 1)] | OK
+  type   98 (own, cell 346) at 234: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(6, 1), (8, 1), (10, 1)] | KLRW [(6, 1), (8, 1), (10, 1)] | OK
+  type  401 (own, cell 346) at 134: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(6, 1), (8, 2)] | KLRW [(6, 1), (8, 2)] | OK
+  type 1011 (own, cell 256) at 126: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(6, 1), (8, 1), (10, 1)] | KLRW [(6, 1), (8, 1), (10, 1)] | OK
+  type  926 (own, cell 256) at 125: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(6, 1), (8, 2)] | KLRW [(6, 1), (8, 2)] | OK
+  type  409 (23, cell 456) at 246: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(10, 3)] | KLRW [(10, 3)] | OK
+  type  506 (23, cell 456) at 356: toric rank<=1 3x3 (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)) free 0 | t^9 eta = [(10, 1), (12, 2)] | KLRW [(10, 1), (12, 2)] | OK
+  type 1078 (23, cell 456) at 156: det (9, 8, (3,)) free 0 | t^9 eta = [(9, 1), (11, 1), (13, 1)] | KLRW [(9, 1), (11, 1), (13, 1)] | OK
+  type  325 (23, cell 456) at 235: det (9, 8, (3,)) free 0 | t^9 eta = [(7, 1), (9, 2)] | KLRW [(7, 1), (9, 2)] | OK
+  type 1081 (23, cell 456) at 126: det (9, 8, (3,)) free 0 | t^9 eta = [(5, 1), (7, 1), (9, 1)] | KLRW [(5, 1), (7, 1), (9, 1)] | OK
+  type  593 (23, cell 456) at 145: det (9, 8, (3,)) free 0 | t^9 eta = [(7, 1), (9, 2)] | KLRW [(7, 1), (9, 2)] | OK
+  type  155 (23, cell 456) at 356: det (9, 8, (3,)) free 0 | t^9 eta = [(13, 2), (15, 1)] | KLRW [(13, 2), (15, 1)] | OK
+  type  699 (23, cell 456) at 134: det (9, 8, (3,)) free 0 | t^9 eta = [(5, 2), (7, 1)] | KLRW [(5, 2), (7, 1)] | OK
+  type  589 (23, cell 456) at 236: det (9, 8, (3,)) free 0 | t^9 eta = [(9, 2), (11, 1)] | KLRW [(9, 2), (11, 1)] | OK
+  type  307 (23, cell 456) at 456: det (9, 8, (3,)) free 0 | t^9 eta = [(13, 1), (15, 1), (17, 1)] | KLRW [(13, 1), (15, 1), (17, 1)] | OK
+P1 at the sampled singular pairs (kind of 23, my tag, agrees with KLRW): 
+   ('CONTROL opposite chamber agrees', False): 76
+   ('CONTROL opposite chamber agrees', True): 4
+   ((4, 3, (2,)), 'toric rank<=1 2x2', True): 8
+   ((6, 4, (2, 2, 2)), 'toric rank<=1 2x3', True): 2
+   ((6, 4, (2, 2, 2)), 'toric rank<=1 3x2', True): 6
+   ((6, 5, (3,)), 'toric', True): 8
+   ((7, 5, (2, 2)), 'toric', True): 8
+   ((7, 5, (2, 2, 3)), 'toric', True): 8
+   ((8, 5, (2, 2, 2, 2, 2)), 'toric', True): 8
+   ((8, 5, (2, 2, 2, 2, 2, 3)), 'toric', True): 8
+   ((8, 7, (3,)), "D'", True): 8
+   ((9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2)), 'toric rank<=1 3x3', True): 8
+   ((9, 8, (3,)), 'det', True): 8
+cross-checks of the local formulas: {('rank1-image', True): 36, ('rank1-coimage', True): 44, ("D' transpose", True): 16, ('det image', True): 16}
+distinct KLRW Ext polynomials: 22
+  IP check type  550 dim 5, 9 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  337 dim 5, 13 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 7, 7, 4, 1], t^codim IP = Ext: True
+  IP check type  875 dim 5, 9 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  795 dim 5, 9 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  766 dim 4, 8 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 3, 1], t^codim IP = Ext: True
+  IP check type  827 dim 5, 9 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  595 dim 4, 8 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 3, 1], t^codim IP = Ext: True
+  IP check type 1102 dim 4, 7 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 2, 2, 1], t^codim IP = Ext: True
+  IP check type  289 dim 6, 15 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type 1036 dim 5, 12 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 4, 3, 1], t^codim IP = Ext: True
+  IP check type  469 dim 4, 7 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 2, 2, 1], t^codim IP = Ext: True
+  IP check type  410 dim 5, 12 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 4, 3, 1], t^codim IP = Ext: True
+  IP check type  388 dim 4, 7 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 2, 2, 1], t^codim IP = Ext: True
+  IP check type  812 dim 5, 12 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 4, 3, 1], t^codim IP = Ext: True
+  IP check type  850 dim 5, 12 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 4, 3, 1], t^codim IP = Ext: True
+  IP check type  211 dim 8, 20 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 5, 12, 19, 22, 19, 12, 5, 1], t^codim IP = Ext: True
+  IP check type  801 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  820 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  193 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  152 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  332 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  120 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  263 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  489 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  435 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  590 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  784 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  973 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  515 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type 1074 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  810 dim 5, 13 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 7, 7, 4, 1], t^codim IP = Ext: True
+  IP check type  501 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  939 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  940 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type 1095 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  996 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type   52 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type   70 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  424 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  642 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  266 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  191 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type    3 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  682 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type 1094 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  450 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  335 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 8, 11, 11, 8, 4, 1], t^codim IP = Ext: True
+  IP check type  733 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  571 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type   98 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  401 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type 1011 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  926 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  409 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  506 dim 5, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type 1078 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  325 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type 1081 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  593 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  155 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  699 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  589 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  307 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  358 dim 9, 20 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 1, 2, 3, 3, 3, 3, 2, 1, 1], t^codim IP = Ext: True
+  IP check type  970 dim 8, 19 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 4, 5, 6, 5, 4, 2, 1], t^codim IP = Ext: True
+  IP check type  965 dim 7, 16 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 4, 4, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  414 dim 7, 18 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 6, 8, 8, 6, 3, 1], t^codim IP = Ext: True
+  IP check type   44 dim 6, 10 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 1, 2, 2, 2, 1, 1], t^codim IP = Ext: True
+  IP check type  387 dim 6, 14 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 5, 6, 5, 3, 1], t^codim IP = Ext: True
+  IP check type  291 dim 5, 9 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  640 dim 5, 13 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 4, 7, 7, 4, 1], t^codim IP = Ext: True
+  IP check type  458 dim 4, 6 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 1, 2, 1, 1], t^codim IP = Ext: True
+  IP check type  666 dim 4, 7 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 2, 2, 1], t^codim IP = Ext: True
+  IP check type  518 dim 4, 9 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 3, 2, 1], t^codim IP = Ext: True
+  IP check type  917 dim 4, 8 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 4, 3, 1], t^codim IP = Ext: True
+  IP check type  419 dim 3, 4 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 1, 1, 1], t^codim IP = Ext: True
+  IP check type  832 dim 3, 5 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 2, 1], t^codim IP = Ext: True
+  IP check type  165 dim 3, 8 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 3, 3, 1], t^codim IP = Ext: True
+  IP check type  551 dim 2, 3 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 1, 1], t^codim IP = Ext: True
+  IP check type  948 dim 2, 4 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 2, 1], t^codim IP = Ext: True
+  IP check type  878 dim 1, 2 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1, 1], t^codim IP = Ext: True
+  IP check type  108 dim 0, 1 fixed points: chamber-independent over 7 chambers True, palindromic True, IP = [1], t^codim IP = Ext: True
+RESULT pairs: 80 sampled, P1 agrees at 80; cross-checks {('rank1-image', True): 36, ('rank1-coimage', True): 44, ("D' transpose", True): 16, ('det image', True): 16}; components checked for IP 82: (chamber-independent, palindromic) {(True, True): 82}; Ext = t^codim IP: {True: 82}; chambers [(1, 2, 3, 4, 5, 6), (2, 1, 4, 3, 5, 6), (4, 6, 1, 2, 3, 5), (1, 3, 6, 5, 4, 2), (3, 5, 1, 4, 6, 2), (3, 5, 2, 1, 6, 4), (6, 4, 5, 2, 3, 1)]
+# watchdog: exit 0 after 56 s, peak resident memory of the process tree 0.54 GB
