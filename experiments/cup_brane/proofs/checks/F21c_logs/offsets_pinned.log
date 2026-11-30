@@ -1,0 +1,9 @@
+a type's offset is pinned by positivity (with all other offsets fixed) iff it has an outgoing and an incoming arrow (B'_1, T != T')
+A3_w2              types  34: pinned (in- and out-arrow) 34; only outgoing 0; only incoming 0; isolated 0; single-term types 6, of them pinned 6; probes only-out [] only-in []
+D4_w1              types 124: pinned (in- and out-arrow) 124; only outgoing 0; only incoming 0; isolated 0; single-term types 8, of them pinned 8; probes only-out [] only-in []
+D4_w3              types 124: pinned (in- and out-arrow) 124; only outgoing 0; only incoming 0; isolated 0; single-term types 8, of them pinned 8; probes only-out [] only-in []
+top_A4_w2          types 143: pinned (in- and out-arrow) 143; only outgoing 0; only incoming 0; isolated 0; single-term types 0, of them pinned 0; probes only-out [] only-in []
+D5_w1              types 449: pinned (in- and out-arrow) 449; only outgoing 0; only incoming 0; isolated 0; single-term types 10, of them pinned 10; probes only-out [] only-in []
+A5_w2              types 561: pinned (in- and out-arrow) 561; only outgoing 0; only incoming 0; isolated 0; single-term types 15, of them pinned 15; probes only-out [] only-in []
+D5_w5_532143253    types 354: pinned (in- and out-arrow) 354; only outgoing 0; only incoming 0; isolated 0; single-term types 230, of them pinned 230; probes only-out [] only-in []
+A5_w3_321432543    types 354: pinned (in- and out-arrow) 354; only outgoing 0; only incoming 0; isolated 0; single-term types 230, of them pinned 230; probes only-out [] only-in []

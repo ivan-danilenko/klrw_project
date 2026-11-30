@@ -1,5 +1,45 @@
 # 21 — Can the cup brane be resolved directly, as a linear (Koszul-type) resolution of a simple module?
 
+## REVISION NOTES (after R21c, the referee report `R21c_referee.md` on §§9–11; fixer, 2026-11-29; marked "[after R21c]")
+
+All items of R21c §H were applied; none was declined. Text changes (§H.1–H.5):
+* **H.1 "linear" → one offset per type.** §9.1: the "linearity test" is renamed *one-offset test*, the false claim "this is the
+  definition of §1 / §2.2" is struck, and the caveat is stated (one offset is necessary; linearity in the §1 / Lemma 4.4 sense
+  needs positivity of the basic algebra regraded by the offsets); "linear" in §§9–11 and in the data files is declared to mean
+  "one offset". §11.5: the conclusion is rewritten with the counts of single-term types (10/449, 15/561, 230/354, 230/354,
+  recounted from the stored rows; every type has survivors) and the offset ranges (`−1…3`, `0…3`, `−2…5`, `−3…5`); "(one
+  offset)" added to the headline results. For the stacks, "linear minimal resolution of the envelope" (a Koszul module) is
+  named as the statement at stake (§0, §11.5). §0 gets a bullet for rounds 4–7 and a Verdict item (iii).
+* **H.2 characteristic 0.** "Mod-p ranks at random parameters can only be lower than the generic ones" is struck in §11.5 and
+  replaced by R21c §B.4 (parameters irrelevant, only the prime matters; transfer to characteristic 0 iff the exact ℚ-ranks of the
+  trace forms at parameters 1 equal the mod-p ranks at every vertex state; passes for both cups, which are therefore stated in
+  characteristic 0 at generic parameters, computed, one-offset sense). Status round 6 updated.
+* **H.3 §11.5 D_5 ω_1.** The failed in-run Λ-rank certificate of `r6_missing_D5_w1_s23.log` (2476/2560, 64 inconsistent) is
+  reported as failed, with its cause (Λ-ranks `{1: 7, 2: 8, 4: 7}` instead of `{1: 11, 2: 8, 4: 3}`), and the valid runs
+  (`r6_final_D5_w1_s23.log`, `…_v5.log`) are cited — all re-checked by me in the logs and in `new_rows[*].block.k`. "Λ-rank 1 or 2"
+  → "1, 2 or 4 (11, 8, 3)". "Hence no probe of the form `T(t)`" → "the constant vector at the decomposed state does not see
+  them"; the same overstatement in the §11.4 calibration (sl_4 ω_2, where distance-one probes *do* see the two types) corrected.
+* **H.4 superseded totals marked in place** in §§9.3, 9.5 (twice), 9.7, 10.2, 10.3, with pointers to §11.5; "converging as on
+  D_4" struck and "palindromic at every stage" declared no evidence (§9.5, Status); §0 (Summary and Verdict) updated; the round-2
+  "Open" item of the Status and the "Not done" paragraph updated; "one specialisation each" → "one prime each", with the
+  primes per case and R21c's further prime (whole D_5 ω_1 cup; D_5 ω_5 vertex level and new types) (§11.5, §10.2, Status).
+* **H.5 minor.** §11.2: "spanning set of the image `Ē(s)` (Artin dots, Lemma 11.0)" with the reason; §11.4: window
+  `N_0 + 1 + d_max − d_min` (also in the Status), a Cyrillic letter (U+0435) in `tr(eze)` replaced by a Latin `e`; §1 and Status: rounds 4–6 use the 28-/27-bit
+  primes; **Lemma 9.1: the proof of the pairing statement added** (R21c §B.1, with the parity step).
+* **New, round 7 (§12):** the two computations R21c asks for. (1) The positivity test of the regraded basic algebra (all
+  ordered pairs of types, all regraded degrees ≤ 0, from exact graded Cartan matrices recovered from the certified vertex
+  multiplicities, Lemma 12.1): **passes** for the D_5 ω_1 and sl_6 ω_2 cups and both triple-colour stacks (0 violations);
+  validated on sl_4 ω_2, D_4 ω_1, D_4 ω_3 (new probe run, 124 types), sl_5 ω_2, where it reproduces §2.2's arrow counts and
+  §4.2's `dim B_2` exactly, and with negative controls that fire. (2) Characteristic 0 for the two stacks (multi-modular
+  certified ℚ-ranks of the trace forms at parameters 1): **passes at 512/512 states each**. Consequently all four minimal models
+  are linear in the §1 sense, also in characteristic 0. Scripts `checks/F21c_*.py`, logs `checks/F21c_logs/`, data
+  `checks/F21c_data/`.
+* *Not applied / disagreements:* none. One precision beyond R21c: R21c §H.1 suggests "lower bounds suffice to refute, exact
+  values needed to confirm"; §12.1 obtains exact values for all pairs, so the test is complete, not sampled. Also, the
+  orientation matters: with the right-module Hom `Hom(g_TA, g_{T′}A) = g_{T′}Ag_T` the condition reads `m < c_{T′} − c_T` (as in
+  the brief), with `g_TAg_{T′}` it reads `m < c_T − c_{T′}`; §12.0 fixes the left-module convention of §1 and shows (negative
+  control) that the other orientation fails.
+
 ## REVISION NOTES (after the referee report `R21_referee.md`, 2026-11-29; changed statements are marked "[Revised after R21]")
 
 * **R1** (Koszul-space comparison is not independent evidence): new **Lemma 4.4** (= R21's Lemma R1, proof checked and
@@ -172,6 +212,43 @@
   types (`--rows-from 21_data/r6_missing_*.json --tracecert` at another seed re-uses the footprints only if the seed is the same —
   rerun `--missing` instead); (2) a prime `< 2^26` and a numpy Fitting decomposition for `1221122`; (3) a compiled `V̄` action for
   sl_8 ω_4, or probes restricted to the types meeting the cyclic top `{6,12,15,16}`.
+* **Round 7 (fixer after R21c, 2026-11-29).** Part A (text repairs R21c §H.1–H.5) done, listed in the REVISION NOTES at the top.
+  Part B: (1) positivity test (§12.1, `checks/F21c_positivity.py`), (2) characteristic 0 for the stacks (§12.2,
+  `checks/F21c_char0stack.py`). Progress lines below; every heavy job under `22_watch.py --mem-gb 8`, one at a time.
+  * 23:20 — method of §12.1 implemented (`F21c_positivity.py`: graded Cartan matrix of the types from the vertex
+    multiplicities, Krull–Schmidt identity (12.1), interpolation mod `2^31 − 1`, verification at all state pairs). **Validation
+    done:** sl_4 ω_2 (probe rows and 21_top data), D_4 ω_1 (both), sl_5 ω_2 (21_top), D_4 ω_3 (new probe run
+    `F21c_logs/probe_D4_w3.log`: 124 types, 1018 → 554, trace certificate 512/512): **positivity holds in all four**, arrows
+    180 / 948 / 1126 / 948 = §2.2; negative controls fire (negated offsets 76 / 1125 / 50 / 1149 violations; one offset ±1:
+    7 / 10 / 11 / 10; R21c's path algebra: 2). Logs `F21c_logs/pos_*.log`.
+  * **23:22 — predictions before the large runs** (recorded before running): D_5 ω_1 and sl_6 ω_2 cups: **pass** (confidence
+    ~85%: the four exact cups pass, 23's geometric model predicts pure Ext, and canonical-basis projectives of KLR-type
+    algebras are almost orthonormal); triple-colour stacks: **pass** (~65%: the same reasons, but an envelope resolves a
+    standard-type module, not a simple one, and 230 of 354 types are single-term, so their offsets are pinned by one summand
+    each and nothing else has constrained them). Cost: minutes, < 1 GB each. Failure mode to watch: `M` without full column
+    rank (then the Cartan matrix is not determined by vertex multiplicities alone).
+  * **23:24 — §12.1 DONE: positivity holds in all four large cases** (all ordered pairs of types, all regraded degrees ≤ 0;
+    no sample): D_5 ω_1 cup (449 types, 0 violations of 201601 pairs, 4412 arrows; 12 s, 0.43 GB), sl_6 ω_2 cup (561, 0 of
+    314721, 5766 arrows; 31 s, 0.68 GB), D_5 ω_5 stack and sl_6 ω_3 stack (354 each, 0 of 125316, 3282 arrows each — the
+    `B'_1`, `B'_2` distributions of the two stacks coincide). `M` has full column rank in every case; the identity (12.1) holds
+    at all pairs of vertex states; every `dim B'_1 ≤ 1`; controls fire (negated offsets 12289 / 19810 / 12205 / 12330
+    violations; one offset ±1: 15 / 15 / 20 / 20). Logs `F21c_logs/pos_{D5_w1,A5_w2,D5_w5_532143253,A5_w3_321432543}.log`,
+    data `F21c_data/pos_*.json`. Predictions confirmed. Next: §12.2 (characteristic 0 for the stacks).
+  * **23:28 — §12.2 DONE: characteristic 0 holds for both stacks.** `F21c_char0stack.py` (candidates = basis braids × Artin
+    dots as products of cached integer generator matrices on `V̄′` at parameters 1; ℚ-ranks certified multi-modularly with the
+    Hadamard bound). Validation = R21c: sl_4 ω_2 56/56, D_4 ω_1 288/288, D_5 ω_1 1408/1408 states (author's `Σm²` at 96/96,
+    512/512, 2560/2560 vertices). **D_5 ω_5 stack: 512/512 states, 512/512 vertices; sl_6 ω_3 stack: 512/512, 512/512**
+    (certified rank over ℚ = rank over the author's `F_p` at parameters 1 = author's `Σm²`; `Σ = 5940` each; `dim Ē ≤ 132`; 11 s
+    and 10 s, 0.19 GB). Logs `F21c_logs/char0_{D5_w5_532143253,A5_w3_321432543,D5_w1}.log`, data `F21c_data/char0_*.json`.
+    Next: write §12, Status.
+  * 23:40 — extra checks: `dim B′_2 ≤ #2-paths` everywhere (`F21c_logs/gen_deg2_necessary.log`; exact cases reproduce §4.2's
+    `Σ dim B_2` = paths − relations); every type has in- and out-arrows, so positivity pins each offset
+    (`F21c_logs/offsets_pinned.log`); stacks compared by colour refinement (`F21c_logs/stackcompare.log`). (A first version of
+    the positivity log called the degree-2 generator count `X′_2` "dim B′_2"; relabelled and all ten runs repeated, same results.)
+  * **Round 7 finished; no process left running.** §12 written; §0, Verdict, §4.4, §11.5, Status, Scripts, REVISION NOTES updated.
+    State for a successor: positivity and characteristic 0 settled (computed) for the four large cases. Open: Koszulity of the
+    basic algebras `B′` (other simples), quadraticity / generation in degree 1 (needs products, not only dimensions);
+    exactness of the cup branes at all states (22 checks 5) and of the envelopes; the stack coincidence; sl_8 ω_4 and `1221122`.
 
 ## 0. Summary
 
@@ -204,18 +281,38 @@
     non-linear part of the brane is exactly the contractible part at the off-diagonal summands **[computed, sl_4 ω_2]**.
     *[Revised after R21: true for sl_4 ω_2 only, and there both endpoints are indecomposable; in D_4 ω_1 and sl_5 ω_2 some exchange
     components restrict to isomorphisms and degree-2 maps.]*
+  * *[Added after R21c; rounds 4–7, §§9–12.]* **Beyond multiplicity two.** For the D_5 ω_1 cup (449 types, 7390 → 2854
+    summands), the sl_6 ω_2 cup (561 types, 11325 → 4273) and the two triple-colour stacks D_5 ω_5 `532143253` and sl_6 ω_3
+    `321432543` (single envelopes; 354 types, 4056 → 520 each) the coverage of the types is certified (trace certificate,
+    Lemma 11.1, Cor. 11.2) and **every type of the minimal model has a single offset `a − h`** **[computed over `GF(p)`, one prime
+    each in the author's runs (§11.5); R21c reproduced the whole D_5 ω_1 cup and the D_5 ω_5 stack (vertex level, new types)
+    at another prime]**. A single offset per type is *necessary* for linearity in the sense of §1; linearity, and with it the
+    identification with the Koszul complex of Lemma 4.4, needs in addition *positivity* of the basic algebra regraded by the
+    offsets (R21c §C). **Round 7 (§12): positivity holds in all four cases** (all ordered pairs of types; exact graded Cartan
+    matrices recovered from the certified multiplicities; validated on the four exact cases with negative controls), and **the
+    decomposition into types is that of characteristic 0 at generic parameters in all four** (exact ℚ-ranks of the trace forms at
+    parameters 1 equal the mod-p ranks at every vertex state: cups R21c §B.4, stacks §12.2) **[computed]**. So the minimal
+    models of the two cups and the two stacks are **linear in the §1 sense**, also in characteristic 0; for the cups this makes
+    the minimal resolution the Koszul complex `B′ ⊗ K_• e_cover` (Lemma 4.4(b)), given that the brane resolves `L` (22, checked
+    at 5 states per brane). For the stacks the statement is "the envelope's minimal model is a linear complex", i.e. a linear
+    minimal resolution of the envelope's `H_0` (a Koszul module) if the envelope is exact in positive degrees — not "the Koszul
+    complex of a simple module": an envelope resolves a standard-type module (23), not a simple one.
 * **Verdict.** *[Revised after R21]* (i) Generic parameters: viable **for the cup module**: its minimal resolution is linear, hence is
   the Koszul complex of the basic algebra (Lemma 4.4) — proved for ω_1, exact computation (R21) for sl_4 ω_2, D_4 ω_1, D_4 ω_3,
   sl_5 ω_2; Koszulity of the algebra beyond `sl_{n+1}` ω_1 (BLPW, over a field, §5) is untested, and "closed form" is so far a restatement, since `B` and `B^!` are
   only computed (≤ 143 types). Original wording: the cup is (computationally) a Koszul module, and its resolution in closed form
   is the Koszul complex of the basic algebra; what is missing is a combinatorial model of the basic algebra and of `B^!e_cover`
   (done for ω_1) and a proof of Koszulity (routes in §6). (ii) Polynomial parameters: not in the classical sense; obtain the
-  polynomial model from the Laurent one by rescaling.
+  polynomial model from the Laurent one by rescaling. *[Added after R21c]* (iii) Beyond multiplicity two (D_5 ω_1, sl_6 ω_2
+  cups; triple-colour stacks): one offset per type with certified coverage **[computed, mod p]**, and positivity of the
+  regraded basic algebra **[computed, §12.1]**, hence linear in the §1 sense; characteristic 0 at generic parameters for all
+  four **[computed: cups R21c §B.4, stacks §12.2]**. For the cups the minimal resolution is the Koszul complex of the basic
+  algebra (Lemma 4.4(b); given that the brane resolves `L`). Koszulity of the basic algebras themselves is untested.
 
 ## 1. Setting and the notion of Koszulity used
 
 Algebra, gradings, cube and brane conventions: `PROOFS.md` §1, `02` §1, `15` §§0–1. Throughout, *generic* means: a
-field `κ` (in the computations: ℚ for ω_1, `GF(p)` with `p ≈ 2^{31}` and random parameter values for the stored branes) and a ring map `R → κ` sending every `r_c, t_{cc'}, u_c` to a non-zero number;
+field `κ` (in the computations: ℚ for ω_1, `GF(p)` with `p ≈ 2^{31}` and random parameter values for the stored branes; *[after R21c:]* rounds 4–6 use the 28-/27-bit primes `p = 268435399`, `134217689`) and a ring map `R → κ` sending every `r_c, t_{cc'}, u_c` to a non-zero number;
 "over `R`" means the Laurent ring. A *component* of a map between sums of `P_v = Ae_v⟨−Δ(v)⟩` is an element of
 `e_vAe_w` of degree `Δ(v) − Δ(w)`. *Linear* (for a complex of graded projectives over a graded algebra whose basic
 algebra `B` is non-negatively graded with `B_0` semisimple): after decomposing every term into indecomposables
@@ -530,7 +627,8 @@ Neither part needs `B` generated in degree 1 or quadratic. (a) is Mazorchuk–Ov
 (referee's citation). *Consequences:* (i) the comparisons of §§4.2, 4.2′ ("Koszul spaces = multiplicities") are equivalent to the
 linearity computed in §2.2 — they test the code, not the mathematics; (ii) wherever the minimal resolution of the cup is linear
 and positivity holds — ω_1 (proved, Prop. 2.2; all `n`, so Prop. 2.3(1), (2′) hold for every `n`) and sl_4 ω_2, D_4 ω_1, D_4 ω_3,
-sl_5 ω_2 (computed; exact over ℚ by R21) — **the cup's minimal resolution is the Koszul complex `B ⊗ K_• e_cover` with the Koszul
+sl_5 ω_2 (computed; exact over ℚ by R21) *[after R21c: and the D_5 ω_1, sl_6 ω_2 cups (§12, computed; given that the brane
+resolves `L`)]* — **the cup's minimal resolution is the Koszul complex `B ⊗ K_• e_cover` with the Koszul
 differential**; (iii) not shown: Koszulity of `B` (other simples) beyond `sl_{n+1}` ω_1 (where it holds by BLPW 2012 Lemma 8.25,
 over any field of characteristic 0 with non-zero parameters; not for `D_n` ω_1),
 quadraticity of `B`, generation in degree 1 beyond degree 2 (R21: `B_2` is generated by arrows in all four cases).
@@ -961,9 +1059,34 @@ with `χ_t(e_t) = 1`, so it factors through a `1×1` block of `E_0(t)/rad`: it s
 vanish, so the rank is that of the induced map on multiplicity spaces. ∎ Only spans are needed: the rows are reduced to a
 basis of `span{1_t.x}`, the columns to pivots of (a).
 
-*Linearity test.* For a probe type `T`, "linear" = every surviving `(h, a)` has the same offset `a − h` (then the type offset
-`s_T` can be renormalised to put it on the diagonal; this is the definition of §1 / §2.2). Off-diagonal summands of the brane
-appear as several values of `a − h` among the brane summands of `T` (column "offsets a−h" in the logs).
+*[Added after R21c §B.1: the proof of the pairing statement, which "R21 §B.2" (an algorithm) does not contain.]*
+* `χ_t(z) = χ_t(g_tzg_t)`: write `e_t = Σ_i g_i` (primitive orthogonal idempotents of `E_0(t)`). A character takes the
+  values `0, 1` on idempotents and `Σ_i χ_t(g_i) = χ_t(e_t) = 1`, so exactly one of them, `g_1 =: g_t`, has `χ_t(g_1) = 1`; then
+  `χ_t(g_izg_j) = χ_t(g_i)χ_t(z)χ_t(g_j) = 0` unless `i = j = 1`, and `χ_t(z) = Σ_{i,j} χ_t(g_izg_j) = χ_t(g_tzg_t)`.
+* (a) Decompose `e_v = Σ_i g'_i` (primitive, orthogonal, homogeneous of degree 0). Then `xy = Σ_i (xg'_i)(g'_iy)`, so the
+  pairing is block-diagonal over `i`. The block of `g'_i` factors through `(g_tAg'_i)_m × (g'_iAg_t)_{−m} → (g_tAg_t)_0 → κ`.
+  This composite lies in the radical of the local ring `(g_tAg_t)_0` unless `Ag'_i ≅ Ag_t` with the shift `m` (graded
+  Krull–Schmidt: a composite `g_t → g'_i → g_t` outside the radical is an isomorphism onto a summand). In that case
+  `(g_tAg'_i)_m = u·(g'_iAg'_i)_0` for an isomorphism `u`, and the pairing is `(a, b) ↦ res(a)·res(b)`, of rank 1. Hence the rank
+  is the number of `i` with `Ag'_i ≅ Ag_t` at shift `m`, the multiplicity. (`P_T ≇ P_T⟨k⟩` for `k ≠ 0`, because `e_sAe_t` is
+  bounded below by the minimal braid degree; so the shift is well defined.)
+* (b) The rows of `x` in the left kernel of (a) vanish, because `d_{vw}y ∈ (e_vAe_t)_{−m}` (degree bookkeeping
+  `a = Δ(v) + m = Δ(w) + m′`); the same holds for the columns. So the matrix factors through the multiplicity spaces, on which
+  the pairings of (a) are perfect. (c) is standard: the top functor is additive, kills contractible pairs, and has
+  differential `0` on a minimal complex.
+* The step of 2 in `m` (`(m − lo) % 2` in `21_probe.run`) is legitimate: for fixed states the `q`-degrees of all bijections have
+  one parity (R21c §B.1).
+
+*One-offset test (called "linearity test" in rounds 4–6; renamed after R21c).* For a probe type `T`, the scripts decide
+`linear = (len(offs) ≤ 1)`, i.e. every surviving `(h, a)` has the same offset `c_T := a − h` (the type offset can then be
+renormalised to put it on the diagonal). Off-diagonal summands of the brane appear as several values of `a − h` among the brane
+summands of `T` (column "offsets a−h" in the logs). ~~this is the definition of §1 / §2.2~~ *[Corrected after R21c §A.1, §C:]*
+**every type has a single offset `a − h`; this is necessary for linearity, but linearity in the sense of §1 / Lemma 4.4 needs,
+in addition, positivity of the basic algebra regraded by these offsets** (`Hom(P_T⟨c_T⟩, P_{T′}⟨c_{T′}⟩)` zero in negative
+degrees and `κδ_{TT′}` in degree 0) — not checked in rounds 4–6; tested in §12. The `c_T` are free per type (not compared
+between types), and for a type whose survivors all lie in one homological degree the test is empty. Throughout §§9–11 (and in
+the `linear` field of the data files) "linear" means **one offset per type** in this sense. R21c §C gives a three-vertex path
+algebra whose non-linear minimal resolution passes the one-offset test; positivity detects it.
 
 *No splitting step (coordinator note / R21b, point 1).* The probe method computes no idempotent and declares no corner
 local: that `χ_t` sees a single indecomposable summand with `End_0 = κ` residue is Lemma 9.1, not a heuristic. So the
@@ -1009,6 +1132,8 @@ the sl_4 ω_2 cup brane itself (`21_logs/vtest_A3_w2.log`), i.e. `V ⊗_A L = 0`
   brane the same types occur with up to 11 different offsets (number of distinct brane offsets per type: 1 → 97 types, 3 → 103,
   5 → 39, 7 → 13, 9 → 4, 11 → 2; e.g. probe `2 4 2 W3 3 1 3 5 4 3`: 54 brane summands at offsets 0…6, minimal model 2 summands
   at offset 3). So all off-diagonal summands of these types cancel, also those of the divided powers `3^{(3)}`.
+* *[After R21c: the totals of this section (258 / 296 types, 404 / 453 minimal summands, terms by `h`) are **superseded** — the
+  coverage was incomplete; complete numbers in §11.5: 354 types, 4056 → 520.]*
 * Distinct probe types (footprints): **258**; they carry 3560 summands of the brane and **404** summands of the minimal model;
   minimal terms by `h`: `1, 18, 41, 73, 90, 81, 57, 30, 12, 1` (one summand in degree 0 = the top of `P_∅`, one in degree 9).
   Ext polynomials: 1 × `1` (degree 0), 159 types with a single term `t^z`, the others `t^z(1+t²)`, `t^z(1+t²+t⁴)`, `t^z(1+t²)²`.
@@ -1023,6 +1148,7 @@ the sl_4 ω_2 cup brane itself (`21_logs/vtest_A3_w2.log`), i.e. `V ⊗_A L = 0`
 * Not compared with an independent decomposition (21_top cannot split `E_0` here, §8.1).
 * **Verdict (a), sl_6 ω_3:** no non-linearity found among 296 types (2428 probes); every off-diagonal summand of those types,
   including all those coming from the triple colour `3`, cancels. Undecided for the types not reached by the probes.
+  *[After R21c: "linear" here = one offset per type (§9.1); the 296 are superseded by the 354 of §11.5.]*
   D_5 ω_5 `532143253`: **not run** (time went to (d)).
 
 ### 9.4 (c) cyclic non-minuscule words
@@ -1048,14 +1174,17 @@ numbers** (§2.2, R21). So on D_4 ω_1 distance two saturates, with increments 1
 48/48; logs `21_logs/probe22_D5_w1.log` (vertex classes, 95 s), `probe22_D5_w1_near.log`, `probe22_D5_w1_near2.log`; data
 `21_data/probe22_D5_w1*.json`):
 * probes: 942 vertex classes, +460 at distance one, +154 at distance two — **all 1556 linear**;
-* distinct types 347 → 410 → **427** (increments 63, 17, converging as on D_4); brane summands carried 7238; **minimal model
+* distinct types 347 → 410 → **427** (increments 63, 17, ~~converging as on D_4~~); brane summands carried 7238; **minimal model
   2762 summands**, by `h`: `1, 12, 52, 103, 145, 262, 310, 334, 324, 334, 310, 262, 145, 103, 52, 12, 1` (palindromic at every
   stage, as in all earlier cups);
+  *[After R21c: **superseded** — 22 types were missing; complete numbers in §11.5: 449 types, 7390 → 2854. "Converging" was not
+  evidence of completeness, and neither is palindromicity: these incomplete counts were palindromic too.]*
 * cover: `1 + t² + t⁴ + t⁶ + 2t⁸ + t¹⁰ + t¹² + t¹⁴ + t¹⁶ = H^*(Q⁸)`, `Q⁸ = D_5/P_1` (the so_10 vector unknot) — an independent
   check;
 * the round-2 failure (§7.2: killed at 12.7 GB in the type search) does not recur: no decomposition is computed.
 * **Verdict: the D_5 ω_1 minimal model is linear on all 427 types found**; total counts are lower bounds if coverage is
-  incomplete (on D_4 ω_1 the same procedure was complete).
+  incomplete (on D_4 ω_1 the same procedure was complete). *[After R21c: on D_5 ω_1 it was **not** complete (22 types missing,
+  §11.5); "linear" = one offset per type (§9.1).]*
 * *One-step reduction `d_min = d − d_{•X}·U·d_{Y•}` (§7.3):* **not addressed** — the probe method gives the terms and the ranks of
   the minimal model, not the elimination itself.
 
@@ -1067,6 +1196,8 @@ everywhere; self-checks 20/20, 48/48; logs `21_logs/probe22_A5_w2_near.log` (5 m
   `1, 15, 42, 118, 207, 366, 481, 614, 573, 614, 481, 366, 207, 118, 42, 15, 1` (palindromic);
 * cover: `1 + t² + 2t⁴ + 2t⁶ + 3t⁸ + 2t¹⁰ + 2t¹² + t¹⁴ + t¹⁶ = H^*(Gr(2,6))` ✓;
 * **Verdict: linear on all 557 types found**; coverage not certified (still +27 at distance two).
+  *[After R21c: **superseded** — 4 types were missing; complete numbers in §11.5: 561 types, 11325 → 4273; "linear" = one offset
+  per type (§9.1).]*
 
 ### 9.6 (c) `1221122` and (b): not decided
 
@@ -1086,7 +1217,8 @@ everywhere; self-checks 20/20, 48/48; logs `21_logs/probe22_A5_w2_near.log` (5 m
 * **Computed (mod p = 268435399, random parameters, one seed; checks: `ρ(ab) = ρ(b)ρ(a)` against klrw, `χ_t` multiplicative):**
   validation on sl_4 ω_2 (two branes) and D_4 ω_1 — complete agreement with the known exact numbers; **no non-linear probe type
   in any case**: sl_6 ω_3 envelope (296 types, 453 minimal summands), D_5 ω_1 cup (427 types, 2762), sl_6 ω_2 cup (557 types,
-  4261), `2132213` envelope (41 types, minimal model 0 on all).
+  4261), `2132213` envelope (41 types, minimal model 0 on all). *[After R21c: these totals are **superseded** by §11.5 (354 /
+  449 / 561 types; 520 / 2854 / 4273 summands); "non-linear" = more than one offset (§9.1).]*
 * **Not certified:** coverage — only types of the form `T(t)` (t within distance two of a vertex state) are tested; on sl_4 ω_2 and
   D_4 ω_1 this was complete, on the new cases the type counts were still growing (increments: sl_6 ω_3 89, 38; D_5 ω_1 63, 17;
   sl_6 ω_2 113, 27). Mod p: one prime, one seed (a second seed was not run).
@@ -1135,6 +1267,10 @@ sl_6 ω_2 with seed 23 and `p = 134217689` (`brane22 22_data/brane_A5_w2.json.gz
 `21_logs/cert_A5_w2_s23.log`; 6 min, 2.1 GB): **identical to round 4**: 2184 probes, all linear, 557 types, 11309 brane
 summands, 4261 minimal. Certificate: equality at 3037 of 3840 vertices, total deficit 1571 (at most 11 at a vertex).
 
+*[After R21c: the totals of this section (427 / 557 types, 2762 / 4261 summands) are **superseded** by §11.5. A second seed at a
+different prime is a second **prime**: by the rescaling isomorphism (R21 §B.1) the parameter values are irrelevant over `F̄_p`,
+so a second seed at the same prime would only test the code (R21c §B.4).]*
+
 ### 10.3 D_5 ω_5 stack `532143253` **[computed, mod p, seed 11; coverage not certified]**
 
 `env D 5 5 532143253 --probes near --near2 --cert --workers 5` (log `21_logs/cert_D5_w5_532143253.log`, data
@@ -1144,6 +1280,8 @@ spread over up to 11 values, as for sl_6 ω_3), 3554 brane summands, **430 minim
 Certificate: equality at only 163 of 512 vertices, total deficit 7473; the largest deficits are about half of `dim E_0` at
 triple-colour states (e.g. `5 2 4 2 W5 5 3 1 3 3`: 1198 of 2396). This pattern suggests that `1_t·A` is far from `g_tA`
 for the divided-power types of `3^{(3)}`, so with triple colours the certificate is uninformative.
+*[After R21c: the totals of this section (279 types, 430 minimal summands, terms by `h`) are **superseded** — 75 types were
+missing; complete numbers in §11.5: 354 types, 4056 → 520.]*
 
 ### 10.4 Not done in round 5
 
@@ -1210,8 +1348,12 @@ only the radical is lost.
 For the probe types: `f_T = 1` (the residue is the character `χ_t` with values in `κ`, Lemma 9.1); the multiplicities are those of
 Lemma 9.1(a); probes with different footprints have different types (the footprint is a function of the type); if two different
 types had one footprint, the certificate would undercount — it can fail spuriously, never succeed falsely. *Computation*
-(`--tracecert`): for one state per commutation class, the matrices of a basis of `E_0(s)` on `V̄_s` (degree by degree, normal
-form after every generator — legitimate by Lemma 11.0), a row basis of their span, the Gram matrix of `τ`, its rank mod `p`.
+(`--tracecert`): for one state per commutation class, the matrices on `V̄_s` of a ~~basis of `E_0(s)`~~ *[corrected after
+R21c §A.6:]* **spanning set of the image `Ē(s)`**: basis braids times **Artin** dot monomials only (`basis_bar`; legitimate by
+Lemma 11.0: `y^α = Σ_β c_β y^β` with `c_β ∈ Λ` and the `y^β` Artin monomials, and `Λ_+` acts by 0 on `V̄`, so `x^αψ_w` and
+`Σ_β c_β(0)x^βψ_w` have the same image) (degree by degree, normal form after every generator — legitimate by Lemma 11.0), a
+row basis of their span, the Gram matrix of `τ`, its rank mod `p`. (One state per commutation class is legitimate:
+non-interacting crossings are degree-0 isomorphisms `P_s ≅ P_{s′}`.)
 
 *Calibration* **[computed]**:
 * sl_4 ω_2 (`brane22 22_data/brane_A3_w2.json.gz --probes near`, seed 11, `p = 268435399`; log `21_logs/r6_tracecert_A3_w2.log`):
@@ -1249,12 +1391,13 @@ total 4; D_4: 72, total 126).
 modulo the radical, so Lemma 9.1(a)–(c) hold with `χ_t` replaced by `φ` and `T(t)` by the type of `gA`. In coordinates: `e = CR` with
 `RC = 1` (`R` a basis `U_1..U_k` of `V̄_se`), `φ(xy) ∝ Σ_i C_i(U_i.x.y)`, computed in `V̄`.
 *Proof.* By Lemma 11.1(ii), `ē` is a rank-one idempotent `ε` of a split block `M_n(κ)` of `E_0(s)/rad` (rank of `τ` on the corner
-= 1); lift it to a primitive idempotent `g`. For `z ∈ E_0(s)`, `εz̄ε = res(gzg)·ε`, and `tr_{V̄_s}(ezе) = Σ_i [V̄_s : S_i]·tr_{S_i}(εz̄ε)
+= 1); lift it to a primitive idempotent `g`. For `z ∈ E_0(s)`, `εz̄ε = res(gzg)·ε`, and `tr_{V̄_s}(eze) = Σ_i [V̄_s : S_i]·tr_{S_i}(εz̄ε)
 = [V̄_s : S]·res(gzg)`, `tr e = [V̄_s : S] ≠ 0` in `κ`. Then R21's pairing lemma applies with `φ_T = res`, as in the proof of 9.1. ∎
 
 **Degree window.** `U_i.x ∈ V̄_v` lives in `q`-degrees `δ(v) … δ(v) + 2N_0` (`δ(s)` = `q`-degree of `1_s`, `deg y = 2`), so the
 pairing vanishes unless `m ∈ [δ(v) − 2d_max − δ(s), δ(v) + 2N_0 − 2d_min − δ(s)]` (`d` = the `y`-degrees of the `U_i`): a window of
-`N_0 + 1` values instead of `[mbd(s, v), −mbd(v, s)]`. For the original probes (`U = 1_t`, `C = 1`) the values are the same
+~~`N_0 + 1`~~ *[corrected after R21c §A.6:]* `N_0 + 1 + (d_max − d_min)` values (`N_0 + 1` for homogeneous `U`) instead of
+`[mbd(s, v), −mbd(v, s)]`. For the original probes (`U = 1_t`, `C = 1`) the values are the same
 in `V` and in `V̄` (the constant term of `(1_t.x).y` does not see `Λ_+V`): *checked* — the `V̄` probe reproduces footprint and
 survivors of the stored `V` probe for the first three vertex probes in every run of §11.5 (`validation: … True`).
 
@@ -1270,7 +1413,8 @@ state has been decomposed; finally the trace certificate is recomputed from scra
 states of a round before updating — same results on sl_4 ω_2 and D_5 ω_1, but 51 instead of 20 decompositions on D_5 ω_1 and
 too slow for D_5 ω_5: logs `r6_missing_*_v2.log`, `r6_missing_D5_w5_532143253_serial_stopped.log`.)
 *Calibration* **[computed]**: sl_4 ω_2 from vertex probes only (`r6_missing_A3_w2_vertexonly_negctrl.log`): the 2 missing types are
-found (both live in `V̄`-degree 1: no constant vector sees them), both linear; after adding them both certificates hold at 96/96 and
+found (both live in `V̄`-degree 1: ~~no constant vector sees them~~ *[corrected after R21c §A.4:]* the constant vector at the
+decomposed state does not see them — constant vectors at distance-one states do, §9.2), both linear; after adding them both certificates hold at 96/96 and
 the totals are the known ones (34 types, 132 → 100 summands).
 
 ### 11.5 Results
@@ -1285,20 +1429,29 @@ violations, `V̄`-probe validation `True` (3 of 3).
 * With the 427 probe types of rounds 4–5 the trace certificate **fails** at 111 of 2560 vertices (total deficit 152) — so the
   round-4/5 coverage was **incomplete** (the Lemma 10.1 certificate could not tell; its equality count 1909/2560 mixed real
   gaps and artefacts). The Λ-rank certificate fails at the same 111 vertices (total 212).
-* `--missing`: 51 deficit states, all decompositions of `Ē(s)` complete; **22 new types**, all of Λ-rank 1 or 2, seen only in
-  `V̄`-degrees ≥ 1 (no constant vector — hence no probe of the form `T(t)` — sees them); **all 22 linear**; they carry 152 brane
-  summands and **92 summands of the minimal model** (each the Ext polynomial `t^z(1 + t² + t⁴ + t⁶)` or similar, e.g. 4 copies of
-  `[(5,5,1),(7,7,1),(9,9,1),(11,11,1)]`).
-* After adding them: trace certificate **2560 / 2560**, Λ-rank certificate **2560 / 2560**. Complete result: **449 types, all
-  linear; 7390 brane summands → 2854 summands of the minimal model**, by `h`: `1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316,
-  279, 145, 105, 52, 12, 1` (palindromic); cover `1 + t² + t⁴ + t⁶ + 2t⁸ + t¹⁰ + t¹² + t¹⁴ + t¹⁶ = H^*(Q⁸)`; Λ-ranks of the types
-  1, 2, 4, 8: 48, 142, 163, 96.
+* `--missing`: 51 deficit states, all decompositions of `Ē(s)` complete; **22 new types**, ~~all of Λ-rank 1 or 2~~ *[corrected
+  after R21c §A.4:]* of Λ-rank 1, 2 or 4 (11, 8, 3 types; `new_rows[*].block.k` of `21_data/r6_missing_D5_w1_s23.json`), seen
+  only in `V̄`-degrees ≥ 1 (~~no constant vector — hence no probe of the form `T(t)` — sees them~~ *[corrected:]* the constant
+  vector at the decomposed state does not see them; a constant vector at another state may); **all 22 linear** (one offset); they
+  carry 152 brane summands and **92 summands of the minimal model** (each the Ext polynomial `t^z(1 + t² + t⁴ + t⁶)` or similar,
+  e.g. 4 copies of `[(5,5,1),(7,7,1),(9,9,1),(11,11,1)]`).
+* *[Added after R21c §A.3.]* **The in-run Λ-rank certificate of `r6_missing_D5_w1_s23.log` failed**: its line `LAMBDA-RANK
+  CERTIFICATE … with the new types` reports equality at only 2476 of 2560 vertices, deficits at 20 (total 27) and **64
+  inconsistent** vertices (found sum > `dim V̄`). Cause: in that run the new types got Λ-ranks `{1: 7, 2: 8, 4: 7}` (histogram
+  `{1: 44, 2: 142, 4: 167, 8: 96}`) instead of the `{1: 11, 2: 8, 4: 3}` of the stored block idempotents — four rank-1 block types
+  were evaluated as rank 4, presumably by the probe-state path of `lam_certificate`. The trace certificate of the same run (round
+  1) was 2560/2560. **Valid runs:** `r6_final_D5_w1_s23.log` and `r6_missing_D5_w1_s23_v5.log`, both 2560/2560 for both
+  certificates, Λ-rank histogram `{1: 48, 2: 142, 4: 163, 8: 96}`.
+* After adding them: trace certificate **2560 / 2560**, Λ-rank certificate **2560 / 2560** (valid runs as just stated). Complete
+  result: **449 types, all linear (one offset); 7390 brane summands → 2854 summands of the minimal model**, by `h`: `1, 12, 52, 105,
+  145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1` (palindromic); cover `1 + t² + t⁴ + t⁶ + 2t⁸ + t¹⁰ + t¹² + t¹⁴ + t¹⁶
+  = H^*(Q⁸)`; Λ-ranks of the types 1, 2, 4, 8: 48, 142, 163, 96.
 
 **sl_6 ω_2 cup** (`brane22 22_data/brane_A5_w2.json.gz`, seed 23, `p = 134217689`; log `r6_missing_A5_w2_s23.log`; 103 s,
 0.58 GB) **[computed; coverage certified]**:
 * With the 557 round-4/5 types: deficit at 13 of 3840 vertices (total 16), the same 13 for the Λ-rank certificate.
 * `--missing`: 11 deficit states, **4 new types, all linear** (16 brane / 12 minimal summands).
-* After adding them: both certificates **3840 / 3840**. Complete result: **561 types, all linear; 11325 → 4273 summands**, by `h`:
+* After adding them: both certificates **3840 / 3840**. Complete result: **561 types, all linear (one offset, §9.1); 11325 → 4273 summands**, by `h`:
   `1, 15, 42, 118, 207, 367, 481, 619, 573, 619, 481, 367, 207, 118, 42, 15, 1` (palindromic); cover `H^*(Gr(2,6))`.
 
 **D_5 ω_5 stack `532143253`** (single envelope, tree formula; `env D 5 5 532143253`, seed 11, `p = 268435399`; log
@@ -1310,7 +1463,7 @@ certified]**:
   and 90 summands of the minimal model. The largest gaps were at the triple-colour states: e.g. `5 2 4 2 W5 5 3 1 3 3`
   (`dim E_0 = 2396`, `dim Ē = 102`, `dim E_0/rad = 72`) has 10 summand classes of sizes `3,3,3,3,4,4,1,1,1,1`, all of Λ-rank 1;
   the probes of rounds 4–5 had seen only the four classes of size 3.
-* After adding them: trace and Λ-rank certificates **512 / 512**. Complete result: **354 types, all linear; 4056 brane summands
+* After adding them: trace and Λ-rank certificates **512 / 512**. Complete result: **354 types, all linear (one offset, §9.1); 4056 brane summands
   → 520 summands of the minimal model**, by `h`: `1, 19, 54, 77, 109, 109, 77, 54, 19, 1` (palindromic — the round-5 counts
   `1, 19, 54, 72, 91, 90, 54, 35, 13, 1` were not, because of the missing types); Λ-ranks 1, 2, 3, 4, 6, 8, 12, 24 occur
   (32, 48, 56, 34, 104, 20, 40, 20 types).
@@ -1324,18 +1477,52 @@ round 6 (the second-seed run):
   self-checks 20/20, 48/48.
 * With these 296 types: trace deficit at **111 of 512** vertices (total 311), Λ-rank deficit at the same 111 (total 567).
 * `--missing`: 40 states decomposed, **58 new types, all linear** (271 brane / 67 minimal summands).
-* After adding them: both certificates **512 / 512**. Complete result: **354 types, all linear; 4056 → 520 summands**, by `h`:
+* After adding them: both certificates **512 / 512**. Complete result: **354 types, all linear (one offset, §9.1); 4056 → 520 summands**, by `h`:
   `1, 20, 45, 87, 107, 107, 87, 45, 20, 1` (palindromic; §9.3's `1, 20, 45, 79, 101, 94, 63, 35, 14, 1` was incomplete).
 * *Observation.* The two triple-colour stacks have the same number of types (354), of brane summands (4056) and of minimal
   summands (520), the same `Σ m² = 5940` and even the same multiset of per-vertex summand counts — but different minimal models
   (by `h` above; 22 resp. 26 distinct Ext polynomials). Not explained; the two computations share no data (different words,
   Cartan types, seeds and primes).
 
-So for both cups and for both triple-colour stacks, **"the minimal model is linear" is now a computed statement with certified
-coverage**, each over one specialisation: the cups and the sl_6 ω_3 stack over `GF(134217689)` at the seed-23 parameter values
+~~So for both cups and for both triple-colour stacks, "the minimal model is linear" is now a computed statement with certified
+coverage, each over one specialisation: the cups and the sl_6 ω_3 stack over `GF(134217689)` at the seed-23 parameter values
 (seed 11, `p = 268435399` agrees on all old types: 427, 557, 296; the new types were computed at seed 23 only), the D_5 ω_5 stack
 over `GF(268435399)` at seed 11 (one specialisation only). Mod-p ranks at random parameters can only be lower than the generic ones;
-the generic statement is therefore **not** proved, only supported (as in rounds 4–5).
+the generic statement is therefore not proved, only supported (as in rounds 4–5).~~ *[Replaced after R21c §A.1, §A.2, §B.4, §H.1–H.2,
+H.4:]*
+
+So for both cups and for both triple-colour stacks, **"every type of the minimal model has a single offset `a − h`" is a computed
+statement with certified coverage** (types, multiplicities, minimal model as stated), each at **one prime** in the author's runs:
+* the cups and the sl_6 ω_3 stack over `GF(134217689)` (seed 23); the old types (427, 557, 296) were also seen at
+  `p = 268435399` (seed 11), the new types (22, 4, 58) only at `134217689`; the D_5 ω_5 stack (all 354 types) only at
+  `268435399`;
+* R21c added a further prime (`2147483629`, own representation `V′`, own code) for the **whole D_5 ω_1 cup** (449/449 types
+  identical, new types included), for the **D_5 ω_5 stack's vertex level** (`Σm² = rank τ` at 512/512 vertices) and for **all 75
+  new types of the D_5 ω_5 stack** (R21c §E.3).
+
+*What the one-offset statement does and does not give.* A single offset per type is **necessary for linearity, not sufficient**:
+linearity in the sense of §1 (and Lemma 4.4(b), the identification with the Koszul complex) needs, in addition, positivity of the
+basic algebra regraded by the offsets `c_T` (R21c §C; a three-vertex counterexample there). The fitted offsets range over
+`−1…3` (D_5 ω_1), `0…3` (sl_6 ω_2), `−2…5` (D_5 ω_5) and `−3…5` (sl_6 ω_3), so positivity is a real condition; and for a type whose
+survivors lie in one homological degree the one-offset test is empty: **10 of 449** (D_5 ω_1) and **15 of 561** (sl_6 ω_2)
+types, and **230 of 354 in each triple-colour stack**, each with a single summand (recounted from the stored rows; every type has
+survivors). Positivity is tested in §12. For the stacks (single envelopes) the statement at stake is "the envelope has a **linear
+minimal resolution**" (a Koszul module), not "the Koszul complex of a simple module": Lemma 4.4 is about a simple module.
+
+*Parameters, primes and characteristic 0 (R21c §B.4).* (1) Within one run every statement is exact over `κ = GF(p)` at those
+parameter values. (2) The parameter values (the seed) are mathematically irrelevant: by the rescaling isomorphism (R21 §B.1;
+20 Lemma 1.1) algebra and brane over `F̄_p` are those at parameters 1, and certified coverage gives `f_T = 1` for all types, so
+`GF(p) → F̄_p` changes nothing; **only the prime matters**. (3) From `p` to characteristic 0: lifting idempotents over `ℤ_p` shows
+`dim E_0(s)_{ℚ̄}/rad ≥ Σ_T m_T(s)²` (char-`p` multiplicities), with equality iff the decomposition matrix is a permutation
+matrix; so types, multiplicities and coverage transfer from `p` to characteristic 0 **if and only if the exact trace-form ranks
+over ℚ at parameters 1 equal the mod-p ranks at every vertex state** — no direction is valid without this (characteristic 0
+could split further). If they are equal, the one-offset minimal model transfers too (semicontinuity of the top-complex ranks
+per block, with equal Euler characteristic; R21c §B.4). ~~Mod-p ranks at random parameters can only be lower than the generic
+ones~~ (true for the ranks of a fixed integral matrix, but types are not such ranks). R21c ran this test: it **passes for both
+cups** (D_5 ω_1: 1408/1408 states, sl_6 ω_2: 2272/2272; logs `R21c_logs/char0_{D5_w1,A5_w2}.log`), so **for the two cups the
+types, multiplicities and one-offset minimal models above hold in characteristic 0 at generic parameters** **[computed; one-offset
+sense; resting on the rescaling isomorphism, idempotent lifting over `ℤ_p`, and the correctness of the two implementations]**.
+For the two stacks: §12.2.
 
 ### 11.6 (b) The threshold cyclic stack sl_8 ω_4 on a truncated cube: vertex level only
 
@@ -1379,6 +1566,208 @@ configuration, at step 16). Colour multiplicities `4⁴ 3³ 5³ 2² 6² 1 7`, so
   matrices over `GF(p)`, `p > 2^26`, generic implementation) are too slow. What would fix it: a prime below `2^26` (Sage's fast
   modular matrices) or a pure numpy Fitting decomposition.
 
+## 12. Round 7 (appended; fixer after R21c): positivity and characteristic 0
+
+Scripts `checks/F21c_positivity.py`, `F21c_char0stack.py`, `F21c_stackcompare.py`, `F21c_dumpstates.py` (plain python3 +
+numpy except the last, which uses Sage and `13_lib` read-only to list the vertex states of an envelope in the vertex order of
+`21_probe.main_env`). Logs `checks/F21c_logs/`, data `checks/F21c_data/`. Inputs: the author's stored rows (types = footprints,
+spans `(v, m, rank)`, survivors `(h, a, mult)`) and the vertex states. No klrw product and no idempotent is computed.
+
+### 12.0 Conventions and the statement tested
+
+As in §1 and the 22 entry convention: **left** modules `P_s = Ae_s`; a component `P_v → P_w` is right multiplication by an
+element of `e_vAe_w`; `P_T = Ag_T` (`g_T` primitive, degree 0); `P⟨k⟩` = `P` with its generator in degree `k`; the **position**
+of a summand is the degree of its generator (so the brane summand found by a probe at `(v, m)` sits at `a = Δ(v) + m`, Lemma
+9.1(a)). Then `Hom(P_T⟨k⟩, P_{T′}⟨k′⟩)_d = (g_TAg_{T′})_{d+k−k′}`. A survivor `(h, a)` of type `T` is `P_T⟨a⟩` in homological degree
+`h`; one offset per type means `a = h + c_T`. Put `P′_T := P_T⟨c_T⟩` and `B′ := ⊕_{T,T′} Hom(P′_T, P′_{T′})`, graded by the
+degree of maps; `Hom(P′_T, P′_{T′})_d = (g_TAg_{T′})_{d + c_T − c_{T′}}`. The linear part of a component of the minimal model,
+from `P′_T⟨h⟩` to `P′_{T′}⟨h−1⟩`, has regraded degree 1.
+
+> **Positivity (R21c §C).** `(g_TAg_{T′})_m = 0` for `m < c_T − c_{T′}`, and `(g_TAg_{T′})_{c_T − c_{T′}} = κ·δ_{TT′}`
+> (i.e. `B′ = ⊕_{d≥0} B′_d` with `B′_0 = ∏_T κ e_T`: no maps of negative regraded degree, no regraded-degree-0 maps between
+> different types, `End(P′_T)_{≤0} = κ`).
+
+(Written with the right-module Hom, `Hom(P_T, P_{T′}) := Hom_A(g_TA, g_{T′}A) = g_{T′}Ag_T`, and the same offsets, the
+condition reads "`Hom(P_T, P_{T′})_m = 0` for `m < c_{T′} − c_T`" — the form in the fixer's brief. Applied to `g_TAg_{T′}`
+instead, that form is the test with all offsets negated; this negative control of §12.1 fails in every case with a non-zero
+offset, so the orientation matters, and the one above is the one dictated by the brane's convention.)
+
+**Lemma 12.0 [proved].** If every type of the minimal model has one offset and positivity holds, the minimal model is linear in
+the sense of §1 over the non-negatively graded basic algebra `B′` (with `B′_0` semisimple). For a cup whose brane is a
+projective resolution of `L`, Lemma 4.4(b) then identifies the minimal model with the Koszul complex `B′ ⊗_{B′_0} K_• e_cover`
+with the Koszul differential.
+*Proof.* `add(⊕_T P′_T)` is equivalent to the projective graded `B′`-modules (`Hom(⊕P′_T, −)`); in homological degree `h` the
+minimal model is `⊕ P′_T⟨h⟩`, generated in degree `h`: linear. `B′` is locally finite (finite-dimensional graded pieces) and
+`B′_0 = ∏ κe_T`; `Hom(⊕P′_T, −)` is exact on projectives, so it carries a projective resolution of `L` to one of the simple
+`B′`-module at the cover. Lemma 4.4(b) applies. ∎ (All types of the four large cases have survivors, so `B′` is the basic
+algebra of all types of the brane.)
+
+### 12.1 Positivity: the graded Cartan matrix of the types from the vertex multiplicities
+
+Write `M_{sT}(q) = Σ_k m_{T,k}(s) q^k` (multiplicity of `P_T⟨k⟩` in `Ae_s`, from the spans) and `C_{TT′}(q) = dim_q g_TAg_{T′}`.
+
+**Lemma 12.1 [proved].**
+(a) For all states `s, s′` of the block: `dim_q e_sAe_{s′} = Σ_{T,T′} M_{sT}(q^{−1}) C_{TT′}(q) M_{s′T′}(q)`.   (12.1)
+(b) `N_{ss′}(q) := D(q)·dim_q e_sAe_{s′} = (Σ_w q^{deg ψ_w}) · ∏_c [n_c]!_{q²}` (sum over the colour-preserving bijections
+    `w : s → s′`, `D(q) = ∏_c ∏_{k=1}^{n_c} (1 − q^{2k})`), and `X_{TT′}(q) := D(q)·C_{TT′}(q)` is a Laurent polynomial with
+    non-negative integer coefficients (the number of free `Λ`-generators of `g_TAg_{T′}` by degree).
+(c) If `P_T⟨k⟩` is a summand of `Ae_s` and `P_{T′}⟨k′⟩` one of `Ae_{s′}`, then `q^{k′−k}X_{TT′} ≤ N_{ss′}` coefficientwise; so
+    `X_{TT′}` is supported in `[mbd(s,s′) + k − k′, maxdeg(s,s′) + 2N_0 + k − k′]` and its coefficients are at most
+    `#bijections · max coeff ∏_c[n_c]!_{q²}`.
+(d) If the matrix `M` (vertex states × types) has full column rank over `ℚ(q)`, `X` is the unique solution of (12.1).
+(e) Positivity ⇔ for all `T, T′`: `q^{c_{T′} − c_T} X_{TT′}(q) ∈ δ_{TT′} + q·ℤ_{≥0}[q]`. Moreover `dim B′_1(T, T′)` is the
+    coefficient of `q^1` there, and `dim B′_2(T,T′)` is the coefficient of `q²` plus `(#colours)·δ_{TT′}`.
+
+*Proof.* (a) Graded Krull–Schmidt `Ae_s ≅ ⊕ P_T⟨k⟩^{m_{T,k}(s)}`, `Hom_A(Ae_s, Ae_{s′}) = e_sAe_{s′}` (right multiplication), and
+`dim_q Hom(P_T⟨k⟩, P_{T′}⟨k′⟩) = q^{k′−k} C_{TT′}(q)` (convention of §12.0). (b) Basis theorem (F1): `e_sAe_{s′}` has the basis
+`ψ_w x^β`, so `dim_q = Σ_w q^{deg ψ_w}/(1−q²)^n`, with `deg ψ_w` the sum of the crossing degrees of the pairs of strands that
+`w` inverts; `D(q)/(1−q²)^n = ∏_c [n_c]!_{q²}`. `Λ` (symmetric polynomials in the dots of each colour) is central — for the
+deformed relations `(x_1 + x_2)ψ = ψ(x_1 + x_2)` and `x_1x_2ψ = ψx_1x_2` on `(c, c)` follow from `x_1ψ − ψx_2 = r_c = ψx_1 − x_2ψ`,
+and dots commute with all other crossings — so left multiplication by `g_T` and right multiplication by `g_{T′}` are
+`Λ`-linear idempotents, and `g_TAg_{T′}` is a graded direct summand of the `Λ`-module `e_sAe_{s′}`, which is free (free over
+`κ[x]`, which is free over `Λ`). A graded direct summand of a bounded-below graded free module is free (graded Nakayama), of
+finite rank, so `C_{TT′} = X_{TT′}/D` with `X_{TT′}` the generator series. (c) All terms of (12.1) times `D` are non-negative.
+(d) Linear algebra over the field `ℚ(q)`. (e) `1/D = 1 + (#colours)q² + …` has non-negative coefficients and constant term 1,
+so `q^{c_{T′}−c_T}C_{TT′}` and `q^{c_{T′}−c_T}X_{TT′}` have the same lowest term, and their coefficients agree in regraded degree
+`≤ 1`; positivity is a statement about regraded degrees `≤ 0` (§12.0). ∎
+
+*Computation* (`F21c_positivity.py`). (1) Multiplicities per distinct vertex state from one row per footprint (checked: equal at
+all vertices with the same state). (2) Bijection degrees vectorised (`deg ψ_w = Σ_{x<y} cd(x,y)[w inverts x,y]`), checked
+against the independent enumeration of `R21c_cert.Algebra.bijections` on 200 random pairs (0 mismatches). (3) Over `GF(ℓ)`,
+`ℓ = 2^31 − 1`: rows `R` with `M_R(q_0)` invertible; at `W + 1 + 4` random points `q_j` (`W` = the window width of (c)) the
+values `X(q_j) = M_R(q_j^{−1})^{−1} N_{RR}(q_j) M_R(q_j)^{−T}`; interpolation in the window of (c). Since the true `X` satisfies
+(12.1), the computed values are its values mod `ℓ` wherever `M_R(q_j)` is invertible, and its coefficients lie in
+`[0, bound] ⊂ [0, ℓ)`, so the lift is **exact** (no probabilistic step). Checks: the 4 extra points; no coefficient outside the
+window or above the bound (a negative or non-integral `X` would show here); and **(12.1) at all pairs of distinct vertex states**
+at 3 fresh random points (the system is overdetermined, so this tests the stored multiplicities). (4) Positivity, `dim B′_1`,
+`dim B′_2` by Lemma 12.1(e), for **all ordered pairs of types and all regraded degrees ≤ 0** (no sample). (5) Negative controls:
+all offsets negated (= the wrong convention); one offset (of the type with most arrows) changed by `±1`; R21c's three-vertex
+path algebra (`α, θ` of degree 1, `δ` of degree 3, offsets `0, 0, 2`).
+
+*Validation on the four exact cases* (positivity known, §2.2 / R21) and with a second, independent source of multiplicities
+(the explicit idempotents of `21_top`, data `21_data/top_*.json`):
+
+| case (multiplicities from) | types / states | `M` full rank; (12.1) at all state pairs | violations | arrows (`dim B′_1 ≤ 1`) | `Σ dim B′_2` / 2-paths | controls: negated; one offset ±1 |
+|---|---|---|---|---|---|---|
+| sl_4 ω_2 (probe rows `r6_probe_A3_w2`) | 34 / 56 | yes; 0 of 9408 | **0** | **180** | **555 / 980** | 76; 7 |
+| sl_4 ω_2 (21_top) | 34 / 56 | yes; 0 | **0** | 180 | 555 / 980 | 0 (all `c_T = 0`); 7 |
+| D_4 ω_1 (probe rows `r6_probe_D4_w1`) | 124 / 288 | yes; 0 of 248832 | **0** | **948** | **3961 / 7526** | 1125; 10 |
+| D_4 ω_1 (21_top) | 124 / 288 | yes; 0 | **0** | 948 | 3961 / 7526 | 130; 10 |
+| D_4 ω_3 (new probe run, below) | 124 / 288 | yes; 0 | **0** | 948 | 3961 / 7526 | 1149; 10 |
+| sl_5 ω_2 (21_top) | 143 / 372 | yes; 0 of 415152 | **0** | **1126** | **4832 / 9196** | 50; 11 |
+
+The arrow counts are those of §2.2 (180, 948, 1126), and the 2-path counts and `Σ dim B′_2` are exactly §4.2's independent
+numbers (980 − 425 = 555, 7526 − 3565 = 3961, 9196 − 4364 = 4832: length-2 paths minus quadratic relations, `21_dual.py`). R21c's
+path algebra gives the two violations of R21c §C (`θ` in regraded degree −1, `αθ` in degree 0). *D_4 ω_3* had no stored type
+data: `21_probe.py brane22 22_data/brane_D4_w3_stored.json.gz --probes near --near2 --check 20 --tracecert --missing` (log
+`F21c_logs/probe_D4_w3.log`, 14 s, 0.30 GB; self-check 20/20): 122 probe types, trace deficit at 6 vertices, 2 more types from
+the block search, then trace certificate **512/512**: **124 types, 1018 → 554**, by `h` `1,9,26,35,83,76,94,76,83,35,26,9,1`, all
+one-offset — the numbers of D_4 ω_1 (triality) **[computed, mod 268435399, seed 11]**.
+
+*Predictions recorded before the large runs* (resume notes, 23:22): pass for the cups (~85%), pass for the stacks (~65%).
+
+**Results (the four large cases)** **[computed: exact integer graded Cartan matrices determined by the author's certified
+multiplicities over `GF(134217689)` (cups, sl_6 ω_3) resp. `GF(268435399)` (D_5 ω_5); linear algebra mod `2^31 − 1`, exact by the
+argument above; all pairs, no sample]**:
+
+| case (rows) | types / distinct vertex states | `W` | (12.1) at all state pairs | **violations** | arrows; `dim B′_1` | `Σ dim B′_2` / 2-paths | controls: negated; one offset ±1 | time, memory |
+|---|---|---|---|---|---|---|---|---|
+| D_5 ω_1 cup (`r6_missing_D5_w1_s23`) | 449 / 1408 | 16 | 0 of 5947392 | **0** of 201601 pairs | 4412; all ≤ 1 | 23152 / 45528 | 12289; 15 | 13 s, 0.46 GB |
+| sl_6 ω_2 cup (`r6_missing_A5_w2_s23`) | 561 / 2272 | 16 | 0 of 15485952 | **0** of 314721 | 5766; all ≤ 1 | 31409 / 62158 | 19810; 15 | 29 s, 0.64 GB |
+| D_5 ω_5 stack `532143253` (`r6_missing_D5_w5_532143253`) | 354 / 512 | 20 | 0 of 786432 | **0** of 125316 | 3282; all ≤ 1 | 16998 / 34254 | 12205; 20 | 7 s, 0.38 GB |
+| sl_6 ω_3 stack `321432543` (`r6_missing_A5_w3_321432543_s23`) | 354 / 512 | 20 | 0 of 786432 | **0** of 125316 | 3282; all ≤ 1 | 16998 / 34254 | 12330; 20 | 7 s, 0.36 GB |
+
+(Logs `F21c_logs/pos_*.log`, data `F21c_data/pos_*.json` with the regraded `B′_1` and degree-2 data of every pair. The vertex
+states of the stacks come from `F21c_dumpstates.py`; for D_5 ω_5 they agree with R21c's dump, 512/512.) **Positivity holds in all
+four cases**; in every case `M` has full column rank, so the Cartan matrix of the types is determined by the vertex
+multiplicities, and `End(P′_T)_{≤0} = κ` for every type. Also `dim B′_2(T, T′) ≤ #(2-paths T → T″ → T′)` for every pair in all ten
+data sets (`F21c_logs/gen_deg2_necessary.log`): a necessary condition for `B′` to be generated in degree 1 in degree 2, not a
+proof of it.
+
+**Consequences.**
+* **Cups D_5 ω_1, sl_6 ω_2:** one offset per type (§11.5) + positivity ⇒ the minimal model of the cup brane is **linear in the
+  sense of §1** **[computed, over `F̄_p` at generic parameters]**. By R21c §B.4 the types and multiplicities are those of
+  characteristic 0; since (12.1) has a characteristic-free left side and a unique solution, the Cartan matrix and hence
+  positivity are the same in characteristic 0: **linear in characteristic 0 at generic parameters** **[computed]**. Hence, by
+  Lemma 12.0 / Lemma 4.4(b), the minimal model is the Koszul complex `B′ ⊗ K_• e_cover` with the Koszul differential —
+  **provided the brane is a projective resolution of `L`**, which 22 checks with `--h0` at 5 states per brane (22 H6: "[computed]
+  where `--h0` was run, [conjectured] in general"); not rechecked here.
+* **Stacks D_5 ω_5, sl_6 ω_3 (single envelopes):** the minimal model of each envelope is a **linear complex** (§1 sense) of
+  projectives over the non-negatively graded `B′` with semisimple `B′_0` **[computed; in characteristic 0 by §12.2]**. If the
+  envelope is exact in positive degrees (it resolves a standard-type module, 23; not checked here), its `H_0` has a linear
+  minimal projective resolution (a Koszul module). It is **not** the Koszul complex of a simple module.
+* For the 230 single-term types of each stack (and 10 / 15 in the cups), whose one-offset test was empty (R21c §A.1),
+  positivity is a non-trivial test: in all eight data sets **every type has an outgoing and an incoming arrow** (`B′_1(T, U) ≠ 0`
+  and `B′_1(U′, T) ≠ 0` for some `U, U′ ≠ T`), and raising `c_T` by 1 moves its outgoing arrows, lowering it moves its incoming
+  arrows, to regraded degree 0. So, the other offsets fixed, positivity holds for exactly one value of each `c_T` — the fitted one
+  (`F21c_logs/offsets_pinned.log`; the single-shift controls of the tables are instances).
+* *Not shown:* Koszulity of `B′` (linear resolutions of the other simples), quadraticity, generation in degree 1 (only the
+  necessary inequality above), exactness of the envelopes.
+
+*Observation (the two stacks).* The regraded basic algebras of the two triple-colour stacks have the same statistics in degrees
+1 and 2 (3282 arrows, identical distributions of `dim B′_1`, of the degree-2 generator counts and of `dim B′_2`), and colour
+refinement of the arrow quiver with edge labels `(dim B′_1, X′_2)` ends with identical histograms (44 classes; positive
+control D_4 ω_1 vs D_4 ω_3: equal, 25 classes; negative control D_4 ω_1 vs sl_5 ω_2: different) (`F21c_stackcompare.py`, log
+`F21c_logs/stackcompare.log`). This is evidence, not proof, that a type bijection matches `B′_1` and the degree-2 data of the two
+blocks; their minimal models differ (§11.5). It extends the coincidence of §11.5 / R21c §E.4 from vertex multisets to the
+regraded basic algebras in low degree. **Unexplained.**
+
+### 12.2 Characteristic 0 for the two triple-colour stacks
+
+Test of R21c §B.4: the exact rank over ℚ of the trace form of `V̄_s` at parameters 1, against the rank mod the author's prime and
+the author's `Σ m²`, at every vertex state. `R21c_char0.py` uses the full basis of `E_0(s)` (up to 4774 elements) and Fraction
+arithmetic, too slow at `dim V̄ = 24`; `F21c_char0stack.py` changes three things (and reuses R21c's representation `V′` and
+Gröbner reduction, parameters 1):
+1. *Spanning set:* basis braids times **Artin** dot monomials (§11.2: they span the image `Ē(s)` over ℤ, hence over ℚ and over
+   every `F_p`, by Lemma 11.0 and Artin's basis theorem over ℤ); at most 132 candidates per state here.
+2. *Matrices:* products of cached **integer** generator matrices on `V̄_s` (one per (state, crossing) and per (state, dot
+   monomial); legitimate because `V̄` is an `A`-module, Lemma 11.0), in `int64` with an overflow guard (never triggered:
+   `max |entry| = 2`, Gram entries `≤ 24`).
+3. *Exact ranks over ℚ, certified multi-modularly.* **Lemma 12.2 [proved, standard].** Let `Z` be an integer matrix, `r ≥ 0`, and
+   `ℓ_1, …, ℓ_k` distinct primes with `rank_{F_{ℓ_i}} Z ≤ r` for all `i` and `∏ ℓ_i > H`, `H` = the product of the `r + 1` largest
+   row norms of `Z`. Then `rank_ℚ Z ≤ r`. *Proof.* Every `(r+1)`-minor `μ` vanishes mod every `ℓ_i`, so `∏ℓ_i | μ`, and
+   `|μ| ≤ H` (Hadamard); hence `μ = 0`. ∎ With `rank_{F_ℓ} ≤ rank_ℚ` for every prime this gives the exact rank: first for the
+   candidate matrix `X` (so the rows chosen independent mod a prime are a ℚ-basis of `Ē_ℚ`), then for the Gram matrix
+   `G = [tr(M_iM_j)]` on that basis, `rank_ℚ G = rank_ℚ τ = dim E_0(s)_ℚ/rad` (Lemma 11.1 over ℚ). Over `F_p` (author's prime,
+   parameters 1): the Gram matrix on a basis mod `p` of the span of the candidates mod `p`.
+
+*Validation (= R21c):* sl_4 ω_2 56/56 states, D_4 ω_1 288/288, **D_5 ω_1 cup 1408/1408** (author's `Σm²` = rank at 96/96,
+512/512, 2560/2560 vertices; log `F21c_logs/char0_D5_w1.log`, 3 s).
+
+**Results** **[computed: rank over ℚ exact (Lemma 12.2), parameters 1; rank over `F_p` exact]**:
+
+| stack | states | rank_ℚ = rank_{F_p} (p = author's prime) | author's `Σm²` = rank | `dim Ē_ℚ = dim Ē_{F_p}` | `Σ_v rank` | largest `dim Ē`, rank | time, memory |
+|---|---|---|---|---|---|---|---|
+| D_5 ω_5 `532143253` (p = 268435399) | 512 | **512 / 512** | **512 / 512 vertices** | 512 / 512 | 5940 | 132, 132 | 11 s, 0.19 GB |
+| sl_6 ω_3 `321432543` (p = 134217689) | 512 | **512 / 512** | **512 / 512 vertices** | 512 / 512 | 5940 | 132, 132 | 10 s, 0.19 GB |
+
+(Logs `F21c_logs/char0_{D5_w5_532143253,A5_w3_321432543}.log`, data `F21c_data/char0_*.json`. The worst state of §11.5,
+`5 2 4 2 W5 5 3 1 3 3`: `dim Ē = 102`, rank 72 over ℚ and over `F_p`, as stated there. The two stacks have the same multiset
+of per-state ranks, as R21c §E.4 found for the author's data.)
+
+**Consequence** (R21c §B.4). At every vertex state the decomposition matrix from `F_p` to characteristic 0 is a permutation
+matrix: **for both stacks the types (354 each), their multiplicities and the one-offset minimal models of §11.5 are those of
+characteristic 0 at generic parameters** **[computed; resting on the rescaling isomorphism (20 Lemma 1.1), the lifting of
+idempotents over `ℤ_p` (`E_0(s)_ℤ` free by the basis theorem; the envelopes' coefficients are `p`-integral), and the correctness
+of the implementations: the author's for the multiplicities, R21c's `V′` and Gröbner reduction, and mine for the ranks]**.
+With §12.1 (whose Cartan matrix is determined by the multiplicities through (12.1)), the minimal models of both stacks are
+linear in the §1 sense in characteristic 0 too.
+
+### 12.3 Status of round 7
+
+* *Proved:* Lemma 12.0 (one offset + positivity ⇒ linear; for a cup resolving `L`, the Koszul complex); Lemma 12.1 (the Cartan
+  matrix of the types from vertex multiplicities; positivity criterion); Lemma 12.2 (multi-modular rank certificate).
+* *Computed:* positivity of the regraded basic algebra for all ordered pairs of types in the D_5 ω_1 and sl_6 ω_2 cups and both
+  triple-colour stacks (0 violations; exact Cartan matrices from the certified mod-p multiplicities), validated on sl_4 ω_2,
+  D_4 ω_1, D_4 ω_3, sl_5 ω_2 (two independent multiplicity sources; arrows and `Σ dim B′_2` = §2.2, §4.2) with three kinds of
+  negative controls; characteristic 0 for both stacks (512/512 states each). Hence: **the minimal models of the two cups and of
+  the two stacks are linear in the §1 sense, over `F̄_p` and in characteristic 0 at generic parameters**; for the cups this is
+  the Koszul complex of the cup module, given that the brane resolves `L` (22, checked at 5 states each).
+* *Observation:* the two stacks' regraded basic algebras agree in all degree-1 and degree-2 statistics and under colour
+  refinement (unexplained).
+* *Not done:* Koszulity of `B′`, quadraticity, generation in degree 1; exactness of the envelopes; positivity for sl_8 ω_4 and
+  `1221122` (their types are not known, §§11.6–11.7).
+
 ## Status
 
 **Proved** (from `02` and the standing facts, no computer):
@@ -1390,7 +1779,8 @@ configuration, at step 16). Colour multiplicities `4⁴ 3³ 5³ 2² 6² 1 7`, so
 * §3.1 for ω_1: no grading with parameters of positive degree makes the polynomial brane linear; over `R_pol` the algebra
   is not generated in degree 1.
 
-**Computed** (exact over ℚ for ω_1; mod a 31-bit prime with random parameters, two seeds/primes for sl_4 ω_2, otherwise):
+**Computed** (exact over ℚ for ω_1; mod a 31-bit prime with random parameters, two seeds/primes for sl_4 ω_2, otherwise
+(rounds 1–3); *[after R21c:]* rounds 4–6 mod the 28-/27-bit primes `268435399`, `134217689`, see the round-6 entry):
 * ω_1: quadratic dual = terms (`n ≤ 4`), Koszul shape of the differential (`n ≤ 7`), numerical Koszulity of `B` (`n ≤ 4`);
 * sl_4 ω_2, D_4 ω_1, D_4 ω_3, sl_5 ω_2 (two chain sets): brane not minimal; minimal model linear; types, multiplicities;
   cover = unknot cohomology; positivity of the basic algebra on the types; `dim B_1 ≤ 1`; the two sl_5 ω_2 branes have the
@@ -1424,7 +1814,9 @@ and the brane's minimal model is the Koszul complex; types ↔ a canonical basis
     independent result and not a closed form.
 * *Refuted:* the Ext-polynomial shape (R3).
 * *Open:* linearity for triple colours and cyclic words (§7.1: recursion without non-divisible components, minimal model not computed); D_5 ω_1, sl_6 ω_2
-  minimal models (§7.2); the canonical-basis count guess (§7.4).
+  minimal models (§7.2); the canonical-basis count guess (§7.4). *[Updated after R21c: the D_5 ω_1 and sl_6 ω_2 minimal models and
+  those of the two triple-colour stacks were computed in round 6 (§11.5: certified coverage, one offset per type, mod p); their
+  linearity in the §1 sense (positivity) is round 7 (§12); cyclic words remain open (§§11.6–11.7).]*
 * *Corrected after R21b:* §7.4 "every off-diagonal summand cancels against a diagonal one" (false for D_4 ω_1, sl_5 ω_2);
   "6 types only as divided powers" (they also occur as Serre summands); "forced" (found, not forced); §7.2 D_5 ω_1 idempotent
   counts (lower bounds at 4 states); §7.3 "dots and `r^{±1}` enter through the corrections" (no dots; exponents mostly from
@@ -1433,27 +1825,62 @@ and the brane's minimal model is the Koszul complex; types ↔ a canonical basis
 **Not done / failed**: no closed combinatorial description of the types and of `B^!` beyond ω_1; the Koszul complex was not
 built and tested for exactness independently of the brane (its terms were compared, its exactness is inherited from the
 identification with the minimal model, which rests on standard theory, §4.2); no cyclic word; the sl_6 ω_2, D_5 ω_1, D_4 ω_3
-branes (see the resume notes); the polynomial deformation.
+branes (see the resume notes; *[after R21c: D_5 ω_1 and sl_6 ω_2 done in round 6, §11.5]*); the polynomial deformation.
 
 **Round 6 (§11):**
 * *Proved:* Lemma 11.0 (Λ-linearity of the polynomial representation; `V̄ = V/Λ_+V` is an `A`-module of dimension `∏ n_c!` per
   state); Lemma 11.1 (every summand of `P_s` is seen by `V̄_s`; `dim E_0(s)/rad` = rank of the trace form of `V̄_s`), using the
   faithfulness of `V` (`01` Thm. A.5(v), Remark A.5′, over a field with non-zero parameters); Corollary 11.2 (the trace
   certificate is sharp); Lemma 11.3 (`V g_T` is `Λ`-free, `∏ n_c! = Σ m_T r_T`); Lemma 11.4 (probes from primitive idempotents of
-  `Ē(s)`; degree window `N_0 + 1`).
-* *Computed, with certified coverage (one prime and seed each, see §11.5):* **linear minimal models** of the D_5 ω_1 cup (449
-  types, 2854 summands), the sl_6 ω_2 cup (561, 4273), the D_5 ω_5 stack `532143253` (354, 520), the sl_6 ω_3 stack
-  `321432543` (354, 520; second seed identical probe by probe to the first); calibration sl_4 ω_2, D_4 ω_1 (both certificates
-  complete; negative controls detected).
+  `Ē(s)`; degree window ~~`N_0 + 1`~~ `N_0 + 1 + d_max − d_min`, after R21c). Lemma 9.1 now with the proof of the pairing
+  statement (added after R21c §B.1).
+* *Computed, with certified coverage (one **prime** each in the author's runs, see §11.5):* ~~**linear minimal models**~~
+  *[after R21c:]* **minimal models with one offset per type** of the D_5 ω_1 cup (449 types, 2854 summands), the sl_6 ω_2 cup
+  (561, 4273), the D_5 ω_5 stack `532143253` (354, 520), the sl_6 ω_3 stack `321432543` (354, 520; second seed identical probe by
+  probe to the first, at a second prime for the 296 old types); calibration sl_4 ω_2, D_4 ω_1 (both certificates complete;
+  negative controls detected). One offset is necessary, not sufficient, for linearity (§9.1); the test is empty for 10/449,
+  15/561 and 230/354, 230/354 types (single summand); offsets range over `−1…3`, `0…3`, `−2…5`, `−3…5`. R21c reproduced the whole
+  D_5 ω_1 cup and the D_5 ω_5 stack (vertex level, 75 new types) at a further prime. The D_5 ω_1 in-run Λ-rank certificate of
+  `r6_missing_D5_w1_s23.log` **failed** (64 inconsistent vertices); valid: `r6_final_D5_w1_s23.log`, `…_v5.log` (§11.5).
+* *Computed, characteristic 0 (R21c §B.4):* for the two **cups**, exact ℚ-ranks of the trace forms at parameters 1 equal the
+  mod-p ranks at every vertex state, so types, multiplicities and the one-offset minimal models hold in characteristic 0 at
+  generic parameters. For the stacks: round 7 (§12.2).
 * *Corrected:* the round-4/5 type counts (427, 557, 279, 296) and minimal-model totals (2762, 4261, 430, 453) were
-  **incomplete** — 22, 4, 75 and 58 types had been missed (all of them linear); the totals above replace them.
-* *Not proved:* anything for generic parameters or characteristic 0 (mod-p ranks at one specialisation); positivity of the
-  basic algebra in the normalisation by the offsets (checked in §2.2 only for the five exact cases).
+  **incomplete** — 22, 4, 75 and 58 types had been missed (all of them with one offset); the totals above replace them (marked
+  in place in §§9.3, 9.5, 9.7, 10.2, 10.3 after R21c). "Palindromic" and "converging" were no evidence of completeness.
+* *Not proved:* ~~anything for generic parameters or characteristic 0 (mod-p ranks at one specialisation)~~ *[after R21c:]*
+  characteristic 0 for the stacks before round 7 (parameters are irrelevant, the prime is what matters; §11.5); positivity of the
+  basic algebra in the normalisation by the offsets (checked in §2.2 only for the five exact cases) — round 7 (§12.1). *[Both
+  settled by computation in round 7, below.]*
 * *(b) sl_8 ω_4 threshold stack:* only the vertex level — on the truncated cube `h ≤ 4` (2517 vertices) the recursion is exact
   (0 non-divisible components) and `Δ_q = h` everywhere, cyclic components included **[computed, exact]**; the minimal model is
   **undecided** (one probe did not finish in 27 min).
 * *(c) `1221122`:* 8 probe types, all with minimal model 0; coverage certificate fails at 72 of 128 vertices **[computed, mod p]**;
   **undecided**.
+
+**Round 7 (§12; fixer after R21c):**
+* *Proved:* Lemma 12.0 (one offset + positivity ⇒ linear in the §1 sense; for a cup whose brane resolves `L`, the minimal model
+  is the Koszul complex `B′ ⊗ K_• e_cover`, by Lemma 4.4(b)); Lemma 12.1 (the graded Cartan matrix of the types is determined by
+  the vertex multiplicities when `M` has full column rank; positivity ⇔ `q^{c_{T′}−c_T}X_{TT′} ∈ δ + qℤ_{≥0}[q]`); Lemma 12.2
+  (multi-modular certificate for ℚ-ranks).
+* *Computed, positivity (§12.1):* **0 violations** for all ordered pairs of types and all regraded degrees `≤ 0` in the D_5 ω_1
+  cup (449 types), the sl_6 ω_2 cup (561), the D_5 ω_5 stack and the sl_6 ω_3 stack (354 each); exact Cartan matrices from the
+  author's certified mod-p multiplicities (`M` of full column rank, identity (12.1) re-verified at all pairs of vertex states);
+  every `dim B′_1 ≤ 1`; every type has incoming and outgoing arrows, so each offset is the only one compatible with positivity.
+  Validated on sl_4 ω_2, D_4 ω_1, D_4 ω_3, sl_5 ω_2 (two independent sources of multiplicities; arrows 180 / 948 / 948 / 1126 and
+  `Σ dim B′_2` 555 / 3961 / 3961 / 4832 = §2.2, §4.2) with negative controls (negated offsets, one offset ±1, R21c's path
+  algebra), all of which fire.
+* *Computed, characteristic 0 (§12.2):* both stacks pass R21c's test at **512/512 states** (certified ℚ-rank at parameters 1 =
+  rank over the author's `F_p` = author's `Σm²`; 512/512 vertices); validated = R21c on sl_4 ω_2, D_4 ω_1 and the D_5 ω_1 cup.
+* *Hence (computed):* the minimal models of the two cups and of the two triple-colour stacks are **linear in the sense of §1**,
+  over `F̄_p` and in characteristic 0 at generic parameters. For the cups this is the Koszul complex of the cup module *provided
+  the brane is a resolution of `L`* (22's `--h0`, checked at 5 states per brane; [conjectured] in general, 22 H6). For the stacks:
+  a linear complex over `B′`; a linear resolution of the envelope's `H_0` (a Koszul module) *if* the envelope is exact in
+  positive degrees (23; not checked here) — not the Koszul complex of a simple module.
+* *Observation:* the two stacks' regraded basic algebras agree in all degree-1 and degree-2 statistics and under colour
+  refinement (unexplained; evidence, not proof, of an isomorphism in low degree).
+* *Not done:* Koszulity of `B′` (other simples), quadraticity, generation in degree 1 (only a necessary inequality in degree 2
+  holds); exactness of the envelopes; sl_8 ω_4 and `1221122` (types unknown, §§11.6–11.7).
 
 ## Scripts
 
@@ -1467,6 +1894,10 @@ branes (see the resume notes); the polynomial deformation.
 | `checks/21_block.py` | all indecomposables of the block (every state decomposed) | `sage -python 21_block.py FILE` |
 | `checks/21_probe.py` | probes (§9); round 6 options `--vbar`, `--tracecert`, `--lamrank`, `--missing [--missing-json F]`, `--rows-from F`, `--summary`, `--vbcheck N`, `--hmax H`, `--probe-hmax h` | `sage -python 21_probe.py brane22 FILE …` / `env TYPE RANK RED WORD …` |
 | `checks/21_rankcert.py` | §11: coinvariant module `V̄`, trace and Λ-rank certificates, block decomposition of `Ē(s)`, generalised probes, missing-type search | imported by `21_probe.py` |
+| `checks/F21c_positivity.py` | §12.1: graded Cartan matrix of the types from the vertex multiplicities (Lemma 12.1), positivity of the regraded basic algebra, `dim B′_1`, `dim B′_2`, negative controls | `python3 F21c_positivity.py STATES ROWS [--top] [--controls] [--out F]` |
+| `checks/F21c_char0stack.py` | §12.2: certified ℚ-ranks of the trace forms at parameters 1 vs the author's prime and `Σm²` (Artin-dot spanning set, cached integer generator matrices, Lemma 12.2) | `python3 F21c_char0stack.py STATES ROWS PRIME [--json F]` |
+| `checks/F21c_stackcompare.py` | §12.1 observation: colour refinement of two regraded arrow quivers | `python3 F21c_stackcompare.py POS1 POS2` |
+| `checks/F21c_dumpstates.py` | vertex states of an envelope in `21_probe.main_env` order (Sage, `13_lib` read-only) | `sage -python F21c_dumpstates.py TYPE RANK RED WORD OUT` |
 
 `21_dual.py` options: `--nogen` (skip the degree-2 generation check, needed for memory beyond sl_4 ω_2), `--rec` (Koszul spaces
 at the cover, recursive coordinates; the default intersection method expands full paths and is only usable for sl_4 ω_2),

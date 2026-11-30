@@ -1,0 +1,11 @@
+necessary condition for 'B' generated in degree 1, in degree 2': dim B'_2(T,T') <= #paths T -> T'' -> T' of two arrows (counted with dim B'_1)
+A3_w2              types  34: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 362; sum dim B'_2 555, sum #2-paths 980
+top_A3_w2          types  34: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 362; sum dim B'_2 555, sum #2-paths 980
+D4_w1              types 124: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 2714; sum dim B'_2 3961, sum #2-paths 7526
+top_D4_w1          types 124: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 2714; sum dim B'_2 3961, sum #2-paths 7526
+D4_w3              types 124: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 2714; sum dim B'_2 3961, sum #2-paths 7526
+top_A4_w2          types 143: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 3295; sum dim B'_2 4832, sum #2-paths 9196
+D5_w1              types 449: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 16775; sum dim B'_2 23152, sum #2-paths 45528
+A5_w2              types 561: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 22675; sum dim B'_2 31409, sum #2-paths 62158
+D5_w5_532143253    types 354: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 11206; sum dim B'_2 16998, sum #2-paths 34254
+A5_w3_321432543    types 354: pairs with dim B'_2 > #2-paths: 0 (diagonal 0); pairs with dim B'_2 > 0: 11206; sum dim B'_2 16998, sum #2-paths 34254

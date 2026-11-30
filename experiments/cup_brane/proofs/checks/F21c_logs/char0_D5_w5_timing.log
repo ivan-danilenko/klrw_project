@@ -1,0 +1,5 @@
+# watchdog: python3 F21c_char0stack.py F21c_data/states_D5_w5_532143253.json.gz 21_data/r6_missing_D5_w5_532143253.json 268435399 --every 50 | mem limit 8.0 GB | timeout 1200 s | start 2026-11-29 23:26:47
+F21c char0: states_D5_w5_532143253.json.gz, 512 vertices, 11 distinct states tested; author's prime 268435399; 354 author types; dim Vbar 24
+  state 1/11 1 2 3 5 W5 4 3 2 5 3: candidates 1, dim Ebar_Q 1 (F_p 1), rank_Q 1, rank_Fp 1, author [1]; primes 0+0; max|X| 1, max|G| 24; cached generators 0  [0s]
+CHAR0 states_D5_w5_532143253.json.gz: 11 vertex states; certified rank over Q (parameters 1) = rank over F_268435399 at 11 of 11 states (differ at 0); author's sum_found m^2 = rank_Fp at 11 of 11 vertices, = rank_Q at 11 of 11; dim Ebar_Q = dim Ebar_Fp at 11 states; rank values {1: 2, 2: 1, 3: 1, 6: 3, 12: 1, 17: 1, 40: 1, 90: 1}; generator products in object arithmetic 0  [0s]
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

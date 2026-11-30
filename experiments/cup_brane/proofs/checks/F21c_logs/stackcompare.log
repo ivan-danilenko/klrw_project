@@ -1,0 +1,4 @@
+types 354 / 354; arrows (B'_1) 3282 / 3282; colour classes after refinement 44 / 44; histograms equal: True
+types 124 / 124; arrows (B'_1) 948 / 948; colour classes after refinement 25 / 25; histograms equal: True
+types 124 / 143; arrows (B'_1) 948 / 1126; colour classes after refinement 25 / 38; histograms equal: False
+  colour classes with different sizes: 63

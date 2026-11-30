@@ -1,0 +1,6 @@
+# watchdog: sage -python F21c_dumpstates.py A 5 3 321432543 F21c_data/states_A5_w3_321432543.json.gz | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 23:17:32
+dumped F21c_data/states_A5_w3_321432543.json.gz: 512 vertices, 512 distinct states, sample ['V4', 'V5', 'V2', 'V3', 'V4', 'V1', 'V2', 'V3', 'W3', 'V3']
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python F21c_dumpstates.py D 5 5 532143253 F21c_data/states_D5_w5_532143253.json.gz | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 23:17:34
+dumped F21c_data/states_D5_w5_532143253.json.gz: 512 vertices, 512 distinct states, sample ['V5', 'V2', 'V3', 'V4', 'V1', 'V2', 'V3', 'V5', 'W5', 'V3']
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB
