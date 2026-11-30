@@ -1,0 +1,8 @@
+# watchdog: sage -python 25_envchain.py 22_data/brane_A3_w2.json.gz | mem limit 3.0 GB | timeout 800 s | start 2026-11-30 03:13:53
+[    0.0s] case ['A', 3, 2]: 96 projectives; J -> w_0 J: {0: 5, 1: 4, 2: 2, 3: 3, 4: 1, 5: 0}
+[    0.0s] (i) vertex matching a -> a' (state tau(s_a) in envelope w_0 k): defined at 96 of 96, injective True, |U| + |U'| = N always: True
+[    0.1s] brane entries: 457
+[    0.5s] (ii) envelope entries: tau*(x) = c * (partner entry) at 200, mismatch 0, partner missing 0 (0.4s)
+[    0.5s] (ii) the scalars are a vertex gauge (c_ab = g_b/g_a): True (0 inconsistent edges); scalar values {'-1': 116, '1': 84}
+[    0.5s] (iii) gluing entries: {'scalar multiple': 226, 'different': 10, 'no partner entry': 21}
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.26 GB

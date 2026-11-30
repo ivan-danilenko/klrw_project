@@ -1,0 +1,7 @@
+# watchdog: sage -python 25_indcoind.py A 2 W1 1 1 2 1 W2 1 --samples 1500 --seed 2 | mem limit 3.0 GB | timeout 1400 s | start 2026-11-30 03:10:36
+[    0.1s] A 2, strands ['W1', '1', '1', '2', '1', 'W2'], colour 1: 60 states, |e_L| = 30, |e_R| = 30
+[    1.0s] (c1) M_rest closed under iota_R(B) on the left and iota_L(B) on the right: 997 products tested, 0 failures (0.9s)
+[    1.1s] (c2) rho_p lambda_q in M_rest for all q < p: 180 pairs (all states), 0 failures
+[    1.2s] (c3) theta iota_L(g) = iota_R(g) theta mod M_rest (phi = id) on 228 generators: 0 failures
+[    1.2s] RESULT c1 0/997 c2 0/180 c3 0/228 (failures/tested)
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.26 GB

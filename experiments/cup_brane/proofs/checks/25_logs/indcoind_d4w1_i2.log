@@ -1,0 +1,3 @@
+# watchdog: sage -python 25_indcoind.py D 4 W1 1 2 3 4 2 1 W1 2 --samples 1500 --seed 2 | mem limit 3.0 GB | timeout 1400 s | start 2026-11-30 03:10:52
+[    0.1s] D 4, strands ['W1', '1', '2', '3', '4', '2', '1', 'W1'], colour 2: 5040 states, |e_L| = 1260, |e_R| = 1260
+# watchdog: KILLED: resident memory 3.14 GB > 3.0 GB after 74 s, peak resident memory of the process tree 3.14 GB

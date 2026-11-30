@@ -1,0 +1,20 @@
+# start 2026-11-30 03:41:41
+# watchdog: sage -python 25_dual.py 22_data/brane_D4_w1_r2.json.gz --states cup --params rand:2 --tag D4_w1_r2_cup_rand2 | mem limit 6.0 GB | timeout 7000 s | start 2026-11-30 03:41:42
+[    0.1s] case ['D', 4, 1], brane brane_D4_w1_r2.json.gz: 512 projectives, 4103 differential entries; dots 6; parameters rand:2 {'r_1': -8, 'r_2': -7, 'r_3': -7, 'r_4': 3, 't_1_2': -4, 'u_1': 1, 't_2_1': -1, 't_2_3': -3, 't_2_4': -8, 'u_2': -4, 't_3_2': 5, 'u_3': 4, 't_4_2': 8, 'u_4': 3}; field GFp
+[    0.4s] sub all: 512 projectives (h from 0 to 12), 4103 components; built in 0.2s
+[    0.4s] shifts: root 0 (h=0) at 0; consistent True; unreached 0; (sigma - h) values {0: 512}
+[    2.6s]   * applied to 2000 components
+[    5.5s]   * applied to 4000 components
+[    5.6s] * applied to 4103 components (5.2s)
+[    5.6s] cup states (W_L w W_R, w a linear extension of P): 2
+[    5.6s] states to test: 2 (cup)
+[   22.7s]   orig W1 1 2 3 4 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d2 bad 0; control True
+[   31.4s]   dual W1 1 2 3 4 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d2 bad 0; control True
+[   31.5s]   state 1/2 W1 1 2 3 4 2 1 W1              orig:H dual:H (25.9s)
+[   47.2s]   orig W1 1 2 4 3 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d2 bad 0; control True
+[   55.7s]   dual W1 1 2 4 3 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d2 bad 0; control True
+[   55.8s]   state 2/2 W1 1 2 4 3 2 1 W1              orig:H dual:H (24.3s)
+[   55.8s] RESULT original complex: {'cup': 2, 'd2 ok': 2, 'control ok': 2}
+[   55.8s] RESULT dual complex    : {'cup': 2, 'd2 ok': 2, 'control ok': 2}
+[   55.8s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/25_data/dual_D4_w1_r2_cup_rand2.json
+# watchdog: exit 0 after 61 s, peak resident memory of the process tree 0.54 GB

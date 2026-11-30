@@ -1,0 +1,14 @@
+# start 2026-11-30 03:57:20
+# watchdog: sage -python 25_dual.py 22_data/brane_A5_w2.json.gz --states cup --cupmax 1 --only dual --tag A5_w2_cup1_dual | mem limit 6.0 GB | timeout 9000 s | start 2026-11-30 03:57:20
+[    0.3s] case ['A', 5, 2], brane brane_A5_w2.json.gz: 3840 projectives, 56629 differential entries; dots 8; parameters one ; field GFp
+[    3.1s] sub all: 3840 projectives (h from 0 to 16), 56629 components; built in 2.7s
+[    4.2s] shifts: root 0 (h=0) at 0; consistent True; unreached 0; (sigma - h) values {0: 3840}
+[    6.2s]   * applied to 2000 components
+[   10.5s]   * applied to 4000 components
+[   17.7s]   * applied to 6000 components
+[   23.5s]   * applied to 8000 components
+[   27.7s]   * applied to 10000 components
+[   34.9s]   * applied to 12000 components
+[   38.9s]   * applied to 14000 components
+[   43.5s]   * applied to 16000 components
+[   49.2s]   * applied to 18000 components

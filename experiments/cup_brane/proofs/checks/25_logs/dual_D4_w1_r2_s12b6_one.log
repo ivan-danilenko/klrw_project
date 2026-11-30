@@ -1,0 +1,36 @@
+# start 2026-11-30 03:08:13
+# watchdog: sage -python 25_dual.py 22_data/brane_D4_w1_r2.json.gz --states 12 --between 6 --seed 1 --tag D4_w1_r2_s12b6_one | mem limit 6.0 GB | timeout 7000 s | start 2026-11-30 03:08:13
+[    0.1s] case ['D', 4, 1], brane brane_D4_w1_r2.json.gz: 512 projectives, 4103 differential entries; dots 6; parameters one ; field GFp
+[    0.4s] sub all: 512 projectives (h from 0 to 12), 4103 components; built in 0.2s
+[    0.5s] shifts: root 0 (h=0) at 0; consistent True; unreached 0; (sigma - h) values {0: 512}
+[    6.2s] * applied to 4103 components (5.7s)
+[    6.2s] cup states (W_L w W_R, w a linear extension of P): 2
+[    6.2s] states to test: 20 (12)
+[   24.1s]   orig W1 1 2 3 4 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d2 bad 0; control True
+[   33.4s]   dual W1 1 2 3 4 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d2 bad 0; control True
+[   33.5s]   state 1/20 W1 1 2 3 4 2 1 W1              orig:H dual:H (27.4s)
+[   57.2s]   orig W1 1 2 4 3 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d2 bad 0; control True
+[   68.0s]   dual W1 1 2 4 3 2 1 W1              H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d2 bad 0; control True
+[   68.1s]   state 2/20 W1 1 2 4 3 2 1 W1              orig:H dual:H (34.6s)
+[   99.3s]   state 3/20 2 2 4 1 3 1 W1 W1              orig:acyclic dual:acyclic (31.1s)
+[  129.8s]   state 4/20 W1 1 2 1 3 4 2 W1              orig:acyclic dual:acyclic (30.6s)
+[  166.5s]   state 5/20 3 1 2 1 W1 W1 4 2              orig:acyclic dual:acyclic (36.6s)
+[  196.7s]   state 6/20 W1 2 2 4 1 3 1 W1              orig:acyclic dual:acyclic (30.2s)
+[  228.7s]   state 7/20 2 2 1 1 3 W1 W1 4              orig:acyclic dual:acyclic (32.0s)
+[  259.2s]   state 8/20 4 2 W1 W1 2 1 3 1              orig:acyclic dual:acyclic (30.5s)
+[  287.6s]   state 9/20 2 1 3 2 4 1 W1 W1              orig:acyclic dual:acyclic (28.3s)
+[  313.1s]   state 10/20 4 W1 2 2 1 W1 1 3              orig:acyclic dual:acyclic (25.6s)
+[  349.6s]   state 11/20 1 1 W1 4 W1 2 3 2              orig:acyclic dual:acyclic (36.5s)
+[  391.2s]   state 12/20 1 W1 1 2 4 2 3 W1              orig:acyclic dual:acyclic (41.6s)
+[  433.3s]   state 13/20 1 1 2 3 W1 W1 2 4              orig:acyclic dual:acyclic (42.1s)
+[  463.3s]   state 14/20 3 2 W1 1 W1 1 2 4              orig:acyclic dual:acyclic (30.0s)
+[  486.3s]   state 15/20 W1 1 1 3 4 2 2 W1              orig:acyclic dual:acyclic (23.0s)
+[  515.6s]   state 16/20 W1 3 1 4 2 1 2 W1              orig:acyclic dual:acyclic (29.3s)
+[  545.3s]   state 17/20 W1 2 1 2 3 1 4 W1              orig:acyclic dual:acyclic (29.8s)
+[  575.6s]   state 18/20 W1 4 2 2 3 1 1 W1              orig:acyclic dual:acyclic (30.2s)
+[  601.2s]   state 19/20 W1 4 1 1 2 2 3 W1              orig:acyclic dual:acyclic (25.7s)
+[  626.4s]   state 20/20 W1 4 1 2 1 3 2 W1              orig:acyclic dual:acyclic (25.2s)
+[  626.4s] RESULT original complex: {'cup': 2, 'd2 ok': 20, 'control ok': 20, 'acyclic': 18}
+[  626.4s] RESULT dual complex    : {'cup': 2, 'd2 ok': 20, 'control ok': 20, 'acyclic': 18}
+[  626.4s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/25_data/dual_D4_w1_r2_s12b6_one.json
+# watchdog: exit 0 after 642 s, peak resident memory of the process tree 1.21 GB

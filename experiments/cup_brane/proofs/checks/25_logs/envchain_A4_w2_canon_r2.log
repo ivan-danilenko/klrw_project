@@ -1,0 +1,8 @@
+# watchdog: sage -python 25_envchain.py 22_data/brane_A4_w2_canon_r2.json.gz | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 03:45:49
+[    0.1s] case ['A', 4, 2]: 640 projectives; J -> w_0 J: {0: 9, 1: 8, 2: 6, 3: 7, 4: 4, 5: 5, 6: 2, 7: 3, 8: 1, 9: 0}
+[    0.1s] (i) vertex matching a -> a' (state tau(s_a) in envelope w_0 k): defined at 640 of 640, injective True, |U| + |U'| = N always: True
+[    0.2s] brane entries: 5398
+[    8.9s] (ii) envelope entries: tau*(x) = c * (partner entry) at 2056, mismatch 0, partner missing 0 (8.7s)
+[    8.9s] (ii) the scalars are a vertex gauge (c_ab = g_b/g_a): True (0 inconsistent edges); scalar values {'-1': 1172, '1': 884}
+[    8.9s] (iii) gluing entries: {'scalar multiple': 2974, 'different': 186, 'no partner entry': 182}
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.38 GB
