@@ -344,6 +344,10 @@ def path_basis_compare(dimsK, mapsK, mapsG, F, start, hmax, log):
             basisG[(t, h1)] = [(p, uG) for (p, uK, uG) in chosen]
             if chosen and matrix(F, [uG for (_, _, uG) in chosen]).rank() < len(chosen):
                 badG.append((t, h1))
+    # [after R23c (C1)] every non-zero space must be reached (spaces that are no target would otherwise be skipped)
+    for key, n in dimsK.items():
+        if n and key not in basisK:
+            notgen.append((key[0], key[1], 0, n))
     # structure constants
     for (T, h), lst in basisK.items():
         for (s, t, hh), MK in mapsK.items():

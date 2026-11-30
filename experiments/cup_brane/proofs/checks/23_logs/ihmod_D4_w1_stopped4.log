@@ -1,0 +1,48 @@
+# watchdog: sage -python 23_ihmod.py D 4 23_data/koszulrep_D4_w1_p8388593.json --pairs inclusions --out 23_data/ihmod_D4_w1.json | mem limit 8.0 GB | timeout 7200 s | start 2026-11-29 23:27:32
+[    0.0s] D 4: 124 model components (8 with a non-small resolution); p = 8388593
+[    0.0s] KLRW types matched to components (fixed set + Ext polynomial): 124 / 124
+[    0.2s]    20 / 124 modules [0s]
+[    0.6s]    40 / 124 modules [1s]
+[    0.7s]    60 / 124 modules [1s]
+[    0.9s]    80 / 124 modules [1s]
+[    3.1s]    100 / 124 modules [3s]
+[    6.1s]    K[F|H+1|234]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[    8.8s]    K[F|H-1|234]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   13.0s]    K[F|H+2|134]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   15.6s]    K[F|H-2|134]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   19.0s]    K[F|H+3|124]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   21.6s]    K[F|H-3|124]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   21.6s]    120 / 124 modules [22s]
+[   24.2s]    K[F|H+4|123]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   26.8s]    K[F|H-4|123]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[   31.2s] IH_T(K) modules built for all 124 components; graded ranks = IP(K) for all [31s]
+[   31.2s] KLRW: 948 representation arrows (474 unordered pairs)
+[   31.3s]    100 / 2374 pairs [0s]
+[   31.8s]    200 / 2374 pairs [1s]
+[   32.2s]    300 / 2374 pairs [1s]
+[   32.7s]    400 / 2374 pairs [1s]
+[   33.7s]    500 / 2374 pairs [2s]
+[   35.7s]    600 / 2374 pairs [4s]
+[   37.7s]    700 / 2374 pairs [6s]
+[   38.2s]    800 / 2374 pairs [7s]
+[   39.1s]    900 / 2374 pairs [8s]
+[   40.7s]    1000 / 2374 pairs [9s]
+[   41.6s]    1100 / 2374 pairs [10s]
+[   43.2s]    1200 / 2374 pairs [12s]
+[   45.2s]    1300 / 2374 pairs [14s]
+[   50.2s]    1400 / 2374 pairs [19s]
+[   55.4s]    1500 / 2374 pairs [24s]
+[   62.6s]    1600 / 2374 pairs [31s]
+[   68.5s]    1700 / 2374 pairs [37s]
+[   73.9s]    1800 / 2374 pairs [43s]
+[   79.0s]    1900 / 2374 pairs [48s]
+[   84.3s]    2000 / 2374 pairs [53s]
+[   90.4s]    2100 / 2374 pairs [59s]
+[   96.8s]    2200 / 2374 pairs [66s]
+[  104.4s]    2300 / 2374 pairs [73s]
+[  128.1s] dim Hom^1_Z over the tested ordered pairs: KLRW arrows {1: 948}; other pairs {0: 1426}
+[  128.1s]    arrows with dim != 1: 0 []; non-arrow pairs with dim != 0: 0 []
+[  128.1s] graded dimensions: KLRW Koszul spaces = dim IH(K_T) shifted, for all (T, h): True
+[  128.1s] non-zero (arrow, degree) blocks: KLRW 2862, geometry 2862, common 2862
+[  128.1s]    blocks with equal rank: 2862 of 2862
+# round-4 note: stopped by me at 23:44 after 15 min CPU, 3.8 GB, in the comparison (ZZ left kernel of the large exponent matrix in 23_quivrep.solve_mult); replaced by discrete logs mod a safe prime

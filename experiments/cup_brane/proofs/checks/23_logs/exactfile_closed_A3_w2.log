@@ -1,0 +1,18 @@
+# watchdog: sage -python 23_exactfile.py 23_data/closed_A3_w2.json | mem limit 4.0 GB | timeout 3000 s | start 2026-11-29 22:41:10
+[    0.0s] 180 states; summands by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}
+[    0.2s]   state 0/180 built (0s)
+[    3.3s]   state 20/180 built (3s)
+[    6.1s]   state 40/180 built (6s)
+[    8.9s]   state 60/180 built (9s)
+[   11.6s]   state 80/180 built (12s)
+[   14.4s]   state 100/180 built (14s)
+[   17.2s]   state 120/180 built (17s)
+[   19.8s]   state 140/180 built (20s)
+[   22.2s]   state 160/180 built (22s)
+[   25.0s] Singular script written (9545 lines, 9.9 MB); running
+[   29.4s] states processed by Singular: 180 of 180
+[   29.4s] d^2 = 0 on the presented complexes at every state: True (bad 0)
+[   29.4s] exact in every homological degree h >= 1 at every state: True (non-exact states 0) []
+[   29.4s] H_0 non-zero at: {('W2 2 1 3 2 W2', 1): 1, ('W2 2 3 1 2 W2', 1): 1} (all other states: H_0 = 0)
+[   29.4s] negative control (H_7 without Phi_8) non-zero at 180 of 180 states
+# watchdog: exit 0 after 34 s, peak resident memory of the process tree 0.61 GB

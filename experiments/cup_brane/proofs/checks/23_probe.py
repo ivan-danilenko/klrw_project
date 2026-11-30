@@ -14,6 +14,8 @@ Each probe gives one type T(t) with its Ext polynomial and its envelope set (spa
 [After R23 (R8):] 21_probe.py was being edited by another agent during the 16:44 run; the exact version used is not
 recoverable.  At the R23 revision (2026-11-29) its sha256 begins 60c0d0414445b118; rerunning with that version reproduces
 the stored rows only if the probe code path (Probe.run, canon_class) was unchanged, which was not checked.
+[After R23c (R7):] the 60c0d04... version is stored nowhere (R23c checked the hashes: working tree = commit 39be485 =
+b591b800...; 49428d7 = 8c9b97ef...), so it cannot be rerun; a rerun against the committed version is still open (R23b E3).
 """
 import os
 import sys

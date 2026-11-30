@@ -5,7 +5,9 @@ of the cup, 21 Lemma 4.4(b)) in coordinates: every vector of e_T K_h e_c is stor
 differential, and its transpose is the action of the dual arrow on B^! e_c.  Copy of 23_blockrank.py (round 2; itself a
 copy of 23_dualall.py) with the block-rank part replaced by the dump.  Read by 23_quivrep.py.
 
-    sage -python 23_koszulrep.py 15_data/brane_CASE.json OUT.json [--seed S] [--p P]
+    sage -python 23_koszulrep.py 15_data/brane_CASE.json OUT.json [--seed S] [--p P] [--rel]
+
+(round 4: --rel also stores the quadratic relations R of B and the length-2 paths, for 23_ihmod.py's relation test.)
 
 The arrow / relation / recursive Koszul code is copied from 21_dual.py (main(), koszul_rec) without change of method;
 21_dual.ModP and 21_top.run are imported.  By 21 Lemma 4.4, dim e_T K_h e_c = number of degree-h generators at T of the
@@ -207,8 +209,17 @@ def main():
             continue
         dump[str(h)] = {str(T0): [[[l[0], l[1], l[2], i, int(c)] for (l, i), c in v.items()] for v in sols]
                         for T0, sols in K[h].items()}
-    json.dump({"p": p, "seed": seed, "cover": cover, "types": typed, "letters": [list(l) for ls in letters.values() for l in ls],
-               "K": dump, "ok": ok}, open(out, "w"))
+    extra = {}
+    if "--rel" in a:
+        # round 4: also the quadratic relations R(T1, T3) of B (kernel of B_1 x B_1 -> B_2), as lists of
+        # [T1, T2, i1, T2', T3, i2, c] terms: c * (letter (T1,T2,i1)) (letter (T2,T3,i2))
+        extra["R"] = {"%d,%d" % k: [[list(l1) + list(l2) + [int(c)] for (l1, l2), c in r.items()] for r in v]
+                      for k, v in Rel.items()}
+        extra["paths"] = {"%d,%d" % (T1, T3): [list(l1) + list(l2) for T2 in out_arrows[T1] if (T2, T3) in arrow
+                                               for l1 in letters[(T1, T2)] for l2 in letters[(T2, T3)]]
+                          for T1 in tl for T3 in tl if any((T2, T3) in arrow for T2 in out_arrows[T1])}
+    json.dump(dict({"p": p, "seed": seed, "cover": cover, "types": typed, "letters": [list(l) for ls in letters.values() for l in ls],
+               "K": dump, "ok": ok}, **extra), open(out, "w"), default=int)
     log("dumped Koszul spaces for h = 1..%d; total %.0fs" % (max(K), time.time() - t0))
 
 

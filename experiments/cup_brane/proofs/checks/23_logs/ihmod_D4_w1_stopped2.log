@@ -1,0 +1,6 @@
+# watchdog: sage -python 23_ihmod.py D 4 23_data/koszulrep_D4_w1_rel.json --pairs inclusions --out 23_data/ihmod_D4_w1.json | mem limit 8.0 GB | timeout 7200 s | start 2026-11-29 23:02:40
+[    0.0s] D 4: 124 model components (8 with a non-small resolution); p = 2147483629
+[    0.0s] KLRW types matched to components (fixed set + Ext polynomial): 124 / 124
+[  241.0s]    K[F|H+1|234]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[  364.9s]    K[F|H-1|234]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
+[  545.8s]    K[F|H+2|134]: H_T(Y~) Betti [1, 2, 3, 3, 2, 1] -> IH summand Betti [1, 1, 2, 2, 1, 1]
