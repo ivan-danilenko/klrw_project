@@ -1,0 +1,152 @@
+# watchdog: sage -python 21_probe.py brane22 22_data/brane_D5_w1.json.gz --probes near --near2 --seed 23 --p 134217689 --rows-from 21_data/cert_D5_w1_s23.json --missing | mem limit 8.0 GB | timeout 800 s | start 2026-11-29 16:49:34
+brane_D5_w1.json.gz: 2560 projectives, 33683 entries; degree check failures 0; Delta_q - h values {0: 2560}
+setup 7s
+extra probes at distance one: 460
+extra probes at distance two: 154
+vertex states 1408, commutation classes (probes) 1556
+probe rows loaded from 21_data/cert_D5_w1_s23.json: 1556 rows, 427 footprints
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+  validation: Vbar probe of 1 1 W1 2 3 4 5 3 2 W1 reproduces footprint and survivors of the stored V probe: True
+  validation: Vbar probe of 1 2 1 W1 2 3 4 5 3 W1 reproduces footprint and survivors of the stored V probe: True
+  validation: Vbar probe of 1 2 2 1 W1 3 4 5 3 W1 reproduces footprint and survivors of the stored V probe: True
+trace certificate: 1408 vertex states, 942 commutation classes; dim Vbar = 8
+  state 1/942 W1 W1 1 2 3 5 4 3 2 1: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 0s]
+  state 51/942 W1 1 2 4 5 2 1 W1 3 3: dim E_0 63, dim Ebar 10, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 101/942 W1 1 4 3 1 W1 2 5 3 2: dim E_0 28, dim Ebar 10, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 151/942 W1 2 3 5 2 1 W1 3 4 1: dim E_0 6, dim Ebar 6, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 201/942 W1 3 4 5 3 1 W1 2 2 1: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 1s]
+  state 251/942 1 W1 2 3 4 1 W1 2 3 5: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 301/942 1 W1 3 2 1 W1 3 5 4 2: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 351/942 1 W1 5 3 1 W1 2 4 3 2: dim E_0 6, dim Ebar 6, dim E_0/rad = rank tau = 6  [0.0s, total 1s]
+  state 401/942 1 4 1 W1 2 3 5 3 2 W1: dim E_0 20, dim Ebar 7, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 451/942 2 W1 1 4 5 3 2 1 W1 3: dim E_0 14, dim Ebar 7, dim E_0/rad = rank tau = 5  [0.0s, total 1s]
+  state 501/942 2 1 W1 4 3 2 1 W1 5 3: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 551/942 2 5 2 W1 1 3 4 3 1 W1: dim E_0 106, dim Ebar 16, dim E_0/rad = rank tau = 12  [0.0s, total 1s]
+  state 601/942 3 1 W1 2 5 W1 1 2 3 4: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 651/942 3 2 1 W1 4 5 W1 1 2 3: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 2s]
+  state 701/942 3 5 4 3 2 W1 1 1 W1 2: dim E_0 11, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 751/942 4 3 W1 1 2 2 W1 1 3 5: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 801/942 4 3 2 1 W1 5 2 W1 1 3: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 851/942 5 3 W1 1 2 2 W1 1 3 4: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 901/942 5 3 2 1 W1 4 2 W1 1 3: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+TRACE CERTIFICATE brane_D5_w1.json.gz (round 0): sum_found m^2 = dim E_0/rad at 2449 of 2560 vertices; vertices with a deficit 111 (total deficit 152); inconsistent (found > rank) 0
+  largest deficits (deficit, dim E_0/rad, found sum m^2, found summands, state): [(3, 4, 1, 1, 'W1 5 3 2 W1 1 4 3 2 1'), (2, 6, 4, 4, 'W1 3 5 3 2 W1 1 4 2 1'), (2, 6, 4, 4, 'W1 2 5 3 2 W1 1 4 3 1'), (2, 6, 4, 4, 'W1 2 4 3 2 W1 1 5 3 1'), (2, 6, 4, 4, 'W1 1 2 5 W1 1 2 3 4 3'), (2, 6, 4, 4, 'W1 1 2 5 W1 1 2 3 4 3'), (2, 6, 4, 4, 'W1 1 2 5 W1 1 2 3 4 3'), (2, 6, 4, 4, 'W1 1 2 4 W1 1 2 3 5 3'), (2, 6, 4, 4, 'W1 1 2 4 W1 1 2 3 5 3'), (2, 6, 4, 4, 'W1 1 2 4 W1 1 2 3 5 3'), (2, 6, 4, 4, 'W1 1 2 4 5 W1 1 2 3 3'), (2, 6, 4, 4, 'W1 1 2 4 5 W1 1 2 3 3')]
+round 0: 51 deficit vertex states (classes)
+  state W1 5 3 2 W1 1 4 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [3]): brane summands 8 (offsets a-h {0: 6, -1: 1, 1: 1}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 8 (offsets a-h {0: 6, -1: 1, 1: 1}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [1, 2]): brane summands 8 (offsets a-h {0: 6, -1: 1, 1: 1}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state W1 3 5 3 2 W1 1 4 2 1: dim E_0 22, dim Ebar 9, rank tau 6, classes [(1, 1, [3]), (1, 1, [2]), (1, 1, [1]), (1, 1, [2]), (1, 2, [0, 1]), (1, 2, [1, 2])], decomposition complete True 
+  state W1 2 5 3 2 W1 1 4 3 1: dim E_0 28, dim Ebar 10, rank tau 6, classes [(1, 1, [1]), (1, 1, [0]), (1, 1, [1]), (1, 1, [2]), (1, 2, [2, 3]), (1, 2, [1, 2])], decomposition complete True 
+  state W1 2 4 3 2 W1 1 5 3 1: dim E_0 28, dim Ebar 10, rank tau 6, classes [(1, 1, [1]), (1, 1, [2]), (1, 1, [0]), (1, 1, [1]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [1, 2]): brane summands 8 (offsets a-h {1: 6, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 1), (9, 10, 1), (11, 12, 1)]; offsets {1: 4} LINEAR
+  state W1 1 2 5 W1 1 2 3 4 3: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [0]), (1, 1, [1]), (1, 1, [2]), (1, 2, [2, 3]), (1, 2, [1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [1]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 16 (offsets a-h {0: 10, -1: 3, 1: 3}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state W1 1 2 4 W1 1 2 3 5 3: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [1]), (1, 1, [2]), (1, 1, [0]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [1]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state W1 1 2 4 5 W1 1 2 3 3: dim E_0 28, dim Ebar 10, rank tau 6, classes [(1, 1, [2]), (1, 1, [0]), (1, 1, [1]), (1, 1, [1]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+  state 3 4 3 2 W1 1 5 2 1 W1: dim E_0 22, dim Ebar 9, rank tau 6, classes [(1, 1, [2]), (1, 1, [1]), (1, 1, [3]), (1, 1, [2]), (1, 2, [0, 1]), (1, 2, [1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [3]): brane summands 26 (offsets a-h {-1: 18, -2: 4, 0: 4}) -> minimal [(3, 2, 1), (5, 4, 2), (7, 6, 2), (9, 8, 2), (11, 10, 2), (13, 12, 1)]; offsets {-1: 10} LINEAR
+  state 3 4 3 2 1 W1 5 2 1 W1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [2]), (1, 1, [1]), (1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 2, [0, 1])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state W1 4 5 3 2 W1 1 3 2 1: dim E_0 14, dim Ebar 7, rank tau 5, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 2, [1, 2]), (1, 2, [0, 1])], decomposition complete True 
+  state 5 4 3 2 W1 1 3 2 1 W1: dim E_0 14, dim Ebar 7, rank tau 5, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [0, 1]), (1, 2, [1, 2]), (1, 2, [1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [3]): brane summands 26 (offsets a-h {-1: 18, -2: 4, 0: 4}) -> minimal [(3, 2, 1), (5, 4, 2), (7, 6, 2), (9, 8, 2), (11, 10, 2), (13, 12, 1)]; offsets {-1: 10} LINEAR
+  state 4 3 2 W1 1 3 2 1 W1 5: dim E_0 14, dim Ebar 7, rank tau 5, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 2, [1, 2]), (1, 2, [0, 1])], decomposition complete True 
+  state W1 4 5 3 2 1 W1 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state W1 4 3 2 W1 1 5 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 4 3 2 1 W1 3 2 1 W1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state 4 3 2 W1 1 5 3 2 1 W1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 3 2 1 W1 3 2 1 W1 5: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state W1 3 5 3 2 1 W1 4 2 1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [2]), (1, 1, [1]), (1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 2, [0, 1])], decomposition complete True 
+  state W1 3 4 3 2 1 W1 5 2 1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [3]), (1, 1, [2]), (1, 1, [1]), (1, 1, [2]), (1, 2, [0, 1]), (1, 2, [1, 2])], decomposition complete True 
+  state W1 2 5 3 2 1 W1 4 3 1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [2]), (1, 1, [1]), (1, 1, [0]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+  state W1 2 4 3 2 1 W1 5 3 1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [0]), (1, 1, [1]), (1, 1, [2]), (1, 2, [2, 3]), (1, 2, [1, 2])], decomposition complete True 
+  state 3 5 3 2 1 W1 4 2 1 W1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [3]), (1, 1, [2]), (1, 1, [2]), (1, 2, [0, 1]), (1, 2, [1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state 2 5 3 2 1 W1 4 3 1 W1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [1]), (1, 1, [2]), (1, 1, [0]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [1, 2]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state 2 4 3 2 1 W1 5 3 1 W1: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [1]), (1, 1, [0]), (1, 1, [2]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [1, 2]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state W1 3 5 2 W1 1 3 4 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state W1 2 5 3 W1 1 2 4 3 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [1]), (1, 2, [2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state W1 2 4 3 W1 1 2 5 3 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [1]), (1, 2, [2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state W1 1 2 4 5 3 W1 1 2 3: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [0]), (1, 1, [1]), (1, 2, [1, 2]), (1, 4, [1, 2, 3])], decomposition complete True 
+  state W1 1 2 3 W1 1 2 3 5 4: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [1]), (1, 1, [0]), (1, 2, [1, 2]), (1, 4, [1, 2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [1]): brane summands 4 (offsets a-h {0: 4}) -> minimal [(5, 5, 1), (7, 7, 1), (9, 9, 1), (11, 11, 1)]; offsets {0: 4} LINEAR
+  state 5 W1 1 2 3 W1 1 2 3 4: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [1]), (1, 1, [0]), (1, 2, [1, 2]), (1, 4, [1, 2, 3])], decomposition complete True 
+  state 5 3 2 W1 1 4 3 2 1 W1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 3 2 W1 1 3 2 W1 1 4: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 3 2 1 W1 3 2 1 W1 4: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 W1 1 2 3 W1 1 2 3 5: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [0]), (1, 1, [1]), (1, 2, [1, 2]), (1, 4, [1, 2, 3])], decomposition complete True 
+  state 4 3 2 W1 1 3 2 W1 1 5: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 3 5 3 2 1 W1 4 2 W1 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 2, [1, 2]), (1, 2, [2, 3]), (1, 2, [0, 1]), (1, 2, [1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [2, 3]): brane summands 3 (offsets a-h {0: 3}) -> minimal [(6, 6, 1), (8, 8, 1), (10, 10, 1)]; offsets {0: 3} LINEAR
+  state 3 4 3 2 1 W1 5 2 W1 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 2, [1, 2]), (1, 2, [0, 1]), (1, 2, [1, 2]), (1, 2, [2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [2, 3]): brane summands 3 (offsets a-h {0: 3}) -> minimal [(6, 6, 1), (8, 8, 1), (10, 10, 1)]; offsets {0: 3} LINEAR
+  state 3 4 2 W1 1 3 5 2 1 W1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 4 3 2 1 W1 3 2 W1 1: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [2, 3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [2, 3]): brane summands 3 (offsets a-h {0: 3}) -> minimal [(6, 6, 1), (8, 8, 1), (10, 10, 1)]; offsets {0: 3} LINEAR
+  state 5 3 2 W1 1 4 2 W1 1 3: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [2, 3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 3 2 1 W1 4 2 1 W1 3: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [1, 2]), (1, 2, [2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 3 2 1 W1 3 2 W1 1 4: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [1, 2]), (1, 2, [2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 3 2 W1 1 5 2 W1 1 3: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [1, 2]), (1, 2, [2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 3 2 1 W1 5 2 1 W1 3: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [2, 3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 3 2 1 W1 3 2 W1 1 5: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [2, 3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 3 5 4 3 2 1 W1 2 1 W1: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [1, 2]), (1, 2, [2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 2 in Vbar degrees [1, 2]): brane summands 3 (offsets a-h {0: 3}) -> minimal [(6, 6, 1), (8, 8, 1), (10, 10, 1)]; offsets {0: 3} LINEAR
+  state 2 5 3 2 1 W1 4 3 W1 1: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [1, 2]), (1, 2, [0, 1]), (1, 4, [1, 2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 4 in Vbar degrees [1, 2, 3]): brane summands 3 (offsets a-h {0: 3}) -> minimal [(6, 6, 1), (8, 8, 1), (10, 10, 1)]; offsets {0: 3} LINEAR
+  state 2 4 3 2 1 W1 5 3 W1 1: dim E_0 3, dim Ebar 3, rank tau 3, classes [(1, 2, [1, 2]), (1, 2, [0, 1]), (1, 4, [1, 2, 3])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 4 in Vbar degrees [1, 2, 3]): brane summands 3 (offsets a-h {0: 3}) -> minimal [(6, 6, 1), (8, 8, 1), (10, 10, 1)]; offsets {0: 3} LINEAR
+  state 5 3 2 1 W1 4 2 W1 1 3: dim E_0 2, dim Ebar 2, rank tau 2, classes [(1, 4, [0, 1, 2]), (1, 4, [1, 2, 3])], decomposition complete True 
+  state 4 3 2 1 W1 5 2 W1 1 3: dim E_0 2, dim Ebar 2, rank tau 2, classes [(1, 4, [0, 1, 2]), (1, 4, [1, 2, 3])], decomposition complete True 
+  state 3 5 4 3 2 1 W1 2 W1 1: dim E_0 2, dim Ebar 2, rank tau 2, classes [(1, 4, [1, 2, 3]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 4 in Vbar degrees [1, 2, 3]): brane summands 2 (offsets a-h {0: 2}) -> minimal [(7, 7, 1), (9, 9, 1)]; offsets {0: 2} LINEAR
+round 0: 22 new types
+trace certificate: 1408 vertex states, 942 commutation classes; dim Vbar = 8
+  state 1/942 W1 W1 1 2 3 5 4 3 2 1: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 0s]
+  state 51/942 W1 1 2 4 5 2 1 W1 3 3: dim E_0 63, dim Ebar 10, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 101/942 W1 1 4 3 1 W1 2 5 3 2: dim E_0 28, dim Ebar 10, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 151/942 W1 2 3 5 2 1 W1 3 4 1: dim E_0 6, dim Ebar 6, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 201/942 W1 3 4 5 3 1 W1 2 2 1: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 1s]
+  state 251/942 1 W1 2 3 4 1 W1 2 3 5: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 301/942 1 W1 3 2 1 W1 3 5 4 2: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 351/942 1 W1 5 3 1 W1 2 4 3 2: dim E_0 6, dim Ebar 6, dim E_0/rad = rank tau = 6  [0.0s, total 1s]
+  state 401/942 1 4 1 W1 2 3 5 3 2 W1: dim E_0 20, dim Ebar 7, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 451/942 2 W1 1 4 5 3 2 1 W1 3: dim E_0 14, dim Ebar 7, dim E_0/rad = rank tau = 5  [0.0s, total 1s]
+  state 501/942 2 1 W1 4 3 2 1 W1 5 3: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 551/942 2 5 2 W1 1 3 4 3 1 W1: dim E_0 106, dim Ebar 16, dim E_0/rad = rank tau = 12  [0.0s, total 1s]
+  state 601/942 3 1 W1 2 5 W1 1 2 3 4: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 1s]
+  state 651/942 3 2 1 W1 4 5 W1 1 2 3: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 2s]
+  state 701/942 3 5 4 3 2 W1 1 1 W1 2: dim E_0 11, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 751/942 4 3 W1 1 2 2 W1 1 3 5: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 801/942 4 3 2 1 W1 5 2 W1 1 3: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 851/942 5 3 W1 1 2 2 W1 1 3 4: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 901/942 5 3 2 1 W1 4 2 W1 1 3: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+TRACE CERTIFICATE brane_D5_w1.json.gz (round 1): sum_found m^2 = dim E_0/rad at 2560 of 2560 vertices; vertices with a deficit 0 (total deficit 0); inconsistent (found > rank) 0
+SUMMARY brane_D5_w1.json.gz (all types): 449 types (0 non-linear), brane summands 7390, minimal model 2854 summands; by h from 0: [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]; palindromic True
+  Ext polynomials t^h0 [(h - h0, mult)] : count
+     t^0 [(0, 1), (2, 1), (4, 1), (6, 1), (8, 2), (10, 1), (12, 1), (14, 1), (16, 1)] : 1
+     t^1 [(0, 1), (2, 1), (4, 1), (6, 2), (8, 2), (10, 1), (12, 1), (14, 1)] : 10
+     t^1 [(0, 1), (2, 2), (4, 3), (6, 4), (8, 4), (10, 3), (12, 2), (14, 1)] : 2
+     t^2 [(0, 1), (2, 1), (4, 1), (6, 2), (8, 1), (10, 1), (12, 1)] : 1
+     t^2 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 2), (10, 1), (12, 1)] : 40
+     t^2 [(0, 1), (2, 3), (4, 4), (6, 4), (8, 4), (10, 3), (12, 1)] : 10
+     t^3 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 1), (10, 1)] : 10
+     t^3 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 2), (10, 1)] : 80
+     t^3 [(0, 1), (2, 3), (4, 4), (6, 4), (8, 3), (10, 1)] : 1
+     t^4 [(0, 1), (2, 1), (4, 1), (6, 1), (8, 1)] : 32
+     t^4 [(0, 1), (2, 1), (4, 2), (6, 1), (8, 1)] : 1
+     t^4 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 1)] : 40
+     t^5 [(0, 1), (2, 1), (4, 1), (6, 1)] : 80
+     t^5 [(0, 1), (2, 2), (4, 2), (6, 1)] : 10
+     t^6 [(0, 1), (2, 1), (4, 1)] : 80
+     t^6 [(0, 1), (2, 2), (4, 1)] : 1
+     t^7 [(0, 1), (2, 1)] : 40
+     t^8 [(0, 1)] : 10
+MISSING TYPES brane_D5_w1.json.gz: 22 new types found, 0 of them non-linear; their summands in the brane 152, in the minimal model 92
+total 106s
+# watchdog: exit 0 after 110 s, peak resident memory of the process tree 0.46 GB

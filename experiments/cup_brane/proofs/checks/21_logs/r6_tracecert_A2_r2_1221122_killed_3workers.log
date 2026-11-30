@@ -1,0 +1,12 @@
+# watchdog: sage -python 21_probe.py env A 2 2 1221122 --vbar --rows-from 21_data/r6_vbar_A2_r2_1221122.json --summary --tracecert --missing --missing-json 21_data/r6_missing_A2_r2_1221122.json --workers 3 | mem limit 12.0 GB | timeout 1800 s | start 2026-11-29 18:50:38
+word 1221122 (A2, red 2): 128 vertices, 681 components, non-divisible 0; Delta_q - h values {0: 5, -3: 15, -1: 10, -4: 21, -6: 15, -7: 12, -2: 12, -5: 21, -8: 10, -9: 5, 1: 1, -10: 1}
+setup 1s
+vertex states 54, commutation classes (probes) 26
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+probes computed in Vbar (dim 144, top degree N0 = 9), degree window bounded by its support
+probe rows loaded from 21_data/r6_vbar_A2_r2_1221122.json: 26 rows, 8 footprints
+SUMMARY env_A2_2_1221122: 8 types (0 non-linear), brane summands 5760, minimal model 0 summands; by h from None: []; palindromic True
+  Ext polynomials t^h0 [(h - h0, mult)] : count
+trace certificate: 54 vertex states, 26 commutation classes; dim Vbar = 144
+  state 1/26 1 W2 2 2 1 1 2 2: spanning elements 1836, dim Ebar 1175, dim E_0/rad = rank tau = 404  [22.9s, total 23s]
+# watchdog: KILLED: resident memory 12.35 GB > 12.0 GB after 45 s, peak resident memory of the process tree 12.35 GB

@@ -1,0 +1,34 @@
+# watchdog: sage -python 21_probe.py env A 2 2 1221122 --vbar --rows-from 21_data/r6_vbar_A2_r2_1221122.json --summary --tracecert --missing --missing-json 21_data/r6_missing_A2_r2_1221122.json --workers 1 | mem limit 12.0 GB | timeout 2400 s | start 2026-11-29 18:56:06
+word 1221122 (A2, red 2): 128 vertices, 681 components, non-divisible 0; Delta_q - h values {0: 5, -3: 15, -1: 10, -4: 21, -6: 15, -7: 12, -2: 12, -5: 21, -8: 10, -9: 5, 1: 1, -10: 1}
+setup 1s
+vertex states 54, commutation classes (probes) 26
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+probes computed in Vbar (dim 144, top degree N0 = 9), degree window bounded by its support
+probe rows loaded from 21_data/r6_vbar_A2_r2_1221122.json: 26 rows, 8 footprints
+SUMMARY env_A2_2_1221122: 8 types (0 non-linear), brane summands 5760, minimal model 0 summands; by h from None: []; palindromic True
+  Ext polynomials t^h0 [(h - h0, mult)] : count
+trace certificate: 54 vertex states, 26 commutation classes; dim Vbar = 144
+  state 1/26 1 W2 2 2 1 1 2 2: spanning elements 1836, dim Ebar 1175, dim E_0/rad = rank tau = 404  [18.4s, total 18s]
+  state 2/26 1 1 W2 2 2 1 2 2: spanning elements 2722, dim Ebar 1939, dim E_0/rad = rank tau = 1120  [39.7s, total 58s]
+  state 3/26 1 1 1 W2 2 2 2 2: spanning elements 3248, dim Ebar 3248, dim E_0/rad = rank tau = 3248  [58.9s, total 117s]
+  state 4/26 1 1 2 1 W2 2 2 2: spanning elements 2722, dim Ebar 2118, dim E_0/rad = rank tau = 1156  [36.8s, total 154s]
+  state 23/26 2 2 1 2 2 1 W2 1: spanning elements 2722, dim Ebar 1939, dim E_0/rad = rank tau = 1120  [34.7s, total 387s]
+  state 25/26 2 2 2 1 W2 2 1 1: spanning elements 2722, dim Ebar 2118, dim E_0/rad = rank tau = 1156  [35.9s, total 433s]
+  state 26/26 2 2 2 2 1 W2 1 1: spanning elements 3248, dim Ebar 3248, dim E_0/rad = rank tau = 3248  [63.4s, total 496s]
+TRACE CERTIFICATE env_A2_2_1221122: sum_found m^2 = dim E_0/rad at 56 of 128 vertices; vertices with a deficit 72 (total deficit 4128); inconsistent (found > rank) 0
+  largest deficits (deficit, dim E_0/rad, found sum m^2, found summands, state): [(272, 474, 202, 40, '2 2 W2 1 2 2 1 1'), (272, 474, 202, 40, '2 2 1 W2 2 2 1 1'), (272, 404, 132, 24, 'W2 1 2 2 1 1 2 2'), (272, 404, 132, 24, '1 W2 2 2 1 1 2 2'), (132, 1156, 1024, 84, '2 2 2 W2 1 2 1 1'), (132, 1156, 1024, 84, '2 2 2 W2 1 2 1 1'), (132, 1156, 1024, 84, '2 2 2 1 W2 2 1 1'), (132, 1156, 1024, 84, '2 2 2 1 W2 2 1 1'), (132, 1120, 988, 72, '1 W2 1 2 2 1 2 2'), (132, 1120, 988, 72, '1 W2 1 2 2 1 2 2'), (132, 1120, 988, 72, '1 1 W2 2 2 1 2 2'), (132, 1120, 988, 72, '1 1 W2 2 2 1 2 2')]
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+  validation: Vbar probe of 1 1 1 W2 2 2 2 2 reproduces footprint and survivors of the stored V probe: True
+  validation: Vbar probe of 1 1 2 1 W2 2 2 2 reproduces footprint and survivors of the stored V probe: True
+  validation: Vbar probe of 1 1 2 2 1 W2 2 2 reproduces footprint and survivors of the stored V probe: True
+trace certificate: 54 vertex states, 26 commutation classes; dim Vbar = 144
+  state 1/26 1 W2 2 2 1 1 2 2: spanning elements 1836, dim Ebar 1175, dim E_0/rad = rank tau = 404  [15.8s, total 16s]
+  state 2/26 1 1 W2 2 2 1 2 2: spanning elements 2722, dim Ebar 1939, dim E_0/rad = rank tau = 1120  [34.0s, total 50s]
+  state 3/26 1 1 1 W2 2 2 2 2: spanning elements 3248, dim Ebar 3248, dim E_0/rad = rank tau = 3248  [53.7s, total 104s]
+  state 4/26 1 1 2 1 W2 2 2 2: spanning elements 2722, dim Ebar 2118, dim E_0/rad = rank tau = 1156  [35.0s, total 139s]
+  state 23/26 2 2 1 2 2 1 W2 1: spanning elements 2722, dim Ebar 1939, dim E_0/rad = rank tau = 1120  [34.8s, total 353s]
+  state 25/26 2 2 2 1 W2 2 1 1: spanning elements 2722, dim Ebar 2118, dim E_0/rad = rank tau = 1156  [35.3s, total 398s]
+  state 26/26 2 2 2 2 1 W2 1 1: spanning elements 3248, dim Ebar 3248, dim E_0/rad = rank tau = 3248  [57.4s, total 455s]
+TRACE CERTIFICATE env_A2_2_1221122 (start): sum_found m^2 = dim E_0/rad at 56 of 128 vertices; vertices with a deficit 72 (total deficit 4128); inconsistent (found > rank) 0
+  largest deficits (deficit, dim E_0/rad, found sum m^2, found summands, state): [(272, 474, 202, 40, '2 2 W2 1 2 2 1 1'), (272, 474, 202, 40, '2 2 1 W2 2 2 1 1'), (272, 404, 132, 24, 'W2 1 2 2 1 1 2 2'), (272, 404, 132, 24, '1 W2 2 2 1 1 2 2'), (132, 1156, 1024, 84, '2 2 2 W2 1 2 1 1'), (132, 1156, 1024, 84, '2 2 2 W2 1 2 1 1'), (132, 1156, 1024, 84, '2 2 2 1 W2 2 1 1'), (132, 1156, 1024, 84, '2 2 2 1 W2 2 1 1'), (132, 1120, 988, 72, '1 W2 1 2 2 1 2 2'), (132, 1120, 988, 72, '1 W2 1 2 2 1 2 2'), (132, 1120, 988, 72, '1 1 W2 2 2 1 2 2'), (132, 1120, 988, 72, '1 1 W2 2 2 1 2 2')]
+# stopped by the author after ~8 min in ebar_blocks at the first deficit state (2 2 W2 1 2 2 1 1, dim E_0/rad 474; 144-dim Vbar, Sage generic matrices for p > 2^26): not cheap, task 4 left undecided

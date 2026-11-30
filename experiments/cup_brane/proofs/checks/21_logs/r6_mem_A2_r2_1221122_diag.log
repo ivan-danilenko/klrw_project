@@ -1,0 +1,10 @@
+# watchdog: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/mem1221.py | mem limit 8.0 GB | timeout 500 s | start 2026-11-29 18:54:10
+word 1221122 (A2, red 2): 128 vertices, 681 components, non-divisible 0; Delta_q - h values {0: 5, -3: 15, -1: 10, -4: 21, -6: 15, -7: 12, -2: 12, -5: 21, -8: 10, -9: 5, 1: 1, -10: 1}
+setup, maxrss GB 0.296452096
+1 W2 2 2 1 1 2 2 spanning elements 1836 0.0s maxrss 0.296452096
+  ebar_mats done 13.2s maxrss 0.36
+  trace_rank 404 1175 9.8s maxrss 2.75
+1 1 1 W2 2 2 2 2 spanning elements 3248 0.0s maxrss 2.747039744
+  ebar_mats done 3.8s maxrss 2.75
+  trace_rank 3248 3248 59.0s maxrss 6.59
+# watchdog: exit 0 after 91 s, peak resident memory of the process tree 6.14 GB

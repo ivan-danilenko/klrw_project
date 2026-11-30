@@ -1,0 +1,17 @@
+# watchdog: sage -python 21_probe.py env A 7 4 minuscule --hmax 4 --only 0:0 | mem limit 12.0 GB | timeout 2400 s | start 2026-11-29 17:51:49
+truncated cube: 2517 vertices with h <= 4
+  differential: 200 of 2517 vertices [61s]
+  differential: 400 of 2517 vertices [91s]
+  differential: 600 of 2517 vertices [107s]
+  differential: 800 of 2517 vertices [118s]
+  differential: 1000 of 2517 vertices [138s]
+  differential: 1200 of 2517 vertices [157s]
+  differential: 1400 of 2517 vertices [165s]
+  differential: 1600 of 2517 vertices [178s]
+  differential: 1800 of 2517 vertices [187s]
+  differential: 2000 of 2517 vertices [193s]
+  differential: 2200 of 2517 vertices [197s]
+  differential: 2400 of 2517 vertices [199s]
+word 4321543265437654 (A7, red 4): 2517 vertices, 14119 components, non-divisible 0; Delta_q - h values {0: 2517}
+setup 202s
+# stopped by the author after the setup (the probe list was not needed: --only 0:0; canon_class on 17-strand states is slow)

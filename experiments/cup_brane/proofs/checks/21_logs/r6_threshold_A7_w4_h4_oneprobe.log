@@ -1,0 +1,20 @@
+# watchdog: sage -python 21_probe.py env A 7 4 minuscule --hmax 4 --probe-hmax 0 --probe-verts 12,15,16 --vbar --json 21_data/r6_threshold_A7_w4_h4_oneprobe.json | mem limit 12.0 GB | timeout 1800 s | start 2026-11-29 18:00:43
+truncated cube: 2517 vertices with h <= 4
+  differential: 200 of 2517 vertices [62s]
+  differential: 400 of 2517 vertices [92s]
+  differential: 600 of 2517 vertices [107s]
+  differential: 800 of 2517 vertices [117s]
+  differential: 1000 of 2517 vertices [137s]
+  differential: 1200 of 2517 vertices [155s]
+  differential: 1400 of 2517 vertices [162s]
+  differential: 1600 of 2517 vertices [174s]
+  differential: 1800 of 2517 vertices [182s]
+  differential: 2000 of 2517 vertices [187s]
+  differential: 2200 of 2517 vertices [191s]
+  differential: 2400 of 2517 vertices [192s]
+word 4321543265437654 (A7, red 4): 2517 vertices, 14119 components, non-divisible 0; Delta_q - h values {0: 2517}
+setup 195s
+vertex states 2517, commutation classes (probes) 1
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+probes computed in Vbar (dim 3456, top degree N0 = 14), degree window bounded by its support
+# watchdog: KILLED: timeout 1800 s after 1800 s, peak resident memory of the process tree 2.74 GB

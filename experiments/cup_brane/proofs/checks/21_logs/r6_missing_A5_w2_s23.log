@@ -1,0 +1,140 @@
+# watchdog: sage -python 21_probe.py brane22 22_data/brane_A5_w2.json.gz --probes near --near2 --seed 23 --p 134217689 --vbcheck 30 --rows-from 21_data/cert_A5_w2_s23.json --missing --missing-json 21_data/r6_missing_A5_w2_s23.json --lamrank --workers 5 | mem limit 12.0 GB | timeout 7200 s | start 2026-11-29 16:44:46
+brane_A5_w2.json.gz: 3840 projectives, 56629 entries; degree check failures 0; Delta_q - h values {0: 3840}
+setup 11s
+extra probes at distance one: 744
+extra probes at distance two: 196
+vertex states 2272, commutation classes (probes) 2184
+  Vbar self-check: 30 random (element, polynomial) pairs; reduce(f.x) != reduce(f).x: 0; Lambda-linearity failures: 0
+probe rows loaded from 21_data/cert_A5_w2_s23.json: 2184 rows, 557 footprints
+Lambda-rank certificate: 557 types; E_0 dims at the chosen probes: max 106, total 4179
+  type 1/557 (probe 3 1 2 W2 2 4 3 5 4 W4, dim E_0 2): graded Lambda-rank {0: 1, 1: 2, 2: 1, 3: 0}  [0.0s, total 0s]
+  type 51/557 (probe 4 3 2 W2 1 3 W4 4 5 2, dim E_0 2): graded Lambda-rank {0: 1, 1: 2, 2: 1, 3: 0}  [0.0s, total 0s]
+  type 101/557 (probe W2 2 3 2 4 5 4 W4 3 1, dim E_0 4): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 151/557 (probe W2 1 3 W4 4 5 4 2 3 2, dim E_0 4): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 201/557 (probe W2 4 5 W4 4 3 3 2 1 2, dim E_0 20): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 251/557 (probe 3 4 2 3 1 2 W2 4 W4 5, dim E_0 4): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 301/557 (probe 4 3 2 W2 2 3 W4 4 5 1, dim E_0 2): graded Lambda-rank {0: 1, 1: 2, 2: 1, 3: 0}  [0.0s, total 0s]
+  type 351/557 (probe 5 4 3 W2 2 1 2 W4 4 3, dim E_0 2): graded Lambda-rank {0: 1, 1: 2, 2: 1, 3: 0}  [0.0s, total 0s]
+  type 401/557 (probe 3 W2 2 1 2 4 5 4 W4 3, dim E_0 4): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 451/557 (probe W2 3 4 3 5 W4 4 2 2 1, dim E_0 19): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 501/557 (probe 5 4 3 2 W2 1 W4 4 3 2, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+  type 551/557 (probe W2 2 1 3 2 4 3 5 W4 4, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+LAMBDA-RANK CERTIFICATE brane_A5_w2.json.gz: dim Vbar_v = 8; sum_found mult * rank = dim Vbar_v at 3827 of 3840 vertices; deficits at 13 (total 16); inconsistent 0; types with an undecided degree 0
+  largest deficits: [(2, '5 4 3 W2 2 W4 4 3 2 1'), (2, '5 4 3 W2 2 4 W4 3 2 1'), (2, '5 4 3 2 W2 4 W4 3 2 1'), (1, 'W2 5 W4 4 3 4 2 3 1 2'), (1, 'W2 4 W4 4 5 3 2 3 1 2'), (1, 'W2 4 5 4 W4 3 2 3 1 2'), (1, '5 4 3 W2 2 1 4 W4 3 2'), (1, '5 4 3 W2 2 1 4 W4 3 2'), (1, '4 5 3 4 3 W2 2 1 2 W4'), (1, '4 5 3 4 2 3 2 W2 1 W4'), (1, '4 3 W2 2 W4 4 5 3 2 1'), (1, '4 3 W2 2 5 4 W4 3 2 1')]
+  Lambda-ranks of the types: {1: 56, 2: 176, 4: 201, 8: 124}
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+  validation: Vbar probe of 1 2 W2 2 3 4 W4 5 4 3 reproduces footprint and survivors of the stored V probe: True
+  validation: Vbar probe of 1 2 W2 2 3 5 4 W4 4 3 reproduces footprint and survivors of the stored V probe: True
+  validation: Vbar probe of 1 2 W2 2 3 5 W4 4 4 3 reproduces footprint and survivors of the stored V probe: True
+trace certificate: 2272 vertex states, 1244 commutation classes; dim Vbar = 8
+  state 1/1244 W2 W4 4 5 3 4 2 3 1 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 0s]
+  state 51/1244 W2 1 4 W4 4 5 3 2 3 2: dim E_0 22, dim Ebar 9, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 101/1244 W2 2 1 3 4 3 W4 4 5 2: dim E_0 3, dim Ebar 3, dim E_0/rad = rank tau = 3  [0.0s, total 0s]
+  state 151/1244 W2 2 3 2 4 5 W4 4 3 1: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 1s]
+  state 201/1244 W2 3 2 4 3 W4 4 5 1 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 251/1244 1 W2 2 2 5 4 W4 3 4 3: dim E_0 28, dim Ebar 10, dim E_0/rad = rank tau = 6  [0.0s, total 1s]
+  state 301/1244 1 2 W2 2 4 3 W4 4 5 3: dim E_0 6, dim Ebar 6, dim E_0/rad = rank tau = 6  [0.0s, total 1s]
+  state 351/1244 1 2 W2 5 W4 4 3 4 2 3: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 401/1244 2 W2 1 3 5 4 W4 3 4 2: dim E_0 3, dim Ebar 3, dim E_0/rad = rank tau = 3  [0.0s, total 1s]
+  state 451/1244 2 W2 3 2 4 3 4 W4 5 1: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 501/1244 2 1 2 W2 3 3 4 W4 5 4: dim E_0 20, dim Ebar 7, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 551/1244 2 3 2 W2 1 4 3 4 W4 5: dim E_0 14, dim Ebar 7, dim E_0/rad = rank tau = 5  [0.0s, total 2s]
+  state 601/1244 3 W2 2 4 3 5 4 W4 2 1: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 2s]
+  state 651/1244 3 1 2 W2 4 3 5 W4 4 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 2s]
+  state 701/1244 3 2 W2 2 4 3 5 4 W4 1: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 751/1244 3 3 1 W2 2 2 4 5 4 W4: dim E_0 106, dim Ebar 16, dim E_0/rad = rank tau = 12  [0.0s, total 2s]
+  state 801/1244 4 W2 2 3 4 W4 5 3 2 1: dim E_0 12, dim Ebar 5, dim E_0/rad = rank tau = 3  [0.0s, total 2s]
+  state 851/1244 4 2 W2 3 5 4 W4 3 2 1: dim E_0 3, dim Ebar 3, dim E_0/rad = rank tau = 3  [0.0s, total 2s]
+  state 901/1244 4 3 W2 2 2 W4 4 5 3 1: dim E_0 10, dim Ebar 5, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 951/1244 4 3 2 W2 1 2 4 W4 5 3: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 3s]
+  state 1001/1244 4 5 3 2 2 W2 1 3 4 W4: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 3s]
+  state 1051/1244 5 2 W2 3 4 2 4 W4 3 1: dim E_0 10, dim Ebar 5, dim E_0/rad = rank tau = 2  [0.0s, total 3s]
+  state 1101/1244 5 3 2 W2 4 2 W4 4 3 1: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 3s]
+  state 1151/1244 5 4 1 W2 2 3 2 3 4 W4: dim E_0 12, dim Ebar 5, dim E_0/rad = rank tau = 3  [0.0s, total 3s]
+  state 1201/1244 5 4 3 W2 2 1 2 3 W4 4: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 3s]
+TRACE CERTIFICATE brane_A5_w2.json.gz (round 0): sum_found m^2 = dim E_0/rad at 3827 of 3840 vertices; vertices with a deficit 13 (total deficit 16); inconsistent (found > rank) 0
+  largest deficits (deficit, dim E_0/rad, found sum m^2, found summands, state): [(2, 5, 3, 3, '5 4 3 W2 2 4 W4 3 2 1'), (2, 4, 2, 2, '5 4 3 W2 2 W4 4 3 2 1'), (2, 4, 2, 2, '5 4 3 2 W2 4 W4 3 2 1'), (1, 6, 5, 5, 'W2 4 W4 4 5 3 2 3 1 2'), (1, 6, 5, 5, 'W2 4 5 4 W4 3 2 3 1 2'), (1, 6, 5, 5, '4 5 3 4 3 W2 2 1 2 W4'), (1, 4, 3, 3, 'W2 5 W4 4 3 4 2 3 1 2'), (1, 4, 3, 3, '5 4 3 W2 2 1 4 W4 3 2'), (1, 4, 3, 3, '5 4 3 W2 2 1 4 W4 3 2'), (1, 4, 3, 3, '4 5 3 4 2 3 2 W2 1 W4'), (1, 4, 3, 3, '4 3 W2 2 W4 4 5 3 2 1'), (1, 4, 3, 3, '4 3 W2 2 5 4 W4 3 2 1')]
+round 0: 11 deficit vertex states (classes)
+  state 5 4 3 W2 2 4 W4 3 2 1: dim E_0 14, dim Ebar 7, rank tau 5, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [0, 1]), (1, 2, [1, 2]), (1, 2, [1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 10 (offsets a-h {1: 8, 0: 1, 2: 1}) -> minimal [(5, 6, 1), (7, 8, 2), (9, 10, 2), (11, 12, 1)]; offsets {1: 6} LINEAR
+  state 5 4 3 W2 2 W4 4 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [3]): brane summands 2 (offsets a-h {0: 2}) -> minimal [(7, 7, 1), (9, 9, 1)]; offsets {0: 2} LINEAR
+  state 5 4 3 2 W2 4 W4 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [2]): brane summands 2 (offsets a-h {0: 2}) -> minimal [(7, 7, 1), (9, 9, 1)]; offsets {0: 2} LINEAR
+  state W2 4 W4 4 5 3 2 3 1 2: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [2]), (1, 1, [2]), (1, 1, [3]), (1, 1, [1]), (1, 2, [1, 2]), (1, 2, [0, 1])], decomposition complete True 
+    NEW TYPE from block (mult 1 at s, image dim 1 in Vbar degrees [3]): brane summands 2 (offsets a-h {0: 2}) -> minimal [(7, 7, 1), (9, 9, 1)]; offsets {0: 2} LINEAR
+  state W2 4 5 4 W4 3 2 3 1 2: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [1]), (1, 1, [3]), (1, 1, [2]), (1, 1, [2]), (1, 2, [1, 2]), (1, 2, [0, 1])], decomposition complete True 
+  state 4 5 3 4 3 W2 2 1 2 W4: dim E_0 6, dim Ebar 6, rank tau 6, classes [(1, 1, [3]), (1, 1, [2]), (1, 1, [2]), (1, 1, [1]), (1, 2, [0, 1]), (1, 2, [1, 2])], decomposition complete True 
+  state W2 5 W4 4 3 4 2 3 1 2: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 5 4 3 W2 2 1 4 W4 3 2: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 5 3 4 2 3 2 W2 1 W4: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 3 W2 2 W4 4 5 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [3]), (1, 1, [2]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+  state 4 3 W2 2 5 4 W4 3 2 1: dim E_0 4, dim Ebar 4, rank tau 4, classes [(1, 1, [2]), (1, 1, [3]), (1, 2, [1, 2]), (1, 4, [0, 1, 2])], decomposition complete True 
+round 0: 4 new types
+trace certificate: 2272 vertex states, 1244 commutation classes; dim Vbar = 8
+  state 1/1244 W2 W4 4 5 3 4 2 3 1 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 0s]
+  state 51/1244 W2 1 4 W4 4 5 3 2 3 2: dim E_0 22, dim Ebar 9, dim E_0/rad = rank tau = 6  [0.0s, total 0s]
+  state 101/1244 W2 2 1 3 4 3 W4 4 5 2: dim E_0 3, dim Ebar 3, dim E_0/rad = rank tau = 3  [0.0s, total 0s]
+  state 151/1244 W2 2 3 2 4 5 W4 4 3 1: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 0s]
+  state 201/1244 W2 3 2 4 3 W4 4 5 1 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 251/1244 1 W2 2 2 5 4 W4 3 4 3: dim E_0 28, dim Ebar 10, dim E_0/rad = rank tau = 6  [0.0s, total 1s]
+  state 301/1244 1 2 W2 2 4 3 W4 4 5 3: dim E_0 6, dim Ebar 6, dim E_0/rad = rank tau = 6  [0.0s, total 1s]
+  state 351/1244 1 2 W2 5 W4 4 3 4 2 3: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 401/1244 2 W2 1 3 5 4 W4 3 4 2: dim E_0 3, dim Ebar 3, dim E_0/rad = rank tau = 3  [0.0s, total 1s]
+  state 451/1244 2 W2 3 2 4 3 4 W4 5 1: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 501/1244 2 1 2 W2 3 3 4 W4 5 4: dim E_0 20, dim Ebar 7, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 551/1244 2 3 2 W2 1 4 3 4 W4 5: dim E_0 14, dim Ebar 7, dim E_0/rad = rank tau = 5  [0.0s, total 1s]
+  state 601/1244 3 W2 2 4 3 5 4 W4 2 1: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 1s]
+  state 651/1244 3 1 2 W2 4 3 5 W4 4 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 1s]
+  state 701/1244 3 2 W2 2 4 3 5 4 W4 1: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 751/1244 3 3 1 W2 2 2 4 5 4 W4: dim E_0 106, dim Ebar 16, dim E_0/rad = rank tau = 12  [0.0s, total 2s]
+  state 801/1244 4 W2 2 3 4 W4 5 3 2 1: dim E_0 12, dim Ebar 5, dim E_0/rad = rank tau = 3  [0.0s, total 2s]
+  state 851/1244 4 2 W2 3 5 4 W4 3 2 1: dim E_0 3, dim Ebar 3, dim E_0/rad = rank tau = 3  [0.0s, total 2s]
+  state 901/1244 4 3 W2 2 2 W4 4 5 3 1: dim E_0 10, dim Ebar 5, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 951/1244 4 3 2 W2 1 2 4 W4 5 3: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 1001/1244 4 5 3 2 2 W2 1 3 4 W4: dim E_0 10, dim Ebar 4, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 1051/1244 5 2 W2 3 4 2 4 W4 3 1: dim E_0 10, dim Ebar 5, dim E_0/rad = rank tau = 2  [0.0s, total 2s]
+  state 1101/1244 5 3 2 W2 4 2 W4 4 3 1: dim E_0 4, dim Ebar 4, dim E_0/rad = rank tau = 4  [0.0s, total 2s]
+  state 1151/1244 5 4 1 W2 2 3 2 3 4 W4: dim E_0 12, dim Ebar 5, dim E_0/rad = rank tau = 3  [0.0s, total 3s]
+  state 1201/1244 5 4 3 W2 2 1 2 3 W4 4: dim E_0 2, dim Ebar 2, dim E_0/rad = rank tau = 2  [0.0s, total 3s]
+TRACE CERTIFICATE brane_A5_w2.json.gz (round 1): sum_found m^2 = dim E_0/rad at 3840 of 3840 vertices; vertices with a deficit 0 (total deficit 0); inconsistent (found > rank) 0
+SUMMARY brane_A5_w2.json.gz (all types): 561 types (0 non-linear), brane summands 11325, minimal model 4273 summands; by h from 0: [1, 15, 42, 118, 207, 367, 481, 619, 573, 619, 481, 367, 207, 118, 42, 15, 1]; palindromic True
+  Ext polynomials t^h0 [(h - h0, mult)] : count
+     t^0 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 3), (10, 2), (12, 2), (14, 1), (16, 1)] : 1
+     t^1 [(0, 1), (2, 2), (4, 3), (6, 4), (8, 4), (10, 3), (12, 2), (14, 1)] : 15
+     t^2 [(0, 1), (2, 1), (4, 2), (6, 2), (8, 2), (10, 1), (12, 1)] : 6
+     t^2 [(0, 1), (2, 2), (4, 3), (6, 3), (8, 3), (10, 2), (12, 1)] : 20
+     t^2 [(0, 1), (2, 3), (4, 5), (6, 6), (8, 5), (10, 3), (12, 1)] : 15
+     t^3 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 2), (10, 1)] : 15
+     t^3 [(0, 1), (2, 2), (4, 3), (6, 3), (8, 2), (10, 1)] : 60
+     t^3 [(0, 1), (2, 3), (4, 4), (6, 4), (8, 3), (10, 1)] : 12
+     t^3 [(0, 1), (2, 4), (4, 7), (6, 7), (8, 4), (10, 1)] : 1
+     t^4 [(0, 1), (2, 1), (4, 1), (6, 1), (8, 1)] : 6
+     t^4 [(0, 1), (2, 1), (4, 2), (6, 1), (8, 1)] : 15
+     t^4 [(0, 1), (2, 2), (4, 2), (6, 2), (8, 1)] : 62
+     t^4 [(0, 1), (2, 2), (4, 3), (6, 2), (8, 1)] : 1
+     t^4 [(0, 1), (2, 3), (4, 4), (6, 3), (8, 1)] : 30
+     t^5 [(0, 1), (2, 1), (4, 1), (6, 1)] : 30
+     t^5 [(0, 1), (2, 2), (4, 2), (6, 1)] : 102
+     t^6 [(0, 1), (2, 1), (4, 1)] : 80
+     t^6 [(0, 1), (2, 2), (4, 1)] : 15
+     t^7 [(0, 1), (2, 1)] : 60
+     t^8 [(0, 1)] : 15
+MISSING TYPES brane_A5_w2.json.gz: 4 new types found, 0 of them non-linear; their summands in the brane 16, in the minimal model 12
+Lambda-rank certificate: 557 types; E_0 dims at the chosen probes: max 106, total 4179
+  type 1/557 (probe 3 1 2 W2 2 4 3 5 4 W4, dim E_0 2): graded Lambda-rank {0: 1, 1: 2, 2: 1, 3: 0}  [0.0s, total 0s]
+  type 51/557 (probe 4 3 2 W2 1 5 4 W4 3 2, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+  type 101/557 (probe W2 4 5 4 W4 3 2 3 1 2, dim E_0 6): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 151/557 (probe W2 1 3 W4 4 5 4 2 3 2, dim E_0 4): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 201/557 (probe W2 4 5 W4 4 3 3 2 1 2, dim E_0 20): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 251/557 (probe 5 4 3 2 W2 1 2 3 4 W4, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+  type 301/557 (probe 4 5 4 3 1 2 W2 3 2 W4, dim E_0 6): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 351/557 (probe 5 4 3 W2 2 1 2 W4 4 3, dim E_0 2): graded Lambda-rank {0: 1, 1: 2, 2: 1, 3: 0}  [0.0s, total 0s]
+  type 401/557 (probe 3 W2 2 1 2 4 5 4 W4 3, dim E_0 4): graded Lambda-rank {0: 1, 1: 1, 2: 0, 3: 0}  [0.0s, total 0s]
+  type 451/557 (probe 3 1 2 W2 4 3 W4 4 5 2, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+  type 501/557 (probe W2 4 3 W4 4 5 2 3 1 2, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+  type 551/557 (probe W2 2 1 3 2 4 3 5 W4 4, dim E_0 1): graded Lambda-rank {0: 1, 1: 3, 2: 3, 3: 1}  [0.0s, total 0s]
+LAMBDA-RANK CERTIFICATE brane_A5_w2.json.gz with the new types: dim Vbar_v = 8; sum_found mult * rank = dim Vbar_v at 3840 of 3840 vertices; deficits at 0 (total 0); inconsistent 0; types with an undecided degree 0
+  Lambda-ranks of the types: {1: 60, 2: 176, 4: 201, 8: 124}
+total 98s
+# watchdog: exit 0 after 103 s, peak resident memory of the process tree 0.58 GB

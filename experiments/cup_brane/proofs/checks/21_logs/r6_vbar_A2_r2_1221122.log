@@ -1,0 +1,38 @@
+# watchdog: sage -python 21_probe.py env A 2 2 1221122 --vbcheck 20 --vbar --tracecert --missing --missing-json 21_data/r6_missing_A2_r2_1221122.json --workers 5 --json 21_data/r6_vbar_A2_r2_1221122.json | mem limit 12.0 GB | timeout 1800 s | start 2026-11-29 18:31:32
+word 1221122 (A2, red 2): 128 vertices, 681 components, non-divisible 0; Delta_q - h values {0: 5, -3: 15, -1: 10, -4: 21, -6: 15, -7: 12, -2: 12, -5: 21, -8: 10, -9: 5, 1: 1, -10: 1}
+setup 1s
+vertex states 54, commutation classes (probes) 26
+  Vbar self-check: 20 random (element, polynomial) pairs; reduce(f.x) != reduce(f).x: 0; Lambda-linearity failures: 0
+  grading check (q-degree of y^a in V_s = 2|a| + delta(s)): 40 elements, 0 violations
+probes computed in Vbar (dim 144, top degree N0 = 9), degree window bounded by its support
+  probe   1/26 1 1 1 W2 2 2 2 2: brane summands 1152 (offsets a-h {0: 84, -1: 60, -2: 38, -3: 22, -4: 10, -5: 4, 2: 125, 1: 106, 4: 132, 3: 132, 6: 101, 5: 120, 8: 56, 7: 80, 10: 22, 9: 38, -6: 1, 11: 12, 13: 2, 12: 6, 14: 1}) -> minimal []; offsets {} LINEAR  [93s]
+  probe   2/26 1 1 2 1 W2 2 2 2: brane summands 384 (offsets a-h {-1: 47, -2: 38, -3: 26, -4: 16, -5: 8, 1: 53, 0: 53, 3: 38, 2: 47, 5: 16, 4: 26, 7: 3, 6: 8, -6: 3, -7: 1, 8: 1}) -> minimal []; offsets {} LINEAR  [109s]
+  probe   3/26 1 1 2 2 1 W2 2 2: brane summands 384 (offsets a-h {-1: 47, -2: 38, -3: 26, -4: 16, -5: 8, 1: 53, 0: 53, 3: 38, 2: 47, 5: 16, 4: 26, 7: 3, 6: 8, -6: 3, -7: 1, 8: 1}) -> minimal []; offsets {} LINEAR  [109s]
+  probe   4/26 1 1 W2 2 2 1 2 2: brane summands 1152 (offsets a-h {-2: 84, -3: 60, -4: 38, -5: 22, -6: 10, -7: 4, 0: 125, -1: 106, 2: 132, 1: 132, 4: 101, 3: 120, 6: 56, 5: 80, 8: 22, 7: 38, -8: 1, 9: 12, 11: 2, 10: 6, 12: 1}) -> minimal []; offsets {} LINEAR  [150s]
+  probe   5/26 1 2 1 W2 2 1 2 2: brane summands 384 (offsets a-h {-3: 47, -4: 38, -5: 26, -6: 16, -7: 8, -1: 53, -2: 53, 1: 38, 0: 47, 3: 16, 2: 26, 5: 3, 4: 8, -8: 3, -9: 1, 6: 1}) -> minimal []; offsets {} LINEAR  [208s]
+  probe   6/26 1 2 2 1 W2 1 2 2: brane summands 384 (offsets a-h {-3: 47, -4: 38, -5: 26, -6: 16, -7: 8, -1: 53, -2: 53, 1: 38, 0: 47, 3: 16, 2: 26, 5: 3, 4: 8, -8: 3, -9: 1, 6: 1}) -> minimal []; offsets {} LINEAR  [271s]
+  probe   7/26 1 W2 2 2 1 1 2 2: brane summands 1152 (offsets a-h {-4: 84, -5: 60, -6: 38, -7: 22, -8: 10, -9: 4, -2: 125, -3: 106, 0: 132, -1: 132, 2: 101, 1: 120, 4: 56, 3: 80, 6: 22, 5: 38, -10: 1, 7: 12, 9: 2, 8: 6, 10: 1}) -> minimal []; offsets {} LINEAR  [359s]
+  probe   8/26 2 1 1 1 W2 2 2 2: brane summands 768 (offsets a-h {1: 94, 0: 85, -1: 72, -2: 53, -3: 37, -4: 22, 3: 85, 2: 94, 5: 53, 4: 72, 7: 22, 6: 37, -5: 12, -6: 6, -7: 2, -8: 1, 8: 12, 10: 2, 9: 6, 11: 1}) -> minimal []; offsets {} LINEAR  [359s]
+  probe   9/26 2 1 1 2 1 W2 2 2: brane summands 384 (offsets a-h {-3: 47, -4: 38, -5: 26, -6: 16, -7: 8, -1: 53, -2: 53, 1: 38, 0: 47, 3: 16, 2: 26, 5: 3, 4: 8, -8: 3, -9: 1, 6: 1}) -> minimal []; offsets {} LINEAR  [359s]
+  probe  10/26 2 1 1 2 2 1 W2 2: brane summands 384 (offsets a-h {-3: 47, -4: 38, -5: 26, -6: 16, -7: 8, -1: 53, -2: 53, 1: 38, 0: 47, 3: 16, 2: 26, 5: 3, 4: 8, -8: 3, -9: 1, 6: 1}) -> minimal []; offsets {} LINEAR  [359s]
+  probe  11/26 2 1 1 W2 2 2 1 2: brane summands 768 (offsets a-h {-1: 94, -2: 85, -3: 72, -4: 53, -5: 37, -6: 22, 1: 85, 0: 94, 3: 53, 2: 72, 5: 22, 4: 37, -7: 12, -8: 6, -9: 2, -10: 1, 6: 12, 8: 2, 7: 6, 9: 1}) -> minimal []; offsets {} LINEAR  [540s]
+  probe  12/26 2 1 2 1 W2 2 1 2: brane summands 384 (offsets a-h {-5: 47, -6: 38, -7: 26, -8: 16, -9: 8, -3: 53, -4: 53, -1: 38, -2: 47, 1: 16, 0: 26, 3: 3, 2: 8, -10: 3, -11: 1, 4: 1}) -> minimal []; offsets {} LINEAR  [553s]
+  probe  13/26 2 1 2 2 1 W2 1 2: brane summands 384 (offsets a-h {0: 53, -1: 53, -2: 47, -3: 38, -4: 26, -5: 16, 2: 38, 1: 47, 4: 16, 3: 26, 6: 3, 5: 8, -6: 8, -7: 3, -8: 1, 7: 1}) -> minimal []; offsets {} LINEAR  [553s]
+  probe  14/26 2 1 W2 2 1 1 2 2: brane summands 768 (offsets a-h {-1: 94, -2: 85, -3: 72, -4: 53, -5: 37, -6: 22, 1: 85, 0: 94, 3: 53, 2: 72, 5: 22, 4: 37, -7: 12, -8: 6, -9: 2, -10: 1, 6: 12, 8: 2, 7: 6, 9: 1}) -> minimal []; offsets {} LINEAR  [665s]
+  probe  15/26 2 1 W2 2 2 1 1 2: brane summands 768 (offsets a-h {-3: 85, -4: 72, -5: 53, -6: 37, -7: 22, -8: 12, -1: 94, -2: 94, 1: 72, 0: 85, 3: 37, 2: 53, 5: 12, 4: 22, -9: 6, -10: 2, -11: 1, 7: 2, 6: 6, 8: 1}) -> minimal []; offsets {} LINEAR  [665s]
+  probe  16/26 2 2 1 1 2 1 W2 2: brane summands 384 (offsets a-h {0: 53, -1: 53, -2: 47, -3: 38, -4: 26, -5: 16, 2: 38, 1: 47, 4: 16, 3: 26, 6: 3, 5: 8, -6: 8, -7: 3, -8: 1, 7: 1}) -> minimal []; offsets {} LINEAR  [665s]
+  probe  17/26 2 2 1 1 2 2 1 W2: brane summands 384 (offsets a-h {0: 53, -1: 53, -2: 47, -3: 38, -4: 26, -5: 16, 2: 38, 1: 47, 4: 16, 3: 26, 6: 3, 5: 8, -6: 8, -7: 3, -8: 1, 7: 1}) -> minimal []; offsets {} LINEAR  [677s]
+  probe  18/26 2 2 1 1 W2 2 2 1: brane summands 768 (offsets a-h {-3: 85, -4: 72, -5: 53, -6: 37, -7: 22, -8: 12, -1: 94, -2: 94, 1: 72, 0: 85, 3: 37, 2: 53, 5: 12, 4: 22, -9: 6, -10: 2, -11: 1, 7: 2, 6: 6, 8: 1}) -> minimal []; offsets {} LINEAR  [742s]
+  probe  19/26 2 2 1 2 1 W2 2 1: brane summands 384 (offsets a-h {-2: 53, -3: 53, -4: 47, -5: 38, -6: 26, -7: 16, 0: 38, -1: 47, 2: 16, 1: 26, 4: 3, 3: 8, -8: 8, -9: 3, -10: 1, 5: 1}) -> minimal []; offsets {} LINEAR  [794s]
+  probe  20/26 2 2 1 2 2 1 W2 1: brane summands 384 (offsets a-h {0: 38, -1: 26, -2: 16, -3: 8, -4: 3, 2: 53, 1: 47, 4: 47, 3: 53, 6: 26, 5: 38, 8: 8, 7: 16, 10: 1, 9: 3, -5: 1}) -> minimal []; offsets {} LINEAR  [800s]
+  probe  21/26 2 2 1 W2 1 1 2 2: brane summands 768 (offsets a-h {-1: 85, -2: 72, -3: 53, -4: 37, -5: 22, -6: 12, 1: 94, 0: 94, 3: 72, 2: 85, 5: 37, 4: 53, 7: 12, 6: 22, -7: 6, -8: 2, -9: 1, 9: 2, 8: 6, 10: 1}) -> minimal []; offsets {} LINEAR  [832s]
+  probe  22/26 2 2 1 W2 2 1 1 2: brane summands 768 (offsets a-h {-3: 85, -4: 72, -5: 53, -6: 37, -7: 22, -8: 12, -1: 94, -2: 94, 1: 72, 0: 85, 3: 37, 2: 53, 5: 12, 4: 22, -9: 6, -10: 2, -11: 1, 7: 2, 6: 6, 8: 1}) -> minimal []; offsets {} LINEAR  [893s]
+  probe  23/26 2 2 1 W2 2 2 1 1: brane summands 768 (offsets a-h {-6: 22, -7: 12, -8: 6, -9: 2, -4: 53, -5: 37, -2: 85, -3: 72, -1: 94, 0: 94, 1: 85, 2: 72, 3: 53, 4: 37, 5: 22, 6: 12, 7: 6, -10: 1, 9: 1, 8: 2}) -> minimal []; offsets {} LINEAR  [911s]
+  probe  24/26 2 2 2 1 W2 1 1 2: brane summands 768 (offsets a-h {-4: 22, -5: 12, -6: 6, -7: 2, -2: 53, -3: 37, 0: 85, -1: 72, 1: 94, 2: 94, 3: 85, 4: 72, 5: 53, 6: 37, 7: 22, 8: 12, 9: 6, -8: 1, 11: 1, 10: 2}) -> minimal []; offsets {} LINEAR  [911s]
+  probe  25/26 2 2 2 1 W2 2 1 1: brane summands 768 (offsets a-h {-6: 22, -7: 12, -8: 6, -9: 2, -4: 53, -5: 37, -2: 85, -3: 72, -1: 94, 0: 94, 1: 85, 2: 72, 3: 53, 4: 37, 5: 22, 6: 12, 7: 6, -10: 1, 9: 1, 8: 2}) -> minimal []; offsets {} LINEAR  [968s]
+  probe  26/26 2 2 2 2 1 W2 1 1: brane summands 1152 (offsets a-h {4: 120, 3: 101, 2: 80, 1: 56, 0: 38, -1: 22, 6: 132, 5: 132, 8: 106, 7: 125, 10: 60, 9: 84, 12: 22, 11: 38, 14: 4, 13: 10, -2: 12, -3: 6, -4: 2, 15: 1, -5: 1}) -> minimal []; offsets {} LINEAR  [968s]
+env_A2_2_1221122: 26 probes, 0 with more than one surviving offset (non-linear)
+  distinct probe types (by footprint in the brane): 8; their summands in the brane 5760, in the minimal model 0
+  Ext polynomials of the distinct probe types: t^h0 * [(h - h0, mult)] : count
+trace certificate: 54 vertex states, 26 commutation classes; dim Vbar = 144
+# watchdog: KILLED: resident memory 14.00 GB > 12.0 GB after 992 s, peak resident memory of the process tree 14.00 GB

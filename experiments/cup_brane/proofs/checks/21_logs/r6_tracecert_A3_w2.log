@@ -1,0 +1,77 @@
+# watchdog: sage -python 21_probe.py brane22 22_data/brane_A3_w2.json.gz --probes near --vbcheck 40 --tracecert --lamrank --json 21_data/r6_probe_A3_w2.json | mem limit 6.0 GB | timeout 600 s | start 2026-11-29 16:31:51
+brane_A3_w2.json.gz: 96 projectives, 457 entries; degree check failures 0; Delta_q - h values {0: 96}
+setup 0s
+extra probes at distance one: 8
+vertex states 56, commutation classes (probes) 52
+  Vbar self-check: 40 random (element, polynomial) pairs; reduce(f.x) != reduce(f).x: 0; Lambda-linearity failures: 0
+  probe   1/52 1 2 W2 2 W2 3: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe   2/52 1 2 W2 3 2 W2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe   3/52 1 2 W2 3 W2 2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe   4/52 1 2 W2 W2 2 3: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe   5/52 1 W2 2 2 W2 3: brane summands 10 (offsets a-h {1: 8, 0: 1, 2: 1}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [0s]
+  probe   6/52 1 W2 2 3 2 W2: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe   7/52 1 W2 2 W2 2 3: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe   8/52 2 1 2 W2 3 W2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe   9/52 2 2 W2 1 3 W2: brane summands 6 (offsets a-h {1: 4, 0: 1, 2: 1}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  10/52 2 3 1 2 W2 W2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe  11/52 2 3 2 W2 1 W2: brane summands 6 (offsets a-h {0: 4, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  12/52 2 W2 1 2 W2 3: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  13/52 2 W2 1 3 2 W2: brane summands 6 (offsets a-h {0: 6}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  14/52 2 W2 1 3 W2 2: brane summands 4 (offsets a-h {0: 4}) -> minimal [(2, 2, 1), (4, 4, 2), (6, 6, 1)]; offsets {0: 4} LINEAR  [0s]
+  probe  15/52 2 W2 1 W2 2 3: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  16/52 2 W2 2 W2 3 1: brane summands 6 (offsets a-h {0: 4, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  17/52 2 W2 3 2 W2 1: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  18/52 2 W2 3 W2 2 1: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  19/52 2 W2 W2 2 3 1: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe  20/52 3 1 2 W2 2 W2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  21/52 3 1 2 W2 W2 2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe  22/52 3 1 W2 2 2 W2: brane summands 14 (offsets a-h {1: 10, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [0s]
+  probe  23/52 3 2 W2 1 2 W2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  24/52 3 2 W2 1 W2 2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  25/52 3 2 W2 2 W2 1: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  26/52 3 2 W2 W2 2 1: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe  27/52 3 W2 2 1 2 W2: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  28/52 3 W2 2 2 W2 1: brane summands 10 (offsets a-h {1: 8, 0: 1, 2: 1}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [0s]
+  probe  29/52 3 W2 2 W2 2 1: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  30/52 W2 1 2 W2 3 2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  31/52 W2 1 3 2 W2 2: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  32/52 W2 1 3 W2 2 2: brane summands 6 (offsets a-h {1: 4, 0: 1, 2: 1}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  33/52 W2 1 W2 2 3 2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  34/52 W2 2 1 2 W2 3: brane summands 10 (offsets a-h {0: 8, -1: 1, 1: 1}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  35/52 W2 2 1 3 2 W2: brane summands 6 (offsets a-h {0: 6}) -> minimal [(0, 0, 1), (2, 2, 1), (4, 4, 2), (6, 6, 1), (8, 8, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  36/52 W2 2 1 3 W2 2: brane summands 6 (offsets a-h {0: 6}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  37/52 W2 2 1 W2 2 3: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  38/52 W2 2 2 W2 3 1: brane summands 14 (offsets a-h {1: 10, 0: 2, 2: 2}) -> minimal [(1, 2, 1), (3, 4, 2), (5, 6, 2), (7, 8, 1)]; offsets {1: 6} LINEAR  [0s]
+  probe  39/52 W2 2 3 2 W2 1: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  40/52 W2 2 3 W2 2 1: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  41/52 W2 2 W2 2 3 1: brane summands 14 (offsets a-h {0: 10, -1: 2, 1: 2}) -> minimal [(1, 1, 1), (3, 3, 2), (5, 5, 2), (7, 7, 1)]; offsets {0: 6} LINEAR  [0s]
+  probe  42/52 W2 3 2 W2 1 2: brane summands 3 (offsets a-h {0: 3}) -> minimal [(2, 2, 1), (4, 4, 1), (6, 6, 1)]; offsets {0: 3} LINEAR  [0s]
+  probe  43/52 W2 3 W2 2 1 2: brane summands 6 (offsets a-h {0: 4, -1: 1, 1: 1}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  44/52 W2 W2 2 3 1 2: brane summands 1 (offsets a-h {0: 1}) -> minimal [(4, 4, 1)]; offsets {0: 1} LINEAR  [0s]
+  probe  45/52 1 2 2 W2 W2 3: brane summands 2 (offsets a-h {1: 2}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  46/52 3 1 2 2 W2 W2: brane summands 2 (offsets a-h {1: 2}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  47/52 3 2 1 2 W2 W2: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  probe  48/52 3 2 2 W2 W2 1: brane summands 2 (offsets a-h {1: 2}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  49/52 W2 1 W2 2 2 3: brane summands 2 (offsets a-h {1: 2}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  50/52 W2 3 W2 2 2 1: brane summands 2 (offsets a-h {1: 2}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  51/52 W2 W2 2 2 3 1: brane summands 2 (offsets a-h {1: 2}) -> minimal [(3, 4, 1), (5, 6, 1)]; offsets {1: 2} LINEAR  [0s]
+  probe  52/52 W2 W2 2 3 2 1: brane summands 2 (offsets a-h {0: 2}) -> minimal [(3, 3, 1), (5, 5, 1)]; offsets {0: 2} LINEAR  [0s]
+  CERTIFICATE dim(e_v A e_v)_0 = sum_T mult * dim span: equality at 96 of 96 vertices; total deficit 0; worst []
+brane_A3_w2.json.gz: 52 probes, 0 with more than one surviving offset (non-linear)
+  distinct probe types (by footprint in the brane): 34; their summands in the brane 132, in the minimal model 100
+  Ext polynomials of the distinct probe types: t^h0 * [(h - h0, mult)] : count
+     t^0 [(0, 1), (2, 1), (4, 2), (6, 1), (8, 1)] : 1
+     t^1 [(0, 1), (2, 2), (4, 2), (6, 1)] : 6
+     t^2 [(0, 1), (2, 1), (4, 1)] : 8
+     t^2 [(0, 1), (2, 2), (4, 1)] : 1
+     t^3 [(0, 1), (2, 1)] : 12
+     t^4 [(0, 1)] : 6
+trace certificate: 56 vertex states, 44 commutation classes; dim Vbar = 2
+  state 1/44 W2 W2 2 3 1 2: dim E_0 1, dim Ebar 1, dim E_0/rad = rank tau = 1  [0.0s, total 0s]
+TRACE CERTIFICATE brane_A3_w2.json.gz: sum_found m^2 = dim E_0/rad at 96 of 96 vertices; vertices with a deficit 0 (total deficit 0); inconsistent (found > rank) 0
+Lambda-rank certificate: 34 types; E_0 dims at the chosen probes: max 5, total 49
+  type 1/34 (probe 3 2 W2 W2 2 1, dim E_0 1): graded Lambda-rank {0: 1, 1: 1}  [0.0s, total 0s]
+LAMBDA-RANK CERTIFICATE brane_A3_w2.json.gz: dim Vbar_v = 2; sum_found mult * rank = dim Vbar_v at 96 of 96 vertices; deficits at 0 (total 0); inconsistent 0; types with an undecided degree 0
+  Lambda-ranks of the types: {1: 12, 2: 22}
+total 0s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.26 GB

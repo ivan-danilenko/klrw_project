@@ -681,11 +681,22 @@ def selfcheck(pb, N, seed=5):
 _PB = None
 
 
+def _cut(res):
+    hc = getattr(_PB, "hcut", None)
+    return res if hc is None else {k: v for k, v in res.items() if k[0] < hc}
+
+
 def _work(t):
     import hashlib
+    if getattr(_PB, "vbar", None) is not None:
+        # round 6: the same probe computed in the coinvariant module Vbar with the degree window of 21 section 11.4
+        VB, N0, RC = _PB.vbar
+        one = {(0,) * len(t): 1}
+        res, fp, spans = RC.vprobe_run(_PB, VB, t, [one], [one], N0)
+        return t, _cut(res), (fp, spans)
     res = _PB.run(t)
     fp = hashlib.md5(repr(_PB.last_footprint).encode()).hexdigest()[:16]
-    return t, res, (fp, _PB.last_spans)
+    return t, _cut(res), (fp, _PB.last_spans)
 
 
 def analyse(pb, probes, label, out_json=None, workers=1):
@@ -713,8 +724,11 @@ def analyse(pb, probes, label, out_json=None, workers=1):
             time.time() - t0))
         if out_json and (k % 100 == 99 or k == len(probes) - 1):
             json.dump(dict(label=label, rows=rows), open(out_json, "w"))
+    if workers > 1:
+        pool.close()          # round 6: release the probe workers before the certificates fork new ones
+        pool.join()
     nl = [r for r in rows if not r["linear"]]
-    if pb.want_span:
+    if pb.want_span and getattr(pb, "vbar", None) is None:
         certificate(pb, rows)
     log("%s: %d probes, %d with more than one surviving offset (non-linear)" % (label, len(rows), len(nl)))
     byfp = {}
@@ -799,10 +813,21 @@ def main_env(t, rank, red, wspec, args):
     S = R.S
     m = len(w)
     verts = [(0, frozenset(i + 1 for i in range(m) if e[i])) for e in itertools.product((0, 1), repeat=m)]
+    hmax = int(args[args.index("--hmax") + 1]) if "--hmax" in args else None
+    if hmax is not None:
+        # round 6: the truncated cube h <= hmax (a subcomplex: d lowers h); minimal multiplicities valid for h < hmax
+        verts = [v for v in verts if len(v[1]) <= hmax]
+        log("truncated cube: %d vertices with h <= %d" % (len(verts), hmax))
     comps = []
-    for v in verts:
+    t_d = time.time()
+    for k_, v in enumerate(verts):
         for K, el in R.D(m, v[1]).items():
             comps.append((v, (0, frozenset(K)), el))
+        if hmax is not None and k_ % 200 == 199:
+            log("  differential: %d of %d vertices [%.0fs]" % (k_ + 1, len(verts), time.time() - t_d))
+    if hmax is not None:
+        vs = set(verts)
+        assert all(b in vs for (a_, b, x) in comps), "the truncated cube is not closed under d"
     st_of = {v: S.state(S.labels(v[1])) for v in verts}
     h = {v: len(v[1]) for v in verts}
     adj = defaultdict(list)
@@ -828,7 +853,10 @@ def main_env(t, rank, red, wspec, args):
         "".join(map(str, w)), t, rank, red, len(verts), len(comps), sum(len(x) for x in R.nondiv.values()),
         dict(Counter(dq[v] - h[v] for v in verts))))
     pb = Probe(_Ctx(S.KLRW, ct), verts, st_of, h, dq, comps, p=p, seed=seed)
-    return pb, "env_%s%s_%d_%s" % (t, rank, red, "".join(map(str, w)))
+    pb.hcut = hmax
+    # certificate / missing-type search only where the multiplicities are used (h < hmax)
+    pb.cert_hmax = None if hmax is None else hmax - 1
+    return pb, "env_%s%s_%d_%s%s" % (t, rank, red, "".join(map(str, w)), "" if hmax is None else "_h%d" % hmax)
 
 
 if __name__ == "__main__":
@@ -850,7 +878,9 @@ if __name__ == "__main__":
             sys.exit(0)
     # probes: one state per commutation class of the vertex states
     cls = {}
-    for v in pb.verts:
+    ph = int(a[a.index("--probe-hmax") + 1]) if "--probe-hmax" in a else None
+    pverts = [v for v in pb.verts if ph is None or pb.h[v] <= ph]
+    for v in pverts:
         s = pb.st[v]
         c = canon_class(s, pb.P.adj)
         cls.setdefault(c, s)
@@ -858,7 +888,7 @@ if __name__ == "__main__":
     if "--probes" in a and a[a.index("--probes") + 1] == "near":
         # add the states at distance one (one adjacent transposition of interacting strands) from a vertex state
         extra = {}
-        for v in pb.verts:
+        for v in pverts:
             ks = pb.kst[v]
             s = pb.st[v]
             for i in range(len(s) - 1):
@@ -895,12 +925,54 @@ if __name__ == "__main__":
             log("extra probes at distance two: %d" % len(extra2))
             p2 = sorted(extra2.values(), key=lambda z: tuple(map(str, z)))
             probes = p2 if "--near2only" in a else probes + p2
+    if "--probe-verts" in a:
+        # round 6: probe the states of the listed cube vertices (env mode; "6,12,15,16;6,12,15", "-" = the empty set)
+        sel = []
+        for spec in a[a.index("--probe-verts") + 1].split(";"):
+            I = frozenset() if spec == "-" else frozenset(int(x) for x in spec.split(","))
+            sel.append(pb.st[(0, I)])
+        probes = list(dict.fromkeys(sel))
     if "--only" in a:
         k0, k1 = map(int, a[a.index("--only") + 1].split(":"))
         probes = probes[k0:k1]
     log("vertex states %d, commutation classes (probes) %d" % (len(set(pb.st.values())), len(probes)))
     out = a[a.index("--json") + 1] if "--json" in a else None
     nw = int(a[a.index("--workers") + 1]) if "--workers" in a else 1
-    pb.want_span = "--cert" in a
-    analyse(pb, probes, label, out, workers=nw)
+    pb.want_span = "--cert" in a or "--tracecert" in a or "--lamrank" in a or "--missing" in a
+    if "--vbcheck" in a or "--tracecert" in a or "--lamrank" in a or "--missing" in a or "--summary" in a:
+        RC = importlib.import_module("21_rankcert")
+    if "--vbcheck" in a:
+        RC.selfcheck(pb, int(a[a.index("--vbcheck") + 1]))
+    pb.vbar = None
+    if "--vbar" in a:
+        RC = importlib.import_module("21_rankcert")
+        VB = RC.Vbar(pb.P)
+        for v in pb.verts:
+            for pos in VB.groups(pb.st[v]):
+                VB.table(len(pos))
+        N0 = max(sum(mm) for L in VB.artin(pb.st[pb.verts[0]]).values() for mm in L)
+        pb.vbar = (VB, N0, RC)
+        RC.degree_check(pb, VB)
+        log("probes computed in Vbar (dim %d, top degree N0 = %d), degree window bounded by its support" % (
+            sum(len(L) for L in VB.artin(pb.st[pb.verts[0]]).values()), N0))
+    if "--rows-from" in a:
+        # round 6: reuse the probe rows (with spans) of an earlier run with the same prime, seed and probe set
+        rows = json.load(open(a[a.index("--rows-from") + 1]))["rows"]
+        log("probe rows loaded from %s: %d rows, %d footprints" % (
+            a[a.index("--rows-from") + 1], len(rows), len(set(r["footprint"] for r in rows))))
+    else:
+        rows = analyse(pb, probes, label, out, workers=nw)
+    if "--summary" in a:
+        RC.summary(rows, label)
+    if "--tracecert" in a:
+        RC.trace_certificate(pb, rows, workers=nw, canon=canon_class, label=label)
+    if "--lamrank" in a:
+        RC.lam_certificate(pb, rows, workers=nw, label=label)
+    if "--missing" in a:
+        # round 6: decompose Ebar(s) at the deficit vertex states and probe every summand class (21 section 11.3)
+        rows2, new_rows = RC.missing_types(pb, rows, label=label, workers=nw)
+        if "--missing-json" in a:
+            json.dump(dict(label=label, rows=rows2, new_rows=new_rows), open(a[a.index("--missing-json") + 1], "w"))
+        if "--lamrank" in a and new_rows:
+            RC.lam_certificate(pb, rows2, workers=nw, label=label + " with the new types")
     log("total %.0fs" % (time.time() - t0))

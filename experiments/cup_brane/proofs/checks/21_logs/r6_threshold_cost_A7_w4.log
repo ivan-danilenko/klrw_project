@@ -1,0 +1,24 @@
+# watchdog: sage -python 21_threshold_cost.py 30 | mem limit 12.0 GB | timeout 1500 s | start 2026-11-29 17:50:54
+word 4321543265437654 slots 16
+setup 3s
+colour multiplicities {4: 4, 3: 3, 2: 2, 1: 1, 5: 3, 6: 2, 7: 1}; dim Vbar = prod n_c! = 3456; N0 = 14; vertices with h <= 4: 2517, h <= 5: 6885
+  D(16, [6, 12, 15, 16]): 24 components, equal to the tree formula: False  [4.2s]
+  D(16, []): 0 components, equal to the tree formula: True  [0.0s]
+  D(16, [6]): 1 components, equal to the tree formula: True  [0.0s]
+  D(16, [12]): 1 components, equal to the tree formula: True  [0.0s]
+  D(16, [15]): 1 components, equal to the tree formula: True  [0.0s]
+  D(16, [16]): 1 components, equal to the tree formula: True  [0.0s]
+  D(16, [6, 12]): 3 components, equal to the tree formula: True  [0.0s]
+  D(16, [6, 15]): 3 components, equal to the tree formula: True  [0.0s]
+  D(16, [6, 16]): 2 components, equal to the tree formula: True  [0.1s]
+  D(16, [12, 15]): 2 components, equal to the tree formula: True  [0.0s]
+  D(16, [12, 16]): 5 components, equal to the tree formula: True  [0.2s]
+  D(16, [15, 16]): 5 components, equal to the tree formula: True  [0.5s]
+  D(16, [6, 12, 15]): 6 components, equal to the tree formula: True  [0.0s]
+  D(16, [6, 12, 16]): 7 components, equal to the tree formula: True  [0.3s]
+  D(16, [6, 15, 16]): 7 components, equal to the tree formula: True  [0.3s]
+  D(16, [12, 15, 16]): 15 components, equal to the tree formula: True  [1.2s]
+46 vertices: 0.2 s per vertex on average; 1 differ from the tree formula
+one pair of states: 3456 colour-preserving bijections, minimal braid degree 2, 0.07 s
+total 11s
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.36 GB

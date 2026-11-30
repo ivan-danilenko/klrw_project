@@ -112,6 +112,66 @@
   D_5 ω_5 stack: 1627 probes all linear, 279 types, 430 minimal; cert 163/512 (deficits ~½ dim E_0 at triple-colour states:
   certificate uninformative there). sl_6 ω_3 seed 23: **stopped by me at 219 of 1828 probes** (context budget), all 219
   linear; log `cert_A5_w3_321432543_s23.log`, rerun with `round5_batch.sh`'s last line. (b), 1221122: not run. No process left.
+* **Round 6 (§11, new agent).** Sharp certificate found and implemented (`checks/21_rankcert.py`, hooked into `21_probe.py` as
+  `--tracecert`, `--lamrank`, `--vbcheck N`, `--rows-from JSON`): the **coinvariant module** `V̄ = V/Λ_+V` (Λ = colour-symmetric
+  polynomials; dim `V̄_s = ∏ n_c!` = 2, 4, 8, 8, 24, 24) contains every simple `E_0(s)`-module (Lemma 11.1), so
+  `dim E_0(s)/rad` = rank of the trace form of `V̄_s` (cheap), and `∏ n_c! = Σ m_T(v)·rk_Λ(Vg_T)` (Lemma 11.3). Calibration:
+  sl_4 ω_2 96/96 both, D_4 ω_1 **512/512 both** (old certificate: artefact deficit at 32); negative controls (vertex probes
+  only) detect the missing types: sl_4 4 vertices, D_4 72 vertices (trace deficit 118 = the 118 missed brane summands). Logs
+  `21_logs/r6_tracecert_*.log`. Stray `21_logs/.log` renamed `cert_vertexonly_badargs_failed.log`. Next: D_5 ω_1, sl_6 ω_2
+  (`--rows-from 21_data/cert_*_s23.json`), D_5 ω_5, then sl_6 ω_3 seed-23 rerun.
+* §11.1–11.4 written (Lemmas 11.0–11.4). `--missing`: decompose `Ē(s)` (certified: Σ size² = rank τ) at deficit states and probe
+  every block (Lemma 11.4, computed in `V̄` with the degree window). **D_5 ω_1 (seed 23, p 134217689) DECIDED: round-4/5 coverage
+  was incomplete** (trace deficit at 111 vertices); `--missing` found **22 new types, all linear** (152 brane / 92 minimal
+  summands); then both certificates hold at **2560/2560**: **449 types, 7390 → 2854 summands, all linear**, by h
+  `1,12,52,105,145,279,316,352,330,352,316,279,145,105,52,12,1` (palindromic), cover `H^*(Q⁸)`. Logs
+  `r6_missing_D5_w1_s23.log`, `r6_final_D5_w1_s23.log`; data `21_data/r6_missing_D5_w1_s23.json`. Next: sl_6 ω_2.
+* **sl_6 ω_2 (seed 23, p 134217689) DECIDED:** deficit at 13 vertices; 4 new types (all linear, 16 / 12 summands); then both
+  certificates **3840/3840**: **561 types, 11325 → 4273 summands, all linear**, by h
+  `1,15,42,118,207,367,481,619,573,619,481,367,207,118,42,15,1` (palindromic), cover `H^*(Gr(2,6))` (log
+  `r6_missing_A5_w2_s23.log`, data `21_data/r6_missing_A5_w2_s23.json`, 103 s, 0.6 GB). `--vbar` mode added to `21_probe.py`
+  (χ_t probes computed in `V̄`): identical to the `V` probes on all 298 D_4 ω_1 probes (`r6_vbar_D4_w1_test.log`). Running:
+  D_5 ω_5 `--missing` (`r6_missing_D5_w5_532143253.log`). Then: sl_6 ω_3 seed 23 with `--vbar`.
+* D_5 ω_5 round 0: trace deficit at **183 of 512** vertices (total 626) — much larger gap. First run stopped (Sage generic
+  matrices for p > 2^26: ~2 min per state; log `…_slow_sage_stopped.log`); `ebar_blocks` rewritten with numpy bulk products
+  (reproduces sl_4 and D_5 ω_1 exactly, `r6_missing_*_v2.log`); rerun started. Seeds 11/23 agree probe by probe on the 200
+  sl_6 ω_3 rows of the stopped round-5 run. `--hmax H` (truncated cube, multiplicities kept only for `h < H`) added for task (b).
+* `missing_types` made incremental (largest deficit first, deficits of all vertices updated after each state, class probes in
+  parallel) and `vprobe_run` made fast (reduce to a basis of span{U·x} ⊂ V̄_v first, then stream the y's): identical results on
+  D_4 ω_1 (298/298 probes) and D_5 ω_1 (`r6_missing_D5_w1_s23_v3.log`, `_v4.log`).
+* **D_5 ω_5 stack `532143253` (seed 11, p 268435399) DECIDED:** 46 states decomposed, **75 new types, all linear** (502 brane /
+  90 minimal summands); then both certificates **512/512**: **354 types, 4056 → 520 summands, all linear**, by h
+  `1,19,54,77,109,109,77,54,19,1` (palindromic). Log `r6_missing_D5_w5_532143253.log` (741 s, 0.84 GB), data
+  `21_data/r6_missing_D5_w5_532143253.json`. Running: sl_6 ω_3 seed 23 `--vbar --missing` (`r6_vbar_A5_w3_321432543_s23.log`).
+* **Task 2 done:** sl_6 ω_3 `321432543`, seed 23, p 134217689, all 1828 probes (`--vbar`, 23 min, data
+  `21_data/r6_vbar_A5_w3_321432543_s23.json`): footprint and survivors **identical probe by probe** to the seed-11 run of round 4
+  (1828/1828) and to the 200 V-probe rows of the stopped round-5 run; 296 types, 3785 → 453, all linear. Trace certificate at
+  start: deficit at 111 of 512 vertices (total 311). `--missing` running.
+* **sl_6 ω_3 stack DECIDED:** 58 new types, all linear; both certificates 512/512; **354 types, 4056 → 520, all linear**, by h
+  `1,20,45,87,107,107,87,45,20,1`. (Same totals as D_5 ω_5, different minimal model — observation, §11.5.) **Task 1 is done for
+  all four cases.** Next: task (b) cost measurement `checks/21_threshold_cost.py` (sl_8 ω_4), then `1221122` if cheap.
+* Task (b), sl_8 ω_4 (`4321543265437654`, red 4): `21_threshold_cost.py` (log `r6_threshold_cost_A7_w4.log`): D(16, I) 0.2 s per
+  vertex; at the cyclic top `{6,12,15,16}` it differs from the tree formula, at its 15 proper subsets not; dim V̄ = 3456, N_0 = 14;
+  3456 colour-preserving bijections per pair of states. Truncated cube h ≤ 4 (`--hmax 4`, log `r6_threshold_A7_w4_h4_vertexlevel.log`):
+  2517 vertices, 14119 components, 0 non-divisible, **Δ_q = h at all 2517 vertices** (vertex-linear, cyclic components included).
+  New: `basis_bar` (Artin monomials as dots: same spans in `V̄`, validated D_4 298/298, D_5 identical), `--probe-verts`. One
+  probe (state of `{12,15,16}`) **killed at the 1800 s limit** (2.74 GB): minimal model of sl_8 ω_4 **undecided** (§11.6 written).
+  Running: `1221122` with `--vbar --tracecert --missing` (log `r6_vbar_A2_r2_1221122.log`, limit 1800 s).
+* `1221122` (task 4): **probes done** (`--vbar`, 26 vertex classes, ~16 min): 8 types, 5760 brane summands, **minimal model 0 on
+  all of them** (data `21_data/r6_vbar_A2_r2_1221122.json`). The certificate in the same run was killed at 14 GB (the probe pool
+  was never closed — fixed in `analyse`), then at 12.35 GB with 3 workers (`…_killed_3workers.log`): `trace_rank` needs 6.6 GB
+  at `1 1 1 W2 2 2 2 2` (`dim Ē = 3248 = Σ c_d²`; diagnosis `r6_mem_A2_r2_1221122_diag.log`). Rerunning serially
+  (`r6_tracecert_A2_r2_1221122.log`).
+* `1221122` serial certificate: **deficit at 72 of 128 vertices (Σm² deficit 4128)** — the 8 types are a small part. `--missing`
+  stopped by me after ~8 min in the first block decomposition (144-dim `V̄`, slow Sage generic matrices for p > 2^26). Undecided
+  (§11.7).
+* **Round 6 finished; no process left running.** State for a successor: task 1 decided for D_5 ω_1, sl_6 ω_2 (cups) and both
+  triple-colour stacks — all linear, coverage certified by the trace certificate (and the Λ-rank one), one specialisation each;
+  rounds 4–5 had missed 22 / 4 / 58 / 75 types. Task 2 done (seed 23 = seed 11 probe by probe). Task (b) sl_8 ω_4: vertex-linear on
+  `h ≤ 4`, minimal model undecided (probe cost). Task (c) `1221122`: undecided. If resumed: (1) a second prime/seed for the new
+  types (`--rows-from 21_data/r6_missing_*.json --tracecert` at another seed re-uses the footprints only if the seed is the same —
+  rerun `--missing` instead); (2) a prime `< 2^26` and a numpy Fitting decomposition for `1221122`; (3) a compiled `V̄` action for
+  sl_8 ω_4, or probes restricted to the types meeting the cyclic top `{6,12,15,16}`.
 
 ## 0. Summary
 
@@ -1090,6 +1150,235 @@ for the divided-power types of `3^{(3)}`, so with triple colours the certificate
 (b) the truncated threshold cube: not run (R13_referee.md not read). `1221122`: not rerun. The sl_6 ω_3 rerun with seed 23 is
 the last job of `21_logs/round5_batch.sh` (log `21_logs/cert_A5_w3_321432543_s23.log`); see the resume notes for its outcome.
 
+## 11. Round 6 (appended): a sharp coverage certificate, and the missing types
+
+*Script* `checks/21_rankcert.py`, called from `21_probe.py` with `--tracecert` (§11.2), `--lamrank` (§11.3), `--missing`
+(§11.4), `--vbcheck N` (self-checks of §11.1), `--rows-from FILE` (reuse the probe rows, with spans, of an earlier run with the
+same prime, seed and probe set). Logs `checks/21_logs/r6_*.log`, data `checks/21_data/r6_*.json`. All computations are over
+`κ = GF(p)` with the random non-zero parameter values of the run (seed, prime as stated per case); "computed" below means: exact
+arithmetic over that `κ`, for those values.
+
+### 11.1 The coinvariant module
+
+Fix the block (colour content: `n_c` black strands of colour `c`; the red strands). `V = ⊕_s V_s`, `V_s = κ[y_p : p black in s]`,
+is the polynomial representation of `01` Def. A.6 (right action; the operators of `21_probe.PR`). Let
+`Λ = ⊗_c κ[z_{c,1}, …, z_{c,n_c}]^{S_{n_c}}`; in every state `s` it is embedded in `V_s` by sending the variables of colour `c` to
+the `y_p` at the positions of colour `c` (symmetric functions do not depend on the order). `N_0 := Σ_c n_c(n_c − 1)/2`.
+
+**Lemma 11.0 (Λ-linearity) [proved; checked].** For `a ∈ e_sAe_t`, `f ∈ V_s`, `h ∈ Λ`: `(h·f).a = h·(f.a)`. Hence `Λ_+V` is an
+`A`-submodule and `V̄ := V/Λ_+V` is a graded right `A`-module with `V̄_s = ⊗_c (coinvariant algebra of S_{n_c})`,
+`dim V̄_s = ∏_c n_c!`, basis the Artin monomials (at the positions `p_1 < ⋯ < p_r` of a colour, exponents `a_k ≤ k − 1`), in
+`y`-degrees `0 … N_0`.
+*Proof.* On generators: a dot multiplies by `y_p`; a crossing of equal colours acts by `r_c∂_i`, and `h` is symmetric in
+`y_i, y_{i+1}`, so `∂_i(hf) = h∂_if` (the state does not change); every other crossing acts by `s_i` or `Q·s_i` or `u·y·s_i`, and
+`s_i` maps the colour-`c` variables of `s` to those of `s_i s`, so `s_i(h_s) = h_{s_is}`. The coinvariant statement is Artin's
+basis theorem for `κ[z_1..z_r]` over its symmetric polynomials (valid over any field). ∎ *Checks* (`--vbcheck`, every log):
+`reduce(f.x) = reduce(f).x` and `x(h f) = h·x(f)` (`h = e_1` of a random colour) for random basis elements `x` and random `f`,
+0 failures; the reduction tables are built by linear algebra in every degree `≤ r(r−1)/2 + 2` and assert that the Artin
+monomials complement the ideal (dimensions of the coinvariant algebra); the grading check of `delta` (§11.4) 0 violations.
+
+**Lemma 11.1 (every summand is seen by `V̄`) [proved].** Let `s` be a state, `E_0(s) = (e_sAe_s)_0 = End(P_s)_0`, and
+`0 ≠ g ∈ E_0(s)` an idempotent. Then `V̄_s·g ≠ 0`. Consequently:
+(i) every simple right `E_0(s)`-module is a composition factor of `V̄_s`;
+(ii) the kernel of `E_0(s) → End_κ(V̄_s)` lies in `rad E_0(s)`; so for the image `Ē(s)`, `Ē(s)/rad Ē(s) = E_0(s)/rad E_0(s)`;
+(iii) the trace form `τ(a, b) = tr_{V̄_s}(ab)` on `Ē(s)` has rank `dim E_0(s)/rad E_0(s) = Σ_{(T,k)} m_{T,k}(s)²·f_T`, where
+`m_{T,k}(s)` is the multiplicity of `P_T⟨k⟩` in `P_s` and `f_T` the degree over `κ` of the residue field `End(P_T)_0/rad`.
+*Proof.* `V` is faithful (`01` Thm. A.5(v), with Remark A.5′ for two red strands — its caveat: for `N ≥ 2` red strands `01`
+did not check the identification with klrw numerically; here `21_probe --check` checks `ρ(ab) = ρ(b)∘ρ(a)` against klrw
+products on these very algebras in every run. The proof of A.5(ii) uses only that the leading coefficients `r_c, t, u` are
+non-zero in a domain, so it applies verbatim over `κ` with non-zero parameter values). So `V_sg = Vg ≠ 0`. By Lemma 11.0, `ρ(g)` is a
+`Λ`-linear idempotent of `V_s`, so `V_s = V_sg ⊕ V_s(1 − g)` as graded `Λ`-modules and `Λ_+V_s ∩ V_sg = Λ_+(V_sg)`. `V_sg` is a
+non-zero graded `Λ`-module bounded below (`y`-degrees `≥ 0`; `g` has degree 0), so `Λ_+(V_sg) ≠ V_sg` (graded Nakayama), i.e.
+`V̄_sg ≠ 0`. (i) If `S` is simple with projective cover `gE_0(s)` (`g` primitive), `Hom(gE_0, V̄_s) = V̄_sg ≠ 0`, and by exactness of
+`Hom(gE_0, −)` along a composition series, `[V̄_s : S] ≥ 1`. (ii) An element acting by 0 on `V̄_s` acts by 0 on every composition
+factor, hence on every simple module by (i), so it lies in the radical. (iii) `V̄_s` is a faithful `Ē(s)`-module in which every
+simple occurs (by (i)) with multiplicity `≤ dim V̄_s < p`. `τ` vanishes on `rad Ē` (nilpotent products), and on
+`Ē/rad = ∏_i M_{n_i}(K_i)` (`K_i` finite fields, separable over `κ`) it equals `Σ_i [V̄_s : S_i]·Tr_{K_i/κ}∘tr`, which is
+non-degenerate. So `rank τ = dim Ē/rad = dim E_0/rad` by (ii), and `E_0(s)/rad = ∏_{(T,k)} M_{m_{T,k}}(K_T)` by graded
+Krull–Schmidt. ∎
+
+So the decomposition numbers of a vertex projective are visible in a module of dimension `∏ n_c!` (2, 4, 8, 8, 24, 24 for
+sl_4 ω_2, D_4 ω_1, D_5 ω_1, sl_6 ω_2, sl_6 ω_3 `321432543`, D_5 ω_5 `532143253`), instead of the `E_0` of dimension up to 4774.
+Note that `V̄_s` is in general **not** faithful for `E_0(s)` (e.g. D_5 ω_1, `W1 3 5 3 2 W1 1 4 2 1`: `dim E_0 = 22`, `dim Ē = 9`);
+only the radical is lost.
+
+### 11.2 The trace certificate
+
+**Corollary 11.2 [proved].** Let `F` be a set of pairwise non-isomorphic types with `f_T = 1` and known multiplicities
+`m_{T,k}(v)`. Then `Σ_{T∈F, k} m_{T,k}(v)² ≤ rank τ_v`, with equality iff every indecomposable summand of `P_v` has a type in `F`
+(a missing summand class adds `m²f ≥ 1`).
+For the probe types: `f_T = 1` (the residue is the character `χ_t` with values in `κ`, Lemma 9.1); the multiplicities are those of
+Lemma 9.1(a); probes with different footprints have different types (the footprint is a function of the type); if two different
+types had one footprint, the certificate would undercount — it can fail spuriously, never succeed falsely. *Computation*
+(`--tracecert`): for one state per commutation class, the matrices of a basis of `E_0(s)` on `V̄_s` (degree by degree, normal
+form after every generator — legitimate by Lemma 11.0), a row basis of their span, the Gram matrix of `τ`, its rank mod `p`.
+
+*Calibration* **[computed]**:
+* sl_4 ω_2 (`brane22 22_data/brane_A3_w2.json.gz --probes near`, seed 11, `p = 268435399`; log `21_logs/r6_tracecert_A3_w2.log`):
+  equality at **96 of 96** vertices.
+* D_4 ω_1 (`brane22 22_data/brane_D4_w1_stored.json.gz --probes near --near2`; log `r6_tracecert_D4_w1.log`; 9 s, 0.85 GB):
+  equality at **512 of 512** vertices — sharp where the round-5 certificate (Lemma 10.1) had its artefact deficit at 32 vertices.
+* *Negative controls* (vertex-class probes only, where coverage is known to be incomplete): sl_4 ω_2 (32 of 34 types;
+  `r6_tracecert_A3_w2_vertexonly_negctrl.log`): deficits at exactly 4 vertices (total 4); D_4 ω_1 (107 of 124 types;
+  `r6_tracecert_D4_w1_vertexonly_negctrl.log`): deficits at 72 vertices, total deficit **118 = the number of brane summands of
+  the 17 missed types** (1018 − 900).
+
+### 11.3 The Λ-rank certificate (independent second check)
+
+**Lemma 11.3 [proved].** For an idempotent `g ∈ E_0(t)`, `V_tg` is a free graded `Λ`-module of rank `r(g) = dim V̄_tg ≥ 1`, and
+`r` depends only on the isomorphism type of `gA` (not on the shift). Hence for every vertex `v`:
+`∏_c n_c! = dim V̄_v = Σ_{(T,k)} m_{T,k}(v)·r_T`. For the probe type `T(t)`, `r_T = [V̄_t : κ_{χ_t}]` (composition multiplicity of
+the character `χ_t` in the `E_0(t)`-module `V̄_t`).
+*Proof.* `V_tg` is a graded direct summand of the free module `V_t` (Lemma 11.0), hence graded projective, hence free (graded
+Nakayama); `r(g) ≥ 1` by Lemma 11.1. An isomorphism `gA ≅ g′A⟨k⟩` is given by `u ∈ gAg′`, `u′ ∈ g′Ag` with `uu′ = g`, `u′u = g′`;
+right multiplication by them gives `Λ`-linear inverse isomorphisms `V g ≅ V g′` (shifted). `V̄_ve_v = ⊕ V̄ g_i` over a
+decomposition `e_v = Σ g_i`. For `g_t` with residue `χ_t` (a one-dimensional simple `κ_{χ_t}`), `dim V̄_tg_t = [V̄_t : κ_{χ_t}]`. ∎
+*Computation* (`--lamrank`, `char_mult`): in each degree piece `V̄_t^{(d)}`, the Fitting idempotent `e` of a random element `z` of
+`Ē_d` for the eigenvalue `χ_t(z)`, **accepted only if** the trace form on `eĒ_de` has rank 1 (then `e` is primitive with residue
+field `κ`); then `[V̄_t^{(d)} : κ_{χ_t}] = rank e` if `tr(exe) = χ_t(x)·tr(e)` for every basis element `x`, else 0 (if `κ_{χ_t}` occurs,
+the primitive `e` must be its idempotent, because `e` acts by `p(λ) = 1` on it). Rigorous given the arithmetic; random only in the
+choice of `z` (retried if the rank test fails).
+*Calibration* **[computed]**: sl_4 ω_2 96/96 (types of Λ-rank 1 / 2: 12 / 22 — the 22 whole vertex projectives of §7.4 have rank 2);
+D_4 ω_1 512/512 (ranks 1, 2, 4: 24, 53, 47 types); negative controls: the same deficit vertices as the trace certificate (sl_4: 4,
+total 4; D_4: 72, total 126).
+
+### 11.4 Finding the missing types: probes from the blocks of `Ē(s)`
+
+**Lemma 11.4 (generalised probes) [proved].** Let `e ∈ Ē(s)` be an idempotent with `rank τ|_{eĒ(s)e} = 1`. Then
+`φ(z) := tr_{V̄_s}(e·z·e)/tr(e)` (`z ∈ E_0(s)`) is the residue map `z ↦ res(gzg)` of a primitive idempotent `g ∈ E_0(s)` lifting `e`
+modulo the radical, so Lemma 9.1(a)–(c) hold with `χ_t` replaced by `φ` and `T(t)` by the type of `gA`. In coordinates: `e = CR` with
+`RC = 1` (`R` a basis `U_1..U_k` of `V̄_se`), `φ(xy) ∝ Σ_i C_i(U_i.x.y)`, computed in `V̄`.
+*Proof.* By Lemma 11.1(ii), `ē` is a rank-one idempotent `ε` of a split block `M_n(κ)` of `E_0(s)/rad` (rank of `τ` on the corner
+= 1); lift it to a primitive idempotent `g`. For `z ∈ E_0(s)`, `εz̄ε = res(gzg)·ε`, and `tr_{V̄_s}(ezе) = Σ_i [V̄_s : S_i]·tr_{S_i}(εz̄ε)
+= [V̄_s : S]·res(gzg)`, `tr e = [V̄_s : S] ≠ 0` in `κ`. Then R21's pairing lemma applies with `φ_T = res`, as in the proof of 9.1. ∎
+
+**Degree window.** `U_i.x ∈ V̄_v` lives in `q`-degrees `δ(v) … δ(v) + 2N_0` (`δ(s)` = `q`-degree of `1_s`, `deg y = 2`), so the
+pairing vanishes unless `m ∈ [δ(v) − 2d_max − δ(s), δ(v) + 2N_0 − 2d_min − δ(s)]` (`d` = the `y`-degrees of the `U_i`): a window of
+`N_0 + 1` values instead of `[mbd(s, v), −mbd(v, s)]`. For the original probes (`U = 1_t`, `C = 1`) the values are the same
+in `V` and in `V̄` (the constant term of `(1_t.x).y` does not see `Λ_+V`): *checked* — the `V̄` probe reproduces footprint and
+survivors of the stored `V` probe for the first three vertex probes in every run of §11.5 (`validation: … True`).
+
+*Decomposition of `Ē(s)`* (`ebar_blocks`, Sage, parent process): split the identity recursively with Fitting idempotents of random
+elements of the current corner (one per irreducible factor of the characteristic polynomial) until every idempotent has trace-form
+rank 1 on its corner; group them by the trace pairing `eĒf × fĒe → κ` (non-zero iff same block); **accept the decomposition only
+if `Σ (class size)² = rank τ`** ("decomposition complete True" in the logs). The classes are then exactly the summand classes
+`(T, k)` of `P_s` with their multiplicities. So probing every class at every vertex state reaches every type of the brane by
+construction; `--missing` does it only at the vertex states with a deficit: it takes the state (commutation class) with the
+largest current deficit, decomposes `Ē(s)`, runs the probes of all its classes (in parallel), adds the classes with a new
+footprint, updates the deficits of **all** vertices from their spans, and repeats until no deficit is left or every deficit
+state has been decomposed; finally the trace certificate is recomputed from scratch. (A first version decomposed all deficit
+states of a round before updating — same results on sl_4 ω_2 and D_5 ω_1, but 51 instead of 20 decompositions on D_5 ω_1 and
+too slow for D_5 ω_5: logs `r6_missing_*_v2.log`, `r6_missing_D5_w5_532143253_serial_stopped.log`.)
+*Calibration* **[computed]**: sl_4 ω_2 from vertex probes only (`r6_missing_A3_w2_vertexonly_negctrl.log`): the 2 missing types are
+found (both live in `V̄`-degree 1: no constant vector sees them), both linear; after adding them both certificates hold at 96/96 and
+the totals are the known ones (34 types, 132 → 100 summands).
+
+### 11.5 Results
+
+Command pattern: `21_probe.py … --rows-from <round-5 rows> --missing --missing-json 21_data/r6_missing_<case>.json --lamrank`
+(the probe rows are those of §10, same prime and seed); `--rows-from 21_data/r6_missing_<case>.json --summary --tracecert
+--lamrank` recomputes everything from the completed rows. Self-checks in every log: `--vbcheck` 0 failures, grading check 0
+violations, `V̄`-probe validation `True` (3 of 3).
+
+**D_5 ω_1 cup** (`brane22 22_data/brane_D5_w1.json.gz`, seed 23, `p = 134217689`; logs `r6_missing_D5_w1_s23.log`,
+`r6_final_D5_w1_s23.log`; 145 s, 0.45 GB) **[computed; coverage certified]**:
+* With the 427 probe types of rounds 4–5 the trace certificate **fails** at 111 of 2560 vertices (total deficit 152) — so the
+  round-4/5 coverage was **incomplete** (the Lemma 10.1 certificate could not tell; its equality count 1909/2560 mixed real
+  gaps and artefacts). The Λ-rank certificate fails at the same 111 vertices (total 212).
+* `--missing`: 51 deficit states, all decompositions of `Ē(s)` complete; **22 new types**, all of Λ-rank 1 or 2, seen only in
+  `V̄`-degrees ≥ 1 (no constant vector — hence no probe of the form `T(t)` — sees them); **all 22 linear**; they carry 152 brane
+  summands and **92 summands of the minimal model** (each the Ext polynomial `t^z(1 + t² + t⁴ + t⁶)` or similar, e.g. 4 copies of
+  `[(5,5,1),(7,7,1),(9,9,1),(11,11,1)]`).
+* After adding them: trace certificate **2560 / 2560**, Λ-rank certificate **2560 / 2560**. Complete result: **449 types, all
+  linear; 7390 brane summands → 2854 summands of the minimal model**, by `h`: `1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316,
+  279, 145, 105, 52, 12, 1` (palindromic); cover `1 + t² + t⁴ + t⁶ + 2t⁸ + t¹⁰ + t¹² + t¹⁴ + t¹⁶ = H^*(Q⁸)`; Λ-ranks of the types
+  1, 2, 4, 8: 48, 142, 163, 96.
+
+**sl_6 ω_2 cup** (`brane22 22_data/brane_A5_w2.json.gz`, seed 23, `p = 134217689`; log `r6_missing_A5_w2_s23.log`; 103 s,
+0.58 GB) **[computed; coverage certified]**:
+* With the 557 round-4/5 types: deficit at 13 of 3840 vertices (total 16), the same 13 for the Λ-rank certificate.
+* `--missing`: 11 deficit states, **4 new types, all linear** (16 brane / 12 minimal summands).
+* After adding them: both certificates **3840 / 3840**. Complete result: **561 types, all linear; 11325 → 4273 summands**, by `h`:
+  `1, 15, 42, 118, 207, 367, 481, 619, 573, 619, 481, 367, 207, 118, 42, 15, 1` (palindromic); cover `H^*(Gr(2,6))`.
+
+**D_5 ω_5 stack `532143253`** (single envelope, tree formula; `env D 5 5 532143253`, seed 11, `p = 268435399`; log
+`r6_missing_D5_w5_532143253.log`; 741 s, 0.84 GB; data `21_data/r6_missing_D5_w5_532143253.json`) **[computed; coverage
+certified]**:
+* With the 279 round-5 types: trace deficit at **183 of 512** vertices (total 626); Λ-rank deficit at the same 183 (total 1065).
+  The round-5 coverage of the triple-colour stack was far from complete.
+* `--missing`: 46 states decomposed (all decompositions complete), **75 new types, all linear**; they carry 502 brane summands
+  and 90 summands of the minimal model. The largest gaps were at the triple-colour states: e.g. `5 2 4 2 W5 5 3 1 3 3`
+  (`dim E_0 = 2396`, `dim Ē = 102`, `dim E_0/rad = 72`) has 10 summand classes of sizes `3,3,3,3,4,4,1,1,1,1`, all of Λ-rank 1;
+  the probes of rounds 4–5 had seen only the four classes of size 3.
+* After adding them: trace and Λ-rank certificates **512 / 512**. Complete result: **354 types, all linear; 4056 brane summands
+  → 520 summands of the minimal model**, by `h`: `1, 19, 54, 77, 109, 109, 77, 54, 19, 1` (palindromic — the round-5 counts
+  `1, 19, 54, 72, 91, 90, 54, 35, 13, 1` were not, because of the missing types); Λ-ranks 1, 2, 3, 4, 6, 8, 12, 24 occur
+  (32, 48, 56, 34, 104, 20, 40, 20 types).
+
+**sl_6 ω_3 stack `321432543`** (single envelope; `env A 5 3 321432543 --probes near --near2 --vbar`, seed 23,
+`p = 134217689`; log `r6_vbar_A5_w3_321432543_s23.log`; 1945 s in all, 0.78 GB; data `21_data/r6_vbar_A5_w3_321432543_s23.json`
+(probes), `21_data/r6_missing_A5_w3_321432543_s23.json` (all types)) **[computed; coverage certified]** — this is also task 2 of
+round 6 (the second-seed run):
+* *Second seed:* all 1828 probes (computed in `V̄`) give footprints and survivors **identical, probe by probe, to the seed-11 run
+  of §9.3** (1828 / 1828) and to the 200 `V`-probe rows of the stopped round-5 run; 296 types, 3785 → 453, all linear; klrw
+  self-checks 20/20, 48/48.
+* With these 296 types: trace deficit at **111 of 512** vertices (total 311), Λ-rank deficit at the same 111 (total 567).
+* `--missing`: 40 states decomposed, **58 new types, all linear** (271 brane / 67 minimal summands).
+* After adding them: both certificates **512 / 512**. Complete result: **354 types, all linear; 4056 → 520 summands**, by `h`:
+  `1, 20, 45, 87, 107, 107, 87, 45, 20, 1` (palindromic; §9.3's `1, 20, 45, 79, 101, 94, 63, 35, 14, 1` was incomplete).
+* *Observation.* The two triple-colour stacks have the same number of types (354), of brane summands (4056) and of minimal
+  summands (520), the same `Σ m² = 5940` and even the same multiset of per-vertex summand counts — but different minimal models
+  (by `h` above; 22 resp. 26 distinct Ext polynomials). Not explained; the two computations share no data (different words,
+  Cartan types, seeds and primes).
+
+So for both cups and for both triple-colour stacks, **"the minimal model is linear" is now a computed statement with certified
+coverage**, each over one specialisation: the cups and the sl_6 ω_3 stack over `GF(134217689)` at the seed-23 parameter values
+(seed 11, `p = 268435399` agrees on all old types: 427, 557, 296; the new types were computed at seed 23 only), the D_5 ω_5 stack
+over `GF(268435399)` at seed 11 (one specialisation only). Mod-p ranks at random parameters can only be lower than the generic ones;
+the generic statement is therefore **not** proved, only supported (as in rounds 4–5).
+
+### 11.6 (b) The threshold cyclic stack sl_8 ω_4 on a truncated cube: vertex level only
+
+Stack `Λ⁴ℂ⁸`: `env A 7 4 minuscule` = word `4321543265437654`, red 4, 16 slots, differential of `13_lib.Rec` (the only minuscule
+cyclic stack in R13 §D in which the recursion meets no uncovered configuration; R13 §D: exactly one cyclic pure pair
+configuration, at step 16). Colour multiplicities `4⁴ 3³ 5³ 2² 6² 1 7`, so `dim V̄ = 4!·3!²·2!² = 3456`, `N_0 = 14`.
+* *Cost measurement* (`checks/21_threshold_cost.py`, log `21_logs/r6_threshold_cost_A7_w4.log`, 13 s, 0.36 GB): `D(16, I)` costs
+  0.2 s per vertex; at the cyclic top `{6,12,15,16}` it **differs from the tree formula** (24 components), at its 15 proper subsets
+  it equals it; one minimal-braid-degree computation enumerates 3456 colour-preserving bijections (0.07 s).
+* *Truncated cube `h = |I| ≤ 4`* (`21_probe.py env A 7 4 minuscule --hmax 4`, log `r6_threshold_A7_w4_h4_vertexlevel.log`;
+  200 s): 2517 vertices, 14119 components, **0 non-divisible components** (the recursion is exact on the whole truncated cube),
+  and **`Δ_q = h` at all 2517 vertices** **[computed, exact: klrw arithmetic and degrees, no specialisation]**: the truncated envelope is linear at
+  the level of the vertex projectives, the cyclic components (from `{6,12,15,16}` into `h = 3`) included. The minimal
+  multiplicities of this piece are those of the whole envelope in degrees `h ≤ 3` (the piece is a subcomplex containing all
+  vertices of degree ≤ 4).
+* *The minimal model was not computed.* One `χ_t` probe (state of `{12,15,16}`, computed in `V̄` with the degree window and the
+  Artin-dot spanning sets) was **killed by the watchdog at the 1800 s limit** (about 27 min of probing after the 195 s setup; peak
+  2.74 GB; log `r6_threshold_A7_w4_h4_oneprobe.log`) without finishing, and the piece has about 2500 vertex states. The cost is the pairing spaces: per pair of states up to 3456 bijections times Artin monomials of the right degree,
+  acting on polynomials with up to 3456 terms. **Undecided.** What would make it feasible: a compiled implementation of the
+  action on `V̄`, or restricting the probes to the types that meet the cyclic component (the states of `{6,12,15,16}` and of the
+  targets of its 24 components) and the vertices near them.
+
+### 11.7 (c) `1221122` (A_2, red 2; cyclic, not minuscule): probes run, coverage far from complete
+
+`21_probe.py env A 2 2 1221122 --vbar` (log `r6_vbar_A2_r2_1221122.log`, data `21_data/r6_vbar_A2_r2_1221122.json`; seed 11,
+`p = 268435399`; `dim V̄ = 3!·4! = 144`, `N_0 = 9`) **[computed, mod p; coverage NOT complete]**:
+* The round-4 failure (killed at 4.1 GB, no probe finished) does not recur: the 26 vertex-class probes finish in about 16 min
+  (degree window of `V̄`, Artin-dot spanning sets, span reduction of §11.4).
+* **8 probe types, carrying 5760 brane summands; for every one of them the minimal model is 0** (all summands cancel; e.g. probe
+  `1 1 1 W2 2 2 2 2`: 1152 brane summands at offsets `a − h` from −6 to 14, nothing survives) — the same pattern as `2132213`
+  (§9.4).
+* *Trace certificate* (serial run, log `r6_tracecert_A2_r2_1221122.log`; about 40 s per state, up to 6.6 GB at
+  `1 1 1 W2 2 2 2 2`, where `Ē` is the full algebra `∏_d M_{c_d}(κ)`, `dim 3248`): **deficit at 72 of 128 vertices, total
+  Σm²-deficit 4128** — the 8 types are a small part of the brane (e.g. `2 2 W2 1 2 2 1 1`: `dim E_0/rad = 474`, found 202 with 40
+  summands). Earlier attempts of the certificate were killed by the watchdog at 14 GB (the probe pool of `analyse` was not closed;
+  fixed) and at 12.35 GB (3 parallel workers; log `r6_tracecert_A2_r2_1221122_killed_3workers.log`).
+* So for `1221122` the question "is the minimal model 0 / linear" is **undecided**: no non-zero, let alone non-linear, piece
+  was found, but most types were not tested. The missing-type search (`--missing`) was started after the certificate and
+  **stopped by me** after about 8 min inside the block decomposition of the first deficit state (`2 2 W2 1 2 2 1 1`,
+  `dim E_0/rad = 474`): with `dim V̄ = 144` the Sage parts of `ebar_blocks` (characteristic polynomials, kernels of 144 × 144
+  matrices over `GF(p)`, `p > 2^26`, generic implementation) are too slow. What would fix it: a prime below `2^26` (Sage's fast
+  modular matrices) or a pure numpy Fitting decomposition.
+
 ## Status
 
 **Proved** (from `02` and the standing facts, no computer):
@@ -1146,6 +1435,26 @@ built and tested for exactness independently of the brane (its terms were compar
 identification with the minimal model, which rests on standard theory, §4.2); no cyclic word; the sl_6 ω_2, D_5 ω_1, D_4 ω_3
 branes (see the resume notes); the polynomial deformation.
 
+**Round 6 (§11):**
+* *Proved:* Lemma 11.0 (Λ-linearity of the polynomial representation; `V̄ = V/Λ_+V` is an `A`-module of dimension `∏ n_c!` per
+  state); Lemma 11.1 (every summand of `P_s` is seen by `V̄_s`; `dim E_0(s)/rad` = rank of the trace form of `V̄_s`), using the
+  faithfulness of `V` (`01` Thm. A.5(v), Remark A.5′, over a field with non-zero parameters); Corollary 11.2 (the trace
+  certificate is sharp); Lemma 11.3 (`V g_T` is `Λ`-free, `∏ n_c! = Σ m_T r_T`); Lemma 11.4 (probes from primitive idempotents of
+  `Ē(s)`; degree window `N_0 + 1`).
+* *Computed, with certified coverage (one prime and seed each, see §11.5):* **linear minimal models** of the D_5 ω_1 cup (449
+  types, 2854 summands), the sl_6 ω_2 cup (561, 4273), the D_5 ω_5 stack `532143253` (354, 520), the sl_6 ω_3 stack
+  `321432543` (354, 520; second seed identical probe by probe to the first); calibration sl_4 ω_2, D_4 ω_1 (both certificates
+  complete; negative controls detected).
+* *Corrected:* the round-4/5 type counts (427, 557, 279, 296) and minimal-model totals (2762, 4261, 430, 453) were
+  **incomplete** — 22, 4, 75 and 58 types had been missed (all of them linear); the totals above replace them.
+* *Not proved:* anything for generic parameters or characteristic 0 (mod-p ranks at one specialisation); positivity of the
+  basic algebra in the normalisation by the offsets (checked in §2.2 only for the five exact cases).
+* *(b) sl_8 ω_4 threshold stack:* only the vertex level — on the truncated cube `h ≤ 4` (2517 vertices) the recursion is exact
+  (0 non-divisible components) and `Δ_q = h` everywhere, cyclic components included **[computed, exact]**; the minimal model is
+  **undecided** (one probe did not finish in 27 min).
+* *(c) `1221122`:* 8 probe types, all with minimal model 0; coverage certificate fails at 72 of 128 vertices **[computed, mod p]**;
+  **undecided**.
+
 ## Scripts
 
 | script | what | run |
@@ -1156,6 +1465,8 @@ branes (see the resume notes); the polynomial deformation.
 | `checks/21_dual.py` | quadratic dual on the types, Koszul spaces vs minimal resolution, negative control | `sage -python 21_dual.py FILE` |
 | `checks/21_compB.py` | Task B: what each component does on summands | `sage -python 21_compB.py FILE` |
 | `checks/21_block.py` | all indecomposables of the block (every state decomposed) | `sage -python 21_block.py FILE` |
+| `checks/21_probe.py` | probes (§9); round 6 options `--vbar`, `--tracecert`, `--lamrank`, `--missing [--missing-json F]`, `--rows-from F`, `--summary`, `--vbcheck N`, `--hmax H`, `--probe-hmax h` | `sage -python 21_probe.py brane22 FILE …` / `env TYPE RANK RED WORD …` |
+| `checks/21_rankcert.py` | §11: coinvariant module `V̄`, trace and Λ-rank certificates, block decomposition of `Ē(s)`, generalised probes, missing-type search | imported by `21_probe.py` |
 
 `21_dual.py` options: `--nogen` (skip the degree-2 generation check, needed for memory beyond sl_4 ω_2), `--rec` (Koszul spaces
 at the cover, recursive coordinates; the default intersection method expands full paths and is only usable for sl_4 ω_2),
