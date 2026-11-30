@@ -1,0 +1,47 @@
+# watchdog: sage -python R26_d2.py 26_data/kosz26_D5_w1.json D5_w1 --sample 400 --hmin 2 --point random --seed 8 | mem limit 4.0 GB | timeout 2400 s | start 2026-11-30 06:22:31
+[    0.2s] D5_w1: 2854 summands, by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1] (total 2854); 27217 components; source 26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)
+[    0.2s] types 449; distinct Ext polynomials 18
+[    0.3s] evaluation point: {'r_1': 1, 'r_2': -1, 'r_3': 3, 'r_4': 1, 'r_5': 3/2, 't_1_2': -2, 'u_1': -2/5, 't_2_1': -2/5, 't_2_3': -1, 'u_2': -2, 't_3_2': -1, 't_3_4': 2/3, 't_3_5': -3/5, 'u_3': -2/5, 't_4_3': 7, 'u_4': 7/3, 't_5_3': 2, 'u_5': -2/5}
+[    3.0s]    10 / 400 sources, 817 2-paths, d^2 != 0 at 0 sources
+[    5.5s]    20 / 400 sources, 1978 2-paths, d^2 != 0 at 0 sources
+[    7.7s]    30 / 400 sources, 3315 2-paths, d^2 != 0 at 0 sources
+[    9.5s]    40 / 400 sources, 4130 2-paths, d^2 != 0 at 0 sources
+[   10.9s]    50 / 400 sources, 4912 2-paths, d^2 != 0 at 0 sources
+[   13.6s]    60 / 400 sources, 5763 2-paths, d^2 != 0 at 0 sources
+[   15.6s]    70 / 400 sources, 6933 2-paths, d^2 != 0 at 0 sources
+[   17.3s]    80 / 400 sources, 7867 2-paths, d^2 != 0 at 0 sources
+[   19.4s]    90 / 400 sources, 8753 2-paths, d^2 != 0 at 0 sources
+[   21.3s]    100 / 400 sources, 9624 2-paths, d^2 != 0 at 0 sources
+[   22.8s]    110 / 400 sources, 10829 2-paths, d^2 != 0 at 0 sources
+[   24.1s]    120 / 400 sources, 11736 2-paths, d^2 != 0 at 0 sources
+[   26.0s]    130 / 400 sources, 12641 2-paths, d^2 != 0 at 0 sources
+[   27.6s]    140 / 400 sources, 13717 2-paths, d^2 != 0 at 0 sources
+[   29.7s]    150 / 400 sources, 14645 2-paths, d^2 != 0 at 0 sources
+[   31.8s]    160 / 400 sources, 15528 2-paths, d^2 != 0 at 0 sources
+[   33.4s]    170 / 400 sources, 16672 2-paths, d^2 != 0 at 0 sources
+[   34.6s]    180 / 400 sources, 17635 2-paths, d^2 != 0 at 0 sources
+[   36.2s]    190 / 400 sources, 18606 2-paths, d^2 != 0 at 0 sources
+[   38.1s]    200 / 400 sources, 19778 2-paths, d^2 != 0 at 0 sources
+[   39.2s]    210 / 400 sources, 20715 2-paths, d^2 != 0 at 0 sources
+[   42.1s]    220 / 400 sources, 21747 2-paths, d^2 != 0 at 0 sources
+[   43.6s]    230 / 400 sources, 22967 2-paths, d^2 != 0 at 0 sources
+[   44.8s]    240 / 400 sources, 23679 2-paths, d^2 != 0 at 0 sources
+[   45.9s]    250 / 400 sources, 24613 2-paths, d^2 != 0 at 0 sources
+[   46.7s]    260 / 400 sources, 25288 2-paths, d^2 != 0 at 0 sources
+[   48.4s]    270 / 400 sources, 26257 2-paths, d^2 != 0 at 0 sources
+[   49.2s]    280 / 400 sources, 26980 2-paths, d^2 != 0 at 0 sources
+[   52.0s]    290 / 400 sources, 28439 2-paths, d^2 != 0 at 0 sources
+[   53.1s]    300 / 400 sources, 29400 2-paths, d^2 != 0 at 0 sources
+[   53.7s]    310 / 400 sources, 30115 2-paths, d^2 != 0 at 0 sources
+[   55.7s]    320 / 400 sources, 31240 2-paths, d^2 != 0 at 0 sources
+[   56.9s]    330 / 400 sources, 32192 2-paths, d^2 != 0 at 0 sources
+[   58.3s]    340 / 400 sources, 33416 2-paths, d^2 != 0 at 0 sources
+[   59.8s]    350 / 400 sources, 34403 2-paths, d^2 != 0 at 0 sources
+[   61.3s]    360 / 400 sources, 35317 2-paths, d^2 != 0 at 0 sources
+[   62.9s]    370 / 400 sources, 36315 2-paths, d^2 != 0 at 0 sources
+[   64.9s]    380 / 400 sources, 37524 2-paths, d^2 != 0 at 0 sources
+[   66.7s]    390 / 400 sources, 38521 2-paths, d^2 != 0 at 0 sources
+[   68.5s]    400 / 400 sources, 39547 2-paths, d^2 != 0 at 0 sources
+[   68.5s] RESULT D5_w1: sampled sources 400 (h >= 2), 2-paths 39547: d^2 != 0 at 0 sources; stored idempotents of the sampled sources with g^2 != g: 0
+[   68.5s] CONTROL (component 170 -> 66 doubled): d^2 != 0 at 3 targets
+# watchdog: exit 0 after 81 s, peak resident memory of the process tree 1.02 GB

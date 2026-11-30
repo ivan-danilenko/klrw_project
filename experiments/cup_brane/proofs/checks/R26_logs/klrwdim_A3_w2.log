@@ -1,0 +1,24 @@
+# watchdog: sage -python R26_klrwdim.py A3_w2 --emin -3 --emax 3 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 05:16:50
+[    0.0s] A3_w2: parameters {'r_1': 1, 'r_2': 1, 'r_3': 1, 't_1_2': 7/2, 'u_1': -3/2, 't_2_1': 3, 't_2_3': 7, 'u_2': 7/2, 't_3_2': -2, 'u_3': -3/2}
+[    0.0s] whole states 132, Foata classes 34; with a run: 12
+[    0.1s] idempotency g^2 = g of r^{-1} x_i psi_i (all run states among the representatives): failures 0
+[    0.5s]   200 / 1156 pairs; stats {(False, True, True): 637, (True, True, True): 602, (True, False, True): 161}
+[    0.8s]   400 / 1156 pairs; stats {(False, True, True): 1414, (True, True, True): 1043, (True, False, True): 343}
+[    1.1s]   600 / 1156 pairs; stats {(False, True, True): 2142, (True, True, True): 1546, (True, False, True): 512}
+[    1.4s]   800 / 1156 pairs; stats {(False, True, True): 2912, (True, True, True): 2032, (True, False, True): 656}
+[    1.7s]   1000 / 1156 pairs; stats {(False, True, True): 3815, (True, True, True): 2386, (True, False, True): 799}
+[    2.0s] RESULT A3_w2: 1156 pairs x element degrees -3..3; (N_s != N_t, klrw = literal, klrw = balanced) counts: {(False, True, True): 4396, (True, True, True): 2772, (True, False, True): 924}
+[    2.0s] mismatches with the balanced reading: 0; with the literal reading: 924; first balanced mismatches []
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.27 GB
+# watchdog: sage -python R26_klrwdim.py A3_w2 --emin -3 --emax 4 --seed 4 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 05:17:25
+[    0.0s] A3_w2: parameters {'r_1': 3/2, 'r_2': 2/3, 'r_3': 7/2, 't_1_2': 3, 'u_1': 2, 't_2_1': 7/3, 't_2_3': 5, 'u_2': 1, 't_3_2': -1, 'u_3': 5}
+[    0.1s] whole states 132, Foata classes 34; with a run: 12
+[    0.1s] idempotency g^2 = g of r^{-1} x_i psi_i (all run states among the representatives): failures 0
+[    0.9s]   200 / 1156 pairs; stats {(False, True, True): 728, (True, True, True): 615, (True, False, True): 257}
+[    1.5s]   400 / 1156 pairs; stats {(False, True, True): 1616, (True, True, True): 1058, (True, False, True): 526}
+[    2.1s]   600 / 1156 pairs; stats {(False, True, True): 2448, (True, True, True): 1566, (True, False, True): 786}
+[    2.7s]   800 / 1156 pairs; stats {(False, True, True): 3328, (True, True, True): 2060, (True, False, True): 1012}
+[    3.2s]   1000 / 1156 pairs; stats {(False, True, True): 4360, (True, True, True): 2417, (True, False, True): 1223}
+[    3.8s] RESULT A3_w2: 1156 pairs x element degrees -3..4; (N_s != N_t, klrw = literal, klrw = balanced) counts: {(False, True, True): 5024, (True, True, True): 2808, (True, False, True): 1416}
+[    3.8s] mismatches with the balanced reading: 0; with the literal reading: 1416; first balanced mismatches []
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.27 GB

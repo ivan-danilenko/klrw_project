@@ -1,0 +1,9 @@
+[    0.0s] A4_w2: 143 types, 143 states involved, N = dim G/P = 6, hmax 14
+[    0.7s] C'_0 = I: True; symmetric: True; negative coefficients: 0; arrows [q^1] (ordered pairs): 1126, max 1
+[    0.7s] arrow quiver: 1 connected component(s)
+[    0.7s] cover state W2 2 3 4 1 2 3 W3 (own linear extension of the heap): [q^0]<b_U, m_cover> non-zero at [np.int64(54)] (values [np.int64(1)]); lowest exp 0
+[    0.7s] Ext from (26.6): negative coefficients 0; non-zero beyond 2N: 0; types with E = 0: 0
+[    0.7s] RESULT terms by h: [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1]; total 692
+[    3.4s] numerical Koszulity: negative coefficients among all entries of C'(-t)^{-1} up to t^14: 0; non-zero at t^13..t^14: 0; sum of all entries at t = 1 (up to t^14): 47972
+[    3.5s] (a) front 26's 143 types vs mine: [q^0]<b_mine, b_theirs> is a permutation matrix: True
+[    3.5s] (a) Ext polynomials equal type by type: 143 / 143; front 26's terms [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1, 0, 0]

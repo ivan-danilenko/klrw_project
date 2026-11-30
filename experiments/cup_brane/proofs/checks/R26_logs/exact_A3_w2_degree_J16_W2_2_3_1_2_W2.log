@@ -1,0 +1,12 @@
+# watchdog: sage -python R26_exact.py degree --state W2 2 3 1 2 W2 --J 16 | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:39:50
+[  935.4s]    internal degree 0: chain dims {0: 1}; dims of H_h = {0: 1}
+[  935.4s]    internal degree 2: chain dims {0: 5, 1: 6, 2: 1}; dims of H_h = {0: 0, 1: 0, 2: 0}
+[  935.4s]    internal degree 4: chain dims {0: 14, 1: 26, 2: 22, 3: 12, 4: 2}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0}
+[  935.4s]    internal degree 6: chain dims {0: 30, 1: 68, 2: 83, 3: 68, 4: 34, 5: 12, 6: 1}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0}
+[  935.4s]    internal degree 8: chain dims {0: 55, 1: 140, 2: 204, 3: 200, 4: 132, 5: 68, 6: 22, 7: 6, 8: 1}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+[  935.4s]    internal degree 10: chain dims {0: 91, 1: 250, 2: 405, 3: 440, 4: 332, 5: 200, 6: 83, 7: 26, 8: 5}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+[  935.4s]    internal degree 12: chain dims {0: 140, 1: 406, 2: 706, 3: 820, 4: 670, 5: 440, 6: 204, 7: 68, 8: 14}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+[  935.4s]    internal degree 14: chain dims {0: 204, 1: 616, 2: 1127, 3: 1372, 4: 1182, 5: 820, 6: 405, 7: 140, 8: 30}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+[  935.4s]    internal degree 16: chain dims {0: 285, 1: 888, 2: 1688, 3: 2128, 4: 1904, 5: 1372, 6: 706, 7: 250, 8: 55}; dims of H_h = {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+[  935.4s] RESULT degree-wise homology at W2 2 3 1 2 W2 for internal degrees <= 16: non-zero only at {0: {0: 1}}
+# watchdog: exit 0 after 942 s, peak resident memory of the process tree 1.01 GB

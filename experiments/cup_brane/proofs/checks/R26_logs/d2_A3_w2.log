@@ -1,0 +1,16 @@
+# watchdog: sage -python R26_d2.py 26_data/kosz26_A3_w2.json A3_w2 --sample 1000 --hmin 2 --point random --seed 3 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 05:19:43
+[    0.0s] A3_w2: 100 summands, by h [1, 6, 10, 24, 18, 24, 10, 6, 1] (total 100); 432 components; source 26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)
+[    0.0s] types 34; distinct Ext polynomials 6
+[    0.1s] evaluation point: {'r_1': 3/2, 'r_2': 1, 'r_3': 7, 't_1_2': -3, 'u_1': -2/3, 't_2_1': -3/2, 't_2_3': 3/5, 'u_2': -3/5, 't_3_2': -1, 'u_3': 3/2}
+[    0.2s]    10 / 93 sources, 215 2-paths, d^2 != 0 at 0 sources
+[    0.3s]    20 / 93 sources, 377 2-paths, d^2 != 0 at 0 sources
+[    0.3s]    30 / 93 sources, 527 2-paths, d^2 != 0 at 0 sources
+[    0.4s]    40 / 93 sources, 701 2-paths, d^2 != 0 at 0 sources
+[    0.5s]    50 / 93 sources, 842 2-paths, d^2 != 0 at 0 sources
+[    0.5s]    60 / 93 sources, 1060 2-paths, d^2 != 0 at 0 sources
+[    0.6s]    70 / 93 sources, 1315 2-paths, d^2 != 0 at 0 sources
+[    0.6s]    80 / 93 sources, 1529 2-paths, d^2 != 0 at 0 sources
+[    0.7s]    90 / 93 sources, 1770 2-paths, d^2 != 0 at 0 sources
+[    0.7s] RESULT A3_w2: sampled sources 93 (h >= 2), 2-paths 1836: d^2 != 0 at 0 sources; stored idempotents of the sampled sources with g^2 != g: 0
+[    0.7s] CONTROL (component 47 -> 18 doubled): d^2 != 0 at 2 targets
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.18 GB

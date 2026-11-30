@@ -1,0 +1,17 @@
+# watchdog: python3 R26_terms.py A5_w3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/r26 --r8 --nokoszul | mem limit 4.0 GB | timeout 3400 s | start 2026-11-30 05:51:04
+[    0.0s] A5_w3: 1120 types, 1120 states involved, N = dim G/P = 9, hmax 20
+[   16.3s] C'_0 = I: True; symmetric: True; negative coefficients: 0; arrows [q^1] (ordered pairs): 13772, max 1
+[   16.3s] arrow quiver: 1 connected component(s)
+[   16.3s] cover state W3 3 4 5 2 3 4 1 2 3 W3 (own linear extension of the heap): [q^0]<b_U, m_cover> non-zero at [np.int64(317)] (values [np.int64(1)]); lowest exp 0
+[   18.1s] Ext from (26.6): negative coefficients 0; non-zero beyond 2N: 0; types with E = 0: 0
+[   18.1s] RESULT terms by h: [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; total 12366
+[   38.7s] (a) front 26's 1120 types vs mine: [q^0]<b_mine, b_theirs> is a permutation matrix: True
+[   38.7s] (a) Ext polynomials equal type by type: 1120 / 1120; front 26's terms [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1, 0, 0]
+[   40.5s] (b) front 21: 1120 types, 10240 vertices, 6240 distinct vertex states; totals {'types': 1120, 'brane': 56438, 'minimal': 12366, 'by_h': [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]}
+[   40.8s] (b) Foata classes of vertex states: 3264
+[   40.9s] (b) front 21 types with selfdual_shift None: 0; classes where vertices of one state class disagree: 0
+[  148.8s] (b) decomposition: classes with negative or non-terminating multiplicities: 0; non-palindromic: 0
+[  148.9s] (b) distinct footprints: mine 1120 (max multiplicity 1), front 21 1120 (max multiplicity 1)
+[  148.9s] (b) RESULT: front-21 types matched by full vertex footprint: 1120 / 1120; equal Ext: 1120
+[  148.9s] (b) front 21 terms by h recomputed from rows: [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1, 0, 0]; total 12366
+# watchdog: exit 0 after 149 s, peak resident memory of the process tree 2.58 GB

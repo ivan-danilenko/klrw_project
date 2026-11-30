@@ -1,0 +1,11 @@
+# watchdog: python3 R26_block.py A5_w2 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/r26 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 04:56:52
+[    0.1s] A5_w2: content (1, 2, 2, 2, 1), 8 black strands, 8 self-bijections, block 226800 states; simples (Kostant count) 561
+[    3.9s] whole states ([q^0]G_ss = 1): 47932; among them lowest exponent < 0: 0 (must be 0: positivity)
+[    4.0s] block states by ([q^0]G_ss, lowest >= 0): {(1, True): 47932, (2, True): 35640, (3, True): 20592, (4, True): 18304, (6, True): 3936, (7, False): 5544, (8, False): 10552, (9, False): 10668, (10, False): 13788, (11, False): 7504, (12, False): 2360, (14, False): 4760, (16, False): 6064, (18, False): 5312, (19, False): 5000, (20, False): 1008, (22, False): 4112, (28, False): 3872, (36, False): 936, (44, False): 4532, (53, False): 3264, (54, False): 1520, (63, False): 1328, (71, False): 4096, (106, False): 2448, (253, False): 1728}
+[    5.9s] isomorphism classes of whole states: 561 (buckets 561); [q^0] on representatives = identity: True; lowest exponent min 0, off-diagonal min 1 (>= 1 required)
+[    6.8s] Foata (commutation) classes of whole states: 689
+[    8.4s] completion candidates: 78472 states, 1383 Foata classes
+[    8.7s] candidates 1383; not explained by the whole classes (d > 0): 0; d distribution {0: 1383}
+[    8.8s] RESULT A5_w2: whole classes 561 + complements 0 = 561; simples 561; candidates with d > 0 left: 0
+[    8.8s] complements: number of terms {}; number of earlier types split off {}
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.32 GB

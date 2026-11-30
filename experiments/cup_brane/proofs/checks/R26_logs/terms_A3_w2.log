@@ -1,0 +1,9 @@
+[    0.0s] A3_w2: 34 types, 34 states involved, N = dim G/P = 4, hmax 10
+[    0.0s] C'_0 = I: True; symmetric: True; negative coefficients: 0; arrows [q^1] (ordered pairs): 180, max 1
+[    0.0s] arrow quiver: 1 connected component(s)
+[    0.0s] cover state W2 2 3 1 2 W2 (own linear extension of the heap): [q^0]<b_U, m_cover> non-zero at [np.int64(14)] (values [np.int64(1)]); lowest exp 0
+[    0.0s] Ext from (26.6): negative coefficients 0; non-zero beyond 2N: 0; types with E = 0: 0
+[    0.0s] RESULT terms by h: [1, 6, 10, 24, 18, 24, 10, 6, 1]; total 100
+[    0.0s] numerical Koszulity: negative coefficients among all entries of C'(-t)^{-1} up to t^10: 0; non-zero at t^9..t^10: 0; sum of all entries at t = 1 (up to t^10): 1668
+[    0.0s] (a) front 26's 34 types vs mine: [q^0]<b_mine, b_theirs> is a permutation matrix: True
+[    0.0s] (a) Ext polynomials equal type by type: 34 / 34; front 26's terms [1, 6, 10, 24, 18, 24, 10, 6, 1, 0, 0]

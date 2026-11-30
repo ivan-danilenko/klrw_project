@@ -1,0 +1,9 @@
+[    0.0s] A3_w2: content (1, 2, 1), 4 black strands, 2 self-bijections, block 180 states; simples (Kostant count) 34
+[    0.0s] whole states ([q^0]G_ss = 1): 132; among them lowest exponent < 0: 0 (must be 0: positivity)
+[    0.0s] block states by ([q^0]G_ss, lowest >= 0): {(1, True): 132, (2, True): 48}
+[    0.0s] isomorphism classes of whole states: 34 (buckets 34); [q^0] on representatives = identity: True; lowest exponent min 0, off-diagonal min 1 (>= 1 required)
+[    0.0s] Foata (commutation) classes of whole states: 34
+[    0.0s] completion candidates: 48 states, 20 Foata classes
+[    0.0s] candidates 20; not explained by the whole classes (d > 0): 0; d distribution {0: 20}
+[    0.0s] RESULT A3_w2: whole classes 34 + complements 0 = 34; simples 34; candidates with d > 0 left: 0
+[    0.0s] complements: number of terms {}; number of earlier types split off {}

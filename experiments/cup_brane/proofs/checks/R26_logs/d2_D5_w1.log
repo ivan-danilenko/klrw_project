@@ -1,0 +1,11 @@
+# watchdog: sage -python R26_d2.py 26_data/kosz26_D5_w1.json D5_w1 --sample 40 --hmin 2 --point random --seed 7 | mem limit 4.0 GB | timeout 2400 s | start 2026-11-30 06:22:08
+[    0.3s] D5_w1: 2854 summands, by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1] (total 2854); 27217 components; source 26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)
+[    0.3s] types 449; distinct Ext polynomials 18
+[    0.3s] evaluation point: {'r_1': 5/2, 'r_2': -2, 'r_3': 2, 'r_4': 5, 'r_5': -3/2, 't_1_2': 2, 'u_1': -2/5, 't_2_1': 1, 't_2_3': 2/5, 'u_2': 2, 't_3_2': 3, 't_3_4': -3/5, 't_3_5': 1, 'u_3': 1, 't_4_3': 1, 'u_4': 3, 't_5_3': -1, 'u_5': -3/2}
+[    3.4s]    10 / 40 sources, 882 2-paths, d^2 != 0 at 0 sources
+[    5.6s]    20 / 40 sources, 1772 2-paths, d^2 != 0 at 0 sources
+[    6.8s]    30 / 40 sources, 2502 2-paths, d^2 != 0 at 0 sources
+[    9.7s]    40 / 40 sources, 3708 2-paths, d^2 != 0 at 0 sources
+[    9.7s] RESULT D5_w1: sampled sources 40 (h >= 2), 2-paths 3708: d^2 != 0 at 0 sources; stored idempotents of the sampled sources with g^2 != g: 0
+[    9.7s] CONTROL (component 1132 -> 666 doubled): d^2 != 0 at 9 targets
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.41 GB

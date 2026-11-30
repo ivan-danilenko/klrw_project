@@ -1,0 +1,7 @@
+# watchdog: python3 R26_scan.py D6_w1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/r26 --nocomplete | mem limit 4.0 GB | timeout 5000 s | start 2026-11-30 06:12:12
+[    0.0s] D6_w1: content (2, 2, 2, 2, 1, 1), 10 black strands, 16 self-bijections; simples (Kostant) 1624
+[  300.6s] block 14968800 states; whole 1481112 (with a negative exponent: 0); candidate states (q0 >= 2, no negative exponent) 4009232
+[  300.6s] H_loc (vectorised, all states): H_loc but not whole 0; whole but not H_loc 0
+[  472.5s] Foata classes of whole states: 2352; whole states whose lexicographic normal form is not whole: 0
+[  526.4s] RESULT D6_w1: isomorphism classes of whole states 1624 (buckets 1624); identity on reps: True; off-diagonal lowest >= 1: True
+# watchdog: exit 0 after 527 s, peak resident memory of the process tree 1.10 GB
