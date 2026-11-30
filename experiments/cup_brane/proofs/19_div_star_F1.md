@@ -7,7 +7,7 @@
   now stated for the inner linker `z` only (§1.2; R19 S3 and its four test words); (C2) wording of Lemma 2.7 (S1); (C3) Rule X′ =
   Rule X in F1 upgraded from computed to proved — new **Lemma 2.6′**, the referee's argument (R19 §B.1 item 13), checked line by
   line by the fixer, *proof supplied by the referee, not independently refereed* (§§1.4, 2.6, 9); (C4) new **Remark 2.4′** (R19 S1,
-  computed on 5 words); (C5) notation in the second bullet below; (C6) what `19_local.py` does and does not check (§§3, 8, RESUME
+  computed on 5 words); (C5) notation in the second bullet below; (C6) what `19_loc.py` does and does not check (§§3, 8, RESUME
   NOTES); (C7) Theorem 19.3 cites 18 Cor. 4.6′ for class C. Status labels updated to "R19: correct". No other change of the
   mathematics; nothing renumbered (the new numbers are 2.4′, 2.6′). The bullets below are the revision after R18, before R19.
 
@@ -50,7 +50,7 @@
 * **Checks (all exact, own scripts, negative controls):** closed forms (`19_closed.py`), dictionary (`19_dict.py`), weight
   table (`19_wtable.py`, 75 rows on 49 words), proof model without the algebra (`19_engine.py`, 49 words; it derives the
   contributions from the label positions), the arithmetic of the 98 local identities with the contributions as transcribed
-  from the text (`19_local.py`, symbolic; it does not re-derive the contributions — R19 C6), the assembled `[D,𝔨] = Q̃` in the KLRW algebra (`19_assembled.py`: 33 words,
+  from the text (`19_loc.py`, symbolic; it does not re-derive the contributions — R19 C6), the assembled `[D,𝔨] = Q̃` in the KLRW algebra (`19_assembled.py`: 33 words,
   `2132`, `2312` and 28 words not among 18's 26, incl. `E_6`, `D_6`, `D_7`, `sl_8`), coverage (`19_coverage.py`).
 * Scripts: `checks/19_*.py`; logs `checks/19_logs/`. Nothing running at hand-back.
 
@@ -452,9 +452,9 @@ listed in §5. Every other (term, mover) pair with mover in `{a, z, z′}` is co
 ## 3. The local identities
 
 All identities are polynomial (or rational in `ζ`) identities in `x_a, x_n, x_z, x_{z′}, π` and the parameters; each is checked
-symbolically by `checks/19_local.py` (generic symbols; with a negative control per identity: flipping the sign of any one
+symbolically by `checks/19_loc.py` (generic symbols; with a negative control per identity: flipping the sign of any one
 contribution makes it fail), log `checks/19_logs/local.log`: **98 identities, 0 failures, all controls detected**. *What this
-checks (R19 C6):* `19_local.py` re-adds the contributions **as transcribed from the text** (weights, signs and pull-backs as written
+checks (R19 C6):* `19_loc.py` re-adds the contributions **as transcribed from the text** (weights, signs and pull-backs as written
 in §§4–6), so it checks the arithmetic of each identity, not the derivation of its contributions. The derivation — every product
 computed from the label positions — is checked by the proof model `19_engine.py` (§8), and independently by the referee's
 `R19_model.py` (R19 §D: exactly the text's 79 cells with exactly the text's contributions).
@@ -470,7 +470,7 @@ computed from the label positions — is checked by the proof model `19_engine.p
 * Two consequences of (L2) used repeatedly: `p_aq_a − p_nq_n = −ζ′(λq_a + tp_n) = −ζ′(λq_n + tp_a)`, and likewise with `q′, t′`;
   `p_aq_aq′_a − p_nq_nq′_n = −ζ′(λq_aq′_a + p_nq_4) = −ζ′(λq_nq′_n + p_aq_4)`.
 
-The component identities (Y…, X…, Z…) are stated in §§4–6, with the names used in `19_local.py`.
+The component identities (Y…, X…, Z…) are stated in §§4–6, with the names used in `19_loc.py`.
 
 ## 4. (Div)_Y — Theorem 19.1 (b)
 
@@ -729,11 +729,11 @@ All exact over `ℚ(r, t, u)` / `ℚ[r,t,u]`; own scripts; logs in `checks/19_lo
 | `19_dict.py` | Lemma 2.5 in the KLRW algebra, every source; control: bigon factor dropped | 0 failures; controls fail wherever the factor is `≠ 1` | `dict.log` |
 | `19_wtable.py` | Table W from the label positions, every row at every source | 75 rows, 0 mismatches on 49 words | `wtable.log` |
 | `19_engine.py` | proof model: all maps in bracket form (dictionary), products by Lemma 2.1 (a) from positions, no KLRW algebra; (Div)_Y, (Div)_X, `Z = eh` at every source; controls: sign of each of D1–D4, X1–X4 flipped, `R₁` dropped | exact on 49 F1 words (sl_4…sl_8 ω_2, D_4…D_7 ω_1, D_4 ω_3, E_6 ω_1/ω_6, D_6 ω_6, sl_8 ω_3); every control fails | `engine_F1.log` |
-| `19_local.py` | the identities (L0)–(L4) and every component identity of §§4–6, symbolically (sympy, generic symbols), **with the contributions as transcribed from the text**: it checks the arithmetic, not the derivation of the contributions (that is `19_engine.py`; R19 C6); control: each contribution's sign flipped | 98 identities, 0 failures; all controls detected | `local.log` |
+| `19_loc.py` | the identities (L0)–(L4) and every component identity of §§4–6, symbolically (sympy, generic symbols), **with the contributions as transcribed from the text**: it checks the arithmetic, not the derivation of the contributions (that is `19_engine.py`; R19 C6); control: each contribution's sign flipped | 98 identities, 0 failures; all controls detected | `local.log` |
 | `19_assembled.py` | `[D, 𝔨] = Q̃` in the KLRW algebra (06_lib tree formula) at every vertex of `C(u)`, closed forms of §2; `d_LR + Rd_R = 0`; controls: each of D1–D4, X1–X4 flipped, `R₁` dropped, `e·h` dropped; and with Rule X′ in place of Rule X | **exact** on 33 words: `2132`, `2312`, three more of 18's 26 (`213452`, `5643215`, `123543`), and **28 not among them**: `D_6 ω_1` (`1234564`, `1234654`), `sl_8 ω_2` (`6756`, `67546`, `675436`, `6754326`, `67543216`, `21345672`), `E_6 ω_1/ω_6` (`134254`, `654324`, `1342564`, `6543214`, `654234`, `134524`, `1345624`, `6542314`), `D_6 ω_6` (`64534`, `64354`, `643254`, `645324`, `6453214`), `D_7 ω_1` (`12345675`, `12345765`), `sl_8 ω_3` (`3243`, `32143`, `56745`, `321453`, `567435`); every control fails at every word (e.g. `2132`: D1 12, D2 10, D3 8, D4 8, X1 6, X2 5, X3 7, X4 4, no `R₁` 9, no `eh` 4 of 16 vertices); Rule X′ in place of Rule X: exact | `assembled.log`, `assembled_8.log` |
 | `19_coverage.py` | classes per step, (H) and the pairing identity | table of §7 | `coverage.log` |
 
-Independence: `19_engine.py`, `19_wtable.py`, `19_local.py` do not use the KLRW implementation; `19_dict.py`, `19_closed.py`,
+Independence: `19_engine.py`, `19_wtable.py`, `19_loc.py` do not use the KLRW implementation; `19_dict.py`, `19_closed.py`,
 `19_assembled.py` use it only through `06_lib` (states, generators, brackets, tree formula) and compare with 14/16/11's code.
 
 ## 9. Status
@@ -771,6 +771,6 @@ Lemma 2.6′.)*
   the transfer through `G′` (18 §3 (ii)) enter. (After R18, (★) is available there too — 18 Prop. 3.0(b) with 06 Conjecture H's
   `h_H`, written post-R18 and refereed in R19 — but (Div*) itself is open there.)
 
-**Scripts** (`proofs/checks/`, `sage -python` except `19_local.py`, plain `python3`): `19_lib.py` (closed forms, Rule D, Rule X,
-access to the reference code), `19_closed.py`, `19_dict.py`, `19_engine.py`, `19_wtable.py`, `19_local.py`, `19_assembled.py`,
+**Scripts** (`proofs/checks/`, `sage -python` except `19_loc.py`, plain `python3`): `19_lib.py` (closed forms, Rule D, Rule X,
+access to the reference code), `19_closed.py`, `19_dict.py`, `19_engine.py`, `19_wtable.py`, `19_loc.py`, `19_assembled.py`,
 `19_coverage.py`. Logs: `19_logs/{closed,dict,wtable,engine_F1,local,assembled,assembled_8,coverage}.log`.

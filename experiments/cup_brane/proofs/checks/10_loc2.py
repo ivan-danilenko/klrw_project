@@ -5,8 +5,8 @@ coefficient of the (ii)-term p: BL>C at the base vertex), the class is the local
 each cover, normalised by that coefficient (+mu), and the normal form N (strand-monotone + Xin3) is
 applied.
 
-    sage -python 10_local2.py CASE STEP [STEP ...]      (CASE e.g. D4_w3, A5_w2; or a dump case)
-    sage -python 10_local2.py --spec FILE.json STEP ... (artificial example, see 10_lib.Case)
+    sage -python 10_loc2.py CASE STEP [STEP ...]      (CASE e.g. D4_w3, A5_w2; or a dump case)
+    sage -python 10_loc2.py --spec FILE.json STEP ... (artificial example, see 10_lib.Case)
 
 Writes 10_data/local2_<name>_<step>.json (one record per term, poset language) and prints, for each
 cover, dim Z, dim B, dim Ext, the conditions, and (for dump cases) the comparison with the dump's

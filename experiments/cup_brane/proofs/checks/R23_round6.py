@@ -6,7 +6,7 @@ R23 (referee) -- compare probe/round-6 type lists of 21 (sl_6 omega_2, D_5 omega
 Types = distinct footprints of the probe rows (first row with surviving summands), as in 21 / 23_fixed.from_cert;
 E(T) = envelopes k of the projectives with non-zero span rank; Ext from 'surviving' [h, a, m].
 Model = R23_compare.modelA / modelD (re-implemented from the text) with IP by 23's Lemma 3.3 / 4.2 (verified by the referee
-on every component of Gr(2,4), Gr(2,5), Q^6 against KL / BB / small resolutions, R23_local.py).
+on every component of Gr(2,4), Gr(2,5), Q^6 against KL / BB / small resolutions, R23_loc.py).
 --old: a second row file (e.g. the round-4/5 rows); reports which model types are new relative to it.
 Pure Python.
 """

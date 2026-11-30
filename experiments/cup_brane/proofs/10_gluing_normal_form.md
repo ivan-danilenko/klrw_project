@@ -253,19 +253,19 @@ linker: `r t`; two linkers: sum over the two spanning trees, the left-over link 
 
 ## 7. Data in the normal form: D_4 ω_1 (full) and sl_5 ω_2 (step-local)
 
-**7.1 Step-local framework** (`Glued.local`, `10_local.py`, `10_local2.py`). Codomain = direct sum
+**7.1 Step-local framework** (`Glued.local`, `10_loc.py`, `10_loc2.py`). Codomain = direct sum
 of the envelopes covered by `S_k` (each shifted as it sits in the iterated cone; built as an
 iterated cone of zero maps). A component to a covered envelope is a chain map on its own (no
 envelope lies strictly between), so this is the first-order problem. Two ways to get the class:
-(a) from a dump (`10_local.py`: adjacent components of the stored klrw representative, rescaled);
-(b) without a dump (`10_local2.py`): the shift of every cover is fixed by the degree principle —
+(a) from a dump (`10_loc.py`: adjacent components of the stored klrw representative, rescaled);
+(b) without a dump (`10_loc2.py`): the shift of every cover is fixed by the degree principle —
 the Laurent monomials of (i), (ii) and every (iii q) at the base vertex (`p` in `BL`, all others in
 their lowest state) are computed from the grading, multiplied by the smallest monomial making them
 polynomial, then reduced by the gcd of the N-representative; the class = the local Ext generator
 of each cover (1-dimensional in all cases so far), normalised by `(ii) = +μ`.
 *Validation:* on all 5 steps of sl_4 ω_2 the step-local N-representative equals the adjacent part
-of the full computation (ratio 1, `10_local.py --compare`), and (b) equals (a) up to one sign per
-cover (`10_cmp_local.py`). The (ii) coefficient found by (b) agrees with 09's rule
+of the full computation (ratio 1, `10_loc.py --compare`), and (b) equals (a) up to one sign per
+cover (`10_cmp_loc.py`). The (ii) coefficient found by (b) agrees with 09's rule
 `λe_X = μe_Y` (09 Theorem 2.1) up to the overall monomial that (iii) needs (e.g. sl_4 step 2:
 `(i) = (ii) = u_2`, `(iii) = t_23`, while `λ = μ = 1` from the rule alone has no chain map).
 
@@ -273,7 +273,7 @@ cover (`10_cmp_local.py`). The (ii) coefficient found by (b) agrees with 09's ru
 N (strand-monotone + Xin3 on all components) exists and is **unique at all 7 steps**
 (term counts 220, 331, 342, 345, 350, 456, 610), including the second-order components.
 
-**7.3 sl_5 ω_2, step-local** (`10_local.py A4_w2 1..9`, log `local_A4_w2.log`; class from the dump):
+**7.3 sl_5 ω_2, step-local** (`10_loc.py A4_w2 1..9`, log `local_A4_w2.log`; class from the dump):
 
 | step | covers | chain maps / null-hom. | monotone family | N (Xin3) |
 |---|---|---|---|---|
@@ -416,7 +416,7 @@ unique at all steps of sl_4 ω_2 and sl_5 ω_2 (where the two differ by the resi
 a pair with both linkers crossing), but it has **no representative** at D_4 ω_1 steps 1 and 7 and at D_4 ω_3
 steps 1 and 7, on klrw-built and on tree-built envelopes (§§7.5, 12.5). *(Corrected after R09_12 §F.5: the
 first version concluded here that "N is one of (at least) two equally good normal forms"; that is refuted by
-these data.)* *Not tested:* sl_6, D_5 — a feasibility run of sl_6 ω_2 step 1 (`10_local2.py A5_w2 1`, log
+these data.)* *Not tested:* sl_6, D_5 — a feasibility run of sl_6 ω_2 step 1 (`10_loc2.py A5_w2 1`, log
 `local2_A5_w2.log`) was stopped by its 20-minute cap while klrw was still constructing the corrected
 stable envelopes of 8 strands (11.5 GB), before any hom space was computed; artificial
 non-minuscule words (`Case(spec=...)` is implemented but was not run).
@@ -450,7 +450,7 @@ chain map — `Step.is_cycle`; every full gluing builds the cone, whose construc
 `d² = 0`; every stored step-local map is rebuilt from its JSON term list and its cone built again by
 `10_verify.py` (`d² = 0` asserted by klrw, a computation independent of the matrix `Dn` used to find
 the map), with a negative control — doubling one coefficient must break `d² = 0`; logs
-`verify_local_A4_w2.log`, `verify_local2_D4_w3.log`):
+`verify_loc_A4_w2.log`, `verify_loc2_D4_w3.log`):
 * the dimensions of chain maps / null-homotopic maps of `GLUING.md` §3 (sl_4, D_4) and the
   step-local ones for sl_5 ω_2 (§7.3);
 * existence and uniqueness of N (§§5, 7), its failure modes for the earlier conventions (§7.4);
@@ -498,12 +498,12 @@ the map), with a negative control — doubling one coefficient must break `d² =
 | `10_lib.py` | `Case` (dump / dump-free / artificial), `Glued` (cones, `local`), `Step` (M, H, Z, B with keys), `affine_solve`, `dump_terms` |
 | `10_nf.py` | coordinate predicates and conditions; existence / uniqueness of representatives |
 | `10_batch.py` | full gluing with a chosen normal form at every step; JSON per term |
-| `10_local.py`, `10_local2.py` | step-local computation (class from the dump / dump-free with the coefficient rule) |
+| `10_loc.py`, `10_loc2.py` | step-local computation (class from the dump / dump-free with the coefficient rule) |
 | `10_residual.py` | residual gauge of a condition (homotopies with admissible image) |
 | `10_sym.py` | the symmetry σ, vertex-sign coboundary test |
 | `10_explore.py`, `10_shapes.py` (python) | homotopy images; grouping of a stored map by move pattern |
 | `10_degree.py`, `10_paramdeg.py` | degree principle (coordinate check; rank of parameter degrees) |
-| `10_cmp_local.py` (python) | dump-free vs dump-based local normal forms |
+| `10_cmp_loc.py` (python) | dump-free vs dump-based local normal forms |
 | `10_annotate.py` (python) | annotation per term, coverage table, tests of Rules 8.1–8.5 |
 | `10_verify.py` | rebuild stored step-local maps from JSON, cone `d² = 0`, negative control |
 | `10_lib.py` `Case.stab_tree` (round 2) | envelopes from the tree formula (no solver) |

@@ -157,7 +157,7 @@ def compare(ct, red, word):
 def local(path, prefix=None, word_spec=None):
     """division at the last step with the transport formula, on the sources of a stored differential
     (compared with it), or (word_spec = (ct, red, word)) on every source I containing m (exactness only)."""
-    LOC = importlib.import_module("11_local")
+    LOC = importlib.import_module("11_loc")
     t0 = time.time()
     if word_spec is None:
         data = json.load(open(path))

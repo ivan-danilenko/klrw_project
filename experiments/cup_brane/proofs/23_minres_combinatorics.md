@@ -6,7 +6,7 @@
   brane, or — equivalently, and graded — the minimal models of the single envelopes, §9 P1), **not** about the summands of an
   arbitrary minimal resolution: in `21_data/minres_A3_w2.json` three Schubert-divisor types have survivors in only 4 of their
   5 envelopes (R23 §2.2), because that elimination uses 4 gluing pivots (21 §7.3). R23's multiplicity form `n_T(p) = a_{K_T}(p)`
-  (`checks/R23_local.py`, all three exact cases) is the `t = 1` specialisation of P1: for a linear envelope minimal model,
+  (`checks/R23_loc.py`, all three exact cases) is the `t = 1` specialisation of P1: for a linear envelope minimal model,
   `Σ_a |χ_p(T, a)|` is the multiplicity of `T` in it, which P1 gives as `η_{K_T,p}(1) = ℓ_{K_T,p}(1)` (the Euler characteristic of
   a hyperbolic stalk equals that of the stalk; both are pure of one parity here). P1 is checked graded and at rank level
   (§9.3). Since nothing cancels between envelopes (P1′), minimising the envelopes first gives a minimal resolution of `L`

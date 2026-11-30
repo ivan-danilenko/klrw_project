@@ -161,7 +161,7 @@ In the chart at the base point:
   which type is which join is not decided by these invariants (arrows would decide it).
 * *KLRW side*: E(T) alone is not injective in D (cover and join type in D_4). (E, Ext) is injective in all exact cases.
 
-### 2.2 Referee's recomputation (`R23_match.py`, `R23_local.py`; logs `match_*.log`, `local_*.log`)
+### 2.2 Referee's recomputation (`R23_match.py`, `R23_loc.py`; logs `match_*.log`, `local_*.log`)
 
 | case | IP obtained by | types matched (E_all, Ext) |
 |---|---|---|
@@ -341,7 +341,7 @@ fixed-point dictionary from sets to multiplicities, and it is the right precise 
 * **R1.** State (ii) as: *for every envelope S_p of the iterated cone, the signed multiplicity
   n_T(p) = Σ_a |Σ_{v∈S_p} (−1)^{h(v)}[P_v : P_T⟨a⟩]| equals the total local IH a_{K_T}(p)*. In particular P_T occurs in
   a vertex projective of S_p iff p ∈ K_T. Add the minres counterexample to show why it cannot be phrased through a
-  minimal resolution. Cite `R23_local.py`, which verifies this in all three exact cases. (The appended round 2, §9 P1,
+  minimal resolution. Cite `R23_loc.py`, which verifies this in all three exact cases. (The appended round 2, §9 P1,
   seems to go in this direction: graded, via hyperbolic stalks. I did not review it.)
 * **R2.** Replace the D_5 lines of §0 (table), §4, §4.1 and §8 with: "21 §11.5 (certified, mod p, seed 23): 449 types =
   the model, type by type up to the pair of E3; 2854 summands". Add the sl_6 statement "21 §11.5: 561 = model; its 4 new
@@ -373,7 +373,7 @@ fixed-point dictionary from sets to multiplicities, and it is the right precise 
 | `R23_sameideals.py` | exact ideal equality with the author's components | `sameideals.log` |
 | `R23_integrable.py` | degrees v_i, Jacobian rank, Poisson brackets; explicit KL polynomials | `integrable.log` |
 | `R23_match.py` | KLRW types (21 data) vs own components with own IH (KL/BB) | `match_*.log` |
-| `R23_local.py` | local IH, lemma checks, n_T(p) = a_T(p), localisation, reciprocity, μ-arrows | `local_*.log`, `incid.log` |
+| `R23_loc.py` | local IH, lemma checks, n_T(p) = a_T(p), localisation, reciprocity, μ-arrows | `local_*.log`, `incid.log` |
 | `R23_diag.py` | Koszul symmetry, smooth diagonal blocks | `diag.log` |
 | `R23_round6.py` | 21 round-6 / 23 probe types vs model (sl_6, D_5) | `round6_*.log` |
 | (inline) | survivors of `minres_A3_w2.json` per envelope | `minres_envelopes.log` |

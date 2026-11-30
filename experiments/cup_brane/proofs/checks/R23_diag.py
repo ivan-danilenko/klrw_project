@@ -1,12 +1,12 @@
 """
 R23 (referee) -- from the author's 23_dualall JSON: symmetry of the Koszul block totals, and the graded diagonal blocks
-e_T K e_T of the types whose component K is smooth (referee's R23_local classification) versus H^*(K) = IP(K; t^2).
+e_T K e_T of the types whose component K is smooth (referee's R23_loc classification) versus H^*(K) = IP(K; t^2).
     sage -python R23_diag.py CASE ZF_JSON DUALALL_JSON
 """
 import sys, os, json, importlib
 from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-RL = importlib.import_module("R23_local"); RM = importlib.import_module("R23_match")
+RL = importlib.import_module("R23_loc"); RM = importlib.import_module("R23_match")
 case, zfp, dup = sys.argv[1:4]
 t, n, N, fl, env_w, comps, local_poly = RL.build(case, zfp)
 types = RM.klrw_types(case, env_w)

@@ -25,7 +25,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", ".."))
 L6 = importlib.import_module("06_lib")
 TR = importlib.import_module("11_transport")
-LOC = importlib.import_module("11_local")
+LOC = importlib.import_module("11_loc")
 from formula import perm_sign, Stack  # noqa: E402
 
 # ---------------------------------------------------------------------------------------------

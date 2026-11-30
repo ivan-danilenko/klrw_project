@@ -1,7 +1,7 @@
 """
 R23 (referee) -- local intersection cohomology of the zero-fibre components, and three tests built on it:
 
-    sage -python R23_local.py CASE ZF_JSON [--dualall 23_data/dualall_CASE.json]
+    sage -python R23_loc.py CASE ZF_JSON [--dualall 23_data/dualall_CASE.json]
 
 For every component K (referee's R23_zerofibre.py JSON):
   * IP(K) and the total local IH a_K(p) at every fixed point p, and the local IH polynomial along any T-stable K' in K:

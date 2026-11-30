@@ -3,7 +3,7 @@ F13 (fixer of 13 after R13): the recursion of 13_recursion.md, implemented from 
 Defs. 2.1-2.4 (kiss order as stated in Def. 2.4: greedy linear extension), 2.5 (cyclic element, (3u) copies),
 2.5' (the transport T with the sign delta and the Koszul sign kappa_V written out), 2.5'' (the generator h_k:
 tree part = 11 Def. 4.5, hand-over part (5) with the filter s not in K, cyclic part) and 2.6 (the division).
-Nothing is taken from 13_lib.py, 11_transport.py or 11_local.py.  Adapted from the referee's R13_rec.py (the
+Nothing is taken from 13_lib.py, 11_transport.py or 11_loc.py.  Adapted from the referee's R13_rec.py (the
 parts that are 13's text: drawings, kiss, in-between, copies), with the changes listed in 13's REVISION NOTES.
 
 Infrastructure only: 06_lib.Setup (states, crossings, dots, Phi, terms_of, deg_mixed), formula.py (Stack:

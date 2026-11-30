@@ -21,7 +21,7 @@ sys.path.insert(0, HERE)
 L6 = importlib.import_module("06_lib")
 TR = importlib.import_module("11_transport")
 RP = importlib.import_module("11_repair")
-LOC = importlib.import_module("11_local")
+LOC = importlib.import_module("11_loc")
 from cupbrane import solve_integer, rank_mod_p  # noqa: E402
 
 

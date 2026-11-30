@@ -78,7 +78,7 @@ class Repair:
         self.S = L6.Setup(ct, red, word)
         self.dpre = None
         if prefix is not None:
-            LOC = importlib.import_module("11_local")
+            LOC = importlib.import_module("11_loc")
             self.dpre = LOC.extended_prefix(self.S, prefix)
         self.W = C8.WordData(ct, red, word)
         self.m = m = self.S.m
@@ -265,7 +265,7 @@ class Repair:
         import json
         S, m = self.S, self.m
         D11 = importlib.import_module("11_divide")
-        LOC = importlib.import_module("11_local")
+        LOC = importlib.import_module("11_loc")
         data = json.load(open(piece_path))
         piece = defaultdict(lambda: defaultdict(lambda: S.KLRW.zero()))
         for src, tgt, sg, mono, c in data["terms"]:

@@ -88,7 +88,7 @@ cases. What was changed, by point of the report (§ "Errors, by severity"):
 * **Finished:** §§0–6 and the appendix; the coverage table §2.3 shows the state at hand-over (the
   complete-ansatz batch had reached 247 of 491 classes, all multiplicity-3 classes of A_2, A_3 and half
   of D_4, plus 13 of A_2 with multiplicity 4). Tools: `11_lib.py`, `11_br.py`, `11_brcheck.py`, `11_words.py`, `11_solve.py`, `11_Hcheck.py`,
-  `11_Hdiff.py`, `11_star_plus.py`, `11_divide.py`, `11_step.py`, `11_local.py`, `11_repair.py`,
+  `11_Hdiff.py`, `11_star_plus.py`, `11_divide.py`, `11_step.py`, `11_loc.py`, `11_repair.py`,
   `11_transport.py`, `11_transport_cyc.py`, `11_scan.py`, `11_explore.py`, `11_print_klrw.py`,
   `11_analyse.py`, `11_coverage.py`, `11_refresh_doc.py`.
 * **Still running in the background at hand-over** (logs in `checks/11_logs/`; nothing else depends
@@ -97,7 +97,7 @@ cases. What was changed, by point of the report (§ "Errors, by severity"):
   `transport_check_A2_len7_mult4.log`, `Hcheck_A2_len7_mult4.log`. [R08_11: no process was running;
   `Hcheck_A2_len7_mult4.log` is complete (93/93), `transport_check_A2_len7_mult4.log` stopped at 60 of 93
   classes and was completed by the referee, `R08_logs/transport_check_A2_len7_mult4_rest.log` and
-  `R08_logs/transport_own_A2_len7_mult4.log`: 91 of 91 cycle-free classes pass.] (Finished: `transport_local8.log` 44/44
+  `R08_logs/transport_own_A2_len7_mult4.log`: 91 of 91 cycle-free classes pass.] (Finished: `transport_loc8.log` 44/44
   exact `= N_T^mon`; `transport_exact_new.log` 16/16 exact; `transport_check_len6.log` 491/491.)
 * **Next:** a rule for the homotopy after a cyclic step (§4.7: transports of the cyclic terms of the
   prefix differential — dot polynomials and one extra component unexplained); a proof of Conjecture T
@@ -214,7 +214,7 @@ with `ε` in the complete dotted ansatz of `r`-degree `≥ RMIN`.)
 | `11_star_plus.py` | (★) with `H⁺` in 07's klrw-independent engine |
 | `11_divide.py` | iterated exact division with H or H⁺ (06_divide_all.divide_step), comparison with the tree formula and with 08's `N_T`, `N_T^mon`; `save` writes the quotient (`11_data/d_*.json`) |
 | `11_step.py` | last step, `(h, F)` unknown, linear system, dims, ℓ¹-minimal solutions vs H, H⁺, `N_T` |
-| `11_local.py` | division at the last step on the sources of a stored differential (a piece of a big stack, or a whole cube), optionally with a prefix differential `d′` read from a file (extended by `−ι_R`, `ι_L`) |
+| `11_loc.py` | division at the last step on the sources of a stored differential (a piece of a big stack, or a whole cube), optionally with a prefix differential `d′` read from a file (extended by `−ι_R`, `ι_L`) |
 | `11_repair.py` | local search for a correction `dh` of `h` (complete ansatz with dots, cone form) making the division exact, and verification on the whole piece |
 | `11_transport.py` | the transport formula (Def. 4.5): `check` (chain map at every step), `compare` (vs `H⁺`), `local` (division on a stored differential); `TR_PERTURB` for negative controls |
 | `11_transport_cyc.py` | after a cyclic step: transports of the non-tree terms of a stored prefix differential with free coefficients, solved together with `ε` |
@@ -481,7 +481,7 @@ the two directions being the dot-free gauge `h_g` of 06 Remark 8.0 (its two comp
 
 ### 4.3 Length 8 with a cycle-free prefix
 
-**Computation 4.3** (`11_local.py <08 file> plus` on the whole cube; list `11_data/list_len8_local.txt`:
+**Computation 4.3** (`11_loc.py <08 file> plus` on the whole cube; list `11_data/list_len8_loc.txt`:
 the 44 (word, type, red) cases of 08's length-8 data — A_3 red 1 from `list_ins8.txt`, A_2 both reds —
 with first letter = red colour and a cycle-free prefix; log `11_logs/local8_Hplus.log`). The last-step
 division with `H⁺` (prefix = tree formula) is exact and equals `N_T^mon` in every component in 35
@@ -492,7 +492,7 @@ counts); every divisible component equals `N_T^mon`. All six are repaired by the
 
 ### 4.4 The minuscule thresholds
 
-**Computation 4.4** (`11_local.py`, the pieces of 08 §3.2, logs `11_logs/local_*_H.log`, `*_Hplus.log`):
+**Computation 4.4** (`11_loc.py`, the pieces of 08 §3.2, logs `11_logs/local_*_H.log`, `*_Hplus.log`):
 
 | piece (08) | slots, pattern | components | H | H⁺ |
 |---|---|---|---|---|
@@ -516,7 +516,7 @@ The pieces are closed (08 §2.2), the prefix is cycle-free (the threshold ideal 
 the division needs only the tree formula and the formula for `h` on the components met. Each
 threshold test takes seconds (the algebra is only multiplied on the components needed).
 
-With the transport formula of §4.5 (`11_transport.py local`, log `11_logs/transport_local.log`) all
+With the transport formula of §4.5 (`11_transport.py local`, log `11_logs/transport_loc.log`) all
 eight pieces of the table are exact and `= N_T^mon` in every component (the N-pieces: 66 components
 each).
 
@@ -706,13 +706,13 @@ at the 17 vertices with both kinds; no vertex with excluded slots of the second 
   own implementation of Def. 4.5, all 93 classes, every step: the 91 cycle-free classes exact, the two cyclic
   ones fail only at the last step, as they must with `F` = tree formula). So **91 of 91 cycle-free classes
   pass**, as first claimed.]
-* `11_transport.py local` (logs `11_logs/transport_local.log`, `transport_local8.log`): the last-step
+* `11_transport.py local` (logs `11_logs/transport_loc.log`, `transport_loc8.log`): the last-step
   division with the transport formula is exact and equals `N_T^mon` in **every** component for the
   three E-type N-pieces (66 components each), the three B-pieces (62 each), `sl_8 ω_4` (54), `D_6`
   (42), the six length-8 words where `H⁺` fails (`12121122`: 370, `12212122`: 386, `12212322`: 360,
   `12221122`: 450, `12221322`: 424, `12321322`: 352 components), all eight cyclic classes of length 7
   (red = first letter; `N_T` of 08 in every component), and the other length-8 cases (log
-  `transport_local8.log`, counts in §0).
+  `transport_loc8.log`, counts in §0).
 * `11_transport.py exact` (no reference differential: every component `I → K`, `m ∈ I ∌ K`, of the last
   step must be divisible; by 06 Prop. 5.2 this alone gives a differential of the cube of `w`): new cyclic
   words with a cycle-free prefix, chosen at random (`11_data/list_newcyclic.txt`: A_2 length 9, A_3
@@ -768,7 +768,7 @@ and the monomial of `dh` is exactly its monomial (`E_6 ω_1`: mover 3, `A = (2,7
 ### 4.7 After a cyclic step: `12211221`
 
 `12211221` (A_3 type of 08, red 1): the prefix `1221122` is cyclic, and its differential is
-`N_T(1221122)` (= the `H⁺` quotient, §4.1). **Computation 4.8** (`11_local.py
+`N_T(1221122)` (= the `H⁺` quotient, §4.1). **Computation 4.8** (`11_loc.py
 08_data/A3_W1_12211221_mon_dotted_R3.json plus prefix=08_data/A3_W1_1221122_mon_dotted_R3.json`, 12 s;
 log `11_logs/local_12211221_prefNT_Hplus.log`; the prefix differential is extended by `−ι_R`, `ι_L`):
 with `h = H⁺` (= transport of the tree terms of the prefix) the division at step 8 fails in **18
@@ -1216,5 +1216,5 @@ what Prop. 4.6 suggests: prove (★) for the transport formula *without* ever ex
   per component `I → J`: the klrw basis terms (bijection, word, coefficient in the labelled source dots)
   and the labelled-basis expansion (bijection `τ`, cycles, coefficient factored, polynomial or not).
 * `11_data/d_A3_W*_<word>_Hplus.json`: the quotient differentials of §4.1 (08's json format).
-* `11_data/list_len6*.txt`, `list_A2_len7_mult4.txt`, `list_len8_local.txt`: the word lists.
+* `11_data/list_len6*.txt`, `list_A2_len7_mult4.txt`, `list_len8_loc.txt`: the word lists.
 * Logs: `11_logs/*.log` as cited.

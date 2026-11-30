@@ -395,7 +395,7 @@ All reproduce their logs exactly:
   (log: same); `08_hplus2.py A 3 1 12212122`: 0 (log: exact with `H⁺′`), `A 3 1 12121122`: 7 (log: 7).
 * `08_verify.py` on `A3_W1_12121122`, `A2_W1_112212212`, `E6_W1_14_piece_7-10-11-14_mon`, `A3_W2_2132213`:
   `d² = 0`, homogeneous, no `u`, monotone, all tree terms present.
-* `11_local.py A3_W1_12121122 plus`: 366 equal, 7 not divisible (log: same). `11_transport.py local` on the
+* `11_loc.py A3_W1_12121122 plus`: 366 equal, 7 not divisible (log: same). `11_transport.py local` on the
   `E_6 ω_1` N-piece: 66 equal, 0 not divisible (log: same). `11_transport.py compare`: `12121122` 1 component,
   `1221222` 1 component (logs: same). `11_transport.py exact A 2 1 121212112`: 1300 components, all divisible
   (log: same). `11_transport_text.py A 2 1 1221222`: 2525 classes, 0 non-zero. `11_Hcheck.py`: `122122`

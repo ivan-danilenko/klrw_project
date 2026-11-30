@@ -5,7 +5,7 @@
 
 X = left stack word (innermost first, elements below p), Y = right stack word (outermost first,
 elements above p).  Poset order: the heap order of the word X + [p] + Y (p_i < p_j iff i < j and a chain
-of equal/adjacent colours joins them).  Envelopes from the tree formula; then 10_local2.run (shift by
+of equal/adjacent colours joins them).  Envelopes from the tree formula; then 10_loc2.run (shift by
 the degree principle, Ext generator, normal form N).  Prints the minuscule identities of p.
 """
 import sys
@@ -15,7 +15,7 @@ import importlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 L = importlib.import_module("10_lib")
-L2 = importlib.import_module("10_local2")
+L2 = importlib.import_module("10_loc2")
 from degree_model import edges as dyn_edges  # noqa: E402
 
 

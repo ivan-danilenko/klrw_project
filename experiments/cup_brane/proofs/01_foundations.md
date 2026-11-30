@@ -311,7 +311,7 @@ the triple `(X, S, Z)` (colours `c, c, c`): exact. The braid move `31213 → 321
 letters `3` remain, the three middle letters are smoothed), and `ψ_3ψ_3 = 0` on the state of
 positions 3, 4 at that moment, which is `(Z, S)`, both of colour `c` (A5). The state
 `(X, S, Y, Z)` is the mirror case (`32123`/`12321` exchange roles). ∎
-*Check:* `01_local4231.py` (6 words, one element on `1 2 1 1`, `1 1 2 1`, `1 W1 1 1`,
+*Check:* `01_loc4231.py` (6 words, one element on `1 2 1 1`, `1 1 2 1`, `1 W1 1 1`,
 `1 1 W1 1`; three different elements on `1 2 2 1`, where the "shield" has the wrong colour).
 
 In a full diagram the shield's two crossings need not be adjacent to the triple, and other
@@ -1190,6 +1190,6 @@ in `NOTES.md` §3).
 `01_relations.py [basis]` (§A.2), `01_polyrep.py relations|hom|rank|twisted|degenerate`
 (§A.3–A.4), `01_triples.py` (Lemmas B.2, B.3), `01_bad_search.py crosscheck|exhaustive|random`
 (Cor. B.4, §B.5), `01_mult3.py` (Thm. B.6), `01_minuscule_scan.py` (§B.5, minuscule ideals),
-`01_shield_scan.py` (§B.6), `01_local4231.py` (Lemma B.8), `01_beta_words.py WORD | tally …`
+`01_shield_scan.py` (§B.6), `01_loc4231.py` (Lemma B.8), `01_beta_words.py WORD | tally …`
 (§B.6, §B.7), `01_intertwiners.py [negative]` (§D), `01_moves.py` (§C), `01_prop3.py` (§F).
 The referee's independent scripts: `R01_*.py` (see `R01_referee.md` §7, §9).

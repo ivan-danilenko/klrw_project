@@ -8,7 +8,7 @@ and compared with the right-hand side (Q on the diagonal [1], e h on T_a [x], 0 
 Symbols: xn, xa, xz, xzp (labelled dots of n, a, z, z'), lam = lc_a, pi (constant term of p, = t_{c,c(l0)} x_{l0} or 0),
 t = t_{c,c(z)}, tp = t_{c,c(z')}, sz = t_{c(z),c}, szp = t_{c(z'),c}, r = r_c; sig* = products of Koszul signs (+-1, kept
 symbolic).  Negative controls: every identity is re-evaluated with one contribution's sign flipped; it must fail.
-    python3 19_local.py
+    python3 19_loc.py
 """
 import itertools
 import sympy as sp

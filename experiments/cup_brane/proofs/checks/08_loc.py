@@ -1,7 +1,7 @@
 """
 08 -- N_T on a local piece of a big stack, and comparison with the generator (proofs/08_cyclic_normal_form.md, §6).
 
-    sage -python 08_local.py TYPE RANK RED WORD "I1;I2;..." [--save NAME]
+    sage -python 08_loc.py TYPE RANK RED WORD "I1;I2;..." [--save NAME]
 
 The piece is the set P of vertices reachable from the given top vertices by homogeneous basis elements
 of homological degree -1 (any r-degree, dots allowed): closed under every possible term, so

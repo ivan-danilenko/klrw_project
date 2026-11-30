@@ -26,8 +26,7 @@ The full state of every front is `STATUS.md` (one row per write-up); every write
   two repairs; that `[P_T]` is Lusztig's canonical basis is unproved for the non-cyclotomic algebra and verified in three
   small cups only. Fixer unfinished (see below).
 * **Using it (28, not refereed):** loader and derived Hom / Tor from the minimal resolutions, equal to the brane in every
-  test; no braided invariant yet (`klrw`'s braiding functor needs `glue/patches.py` and Gurobi — owner's decision whether
-  agents may apply the patch).
+  test; no braided invariant yet (`klrw`'s braiding functor needs `glue/patches.py`, which agents may now apply, see below).
 * **Geometric model (23):** conjectural; verified type by type through `sl_6 ω_3`; no threshold case complete.
 
 ## What was running when the session was stopped
@@ -74,6 +73,8 @@ The full state of every front is `STATUS.md` (one row per write-up); every write
 2. Resume the `R27` fixer (canonical-basis test with complements); referee its result.
 3. Referee 28; decide on the braiding test (patch file).
 4. Diagnose the 160 missing `D_6 ω_6` types (second-level complements? a type with multiplicity in a state projective?).
-5. Open questions to the owner, still unanswered: whether the `_local` files force-added earlier should be renamed;
-   whether the Gelfand–Tsetlin zero-fibre description is a known or expected statement; whether agents may apply
-   `glue/patches.py`.
+5. Answered by the owner after the stop (2026-11-30): **agents may apply `glue/patches.py`** (a runtime monkeypatch,
+   `import patches; patches.install()`, Gurobi-free replacements for three solver calls; `klrw/` itself stays unmodified)
+   — so the braided test of 28 §4.4 can be run; and the tracked files with `_local` in their names **have been renamed**
+   (`_local` → `_loc`: 21 files, references updated in 45 write-ups and scripts; contents of old logs left as they were).
+   Still unanswered: whether the Gelfand–Tsetlin zero-fibre description is a known or expected statement.

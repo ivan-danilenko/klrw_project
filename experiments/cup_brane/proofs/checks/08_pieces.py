@@ -6,7 +6,7 @@
 
 For every inclusion-minimal cyclic configuration (j, F) of WORD (03_lib) the tops I0 = {j} u {b_p} and
 NTOPS-1 random vertices I0 u S (S a random set of 1-2 unaffected slots); for each top the closed piece
-(08_local.closure), N_T^mon on it (tree terms with <= 2 pairs, complete dotted monotone ansatz at r >= 3,
+(08_loc.closure), N_T^mon on it (tree terms with <= 2 pairs, complete dotted monotone ansatz at r >= 3,
 gauge condition G if the kernel is non-zero), saved as 08_data/pieces08/<NAME>__<top>.json with its vertex set,
 and compared with the generator 08_gen.
 """
@@ -24,7 +24,7 @@ A8 = importlib.import_module("08_alg")
 C8 = importlib.import_module("08_comb")
 S8 = importlib.import_module("08_solve")
 D8 = importlib.import_module("08_dotted")
-LO = importlib.import_module("08_local")
+LO = importlib.import_module("08_loc")
 G8 = importlib.import_module("08_gen")
 from sage.all import QQ  # noqa: E402
 

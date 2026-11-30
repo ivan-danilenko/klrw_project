@@ -23,7 +23,7 @@ def rebuild(C, kind, k):
         gl = L.Glued.local(C, rec["covers"])
         st = L.Step(C, k, gl, verbose=False)
     else:
-        L2 = importlib.import_module("10_local2")
+        L2 = importlib.import_module("10_loc2")
         mult = {int(j): info.get("normalising_monomial") for j, info in rec["cover_info"].items()}
         st, _ = L2.setup(C, k, mult)
     terms = {}

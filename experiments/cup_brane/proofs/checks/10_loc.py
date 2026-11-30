@@ -1,7 +1,7 @@
 """
 10 -- step-local (first-order) computation: S_k[shift] -> (sum of the envelopes covered by S_k).
 
-    sage -python 10_local.py CASE STEP [STEP ...]      [--compare CHOICE]
+    sage -python 10_loc.py CASE STEP [STEP ...]      [--compare CHOICE]
 
 The class: the adjacent components of the stored glued complex glue/data/<CASE>.json (klrw
 representative over the Laurent ring, rescaled to the polynomial model); checked to be a chain map

@@ -517,7 +517,7 @@ derived from.
 
 `checks/F13_rec.py` implements Defs. 2.1–2.6 as revised here — Def. 2.4's greedy kiss order, Def. 2.5′'s `T`
 with `δ` and `κ_V` as written, Def. 2.5″'s three parts with the filter `s ∉ K` — on the infrastructure of
-`06_lib.Setup` and `formula.py` only (no `13_lib`, `11_transport`, `11_local`; the tree part is computed from
+`06_lib.Setup` and `formula.py` only (no `13_lib`, `11_transport`, `11_loc`; the tree part is computed from
 11 Def. 4.5 directly). Whole cubes, **every step by division** (no tree-formula shortcut); the `E_6` piece with
 the shortcut of Def. 2.6. Each result is compared with the stored data: 08's `N_T^mon` modulo its kernel
 (`ref08`), and, where 13 saved its output, with that file component by component (`cmp13`). Batch:

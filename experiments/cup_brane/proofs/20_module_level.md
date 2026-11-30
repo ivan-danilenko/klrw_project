@@ -326,7 +326,7 @@ sl_6 ω_2; sl_6 ω_3; sl_7 ω_2; D_5 ω_1; D_5 ω_5, including the piece of step
   3648 terms, 1024/1024; step 17, 3648 terms, 1024/1024. So 12's normalisation is not the least at these three steps.
 * Control: with `λ/t_{21}` at sl_5 step 0 the local lift fails at the first one-element vertex, as the H_0 test predicts.
 
-**Where the normalisation comes from** [computed, `checks/20_lambda.py`, log `checks/20_logs/lambda_local.log`]. The
+**Where the normalisation comes from** [computed, `checks/20_lambda.py`, log `checks/20_logs/lambda_loc.log`]. The
 module-map condition is a family of conditions, one for each one-element vertex `{q}` of `S_{J'}`:
 `d_{J'}({q}→∅)·mρ_p ∈ image of d_J`. For each, the admissible monomials `m | λ` form an up-set.
 * On the records analysed, **only the vertex `{p}` imposes anything**: for `q ≠ p` the condition holds with `m = 1`.

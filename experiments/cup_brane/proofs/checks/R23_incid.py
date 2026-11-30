@@ -3,7 +3,7 @@
 import sys, os, importlib
 from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-RL = importlib.import_module("R23_local")
+RL = importlib.import_module("R23_loc")
 t, n, N, fl, env_w, comps, lp = RL.build(sys.argv[1], sys.argv[2])
 inc = sum(len(c["a"]) for c in comps)
 big = Counter(v for c in comps for v in c["a"].values() if v > 1)

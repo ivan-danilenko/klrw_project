@@ -195,7 +195,7 @@ code on words the author did not use, with negative controls.
     * *Remark on class C:* since `γ_b = 0`, Cor. 4.6's hypothesis (i) enters only through `γ_b𝔨_b = 0`. The route via
       Cor. 4.6′ is the honest one; the text's Remark says so.
     * I did not rerun a two-stack assembly. R18 did, at 6 steps.
-17. **§7 coverage table, §8, §9 — correct.** (C6 is on the description of `19_local.py`.)
+17. **§7 coverage table, §8, §9 — correct.** (C6 is on the description of `19_loc.py`.)
 
 ### B.2 Post-referee additions of `18_gluing_mult2.md`
 
@@ -261,7 +261,7 @@ code on words the author did not use, with negative controls.
   replaced by `δP_a`.
 * **C5 (19 REVISION NOTES, second bullet).** "one bracket of the exchange (a b)" mixes the notations of Thm 19.1
   (`(a, n)`) and class C (`(y, b)`). It should read "(y b) at the twin slot b", i.e. 19's `(a n)` for the word `w_{≤b}`.
-* **C6 (19 §§3, 8).** `19_local.py` re-adds the contributions *as transcribed from the text*. It checks the arithmetic,
+* **C6 (19 §§3, 8).** `19_loc.py` re-adds the contributions *as transcribed from the text*. It checks the arithmetic,
   not the derivation of the contributions, which `19_engine.py` checks. The description "the 98 local identities
   symbolically" should say so. (My `R19_model.py` derives the contributions independently; see §D.)
 * **C7 (19 Thm 19.3, class C bullet).** It cites 18 Cor. 4.6 with hypothesis (i) from Thm 19.1(e). Since `γ_b = 0`,

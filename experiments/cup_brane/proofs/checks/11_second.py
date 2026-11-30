@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 L6 = importlib.import_module("06_lib")
 TR = importlib.import_module("11_transport")
-LOC = importlib.import_module("11_local")
+LOC = importlib.import_module("11_loc")
 RP = importlib.import_module("11_repair")
 C8 = importlib.import_module("08_comb")
 

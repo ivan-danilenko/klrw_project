@@ -1,5 +1,5 @@
 """
-01_local4231.py   (sage -python proofs/checks/01_local4231.py)
+01_loc4231.py   (sage -python proofs/checks/01_loc4231.py)
 
 Lemma B.8 of 01_foundations.md: all reduced words of the permutation 4231 on the states
 (c,cp,c,c), (c,c,cp,c) [and red versions] give one element; on (c,cp,cp,c) they do not.

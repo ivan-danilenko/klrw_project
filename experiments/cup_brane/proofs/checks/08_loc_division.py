@@ -1,7 +1,7 @@
 """
 08 -- the H+ division at a minuscule threshold, on a local piece (proofs/08_cyclic_normal_form.md, §8).
 
-    sage -python 08_local_division.py TYPE RANK RED WORD TOP [--prime]
+    sage -python 08_loc_division.py TYPE RANK RED WORD TOP [--prime]
 
 The word w = w'.c must have a cycle-free prefix w' (true for the minimal cyclic ideals).  The piece P is the
 smallest set of vertices containing TOP and closed under (a) the targets of all homogeneous basis elements of

@@ -1,7 +1,7 @@
 #!/bin/bash
 cd "$(dirname "$0")/.."
 while read t r red w top; do
-  sage -python 08_local_division.py $t $r $red $w $top 2>&1 | grep -v Warning
+  sage -python 08_loc_division.py $t $r $red $w $top 2>&1 | grep -v Warning
 done <<LIST
 A 7 4 432154326543765 6,11,12,15
 D 6 6 6432154326435 7,11,12,13

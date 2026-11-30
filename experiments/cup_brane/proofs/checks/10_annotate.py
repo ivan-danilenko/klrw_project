@@ -188,7 +188,7 @@ def load_all():
 
 
 def case_data_from_record(r):
-    """CaseData from a self-describing record (10_local2.py output)"""
+    """CaseData from a self-describing record (10_loc2.py output)"""
     if "less" not in r:
         return None
     cd = CaseData(r["cartan"], [tuple(x) for x in r["elements"]], {int(j): set(v) for j, v in r["ideals"].items()})

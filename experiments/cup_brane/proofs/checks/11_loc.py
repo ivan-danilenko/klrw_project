@@ -7,7 +7,7 @@ d_w = tree formula (the prefix is cycle-free), h = formula H (default) or H+ ('p
 components needed for the sources I with m in I of the piece are built.  The quotient is compared
 with the stored N_T of 08 on the piece (08_data/*_piece_*_mon.json), component by component.
 
-    sage -python 11_local.py PIECEFILE [plus] [print] [max=N]
+    sage -python 11_loc.py PIECEFILE [plus] [print] [max=N]
 """
 import sys, os, json, time, importlib
 from collections import defaultdict

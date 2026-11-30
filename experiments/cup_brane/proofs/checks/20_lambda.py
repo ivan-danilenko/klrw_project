@@ -37,7 +37,7 @@ def leq(a, b):
 
 
 if __name__ == "__main__":
-    out = open(os.path.join(HERE, "20_data", "lambda_local.jsonl"), "a")
+    out = open(os.path.join(HERE, "20_data", "lambda_loc.jsonl"), "a")
     for path in sys.argv[1:]:
         rec = LD.load_first(path)
         ctx, step = rec["ctx"], rec["step"]

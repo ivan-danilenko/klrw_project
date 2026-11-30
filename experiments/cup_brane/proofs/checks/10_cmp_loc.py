@@ -2,7 +2,7 @@
 10 -- compare the dump-free step-local N-representatives (10_data/local2_<case>_<k>.json) with the
 dump-based ones (10_data/local_<case>_<k>.json): per cover, proportional up to a monomial?
 
-    python3 10_cmp_local.py CASE STEP ...
+    python3 10_cmp_loc.py CASE STEP ...
 """
 import sys, os, json
 from collections import Counter
