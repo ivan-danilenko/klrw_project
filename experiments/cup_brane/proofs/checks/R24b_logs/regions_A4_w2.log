@@ -1,0 +1,8 @@
+A4_w2: 143 types, 5040 states, 35 steadiness directions, 10 positive roots, 35 hyperplanes in the refinement
+regions of the refined arrangement: 3300
+|Irr T^xi| = |W/W_P| = 10 in every region: True (bad regions [])
+Weyl chambers met: 120 (|W| = 120); quotient constant on each Weyl chamber: True
+distinct quotients: 120; sizes {10: 120}
+cup ['K[1|2|3|4|5]'] in every quotient: True
+union of chamber types: 131 of 143; extra types (12): ['K[123|45]', 'K[12|345]', 'K[12|34]', 'K[12|34|5]', 'K[12|35]', 'K[12|3|45]', 'K[12|45]', 'K[12|4|35]', 'K[13|45]', 'K[1|23|45]', 'K[23|45]', 'K[2|13|45]']
+number of distinct quotients per |W|/2 pair count check: True

@@ -1,0 +1,23 @@
+case           |W| |W/WP| 2|W/WP|-1          C     #types    C/#      extra  agrees with 24
+A2 w1            6      3        5          7          7 100.0%          0  YES
+         brute force: |W| = 6, distinct W-translates of Schubert fixed-point sets = 7 (= C)
+A3 w1           24      4        7         15         15 100.0%          0  YES
+         brute force: |W| = 24, distinct W-translates of Schubert fixed-point sets = 15 (= C)
+A3 w2           24      6       11         33         34  97.1%          1  YES
+         brute force: |W| = 24, distinct W-translates of Schubert fixed-point sets = 33 (= C)
+A4 w2          120     10       19        131        143  91.6%         12  YES
+         brute force: |W| = 120, distinct W-translates of Schubert fixed-point sets = 131 (= C)
+A5 w2          720     15       29        473        561  84.3%         88  YES
+         brute force: |W| = 720, distinct W-translates of Schubert fixed-point sets = 473 (= C)
+D4 w1          192      8       15        113        124  91.1%         11  YES
+         brute force: |W| = 192, distinct W-translates of Schubert fixed-point sets = 113 (= C)
+D5 w1         1920     10       19        373        449  83.1%         76  YES
+         brute force: |W| = 1920, distinct W-translates of Schubert fixed-point sets = 373 (= C)
+A5 w3          720     20       39        883       1120  78.8%        237  YES
+         brute force: |W| = 720, distinct W-translates of Schubert fixed-point sets = 883 (= C)
+D5 w5         1920     16       31       1115       1630  68.4%        515  YES
+         brute force: |W| = 1920, distinct W-translates of Schubert fixed-point sets = 1115 (= C)
+A7 w4        40320     70      139      44929      97301  46.2%      52372  YES
+D6 w6        23040     32       63      13349      32948  40.5%      19599  YES
+E6 w1        51840     27       53      16363      50604  32.3%      34241  YES
+E7 w7      2903040     56      111     732949   15302509   4.8%   14569560  YES

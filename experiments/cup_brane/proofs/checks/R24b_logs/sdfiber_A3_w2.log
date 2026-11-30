@@ -1,0 +1,24 @@
+# watchdog: sage -python R24b_sdfiber.py A3_w2 --states all | mem limit 4.0 GB | timeout 800 s | start 2026-11-30 02:13:38
+[    0.1s] A3_w2: 100 summands, 438 components, H = 8, 180 states
+[    3.0s] * test on 300 random pairs of basis elements (with dots): ** = id fails 0, *(xy) = *(y)*(x) fails 0
+[    3.0s] all components homogeneous; component degrees: {1: 438}
+[    3.0s] shifts: consistent = True; (sigma_a - h(a)) values: {0: 100}
+[    3.0s] * applied to 100 idempotents and 438 components (0.1s)
+[    3.0s] states to test: 180 (all)
+[    3.2s]   state 1/180 1 2 2 3 W2 W2 done (0.2s)
+[    6.3s]   state 21/180 1 W2 2 3 2 W2 done (0.1s)
+[    9.3s]   state 41/180 2 1 W2 W2 2 3 done (0.1s)
+[   12.3s]   state 61/180 2 3 W2 1 2 W2 done (0.1s)
+[   15.2s]   state 81/180 2 W2 3 2 1 W2 done (0.1s)
+[   18.3s]   state 101/180 3 2 2 W2 1 W2 done (0.1s)
+[   21.3s]   state 121/180 W2 1 2 2 3 W2 done (0.1s)
+[   23.2s]   orig W2 2 1 3 2 W2            H(F_s) by hom degree {h: {internal degree: dim}} = {0: {0: 1}, 1: {2: 4}, 2: {4: 6}, 3: {6: 4}, 4: {8: 1}}; d^2 bad blocks 0; control True
+[   23.2s]   dual W2 2 1 3 2 W2            H(F_s) by hom degree {h: {internal degree: dim}} = {0: {-8: 1}, 1: {-6: 4}, 2: {-4: 6}, 3: {-2: 4}, 4: {0: 1}}; d^2 bad blocks 0; control True
+[   24.0s]   state 141/180 W2 2 2 3 1 W2 done (0.1s)
+[   24.5s]   orig W2 2 3 1 2 W2            H(F_s) by hom degree {h: {internal degree: dim}} = {0: {0: 1}, 1: {2: 4}, 2: {4: 6}, 3: {6: 4}, 4: {8: 1}}; d^2 bad blocks 0; control True
+[   24.6s]   dual W2 2 3 1 2 W2            H(F_s) by hom degree {h: {internal degree: dim}} = {0: {-8: 1}, 1: {-6: 4}, 2: {-4: 6}, 3: {-2: 4}, 4: {0: 1}}; d^2 bad blocks 0; control True
+[   27.1s]   state 161/180 W2 3 2 1 W2 2 done (0.1s)
+[   30.0s] RESULT A3_w2 original complex: {'acyclic': 178, 'd2 ok': 180, 'control ok': 180, 'cup': 2}
+[   30.0s] RESULT A3_w2 dual complex   : {'acyclic': 178, 'd2 ok': 180, 'control ok': 180, 'cup': 2}
+[   30.0s] * anti-involution test passed: True
+# watchdog: exit 0 after 35 s, peak resident memory of the process tree 0.61 GB

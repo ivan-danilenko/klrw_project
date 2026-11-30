@@ -1,0 +1,3 @@
+A3_w2 (2N = 8): 34 types; types with offset c_T != 0: 0; non-linear after the offset: []; table NOT symmetric under (h, j-c_T) -> (2N-h, 2N-j+c_T): []
+A4_w2 (2N = 12): 143 types; types with offset c_T != 0: 2; non-linear after the offset: []; table NOT symmetric under (h, j-c_T) -> (2N-h, 2N-j+c_T): []
+D4_w1 (2N = 12): 124 types; types with offset c_T != 0: 6; non-linear after the offset: []; table NOT symmetric under (h, j-c_T) -> (2N-h, 2N-j+c_T): []

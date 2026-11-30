@@ -1,0 +1,14 @@
+# watchdog: sage -python R24b_sdfiber.py D4_w1 --states 100 --seed 3 --startest 20 | mem limit 4.0 GB | timeout 3500 s | start 2026-11-30 02:17:31
+[    0.2s] D4_w1: 554 summands, 3843 components, H = 12, 5040 states
+[   13.3s] * test on 20 random pairs of basis elements (with dots): ** = id fails 0, *(xy) = *(y)*(x) fails 0
+[   13.4s] all components homogeneous; component degrees: {1: 1269, 2: 1034, 0: 1028, -1: 256, 3: 256}
+[   13.4s] shifts: consistent = True; (sigma_a - h(a)) values: {0: 182, 1: 260, 2: 112}
+[   15.8s] * applied to 554 idempotents and 3843 components (2.5s)
+[   15.8s] states to test: 102 (cup states + random sample)
+[   19.8s]   orig W1 1 2 3 4 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d^2 bad blocks 0; control True
+[   21.8s]   dual W1 1 2 3 4 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d^2 bad blocks 0; control True
+[   21.8s]   state 1/102 W1 1 2 3 4 2 1 W1 done (6.0s)
+[   25.6s]   orig W1 1 2 4 3 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d^2 bad blocks 0; control True
+[   27.6s]   dual W1 1 2 4 3 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d^2 bad blocks 0; control True
+[  171.9s]   state 21/102 W1 3 1 1 2 W1 2 4 done (11.8s)
+# watchdog: KILLED: resident memory 4.00 GB > 4.0 GB after 342 s, peak resident memory of the process tree 4.00 GB

@@ -1,0 +1,17 @@
+# watchdog: sage -python R24b_sdfiber.py D4_w1 --states 0 --startest 20 | mem limit 4.0 GB | timeout 1200 s | start 2026-11-30 02:16:40
+[    0.2s] D4_w1: 554 summands, 3843 components, H = 12, 5040 states
+[   11.9s] * test on 20 random pairs of basis elements (with dots): ** = id fails 0, *(xy) = *(y)*(x) fails 0
+[   12.0s] all components homogeneous; component degrees: {1: 1269, 2: 1034, 0: 1028, -1: 256, 3: 256}
+[   12.0s] shifts: consistent = True; (sigma_a - h(a)) values: {0: 182, 1: 260, 2: 112}
+[   12.9s] * applied to 554 idempotents and 3843 components (0.9s)
+[   12.9s] states to test: 2 (cup states + random sample)
+[   17.9s]   orig W1 1 2 3 4 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d^2 bad blocks 0; control True
+[   19.9s]   dual W1 1 2 3 4 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d^2 bad blocks 0; control True
+[   19.9s]   state 1/2 W1 1 2 3 4 2 1 W1 done (7.0s)
+[   23.6s]   orig W1 1 2 4 3 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {0: 1}, 1: {2: 6}, 2: {4: 15}, 3: {6: 20}, 4: {8: 15}, 5: {10: 6}, 6: {12: 1}}; d^2 bad blocks 0; control True
+[   25.7s]   dual W1 1 2 4 3 2 1 W1        H(F_s) by hom degree {h: {internal degree: dim}} = {0: {-12: 1}, 1: {-10: 6}, 2: {-8: 15}, 3: {-6: 20}, 4: {-4: 15}, 5: {-2: 6}, 6: {0: 1}}; d^2 bad blocks 0; control True
+[   25.7s]   state 2/2 W1 1 2 4 3 2 1 W1 done (5.8s)
+[   25.7s] RESULT D4_w1 original complex: {'cup': 2, 'd2 ok': 2, 'control ok': 2}
+[   25.7s] RESULT D4_w1 dual complex   : {'cup': 2, 'd2 ok': 2, 'control ok': 2}
+[   25.7s] * anti-involution test passed: True
+# watchdog: exit 0 after 35 s, peak resident memory of the process tree 1.46 GB

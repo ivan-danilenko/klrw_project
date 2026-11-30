@@ -1,0 +1,27 @@
+# watchdog: sage -python R24b_sdfiber.py D4_w1 --states 16 --seed 16 --nocup --startest 10 | mem limit 4.0 GB | timeout 1500 s | start 2026-11-30 02:35:33
+[    0.2s] D4_w1: 554 summands, 3843 components, H = 12, 5040 states
+[    7.2s] * test on 10 random pairs of basis elements (with dots): ** = id fails 0, *(xy) = *(y)*(x) fails 0
+[    7.3s] all components homogeneous; component degrees: {1: 1269, 2: 1034, 0: 1028, -1: 256, 3: 256}
+[    7.3s] shifts: consistent = True; (sigma_a - h(a)) values: {0: 182, 1: 260, 2: 112}
+[    9.1s] * applied to 554 idempotents and 3843 components (1.8s)
+[    9.1s] states to test: 16 (cup states + random sample)
+[   16.5s]   state 1/16 3 4 W1 2 W1 1 1 2        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (7.4s)
+[   25.9s]   state 2/16 W1 1 2 1 2 4 W1 3        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (9.4s)
+[   35.7s]   state 3/16 W1 1 2 W1 1 3 2 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (9.8s)
+[   45.9s]   state 4/16 2 W1 2 W1 3 1 1 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (10.2s)
+[   55.1s]   state 5/16 4 2 2 W1 3 1 W1 1        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (9.3s)
+[   66.0s]   state 6/16 2 3 1 W1 W1 2 1 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (10.8s)
+[   74.7s]   state 7/16 4 W1 1 W1 3 2 2 1        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (8.7s)
+[   84.1s]   state 8/16 1 1 2 W1 3 W1 4 2        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (9.4s)
+[   90.8s]   state 9/16 4 2 1 3 1 2 W1 W1        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (6.7s)
+[   98.8s]   state 10/16 2 4 W1 1 W1 2 1 3        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (8.0s)
+[  108.2s]   state 11/16 2 3 W1 2 1 W1 1 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (9.4s)
+[  116.4s]   state 12/16 2 3 1 2 W1 W1 1 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (8.2s)
+[  124.3s]   state 13/16 1 1 3 W1 2 W1 2 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (7.9s)
+[  132.2s]   state 14/16 2 W1 4 2 1 W1 3 1        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (7.9s)
+[  142.8s]   state 15/16 2 W1 W1 1 3 2 1 4        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (10.6s)
+[  150.1s]   state 16/16 3 2 1 W1 2 4 1 W1        orig:acyclic,d2ok,ctrlok dual:acyclic,d2ok,ctrlok (7.3s)
+[  150.1s] RESULT D4_w1 original complex: {'acyclic': 16, 'd2 ok': 16, 'control ok': 16}
+[  150.1s] RESULT D4_w1 dual complex   : {'acyclic': 16, 'd2 ok': 16, 'control ok': 16}
+[  150.1s] * anti-involution test passed: True
+# watchdog: exit 0 after 168 s, peak resident memory of the process tree 1.98 GB

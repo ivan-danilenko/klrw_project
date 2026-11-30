@@ -1,0 +1,18 @@
+# watchdog: sage -python R24b_selfdual_rerun.py | mem limit 4.0 GB | timeout 1500 s | start 2026-11-30 02:41:12
+[    0.1s] (i) ** = id on all 438 components and 100 idempotents: True (bad 0)
+[    0.7s] (i) *(xy) = *(y)*(x) on all 1886 composable pairs of components: True (bad 0)
+[    0.7s] dual complex written to /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R24b_logs/rerun24_selfdual_dual_A3_w2.json
+[    0.7s] 180 states; dual summands by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}
+[    0.9s]   state 0/180 built (0s)
+[    5.6s]   state 30/180 built (5s)
+[   10.1s]   state 60/180 built (9s)
+[   14.6s]   state 90/180 built (14s)
+[   19.0s]   state 120/180 built (18s)
+[   23.1s]   state 150/180 built (22s)
+[   28.0s] Singular script written (9545 lines, 9.9 MB); running
+[   33.4s] states processed by Singular: 180 of 180
+[   33.4s] (ii) d^2 = 0 for the dual complex at every state: True (bad 0)
+[   33.4s] (iii) dual complex exact in every homological degree h >= 1 at every state: True (non-exact states 0) []
+[   33.4s] (iv) H_0 of the dual complex non-zero at: {('W2 2 1 3 2 W2', 1): 1, ('W2 2 3 1 2 W2', 1): 1} (all other states: H_0 = 0)
+[   33.4s] negative control (H_7 without Phi_8) non-zero at 180 of 180 states
+# watchdog: exit 0 after 39 s, peak resident memory of the process tree 0.60 GB

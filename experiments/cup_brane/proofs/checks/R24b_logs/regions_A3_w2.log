@@ -1,0 +1,8 @@
+A3_w2: 34 types, 180 states, 11 steadiness directions, 6 positive roots, 11 hyperplanes in the refinement
+regions of the refined arrangement: 62
+|Irr T^xi| = |W/W_P| = 6 in every region: True (bad regions [])
+Weyl chambers met: 24 (|W| = 24); quotient constant on each Weyl chamber: True
+distinct quotients: 24; sizes {6: 24}
+cup ['K[1|2|3|4]'] in every quotient: True
+union of chamber types: 33 of 34; extra types (1): ['K[12|34]']
+number of distinct quotients per |W|/2 pair count check: True
