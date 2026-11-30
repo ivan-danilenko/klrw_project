@@ -1,0 +1,132 @@
+# F13 ext start Sun Nov 29 16:07:06 PST 2026
+[E6_15_7-11-12-14-15_B]    solved term at [1, 7, 11, 12, 14, 15] -> [1, 2, 3, 4, 6, 10]: rule (B) adds nothing
+[E6_15_7-11-12-14-15_B]    solved term at [5, 7, 11, 12, 14, 15] -> [2, 3, 4, 5, 6, 10]: rule (B) adds nothing
+[E6_15_7-11-12-14-15_B]    solved term at [7, 8, 11, 12, 14, 15] -> [2, 3, 4, 6, 8, 10]: rule (B) adds nothing
+[E6_15_7-11-12-14-15_B]    solved term at [7, 9, 11, 12, 14, 15] -> [2, 3, 4, 6, 9, 10]: rule (B) adds nothing
+[E6_15_7-11-12-14-15_B]    solved term at [7, 11, 12, 13, 14, 15] -> [2, 3, 4, 6, 10, 13]: rule (B) adds nothing
+[E6_15_7-11-12-14-15_B]    solved term at [7, 11, 12, 14, 15] -> [2, 3, 4, 6, 10]: rule (B) adds EXACTLY the solved term
+[E6_15_7-11-12-14-15_B]    (B) components other than the six solved ones: 0 []
+[E6_15_7-11-12-14-15_B] RESULT PASS E6w1_15__7-11-12-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [72s]
+[E6_15_7-11-12-14-15_B] # watchdog: exit 0 after 83 s, peak resident memory of the process tree 0.83 GB
+[E6_15_7-11-12-14-15_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(B) configuration-shaped non-tree terms transported': 1, '(B) kind: block': 1, 'T: tree terms (Def. 4.5)': 734, 'cyclic elements': 2, 'in-between drawings': 8, 'kiss drawings': 8, 'rule-H copies (free slot)': 4}
+[E6_15_7-11-12-14-15_B]    (B) terms transported: 1
+[cube_122132233_B] RESULT PASS A3 red 1 122132233 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [31s]
+[cube_122132233_B] # watchdog: exit 0 after 37 s, peak resident memory of the process tree 0.51 GB
+[cube_122132233_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, 'T: tree terms (Def. 4.5)': 1752, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16}
+[cube_122132233_B]    (B) terms transported: 0
+[cube_213221322_B] RESULT PASS A3 red 2 213221322 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [56s]
+[cube_213221322_B] # watchdog: exit 0 after 64 s, peak resident memory of the process tree 0.80 GB
+[cube_213221322_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 2016, 'cyclic elements': 6, 'in-between drawings': 16, 'kiss drawings': 32, 'rule-H copies (free slot)': 2, 'rule-H copies (pair)': 8}
+[cube_213221322_B]    (B) terms transported: 0
+[cube_112211222_B] RESULT PASS A3 red 1 112211222 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [47s]
+[cube_112211222_B] # watchdog: exit 0 after 52 s, peak resident memory of the process tree 0.57 GB
+[cube_112211222_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 13, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2960, 'cyclic elements': 6, 'kiss drawings': 48}
+[cube_112211222_B]    (B) terms transported: 0
+[cube_132213222_B] RESULT PASS A3 red 1 132213222 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [47s]
+[cube_132213222_B] # watchdog: exit 0 after 54 s, peak resident memory of the process tree 0.61 GB
+[cube_132213222_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 1, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2016, 'cyclic elements': 6, 'kiss drawings': 48}
+[cube_132213222_B]    (B) terms transported: 0
+[cube_221122111_B] RESULT PASS A3 red 2 221122111 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [46s]
+[cube_221122111_B] # watchdog: exit 0 after 52 s, peak resident memory of the process tree 0.58 GB
+[cube_221122111_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 13, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2960, 'cyclic elements': 6, 'kiss drawings': 48}
+[cube_221122111_B]    (B) terms transported: 0
+[cube_112211212_B] RESULT PASS A3 red 1 112211212 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [53s]
+[cube_112211212_B] # watchdog: exit 0 after 63 s, peak resident memory of the process tree 0.79 GB
+[cube_112211212_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 3080, 'cyclic elements': 2, 'kiss drawings': 16}
+[cube_112211212_B]    (B) terms transported: 0
+[cube_11221122_B] RESULT PASS A3 red 1 11221122 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [9s]
+[cube_11221122_B] # watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.35 GB
+[cube_11221122_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, '(5) terms with s in K': 2, 'T: tree terms (Def. 4.5)': 1056, 'cyclic elements': 1, 'kiss drawings': 8}
+[cube_11221122_B]    (B) terms transported: 0
+[E6w1_15__1-7-11-12-14-15_B] RESULT PASS E6w1_15__1-7-11-12-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [104s]
+[E6w1_15__1-7-11-12-14-15_B] # watchdog: exit 0 after 118 s, peak resident memory of the process tree 1.54 GB
+[E6w1_15__1-7-11-12-14-15_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, '(B) configuration-shaped non-tree terms transported': 2, '(B) kind: block': 2, 'T: tree terms (Def. 4.5)': 1509, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (free slot)': 8}
+[E6w1_15__1-7-11-12-14-15_B]    (B) terms transported: 2
+[E6w1_15__4-7-11-12-14-15_B] RESULT PASS E6w1_15__4-7-11-12-14-15.json rule B: nondiv 0, d2-bad 0, stored: 9 differ  [104s]
+[E6w1_15__4-7-11-12-14-15_B] # watchdog: exit 0 after 118 s, peak resident memory of the process tree 1.43 GB
+[E6w1_15__4-7-11-12-14-15_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, '(B) configuration-shaped non-tree terms transported': 1, '(B) kind: block': 1, 'T: tree terms (Def. 4.5)': 1223, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (free slot)': 8}
+[E6w1_15__4-7-11-12-14-15_B]    (B) terms transported: 1
+[E7w7_16__10-11-12-15-16_B] RESULT PASS E7w7_16__10-11-12-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [54s]
+[E7w7_16__10-11-12-15-16_B] # watchdog: exit 0 after 62 s, peak resident memory of the process tree 0.91 GB
+[E7w7_16__10-11-12-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(B) configuration-shaped non-tree terms transported': 1, '(B) kind: block': 1, 'T: tree terms (Def. 4.5)': 734, 'cyclic elements': 2, 'in-between drawings': 8, 'kiss drawings': 8, 'rule-H copies (free slot)': 4}
+[E7w7_16__10-11-12-15-16_B]    (B) terms transported: 1
+[E7w7_16__5-10-11-12-15-16_B] RESULT PASS E7w7_16__5-10-11-12-15-16.json rule B: nondiv 0, d2-bad 0, stored: 9 differ  [118s]
+[E7w7_16__5-10-11-12-15-16_B] # watchdog: exit 0 after 134 s, peak resident memory of the process tree 1.67 GB
+[E7w7_16__5-10-11-12-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, '(B) configuration-shaped non-tree terms transported': 1, '(B) kind: block': 1, 'T: tree terms (Def. 4.5)': 1223, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (free slot)': 8}
+[E7w7_16__5-10-11-12-15-16_B]    (B) terms transported: 1
+[E6w1_16__7-11-12-14-15-16_B] RESULT PASS E6w1_16__7-11-12-14-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [200s]
+[E6w1_16__7-11-12-14-15-16_B] # watchdog: exit 0 after 226 s, peak resident memory of the process tree 2.80 GB
+[E6w1_16__7-11-12-14-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 12, '(B) configuration-shaped non-tree terms transported': 3, '(B) kind: block': 3, 'T: tree terms (Def. 4.5)': 2797, 'cyclic elements': 6, 'in-between drawings': 24, 'kiss drawings': 24, 'rule-H copies (free slot)': 12}
+[E6w1_16__7-11-12-14-15-16_B]    (B) terms transported: 3
+[E7w7_16__10-11-12-14-15-16_B] RESULT PASS E7w7_16__10-11-12-14-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [287s]
+[E7w7_16__10-11-12-14-15-16_B] # watchdog: exit 0 after 319 s, peak resident memory of the process tree 3.40 GB
+[E7w7_16__10-11-12-14-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, '(5) terms transported': 2, '(B) configuration-shaped non-tree terms transported': 2, '(B) kind: block': 2, 'T: tree terms (Def. 4.5)': 2215, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (free slot)': 8}
+[E7w7_16__10-11-12-14-15-16_B]    (B) terms transported: 2
+[E6w1_15__7-11-14-15_B] RESULT PASS E6w1_15__7-11-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [9s]
+[E6w1_15__7-11-14-15_B] # watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.37 GB
+[E6w1_15__7-11-14-15_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, 'T: tree terms (Def. 4.5)': 214, 'cyclic elements': 1, 'in-between drawings': 4, 'kiss drawings': 4, 'rule-H copies (free slot)': 2}
+[E6w1_15__7-11-14-15_B]    (B) terms transported: 0
+[E6w1_15__7-11-13-14-15_B] RESULT PASS E6w1_15__7-11-13-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [51s]
+[E6w1_15__7-11-13-14-15_B] # watchdog: exit 0 after 59 s, peak resident memory of the process tree 0.82 GB
+[E6w1_15__7-11-13-14-15_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, 'T: tree terms (Def. 4.5)': 672, 'cyclic elements': 2, 'in-between drawings': 8, 'kiss drawings': 8, 'rule-H copies (free slot)': 4}
+[E6w1_15__7-11-13-14-15_B]    (B) terms transported: 0
+[E6w1_15__5-7-11-14-15_B] RESULT PASS E6w1_15__5-7-11-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [26s]
+[E6w1_15__5-7-11-14-15_B] # watchdog: exit 0 after 32 s, peak resident memory of the process tree 0.51 GB
+[E6w1_15__5-7-11-14-15_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, 'T: tree terms (Def. 4.5)': 379, 'cyclic elements': 2, 'in-between drawings': 8, 'kiss drawings': 8, 'rule-H copies (free slot)': 2}
+[E6w1_15__5-7-11-14-15_B]    (B) terms transported: 0
+[E6w1_15__6-12-13-14-15_B] RESULT PASS E6w1_15__6-12-13-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [63s]
+[E6w1_15__6-12-13-14-15_B] # watchdog: exit 0 after 72 s, peak resident memory of the process tree 0.90 GB
+[E6w1_15__6-12-13-14-15_B]    stats: {'T: tree terms (Def. 4.5)': 678}
+[E6w1_15__6-12-13-14-15_B]    (B) terms transported: 0
+[E7w7_16__10-11-15-16_B] RESULT PASS E7w7_16__10-11-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [13s]
+[E7w7_16__10-11-15-16_B] # watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.37 GB
+[E7w7_16__10-11-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, 'T: tree terms (Def. 4.5)': 214, 'cyclic elements': 1, 'in-between drawings': 4, 'kiss drawings': 4, 'rule-H copies (free slot)': 2}
+[E7w7_16__10-11-15-16_B]    (B) terms transported: 0
+[E7w7_16__10-11-14-15-16_B] RESULT PASS E7w7_16__10-11-14-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [63s]
+[E7w7_16__10-11-14-15-16_B] # watchdog: exit 0 after 72 s, peak resident memory of the process tree 0.89 GB
+[E7w7_16__10-11-14-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, 'T: tree terms (Def. 4.5)': 672, 'cyclic elements': 2, 'in-between drawings': 8, 'kiss drawings': 8, 'rule-H copies (free slot)': 4}
+[E7w7_16__10-11-14-15-16_B]    (B) terms transported: 0
+[D6w6_14__7-12-13-14_B] RESULT PASS D6w6_14__7-12-13-14.json rule B: nondiv 0, d2-bad 0, stored: equal  [5s]
+[D6w6_14__7-12-13-14_B] # watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.31 GB
+[D6w6_14__7-12-13-14_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 1, 'T: tree terms (Def. 4.5)': 123, 'cyclic elements': 1, 'in-between drawings': 4, 'kiss drawings': 4, 'rule-H copies (pair)': 2}
+[D6w6_14__7-12-13-14_B]    (B) terms transported: 0
+[A7w4_16__6-12-15-16_B] RESULT PASS A7w4_16__6-12-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [10s]
+[A7w4_16__6-12-15-16_B] # watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.38 GB
+[A7w4_16__6-12-15-16_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 1, 'T: tree terms (Def. 4.5)': 181, 'cyclic elements': 1, 'in-between drawings': 4, 'kiss drawings': 4, 'rule-H copies (pair)': 2}
+[A7w4_16__6-12-15-16_B]    (B) terms transported: 0
+[D6w6_14__4-7-10-12-13-14_B] RESULT FAIL D6w6_14__4-7-10-12-13-14.json rule B: nondiv {14: 11}, d2-bad 2, stored: 3 differ  [94s]
+[D6w6_14__4-7-10-12-13-14_B] # watchdog: exit 0 after 108 s, peak resident memory of the process tree 1.43 GB
+[D6w6_14__4-7-10-12-13-14_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, 'T: tree terms (Def. 4.5)': 1031, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (pair)': 8}
+[D6w6_14__4-7-10-12-13-14_B]    (B) terms transported: 0
+[D6_15_tops_none] RESULT tops rule none: nondiv {14: 14, 15: 9}  [25s]
+[D6_15_tops_none] # watchdog: exit 0 after 31 s, peak resident memory of the process tree 0.60 GB
+[D6_15_tops_none]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, 'T: tree terms (Def. 4.5)': 835, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (pair)': 8}
+[D6_15_tops_none]    (B) terms transported: 0
+[D6_15_tops_B] RESULT tops rule B: nondiv {14: 10, 15: 7}  [28s]
+[D6_15_tops_B] # watchdog: exit 0 after 34 s, peak resident memory of the process tree 0.59 GB
+[D6_15_tops_B]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, '(B) configuration-shaped non-tree terms transported': 2, '(B) kind: block': 1, '(B) kind: mover blocked by': 1, 'T: tree terms (Def. 4.5)': 835, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (pair)': 8}
+[D6_15_tops_B]    (B) terms transported: 2
+# F13 ext done Sun Nov 29 16:38:00 PST 2026
+DONE
+[e6sources_B]    source [1, 7, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [15s]
+[e6sources_B]    source [5, 7, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [23s]
+[e6sources_B]    source [7, 8, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [39s]
+[e6sources_B]    source [7, 9, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [53s]
+[e6sources_B]    source [7, 11, 12, 13, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [87s]
+[e6sources_B]    source [7, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [96s]
+[e6sources_B] RESULT e6 sources rule B: nondiv 0  [96s]
+[e6sources_B] # watchdog: exit 0 after 110 s, peak resident memory of the process tree 1.42 GB
+[e6sources_none]    source [1, 7, 11, 12, 14, 15]: step-15 non-divisible components at this source 6 (all steps, cumulative 0 -> 6); (B) adds nothing  [16s]
+[e6sources_none]    source [5, 7, 11, 12, 14, 15]: step-15 non-divisible components at this source 6 (all steps, cumulative 6 -> 12); (B) adds nothing  [26s]
+[e6sources_none]    source [7, 8, 11, 12, 14, 15]: step-15 non-divisible components at this source 7 (all steps, cumulative 12 -> 19); (B) adds nothing  [44s]
+[e6sources_none]    source [7, 9, 11, 12, 14, 15]: step-15 non-divisible components at this source 7 (all steps, cumulative 19 -> 26); (B) adds nothing  [59s]
+[e6sources_none]    source [7, 11, 12, 13, 14, 15]: step-15 non-divisible components at this source 7 (all steps, cumulative 26 -> 33); (B) adds nothing  [96s]
+[e6sources_none]    source [7, 11, 12, 14, 15]: step-15 non-divisible components at this source 6 (all steps, cumulative 33 -> 39); (B) adds nothing  [105s]
+[e6sources_none] RESULT e6 sources rule none: nondiv {15: 39}  [105s]
+[e6sources_none] # watchdog: exit 0 after 119 s, peak resident memory of the process tree 1.44 GB
+DONE2
+[family_E6w1_15__4-7-11-12-14-15] RESULT family E6w1_15__4-7-11-12-14-15.json rule B: nondiv 0, low 0, nonmon 0, differ 9
+[family_E6w1_15__4-7-11-12-14-15] # watchdog: exit 0 after 62 s, peak resident memory of the process tree 0.83 GB
+[family_E7w7_16__5-10-11-12-15-16] RESULT family E7w7_16__5-10-11-12-15-16.json rule B: nondiv 0, low 0, nonmon 0, differ 9
+[family_E7w7_16__5-10-11-12-15-16] # watchdog: exit 0 after 68 s, peak resident memory of the process tree 0.93 GB
+DONE3

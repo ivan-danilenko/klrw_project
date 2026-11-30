@@ -1,0 +1,13 @@
+# watchdog: sage -python F13_blocked_family.py 08_data/pieces08/E7w7_16__5-10-11-12-15-16.json rule=B | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:43:08
+== F13_blocked_family E7w7_16__5-10-11-12-15-16.json rule B: nondiv 0; family test: components with a non-tree term of r-degree <= 2: 0, with a non-monotone term: 0; differ from stored: 9 (kernel dim 4, vectors stored: False)  [59s]
+   differs: [5, 10, 11, 15, 16] -> [3, 4, 5, 8], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 15, 16] -> [3, 4, 8, 9], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 15, 16] -> [3, 5, 8, 9], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 15, 16] -> [4, 5, 8, 9], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 12, 15, 16] -> [3, 4, 5, 8, 12], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 12, 15, 16] -> [3, 4, 8, 9, 12], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 12, 15, 16] -> [3, 5, 8, 9, 12], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 12, 15, 16] -> [4, 5, 8, 9, 12], lowest r-degree of the difference 4
+   differs: [5, 10, 11, 12, 15, 16] -> [3, 4, 5, 8, 9], lowest r-degree of the difference 4
+RESULT family E7w7_16__5-10-11-12-15-16.json rule B: nondiv 0, low 0, nonmon 0, differ 9
+# watchdog: exit 0 after 68 s, peak resident memory of the process tree 0.93 GB

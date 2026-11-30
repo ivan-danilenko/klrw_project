@@ -1,0 +1,9 @@
+# watchdog: sage -python F13_blocked.py piece 08_data/pieces08/E6w1_15__6-12-13-14-15.json rule=B | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:32:03
+== F13_blocked piece E6w1_15__6-12-13-14-15.json (290 vertices, 75 sources) rule B OPT {'filter': 'notinK', 'kissorder': 'greedy', 'checkT': 0, 'degcheck': 0, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'jplace': 1, 'shortcut': 1}
+   d^2 != 0 at 0 of 290 piece vertices  [63s]
+   non-divisible by step: none
+   stats: {'T: tree terms (Def. 4.5)': 678}
+   (B) terms transported: 0
+   vs stored N_T^mon, components out of the sources moving slot 15: 329 equal, 0 differ
+RESULT PASS E6w1_15__6-12-13-14-15.json rule B: nondiv 0, d2-bad 0, stored: equal  [63s]
+# watchdog: exit 0 after 72 s, peak resident memory of the process tree 0.90 GB

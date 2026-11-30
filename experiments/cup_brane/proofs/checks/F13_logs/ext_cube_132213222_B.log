@@ -1,0 +1,18 @@
+# watchdog: sage -python F13_blocked.py cube A 3 1 132213222 rule=B ref08=08_data/A3_W1_132213222_mon_dotted_R3.json | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:11:03
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 1, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2016, 'cyclic elements': 6, 'kiss drawings': 48}
+   (5) removed by the filter s in K: I=(5, 6, 7, 8), s=3, tau=(5, 6, 4, 7, 1, 2, 3, 8, 9), K=(1, 2, 3)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8), s=4, tau=(5, 6, 7, 3, 1, 2, 4, 8, 9), K=(1, 2, 4)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=3, tau=(5, 6, 4, 7, 1, 2, 3, 8, 9), K=(1, 2, 3, 9)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=4, tau=(5, 6, 7, 3, 1, 2, 4, 8, 9), K=(1, 2, 4, 9)
+   (5) removed by the filter s in K: I=(5, 6, 7, 9), s=3, tau=(5, 6, 4, 7, 1, 2, 3, 8, 9), K=(1, 2, 3)
+   (5) removed by the filter s in K: I=(5, 6, 7, 9), s=4, tau=(5, 6, 7, 3, 1, 2, 4, 8, 9), K=(1, 2, 4)
+   (5) removed by the filter s in K: I=(5, 6, 8, 9), s=3, tau=(5, 6, 4, 8, 1, 2, 7, 3, 9), K=(1, 2, 3)
+   (5) removed by the filter s in K: I=(5, 6, 8, 9), s=4, tau=(5, 6, 8, 3, 1, 2, 7, 4, 9), K=(1, 2, 4)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=3, tau=(5, 6, 4, 7, 1, 2, 3, 8, 9), K=(1, 2, 3, 8)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=3, tau=(5, 6, 4, 8, 1, 2, 7, 3, 9), K=(1, 2, 3, 7)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=4, tau=(5, 6, 7, 3, 1, 2, 4, 8, 9), K=(1, 2, 4, 8)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=4, tau=(5, 6, 8, 3, 1, 2, 7, 4, 9), K=(1, 2, 4, 7)
+   (B) terms transported: 0
+RESULT PASS A3 red 1 132213222 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [47s]
+# watchdog: exit 0 after 54 s, peak resident memory of the process tree 0.61 GB

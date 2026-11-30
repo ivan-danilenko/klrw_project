@@ -41,7 +41,8 @@ OPT = {"cyclic": True, "dots_at": "kiss", "inbetween": True, "ruleH": True, "fli
 
 
 def _reordered(order, constraints):
-    """linear order respecting constraints (a before b), greedy with `order` as tie-break (cycle3.reordered)."""
+    """linear order respecting constraints (a before b), greedy with `order` as tie-break (cycle3.reordered);
+    None if the constraints admit no order.  This is the kiss order of 13 Def. 2.4 (as stated after R13 B3)."""
     rank = {ev: i for i, ev in enumerate(order)}
     remaining = set(order)
     out = []
@@ -613,7 +614,9 @@ class Gen:
 
     def T_other_row(self, I, k):
         """T applied to the non-tree terms of D(k-1, V), V = I - k + s (s in Same - I), whose W-crossing strand is s,
-        outside the components of the cyclic configurations of the prefix with mover s."""
+        in the components V -> K with s not in K, outside the components of the cyclic configurations (b1 = 1,
+        OPT['max_b1']) of the prefix with mover s; with T_other='handover' only non-involution terms
+        (13 Def. 2.5'' (ii))."""
         S = self.S
         out = defaultdict(lambda: S.KLRW.zero())
         c = S.col(k)
@@ -630,6 +633,9 @@ class Gen:
                     cyc_comps.add(frozenset(sig[x - 1] for x in V if x != sv))
             tree = self.dtree(k - 1, V)
             for K, el in self.dprev(k - 1, V).items():
+                # `k in K` cannot happen (k is a spectator outside V).  `sv in K` is the filter of 13 Def. 2.5''
+                # (ii)(a) (stated in the text only after R13 B1): transport only from components V -> K that remove
+                # the slot s; without it 11221122, 13221322, 22112211, 112211212, 132213221 fail (13 §3.7).
                 if k in K or sv in K:
                     continue
                 if K in cyc_comps:

@@ -1,0 +1,69 @@
+[cube_112211212] RESULT PASS A3 red 1 112211212: nondiv 0, d2-bad 0, cmp13 equal, ref08 mod kernel  [88s]
+[cube_112211212] # watchdog: exit 0 after 96 s, peak resident memory of the process tree 0.81 GB
+[cube_112211212]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 3080, 'checkT: components with T(tree terms of d) = Def. 4.5': 3080, 'cyclic elements': 2, 'degcheck filtered (s in K): degree as required': 4, 'degcheck h_k components: degree as required': 3082, 'degcheck transported: degree as required': 1, 'kiss drawings': 16}
+# F13 batch start Sun Nov 29 15:44:18 PST 2026
+[cube_11221122] RESULT PASS A3 red 1 11221122: nondiv 0, d2-bad 0, ref08 mod kernel  [20s]
+[cube_11221122] # watchdog: exit 0 after 25 s, peak resident memory of the process tree 0.36 GB
+[cube_11221122]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, '(5) terms with s in K': 2, 'T: tree terms (Def. 4.5)': 1056, 'checkT: components with T(tree terms of d) = Def. 4.5': 1056, 'cyclic elements': 1, 'kiss drawings': 8}
+[cube_13221322] RESULT PASS A3 red 1 13221322: nondiv 0, d2-bad 0, ref08 mod kernel  [18s]
+[cube_13221322] # watchdog: exit 0 after 22 s, peak resident memory of the process tree 0.38 GB
+[cube_13221322]    stats: {'(5) terms with s in K': 2, 'T: tree terms (Def. 4.5)': 664, 'checkT: components with T(tree terms of d) = Def. 4.5': 664, 'cyclic elements': 1, 'kiss drawings': 8}
+[cube_22112211] RESULT PASS A3 red 2 22112211: nondiv 0, d2-bad 0, ref08 mod kernel  [21s]
+[cube_22112211] # watchdog: exit 0 after 25 s, peak resident memory of the process tree 0.36 GB
+[cube_22112211]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, '(5) terms with s in K': 2, 'T: tree terms (Def. 4.5)': 1056, 'checkT: components with T(tree terms of d) = Def. 4.5': 1056, 'cyclic elements': 1, 'kiss drawings': 8}
+[cube_12211221] RESULT PASS A3 red 1 12211221: nondiv 0, d2-bad 0, cmp13 equal, ref08 mod kernel  [25s]
+[cube_12211221] # watchdog: exit 0 after 29 s, peak resident memory of the process tree 0.38 GB
+[cube_12211221]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 3, 'T: tree terms (Def. 4.5)': 1056, 'checkT: components with T(tree terms of d) = Def. 4.5': 1056, 'cyclic elements': 1, 'in-between drawings': 4, 'kiss drawings': 4, 'rule-H copies (pair)': 2}
+[cube_132213221] RESULT PASS A3 red 1 132213221: nondiv 0, d2-bad 0, ref08 mod kernel  [64s]
+[cube_132213221] # watchdog: exit 0 after 72 s, peak resident memory of the process tree 0.68 GB
+[cube_132213221]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 1752, 'checkT: components with T(tree terms of d) = Def. 4.5': 1752, 'cyclic elements': 4, 'in-between drawings': 8, 'kiss drawings': 24, 'rule-H copies (free slot)': 2}
+[cube_221322123] RESULT PASS A3 red 2 221322123: nondiv 0, d2-bad 0, ref08 mod kernel  [74s]
+[cube_221322123] # watchdog: exit 0 after 82 s, peak resident memory of the process tree 0.74 GB
+[cube_221322123]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, 'T: tree terms (Def. 4.5)': 2008, 'checkT: components with T(tree terms of d) = Def. 4.5': 2008, 'cyclic elements': 2, 'kiss drawings': 16}
+[cube_122132213] RESULT PASS A3 red 1 122132213: nondiv 0, d2-bad 0, ref08 mod kernel  [61s]
+[cube_122132213] # watchdog: exit 0 after 69 s, peak resident memory of the process tree 0.68 GB
+[cube_122132213]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, '(5) terms transported': 2, 'T: tree terms (Def. 4.5)': 1752, 'checkT: components with T(tree terms of d) = Def. 4.5': 1752, 'cyclic elements': 4, 'in-between drawings': 8, 'kiss drawings': 24}
+[cube_213221332] RESULT PASS A3 red 2 213221332: nondiv 0, d2-bad 0, ref08 mod kernel  [68s]
+[cube_213221332] # watchdog: exit 0 after 77 s, peak resident memory of the process tree 0.71 GB
+[cube_213221332]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 5, 'T: tree terms (Def. 4.5)': 1752, 'checkT: components with T(tree terms of d) = Def. 4.5': 1752, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (pair)': 8}
+[cube_122132231] RESULT PASS A3 red 1 122132231: nondiv 0, d2-bad 0, ref08 mod kernel  [63s]
+[cube_122132231] # watchdog: exit 0 after 71 s, peak resident memory of the process tree 0.67 GB
+[cube_122132231]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, 'T: tree terms (Def. 4.5)': 1752, 'checkT: components with T(tree terms of d) = Def. 4.5': 1752, 'cyclic elements': 4, 'in-between drawings': 8, 'kiss drawings': 24, 'rule-H copies (free slot)': 2}
+[cube_122132233] RESULT PASS A3 red 1 122132233: nondiv 0, d2-bad 0, ref08 mod kernel  [47s]
+[cube_122132233] # watchdog: exit 0 after 54 s, peak resident memory of the process tree 0.54 GB
+[cube_122132233]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, 'T: tree terms (Def. 4.5)': 1752, 'checkT: components with T(tree terms of d) = Def. 4.5': 1752, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16}
+[cube_213221322] RESULT PASS A3 red 2 213221322: nondiv 0, d2-bad 0, ref08 mod kernel  [90s]
+[cube_213221322] # watchdog: exit 0 after 99 s, peak resident memory of the process tree 0.81 GB
+[cube_213221322]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 2016, 'checkT: components with T(tree terms of d) = Def. 4.5': 2016, 'cyclic elements': 6, 'in-between drawings': 16, 'kiss drawings': 32, 'rule-H copies (free slot)': 2, 'rule-H copies (pair)': 8}
+[cube_112211222] RESULT PASS A3 red 1 112211222: nondiv 0, d2-bad 0, ref08 mod kernel  [67s]
+[cube_112211222] # watchdog: exit 0 after 74 s, peak resident memory of the process tree 0.57 GB
+[cube_112211222]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 13, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2960, 'checkT: components with T(tree terms of d) = Def. 4.5': 2960, 'cyclic elements': 6, 'kiss drawings': 48}
+[cube_132213222] RESULT PASS A3 red 1 132213222: nondiv 0, d2-bad 0, ref08 mod kernel  [60s]
+[cube_132213222] # watchdog: exit 0 after 67 s, peak resident memory of the process tree 0.60 GB
+[cube_132213222]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 1, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2016, 'checkT: components with T(tree terms of d) = Def. 4.5': 2016, 'cyclic elements': 6, 'kiss drawings': 48}
+[cube_221122111] RESULT PASS A3 red 2 221122111: nondiv 0, d2-bad 0, ref08 mod kernel  [66s]
+[cube_221122111] # watchdog: exit 0 after 72 s, peak resident memory of the process tree 0.57 GB
+[cube_221122111]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 13, '(5) terms with s in K': 12, 'T: tree terms (Def. 4.5)': 2960, 'checkT: components with T(tree terms of d) = Def. 4.5': 2960, 'cyclic elements': 6, 'kiss drawings': 48}
+[cube_132213212] RESULT PASS A3 red 1 132213212: nondiv 0, d2-bad 0, ref08 mod kernel  [75s]
+[cube_132213212] # watchdog: exit 0 after 84 s, peak resident memory of the process tree 0.78 GB
+[cube_132213212]    stats: {'(5) terms transported': 1, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 1812, 'checkT: components with T(tree terms of d) = Def. 4.5': 1812, 'cyclic elements': 2, 'kiss drawings': 16}
+[cube_221122121] RESULT PASS A3 red 2 221122121: nondiv 0, d2-bad 0, ref08 mod kernel  [94s]
+[cube_221122121] # watchdog: exit 0 after 102 s, peak resident memory of the process tree 0.80 GB
+[cube_221122121]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 3080, 'checkT: components with T(tree terms of d) = Def. 4.5': 3080, 'cyclic elements': 2, 'kiss drawings': 16}
+[cube_132213232] RESULT PASS A3 red 1 132213232: nondiv 0, d2-bad 0, ref08 mod kernel  [71s]
+[cube_132213232] # watchdog: exit 0 after 80 s, peak resident memory of the process tree 0.76 GB
+[cube_132213232]    stats: {'(5) terms transported': 1, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 1812, 'checkT: components with T(tree terms of d) = Def. 4.5': 1812, 'cyclic elements': 2, 'kiss drawings': 16}
+[piece_E6w1_15__7-11-14-15] RESULT PASS E6w1_15__7-11-14-15.json: nondiv 0, d2-bad 0, stored: equal  [15s]
+[piece_E6w1_15__7-11-14-15] # watchdog: exit 0 after 20 s, peak resident memory of the process tree 0.37 GB
+[piece_E6w1_15__7-11-14-15]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, 'T: tree terms (Def. 4.5)': 214, 'checkT: components with T(tree terms of d) = Def. 4.5': 214, 'cyclic elements': 1, 'in-between drawings': 4, 'kiss drawings': 4, 'rule-H copies (free slot)': 2}
+[cube_112211221] RESULT FAIL A3 red 1 112211221: nondiv {9: 13}, d2-bad 15, ref08 DIFFERENT  [87s]
+[cube_112211221] # watchdog: exit 0 after 95 s, peak resident memory of the process tree 0.73 GB
+[cube_112211221]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 17, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 2960, 'checkT: components with T(tree terms of d) = Def. 4.5': 2960, 'cyclic elements': 6, 'in-between drawings': 16, 'kiss drawings': 32, 'rule-H copies (free slot)': 4, 'rule-H copies (pair)': 8}
+[cube_112211212_filter-none] RESULT FAIL A3 red 1 112211212: nondiv {9: 13}, d2-bad 16, cmp13 DIFFERENT, ref08 DIFFERENT  [94s]
+[cube_112211212_filter-none] # watchdog: exit 0 after 103 s, peak resident memory of the process tree 0.80 GB
+[cube_112211212_filter-none]    stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 5, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 3080, 'checkT: components with T(tree terms of d) = Def. 4.5': 3080, 'cyclic elements': 2, 'kiss drawings': 16}
+[cube_13221322_filter-none] RESULT FAIL A3 red 1 13221322: nondiv {8: 8}, d2-bad 10, ref08 DIFFERENT  [19s]
+[cube_13221322_filter-none] # watchdog: exit 0 after 24 s, peak resident memory of the process tree 0.37 GB
+[cube_13221322_filter-none]    stats: {'(5) terms transported': 2, '(5) terms with s in K': 2, 'T: tree terms (Def. 4.5)': 664, 'checkT: components with T(tree terms of d) = Def. 4.5': 664, 'cyclic elements': 1, 'kiss drawings': 8}
+# F13 batch done Sun Nov 29 16:06:44 PST 2026
+DONE

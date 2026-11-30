@@ -1,0 +1,13 @@
+# watchdog: sage -python F13_blocked.py piece 08_data/pieces08/E7w7_16__10-11-12-14-15-16.json rule=B | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:25:02
+== F13_blocked piece E7w7_16__10-11-12-14-15-16.json (771 vertices, 166 sources) rule B OPT {'filter': 'notinK', 'kissorder': 'greedy', 'checkT': 0, 'degcheck': 0, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'jplace': 1, 'shortcut': 1}
+   d^2 != 0 at 0 of 771 piece vertices  [287s]
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 8, '(5) terms transported': 2, '(B) configuration-shaped non-tree terms transported': 2, '(B) kind: block': 2, 'T: tree terms (Def. 4.5)': 2215, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (free slot)': 8}
+   (5) transported: step 16, I=(11, 12, 14, 15, 16), s=9, tau=(1, 2, 10, 15, 5, 6, 7, 11, 9, 14, 8, 12, 13, 3, 4, 16), K=(3, 4, 8, 12)
+   (5) transported: step 16, I=(11, 14, 15, 16), s=9, tau=(1, 2, 10, 15, 5, 6, 7, 11, 9, 14, 8, 12, 13, 3, 4, 16), K=(3, 4, 8)
+   (B) terms transported: 2
+     step 16 I=(10, 11, 12, 15, 16) s=9 tau=(3 10)(4 11)(5 12)(8 15) K=(3, 4, 5, 8) [block (4, 11)-(8, 15)] coeff t_5_4 * t_4_5 * t_4_2 * t_2_4 * r_5 * r_2 * t_4_3^2 * r_4^4
+     step 16 I=(10, 11, 12, 14, 15, 16) s=9 tau=(3 10)(4 11)(5 12)(8 15) K=(3, 4, 5, 8, 14) [block (4, 11)-(8, 15)] coeff t_5_4 * t_4_5 * t_4_2 * t_2_4 * r_5 * r_2 * t_4_3^2 * r_4^4
+   vs stored N_T^mon, components out of the sources moving slot 16: 1089 equal, 0 differ
+RESULT PASS E7w7_16__10-11-12-14-15-16.json rule B: nondiv 0, d2-bad 0, stored: equal  [287s]
+# watchdog: exit 0 after 319 s, peak resident memory of the process tree 3.40 GB

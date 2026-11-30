@@ -1,0 +1,17 @@
+# watchdog: sage -python F13_rec.py cube A 3 2 22132213 degcheck=1 cmp13=13_data/rec_A3_W2_22132213.json ref08=08_data/A3_W2_22132213_mon_dotted_R3.json | mem limit 4.0 GB | timeout 900 s | start 2026-11-29 15:41:30
+== F13_rec cube A3 red 2 22132213  OPT {'filter': 'notinK', 'kissorder': 'greedy', 'checkT': 1, 'degcheck': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'jplace': 1, 'shortcut': 0}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [1s]
+   step 3: non-divisible components 0   [1s]
+   step 4: non-divisible components 0   [1s]
+   step 5: non-divisible components 0   [4s]
+   step 6: non-divisible components 0   [7s]
+   step 7: non-divisible components 0   [9s]
+   step 8: non-divisible components 0   [12s]
+   d^2 = 0 fails at 0 of 256 vertices  [17s]
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 2, 'T: tree terms (Def. 4.5)': 664, 'checkT: components with T(tree terms of d) = Def. 4.5': 664, 'cyclic elements': 1, 'degcheck h_k components: degree as required': 665, 'kiss drawings': 8}
+   vs rec_A3_W2_22132213.json (cmp13): 1548 components equal, 0 differ
+   vs A3_W2_22132213_mon_dotted_R3.json (ref08): 1542 components equal, 6 differ; difference in span(stored kernel, dim 1): True
+RESULT PASS A3 red 2 22132213: nondiv 0, d2-bad 0, cmp13 equal, ref08 mod kernel  [17s]
+# watchdog: exit 0 after 22 s, peak resident memory of the process tree 0.39 GB

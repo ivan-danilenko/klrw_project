@@ -1,0 +1,20 @@
+# watchdog: sage -python F13_blocked_e6.py rule=B | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:38:17
+== F13_blocked_e6 rule B
+   source [1, 7, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [15s]
+   source [5, 7, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [23s]
+   source [7, 8, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [39s]
+   source [7, 9, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [53s]
+   source [7, 11, 12, 13, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [87s]
+   source [7, 11, 12, 14, 15]: step-15 non-divisible components at this source 0 (all steps, cumulative 0 -> 0); (B) adds EXACTLY the solved term  [96s]
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 24, '(5) terms transported': 1, '(B) configuration-shaped non-tree terms transported': 6, '(B) kind: block': 6, 'T: tree terms (Def. 4.5)': 3025, 'cyclic elements': 12, 'in-between drawings': 48, 'kiss drawings': 48, 'rule-H copies (free slot)': 20}
+   (5) transported: step 15, I=(11, 12, 13, 14, 15), s=10, tau=(1, 7, 14, 4, 5, 11, 13, 8, 9, 10, 6, 12, 2, 3, 15), K=(2, 3, 6, 12)
+   (B) terms transported: 6
+     step 15 I=(7, 11, 12, 14, 15) s=10 tau=(2 7)(3 11)(4 12)(6 14) K=(2, 3, 4, 6) [block (3, 11)-(6, 14)] coeff (-1) * t_4_3 * t_4_2 * t_3_4 * t_2_4 * r_3 * r_2 * t_4_5^2 * r_4^4
+     step 15 I=(1, 7, 11, 12, 14, 15) s=10 tau=(2 7)(3 11)(4 12)(6 14) K=(1, 2, 3, 4, 6) [block (3, 11)-(6, 14)] coeff (-1) * t_4_3 * t_4_2 * t_3_4 * t_2_4 * r_3 * r_2 * t_4_5^2 * r_4^4
+     step 15 I=(5, 7, 11, 12, 14, 15) s=10 tau=(2 7)(3 11)(4 12)(6 14) K=(2, 3, 4, 5, 6) [block (3, 11)-(6, 14)] coeff t_4_3 * t_4_2 * t_3_4 * t_2_4 * r_3 * r_2 * t_4_5^2 * r_4^4
+     step 15 I=(7, 8, 11, 12, 14, 15) s=10 tau=(2 7)(3 11)(4 12)(6 14) K=(2, 3, 4, 6, 8) [block (3, 11)-(6, 14)] coeff t_4_3 * t_4_2 * t_3_4 * t_2_4 * r_3 * r_2 * t_4_5^2 * r_4^4
+     step 15 I=(7, 9, 11, 12, 14, 15) s=10 tau=(2 7)(3 11)(4 12)(6 14) K=(2, 3, 4, 6, 9) [block (3, 11)-(6, 14)] coeff t_4_3 * t_4_2 * t_3_4 * t_2_4 * r_3 * r_2 * t_4_5^2 * r_4^4
+     step 15 I=(7, 11, 12, 13, 14, 15) s=10 tau=(2 7)(3 11)(4 12)(6 14) K=(2, 3, 4, 6, 13) [block (3, 11)-(6, 14)] coeff (-1) * t_4_3 * t_4_2 * t_3_4 * t_2_4 * r_3 * r_2 * t_4_5^2 * r_4^4
+RESULT e6 sources rule B: nondiv 0  [96s]
+# watchdog: exit 0 after 110 s, peak resident memory of the process tree 1.42 GB

@@ -1,0 +1,17 @@
+# watchdog: sage -python F13_blocked.py piece 08_data/pieces08/D6w6_14__4-7-10-12-13-14.json rule=B | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:35:07
+== F13_blocked piece D6w6_14__4-7-10-12-13-14.json (555 vertices, 127 sources) rule B OPT {'filter': 'notinK', 'kissorder': 'greedy', 'checkT': 0, 'degcheck': 0, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'jplace': 1, 'shortcut': 1}
+   d^2 != 0 at 2 of 555 piece vertices  [94s]
+   non-divisible by step: {14: 11}
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 3, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 3, 4, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (2, 3, 4, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 3, 4, 6)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 4, 6, 7)
+     step 14: (4, 7, 10, 12, 13, 14) -> (1, 2, 3, 4, 7)
+     step 14: (7, 10, 12, 13, 14) -> (1, 3, 6, 7)
+     step 14: (7, 10, 12, 13, 14) -> (2, 3, 6, 7)
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, 'T: tree terms (Def. 4.5)': 1031, 'cyclic elements': 4, 'in-between drawings': 16, 'kiss drawings': 16, 'rule-H copies (pair)': 8}
+   (B) terms transported: 0
+   vs stored N_T^mon, components out of the sources moving slot 14: 818 equal, 3 differ
+RESULT FAIL D6w6_14__4-7-10-12-13-14.json rule B: nondiv {14: 11}, d2-bad 2, stored: 3 differ  [94s]
+# watchdog: exit 0 after 108 s, peak resident memory of the process tree 1.43 GB

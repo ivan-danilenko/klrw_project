@@ -1,0 +1,21 @@
+# watchdog: sage -python F13_rec.py cube A 3 2 213221322 ref08=08_data/A3_W2_213221322_mon_dotted_R3.json | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 15:53:05
+== F13_rec cube A3 red 2 213221322  OPT {'filter': 'notinK', 'kissorder': 'greedy', 'checkT': 1, 'degcheck': 0, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'jplace': 1, 'shortcut': 0}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [0s]
+   step 3: non-divisible components 0   [0s]
+   step 4: non-divisible components 0   [3s]
+   step 5: non-divisible components 0   [7s]
+   step 6: non-divisible components 0   [10s]
+   step 7: non-divisible components 0   [15s]
+   step 8: non-divisible components 0   [30s]
+   step 9: non-divisible components 0   [58s]
+   d^2 = 0 fails at 0 of 512 vertices  [89s]
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 2016, 'checkT: components with T(tree terms of d) = Def. 4.5': 2016, 'cyclic elements': 6, 'in-between drawings': 16, 'kiss drawings': 32, 'rule-H copies (free slot)': 2, 'rule-H copies (pair)': 8}
+   (5) removed by the filter s in K: I=(6, 7, 8, 9), s=4, tau=(1, 6, 7, 5, 8, 2, 3, 4, 9), K=(2, 3, 4)
+   (5) removed by the filter s in K: I=(6, 7, 8, 9), s=5, tau=(1, 6, 7, 8, 4, 2, 3, 5, 9), K=(2, 3, 5)
+   (5) removed by the filter s in K: I=(1, 6, 7, 8, 9), s=4, tau=(1, 6, 7, 5, 8, 2, 3, 4, 9), K=(1, 2, 3, 4)
+   (5) removed by the filter s in K: I=(1, 6, 7, 8, 9), s=5, tau=(1, 6, 7, 8, 4, 2, 3, 5, 9), K=(1, 2, 3, 5)
+   vs A3_W2_213221322_mon_dotted_R3.json (ref08): 4304 components equal, 48 differ; difference in span(stored kernel, dim 28): True
+RESULT PASS A3 red 2 213221322: nondiv 0, d2-bad 0, ref08 mod kernel  [90s]
+# watchdog: exit 0 after 99 s, peak resident memory of the process tree 0.81 GB

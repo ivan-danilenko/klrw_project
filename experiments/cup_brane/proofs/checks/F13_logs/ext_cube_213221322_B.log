@@ -1,0 +1,10 @@
+# watchdog: sage -python F13_blocked.py cube A 3 2 213221322 rule=B ref08=08_data/A3_W2_213221322_mon_dotted_R3.json | mem limit 4.0 GB | timeout 2400 s | start 2026-11-29 16:09:06
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 2016, 'cyclic elements': 6, 'in-between drawings': 16, 'kiss drawings': 32, 'rule-H copies (free slot)': 2, 'rule-H copies (pair)': 8}
+   (5) removed by the filter s in K: I=(6, 7, 8, 9), s=4, tau=(1, 6, 7, 5, 8, 2, 3, 4, 9), K=(2, 3, 4)
+   (5) removed by the filter s in K: I=(6, 7, 8, 9), s=5, tau=(1, 6, 7, 8, 4, 2, 3, 5, 9), K=(2, 3, 5)
+   (5) removed by the filter s in K: I=(1, 6, 7, 8, 9), s=4, tau=(1, 6, 7, 5, 8, 2, 3, 4, 9), K=(1, 2, 3, 4)
+   (5) removed by the filter s in K: I=(1, 6, 7, 8, 9), s=5, tau=(1, 6, 7, 8, 4, 2, 3, 5, 9), K=(1, 2, 3, 5)
+   (B) terms transported: 0
+RESULT PASS A3 red 2 213221322 rule B: nondiv 0, d2-bad 0, ref08 mod kernel  [56s]
+# watchdog: exit 0 after 64 s, peak resident memory of the process tree 0.80 GB

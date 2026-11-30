@@ -1,0 +1,23 @@
+# watchdog: sage -python F13_rec.py cube A 3 1 112211212 degcheck=1 cmp13=13_data/rec_A3_W1_112211212.json ref08=08_data/A3_W1_112211212_mon_dotted_R3.json | mem limit 4.0 GB | timeout 1500 s | start 2026-11-29 15:41:58
+== F13_rec cube A3 red 1 112211212  OPT {'filter': 'notinK', 'kissorder': 'greedy', 'checkT': 1, 'degcheck': 1, 'Tdelta': 1, 'cyc': 1, 'copies': 1, 'jplace': 1, 'shortcut': 0}
+   step 1: non-divisible components 0   [0s]
+   step 2: non-divisible components 0   [3s]
+   step 3: non-divisible components 0   [3s]
+   step 4: non-divisible components 0   [5s]
+   step 5: non-divisible components 0   [10s]
+   step 6: non-divisible components 0   [15s]
+   step 7: non-divisible components 0   [23s]
+   step 8: non-divisible components 0   [40s]
+   step 9: non-divisible components 0   [62s]
+   d^2 = 0 fails at 0 of 512 vertices  [87s]
+   non-divisible by step: none
+   stats: {'(5) terms in cyclic components (b1 = 1), skipped': 4, '(5) terms transported': 1, '(5) terms with s in K': 4, 'T: tree terms (Def. 4.5)': 3080, 'checkT: components with T(tree terms of d) = Def. 4.5': 3080, 'cyclic elements': 2, 'degcheck filtered (s in K): degree as required': 4, 'degcheck h_k components: degree as required': 3082, 'degcheck transported: degree as required': 1, 'kiss drawings': 16}
+   (5) transported: step 9, I=(5, 7, 8, 9), s=3, tau=(6, 5, 3, 7, 2, 8, 4, 1, 9), K=(1, 2, 4)
+   (5) removed by the filter s in K: I=(5, 6, 7, 9), s=3, tau=(6, 5, 4, 7, 2, 1, 3, 8, 9), K=(1, 2, 3)
+   (5) removed by the filter s in K: I=(5, 6, 7, 9), s=4, tau=(6, 5, 7, 3, 2, 1, 4, 8, 9), K=(1, 2, 4)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=3, tau=(6, 5, 4, 7, 2, 1, 3, 8, 9), K=(1, 2, 3, 8)
+   (5) removed by the filter s in K: I=(5, 6, 7, 8, 9), s=4, tau=(6, 5, 7, 3, 2, 1, 4, 8, 9), K=(1, 2, 4, 8)
+   vs rec_A3_W1_112211212.json (cmp13): 4793 components equal, 0 differ
+   vs A3_W1_112211212_mon_dotted_R3.json (ref08): 4784 components equal, 9 differ; difference in span(stored kernel, dim 16): True
+RESULT PASS A3 red 1 112211212: nondiv 0, d2-bad 0, cmp13 equal, ref08 mod kernel  [88s]
+# watchdog: exit 0 after 96 s, peak resident memory of the process tree 0.81 GB

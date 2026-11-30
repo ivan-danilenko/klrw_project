@@ -1,0 +1,3 @@
+# watchdog: sage -python F13_vs13.py A 3 1 122132233 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 16:50:10
+RESULT F13 vs 13_lib A3 red 1 122132233: 3572 components, 0 differ []; non-divisible F13 0, 13_lib 0  [17s]
+# watchdog: exit 0 after 20 s, peak resident memory of the process tree 0.35 GB

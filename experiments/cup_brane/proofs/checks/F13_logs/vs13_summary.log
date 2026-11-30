@@ -1,0 +1,15 @@
+RESULT F13 vs 13_lib A3 red 1 132213221: 3914 components, 0 differ []; non-divisible F13 0, 13_lib 0  [31s]
+# watchdog: exit 0 after 36 s, peak resident memory of the process tree 0.45 GB
+RESULT F13 vs 13_lib A3 red 2 213221332: 4147 components, 0 differ []; non-divisible F13 0, 13_lib 0  [30s]
+# watchdog: exit 0 after 34 s, peak resident memory of the process tree 0.45 GB
+RESULT F13 vs 13_lib A3 red 1 122132231: 3900 components, 0 differ []; non-divisible F13 0, 13_lib 0  [26s]
+# watchdog: exit 0 after 31 s, peak resident memory of the process tree 0.48 GB
+RESULT F13 vs 13_lib A3 red 2 221322123: 4193 components, 0 differ []; non-divisible F13 0, 13_lib 0  [36s]
+# watchdog: exit 0 after 41 s, peak resident memory of the process tree 0.50 GB
+RESULT F13 vs 13_lib A3 red 1 122132233: 3572 components, 0 differ []; non-divisible F13 0, 13_lib 0  [17s]
+# watchdog: exit 0 after 20 s, peak resident memory of the process tree 0.35 GB
+RESULT F13 vs 13_lib A3 red 1 11221122: 1714 components, 0 differ []; non-divisible F13 0, 13_lib 0  [8s]
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.31 GB
+RESULT F13 vs 13_lib A3 red 2 213221322: 4352 components, 0 differ []; non-divisible F13 0, 13_lib 0  [34s]
+# watchdog: exit 0 after 38 s, peak resident memory of the process tree 0.54 GB
+DONE
