@@ -1,0 +1,11 @@
+# watchdog: python3 26_r3checks.py --pairs 300 --seed 1 | mem limit 1.0 GB | timeout 1800 s | start 2026-11-30 06:46:23
+[    0.0s] E1 counterexample (R26): W1 W1 1 1 3 2 2 4: [q^0]G_ss = 1; W1 W1 1 3 1 2 2 4: [q^0]G_tt = 6; same commutation class: True
+[    0.1s] E4 example (R26): s = 3 W1 4 2 2 W1 1 1, t = 3 4 2 W1 2 1 W1 1: m = -1, [q^0]G_st = 0
+[    0.4s] E1 D4_w1: block 5040 states, 2104 whole, 136 lex normal forms of whole states; lexnf whole: 0 bad; same runs: 0 bad; [q^0]G_{s,lexnf(s)} = 1 on 400 sampled: 0 bad; classes with a whole and a non-whole word: 49
+[   19.7s] E1 A5_w2: block 226800 states, 47932 whole, 689 lex normal forms of whole states; lexnf whole: 0 bad; same runs: 0 bad; [q^0]G_{s,lexnf(s)} = 1 on 400 sampled: 0 bad; classes with a whole and a non-whole word: 436
+[   39.4s] E1 D5_w1: block 226800 states, 47932 whole, 562 lex normal forms of whole states; lexnf whole: 0 bad; same runs: 0 bad; [q^0]G_{s,lexnf(s)} = 1 on 400 sampled: 0 bad; classes with a whole and a non-whole word: 374
+[   39.4s] E4 D4_w1: 300 random pairs: parity of deg psi_w not constant: 0; criterion '[q^0]G_st != 0 iff m <= 0 and m even' violated: 0; pairs with odd negative m (where the old clause fails): 2
+[   39.7s] E4 A5_w3: 300 random pairs: parity of deg psi_w not constant: 0; criterion '[q^0]G_st != 0 iff m <= 0 and m even' violated: 0; pairs with odd negative m (where the old clause fails): 11
+[   40.3s] E4 D5_w5: 300 random pairs: parity of deg psi_w not constant: 0; criterion '[q^0]G_st != 0 iff m <= 0 and m even' violated: 0; pairs with odd negative m (where the old clause fails): 13
+[   40.3s] RESULT: all checks pass
+# watchdog: exit 0 after 40 s, peak resident memory of the process tree 0.30 GB

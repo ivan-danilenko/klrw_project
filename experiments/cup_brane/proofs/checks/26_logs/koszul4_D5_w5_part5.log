@@ -1,0 +1,8 @@
+# watchdog: sage -python 26_koszul4.py D5_w5 --part 5 6 | mem limit 6.5 GB | timeout 5400 s | start 2026-11-30 07:34:41
+[    0.0s] D5_w5: 1630 types (1554 whole, 76 complements), cover 1312
+[    5.1s]    combinatorial: 21354 arrow pairs, sum [q^2]C' = 145623 [5s]
+[    6.0s] arrows of part 0 loaded: 21354 [6s]
+[  272.2s]    20000 products [272s]
+[  548.2s]    40000 products [548s]
+[  744.3s] part 5/6: 50870 products saved (Laurent) [744s]
+# watchdog: exit 0 after 802 s, peak resident memory of the process tree 4.69 GB

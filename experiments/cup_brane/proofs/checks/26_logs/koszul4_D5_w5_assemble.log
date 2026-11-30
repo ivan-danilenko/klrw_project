@@ -1,0 +1,10 @@
+# watchdog: sage -python 26_koszul4.py D5_w5 --assemble 6 | mem limit 8.0 GB | timeout 5400 s | start 2026-11-30 07:48:02
+[    0.0s] D5_w5: 1630 types (1554 whole, 76 complements), cover 1312
+[    5.1s]    combinatorial: 21354 arrow pairs, sum [q^2]C' = 145623 [5s]
+[    8.2s] assembled 6 parts: 21354 arrows, 306628 products [8s]
+[   19.0s] 4. 2-paths 306628, relations 161005; rank (parameters 1) = [q^2]C' at all pairs with paths except 0; pairs with B_2 != 0 but no 2-path 0; sum dim B_2 = 145623 [19s]
+[   55.7s] 5. Koszul spaces at the cover: total 20108; = Ext of (26.6) for all (T, h): True; by h [1, 26, 109, 211, 496, 773, 1312, 1567, 2253, 2103, 2406, 2103, 2253, 1567, 1312, 773, 496, 211, 109, 26, 1] [56s]
+[   60.2s]    potential: Q from the arrow (877, 1312) into the cover; arrows off the parameter lattice: 0; non-trivial monomials on 19156 of 21354 [60s]
+[  110.4s] 6. Koszul complex: 20108 summands, 318706 components; d^2 = 0 over the Laurent ring: True (non-zero at 0), at parameters 1: True (0); negative control (component (8382, 6098) doubled): non-zero at 48 (Laurent), 48 (parameters 1) [110s]
+[  124.6s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/26_data/kosz26L_D5_w5.json.gz [125s]
+# watchdog: exit 0 after 127 s, peak resident memory of the process tree 2.18 GB

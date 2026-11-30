@@ -1,0 +1,14 @@
+D5_w5: front 23 file recorded 2026-11-30 07:26:06; components found 1479 of 1630, with IP 1354 (26 distinct Ext); front 26: 1630 types (33 distinct Ext)
+23 shape t^z P(t^2), z + deg P = N, P palindromic: True
+  dim K =  0: 26 types   16 (1 Ext classes,    16 summands) | 23 found 16, with IP   16 (1 classes,    16 summands) | EQUAL multisets
+  dim K =  1: 26 types   80 (1 Ext classes,   160 summands) | 23 found 80, with IP   80 (1 classes,   160 summands) | EQUAL multisets
+  dim K =  2: 26 types  170 (2 Ext classes,   520 summands) | 23 found 170, with IP  170 (2 classes,   520 summands) | EQUAL multisets
+  dim K =  3: 26 types  206 (2 Ext classes,   996 summands) | 23 found 206, with IP  206 (2 classes,   996 summands) | EQUAL multisets
+  dim K =  4: 26 types  315 (4 Ext classes,  2516 summands) | 23 found 315, with IP  315 (4 classes,  2516 summands) | EQUAL multisets
+  dim K =  5: 26 types  288 (4 Ext classes,  3400 summands) | 23 found 288, with IP  288 (4 classes,  3400 summands) | EQUAL multisets
+  dim K =  6: 26 types  255 (7 Ext classes,  4516 summands) | 23 found 242, with IP  208 (7 classes,  3182 summands) | 23 is a sub-multiset of 26
+  dim K =  7: 26 types  165 (5 Ext classes,  4004 summands) | 23 found 128, with IP   67 (4 classes,  1194 summands) | 23 is a sub-multiset of 26
+  dim K =  8: 26 types  108 (4 Ext classes,  3164 summands) | 23 found 34, with IP    4 (1 classes,    88 summands) | 23 is a sub-multiset of 26
+  dim K =  9: 26 types   26 (2 Ext classes,   800 summands) | 23 found 0, with IP    0 (0 classes,     0 summands) | 23 is a sub-multiset of 26
+  dim K = 10: 26 types    1 (1 Ext classes,    16 summands) | 23 found 0, with IP    0 (0 classes,     0 summands) | 23 is a sub-multiset of 26
+RESULT: Ext classes of 23 exceeding 26's multiplicity: 0; 23's partial multiset is contained in 26's
