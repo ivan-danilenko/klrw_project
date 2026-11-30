@@ -1,0 +1,14 @@
+terms_A5_w3_thresh.json: A5_w3, N = 9, levels 0..18, 1120 types (1003 whole)
+negative coefficients 0; types with E_U = 0 on the computed levels 0; types with both parities 0
+palindromicity type by type on the levels N +- j, j in [1, 2, 3, 4, 5, 6, 7, 8, 9]: types violating 0
+cover Ext [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] = P(G/P)(t^2) [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1]: True
+terms by h: [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; total 12366
+first level h with E_U != 0 (= 'codimension'), number of types: {0: 1, 1: 21, 2: 61, 3: 126, 4: 192, 5: 224, 6: 235, 7: 150, 8: 90, 9: 20}
+Schubert types (24 Prop. 24.6), rationally smooth X_mu only: 10 of 20 Schubert varieties are rationally smooth; their polynomials t^codim P(X_mu)(t^2) occur with the predicted multiplicity (>= 2, top >= 1) on the levels h <= 18: 10 of 10
+terms_D5_w5_thresh.json: D5_w5, N = 10, levels 0..20, 1630 types (1554 whole)
+negative coefficients 0; types with E_U = 0 on the computed levels 0; types with both parities 0
+palindromicity type by type on the levels N +- j, j in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]: types violating 0
+cover Ext [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] = P(G/P)(t^2) [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1]: True
+terms by h: [1, 26, 109, 211, 496, 773, 1312, 1567, 2253, 2103, 2406, 2103, 2253, 1567, 1312, 773, 496, 211, 109, 26, 1]; total 20108
+first level h with E_U != 0 (= 'codimension'), number of types: {0: 1, 1: 26, 2: 108, 3: 165, 4: 255, 5: 288, 6: 315, 7: 206, 8: 170, 9: 80, 10: 16}
+Schubert types (24 Prop. 24.6), rationally smooth X_mu only: 8 of 16 Schubert varieties are rationally smooth; their polynomials t^codim P(X_mu)(t^2) occur with the predicted multiplicity (>= 2, top >= 1) on the levels h <= 20: 8 of 8

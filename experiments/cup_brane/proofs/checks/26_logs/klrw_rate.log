@@ -1,0 +1,4 @@
+# watchdog: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/klrw_rate.py D5_w5 40 | mem limit 1.0 GB | timeout 900 s | start 2026-11-30 05:40:59
+init 0.1s
+D5_w5: 40 products of random basis braids between whole states: 1087.7 ms each
+# watchdog: exit 0 after 54 s, peak resident memory of the process tree 0.40 GB

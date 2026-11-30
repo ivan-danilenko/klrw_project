@@ -1,0 +1,7 @@
+terms_A6_w3.json: A6_w3, N = 12, levels 0..13, 7914 types (6636 whole)
+negative coefficients 0; types with E_U = 0 on the computed levels 0; types with both parities 0
+palindromicity type by type on the levels N +- j, j in [1]: types violating 0
+cover Ext [1, 0, 1, 0, 2, 0, 3, 0, 4, 0, 4, 0, 5, 0] = P(G/P)(t^2) [1, 0, 1, 0, 2, 0, 3, 0, 4, 0, 4, 0, 5, 0]: True
+terms by h: [1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, 19334, 15112, 11972, 7807, 5024, 2601, 1306, 499, 172, 42, 1]; total 191770
+first level h with E_U != 0 (= 'codimension'), number of types: {0: 1, 1: 42, 2: 171, 3: 394, 4: 736, 5: 1062, 6: 1338, 7: 1374, 8: 1193, 9: 903, 10: 455, 11: 210, 12: 35}
+Schubert types (24 Prop. 24.6), rationally smooth X_mu only: 13 of 35 Schubert varieties are rationally smooth; their polynomials t^codim P(X_mu)(t^2) occur with the predicted multiplicity (>= 2, top >= 1) on the levels h <= 13: 13 of 13

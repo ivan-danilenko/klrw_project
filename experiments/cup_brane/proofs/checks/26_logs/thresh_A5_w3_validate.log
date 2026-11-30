@@ -1,0 +1,27 @@
+# watchdog: python3 26_thresh.py A5_w3 --hmax 18 --types canon --threads 3 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/terms_A5_w3_thresh.json | mem limit 1.0 GB | timeout 1800 s | start 2026-11-30 05:17:44
+[    0.1s] A5_w3: N = dim G/P = 9, levels h <= 18; 1120 types (1003 whole + 117 complements; simples 1120); 1120 states
+[    0.3s] cover state W3 3 2 1 4 3 2 5 4 3 W3 -> type 832 (W3 3 2 1 4 3 2 5 4 3 W3)
+[    0.4s] level h = 1: terms 21 (types 21), negative entries 0; edge-filtered pairs 662, exact pairs 24; max rss 0.13 GB [0s]
+[    0.9s] level h = 2: terms 62 (types 62), negative entries 0; edge-filtered pairs 6578, exact pairs 606; max rss 0.16 GB [0s]
+[    1.5s] level h = 3: terms 171 (types 147), negative entries 0; edge-filtered pairs 25413, exact pairs 3750; max rss 0.18 GB [1s]
+[    2.3s] level h = 4: terms 377 (types 254), negative entries 0; edge-filtered pairs 70771, exact pairs 14932; max rss 0.18 GB [1s]
+[    3.0s] level h = 5: terms 670 (types 371), negative entries 0; edge-filtered pairs 159414, exact pairs 43793; max rss 0.20 GB [1s]
+[    3.9s] level h = 6: terms 1028 (types 489), negative entries 0; edge-filtered pairs 283276, exact pairs 101928; max rss 0.20 GB [1s]
+[    4.7s] level h = 7: terms 1353 (types 521), negative entries 0; edge-filtered pairs 428834, exact pairs 194648; max rss 0.22 GB [1s]
+[    6.0s] level h = 8: terms 1678 (types 579), negative entries 0; edge-filtered pairs 581078, exact pairs 326110; max rss 0.23 GB [1s]
+[    7.2s] level h = 9: terms 1644 (types 541), negative entries 0; edge-filtered pairs 730015, exact pairs 476372; max rss 0.24 GB [1s]
+[    8.9s] level h = 10: terms 1678 (types 579), negative entries 0; edge-filtered pairs 859286, exact pairs 642258; max rss 0.25 GB [2s]
+[   10.6s] level h = 11: terms 1353 (types 521), negative entries 0; edge-filtered pairs 958326, exact pairs 788979; max rss 0.27 GB [2s]
+[   12.8s] level h = 12: terms 1028 (types 489), negative entries 0; edge-filtered pairs 1034467, exact pairs 922117; max rss 0.31 GB [2s]
+[   14.8s] level h = 13: terms 670 (types 371), negative entries 0; edge-filtered pairs 1084715, exact pairs 1015055; max rss 0.35 GB [2s]
+[   17.5s] level h = 14: terms 377 (types 254), negative entries 0; edge-filtered pairs 1119920, exact pairs 1084700; max rss 0.38 GB [3s]
+[   20.2s] level h = 15: terms 171 (types 147), negative entries 0; edge-filtered pairs 1140034, exact pairs 1122373; max rss 0.41 GB [3s]
+[   23.1s] level h = 16: terms 62 (types 62), negative entries 0; edge-filtered pairs 1154732, exact pairs 1147738; max rss 0.44 GB [3s]
+[   25.9s] level h = 17: terms 21 (types 21), negative entries 0; edge-filtered pairs 1161556, exact pairs 1158734; max rss 0.46 GB [3s]
+[   29.4s] level h = 18: terms 1 (types 1), negative entries 0; edge-filtered pairs 1167067, exact pairs 1166240; max rss 0.49 GB [4s]
+[   29.4s] terms by h (h = 0..18): [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; cover Ext [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1], P(G/P) in t^2 = [1, 1, 2, 3, 3, 3, 3, 2, 1, 1]: EQUAL
+[   29.4s] palindromic type by type (E_h = E_{2N-h}): True; total summands 12366
+[   29.4s] types with E_U = 0 up to h = 18: 0
+[   29.4s] COMPARISON with terms_A5_w3.json: types matched by combination 1120 of 1120, equal Ext polynomials (h <= 18) 1120
+[   29.4s] written /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/terms_A5_w3_thresh.json
+# watchdog: exit 0 after 30 s, peak resident memory of the process tree 0.49 GB

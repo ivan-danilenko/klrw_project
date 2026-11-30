@@ -1,0 +1,8 @@
+# watchdog: python3 26_canon_fast.py D5_w5 --threads 2 | mem limit 1.0 GB | timeout 1800 s | start 2026-11-30 05:37:45
+[    0.1s] D5_w5: 1554 whole classes (26_isocount), simples 1630, deficit 76
+[    1.0s] normal forms with 1..2 H_loc pairs missed by exactly one: 13266
+[    1.3s] candidates (lo(G_ss) = 0, [q^0] G_ss >= 2): 9108; by q0 {2: 2618, 4: 1697, 3: 1368, 6: 1238, 5: 1116, 10: 456, 12: 70, 8: 313, 7: 112, 11: 120}; self-pairs with negative lowest exponent: 4158
+[    2.3s] summand search (edge-bound and sorted-thick filters, then exact): 109939 exact tests of 14153832 pairs, 38424 non-zero
+[    2.3s] candidates not explained by the whole classes: 584
+[    3.6s] RESULT D5_w5: whole 1554 + complements 76 = 1630; simples 1630: EQUAL; active candidates with d(s) > 0 left: 0
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.17 GB

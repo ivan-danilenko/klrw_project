@@ -1,0 +1,13 @@
+# watchdog: python3 26_thresh.py A6_w3 --hmax 13 --types canonfast --threads 2 | mem limit 1.0 GB | timeout 3600 s | start 2026-11-30 05:19:38
+[    5.8s] A6_w3: N = dim G/P = 12, levels h <= 13; 7914 types (6636 whole + 1278 complements; simples 7914); 7914 states
+[    8.1s] cover state W3 3 2 1 4 3 2 5 4 3 6 5 4 W4 -> type 5679 (W3 3 2 1 4 3 2 5 4 3 6 5 4 W4)
+[    8.2s] level h = 1: terms 42 (types 42), negative entries 0; edge-filtered pairs 3950, exact pairs 62; max rss 1.53 GB [0s]
+[   10.7s] level h = 2: terms 172 (types 172), negative entries 0; edge-filtered pairs 74360, exact pairs 3511; max rss 1.53 GB [2s]
+[   12.6s] level h = 3: terms 499 (types 436), negative entries 0; edge-filtered pairs 336984, exact pairs 25338; max rss 1.53 GB [2s]
+[   16.9s] level h = 4: terms 1306 (types 908), negative entries 0; edge-filtered pairs 1029986, exact pairs 110184; max rss 1.53 GB [4s]
+[   20.3s] level h = 5: terms 2601 (types 1498), negative entries 0; edge-filtered pairs 2533381, exact pairs 366864; max rss 1.53 GB [3s]
+[   28.1s] level h = 6: terms 5024 (types 2246), negative entries 0; edge-filtered pairs 5119310, exact pairs 987855; max rss 1.53 GB [8s]
+[   38.4s] level h = 7: terms 7807 (types 2872), negative entries 0; edge-filtered pairs 8807670, exact pairs 2251930; max rss 1.53 GB [10s]
+[   57.4s] level h = 8: terms 11972 (types 3439), negative entries 0; edge-filtered pairs 13547512, exact pairs 4443466; max rss 1.53 GB [19s]
+[   87.9s] level h = 9: terms 15112 (types 3775), negative entries 0; edge-filtered pairs 19004277, exact pairs 7794981; max rss 1.53 GB [31s]
+# watchdog: KILLED: resident memory 1.00 GB > 1.0 GB after 119 s, peak resident memory of the process tree 1.00 GB

@@ -1,0 +1,9 @@
+A3_w2: 6 Schubert varieties, dim G/P = 4; IP palindromic for all: True; rationally smooth (P = IP palindromic and Poincare palindromic): see below
+   l =  0  IP = [1]
+   l =  1  IP = [1, 1]
+   l =  2  IP = [1, 1, 1]
+   l =  2  IP = [1, 1, 1]
+   l =  3  IP = [1, 2, 2, 1]
+   l =  4  IP = [1, 1, 2, 1, 1]
+24 Prop. 24.6 against terms_A5_w3_thresh.json (levels h <= 18): t^codim IP(X_mu)(t^2) occurs with multiplicity >= 2 (top: >= 1) for 20 of 20 Schubert varieties
+24 Prop. 24.6 against terms_D5_w5_thresh.json (levels h <= 20): t^codim IP(X_mu)(t^2) occurs with multiplicity >= 2 (top: >= 1) for 16 of 16 Schubert varieties

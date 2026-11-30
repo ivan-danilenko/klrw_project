@@ -2,6 +2,46 @@
 
 ## RESUME NOTES (keep up to date; saved after every finished result)
 
+**Round 2 (2026-11-30, from 04:45; new material only in §§7 ff.; §§0–6 are left as they were for the referee):**
+* 04:45 read README_FOR_PROVERS, 26 §§0–6, 25 §0, §2.6–2.7, R25 §§0–1, 3.7, 6, 8, R24b §2.3 (Lemma R1, fibre criterion),
+  21 §4.4 (Lemma 4.4). Not read (on purpose, Task 3): front 23's §§ ≥ 23 and `23_data/thr_*`.
+* 04:53 `checks/26_koszul4.py` (Laurent version of 26_koszul3: complements and `NH_3` over `ℚ[params^{±1}]`, potential,
+  `d²` over the Laurent ring) validated on D_4 ω_1 (554 summands, 3888 components, `d² = 0` Laurent, control fires; logs
+  `26_logs/koszul4_D4_w1_*.log`). 04:56 batch `checks/26_batch_koszul4.sh` started: sl_6 ω_3 (3 parts + assembly), then
+  D_5 ω_5 (6 parts + assembly; 1630 types, 21354 arrows, 306628 2-paths, 315 types with an `NH_3` run, all `c_T = 1`).
+  Output `26_data/kosz26L_CASE.json.gz`. If interrupted: check `ps`, rerun the missing parts (part files in the
+  scratchpad `koszul4_parts/`), then `--assemble M`.
+* 05:00 §7 written (Theorem 26.12: brane-free complex = minimal resolution, exact hypotheses (F1)–(F6); Prop. 26.13:
+  `L^⊛ ≅ L`, types `⋆`-fixed, palindromic Ext type by type; label table §7.3). (F4) computed: `26_logs/connect.log`.
+* 05:05–05:18 C kernel `checks/26_pairs.c` + `checks/26_kern.py` (exact series of Lemma 26.1 by DP over used-label masks,
+  edge lower bound; selftest = 26_terms.Pairing on 2000 pairs, `26_logs/kern_selftest_D5_w5.log`); `checks/26_canon_fast.py`
+  (Algorithm 26.9′ with the kernel): reproduces round 1's complements **identically** for D_5 ω_5 (76), sl_6 ω_3 (117),
+  sl_7 ω_3 (1278, 28 s instead of 437 s); `checks/26_thresh.py` (terms level by level, no Cartan matrix stored) reproduces
+  `terms_{D5_w5,A5_w3}.json` type by type (1630/1630, 1120/1120; logs `26_logs/thresh_*_validate.log`).
+* **05:20 PREDICTIONS P26.4 recorded (§10.0).** 05:19 `26_canon_fast.py D6_w6` running (1 GB cap).
+* 05:30 **sl_7 ω_3 terms (new): 191 770 summands** (§10.2, `26_data/terms_A6_w3.json`); P26.4 holds for sl_7 ω_3.
+  (F1) to degree 1 and (F4) for D_5 ω_5 and sl_7 ω_3 by the kernel (`checks/26_f4.py`, logs `26_logs/f4_*.log`).
+* 05:31 §8.1: sl_6 ω_3 per envelope against front 21 (`checks/26_envcompare.py`): all 8612 (type, envelope) pairs agree.
+* 05:27 fibre-criterion checker `checks/26_fibre.py` (R24b Lemma R1) validated on D_4 ω_1 (2 cup + 6 random states, control
+  fires; `26_logs/fibre_D4_w1*.log`); queue `checks/26_batch_fibre.sh` waits for the Koszul batch, then D_5 ω_1, sl_6 ω_2,
+  sl_6 ω_3 (+ controls). `checks/26_typesjson.py` writes `26_data/types_CASE.json` (for front 23) — run it for D5_w5 after
+  the D_5 ω_5 complex exists.
+* 05:47 running/queued (all under the watchdog): `26_batch_koszul4.sh` (heavy; sl_6 ω_3 part 2, then assembly, then D_5 ω_5
+  6 parts + assembly); `26_canon_fast.py D6_w6` (1 GB) → `26_batch_d6.sh` (then `26_f4.py D6_w6`, then `26_thresh.py D6_w6
+  --hmax 16`, checkpoint `26_data/terms_D6_w6.json.gz.partial.gz` after every level); `26_batch_canon2.sh` (E_6 ω_1, then
+  sl_8 ω_4 completions after D_6's); `26_batch_fibre.sh` (D_5 ω_1, sl_6 ω_2 now at 1 GB; sl_6 ω_3 after the Koszul batch).
+  Fibre runs evaluate the negative control in the same run (`--neg`).
+* 05:52 **HANDED BACK while jobs run (results not yet entered in §§8.2, 8.3, 9, 10.3–10.5; §11 construction/costs and §12
+  Status not yet written).** sl_6 ω_3 Laurent assembly: 13772 arrows, 180352 2-paths, rank = `[q^2]C′` everywhere, Koszul
+  spaces = (26.6) (12366), potential with all arrows on the lattice; `d²` over the Laurent ring was running
+  (`26_logs/koszul4_A5_w3_assemble.log`). D_6 ω_6 completion: three runs killed at the 1 GB cap (logs `…_v1/v2/v3/v4_killed_mem`;
+  summand search done in run v4: 86.9 M exact tests, 2.9 M non-zero, 221 362 candidates unexplained by whole classes); run v5 with
+  smaller blocks and RSS logging restarted 05:51 (`26_logs/canonfast_D6_w6.log`); if killed again, run it as the single heavy
+  job with `--mem-gb 4` after the Koszul batch. Next on resume: read the logs named above, fill §§8.2, 8.3, 9 (run
+  `26_typesjson.py D5_w5` after `kosz26L_D5_w5.json.gz` exists), 10.3 (D_6 ω_6: `26_logs/f4_D6_w6.log`, `thresh_D6_w6.log`,
+  checkpoint `26_data/terms_D6_w6.json.gz.partial.gz`; check with `26_termscheck.py` and `26_schubert.py D6_w6 FILE`), E_6/sl_8
+  completions (`26_logs/canonfast_{E6_w1,A7_w4}.log`), then §11 and §12.
+
 * 2026-11-30 02:05, start (front 26, new agent). Read: README_FOR_PROVERS; 23 §§0, 2, 10, 18–19 and the resume notes;
   21 §§0, 1, 4 (Lemma 4.4), 12 (positivity, Lemma 12.1); 24 §0, §3.1 (Theorem 24.2, Lemma 24.3). **Not read** (on purpose,
   until the sl_6 ω_3 prediction of §3 is recorded): 21 §13 and its Status section, `21_data/r8_*`, `21_logs/r8_*`.
@@ -596,3 +636,255 @@ but why every complement type sits at a state with ≤ 2 defects of size one is 
 hours (§5). (3) The Cartan matrix at threshold scale (`10^9–10^10`
 pairs). (4) Faster products for `B_2` at 16–18 strands. (5) Exactness at all states of the larger explicit complexes.
 (6) Linearity (the hypothesis of (26.6) and of the identification Koszul complex = minimal resolution) beyond the chamber types.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Round 2 (appended 2026-11-30; §§0–6 above are unchanged — their labels are superseded where §7.4 says so)
+
+## 7. What Corollary 25.7 changes
+
+Front 25 proved, and R25 confirmed as a theorem modulo the cited literature: **for every simply-laced minuscule pair, over a
+field of characteristic 0, the minimal graded projective resolution of the cup `L` is finite of length `2N` and linear at
+every type in Webster's positive normalisation (Cor. 25.7), and `dim Ext^h(L, Y) = dim Ext^{2N−h}(Y, L⟨2N⟩)` for every
+finite-dimensional graded `Y` (CY).** It uses neither the brane nor property (S). Below: what this gives for the brane-free
+construction, with the exact hypotheses that remain. Notation as in §1 and 21 §12.0 (`P⟨k⟩` has its generator in degree `k`).
+
+### 7.1 Theorem 26.12 (the brane-free complex is the minimal resolution)
+
+**Setting.** `A` = the project's algebra at non-zero parameters over a field `κ` of characteristic 0 (≅ `T̃^{(ω,ω*)}_{ω+ω*} ⊗ κ`
+by rescaling, 21 Remark 1.2). A *family* is a finite set `𝒯` of degree-0 idempotents `g_T ∈ e_{s_T}Ae_{s_T}` with integers
+`o_T`; `P'_T` is `Ag_T` regraded by its offset `o_T` (the balanced normalisation of §1: `Ae_s ≅ Ag_s ⊗ F_s`, `o_T = N_{s_T}` is
+the position of `Ag_T` inside `Ae_{s_T}`, so that `Hom(P'_T, P'_U)_d = (g_TAg_U)_{d+o_T−o_U}`), and
+`C′_{TU}(q) := dim_q Hom_A(P'_T, P'_U)`. Hypotheses:
+
+* **(F1) positivity of the family:** `C′(q) ∈ I + qℤ_{≥0}[[q]]` entrywise, and `C′` is symmetric;
+* **(F2) count:** `|𝒯|` = the number of graded simple `A`-modules up to shift (Webster: `dim` of the zero weight space of
+  `U(n⁻) ⊗ V(ω) ⊗ V(ω*)`; 23 §10, [lit]);
+* **(F3) cover:** `c ∈ 𝒯` with `g_c = e_{s_c}`, `s_c = W_ω w W_{ω*}` (`w` a linear extension of the minuscule heap; run-free),
+  and `L` is the head of `Ae_{s_c}` ([lit] KIHRT 1309.3796 Lemma 7.3: `L_co` is the head of `P^{(0,2ρ^∨)}_{i_λ}`, R25 §2 E2;
+  also computed, 20 §5); `L` is graded so that this head sits in degree 0;
+* **(F4) connectivity:** the arrow quiver `{(T, U): [q^1]C′_{TU} ≠ 0}` is connected;
+* **(F5) arrows:** `[q^1]C′ ≤ 1` entrywise, and for every arrow pair an element `0 ≠ α_{TU} ∈ g_TAg_U` of degree
+  `1 + o_T − o_U` is given;
+* **(F6) products:** the products `α_{TU}α_{UV}` are computed exactly in `A`; `R := ker(V ⊗_{B_0} V → B_2)` (`V` = span of the
+  `α`), `K_0 = κe_c`, `K_1 e_c = V e_c`, `K_h e_c = (V ⊗ K_{h−1}e_c) ∩ (R ⊗ V^{⊗(h−2)} e_c)`; `P^K_h := ⊕_T P'_T⟨h⟩ ⊗ e_TK_he_c`
+  with the Koszul differential `d(b ⊗ k) = Σ_a b·a ⊗ (a^∨ ⌟ k)` (right multiplication by the arrows).
+
+**Theorem 26.12 [proved here, from Cor. 25.7 (theorem mod lit., R25), 21 Lemma 4.4 (proved), 24 Lemma 24.3 (proved), the
+basis theorem, and (F2), (F3) [lit]].** Under (F1)–(F6):
+(a) `{P'_T}` is a complete irredundant set of indecomposable graded projectives up to shift, and the basic algebra
+`B := End_A(⊕_T P'_T)^{op}` is non-negatively graded with `B_0 = ∏_T κe_T` (the family's grading is a positivity normalisation);
+(b) the minimal projective resolution `P_•` of `L` is linear in this normalisation: `P_h = ⊕_U P'_U⟨h⟩^{e_{U,h}}`;
+(c) `E_U(t) := Σ_h e_{U,h}t^h = [C′(−t)^{−1}]_{U c}` (26.6);
+(d) `P^K_• ≅ P_•`; in particular `P^K_•` is exact in degrees `≥ 1` and `H_0(P^K_•) = L`.
+
+*Proof.* (a) A graded decomposition of `P'_T` gives a non-trivial idempotent in `End(P'_T)_0`, which is `κ` by (F1); so
+`P'_T` is indecomposable. If `P'_T ≅ P'_U⟨k⟩` for `T ≠ U`, there are non-zero `φ ∈ Hom(P'_T, P'_U)` of degree `k` and
+`ψ ∈ Hom(P'_U, P'_T)` of degree `−k`, but by (F1) both degrees are `≥ 1`: impossible. Graded Krull–Schmidt holds for
+finitely generated graded `A`-modules (`A` is locally finite and bounded below in each block), every indecomposable graded
+projective is the projective cover of its simple head, and distinct `T` have distinct heads; by (F2) every simple is
+reached. `B_{<0} = 0` and `B_0 = ∏κe_T` are (F1) read entrywise.
+(b) By Cor. 25.7, `P_•` is linear in Webster's positive normalisation (offsets `c^W`). Ours (offsets `o`) is positive by (a),
+and its arrow relation is symmetric by (F1) (`C′` symmetric). 24 Lemma 24.3 gives `c^W − o` constant on each connected
+component of the arrow quiver; by (F4) it is one constant, and it is 0 because `P_0 = P'_c` with `L` in degree 0 in both
+normalisations (F3).
+(c) Lemma 26.6 (proved in §3.1), whose only hypothesis was (b).
+(d) Transport by the graded Morita equivalence `Hom_A(⊕P'_T, −)` to `B`-modules: `B` is locally finite with `B_0 = ∏κe_T`
+(a), `V = B_1` (by (F5): `dim B_1(T,U) = [q^1]C′_{TU} ≤ 1` and `α_{TU} ≠ 0`), and `R` is the kernel of the multiplication
+`B_1 ⊗ B_1 → B_2` (F6). The recursion of (F6) computes `⋂_{i+j=h−2} V^{⊗i} ⊗ R ⊗ V^{⊗j} e_c` (tensoring over `B_0` is exact
+and commutes with intersections, so `V ⊗ K_{h−1} = ⋂_{i≥1} V^{⊗i}RV^{⊗j}`). By (b) the resolution is linear, and 21 Lemma
+4.4(b) says that it is `B ⊗_{B_0} K_•e_c` with the Koszul differential; back in `A`, this is `P^K_•`. ∎
+
+*What is computation and what is theory.* For a given case, (F1), (F4), (F5) and the products of (F6) are **finite exact
+computations** (ℤ-coefficient series from the basis theorem; klrw products over `ℚ[params^{±1}]`); (F2), (F3) are [lit].
+Everything else is theory. Consequently the checks run in round 1 and here — Koszul spaces = (26.6), `rank(B_1 ⊗ B_1 → B_2) =
+[q^2]C′`, `d² = 0`, and exactness at sampled states — are **checks of the computation, not of the mathematics**: Lemma 4.4(a)
+forces `dim e_TK_he_c = e_{T,h}`, `B_2 ⊇ B_1·B_1` has dimension `[q^2]C′` exactly when degree-2 generation holds (not needed),
+the Koszul complex satisfies `d² = 0` by construction, and it is exact by (d). A failure of any of them would locate an
+error in the code or in a klrw product. (Generation of `B_2` by `B_1` is *not* a hypothesis of (d); it was observed in every
+case.)
+
+*For whole types* `g_T = g_{s_T}` (divided powers), `o_T = N_{s_T}`, and (F1) is the combinatorial Cartan matrix of
+Lemma 26.1 — symmetric by Lemma 26.1, positivity read off the exact series. *For complements* (Algorithm 26.9 made explicit)
+`g_U = g_s − Σ_T ε_T` with `Aε_T ≅ (Ag_T)^{c_T}` (by construction: `ε_T = Σ b_j(M^{−1})_{ji}a_i` with `a_ib_j = M_{ij}g_T`), so
+`Ag_s = Ag_U ⊕ ⊕_T (Ag_T)^{c_T}` and `[P'_U] = m_s − Σ c_Tb_T` in `K_0`: `C′` is again bilinear in Lemma 26.1's series, exact.
+**No appeal to Webster's positivity theorem or to (S) is needed for (a)–(d) once the idempotents are explicit** (round 1's
+Lemmas 26.7–26.8 and Algorithm 26.9 used them to *find* the complements; the explicit idempotents certify them).
+
+### 7.2 Proposition 26.13 (self-duality of the types; palindromic Ext type by type)
+
+Let `⋆` be the flip anti-involution (fixes every `e(s)`, 24 §3.1; 25 §2.0), `M^⊛ = D(M)` through `⋆`, and for each type `U`
+let `U^⋆` and `k_U` be defined by `L_U^⊛ ≅ L_{U^⋆}⟨k_U⟩`.
+
+**Proposition 26.13 [proved here, from Cor. 25.7 (CY) and linearity].** In the setting of Theorem 26.12:
+(a) `L^⊛ ≅ L` (no shift);
+(b) for every `U` with `E_U ≠ 0`: `k_U = 0` and `E_{U,h} = E_{U^⋆,2N−h}` for all `h`;
+(c) `U^⋆ = U` for every whole type, and for every complement type whose earlier types (in the order of Algorithm 26.9)
+are all `⋆`-fixed; hence, for the families of §§1.7, 4 built from whole states by explicit complements, **every type is
+`⋆`-fixed, `L_U^⊛ ≅ L_U` for every `U` that occurs, and `E_U(t) = t^{2N}E_U(t^{−1})`** (palindromic about `t^N`).
+In particular property (S) of 24 §3.1 holds for every simple of the block in every case where the family of 26 exists and
+every type occurs (computed: the five old cups, D_6 ω_1, sl_6 ω_3; D_5 ω_5 in §9).
+*Proof.* (a) `g_c = e_{s_c}` is `⋆`-fixed and `e_{s_c}L^⊛ = D(e_{s_c}L)`; `e_{s_c}L = Hom(P'_c, L) = End(L) = κ` sits in degree
+0, so `Hom(P'_c, L^⊛) ≠ 0` in degree 0 and the simple module `L^⊛` is the head of `P'_c` unshifted, i.e. `L`. (This replaces the
+computed support of `L` used in 25's parenthetical, R25 E2.)
+(b) `⊛` is an exact contravariant auto-equivalence of finite-dimensional graded modules with `(Y⟨a⟩)^⊛ = Y^⊛⟨−a⟩`, so
+`Ext^k(X, Y) ≅ Ext^k(Y^⊛, X^⊛)`. By (CY) and (a), for all `h, j`:
+`dim Ext^h(L, L_U⟨j⟩) = dim Ext^{2N−h}(L_U⟨j⟩, L⟨2N⟩) = dim Ext^{2N−h}(L⟨−2N⟩, L_{U^⋆}⟨k_U − j⟩) = dim Ext^{2N−h}(L, L_{U^⋆}⟨k_U − j + 2N⟩)`.
+By linearity (Theorem 26.12(b)) the left side is `δ_{jh}E_{U,h}` and the right side is `δ_{k_U−j+2N, 2N−h}E_{U^⋆,2N−h}`. If
+`E_{U,h} ≠ 0` for some `h`, taking `j = h` forces `k_U = 0`; then both sides agree for all `h`.
+(c) `Hom(Ag, L_V^⊛) = gD(L_V) = D(⋆(g)L_V)` for an idempotent `g`. `⋆(g_s)` is a primitive idempotent of `e_sAe_s` (⋆ is an
+anti-automorphism) with `A⋆(g_s)` an indecomposable summand of `Ae_s ≅ Ag_s ⊗ F_s`, hence `A⋆(g_s) ≅ Ag_s⟨k⟩` by Krull–Schmidt
+(a shift can occur: in `NH_2`, `x_1ψ` and `ψx_1` differ by `⟨2⟩`). So `{V : gL_V^⊛ ≠ 0} = {V: Hom(A⋆(g), L_V) ≠ 0}` = the set
+of head types of `Ag`. For `g = g_s` whole this set is `{U}`, so `L_U^⊛` is `L_U` up to shift: `U^⋆ = U`. For a complement,
+`Ag_s = Ag_U ⊕ ⊕_T(Ag_T)^{c_T}`; `⋆` permutes the head types `{U} ∪ {T: c_T > 0}` of `Ag_s`, fixes the `T` by assumption, so
+fixes `U`. Induction along the order of Algorithm 26.9; then (b). ∎
+
+*Consequence for the threshold computations (§10):* the column `E` needs to be computed only for `h ≤ N`; the totals by `h`
+are palindromic unconditionally (`Σ_U E_{U,h} = Σ_U E_{U^⋆,2N−h}`, `⋆` a bijection), type by type for every `⋆`-fixed type —
+which, for complements found only combinatorially (Algorithm 26.9′, no idempotent), I can claim only given (S) [lit] (or
+Lemma 26.7–26.8's identification, which uses (S) anyway).
+
+### 7.3 Label updates for §§0–6 (round 1's statements)
+
+| statement (round 1) | old label | **new label** |
+|---|---|---|
+| Lemma 26.6 / (26.6), `E_U = [C′(−t)^{−1}]_{Uc}` | proved given linearity | **proved** (Thm 26.12(c)) for any family satisfying (F1)–(F4); hypothesis "linearity" removed |
+| P26.2 (sl_6 ω_3 terms, 12366) | prediction, confirmed against front 21 | **theorem** given the exact computation of §§1.7, 3 (family: 1003 whole + 117 complements, explicit idempotents in §4/§8) and (F2), (F3) [lit] |
+| P26.3 D_6 ω_1 terms (14020) | prediction under linearity | **proved** given the exact computation (all 1624 types whole; (F1), (F4) computed) and (F2), (F3) [lit] |
+| P26.3 D_5 ω_5 terms (20108) | prediction under linearity | **proved** given the exact computation, (F2), (F3), and the identification of the 76 complements by Lemma 26.7 (positivity + (S) [lit]); **without (S)** once the explicit idempotents of §9 are built |
+| (26.6) in the five old cups, type by type | computed (= KLRW data) | **proved** (Thm 26.12) given the computation |
+| §4: "Koszul complex = minimal resolution" (D_5 ω_1, sl_6 ω_2, sl_6 ω_3) | proved given linearity (and "given that the brane resolves `L`") | **proved** (Thm 26.12(d)) given the exact computation of `B_1`, the products in `B_2` and (F2), (F3) [lit]; the brane is not used |
+| §4 exactness checks | the only direct evidence | checks of the computation (§7.1); results in §8 |
+| §3.5 numerical Koszulity | necessary condition for Koszulity of `B′` | unchanged (Cor. 25.7 is about `L` only, not the other simples) |
+| §5 table row "(26.6) … linearity computed in all cups with brane data, a theorem only at chamber types" | — | **theorem at every type** (Cor. 25.7) |
+| §6 Open (6) "Linearity beyond the chamber types" | open | **closed** by Cor. 25.7 |
+| (S) for the types of 26's families | [lit], used in Lemmas 26.7–26.8 | **proved** for every type that occurs (Prop. 26.13), whole types always |
+
+(F4) — connectivity of the arrow quiver — **computed** for all eight families with a Cartan matrix: sl_4 ω_2, D_4 ω_1,
+sl_5 ω_2, sl_6 ω_2, D_5 ω_1, sl_6 ω_3, D_5 ω_5, D_6 ω_1: one component each (`checks/26_connect.py`, log
+`26_logs/connect.log`; (F1) re-checked there up to `q^2`, and up to `q^{2N+2}` in `26_terms.py`).
+
+## 8. The open checks of round 1 (Task 1)
+
+### 8.1 sl_6 ω_3 against front 21's minimal model, envelope by envelope [computed, exact]
+
+`checks/26_envcompare.py` (log `26_logs/envcompare_A5_w3.log`; inputs: front 21's `21_data/r8_types_A5_w3.json`, the brane's
+vertex list `22_data/brane_A5_w3.json.gz`). Every brane vertex `v` sits at position `a_v = −eq_v[0] = h_v` (all 10240). For a
+type `T` and an envelope `k`, the class of the envelope's vertices in `K_0`, `Σ_{v∈k} (−1)^{h_v}q^{a_v}[Ae_{s_v}]`, projected to
+`T` by front 21's spans — which round 1 showed to be **exactly my decomposition of `Ae_s` into my 1120 classes** at every vertex
+state (`26_compare_r8.py`, full footprints) — was compared with front 21's minimal model of envelope `k` alone:
+* **all 8612 (type, envelope) pairs agree** (the per-envelope minimal models are the `K_0` classes of the envelopes,
+  decomposed into my types);
+* every per-envelope minimal model is linear (one offset `a − h` per type and envelope: 0 exceptions), so no cancellation
+  inside an envelope;
+* for all 1120 types the sum over the 20 envelopes of the per-envelope minimal models is the cup's minimal model (no
+  cancellation between envelopes), and the multiset of these sums equals the multiset of my Ext polynomials.
+So, envelope by envelope, front 21's minimal model is determined by my types and their decomposition of the vertex states,
+and the cup's terms are the disjoint union of the envelopes' terms (types per envelope: 354, 404, 430, …, 457, …, 404, 354 —
+symmetric under `k ↔ 19 − k`). What this does *not* compare: the differentials (my Koszul complex vs. front 21's minimal
+model); by Theorem 26.12(d) both are minimal resolutions of `L`, hence isomorphic, but no explicit isomorphism was computed.
+
+### 8.2 `d² = 0` of the complexes with complements over the Laurent ring
+
+### 8.3 Exactness at sampled states (fibre criterion)
+
+## 9. D_5 ω_5 — the first cup built with no brane at all (Task 2)
+
+*Method* (`checks/26_koszul4.py`, Laurent version of 26_koszul3; batch `checks/26_batch_koszul4.sh`, logs
+`26_logs/koszul4_D5_w5_*.log`). Types: the 1554 whole classes and the 76 complements of §1.7 (`26_data/canon_D5_w5.json`,
+reproduced identically by `26_canon_fast.py`, §10.1). Everything over `ℚ[params^{±1}]` (23_laur), choices at parameters 1:
+1. whole idempotents `g_T` (divided powers; 315 types with a run of length 3);
+2. complement idempotents `g_U = g_s − Σ_T ε_T`, `ε_T = Σ b_j(M^{−1})_{ji}a_i`, with `a_ib_j = λ_{ij}g_T` checked to be a Laurent
+   *monomial* times `g_T` and `M = D_αM_0D_β` (so `M^{−1}` is Laurent); `g_U² = g_U`, `g_Uε = εg_U = 0` over the Laurent ring;
+3. arrows `α_{TU}` for the 21 354 pairs with `[q^1]C′ = 1` (first basis element in degree `1 + o_T − o_U` with a non-zero
+   sandwich), multidegree-homogeneous (checked);
+4. the 306 628 products of 2-paths over the Laurent ring (6 parts: klrw's memory grows per product);
+5. assembly: relations, `rank = [q^2]C′`, Koszul spaces vs P26.3, Laurent monomials from a potential, `d² = 0` over the
+   Laurent ring and at parameters 1, negative control.
+
+## 10. Terms at the thresholds without the Cartan matrix (Task 3)
+
+### 10.0 PREDICTIONS P26.4, recorded 2026-11-30 05:20 — before any terms computation for these cases
+
+(Honest timing: the completion run `26_canon_fast.py D6_w6` — which can refute the first bullet for D_6 ω_6 — was started at
+05:19 (a first attempt at 05:08 was killed by the 1 GB cap before any result, `26_logs/canonfast_D6_w6_v1_killed_mem.log`);
+I have seen none of its output beyond its first line. No terms computation for any case below has been run.)
+
+Hypotheses: none beyond Theorem 26.12 / Prop. 26.13 and the literature they use; the predictions test the *computation*
+(types, Cartan data, the solver), and the first bullet tests the completeness of Algorithm 26.9′'s candidate set.
+| case | `G/P` | `N` | types predicted (= simples, Webster) | whole classes (round 1) | complements predicted from ≤ 2-defect candidates | cover Ext = `P(G/P)(t²)` (coefficients of `t^0, t^2, …, t^{2N}`) |
+|---|---|---|---|---|---|---|
+| sl_7 ω_3 | `Gr(3,7)` | 12 | 7914 | 6636 | 1278 (found in round 1) | `1,1,2,3,4,4,5,4,4,3,2,1,1` |
+| D_6 ω_6 | `OGr(6,12)` | 15 | 32 948 | 22 764 | **10 184** | `1,1,1,2,2,3,3,3,3,3,3,2,2,1,1,1` (= `∏_{i=1}^{5}(1+q^i)`) |
+| E_6 ω_1 | Cayley plane `E_6/P_1` | 16 | 50 604 | 40 051 | **10 553** | `1,1,1,1,2,2,2,2,3,2,2,2,2,1,1,1,1` |
+| sl_8 ω_4 | `Gr(4,8)` | 16 | 97 301 | 64 598 | **32 703** | `1,1,2,3,5,5,7,7,8,7,7,5,5,3,2,1,1` (`= [8 choose 4]_q`) |
+
+and, for every case: (i) all Ext coefficients `≥ 0`, and **every type occurs** (`E_U ≠ 0`); (ii) **parity**: each `E_U` is
+`t^{z}P(t²)` (only one parity of `h`); (iii) **palindromic** type by type about `t^N` (Prop. 26.13: proved for whole types,
+for complements given (S)) — tested on the levels `h = N−1` vs `N+1` (the solver computes `h ≤ N+1`); the totals by `h`
+are then completed by palindromicity (unconditional for totals, Prop. 26.13); (iv) the cover's Ext polynomial as in the
+table (the cover is the whole heap state; its column is `P(G/P)` by 24 Prop. 24.6 at the type of `L`); (v) the Schubert
+types: by 24 Prop. 24.6, `2|W/W_P| − 1` types (`Irr T^±`) have `E = t^{codim X_w} IP(X_w)(t²)` — I have no independent `IP`
+computation for these flag varieties, so (v) is recorded but will be tested only as far as `IP` is available (§10.4).
+No prediction for the total number of summands (new numbers; front 23 is to predict them geometrically).
+
+### 10.1 Method [algorithms proved correct; implementation validated]
+
+*The kernel* (`checks/26_pairs.c`, called from `checks/26_kern.py`). For a pair of states `(s, t)` the numbers of
+colour-preserving bijections `s → t` of each exponent `e = deg ψ_w + N_s + N_t ≤ θ` are computed **exactly** without
+enumerating bijections: fill the positions of `t` from left to right with unused source labels of the right colour; placing
+label `y` makes exactly the pairs `{x, y}` with `x` unused and left of `y` in `s` inverted, so the increment depends only on
+the set of used labels (a bitmask) and `y`. A backward min-plus pass over the reachable masks gives the exact lowest exponent
+and the least completion of every mask; a forward pass with counts keeps only (mask, partial degree) that can still end
+`≤ θ` (exact pruning). The series `G_{st}` of Lemma 26.1 follows by multiplying with `1/((1−q²)^n R_s R_t)`.
+*Edge bound* (a proved lower bound for the lowest exponent). For each pair of colour classes `e = {k, k′}` with crossing
+degree 1 (adjacent colours, or `W_k`/`k`) and weights `λ_{k,e} = 1/deg(k)`:
+`deg ψ_w = Σ_e [cross_e(w) − 2λ_{k,e} inv_k(w) − 2λ_{k′,e} inv_{k′}(w)]` (every same-colour inversion is shared among the edges
+at its colour; pairs of non-adjacent different colours contribute 0), and each bracket depends only on the restriction of
+`w` to the two-letter subwords, so `min_w deg ψ_w ≥ Σ_e T_e[subword_e(s)][subword_e(t)]` with `T_e` tabulated by brute force
+over the restricted bijections (≤ 144 each). It needs every colour of multiplicity ≥ 2 to have an edge (true here).
+*Validation* [computed]: kernel series = `26_terms.Pairing.series` (vectorised enumeration) on 2000 random pairs of D_5 ω_5
+type states up to `q^{12}`, lowest exponents equal, edge bound never above the lowest exponent (`26_logs/kern_selftest_D5_w5.log`;
+also 0 violations in 200 000 whole/candidate pairs). Speed (one thread): 3.4 µs per pair (D_5 ω_5, `θ = 10`), 19 µs (D_6 ω_6
+random whole pairs, `θ = 15`); edge bound 11–17 ns per pair.
+
+*Algorithm 26.9′ with the kernel* (`checks/26_canon_fast.py`; same mathematics as round 1's `26_canon_dfs.py`): exact
+`[q^0]G_ss` and summand tests by the kernel at threshold 0, pairs pre-filtered by the edge bound and the sorted-thick
+invariants inside the C loop. **Reproduces round 1's complements identically, in the same order and with the same
+combinations**: D_5 ω_5 76 (2.4 s), sl_6 ω_3 117 (1.3 s), sl_7 ω_3 1278 (28 s; round 1: 437 s) (`26_logs/canonfast_*.log`).
+
+*Terms without the Cartan matrix* (`checks/26_thresh.py`). With `b_U = Σ_s M_{sU} m_s` and `F_k = ME_k` (vectors over the
+states), `E_h = −M^T z_h`, `z_h(s) = Σ_t Σ_{k<h} (−1)^{h−k} [q^{h−k}]G_{st} F_k(t)` (this is `E_h = −Σ_j(−1)^jC′_jE_{h−j}`,
+Lemma 26.6/Thm 26.12(c), with `C′_j = M^TG_jM`). At level `h` only pairs with lowest exponent `≤ h − kmin(t)` contribute
+(`kmin(t)` = first `k` with `F_k(t) ≠ 0`): edge filter, then the kernel at that threshold; nothing of size `|S|²` is stored,
+the pair series are recomputed at every level. Checks built in: `E_h ≥ 0` (else abort), cover column = `P(G/P)(t²)`, and the
+palindromic completion of the totals. *Validation* [computed]: `terms_D5_w5.json` and `terms_A5_w3.json` (round 1, full Cartan
+matrix) reproduced **type by type** for all `h ≤ 2N` (1630/1630, 1120/1120; palindromic type by type; logs
+`26_logs/thresh_{D5_w5,A5_w3}_validate.log`).
+
+*Test of P26.4(v)* (`checks/26_schubert.py`, computed 05:47, logs `26_logs/schubert_*.log`). `IP(X_μ)` for all Schubert
+varieties of the minuscule `G/P` from the parabolic Kazhdan–Lusztig basis of the module induced from the trivial `H_J`-module
+(Soergel's conventions; left action on the orbit `W·ω`; `IP(X_μ) = Σ_ν q^{ℓ(ν)}P_{ν,μ}(q)`). Checks: Gr(2,4) gives the singular
+divisor `1 + 2q + 2q² + q³` ✓; against round 1's data (scratchpad reruns of `terms_{A5_w3,D5_w5}`): **Gr(3,6) 20/20, `OGr(5,10)`
+16/16** Schubert polynomials `t^{N−ℓ(μ)}IP(X_μ)(t²)` occur among the Ext polynomials with multiplicity ≥ 2 (top cell ≥ 1),
+as 24 Prop. 24.6 says (`26_logs/schubert_validation.log`). (Also a cheaper partial version in `26_termscheck.py`: only the
+rationally smooth `X_μ`, for which `IP = P` by Carrell–Peterson: Gr(3,6) 10/10, `OGr(5,10)` 8/8.) The `IP` lists for
+`OGr(6,12)`, `E_6/P_1`, `Gr(4,8)` were written (`26_logs/schubert_ip_{D6_w6,E6_w1,A7_w4}.log`) before any terms computation for
+these cases.
+
+### 10.2 sl_7 ω_3 (`Gr(3,7)`, 7914 types) — new [computed, exact over ℤ; given the completion of round 1]
+
+`checks/26_thresh.py A6_w3 --hmax 13` (436 s, 2 threads, 0.66 GB; log `26_logs/thresh_A6_w3.log`, data
+`26_data/terms_A6_w3.json`; checks `26_logs/termscheck_A6_w3.log`): levels `h ≤ 13 = N + 1` computed, the rest by
+palindromicity (Prop. 26.13).
+* **Terms by `h` (h = 0 … 24): `1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, 19334, 15112,
+  11972, 7807, 5024, 2601, 1306, 499, 172, 42, 1` — 191 770 summands.**
+* P26.4 for sl_7 ω_3: all 7914 types occur (every type has `E_U ≠ 0` at some `h ≤ 12`); no negative coefficient; one parity per
+  type; `E_{13} = E_{11}` type by type; cover `= [7 choose 3]_{t²}` ✓; **P26.4(v): all 35 Schubert polynomials
+  `t^{codim}IP(X_μ)(t²)` of `Gr(3,7)` occur with multiplicity ≥ 2 (top ≥ 1)** on the levels `h ≤ 13` (`26_logs/schubert_A6_w3.log`). (F1) to degree 1 and (F4): 132 140 arrows, symmetric, all `[q^1]C′ ≤ 1`, one component
+  (`checks/26_f4.py`, `26_logs/f4_A6_w3.log`). First level with `E_U ≠ 0`, by number of types:
+  `0:1, 1:42, 2:171, 3:394, 4:736, 5:1062, 6:1338, 7:1374, 8:1193, 9:903, 10:455, 11:210, 12:35`.
+* Status: the terms are **proved** given the exact computation, Theorem 26.12(c) and the identification of the 1278 complements
+  by Lemma 26.7 (positivity + (S) [lit]; no explicit idempotents for sl_7 ω_3); type-by-type palindromicity above `h = 13` is
+  Prop. 26.13 (whole types proved; complements given (S)).
+

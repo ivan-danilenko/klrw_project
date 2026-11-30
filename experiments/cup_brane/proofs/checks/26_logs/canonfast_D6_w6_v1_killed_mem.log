@@ -1,0 +1,5 @@
+# watchdog: python3 26_canon_fast.py D6_w6 --threads 3 | mem limit 1.0 GB | timeout 7200 s | start 2026-11-30 05:08:21
+[    2.5s] D6_w6: 22764 whole classes (26_isocount), simples 32948, deficit 10184
+[   94.5s] normal forms with 1..2 H_loc pairs missed by exactly one: 919675
+[  109.1s] candidates (lo(G_ss) = 0, [q^0] G_ss >= 2): 423332; by q0 {2: 59810, 3: 35224, 4: 56200, 5: 29248, 6: 40542, 7: 23786, 9: 19590, 10: 24410, 11: 14162, 24: 2188, 12: 12816, 8: 26420, 13: 7072, 20: 5338, 19: 4148, 15: 9096, 21: 4026, 26: 1988, 16: 5710, 14: 12340, 18: 8414, 22: 2686, 44: 176, 34: 1010, 17: 4224, 36: 808, 28: 1350, 32: 666, 27: 1242, 23: 1368, 48: 188, 38: 512, 25: 1468, 46: 122, 37: 168, 30: 1370, 33: 546, 53: 20, 39: 116, 50: 66, 58: 26, 29: 1016, 31: 266, 41: 130, 35: 158, 40: 140, 54: 68, 43: 118, 42: 316, 72: 28, 57: 42, 45: 22, 60: 14, 68: 52, 52: 208, 56: 32, 55: 10, 51: 4, 62: 24, 47: 4, 64: 10, 78: 2, 70: 8}; self-pairs with negative lowest exponent: 496343
+# watchdog: KILLED: resident memory 1.24 GB > 1.0 GB after 140 s, peak resident memory of the process tree 1.24 GB

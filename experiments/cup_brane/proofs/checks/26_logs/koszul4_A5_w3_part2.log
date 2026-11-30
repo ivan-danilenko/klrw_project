@@ -1,0 +1,21 @@
+# watchdog: sage -python 26_koszul4.py A5_w3 --part 2 3 | mem limit 6.5 GB | timeout 5400 s | start 2026-11-30 05:24:47
+[    0.0s] A5_w3: 1120 types (1003 whole, 117 complements), cover 258
+[    6.9s]    combinatorial: 13772 arrow pairs, sum [q^2]C' = 89202 [7s]
+[    9.6s] 1. whole idempotents over the Laurent ring: 1003 (with a run of length 3: 147) [10s]
+[   14.9s]    20 complements [15s]
+[   24.2s]    40 complements [24s]
+[   32.9s]    60 complements [33s]
+[   41.5s]    80 complements [42s]
+[   49.5s]    100 complements [49s]
+[   57.7s] 2. complement idempotents over the Laurent ring: 117; multiplicities c_T used {1: 435}; failed checks {} [58s]
+[   88.1s]    2000 arrows [88s]
+[  120.0s]    4000 arrows [120s]
+[  152.2s]    6000 arrows [152s]
+[  189.8s]    8000 arrows [190s]
+[  226.2s]    10000 arrows [226s]
+[  257.2s]    12000 arrows [257s]
+[  324.0s] 3. arrows 13772 of 13772 pairs (none found at 0) [324s]
+[  646.8s]    20000 products [647s]
+[  911.1s]    40000 products [911s]
+[ 1350.8s] part 2/3: 59983 products saved (Laurent) [1351s]
+# watchdog: exit 0 after 1452 s, peak resident memory of the process tree 3.48 GB

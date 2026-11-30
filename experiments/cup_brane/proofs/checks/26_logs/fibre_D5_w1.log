@@ -1,0 +1,4 @@
+# watchdog: sage -python 26_fibre.py D5_w1 26_data/kosz26_D5_w1.json.gz --states cup+random:4 --seed 1 --neg | mem limit 1.0 GB | timeout 14400 s | start 2026-11-30 05:46:31
+[    1.4s] NEGATIVE CONTROL (evaluated next to the real complex): component 1427 -> 916 doubled
+[    1.4s] D5_w1: kosz26_D5_w1.json.gz; 2854 summands (by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]), 27217 components, 4412 arrows; 6 states to test (2 cup states of 2); n = 8
+# watchdog: KILLED: resident memory 1.01 GB > 1.0 GB after 163 s, peak resident memory of the process tree 1.01 GB

@@ -1,0 +1,8 @@
+# watchdog: python3 26_envcompare.py | mem limit 1.0 GB | timeout 300 s | start 2026-11-30 05:31:47
+vertices 10240, envelopes 20; position a_v = -eq['0'] equals h_v at 10240 vertices
+K_0 per envelope: class of the envelope's vertices (spans) vs its minimal model: 0 of 8612 (type, envelope) pairs differ
+per-envelope minimal models with more than one offset a - h within a type: 0
+types where the sum over envelopes of the per-envelope minimal models differs from the cup's minimal model: 0 of 1120
+number of types with surviving summands, by envelope: {0: 354, 1: 404, 2: 430, 3: 430, 4: 430, 5: 457, 6: 430, 7: 457, 8: 457, 9: 457, 10: 457, 11: 457, 12: 457, 13: 430, 14: 457, 15: 430, 16: 430, 17: 430, 18: 404, 19: 354}
+multiset of my Ext polynomials = multiset of front 21's per-envelope sums: True
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

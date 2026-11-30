@@ -1,0 +1,32 @@
+# watchdog: python3 26_f4.py A6_w3 --types canonfast | mem limit 1.0 GB | timeout 1800 s | start 2026-11-30 05:34:11
+[   17.0s]    rows 2000 / 7914: 50695 live pairs so far
+# watchdog: KILLED: resident memory 1.12 GB > 1.0 GB after 22 s, peak resident memory of the process tree 1.12 GB
+# watchdog: python3 26_f4.py A6_w3 --types canonfast | mem limit 1.0 GB | timeout 1800 s | start 2026-11-30 05:34:49
+[   14.1s]    rows 740 / 7914: 16004 live pairs so far
+[   15.4s]    rows 1480 / 7914: 36260 live pairs so far
+[   17.1s]    rows 2220 / 7914: 59040 live pairs so far
+[   19.0s]    rows 2960 / 7914: 82903 live pairs so far
+[   20.7s]    rows 3700 / 7914: 104663 live pairs so far
+[   22.9s]    rows 4440 / 7914: 132824 live pairs so far
+[   24.5s]    rows 5180 / 7914: 156349 live pairs so far
+[   26.1s]    rows 5920 / 7914: 182731 live pairs so far
+[   27.7s]    rows 6660 / 7914: 206765 live pairs so far
+[   34.2s]    rows 7400 / 7914: 335130 live pairs so far
+[   39.7s] A6_w3: 7914 types (6636 whole), 7914 states, 427626 state pairs with exponent <= 1 (lowest state-pair exponent 0)
+[   39.7s] RESULT (F1) to degree 1: type pairs with a negative-degree coefficient 0; C'_0 diagonal = 1: True; off-diagonal [q^0] != 0: 0; arrows 132140, symmetric True, max [q^1]C' 1; (F4) connected components of the arrow quiver: 1
+# watchdog: exit 0 after 40 s, peak resident memory of the process tree 0.56 GB
+# watchdog: python3 26_f4.py A6_w3 --types canonfast | mem limit 1.0 GB | timeout 1800 s | start 2026-11-30 05:45:07
+[   14.2s]    rows 740 / 7914: 16004 live pairs so far
+[   15.3s]    rows 1480 / 7914: 36260 live pairs so far
+[   16.8s]    rows 2220 / 7914: 59040 live pairs so far
+[   18.5s]    rows 2960 / 7914: 82903 live pairs so far
+[   19.9s]    rows 3700 / 7914: 104663 live pairs so far
+[   21.7s]    rows 4440 / 7914: 132824 live pairs so far
+[   23.3s]    rows 5180 / 7914: 156349 live pairs so far
+[   24.8s]    rows 5920 / 7914: 182731 live pairs so far
+[   26.3s]    rows 6660 / 7914: 206765 live pairs so far
+[   32.4s]    rows 7400 / 7914: 335130 live pairs so far
+[   37.6s] 2-paths (products needed for B_2): 2418982; max in/out degree 42/42
+[   39.5s] A6_w3: 7914 types (6636 whole), 7914 states, 427626 state pairs with exponent <= 1 (lowest state-pair exponent 0)
+[   39.5s] RESULT (F1) to degree 1: type pairs with a negative-degree coefficient 0; C'_0 diagonal = 1: True; off-diagonal [q^0] != 0: 0; arrows 132140, symmetric True, max [q^1]C' 1; (F4) connected components of the arrow quiver: 1
+# watchdog: exit 0 after 40 s, peak resident memory of the process tree 0.56 GB

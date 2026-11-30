@@ -1,0 +1,2 @@
+# watchdog: python3 26_canon_fast.py D6_w6 --threads 2 | mem limit 1.0 GB | timeout 9000 s | start 2026-11-30 05:51:46
+[    3.7s] D6_w6: 22764 whole classes (26_isocount), simples 32948, deficit 10184 {maxrss 0.05 GB}

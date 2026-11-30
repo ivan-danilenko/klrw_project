@@ -1,0 +1,7 @@
+# watchdog: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/klrw_rate.py D6_w6 20 | mem limit 1.0 GB | timeout 900 s | start 2026-11-30 05:41:53
+init 0.1s
+Traceback (most recent call last):
+... (klrw recursion through cached methods; traceback of     2363 lines truncated) ...
+KeyError: (((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), KLRWbraid_data(state_=(W6, V1, V3, V5, V6, V6, V6, W6, V4, V4, V3, V4, V4, V3, V2, V2, V5), word_=(1, 3, 2, 4, 3, 5, 4, 3, 2, 6, 5, 7, 6, 8, 7, 6, 5, 4, 9, 8, 7, 6, 5, 4, 3, 2, 1, 10, 9, 8, 7, 11, 10, 9, 12, 11, 10, 13, 12, 11, 10, 9, 8, 7, 6, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 15, 14, 13, 12, 11, 10, 9, 8, 16, 15, 14, 13, 12))), ())
+RecursionError: maximum recursion depth exceeded in comparison
+# watchdog: exit 1 after 46 s, peak resident memory of the process tree 0.33 GB
