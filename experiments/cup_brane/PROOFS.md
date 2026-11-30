@@ -16,10 +16,16 @@ gluing maps of the steps in classes A/B/C). 19 and the parts of 18 written after
 on are entered in **Tier 1, section 2.9**; the rest of 14–19 stays in section 2½. Fronts `proofs/17` (two or more twins, or no
 free linker; done, not refereed) and `proofs/20` (a module-level description of the cup brane; refereed in `proofs/R20_referee.md`:
 no fatal error, four repairable and eight cosmetic points, all repaired; revised) are entered in sections 2½, 3 and 4 (C10);
-`proofs/21` (a direct Koszul-type resolution; three rounds done, round 1 refereed in `proofs/R21_referee.md` and repaired:
-the minimal model is linear, hence the Koszul complex of the simple module, in the four computed cases with every colour at most
-twice in a stack; undecided beyond that) and `proofs/22` (a pipeline producing a verified resolution from the module maps: whole
-branes up to `sl_6 ω_2` and `D_5 ω_1`; fails on memory at step 0 of `sl_6 ω_3` and `D_5 ω_5`; not refereed) are not entered;
+`proofs/21` (a direct Koszul-type resolution; six rounds done, rounds 1 and 2 refereed in `proofs/R21_referee.md`,
+`proofs/R21b_referee.md` and repaired, rounds 4-6 under referee: over `ℚ` the minimal model is linear, hence the Koszul complex
+of the simple module, in the four computed cases with every colour at most twice in a stack; modulo a prime, with certified
+coverage of all summand types, every type sits at a single offset for the cups of `D_5 ω_1` and `sl_6 ω_2` and for the two
+smallest stacks with a colour three times; undecided at the cyclic threshold), `proofs/22` (a pipeline producing a verified
+resolution from the module maps: whole branes up to `sl_6 ω_2` and `D_5 ω_1`; step 0 of `sl_6 ω_3` and of `D_5 ω_5` verified;
+the whole `sl_6 ω_3` brane is lifted but its final check is not finished; not refereed) and `proofs/23` (a conjectural
+geometric model for the terms of the minimal resolution: components of a Gelfand-Tsetlin zero fibre in `T*(G/P_ω)`,
+hyperbolic stalks of their intersection cohomology sheaves; refereed twice, `proofs/R23_referee.md`, `proofs/R23b_referee.md`,
+no fatal error; nothing proved beyond `ω_1`) are not entered;
 their state is in `proofs/STATUS.md`.
 
 * **Tier 1 — proved and refereed inside the project.** A complete written proof exists (here or

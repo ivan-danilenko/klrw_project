@@ -403,9 +403,13 @@ Exact statements and counts: `PROOFS.md` §2.9, §2½ (16–20), §3 (the 16–2
     (computed at every step examined, not proved); proved is only `G(∅ → ∅) ≠ 0`.
   * Beyond multiplicity 2 nothing of this is proved. Front `proofs/22_pipeline.md` (a pipeline producing a verified resolution
     from the module maps) builds whole branes, gluing maps of all orders included, up to `sl_6 ω_2` and `D_5 ω_1` (components up
-    to order 7), but runs out of memory at the first-order gluing map of step 0 for `sl_6 ω_3` and `D_5 ω_5`, the two smallest
-    cases with a colour three times in a stack. Front `proofs/21_koszul_route.md` (a direct Koszul-type resolution, which would
-    bypass gluing maps altogether) is decided only for multiplicity at most 2. See `proofs/STATUS.md`, rows 21 and 22.
+    to order 7). For `sl_6 ω_3` and `D_5 ω_5`, the two smallest cases with a colour three times in a stack, the first-order
+    gluing map of step 0 is built and verified (`D² = 0` at every source); the whole `sl_6 ω_3` brane is lifted (155 pairs,
+    components up to order 8) but its final check is not finished. Front `proofs/21_koszul_route.md` (a direct Koszul-type
+    resolution, which would bypass gluing maps altogether) is decided over `ℚ` only for multiplicity at most 2; modulo a prime
+    it holds in a weaker sense (one offset per summand type) for those two stacks and for the cups of `D_5 ω_1`, `sl_6 ω_2`.
+    Front `proofs/23_minres_combinatorics.md` gives a conjectural closed form for the terms of that resolution. See
+    `proofs/STATUS.md`, rows 21 to 23.
 * **Two or more twins, or no free linker** (`proofs/17_many_twins.md`; **computed, not refereed**; counts `PROOFS.md` §3).
   * *Proved* (17 Lemma 1.1): when `p` has two or more twins, the arc to its consecutive twin never has a free linker.
   * *The normalisation:* an edge with bare coefficient 1 exists at none of the words tested (at the actual stack words: none
