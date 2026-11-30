@@ -1,0 +1,20 @@
+# watchdog: sage -python R23e_dsq.py D4_w1 | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 02:16:20
+[    0.1s] D4_w1: 554 summands, 3843 components
+[    0.1s] (a) g g = g over the Laurent ring: failures 0 of 554
+[    0.8s] (b) components in g_a A g_b with h(b) = h(a) - 1: failures 0 of 3843 (sources checked: 553)
+[    0.8s]    0 / 553 sources, 0 paths [0s]
+[    1.0s]    50 / 553 sources, 231 paths [0s]
+[    2.0s]    100 / 553 sources, 1075 paths [1s]
+[    3.1s]    150 / 553 sources, 2452 paths [2s]
+[    4.2s]    200 / 553 sources, 3907 paths [3s]
+[    5.6s]    250 / 553 sources, 6479 paths [5s]
+[    6.8s]    300 / 553 sources, 9403 paths [6s]
+[    7.8s]    350 / 553 sources, 12824 paths [7s]
+[    8.9s]    400 / 553 sources, 16841 paths [8s]
+[    9.3s]    450 / 553 sources, 20239 paths [8s]
+[    9.4s]    500 / 553 sources, 24230 paths [9s]
+[    9.4s]    550 / 553 sources, 27905 paths [9s]
+[    9.4s] (c) d^2 = 0 over Q[params^{+-1}]: 553 sources, 12453 (source, target) pairs, 28050 paths; non-zero at 0
+[    9.4s] (d) negative control (component 10 -> 1 doubled): d^2 at (10, 0) zero: False (expected False)
+[    9.4s] done
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.42 GB

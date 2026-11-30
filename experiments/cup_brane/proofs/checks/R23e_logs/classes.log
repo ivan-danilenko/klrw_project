@@ -1,0 +1,5 @@
+A3_w2: 180 states, 54 invertible-swap classes (largest 12); support of ch(L): 2 states in 1 classes
+D4_w1: 5040 states, 324 invertible-swap classes (largest 106); support of ch(L): 2 states in 1 classes
+A4_w2: 5040 states, 378 invertible-swap classes (largest 184); support of ch(L): 5 states in 1 classes
+D4_w1: 23's 18 random states (seed 1) lie in 18 distinct non-support classes
+A4_w2: 23's 10 random states (seed 1) lie in 10 distinct non-support classes

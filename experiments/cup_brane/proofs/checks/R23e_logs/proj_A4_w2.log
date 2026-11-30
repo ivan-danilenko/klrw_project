@@ -1,0 +1,17 @@
+# watchdog: sage -python R23e_proj.py A4_w2 | mem limit 4.0 GB | timeout 3600 s | start 2026-11-30 02:10:06
+[    0.0s] A4_w2: 143 types; generators of the base ring: ['r_1', 'r_2', 'r_3', 'r_4', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 'u_3', 't_4_3', 'u_4', 'x_1_1', 'x_2_1', 'x_2_2', 'x_3_1', 'x_3_2', 'x_4_1']
+[    0.0s] claimed offsets: c_T = number of runs of s_T; differs from the stored 'offset' at 0 types; runs {0: 55, 1: 60, 2: 28}
+[   62.1s] prefilter: 8749 (pair, degree) spaces with regraded degree <= 1 to compute (6861 pairs)
+[   62.1s] (1) n_T n_T = r^{runs} n_T (parameters symbolic): failures 0 of 143
+[   62.1s]     stored idempotent = my g_T at parameters 1 (up to the r-factor): failures 0
+[   62.8s]    2000 / 8749 spaces [1s]
+[   63.7s]    4000 / 8749 spaces [2s]
+[   64.7s]    6000 / 8749 spaces [3s]
+[   65.6s]    8000 / 8749 spaces [3s]
+[   65.8s] (2) 8749 spaces computed (245 between two ordinary states: basis count) [4s]
+[   65.8s]     positivity violations (regraded degree <= 0): none
+[   65.8s]     regraded degree 1: loops 0 []; pairs T != T' with a non-zero space 1126; dims {1: 1126}
+[   65.8s] (3) arrow pairs: mine 1126, 23's 1126, common 1126, only mine 0, only 23 0
+[   66.5s]     stored arrow elements: problems none (of 1126)
+[   66.5s] done
+# watchdog: exit 0 after 97 s, peak resident memory of the process tree 3.86 GB

@@ -1,0 +1,9 @@
+# watchdog: sage -python R23e_squares.py D4_w1 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 02:14:26
+[    1.1s] D4_w1: 124 types, 948 arrows rebuilt
+[    4.4s] pairs with exactly two paths: 1296; proportional (squares): 1296; others {}; sigma values {1: 1120, -1: 176}
+[    4.4s] 23's squares 1296; mine 1296; common 1296; sigma equal on 1296 of the common ones
+[    4.4s] sigma vs (>= 2 divided-power corners): {(1, False): 232, (1, True): 888, (-1, True): 176}
+[    4.5s] GF(2): 1296 squares x 948 arrows; rank 711; rank with the sigma column 712; consistent: False
+[   11.3s]    certificate: 113 squares whose arrow-incidence vectors sum to 0 mod 2, with 19 of sigma = -1 (odd); first ones: [('K[F123|H+4|]', ['K[F12|H+3+4|]', 'K[F23|H+1+4|]'], 'K[F2|H+1+3+4|]', '1'), ('K[F13|H-2-4|]', ['K[F134|H-2|]', 'K[F3|H-1-2-4|]'], 'K[F34|H-1-2|]', '1'), ('K[F14|H-2-3|]', ['K[F134|H-2|]', 'K[F1|H-2-3-4|]'], 'K[F13|H-2-4|]', '-1'), ('K[F14|H-2-3|]', ['K[F134|H-2|]', 'K[F4|H+1-2-3|]'], 'K[F34|H+1-2|]', '1')]
+[   11.3s] done
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.43 GB

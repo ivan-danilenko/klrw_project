@@ -1,0 +1,15 @@
+# watchdog: sage -python R23e_proj.py A3_w2 --neg | mem limit 4.0 GB | timeout 1200 s | start 2026-11-30 02:07:29
+[    0.0s] A3_w2: 34 types; generators of the base ring: ['r_1', 'r_2', 'r_3', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 'u_3', 'x_1_1', 'x_2_1', 'x_2_2', 'x_3_1']
+[    0.0s] claimed offsets: c_T = number of runs of s_T; differs from the stored 'offset' at 0 types; runs {0: 22, 1: 12}
+[    0.5s] prefilter: 462 (pair, degree) spaces with regraded degree <= 1 to compute (394 pairs)
+[    0.5s] (1) n_T n_T = r^{runs} n_T (parameters symbolic): failures 0 of 34
+[    0.5s] NEGATIVE CONTROL: e_s instead of g_T for ['K[13|4]', 'K[1|23]']; offset of K[123|4] set to 1
+[    0.5s]     stored idempotent = my g_T at parameters 1 (up to the r-factor): failures 2
+[    0.5s]    0 / 93 spaces [0s]
+[    0.5s] (2) 93 spaces computed (0 between two ordinary states: basis count) [0s]
+[    0.5s]     positivity violations (regraded degree <= 0): {'regraded degree 0 between different types': 19, "negative regraded degree, T = T'": 2, 'End_0 != Q': 2, "negative regraded degree, T != T'": 7, '(g A g)_0 not computed': 31}
+[    0.5s]     regraded degree 1: loops 0 []; pairs T != T' with a non-zero space 41; dims {1: 27, 5: 7, 2: 7}
+[    0.5s] (3) arrow pairs: mine 41, 23's 180, common 14, only mine 27, only 23 166
+[    0.7s]     stored arrow elements: problems {"degree != 1 + c_T - c_T'": 12, "stored degree != 1 + c_T - c_T'": 12, "stored element not proportional to n_T psi_w n_T'": 8} (of 180)
+[    0.7s] done
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.21 GB

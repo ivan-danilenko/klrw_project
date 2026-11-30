@@ -1,0 +1,14 @@
+# watchdog: sage -python R23e_proj.py A3_w2 --maxreg 2 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 02:19:51
+[    0.0s] A3_w2: 34 types; generators of the base ring: ['r_1', 'r_2', 'r_3', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 'u_3', 'x_1_1', 'x_2_1', 'x_2_2', 'x_3_1']
+[    0.0s] claimed offsets: c_T = number of runs of s_T; differs from the stored 'offset' at 0 types; runs {0: 22, 1: 12}
+[    0.4s] prefilter: 908 (pair, degree) spaces with regraded degree <= 2 to compute (726 pairs)
+[    0.4s] (1) n_T n_T = r^{runs} n_T (parameters symbolic): failures 0 of 34
+[    0.4s]     stored idempotent = my g_T at parameters 1 (up to the r-factor): failures 0
+[    0.6s] (2) 908 spaces computed (320 between two ordinary states: basis count) [0s]
+[    0.6s]     positivity violations (regraded degree <= 0): none
+[    0.6s]     regraded degree 1: loops 0 []; pairs T != T' with a non-zero space 180; dims {1: 180}
+[    0.6s] (3) arrow pairs: mine 180, 23's 180, common 180, only mine 0, only 23 0
+[    0.7s]     stored arrow elements: problems none (of 180)
+[    0.7s] (4) regraded degree 2, all 1156 ordered pairs: KLRW dim vs F21c's X2gen + 3 delta: {'equal': 1156, 'non-zero': 362}
+[    0.7s] done
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.26 GB

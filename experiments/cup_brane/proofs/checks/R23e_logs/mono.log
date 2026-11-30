@@ -1,0 +1,8 @@
+23_data/closed_A3_w2.json: 180 arrows; parameters ['r_2', 't_2_1', 't_2_3', 'u_2']; adjacent crossing types [('1', '2'), ('2', '3')]; orientations (t_{cc'} vs t_{c'c}) for which the natural weights + const + potential fit ALL monomials exactly: 1 of 4 [(1, 0)]
+   corrected weights (pi(x_c) from the klrw grading, reference colour 1): fit exact for all parameters: True []
+23_data/closedD_A3_w2.json: 180 arrows; parameters ['r_2', 't_2_1', 't_2_3', 'u_2']; adjacent crossing types [('1', '2'), ('2', '3')]; orientations (t_{cc'} vs t_{c'c}) for which the natural weights + const + potential fit ALL monomials exactly: 1 of 4 [(1, 0)]
+   corrected weights (pi(x_c) from the klrw grading, reference colour 1): fit exact for all parameters: True []
+23_data/closedD_A4_w2.json: 1126 arrows; parameters ['r_2', 'r_3', 't_2_1', 't_2_3', 't_3_2', 't_3_4', 'u_2', 'u_3']; adjacent crossing types [('1', '2'), ('2', '3'), ('3', '4')]; orientations (t_{cc'} vs t_{c'c}) for which the natural weights + const + potential fit ALL monomials exactly: 0 of 8 []
+   corrected weights (pi(x_c) from the klrw grading, reference colour 1): fit exact for all parameters: True []
+23_data/closedD_D4_w1.json: 948 arrows; parameters ['r_1', 'r_2', 't_1_2', 't_2_1', 't_2_3', 't_2_4', 'u_1']; adjacent crossing types [('1', '2'), ('2', '3'), ('2', '4')]; orientations (t_{cc'} vs t_{c'c}) for which the natural weights + const + potential fit ALL monomials exactly: 0 of 8 []
+   corrected weights (pi(x_c) from the klrw grading, reference colour 1): fit exact for all parameters: True []

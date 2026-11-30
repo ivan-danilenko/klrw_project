@@ -1,0 +1,8 @@
+# watchdog: sage -python R23e_squares.py A3_w2 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 02:14:24
+[    0.1s] A3_w2: 34 types, 180 arrows rebuilt
+[    0.2s] pairs with exactly two paths: 100; proportional (squares): 100; others {}; sigma values {1: 92, -1: 8}
+[    0.2s] 23's squares 100; mine 100; common 100; sigma equal on 100 of the common ones
+[    0.2s] sigma vs (>= 2 divided-power corners): {(1, False): 84, (-1, True): 8, (1, True): 8}
+[    0.2s] GF(2): 100 squares x 180 arrows; rank 84; rank with the sigma column 84; consistent: True
+[    0.2s] done
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB
