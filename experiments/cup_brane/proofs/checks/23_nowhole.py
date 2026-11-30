@@ -5,7 +5,7 @@ from collections import Counter
 M = json.load(open('23_data/map26_A5_w3.json'))
 G = json.load(open('23_data/gr36_components.json'))['comps']
 mt = json.load(open('23_data/gr36_match.json'))
-L = json.load(open('23_data/gr36_local.json'))['pairs']
+L = json.load(open('23_data/gr36_singfactors.json'))['pairs']
 t2c = {int(t): c for t, c in mt['match'].items()}
 loc = {(r['comp'], r['point']): r for r in L}
 def kind(ci, p):

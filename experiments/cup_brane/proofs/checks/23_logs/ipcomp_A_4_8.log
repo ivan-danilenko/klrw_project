@@ -1,0 +1,35 @@
+# watchdog: sage -python 23_ipcomp.py A_4_8 --only-cells 1238,1248,1258,1348,1268,1358,2348,1278,1368,1458,2358 --out 23_data/ip_A_4_8_new.json | mem limit 1.5 GB | timeout 3000 s | start 2026-11-30 07:08:58
+A_4_8: 1410 components loaded from 70 cells; cells without data: []
+  200 components [5s]
+  400 components [16s]
+  600 components [27s]
+  800 components [42s]
+  1000 components [63s]
+  1200 components [93s]
+  1400 components [116s]
+stalk library: 1 factor classes (0 ambiguous)
+pass 2, reasons for unresolved components: {}
+p_max = cell point: 1410 of 1410
+eta errors by message: {"ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))": 3}
+distinct keys (fixed set, dim): 1410 of 1410
+pairs: smooth 8242; singular factor kinds (vars, dim, degrees, type): 
+   (10, 6, (2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 12
+   (11, 6, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 37
+   (12, 6, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 21
+   (15, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 4
+   (16, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 2
+   (4, 3, (2,), 'binomial'): 1912
+   (6, 4, (2, 2, 2), 'binomial'): 634
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 84
+   (8, 5, (2, 2, 2, 2, 2, 2), 'binomial'): 79
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 72
+   completed by palindromicity: 3
+components with IP computed: 1410 of 1410; eta errors: 3
+   error comp 804 at 1234: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 808 at 1235: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 821 at 1236: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+terms by h (sum over components with IP): [0, 0, 0, 0, 0, 0, 0, 0, 4, 48, 157, 412, 765, 1233, 1641, 1935, 1965, 1935, 1641, 1233, 765, 412, 157, 48, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+total summands: 14355
+distinct Ext polynomials: 33
+recursion nodes: {'toric': 2893, 'blowup': 6} [144s]
+# watchdog: exit 0 after 147 s, peak resident memory of the process tree 0.30 GB

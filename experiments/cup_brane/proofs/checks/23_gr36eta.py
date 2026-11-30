@@ -290,7 +290,7 @@ def dprime_eta(vars_, gens, p):
 def main():
     a = sys.argv[1:]
     G = json.load(open(os.path.join(HERE, "23_data", "gr36_components.json")))
-    L = json.load(open(os.path.join(HERE, "23_data", "gr36_local.json")))
+    L = json.load(open(os.path.join(HERE, "23_data", "gr36_singfactors.json")))
     Mt = json.load(open(os.path.join(HERE, "23_data", "gr36_match.json")))
     D = json.load(open(os.path.join(HERE, "21_data", "r8_types_A5_w3.json")))
     comps = G["comps"]

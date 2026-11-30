@@ -1,0 +1,60 @@
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_123.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:21
+A_3_6 cell 123: T^*_K X in Lambda for {True: 1} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_124.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:25
+A_3_6 cell 124: T^*_K X in Lambda for {True: 2} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_125.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:28
+A_3_6 cell 125: T^*_K X in Lambda for {True: 4} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_126.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:31
+A_3_6 cell 126: T^*_K X in Lambda for {True: 8} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_134.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:34
+A_3_6 cell 134: T^*_K X in Lambda for {True: 4} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_135.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:38
+A_3_6 cell 135: T^*_K X in Lambda for {True: 8} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_136.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:41
+A_3_6 cell 136: T^*_K X in Lambda for {True: 16} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_145.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:44
+A_3_6 cell 145: T^*_K X in Lambda for {True: 15} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_146.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:47
+A_3_6 cell 146: T^*_K X in Lambda for {True: 30} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_156.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:51
+A_3_6 cell 156: T^*_K X in Lambda for {True: 55} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_234.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:54
+A_3_6 cell 234: T^*_K X in Lambda for {True: 8} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_235.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:53:57
+A_3_6 cell 235: T^*_K X in Lambda for {True: 16} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_236.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:00
+A_3_6 cell 236: T^*_K X in Lambda for {True: 32} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_245.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:03
+A_3_6 cell 245: T^*_K X in Lambda for {True: 30} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_246.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:07
+A_3_6 cell 246: T^*_K X in Lambda for {True: 60} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_256.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:10
+A_3_6 cell 256: T^*_K X in Lambda for {True: 110} components
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_345.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:14
+A_3_6 cell 345: T^*_K X in Lambda for {True: 55} components
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_346.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:17
+A_3_6 cell 346: T^*_K X in Lambda for {True: 110} components
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_356.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:21
+A_3_6 cell 356: T^*_K X in Lambda for {True: 202} components
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/gr36_all_456.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:54:25
+A_3_6 cell 456: T^*_K X in Lambda for {True: 354} components
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.23 GB

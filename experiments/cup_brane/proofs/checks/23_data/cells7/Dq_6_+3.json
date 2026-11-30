@@ -1,0 +1,99 @@
+{
+"tag": "Dq_6_+3_cell_char32003",
+"N": 10,
+"anames": [
+"a1",
+"a2",
+"a4",
+"a5",
+"a6",
+"am6",
+"am5",
+"am4",
+"am2",
+"am1"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a1",
+"a2",
+"a4",
+"a5",
+"a6",
+"am6",
+"am5",
+"am4",
+"am2",
+"am1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a2",
+"a4",
+"a5",
+"a6",
+"am6",
+"am5",
+"am4",
+"am2",
+"am1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a1",
+"a4",
+"a5",
+"a6",
+"am6",
+"am5",
+"am4",
+"am2",
+"am1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1",
+"a2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a4",
+"a5",
+"a6",
+"am6",
+"am5",
+"am4",
+"am2",
+"am1"
+],
+"minors_zero": null
+}
+],
+"unfinished": [],
+"errors": []
+}

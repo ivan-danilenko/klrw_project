@@ -1,0 +1,2 @@
+{"task": [[], null], "dt": 0.0, "comps": [{"support": [], "forest": 0, "dimK": 0, "smooth": true, "K": ["a1", "a3", "a4", "a5", "a6", "am6", "am5", "am4", "am3", "am1"], "minors_zero": null}]}
+{"task": [["a1"], null], "dt": 0.1, "comps": [{"support": ["a1"], "forest": 1, "dimK": 1, "smooth": true, "K": ["a3", "a4", "a5", "a6", "am6", "am5", "am4", "am3", "am1"], "minors_zero": null}]}

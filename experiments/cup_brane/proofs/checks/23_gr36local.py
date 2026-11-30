@@ -7,7 +7,7 @@ U_p = U_S (U_S[p,:])^{-1}, i.e. b_{j,a} = (U_S adj(U_S[p,:]))[j,a] / det(U_S[p,:
 Then the reduced Groebner basis is split into variable-disjoint factors (K cap U_p = C^free x prod C_i), and each factor C_i
 (an affine cone, homogeneous ideal) is tested for an isolated singularity (singular locus = the vertex).
 
-    sage -python 23_gr36local.py [--first N] [--out 23_data/gr36_local.json]
+    sage -python 23_gr36local.py [--first N] [--out 23_data/gr36_singfactors.json]
 
 Over GF(32003), like the components.  Output per singular pair: the factors (variables, generators, dimension, isolated?).
 """

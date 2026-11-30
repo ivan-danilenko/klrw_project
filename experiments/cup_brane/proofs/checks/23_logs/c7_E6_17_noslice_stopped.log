@@ -1,0 +1,16 @@
+# watchdog: sage -python 23_cells7.py E6 17 --cell --char 32003 --split --workers 2 --task-timeout 900 --json 23_data/cells7/E6_17.json --jsonl 23_data/cells7/E6_17.jsonl | mem limit 2.0 GB | timeout 5400 s | start 2026-11-30 06:15:03
+E6_17_cell_char32003: 10 base coordinates on the stratification (6 fixed to 0), 16 fibre, 16 equations, target dim 16, 10 minors
+support size 0: 1 tasks, 1 components so far (+1), unfinished 0  [2s, this size 0s]
+support size 1: 10 tasks, 11 components so far (+10), unfinished 0  [3s, this size 1s]
+support size 2: 45 tasks, 44 components so far (+33), unfinished 0  [6s, this size 3s]
+support size 3: 120 tasks, 101 components so far (+57), unfinished 0  [15s, this size 9s]
+support size 4: 210 tasks, 187 components so far (+86), unfinished 0  [33s, this size 18s]
+support size 5: 252 tasks, 305 components so far (+118), unfinished 0  [59s, this size 26s]
+support size 6: 210 tasks, 424 components so far (+119), unfinished 0  [88s, this size 28s]
+support size 7: 120 tasks, 527 components so far (+103), unfinished 0  [113s, this size 25s]
+    slow task ['a0_1_1_2_2_1', 'a0_1_1_2_1_1', 'a0_0_1_1_1_1', 'a0_0_0_1_1_1', 'a0_1_1_2_1_0', 'a0_0_1_1_1_0', 'a0_0_0_1_1_0', 'a0_0_0_1_0_0']: 51s, 5 components
+    slow task ['a0_1_1_2_2_1', 'a0_1_1_2_1_1', 'a0_0_1_1_1_1', 'a0_0_0_1_1_1', 'a0_1_1_2_1_0', 'a0_0_1_1_1_0', 'a0_0_0_1_1_0', 'a0_0_1_1_0_0']: 113s, 7 components
+    slow task ['a0_1_1_2_2_1', 'a0_0_1_1_1_1', 'a0_0_0_1_1_1', 'a0_1_1_2_1_0', 'a0_0_1_1_1_0', 'a0_0_0_1_1_0', 'a0_0_1_1_0_0', 'a0_0_0_1_0_0']: 41s, 6 components
+    UNFINISHED task ['a0_1_1_2_1_1', 'a0_0_1_1_1_1', 'a0_0_0_1_1_1', 'a0_1_1_2_1_0', 'a0_0_1_1_1_0', 'a0_0_0_1_1_0', 'a0_0_1_1_0_0', 'a0_0_0_1_0_0'] (> 900s)
+support size 8: 45 tasks, 614 components so far (+87), unfinished 1  [1137s, this size 1024s]
+    slow task ['a1_1_2_3_2_1', 'a0_1_1_2_2_1', 'a0_1_1_2_1_1', 'a0_0_1_1_1_1', 'a0_0_0_1_1_1', 'a0_1_1_2_1_0', 'a0_0_1_1_1_0', 'a0_0_0_1_1_0', 'a0_0_0_1_0_0']: 52s, 5 components

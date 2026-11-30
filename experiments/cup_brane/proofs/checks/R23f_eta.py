@@ -6,7 +6,7 @@ IP(K) = t^{dim K} sum_p eta^{lambda'}_{K,p} for random Weyl chambers lambda'.
     sage -python R23f_eta.py [--per-kind N] [--seed S] [--chambers C] [--ext-sample] [--json OUT]
 
 Components: the referee's own cells (R23f_data/cells_3_6_S.json, GF(31991)) where available, else 23's
-(23_data/gr36_components.json, GF(32003)); 23's gr36_local.json is used ONLY to select sample pairs by kind (every
+(23_data/gr36_components.json, GF(32003)); 23's gr36_singfactors.json (formerly gr36_local.json) is used ONLY to select sample pairs by kind (every
 factor is recomputed here and its kind re-derived).  Own code for: the local ideal at p (elimination), the factor split,
   * toric factors: orbit stratification of the repelling set; faces of sigma^v and of sigma = dual via Sage's Cone class;
     Stanley's g of the cross-sections of the faces of sigma (own recursion);
@@ -492,7 +492,7 @@ def main():
         full(sorted(comps, key=lambda c: (c["cell"], c["fixed"], c["dimK"])), rows_by_key, Einv, lams)
         return
     # sample selection by 23's kinds (selection only)
-    L = json.load(open(os.path.join(HERE, "23_data", "gr36_local.json")))["pairs"]
+    L = json.load(open(os.path.join(HERE, "23_data", "gr36_singfactors.json")))["pairs"]
     kinds = defaultdict(list)
     for r in L:
         f = r["factors"][0]

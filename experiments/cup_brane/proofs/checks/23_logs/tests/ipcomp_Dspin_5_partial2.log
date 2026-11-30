@@ -1,0 +1,15 @@
+# watchdog: sage -python 23_ipcomp.py Dspin_5 | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:47:27
+cell ---+- has 5 unfinished tasks
+Dspin_5: 997 components loaded from 15 cells; cells without data: ['----+']
+  200 components [5s]
+  400 components [19s]
+  600 components [38s]
+  800 components [66s]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_ipcomp.py", line 430, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_ipcomp.py", line 368, in main
+    assert IP == IP[::-1] and IP[0] == 1, ("IP not palindromic", IP)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('IP not palindromic', [1, 1, 2, 3, 3, 2, 1])
+# watchdog: exit 1 after 82 s, peak resident memory of the process tree 0.26 GB

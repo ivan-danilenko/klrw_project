@@ -1,0 +1,182 @@
+# watchdog: sage -python 23_ipcomp.py A_3_6 --compare-gr36 --out 23_data/ip_A_3_6.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:25:59
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+  200 components [6s]
+  400 components [22s]
+  600 components [37s]
+  800 components [73s]
+p_max = cell point: 1120 of 1120
+distinct keys (fixed set, dim): 1120 of 1120
+pairs: smooth 5834; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 1906
+   (6, 4, (2, 2, 2), 'binomial'): 432
+   (6, 5, (3,), 'binomial'): 8
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 20
+components with IP computed: 959 of 1120; eta errors: 412
+   error comp 283 at 123: AssertionError('lambda_y not generic for differences')
+   error comp 287 at 124: AssertionError('lambda_y not generic for differences')
+   error comp 288 at 123: AssertionError('lambda_y not generic for differences')
+   error comp 288 at 124: AssertionError('lambda_y not generic for differences')
+   error comp 381 at 126: AssertionError('lambda_y not generic for differences')
+   error comp 382 at 123: AssertionError('lambda_y not generic for differences')
+   error comp 382 at 126: AssertionError('lambda_y not generic for differences')
+   error comp 383 at 125: AssertionError('lambda_y not generic for differences')
+   error comp 384 at 123: AssertionError('lambda_y not generic for differences')
+   error comp 384 at 125: AssertionError('lambda_y not generic for differences')
+terms by h (sum over components with IP): [1, 0, 32, 36, 237, 308, 708, 784, 1208, 962, 1208, 784, 708, 308, 237, 36, 32, 0, 1]
+total summands: 7590
+distinct Ext polynomials: 18
+recursion nodes: {'blowup': 3382, 'smooth': 11263} [159s]
+comparison with round 6: eta at (component, point) pairs {True: 6152}; IP {True: 959, 'no IP': 161}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_ipcomp.py", line 426, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_ipcomp.py", line 412, in main
+    json.dump(dict(case=case, prime=PR, comps=out, terms_by_h=[byh[h] for h in range(2 * N + 1)], total=total,
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Integer is not JSON serializable
+# watchdog: exit 1 after 164 s, peak resident memory of the process tree 0.31 GB
+# watchdog: sage -python 23_ipcomp.py A_3_6 --compare-gr36 --out 23_data/ip_A_3_6.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:30:45
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+  200 components [7s]
+  400 components [25s]
+  600 components [41s]
+  800 components [81s]
+p_max = cell point: 1120 of 1120
+eta errors by message: {'AssertionError()': 320, "AssertionError('lambda_y not generic (proportional weights on the subtorus)')": 79, "AssertionError(('IP_Y not palindromic', [2, 0, 3, 1]))": 10, "AssertionError(('IP_Y not palindromic', [1, 3, 0, 2]))": 3}
+distinct keys (fixed set, dim): 1120 of 1120
+pairs: smooth 5834; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 1906
+   (6, 4, (2, 2, 2), 'binomial'): 432
+   (6, 5, (3,), 'binomial'): 8
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 20
+components with IP computed: 959 of 1120; eta errors: 412
+   error comp 283 at 123: AssertionError()
+   error comp 287 at 124: AssertionError()
+   error comp 288 at 123: AssertionError()
+   error comp 288 at 124: AssertionError()
+   error comp 381 at 126: AssertionError()
+   error comp 382 at 123: AssertionError()
+   error comp 382 at 126: AssertionError()
+   error comp 383 at 125: AssertionError()
+   error comp 384 at 123: AssertionError()
+   error comp 384 at 125: AssertionError()
+terms by h (sum over components with IP): [1, 0, 32, 36, 237, 308, 708, 784, 1208, 962, 1208, 784, 708, 308, 237, 36, 32, 0, 1]
+total summands: 7590
+distinct Ext polynomials: 18
+recursion nodes: {'blowup': 3622, 'smooth': 11878} [156s]
+comparison with round 6: eta at (component, point) pairs {True: 6152}; IP {True: 959, 'no IP': 161}
+# watchdog: exit 0 after 161 s, peak resident memory of the process tree 0.31 GB
+# watchdog: sage -python 23_ipcomp.py A_3_6 --compare-gr36 --out 23_data/ip_A_3_6.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:34:53
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+  200 components [5s]
+  400 components [20s]
+  600 components [31s]
+  800 components [61s]
+  1000 components [81s]
+p_max = cell point: 1120 of 1120
+eta errors by message: {"AssertionError('lambda_y not generic (proportional weights on the subtorus)')": 79, 'AssertionError()': 13}
+distinct keys (fixed set, dim): 1120 of 1120
+pairs: smooth 5834; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 1906
+   (6, 4, (2, 2, 2), 'binomial'): 432
+   (6, 5, (3,), 'binomial'): 8
+   (7, 5, (2, 2), 'binomial'): 96
+   (7, 5, (2, 2, 3), 'binomial'): 24
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 180
+   (8, 5, (2, 2, 2, 2, 2, 3), 'binomial'): 20
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 20
+components with IP computed: 1069 of 1120; eta errors: 92
+   error comp 744 at 123: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 744 at 146: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 745 at 123: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 745 at 145: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 750 at 123: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 750 at 246: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 751 at 123: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 751 at 245: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 758 at 123: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+   error comp 758 at 345: AssertionError('lambda_y not generic (proportional weights on the subtorus)')
+terms by h (sum over components with IP): [1, 0, 32, 126, 257, 578, 788, 1234, 1348, 1502, 1348, 1234, 788, 578, 257, 126, 32, 0, 1]
+total summands: 10230
+distinct Ext polynomials: 19
+recursion nodes: {'toric': 2686, 'blowup': 323, 'smooth': 9} [119s]
+comparison with round 6: eta at (component, point) pairs {True: 7672}; IP {True: 1069, 'no IP': 51}
+# watchdog: exit 0 after 125 s, peak resident memory of the process tree 0.29 GB
+# watchdog: sage -python 23_ipcomp.py A_3_6 --compare-gr36 --out 23_data/ip_A_3_6.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:39:46
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+  200 components [5s]
+  400 components [21s]
+  600 components [33s]
+  800 components [67s]
+  1000 components [91s]
+p_max = cell point: 1120 of 1120
+eta errors by message: {}
+distinct keys (fixed set, dim): 1120 of 1120
+pairs: smooth 5834; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 1906
+   (6, 4, (2, 2, 2), 'binomial'): 432
+   (6, 5, (3,), 'binomial'): 8
+   (7, 5, (2, 2), 'binomial'): 96
+   (7, 5, (2, 2, 3), 'binomial'): 24
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 180
+   (8, 5, (2, 2, 2, 2, 2, 3), 'binomial'): 20
+   (8, 7, (3,), 'other'): 72
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 20
+   (9, 8, (3,), 'other'): 20
+components with IP computed: 1120 of 1120; eta errors: 0
+terms by h (sum over components with IP): [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]
+total summands: 12366
+distinct Ext polynomials: 22
+recursion nodes: {'toric': 2686, 'Dprime': 72, 'det': 20} [135s]
+comparison with round 6: eta at (component, point) pairs {True: 8612}; IP {True: 1120}
+# watchdog: exit 0 after 140 s, peak resident memory of the process tree 0.28 GB
+# watchdog: sage -python 23_ipcomp.py A_3_6 --compare-gr36 --out 23_data/ip_A_3_6.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 06:27:44
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+  200 components [4s]
+  400 components [14s]
+  600 components [22s]
+  800 components [45s]
+  1000 components [61s]
+stalk library: 0 factor classes (0 ambiguous)
+pass 2, reasons for unresolved components: {}
+p_max = cell point: 1120 of 1120
+eta errors by message: {}
+distinct keys (fixed set, dim): 1120 of 1120
+pairs: smooth 5834; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 1906
+   (6, 4, (2, 2, 2), 'binomial'): 432
+   (6, 5, (3,), 'binomial'): 8
+   (7, 5, (2, 2), 'binomial'): 96
+   (7, 5, (2, 2, 3), 'binomial'): 24
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 180
+   (8, 5, (2, 2, 2, 2, 2, 3), 'binomial'): 20
+   (8, 7, (3,), 'other'): 72
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 20
+   (9, 8, (3,), 'other'): 20
+components with IP computed: 1120 of 1120; eta errors: 0
+terms by h (sum over components with IP): [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]
+total summands: 12366
+distinct Ext polynomials: 22
+recursion nodes: {'toric': 2686, 'Dprime': 72, 'det': 20} [93s]
+comparison with round 6: eta at (component, point) pairs {True: 8612}; IP {True: 1120}
+# watchdog: exit 0 after 97 s, peak resident memory of the process tree 0.29 GB

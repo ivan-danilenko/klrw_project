@@ -1,0 +1,52 @@
+# watchdog: sage -python 23_ipcomp.py Dspin_5 | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:44:48
+cell ---+- has 5 unfinished tasks
+Dspin_5: 997 components loaded from 15 cells; cells without data: ['----+']
+  200 components [4s]
+  400 components [16s]
+  600 components [31s]
+  800 components [56s]
+p_max = cell point: 997 of 997
+eta errors by message: {'AssertionError()': 230, "AssertionError('lambda_y not generic (proportional weights on the subtorus)')": 59}
+distinct keys (fixed set, dim): 997 of 997
+pairs: smooth 4169; singular factor kinds (vars, dim, degrees, type): 
+   (10, 7, (2, 2, 2, 2, 2), 'other'): 5
+   (4, 3, (2,), 'binomial'): 1520
+   (6, 4, (2, 2, 2), 'binomial'): 294
+   (6, 5, (2,), 'other'): 158
+   (7, 5, (2, 2), 'binomial'): 48
+   (7, 5, (2, 2, 3), 'binomial'): 6
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 67
+components with IP computed: 850 of 997; eta errors: 289
+   error comp 231 at +++++: AssertionError()
+   error comp 325 at +++--: AssertionError()
+   error comp 327 at ++-+-: AssertionError()
+   error comp 329 at ++--+: AssertionError()
+   error comp 434 at +++++: AssertionError()
+   error comp 435 at +++++: AssertionError()
+   error comp 437 at +++++: AssertionError()
+   error comp 438 at +++++: AssertionError()
+   error comp 439 at +++++: AssertionError()
+   error comp 440 at +++++: AssertionError()
+terms by h (sum over components with IP): [0, 0, 3, 15, 41, 205, 308, 589, 704, 890, 786, 890, 704, 589, 308, 205, 41, 15, 3, 0, 0]
+total summands: 6296
+distinct Ext polynomials: 23
+recursion nodes: {'toric': 1935, 'blowup': 824, 'smooth': 1400} [104s]
+# watchdog: exit 0 after 110 s, peak resident memory of the process tree 0.29 GB
+# watchdog: sage -python 23_ipcomp.py Dspin_5 --only-cells +++++,+++--,++-+-,++--+,+-++-,+-+-+,-+++-,+--++,-++-+,+----,-+-++ | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:46:49
+Dspin_5: 232 components loaded from 16 cells; cells without data: []
+  200 components [4s]
+p_max = cell point: 232 of 232
+eta errors by message: {'AssertionError() at 23_etarec.py:161 (9)': 1}
+distinct keys (fixed set, dim): 232 of 232
+pairs: smooth 809; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 125
+   (6, 4, (2, 2, 2), 'binomial'): 11
+   (6, 5, (2,), 'other'): 9
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 3
+components with IP computed: 231 of 232; eta errors: 1
+   error comp 231 at +++++: AssertionError() at 23_etarec.py:161 (9)
+terms by h (sum over components with IP): [0, 0, 0, 0, 1, 17, 47, 84, 153, 160, 175, 160, 153, 84, 47, 17, 1, 0, 0, 0, 0]
+total summands: 1099
+distinct Ext polynomials: 15
+recursion nodes: {'toric': 139, 'blowup': 11, 'smooth': 54} [6s]
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.25 GB

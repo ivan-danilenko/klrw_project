@@ -1,0 +1,53 @@
+# watchdog: sage -python 23_ipcomp.py E6 --only-cells 0,1,2,3,4,5,6,7,8,9,10 | mem limit 1.5 GB | timeout 1200 s | start 2026-11-30 06:25:58
+E6: 355 components loaded from 27 cells; cells without data: []
+  200 components [38s]
+stalk library: 2 factor classes (0 ambiguous)
+pass 2, reasons for unresolved components: {'no chamber with the bad points fully attracting/repelling': 77}
+p_max = cell point: 355 of 355
+eta errors by message: {'TypeError("\'method\' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), \'binomial\'))': 200, 'TypeError("\'method\' object cannot be interpreted as an integer") at fractions.py:488 ((6, 4, (2, 2, 2), \'binomial\'))': 32, 'TypeError("\'method\' object cannot be interpreted as an integer") at fractions.py:488 ((8, 5, (2, 2, 2, 2, 2), \'binomial\'))': 12, "ValueError('non-isolated fixed points on Y (proportional weights b5, b7) at depth 2') at 23_etarec.py:294 ((9, 6, (2, 2, 2, 2, 2), 'other'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b6, b8) at depth 2') at 23_etarec.py:294 ((9, 6, (2, 2, 2, 2, 2), 'other'))": 2}
+distinct keys (fixed set, dim): 355 of 355
+pairs: smooth 1320; singular factor kinds (vars, dim, degrees, type): 
+   (6, 5, (2,), 'other'): 8
+   completed by palindromicity: 32
+   unresolved (several bad points): 77
+components with IP computed: 278 of 355; eta errors: 248
+   error comp 95 at 2: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 96 at 1: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 99 at 0: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 105 at 1: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 105 at 2: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 106 at 0: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 106 at 2: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 107 at 0: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 107 at 1: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+   error comp 110 at 0: TypeError("'method' object cannot be interpreted as an integer") at fractions.py:488 ((4, 3, (2,), 'binomial'))
+terms by h (sum over components with IP): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 7, 38, 103, 130, 177, 148, 177, 130, 103, 38, 7, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+total summands: 1062
+distinct Ext polynomials: 12
+recursion nodes: {'blowup': 16, 'smooth': 48} [91s]
+# watchdog: exit 0 after 95 s, peak resident memory of the process tree 0.28 GB
+# watchdog: sage -python 23_ipcomp.py E6 --only-cells 0,1,2,3,4,5,6,7,8,9,10 | mem limit 1.5 GB | timeout 1200 s | start 2026-11-30 06:29:21
+E6: 355 components loaded from 27 cells; cells without data: []
+  200 components [35s]
+stalk library: 1 factor classes (0 ambiguous)
+pass 2, reasons for unresolved components: {'no chamber with the bad points fully attracting/repelling': 1}
+p_max = cell point: 355 of 355
+eta errors by message: {"ValueError('non-isolated fixed points on Y (proportional weights b5, b7) at depth 2') at 23_etarec.py:295 ((9, 6, (2, 2, 2, 2, 2), 'other'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b6, b8) at depth 2') at 23_etarec.py:295 ((9, 6, (2, 2, 2, 2, 2), 'other'))": 2}
+distinct keys (fixed set, dim): 355 of 355
+pairs: smooth 1320; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 200
+   (6, 4, (2, 2, 2), 'binomial'): 32
+   (6, 5, (2,), 'other'): 8
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 12
+   completed by palindromicity: 2
+   unresolved (several bad points): 1
+components with IP computed: 354 of 355; eta errors: 4
+   error comp 344 at 1: ValueError('non-isolated fixed points on Y (proportional weights b5, b7) at depth 2') at 23_etarec.py:295 ((9, 6, (2, 2, 2, 2, 2), 'other'))
+   error comp 346 at 0: ValueError('non-isolated fixed points on Y (proportional weights b5, b7) at depth 2') at 23_etarec.py:295 ((9, 6, (2, 2, 2, 2, 2), 'other'))
+   error comp 354 at 0: ValueError('non-isolated fixed points on Y (proportional weights b6, b8) at depth 2') at 23_etarec.py:295 ((9, 6, (2, 2, 2, 2, 2), 'other'))
+   error comp 354 at 1: ValueError('non-isolated fixed points on Y (proportional weights b6, b8) at depth 2') at 23_etarec.py:295 ((9, 6, (2, 2, 2, 2, 2), 'other'))
+terms by h (sum over components with IP): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 37, 95, 169, 233, 250, 254, 250, 233, 169, 95, 37, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+total summands: 1842
+distinct Ext polynomials: 19
+recursion nodes: {'toric': 250, 'blowup': 16, 'smooth': 48} [67s]
+# watchdog: exit 0 after 71 s, peak resident memory of the process tree 0.27 GB

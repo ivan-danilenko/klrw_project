@@ -1,0 +1,7 @@
+# watchdog: sage -python 23_e6.py --check --chart 0 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 05:27:37
+27-dim representation: Chevalley/Serre relations True; 36 positive roots
+cell dimensions (number of repelling tangent roots) by weight index: [0, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 14, 15, 16]
+heights of omega_1 - mu: [0, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 14, 15, 16]
+chart 0: 16 equations, degrees [2, 2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 6, 6, 6, 8], 16 attracting, 10 other coordinates [3s]
+fibre at the fixed point inside Lambda: True
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.24 GB

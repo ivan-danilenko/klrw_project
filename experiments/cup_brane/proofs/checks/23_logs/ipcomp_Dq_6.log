@@ -1,0 +1,24 @@
+# watchdog: sage -python 23_ipcomp.py Dq_6 --out 23_data/ip_Dq_6.json | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:42:15
+Dq_6: 1624 components loaded from 12 cells; cells without data: []
+  200 components [2s]
+  400 components [7s]
+  600 components [19s]
+  800 components [31s]
+  1000 components [48s]
+  1200 components [53s]
+  1400 components [76s]
+  1600 components [116s]
+p_max = cell point: 1624 of 1624
+eta errors by message: {}
+distinct keys (fixed set, dim): 1609 of 1624
+pairs: smooth 6932; singular factor kinds (vars, dim, degrees, type): 
+   (10, 9, (2,), 'other'): 12
+   (4, 3, (2,), 'binomial'): 2640
+   (6, 5, (2,), 'other'): 752
+   (8, 7, (2,), 'other'): 140
+components with IP computed: 1624 of 1624; eta errors: 0
+terms by h (sum over components with IP): [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1]
+total summands: 14020
+distinct Ext polynomials: 29
+recursion nodes: {'toric': 2640, 'blowup': 904, 'smooth': 5752} [124s]
+# watchdog: exit 0 after 130 s, peak resident memory of the process tree 0.29 GB

@@ -1,0 +1,13 @@
+# watchdog: sage -python 23_cells7.py Dq 5 -4 --cell --char 32003 --split --workers 4 --task-timeout 600 --jsonl 23_data/cells7/Dq_5_-4.jsonl --json 23_data/cells7/Dq_5_-4.json | mem limit 8.0 GB | timeout 7200 s | start 2026-11-30 05:09:01
+Dq_5_-4_cell_char32003: 5 base coordinates on the stratification (3 fixed to 0), 8 fibre, 12 equations, target dim 8, 1 minors
+support size 0: 1 tasks, 1 components so far (+1), unfinished 0  [0s, this size 0s]
+support size 1: 5 tasks, 6 components so far (+5), unfinished 0  [0s, this size 0s]
+support size 2: 10 tasks, 16 components so far (+10), unfinished 0  [1s, this size 0s]
+support size 3: 10 tasks, 26 components so far (+10), unfinished 0  [1s, this size 0s]
+support size 4: 5 tasks, 31 components so far (+5), unfinished 0  [1s, this size 0s]
+support size 5: 1 tasks, 32 components so far (+1), unfinished 0  [1s, this size 0s]
+Dq_5_-4_cell_char32003: 32 tasks; components with p_max = p: 32; unfinished tasks 0; errors 0
+by dim K (all): [1, 5, 10, 10, 5, 1, 0, 0, 0]
+by dim K (smooth at p): [1, 5, 10, 10, 5, 1, 0, 0, 0]
+total 1s
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.23 GB

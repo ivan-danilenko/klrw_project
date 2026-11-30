@@ -1,0 +1,48 @@
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_246.json --first 40 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:15:51
+A_3_6 cell 246: T^*_K X in Lambda for {True: 40} components
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.20 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_246.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:15:56
+A_3_6 cell 246: T^*_K X in Lambda for {True: 39} components (control: other ideals)
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB
+# watchdog: sage -python 23_conormal.py Dspin_5 23_data/cells/Dspin_5_-+---.json --first 40 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:16:00
+Dspin_5 cell -+---: T^*_K X in Lambda for {True: 40} components
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB
+# watchdog: sage -python 23_conormal.py Dspin_5 23_data/cells/Dspin_5_-+---.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:16:06
+Dspin_5 cell -+---: T^*_K X in Lambda for {True: 39} components (control: other ideals)
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB
+# watchdog: sage -python 23_conormal.py Dq_5 23_data/cells7/Dq_5_-2.json --first 40 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:16:11
+Dq_5 cell -2: T^*_K X in Lambda for {True: 40} components
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB
+# watchdog: sage -python 23_conormal.py Dq_5 23_data/cells7/Dq_5_-2.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:16:16
+Dq_5 cell -2: T^*_K X in Lambda for {True: 39} components (control: other ideals)
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB
+# watchdog: sage -python 23_conormal.py E6 23_data/cells7/E6_12.json --first 40 | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:16:21
+E6 cell 12: T^*_K X in Lambda for {True: 40} components
+# watchdog: exit 0 after 49 s, peak resident memory of the process tree 0.39 GB
+# watchdog: sage -python 23_conormal.py E6 23_data/cells7/E6_12.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:17:10
+E6 cell 12: T^*_K X in Lambda for {True: 39} components (control: other ideals)
+# watchdog: exit 0 after 44 s, peak resident memory of the process tree 0.41 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_246.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:18:06
+A_3_6 cell 246: T^*_K X in Lambda for {True: 38, False: 1} components (control: K cut by a coordinate hyperplane)
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_conormal.py Dspin_5 23_data/cells/Dspin_5_-+---.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:18:13
+Dspin_5 cell -+---: T^*_K X in Lambda for {True: 39} components (control: K cut by a coordinate hyperplane)
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.24 GB
+# watchdog: sage -python 23_conormal.py Dq_5 23_data/cells7/Dq_5_-2.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:18:21
+Dq_5 cell -2: T^*_K X in Lambda for {True: 39} components (control: K cut by a coordinate hyperplane)
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.24 GB
+# watchdog: sage -python 23_conormal.py E6 23_data/cells7/E6_12.json --first 40 --control | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:18:28
+E6 cell 12: T^*_K X in Lambda for {True: 36, False: 3} components (control: K cut by a coordinate hyperplane)
+# watchdog: exit 0 after 47 s, peak resident memory of the process tree 0.39 GB
+# watchdog: sage -python 23_conormal.py A_3_6 23_data/cells/A_3_6_246.json --first 40 --control-pairing | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:19:26
+A_3_6 cell 246: T^*_K X in Lambda for {True: 1, False: 39} components (control: scrambled duality)
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.21 GB
+# watchdog: sage -python 23_conormal.py Dspin_5 23_data/cells/Dspin_5_-+---.json --first 40 --control-pairing | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:19:30
+Dspin_5 cell -+---: T^*_K X in Lambda for {True: 1, False: 39} components (control: scrambled duality)
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.19 GB
+# watchdog: sage -python 23_conormal.py Dq_5 23_data/cells7/Dq_5_-2.json --first 40 --control-pairing | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:19:35
+Dq_5 cell -2: T^*_K X in Lambda for {True: 2, False: 38} components (control: scrambled duality)
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.19 GB
+# watchdog: sage -python 23_conormal.py E6 23_data/cells7/E6_12.json --first 40 --control-pairing | mem limit 1.5 GB | timeout 900 s | start 2026-11-30 06:19:39
+E6 cell 12: T^*_K X in Lambda for {True: 2, False: 38} components (control: scrambled duality)
+# watchdog: exit 0 after 45 s, peak resident memory of the process tree 0.40 GB

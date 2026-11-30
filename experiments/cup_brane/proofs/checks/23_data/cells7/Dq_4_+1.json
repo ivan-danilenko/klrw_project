@@ -1,0 +1,31 @@
+{
+"tag": "Dq_4_+1_cell_char32003",
+"N": 6,
+"anames": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+}
+],
+"unfinished": [],
+"errors": []
+}

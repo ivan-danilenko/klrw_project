@@ -1,0 +1,49 @@
+# watchdog: sage -python 23_ipcomp.py A_3_7 --only-cells 127,137,147,237,157,247,347,167,257,357,267 --out 23_data/ip_A_3_7_new.json | mem limit 1.5 GB | timeout 3000 s | start 2026-11-30 07:05:16
+A_3_7: 1846 components loaded from 35 cells; cells without data: []
+  200 components [5s]
+  400 components [15s]
+  600 components [26s]
+  800 components [40s]
+  1000 components [58s]
+  1200 components [103s]
+  1400 components [120s]
+  1600 components [140s]
+  1800 components [187s]
+stalk library: 2 factor classes (0 ambiguous)
+pass 2, reasons for unresolved components: {'bad points of 2 different classes without library stalk': 6, 'no chamber with the bad points fully attracting/repelling': 3}
+p_max = cell point: 1846 of 1846
+eta errors by message: {"ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))": 7, "ValueError('non-isolated fixed points on Y (proportional weights b2, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b3, b6) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((11, 8, (2, 2, 2, 3, 3), 'other'))": 3, "ValueError('non-isolated fixed points on Y (proportional weights b8, b9) at depth 2') at 23_etarec.py:296 ((11, 7, (2, 2, 2, 2, 2, 2), 'binomial'))": 4, "ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((10, 8, (2, 3, 3), 'other'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b2, b3) at depth 2') at 23_etarec.py:296 ((10, 8, (2, 3, 3), 'other'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b7, b8) at depth 2') at 23_etarec.py:296 ((11, 8, (2, 2, 2, 3, 3), 'other'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((11, 7, (2, 2, 2, 2, 2, 2), 'binomial'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b3, b9) at depth 2') at 23_etarec.py:296 ((11, 7, (2, 2, 2, 2, 2, 2), 'binomial'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b3, b4) at depth 2') at 23_etarec.py:296 ((10, 8, (2, 3, 3), 'other'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b3, b5) at depth 2') at 23_etarec.py:296 ((11, 8, (2, 2, 2, 3, 3), 'other'))": 1, "ValueError('non-isolated fixed points on Y (proportional weights b2, b5) at depth 2') at 23_etarec.py:296 ((11, 7, (2, 2, 2, 2, 2, 2), 'binomial'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b3, b6) at depth 2') at 23_etarec.py:296 ((11, 7, (2, 2, 2, 2, 2, 2), 'binomial'))": 2, "ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 9, (2, 2, 2, 3, 3), 'other'))": 1}
+distinct keys (fixed set, dim): 1846 of 1846
+pairs: smooth 11003; singular factor kinds (vars, dim, degrees, type): 
+   (10, 6, (2, 2, 2, 2, 2, 2, 2), 'binomial'): 12
+   (10, 6, (2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 72
+   (11, 6, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 52
+   (11, 6, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3), 'binomial'): 1
+   (12, 6, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 9
+   (4, 3, (2,), 'binomial'): 3863
+   (6, 4, (2, 2, 2), 'binomial'): 1225
+   (7, 5, (2, 2), 'binomial'): 60
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 292
+   (8, 5, (2, 2, 2, 2, 2, 2), 'binomial'): 150
+   (8, 5, (2, 2, 2, 2, 2, 3), 'binomial'): 1
+   (8, 7, (3,), 'other'): 30
+   (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'): 77
+   (9, 8, (3,), 'other'): 1
+   completed by palindromicity: 12
+   unresolved (several bad points): 9
+components with IP computed: 1837 of 1846; eta errors: 36
+   error comp 805 at 123: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 808 at 124: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 821 at 125: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1182 at 127: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1187 at 126: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1776 at 123: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1779 at 134: ValueError('non-isolated fixed points on Y (proportional weights b2, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1795 at 123: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1804 at 234: ValueError('non-isolated fixed points on Y (proportional weights b3, b6) at depth 2') at 23_etarec.py:296 ((12, 7, (2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 'binomial'))
+   error comp 1824 at 123: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:296 ((11, 8, (2, 2, 2, 3, 3), 'other'))
+terms by h (sum over components with IP): [0, 0, 0, 2, 24, 128, 334, 770, 1293, 2012, 2574, 3039, 3070, 3039, 2574, 2012, 1293, 770, 334, 128, 24, 2, 0, 0, 0]
+total summands: 23422
+distinct Ext polynomials: 34
+recursion nodes: {'toric': 5961, 'blowup': 72, 'Dprime': 30, 'det': 1} [219s]
+# watchdog: exit 0 after 223 s, peak resident memory of the process tree 0.34 GB

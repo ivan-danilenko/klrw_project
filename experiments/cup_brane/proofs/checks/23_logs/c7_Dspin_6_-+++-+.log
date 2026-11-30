@@ -1,0 +1,15 @@
+# watchdog: sage -python 23_cells7.py Dspin 6 -+++-+ --cell --char 32003 --split --workers 1 --task-timeout 600 --slicefib --json 23_data/cells7/Dspin_6_-+++-+.json --jsonl 23_data/cells7/Dspin_6_-+++-+.jsonl | mem limit 2.0 GB | timeout 2400 s | start 2026-11-30 07:11:54
+Dspin_6_-+++-+_cell_char32003: 6 base coordinates on the stratification (9 fixed to 0), 6 fibre, 16 equations, target dim 15, 16 minors
+support size 0: 1 tasks, 1 components so far (+1), unfinished 0  [1s, this size 0s]
+support size 1: 6 tasks, 7 components so far (+6), unfinished 0  [1s, this size 1s]
+support size 2: 15 tasks, 22 components so far (+15), unfinished 0  [3s, this size 2s]
+support size 3: 20 tasks, 42 components so far (+20), unfinished 0  [5s, this size 2s]
+support size 4: 15 tasks, 57 components so far (+15), unfinished 0  [7s, this size 2s]
+support size 5: 6 tasks, 63 components so far (+6), unfinished 0  [8s, this size 1s]
+support size 6: 1 tasks, 64 components so far (+1), unfinished 0  [8s, this size 0s]
+--slicefib: 64 components verified (T^*_K X in Lambda), 0 discarded
+Dspin_6_-+++-+_cell_char32003: 64 tasks; components with p_max = p: 64; unfinished tasks 0; errors 0
+by dim K (all): [1, 6, 15, 20, 15, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+by dim K (smooth at p): [1, 6, 15, 20, 15, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+total 14s
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.30 GB

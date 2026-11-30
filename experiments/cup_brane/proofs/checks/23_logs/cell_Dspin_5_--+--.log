@@ -1,0 +1,16 @@
+# watchdog: sage -python 23_gtstrat2.py Dspin 5 --+-- --cell --char 32003 --split --workers 4 --jsonl 23_data/cells/Dspin_5_--+--.jsonl --json 23_data/cells/Dspin_5_--+--.json | mem limit 8.0 GB | timeout 900 s | start 2026-11-30 04:50:16
+Dspin_5_--+--_cell_char32003: 8 base coordinates on the stratification (['a2_3', 'a2_4'] fixed to 0), 10 fibre, 18 equations, target dim 10
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 9 components so far (+8)  [0s, this size 0s]
+support size 2: 30 components so far (+21)  [1s, this size 0s]
+support size 3: 58 components so far (+28)  [2s, this size 1s]
+support size 4: 97 components so far (+39)  [3s, this size 2s]
+support size 5: 137 components so far (+40)  [6s, this size 2s]
+support size 6: 170 components so far (+33)  [8s, this size 2s]
+support size 7: 194 components so far (+24)  [11s, this size 3s]
+support size 8: 202 components so far (+8)  [17s, this size 6s]
+Dspin_5_--+--_cell_char32003: 256 support patterns; components of Lambda through p: 202
+by dim K (all): [1, 8, 21, 31, 49, 41, 38, 12, 1, 0, 0]
+by dim K (smooth at p): [1, 8, 21, 28, 36, 28, 21, 8, 1, 0, 0]
+total 17s
+# watchdog: exit 0 after 19 s, peak resident memory of the process tree 0.54 GB

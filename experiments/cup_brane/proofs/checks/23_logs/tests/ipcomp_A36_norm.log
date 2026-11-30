@@ -1,0 +1,4 @@
+# watchdog: sage -python 23_ipcomp.py A_3_6 --compare-gr36 | mem limit 1.5 GB | timeout 2400 s | start 2026-11-30 06:10:18
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+  200 components [4s]
+  400 components [15s]

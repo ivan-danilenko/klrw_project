@@ -1,0 +1,27 @@
+# watchdog: sage -python 23_ipcomp.py A_3_6 --first 40 | mem limit 1.5 GB | timeout 600 s | start 2026-11-30 05:25:31
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+p_max = cell point: 40 of 40
+distinct keys (fixed set, dim): 40 of 40
+pairs: smooth 98; singular factor kinds (vars, dim, degrees, type): 
+components with IP computed: 37 of 40; eta errors: 3
+   error comp 26 at 123: AttributeError('sage.rings.rational.Rational' object has no attribute 'nearby_rational')
+   error comp 38 at 123: AttributeError('sage.rings.rational.Rational' object has no attribute 'nearby_rational')
+   error comp 39 at 123: AttributeError('sage.rings.rational.Rational' object has no attribute 'nearby_rational')
+terms by h (sum over components with IP): [0, 0, 0, 0, 0, 0, 1, 14, 16, 24, 16, 14, 1, 0, 0, 0, 0, 0, 0]
+total summands: 86
+distinct Ext polynomials: 5
+recursion nodes: {} [1s]
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.17 GB
+# watchdog: sage -python 23_ipcomp.py A_3_6 --first 60 | mem limit 1.5 GB | timeout 600 s | start 2026-11-30 05:25:43
+A_3_6: 1120 components loaded from 20 cells; cells without data: []
+p_max = cell point: 60 of 60
+distinct keys (fixed set, dim): 60 of 60
+pairs: smooth 164; singular factor kinds (vars, dim, degrees, type): 
+   (4, 3, (2,), 'binomial'): 8
+   (6, 4, (2, 2, 2), 'binomial'): 1
+components with IP computed: 60 of 60; eta errors: 0
+terms by h (sum over components with IP): [0, 0, 0, 0, 0, 2, 11, 21, 40, 34, 40, 21, 11, 2, 0, 0, 0, 0, 0]
+total summands: 182
+distinct Ext polynomials: 8
+recursion nodes: {'blowup': 9, 'smooth': 38} [1s]
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB

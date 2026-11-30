@@ -1,0 +1,4 @@
+{"task": [[], null], "dt": 0.1, "comps": [{"support": [], "forest": 0, "dimK": 0, "smooth": true, "K": ["a0_1", "a0_2", "a0_3", "a0_4", "a1_2", "a1_3", "a1_4", "a2_3", "a2_4", "a3_4"], "minors_zero": null}]}
+{"task": [["a2_3"], null], "dt": 0.1, "comps": [{"support": ["a2_3"], "forest": 1, "dimK": 1, "smooth": true, "K": ["a0_1", "a0_2", "a0_3", "a0_4", "a1_2", "a1_3", "a1_4", "a2_4", "a3_4"], "minors_zero": null}]}
+{"task": [["a2_4"], null], "dt": 0.1, "comps": [{"support": ["a2_4"], "forest": 1, "dimK": 1, "smooth": true, "K": ["a0_1", "a0_2", "a0_3", "a0_4", "a1_2", "a1_3", "a1_4", "a2_3", "a3_4"], "minors_zero": null}]}
+{"task": [["a2_3", "a2_4"], null], "dt": 0.1, "comps": [{"support": ["a2_3", "a2_4"], "forest": 2, "dimK": 2, "smooth": true, "K": ["a0_1", "a0_2", "a0_3", "a0_4", "a1_2", "a1_3", "a1_4", "a3_4"], "minors_zero": null}]}

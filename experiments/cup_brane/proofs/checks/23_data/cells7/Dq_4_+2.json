@@ -1,0 +1,47 @@
+{
+"tag": "Dq_4_+2_cell_char32003",
+"N": 6,
+"anames": [
+"a1",
+"a3",
+"a4",
+"am4",
+"am3",
+"am1"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a1",
+"a3",
+"a4",
+"am4",
+"am3",
+"am1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a3",
+"a4",
+"am4",
+"am3",
+"am1"
+],
+"minors_zero": null
+}
+],
+"unfinished": [],
+"errors": []
+}

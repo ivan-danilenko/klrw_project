@@ -1,0 +1,34 @@
+# watchdog: sage -python 23_ipcomp.py Dspin_5 | mem limit 1.5 GB | timeout 1800 s | start 2026-11-30 05:49:15
+cell ---+- has 5 unfinished tasks
+Dspin_5: 997 components loaded from 15 cells; cells without data: ['----+']
+  200 components [5s]
+  400 components [20s]
+  600 components [39s]
+  800 components [67s]
+p_max = cell point: 997 of 997
+eta errors by message: {"ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:193 (9)": 16, "ValueError('non-isolated fixed points on Y (proportional weights b1, b3) at depth 2') at 23_etarec.py:193 (9)": 6, "ValueError('non-isolated fixed points on Y (proportional weights b2, b4) at depth 2') at 23_etarec.py:193 (9)": 3, "ValueError('non-isolated fixed points on Y (proportional weights b2, b5) at depth 2') at 23_etarec.py:193 (9)": 9, "ValueError('non-isolated fixed points on Y (proportional weights b1, b5) at depth 2') at 23_etarec.py:193 (9)": 6, "ValueError('non-isolated fixed points on Y (proportional weights b2, b6) at depth 2') at 23_etarec.py:193 (9)": 3, "ValueError('non-isolated fixed points on Y (proportional weights b2, b7) at depth 2') at 23_etarec.py:193 (9)": 3, "ValueError('non-isolated fixed points on Y (proportional weights b3, b6) at depth 2') at 23_etarec.py:193 (9)": 7, "ValueError('non-isolated fixed points on Y (proportional weights b5, b6) at depth 2') at 23_etarec.py:193 (9)": 9, "ValueError('non-isolated fixed points on Y (proportional weights b2, b3) at depth 2') at 23_etarec.py:193 (8)": 8, "ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:193 (8)": 41, "ValueError('non-isolated fixed points on Y (proportional weights b3, b5) at depth 2') at 23_etarec.py:193 (8)": 10, "ValueError('non-isolated fixed points on Y (proportional weights b5, b6) at depth 2') at 23_etarec.py:193 (8)": 25, "ValueError('non-isolated fixed points on Y (proportional weights b4, b6) at depth 2') at 23_etarec.py:193 (8)": 5, "ValueError('non-isolated fixed points on Y (proportional weights b3, b4) at depth 2') at 23_etarec.py:193 (8)": 13, "ValueError('non-isolated fixed points on Y (proportional weights b2, b3) at depth 2') at 23_etarec.py:193 (9)": 4, "ValueError('non-isolated fixed points on Y (proportional weights b6, b7) at depth 2') at 23_etarec.py:193 (8)": 6, "ValueError('non-isolated fixed points on Y (proportional weights b4, b7) at depth 2') at 23_etarec.py:193 (8)": 6, "ValueError('non-isolated fixed points on Y (proportional weights b5, b7) at depth 2') at 23_etarec.py:193 (8)": 23, "ValueError('non-isolated fixed points on Y (proportional weights b7, b8) at depth 2') at 23_etarec.py:193 (8)": 20, "ValueError('non-isolated fixed points on Y (proportional weights b3, b4) at depth 2') at 23_etarec.py:193 (9)": 6, "ValueError('non-isolated fixed points on Y (proportional weights b3, b5) at depth 2') at 23_etarec.py:193 (9)": 3, "ValueError('non-isolated fixed points on Y (proportional weights b1, b2) at depth 2') at 23_etarec.py:193 (9)": 8, "ValueError('non-isolated fixed points on Y (proportional weights b3, b7) at depth 2') at 23_etarec.py:193 (9)": 1, "ValueError('non-isolated fixed points on Y (proportional weights b4, b6) at depth 2') at 23_etarec.py:193 (9)": 4, "ValueError('non-isolated fixed points on Y (proportional weights b4, b7) at depth 2') at 23_etarec.py:193 (9)": 1, "ValueError('non-isolated fixed points on Y (proportional weights b5, b7) at depth 2') at 23_etarec.py:193 (9)": 6, "ValueError('non-isolated fixed points on Y (proportional weights b1, b3) at depth 2') at 23_etarec.py:193 (8)": 8, "ValueError('non-isolated fixed points on Y (proportional weights b5, b8) at depth 2') at 23_etarec.py:193 (8)": 8, "ValueError('non-isolated fixed points on Y (proportional weights b1, b4) at depth 2') at 23_etarec.py:193 (8)": 3, "ValueError('non-isolated fixed points on Y (proportional weights b3, b7) at depth 2') at 23_etarec.py:193 (8)": 2, "ValueError('non-isolated fixed points on Y (proportional weights b6, b8) at depth 2') at 23_etarec.py:193 (8)": 12, "ValueError('non-isolated fixed points on Y (proportional weights b3, b6) at depth 2') at 23_etarec.py:193 (8)": 2, "ValueError('non-isolated fixed points on Y (proportional weights b2, b5) at depth 2') at 23_etarec.py:193 (8)": 1, "ValueError('non-isolated fixed points on Y (proportional weights b2, b4) at depth 2') at 23_etarec.py:193 (8)": 1}
+distinct keys (fixed set, dim): 997 of 997
+pairs: smooth 4169; singular factor kinds (vars, dim, degrees, type): 
+   (10, 7, (2, 2, 2, 2, 2), 'other'): 5
+   (4, 3, (2,), 'binomial'): 1520
+   (6, 4, (2, 2, 2), 'binomial'): 294
+   (6, 5, (2,), 'other'): 158
+   (7, 5, (2, 2), 'binomial'): 48
+   (7, 5, (2, 2, 3), 'binomial'): 6
+   (8, 5, (2, 2, 2, 2, 2), 'binomial'): 67
+components with IP computed: 850 of 997; eta errors: 289
+   error comp 231 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:193 (9)
+   error comp 325 at +++--: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:193 (9)
+   error comp 327 at ++-+-: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:193 (9)
+   error comp 329 at ++--+: ValueError('non-isolated fixed points on Y (proportional weights b4, b5) at depth 2') at 23_etarec.py:193 (9)
+   error comp 434 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b1, b3) at depth 2') at 23_etarec.py:193 (9)
+   error comp 435 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b2, b4) at depth 2') at 23_etarec.py:193 (9)
+   error comp 437 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b2, b5) at depth 2') at 23_etarec.py:193 (9)
+   error comp 438 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b1, b5) at depth 2') at 23_etarec.py:193 (9)
+   error comp 439 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b2, b6) at depth 2') at 23_etarec.py:193 (9)
+   error comp 440 at +++++: ValueError('non-isolated fixed points on Y (proportional weights b2, b7) at depth 2') at 23_etarec.py:193 (9)
+terms by h (sum over components with IP): [0, 0, 3, 15, 41, 205, 308, 589, 704, 890, 786, 890, 704, 589, 308, 205, 41, 15, 3, 0, 0]
+total summands: 6296
+distinct Ext polynomials: 23
+recursion nodes: {'toric': 1935, 'blowup': 741, 'smooth': 1372} [131s]
+# watchdog: exit 0 after 137 s, peak resident memory of the process tree 0.28 GB

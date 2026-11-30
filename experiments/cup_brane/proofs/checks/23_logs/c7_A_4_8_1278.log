@@ -1,0 +1,17 @@
+# watchdog: sage -python 23_cells7.py A 4 8 1278 --cell --char 32003 --split --workers 1 --task-timeout 900 --slicefib --json 23_data/cells7/A_4_8_1278.json --jsonl 23_data/cells7/A_4_8_1278.jsonl | mem limit 2.0 GB | timeout 3600 s | start 2026-11-30 06:27:30
+A_4_8_1278_cell_char32003: 8 base coordinates on the stratification (8 fixed to 0), 8 fibre, 8 equations, target dim 16, 53 minors
+support size 0: 1 tasks, 1 components so far (+1), unfinished 0  [1s, this size 0s]
+support size 1: 8 tasks, 9 components so far (+8), unfinished 0  [1s, this size 1s]
+support size 2: 28 tasks, 25 components so far (+16), unfinished 0  [4s, this size 3s]
+support size 3: 56 tasks, 57 components so far (+32), unfinished 0  [10s, this size 5s]
+support size 4: 70 tasks, 95 components so far (+38), unfinished 0  [17s, this size 7s]
+support size 5: 56 tasks, 135 components so far (+40), unfinished 0  [25s, this size 8s]
+support size 6: 28 tasks, 169 components so far (+34), unfinished 0  [33s, this size 8s]
+support size 7: 8 tasks, 187 components so far (+18), unfinished 0  [37s, this size 4s]
+support size 8: 1 tasks, 200 components so far (+13), unfinished 0  [39s, this size 2s]
+--slicefib: 200 components verified (T^*_K X in Lambda), 0 discarded
+A_4_8_1278_cell_char32003: 256 tasks; components with p_max = p: 200; unfinished tasks 0; errors 0
+by dim K (all): [1, 8, 16, 38, 44, 49, 29, 14, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+by dim K (smooth at p): [1, 8, 16, 32, 32, 32, 16, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+total 42s
+# watchdog: exit 0 after 46 s, peak resident memory of the process tree 0.30 GB

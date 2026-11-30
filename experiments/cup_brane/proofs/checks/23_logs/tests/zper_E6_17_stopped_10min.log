@@ -1,0 +1,2 @@
+# watchdog: sage -python 23_cells7.py E6 17 --cell --char 32003 --split --workers 1 --task-timeout 900 --slicefib --zper --tasks 23_data/cells7/E6_17_hardtask.json --min-size 8 --max-size 8 | mem limit 2.0 GB | timeout 1000 s | start 2026-11-30 06:43:32
+E6_17_cell_char32003: 10 base coordinates on the stratification (6 fixed to 0), 10 fibre, 16 equations, target dim 16, 10 minors

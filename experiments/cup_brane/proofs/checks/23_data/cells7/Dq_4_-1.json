@@ -1,0 +1,905 @@
+{
+"tag": "Dq_4_-1_cell_char32003",
+"N": 6,
+"anames": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a2",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a4"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am2"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am3"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am4"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a4"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a3",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"am3"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a3",
+"a4",
+"am4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"am4"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a3",
+"a4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"am2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a4",
+"am4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"am4"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a4",
+"am2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"am4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a4",
+"am3"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"am4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am3",
+"am2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am4",
+"am2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am4",
+"am3"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"am4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"am4"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a4",
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a4",
+"am3"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a3",
+"am4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"am4",
+"am3"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a3",
+"a4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4",
+"am2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a2",
+"am4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"am4",
+"am2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a2",
+"a4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a4",
+"am3",
+"am2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"am4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"am4",
+"am3",
+"am2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a2",
+"a3",
+"a4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"am4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am3"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"am4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"am4",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a4",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"am4",
+"am3"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a4",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a3",
+"am4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a4",
+"am4",
+"am3"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a3",
+"a4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a2",
+"am4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4",
+"am4",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a2",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4",
+"am4",
+"am3"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": false,
+"K": [
+"a4*am4 + a3*am3",
+"a2",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a2",
+"a4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a2",
+"a3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a3*am3 + a2*am2",
+"am4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"am4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a4*am4 + a2*am2",
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a4*am4 + a3*am3",
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"am2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a3*am3 + a2*am2",
+"a4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"a4"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"a3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a4*am4 + a2*am2",
+"a3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"a2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a4*am4 + a3*am3",
+"a2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 6,
+"smooth": true,
+"K": [
+"0"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": false,
+"K": [
+"a4*am4 + a3*am3"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2",
+"a3",
+"a4",
+"am4",
+"am3",
+"am2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": false,
+"K": [
+"a4*am4 + a3*am3 + a2*am2"
+],
+"minors_zero": null
+}
+],
+"unfinished": [],
+"errors": []
+}
