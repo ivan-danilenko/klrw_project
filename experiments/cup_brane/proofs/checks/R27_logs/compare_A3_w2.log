@@ -1,0 +1,7 @@
+A3_w2: 34 canonical basis elements; multiset of E_k = multiset of 21's Ext polynomials (34 types): True
+  21's labels: whole-state labels with m_s a single canonical basis element: 28 / 28; summand labels resolved uniquely: 6 / 6; assignment injective: True; E_k = 21's Ext type by type: 34 / 34; failures []
+  (23's characters compared after removing the grading offsets 23 recorded for 0 simples)
+  23's characters (34 simples, 180 states with non-zero character; my expansion covers 180 states): matched by the full character with v = q^1: 34 / 34 (other orientation: 34); injective: True
+  E_k = Ext polynomial attached to the matched simple (t^codim IP(t^2), = 21's KLRW Ext): 34 / 34
+  the matched b_k occurs in m_s for s = 21's representative state of the type: 34 / 34
+  (representative state, Ext) pairs: 23's labelled simples = 21's types as multisets: True

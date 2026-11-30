@@ -1,0 +1,6 @@
+A4_w2: 143 canonical basis elements; multiset of E_k = multiset of 21's Ext polynomials (143 types): True
+  (23's characters compared after removing the grading offsets 23 recorded for 2 simples)
+  23's characters (143 simples, 5040 states with non-zero character; my expansion covers 5040 states): matched by the full character with v = q^1: 143 / 143 (other orientation: 143); injective: True
+  E_k = Ext polynomial attached to the matched simple (t^codim IP(t^2), = 21's KLRW Ext): 143 / 143
+  the matched b_k occurs in m_s for s = 21's representative state of the type: 143 / 143
+  (representative state, Ext) pairs: 23's labelled simples = 21's types as multisets: True

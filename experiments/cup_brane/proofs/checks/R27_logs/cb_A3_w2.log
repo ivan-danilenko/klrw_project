@@ -1,0 +1,14 @@
+case A3_w2: dim V = 6, N = 4, nu = (1, 2, 1)
+B(infinity) for all beta <= nu: {(0, 0, 1): 1, (0, 1, 0): 1, (1, 0, 0): 1, (0, 1, 1): 2, (0, 2, 0): 1, (1, 0, 1): 1, (1, 1, 0): 2, (0, 2, 1): 2, (1, 1, 1): 4, (1, 2, 0): 2, (1, 2, 1): 5} (0.0 s)
+dim VV_0 = 34 (sum of Kostant partition numbers 34)
+Psi matrix built (0.2 s)
+checks on Psi: entries Laurent (non-Laurent 0); unitriangular w.r.t. (ht beta, height in V*): True / True; Psi^2 = 1: True
+canonical basis: 34 elements; anti-symmetry violations 0; Psi(b_k) = b_k for all k: True (0.3 s)
+invariant vector normalised at v_{w0 omega} (x) v'_{omega*}: coefficient of P_lambda = (-q)^{ht(lambda - w0 omega)} with q = v^-1 for every lambda: True
+E_k(t) := coefficient of b_k in [L] at v = -1/t: non-polynomial or negative: 0; zero: 0; terms by h [1, 6, 10, 24, 18, 24, 10, 6, 1], total 100
+palindromic about t^N type by type: True
+pure tensors P_lambda: coefficients d_{lambda,k}(t) non-polynomial or negative: 0; E_k = sum_lambda t^{ht(lambda - w0 omega)} d_{lambda,k}: True
+states: 180; Psi(m_s) = m_s violated at 0 of the first 180; m_s non-Laurent in B: 0; tight (m_s in B): 132 states in 34 classes (0.8 s)
+Psi(F_i z) = F_i Psi(z) on states ending with a black strand (first 30 states): failures 0
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R27_logs/cb_A3_w2.json (0.8 s)
+timeout 900 sage -python R27_cb.py A3_w2  2.97s user 0.34s system 95% cpu 3.454 total
