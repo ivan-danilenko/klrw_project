@@ -1,0 +1,57 @@
+# watchdog: sage -python 24_selfdual.py | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 01:41:29
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1019, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8808)
+  File "sage/misc/weak_dict.pyx", line 709, in sage.misc.weak_dict.WeakValueDictionary.__getitem__ (build/cythonized/sage/misc/weak_dict.c:5777)
+KeyError: ((<class 'klrw.klrw_braid.KLRWbraid_set.element_class'>, <klrw.klrw_braid.KLRWbraid_set object at 0x70404448c0>, (W2, V2, V3, V2, W2, V1), (4, 5, 2, 3, 2)), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/24_selfdual.py", line 270, in <module>
+    d = build_dual()
+        ^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/24_selfdual.py", line 107, in build_dual
+    if M.add(star(star(x)), x, -1):
+                  ^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/24_selfdual.py", line 65, in star
+    y = star_key(b, de)
+        ^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/24_selfdual.py", line 56, in star_key
+    rb = K.KLRWBraid._element_constructor_(s, tuple(reversed(tuple(b.word()))))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 317, in _element_constructor_
+    return self.element_class(self, state, word)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 321, in sage.misc.classcall_metaclass.ClasscallMetaclass.__call__ (build/cythonized/sage/misc/classcall_metaclass.c:3209)
+  File "sage/misc/cachefunc.pyx", line 1024, in sage.misc.cachefunc.CachedFunction.__call__ (build/cythonized/sage/misc/cachefunc.c:8936)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 1113, in __classcall__
+    return super().__classcall__(cls, *args, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/site-packages/sage/structure/unique_representation.py", line 597, in __classcall__
+    instance = typecall(cls, *args, **options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/classcall_metaclass.pyx", line 472, in sage.misc.classcall_metaclass.typecall (build/cythonized/sage/misc/classcall_metaclass.c:3663)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 46, in __init__
+    self.parent().check_minimality(self)
+  File "/Users/marco/Documents/-research/klrw_project/klrw/klrw_braid.py", line 569, in check_minimality
+    raise ValueError("Braid {} is not minimal".format(element))
+ValueError: Braid KLRWbraid_data(state_=(W2, V2, V3, V2, W2, V1), word_=(4, 5, 2, 3, 2)) is not minimal
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 24_selfdual.py | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 01:44:26
+[    0.2s] (i) ** = id on all 438 components and 100 idempotents: True (bad 0)
+[    1.1s] (i) *(xy) = *(y)*(x) on all 1886 composable pairs of components: True (bad 0)
+[    1.2s] dual complex written to /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/24_logs/selfdual_dual_A3_w2.json
+[    1.2s] 180 states; dual summands by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}
+[    1.4s]   state 0/180 built (0s)
+[    9.2s]   state 30/180 built (8s)
+[   16.2s]   state 60/180 built (15s)
+[   23.0s]   state 90/180 built (22s)
+[   29.5s]   state 120/180 built (28s)
+[   35.7s]   state 150/180 built (35s)
+[   42.2s] Singular script written (9545 lines, 9.9 MB); running
+[   49.1s] states processed by Singular: 180 of 180
+[   49.1s] (ii) d^2 = 0 for the dual complex at every state: True (bad 0)
+[   49.1s] (iii) dual complex exact in every homological degree h >= 1 at every state: True (non-exact states 0) []
+[   49.1s] (iv) H_0 of the dual complex non-zero at: {('W2 2 1 3 2 W2', 1): 1, ('W2 2 3 1 2 W2', 1): 1} (all other states: H_0 = 0)
+[   49.1s] negative control (H_7 without Phi_8) non-zero at 180 of 180 states
+# watchdog: exit 0 after 57 s, peak resident memory of the process tree 0.62 GB

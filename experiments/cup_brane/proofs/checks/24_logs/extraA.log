@@ -1,0 +1,17 @@
+n = 4: model components 34 (pred 34 OK); <= 1 big class 33 (pred C = 33 OK); extra 1
+    extra: loops [] classes 12|34  dim K = 2  codim = 2
+n = 5: model components 143 (pred 143 OK); <= 1 big class 131 (pred C = 131 OK); extra 12
+    extra: loops [] classes 12|345  dim K = 3  codim = 3
+    extra: loops [] classes 123|45  dim K = 3  codim = 3
+    extra: loops [] classes 1|23|45  dim K = 4  codim = 2
+    extra: loops [] classes 12|3|45  dim K = 4  codim = 2
+    extra: loops [] classes 13|2|45  dim K = 4  codim = 2
+    extra: loops [] classes 12|34|5  dim K = 4  codim = 2
+    extra: loops [] classes 12|35|4  dim K = 4  codim = 2
+    extra: loops [1] classes 23|45  dim K = 2  codim = 4
+    extra: loops [2] classes 13|45  dim K = 2  codim = 4
+    extra: loops [3] classes 12|45  dim K = 2  codim = 4
+    extra: loops [4] classes 12|35  dim K = 2  codim = 4
+    extra: loops [5] classes 12|34  dim K = 2  codim = 4
+n = 6: model components 561 (pred 561 OK); <= 1 big class 473 (pred C = 473 OK); extra 88
+n = 7: model components 2122 (pred 2122 OK); <= 1 big class 1611 (pred C = None ); extra 511
