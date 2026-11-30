@@ -1,0 +1,9 @@
+# watchdog: sage -python R23_local.py D4_w1 R23_data/zf_D_4.json --dualall 23_data/dualall_D4_w1.json | mem limit 6.0 GB | timeout 2400 s | start 2026-11-29 17:49:39
+D4_w1: components 124, IP by {'KL': 113, 'small': 9, 'BB': 2}
+sum_p a_K(p) = dim IH(K) for all components: True
+(1) 23's Lemma 4.2 formula = referee IP for 124 of 124 components
+types 124, matched bijectively (E_all, Ext): 124, distinct components 124
+(2) n_T(p) (signed envelope counts) = a_K(p) (local IH) at every p: 124 of 124 types
+(3a) Koszul block totals (author's dualall) = sum_p a_T(p)a_c(p): 15376 of 15376 pairs; = sum_p n_T(p)n_c(p): 15376; dim B^! = 38450
+(3b) arrows: computed (author's dualall) 474 pairs (948 arrows, 0 non-symmetric); referee's mu-prediction 474 pairs; equal: True
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.34 GB

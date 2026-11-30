@@ -1,0 +1,151 @@
+[
+{
+"dimK": 1,
+"fixed": [
+"1",
+"3"
+],
+"charts": [
+"1",
+"3"
+],
+"dim_comp": [
+2,
+2
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p2"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"1"
+],
+"charts": [
+"1"
+],
+"dim_comp": [
+2
+],
+"conormal": [
+true
+],
+"ideal": [
+"p2",
+"p3"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"1",
+"2"
+],
+"charts": [
+"1",
+"2"
+],
+"dim_comp": [
+2,
+2
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"1",
+"2",
+"3"
+],
+"charts": [
+"1",
+"2",
+"3"
+],
+"dim_comp": [
+2,
+2,
+2
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"0"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"2",
+"3"
+],
+"charts": [
+"2",
+"3"
+],
+"dim_comp": [
+2,
+2
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p1"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"2"
+],
+"charts": [
+"2"
+],
+"dim_comp": [
+2
+],
+"conormal": [
+true
+],
+"ideal": [
+"p1",
+"p3"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"3"
+],
+"charts": [
+"3"
+],
+"dim_comp": [
+2
+],
+"conormal": [
+true
+],
+"ideal": [
+"p1",
+"p2"
+]
+}
+]

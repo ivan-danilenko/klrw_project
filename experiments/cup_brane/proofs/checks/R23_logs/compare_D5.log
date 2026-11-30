@@ -1,0 +1,4 @@
+D n=5: referee zero fibre 449 components, model (re-implemented from the text) 449
+  (fixed set, dim) multisets equal: True
+  author's zero-fibre JSON: 449 components; (fixed set, dim) multiset equal to referee's: True
+  all components conormal (referee check): True

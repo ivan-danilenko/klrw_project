@@ -1,0 +1,62 @@
+model types NOT separated by (fixed set, Ext): 1 keys [('+1 +2 +3 +4 +5 -1 -2 -3 -4 -5', ((1, 1), (3, 2), (5, 3), (7, 4), (9, 4), (11, 3), (13, 2), (15, 1)), 2, [[[1, 2, 3], [4, 5]], [[1, 2], [3, 4, 5]]])]
+brane_D5_w1.json.gz: 449 probe types (footprints) from ['r6_missing_D5_w1_s23.json']; 0 non-linear
+model: 449 types, 2854 summands
+data types with (E, Ext) a model type: 449 of 449; two data types on one model type: 1
+data types NOT in the model: 0
+model types not in the data: 0
+data total summands: 2854
+types new relative to cert_D5_w1_s23.json: 22; of them model types: 22
+    new: E +1 +4 +5 -1 -2 -3 -4 Ext ((3, 1), (5, 2), (7, 2), (9, 2), (11, 2), (13, 1))  model: True
+    new: E +1 +5 -1 -2 -3 -4 -5 Ext ((3, 1), (5, 2), (7, 2), (9, 2), (11, 2), (13, 1))  model: True
+    new: E +1 +2 +3 +4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +2 +3 +5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +2 +3 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +2 +3 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +5 -2 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 -2 -3 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 -2 -3 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 -2 -4 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +5 -1 -2 -3 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +5 -1 -2 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -3 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -3 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -4 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +5 -2 -3 Ext ((6, 1), (8, 1), (10, 1))  model: True
+    new: E +5 -2 -4 Ext ((6, 1), (8, 1), (10, 1))  model: True
+    new: E -1 -2 -3 Ext ((6, 1), (8, 1), (10, 1))  model: True
+    new: E -2 -3 -4 Ext ((6, 1), (8, 1), (10, 1))  model: True
+    new: E -2 -3 -5 Ext ((6, 1), (8, 1), (10, 1))  model: True
+    new: E -2 -4 -5 Ext ((6, 1), (8, 1), (10, 1))  model: True
+    new: E -2 -3 Ext ((7, 1), (9, 1))  model: True
+zero fibre zf_D_5.json: 449 components; (fixed, dim) multiset = model: True
+===
+model types NOT separated by (fixed set, Ext): 1 keys [('+1 +2 +3 +4 +5 -1 -2 -3 -4 -5', ((1, 1), (3, 2), (5, 3), (7, 4), (9, 4), (11, 3), (13, 2), (15, 1)), 2, [[[1, 2, 3], [4, 5]], [[1, 2], [3, 4, 5]]])]
+brane_D5_w1.json.gz: 443 probe types (footprints) from ['cert_D5_w1_s23.json', 'probe23_D5_w1.json']; 0 non-linear
+model: 449 types, 2854 summands
+data types with (E, Ext) a model type: 443 of 443; two data types on one model type: 1
+data types NOT in the model: 0
+model types not in the data: 6
+    E +5 -2 -3 Ext ((6, 1), (8, 1), (10, 1))
+    E +5 -2 -4 Ext ((6, 1), (8, 1), (10, 1))
+    E -2 -3 -4 Ext ((6, 1), (8, 1), (10, 1))
+    E -2 -3 -5 Ext ((6, 1), (8, 1), (10, 1))
+    E -2 -4 -5 Ext ((6, 1), (8, 1), (10, 1))
+    E -2 -3 Ext ((7, 1), (9, 1))
+data total summands: 2837
+types new relative to cert_D5_w1_s23.json: 16; of them model types: 16
+    new: E +1 +4 +5 -1 -2 -3 -4 Ext ((3, 1), (5, 2), (7, 2), (9, 2), (11, 2), (13, 1))  model: True
+    new: E +1 +5 -1 -2 -3 -4 -5 Ext ((3, 1), (5, 2), (7, 2), (9, 2), (11, 2), (13, 1))  model: True
+    new: E +1 +2 +3 +4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +2 +3 +5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +2 +3 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +2 +3 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 +5 -2 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 -2 -3 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 -2 -3 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +1 -2 -4 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +5 -1 -2 -3 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E +5 -1 -2 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -3 -4 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -3 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -4 -5 Ext ((5, 1), (7, 1), (9, 1), (11, 1))  model: True
+    new: E -1 -2 -3 Ext ((6, 1), (8, 1), (10, 1))  model: True

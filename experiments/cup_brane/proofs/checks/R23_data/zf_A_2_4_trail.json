@@ -1,0 +1,938 @@
+[
+{
+"dimK": 1,
+"fixed": [
+"12",
+"24"
+],
+"charts": [
+"12",
+"24"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p13",
+"p14",
+"p23",
+"p34"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"12",
+"23",
+"24"
+],
+"charts": [
+"12",
+"23",
+"24"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p13",
+"p14",
+"p34"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"12",
+"13",
+"23",
+"24",
+"34"
+],
+"charts": [
+"12",
+"13",
+"23",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p13*p24 - p12*p34",
+"p14"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"12",
+"14",
+"24"
+],
+"charts": [
+"12",
+"14",
+"24"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p13",
+"p23",
+"p34"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"12",
+"13",
+"14",
+"24",
+"34"
+],
+"charts": [
+"12",
+"13",
+"14",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p13*p24 - p12*p34",
+"p23"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"12",
+"14",
+"23",
+"24",
+"34"
+],
+"charts": [
+"12",
+"14",
+"23",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p13",
+"p14*p23 + p12*p34"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"12",
+"13",
+"14",
+"23",
+"24",
+"34"
+],
+"charts": [
+"12",
+"13",
+"14",
+"23",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p14*p23 - p13*p24 + p12*p34"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"12"
+],
+"charts": [
+"12"
+],
+"dim_comp": [
+4
+],
+"conormal": [
+true
+],
+"ideal": [
+"p13",
+"p14",
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"12",
+"13"
+],
+"charts": [
+"12",
+"13"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p14",
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"12",
+"23"
+],
+"charts": [
+"12",
+"23"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p13",
+"p14",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"12",
+"13",
+"23"
+],
+"charts": [
+"12",
+"13",
+"23"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p14",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"12",
+"14"
+],
+"charts": [
+"12",
+"14"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p13",
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"12",
+"13",
+"14"
+],
+"charts": [
+"12",
+"13",
+"14"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"12",
+"13",
+"14",
+"23",
+"34"
+],
+"charts": [
+"12",
+"13",
+"14",
+"23",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p14*p23 + p12*p34",
+"p24"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"12",
+"13",
+"14",
+"23",
+"24"
+],
+"charts": [
+"12",
+"13",
+"14",
+"23",
+"24"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p14*p23 - p13*p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"13",
+"14"
+],
+"charts": [
+"13",
+"14"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"13",
+"14",
+"23",
+"24"
+],
+"charts": [
+"13",
+"14",
+"23",
+"24"
+],
+"dim_comp": [
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p12",
+"p14*p23 - p13*p24",
+"p34"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"13"
+],
+"charts": [
+"13"
+],
+"dim_comp": [
+4
+],
+"conormal": [
+true
+],
+"ideal": [
+"p12",
+"p14",
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"13",
+"23"
+],
+"charts": [
+"13",
+"23"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p14",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"13",
+"14",
+"34"
+],
+"charts": [
+"13",
+"14",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p12",
+"p23",
+"p24"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"13",
+"14",
+"23",
+"24",
+"34"
+],
+"charts": [
+"13",
+"14",
+"23",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"p12",
+"p14*p23 - p13*p24"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"13",
+"34"
+],
+"charts": [
+"13",
+"34"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p14",
+"p23",
+"p24"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"13",
+"23",
+"34"
+],
+"charts": [
+"13",
+"23",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p12",
+"p14",
+"p24"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"14"
+],
+"charts": [
+"14"
+],
+"dim_comp": [
+4
+],
+"conormal": [
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p23",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"14",
+"24"
+],
+"charts": [
+"14",
+"24"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p23",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"14",
+"34"
+],
+"charts": [
+"14",
+"34"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p23",
+"p24"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"14",
+"24",
+"34"
+],
+"charts": [
+"14",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p23"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"23"
+],
+"charts": [
+"23"
+],
+"dim_comp": [
+4
+],
+"conormal": [
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14",
+"p24",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"23",
+"24"
+],
+"charts": [
+"23",
+"24"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"23",
+"34"
+],
+"charts": [
+"23",
+"34"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14",
+"p24"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"23",
+"24",
+"34"
+],
+"charts": [
+"23",
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4,
+4
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"24"
+],
+"charts": [
+"24"
+],
+"dim_comp": [
+4
+],
+"conormal": [
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14",
+"p23",
+"p34"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"24",
+"34"
+],
+"charts": [
+"24",
+"34"
+],
+"dim_comp": [
+4,
+4
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14",
+"p23"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"34"
+],
+"charts": [
+"34"
+],
+"dim_comp": [
+4
+],
+"conormal": [
+true
+],
+"ideal": [
+"p12",
+"p13",
+"p14",
+"p23",
+"p24"
+]
+}
+]

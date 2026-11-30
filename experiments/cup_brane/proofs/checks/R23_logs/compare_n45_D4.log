@@ -1,0 +1,22 @@
+A n=4: referee zero fibre 34 components, model (re-implemented from the text) 34
+  (fixed set, dim) multisets equal: True
+  author's zero-fibre JSON: 34 components; (fixed set, dim) multiset equal to referee's: True
+  all components conormal (referee check): True
+A n=5: referee zero fibre 143 components, model (re-implemented from the text) 143
+  (fixed set, dim) multisets equal: True
+  author's zero-fibre JSON: 143 components; (fixed set, dim) multiset equal to referee's: True
+  all components conormal (referee check): True
+D n=4: referee zero fibre 124 components, model (re-implemented from the text) 124
+  (fixed set, dim) multisets equal: True
+  author's zero-fibre JSON: 124 components; (fixed set, dim) multiset equal to referee's: True
+  all components conormal (referee check): True
+34 vs 34 components; identical sets of ideals: True (common 34)
+34 vs 34 components; (fixed set, dim) multisets equal after relabelling [4, 3, 2, 1]: True
+   without relabelling equal: True; components with the same fixed set in both: 34
+34 vs 34 components; (fixed set, dim) multisets equal after relabelling [1, 3, 2, 4]: True
+   without relabelling equal: False; components with the same fixed set in both: 33
+124 vs 124 components; identical sets of ideals: True (common 124)
+124 vs 124 components; identical sets of ideals: True (common 124)
+124 vs 124 components; identical sets of ideals: False (common 114)
+124 vs 124 components; identical sets of ideals: True (common 124)
+143 vs 143 components; identical sets of ideals: True (common 143)

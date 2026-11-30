@@ -1,0 +1,4097 @@
+[
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y3*ym3 + y2*ym2",
+"ym1"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4*ym4 + y3*ym3",
+"ym1"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"-4",
+"-2"
+],
+"charts": [
+"+1",
+"-4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym3"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y2*ym2 + y1*ym1",
+"ym3"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4*ym4 + y1*ym1",
+"ym3"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2*ym2 + y1*ym1",
+"y4",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+3",
+"-4",
+"-2"
+],
+"charts": [
+"+1",
+"+3",
+"-4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4",
+"ym1",
+"ym3"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2*ym2 + y1*ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+3",
+"+4",
+"-2"
+],
+"charts": [
+"+1",
+"+3",
+"+4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+4",
+"-2"
+],
+"charts": [
+"+1",
+"+4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+1",
+"-2"
+],
+"charts": [
+"+1",
+"-2"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3*ym3 + y2*ym2 + y1*ym1",
+"y4"
+]
+},
+{
+"dimK": 6,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y3*ym3 + y2*ym2 + y1*ym1"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4*ym4 + y3*ym3 + y1*ym1"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4*ym4 + y1*ym1"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"y4*ym4 + y2*ym2 + y1*ym1"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2*ym2 + y1*ym1",
+"y3",
+"y4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+3",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+3",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3*ym3 + y1*ym1",
+"y4"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3*ym3 + y2*ym2 + y1*ym1",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2*ym2 + y1*ym1",
+"y3",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"+4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"ym1",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+3",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+3",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3*ym3 + y1*ym1",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3*ym3 + y2*ym2",
+"ym1",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+2",
+"+4"
+],
+"charts": [
+"+1",
+"+2",
+"+4"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+1",
+"+4"
+],
+"charts": [
+"+1",
+"+4"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+2",
+"+4",
+"-3"
+],
+"charts": [
+"+1",
+"+2",
+"+4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+4",
+"-3"
+],
+"charts": [
+"+1",
+"+4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+3",
+"+4"
+],
+"charts": [
+"+1",
+"+3",
+"+4"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y3*ym3 + y1*ym1",
+"ym2"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"y4*ym4 + y1*ym1",
+"ym2"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-3",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3*ym3 + y1*ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y1*ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3*ym3 + y2*ym2",
+"y4",
+"ym1"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+2",
+"-4"
+],
+"charts": [
+"+1",
+"+2",
+"-4"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+1",
+"-4"
+],
+"charts": [
+"+1",
+"-4"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+2",
+"-4",
+"-3"
+],
+"charts": [
+"+1",
+"+2",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"y4",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"-4",
+"-3"
+],
+"charts": [
+"+1",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"-4"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"-4"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+3",
+"-4"
+],
+"charts": [
+"+1",
+"+3",
+"-4"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3*ym3 + y1*ym1",
+"y4",
+"ym2"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"+1"
+],
+"charts": [
+"+1"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y3*ym3",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+1",
+"+2"
+],
+"charts": [
+"+1",
+"+2"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+2",
+"-3"
+],
+"charts": [
+"+1",
+"+2",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+1",
+"-3"
+],
+"charts": [
+"+1",
+"-3"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"charts": [
+"+1",
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4*ym4 + y3*ym3",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"+2",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y3",
+"y4*ym4 + y2*ym2",
+"ym1"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"-3",
+"-2"
+],
+"charts": [
+"+1",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym4"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y2*ym2 + y1*ym1",
+"y4*ym4 + y3*ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+2",
+"+3"
+],
+"charts": [
+"+1",
+"+2",
+"+3"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+1",
+"+3"
+],
+"charts": [
+"+1",
+"+3"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y2",
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+1",
+"+3",
+"-2"
+],
+"charts": [
+"+1",
+"+3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y2",
+"y4",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-2"
+],
+"charts": [
+"+1",
+"+2",
+"+3",
+"+4",
+"-4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y4*ym4 + y2*ym2",
+"ym1",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-2"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4*ym4 + y2*ym2",
+"ym1",
+"ym3"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+2",
+"-4"
+],
+"charts": [
+"+2",
+"-4"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"+3",
+"-4"
+],
+"charts": [
+"+2",
+"+3",
+"-4"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+2",
+"+4"
+],
+"charts": [
+"+2",
+"+4"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"+3",
+"+4"
+],
+"charts": [
+"+2",
+"+3",
+"+4"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"+2"
+],
+"charts": [
+"+2"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+2",
+"+3"
+],
+"charts": [
+"+2",
+"+3"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4*ym4 + y3*ym3",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"+4",
+"-3"
+],
+"charts": [
+"+2",
+"+4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+2",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4*ym4 + y2*ym2",
+"ym1"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4*ym4 + y3*ym3 + y2*ym2",
+"ym1"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-3",
+"-2"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3*ym3 + y2*ym2",
+"ym1",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"-4",
+"-3"
+],
+"charts": [
+"+2",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+3",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+2",
+"+3",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3*ym3 + y2*ym2",
+"y4",
+"ym1"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-2",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4*ym4 + y2*ym2",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+3",
+"-4",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"-4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"-4",
+"-1"
+],
+"charts": [
+"+2",
+"-4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"+4",
+"-1"
+],
+"charts": [
+"+2",
+"+4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+2",
+"-1"
+],
+"charts": [
+"+2",
+"-1"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"+3",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4*ym4 + y3*ym3",
+"ym2"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"+4",
+"-3",
+"-1"
+],
+"charts": [
+"+2",
+"+4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+2",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+2",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4*ym4 + y2*ym2"
+]
+},
+{
+"dimK": 5,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y4*ym4 + y3*ym3 + y2*ym2"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+2",
+"+3",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3*ym3 + y2*ym2",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+2",
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"+2",
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym2"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+2",
+"+3",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+2",
+"+3",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3*ym3 + y2*ym2",
+"y4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+2",
+"-3"
+],
+"charts": [
+"+2",
+"-3"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+2",
+"-3",
+"-1"
+],
+"charts": [
+"+2",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y3",
+"y4",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+3",
+"-4"
+],
+"charts": [
+"+3",
+"-4"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"charts": [
+"+3",
+"+4",
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4*ym4 + y3*ym3",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"+3"
+],
+"charts": [
+"+3"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+3",
+"+4"
+],
+"charts": [
+"+3",
+"+4"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+3",
+"-4",
+"-2"
+],
+"charts": [
+"+3",
+"-4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym1",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"+3",
+"+4",
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4*ym4 + y3*ym3",
+"ym1"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+3",
+"-2"
+],
+"charts": [
+"+3",
+"-2"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+3",
+"+4",
+"-2"
+],
+"charts": [
+"+3",
+"+4",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+3",
+"-1"
+],
+"charts": [
+"+3",
+"-1"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+3",
+"-2",
+"-1"
+],
+"charts": [
+"+3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+3",
+"-4",
+"-2",
+"-1"
+],
+"charts": [
+"+3",
+"-4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym3"
+]
+},
+{
+"dimK": 4,
+"fixed": [
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+3",
+"+4",
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4*ym4 + y3*ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+3",
+"+4",
+"-2",
+"-1"
+],
+"charts": [
+"+3",
+"+4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+3",
+"-4",
+"-1"
+],
+"charts": [
+"+3",
+"-4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+3",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"+3",
+"+4",
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y4*ym4 + y3*ym3",
+"ym2"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+3",
+"+4",
+"-1"
+],
+"charts": [
+"+3",
+"+4",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+4",
+"-3"
+],
+"charts": [
+"+4",
+"-3"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"+4"
+],
+"charts": [
+"+4"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym1",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+4",
+"-3",
+"-2"
+],
+"charts": [
+"+4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym1",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+4",
+"-2"
+],
+"charts": [
+"+4",
+"-2"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"+4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+4",
+"-2",
+"-1"
+],
+"charts": [
+"+4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"+4",
+"-1"
+],
+"charts": [
+"+4",
+"-1"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym2",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"+4",
+"-3",
+"-1"
+],
+"charts": [
+"+4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"-4",
+"-2"
+],
+"charts": [
+"-4",
+"-2"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"-4",
+"-3",
+"-2"
+],
+"charts": [
+"-4",
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"-4"
+],
+"charts": [
+"-4"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"-4",
+"-3"
+],
+"charts": [
+"-4",
+"-3"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"-4",
+"-1"
+],
+"charts": [
+"-4",
+"-1"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym2",
+"ym3"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"-4",
+"-2",
+"-1"
+],
+"charts": [
+"-4",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym3"
+]
+},
+{
+"dimK": 3,
+"fixed": [
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"-4",
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"-4",
+"-3",
+"-1"
+],
+"charts": [
+"-4",
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym2"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"-3",
+"-2"
+],
+"charts": [
+"-3",
+"-2"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym4"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"-3"
+],
+"charts": [
+"-3"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"-3",
+"-1"
+],
+"charts": [
+"-3",
+"-1"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym2",
+"ym4"
+]
+},
+{
+"dimK": 2,
+"fixed": [
+"-3",
+"-2",
+"-1"
+],
+"charts": [
+"-3",
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6,
+6
+],
+"conormal": [
+true,
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym4"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"-2"
+],
+"charts": [
+"-2"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym1",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 1,
+"fixed": [
+"-2",
+"-1"
+],
+"charts": [
+"-2",
+"-1"
+],
+"dim_comp": [
+6,
+6
+],
+"conormal": [
+true,
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym3",
+"ym4"
+]
+},
+{
+"dimK": 0,
+"fixed": [
+"-1"
+],
+"charts": [
+"-1"
+],
+"dim_comp": [
+6
+],
+"conormal": [
+true
+],
+"ideal": [
+"y1",
+"y2",
+"y3",
+"y4",
+"ym2",
+"ym3",
+"ym4"
+]
+}
+]

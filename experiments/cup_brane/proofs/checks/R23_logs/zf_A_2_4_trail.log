@@ -1,0 +1,52 @@
+# watchdog: sage -python R23_zerofibre.py A 2 4 --chain trail --json R23_data/zf_A_2_4_trail.json | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 17:25:31
+chart 12: 15 minimal primes; distinct components so far 15
+chart 13: 16 minimal primes; distinct components so far 23
+chart 14: 16 minimal primes; distinct components so far 27
+chart 23: 16 minimal primes; distinct components so far 31
+chart 24: 16 minimal primes; distinct components so far 33
+chart 34: 15 minimal primes; distinct components so far 34
+Gr(2,4) chain trail, alg char: 34 components (94 chart primes), 1.7 s
+all chart pieces of dimension N = dim X = 4 (Lagrangian dimension): True
+every chart piece is the conormal of its projection: True
+distinct fixed-point sets: 34 (max multiplicity 1)
+  dim K 0, #fixed 1 : 6
+  dim K 1, #fixed 2 : 12
+  dim K 2, #fixed 3 : 8
+  dim K 2, #fixed 4 : 1
+  dim K 3, #fixed 5 : 6
+  dim K 4, #fixed 6 : 1
+  K dim 4 fixed 12 13 14 23 24 34 | charts 6 | comp dims [4] | conormal True
+  K dim 3 fixed 12 13 14 23 24 | charts 5 | comp dims [4] | conormal True
+  K dim 3 fixed 12 13 14 23 34 | charts 5 | comp dims [4] | conormal True
+  K dim 3 fixed 12 13 14 24 34 | charts 5 | comp dims [4] | conormal True
+  K dim 3 fixed 12 13 23 24 34 | charts 5 | comp dims [4] | conormal True
+  K dim 3 fixed 12 14 23 24 34 | charts 5 | comp dims [4] | conormal True
+  K dim 3 fixed 13 14 23 24 34 | charts 5 | comp dims [4] | conormal True
+  K dim 2 fixed 12 13 14 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 12 13 23 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 12 14 24 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 12 23 24 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 13 14 23 24 | charts 4 | comp dims [4] | conormal True
+  K dim 2 fixed 13 14 34 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 13 23 34 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 14 24 34 | charts 3 | comp dims [4] | conormal True
+  K dim 2 fixed 23 24 34 | charts 3 | comp dims [4] | conormal True
+  K dim 1 fixed 12 13 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 12 14 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 12 23 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 12 24 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 13 14 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 13 23 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 13 34 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 14 24 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 14 34 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 23 24 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 23 34 | charts 2 | comp dims [4] | conormal True
+  K dim 1 fixed 24 34 | charts 2 | comp dims [4] | conormal True
+  K dim 0 fixed 12 | charts 1 | comp dims [4] | conormal True
+  K dim 0 fixed 13 | charts 1 | comp dims [4] | conormal True
+  K dim 0 fixed 14 | charts 1 | comp dims [4] | conormal True
+  K dim 0 fixed 23 | charts 1 | comp dims [4] | conormal True
+  K dim 0 fixed 24 | charts 1 | comp dims [4] | conormal True
+  K dim 0 fixed 34 | charts 1 | comp dims [4] | conormal True
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.23 GB

@@ -1,0 +1,25 @@
+# watchdog: sage -python R23_match.py D4_w1 R23_data/zf_D_4.json | mem limit 6.0 GB | timeout 1200 s | start 2026-11-29 17:35:32
+D4_w1: envelopes -> fixed points {0: '+1', 1: '+2', 2: '+3', 3: '+4', 4: '-4', 5: '-3', 6: '-2', 7: '-1'}
+W-translates of Schubert varieties: 113 distinct (fixed set, dim)
+components: 124; IP obtained by {'KL': 113, 'unresolved': 9, 'BB(smooth)': 2}
+   unresolved: dim 3 fixed +1 +3 +4 -3 -4 tangent dims {'+1': 4, '+3': 3, '+4': 3, '-3': 3, '-4': 3}
+   unresolved: dim 5 fixed +1 +2 +3 +4 -1 -2 -3 -4 tangent dims {'+1': 6, '+2': 6, '+3': 6, '+4': 6, '-1': 6, '-2': 6, '-3': 6, '-4': 6}
+   unresolved: dim 3 fixed +2 +3 +4 -3 -4 tangent dims {'+2': 4, '+3': 3, '+4': 3, '-3': 3, '-4': 3}
+   unresolved: dim 3 fixed +2 +3 +4 -2 -3 tangent dims {'+2': 3, '+3': 3, '+4': 4, '-2': 3, '-3': 3}
+   unresolved: dim 3 fixed +2 +4 -2 -3 -4 tangent dims {'+2': 3, '+4': 3, '-2': 3, '-3': 4, '-4': 3}
+   unresolved: dim 3 fixed +2 +3 +4 -2 -4 tangent dims {'+2': 3, '+3': 4, '+4': 3, '-2': 3, '-4': 3}
+   unresolved: dim 3 fixed +2 +3 -2 -3 -4 tangent dims {'+2': 3, '+3': 3, '-2': 3, '-3': 3, '-4': 4}
+   unresolved: dim 3 fixed +3 +4 -2 -3 -4 tangent dims {'+3': 3, '+4': 3, '-2': 4, '-3': 3, '-4': 3}
+   unresolved: dim 3 fixed +3 +4 -1 -3 -4 tangent dims {'+3': 3, '+4': 3, '-1': 4, '-3': 3, '-4': 3}
+[E_all] types 124; matched to a component with K^T = E(T) and Ext = t^codim IP: 115; injective: True; components hit: 115 of 124
+   NO MATCH: type 3 rep 1 2 1 W1 3 4 2 W1 E_all=('+3', '+4', '-1', '-3', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 30 rep 1 W1 2 2 W1 1 4 3 E_all=('+2', '+3', '+4', '-2', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 31 rep 1 W1 2 3 2 W1 1 4 E_all=('+2', '+3', '+4', '-2', '-3') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 33 rep 1 W1 2 3 4 W1 1 2 E_all=('+2', '+3', '+4', '-3', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 35 rep 1 W1 2 4 2 W1 1 3 E_all=('+2', '+3', '-2', '-3', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 40 rep 1 W1 3 4 2 W1 1 2 E_all=('+2', '+4', '-2', '-3', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 52 rep 2 1 W1 3 4 1 W1 2 E_all=('+1', '+2', '+3', '+4', '-1', '-2', '-3', '-4') ext ((1, 1), (3, 3), (5, 4), (7, 4), (9, 3), (11, 1)); components with that fixed set: [((0, 1), (2, 1), (4, 1), (6, 2), (8, 1), (10, 1), (12, 1)), None]
+   NO MATCH: type 54 rep 2 1 W1 3 4 2 W1 1 E_all=('+3', '+4', '-2', '-3', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+   NO MATCH: type 79 rep 2 W1 1 3 4 W1 1 2 E_all=('+1', '+3', '+4', '-3', '-4') ext ((3, 1), (5, 2), (7, 2), (9, 1)); components with that fixed set: [None]
+total sum of IP over components: 490
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.33 GB

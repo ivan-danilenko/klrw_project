@@ -1,0 +1,9 @@
+# watchdog: sage -python R23_incid.py A3_w2 R23_data/zf_A_2_4.json | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 17:50:19
+A3_w2: 34 components, 94 (component, fixed point) incidences, with a > 1: 6 {2: 6}
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.32 GB
+# watchdog: sage -python R23_incid.py A4_w2 R23_data/zf_A_2_5.json | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 17:50:22
+A4_w2: 143 components, 602 (component, fixed point) incidences, with a > 1: 90 {2: 90}
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.33 GB
+# watchdog: sage -python R23_incid.py D4_w1 R23_data/zf_D_4.json | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 17:50:29
+D4_w1: 124 components, 482 (component, fixed point) incidences, with a > 1: 72 {2: 72}
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.33 GB

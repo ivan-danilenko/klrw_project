@@ -1,0 +1,16 @@
+# watchdog: sage -python R23_match.py A3_w2 R23_data/zf_A_2_4.json | mem limit 6.0 GB | timeout 900 s | start 2026-11-29 17:34:28
+A3_w2: envelopes -> fixed points {0: '12', 1: '13', 2: '14', 3: '23', 4: '24', 5: '34'}
+W-translates of Schubert varieties: 33 distinct (fixed set, dim)
+components: 34; IP obtained by {'KL': 33, 'BB(smooth)': 1}
+[E_min] types 34; matched to a component with K^T = E(T) and Ext = t^codim IP: 31; injective: True; components hit: 31 of 34
+   NO MATCH: type 0 rep 1 2 W2 2 W2 3 E_min=('12', '23', '24', '34') ext ((1, 1), (3, 2), (5, 2), (7, 1)); components with that fixed set: []
+   NO MATCH: type 5 rep 1 W2 2 3 2 W2 E_min=('12', '23', '24', '34') ext ((1, 1), (3, 2), (5, 2), (7, 1)); components with that fixed set: []
+   NO MATCH: type 24 rep 3 2 W2 2 W2 1 E_min=('12', '14', '24', '34') ext ((1, 1), (3, 2), (5, 2), (7, 1)); components with that fixed set: []
+[E_all] types 34; matched to a component with K^T = E(T) and Ext = t^codim IP: 34; injective: True; components hit: 34 of 34
+A3_w2: E_min = E_all for 30 of 34 types; Ext(minres) = Ext(top) for 32 types
+   type 0: E_min ('12', '23', '24', '34'), E_all ('23', '34')
+   type 1: E_min ('23', '34'), E_all ('12', '13', '23', '24', '34')
+   type 5: E_min ('12', '23', '24', '34'), E_all ('12', '14', '23', '24', '34')
+   type 24: E_min ('12', '14', '24', '34'), E_all ('12', '13', '14', '24', '34')
+total sum of IP over components: 100
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

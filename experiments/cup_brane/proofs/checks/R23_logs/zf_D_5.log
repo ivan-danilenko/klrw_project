@@ -1,0 +1,492 @@
+# watchdog: sage -python R23_zerofibre.py D 5 --json R23_data/zf_D_5.json | mem limit 6.0 GB | timeout 3000 s | start 2026-11-29 17:38:20
+chart +1: 200 minimal primes; distinct components so far 200
+chart +2: 220 minimal primes; distinct components so far 310
+chart +3: 235 minimal primes; distinct components so far 370
+chart +4: 244 minimal primes; distinct components so far 402
+chart +5: 244 minimal primes; distinct components so far 418
+chart -5: 244 minimal primes; distinct components so far 434
+chart -4: 244 minimal primes; distinct components so far 442
+chart -3: 235 minimal primes; distinct components so far 446
+chart -2: 220 minimal primes; distinct components so far 448
+chart -1: 200 minimal primes; distinct components so far 449
+Q^8 (D_5 omega_1) variant std, alg char: 449 components (2286 chart primes), 314.8 s
+all chart pieces of dimension N = dim X = 8 (Lagrangian dimension): True
+every chart piece is the conormal of its projection: True
+distinct fixed-point sets: 436 (max multiplicity 3)
+   fixed set shared by 2 components: +1 +2 +3 +4 +5 -5 -3 -2 -1 dims [7, 6]
+   fixed set shared by 2 components: +1 +2 +3 +4 +5 -5 -4 -2 -1 dims [6, 7]
+   fixed set shared by 2 components: +1 +2 +3 +4 +5 -4 -3 -2 -1 dims [7, 6]
+   fixed set shared by 2 components: +1 +2 +3 +4 -5 -4 -3 -2 -1 dims [7, 6]
+   fixed set shared by 2 components: +1 +2 +3 +4 +5 -5 -4 -3 -1 dims [7, 6]
+   fixed set shared by 2 components: +1 +2 +3 +5 -5 -4 -3 -2 -1 dims [7, 6]
+   fixed set shared by 3 components: +1 +2 +3 +4 +5 -5 -4 -3 -2 -1 dims [8, 7, 7]
+   fixed set shared by 2 components: +1 +2 +4 +5 -5 -4 -3 -2 -1 dims [7, 6]
+   fixed set shared by 2 components: +1 +3 +4 +5 -5 -4 -3 -2 -1 dims [7, 6]
+   fixed set shared by 2 components: +1 +2 +3 +4 +5 -5 -4 -3 -2 dims [7, 6]
+   fixed set shared by 2 components: +2 +3 +4 +5 -5 -4 -3 -2 dims [6, 5]
+   fixed set shared by 2 components: +2 +3 +4 +5 -5 -4 -3 -2 -1 dims [7, 6]
+  dim K 0, #fixed 1 : 10
+  dim K 1, #fixed 2 : 40
+  dim K 2, #fixed 3 : 80
+  dim K 2, #fixed 4 : 1
+  dim K 3, #fixed 4 : 80
+  dim K 3, #fixed 5 : 10
+  dim K 4, #fixed 5 : 32
+  dim K 4, #fixed 6 : 41
+  dim K 5, #fixed 7 : 90
+  dim K 5, #fixed 8 : 1
+  dim K 6, #fixed 8 : 41
+  dim K 6, #fixed 9 : 10
+  dim K 7, #fixed 9 : 10
+  dim K 7, #fixed 10 : 2
+  dim K 8, #fixed 10 : 1
+  K dim 8 fixed +1 +2 +3 +4 +5 -5 -4 -3 -2 -1 | charts 10 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -5 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -5 -4 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -5 -4 -3 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -5 -4 -3 -2 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -5 -4 -3 -2 -1 | charts 10 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 +5 -5 -4 -3 -2 -1 | charts 10 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +4 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +3 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +2 +4 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +1 +3 +4 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 7 fixed +2 +3 +4 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -4 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -4 -3 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -3 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -4 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -4 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -4 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -4 -3 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -4 -3 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 +5 -5 -4 -3 -2 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 -5 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 -5 -4 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 -5 -4 -3 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 -5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +4 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +5 -5 -4 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +5 -5 -4 -3 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +5 -5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +3 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +4 +5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +4 +5 -5 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +4 +5 -5 -4 -3 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +4 +5 -5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +4 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +4 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +2 +5 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +4 +5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +4 +5 -5 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +4 +5 -5 -4 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +4 +5 -5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +4 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +4 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +3 +5 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +1 +4 +5 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 +5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 +5 -5 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 +5 -5 -4 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 +5 -5 -4 -3 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 +5 -5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 +5 -5 -4 -3 -2 -1 | charts 9 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +4 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +3 +5 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +2 +4 +5 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 6 fixed +3 +4 +5 -5 -4 -3 -2 -1 | charts 8 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -4 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -4 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -4 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -5 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -5 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -5 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 +5 -5 -4 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 -5 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 -5 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 -5 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 -5 -4 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 -5 -4 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +4 -5 -4 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +5 -5 -4 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +5 -5 -4 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 +5 -5 -4 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 -5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +3 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 +5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 +5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 +5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 +5 -5 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 +5 -5 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 +5 -5 -4 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 -5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +4 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +5 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 +5 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +2 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -5 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -5 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -5 -4 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 +5 -5 -4 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 -5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 -5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +4 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +5 -5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 +5 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +3 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +4 +5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +4 +5 -5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +4 +5 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +4 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +1 +5 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -4 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -4 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -4 -3 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 +5 -5 -4 -3 -2 | charts 8 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 -5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 -5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +4 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +5 -5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +5 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 +5 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +3 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +4 +5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +4 +5 -5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +4 +5 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +4 +5 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +4 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +2 +5 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +4 +5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +4 +5 -5 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +4 +5 -5 -4 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +4 +5 -5 -4 -3 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +4 +5 -5 -4 -3 -2 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +4 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +3 +5 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 5 fixed +4 +5 -5 -4 -3 -2 -1 | charts 7 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +3 +4 +5 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +3 +4 -5 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +3 +5 -4 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +3 -5 -4 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +4 +5 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +4 +5 -5 -4 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +4 -5 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 +5 -4 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +2 -5 -4 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +4 +5 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +4 +5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +4 +5 -5 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +4 +5 -5 -4 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +4 -5 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +4 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +5 -4 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 +5 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +3 -5 -4 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +4 +5 -3 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +4 +5 -5 -4 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +4 +5 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +4 -5 -3 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 +5 -4 -3 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +1 -5 -4 -3 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -4 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -5 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -5 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 +5 -5 -4 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 -5 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 -5 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 -5 -4 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +4 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +5 -4 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +5 -5 -4 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 +5 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 -5 -4 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +3 -5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 +5 -3 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 +5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 +5 -5 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 +5 -5 -4 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 +5 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 -5 -3 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +4 -5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +5 -4 -3 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +2 +5 -5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +2 -5 -4 -3 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -4 -3 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -5 -3 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -5 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -5 -4 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -5 -4 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 +5 -5 -4 -3 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 -5 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 -5 -4 -3 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +4 -5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +5 -4 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +5 -5 -4 -3 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 +5 -5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +3 -5 -4 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +4 +5 -3 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +4 +5 -5 -4 -2 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +4 +5 -5 -4 -3 -1 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +4 +5 -5 -4 -3 -2 | charts 6 | comp dims [8] | conormal True
+  K dim 4 fixed +4 -5 -3 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed +5 -4 -3 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 4 fixed -5 -4 -3 -2 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +3 +4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +3 +5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +3 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +3 -5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +4 +5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +4 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +4 -5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +5 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 +5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 -4 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 -5 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +2 -5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 +4 +5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 +4 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 +4 -5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 +5 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 +5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 -4 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 -5 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +3 -5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +4 +5 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +4 +5 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +4 +5 -5 -4 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +4 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +4 -5 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +4 -5 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +5 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +5 -4 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 +5 -4 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 -4 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 -5 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 -5 -4 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +1 -5 -4 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 +4 +5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 +4 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 +4 -5 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 +5 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 +5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 -4 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 -5 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +3 -5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +4 +5 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +4 +5 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +4 +5 -5 -4 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +4 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +4 -5 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +4 -5 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +5 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +5 -4 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 +5 -4 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 -4 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 -5 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 -5 -4 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +2 -5 -4 -3 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 +5 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 +5 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 +5 -4 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 +5 -5 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 +5 -5 -4 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 -5 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 -5 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +4 -5 -4 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +5 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +5 -4 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +5 -4 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 +5 -5 -4 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +3 -4 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 -5 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 -5 -4 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +3 -5 -4 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 +5 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 +5 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 +5 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 +5 -5 -4 -1 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +4 +5 -5 -4 -2 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +4 +5 -5 -4 -3 | charts 5 | comp dims [8] | conormal True
+  K dim 3 fixed +4 -3 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 -5 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 -5 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +4 -5 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +5 -3 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +5 -4 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +5 -4 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed +5 -4 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed -4 -3 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed -5 -3 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed -5 -4 -2 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed -5 -4 -3 -1 | charts 4 | comp dims [8] | conormal True
+  K dim 3 fixed -5 -4 -3 -2 | charts 4 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +2 +3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +2 +4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +2 +5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +2 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +2 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +2 -5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +3 +4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +3 +5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +3 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +3 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +3 -5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +4 +5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +4 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +4 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +4 -5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +5 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +5 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 +5 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 -3 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 -4 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 -4 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 -5 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 -5 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +1 -5 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +3 +4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +3 +5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +3 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +3 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +3 -5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +4 +5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +4 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +4 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +4 -5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +5 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +5 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 +5 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 -3 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 -4 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 -4 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 -5 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 -5 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +2 -5 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +4 +5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +4 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +4 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +4 -5 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +5 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +5 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 +5 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 -2 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 -4 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 -4 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 -5 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 -5 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +3 -5 -4 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 +5 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 +5 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 +5 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 +5 -5 -4 | charts 4 | comp dims [8] | conormal True
+  K dim 2 fixed +4 -2 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 -3 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 -3 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 -5 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 -5 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +4 -5 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +5 -2 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +5 -3 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +5 -3 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +5 -4 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +5 -4 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed +5 -4 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -3 -2 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -4 -2 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -4 -3 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -4 -3 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -5 -2 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -5 -3 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -5 -3 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -5 -4 -1 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -5 -4 -2 | charts 3 | comp dims [8] | conormal True
+  K dim 2 fixed -5 -4 -3 | charts 3 | comp dims [8] | conormal True
+  K dim 1 fixed +1 +2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 +3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 +4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 +5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 -3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 -4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +1 -5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 +3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 +4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 +5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 -3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 -4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +2 -5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +3 +4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +3 +5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +3 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +3 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +3 -4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +3 -5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +4 +5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +4 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +4 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +4 -3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +4 -5 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +5 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +5 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +5 -3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed +5 -4 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -2 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -3 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -3 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -4 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -4 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -4 -3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -5 -1 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -5 -2 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -5 -3 | charts 2 | comp dims [8] | conormal True
+  K dim 1 fixed -5 -4 | charts 2 | comp dims [8] | conormal True
+  K dim 0 fixed +1 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed +2 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed +3 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed +4 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed +5 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed -1 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed -2 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed -3 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed -4 | charts 1 | comp dims [8] | conormal True
+  K dim 0 fixed -5 | charts 1 | comp dims [8] | conormal True
+# watchdog: exit 0 after 318 s, peak resident memory of the process tree 0.30 GB
