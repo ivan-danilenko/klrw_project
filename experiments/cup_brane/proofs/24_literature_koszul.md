@@ -54,6 +54,11 @@ re-read for this round from fresh arXiv TeX (session scratchpad, never executed)
   **Agreement.**
 * One precision (not a disagreement) to R24b §2.2.7: (SD) *implies* the symmetry of the multiplicity table; the symmetry is
   its numerical shadow, and I do not claim the converse.
+* *[After R25 (E3); added by 25's round-2 fixer, the only change to this file in that round:]* one paragraph after the
+  proof of Lemma 24.23 ("Same route as 25 Prop. 25.5"). Lemma 24.23 and 25 Prop. 25.5 now cite the same route: Brundan
+  Lemma 11.1 + change of rings, which is Brundan Lemma 11.2 at `λ = 0`, with `A_{≥0} = A_0 = T^+`. Step 3's "the
+  Noetherian … hypotheses enter only from Lemma 11.2 on" is corrected there: the Noetherian hypothesis enters from
+  Lemma 11.3 (`lugs`) on (checked in the 2305.05122 v2 TeX).
 
 ## REVISION NOTES (after R24, the referee report `R24_referee.md`; fixer = the round-2 agent, 2026-11-30; changed text marked "[after R24]")
 
@@ -1240,6 +1245,17 @@ in the (finite) poset of Kirwan–Ness strata of the standard stability. Hence t
    finite-dimensional and bounded below, so `L` has a minimal graded projective resolution by finitely generated
    projectives (projective covers: Brundan Lemma `tech1`). Every graded projective resolution is the minimal one plus a
    contractible complex, so the minimal one has length `pd L`. ∎
+
+*Same route as 25 Prop. 25.5 [after R25 (E3); paragraph added by 25's round-2 fixer, checked in the TeX of 2305.05122
+v2].* Steps 3 and 5 together are, in substance, the proof of Brundan's **Lemma 11.2** (`logs`): "Suppose that we are given
+λ ∈ Λ such that A_λ has finite left graded global dimension d(λ). Then any Δ̄-layer of type λ has finite graded
+projective dimension that is ≤ ℓ(λ) + d(λ)". Its proof resolves over `A_λ`, applies `j^λ_!` and uses `step`. Here
+`λ = 0`, and Brundan's Cartan algebra is all of `T^+`: in `A_{≥0}` the special idempotents of the strata `≠ 0` are killed,
+so `ē_0 = 1` and `A_0 = ē_0A_{≥0}ē_0 = A_{≥0} = T^+`. Hence `j^0_!` is inflation, `L` is a `Δ̄`-layer of type 0, and
+`d(0) = gl.dim T^+`. Lemma 11.2 gives the bound of Lemma 24.23 in one citation; 25 Prop. 25.5 cites both forms, with this
+route as the primary one. Correction to step 3: neither Lemma 11.1 nor Lemma 11.2 uses a Noetherian hypothesis. That
+hypothesis enters from Lemma 11.3 (`lugs`) on. The finite global dimension of `A_λ` is a hypothesis of Lemma 11.2 itself,
+supplied here by step 4.
 
 *The route R24b suggested, and why it is not used.* Brundan's **Thm. 11.6** (`birdie`): "Assume `A` is unital, both left
 and right graded Noetherian, and that each `A_λ` has finite graded global dimension. Then `A` has finite graded global

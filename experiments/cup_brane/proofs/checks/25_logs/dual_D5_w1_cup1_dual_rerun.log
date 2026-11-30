@@ -1,0 +1,30 @@
+# start 2026-11-30 04:46:13; prediction (P1)
+# watchdog: sage -python 25_dual.py 22_data/brane_D5_w1.json.gz --states cup --cupmax 1 --only dual --tag D5_w1_cup1_dual_rerun | mem limit 6.0 GB | timeout 9000 s | start 2026-11-30 04:46:13
+[    0.2s] case ['D', 5, 1], brane brane_D5_w1.json.gz: 2560 projectives, 33683 differential entries; dots 8; parameters one ; field GFp
+[    1.6s] sub all: 2560 projectives (h from 0 to 16), 33683 components; built in 1.3s
+[    2.0s] shifts: root 0 (h=0) at 0; consistent True; unreached 0; (sigma - h) values {0: 2560}
+[    4.1s]   * applied to 2000 components
+[    7.5s]   * applied to 4000 components
+[   11.8s]   * applied to 6000 components
+[   16.0s]   * applied to 8000 components
+[   18.6s]   * applied to 10000 components
+[   23.4s]   * applied to 12000 components
+[   27.0s]   * applied to 14000 components
+[   30.0s]   * applied to 16000 components
+[   34.1s]   * applied to 18000 components
+[   36.4s]   * applied to 20000 components
+[   39.3s]   * applied to 22000 components
+[   43.7s]   * applied to 24000 components
+[   48.8s]   * applied to 26000 components
+[   52.3s]   * applied to 28000 components
+[   61.5s]   * applied to 30000 components
+[   68.8s]   * applied to 32000 components
+[   73.3s] * applied to 33683 components (71.4s)
+[   73.4s] cup states (W_L w W_R, w a linear extension of P): 2
+[   73.4s] states to test: 1 (cup)
+[ 1248.5s]   dual W1 1 2 3 4 5 3 2 1 W1          H(F_s) {fibre hom degree: {internal degree: dim}} = {0: {-16: 1}, 1: {-14: 8}, 2: {-12: 28}, 3: {-10: 56}, 4: {-8: 70}, 5: {-6: 56}, 6: {-4: 28}, 7: {-2: 8}, 8: {0: 1}}; d2 bad 0; control True
+[ 1248.8s]   state 1/1 W1 1 2 3 4 5 3 2 1 W1          orig:- dual:H (1175.4s)
+[ 1248.8s] RESULT original complex: {}
+[ 1248.8s] RESULT dual complex    : {'cup': 1, 'd2 ok': 1, 'control ok': 1}
+[ 1248.8s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/25_data/dual_D5_w1_cup1_dual_rerun.json
+# watchdog: exit 0 after 1284 s, peak resident memory of the process tree 4.29 GB

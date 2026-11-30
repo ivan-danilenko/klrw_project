@@ -1,5 +1,56 @@
 # 25 — Self-duality of the cup's resolution (Conjecture 24.22)
 
+## REVISION NOTES (after R25, the referee report `R25_referee.md`; fixer = round 2, 2026-11-30; changed text marked "[after R25]")
+
+R25's verdict: no mathematical error in Lemmas 25.1–25.4, Prop. 25.5, Theorem 25.6, Corollary 25.7; Cor. 25.7 is a
+theorem modulo the cited literature once the repairs E1–E5 are made. All repairs are applied; none is declined. The one
+point where I do not follow R25 is optional (E5, characteristic; reason there). Sources re-read by me for this round, from
+fresh arXiv TeX in the session scratchpad (never executed):
+* KIHRT 1309.3796 **v3** (12 Aug 2015; v1 Sep 2013 and v2 Jul 2014 also exist). Numbering recomputed from the v3
+  theorem counters (`\newtheorem{thm}{Theorem}[section]`, all theorem-like environments share it; commented-out and
+  `\excise{}`d environments not counted): Def. 4.3 `viol-def`, Def. 4.7 `T-def`, Prop. 4.16 `basis`, Prop. 6.21 `serre`,
+  Lemma 7.3 `lem:Lco-simple`, Prop. 7.11 `Lco-bra`, Def. 7.12 (ribbon functor), Prop. 8.3 `fin-dim`, Thm. 8.11.
+  Section numbers as in v3: §4 tensor product algebras, §6 braiding functors, §7 rigidity structures, §8 knot invariants.
+* Brundan 2305.05122 **v2** (3 Aug 2025): Lemma 11.1 `step`, Lemma 11.2 `logs`, Lemma 11.3 `lugs` (one counter per
+  section; §11 "Homological dimensions").
+
+Repairs:
+* **E1 (the Serre step).** Theorem 25.6 step 3 now cites the real inputs — KIHRT Prop. 6.21 (`𝔖 = ℜ𝔖′`) and Prop. 7.11
+  (`𝔹_{σ_1}L_co ≅ L_{λ*}[−2ρ^∨(λ)](−2⟨λ,ρ⟩−⟨λ,λ⟩)`), applied once for `ω` and once for `ω*` — and writes the
+  bookkeeping out (§2.6, step 3(a)–(f)): one braiding sends the cup to the dual cup shifted by `N`; two braidings and the
+  shift `(2⟨ω,ω⟩)` of `𝔖′` at weight 0 give `𝔖L ≅ L[2N](−2N)` (cohomological `[·]`, KIHRT's internal `(·)`), which is
+  KIHRT Thm. 8.11. Every statement was checked by me in the v3 TeX. I agree with R25 that KIHRT's printed proof of Thm.
+  8.11 ("follows immediately from Proposition `serre`") leaves Prop. 7.11 implicit. §0, §L and §3 changed accordingly.
+* **E2 (label).** The parenthetical after Theorem 25.6 is relabelled. Proved: `R^⋆ ≅ L^⊛⟨−2N⟩` and `L^⊛ ≅ L⟨k⟩` for
+  some `k` (Prop. 24.1). Only the normalisation `k = 0`, i.e. `R^⋆ ≅ L⟨−2N⟩`, rests on "`L` is one-dimensional at each
+  cup state", which is **[computed]** (20 §5: sl_4 ω_2, D_4 ω_1, sl_5 ω_2). KIHRT Lemma 7.3 is no longer cited for it.
+  It does not say this. A sentence in Cor. 25.7 records that 25.7 does not use it.
+* **E3 (Brundan citation, harmonised with 24).** Prop. 25.5 and 24 Lemma 24.23 now name the same route: Brundan Lemma 11.1
+  (`step`) + the change-of-rings inequality. Both say that Lemma 11.2 (`logs`) at `λ = 0` is, in substance, these two
+  steps (its proof resolves over `A_λ`, applies `j^λ_!` and uses `step`).
+  Also: `A_{≥0} = A_0 = T^+` (the special idempotents of the other strata are killed, so `ē_0 = 1`) replaces "Morita
+  equivalent"; the base-change paragraph now uses the standard argument (Ext commutes with the flat extension `κ → κ̄` for
+  finitely generated modules; `pd ≤ d` iff `Ext^{d+1}(M, −) = 0` on finitely generated modules). In 24: one paragraph
+  after the proof of Lemma 24.23, and one line in 24's REVISION NOTES. The paragraph also corrects 24's "the Noetherian
+  hypotheses enter only from Lemma 11.2 on" to "from Lemma 11.3 (`lugs`) on".
+* **E4 (stale rows of §1.2).** Both runs were left to finish under the watchdog; no duplicate was started. `ps` at
+  04:38: the sl_6 ω_2 run was still running and the D_5 ω_1 rerun was queued.
+  * **sl_6 ω_2** (`dual_A5_w2_cup1_dual.log`): finished 04:45, exit 0, 2873 s, peak 4.32 GB.
+  * **D_5 ω_1 rerun** (`dual_D5_w1_cup1_dual_rerun.log`, started 04:46 by `25_batch3.sh`): finished 05:07, exit 0,
+    1284 s, peak 4.29 GB.
+  At the one cup state tested in each (`W2 2 1 3 2 4 3 5 4 W4`, resp. `W1 1 2 3 4 5 3 2 1 W1`), the `⋆`-dual of the
+  whole brane has fibre homology `binom(8,k)` in fibre degree `k` and internal degree `−16 + 2k` (`N = 8`), exactly
+  prediction (P1). `d²` ok and the control is ok. Both rows are updated, labelled [computed], one cup state, dual only.
+  Also recorded: the queued D_4 `25_indcoind.py` check was killed again by the watchdog, at 4 GB (§2.2).
+* **E5.** §L: `𝔖 = 𝔑𝔖′` → `ℜ𝔖′`. §0 inputs now list Prop. 6.21 and 7.11. *Characteristic (R25's optional remark: only
+  Cor. 25.7 needs characteristic 0):* recorded in §2.6, but the statement of Theorem 25.6 stays at characteristic 0.
+  Reason: the homological epimorphism `T̃ → T^+` (24 Thm. 24.4) rests on 1611.06541, whose identification of the Steinberg
+  algebra is geometric over `ℂ`. 24 transfers it only to fields `κ ⊇ ℚ`. Prop. 25.5's base change is also argued only
+  for `κ ⊇ ℚ`. A positive-characteristic version would need these re-checked, and I have not done that.
+* **New after R25.** §0 opens with the final statement (exact hypotheses and conclusions, literature inputs with exact
+  citations, what is not claimed). Cor. 25.7 states the top and bottom terms (`P_0 = P_L`, `P_{2N} = P_L⟨2N⟩`), one line
+  from (CY). §3 records R25's independent confirmations, labelled as R25's, and the status "refereed".
+
 ## RESUME NOTES (keep at the top; saved after every finished result)
 
 * 2026-11-30 02:26, start. Read: README_FOR_PROVERS, STATUS, 24 (§0, §3.1, §§6–8 in full), PROOFS.md §§1–2.2,
@@ -41,6 +92,27 @@
   D_5 ω_1 cup run of batch 2 was killed at 6 GB (klrw product caches; `25_dual.py` now clears them inside the fibre
   loop); rerun queued as `25_batch3.sh` after the sl_6 ω_2 run (`dual_A5_w2_cup1_dual.log`). sl_6 ω_3 not attempted
   (estimated millions of klrw products per state).
+* 04:38 **Fixer after R25 (round 2), start.** Read README_FOR_PROVERS, R25 in full, 25 in full, 24 Lemma 24.23. `ps` at
+  04:38: `dual_A5_w2_cup1_dual` running since 03:57 (4.5 GB, 41 min CPU; watchdog 6 GB / 9000 s); `25_batch3.sh` waiting
+  for `25_batch2.sh` (D_5 ω_1 rerun not started). No duplicates started. Plan: E1 (re-read KIHRT 6.21, 7.11, 8.11 in the
+  TeX), E2, E3 (+ one paragraph in 24), E5, §0 final statement, §3 referee confirmations; E4 last, from the logs.
+* 04:45 KIHRT v3 and Brundan v2 TeX re-read (scratchpad `kihrt/`, `brundan_src/`; numbering script
+  `kihrt_scripts/num.py`, scratchpad). REVISION NOTES and §0.0 written. **sl_6 ω_2 dual run finished** (exit 0, 2873 s,
+  peak 4.32 GB): cup state `W2 2 1 3 2 4 3 5 4 W4`, dual fibre homology `binom(8,k)` at internal degree `−16 + 2k` —
+  as predicted. `25_batch2.sh` now runs `indcoind_d4w1_i2` (watchdog 4 GB / 3000 s); then `25_batch3.sh` starts the D_5
+  ω_1 rerun (6 GB / 9000 s). Next: §1.2 row, E1 text in §2.6, E2, E3, §L, §3, 24.
+* 04:50 DONE (clock checked with `date`): §1.2 sl_6 row; E1 (§2.6 step 3 (a)–(f)); E2 (Thm. 25.6 parenthetical, Cor. 25.7 hypotheses); E3 (Prop.
+  25.5 steps 2–3, base change; 24: one paragraph after Lemma 24.23 + one line in its REVISION NOTES); E5; §L; §3 (status
+  "refereed", R25's confirmations). Remaining: E4 — D_5 ω_1 rerun outcome (waiting; background waiter on
+  `25_batch3.sh`), then fill `E4_PLACEHOLDER` in the REVISION NOTES and the D_5 row.
+* 04:56 `indcoind_d4w1_i2` (batch 2) killed at 4 GB after 55 s (recorded in §2.2, §3). D_5 ω_1 rerun started 04:46
+  (batch 3), RSS flat at ~4.1 GB since 04:50, in the fibre computation at its one cup state. Waiting until ~05:45 at
+  most; if unfinished then, the row says so with the time of the check. Placeholders left: `E4_PLACEHOLDER` (REVISION
+  NOTES), `D5_STATUS_PLACEHOLDER` (§3 Computed), the D_5 row of §1.2.
+* 05:08 **D_5 ω_1 rerun finished** (exit 0, 1284 s, peak 4.29 GB): cup state `W1 1 2 3 4 5 3 2 1 W1`, dual fibre
+  homology `binom(8,k)` at internal degree `−16 + 2k`, as predicted. E4 filled (REVISION NOTES, §1.2 rows and
+  paragraph, §3). No jobs of 25 running (`25_batch2.sh`, `25_batch3.sh` ended). **Round 2 (after R25) complete;
+  nothing left to do.**
 
 **PREDICTIONS (recorded before the first run of `25_dual.py`, whose log starts 02:57:55; the label "03:10" first written here was a wrong guess of the clock, corrected at 03:50).**
 * (P1) For every brane file (sl_4 ω_2, D_4 ω_1, D_4 ω_3, sl_5 ω_2, sl_6 ω_2, D_5 ω_1, sl_6 ω_3), at parameters 1 and at a
@@ -63,6 +135,79 @@
 
 ## 0. Results in brief
 
+### 0.0 The final statement [after R25; refereed in R25, repairs E1–E5 applied]
+
+**Theorem (= Theorem 25.6 + Corollary 25.7) [proved here, from the cited literature].**
+
+*Hypotheses.*
+* `g` is a simple Lie algebra of simply-laced type (A, D, E). `ω` is a **minuscule** fundamental weight: any `ω_i` of
+  `A_n`; `ω_1, ω_{n−1}, ω_n` of `D_n`; `ω_1, ω_6` of `E_6`; `ω_7` of `E_7` (`E_8` has none). `ω* := −w_0ω`.
+* `κ` is a field of **characteristic 0**.
+* `A = T̃^{(ω,ω*)}_ν` is the KLRW (tensor product) algebra with exactly **two red strands**, labelled `ω` (left) and `ω*`
+  (right), and black strands of total weight `ν = ω + ω*`, i.e. the **weight-0** space of `V(ω) ⊗ V(ω*)`. There are
+  `N := ht ν = 2⟨ρ^∨, ω⟩ = dim G/P_ω` black strands.
+* *Parameters.* The statement holds for Webster's (= KIHRT's) undeformed algebra `T̃` and, equally, for the project's
+  presentation (README_FOR_PROVERS) with **all** parameters `r_c, t_{cc′}, u_k` **non-zero** (arbitrary values in
+  `κ^×`, parameters 1 included). The two are isomorphic as graded algebras by an explicit generator-wise rescaling that fixes
+  every idempotent `e(s)` (21 Remark 1.2; 24 §1.1), hence also `Γ_±` and `L`. Not covered: any parameter equal to 0
+  (e.g. `r = 0`, the degenerate algebra). Lemmas 25.1–25.2 and Cor. 25.3 hold there too; Prop. 25.5 and KIHRT do not apply.
+* *Grading.* Webster's KLRW grading. It equals the project's `q`-grading: dot 2, same-colour crossing −2, adjacent colours
+  1, non-adjacent 0, red–black 1 if the colours match and 0 otherwise (24 §1.1).
+* `L` is the cup: the unique simple `A`-module killed by `Γ_+ + Γ_-`, i.e. by every idempotent with a black strand
+  outside the red strands (24 Prop. 24.1; it is KIHRT's `L_co`). `P_• → L` is its minimal graded projective resolution.
+
+*Conclusions.*
+1. *(Self-duality; Thm. 25.6.)* `Ext^i_A(L, A) = 0` for `i ≠ 2N`. As right `A`-modules, `R := Ext^{2N}_A(L, A)` satisfies
+   `D(R) ≅ L⟨2N⟩`, `D = Hom_κ(−, κ)`, with `L` normalised as in 3. Equivalently, `Hom_A(P_•, A)^⋆` is a minimal graded
+   projective resolution of `R^⋆ ≅ L^⊛⟨−2N⟩`, and `L^⊛ ≅ L⟨k⟩` for some `k`. Only `k = 0` is computed rather than proved
+   (E2).
+2. *(Length.)* `P_•` is finite of length exactly `2N`: `pd_A L = 2N`. Its end terms are `P_0 = P_L` and `P_{2N} = P_L⟨2N⟩`.
+3. *(Linearity at every type; Cor. 25.7.)* Normalise by Webster's positive grading (24 Thm. 24.2; 1611.06541
+   `cor:pos-grading`). There `A` is graded Morita equivalent to a non-negatively graded basic algebra `B` with
+   `B_0 = ∏_T κ`, and every simple `L_T`, `L` included, is placed in degree 0, i.e. its image in `B`-gmod is the
+   one-dimensional simple in degree 0. Then for every type `T`, every `h` and
+   every `j`: `Ext^h_A(L, L_T⟨j⟩) = 0` unless `j = h`. In other words, the graded space
+   `EXT^h_A(L, L_T) = ⊕_j Ext^h_A(L, L_T⟨j⟩)` is concentrated in internal degree `h`, and
+   `P_h ≅ ⊕_T P_T⟨h⟩^{⊕ dim Ext^h(L, L_T⟨h⟩)}`. Here the multiplicity of `P_T⟨j⟩` in `P_h` is `dim Ext^h(L, L_T⟨j⟩)`, the
+   shift convention of 24 Prop. 24.6.
+4. *(CY.)* `dim Ext^h_A(L, Y) = dim Ext^{2N−h}_A(Y, L⟨2N⟩)` for every finite-dimensional graded `A`-module `Y`.
+
+*Literature inputs (exact citations; each checked in the TeX by 24, R24, R24b, R25 or me, as stated in §L).*
+* KIHRT = Webster, *Knot invariants and higher representation theory*, arXiv:1309.3796, numbering of **v3**:
+  * Def. 4.3 and Def. 4.7: `T^+ = T^{(ω,ω*)}_0 = A/Γ_+`.
+  * Prop. 4.16: basis of `T̃`, alongside the project's 01 Thm. A.5.
+  * Lemma 7.3 (statement and proof): `L_co` is the unique simple of `T^{(λ,λ*)}_0` killed by all `E_i`.
+  * Prop. 8.3 (`fin-dim`), its *proof*: `gl.dim T^+ < ∞` for minuscule labels.
+  * **Prop. 6.21** (`serre`): `𝔖 = ℜ𝔖′`.
+  * **Prop. 7.11** (`Lco-bra`): `𝔹_{σ_1}L_co`.
+  * Thm. 8.11 is the consequence of 6.21 and 7.11 (§2.6 step 3).
+* Webster, arXiv:1611.06541:
+  * Lemma 2.34 (`lem:E-filtration`, graded triangular basis), `thm:steadied` (first sentence), `thm:wKLR`, with 1409.4461
+    §5.1 (reduced weighted KLR algebra `= T̃`).
+  * For conclusion 3 also `prop:ext-algebra` and `cor:pos-grading` (positivity, 24 Thm. 24.2).
+* Brundan, *Graded triangular bases*, arXiv:2305.05122 **v2**:
+  * Lemma 7.2 (`previousl`). With Lemma 2.34 it gives the homological epimorphism `A → T^+` (24 Thm. 24.4).
+  * Lemma 11.1 (`step`) + change of rings (= Lemma 11.2 `logs` at `λ = 0`). This gives `pd_A L < ∞` (Prop. 25.5 = 24
+    Lemma 24.23).
+* For the shift in 1 and 3 only: linearity at the type of `L` (24 Prop. 24.6, from Koszulity of `T^+`, 24 Thm. 24.5).
+  KIHRT's explicit internal shift in Thm. 8.11 plus positivity gives the same.
+* New here (proved in §2): Lemma 25.1 (Bruhat support), Lemma 25.2 (left induction = right coinduction), Cor. 25.3, Lemma
+  25.4 (stratifying ideal), and the assembly in 25.5–25.7.
+
+*What is NOT claimed.*
+* **Koszulity of the block** (of `T̃`). Resolutions of the simples other than `L` are not addressed.
+* That the **stored branes** (22) resolve `L`. That is computed: a complete finite verification for sl_4 ω_2 at all 180
+  states, and samples elsewhere (§1.2). The theorem concerns the abstract minimal resolution of `L`.
+* The **geometric description of the terms** (23's model, Conjecture 23.2.1). The theorem gives the shape (length,
+  linearity, end terms), not which `P_T` occur.
+* The type-by-type symmetry `h ↔ 2N − h` of the multiplicity table. It needs property (S) of 24 §3.1, which is computed
+  only (Remark 2.8.5(a)).
+* `k = 0` above (`L` `⊛`-self-dual in degree 0). It rests on the computed support of `L` (E2).
+* Anything for non-minuscule labels (where `pd L = ∞` is expected; R25 §6, §3 below), for a parameter equal to 0, in
+  positive characteristic, or for more than two red strands.
+
+### 0.1 The results in brief (the pre-referee summary, with the citations corrected after R25)
+
 * **Theorem 25.6 (self-duality) [proved here, from cited theorems].** For every simply-laced `g` and every minuscule `ω`
   — `Λ⁴ℂ⁸`, the half-spin representations, `E_6`, `E_7` included — and a field `κ` of characteristic 0:
   `Ext^i_{T̃}(L, T̃) = 0` for `i ≠ 2N`, and `R := Ext^{2N}_{T̃}(L, T̃) ≅ D(L)` up to an internal shift, as right modules
@@ -70,10 +215,12 @@
   shift, placed in homological degrees `0, …, 2N`; with `L` in degree 0 of Webster's positive normalisation,
   `D(R) ≅ L⟨2N⟩`. This is Conjecture 24.22, for all minuscule pairs (finiteness of the resolution: Prop. 25.5 = 24
   Lemma 24.23).
-  * *Inputs from the literature:* KIHRT's Serre functor for the cyclotomic algebra `T^+ = T^{(ω,ω*)}`
-    (1309.3796 Thm. 8.11 + Prop. `fin-dim`), the homological embedding `T̃ → T^+` (24 Thm. 24.4: Webster 1611.06541 +
-    Brundan 2305.05122 Lemma 7.2), the basis theorem, and for finiteness Brundan's Lemmas 11.1–11.2 (as in 24
-    Lemma 24.23).
+  * *Inputs from the literature:* KIHRT's Serre functor for the cyclotomic algebra `T^+ = T^{(ω,ω*)}`. *[After R25
+    (E1, E5):]* that is 1309.3796 v3 Prop. 6.21 (`serre`, `𝔖 = ℜ𝔖′`) + Prop. 7.11 (`Lco-bra`, applied twice) + the
+    shift `𝔖′` at weight 0, which together give Thm. 8.11; plus Prop. 8.3 (`fin-dim`, proof). Further: the homological
+    embedding `T̃ → T^+` (24 Thm. 24.4: Webster 1611.06541 + Brundan 2305.05122 Lemma 7.2), the basis theorem, and for
+    finiteness Brundan's Lemma 11.1 (`step`) + change of rings (= Lemma 11.2 `logs`; as in 24 Lemma 24.23; after R25
+    (E3)).
   * *New here:* **Lemma 25.2** — for every KLRW algebra and every colour `i`, induction with a new strand at the far
     left equals coinduction with the new strand at the far right (an isomorphism of left modules
     `T̃e_{(i|·)} ≅ Hom_B(e_{(·|i)}T̃, B)`), proved from the basis theorem and a Bruhat-support lemma; hence
@@ -125,15 +272,18 @@ degrees `0, 2, …, 2N` (original) and `−2N, …, −2, 0` (dual), i.e. `H_0 =
 | D_4 ω_3 (`brane_D4_w3_r2`) | 6 | 2 cup + 12 + 6 (of 5040) | 1 / GF(p) | 18 / 2 | 18 / 2 | 545 s |
 | sl_5 ω_2 (`brane_A4_w2_canon_r2`) | 6 | 5 cup + 12 + 6 (of 5040) | 1 / GF(p) | 18 / 5 | 18 / 5 | 790 s |
 | sl_5 ω_2 | 6 | 5 cup | random (seed 3) / GF(p) | – / 5 | – / 5 | |
-| D_5 ω_1 (`brane_D5_w1`) | 8 | 1 cup state, dual only | 1 / GF(p) | – | first run killed at 6 GB (klrw caches); rerun `25_batch3.sh` → `dual_D5_w1_cup1_dual_rerun.log`, **running at hand-back** | |
-| sl_6 ω_2 (`brane_A5_w2`) | 8 | 1 cup state, dual only | 1 / GF(p) | – | `dual_A5_w2_cup1_dual.log`, **running at hand-back** | |
+| D_5 ω_1 (`brane_D5_w1`) | 8 | 1 cup state (`W1 1 2 3 4 5 3 2 1 W1`, of 2), dual only | 1 / GF(p) | – | – / 1 *[after R25 (E4): first run killed at 6 GB (klrw caches); rerun (`25_batch3.sh`, caches cleared in the fibre loop) finished 05:07, exit 0, `25_logs/dual_D5_w1_cup1_dual_rerun.log`]*: `binom(8,k)` in fibre degree `k`, internal degree `−16 + 2k`; `d²` ok, control ok | 1284 s, 4.3 GB |
+| sl_6 ω_2 (`brane_A5_w2`) | 8 | 1 cup state (`W2 2 1 3 2 4 3 5 4 W4`, of 14), dual only | 1 / GF(p) | – | – / 1 *[after R25 (E4): finished 04:45, exit 0, `25_logs/dual_A5_w2_cup1_dual.log`]*: `binom(8,k)` in fibre degree `k`, internal degree `−16 + 2k`; `d²` ok, control ok | 2873 s, 4.3 GB |
 | sl_6 ω_3 (`brane_A5_w3`) | 9 | not run (estimated millions of klrw products per state) | | | | |
 
 *Which states are covered.* sl_4 ω_2: all 180 states — so, by Lemma R1 applied at every state, the brane **is** a
 resolution of `L` and its `⋆`-dual **is** a resolution of `L⟨−8⟩`: (SD) for the sl_4 brane is a complete finite
 computation (mod p, and over ℚ at random parameters), independently of Theorem 25.6. For D_4 ω_1, D_4 ω_3, sl_5 ω_2 the
 states listed (random states with seeds 1, 2, 3; "between" = all black strands between the red strands) — together with
-R24b's 98 / 37 states on the minimal complexes of 23 — are evidence; the full statement is Theorem 25.6. Every random
+R24b's 98 / 37 states on the minimal complexes of 23 — are evidence; the full statement is Theorem 25.6. *[After R25
+(E4):]* sl_6 ω_2 and D_5 ω_1: one cup state each, dual only. This is a check of the predicted top homology of the dual
+at that state. Lemma R1(b) needs `H` finite-dimensional, which here is not certified, because the original brane was not
+tested at all states. Every random
 state with a black strand outside `[W_L, W_R]` is acyclic for the dual, as Cor. 25.3 forces.
 
 ### 1.3 Negative controls [computed]
@@ -318,7 +468,10 @@ generated projective left `B`-module. (Here `Hom_B(e^i_RA, N)` is a left `A`-mod
 *Checks* (`checks/25_indcoind.py`, klrw, over ℚ; logs `25_logs/indcoind_*.log`): closure of `M_rest` under random
 `ι_R(B)`, `ι_L(B)` generators (142 + 997 + 775 products in sl_4 ω_2 (`i = 2`), `A_2` "W1 1 1 2 1 W2" (`i = 1`, three
 strands of colour 1), `A_2` "W1 1 2 1 2 W1" (`i = 2`)), `G_{pq} ∈ M_rest` for `q < p` at all states (180 + 180 + 90
-pairs), `φ = id` on all generators (228–456 per case): **0 failures**.
+pairs), `φ = id` on all generators (228–456 per case): **0 failures**. *[After R25:]* The fourth case queued in
+`25_batch2.sh`, D_4 `"W1 1 2 3 4 2 1 W1"` (`i = 2`, 5040 states), did **not** complete: killed by the watchdog at 3 GB
+(first run) and again at 4 GB after 55 s (rerun at 04:45; log `25_logs/indcoind_d4w1_i2.log`). No D_4 ingredient check
+exists. The repeated-colour coverage is as listed in §3 (R25's limitation paragraph).
 
 ### 2.3 Corollary 25.3 (the cup does not see the induced projectives)
 
@@ -353,8 +506,9 @@ bounded above, with `H^0(Z) = A/J = Ā`.
 
 ### 2.5 Proposition 25.5 (the cup has finite projective dimension over `T̃`)
 
-**Proposition 25.5 [lit, a chain of cited statements; the chain is assembled here; = 24 Lemma 24.23, written
-independently by 24's fixer via Brundan's Lemma 11.1 and a change of rings].** `L` has a finite graded projective
+**Proposition 25.5 [lit, a chain of cited statements; the chain is assembled here; = 24 Lemma 24.23. After R25 (E3)
+both files use the same route: Brundan's Lemma 11.1 (`step`) + a change of rings, which is Brundan's Lemma 11.2 (`logs`)
+at `λ = 0`].** `L` has a finite graded projective
 resolution by finitely generated projective `T̃`-modules; its minimal graded projective resolution is finite.
 
 *Argument.*
@@ -363,22 +517,39 @@ resolution by finitely generated projective `T̃`-modules; its minimal graded pr
    Brundan's sense indexed by the Kirwan–Ness strata (1611.06541 Lemma 2.34, `lem:E-filtration`: "The data above define a
    graded triangular basis"). This is the same input as in 24 Thm. 24.4 (refereed in R24 and R24b).
 2. The stratum `0` is the unique Kirwan–Ness-minimal stratum, i.e. Brundan-**maximal** (the orders are opposite; 24 Thm.
-   24.4 step 4, R24b §1), and `A_{≥0} = A/I_{>0} = T^+` (1611.06541 `thm:steadied`, first sentence). Brundan's Cartan
-   algebra `A_0 = ē_0T^+ē_0` is Morita equivalent to `T^+`: by axiom (A1) every basis element of `A_{≥0}` is a product
-   `xhy` through a special idempotent of stratum 0, so `T^+ē_0T^+ = T^+`. Hence the standardization `j^0_!` is an
-   equivalence `A_0`-gmod ≃ `T^+`-gmod and every `T^+`-module, `L` included, is a `Δ̄`-layer of type 0 (`L = j^0_!(ē_0L)`).
-3. Brundan 2305.05122 Lemma 11.2 (`logs`, read in the TeX): "Suppose that we are given λ ∈ Λ such that A_λ has finite
-   left graded global dimension d(λ). Then any Δ̄-layer of type λ has finite graded projective dimension that is
-   ≤ ℓ(λ) + d(λ)." Its proof uses no Noetherian hypothesis. `ℓ(0)` is finite (finitely many strata).
+   24.4 step 4, R24b §1), and `A_{≥0} = A/I_{>0} = T^+` (1611.06541 `thm:steadied`, first sentence). *[After R25 (E3):]*
+   In fact **`A_{≥0} = A_0 = T^+`**. `A_{≥0}` is the quotient by the special idempotents of the strata `μ ≱ 0`, i.e. of
+   all strata `μ ≠ 0` (0 is maximal). The special idempotents sum to the identity (locally unital), so `ē_0 = 1` in
+   `A_{≥0}`, and Brundan's Cartan algebra `A_0 = ē_0A_{≥0}ē_0` is all of `A_{≥0}`. Hence the standardisation `j^0_!` is
+   inflation along `A → T^+`. Every finite-dimensional `T^+`-module, `L` included, is a `Δ̄`-layer of type 0
+   (`L = j^0_!L`; Brundan Def. `defup`). `T^+ = j^0_!(A_0)` itself is a `Δ`-layer of type 0 (24 Lemma 24.23 step 2).
+3. *[Harmonised with 24 Lemma 24.23 after R25 (E3).]* Brundan 2305.05122 (v2) **Lemma 11.1** (`step`, read in the TeX):
+   "the graded projective (resp., injective) dimension of a Δ-layer (resp., a ∇-layer) of type λ is ≤ ℓ(λ)", with `ℓ(λ)`
+   the maximal length of a descending chain from `λ` in `Λ`. Its proof uses only `gym` and `bggproj`, i.e. the
+   triangular basis. So `pd_A T^+ ≤ ℓ(0) < ∞` (finitely many strata).
+   *Change of rings* (24 Lemma 24.23 step 5; valid for any ring map, no homological epimorphism needed; R25 §3.5): take a
+   graded projective `T^+`-resolution `0 → Q_n → ⋯ → Q_0 → L → 0` with `n ≤ gl.dim T^+` (item 4). Each `Q_i` is a summand
+   of a sum of shifts of `T^+`, so `pd_A Q_i ≤ pd_A T^+`. Dimension shifting (Weibel Ex. 4.1.2(1)) gives
+   **`pd_A L ≤ gl.dim T^+ + ℓ(0)`**.
+   These two steps are, in substance, the proof of Brundan's **Lemma 11.2** (`logs`): "Suppose that we are given λ ∈ Λ such
+   that A_λ has finite left graded global dimension d(λ). Then any Δ̄-layer of type λ has finite graded projective
+   dimension that is ≤ ℓ(λ) + d(λ)". Its proof resolves `V̄` over `A_λ`, applies `j^λ_!` and uses `step`. Applied at
+   `λ = 0`, with `A_0 = T^+` and `d(0) = gl.dim T^+`, it gives the same bound in one citation. Neither lemma uses a
+   Noetherian hypothesis; that enters from Lemma 11.3 (`lugs`) on.
 4. `T^+` has finite (graded) global dimension: KIHRT 1309.3796 Prop. `fin-dim` (proof): for minuscule labels `T^λ-mod`
    is a highest weight category with finitely many simples.
 5. So the graded projective dimension of `L` is finite; `T̃` is graded Noetherian (finite over the central polynomial ring
    of colour-symmetric dots), so the minimal graded resolution is by f.g. projectives and has that length. ∎
 
-*Status of the chain.* Brundan works over an algebraically closed field `κ̄`; for finitely generated graded modules over
-the Noetherian `T̃` the minimal graded resolution over `κ` becomes, after `⊗_κ κ̄`, a graded resolution over `T̃_κ̄` which
-is again minimal (in characteristic 0 the radical of the graded basic algebra commutes with the field extension), so
-`pd` is the same over `κ ⊇ ℚ` and over `κ̄`. The literature also
+*Status of the chain.* Brundan works over an algebraically closed field `κ̄`. *[Base change rewritten after R25 (E3),
+the standard argument.]* Let `P_• → L` be a resolution of `L` by finitely generated graded projective `T̃_κ`-modules
+(`T̃_κ` is graded Noetherian). Then `P_• ⊗_κ κ̄` is such a resolution of `L_κ̄ := L ⊗_κ κ̄` over `T̃_κ̄ = T̃_κ ⊗_κ κ̄`. For
+every finitely generated `N`, `Hom_{T̃_κ̄}(P_k ⊗ κ̄, N ⊗ κ̄) = Hom_{T̃_κ}(P_k, N) ⊗ κ̄` (`P_k` f.g. projective), and
+`− ⊗_κ κ̄` is exact, so `Ext^i_{T̃_κ̄}(L_κ̄, N_κ̄) ≅ Ext^i_{T̃_κ}(L, N) ⊗_κ κ̄`. `L_κ̄` is a finite-dimensional
+`T^+_κ̄`-module, hence a `Δ̄`-layer of type 0 over `κ̄` (step 2), so `d := pd_{T̃_κ̄} L_κ̄ < ∞` by steps 3–4 over `κ̄`.
+Then `Ext^{d+1}_{T̃_κ}(L, N) = 0` for every finitely generated `N`. For a finitely generated module over a Noetherian
+ring this gives `pd ≤ d`: the `d`-th syzygy `Ω` is finitely generated, and `Ext^1(Ω, Ω′) = 0` for the next syzygy
+`Ω′` splits `0 → Ω′ → F → Ω → 0`. So `pd_{T̃_κ} L ≤ d < ∞`. No absolute irreducibility of `L` is needed. The literature also
 asserts the stronger "`T̃^{(j,j*)}` has finite global dimension" (Webster arXiv:2211.02099 Lemma 3.5, citing KIHRT Prop.
 8.3, whose proof covers only `T^λ` — reader's report). *[computed]* In every case where a brane is a finite resolution of
 `L` (sl_4 ω_2 at all states, §1.2), `pd L = 2N` directly.
@@ -391,11 +562,17 @@ asserts the stronger "`T̃^{(j,j*)}` has finite global dimension" (Webster arXiv
 the minimal graded projective resolution of `L` (finite, Prop. 25.5), then `Hom_A(P_•, A)^⋆` is a minimal graded
 projective resolution of `R^⋆ ≅ D(L)^⋆⟨c⟩ = L^⊛⟨c⟩`, of length `2N`; and `L^⊛ ≅ L⟨k⟩` for some `k` (Prop. 24.1: `L^⊛`
 is simple and killed by `Γ_+ + Γ_-`). With `L` in degree 0 of the positive normalisation of Theorem 24.2,
-`D(R) ≅ L⟨2N⟩` (Cor. 25.7's proof), and `L^⊛ ≅ L`, so `R^⋆ ≅ L⟨−2N⟩`. This is Conjecture 24.22 / (SD) of 24 Lemma
-24.21. *(`L^⊛ ≅ L` with `L` in degree 0: `L` is one-dimensional at each cup state `W_L w W_R` and zero elsewhere (20 §5,
-22 §4 — the cup of klrw's `EBrane`; KIHRT Lemma 7.3); two linear extensions of the minuscule poset are connected by
-swaps of adjacent incomparable elements, which have distinct non-adjacent colours, so the swapping crossing has degree 0
-and `ψ² = 1`; hence all `e(s)L` sit in one internal degree, and a module concentrated in degree 0 is `⊛`-self-dual.)*
+`D(R) ≅ L⟨2N⟩` (Cor. 25.7 step 3) **[proved]**. Hence `c = −2N` and `R^⋆ ≅ (L⟨2N⟩)^⊛ = L^⊛⟨−2N⟩ ≅ L⟨k − 2N⟩`
+**[proved]**. This is Conjecture 24.22 / (SD) of 24 Lemma 24.21, up to shift as stated there.
+*[Relabelled after R25 (E2).]* The sharper normalisation `k = 0`, i.e. `L^⊛ ≅ L` and `R^⋆ ≅ L⟨−2N⟩`, is **[computed, not
+proved]**. It rests on "`L` is one-dimensional at each cup state `W_L w W_R` and zero elsewhere", which is computed: 20 §5
+(sl_4 ω_2, D_4 ω_1, sl_5 ω_2) and 22 §4 (the cup of klrw's `EBrane`). Given that support, the argument is: two linear
+extensions of the minuscule poset are connected by swaps of adjacent incomparable elements. These have distinct,
+non-adjacent colours, so the swapping crossing has degree 0 and `ψ² = 1`. Hence all `e(s)L` sit in one internal degree,
+and a module concentrated in degree 0 is `⊛`-self-dual. That this degree-0 placement is also the positive normalisation
+uses 24's identification of Webster's offsets with the self-dual ones (24 Prop. 24.6, "Normalisation", from R24's data).
+The earlier citation of KIHRT Lemma 7.3 for the support was wrong: Lemma 7.3 gives `L_co` as the head of
+`P^{(0,2ρ^∨)}_{i_λ}`, not its support. **Nothing in Corollary 25.7 or in conclusions 2–4 of §0.0 uses `k = 0`.**
 
 *Proof.*
 1. *Reduction to `T^+`.* The triangle `Γ_+ → A → T^+ →` of `A`-bimodules gives a triangle
@@ -416,17 +593,57 @@ and `ψ² = 1`; hence all `e(s)L` sit in one internal degree, and a module conce
 2. *The homological embedding.* For `T^+`-modules `M, V`, `RHom_A(M, V) ≅ RHom_{T^+}(M, V)` (from
    `T^+ ⊗^L_A T^+ ≅ T^+`, as in Lemma 25.4 step 3). So `RHom_A(L, A) ≅ RHom_{T^+}(L, T^+)`, compatibly with the right
    `A`-action (through `A → T^+`).
-3. *KIHRT.* `T^+` is finite-dimensional of finite global dimension (Prop. `fin-dim`), so `D^b(T^+) = per(T^+)` has a
-   Serre functor `𝔖`, unique up to isomorphism (Nakayama functor `D(T^+) ⊗^L_{T^+} −`), and KIHRT 1309.3796 Theorem 8.11
-   (§"Functoriality", read in the TeX): "For a minuscule weights λ, we have a canonical isomorphism 𝔖L_co ≅
-   L_co(−4⟨λ,ρ⟩)[−4ρ^∨(λ)] … In particular, Ext^{4⟨λ,ρ⟩}(L_co, L_co) ≅ Hom(L_co, L_co)^*". Here `4ρ^∨(ω) = 2N`. The sign
-   of the homological shift does not depend on KIHRT's conventions: `𝔖L = D(T^+) ⊗^L_{T^+} L` has cohomology only in
-   degrees `≤ 0`, so `𝔖L ≅ L⟨a⟩[2N]` with `[1]` the cohomological shift (`H^{−2N}(𝔖L) ≅ L⟨a⟩`), consistent with KIHRT's
-   "in particular" (Serre duality `Hom(L, L) ≅ D Hom(L, 𝔖L) = D Ext^{2N}(L, L⟨a⟩)`). KIHRT's modules are right modules;
-   `⋆` identifies right and left `T^+`-modules and Serre functors, and sends KIHRT's `L_co` (simple, killed by all `E_i`,
-   `lem:Lco-simple`) to a simple left module killed by `Γ_+ + Γ_-`, i.e. to `L` up to shift (Prop. 24.1). Then for every
-   `j`, by Serre duality and naturality in the second
-   argument, `Ext^i_{T^+}(L, T^+⟨j⟩) = Hom(L, T^+⟨j⟩[i]) ≅ D Hom(T^+⟨j⟩[i], L⟨a⟩[2N]) = D H^{2N−i}(L)_{a−j}`, which
+3. *KIHRT: the Serre functor of `T^+` and its value on the cup.* *[Rewritten after R25 (E1). Every quotation below was
+   checked by me in the TeX of arXiv:1309.3796 **v3**; numbering from its theorem counters (REVISION NOTES).]*
+   (a) *Setting and conventions.* `T^+` is KIHRT's `T^{(ω,ω*)}_0`. In Def. 4.7, `T^λ_α` is the part in which the roots
+   of the black strands sum to `λ − α`, so the index `α` is the weight; here `α = 0`. `T^+` is finite-dimensional of finite
+   global dimension (Prop. 8.3 `fin-dim`, proof: for minuscule labels "`T^λ-mod` is a highest weight category. Any
+   highest weight category with finitely many simples has finite homological dimension"). So KIHRT's category of perfect
+   complexes `𝒞^{(ω,ω*)}_{per}` is `D^b(T^+) = per(T^+)` (graded). Its right Serre functor `𝔖`
+   (`Hom(X, Y) ≅ D Hom(Y, 𝔖X)`, natural in both) is unique up to isomorphism: the Nakayama functor `D(T^+) ⊗^L_{T^+} −`.
+   KIHRT's conventions: right modules; `(n)` is the internal shift; `[n]` is a homological shift written so that `κ[−n]`
+   sits in *homological* degree `n`. In the proof of Prop. 7.11, `Tor_{2ρ^∨(λ)}` (Cor. 7.10, `LM`) is written
+   `𝕂[−2ρ^∨(λ)]`. So KIHRT's `[−n]` is the cohomological shift `[n]` used here.
+   (b) *Prop. 6.21 (`serre`).* "The right Serre functor of `𝒞^λ_per` is given by `𝔖 = ℜ𝔖′`". Here `ℜ = 𝔹_τ^2` is "the
+   functor given by a full positive twist of the red strands" (`τ` = the half twist). For two red strands `τ = σ_1`, so
+   `ℜ = 𝔹_{σ_1}∘𝔹_{σ_1}`, passing through `𝒞^{(ω*,ω)}`. `𝔖′` sends `M ∈ 𝒞^λ_α` to
+   `M(−⟨α,α⟩ + Σ_i⟨λ_i,λ_i⟩)`. At `α = 0`, with `⟨ω*,ω*⟩ = ⟨ω,ω⟩` (`ω* = −w_0ω`, `w_0` an isometry):
+   `𝔖′L_ω = L_ω(2⟨ω,ω⟩)`. Here `L_λ` is KIHRT's `L_co` for the pair `(λ, λ*)` (macro `\Lco` = `L_{\la}`), the cup.
+   (c) *Prop. 7.11 (`Lco-bra`), applied twice.* "`𝔹_{σ_1}L_λ ≅ L_{λ*}[−2ρ^∨(λ)](−2⟨λ,ρ⟩−⟨λ,λ⟩)`": **one braiding sends the
+   cup to the dual cup, shifted homologically by `2ρ^∨(λ)`.** For `λ = ω`: `2ρ^∨(ω) = N` (§2.0), and
+   `2⟨ω,ρ⟩ = 2⟨ω,ρ^∨⟩ = N` (simply laced, roots of square length 2). So
+   `𝔹_{σ_1}L_ω ≅ L_{ω*}[−N](−N − ⟨ω,ω⟩)`.
+   For `λ = ω*` (so `λ* = ω`; `ρ^∨(ω*) = ρ^∨(ω)` and `⟨ω*,ρ⟩ = ⟨ω,ρ⟩` because `−w_0` fixes `ρ`, `ρ^∨`):
+   `𝔹_{σ_1}L_{ω*} ≅ L_ω[−N](−N − ⟨ω,ω⟩)`.
+   `𝔹_{σ_1} = − ⊗^L 𝔅_{σ_1}` (derived tensor product with a graded bimodule) is triangulated and commutes with `(n)`.
+   Composing:
+   `ℜL_ω = 𝔹_{σ_1}𝔹_{σ_1}L_ω ≅ L_ω[−2N](−2N − 2⟨ω,ω⟩)`.
+   This is KIHRT's display after Def. 7.12, "`𝔹^2L_co = L_co[−4ρ^∨(λ)](−4⟨λ,ρ⟩−2⟨λ,λ⟩)`".
+   (d) *Assembly (= KIHRT Thm. 8.11).* `𝔖L_ω = ℜ(𝔖′L_ω) = ℜ(L_ω(2⟨ω,ω⟩)) ≅ L_ω[−2N](−2N)` in KIHRT's conventions. The
+   non-integral `⟨ω,ω⟩` (e.g. `1/2` for sl_2) cancels. In the cohomological convention of this file:
+   **`𝔖L ≅ L[2N](−2N)`**, i.e. `H^{−2N}(𝔖L) ≅ L(−2N)` and `H^j(𝔖L) = 0` for `j ≠ −2N`. This is KIHRT Thm. 8.11
+   (§"Functoriality"): "For a minuscule weights λ, we have a canonical isomorphism 𝔖L_co ≅ L_co(−4⟨λ,ρ⟩)[−4ρ^∨(λ)] …
+   In particular, Ext^{4⟨λ,ρ⟩}(L_co, L_co) ≅ Hom(L_co, L_co)^*", with `4ρ^∨(ω) = 4⟨ω,ρ⟩ = 2N`. KIHRT's own proof of
+   Thm. 8.11 is one line: "As we noted in the proof of `fin-dim`, `T^λ` has finite global dimension if the weights are
+   minuscule. The result then follows immediately from Proposition `serre`". It leaves Prop. 7.11 implicit (R25 E1);
+   (b)–(d) supply it. Minuscule enters through (a): `T^+` has finite global dimension, so `L ∈ 𝒞_per`, where Prop. 6.21
+   applies. KIHRT before Prop. 6.21: `𝒞_per` "will contain all simple modules if and only if all `λ` are minuscule".
+   Without it, `𝔖L` is not even defined.
+   *Checks of the convention-independent parts.* The homological sign is forced: `𝔖L = D(T^+) ⊗^L_{T^+} L` has cohomology
+   only in degrees `≤ 0`, so the shift must put `L` in cohomological degree `−2N`. It agrees with KIHRT's "in particular":
+   `Hom(L, L) ≅ D Hom(L, 𝔖L) = D Ext^{2N}(L, L(−2N))`. KIHRT's `(n)` is not translated into this file's `⟨n⟩` here. We write
+   `𝔖L ≅ L⟨a⟩[2N]` with `|a| = 2N`; Cor. 25.7 step 3 fixes the sign of `a` in Webster's positive normalisation. Only
+   `i ≠ 2N ⇒ Ext^i = 0` and the module structure of `Ext^{2N}` are used below.
+   (e) *Matching with the project's algebra and module.* The project's algebra at non-zero parameters is isomorphic to
+   KIHRT's `T̃` (general `Q_{ij}`, nilHecke constant 1, red bigon `y^{λ^i}`) by a rescaling that fixes every `e(s)` (24
+   §1.1). KIHRT's violating ideal (Def. 4.3: a black strand that is the leftmost strand at some slice) is `Γ_+` (§2.0).
+   KIHRT's modules are right modules. `⋆` identifies right and left `T^+`-modules and the Serre functors. It sends KIHRT's
+   `L_co` to a simple left module killed by `Γ_+ + Γ_-`, i.e. to `L` up to shift (Prop. 24.1). The reason: `L_co` is
+   simple and killed by all `E_i`. Lemma 7.3 and its proof: "there is exactly one simple module over `T^{λ,λ*}_0` killed
+   by all `E_i`". `E_iM = 0` for all `i` means `M e(i, κ) = 0` whenever a black strand lies right of the last red strand
+   (proof of Lemma 7.3: `Hom(P^κ_i, L_co) = 0` for `κ(2) < 2ρ^∨(λ)`, "by adjunction" `E_iL_co = 0`).
+   (f) *Ext into `T^+`.* For every `j`, by Serre duality and naturality in the second argument,
+   `Ext^i_{T^+}(L, T^+⟨j⟩) = Hom(L, T^+⟨j⟩[i]) ≅ D Hom(T^+⟨j⟩[i], L⟨a⟩[2N]) = D H^{2N−i}(L)_{a−j}`, which
    vanishes for `i ≠ 2N`, and `⊕_j Ext^{2N}_{T^+}(L, T^+⟨j⟩) ≅ D(L)⟨c⟩` as right `T^+`-modules.
 4. *Minimality and length.* By step 3 and Prop. 25.5, `Hom_A(P_•, A)` (cohomological degrees `0, …, ℓ`, `ℓ = ` the
    length of `P_•`) has cohomology only in degree `2N`, so it is a resolution of `R` by f.g. projective right modules; its
@@ -434,10 +651,18 @@ and `ψ² = 1`; hence all `e(s)L` sit in one internal degree, and a module conce
    Hom(P_ℓ, A)` would be surjective (no cohomology in degree `ℓ`) and radical, so `Hom(P_ℓ, A) = 0` by graded Nakayama,
    contradicting minimality; so `ℓ = 2N` (`pd L = 2N`). The shift: see the statement and Cor. 25.7. ∎
 
-*What is used, exactly.* (i) the basis theorem for `T̃` (Lemmas 25.1, 25.2); (ii) `A → T^+` is a homological epimorphism
-[lit]; (iii) KIHRT Thm. 8.11 and Prop. `fin-dim` [lit]; (iv) Prop. 25.5 [lit chain]; (v) Prop. 24.1 (the cup is the
-unique simple killed by `Γ_+ + Γ_-`) for `e_±L = 0` and `L^⊛ ≅ L⟨k⟩`. No property of the brane, of the envelopes, or of the
-gluing maps is used, and no computation.
+*What is used, exactly.*
+(i) The basis theorem for `T̃` (Lemmas 25.1, 25.2).
+(ii) `A → T^+` is a homological epimorphism [lit].
+(iii) *[after R25 (E1)]* KIHRT (v3) Prop. 6.21 (`serre`), Prop. 7.11 (`Lco-bra`, twice), Def. 4.3/4.7, Lemma 7.3 and the
+proof of Prop. 8.3 (`fin-dim`) [lit]; together these give Thm. 8.11 (step 3).
+(iv) Prop. 25.5 [lit chain].
+(v) Prop. 24.1 (the cup is the unique simple killed by `Γ_+ + Γ_-`), for `e_±L = 0` and `L^⊛ ≅ L⟨k⟩`.
+No property of the brane, of the envelopes or of the gluing maps is used, and no computation. The computed normalisation
+`k = 0` (E2) appears only in the relabelled parenthetical after the statement.
+*Characteristic [after R25 (E5), recorded].* R25 notes that steps 1–4 do not use characteristic 0 as such; only Cor. 25.7
+(positivity) does. The statement is nevertheless kept at characteristic 0, because input (ii) (24 Thm. 24.4, through the
+geometric 1611.06541) and Prop. 25.5's base change were checked in 24 and here only for fields `κ ⊇ ℚ`.
 
 ### 2.7 Corollary 25.7 (linearity at every type)
 
@@ -459,9 +684,17 @@ every finite-dimensional graded `Y` (graded Ext, degree-0 maps).
 4. 24 Prop. 24.19 — positivity of the minimal resolutions of `L` and of `S` (Theorem 24.2), and only the dimension
    equalities of step 2 with `Y = S⟨j⟩` (R24b §2.1) — gives `j = h` at every simple `S`. ∎
 
+*End terms [after R25; one line from (CY)].* For a minimal resolution, the multiplicity of `P_S⟨j⟩` in `P_h` is
+`dim Ext^h(L, S⟨j⟩)` (24 Prop. 24.6 step 1; `End(S) = κ`). By (CY) with `h = 2N`:
+`dim Ext^{2N}(L, S⟨j⟩) = dim Hom(S⟨j⟩, L⟨2N⟩)`, which is `1` if `S = L` and `j = 2N`, and `0` otherwise. With `h = 0`
+it is `dim Hom(L, S⟨j⟩) = δ_{S,L}δ_{j,0}`. So **`P_{2N} = P_L⟨2N⟩` and `P_0 = P_L`**.
+
 *Hypotheses, answered.* The statement concerns the **abstract** module `L` and its minimal resolution. It does **not**
 need that the brane resolves `L` (which is computed only); nor Koszulity of `T̃`, nor (†b)_ξ, nor the geometric model of
-23. What it needs: Theorem 25.6's inputs (§2.6), positivity (Theorem 24.2, characteristic 0, [lit]) and Prop. 24.6 (for
+23. *[After R25 (E2), confirmed by R25 §3.7]* Nor does it use the computed fact that `L` is one-dimensional at each cup
+state, or the normalisation `L^⊛ ≅ L` in degree 0 (the parenthetical after Thm. 25.6). Steps 1–2 use only `D(R)`, a left
+module, with no `⋆`. Step 3 uses `Ext^{2N}(L, L⟨m⟩) ≠ 0` with `L` in both arguments, which does not depend on how `L` is
+normalised. Step 4 uses positivity and the dimension equalities. What it needs: Theorem 25.6's inputs (§2.6), positivity (Theorem 24.2, characteristic 0, [lit]) and Prop. 24.6 (for
 the shift; KIHRT's explicit shift `4⟨ω,ρ⟩` gives the same). *Not used:* R24b's shorter route (24 Lemma 24.21's main proof
 after R24b), which needs `Hom(P_T⟨j⟩, T̃)^⋆ ≅ P_{T^⋆}⟨−j⟩` with `T^⋆ = T` in the positive normalisation — expected (24
 §3.1, property (S)), computed in three cases, not proved. *Consequences.* (a) With 21 Lemma 4.4 (= R21's Lemma R1),
@@ -526,10 +759,17 @@ order-reversing involution of the minuscule poset, i.e. `J' = w_0J`. ∎ (partia
 ## L. Literature used, with what was checked
 
 Two sub-readers read the arXiv TeX sources (session scratchpad, never executed); I re-read myself the statements marked (✓).
-* **KIHRT, Webster arXiv:1309.3796** (✓ §6.2, Prop. 8.3, Thm. 8.11). Def. 4.3: a black strand is *violating* if it is the
-  leftmost strand at some slice; `T^λ = T̃^λ/K`. Modules are right modules; `(n)` internal, `[n]` homological shift.
-  Prop. 6.21 (`serre`): "The right Serre functor of 𝒞^λ_per is given by 𝔖 = 𝔑𝔖′" (full twist of the red strands times
-  an internal shift). Prop. 8.3 (`fin-dim`), proof: for minuscule labels "T^λ-mod is a highest weight category. Any
+* **KIHRT, Webster arXiv:1309.3796** (✓ §6.2, Prop. 8.3, Thm. 8.11; *[after R25]* re-read by me in the **v3** TeX
+  (12 Aug 2015), together with Def. 4.3, Def. 4.7, Lemma 7.3, Cor. 7.10, Prop. 7.11, Def. 7.12 and the display after it.
+  Numbering from the v3 theorem counters; R25 found the same labels in v1). Def. 4.3: a black strand is *violating* if it
+  is the leftmost strand at some slice; `T^λ = T̃^λ/K`. Modules are right modules; `(n)` internal, `[n]` homological shift
+  (`κ[−n]` in homological degree `n`).
+  Prop. 6.21 (`serre`): "The right Serre functor of 𝒞^λ_per is given by 𝔖 = ℜ𝔖′" *[typo `𝔑` corrected after R25 (E5)]*.
+  Here `ℜ = 𝔹_τ^2` is the full positive twist of the red strands, and `𝔖′` is the internal shift
+  `(−⟨α,α⟩ + Σ⟨λ_i,λ_i⟩)` on weight `α`. *[After R25 (E1):]* **Prop. 7.11 (`Lco-bra`):**
+  "`𝔹_{σ_1}L_co ≅ L_{λ*}[−2ρ^∨(λ)](−2⟨λ,ρ⟩−⟨λ,λ⟩)`". After Def. 7.12: "`𝔹^2L_co = L_co[−4ρ^∨(λ)](−4⟨λ,ρ⟩−2⟨λ,λ⟩)`".
+  Together with 6.21 at weight 0 this gives Thm. 8.11 (§2.6 step 3(b)–(d)); KIHRT's one-line proof of 8.11 leaves 7.11
+  implicit. Prop. 8.3 (`fin-dim`), proof: for minuscule labels "T^λ-mod is a highest weight category. Any
   highest weight category with finitely many simples has finite homological dimension". Thm. 8.11 (§ Functoriality):
   "For a minuscule weights λ, we have a canonical isomorphism 𝔖L_co ≅ L_co(−4⟨λ,ρ⟩)[−4ρ^∨(λ)]. … In particular,
   Ext^{4⟨λ,ρ⟩}(L_co, L_co) ≅ Hom(L_co, L_co)^*" — for the cyclotomic `T^{(λ,λ*)}`, two red strands. Cor. 5.23
@@ -538,8 +778,10 @@ Two sub-readers read the arXiv TeX sources (session scratchpad, never executed);
 * **Webster arXiv:1611.06541.** Lemma 2.34 (`lem:E-filtration`): "The data above define a graded triangular basis";
   Lemma 2.36 (`lem:stratification`): `Ext^i_{A/I_{>β}}(M,N) ≅ Ext^i_A(M,N)` (via Brundan Lemma 7.4); `thm:steadied`. No
   global-dimension statement.
-* **Brundan arXiv:2305.05122** (✓ §11). Lemma 11.2 (`logs`): pd of a `Δ̄`-layer of type λ `≤ ℓ(λ) + d(λ)` if `A_λ` has
-  finite graded global dimension `d(λ)`; Thm. 11.6 (`birdie`): unital, graded Noetherian on both sides, all `A_λ` of
+* **Brundan arXiv:2305.05122** (✓ §11; *[after R25]* re-read by me in the **v2** TeX of 3 Aug 2025). Lemma 11.1
+  (`step`): pd of a `Δ`-layer of type λ `≤ ℓ(λ)` — with the change of rings, the route of Prop. 25.5 and 24 Lemma 24.23
+  *[harmonised after R25 (E3)]*. Lemma 11.2 (`logs`): pd of a `Δ̄`-layer of type λ `≤ ℓ(λ) + d(λ)` if `A_λ` has
+  finite graded global dimension `d(λ)` (its proof is Lemma 11.1 + that change of rings); Thm. 11.6 (`birdie`): unital, graded Noetherian on both sides, all `A_λ` of
   finite graded global dimension ⇒ finite graded global dimension. Lemma 7.2 (`previousl`): `Tor^A_m(1_iÂ, V) = 0` for
   `V` with a Δ-flag — the input of the homological epimorphism (24 Thm. 24.4, R24b). Standing assumption: `κ`
   algebraically closed.
@@ -561,42 +803,85 @@ Two sub-readers read the arXiv TeX sources (session scratchpad, never executed);
 
 ## 3. Status
 
-**Proved here (complete arguments; not yet refereed — one internal pre-referee read, no fatal error, its repairs G1–G4
-and cosmetic points applied).**
+**Proved here (complete arguments). *[After R25:]* Refereed in R25 (`R25_referee.md`): no mathematical error, every
+step checked line by line and every citation checked in the TeX; repairs E1–E5 (citations and labels) applied (REVISION
+NOTES). Before that: one internal pre-referee read (no fatal error; repairs G1–G4 applied).**
 * Lemma 25.1 (Bruhat support of products in the KLRW basis) — any KLRW algebra.
 * **Lemma 25.2** (left induction ≅ right coinduction: `T̃e^i_L ≅ Hom_B(e^i_RT̃, B)` as left modules, twisted by an
   automorphism `φ` of `B` on the right) — any KLRW algebra, any colour.
 * Cor. 25.3 (`Ext_{T̃}(M, T̃e(t)) = 0` for `e_-M = 0` and `t` with leftmost strand black; mirror statement).
 * Lemma 25.4 (homological epimorphism `A → A/AeA` ⇒ `AeA` stratifying), any ring.
 * **Theorem 25.6 (self-duality, Conjecture 24.22) for every minuscule pair**, characteristic 0, given the literature:
-  KIHRT Thm. 8.11 and Prop. 8.3 (`fin-dim`); the homological epimorphism `T̃ → T^+` (24 Thm. 24.4); Prop. 25.5
-  (= 24 Lemma 24.23); the basis theorem for two red strands.
+  *[after R25 (E1)]* KIHRT (v3) Prop. 6.21 (`serre`) and Prop. 7.11 (`Lco-bra`, applied twice), which give Thm. 8.11 by
+  the bookkeeping of §2.6 step 3, and Prop. 8.3 (`fin-dim`, proof); the homological epimorphism `T̃ → T^+` (24 Thm.
+  24.4); Prop. 25.5 (= 24 Lemma 24.23); the basis theorem for two red strands. Exact statement: §0.0. *[After R25 (E2):]*
+  the normalisation `k = 0` (`L^⊛ ≅ L` in degree 0, so `R^⋆ ≅ L⟨−2N⟩`) is **computed** (support of `L`, 20 §5), not
+  proved; `R^⋆ ≅ L^⊛⟨−2N⟩ ≅ L⟨k−2N⟩` is proved.
 * **Corollary 25.7 (linearity of the cup's minimal resolution at every type) for every minuscule pair**, characteristic
   0, given in addition Theorem 24.2 (positivity, Webster) and Prop. 24.6; via the Tor argument of 24 Lemma 24.21 and Prop.
-  24.19. It does not use that the brane resolves `L`.
+  24.19. Also `pd L = 2N`, `P_0 = P_L`, `P_{2N} = P_L⟨2N⟩`, and (CY). It does not use that the brane resolves `L`, nor
+  the computed `k = 0` (R25 §3.7).
 * Remark 2.8.1 (the mechanism for any red labels: `RHom_{T̃}(M, T̃) ≅ RHom_{T^λ}(M, T^λ)` for perfect `T^0`-modules `M`,
   given the homological epimorphism); Remark 2.8.2 (concentration in one degree is automatic for `pd ≤ N`; not for `L`).
 * Prop. 25.8, parts (1)–(4): configurations, coefficients and diagrams of the dual envelope (diagrams where 01 Thm. B.6
   applies).
 
 **Proved from the literature (a chain assembled here):** Prop. 25.5, `pd_{T̃} L < ∞` (Webster 1611.06541 Lemma 2.34 +
-Brundan 2305.05122 Lemma 11.2 + KIHRT Prop. 8.3; = 24 Lemma 24.23).
+Brundan 2305.05122 Lemma 11.1 (`step`) + change of rings, i.e. Brundan Lemma 11.2 (`logs`) at `λ = 0` + KIHRT Prop. 8.3;
+= 24 Lemma 24.23; *[route harmonised with 24 after R25 (E3)]*).
+
+**Independent confirmations by the referee R25** *[recorded after R25; R25's code and logs (`checks/R25_*.py`,
+`checks/R25_logs/`), not re-run by me]*.
+* *Data-shape test* (R25 §5.1, `checks/R25_datashape.py`, log `checks/R25_logs/datashape.log`: ALL PASS). The stored
+  minimal resolutions — sl_4 ω_2 (`top_A3_w2`, `N = 4`), sl_5 ω_2 (`top_A4_w2`, `N = 6`), D_4 ω_1 (`top_D4_w1`, `N = 6`)
+  and all 1120 types of sl_6 ω_3 (`r8_types_A5_w3`, `N = 9`) — have exactly the shape of §0.0:
+  * length `2N` (8 / 12 / 12 / 18);
+  * a single top term `P_L⟨2N⟩`, of the type of `L`;
+  * linear (sl_5 ω_2 and D_4 ω_1 after the known offsets `c_T = ±1` of a few types; sl_6 ω_3 in the self-dual
+    normalisation);
+  * symmetric `h ↔ 2N − h` type by type (34/34, 143/143, 124/124, 1120/1120). That symmetry is what Thm. 25.6 predicts
+    given property (S).
+  These tables are minimal models of the branes, so they are independent of the proof but not of the brane computations.
+* *Independent exact implementation* (R25 §5.2, `checks/R25_tiled.py`, logs `checks/R25_logs/tiled_*.log`; no klrw).
+  R25's own implementation of `T̃` for sl_n with red labels `(ω_1, ω_{n−1})` and one black strand of each colour
+  `1, …, n−1` (`N = n − 1`):
+  * `n = 2, 3, 4` at parameters 1 and random, over ℚ; `n = 5` (360 states) for the cup at parameters 1.
+  * Minimal resolutions computed from scratch and certified by R24b's fibre criterion. (T1) Length `2N`, linear, top term
+    one `P_L⟨2N⟩`, class-by-class symmetric.
+  * (T2) `Ext^*(L, Ae(t)) = 0` at every state except `L`'s own, where `Ext^{2N} = ℚ⟨−2N⟩`: Theorem 25.6 at every state.
+  * (T3) Cor. 25.3 in its general form, for every simple killed by `e_-` (resp. `e_+`), with a wrong-side control showing
+    that the side matters.
+  ALL PASS. *Limitation (R25):* these algebras have **no repeated colour**. They exercise the red-strand part of Lemma
+  25.2 but not the same-colour dot corrections. Those are covered only by R25's hand check (`NH_2`), by
+  `25_indcoind.py` (three repeated-colour algebras, 0 failures), and by R24b's independent code: `Ext(L, Ae(t)) = 0` at
+  the 178 non-cup states of sl_4 ω_2 (colour 2 twice) and at 96 random states of D_4 ω_1.
+* *"Does not prove too much"* (R25 §6). For sl_2 with labels `(2, 2)` (non-minuscule), KIHRT §8.2 ("The unknot for
+  sl_2") shows that `Tor^{T^{(2,2)}}_i(L_co, L_co)` is non-zero for infinitely many `i`. I checked that the section and
+  its resolution exist in the v3 TeX: the middle term reduces to `Tor` over `κ[y_1,y_2]/(y_1^2,y_2^2)`. Given the
+  homological epimorphism `T̃ → T^{(2,2)}`, which is expected and not checked for label 2, this gives `pd_{T̃}L = ∞`, so
+  the conclusion of Cor. 25.7 fails there. The argument breaks exactly where "minuscule" is used: Prop. 25.5 (KIHRT Prop.
+  8.3) and step 3 (Prop. 6.21 needs `L ∈ 𝒞_per`; R25 also names Prop. 7.11 here). Lemmas 25.1–25.2 and Cor. 25.3 still hold there, and they
+  claim no finiteness. R25 also checked the mechanism for several red strands (Remark 2.8.1; sl_2, labels `(1,1,1,1)`:
+  concentration in degree `4`) and found no contradiction.
 
 **Computed.**
 * sl_4 ω_2 whole brane, all 180 states: the brane resolves `L`, its `⋆`-dual resolves `L⟨−8⟩` (mod p at parameters 1,
   over ℚ at random parameters) — a complete finite verification of (SD) for that brane.
 * D_4 ω_1, D_4 ω_3, sl_5 ω_2 whole branes: all cup states (also at random parameters for D_4 ω_1, sl_5 ω_2) and 18
-  random states each: as predicted. Larger branes: §1.2 table.
+  random states each: as predicted. Larger branes: §1.2 table. *[After R25 (E4):]* sl_6 ω_2 (`N = 8`), one cup state,
+  dual only: as predicted (`binom(8,k)` at internal degree `−16 + 2k`). D_5 ω_1 (`N = 8`), one cup state, dual only: as predicted (same pattern).
 * Envelope duality `D(S_J) ≅ τ(S_{w_0J})`: fibre level at all states of sl_4 ω_2; chain level (signs a vertex gauge) in
   the cases of §1.4. Gluing maps: dual = brane's up to scalars at most components.
-* Lemma 25.2's ingredients (closure of `M_rest`, Gram triangularity, `φ = id` on generators) in 4–5 small algebras
-  (`25_indcoind.py`), 0 failures.
+* Lemma 25.2's ingredients (closure of `M_rest`, Gram triangularity, `φ = id` on generators) in 3 small algebras
+  (4 runs; `25_indcoind.py`), 0 failures. *[After R25:]* the D_4 case was killed twice by the watchdog (3 GB, 4 GB); see §2.2.
 
 **Open / not done.**
 * Prop. 25.8 part (5): that the Koszul and mirror signs form a vertex gauge in general (computed only). Not needed for
   Theorem 25.6.
 * The literature inputs were read in the TeX by the sub-readers and, for KIHRT Thm. 8.11 / Prop. 8.3, Brundan §11, by me;
-  KIHRT's basis theorem for `T̃` (Prop. 4.16) and Webster's Lemma 2.34 data were not re-read by me (24 and R24b did).
+  *[after R25]* KIHRT v3 Prop. 6.21, Lemma 7.3, Prop. 7.11, Def. 7.12 and Brundan v2 Lemmas 11.1–11.3 re-read by the
+  round-2 fixer, and all of them by R25. KIHRT's basis theorem for `T̃` (Prop. 4.16) and Webster's Lemma 2.34 data were
+  not re-read by me (24, R24b and R25 did).
 * `gl.dim T̃ < ∞` (stronger than Prop. 25.5): asserted by Webster 2211.02099 Lemma 3.5 with an inapplicable citation;
   not needed.
 * Koszulity of `T̃` (other simples) remains open; so does the geometric model of 23.
