@@ -49,6 +49,8 @@ Options
                                  right-hand side at w; on failure the tiers of --bound, then the complete ansatz
   --cache-entries N              clear klrw's product caches above N entries (checked at every vertex; default 300000)
   --vertex-log FILE              one JSON line per source vertex of the lift
+  --verify-workers N             workers of the D^2 check (default: --workers); with --checkpoint the source blocks
+                                 that passed are recorded in DIR/verify_passed_<fingerprint>.jsonl and skipped by a rerun
   --checkpoint DIR               write every finished component g_km (parameters 1) to DIR/g_k_m.json.gz and reuse
                                  the ones found there (a rerun resumes; a checkpoint of another construction is refused)
   --exact-solver                 solve every local system with Sage's exact sparse solver over QQ (default: sparse
@@ -149,8 +151,8 @@ def _w_vertices(chunk):
 
 def _w_verify(job):
     B = _BR
-    k, srcs = job
-    return k, [(sorted(U), len(d)) for U in srcs for d in [B.dsq_at(k, U)] if d]
+    k, i, srcs = job
+    return k, i, len(srcs), [(sorted(U), len(d)) for U in srcs for d in [B.dsq_at(k, U)] if d]
 
 
 # ============================================================================================ stage 1
@@ -1480,14 +1482,41 @@ class Brane:
             nsrc += len(vs)
         if workers > 1 and nsrc > 1000:
             import multiprocessing as mp
+            import hashlib
             _BR = self
             jobs = []
             for k, vs in sample.items():
                 for i in range(0, len(vs), 64):
-                    jobs.append((k, vs[i:i + 64]))
-            with mp.get_context("fork").Pool(workers, maxtasksperchild=4) as pool:
-                for k, bl in pool.imap_unordered(_w_verify, jobs):
-                    bad += [(k, U, n) for U, n in bl]
+                    jobs.append((k, i, vs[i:i + 64]))
+            # blocks that passed are recorded next to the lift checkpoint and skipped by a later run on the SAME
+            # brane (fingerprint: sha256 of the checkpoint files the brane was restored from, and the sample)
+            vck, passed = None, set()
+            if self.ckpt_dir and os.path.isdir(self.ckpt_dir):
+                h = hashlib.sha256()
+                for fn in sorted(os.listdir(self.ckpt_dir)):
+                    if fn.startswith("g_") and fn.endswith(".json.gz"):
+                        h.update(fn.encode())
+                        with open(os.path.join(self.ckpt_dir, fn), "rb") as fh:
+                            h.update(fh.read())
+                h.update(repr((nsample, seed, [(k, i, [sorted(U) for U in bl]) for k, i, bl in jobs])).encode())
+                vck = os.path.join(self.ckpt_dir, "verify_passed_%s.jsonl" % h.hexdigest()[:16])
+                if os.path.exists(vck):
+                    with open(vck) as fh:
+                        passed = {tuple(json.loads(line)) for line in fh if line.strip()}
+                    log("   verify: %d of %d source blocks already passed (%s)" % (len(passed), len(jobs), vck))
+            todo = [j for j in jobs if (j[0], j[1], len(j[2])) not in passed]
+            ndone, tl = 0, time.time()
+            with mp.get_context("fork").Pool(workers, maxtasksperchild=2) as pool:
+                for k, i, n, bl in pool.imap_unordered(_w_verify, todo):
+                    bad += [(k, U, nn) for U, nn in bl]
+                    ndone += 1
+                    if vck and not bl:
+                        with open(vck, "a") as fh:
+                            fh.write(json.dumps([k, i, n]) + "\n")
+                    if time.time() - tl > 300 or bl:
+                        tl = time.time()
+                        log("      verify: %d of %d remaining source blocks done, %d defects [%.0fs]" % (
+                            ndone, len(todo), len(bad), time.time() - t0))
             _BR = None
         else:
             for k, vs in sample.items():
@@ -1660,7 +1689,7 @@ def run(argv):
     t, rank, node = argv[0], int(argv[1]), int(argv[2])
     opts = dict(chains="canonical", tag=None, check=None, piece=None, h0="none", negctrl=False, corrupt=None,
                 stop=None, save=True, allow_cyclic=False, env_sample=64, max_order=None, edges=None, h0_classes="4", workers=1, levels=None, worker_mem_gb=2.0, bound=0, formal=None,
-                lead=False, cache_entries=300000, vertex_log=None, exact_solver=False, checkpoint=None)
+                lead=False, cache_entries=300000, vertex_log=None, exact_solver=False, checkpoint=None, verify_workers=None)
     a = argv[3:]
     i = 0
     while i < len(a):
@@ -1690,6 +1719,8 @@ def run(argv):
             opts["env_sample"] = int(a[i + 1]); i += 2
         elif o == "--levels":
             opts["levels"] = tuple(int(z) for z in a[i + 1].split(":")); i += 2
+        elif o == "--verify-workers":
+            opts["verify_workers"] = int(a[i + 1]); i += 2
         elif o == "--workers":
             opts["workers"] = int(a[i + 1]); i += 2
         elif o == "--worker-mem-gb":
@@ -1796,7 +1827,7 @@ def run(argv):
             B.gp, B.resc, B.pot_final = B.g, {k: {} for k in B.ideal}, dict(B.pot)
         else:
             B.restore_and_rescale()
-        nsrc, tot = B.verify(nsamp, workers=opts["workers"])
+        nsrc, tot = B.verify(nsamp, workers=opts["verify_workers"] or opts["workers"])
         verification = dict(dsq_polynomial=dict(sources_checked=nsrc, sources_total=tot, passed=True,
                                                 sample=None if nsrc == tot else "all |U| <= 1 plus random, seed 2, %d per envelope" % nsamp))
         if opts["negctrl"]:
