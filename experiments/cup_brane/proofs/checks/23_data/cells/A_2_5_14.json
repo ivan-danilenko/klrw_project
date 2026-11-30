@@ -1,0 +1,78 @@
+{
+"tag": "A_2_5_14_cell_char32003",
+"n": 5,
+"N": 6,
+"anames": [
+"a1_0",
+"a1_1",
+"a2_0",
+"a2_1",
+"a4_0",
+"a4_1"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a1_0",
+"a1_1",
+"a2_0",
+"a2_1",
+"a4_0",
+"a4_1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1_1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a1_0",
+"a2_0",
+"a2_1",
+"a4_0",
+"a4_1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2_1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a1_0",
+"a1_1",
+"a2_0",
+"a4_0",
+"a4_1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1_1",
+"a2_1"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a1_0",
+"a2_0",
+"a4_0",
+"a4_1"
+],
+"minors_zero": null
+}
+]
+}

@@ -1,0 +1,93 @@
+{
+"tag": "A_3_6_134_cell_char32003",
+"n": 6,
+"N": 9,
+"anames": [
+"a1_0",
+"a1_1",
+"a1_2",
+"a4_0",
+"a4_1",
+"a4_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a1_0",
+"a1_1",
+"a1_2",
+"a4_0",
+"a4_1",
+"a4_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1_1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a1_0",
+"a1_2",
+"a4_0",
+"a4_1",
+"a4_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1_2"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a1_0",
+"a1_1",
+"a4_0",
+"a4_1",
+"a4_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1_1",
+"a1_2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a1_0",
+"a4_0",
+"a4_1",
+"a4_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+}
+]
+}

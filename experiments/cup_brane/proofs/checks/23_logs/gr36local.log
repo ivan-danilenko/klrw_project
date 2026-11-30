@@ -1,0 +1,29 @@
+# watchdog: sage -python 23_gr36local.py --out 23_data/gr36_local.json | mem limit 4.0 GB | timeout 3000 s | start 2026-11-30 02:41:06
+  200 pairs [39s]
+  400 pairs [81s]
+  600 pairs [124s]
+  800 pairs [126s]
+  1000 pairs [210s]
+  1200 pairs [213s]
+  1400 pairs [215s]
+  1600 pairs [333s]
+  1800 pairs [452s]
+  2000 pairs [455s]
+  2200 pairs [457s]
+  2400 pairs [460s]
+  2600 pairs [462s]
+singular pairs: 2778 [488s]
+factor kinds (variables, dim, generator degrees, isolated singularity): count
+  (4, 3, (2,), True): 1906
+  (6, 4, (2, 2, 2), True): 432
+  (6, 5, (3,), False): 8
+  (7, 5, (2, 2), False): 84
+  (7, 5, (2, 2, 3), False): 36
+  (8, 5, (2, 2, 2, 2, 2), False): 180
+  (8, 5, (2, 2, 2, 2, 2, 3), False): 20
+  (8, 7, (3,), False): 72
+  (9, 5, (2, 2, 2, 2, 2, 2, 2, 2, 2), True): 20
+  (9, 8, (3,), False): 20
+number of singular factors per pair: [(1, 2778)]
+pairs whose factors all have isolated singularities: 2358 of 2778
+# watchdog: exit 0 after 490 s, peak resident memory of the process tree 0.30 GB

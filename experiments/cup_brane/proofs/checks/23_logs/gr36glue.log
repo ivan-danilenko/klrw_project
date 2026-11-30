@@ -1,0 +1,14 @@
+Gr(3,6): 1120 components from 20 cells; p_max = cell point for 1120 (failures 0)
+by dim K: [20, 90, 150, 235, 224, 192, 126, 61, 21, 1]
+distinct keys (fixed-point set, dim K): 1120; keys with 2+ components: 0
+(component, fixed point) pairs: 8612; smooth: 5834; singular: 2778
+Gr(2,4): 34 components from 6 cells; p_max = cell point for 34 (failures 0)
+by dim K: [6, 12, 9, 6, 1]
+distinct keys (fixed-point set, dim K): 34; keys with 2+ components: 0
+(component, fixed point) pairs: 94; smooth: 88; singular: 6
+reference 23_gt (global charts, round 1): 34 components; key multisets equal: True
+Gr(2,5): 143 components from 10 cells; p_max = cell point for 143 (failures 0)
+by dim K: [10, 30, 35, 37, 20, 10, 1]
+distinct keys (fixed-point set, dim K): 143; keys with 2+ components: 0
+(component, fixed point) pairs: 602; smooth: 512; singular: 90
+reference 23_gt (global charts, round 1): 143 components; key multisets equal: True

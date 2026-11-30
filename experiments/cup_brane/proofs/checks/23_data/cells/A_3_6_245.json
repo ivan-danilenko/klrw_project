@@ -1,0 +1,589 @@
+{
+"tag": "A_3_6_245_cell_char32003",
+"n": 6,
+"N": 9,
+"anames": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_2",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_2"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2_1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2_2"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_1",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_2",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_1",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a2_1"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a2_2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_1",
+"a0_2",
+"a2_0",
+"a2_1",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a0_2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_0",
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a2_1"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_2",
+"a2_0",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_2",
+"a2_2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a2_0",
+"a2_1",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a2_1",
+"a2_2"
+],
+"forest": 2,
+"dimK": 2,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a0_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a2_0",
+"a2_1",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a2_1"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_2",
+"a2_0",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_2",
+"a2_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_1",
+"a2_0",
+"a2_1",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a2_1",
+"a2_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_1",
+"a0_2",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a0_2",
+"a2_1"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_0",
+"a2_0",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a0_2",
+"a2_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_0",
+"a2_0",
+"a2_1",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a2_1",
+"a2_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_2",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_2",
+"a2_1",
+"a2_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": true,
+"K": [
+"a0_0",
+"a0_1",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_1"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a2_0",
+"a2_2",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a2_0",
+"a2_1",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a2_1",
+"a2_2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a0_2",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_2",
+"a2_1",
+"a2_2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a0_1",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a0_2",
+"a2_1",
+"a2_2"
+],
+"forest": 3,
+"dimK": 4,
+"smooth": true,
+"K": [
+"a0_0",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_1",
+"a0_2",
+"a2_1",
+"a2_2"
+],
+"forest": 3,
+"dimK": 3,
+"smooth": false,
+"K": [
+"a0_2*a2_1 - a0_1*a2_2",
+"a0_0",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_1",
+"a2_2"
+],
+"forest": 4,
+"dimK": 4,
+"smooth": false,
+"K": [
+"a0_2*a2_1 - a0_1*a2_2",
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a0_0",
+"a0_1",
+"a0_2",
+"a2_1",
+"a2_2"
+],
+"forest": 4,
+"dimK": 5,
+"smooth": true,
+"K": [
+"a2_0",
+"a5_0",
+"a5_1",
+"a5_2"
+],
+"minors_zero": null
+}
+]
+}

@@ -1,0 +1,12 @@
+CONTROL: dictionary twisted by comp
+G2: 1120 types, 1120 components; distinct keys 1120 / 1120; common keys 1120; keys with multiplicity > 1: types 0, components 0; multiplicities equal on common keys: True
+    bijection type -> component on unique keys: 1120 of 1120 types
+G3 (P1 at smooth points): 782 pairs hold, 5052 fail
+CONTROL: dictionary twisted by sigma
+G2: 1120 types, 1120 components; distinct keys 1120 / 1120; common keys 1120; keys with multiplicity > 1: types 0, components 0; multiplicities equal on common keys: True
+    bijection type -> component on unique keys: 1120 of 1120 types
+G3 (P1 at smooth points): 782 pairs hold, 5052 fail
+CONTROL: dictionary twisted by sigmacomp
+G2: 1120 types, 1120 components; distinct keys 1120 / 1120; common keys 1120; keys with multiplicity > 1: types 0, components 0; multiplicities equal on common keys: True
+    bijection type -> component on unique keys: 1120 of 1120 types
+G3 (P1 at smooth points): 5834 pairs hold, 0 fail

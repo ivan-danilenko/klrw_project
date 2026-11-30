@@ -1,0 +1,21 @@
+A3_w2: 34 components
+  T1: {'ok': 21, 'whole, other type': 3, 'not whole': 10}
+  T2: {'ok': 21, 'whole, other type': 3, 'not whole': 10}
+  T4: {'ok': 18, 'whole, other type': 14, 'not whole': 2}
+  T3: {'ok': 21, 'whole, other type': 5, 'not whole': 8}
+  T5: {'ok': 21, 'whole, other type': 11, 'not whole': 2}
+  (smooth at p_min, smooth at p_max, T1 ok, T2 ok): [((False, True, False, True), 1), ((True, False, True, False), 1), ((True, True, False, False), 12), ((True, True, True, True), 20)]
+A4_w2: 143 components
+  T1: {'ok': 49, 'whole, other type': 22, 'not whole': 72}
+  T2: {'ok': 49, 'whole, other type': 22, 'not whole': 72}
+  T4: {'ok': 38, 'whole, other type': 85, 'not whole': 20}
+  T3: {'ok': 49, 'whole, other type': 37, 'not whole': 57}
+  T5: {'ok': 49, 'whole, other type': 78, 'not whole': 16}
+  (smooth at p_min, smooth at p_max, T1 ok, T2 ok): [((False, False, False, False), 1), ((False, True, False, False), 6), ((False, True, False, True), 5), ((True, False, False, False), 6), ((True, False, True, False), 5), ((True, True, False, False), 76), ((True, True, True, True), 44)]
+A5_w2: 561 components
+  T1: {'ok': 103, 'whole, other type': 102, 'not whole': 356}
+  T2: {'ok': 103, 'whole, other type': 102, 'not whole': 356}
+  T4: {'ok': 66, 'whole, other type': 382, 'not whole': 113}
+  T3: {'ok': 103, 'whole, other type': 177, 'not whole': 281}
+  T5: {'ok': 103, 'whole, other type': 377, 'not whole': 81}
+  (smooth at p_min, smooth at p_max, T1 ok, T2 ok): [((False, False, False, False), 19), ((False, True, False, False), 53), ((False, True, False, True), 16), ((True, False, False, False), 53), ((True, False, True, False), 16), ((True, True, False, False), 317), ((True, True, True, True), 87)]

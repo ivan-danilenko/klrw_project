@@ -1,0 +1,40 @@
+{
+"tag": "A_2_4_13_cell_char32003",
+"n": 4,
+"N": 4,
+"anames": [
+"a1_0",
+"a1_1",
+"a3_0",
+"a3_1"
+],
+"comps": [
+{
+"support": [],
+"forest": 0,
+"dimK": 0,
+"smooth": true,
+"K": [
+"a1_0",
+"a1_1",
+"a3_0",
+"a3_1"
+],
+"minors_zero": null
+},
+{
+"support": [
+"a1_1"
+],
+"forest": 1,
+"dimK": 1,
+"smooth": true,
+"K": [
+"a1_0",
+"a3_0",
+"a3_1"
+],
+"minors_zero": null
+}
+]
+}

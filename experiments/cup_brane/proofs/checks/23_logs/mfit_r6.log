@@ -1,0 +1,18 @@
+# watchdog: python3 23_mfit.py 23_data/closed_A3_w2.json 23_data/closedD_A3_w2.json 23_data/closedD_D4_w1.json 23_data/closedD_A4_w2.json | mem limit 2.0 GB | timeout 1200 s | start 2026-11-30 03:00:35
+23_data/closed_A3_w2.json (A3_w2): 180 arrows, parameters ['r_2', 't_2_1', 't_2_3', 'u_2']
+  (2a) round-5 natural weights (u_c/2, t/2, r_c): orientations fitting all monomials: 1 of 4 [{'t_1_2': 1, 't_2_3': 0}]
+  (2b) corrected weights (R23e), reference colour c_0 -> exact fit: {1: True, 2: True, 3: True}
+RESULT A3_w2: free fit not run; natural weights fit; corrected weights fit for every c_0
+23_data/closedD_A3_w2.json (A3_w2): 180 arrows, parameters ['r_2', 't_2_1', 't_2_3', 'u_2']
+  (2a) round-5 natural weights (u_c/2, t/2, r_c): orientations fitting all monomials: 1 of 4 [{'t_1_2': 1, 't_2_3': 0}]
+  (2b) corrected weights (R23e), reference colour c_0 -> exact fit: {1: True, 2: True, 3: True}
+RESULT A3_w2: free fit not run; natural weights fit; corrected weights fit for every c_0
+23_data/closedD_D4_w1.json (D4_w1): 948 arrows, parameters ['r_1', 'r_2', 't_1_2', 't_2_1', 't_2_3', 't_2_4', 'u_1']
+  (2a) round-5 natural weights (u_c/2, t/2, r_c): orientations fitting all monomials: 0 of 8 []
+  (2b) corrected weights (R23e), reference colour c_0 -> exact fit: {1: True, 2: True, 3: True, 4: True}
+RESULT D4_w1: free fit not run; natural weights NO fit; corrected weights fit for every c_0
+23_data/closedD_A4_w2.json (A4_w2): 1126 arrows, parameters ['r_2', 'r_3', 't_2_1', 't_2_3', 't_3_2', 't_3_4', 'u_2', 'u_3']
+  (2a) round-5 natural weights (u_c/2, t/2, r_c): orientations fitting all monomials: 0 of 8 []
+  (2b) corrected weights (R23e), reference colour c_0 -> exact fit: {1: True, 2: True, 3: True, 4: True}
+RESULT A4_w2: free fit not run; natural weights NO fit; corrected weights fit for every c_0
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.06 GB

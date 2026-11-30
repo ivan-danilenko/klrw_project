@@ -3,6 +3,7 @@
 normalisation, Rabinowitsch inversion, minimal primes of the slice) for both charts of 23_gtchart.py:
 
     sage -python 23_gtstrat2.py A K N S          [--json OUT] [--steps]
+    sage -python 23_gtstrat2.py A K N S --cell   [...]   (round 6: base restricted to the repelling cell of e_S)
     sage -python 23_gtstrat2.py Dspin N SIGNS --cell [--json OUT] [--steps]
 
 Equations and charts are imported from 23_gtchart.py (chart_A / chart_Dspin, unchanged).  Torus normalisation: a set F of
@@ -160,6 +161,13 @@ def main():
         N = k * (n - k)
         tag = "A_%d_%d_%s" % (k, n, a[3])
         cellzero = []
+        if "--cell" in a:
+            # round 6: type A cells.  The attracting base coordinates are set to 0, so the base runs over the repelling
+            # Schubert cell X_J^o of p (dimension |J|); the components of dimension N found there are the conormals
+            # T^*_K X with K generic in X_J^o, i.e. the components whose Bruhat-maximal fixed point is p (each component
+            # of Lambda is found in exactly one cell).
+            cellzero = list(att)
+            tag += "_cell"
     else:
         n = int(a[1])
         signs = [1 if ch == "+" else -1 for ch in a[2]]

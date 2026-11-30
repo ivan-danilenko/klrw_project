@@ -1,0 +1,4 @@
+A3_w2: types with a whole state: 34; (dim K among the between-counts, = min, = max): [((False, False, False), 2), ((True, False, False), 10), ((True, False, True), 15), ((True, True, True), 7)]
+A4_w2: types with a whole state: 143; (dim K among the between-counts, = min, = max): [((False, False, False), 15), ((True, False, False), 62), ((True, False, True), 55), ((True, True, True), 11)]
+A5_w2: types with a whole state: 561; (dim K among the between-counts, = min, = max): [((False, False, False), 64), ((True, False, False), 308), ((True, False, True), 173), ((True, True, True), 16)]
+A5_w3: types with a whole state: 1003; (dim K among the between-counts, = min, = max): [((False, False, False), 152), ((True, False, False), 517), ((True, False, True), 313), ((True, True, True), 21)]

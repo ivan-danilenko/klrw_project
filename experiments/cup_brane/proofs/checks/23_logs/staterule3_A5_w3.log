@@ -1,0 +1,9 @@
+# watchdog: python3 23_staterule3.py A5_w3 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 03:11:33
+A5_w3: 1120 components (types with a whole state at all: 1003)
+  T1: {'ok': 119, 'not whole': 835, 'whole, other type': 166}
+  T2: {'ok': 119, 'not whole': 835, 'whole, other type': 166}
+  T4: {'ok': 92, 'not whole': 319, 'whole, other type': 709}
+  T3: {'ok': 119, 'not whole': 701, 'whole, other type': 300}
+  T5: {'ok': 119, 'not whole': 253, 'whole, other type': 748}
+  (smooth at p_min, smooth at p_max, T1 ok, T2 ok): [((False, False, False, False), 68), ((False, True, False, False), 151), ((False, True, False, True), 18), ((True, False, False, False), 151), ((True, False, True, False), 18), ((True, True, False, False), 613), ((True, True, True, True), 101)]
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB
