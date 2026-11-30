@@ -1,0 +1,22 @@
+# watchdog: sage -python 23_localih.py 23_data/gtstrat2_A_3_6_456_upto6.json --klrw 21_data/r6_missing_A5_w3_321432543_s23.json | mem limit 8.0 GB | timeout 900 s | start 2026-11-29 20:29:49
+247 components; local IH resolved for 247, unresolved 0
+  l = (1,): 202 components, by dim K {0: 1, 1: 9, 2: 18, 3: 42, 4: 45, 5: 45, 6: 42}
+  l = (1, 1): 45 components, by dim K {3: 9, 4: 18, 5: 18}
+COMPARISON with the certified KLRW stack: 354 types vs 247 components (247 resolved)
+  Ext polynomial ((1, 1), (3, 1), (5, 1)): KLRW 1, model 0
+  Ext polynomial ((1, 1), (3, 2), (5, 1)): KLRW 1, model 0
+  Ext polynomial ((2, 1), (4, 2), (6, 1)): KLRW 9, model 0
+  Ext polynomial ((3, 1), (5, 1)): KLRW 24, model 18
+  Ext polynomial ((3, 1), (5, 2), (7, 1)): KLRW 9, model 0
+  Ext polynomial ((4, 1), (6, 1)): KLRW 24, model 0
+  Ext polynomial ((4, 1), (6, 1), (8, 1)): KLRW 1, model 0
+  Ext polynomial ((4, 1), (6, 2), (8, 1)): KLRW 1, model 0
+  Ext polynomial ((5, 1), (7, 1)): KLRW 18, model 0
+  Ext polynomial ((6, 1), (8, 1)): KLRW 9, model 0
+  Ext polynomial ((7, 1),): KLRW 18, model 0
+  Ext polynomial ((8, 1),): KLRW 9, model 0
+  Ext polynomial ((9, 1),): KLRW 1, model 0
+  Ext-polynomial classes: 22, differing 13; summands KLRW 520, model 292
+  by h: KLRW [1, 20, 45, 87, 107, 107, 87, 45, 20, 1]
+  by h: model [1, 18, 36, 69, 63, 63, 42, 0, 0, 0]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

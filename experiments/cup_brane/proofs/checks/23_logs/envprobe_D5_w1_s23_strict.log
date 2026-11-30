@@ -1,0 +1,16 @@
+# watchdog: sage -python 23_envprobe.py 22_data/brane_D5_w1.json.gz D 5 --rows 21_data/cert_D5_w1_s23.json --seed 23 --p 134217689 --workers 4 --strict | mem limit 8.0 GB | timeout 2400 s | start 2026-11-29 20:47:23
+brane_D5_w1.json.gz: 2560 projectives, 33683 entries; degree check failures 0; Delta_q - h values {0: 2560}
+23_envprobe brane_D5_w1.json.gz: 427 probe types to run (one probe per footprint, probes T(t) only); setup 6s
+  50/427 probe types: P1 holds 50, fails 0, non-linear inside an envelope 0 [11s]
+  100/427 probe types: P1 holds 100, fails 0, non-linear inside an envelope 0 [15s]
+  150/427 probe types: P1 holds 150, fails 0, non-linear inside an envelope 0 [22s]
+  200/427 probe types: P1 holds 200, fails 0, non-linear inside an envelope 0 [26s]
+  250/427 probe types: P1 holds 250, fails 0, non-linear inside an envelope 0 [30s]
+  300/427 probe types: P1 holds 300, fails 0, non-linear inside an envelope 0 [36s]
+  350/427 probe types: P1 holds 350, fails 0, non-linear inside an envelope 0 [41s]
+  400/427 probe types: P1 holds 400, fails 0, non-linear inside an envelope 0 [47s]
+  427/427 probe types: P1 holds 427, fails 0, non-linear inside an envelope 0 [50s]
+RESULT brane_D5_w1.json.gz: 427 probe types; P1 (all envelopes, rank level) holds for 427, fails for 0; envelopes non-linear for 0 types; ambiguous model keys resolved by the envelope data 2; envelope minimal summands of these types 2762
+STRICT brane_D5_w1.json.gz: 427 of 427 probe types have exactly one fitting model candidate; the assignment of these types to components is injective: True
+total 50s
+# watchdog: exit 0 after 54 s, peak resident memory of the process tree 1.81 GB

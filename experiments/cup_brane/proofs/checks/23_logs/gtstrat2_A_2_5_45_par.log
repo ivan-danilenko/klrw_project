@@ -1,0 +1,187 @@
+# watchdog: sage -python 23_gtstrat2.py A 2 5 45 --workers 4 --json 23_data/gtstrat2_A_2_5_45.json | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 19:55:12
+A_2_5_45: 6 base coordinates on the stratification ([] fixed to 0), 6 fibre, 6 equations, target dim 6
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 7 components so far (+6)  [0s, this size 0s]
+Process ForkPoolWorker-5:
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 116, in _work
+    out, dt, npr = _DO(Sup)
+                   ^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 164, in do
+    F = choose_F(list(Sup), W)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 79, in choose_F
+    if M.rank() == len(trial) and snf_ones(M):
+                                  ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 69, in snf_ones
+    D = C.smith_form()[0]
+        ^^^^^^^^^^^^^^
+  File "sage/matrix/matrix_integer_dense.pyx", line 2480, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form (build/cythonized/sage/matrix/matrix_integer_dense.cpp:35497)
+    v = X.__pari__().matsnf(1).sage()
+  File "sage/matrix/matrix_integer_dense.pyx", line 5843, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.__pari__ (build/cythonized/sage/matrix/matrix_integer_dense.cpp:67272)
+    return integer_matrix(self._matrix, 0)
+  File "sage/libs/pari/convert_flint.pyx", line 137, in sage.libs.pari.convert_flint.integer_matrix (build/cythonized/sage/libs/pari/convert_flint.c:3379)
+    sig_on()
+cysignals.signals.SignalError: Segmentation fault
+Process ForkPoolWorker-6:
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 116, in _work
+    out, dt, npr = _DO(Sup)
+                   ^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 164, in do
+    F = choose_F(list(Sup), W)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 79, in choose_F
+    if M.rank() == len(trial) and snf_ones(M):
+                                  ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 69, in snf_ones
+    D = C.smith_form()[0]
+        ^^^^^^^^^^^^^^
+  File "sage/matrix/matrix_integer_dense.pyx", line 2480, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form (build/cythonized/sage/matrix/matrix_integer_dense.cpp:35497)
+    v = X.__pari__().matsnf(1).sage()
+  File "sage/matrix/matrix_integer_dense.pyx", line 5843, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.__pari__ (build/cythonized/sage/matrix/matrix_integer_dense.cpp:67272)
+    return integer_matrix(self._matrix, 0)
+  File "sage/libs/pari/convert_flint.pyx", line 137, in sage.libs.pari.convert_flint.integer_matrix (build/cythonized/sage/libs/pari/convert_flint.c:3379)
+    sig_on()
+cysignals.signals.SignalError: Segmentation fault
+Process ForkPoolWorker-7:
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 116, in _work
+    out, dt, npr = _DO(Sup)
+                   ^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 164, in do
+    F = choose_F(list(Sup), W)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 79, in choose_F
+    if M.rank() == len(trial) and snf_ones(M):
+                                  ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 69, in snf_ones
+    D = C.smith_form()[0]
+        ^^^^^^^^^^^^^^
+  File "sage/matrix/matrix_integer_dense.pyx", line 2480, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form (build/cythonized/sage/matrix/matrix_integer_dense.cpp:35497)
+    v = X.__pari__().matsnf(1).sage()
+  File "sage/matrix/matrix_integer_dense.pyx", line 5843, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.__pari__ (build/cythonized/sage/matrix/matrix_integer_dense.cpp:67272)
+    return integer_matrix(self._matrix, 0)
+  File "sage/libs/pari/convert_flint.pyx", line 137, in sage.libs.pari.convert_flint.integer_matrix (build/cythonized/sage/libs/pari/convert_flint.c:3379)
+    sig_on()
+cysignals.signals.SignalError: Segmentation fault
+Process ForkPoolWorker-8:
+Process ForkPoolWorker-9:
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 116, in _work
+    out, dt, npr = _DO(Sup)
+                   ^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 164, in do
+    F = choose_F(list(Sup), W)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 79, in choose_F
+    if M.rank() == len(trial) and snf_ones(M):
+                                  ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 69, in snf_ones
+    D = C.smith_form()[0]
+        ^^^^^^^^^^^^^^
+  File "sage/matrix/matrix_integer_dense.pyx", line 2480, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form (build/cythonized/sage/matrix/matrix_integer_dense.cpp:35497)
+    v = X.__pari__().matsnf(1).sage()
+  File "sage/matrix/matrix_integer_dense.pyx", line 5843, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.__pari__ (build/cythonized/sage/matrix/matrix_integer_dense.cpp:67272)
+    return integer_matrix(self._matrix, 0)
+  File "sage/libs/pari/convert_flint.pyx", line 137, in sage.libs.pari.convert_flint.integer_matrix (build/cythonized/sage/libs/pari/convert_flint.c:3379)
+    sig_on()
+cysignals.signals.SignalError: Segmentation fault
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 116, in _work
+    out, dt, npr = _DO(Sup)
+                   ^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 164, in do
+    F = choose_F(list(Sup), W)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 79, in choose_F
+    if M.rank() == len(trial) and snf_ones(M):
+                                  ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 69, in snf_ones
+    D = C.smith_form()[0]
+        ^^^^^^^^^^^^^^
+  File "sage/matrix/matrix_integer_dense.pyx", line 2480, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form (build/cythonized/sage/matrix/matrix_integer_dense.cpp:35497)
+    v = X.__pari__().matsnf(1).sage()
+  File "sage/matrix/matrix_integer_dense.pyx", line 5843, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.__pari__ (build/cythonized/sage/matrix/matrix_integer_dense.cpp:67272)
+    return integer_matrix(self._matrix, 0)
+  File "sage/libs/pari/convert_flint.pyx", line 137, in sage.libs.pari.convert_flint.integer_matrix (build/cythonized/sage/libs/pari/convert_flint.c:3379)
+    sig_on()
+cysignals.signals.SignalError: Segmentation fault
+Process ForkPoolWorker-10:
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 116, in _work
+    out, dt, npr = _DO(Sup)
+                   ^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 164, in do
+    F = choose_F(list(Sup), W)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 79, in choose_F
+    if M.rank() == len(trial) and snf_ones(M):
+                                  ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 69, in snf_ones
+    D = C.smith_form()[0]
+        ^^^^^^^^^^^^^^
+  File "sage/matrix/matrix_integer_dense.pyx", line 2480, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form (build/cythonized/sage/matrix/matrix_integer_dense.cpp:35497)
+    v = X.__pari__().matsnf(1).sage()
+  File "sage/matrix/matrix_integer_dense.pyx", line 5843, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.__pari__ (build/cythonized/sage/matrix/matrix_integer_dense.cpp:67272)
+    return integer_matrix(self._matrix, 0)
+  File "sage/libs/pari/convert_flint.pyx", line 137, in sage.libs.pari.convert_flint.integer_matrix (build/cythonized/sage/libs/pari/convert_flint.c:3379)
+    sig_on()
+cysignals.signals.SignalError: Segmentation fault
+# watchdog: exit -15 after 139 s, peak resident memory of the process tree 0.33 GB
+# watchdog: sage -python 23_gtstrat2.py A 2 5 45 --workers 4 --json 23_data/gtstrat2_A_2_5_45.json | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 19:57:33
+A_2_5_45: 6 base coordinates on the stratification ([] fixed to 0), 6 fibre, 6 equations, target dim 6
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 7 components so far (+6)  [0s, this size 0s]
+support size 2: 16 components so far (+9)  [0s, this size 0s]
+support size 3: 30 components so far (+14)  [1s, this size 0s]
+support size 4: 42 components so far (+12)  [1s, this size 0s]
+support size 5: 50 components so far (+8)  [1s, this size 0s]
+support size 6: 55 components so far (+5)  [1s, this size 0s]
+A_2_5_45: 64 support patterns; components of Lambda through p: 55
+by dim K (all): [1, 6, 9, 17, 12, 9, 1]
+by dim K (smooth at p): [1, 6, 9, 14, 9, 6, 1]
+total 1s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.42 GB

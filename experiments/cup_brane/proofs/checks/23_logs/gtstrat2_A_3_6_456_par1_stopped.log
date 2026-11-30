@@ -1,0 +1,14 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --workers 9 --json 23_data/gtstrat2_A_3_6_456.json | mem limit 8.0 GB | timeout 5400 s | start 2026-11-29 19:57:50
+A_3_6_456: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 10 components so far (+9)  [0s, this size 0s]
+support size 2: 28 components so far (+18)  [1s, this size 0s]
+support size 3: 70 components so far (+42)  [1s, this size 1s]
+support size 4: 124 components so far (+54)  [2s, this size 1s]
+support size 5: 181 components so far (+57)  [4s, this size 2s]
+support size 6: 247 components so far (+66)  [7s, this size 3s]
+    slow pattern ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_2', 'a2_0', 'a2_1']: 23s, 6 primes, 0 components
+    slow pattern ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a2_1', 'a2_2']: 28s, 6 primes, 0 components
+    slow pattern ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a2_0', 'a2_2']: 156s, 6 primes, 0 components
+    slow pattern ['a0_0', 'a0_1', 'a1_0', 'a1_1', 'a1_2', 'a2_1', 'a2_2']: 200s, 6 primes, 0 components
+# stopped by the round-3 agent at 20:05:17 (support size 7 in progress) to restart with the dimension pre-check / equidimMax

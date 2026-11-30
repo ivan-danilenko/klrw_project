@@ -1,0 +1,24 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --csub --min-size 9 --minors-from 9 --mz none --json 23_data/gr36_part_e.json | mem limit 8.0 GB | timeout 175 s | start 2026-11-29 21:52:10
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 461, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 433, in main
+    for (Sup, out, dt, npr) in it:
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 142, in _work
+    out, dt, npr = _DO(task)
+                   ^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 276, in do
+    for i, c in enumerate(cvars):
+                          ^^^^^
+NameError: name 'cvars' is not defined. Did you mean: 'vars'?
+# watchdog: exit 1 after 25 s, peak resident memory of the process tree 0.34 GB
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --csub --min-size 9 --minors-from 9 --mz none --json 23_data/gr36_part_e.json | mem limit 8.0 GB | timeout 175 s | start 2026-11-29 21:52:48
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+    slow pattern ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2']: 34s, 7 primes, 2 components
+support size 9: 2 components so far (+2)  [35s, this size 34s]
+A_3_6_456_char32003: 1 support patterns; components of Lambda through p: 2
+by dim K (all): [0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+by dim K (smooth at p): [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+total 35s
+# watchdog: exit 0 after 37 s, peak resident memory of the process tree 0.35 GB

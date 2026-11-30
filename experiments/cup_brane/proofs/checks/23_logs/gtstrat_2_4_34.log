@@ -1,0 +1,11 @@
+# watchdog: sage -python 23_gtstrat.py 2 4 34 --json 23_data/gtstrat_2_4_34.json | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 19:34:41
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 5 components so far (+4)  [0s, this size 0s]
+support size 2: 9 components so far (+4)  [0s, this size 0s]
+support size 3: 13 components so far (+4)  [0s, this size 0s]
+support size 4: 15 components so far (+2)  [0s, this size 0s]
+Gr(2,4): 16 support patterns; components of Lambda through e_34: 15
+by dim K (all): [1, 4, 4, 5, 1]
+by dim K (smooth at p): [1, 4, 4, 4, 1]
+total 0s
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

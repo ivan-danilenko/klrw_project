@@ -1,0 +1,10 @@
+# watchdog: sage -python 23_toricih.py 23_data/gr36_all_456.json 23_data/localih_gr36_all_456.json --klrw 21_data/r6_missing_A5_w3_321432543_s23.json --json 23_data/localih2_gr36_all_456.json | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 21:57:40
+self-test: quadric cone D(2,2): [1, 1] (expect [1, 1]); cone over P^1 x P^2: [1, 1] (expect [1, 1])
+resolved now: {'det with one entry 0 (small resolution, (1+s)^2)': 10, 'toric (g-polynomial [1, 2, 1])': 10}
+  l = (1,): 230 components, by dim K {0: 1, 1: 9, 2: 18, 3: 42, 4: 45, 5: 45, 6: 42, 7: 18, 8: 9, 9: 1}
+  l = (1, 1): 102 components, by dim K {3: 9, 4: 18, 5: 24, 6: 24, 7: 18, 8: 9}
+  l = (1, 1, 1): 2 components, by dim K {5: 1, 8: 1}
+  l = (1, 2, 1): 20 components, by dim K {5: 1, 6: 9, 7: 9, 8: 1}
+COMPARISON (multisets of Ext polynomials = t^{dim K} l(t^-2)): KLRW 354 types, model 354 components; classes 22, differing 0 []
+  by h: KLRW [1, 20, 45, 87, 107, 107, 87, 45, 20, 1]; model [1, 20, 45, 87, 107, 107, 87, 45, 20, 1]
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.24 GB

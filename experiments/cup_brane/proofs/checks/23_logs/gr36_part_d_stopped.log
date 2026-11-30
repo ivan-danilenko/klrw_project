@@ -1,0 +1,6 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --workers 5 --min-size 9 --minors-from 9 --json 23_data/gr36_part_d.json | mem limit 8.0 GB | timeout 3600 s | start 2026-11-29 21:12:20
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+    slow pattern ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2']: 59s, 1 primes, 1 components
+    slow pattern ['a0_0', 'a0_1', 'a0_2', 'a1_0', 'a1_1', 'a1_2', 'a2_0', 'a2_1', 'a2_2']: 370s, 1 primes, 1 components
+# watchdog: exit -15 after 1753 s, peak resident memory of the process tree 1.74 GB
+# stopped by the round-3 agent at 21:41:34: all strata but two finished; the two remaining ran 29 min

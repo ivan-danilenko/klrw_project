@@ -1,0 +1,12 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --workers 5 --json 23_data/gtstrat2_A_3_6_456_p32003.json | mem limit 8.0 GB | timeout 7200 s | start 2026-11-29 20:31:12
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 10 components so far (+9)  [0s, this size 0s]
+support size 2: 28 components so far (+18)  [1s, this size 0s]
+support size 3: 70 components so far (+42)  [1s, this size 1s]
+support size 4: 124 components so far (+54)  [3s, this size 1s]
+support size 5: 181 components so far (+57)  [5s, this size 2s]
+support size 6: 247 components so far (+66)  [8s, this size 3s]
+support size 7: 289 components so far (+42)  [16s, this size 8s]
+# watchdog: exit -15 after 800 s, peak resident memory of the process tree 1.63 GB
+# stopped by the round-3 agent at 20:44:33: the 9 patterns of support size 8 not finished after 13 min (5 workers)

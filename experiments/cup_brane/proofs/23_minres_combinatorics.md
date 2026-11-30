@@ -17,7 +17,8 @@
   matched to distinct model components, every envelope's Euler characteristics as predicted). §0 table, §4, §4.1, §8 updated;
   the mirror argument of §4.1 is superseded.
 * **R3 / E3.** §4: in `Q⁸`, (fixed set, IP) does not separate the joins `Q₁₂∗Q₃₄₅`, `Q₁₂₃∗Q₄₅`; the envelope data separate
-  them (§9.3(b): each of the two types fits exactly one join).
+  them (§9.3(b): each of the two types fits exactly one join). *[Revised after R23b (E2): "fits" means: fits the P1 prediction,
+  so this is a consistency check of P1 (unique and injective assignment), not an independent identification.]*
 * **R4 / E4.** §0 and §5.1 toned down: the pair totals are a KLRW-internal reciprocity (verified by R23 without the model)
   plus the local-IH values; the localisation formula's hypothesis (equivariant formality, pointwise purity) is stated.
 * **R5 / E5.** "Lagrangian / conormal" marked as verified by R23 (`R23_zerofibre.py`) in the computed cases, unproved in general.
@@ -27,6 +28,25 @@
 * **R8 / E8.** `23_arrows.py` documents why fixed-set inclusion is inclusion for rank-2 strata; `23_probe.py` notes the
   `21_probe.py` version issue (the exact version used for the 16:44 run is not recoverable; its hash at the time of this
   revision is recorded in the docstring).
+
+## REVISION NOTES (after R23b, the referee report `R23b_referee.md`; fixer = the round-3 agent, 2026-11-29 from 19:25; changed text marked "[revised after R23b]")
+
+* **E1 (rank-level claims).** §9.3 verdict, §13 and the resume notes restricted: "every envelope minimal model linear", "no
+  cancellation between envelopes" and "term by term the minimal models of the `Δ_J`" are stated at rank level for the three
+  exact cases and the 427 / 557 probe types; for the 22 / 4 `V̄`-types first only at the level of graded Euler characteristics.
+  The gap was then closed by a rank-level run for those 26 types (§14.2, `checks/23_envvbar.py`).
+* **E2 (the two `Q⁸` joins).** §9.3(b) and the R3 note now say that the separation uses the P1 prediction itself. `23_envprobe.py`
+  got `--strict` (unique fitting candidate, distinct assignments; §14.2).
+* **E3 (pin of `21_probe.py`).** Not repaired by a commit (round-3 rules: no commits); see §14.2 for what was done.
+* **E4, E5.** §8 Cor. 3.2 bullet (dictionary proved, §9.1); §2 sentence on 1904.05415; §8 refutation item marked "run and passed".
+* **E6.** §10: count of simples cited to Webster 1309.3796 (Prop. tilde-iso, as read by R23b); "the cup uses every simple" is
+  proved for ω_1, computed for sl_4 ω_2 (whole block), observed in the other cases and *assumed* in the predictions; sl_7 ω_2 is a
+  model count; §7 has R23b's explanation of 21's 49.
+* **E7.** §12: the omissions R23b lists are added, **as reported by R23b** (statements not read by the round-3 agent).
+* **E8.** §9.4: "multisets agree on 11 cubes, of which 5 have cancellations".
+* **E9.** "`S_J` resolves `Δ_J`" cited (20 (H-mod)(b)); "filtered by envelopes, associated graded `⊕ min(S_J)[|J|]`" replaces
+  "direct sum"; the BB identity `Σ_p η_{K,p} = t^{−dim K}IP(K)` cited as a theorem (Kirwan; Braden, by purity), the computation
+  kept as a check.
 
 ## RESUME NOTES (keep up to date; saved after every result)
 
@@ -82,7 +102,9 @@
   * §9.3 **P1 and P1′ hold, no failure**: exact (sl_4 ω_2 94/94, D_4 ω_1 482/482, sl_5 ω_2 602/602 type–envelope pairs;
     `23_env.py`); Euler test on all certified types (D_5 ω_1 4490/4490, sl_6 ω_2 8415/8415; `23_enveuler.py`); rank level by
     probes (427/427, 557/557 types; `23_envprobe.py`). Every envelope's minimal model is linear; all brane-level cancellation
-    is inside envelopes. The shape `2t^e` (hyperbolic stalk ≠ any shifted local IH) occurs and is confirmed.
+    is inside envelopes *[revised after R23b (E1): at rank level for the three exact cases and the 427 / 557 probe types; for
+    the 22 / 4 `V̄`-types of 21 §11.4 only the graded Euler characteristics were tested in round 2 — closed in round 3, §14.2]*.
+    The shape `2t^e` (hyperbolic stalk ≠ any shifted local IH) occurs and is confirmed.
   * §9.4 **P2 holds** on 11 certified one-stack cubes (`23_onered.py`); "all K through p_J" refuted, "K ⊆ X_J" confirmed.
   * Triple colour (§9.5): sl_6 ω_3 stack = whole envelope of `p_{456}` (`J` everything); D_5 ω_5 stack = truncation (left
     factor of `S_J`, `J` = all but the top, `p_J = ⟨e_{−1},e_{−2},e_{−3},e_4,e_{−5}⟩`). Prediction for the D_5 chart recorded
@@ -99,6 +121,47 @@
   * If resumed: (1) the D_5 spin chart / the Gr(3,6) chart at 456 (compare with 21's certified sl_6 ω_3 stack, being run by
     the coverage agent); (2) model ranks for the singular pairs; (3) all 20 / 16 charts of Gr(3,6) / OGr(5,10) for the
     term counts by `h` of the new cups.
+* **ROUND 3 (new agent, 2026-11-29 19:25; sections §14 ff. at the end; repairs of R23b in §§0–13 marked "[revised after
+  R23b]", listed in the REVISION NOTES (after R23b) above).** Tasks: (1) R23b repairs + rank-level P1 for the 22 + 4 V̄-types;
+  (2) the first test beyond multiplicity two (Gr(3,6) at 456; OGr(5,10)); (3) the differential as a representation of the
+  quiver on `⊕IH(K_T)` (sl_4 ω_2); (4) degree-2 relations.
+  * 19:30 **Prediction for sl_6 ω_3 recorded before any chart computation** (§14.1; `checks/23_tripred.py`, log
+    `23_logs/tripred.log`, mtime 19:30:25; the chart run `23_logs/gtchart_A_3_6_456_gtz.log` started 19:30:55): from the
+    certified stack data (21 §11.5, 354 types, 520 summands) and P1 with `J` = everything, the components of `Λ ⊂ T^*Gr(3,6)`
+    through `456` are **354**, by `dim K = 0..9`: `[1, 9, 18, 51, 63, 71, 75, 45, 20, 1]`; smooth at `456`:
+    `[1, 9, 18, 42, 45, 45, 42, 18, 9, 1]` (230); singular: local IH `1+s` (102; dims 3–8: 9, 18, 24, 24, 18, 9),
+    `(1+s)²` (20; dims 5–8: 1, 9, 9, 1), `1+s+s²` (2; dims 5, 8). The D_5 ω_5 prediction of 17:41 (§9.5) is reproduced
+    exactly by the same script.
+  * 19:31–19:41 the full-chart `minAssGTZ` (`23_gtchart.py A 3 6 456`) stopped by me after ~10 min
+    (`23_logs/gtchart_A_3_6_456_gtz_stopped.log`). New method `checks/23_gtstrat.py` (stratify by the support of the base
+    matrix, torus-normalise a spanning forest, invert the rest), validated (Gr(2,4) at 34: 15, Gr(2,5) at 45: 55, same dims /
+    smoothness as the direct computation); on Gr(3,6) at 456 it reached 247 components through support size 6 in 19 s, then
+    stalled at size 7 (stopped after 12 min, `gtstrat_3_6_456_v1_stopped.log`). `checks/23_gtstrat2.py` (generic: charts of
+    `23_gtchart.py` imported, type A and spinor; unimodular normalisation by Smith form; **linear elimination of fibre
+    variables** with unit coefficients) validated on Gr(2,4)/34, Gr(2,5)/45, D_4 spin cell (15, 55, 30, same vectors); running on
+    Gr(3,6)/456 from 19:50 (`23_logs/gtstrat2_A_3_6_456.log`). 19:55–20:18: parallel workers (Smith forms moved to the
+    parent: PARI segfaults in forked workers), a dimension pre-check + `equidimMax`, and `--minors-from S` (refine supports of
+    size ≥ S by which minors of `A` vanish), each validated on Gr(2,4)/34, Gr(2,5)/45, D_4 spin cell; earlier partial runs
+    stopped by me (`gtstrat2_A_3_6_456_{serial,par1,par2}_stopped.log`; all agree: 247 components through support size 6);
+    final run from 20:19 with `--workers 10 --minors-from 7` (killed for memory, `…_w10_killed_mem.log`, `…_w6_killed_mem.log`).
+    20:30 `--char 32003` (Groebner bases over GF(32003); validated: identical results on the three test charts and on
+    Gr(3,6) through support size 6) and 20:55 `--split` (after linear elimination, factor the equations and decompose every
+    branch; validated the same way) made it feasible: Gr(3,6)/456 in four pieces (`23_logs/gr36_part_{a,b,c,d}.log`, data
+    `23_data/gr36_part_*.json`): a = supports ≤ 7 (289 components), b = support 8 except the pattern missing `a2_0` (28), c =
+    that pattern with the minor refinement (9), d = full support with the minor refinement (running from 21:20).
+    **Task 1 done (§14.2), task 3 done (§14.3: isomorphic up to rescaling).**
+  * 21:50–22:00 the full-support strata: all but two by the minor refinement (25 components); the generic stratum with
+    `--csub` (`C = AB`): `M_3` + one divisor; the stratum `{det A = 0}` in the chart at 124: `{det A = 0}` — **total 354, by dim
+    exactly the prediction**. Local IH (`23_stalkih.py` + `23_toricih.py`): **the multiset of costalks equals the KLRW stack
+    exactly** (§14.4). D_5 ω_5 (§14.5): 342 of 354, consistent; generic strata unfinished.
+  * **State at hand-back (22:30):** §§14.1–14.5 and §15 written; no process of mine running. If resumed: (1) the unfinished
+    D_5 ω_5 strata (`23_gtstrat2.py Dspin 5 ---+- --cell --char 32003 --split --min-size 9 --minors-from 9 --mz none` and the
+    support-8 pattern `--only 8`; an analogue of `--csub` for the spinor chart would help) and the 15 unresolved local IH there;
+    (2) task 3 for D_4 ω_1 / sl_5 ω_2 (needs resolutions of their singular `K`); (3) E3; (4) task 4. New scripts:
+    `23_tripred.py`, `23_gtstrat.py` (v1), `23_gtstrat2.py`, `23_stalkih.py`, `23_toricih.py`, `23_envvbar.py`, `23_koszulrep.py`,
+    `23_quivrep.py`; `23_envprobe.py` got `--strict` (all listed in §14). (`23_stalkih.py` was first saved as `23_localih.py`;
+    renamed at hand-back because file names must not contain that substring — the logs `23_logs/localih_*.log` show the old
+    command name, same code.)
 
 ## 0. Summary
 
@@ -133,7 +196,7 @@ the IH polynomial has a closed formula (Lemma 3.3, Lemma 4.2).
 | sl_5 ω_2 | 143 / 143 | 692 / 692 | exact | type by type |
 | sl_6 ω_2 | 561 / 557 → **561** | 4273 / 4261 → **4273** | probes (21) + **targeted probes (23)**; *[after R23:]* **21 §11.5 certified 561** | the 4 missing types predicted, then found (independently also by 21 round 6) |
 | D_4 ω_1 | 124 / 124 | 554 / 554 | exact | type by type; terms by h equal |
-| D_5 ω_1 | 449 / ~~427~~ **449** | 2854 / ~~2762~~ **2854** | ~~probes (21)~~ *[revised after R23:]* 21 §11.5, coverage certified (2560/2560), seed 23, `p = 134217689` | **= the model**, type by type up to the pair of joins of E3, which the envelope data separate (§9.3(b)) |
+| D_5 ω_1 | 449 / ~~427~~ **449** | 2854 / ~~2762~~ **2854** | ~~probes (21)~~ *[revised after R23:]* 21 §11.5, coverage certified (2560/2560), seed 23, `p = 134217689` | **= the model**, type by type up to the pair of joins of E3, which the envelope data separate (§9.3(b); *after R23b:* by fitting the P1 prediction) |
 
 The components of `Λ` were computed independently of the KLRW data (Singular, exact over ℚ): `T^*ℙ^2, T^*ℙ^3`: 7, 15;
 `T^*Gr(2,4), Gr(2,5), Gr(2,6)`: 34, 143, 561; `T^*Q^6, T^*Q^8`: 124, 449.
@@ -188,10 +251,11 @@ Schubert divisors of `Gr(2,4)`: 5 of 6), and in §§3–4 `E(T)` is exactly `K_T
    minimal resolution of `L` (E1); in type D add a separating invariant (E3: the joins of `Q⁸`).]*
 
 *Why this is natural (expectation, not used).* Webster, *Gelfand–Tsetlin modules in the Coulomb context*, arXiv:1904.05415
-(Ann. Represent. Theory 1 (2024) 393–437; existence and title checked by a web search, statements not read),
+(Ann. Represent. Theory 1 (2024) 393–437; *[revised after R23b (E5):]* statements read in round 2, see §12, and by R23),
 identifies integral Gelfand–Tsetlin modules over quantised Coulomb branches with modules over (weighted) KLRW algebras;
 the zero fibre of the GT system is the classical limit of integral GT weights, so simple modules ↔ components of `Λ` is
-the expected shape (not checked against the paper's statements). The Ext formula is that of a Koszul duality sending
+the expected shape. *[Revised after R23b:]* nothing in that paper states or implies (i)–(iii): its geometry is on the Higgs
+side (Steinberg spaces of quiver representations), and it says nothing about components of a fibre of the GT map (§12). The Ext formula is that of a Koszul duality sending
 the simple `L_T` to `IC(K_T)` and the cup to the constant sheaf `ℂ_X[N]`: `Ext^h(ℂ_X[N], IC(K)) = IH^{h−codim K}(K)`.
 The 6 types of sl_4 ω_2 whose representative state (21) has no black strand left of `W_L` have as `K` exactly the 6
 Schubert varieties of one Borel (point `12`, curve `{12,13}`, the two `ℙ²`, the divisor `{V ∩ ℂ^{12} ≠ 0}`, `Gr(2,4)`;
@@ -397,7 +461,7 @@ blocks `P_T⟨h⟩ ⊗ V → P_{T'}⟨h−1⟩ ⊗ V'` are invariants; comparing
 
 | model | prediction | killed by |
 |---|---|---|
-| types = canonical basis of `U^-_δ` for the Crawley-Boevey quiver (21 §6) | 49 (sl_4 ω_2) | 34 types (21) |
+| types = canonical basis of `U^-_δ` for the Crawley-Boevey quiver (21 §6) | 49 (sl_4 ω_2) | 34 types (21). *[After R23b:]* `49 = dim U^-(D̃_4)_δ = 45 + 4 = 2·34 − dim(U^-⊗V(2ω_2))_0 = 68 − 19`: it counts the algebra in which the two framing strands occur in either order (R23b §4), a different module |
 | types = the `W`-translates of the Schubert varieties of `G/P` | 33 / 131 / 113 | 34 / 143 / 124: the extra types `ℙ^1×ℙ^1 = {12|34}` (sl_4), 12 (sl_5), 11 (D_4) |
 | types = all strata of the matroid (GGMS) stratification, i.e. the common refinement of the Schubert stratifications for all Borels `⊃ T` | 36 (`Gr(2,4)`), 171 (`Gr(2,5)`) | only `{12|34}` of the three `ℙ^1×ℙ^1` occurs; 143 for sl_5 |
 | types = positroid (projected Richardson) varieties | 33 for `Gr(2,4)`, 4 divisors | all 6 Schubert divisors occur, `{14|23}` does not |
@@ -410,8 +474,8 @@ blocks `P_T⟨h⟩ ⊗ V → P_{T'}⟨h−1⟩ ⊗ V'` are invariants; comparing
 
 **Proved** (from standard facts, cited in the text):
 * Proposition 3.1: the GT nilfibre of `T^*ℙ^n` is the union of the conormals of the `2^{n+1}−1` coordinate subspaces;
-  Corollary 3.2: with 21 Prop. 2.2, Conjecture 2.1's Ext formula holds for sl_{n+1} ω_1, all `n` (the fixed-point dictionary
-  for ω_1 was not checked).
+  Corollary 3.2: with 21 Prop. 2.2, Conjecture 2.1's Ext formula holds for sl_{n+1} ω_1, all `n`; *[revised after R23b (E4):]*
+  the fixed-point dictionary for ω_1 is also proved (§3.1 after R7, §9.1), so all three parts of Conjecture 2.1 hold for ω_1.
 * Lemma 3.3 (IH of the rank-2 matroid varieties `K(L,π)`) and Lemma 4.2 (IH of the iterated joins `K(F,H,π)`), from the
   decomposition theorem and the IC stalk of a cone over a smooth projective variety (primitive cohomology in low degrees).
   Consistency checks: every polynomial palindromic of degree `dim K`; its total = the localisation sum `Σ_p a_K(p)`
@@ -437,7 +501,7 @@ sheaf-model reading of `B^!` (§§5–6); the differential as dual restriction/G
 **What would refute the model:** a type of sl_6 ω_2 or D_5 ω_1 outside the model (none in 2365 + 1908 probes; *[after R23:]*
 none in the certified lists of 21 §11.5, which equal the model); a probe type
 whose envelope set is not the fixed-point set of a component; a D_5 ω_1 minimal resolution with fewer than 2854 summands
-once coverage is certified; a block of the Koszul dual of sl_6 ω_2 / D_5 ω_1 with total `≠ Σ_p a_T(p)a_c(p)` (predictions:
+once coverage is certified (*[revised after R23b (E5):]* run and passed: 21 §11.5, certified, exactly 2854; R23 §3); a block of the Koszul dual of sl_6 ω_2 / D_5 ω_1 with total `≠ Σ_p a_T(p)a_c(p)` (predictions:
 `dim B^! = 1220409`, `817462`; the analogous predictions 47972, 38450 for sl_5 ω_2, D_4 ω_1 were confirmed).
 
 **Not done:** graded comparison of `B^!` with `Ext(IC, IC)` (localisation gives only totals); the block ranks of the
@@ -564,7 +628,9 @@ m_T(v, a)` is an invariant of `S_k`; P1 (with linearity) predicts it. *Calibrati
 totals, envelope by envelope as predicted (D_5: `+1`: 256, `+2`: 277, `+3`: 292, `±4, ±5`: 301, …). Two D_5 types share fixed
 set and cup Ext with **two** model components, the joins `J(Q_{12}, Q_{345})` and `J(Q_{123}, Q_{45})` (all 10 fixed points,
 `t(1+s)²[…]`); the envelope data fit exactly one of the two for each type, so the envelope data separate types that the cup
-does not. (Necessary only: χ does not see a cancelling pair inside an envelope; (c) below closes this at rank level.)
+does not. *[Revised after R23b (E2): the fit is a fit to the **P1 prediction**, so this uses P1; as a test of P1 on these two
+types it is weaker (one of two assignments must fit), though non-trivial (the fit is unique and the two types go to different
+joins). An independent separation would use the arrows (Ext¹) to the cones over `Q⁶` / `Q⁴` (R23); not done.]* (Necessary only: χ does not see a cancelling pair inside an envelope; (c) below closes this at rank level.)
 
 **(c) Rank level by probes, D_5 ω_1 and sl_6 ω_2** (`checks/23_envprobe.py`: `21_probe.Probe.run` copied with one change —
 the top-complex ranks are computed per envelope, with the envelope's internal components only; one probe state per type of
@@ -578,6 +644,15 @@ calibration sl_4 ω_2 34/34): **D_5 ω_1: all 427 probe types satisfy P1 in all 
 types are the components through `p_J`, and the multiplicities are the hyperbolic stalks `t^{N−|J|}η_{K,p_J}`*; the remaining
 26 types pass the Euler test. So the cup's minimal resolution is, term by term, the direct sum of the minimal resolutions of
 the `Δ_J` shifted by `|J|` — a **BGG resolution at the level of minimal models**.
+*[Revised after R23b (E1, E9):]* (1) "`Ext(Δ_J, L_T)`" is computed as `H(Hom(S_J, L_T))`, which is Ext because `S_J` resolves
+`Δ_J` (20 (H-mod)(b), computed there). (2) The statement is about **terms**: the minimal resolution of `L` is **filtered by the
+envelopes, with associated graded `⊕_J min(S_J)[|J|]`** (the envelope spectral sequence degenerates at `E_1`: the twisted
+complex of the envelopes' minimal models, with transferred gluing maps, is already minimal); it is not a direct sum of
+complexes — its differential has gluing components between envelopes. (3) Given P1, P1′ is equivalent to the identity
+`Σ_p η_{K,p} = t^{−dim K} IP(K; t²)`, which is a **theorem** (Kirwan; Braden's hyperbolic localisation, by purity —
+as R23b states; the computation of §9.2 is kept as a check). (4) At rank level the verdict holds for the three exact cases
+and the 427 / 557 probe types; for the 22 / 4 `V̄`-types round 2 had only graded Euler characteristics — **closed in round 3**:
+§14.2.
 
 ### 9.4 Test of P2: one red strand [computed, mod p = 268435399, seed 11; coverage certified]
 
@@ -595,6 +670,11 @@ multiset of `η_{K,p_J}` over `K ∋ p_J`, `K ⊆ X_J`; logs `23_logs/onered_*.l
 So the one-red-strand algebra of the word of `J` sees exactly the components **inside the Schubert variety `X_J`** through its
 top point, with their costalks (multisets of Ext polynomials compared; a one-stack cube has no envelope sets, so the
 identification is not type by type). For `J` = everything, P1 and P2 coincide.
+*[Revised after R23b (E8):]* precisely: **multisets of Ext polynomials agree on 11 cubes, of which 5 have cancellations**
+(brane → minimal summands: `2132` 24 → 16, `21324` 48 → 32, `213243` 152 → 64, D_4 `12342` 48 → 32, `123421` 152 → 64); in the
+other 6 (`2`, `23`, `21`, `213`, `2341`, `1234`) nothing cancels and the agreement is a count of dimensions. No bijection types ↔
+components is tested in a one-stack cube (for `J ≠` everything it could be tested through the envelope types, which by P1 are
+the same types; not done).
 
 ### 9.5 The triple-colour stacks: which envelope, and what the model needs
 
@@ -645,6 +725,13 @@ simple modules in the cup's block — all of which are types, 21 §4.2′ — is
 | sl_4 ω_2, sl_5 ω_2, sl_6 ω_2 | 34, 143, 561 | 34, 143, 561 | 34, 143, 561 |
 | D_4 ω_1, D_4 ω_4, D_5 ω_1 | 124, 124, 449 | 124, 124 (ω_3), 449 | 124, —, 449 |
 | sl_7 ω_2 | 2122 | — | 2122 (rank-2 model, `23_rank2.py`) |
+
+*[Revised after R23b (E6):]* (a) The number of simples (= indecomposable projectives) of the weight space is a **theorem**:
+Webster 1309.3796, Prop. tilde-iso, `K⁰_q(T̃^λ) ≅ U_q^{−,ℤ} ⊗ V_λ^ℤ` (statement as read and applied by R23b; not read by the
+round-3 agent), after the rescaling of 21 Remark 1.2; the dual canonical basis is not needed for the count. (b) That **the cup
+uses every simple** of its weight space is *not* a theorem: proved for ω_1 (21 §4.2′), computed for sl_4 ω_2 (the whole
+180-state block, 21_block), only **observed** in the other cases, and **assumed** in the predictions below. (c) The sl_7 ω_2
+entry is a **model count** (the rank-2 rule), not data — so "all ten agree" is nine comparisons with data plus one with the rule.
 
 **All ten agree.** So "types ↔ components of the zero fibre `Λ`" is, numerically, "simples ↔ dual canonical basis ↔
 components of `Λ`" in every case where both sides are known; and the number of components of `Λ` is predicted in general.
@@ -745,6 +832,20 @@ and checking `d² = 0` / exactness independently — the model does not yet dete
   read).** Category O for a symplectic resolution: highest weight, twisting/shuffling, often Koszul with Koszul dual the O of
   the symplectic dual; symplectic duality conjectured. For `T^*(G/P)` this is parabolic category O, whose Koszul dual is
   Schubert-constructible sheaves — again the cyclotomic/Schubert part, not the GT stratification. (Body not read.)
+* *[Added after R23b (E7); these statements were read by R23b (TeX sources), **not** by the round-3 agent, and are reported
+  as R23b states them:]*
+  * **1611.06541, the category `W̃` of all integral weight modules** (the non-cyclotomic case): a fully faithful functor
+    `W̃^!_Coulomb → D(V/G)`-mod, "independent of any properties of V or G"; `A_P ≅ Ext^•(L_P, L_P)^op` with `L_P` semisimple on
+    `V/G`; a dual-canonical-basis corollary. So the algebra itself is an Ext-algebra of IC sheaves — but on the **Higgs side**
+    `V/G` (framed quiver representations), not on `G/P`; Conjecture 2.1 does not follow.
+  * **Kamnitzer–Webster–Weekes–Yacobi, arXiv:2203.12429**, Cor. co:wKLR: integral GT modules ≅ flavoured-KLRW modules for every
+    Dynkin quiver; and a **characteristic-cycle conjecture** (category O ↔ top Borel–Moore homology of the attracting locus),
+    the category-O analogue of Conjecture 2.1(i).
+  * **Braden–Licata–Proudfoot–Webster, arXiv:1010.2001** (hypertoric category O): `supp[Loc(L_α)] = [C_α]` (components of the
+    relative core); for ω_1 the extended core is exactly Λ of Prop. 3.1 — **the closest proved instance**, but only for
+    category O, not for the whole block and not for the Ext formula (iii).
+  * A precise form of Conjecture 2.1(i) in this language (R23b): *the characteristic cycle of the simple integral GT module
+    `L_T` over the quantised slice `W̄^{ω+ω^*}_0` is the fundamental class of the component `T^*_{K_T}X` of Λ.*
 * **Net:** no statement read implies Conjecture 2.1 or P1 for the non-cyclotomic algebra; what is supported by theorems is the
   *count* of types (dual canonical basis), and, for ω_1 (BLPW hypertoric, 21 §5), Koszulity. Not read: Kamnitzer–Webster–Weekes–
   Yacobi *Lie algebra actions on module categories for truncated shifted Yangians* (cited in 1611.06541 for the quiver case
@@ -761,9 +862,14 @@ and checking `d² = 0` / exactness independently — the model does not yet dete
 **Computed** (mod p, random parameters; seeds/primes as stated in each subsection):
 * P1, P1′ (single envelopes = hyperbolic stalks; no cancellation between envelopes): exact decomposition sl_4 ω_2, D_4 ω_1,
   sl_5 ω_2 (94 / 482 / 602 pairs); Euler test D_5 ω_1, sl_6 ω_2 on all certified types (4490 / 8415 pairs); rank level by
-  probes for 427 / 557 types. No failure. Every envelope minimal model linear.
-* P2 (one red strand: components inside `X_J` through `p_J`, costalks): 11 one-stack cubes, coverage certified.
-* Count of types = dual-canonical-basis dimension `Σ P(ν + ν')`: equal to the computed type counts in all 10 known cases.
+  probes for 427 / 557 types. No failure. Every envelope minimal model linear *[revised after R23b (E1): at rank level for
+  those types; the remaining 22 / 4: see §14.2]*; the minimal resolution is filtered by envelopes with associated graded
+  `⊕ min(S_J)[|J|]` (not a direct sum of complexes).
+* P2 (one red strand: components inside `X_J` through `p_J`, costalks): 11 one-stack cubes, coverage certified
+  *[after R23b: multisets only; 5 of the 11 have cancellations]*.
+* Count of types = dual-canonical-basis dimension `Σ P(ν + ν')`: equal to the computed type counts in all 10 known cases
+  *[after R23b: 9 with data, sl_7 ω_2 with the rank-2 rule; #simples is a theorem (Webster 1309.3796), "the cup uses every
+  simple" is observed]*.
 * Block ranks of the differential: all maximal (376 / 2862 / 3304); `minres_A3_w2` consistent.
 
 **Conjectural:** P1, P1′, P2 in general; the count formula = #components of `Λ` in general; the predictions of §10
@@ -775,3 +881,201 @@ singular and μ-pairs; an independent build of the candidate complex with `d² =
 degree 2). **First failure of the model: none found.** The one falsified reading — (ii) via a minimal resolution's
 survivors — is a wording issue (R23 E1), resolved by P1.
 
+
+---
+
+# ROUND 3 (appended 2026-11-29 from 19:25; §§0–13 above are rounds 1–2, revised after R23b only where marked)
+
+## 14. Beyond multiplicity two; the remaining rank-level gap; the differential as a quiver representation
+
+### 14.1 Prediction for the sl_6 ω_3 stack, recorded 2026-11-29 19:30 before the chart computation
+
+`checks/23_tripred.py` (pure Python; log `checks/23_logs/tripred.log`, mtime 19:30:25) reads the **certified** type lists of
+the two triple-colour stacks (21 §11.5: `21_data/r6_missing_A5_w3_321432543_s23.json`, seed 23, `p = 134217689`;
+`21_data/r6_missing_D5_w5_532143253.json`, seed 11, `p = 268435399`; coverage certified 512/512 in both) and converts them
+by P1 with `J` = everything (all weights at `p_J` repelling, so `η = t^{dim K} ℓ_{K,p}(t^{−2})`, the costalk; top degree
+`= dim K`, single-term types = `K` smooth at `p`). **Prediction for `Λ ⊂ T^*Gr(3,6)` at the fixed point `456`:**
+
+* **354 components through `456`**; by `dim K = 0, …, 9`: `[1, 9, 18, 51, 63, 71, 75, 45, 20, 1]`;
+* smooth at `456`: `[1, 9, 18, 42, 45, 45, 42, 18, 9, 1]` (230 in all);
+* singular (124): local IH `ℓ = 1 + s`: 102 (dims 3–8: 9, 18, 24, 24, 18, 9); `ℓ = (1+s)²`: 20 (dims 5–8: 1, 9, 9, 1);
+  `ℓ = 1 + s + s²`: 2 (dims 5 and 8);
+* hence `Σ_K ℓ_K(1) = 520` (the minimal summands) and the terms by `h`: `1, 20, 45, 87, 107, 107, 87, 45, 20, 1`.
+
+The same script reproduces the D_5 ω_5 prediction of §9.5 (17:41) exactly: by dim `[1, 9, 24, 38, 67, 75, 66, 54, 19, 1]`,
+smooth `[1, 9, 24, 33, 48, 48, 33, 24, 9, 1]` (230), singular 124: `1+s` 92, `(1+s)²` 20, `1+s²` 10, `1+s+s²` 2.
+*Remark on the coincidence noted in 21 §11.5:* in the model the two stacks have the same number of components (354), the same
+number of smooth ones (230) and the same total local IH (520), but different distributions by dimension and different
+singularity types (`1+s²` is predicted only in the spinor variety; it is the local IH of the cone over a smooth 4-dimensional
+quadric, cf. Lemma 4.2 — whether that is what occurs is part of the test). So the model does **not** explain the vertex-level coincidence (which is a statement
+about the cubes, not about the minimal models); it predicts exactly the difference of the minimal models.
+
+### 14.2 Task 1: the rank-level gap (R23b E1) is closed; strict matching (E2) [computed, mod p = 134217689, seed 23]
+
+* **The 22 + 4 `V̄`-types** (`checks/23_envvbar.py`: for every state of a `new_rows` entry of 21 §11.5 the certified
+  decomposition of `Ē(s)` is recomputed (21_rankcert.ebar_blocks, unchanged) and the generalised probe of every class is run
+  with `21_rankcert.vprobe_run` copied by source with exactly one change — top-complex blocks per envelope with internal
+  components only, the change `23_envprobe.py` makes to 21's `V`-probes; classes identified with the target types by
+  footprint; logs `checks/23_logs/envvbar_{D5_w1,A5_w2}_s23.log`, 21 s / 13 s, < 1 GB):
+  **D_5 ω_1: all 22 types satisfy P1 at rank level in all 10 envelopes, every envelope minimal model linear, each type has
+  exactly one fitting model candidate, the assignment is injective; their envelope minimal summands total 92 = their brane
+  minimal summands. sl_6 ω_2: the same for all 4 types (12 = 12).** Consistency: per-envelope vertex multiplicities add up to
+  the stored brane multiplicities for every type. (One D_5 state carries the same type at two shifts, `±2` in `a`; a first
+  version of the script took the shifted copy and flagged a spurious "non-linear" type — fixed by testing linearity as "one
+  offset per class"; the log of the first run was overwritten, the note is in the second log.)
+* **Strict matching** (`23_envprobe.py --strict`, logs `23_logs/envprobe_{D5_w1,A5_w2}_s23_strict.log`): **427/427 resp. 557/557
+  probe types have exactly one fitting candidate, and the assignment is injective.**
+* Hence, **at rank level, for all 449 types of D_5 ω_1 and all 561 types of sl_6 ω_2** (certified coverage, 21 §11.5): every
+  envelope minimal model is linear, its terms are `t^{N−|J|}η_{K_T,p_J}`, the types→components assignment is a bijection fixed by
+  P1, and nothing cancels between envelopes (envelope totals = brane totals: 2762 + 92 = 2854, 4261 + 12 = 4273). Status as
+  before: mod p, one seed, P1 used for the two `Q⁸` joins (E2).
+* *E3 (pin of `21_probe.py`):* the working-tree `21_probe.py` now equals the committed version (sha256 prefix
+  `b591b80076cc8344`, commit 39be485, 21 round 6). The 16:44 run used an earlier, unstored version; a rerun of `23_probe.py`
+  against the committed version was **not** done in round 3 (time went to task 2), so R8/E3 stays open.
+
+### 14.3 Task 3: the differential at the level of the basic algebra, sl_4 ω_2 — **the geometric representation is the KLRW one, up to rescaling the arrows** [computed: geometry exact over ℚ, KLRW mod p = 2147483629, seed 11, compared mod p]
+
+**Setting.** By 21 Lemma 4.4(b) the minimal resolution of the cup is the Koszul complex `B ⊗_{B_0} K_• e_c`; its differential is
+the family of maps `N_{T,h} := e_T K_h e_c → N_{T',h−1}`, "peel off the letter `α ∈ e_T B_1 e_{T'}`", and the dual maps make
+`B^! e_c = N^*` a graded representation of the quiver (types, the 180 arrows, all `dim e_T B_1 e_{T'} ≤ 1`), each arrow raising
+`h` by one. The model predicts `N^*_{T,h} ≅ IH^{h − codim K_T}(K_T)`, with the arrow `T' → T` acting by the map induced on
+hypercohomology by a generator of the one-dimensional `Ext¹(IC(K_{T'}), IC(K_T))`:
+* `K' ⊂ K` smooth divisor pair: restriction `i^*` (from `K` to `K'`) and Gysin `i_*` (from `K'` to `K`);
+* surface `S ⊂ D_{ab}` (Schubert divisor): with the small resolution `D̃ = {(ℓ, V) : ℓ ⊂ ℂ^{ab} ∩ V}` and the strict transform
+  `S̃ ⊂ D̃` (`≅ S` for the α-planes and `{12|34}`, `= Bl_{ab}ℙ²` for the β-planes), `(π_S)_* j^*` and `j_* π_S^*` (the generator of
+  `Hom(π_*ℂ_{D̃}, ℂ_S) ≅ ℂ`, computed from the decomposition `π_{S*}ℂ_{S̃} = ℂ_S ⊕ ℂ_{pt}[−2]` and `i_{pt}^!ℂ_S = ℂ[−4]`);
+* `D_{ab} ⊂ Gr(2,4)`: `π^*`, `π_*` along `π : D̃ → Gr(2,4)`;
+* μ-pair (vertex `p_{ab}`, `D_{ab}`): with `E = π^{−1}(p_{ab}) ≅ ℙ¹`, `α ↦ ∫_E α` on `H²(D̃)` and `1 ↦ [E] ∈ H⁴(D̃)` (the generators of
+  `Hom(i^*IC_D, ℂ[1])` and `H¹(i^!IC_D)`, both one-dimensional).
+
+**Computation** (`checks/23_quivrep.py`; KLRW side `checks/23_koszulrep.py` = `23_blockrank.py` with a dump of the Koszul
+vectors, log `23_logs/koszulrep_A3_w2.log`, data `23_data/koszulrep_A3_w2.json`; comparison log `23_logs/quivrep_A3_w2.log`).
+Every IH is the cohomology of a smooth projective T-variety with isolated fixed points (point, ℙ¹, ℙ², `Bl ℙ²`, ℙ¹×ℙ¹, `D̃`,
+`Gr(2,4)`), computed as a GKM module mod `(t)`; pull-backs by restriction to fixed points, push-forwards by Atiyah–Bott
+(Betti numbers checked: `Gr(2,4)` `[1,1,2,1,1]`, `D̃` `[1,2,2,1]`, …). Results:
+* all 34 types matched to the 34 components by fixed sets; graded dimensions equal (`Ext = t^{codim} IP`);
+* **zero pattern**: the 376 non-zero (arrow, degree) blocks of KLRW are exactly the 376 non-zero blocks of the geometry; all
+  376 have equal ranks (so the geometric maps are also all of maximal rank, §11);
+* **both representations are cyclic**, generated by the degree-0 vector at the cover (`Gr(2,4)`, `1 ∈ H⁰`); a basis of path
+  vectors chosen greedily in the KLRW representation is also a basis in the geometric one, at every `(T, h)`;
+* **isomorphism up to rescaling**: in these path bases the 420 structure constants have the same zero pattern, and the
+  multiplicative system `c^K = c^G · λ_α λ_p / λ_q` is consistent: 99 equations with zero exponent vector hold exactly, and all
+  175 independent integer relations among the other 321 hold (`∏ r_e^{y_e} = 1`; over an algebraically closed field this is
+  the solvability criterion, the multiplicative group being divisible). **Answer: yes — `B^! e_L ≅ ⊕_T IH^*(K_T)` as graded
+  representations of the quiver, after rescaling the arrows.**
+* *What "up to rescaling" allows, exactly:* one non-zero scalar `λ_α` per arrow, the same in all degrees `h` (a degree-dependent
+  scalar is not allowed; it would not be a module map). The exponent matrix has rank 146 on 180 arrows; its kernel (rank 34)
+  is exactly the trivial rescalings `λ_α = c·μ_{t(α)}/μ_{s(α)}` (34 vertex scalings modulo the overall one, plus the degree
+  scaling `c`), which are realised by diagonal graded isomorphisms. **So the scalars are unique up to isomorphism:** the
+  geometric generators, rescaled by one well-defined class `[λ] ∈ (ℂ^*)^{180}/(trivial)`, give the KLRW representation.
+* *Controls:* positive — the KLRW representation with random arrow scalars and random graded gauge is recognised as isomorphic;
+  negative — multiplying **one** block (one arrow, one degree) by 3, in the geometry or in KLRW itself, is detected in 11 of 11
+  cases (6 to 97 failing relations).
+
+**Closed form of the differential (sl_4 ω_2, basic-algebra level) [computed].** With `P_T = Be_T`:
+`P_h = ⊕_T P_T⟨h⟩ ⊗ IH^{h − codim K_T}(K_T)^*`, and the component `P_T ⊗ IH(K_T)^* → P_{T'} ⊗ IH(K_{T'})^*` is
+`α_{TT'} ⊗ λ_{TT'} (φ_{T'→T})^∨`, where `α_{TT'}` spans `e_T B_1 e_{T'}` and `φ_{T'→T} : IH^*(K_{T'}) → IH^{*+?}(K_T)` is the geometric map
+above — restriction if `K_T ⊂ K_{T'}`, Gysin if `K_{T'} ⊂ K_T` (through the small resolutions for the Schubert divisors), `∫_E`
+resp. `[E]` for the six μ-pairs. In words: **the differential of the minimal resolution of the cup is the dual of the action of
+`Ext¹` between the IC sheaves `IC(K_T)` on their hypercohomology.** The scalars `λ` are not determined by the model (they
+depend on the normalisation of the KLRW arrows); they were shown to exist, not extracted.
+
+**General statement (conjecture).** For every minuscule cup: `B^! e_L ≅ ⊕_T Ext^*(ℂ_X[N], IC(K_T)) = ⊕_T IH^{*−codim K_T}(K_T)`
+as graded modules over the path algebra of the quiver (arrows = `Ext¹(IC(K_{T'}), IC(K_T))`, acting by Yoneda product), up to
+rescaling the arrows; equivalently `P_• = ⊕_T P_T ⊗ IH(K_T)^*` with `d = Σ_α α ⊗ λ_α φ_α^∨`. With P1 this refines: the
+envelope `S_J` contributes `⊕_T P_T ⊗ η_{K_T,p_J}^*` (hyperbolic stalks), and the filtration by envelopes is the BB filtration of
+`IH(K_T)` by the hyperbolic stalks. Not tested beyond sl_4 ω_2 (the geometric side needs small resolutions or another model
+of `IH` with its `Ext¹`-action; for D_4 ω_1 / sl_5 ω_2 the same script would need the resolutions of the singular `K`).
+
+### 14.4 Task 2, sl_6 ω_3: **the prediction holds exactly** — first confirmation with a colour three times [components computed mod 32003; local IH proved from them; KLRW side certified mod p]
+
+**Method** (`checks/23_gtstrat2.py`, logs `checks/23_logs/gr36_part_{a,b,c,d2,e}.log`, `gr36_part_f_chart124.log`; data
+`checks/23_data/gr36_part_*.json`, merged `gr36_all_456.json`). The chart of `T^*Gr(3,6)` at `456` is `(A, B) ∈ M_3 × M_3`
+with `x = [A; I]·B·[I, −A]`; the GT conditions become: the leading blocks `[1], [12], [123]` of `AB` and the trailing blocks
+`[3], [23]` of `BA` nilpotent (9 equations; by cyclicity, as in `23_gtchart.py`). Every component of `Λ` has a generic support
+pattern of `A` and a generic matroid, so `Λ ∩ T^*U` is decomposed stratum by stratum: (1) the support of `A` (512 patterns);
+torus normalisation of a spanning forest (connected stabiliser: incidence matrices are totally unimodular; Smith form checked);
+(2) linear elimination of fibre coordinates with unit coefficients; (3) **splitting of factorising equations** (e.g. after
+elimination `det(AB)_{[12]}` becomes `(AB)_{12}(AB)_{21}`, `det AB = det A·det B`), each branch decomposed separately; (4) for
+the hardest supports, refinement by which minors of `A` vanish (matroid strata), with `C = AB` as fibre coordinates where
+`det A` is inverted; (5) the stratum "only `p_{123} = det A` vanishes" was computed in the chart at `124`, where it is a
+support-8 stratum (one component: the hyperplane `{p_{123} = 0}` there, i.e. `K = {det A = 0}`). Gröbner bases over `GF(32003)`
+(validated: identical results over ℚ and mod 32003 for Gr(2,4)/34, Gr(2,5)/45, the D_4 spin cell, and Gr(3,6) through support
+6; the whole Gr(3,6) chart over ℚ was out of reach). Pieces: supports ≤ 7: 289 components; support 8: 28 + 9 (the pattern
+without `a_{31}` with the minor refinement); support 9: 25 (all matroid strata except two) + 2 (generic stratum, with `C = AB`:
+`M_3` and one divisor) + 1 (`det A = 0`, chart at 124). Earlier attempts are logged as `…_stopped.log` / `…_killed_mem.log`.
+
+**Result: 354 components through `456`**, by `dim K`: `[1, 9, 18, 51, 63, 71, 75, 45, 20, 1]` — **exactly the prediction of
+§14.1** (recorded 19:30, before any chart computation). Smooth at `456`: `[1, 9, 18, 42, 45, 45, 42, 18, 9, 1]` = prediction.
+
+**Local IH at `456`** (`checks/23_stalkih.py`, `checks/23_toricih.py`; logs `23_logs/localih_gr36_all_456.log`,
+`toricih_gr36_all_456.log`; every `K` is a cone with vertex `456`):
+* 230 smooth (coordinate subspaces): `ℓ = 1`;
+* 102 with `ℓ = 1 + s` and 1 with `ℓ = 1 + s + s²` (`{rank A ≤ 1}`, the cone over `ℙ²×ℙ²`): Künneth over the factors in disjoint
+  variables, each factor a cone over a smooth projective T-variety with isolated fixed points (singular locus = vertex,
+  Singular `slocus`), `ℓ` = primitive part of its BB Poincaré polynomial in degrees `< dim` [proved given the computed ideals];
+* `{det A = 0}`: `ℓ = 1 + s + s²` (small resolution `{(A, ℓ) : ℓ ⊂ ker A}`, fibre `ℙ²` over 0) [proved];
+* **20 with non-isolated singularities, all `ℓ = (1+s)²`**: 10 of type `D′ = {det A′ = 0}`, `A′` a 3×3 matrix with one entry 0
+  (9 with that entry's coordinate set to 0, dim 7, and the divisor `D′ × ℂ`, dim 8, whose generic matroid is uniform — the
+  "extra" divisor, not a Plücker hyperplane). *Lemma:* writing `A′ = [[P, u], [wᵀ, 0]]`, `det A′ = −wᵀ adj(P) u`, and
+  `R = {(Q, u, w, L, M) : u ∈ L, QL ⊂ M, w ∈ M^⊥} → D′` (`L, M ∈ ℙ¹`, `Q = adj P`) is a rank-5 vector bundle over `ℙ¹×ℙ¹`, birational
+  onto `D′`, and **small** (positive-dimensional fibres: `ℙ¹` over three 4-dimensional loci and over the 3-dimensional locus
+  `{u = w = 0, rk Q = 1}` (two `ℙ¹` meeting in a point), `ℙ¹×ℙ¹` over the vertex; codimensions 3, 3, 3, 4, 7 in `D′`, all
+  `> 2·(fibre dim)`); so the stalk at 0 is `H^*(ℙ¹×ℙ¹) = (1+s)²` [proved]. The other 10 are toric (binomial prime ideals, dims
+  5 and 6 = 5 + a free coordinate); `ℓ` = Stanley's toric `g`-polynomial of the cross-section of the fan cone `σ` (local toric IH:
+  Stanley / Fieseler / Denef–Loeser — cited from memory, statement not re-read; duality direction checked on the cones over
+  `ℙ¹×ℙ¹` and `ℙ¹×ℙ²`, where the other direction gives `1 + 2s`): `g = 1 + 2x` for all 10.
+
+**Comparison with the certified KLRW stack `321432543`** (21 §11.5): the multisets of Ext polynomials `t^{dim K}ℓ(t^{−2})`
+(model) and `Σ_h m_h t^h` (KLRW) **coincide**: 22 classes, 0 differing; 354 = 354; total `Σ ℓ(1) = 520` = minimal summands;
+terms by `h`: `1, 20, 45, 87, 107, 107, 87, 45, 20, 1` on both sides. So **P1 (= P2 at `J` = everything) holds for the first
+envelope with a colour three times**, at the level of the multiset of graded multiplicities (a single envelope has no fixed-point
+labels, so no type-by-type identification; R23b E8 applies). The 20 components of type `(1+s)²` are the new singularities of
+multiplicity three: `D′` and the toric `{rank A_{:,\{1,3\}} ≤ 1, rank A_{\{1,3\},:} ≤ 1}`-type varieties.
+*Status:* components mod 32003 (one prime; T-stable varieties defined over ℤ — reduction behaviour not proved), local IH proved
+from the computed ideals (BB, small resolutions, toric `g`), KLRW mod 134217689 (seed 23).
+
+### 14.5 Task 2, D_5 ω_5 (truncated envelope in OGr(5,10)): **consistent so far, not complete** [computed mod 32003]
+
+Same method on the spinor chart over the cell of `p_J = ⟨e_{−1}, e_{−2}, e_{−3}, e_4, e_{−5}⟩` (`23_gtstrat2.py Dspin 5 ---+- --cell
+--char 32003 --split`; the refinement uses the 4×4 sub-Pfaffians of the skew base matrix, `--lazy`: vanishing Pfaffians imposed,
+the others not inverted, components on which an "other" Pfaffian vanishes discarded; logs `23_logs/gtstrat2_Dspin_5_pJ_cell_p32003.log`,
+`dspin5_part_p8.log`, `dspin5_part_full.log`, incremental records `23_data/dspin5_*.jsonl`, merged `23_data/dspin5_partial.json`).
+**Done:** all supports of size ≤ 7, 8 of the 9 supports of size 8 and 31 of the 32 Pfaffian strata of the ninth, 27 of the 32
+strata of the full support. **Not done:** the generic Pfaffian stratum of the support without `a_{12}` and of the full support,
+and 4 further full-support strata (stopped after 8–10 min each; type A's `C = AB` trick has no direct analogue here).
+
+* **342 components found**, by `dim K`: `[1, 9, 24, 38, 67, 75, 66, 53, 9, 0]` against the prediction (§9.5, recorded 17:41)
+  `[1, 9, 24, 38, 67, 75, 66, 54, 19, 1]`: **dimensions 0–6 complete and equal to the prediction**; missing 1 (dim 7), 10 (dim 8),
+  1 (dim 9) — all of them must lie in the unfinished strata (e.g. the cell `X°_J` itself, dim 9, generic in the full support).
+* Local IH of the found ones (`23_stalkih.py`, `23_toricih.py`; logs `localih_dspin5_partial.log`, `toricih_dspin5_partial.log`):
+  `ℓ = 1`: 228 (pred. 230; the 2 missing are in dims 8, 9); `1 + s`: 88 (pred. 92; found = pred. in dims 3–7, 1 of 5 in dim 8);
+  **`1 + s²`: 8 (pred. 10; found = pred. in dims 5–7)** — the cones over 4-dimensional quadrics predicted from the KLRW data occur;
+  `(1+s)²`: 3 toric of dim 5 (pred. 3 in dim 5); 15 of dims 6 (8) and 7 (7) with non-isolated, non-toric singularities **not yet
+  resolved** (prediction: `(1+s)²` for 7 + 7 and `1 + s + s²` for one of dim 6).
+* So far **no contradiction**: every resolved component's costalk is in the KLRW multiset with the right multiplicity up to the
+  missing strata, and the missing numbers are consistent dimension by dimension and singularity type by singularity type with
+  12 components in the unfinished strata. A complete test needs those strata and the 15 local IH.
+
+## 15. Status of round 3
+
+**Proved** (from standard facts: decomposition theorem, small resolutions, Białynicki-Birula, hyperbolic localisation, Atiyah–Bott;
+the toric `g`-polynomial theorem cited from memory):
+* Local IH at the vertex of the cones that occur in Gr(3,6) at `456`, given their ideals: `{det A = 0}`: `1+s+s²`; `D′ = {det A′ = 0}`
+  (one entry 0): `(1+s)²` by the small resolution of §14.4; cones over smooth projective T-varieties: primitive BB polynomial.
+
+**Computed:**
+* (Task 1) P1 at rank level in every envelope for the 22 + 4 `V̄`-types; strict matching 449/449, 561/561 with an injective
+  assignment; nothing cancels between envelopes in D_5 ω_1, sl_6 ω_2 (mod p, seed 23) — R23b E1, E2 repaired; E3 still open.
+* (Task 2) **sl_6 ω_3: the 354 components of `Λ ⊂ T^*Gr(3,6)` through `456` (mod 32003) and their costalks reproduce the certified
+  KLRW stack `321432543` exactly** (multiset of 354 Ext polynomials, 520 summands, terms by `h`) — the prediction of 19:30 holds; the
+  first test with a colour three times is a confirmation. D_5 ω_5: 342 of the predicted 354 components, consistent so far.
+* (Task 3) **sl_4 ω_2: `B^!e_L ≅ ⊕_T IH^*(K_T)` as graded representations of the quiver, up to one scalar per arrow** (unique up
+  to the trivial rescalings); hence the differential of the minimal resolution is the dual of the `Ext¹`-action (restriction,
+  Gysin, μ-maps through small resolutions); controls positive and negative.
+
+**Conjectural:** Conjecture 2.1, P1, P1′ in general; the general form of §14.3 (differential = dual `Ext¹`-action on `⊕ IH(K_T)`);
+the reduction mod 32003 of the components of `Λ` (one prime).
+
+**Not done:** the remaining D_5 ω_5 strata and 15 local IH; E3 (rerun of `23_probe.py` against the committed `21_probe.py`);
+task 4 (degree-2 relations of `B` against geometric `Ext²`); task 3 beyond sl_4 ω_2. **First failure of the model: none found.**

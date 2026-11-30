@@ -1,0 +1,8 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --workers 5 --min-size 8 --max-size 8 --skip 2 --json 23_data/gr36_part_b.json | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 21:11:52
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+support size 8: 28 components so far (+28)  [12s, this size 12s]
+A_3_6_456_char32003: 8 support patterns; components of Lambda through p: 28
+by dim K (all): [0, 0, 0, 0, 0, 0, 4, 16, 8, 0]
+by dim K (smooth at p): [0, 0, 0, 0, 0, 0, 0, 0, 8, 0]
+total 12s
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.63 GB

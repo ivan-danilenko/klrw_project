@@ -1,0 +1,4 @@
+# watchdog: sage -python 23_gtstrat2.py Dspin 5 ---+- --cell --char 32003 --split --workers 5 --min-size 8 --max-size 8 --only 8 --minors-from 8 --lazy --jsonl 23_data/dspin5_part_p8.jsonl --json 23_data/dspin5_part_p8.json | mem limit 8.0 GB | timeout 400 s | start 2026-11-29 22:08:25
+Dspin_5_---+-_cell_char32003: 9 base coordinates on the stratification (['a3_4'] fixed to 0), 10 fibre, 18 equations, target dim 10
+# watchdog: exit -15 after 387 s, peak resident memory of the process tree 0.62 GB
+# stopped by the round-3 agent at 22:14:53: 31 of 32 strata done (jsonl); the generic stratum (no Pfaffian vanishes) not finished

@@ -1,0 +1,12 @@
+# watchdog: sage -python 23_gtstrat2.py A 2 4 34 --minors-from 0 --workers 4 | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 20:16:38
+A_2_4_34: 4 base coordinates on the stratification ([] fixed to 0), 4 fibre, 4 equations, target dim 4
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 5 components so far (+4)  [0s, this size 0s]
+support size 2: 9 components so far (+4)  [0s, this size 0s]
+support size 3: 13 components so far (+4)  [0s, this size 0s]
+support size 4: 15 components so far (+2)  [0s, this size 0s]
+A_2_4_34: 17 support patterns; components of Lambda through p: 15
+by dim K (all): [1, 4, 4, 5, 1]
+by dim K (smooth at p): [1, 4, 4, 4, 1]
+total 0s
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

@@ -1,0 +1,30 @@
+# watchdog: sage -python 23_gtstrat2.py A 2 4 34 | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 19:48:10
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 286, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 127, in main
+    n = int(a[1])
+            ~^^^
+IndexError: list index out of range
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 23_gtstrat2.py A 2 4 34 | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 19:48:28
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 286, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtstrat2.py", line 127, in main
+    n = int(a[1])
+            ~^^^
+IndexError: list index out of range
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 23_gtstrat2.py A 2 4 34 | mem limit 8.0 GB | timeout 600 s | start 2026-11-29 19:48:46
+A_2_4_34: 4 base coordinates on the stratification ([] fixed to 0), 4 fibre, 4 equations, target dim 4
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 5 components so far (+4)  [0s, this size 0s]
+support size 2: 9 components so far (+4)  [0s, this size 0s]
+support size 3: 13 components so far (+4)  [0s, this size 0s]
+support size 4: 15 components so far (+2)  [1s, this size 0s]
+A_2_4_34: 16 support patterns; components of Lambda through p: 15
+by dim K (all): [1, 4, 4, 5, 1]
+by dim K (smooth at p): [1, 4, 4, 4, 1]
+total 1s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

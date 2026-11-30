@@ -1,0 +1,9 @@
+# watchdog: sage -python 23_gtstrat.py 3 6 456 --json 23_data/gtstrat_3_6_456.json | mem limit 8.0 GB | timeout 3600 s | start 2026-11-29 19:35:11
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 10 components so far (+9)  [0s, this size 0s]
+support size 2: 28 components so far (+18)  [1s, this size 1s]
+support size 3: 70 components so far (+42)  [2s, this size 2s]
+support size 4: 124 components so far (+54)  [5s, this size 3s]
+support size 5: 181 components so far (+57)  [10s, this size 5s]
+support size 6: 247 components so far (+66)  [19s, this size 8s]
+# stopped by the round-3 agent at 19:48:07: support size 7 not finished after 12 min; replaced by 23_gtstrat2.py (linear elimination of fibre variables)

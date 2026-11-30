@@ -1,0 +1,15 @@
+21_data/r6_missing_A5_w3_321432543_s23.json: 354 types, 520 minimal summands, by h [1, 20, 45, 87, 107, 107, 87, 45, 20, 1]; parity violations 0
+  predicted components by dim K: [1, 9, 18, 51, 63, 71, 75, 45, 20, 1]
+  of them smooth at p (single-term Ext): [1, 9, 18, 42, 45, 45, 42, 18, 9, 1]
+  local IH l(s) = 1 s^0: 230 components, by dim K {0: 1, 1: 9, 2: 18, 3: 42, 4: 45, 5: 45, 6: 42, 7: 18, 8: 9, 9: 1}
+  local IH l(s) = 1 s^0+1 s^1: 102 components, by dim K {3: 9, 4: 18, 5: 24, 6: 24, 7: 18, 8: 9}
+  local IH l(s) = 1 s^0+1 s^1+1 s^2: 2 components, by dim K {5: 1, 8: 1}
+  local IH l(s) = 1 s^0+2 s^1+1 s^2: 20 components, by dim K {5: 1, 6: 9, 7: 9, 8: 1}
+21_data/r6_missing_D5_w5_532143253.json: 354 types, 520 minimal summands, by h [1, 19, 54, 77, 109, 109, 77, 54, 19, 1]; parity violations 0
+  predicted components by dim K: [1, 9, 24, 38, 67, 75, 66, 54, 19, 1]
+  of them smooth at p (single-term Ext): [1, 9, 24, 33, 48, 48, 33, 24, 9, 1]
+  local IH l(s) = 1 s^0: 230 components, by dim K {0: 1, 1: 9, 2: 24, 3: 33, 4: 48, 5: 48, 6: 33, 7: 24, 8: 9, 9: 1}
+  local IH l(s) = 1 s^0+1 s^1: 92 components, by dim K {3: 5, 4: 19, 5: 22, 6: 22, 7: 19, 8: 5}
+  local IH l(s) = 1 s^0+1 s^2: 10 components, by dim K {5: 2, 6: 3, 7: 3, 8: 2}
+  local IH l(s) = 1 s^0+1 s^1+1 s^2: 2 components, by dim K {6: 1, 7: 1}
+  local IH l(s) = 1 s^0+2 s^1+1 s^2: 20 components, by dim K {5: 3, 6: 7, 7: 7, 8: 3}

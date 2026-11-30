@@ -1,0 +1,15 @@
+# watchdog: sage -python 23_gtstrat2.py Dspin 5 ---+- --cell --char 32003 --split --workers 5 --jsonl 23_data/dspin5_pJ_cell.jsonl --json 23_data/dspin5_pJ_cell.json | mem limit 8.0 GB | timeout 1500 s | start 2026-11-29 21:57:56
+Dspin_5_---+-_cell_char32003: 9 base coordinates on the stratification (['a3_4'] fixed to 0), 10 fibre, 18 equations, target dim 10
+support size 0: 1 components so far (+1)  [0s, this size 0s]
+support size 1: 10 components so far (+9)  [0s, this size 0s]
+support size 2: 34 components so far (+24)  [1s, this size 0s]
+support size 3: 67 components so far (+33)  [2s, this size 1s]
+support size 4: 120 components so far (+53)  [5s, this size 3s]
+support size 5: 185 components so far (+65)  [9s, this size 4s]
+support size 6: 239 components so far (+54)  [14s, this size 6s]
+support size 7: 288 components so far (+49)  [21s, this size 7s]
+    slow pattern ['a0_1', 'a0_2', 'a0_3', 'a0_4', 'a1_2', 'a1_3', 'a1_4', 'a2_3']: 31s, 5 primes, 5 components
+    slow pattern ['a0_1', 'a0_3', 'a0_4', 'a1_2', 'a1_3', 'a1_4', 'a2_3', 'a2_4']: 67s, 6 primes, 6 components
+    slow pattern ['a0_1', 'a0_2', 'a0_3', 'a0_4', 'a1_2', 'a1_3', 'a1_4', 'a2_4']: 158s, 7 primes, 7 components
+# watchdog: exit -15 after 628 s, peak resident memory of the process tree 0.85 GB
+# stopped by the round-3 agent at 22:08:25: 510 of 512 tasks done (jsonl); the support-8 pattern without a0_1 ran 10 min

@@ -1,0 +1,3 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --min-size 9 --minors-from 9 --mz 9 | mem limit 8.0 GB | timeout 120 s | start 2026-11-29 21:45:35
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+# watchdog: KILLED: timeout 120 s after 121 s, peak resident memory of the process tree 0.54 GB

@@ -3,7 +3,10 @@
 21_probe.py imported unchanged; Probe.run copied below with one change: the top-complex ranks are computed for each
 envelope S_k separately, using only the components internal to S_k).
 
-    sage -python 23_envprobe.py BRANE22 A|D N --rows ROWS.json [--p P --seed S] [--workers W] [--max M]
+    sage -python 23_envprobe.py BRANE22 A|D N --rows ROWS.json [--p P --seed S] [--workers W] [--max M] [--strict]
+
+--strict (added in round 3, R23b E2): report how many types have a UNIQUE fitting candidate and whether the resulting
+assignment types -> components is injective (the success count itself is unchanged: any fitting candidate counts).
 
 ROWS.json: probe rows of an earlier 21_probe.py run on the same brane (one probe state per footprint is re-run; only
 probes of the form T(t), i.e. rows with a 'probe' state and no 'block' entry).  For every probe type T and envelope k: the
@@ -169,6 +172,7 @@ def main():
         it = map(_work, states)
     good = bad = nonlin = amb = 0
     tot = 0
+    assign = {}
     for idx, (t, res) in enumerate(it):
         r = pl[idx]
         surv = [tuple(x) for x in r["surviving"]]
@@ -204,6 +208,8 @@ def main():
                     return False
             return True
         fit = [ci for ci in cand if ok(ci)]
+        if len(fit) == 1:                  # round 3 (R23b E2): strict matching -- unique fit, injective assignment
+            assign[r["footprint"]] = fit[0]
         if len(cand) > 1:
             amb += 1
         if fit:
@@ -218,6 +224,9 @@ def main():
     PRB.log("RESULT %s: %d probe types; P1 (all envelopes, rank level) holds for %d, fails for %d; envelopes non-linear "
             "for %d types; ambiguous model keys resolved by the envelope data %d; envelope minimal summands of these types %d"
             % (label, len(pl), good, bad, nonlin, amb, tot))
+    if "--strict" in a:
+        PRB.log("STRICT %s: %d of %d probe types have exactly one fitting model candidate; the assignment of these types to "
+                "components is injective: %s" % (label, len(assign), len(pl), len(set(assign.values())) == len(assign)))
     PRB.log("total %.0fs" % (time.time() - t0))
 
 

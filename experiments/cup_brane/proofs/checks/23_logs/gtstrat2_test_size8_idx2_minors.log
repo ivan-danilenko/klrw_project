@@ -1,0 +1,16 @@
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --minors-from 8 --min-size 8 --max-size 8 --only 2 --workers 5 | mem limit 8.0 GB | timeout 170 s | start 2026-11-29 21:11:04
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+support size 8: 1 components so far (+1)  [1s, this size 1s]
+A_3_6_456_char32003: 1 support patterns; components of Lambda through p: 1
+by dim K (all): [0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+by dim K (smooth at p): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+total 1s
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.38 GB
+# watchdog: sage -python 23_gtstrat2.py A 3 6 456 --char 32003 --split --minors-from 8 --min-size 8 --max-size 8 --only 2 --workers 5 | mem limit 8.0 GB | timeout 170 s | start 2026-11-29 21:11:20
+A_3_6_456_char32003: 9 base coordinates on the stratification ([] fixed to 0), 9 fibre, 9 equations, target dim 9
+support size 8: 9 components so far (+9)  [4s, this size 3s]
+A_3_6_456_char32003: 64 support patterns; components of Lambda through p: 9
+by dim K (all): [0, 0, 0, 0, 0, 1, 2, 5, 1, 0]
+by dim K (smooth at p): [0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+total 4s
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.56 GB
