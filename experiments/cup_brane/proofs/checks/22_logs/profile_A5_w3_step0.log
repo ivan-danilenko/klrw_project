@@ -1,0 +1,9 @@
+# watchdog: sage -python 22_profile.py A 5 3 --edges 1->0 --bound 4 --skip-env-check --stop-gb 1.9 | mem limit 2.2 GB | timeout 1500 s | start 2026-11-29 13:55:12
+== A5_w3: cartan ['A', 5], kL = 3, kR = 3, 9 elements, 20 weights (envelopes), 30 adjacent pairs, 155 pairs J_m < J_k, 2^9 = 512 vertices per envelope; chains: canonical
+   poset: p1(3) p2(2) p3(1) p4(4) p5(3) p6(2) p7(5) p8(4) p9(3)
+   stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [2s]
+   setup done [3s, rss 0.40 GB]; caches {'product_on_basis': 2799, 'act_on_bases': 2208, 'braid_degree': 9274, 'pieces': 378, 'piece_elems': 268, 'colcache': 0, 'colcache_entries': 0, 'bpiece': 0, 'env_d': 171, 'env_tcache': 19, 'product_terms': 2987, 'act_terms': 2208}
+   STOPPED: rss 1.91 GB > 1.90 GB after 60 vertices [129s]
+   final: {"final": true, "status": "stopped: rss 1.91 GB > 1.90 GB", "vertices": 60, "solved": 59, "rss": 1.9517669677734375, "elapsed": 128.6, "caches": {"product_on_basis": 538079, "act_on_bases": 303754, "braid_degree": 53748, "pieces": 378, "piece_elems": 268, "colcache": 7191, "colcache_entries": 41702, "bpiece": 1846, "env_d": 341, "env_tcache": 36, "product_terms": 560598, "act_terms": 303772}, "stats": {"t_rhs": 2.398087978363037, "zero_rhs": 0, "_last_unknowns": 308, "t_piece": 8.632007837295532, "col_products": 7191, "t_cols": 99.06419205665588, "systems": 59, "unknowns": 29035, "max_unknowns": 7088, "max_rows": 4768, "t_solve": 9.074373960494995, "tier0": 59, "col_cache_hits": 21844}}
+# watchdog: exit 0 after 142 s, peak resident memory of the process tree 1.95 GB

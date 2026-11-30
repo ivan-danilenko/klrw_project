@@ -1,0 +1,48 @@
+# watchdog: sage -python 22_sizes.py A 5 3 1 0 --per-size 4 | mem limit 3.0 GB | timeout 1800 s | start 2026-11-29 15:01:15
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [4s]
+{"U": [], "h": 0, "targets": 1, "complete_unknowns": 1, "bounded_unknowns": 1, "column_products": 1}
+{"U": ["p9"], "h": 1, "targets": 9, "complete_unknowns": 1, "bounded_unknowns": 1, "column_products": 1}
+{"U": ["p1"], "h": 1, "targets": 9, "complete_unknowns": 34, "bounded_unknowns": 34, "column_products": 34}
+{"U": ["p5"], "h": 1, "targets": 9, "complete_unknowns": 12, "bounded_unknowns": 12, "column_products": 12}
+{"U": ["p6"], "h": 1, "targets": 9, "complete_unknowns": 9, "bounded_unknowns": 9, "column_products": 9}
+{"U": ["p4", "p7"], "h": 2, "targets": 36, "complete_unknowns": 85, "bounded_unknowns": 85, "column_products": 61}
+{"U": ["p3", "p7"], "h": 2, "targets": 36, "complete_unknowns": 87, "bounded_unknowns": 84, "column_products": 55}
+{"U": ["p1", "p6"], "h": 2, "targets": 36, "complete_unknowns": 199, "bounded_unknowns": 195, "column_products": 135}
+{"U": ["p1", "p4"], "h": 2, "targets": 36, "complete_unknowns": 606, "bounded_unknowns": 604, "column_products": 186}
+{"U": ["p1", "p5", "p9"], "h": 3, "targets": 84, "complete_unknowns": 937, "bounded_unknowns": 849, "column_products": 285}
+{"U": ["p1", "p3", "p9"], "h": 3, "targets": 84, "complete_unknowns": 245, "bounded_unknowns": 234, "column_products": 181}
+{"U": ["p2", "p5", "p8"], "h": 3, "targets": 84, "complete_unknowns": 81, "bounded_unknowns": 81, "column_products": 57}
+{"U": ["p3", "p4", "p7"], "h": 3, "targets": 84, "complete_unknowns": 319, "bounded_unknowns": 316, "column_products": 183}
+{"U": ["p3", "p4", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1278, "bounded_unknowns": 1254, "column_products": 370}
+{"U": ["p3", "p4", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 490, "bounded_unknowns": 445, "column_products": 222}
+{"U": ["p3", "p4", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 560, "bounded_unknowns": 554, "column_products": 252}
+{"U": ["p3", "p4", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 996, "bounded_unknowns": 991, "column_products": 304}
+{"U": ["p1", "p2", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 1359, "bounded_unknowns": 1303, "column_products": 467}
+{"U": ["p1", "p3", "p4", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 776, "bounded_unknowns": 758, "column_products": 372}
+{"U": ["p1", "p3", "p4", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 2877, "bounded_unknowns": 2743, "column_products": 593}
+{"U": ["p1", "p3", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 1252, "bounded_unknowns": 1216, "column_products": 380}
+{"U": ["p1", "p3", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 270, "bounded_unknowns": 261, "column_products": 130}
+{"U": ["p2", "p4", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 714, "bounded_unknowns": 714, "column_products": 198}
+{"U": ["p1", "p3", "p4", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 737, "bounded_unknowns": 701, "column_products": 269}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3358, "bounded_unknowns": 3298, "column_products": 406}
+{"U": ["p1", "p2", "p4", "p5", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 151, "bounded_unknowns": 143, "column_products": 95}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 105, "bounded_unknowns": 103, "column_products": 65}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 92, "bounded_unknowns": 92, "column_products": 52}
+{"U": ["p1", "p2", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 187, "bounded_unknowns": 159, "column_products": 115}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 8, "targets": 9, "complete_unknowns": 25, "bounded_unknowns": 25, "column_products": 17}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 6, "bounded_unknowns": 6, "column_products": 6}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 45, "bounded_unknowns": 41, "column_products": 29}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 15, "bounded_unknowns": 13, "column_products": 15}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 9, "targets": 1, "complete_unknowns": 1, "bounded_unknowns": 1, "column_products": 1}
+SUMMARY by |U|: (max complete unknowns, max bounded unknowns, max column products)
+0 1 1 1
+1 34 34 34
+2 606 604 186
+3 937 849 285
+4 1278 1254 370
+5 2877 2743 593
+6 3358 3298 406
+7 187 159 115
+8 45 41 29
+9 1 1 1
+# watchdog: exit 0 after 29 s, peak resident memory of the process tree 0.62 GB

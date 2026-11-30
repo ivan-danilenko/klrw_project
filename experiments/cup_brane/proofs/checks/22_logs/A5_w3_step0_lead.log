@@ -1,0 +1,24 @@
+# watchdog: sage -python 22_brane.py A 5 3 --edges 1->0 --bound 4 --lead --workers 1 --negctrl --vertex-log 22_logs/A5_w3_step0_lead_vertices.jsonl | mem limit 12.0 GB | timeout 10800 s | start 2026-11-29 14:28:29
+== A5_w3_edges_1-0: cartan ['A', 5], kL = 3, kR = 3, 9 elements, 20 weights (envelopes), 30 adjacent pairs, 155 pairs J_m < J_k, 2^9 = 512 vertices per envelope; chains: canonical
+   poset: p1(3) p2(2) p3(1) p4(4) p5(3) p6(2) p7(5) p8(4) p9(3)
+   stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
+   envelopes: d_k^2 = 0 at 10240 sources (all one-stack sub-cubes, all mixed) [143s]
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [7s]
+      S_1 -> S_0: 137 of 512 sources done (|U| = 4); systems so far 156, max unknowns 873, klrw cache clears 2 [peak 2.68 GB]
+      S_1 -> S_0: 148 of 512 sources done (|U| = 4); systems so far 172, max unknowns 4458, klrw cache clears 4 [peak 2.90 GB]
+      S_1 -> S_0: 190 of 512 sources done (|U| = 4); systems so far 220, max unknowns 4458, klrw cache clears 6 [peak 3.16 GB]
+      S_1 -> S_0: 274 of 512 sources done (|U| = 5); systems so far 308, max unknowns 4458, klrw cache clears 7 [peak 3.31 GB]
+      S_1 -> S_0: 277 of 512 sources done (|U| = 5); systems so far 313, max unknowns 5158, klrw cache clears 8 [peak 3.60 GB]
+      S_1 -> S_0: 288 of 512 sources done (|U| = 5); systems so far 329, max unknowns 5158, klrw cache clears 9 [peak 3.60 GB]
+      S_1 -> S_0: 318 of 512 sources done (|U| = 5); systems so far 362, max unknowns 5158, klrw cache clears 11 [peak 3.75 GB]
+      S_1 -> S_0: 404 of 512 sources done (|U| = 6); systems so far 450, max unknowns 5158, klrw cache clears 13 [peak 4.04 GB]
+      S_1 -> S_0: 414 of 512 sources done (|U| = 6); systems so far 462, max unknowns 5158, klrw cache clears 14 [peak 4.20 GB]
+      S_1 -> S_0: 493 of 512 sources done (|U| = 7); systems so far 542, max unknowns 5158, klrw cache clears 16 [peak 4.20 GB]
+   lift S_1 -> S_0 (order 1): 4907 terms; systems so far 561, max unknowns 5158 [1260s, peak 4.20 GB]
+   lift: 1 components non-zero of 1 pairs; 561 local systems (0 skipped: zero right-hand side), max unknowns 5158, max equations 19607 [1260s, peak 4.20 GB]
+   restore + rescale: 8709 gluing terms; envelope monomials: 19 non-trivial; max exponent per parameter {'r_2': 3, 'r_3': 5, 'r_4': 3, 't_1_2': 1, 't_2_1': 2, 't_2_3': 4, 't_3_2': 4, 't_3_4': 3, 'u_3': 2, 't_4_3': 3, 't_4_5': 2, 't_5_4': 1} [8s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 10240 of 10240 sources [321s, peak 5.84 GB]
+   negative control (one coefficient of S_1 -> S_0 at ['p1', 'p4', 'p5', 'p8'] -> ['p2', 'p4', 'p6', 'p8'] doubled): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_A5_w3_edges_1-0.json.gz: 10240 projectives, 55024 entries, 52208 envelope terms + 8709 gluing terms; 0.5 MB (gzip) [3s]
+== A5_w3_edges_1-0: SUCCESS in 1741s (peak 5.89 GB); gluing terms by order {'order1': 4907}
+# watchdog: exit 0 after 1794 s, peak resident memory of the process tree 5.89 GB

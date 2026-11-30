@@ -2,6 +2,93 @@
 
 ## RESUME NOTES (keep at the top; saved after every result)
 
+* **Round 2 CURRENT STATE (final, 18:15):** **both step-0 runs pass under 12 GB.** sl_6 ω_3 step 0: SUCCESS, 29 min
+  serial, 5.9 GB, D² = 0 at all 10 240 sources (Finding 5; in the whole-brane run with the final code the same step
+  took 919 s in one worker). D_5 ω_5 step 0: SUCCESS, 40 min with 2 workers, tree peak 7.08 GB, D² = 0 at all 16 384
+  sources from the file alone (Finding 7). Whole sl_6 ω_3 brane: orders 1–3 (97 of 155 components) computed and
+  checkpointed in `22_data/ckpt_A5_w3/`, stopped by hand at the order boundary (R2.5); **resume with
+  `TIMEOUT=21600 checks/22_batch_round2.sh`**. All five regression branes pass with the final code. No process of this
+  round is left running. Round 2 section at the end (R2.1–R2.7) is final.
+  Last code change (after the D_5 run, before the whole-brane run): tier-L unknowns are built directly from their
+  (word, dot exponents) with the same degree test as the pieces (`_named_elements`), no piece enumeration (the D_5 run
+  spent 1214 of 3837 worker-seconds enumerating pieces); sl_4 ω_2 and D_4 ω_1 `--lead` rechecked: identical output.
+* **Round 2 (scaling the lift; agent started 2026-11-29 ~13:50).** Section "Round 2: scaling the lift" at the end.
+  Diagnostics script `checks/22_profile.py` (serial lift with one JSON line per vertex: time split, unknowns, targets,
+  RSS, sizes of every cache). Finding 1 [computed, `22_logs/profile_A5_w3_step0.log`, `profile_A5_w3_edges_1-0.jsonl`]:
+  sl_6 ω_3 step 0, first 60 vertices (|U| ≤ 3): RSS grows 0.4 → 1.95 GB, tracking klrw's two product caches
+  (`KLRW.product_on_basis` 538k entries, `KLRW.right_base_action._act_on_bases_` 304k entries, ≈ 1.9 KB per entry);
+  our own caches are small (column cache 42k entries). The pipeline's `_memory_guard` never clears `_act_on_bases_`
+  (it lives on the dot action, not on the algebra), and in a serial run its limit is the parent's 6 GB (not
+  `--worker-mem-gb`). Time per vertex: |U| = 2: 0.8 s, |U| = 3: 3–14 s, ~85% in the column products ψ_b·d_m(U2).
+  Finding 2 [computed, `22_logs/profile_A5_w3_step0_clear1.log`, `profile_A5_w3_edges_1-0_clear1.jsonl`, 94 vertices]:
+  clearing both klrw caches after **every** vertex keeps RSS at 0.5–0.9 GB and costs only ~10% time (|U| = 2: 32.8 s vs
+  28.9 s; first 5 of |U| = 3: 44.5 s vs 41.2 s) — the caches give almost no reuse across vertices.
+  The coordinator's D_5 ω_5 step-0 rerun was killed at 12.18 GB after 2473 s (`22_logs/D5_w5_step0_w1.log`); its batch
+  has ended.
+* **Code changes so far (Round 2, in `checks/22_brane.py`):** `_bound_caches()` at every vertex (klrw's
+  `product_on_basis` + `_act_on_bases_` cleared above `--cache-entries`, default 300000; `braid_degree` likewise);
+  `_memory_guard` also clears `_act_on_bases_`; option `--lead` = tier L (leading-term ansatz: only braids b with
+  lab(rhs term) = lab(b)∘lab(τ), τ a term of d_m(U2→w); then the old tiers as fallback). sl_4 ω_2 with `--lead`: D² = 0
+  pass, 141/146 systems tier L; D_4 ω_1 `--lead --bound 4`: pass, 978/990 tier L, lift 36 s.
+  Finding 3 [computed, `22_logs/profile_A5_w3_step0_lead_v2.log`, `profile_A5_w3_edges_1-0_lead_v2.jsonl`; braid-level
+  tier L with saturation rounds]: sl_6 ω_3 step 0, |U| ≤ 4 (256 vertices) in 572 s, **every** vertex solved by tier L
+  (no fallback), RSS ≤ 2.6 GB; |U| = 3: 80 s for 84 vertices (baseline ≈ 5 s/vertex); but at |U| = 4 the solve
+  dominates (t_solve 177 s of 462 s; up to 15 804 unknowns at `p1p2p4p8`, rhs 1514 coordinates, solution 212 terms)
+  because every allowed braid brought all its dot monomials. → v3: dot exponents matched too (unknown x^α ψ_b allowed
+  only if γ = α + β carried through b for a rhs coordinate (w, word, γ) and a term x^β ψ_τ of d_m(U2→w)), saturation
+  rounds (≤ 3), then one braid-level round, then the old tiers. sl_4 ω_2 and D_4 ω_1 pass with v3 (D_4: 934 L0, 46 L1,
+  7 Lb, 3 fallbacks to tier 0; lift 30 s; there the right-hand sides now dominate, t_rhs 31 of 60 s under cProfile).
+  Parameter-1 algebra (klrw with `default_vertex_parameter = default_edge_parameter = 1`) checked equal on 40 column
+  products but only 10% faster (`checks/22_bench_one.py`): the cost is klrw's braid manipulation, not polynomials.
+  Finding 4 [computed, `22_logs/profile_A5_w3_step0_lead_v3.log`, `profile_A5_w3_edges_1-0_lead_v3.jsonl`; v3 with the
+  saturation "all coordinates produced by the columns"]: sl_6 ω_3 step 0, |U| ≤ 4 in 298 s, |U| = 4: 221 s for 126
+  vertices (v2: 462 s), no fallback to the old tiers up to |U| = 5 (L0 at ~90%, L1 the rest), max 4408 unknowns,
+  RSS ≤ 2.64 GB. A residual-based saturation (rhs modulo the span of the columns) was tried and reverted (more
+  fallbacks on sl_4 ω_2 / D_4 ω_1).
+* **Ran (restarted 14:30 after a vertex-log bug, `A5_w3_step0_lead_crash.log`):** the
+  deliverable run `22_brane.py A 5 3 --edges 1->0 --bound 4 --lead --workers 1 --negctrl --vertex-log
+  22_logs/A5_w3_step0_lead_vertices.jsonl` under the 12 GB watchdog (log `22_logs/A5_w3_step0_lead.log`). New options
+  in `22_brane.py`: `--lead`, `--cache-entries N`, `--vertex-log FILE`; serial lifts print a progress line every 2 min;
+  klrw caches are also bounded in the envelope check and the D² check and cleared after both (the 2.4 GB the parent
+  held after the envelope check were klrw caches; the envelope differentials themselves are 0.17 GB for sl_6 ω_3).
+  Next: D_5 ω_5 step 0 the same way; then the whole sl_6 ω_3 brane as far as it goes.
+* **Finding 5 [computed, `22_logs/A5_w3_step0_lead.log`, `A5_w3_step0_lead_vertices.jsonl`]: the sl_6 ω_3 step-0
+  LIFT COMPLETES**: all 512 sources in 1260 s serial, peak 4.20 GB, 4907 terms, 561 systems, max 5158 unknowns /
+  19 607 equations; tier L0 at 471, L1 at 49, old tier 0 at 1 vertex. Per |U|: 0–3: 89 s, 4: 300 s, 5: 547 s, 6: 281 s,
+  7–9: 43 s. **Whole run SUCCESS in 1741 s (29 min), peak 5.89 GB** (the peak is in the D² check, whose klrw caches were
+  not yet bounded in that version; now they are): D² = 0 over ℚ[r,t,u] at **all 10 240 sources** (for the sources of
+  S_1 this is the chain-map equation d_1 g + g d_0 = 0; elsewhere d_k² = 0), doubled coefficient detected, brane file
+  `22_data/brane_A5_w3_edges_1-0.json.gz`, summary `22_data/summary_A5_w3_edges_1-0.json`. Lift time split: columns
+  714 s, solve 269 s (Sage's solver; now replaced, Finding 6), pieces 165 s, rhs 74 s, tier-L matching 31 s.
+  (The `--h0` test needs every first-order component; the pipeline skips it for partial branes by design.)
+* **Finding 7 [computed, `22_logs/D5_w5_step0_lead.log`, `D5_w5_step0_lead_vertices.jsonl`, summary
+  `22_data/summary_D5_w5_edges_1-0.json`, file `22_data/brane_D5_w5_edges_1-0.json.gz`]: D_5 ω_5 step 0 SUCCESS** in
+  2405 s (envelopes 321 s, lift 2042 s with 2 workers = 3837 worker-seconds, D² check 26 s), tree peak 7.08 GB (parent
+  1.9 GB). 1024 sources, 1062 systems, max 4682 unknowns / 28 265 equations, 8748 terms (13 961 restored); L0 at 984,
+  L1 at 38, old tier 0 at 1. The pipeline's own D² check is **sampled** for > 512 vertices (768 of 16 384 sources: all
+  |U| ≤ 1 plus 48 per envelope) — PASS; negative control detected. **Full check from the file alone
+  (`22_load.py … --check all --negctrl`, log `22_logs/load_D5_w5_step0_all.log`): D² = 0 over ℚ[r,t,u] at all 16 384
+  sources (877 s, 2.7 GB), doubled coefficient detected** — so the chain-map equation holds at every source of S_1.
+  Worker time: columns 2200 s (43 852 products, ≈ 50 ms each), pieces 1214 s, tier-L matching 239 s, rhs 166 s, solve
+  5.6 s (mod p). Bearing on 20 §3.4 (where the chain-level lift at this step was open): the parameter-1 lift exists,
+  so — by 20 Lemma 1.1(b), restoring the forced monomials — the module map c·ρ_{p1} lifts to a chain map over the
+  Laurent ring, and the rescaled version is a chain map over ℚ[r,t,u] with generator μ·ρ_{p1} (μ the envelope
+  monomial; not necessarily 12's λ or λ_min) [computed; full D² check of the file at all sources passed].
+* **Finding 6 [computed, `checks/22_bench_solve.py`, scratch systems dumped by `22_profile.py --dump`]:** on the
+  largest step-0 systems Sage's exact sparse `solve_right` over ℚ takes 11 s (7676 × 2546), a dense GF(p) echelon
+  form 12 s, Sage's sparse GF(p) echelon form 121 s, but the project's own sparse elimination `15_lib.solve_mod_p`
+  (singletons first, Markowitz-like pivots) **0.06 s**, and its lift passes the exact check over ℚ (3/3 systems).
+  → `_solve_at` now uses it (lift to ℚ, exact check, Sage's solver only as fallback or to confirm before the complete
+  ansatz is declared unsolvable; `--exact-solver` restores the old way). D_4 ω_1: t_solve 2.5 s → 0.18 s.
+* **Regression after the changes [computed, `checks/22_batch_regress2.sh`, logs `22_logs/regress2_*.log`]:** sl_4 ω_2
+  and D_4 ω_1 (stored chains), default and `--lead` (`--bound 4` for D_4): all four SUCCESS (D² = 0 at all sources,
+  negative control detected, H_0 test pass), equal up to gauge to the stored branes (`22_compare.py`: same generators,
+  same square invariants, every first-order component homotopic to a multiple of the stored one), files re-verified
+  by `22_load.py --negctrl --klrw`. **Rerun with the final solver (mod p) — same result, all four pass** (logs
+  `22_logs/regress2_*.log`; the first run's logs are in `22_logs/regress2_first/`). **The other three regression
+  branes too** (`checks/22_batch_regress2b.sh`: D_4 ω_3, sl_5 ω_2 dump chains, sl_5 ω_2 canonical; default ansatz):
+  SUCCESS, H_0 pass, equal up to gauge to the stored branes, file re-verified, klrw negative control — all five pass.
+
 * **Front.** Task A (pipeline), B (scale), C (hypotheses, loud failures), D (worked example: a derived Hom for
   sl_4 ω_2). Builds on 20 (module-level description, per-vertex lift), 12/15 (envelopes, data format), 13 (cyclic).
 * **State (2026-11-29).** Pipeline `checks/22_brane.py`, loader `checks/22_load.py` (with klrw export, over ℚ or ℤ,
@@ -38,7 +125,8 @@
   (only total homological degree ≤ H), `--levels a:b` (only the envelopes with `a ≤ |J_k| ≤ b`), `--max-order N`,
   `--edges k->m,…` (only some first-order components), `--workers W` (forked processes, pairs of one order in
   parallel), `--bound M` (try a restricted ansatz first; the complete one is the fallback). Full list: the docstring.
-  For more than 8 elements use `--workers 3 --bound 4` and the watchdog.
+  For more than 8 elements use `--bound 4 --lead` (Round 2: leading-term ansatz first), `--workers 2` or `3`,
+  `--checkpoint DIR` (resumable) and the watchdog; `--vertex-log FILE` records every source vertex.
 * Long runs: wrap in the watchdog, `python3 22_watch.py --mem-gb 12 --timeout 3600 --log 22_logs/x.log -- sage -python
   22_brane.py …` (kills the process tree above 12 GB resident or after the timeout).
 * **Using the result in klrw:** `LD = importlib.import_module("22_load"); C = LD.to_klrw(LD.load(path))` gives a
@@ -200,7 +288,9 @@ vertices, complete pieces) or only with the complete ansatz (tier 2). Peak = the
 
 ### 2.3 Where it stops
 
-(being filled)
+Round 1: at step 0 of sl_6 ω_3 and D_5 ω_5 (memory). Round 2 (section "Round 2: scaling the lift" at the end) found
+the cause (klrw's product caches), bounded them, added the leading-term ansatz and a fast exact solver: both step-0
+runs now pass; the whole sl_6 ω_3 brane: R2.5.
 
 ## 3. What the algorithm assumes (Task C)
 
@@ -313,6 +403,8 @@ invertible=True)` provides that.
 
 ## 5. Next steps
 
+0. **(Round 2.)** Done: bounded caches, tier L, modular solver, checkpoints (see the Round 2 section); what remains
+   of item 1 is the column products themselves (≈ 30–50 ms per klrw product of a basis braid with a tree term).
 1. **Speed.** About 80% of the time is klrw multiplication (`product_on_basis`, `_right_action_of_s_iter_`; profile
    of D_4 ω_1, `22_logs/profile_D4_w1.log`): the products `ψ_b · d_m(U2 → w)` (columns) and `d_k(U → U′) · g(U′ → w)`
    (right-hand sides). A dedicated product of a basis braid with a tree-formula term (one strand moving, a few
@@ -362,6 +454,247 @@ All in `proofs/checks/`, run with `sage -python` (the watchdog with `python3`).
 | `22_negctrl.py` | negative controls (corrupted module map, flipped square scalar, wrong `λ` over `ℚ[r,t,u]`) |
 | `22_watch.py` | watchdog: one command, killed above a resident-memory limit of the whole process tree or after a timeout |
 | `22_batch_regress.sh`, `22_batch_scale.sh` | the regression batch (§2.1) and the scale runs (§2.2) |
+| `22_profile.py` | Round 2: serial lift of chosen pairs with one JSON line per vertex (time split, tiers, unknowns, RSS, all cache sizes); `--dump DIR MIN` saves the large local systems |
+| `22_bench_one.py` | Round 2: column products in a klrw algebra with all parameters 1 vs the pipeline's algebra (equal; 10% faster) |
+| `22_bench_solve.py` | Round 2: four ways to solve a saved local system (Sage over ℚ, sparse / dense GF(p), `15_lib.solve_mod_p` + exact check); systems in `22_data/systems_A5_w3_step0/` |
+| `22_sizes.py` | Round 2: sizes of the complete / bounded ansatz of a first-order lift at every source (enumeration only) |
+| `22_batch_regress2.sh`, `22_batch_round2.sh` | Round 2: regression after the changes; the whole sl_6 ω_3 brane, resumable |
 
 Data: `checks/22_data/brane_<tag>.json.gz` (the branes), `summary_<tag>.json` (per run: status, timings, statistics,
 verification, or the failure record), `compare_*.json`, `unknot_*.json`, `negctrl_*.json`. Logs: `checks/22_logs/`.
+
+## Round 2: scaling the lift
+
+*(Agent of round 2, 2026-11-29. Labels: [computed] = exact computation, script and log named; [proved] = argument
+given here; [conjectural] = neither. Final as of 18:15; nothing of this round is still running.)*
+
+### R2.1 The problem
+
+Step 0 (`--edges 1->0`, the first-order component `S_1 → S_0`, `J_1 = {p1}`) of the two smallest posets with a colour
+three times in a stack — sl_6 ω_3 (9 elements, 512 vertices per envelope) and D_5 ω_5 (10 elements, 1024) — was killed
+by the 12 GB watchdog in every earlier attempt (`22_logs/A5_w3_step0*.log`, `D5_w5_step0*.log`; serial runs: 12.17 GB
+after 2564 s, 12.18 GB after 2473 s), with no output after the module maps.
+
+### R2.2 Diagnosis [computed, `checks/22_profile.py`]
+
+`22_profile.py` runs the pipeline up to the module maps and then the lift of the chosen pairs serially, writing one
+JSON line per source vertex (wall time split into right-hand side / degree pieces / column products / solve; unknowns,
+targets, rows of every tier tried and which tier succeeded; resident memory; the size of every cache that can grow).
+Instance: sl_6 ω_3 step 0 itself (the growth shows from the first vertices on; a smaller case with the same growth
+was not needed).
+
+1. **Memory = klrw's product caches.** First 60 vertices (`|U| ≤ 3`), caches unbounded
+   (`22_logs/profile_A5_w3_step0.log`, `profile_A5_w3_edges_1-0.jsonl`): resident memory 0.40 → 1.95 GB, growing by
+   80–160 MB per `|U| = 3` vertex, in step with `KLRW.product_on_basis` (538 079 entries at the end) and
+   `KLRW.right_base_action._act_on_bases_` (303 754): ≈ 1.9 KB per entry. Our own caches were small (column cache
+   41 702 entries, 378 degree pieces). Two defects of the pipeline's guard: `_act_on_bases_` is a cached method of the
+   dot **action** object, so `KLRW.clear_cache()` (which walks the algebra's own `__dict__`) never clears it; and in a
+   serial run the guard's limit is the parent's 6 GB, checked every 32 vertices, while `--worker-mem-gb` only applies
+   inside forked workers. Extrapolated to 512 vertices with larger pieces this is the 12 GB.
+2. **The caches buy almost nothing across vertices.** The same 94 vertices with both caches cleared after every vertex
+   (`profile_A5_w3_step0_clear1.log`, `profile_A5_w3_edges_1-0_clear1.jsonl`): resident memory 0.5–0.9 GB, time +10%
+   (`|U| = 2`: 32.8 s vs 28.9 s; first five `|U| = 3` vertices 44.5 s vs 41.2 s). Within a vertex they matter (a cold
+   column product costs ≈ 130 ms, a warm one ≈ 17–23 ms; `checks/22_bench_one.py`).
+3. **Time = column products, then the solve.** With the complete bounded ansatz (tier 0, `--bound 4`) a `|U| = 3` vertex
+   took 3–14 s: ~85% in the columns `ψ_b · d_m(U2 → ·)` (one klrw product per target vertex `U2` and basis braid `b`
+   in the degree class; 300–520 per vertex), up to 7088 unknowns (`p1p2p4`) for a row of 76 terms. Most unknowns are
+   never used: the rows have 1–100 terms (median ≈ 15 at `|U| = 3`).
+4. **Not the polynomial arithmetic.** A klrw algebra with every parameter set to 1 (`default_vertex_parameter =
+   default_edge_parameter = 1`; only the dots remain as variables) gives the same parameter-1 coordinates on 40
+   random column products (exactly) and is only 10% faster (`22_bench_one.py A 5 3 40`): the cost is klrw's braid
+   manipulation (`_right_action_of_s_iter_`, `_act_on_bases_iter_`, `klrw_braid` helpers; cf. `profile_D4_w1_v2.log`).
+
+### R2.3 Changes (`checks/22_brane.py`; the old command lines work unchanged)
+
+* **Bounded caches** (default, every run): `_bound_caches()` at every vertex clears `KLRW.product_on_basis` and
+  `KLRW.right_base_action._act_on_bases_` together when they hold more than `--cache-entries` entries (default
+  300 000 ≈ 0.6 GB), likewise `braid_degree`; the column cache, the bounded pieces and the new piece index are bounded by
+  entry counts too; `_memory_guard` now also clears `_act_on_bases_`. Caches only: results do not change.
+* **Tier L, the leading-term ansatz** (`--lead`). For a basis element `x^α ψ_b` of `e(s_U) A e(s_U2)` and a term
+  `x^β ψ_τ` of `d_m(U2 → w)` the top term of the product is `x^{α + b(β)} ψ_{b·τ}` (strand bijections compose;
+  `b(β)` = the dots carried along their strands to the source). The unknowns of tier L are the elements for which
+  this top term is a coordinate `(w, word, γ)` of the right-hand side: `lab(word) = lab(b) ∘ lab(τ)` and
+  `α = γ − b(β) ≥ 0` (`_lead_braids`; bounded exponents as in tier 0 when `--bound` is given). If that system has no
+  solution, up to three saturation rounds add the elements whose top term is a coordinate produced by the current
+  columns (they may be needed to cancel lower terms), then one round with all dot monomials of the braids found; if
+  none solves, the old tiers 0, 1, 2 follow unchanged — so the complete ansatz remains the last resort and the
+  algorithm's guarantee (§3, H4) is untouched. A solution of a restricted system is a solution of the full system
+  (same equations, fewer unknowns) [proved, trivially]; correctness is in any case checked by the final `D² = 0`.
+  (A saturation by the residual — the right-hand side modulo the span of the columns — was tried and dropped: more
+  fallbacks on sl_4 ω_2 and D_4 ω_1.)
+* **Indexed pieces** (`_piece_index`): word → dot exponents → basis element, so the restricted unknowns are looked up,
+  not filtered.
+* **Observability:** `--vertex-log FILE` (one JSON line per source vertex: time, winning tier, unknowns, row terms,
+  peak memory); a progress line every 2 minutes inside a serial lift.
+
+### R2.4 Results
+
+**sl_6 ω_3, step 0 — SUCCESS** [computed; `22_brane.py A 5 3 --edges 1->0 --bound 4 --lead --workers 1 --negctrl
+--vertex-log …`, log `22_logs/A5_w3_step0_lead.log`, vertex log `22_logs/A5_w3_step0_lead_vertices.jsonl`, summary
+`22_data/summary_A5_w3_edges_1-0.json`, brane file `22_data/brane_A5_w3_edges_1-0.json.gz`]. 1741 s in all (envelope
+check 143 s, module maps 7 s, lift 1260 s, D² check 321 s), peak 5.89 GB (in the D² check, whose klrw caches were not
+yet bounded in that version), serial. `D² = 0` over `ℚ[r,t,u]` at all 10 240 sources (at the 512 sources of `S_1` this
+is the chain-map equation `d_1 g + g d_0 = 0` of the component; elsewhere `d_k² = 0`); one doubled coefficient detected.
+`g_{10}` has 4907 terms at parameters 1 (8709 after restoring the monomials; 19 envelopes rescaled). The `H_0` test of
+the pipeline needs all first-order components and is skipped for a partial brane (by design); the generator of this
+step passed the stage-2 test (non-zero on `H_0`, H2b) and the module-map condition (the one-element vertices solve,
+H2c). The solve used Sage's exact solver (the modular one came after this run).
+
+| `|U|` | sources | time (s) | unknowns of the solved system, mean / max | terms of `g(U → ·)` |
+|---|---|---|---|---|
+| 0 | 1 | 0 | – (the generator) | 1 |
+| 1 | 9 | 2 | 5 / 34 | 18 |
+| 2 | 36 | 10 | 15 / 131 | 133 |
+| 3 | 84 | 77 | 57 / 873 | 556 |
+| 4 | 126 | 300 | 158 / 4458 | 1340 |
+| 5 | 126 | 547 | 215 / 5158 | 1646 |
+| 6 | 84 | 281 | 122 / 2601 | 943 |
+| 7 | 36 | 40 | 29 / 145 | 242 |
+| 8 | 9 | 3 | 5 / 13 | 27 |
+| 9 | 1 | 0 | 1 / 1 | 1 |
+
+Winning tier: L0 at 461 sources, L1 (one saturation round) at 49, the old tier 0 at 1 (`|U| = 1`); no source needed
+the complete ansatz. 561 systems, largest 5158 unknowns × 19 607 equations. Lift time split: column products 714 s
+(23 052 products), solve 269 s, degree pieces 165 s, right-hand sides 74 s, tier-L matching 31 s.
+
+**What the complete ansatz would have cost at this step** [computed, `checks/22_sizes.py A 5 3 1 0 --per-size 1000`,
+log `22_logs/sizes_A5_w3_step0.log`; enumeration of the degree pieces only, no products]: summed over the 512 sources,
+the complete ansatz (all targets `U2`, complete parameter-1 pieces — the guarantee of §3, H4) has **770 006 unknowns**
+and needs **131 514 column products**; the bounded one (`--bound 4`, all targets) 748 994 unknowns. The tier-L run
+used 23 052 column products (5.7× fewer) and solved systems of 110 unknowns on average.
+
+| `|U|` | sources | complete ansatz: unknowns mean / max | bounded (`M = 4`): mean / max | column products mean / max |
+|---|---|---|---|---|
+| 1 | 9 | 16 / 34 | 16 / 34 | 14 / 34 |
+| 2 | 36 | 194 / 987 | 192 / 987 | 79 / 186 |
+| 3 | 84 | 950 / 7144 | 935 / 7125 | 214 / 548 |
+| 4 | 126 | 2123 / 21 263 | 2075 / 20 945 | 344 / 857 |
+| 5 | 126 | 2345 / 32 897 | 2277 / 32 005 | 351 / 869 |
+| 6 | 84 | 1287 / 11 369 | 1236 / 10 971 | 231 / 518 |
+| 7 | 36 | 324 / 1905 | 305 / 1812 | 93 / 186 |
+| 8 | 9 | 31 / 96 | 28 / 88 | 19 / 32 |
+
+(Largest: `p1p2p4p6p8` 32 897 unknowns / 869 products; `p1p2p4p6`, `p1p2p4p8` 21 263 / 857.) At the measured ≈ 31 ms per
+warm column product this is ≈ 68 min of products alone, and Sage's exact solver needs 24 s already for 4458 unknowns
+(`22_logs/bench_solve_A5_w3_fast.log`) — the old pipeline was slow as well as out of memory.
+
+**The solver** [computed, `checks/22_bench_solve.py`, systems `22_data/systems_A5_w3_step0/*.sobj` (dumped by
+`22_profile.py --dump`), log `22_logs/bench_solve_A5_w3_fast.log`]:
+
+| system (step 0, source) | size, nonzeros | Sage `solve_right` over ℚ | `15_lib.solve_mod_p` + lift + exact check over ℚ |
+|---|---|---|---|
+| `p1p2p4p6` | 7676 × 2546, 22 724 | 10.3 s | 0.06 s |
+| `p1p2p4p8` | 11 319 × 4458, 40 784 | 23.7 s | 0.12 s |
+| `p1p2p6p8` | 5091 × 1804, 13 990 | 3.1 s | 0.05 s |
+
+On the first system also (scratch run, same machine): Sage's sparse echelon form over GF(p) 121 s, dense over GF(p)
+(LinBox) 11.7 s, `rank` 9.7 s — only the project's sparse elimination exploits the sparsity (≈ 9 nonzeros per column;
+why the fill-in stays so low was not analysed).
+
+**D_5 ω_5, step 0 — SUCCESS** [computed; `22_brane.py D 5 5 --edges 1->0 --bound 4 --lead --workers 2 --worker-mem-gb
+2.5 --cache-entries 200000 --negctrl --vertex-log …`, log `22_logs/D5_w5_step0_lead.log`, vertex log
+`22_logs/D5_w5_step0_lead_vertices.jsonl`, summary `22_data/summary_D5_w5_edges_1-0.json`, file
+`22_data/brane_D5_w5_edges_1-0.json.gz`]. 2405 s in all (envelope check 321 s, lift 2042 s with 2 workers, D² check
+26 s), peak of the process tree 7.08 GB (parent 1.9 GB, two workers ≈ 2.2–2.6 GB each). Mod-p solver (total solve time
+5.6 s). `g_{10}` has 8748 terms at parameters 1 (13 961 restored; 15 envelopes rescaled). L0 at 984 sources, L1 at 38,
+old tier 0 at 1; 1062 systems, largest 4682 unknowns × 28 265 equations. The pipeline's D² check is sampled for cubes
+with more than 512 vertices (here 768 of 16 384 sources: all `|U| ≤ 1` and 48 random per envelope): PASS; a doubled
+coefficient was detected. **The full check from the file alone** (`22_load.py 22_data/brane_D5_w5_edges_1-0.json.gz
+--check all --negctrl`, log `22_logs/load_D5_w5_step0_all.log`, klrw only, no project code): `D² = 0` over `ℚ[r,t,u]`
+at **all 16 384 sources** (877 s, 2.7 GB; the loader's klrw caches are now bounded too), doubled coefficient detected.
+
+| `|U|` | sources | worker time (s) | unknowns of the solved system, mean / max | terms of `g(U → ·)` |
+|---|---|---|---|---|
+| 1 | 10 | 3 | 6 / 46 | 23 |
+| 2 | 45 | 54 | 20 / 235 | 189 |
+| 3 | 120 | 286 | 76 / 2291 | 800 |
+| 4 | 210 | 874 | 124 / 3972 | 1902 |
+| 5 | 252 | 1235 | 113 / 4682 | 2592 |
+| 6 | 210 | 932 | 68 / 498 | 2035 |
+| 7 | 120 | 380 | 37 / 286 | 921 |
+| 8–10 | 56 | 72 | 13 / 62 | 285 |
+
+Worker time split: column products 2200 s (43 852 products, ≈ 50 ms each — the strands are longer than for sl_6 ω_3),
+degree pieces 1214 s (removed afterwards: tier-L unknowns are now built directly, `_named_elements`), tier-L matching
+239 s, right-hand sides 166 s, solve 5.6 s.
+
+*What this says about D_5 ω_5 step 0 (20 §3.4, 10, 15 §2):* the module map `c·ρ_{p1}` (which spans the one-dimensional
+`Hom(Δ_{J'}, Δ_J)` at parameters 1, 20 §3.4) lifts to a chain map at parameters 1; by 20 Lemma 1.1(b) (restore the
+forced Laurent monomials) to a chain map over the Laurent ring, and after the envelope rescaling to one over
+`ℚ[r,t,u]` with generator `μ·ρ_{p1}` [computed, checked at every source; the polynomial generator is in the file's
+`module_maps`]. No normal
+form was imposed (10 / 15 §2 showed that N has none here). Whether `λ_min·ρ_{p1}` itself lifts over `ℚ[r,t,u]`
+(`--formal min:FILE`) was not run.
+
+(The whole brane: R2.5.)
+
+### R2.5 The whole sl_6 ω_3 brane
+
+Run: `checks/22_batch_round2.sh` = `22_brane.py A 5 3 --bound 4 --lead --workers 3 --worker-mem-gb 2.5
+--cache-entries 200000 --negctrl --h0 module --checkpoint 22_data/ckpt_A5_w3 --vertex-log
+22_logs/A5_w3_whole_r2_vertices.jsonl` under the 12 GB watchdog, TIMEOUT 14 400 s, started 15:43 [computed, log
+`22_logs/A5_w3_whole_r2.log`]. 155 pairs: 30, 36, 31, 24, 16, 10, 5, 2, 1 of orders 1–9.
+
+| order | pairs | wall (s, cumulative) | worker-seconds | terms (parameters 1) | slowest pair |
+|---|---|---|---|---|---|
+| 1 | 30 | 1826 | 5038 | 44 180 | `S_1→S_0` 919 s (others 110–250 s) |
+| 2 | 36 | 4319 | 6909 | 66 524 | `S_2→S_0` 1372 s, `S_3→S_0` 1306 s, `S_19→S_16/17` ≈ 540 s (others 3–180 s) |
+| 3 | 31 | 8520 | 12 063 | 68 224 | `S_5→S_0` 2117 s, `S_4→S_0` 1976 s, `S_6→S_0` 1748 s, `S_19→S_13/14/15` ≈ 700 s (others 1–670 s) |
+| 4–9 | 58 | — | — | — | not run (stopped by hand at the order boundary, see below) |
+
+**Where it stopped:** by hand at 18:08, right after "order 3 done" (8520 s), with **97 of the 155 components
+(all of orders 1–3) computed and checkpointed** in `22_data/ckpt_A5_w3/` (nothing in progress was lost: order 4 had
+started two minutes earlier). Not reached: orders 4–9 (58 pairs), the restore/rescale, the D² check of the whole
+brane, the `H_0` test and the brane file. Reason for stopping: the agent's session, not a failure — no hypothesis was
+violated, no system was unsolvable, memory stayed far below the limit. Projection from the measured trend (the
+pairs into `S_0` take ≈ 900, 1300, 2000 s at orders 1, 2, 3; everything else is ≤ 750 s): orders 4–9 need roughly
+another 1.5–3 h with 3 workers; the 4 h `TIMEOUT` of the script would probably have been reached during order 5
+[conjectural extrapolation]. **To finish:** `TIMEOUT=21600 checks/22_batch_round2.sh` (reads the 97 checkpoints, then
+computes orders 4–9, verifies D² = 0 at all 10 240 sources, the negative control and the `H_0` test, and writes
+`22_data/brane_A5_w3.json.gz`).
+
+Sources of orders 1–3 (49 664, `A5_w3_whole_r2_vertices.jsonl`): tier L0 33 234, L1 886, L2 48, L3 2, Lb 14, old
+tier 0 18 (0.04%), zero right-hand side 15 432; no source needed the complete ansatz; largest solved system 3636
+unknowns. Memory: largest single worker 3.46 GB, parent ≤ 1.5 GB; the tree (three workers + parent, shared pages
+counted repeatedly) was observed at ≤ 9 GB and a 30-minute 30-s sampling during order 2 never saw it above 10 GB. The expensive pairs are exactly those **into `S_0`** (empty ideal: the whole colour word
+`3 2 1 4 3 2 5 4 3` in the right stack, colour 3 three times) and **out of `S_19`** (the whole word in the left stack):
+their envelope differentials are the largest — 3232 tree terms over the 512 vertices with braids of 5.6 letters on
+average, against 2432–2776 terms of 2.8–4.3 letters for `S_1 … S_18` [computed, a count over `Env.d`] — and the
+column products `ψ_b · d_0(U2 → w)` are the costliest (that this is the *cause* of the slowness is a plausible
+reading, not measured separately); all other pairs are 3–10× cheaper.
+
+### R2.6 What remains
+
+* **The irreducible cost is now klrw's multiplication**, not memory or linear algebra: per first-order step-0 component
+  23 052 (sl_6 ω_3) and 43 852 (D_5 ω_5) column products `ψ_b · d_m(U2 → ·)` at ≈ 30 resp. 50 ms each, and at higher
+  orders the right-hand-side products `g_kl · g_lm`. The local systems are small after tier L (mean 110–215 unknowns at
+  the heaviest sizes, max ≈ 5000) and solve in milliseconds mod p. A dedicated product of a basis braid with a
+  tree-formula term (§5 item 1) is the remaining lever; the parameter-1 algebra alone gives only 10% (R2.2).
+* **Scheduling.** The pool works order by order, so the three workers wait for the slowest pair of an order (the pairs
+  into `S_0` / out of the top envelope, 5–10× slower than the rest). A pair `(k, m)` of order `n` only needs the pairs
+  `(k, l)`, `(l, m)` with `J_m ⊊ J_l ⊊ J_k`; a dependency-driven queue that starts the heavy pairs first would remove
+  most of the idle time. Each worker needs 2–3 GB (tree RSS counts the forked parent's pages again), so 3 workers is
+  the safe maximum under the 12 GB watchdog.
+* **Verification for > 512 vertices** is sampled inside the pipeline (as before); the full check is
+  `22_load.py FILE --check all` (done for D_5 ω_5 step 0: all 16 384 sources).
+* **Resuming the whole brane:** `TIMEOUT=<seconds> checks/22_batch_round2.sh` (same command; components already in
+  `22_data/ckpt_A5_w3/` are read, not recomputed; a checkpoint written with other chains / generators is refused).
+
+### R2.7 Status of Round 2
+
+* **Proved** (trivial, stated for completeness): a solution of a restricted local system (tier L, any subset of the
+  unknowns) is a solution of the complete system — same equations; the old tiers remain as the fallback, so the
+  algorithm's guarantee (§3, H4) is unchanged. The modular solver returns only solutions that pass the exact check
+  over ℚ; a "no solution" mod p is confirmed over ℚ before the complete ansatz is declared unsolvable.
+* **Computed:** the diagnosis (R2.2: memory = klrw's two product caches, ≈ 1.9 KB per entry, the dot-action cache
+  never cleared by the old guard; time = column products, then the solve); sl_6 ω_3 step 0 and D_5 ω_5 step 0 succeed
+  under the 12 GB watchdog (R2.4); all five regression branes still build, pass their checks and agree with the stored
+  branes up to gauge (`22_logs/regress2_*.log`); the complete-ansatz sizes of sl_6 ω_3 step 0 (R2.4); the components of
+  orders 1–3 of the whole sl_6 ω_3 brane (97 of 155; each local system solved exactly, but **not yet checked** by the
+  final D² test, which runs only when the brane is complete — R2.5).
+* **Not proved, not claimed:** that tier L always succeeds (it is a heuristic: at 2 of 1536 step-0 sources the old tier 0
+  was needed, and 18 of 49 664 sources in orders 1–3 of the whole brane); that the fill-in of the sparse elimination
+  stays low in general; the projection of the remaining run time (R2.5).
+* **Not done:** orders 4–9 of the sl_6 ω_3 brane, its D² / `H_0` checks and file (resume command in R2.5); the whole
+  D_5 ω_5 brane (cost per pair into its bottom envelope ≈ 2× sl_6 ω_3's at step 0); the formal lift `--formal
+  min:FILE` (λ_min over ℚ[r,t,u]) at either step 0; the H7 comparison with `standard_ebranes` for these cases.

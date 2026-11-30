@@ -1,0 +1,3 @@
+system_1_0_p1p2p4p6_1.sobj: 7676 x 2546, 22724 entries; (a) QQ solve_right 10.32 s (True); (d) 15_lib.solve_mod_p + exact check 0.06 s (solution, exact check passed)
+system_1_0_p1p2p4p8_2.sobj: 11319 x 4458, 40784 entries; (a) QQ solve_right 23.72 s (True); (d) 15_lib.solve_mod_p + exact check 0.12 s (solution, exact check passed)
+system_1_0_p1p2p6p8_3.sobj: 5091 x 1804, 13990 entries; (a) QQ solve_right 3.10 s (True); (d) 15_lib.solve_mod_p + exact check 0.05 s (solution, exact check passed)

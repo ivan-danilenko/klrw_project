@@ -155,7 +155,19 @@ def check(L, nsample=None, seed=11):
             small = [i for i in ids if len(L["proj"][i]["U"]) <= 1]
             rest = [i for i in ids if len(L["proj"][i]["U"]) > 1]
             srcs += small + rng.sample(rest, max(0, nsample - len(small)))
-    bad = [s for s in srcs if dsq_at(L, s)]
+    bad = []
+    K = L["K"]
+    for i, s in enumerate(srcs):
+        if i % 50 == 0:
+            # klrw's product caches grow without bound (22_pipeline.md, Round 2): keep them below ~0.6 GB
+            try:
+                if len(K.product_on_basis.cache) + len(K.right_base_action._act_on_bases_.cache) > 300000:
+                    K.product_on_basis.clear_cache()
+                    K.right_base_action._act_on_bases_.clear_cache()
+            except AttributeError:
+                pass
+        if dsq_at(L, s):
+            bad.append(s)
     return len(srcs), bad
 
 

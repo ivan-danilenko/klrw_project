@@ -1,0 +1,5 @@
+# watchdog: sage -python 22_load.py 22_data/brane_D5_w5_edges_1-0.json.gz --check all --negctrl | mem limit 6.0 GB | timeout 5400 s | start 2026-11-29 15:40:41
+brane_D5_w5_edges_1-0.json.gz: ['D', 5, 5], 16384 projectives, 101933 entries, 110361 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [8s]
+D^2 = 0 over Q[r,t,u] from the file alone: PASS at 16384 of 16384 sources [877s]
+negative control (one gluing coefficient 1922 -> 953 doubled): detected
+# watchdog: exit 0 after 923 s, peak resident memory of the process tree 2.70 GB

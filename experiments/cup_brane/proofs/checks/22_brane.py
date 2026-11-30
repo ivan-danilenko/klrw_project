@@ -44,6 +44,16 @@ Options
                                  twisted complex); squares partly outside the interval do not constrain the scalars
   --workers W                    forked worker processes (pairs of one order in parallel; verification by envelope)
   --worker-mem-gb G              a worker clears its caches above G GB resident (default 2; the parent: 6)
+  --lead                         first try the leading-term ansatz (tier L, Round 2): only the braids b whose strand
+                                 bijection followed by that of a term of d_m(U2 -> w) is that of a term of the
+                                 right-hand side at w; on failure the tiers of --bound, then the complete ansatz
+  --cache-entries N              clear klrw's product caches above N entries (checked at every vertex; default 300000)
+  --vertex-log FILE              one JSON line per source vertex of the lift
+  --checkpoint DIR               write every finished component g_km (parameters 1) to DIR/g_k_m.json.gz and reuse
+                                 the ones found there (a rerun resumes; a checkpoint of another construction is refused)
+  --exact-solver                 solve every local system with Sage's exact sparse solver over QQ (default: sparse
+                                 elimination mod p, 15_lib.solve_mod_p, lifted and checked exactly over QQ; Sage's
+                                 solver as fallback, and to confirm before the complete ansatz is declared unsolvable)
   --stop-after STAGE             setup | envelopes | modmaps | lift
   --no-save                      do not write the brane file
 """
@@ -98,19 +108,31 @@ class PipelineError(RuntimeError):
 _BR = None          # the Brane object, inherited by forked workers
 
 
+class _Lines(list):
+    """a vertex log kept in memory by a forked worker (returned to the parent, which writes it)"""
+
+    def write(self, x):
+        self.append(x)
+
+    def flush(self):
+        pass
+
+
 def _w_lift(km):
     B = _BR
+    B.vlog = _Lines() if B.vlog is not None else None      # the vertex log is written by the parent only
     k, m = km
     before = dict(B.stats)
     t0 = time.time()
     G = B._lift_pair(k, m, B.order(k, m))
     delta = {a: v - before.get(a, 0) for a, v in B.stats.items() if not a.startswith("max_") and not a.startswith("_")}
     mx = {a: v for a, v in B.stats.items() if a.startswith("max_")}
-    return km, B._ser(G), delta, mx, time.time() - t0
+    return km, B._ser(G), delta, mx, time.time() - t0, list(B.vlog or [])
 
 
 def _w_vertices(chunk):
     B = _BR
+    B.vlog = _Lines() if B.vlog is not None else None
     k, m, n, G, mids = B._cur
     before = dict(B.stats)
     rows = []
@@ -122,7 +144,7 @@ def _w_vertices(chunk):
             rows.append((tuple(sorted(U)), B._ser({U: row})[0][1]))
     delta = {a: v - before.get(a, 0) for a, v in B.stats.items() if not a.startswith("max_") and not a.startswith("_")}
     mx = {a: v for a, v in B.stats.items() if a.startswith("max_")}
-    return rows, delta, mx
+    return rows, delta, mx, list(B.vlog or [])
 
 
 def _w_verify(job):
@@ -216,6 +238,23 @@ class Brane:
         self._bpiece = {}
         self.bound = 0
         self.mem_limit_gb = 6.0
+        # Round 2 (22_pipeline.md): klrw's product caches are bounded by their number of entries (checked at every
+        # vertex); the leading-term ansatz ("tier L") is tried first when self.lead is set
+        self.cache_entries = 300000
+        self.lead = False
+        self.lead_rounds = 3
+        self._blab = {}
+        self._cposc = {}
+        self._dn = None
+        self._bpiece_n = 0
+        self._pindex = {}
+        self._pindex_n = 0
+        self._bword = {}
+        self.vlog = None
+        self._last_keys = {}
+        self.dump_dir, self.dump_min = None, 10 ** 9      # diagnostics: save the large local systems (22_profile.py)
+        self.exact_solver = False      # True: Sage's exact sparse solver over QQ for every local system (the old way)
+        self.ckpt_dir = None           # --checkpoint DIR: every finished component is written there and reused
 
     def order(self, k, m):
         return self.level[k] - self.level[m]
@@ -295,6 +334,7 @@ class Brane:
             if nsample is not None and len(mixed) > nsample:
                 mixed = rng.sample(mixed, nsample)
             for U in vs + mixed:
+                self._bound_caches()
                 acc = defaultdict(lambda: K.zero())
                 for U1, a in env.d(U).items():
                     for U2, b in env.d(U1).items():
@@ -305,6 +345,7 @@ class Brane:
                     raise PipelineError("envelopes", "d_k^2 = 0 (tree formula)", "S_%d at %s: d^2 != 0 (%s)" % (
                         k, sorted(U), self.regime[k]))
         self.timing["envelopes"] = time.time() - t0
+        self._bound_caches(force=True)     # the d^2 products are not needed later (forked workers start lean)
         log("   envelopes: d_k^2 = 0 at %d sources (all one-stack sub-cubes, %s mixed) [%.0fs]" % (
             nsrc, "all" if nsample is None else "%d sampled" % nsample, time.time() - t0))
         return nsrc
@@ -427,6 +468,7 @@ class Brane:
             log("   NEGATIVE CONTROL: scalar of S_%d -> S_%d flipped" % (k, m))
         for (k, m, p) in E:
             self.gen[(k, m)] = self.scal[(k, m)] * self.gen[(k, m)]
+        self._bound_caches(force=True)
         self.timing["modmaps"] = time.time() - t0
         log("   module maps: %d generators c*rho_p, all non-zero on H_0; %d squares commute on H_0 (%s); scalars %s [%.0fs]" % (
             len(E), len(self.squares), dict(Counter(s["how"] for s in self.squares)),
@@ -627,6 +669,21 @@ class Brane:
             self.precompute()
         for n in sorted(by_n):
             todo = by_n[n]
+            if self.ckpt_dir:
+                rest = []
+                for km in todo:
+                    G = self._ckpt_load(*km)
+                    if G is None:
+                        rest.append(km)
+                        continue
+                    if G:
+                        self.g[km] = G
+                    self.stats["terms_order%d" % n] += sum(len(list(x)) for r in G.values() for x in r.values())
+                    self.stats["ckpt_loaded"] += 1
+                if len(rest) < len(todo):
+                    log("   order %d: %d of %d pairs read from the checkpoint %s" % (n, len(todo) - len(rest), len(todo),
+                                                                                   self.ckpt_dir))
+                todo = rest
             if workers > 1 and len(todo) >= workers:
                 import multiprocessing as mp
                 _BR = self
@@ -634,7 +691,11 @@ class Brane:
                 lim = self.mem_limit_gb
                 self.mem_limit_gb = getattr(self, "worker_mem_gb", 2.0)
                 with mp.get_context("fork").Pool(min(workers, len(todo)), maxtasksperchild=1) as pool:
-                    for km, S, delta, mx, dt in pool.imap_unordered(_w_lift, todo):
+                    for km, S, delta, mx, dt, vl in pool.imap_unordered(_w_lift, todo):
+                        if self.vlog is not None:
+                            for line in vl:
+                                self.vlog.write(line)
+                            self.vlog.flush()
                         for a, v in delta.items():
                             self.stats[a] += v
                         for a, v in mx.items():
@@ -642,9 +703,11 @@ class Brane:
                         G = self._deser(km[0], km[1], S)
                         if G:
                             self.g[km] = G
+                        if self.ckpt_dir:
+                            self._ckpt_save(km[0], km[1], S)
                         nt = sum(len(list(x)) for r in G.values() for x in r.values())
                         self.stats["terms_order%d" % n] += nt
-                        if time.time() - tl > 30:
+                        if time.time() - tl > 30 or self.ckpt_dir:
                             log("   lift S_%d -> S_%d (order %d): %d terms [%.0fs in the worker]; systems so far %d, max "
                                 "unknowns %d [%.0fs, peak %.2f GB]" % (km[0], km[1], n, nt, dt, self.stats["systems"],
                                                                       self.stats["max_unknowns"], time.time() - t0, peak_gb()))
@@ -657,6 +720,8 @@ class Brane:
                 G = self._lift_pair(k, m, n, workers if (workers > 1 and len(todo) < workers) else 1)
                 if G:
                     self.g[(k, m)] = G
+                if self.ckpt_dir:
+                    self._ckpt_save(k, m, self._ser(G))
                 nt = sum(len(list(x)) for r in G.values() for x in r.values())
                 self.stats["terms_order%d" % n] += nt
                 if time.time() - tl > 30 or n <= 1 and len(self.pairs) < 40:
@@ -669,6 +734,37 @@ class Brane:
                 len(self.g), len(self.selected_pairs()), self.stats["systems"], self.stats["zero_rhs"], self.stats["max_unknowns"],
                 self.stats["max_rows"], time.time() - t0, peak_gb()))
 
+    # ----------------------------------------------------------------------------------- checkpoints (Round 2)
+    def _ckpt_header(self):
+        """what a checkpointed component depends on: case, chains, generators and scalars, mode"""
+        return dict(format="22-ckpt-v1", case=list(self.case), chains={str(k): [list(l), list(r)] for k, (l, r) in
+                                                                       sorted(self.chains.items())},
+                    gens={"%d->%d" % km: [list(self.rho_b[km].word()), str(self.scal[km]), str(self.gen[km])]
+                          for km in sorted(self.rho_b)}, mode=self.sp.mode)
+
+    def _ckpt_path(self, k, m):
+        return os.path.join(self.ckpt_dir, "g_%d_%d.json.gz" % (k, m))
+
+    def _ckpt_save(self, k, m, S):
+        os.makedirs(self.ckpt_dir, exist_ok=True)
+        path = self._ckpt_path(k, m)
+        with gzip.open(path + ".tmp", "wt") as fh:
+            json.dump(dict(header=self._ckpt_header(), pair=[k, m], rows=S), fh, separators=(",", ":"))
+        os.replace(path + ".tmp", path)
+
+    def _ckpt_load(self, k, m):
+        """the component g_km at parameters 1 from the checkpoint directory, or None; refuses a checkpoint written by
+        a run with other chains / generators / scalars"""
+        path = self._ckpt_path(k, m)
+        if not os.path.exists(path):
+            return None
+        rec = json.load(gzip.open(path, "rt"))
+        if rec["header"] != json.loads(json.dumps(self._ckpt_header())):
+            raise PipelineError("lift", "the checkpoint was written by the same construction (case, chains, generators)",
+                                "%s does not match this run" % path)
+        return self._deser(k, m, [(U, [(U2, [(tuple(w), [(tuple(e), q) for e, q in cfs]) for w, cfs in terms])
+                                       for U2, terms in row]) for U, row in rec["rows"]])
+
     def _lift_pair(self, k, m, n, workers=1):
         """the component g_km, source by source in increasing |U|; with workers > 1 the sources of one size are
         solved in parallel (forked processes; they only read the rows of smaller |U|)"""
@@ -678,12 +774,19 @@ class Brane:
         G = {}
         srcs = self.sources(k)
         if workers <= 1:
+            tl = time.time()
             for iU, U in enumerate(srcs):
                 if iU % 32 == 31:
                     self._memory_guard()
                 row = self._vertex(k, m, n, U, G, mids)
                 if row:
                     G[U] = row
+                if time.time() - tl > 120:
+                    log("      S_%d -> S_%d: %d of %d sources done (|U| = %d); systems so far %d, max unknowns %d, "
+                        "klrw cache clears %d [peak %.2f GB]" % (k, m, iU + 1, len(srcs), len(U), self.stats["systems"],
+                                                               self.stats["max_unknowns"], self.stats["klrw_cache_clears"],
+                                                               peak_gb()))
+                    tl = time.time()
             return G
         import multiprocessing as mp
         by_size = defaultdict(list)
@@ -703,7 +806,11 @@ class Brane:
             lim = self.mem_limit_gb
             self.mem_limit_gb = getattr(self, "worker_mem_gb", 2.0)
             with mp.get_context("fork").Pool(workers, maxtasksperchild=2) as pool:
-                for rows, delta, mx in pool.imap_unordered(_w_vertices, [c for c in chunks if c]):
+                for rows, delta, mx, vl in pool.imap_unordered(_w_vertices, [c for c in chunks if c]):
+                    if self.vlog is not None:
+                        for line in vl:
+                            self.vlog.write(line)
+                        self.vlog.flush()
                     for a, v in delta.items():
                         self.stats[a] += v
                     for a, v in mx.items():
@@ -716,11 +823,27 @@ class Brane:
         return G
 
     def _vertex(self, k, m, n, U, G, mids):
-        """the row g_km(U -> .) (parameters 1), given the rows at the vertices below U"""
+        """the row g_km(U -> .) (parameters 1), given the rows at the vertices below U; with --vertex-log one JSON line
+        per source (time, winning tier, unknowns of the successful system, terms of the row)"""
+        if self.vlog is None:
+            return self._vertex0(k, m, n, U, G, mids)
+        t0 = time.time()
+        before = {a: v for a, v in self.stats.items() if a.startswith("tier") or a == "zero_rhs"}
+        row = self._vertex0(k, m, n, U, G, mids)
+        won = [a for a, v in self.stats.items() if (a.startswith("tier") or a == "zero_rhs") and v != before.get(a, 0)]
+        self.vlog.write(json.dumps(dict(pair=[k, m], U=sorted(U), h=len(U), secs=round(time.time() - t0, 2),
+                                        tier=won[0] if won else None, unknowns=self.stats.get("_last_unknowns", 0),
+                                        terms=sum(len(list(x)) for x in (row or {}).values()),
+                                        peak=round(peak_gb(), 3))) + "\n")
+        self.vlog.flush()
+        return row
+
+    def _vertex0(self, k, m, n, U, G, mids):
         K, sp = self.K, self.sp
         Sk, Sm = self.env[k], self.env[m]
         if n == 1 and not U:
             return {frozenset(): self.gen[(k, m)]} if not self.gen[(k, m)].is_zero() else None
+        self._bound_caches()
         _t = time.time()
         rhs = defaultdict(lambda: QQ(0))
         for Up, y in Sk.d(U).items():
@@ -744,7 +867,9 @@ class Brane:
         Wr = set(w for (w, _) in rhs)
         near = [U2 for U2 in allU2 if any(w in Wr for w in Sm.d(U2))]
         res = None
-        if self.bound and near and self.sp.mode == "one":
+        if self.lead and near:
+            res = self._lead_tiers(k, m, n, U, rhs, near, allU2)
+        if res is None and self.bound and near and self.sp.mode == "one":
             res = self._solve_at(k, m, n, U, rhs, near, low=-self.bound * n)
             if res is not None:
                 self.stats["tier0"] += 1
@@ -753,7 +878,7 @@ class Brane:
             if res is not None:
                 self.stats["tier1"] += 1
         if res is None:
-            res = self._solve_at(k, m, n, U, rhs, allU2)
+            res = self._solve_at(k, m, n, U, rhs, allU2, final=True)
             if res is None:
                 nu = self.stats.get("_last_unknowns", 0)
                 raise PipelineError("lift", self._hyp(n, U), "S_%d -> S_%d (order %d) at the source U = %s (|U| = %d, "
@@ -797,15 +922,287 @@ class Brane:
                         for v in tup:
                             mon = mon * D(v)
                     out.append(K.term(b, mon))
-        if len(self._bpiece) > 50000:
+        if len(self._bpiece) > 50000 or self._bpiece_n > 2 * self.cache_entries:
             self._bpiece.clear()
+            self._bpiece_n = 0
         self._bpiece[key] = out
+        self._bpiece_n += len(out)
         return out
 
-    def _solve_at(self, k, m, n, U, rhs, U2s, low=None):
+    @staticmethod
+    def _lab(word, n):
+        """strand bijection of a braid word on n strands: lab[j] = source position of the strand ending at j"""
+        lab = list(range(n))
+        for l in word:
+            lab[l - 1], lab[l] = lab[l], lab[l - 1]
+        return tuple(lab)
+
+    def _braids_by_lab(self, s, t):
+        key = (str(s), str(t))
+        v = self._blab.get(key)
+        if v is None:
+            n = len(s)
+            v = self._blab[key] = {self._lab(b.word(), n): tuple(b.word()) for b in self.sp.braids(s, t)}
+        return v
+
+    def _cpos(self, s):
+        """for a state: position -> (colour, index among the strands of that colour from the left) or None (red), and
+        the inverse map"""
+        key = str(s)
+        v = self._cposc.get(key)
+        if v is None:
+            cnt = Counter()
+            fw = []
+            for x in s:
+                if x.is_framing():
+                    fw.append(None)
+                else:
+                    cnt[x.node] += 1
+                    fw.append((x.node, cnt[x.node]))
+            v = self._cposc[key] = (fw, {ci: j for j, ci in enumerate(fw) if ci is not None})
+        return v
+
+    def _dotvars(self):
+        """(colour, index) of the dot exponents in the coordinate tuples of mode "one", and the inverse"""
+        if self._dn is None:
+            dn = [g for i, g in enumerate(self.sp.gens) if i not in self.sp.pidx]
+            assert all(g.startswith("x_") for g in dn)
+            self._dn = [(int(g.split("_")[1]), int(g.split("_")[2])) for g in dn]
+            self._dpos = {ci: i for i, ci in enumerate(self._dn)}
+        return self._dn, self._dpos
+
+    def _lead_braids(self, U, sU, Sm, keys, U2s, dots=True):
+        """{U2: {braid word: set of dot exponent tuples, or None = all}}: the basis elements x^alpha psi_b of
+        e(s_U) A e(s_U2) whose product with a term x^beta psi_tau of d_m(U2 -> w) has the TOP term of a coordinate
+        (w, word_r, gamma) in `keys`: lab(word_r) = lab(b) o lab(tau) and gamma = alpha + (beta carried through b)
+        (Round 2).  dots=False: only the braid condition (all dot monomials of those braids)."""
+        _t = time.time()
+        out = self._lead_braids0(U, sU, Sm, keys, U2s, dots)
+        self.stats["t_lead"] += time.time() - _t
+        return out
+
+    def _lead_braids0(self, U, sU, Sm, keys, U2s, dots):
+        n = len(sU)
+        dots = dots and self.sp.mode == "one"
+        if dots:
+            dn, dpos = self._dotvars()
+            cpU = self._cpos(sU)[0]
+        byw = defaultdict(list)
+        for (w, (word, e)) in keys:
+            byw[w].append((self._lab(word, n), e))
+        out = {}
+        for U2 in U2s:
+            cand = {}
+            sU2 = Sm.state(U2)
+            bm = None
+            for w, y in Sm.d(U2).items():
+                lr = byw.get(w)
+                if not lr:
+                    continue
+                if bm is None:
+                    bm = self._braids_by_lab(sU, sU2)
+                    inv2 = self._cpos(sU2)[1]
+                for tb, cf in y:
+                    lt = self._lab(tb.word(), n)
+                    inv = [0] * n
+                    for j, i in enumerate(lt):
+                        inv[i] = j
+                    if dots:
+                        betas = set(tuple(x for i, x in enumerate(e) if i not in self.sp.pidx)
+                                    for e, c in cf.iterator_exp_coeff())
+                    for r, gam in lr:
+                        lb = tuple(r[inv[i]] for i in range(n))
+                        word = bm.get(lb)
+                        if word is None:
+                            continue
+                        if not dots:
+                            cand[word] = None
+                            continue
+                        st = cand.setdefault(word, set())
+                        if st is None:
+                            continue
+                        for beta in betas:
+                            al = list(gam)
+                            for idx, ex in enumerate(beta):
+                                if ex:
+                                    j0 = lb[inv2[dn[idx]]]        # source position of that strand
+                                    al[dpos[cpU[j0]]] -= ex
+                            if min(al) >= 0:
+                                st.add(tuple(al))
+            cand = {wd: v for wd, v in cand.items() if v is None or v}
+            if cand:
+                out[U2] = cand
+        return out
+
+    @staticmethod
+    def _merge_allowed(A, B):
+        grew = False
+        for U2, d in B.items():
+            old = A.setdefault(U2, {})
+            for wd, als in d.items():
+                if wd not in old:
+                    old[wd] = None if als is None else set(als)
+                    grew = True
+                elif old[wd] is not None:
+                    if als is None:
+                        old[wd] = None
+                        grew = True
+                    elif not als <= old[wd]:
+                        old[wd] |= als
+                        grew = True
+        return grew
+
+    def _lead_tiers(self, k, m, n, U, rhs, near, allU2):
+        """tier L (Round 2): unknowns = the basis elements of _lead_braids (leading-term match with the right-hand
+        side); if the system is not solvable, saturate: add the elements whose top terms match the coordinates
+        produced by the current columns (not matched before), at most self.lead_rounds times; then once with all dot monomials of the braids found (exponents bounded as in
+        tier 0 if --bound).  None if no round solves (the caller falls back to tiers 0-2)"""
+        Sm = self.env[m]
+        sU = self.env[k].state(U)
+        low = -self.bound * n if (self.bound and self.sp.mode == "one") else None
+        allowed = self._lead_braids(U, sU, Sm, rhs, near)
+        seen = set(rhs)
+        for rnd in range(self.lead_rounds + 1):
+            tgt = [U2 for U2 in allU2 if U2 in allowed]
+            if tgt:
+                res = self._solve_at(k, m, n, U, rhs, tgt, low=low, allowed=allowed)
+                if res is not None:
+                    self.stats["tierL%d" % rnd] += 1
+                    return res
+            if rnd == self.lead_rounds:
+                break
+            # saturation: elements whose top term is a coordinate produced by the current columns (not yet matched);
+            # they may be needed to cancel the lower terms of the current unknowns.  (Matching only the residual,
+            # rhs modulo the span of the columns, was tried: more fallbacks on sl_4 w2 and D_4 w1.)
+            new = set(self._last_keys) - seen
+            seen |= new
+            if not self._merge_allowed(allowed, self._lead_braids(U, sU, Sm, new, allU2)):
+                break
+        if self.sp.mode == "one":
+            allb = {U2: {wd: None for wd in d} for U2, d in allowed.items()}
+            tgt = [U2 for U2 in allU2 if U2 in allb]
+            res = self._solve_at(k, m, n, U, rhs, tgt, low=low, allowed=allb)
+            if res is not None:
+                self.stats["tierLb"] += 1
+                return res
+        self.stats["lead_fallback"] += 1
+        return None
+
+    def _named_elements(self, s, t, R, low, ok):
+        """the basis elements x^alpha psi_b (b given by its word, alpha a dot exponent tuple in the coordinate format of
+        mode "one") listed in ok = {word: set of alpha} that lie in the parameter-1 degree piece R of e(s) A e(t) --
+        with low, in its bounded part -- exactly the elements bounded_piece / Space.piece would list (same membership
+        test: q-degree, colour content solvable in the parameter lattice, exponents >= low, at most 8 resp.
+        Space.max_dots dots); Round 2"""
+        gr, sp, K, D = self.gr, self.sp, self.K, self.Dalg
+        key = (str(s), str(t))
+        bw = self._bword.get(key)
+        if bw is None:
+            bw = self._bword[key] = {tuple(b.word()): (b, sp.vec(K.braid_degree(b))) for b in sp.braids(s, t)}
+        dn, _ = self._dotvars()
+        dpos = [i for i in range(len(sp.gens)) if i not in sp.pidx]
+        maxd = 8 if low is not None else sp.max_dots
+        out = []
+        for wd, als in ok.items():
+            hit = bw.get(wd)
+            if hit is None:
+                continue
+            b, db = hit
+            Rb = F.vsub(tuple(R), db)
+            if Rb[gr.qi] % 2 or Rb[gr.qi] < 0:
+                continue
+            nd = Rb[gr.qi] // 2
+            if nd > maxd:
+                continue
+            for al in als:
+                if sum(al) != nd:
+                    continue
+                Rp = Rb
+                for i, a in enumerate(al):
+                    for _ in range(a):
+                        Rp = F.vsub(Rp, gr.ddeg[dn[i][0]])
+                e = gr.solve(Rp)
+                if e is None or (low is not None and min(e) < low):
+                    continue
+                full = [0] * len(sp.gens)
+                for i, a in zip(dpos, al):
+                    full[i] = a
+                out.append(K.term(b, D.monomial(*full)))
+        return out
+
+    def _piece_index(self, s, t, R, low):
+        """{braid word: {dot exponent tuple (coordinate format of the mode): basis element}} of the (bounded) piece"""
+        key = (str(s), str(t), tuple(R), low)
+        hit = self._pindex.get(key)
+        if hit is not None:
+            return hit
+        sp = self.sp
+        pc = sp.piece(s, t, R) if low is None else self.bounded_piece(s, t, R, low)
+        out = defaultdict(dict)
+        for a in pc:
+            (b, mon), = list(a)
+            (e,) = mon.exponents()
+            e = tuple(x for i, x in enumerate(e) if i not in sp.pidx) if sp.mode == "one" else tuple(e)
+            out[tuple(b.word())][e] = a
+        out = dict(out)
+        if self._pindex_n > 2 * self.cache_entries:
+            self._pindex.clear()
+            self._pindex_n = 0
+        self._pindex[key] = out
+        self._pindex_n += len(pc)
+        return out
+
+    def _bound_caches(self, force=False):
+        """klrw's product caches (KLRW.product_on_basis, the dot action's _act_on_bases_, braid_degree) grow without
+        bound (about 2 KB per entry, 22_pipeline.md Round 2): clear them when their number of entries exceeds
+        self.cache_entries, or always with force (caches only; results do not change)"""
+        K = self.K
+        try:
+            pc, ac = K.product_on_basis.cache, K.right_base_action._act_on_bases_.cache
+            if force or len(pc) + len(ac) > self.cache_entries:
+                K.product_on_basis.clear_cache()
+                K.right_base_action._act_on_bases_.clear_cache()
+                self.stats["klrw_cache_clears"] += 1
+            if len(K.braid_degree.cache) > self.cache_entries:
+                K.braid_degree.clear_cache()
+        except AttributeError:
+            pass
+        if len(self._colcache) > 4 * self.cache_entries // 10:
+            self._colcache.clear()
+        if len(self.sp._piece) > self.cache_entries // 60:      # complete degree pieces (20_modmaps.Space)
+            self.sp._piece.clear()
+        if len(self._bword) > self.cache_entries // 30:
+            self._bword.clear()
+
+    def _solve_modp(self, cols, bidx):
+        """a particular solution of sum_j x_j cols[j] = b (cols: dicts row -> QQ) by 15_lib.solve_mod_p (sparse
+        Gaussian elimination over GF(p), free unknowns 0), lifted to QQ (small integers or rational reconstruction) and
+        CHECKED exactly over QQ.  None: inconsistent mod p; "retry": the lift is not an exact solution"""
+        p = F.PRIME
+
+        def red(v):
+            d = v.denominator()
+            return int(v.numerator()) % p if d == 1 else int(v.numerator()) * pow(int(d), p - 2, p) % p
+
+        cp = [{i: red(v) for i, v in c.items() if v} for c in cols]
+        bp = {i: red(v) for i, v in bidx.items()}
+        xs, _ = F.solve_mod_p(len(cols), cp, rhs=bp, verbose=False)
+        if xs is None:
+            return None
+        xq = [F.lift(v) if v else QQ(0) for v in xs]
+        acc = defaultdict(lambda: QQ(0))
+        for j, xj in enumerate(xq):
+            if xj:
+                for i, v in cols[j].items():
+                    acc[i] += xj * v
+        if {i: v for i, v in acc.items() if v} != {i: v for i, v in bidx.items() if v}:
+            return "retry"
+        return xq
+
+    def _solve_at(self, k, m, n, U, rhs, U2s, low=None, allowed=None, final=False):
         """the local system at the source U with unknowns the complete degree pieces of e_U A e_U2, U2 in U2s (or,
-        with low, their bounded part); returns the row {U2: element} of a particular solution, or None if the system
-        has no solution"""
+        with low, their bounded part; with allowed = {U2: braid words}, only those braids); returns the row
+        {U2: element} of a particular solution, or None if the system has no solution"""
         K, sp = self.K, self.sp
         Sk, Sm = self.env[k], self.env[m]
         c = F.vsub(self.pot[k], self.pot[m])
@@ -814,11 +1211,32 @@ class Brane:
         unknowns = []
         for U2 in U2s:
             R = F.vadd(F.vsub(self.D(k, U), self.D(m, U2)), c)
+            if allowed is not None:
+                okU2 = allowed.get(U2) or {}
+                if sp.mode == "one" and all(als is not None for als in okU2.values()):
+                    # only named elements x^alpha psi_b: test their degree directly (no enumeration of the piece)
+                    unknowns.extend((U2, a) for a in self._named_elements(sU, Sm.state(U2), R, low, okU2))
+                    continue
+                # indexed piece: braid word -> dot exponents -> basis element (built once per piece, then dict lookups)
+                idx = self._piece_index(sU, Sm.state(U2), R, low)
+                for wd, als in okU2.items():
+                    d = idx.get(wd)
+                    if not d:
+                        continue
+                    if als is None:
+                        unknowns.extend((U2, a) for a in d.values())
+                    else:
+                        for al in als:
+                            a = d.get(al)
+                            if a is not None:
+                                unknowns.append((U2, a))
+                continue
             pc = sp.piece(sU, Sm.state(U2), R) if low is None else self.bounded_piece(sU, Sm.state(U2), R, low)
             for a in pc:
                 unknowns.append((U2, a))
         self.stats["_last_unknowns"] = len(unknowns)
         self.stats["t_piece"] += time.time() - _t
+        self._last_keys = {}
         if not unknowns:
             return None
         _t = time.time()
@@ -842,6 +1260,7 @@ class Brane:
                     i = keys[key] = len(keys)
                 col[i] = col.get(i, 0) + v
             cols.append(col)
+        self._last_keys = dict(keys)          # the coordinates produced by the columns (tier L saturation)
         for key in rhs:
             if key not in keys:
                 keys[key] = len(keys)
@@ -851,19 +1270,41 @@ class Brane:
         self.stats["unknowns"] += len(unknowns)
         self.stats["max_unknowns"] = max(self.stats["max_unknowns"], len(unknowns))
         self.stats["max_rows"] = max(self.stats["max_rows"], len(keys))
-        M = matrix(QQ, len(keys), len(unknowns), sparse=True)
-        for j, col in enumerate(cols):
-            for i, v in col.items():
-                if v:
-                    M[i, j] = v
-        b = vector(QQ, len(keys), sparse=True)
-        for key, v in rhs.items():
-            b[keys[key]] = v
-        try:
-            x = M.solve_right(b)
-        except ValueError:
+        bidx = {keys[key]: v for key, v in rhs.items()}
+
+        def sage_system():
+            M = matrix(QQ, len(keys), len(unknowns), sparse=True)
+            for j, col in enumerate(cols):
+                for i, v in col.items():
+                    if v:
+                        M[i, j] = v
+            b = vector(QQ, len(keys), sparse=True)
+            for i, v in bidx.items():
+                b[i] = v
+            return M, b
+
+        if self.dump_dir and len(unknowns) >= self.dump_min:
+            from sage.all import save
+            self.stats["_dumped"] += 1
+            save(sage_system(), os.path.join(self.dump_dir, "system_%d_%d_%s_%d.sobj" % (
+                k, m, "".join(sorted(U)), self.stats["_dumped"])))
+        # sparse elimination mod p (15_lib.solve_mod_p) + exact check over QQ; Sage's exact solver only as a fallback
+        # (Round 2: 0.06 s instead of 11 s on a 7676 x 2546 system of sl_6 w3 step 0, 22_bench_solve.py)
+        x = "exact" if self.exact_solver else self._solve_modp(cols, bidx)
+        if x is None and not final:
             self.stats["t_solve"] += time.time() - _t
-            return None
+            return None                # inconsistent mod p: this (restricted) tier fails, the next one is tried
+        if x is None or isinstance(x, str):
+            why = {"exact": "exact_solves", "retry": "modp_retry"}.get(x, "modp_confirm_final")
+            self.stats[why] += 1
+            M, b = sage_system()
+            try:
+                x = M.solve_right(b)
+            except ValueError:
+                self.stats["t_solve"] += time.time() - _t
+                return None
+            if why == "modp_confirm_final":
+                self.stats["modp_false_negative"] += 1     # inconsistent mod p but solvable over QQ
         row = defaultdict(lambda: K.zero())
         for (U2, a), xi in zip(unknowns, x):
             if xi:
@@ -882,9 +1323,14 @@ class Brane:
             return
         if rss > self.mem_limit_gb:
             self.K.clear_cache(verbose=False)
+            try:
+                self.K.right_base_action._act_on_bases_.clear_cache()    # not reached by KLRW.clear_cache
+            except AttributeError:
+                pass
             self.sp._piece.clear()
             self._colcache.clear()
             self._bpiece.clear()
+            self._pindex.clear()
             import gc
             gc.collect()
             self.stats["cache_clears"] += 1
@@ -1007,6 +1453,7 @@ class Brane:
         return out
 
     def dsq_at(self, k, U, gmap=None):
+        self._bound_caches()
         acc = defaultdict(lambda: self.K.zero())
         for (m, U2), a in self.row(k, U, gmap).items():
             for (m2, w), b in self.row(m, U2, gmap).items():
@@ -1212,7 +1659,8 @@ class Brane:
 def run(argv):
     t, rank, node = argv[0], int(argv[1]), int(argv[2])
     opts = dict(chains="canonical", tag=None, check=None, piece=None, h0="none", negctrl=False, corrupt=None,
-                stop=None, save=True, allow_cyclic=False, env_sample=64, max_order=None, edges=None, h0_classes="4", workers=1, levels=None, worker_mem_gb=2.0, bound=0, formal=None)
+                stop=None, save=True, allow_cyclic=False, env_sample=64, max_order=None, edges=None, h0_classes="4", workers=1, levels=None, worker_mem_gb=2.0, bound=0, formal=None,
+                lead=False, cache_entries=300000, vertex_log=None, exact_solver=False, checkpoint=None)
     a = argv[3:]
     i = 0
     while i < len(a):
@@ -1250,6 +1698,16 @@ def run(argv):
             opts["bound"] = int(a[i + 1]); i += 2
         elif o == "--formal":
             opts["formal"] = a[i + 1]; i += 2
+        elif o == "--lead":
+            opts["lead"] = True; i += 1
+        elif o == "--checkpoint":
+            opts["checkpoint"] = a[i + 1]; i += 2
+        elif o == "--exact-solver":
+            opts["exact_solver"] = True; i += 1
+        elif o == "--vertex-log":
+            opts["vertex_log"] = a[i + 1]; i += 2
+        elif o == "--cache-entries":
+            opts["cache_entries"] = int(a[i + 1]); i += 2
         elif o == "--max-order":
             opts["max_order"] = int(a[i + 1]); i += 2
         elif o == "--edges":
@@ -1267,6 +1725,12 @@ def run(argv):
     B.piece = opts["piece"]
     B.worker_mem_gb = opts["worker_mem_gb"]
     B.bound = opts["bound"]
+    B.lead = opts["lead"]
+    B.exact_solver = opts["exact_solver"]
+    B.ckpt_dir = opts["checkpoint"]
+    if opts["vertex_log"]:
+        B.vlog = open(opts["vertex_log"], "a")       # appended (a resumed run continues the same log)
+    B.cache_entries = opts["cache_entries"]
     B.max_order = opts["max_order"]
     if opts["edges"]:
         B.only_edges = set(opts["edges"])

@@ -1,0 +1,450 @@
+{
+ "tag": "D5_w5_edges_1-0",
+ "case": [
+  "D",
+  5,
+  5
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": 1,
+ "edges": [
+  [
+   1,
+   0
+  ]
+ ],
+ "started": "2026-11-29 15:00:07",
+ "regimes": {
+  "0": [
+   "empty",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "6": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "7": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "8": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "9": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "10": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "11": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "12": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "13": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "14": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "15": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 16,
+ "n_elements": 10,
+ "n_pairs": 110,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "5->3": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "6->3": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "6->4": {
+   "p": "p3",
+   "word": [
+    2,
+    3,
+    4
+   ],
+   "scalar": "-1"
+  },
+  "7->5": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "7->6": {
+   "p": "p4",
+   "word": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "-1"
+  },
+  "8->6": {
+   "p": "p6",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  },
+  "9->7": {
+   "p": "p6",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  },
+  "9->8": {
+   "p": "p4",
+   "word": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  },
+  "10->8": {
+   "p": "p8",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "scalar": "1"
+  },
+  "11->9": {
+   "p": "p7",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "scalar": "1"
+  },
+  "12->9": {
+   "p": "p8",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "scalar": "1"
+  },
+  "12->10": {
+   "p": "p4",
+   "word": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "scalar": "-1"
+  },
+  "13->11": {
+   "p": "p8",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "scalar": "1"
+  },
+  "13->12": {
+   "p": "p7",
+   "word": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "scalar": "-1"
+  },
+  "14->13": {
+   "p": "p9",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "scalar": "1"
+  },
+  "15->14": {
+   "p": "p10",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 6,
+   "mids": [
+    3,
+    4
+   ],
+   "bottom": 2,
+   "elements": [
+    "p5",
+    "p3"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  },
+  {
+   "top": 7,
+   "mids": [
+    5,
+    6
+   ],
+   "bottom": 3,
+   "elements": [
+    "p5",
+    "p4"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  },
+  {
+   "top": 9,
+   "mids": [
+    7,
+    8
+   ],
+   "bottom": 6,
+   "elements": [
+    "p6",
+    "p4"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  },
+  {
+   "top": 12,
+   "mids": [
+    9,
+    10
+   ],
+   "bottom": 8,
+   "elements": [
+    "p8",
+    "p4"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  },
+  {
+   "top": 13,
+   "mids": [
+    11,
+    12
+   ],
+   "bottom": 9,
+   "elements": [
+    "p8",
+    "p7"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 8748
+ },
+ "components_nonzero": 1,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 768,
+   "sources_total": 16384,
+   "passed": true,
+   "sample": "all |U| <= 1 plus random, seed 2, 48 per envelope"
+  },
+  "negctrl_term_doubled_detected": true
+ },
+ "file": {
+  "projectives": 16384,
+  "entries": 101933,
+  "terms": {
+   "envelope": 96400,
+   "gluing": 13961
+  },
+  "bytes": 825474
+ },
+ "status": "SUCCESS",
+ "seconds": 2404.9,
+ "peak_gb": 1.91,
+ "timing": {
+  "envelopes": 320.8,
+  "modmaps": 7.6,
+  "lift": 2042.3,
+  "restore": 2.9,
+  "verify": 26.2
+ },
+ "stats": {
+  "klrw_cache_clears": 59,
+  "t_rhs": 165.96634364128113,
+  "t_lead": 239.11438584327698,
+  "t_piece": 1214.061618566513,
+  "col_products": 43852,
+  "t_cols": 2200.545342683792,
+  "systems": 1062,
+  "unknowns": 89962,
+  "t_solve": 5.633126497268677,
+  "tierL0": 984,
+  "max_unknowns": 4682,
+  "max_rows": 28265,
+  "lead_fallback": 1,
+  "col_cache_hits": 46110,
+  "tier0": 1,
+  "tierL1": 38,
+  "cache_clears": 8,
+  "_last_unknowns": 1,
+  "terms_order1": 8748,
+  "zero_rhs": 0,
+  "components": 1
+ }
+}

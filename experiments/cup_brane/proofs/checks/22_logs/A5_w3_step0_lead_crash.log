@@ -1,0 +1,25 @@
+# watchdog: sage -python 22_brane.py A 5 3 --edges 1->0 --bound 4 --lead --workers 1 --negctrl --vertex-log 22_logs/A5_w3_step0_lead_vertices.jsonl | mem limit 12.0 GB | timeout 10800 s | start 2026-11-29 14:24:23
+== A5_w3_edges_1-0: cartan ['A', 5], kL = 3, kR = 3, 9 elements, 20 weights (envelopes), 30 adjacent pairs, 155 pairs J_m < J_k, 2^9 = 512 vertices per envelope; chains: canonical
+   poset: p1(3) p2(2) p3(1) p4(4) p5(3) p6(2) p7(5) p8(4) p9(3)
+   stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
+   envelopes: d_k^2 = 0 at 10240 sources (all one-stack sub-cubes, all mixed) [112s]
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [6s]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 1623, in <module>
+    raise PipelineError("verify", "negative control detected", "a doubled coefficient was not detected")
+^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 1580, in run
+    summary["n_envelopes"], summary["n_elements"], summary["n_pairs"] = len(B.ideal), B.N, len(B.pairs)
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 675, in lift
+    continue
+        ^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 703, in _lift_pair
+    if iU % 32 == 31:
+          ^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_brane.py", line 752, in _vertex
+    row = self._vertex0(k, m, n, U, G, mids)
+    ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'write'
+# watchdog: exit 1 after 131 s, peak resident memory of the process tree 2.43 GB
+# crashed at the second vertex: a bug of the vertex log (fixed), not of the lift

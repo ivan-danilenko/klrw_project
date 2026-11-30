@@ -1,0 +1,1024 @@
+{"pair": [1, 0], "U": [], "h": 0, "secs": 0.0, "tier": null, "unknowns": 0, "terms": 1, "peak": 1.705}
+{"pair": [1, 0], "U": ["p2"], "h": 1, "secs": 0.31, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.094}
+{"pair": [1, 0], "U": ["p10"], "h": 1, "secs": 0.26, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.13}
+{"pair": [1, 0], "U": ["p3"], "h": 1, "secs": 0.26, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.153}
+{"pair": [1, 0], "U": ["p4"], "h": 1, "secs": 0.27, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.09}
+{"pair": [1, 0], "U": ["p1"], "h": 1, "secs": 1.01, "tier": "tier0", "unknowns": 46, "terms": 14, "peak": 0.16}
+{"pair": [1, 0], "U": ["p9"], "h": 1, "secs": 0.25, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.177}
+{"pair": [1, 0], "U": ["p5"], "h": 1, "secs": 0.24, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.113}
+{"pair": [1, 0], "U": ["p6"], "h": 1, "secs": 0.22, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.189}
+{"pair": [1, 0], "U": ["p7"], "h": 1, "secs": 0.29, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.094}
+{"pair": [1, 0], "U": ["p8"], "h": 1, "secs": 0.23, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.094}
+{"pair": [1, 0], "U": ["p1", "p3"], "h": 2, "secs": 5.09, "tier": "tierL1", "unknowns": 152, "terms": 18, "peak": 0.215}
+{"pair": [1, 0], "U": ["p2", "p3"], "h": 2, "secs": 0.74, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 0.243}
+{"pair": [1, 0], "U": ["p3", "p4"], "h": 2, "secs": 0.6, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.257}
+{"pair": [1, 0], "U": ["p4", "p6"], "h": 2, "secs": 0.6, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.27}
+{"pair": [1, 0], "U": ["p5", "p9"], "h": 2, "secs": 0.74, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.287}
+{"pair": [1, 0], "U": ["p10", "p7"], "h": 2, "secs": 0.46, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.302}
+{"pair": [1, 0], "U": ["p1", "p2"], "h": 2, "secs": 8.57, "tier": "tierL1", "unknowns": 235, "terms": 23, "peak": 0.246}
+{"pair": [1, 0], "U": ["p1", "p10"], "h": 2, "secs": 1.41, "tier": "tierL0", "unknowns": 21, "terms": 14, "peak": 0.276}
+{"pair": [1, 0], "U": ["p10", "p2"], "h": 2, "secs": 0.48, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.292}
+{"pair": [1, 0], "U": ["p4", "p5"], "h": 2, "secs": 0.43, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.301}
+{"pair": [1, 0], "U": ["p5", "p8"], "h": 2, "secs": 0.45, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.311}
+{"pair": [1, 0], "U": ["p7", "p9"], "h": 2, "secs": 0.51, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.334}
+{"pair": [1, 0], "U": ["p1", "p4"], "h": 2, "secs": 2.52, "tier": "tierL1", "unknowns": 43, "terms": 14, "peak": 0.342}
+{"pair": [1, 0], "U": ["p2", "p4"], "h": 2, "secs": 0.56, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.349}
+{"pair": [1, 0], "U": ["p3", "p5"], "h": 2, "secs": 0.44, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.355}
+{"pair": [1, 0], "U": ["p4", "p7"], "h": 2, "secs": 0.41, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.361}
+{"pair": [1, 0], "U": ["p10", "p5"], "h": 2, "secs": 0.41, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 0.366}
+{"pair": [1, 0], "U": ["p8", "p9"], "h": 2, "secs": 0.53, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.378}
+{"pair": [1, 0], "U": ["p1", "p5"], "h": 2, "secs": 2.82, "tier": "tierL1", "unknowns": 88, "terms": 22, "peak": 0.359}
+{"pair": [1, 0], "U": ["p2", "p5"], "h": 2, "secs": 0.83, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 0.368}
+{"pair": [1, 0], "U": ["p3", "p6"], "h": 2, "secs": 0.61, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.375}
+{"pair": [1, 0], "U": ["p4", "p8"], "h": 2, "secs": 0.43, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.382}
+{"pair": [1, 0], "U": ["p6", "p7"], "h": 2, "secs": 0.82, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.393}
+{"pair": [1, 0], "U": ["p10", "p8"], "h": 2, "secs": 0.59, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.401}
+{"pair": [1, 0], "U": ["p1", "p6"], "h": 2, "secs": 3.72, "tier": "tierL1", "unknowns": 102, "terms": 17, "peak": 0.21}
+{"pair": [1, 0], "U": ["p2", "p6"], "h": 2, "secs": 1.38, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 0.257}
+{"pair": [1, 0], "U": ["p3", "p7"], "h": 2, "secs": 0.73, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 0.27}
+{"pair": [1, 0], "U": ["p4", "p9"], "h": 2, "secs": 0.65, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.287}
+{"pair": [1, 0], "U": ["p6", "p8"], "h": 2, "secs": 0.69, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.307}
+{"pair": [1, 0], "U": ["p10", "p9"], "h": 2, "secs": 0.62, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.324}
+{"pair": [1, 0], "U": ["p1", "p7"], "h": 2, "secs": 3.16, "tier": "tierL1", "unknowns": 65, "terms": 16, "peak": 0.199}
+{"pair": [1, 0], "U": ["p2", "p7"], "h": 2, "secs": 0.96, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.225}
+{"pair": [1, 0], "U": ["p3", "p8"], "h": 2, "secs": 0.6, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.243}
+{"pair": [1, 0], "U": ["p10", "p4"], "h": 2, "secs": 0.56, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.256}
+{"pair": [1, 0], "U": ["p6", "p9"], "h": 2, "secs": 0.69, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 0.27}
+{"pair": [1, 0], "U": ["p1", "p8"], "h": 2, "secs": 2.51, "tier": "tierL1", "unknowns": 70, "terms": 15, "peak": 0.365}
+{"pair": [1, 0], "U": ["p2", "p8"], "h": 2, "secs": 0.72, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.371}
+{"pair": [1, 0], "U": ["p3", "p9"], "h": 2, "secs": 0.66, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.382}
+{"pair": [1, 0], "U": ["p5", "p6"], "h": 2, "secs": 0.62, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 0.391}
+{"pair": [1, 0], "U": ["p10", "p6"], "h": 2, "secs": 0.47, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.397}
+{"pair": [1, 0], "U": ["p1", "p9"], "h": 2, "secs": 2.64, "tier": "tierL1", "unknowns": 61, "terms": 14, "peak": 0.311}
+{"pair": [1, 0], "U": ["p2", "p9"], "h": 2, "secs": 0.68, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 0.323}
+{"pair": [1, 0], "U": ["p10", "p3"], "h": 2, "secs": 0.4, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.341}
+{"pair": [1, 0], "U": ["p5", "p7"], "h": 2, "secs": 0.37, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.348}
+{"pair": [1, 0], "U": ["p7", "p8"], "h": 2, "secs": 0.4, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.354}
+{"pair": [1, 0], "U": ["p1", "p2", "p3"], "h": 3, "secs": 7.54, "tier": "tierL0", "unknowns": 98, "terms": 20, "peak": 0.306}
+{"pair": [1, 0], "U": ["p1", "p3", "p4"], "h": 3, "secs": 5.56, "tier": "tierL0", "unknowns": 77, "terms": 17, "peak": 0.386}
+{"pair": [1, 0], "U": ["p1", "p4", "p6"], "h": 3, "secs": 3.27, "tier": "tierL0", "unknowns": 49, "terms": 17, "peak": 0.43}
+{"pair": [1, 0], "U": ["p1", "p5", "p9"], "h": 3, "secs": 4.52, "tier": "tierL0", "unknowns": 87, "terms": 20, "peak": 0.493}
+{"pair": [1, 0], "U": ["p1", "p10", "p7"], "h": 3, "secs": 2.94, "tier": "tierL0", "unknowns": 53, "terms": 16, "peak": 0.533}
+{"pair": [1, 0], "U": ["p2", "p3", "p8"], "h": 3, "secs": 1.14, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 0.552}
+{"pair": [1, 0], "U": ["p10", "p2", "p4"], "h": 3, "secs": 0.71, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.564}
+{"pair": [1, 0], "U": ["p2", "p6", "p9"], "h": 3, "secs": 8.97, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.355}
+{"pair": [1, 0], "U": ["p3", "p4", "p5"], "h": 3, "secs": 0.58, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.362}
+{"pair": [1, 0], "U": ["p3", "p5", "p8"], "h": 3, "secs": 0.81, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.371}
+{"pair": [1, 0], "U": ["p3", "p7", "p9"], "h": 3, "secs": 0.6, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.377}
+{"pair": [1, 0], "U": ["p4", "p5", "p9"], "h": 3, "secs": 0.64, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.385}
+{"pair": [1, 0], "U": ["p10", "p4", "p7"], "h": 3, "secs": 0.49, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.391}
+{"pair": [1, 0], "U": ["p5", "p7", "p8"], "h": 3, "secs": 0.65, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.398}
+{"pair": [1, 0], "U": ["p10", "p6", "p7"], "h": 3, "secs": 0.73, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.407}
+{"pair": [1, 0], "U": ["p1", "p2", "p4"], "h": 3, "secs": 9.44, "tier": "tierL0", "unknowns": 86, "terms": 23, "peak": 0.309}
+{"pair": [1, 0], "U": ["p1", "p3", "p5"], "h": 3, "secs": 14.67, "tier": "tierL1", "unknowns": 869, "terms": 39, "peak": 0.498}
+{"pair": [1, 0], "U": ["p1", "p4", "p7"], "h": 3, "secs": 3.15, "tier": "tierL0", "unknowns": 46, "terms": 15, "peak": 0.53}
+{"pair": [1, 0], "U": ["p1", "p10", "p5"], "h": 3, "secs": 8.76, "tier": "tierL0", "unknowns": 95, "terms": 20, "peak": 1.301}
+{"pair": [1, 0], "U": ["p1", "p8", "p9"], "h": 3, "secs": 3.25, "tier": "tierL0", "unknowns": 47, "terms": 15, "peak": 1.326}
+{"pair": [1, 0], "U": ["p2", "p3", "p9"], "h": 3, "secs": 0.79, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.335}
+{"pair": [1, 0], "U": ["p2", "p5", "p6"], "h": 3, "secs": 1.05, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.345}
+{"pair": [1, 0], "U": ["p10", "p2", "p6"], "h": 3, "secs": 1.38, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.362}
+{"pair": [1, 0], "U": ["p3", "p4", "p6"], "h": 3, "secs": 0.82, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.371}
+{"pair": [1, 0], "U": ["p3", "p5", "p9"], "h": 3, "secs": 0.68, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.379}
+{"pair": [1, 0], "U": ["p10", "p3", "p7"], "h": 3, "secs": 0.59, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.386}
+{"pair": [1, 0], "U": ["p10", "p4", "p5"], "h": 3, "secs": 0.38, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.391}
+{"pair": [1, 0], "U": ["p4", "p8", "p9"], "h": 3, "secs": 0.91, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.399}
+{"pair": [1, 0], "U": ["p5", "p7", "p9"], "h": 3, "secs": 0.86, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.408}
+{"pair": [1, 0], "U": ["p6", "p8", "p9"], "h": 3, "secs": 0.68, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.416}
+{"pair": [1, 0], "U": ["p1", "p2", "p5"], "h": 3, "secs": 3.81, "tier": "tierL0", "unknowns": 76, "terms": 23, "peak": 1.434}
+{"pair": [1, 0], "U": ["p1", "p3", "p6"], "h": 3, "secs": 4.85, "tier": "tierL0", "unknowns": 88, "terms": 18, "peak": 1.467}
+{"pair": [1, 0], "U": ["p1", "p4", "p8"], "h": 3, "secs": 2.96, "tier": "tierL0", "unknowns": 53, "terms": 15, "peak": 1.489}
+{"pair": [1, 0], "U": ["p1", "p6", "p7"], "h": 3, "secs": 3.67, "tier": "tierL0", "unknowns": 54, "terms": 14, "peak": 1.52}
+{"pair": [1, 0], "U": ["p1", "p10", "p8"], "h": 3, "secs": 2.68, "tier": "tierL0", "unknowns": 56, "terms": 17, "peak": 1.545}
+{"pair": [1, 0], "U": ["p10", "p2", "p3"], "h": 3, "secs": 0.76, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.553}
+{"pair": [1, 0], "U": ["p2", "p5", "p7"], "h": 3, "secs": 1.1, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.57}
+{"pair": [1, 0], "U": ["p2", "p7", "p8"], "h": 3, "secs": 0.94, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.58}
+{"pair": [1, 0], "U": ["p3", "p4", "p7"], "h": 3, "secs": 0.42, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.585}
+{"pair": [1, 0], "U": ["p10", "p3", "p5"], "h": 3, "secs": 0.69, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.594}
+{"pair": [1, 0], "U": ["p3", "p8", "p9"], "h": 3, "secs": 0.71, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.602}
+{"pair": [1, 0], "U": ["p4", "p6", "p7"], "h": 3, "secs": 0.63, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.609}
+{"pair": [1, 0], "U": ["p10", "p4", "p8"], "h": 3, "secs": 0.54, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.616}
+{"pair": [1, 0], "U": ["p10", "p5", "p7"], "h": 3, "secs": 0.57, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.623}
+{"pair": [1, 0], "U": ["p10", "p6", "p8"], "h": 3, "secs": 0.76, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.631}
+{"pair": [1, 0], "U": ["p1", "p2", "p7"], "h": 3, "secs": 5.15, "tier": "tierL0", "unknowns": 107, "terms": 21, "peak": 0.312}
+{"pair": [1, 0], "U": ["p1", "p3", "p8"], "h": 3, "secs": 8.86, "tier": "tierL1", "unknowns": 760, "terms": 28, "peak": 0.479}
+{"pair": [1, 0], "U": ["p1", "p10", "p4"], "h": 3, "secs": 1.32, "tier": "tierL0", "unknowns": 33, "terms": 14, "peak": 0.51}
+{"pair": [1, 0], "U": ["p1", "p6", "p9"], "h": 3, "secs": 8.37, "tier": "tierL1", "unknowns": 554, "terms": 16, "peak": 1.324}
+{"pair": [1, 0], "U": ["p2", "p3", "p4"], "h": 3, "secs": 0.55, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.334}
+{"pair": [1, 0], "U": ["p2", "p4", "p6"], "h": 3, "secs": 1.67, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.375}
+{"pair": [1, 0], "U": ["p2", "p5", "p9"], "h": 3, "secs": 0.51, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.385}
+{"pair": [1, 0], "U": ["p10", "p2", "p7"], "h": 3, "secs": 0.45, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.394}
+{"pair": [1, 0], "U": ["p3", "p4", "p9"], "h": 3, "secs": 0.48, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.402}
+{"pair": [1, 0], "U": ["p3", "p6", "p8"], "h": 3, "secs": 0.56, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.412}
+{"pair": [1, 0], "U": ["p10", "p3", "p9"], "h": 3, "secs": 0.38, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.42}
+{"pair": [1, 0], "U": ["p4", "p6", "p9"], "h": 3, "secs": 0.51, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.43}
+{"pair": [1, 0], "U": ["p5", "p6", "p7"], "h": 3, "secs": 0.47, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.439}
+{"pair": [1, 0], "U": ["p10", "p5", "p8"], "h": 3, "secs": 0.35, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.446}
+{"pair": [1, 0], "U": ["p7", "p8", "p9"], "h": 3, "secs": 0.46, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.454}
+{"pair": [1, 0], "U": ["p1", "p2", "p6"], "h": 3, "secs": 24.05, "tier": "tierL1", "unknowns": 2291, "terms": 27, "peak": 1.589}
+{"pair": [1, 0], "U": ["p1", "p3", "p7"], "h": 3, "secs": 16.15, "tier": "tierL1", "unknowns": 1182, "terms": 24, "peak": 1.703}
+{"pair": [1, 0], "U": ["p1", "p4", "p9"], "h": 3, "secs": 2.08, "tier": "tierL0", "unknowns": 37, "terms": 14, "peak": 1.704}
+{"pair": [1, 0], "U": ["p1", "p6", "p8"], "h": 3, "secs": 1.95, "tier": "tierL0", "unknowns": 38, "terms": 14, "peak": 1.71}
+{"pair": [1, 0], "U": ["p1", "p10", "p9"], "h": 3, "secs": 1.55, "tier": "tierL0", "unknowns": 35, "terms": 13, "peak": 1.72}
+{"pair": [1, 0], "U": ["p2", "p4", "p5"], "h": 3, "secs": 0.38, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.723}
+{"pair": [1, 0], "U": ["p2", "p5", "p8"], "h": 3, "secs": 0.68, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.734}
+{"pair": [1, 0], "U": ["p2", "p7", "p9"], "h": 3, "secs": 0.41, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.737}
+{"pair": [1, 0], "U": ["p3", "p4", "p8"], "h": 3, "secs": 0.41, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.74}
+{"pair": [1, 0], "U": ["p3", "p6", "p7"], "h": 3, "secs": 0.42, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.743}
+{"pair": [1, 0], "U": ["p10", "p3", "p8"], "h": 3, "secs": 0.38, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.746}
+{"pair": [1, 0], "U": ["p4", "p6", "p8"], "h": 3, "secs": 0.4, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.75}
+{"pair": [1, 0], "U": ["p10", "p4", "p9"], "h": 3, "secs": 0.43, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.754}
+{"pair": [1, 0], "U": ["p5", "p8", "p9"], "h": 3, "secs": 0.52, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.76}
+{"pair": [1, 0], "U": ["p10", "p6", "p9"], "h": 3, "secs": 0.43, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.764}
+{"pair": [1, 0], "U": ["p1", "p2", "p8"], "h": 3, "secs": 8.67, "tier": "tierL1", "unknowns": 257, "terms": 22, "peak": 1.539}
+{"pair": [1, 0], "U": ["p1", "p3", "p9"], "h": 3, "secs": 2.39, "tier": "tierL0", "unknowns": 84, "terms": 17, "peak": 1.566}
+{"pair": [1, 0], "U": ["p1", "p5", "p6"], "h": 3, "secs": 5.05, "tier": "tierL1", "unknowns": 183, "terms": 21, "peak": 1.635}
+{"pair": [1, 0], "U": ["p1", "p10", "p6"], "h": 3, "secs": 2.96, "tier": "tierL0", "unknowns": 56, "terms": 16, "peak": 1.657}
+{"pair": [1, 0], "U": ["p2", "p3", "p5"], "h": 3, "secs": 1.15, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.67}
+{"pair": [1, 0], "U": ["p2", "p4", "p7"], "h": 3, "secs": 0.88, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.678}
+{"pair": [1, 0], "U": ["p10", "p2", "p5"], "h": 3, "secs": 7.39, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 1.685}
+{"pair": [1, 0], "U": ["p2", "p8", "p9"], "h": 3, "secs": 0.85, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.698}
+{"pair": [1, 0], "U": ["p10", "p3", "p4"], "h": 3, "secs": 0.69, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.706}
+{"pair": [1, 0], "U": ["p3", "p6", "p9"], "h": 3, "secs": 0.99, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.715}
+{"pair": [1, 0], "U": ["p4", "p5", "p6"], "h": 3, "secs": 0.54, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.721}
+{"pair": [1, 0], "U": ["p10", "p4", "p6"], "h": 3, "secs": 0.59, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.728}
+{"pair": [1, 0], "U": ["p5", "p6", "p8"], "h": 3, "secs": 0.69, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.737}
+{"pair": [1, 0], "U": ["p10", "p5", "p9"], "h": 3, "secs": 0.62, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.744}
+{"pair": [1, 0], "U": ["p10", "p7", "p8"], "h": 3, "secs": 0.6, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.752}
+{"pair": [1, 0], "U": ["p1", "p2", "p9"], "h": 3, "secs": 4.2, "tier": "tierL0", "unknowns": 131, "terms": 20, "peak": 0.344}
+{"pair": [1, 0], "U": ["p1", "p10", "p3"], "h": 3, "secs": 2.11, "tier": "tierL0", "unknowns": 86, "terms": 18, "peak": 0.419}
+{"pair": [1, 0], "U": ["p1", "p5", "p7"], "h": 3, "secs": 4.55, "tier": "tierL1", "unknowns": 325, "terms": 35, "peak": 0.504}
+{"pair": [1, 0], "U": ["p1", "p7", "p8"], "h": 3, "secs": 14.67, "tier": "tierL1", "unknowns": 298, "terms": 19, "peak": 1.308}
+{"pair": [1, 0], "U": ["p2", "p3", "p6"], "h": 3, "secs": 1.33, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.319}
+{"pair": [1, 0], "U": ["p2", "p4", "p8"], "h": 3, "secs": 0.78, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.328}
+{"pair": [1, 0], "U": ["p2", "p6", "p7"], "h": 3, "secs": 1.85, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 1.35}
+{"pair": [1, 0], "U": ["p10", "p2", "p8"], "h": 3, "secs": 0.61, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.358}
+{"pair": [1, 0], "U": ["p3", "p5", "p6"], "h": 3, "secs": 0.64, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.367}
+{"pair": [1, 0], "U": ["p10", "p3", "p6"], "h": 3, "secs": 0.53, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.374}
+{"pair": [1, 0], "U": ["p4", "p5", "p7"], "h": 3, "secs": 0.37, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.379}
+{"pair": [1, 0], "U": ["p4", "p7", "p8"], "h": 3, "secs": 0.46, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.385}
+{"pair": [1, 0], "U": ["p5", "p6", "p9"], "h": 3, "secs": 0.72, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.395}
+{"pair": [1, 0], "U": ["p6", "p7", "p8"], "h": 3, "secs": 0.92, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.406}
+{"pair": [1, 0], "U": ["p10", "p7", "p9"], "h": 3, "secs": 0.63, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.414}
+{"pair": [1, 0], "U": ["p1", "p10", "p2"], "h": 3, "secs": 4.29, "tier": "tierL0", "unknowns": 94, "terms": 24, "peak": 0.296}
+{"pair": [1, 0], "U": ["p1", "p4", "p5"], "h": 3, "secs": 2.47, "tier": "tierL0", "unknowns": 70, "terms": 22, "peak": 0.367}
+{"pair": [1, 0], "U": ["p1", "p5", "p8"], "h": 3, "secs": 4.98, "tier": "tierL1", "unknowns": 312, "terms": 30, "peak": 0.466}
+{"pair": [1, 0], "U": ["p1", "p7", "p9"], "h": 3, "secs": 2.64, "tier": "tierL0", "unknowns": 49, "terms": 12, "peak": 0.506}
+{"pair": [1, 0], "U": ["p2", "p3", "p7"], "h": 3, "secs": 0.8, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 0.521}
+{"pair": [1, 0], "U": ["p2", "p4", "p9"], "h": 3, "secs": 1.0, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 0.567}
+{"pair": [1, 0], "U": ["p2", "p6", "p8"], "h": 3, "secs": 4.75, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.315}
+{"pair": [1, 0], "U": ["p10", "p2", "p9"], "h": 3, "secs": 0.56, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.322}
+{"pair": [1, 0], "U": ["p3", "p5", "p7"], "h": 3, "secs": 0.72, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.332}
+{"pair": [1, 0], "U": ["p3", "p7", "p8"], "h": 3, "secs": 0.66, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.341}
+{"pair": [1, 0], "U": ["p4", "p5", "p8"], "h": 3, "secs": 0.37, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.346}
+{"pair": [1, 0], "U": ["p4", "p7", "p9"], "h": 3, "secs": 0.45, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.352}
+{"pair": [1, 0], "U": ["p10", "p5", "p6"], "h": 3, "secs": 0.39, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.358}
+{"pair": [1, 0], "U": ["p6", "p7", "p9"], "h": 3, "secs": 0.57, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.366}
+{"pair": [1, 0], "U": ["p10", "p8", "p9"], "h": 3, "secs": 0.62, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.374}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5"], "h": 4, "secs": 8.62, "tier": "tierL0", "unknowns": 142, "terms": 25, "peak": 0.436}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p7"], "h": 4, "secs": 6.43, "tier": "tierL0", "unknowns": 114, "terms": 20, "peak": 0.558}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5"], "h": 4, "secs": 5.77, "tier": "tierL0", "unknowns": 122, "terms": 18, "peak": 0.622}
+{"pair": [1, 0], "U": ["p1", "p2", "p8", "p9"], "h": 4, "secs": 11.42, "tier": "tierL0", "unknowns": 106, "terms": 17, "peak": 1.353}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4"], "h": 4, "secs": 5.54, "tier": "tierL0", "unknowns": 108, "terms": 18, "peak": 1.397}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p9"], "h": 4, "secs": 5.24, "tier": "tierL0", "unknowns": 91, "terms": 12, "peak": 1.452}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6"], "h": 4, "secs": 8.24, "tier": "tierL1", "unknowns": 364, "terms": 18, "peak": 1.564}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6"], "h": 4, "secs": 2.22, "tier": "tierL0", "unknowns": 66, "terms": 16, "peak": 1.596}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p8"], "h": 4, "secs": 10.29, "tier": "tierL1", "unknowns": 225, "terms": 25, "peak": 1.688}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p9"], "h": 4, "secs": 3.92, "tier": "tierL0", "unknowns": 98, "terms": 18, "peak": 1.696}
+{"pair": [1, 0], "U": ["p1", "p10", "p7", "p8"], "h": 4, "secs": 3.06, "tier": "tierL0", "unknowns": 108, "terms": 19, "peak": 1.711}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4"], "h": 4, "secs": 0.64, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.717}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p9"], "h": 4, "secs": 1.28, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.729}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6"], "h": 4, "secs": 0.77, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.735}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6"], "h": 4, "secs": 1.68, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.753}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p8"], "h": 4, "secs": 0.71, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.761}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p9"], "h": 4, "secs": 0.47, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.766}
+{"pair": [1, 0], "U": ["p10", "p2", "p7", "p8"], "h": 4, "secs": 0.89, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.776}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p7"], "h": 4, "secs": 0.32, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.78}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p8"], "h": 4, "secs": 0.55, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.787}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p7"], "h": 4, "secs": 1.06, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.801}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p8"], "h": 4, "secs": 0.79, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 1.81}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p9"], "h": 4, "secs": 0.55, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.819}
+{"pair": [1, 0], "U": ["p4", "p6", "p7", "p8"], "h": 4, "secs": 0.67, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.829}
+{"pair": [1, 0], "U": ["p10", "p4", "p7", "p9"], "h": 4, "secs": 0.5, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.838}
+{"pair": [1, 0], "U": ["p5", "p7", "p8", "p9"], "h": 4, "secs": 0.68, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.851}
+{"pair": [1, 0], "U": ["p10", "p7", "p8", "p9"], "h": 4, "secs": 0.72, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.864}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4"], "h": 4, "secs": 9.1, "tier": "tierL0", "unknowns": 143, "terms": 21, "peak": 0.424}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6"], "h": 4, "secs": 50.67, "tier": "tierL1", "unknowns": 3972, "terms": 25, "peak": 1.617}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p9"], "h": 4, "secs": 3.15, "tier": "tierL0", "unknowns": 88, "terms": 17, "peak": 1.617}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p7"], "h": 4, "secs": 7.35, "tier": "tierL0", "unknowns": 150, "terms": 20, "peak": 1.619}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p9"], "h": 4, "secs": 3.28, "tier": "tierL0", "unknowns": 73, "terms": 14, "peak": 1.632}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p8"], "h": 4, "secs": 3.14, "tier": "tierL0", "unknowns": 72, "terms": 14, "peak": 1.647}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p9"], "h": 4, "secs": 2.79, "tier": "tierL0", "unknowns": 114, "terms": 16, "peak": 1.665}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p9"], "h": 4, "secs": 4.11, "tier": "tierL0", "unknowns": 80, "terms": 14, "peak": 1.702}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p7"], "h": 4, "secs": 4.49, "tier": "tierL0", "unknowns": 104, "terms": 22, "peak": 1.747}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p8"], "h": 4, "secs": 4.27, "tier": "tierL0", "unknowns": 209, "terms": 24, "peak": 1.803}
+{"pair": [1, 0], "U": ["p1", "p7", "p8", "p9"], "h": 4, "secs": 2.92, "tier": "tierL0", "unknowns": 54, "terms": 12, "peak": 1.847}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p9"], "h": 4, "secs": 0.74, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 1.86}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p8"], "h": 4, "secs": 3.84, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.875}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p9"], "h": 4, "secs": 0.5, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.886}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p9"], "h": 4, "secs": 4.35, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.003}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p7"], "h": 4, "secs": 0.73, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.017}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p8"], "h": 4, "secs": 0.74, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.03}
+{"pair": [1, 0], "U": ["p2", "p7", "p8", "p9"], "h": 4, "secs": 0.53, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.04}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5"], "h": 4, "secs": 0.52, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.051}
+{"pair": [1, 0], "U": ["p3", "p4", "p8", "p9"], "h": 4, "secs": 0.71, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.063}
+{"pair": [1, 0], "U": ["p3", "p5", "p7", "p9"], "h": 4, "secs": 0.61, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.076}
+{"pair": [1, 0], "U": ["p3", "p6", "p8", "p9"], "h": 4, "secs": 0.67, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.088}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p8"], "h": 4, "secs": 0.44, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.097}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p9"], "h": 4, "secs": 0.52, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.107}
+{"pair": [1, 0], "U": ["p10", "p4", "p7", "p8"], "h": 4, "secs": 0.48, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.116}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p9"], "h": 4, "secs": 0.36, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.124}
+{"pair": [1, 0], "U": ["p10", "p6", "p8", "p9"], "h": 4, "secs": 0.58, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.136}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6"], "h": 4, "secs": 5.35, "tier": "tierL0", "unknowns": 157, "terms": 25, "peak": 1.924}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p8"], "h": 4, "secs": 7.9, "tier": "tierL0", "unknowns": 104, "terms": 22, "peak": 1.981}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p7"], "h": 4, "secs": 6.87, "tier": "tierL0", "unknowns": 168, "terms": 18, "peak": 2.085}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p8"], "h": 4, "secs": 4.94, "tier": "tierL0", "unknowns": 112, "terms": 22, "peak": 2.152}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6"], "h": 4, "secs": 4.51, "tier": "tierL0", "unknowns": 118, "terms": 19, "peak": 2.209}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6"], "h": 4, "secs": 3.46, "tier": "tierL0", "unknowns": 113, "terms": 17, "peak": 2.252}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p7"], "h": 4, "secs": 3.73, "tier": "tierL0", "unknowns": 140, "terms": 31, "peak": 2.32}
+{"pair": [1, 0], "U": ["p1", "p4", "p7", "p8"], "h": 4, "secs": 2.05, "tier": "tierL0", "unknowns": 79, "terms": 14, "peak": 2.349}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p9"], "h": 4, "secs": 14.52, "tier": "tierL1", "unknowns": 407, "terms": 21, "peak": 2.463}
+{"pair": [1, 0], "U": ["p1", "p6", "p7", "p8"], "h": 4, "secs": 3.96, "tier": "tierL0", "unknowns": 68, "terms": 11, "peak": 2.465}
+{"pair": [1, 0], "U": ["p1", "p10", "p7", "p9"], "h": 4, "secs": 3.29, "tier": "tierL0", "unknowns": 64, "terms": 10, "peak": 2.478}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6"], "h": 4, "secs": 0.95, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.479}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6"], "h": 4, "secs": 0.69, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.479}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p7"], "h": 4, "secs": 0.68, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.479}
+{"pair": [1, 0], "U": ["p2", "p4", "p7", "p8"], "h": 4, "secs": 0.62, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.48}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p9"], "h": 4, "secs": 1.02, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.48}
+{"pair": [1, 0], "U": ["p2", "p6", "p7", "p8"], "h": 4, "secs": 1.19, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.481}
+{"pair": [1, 0], "U": ["p10", "p2", "p7", "p9"], "h": 4, "secs": 0.59, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.481}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p8"], "h": 4, "secs": 0.92, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.482}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p9"], "h": 4, "secs": 0.81, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.483}
+{"pair": [1, 0], "U": ["p3", "p5", "p8", "p9"], "h": 4, "secs": 0.79, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.484}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p9"], "h": 4, "secs": 0.79, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.484}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6"], "h": 4, "secs": 0.45, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.484}
+{"pair": [1, 0], "U": ["p4", "p6", "p7", "p9"], "h": 4, "secs": 0.6, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.484}
+{"pair": [1, 0], "U": ["p10", "p4", "p8", "p9"], "h": 4, "secs": 0.78, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.485}
+{"pair": [1, 0], "U": ["p10", "p5", "p7", "p8"], "h": 4, "secs": 0.86, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.485}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p7"], "h": 4, "secs": 6.25, "tier": "tierL0", "unknowns": 141, "terms": 19, "peak": 2.202}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p9"], "h": 4, "secs": 5.81, "tier": "tierL0", "unknowns": 146, "terms": 19, "peak": 2.287}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p8"], "h": 4, "secs": 24.76, "tier": "tierL1", "unknowns": 985, "terms": 28, "peak": 2.321}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p9"], "h": 4, "secs": 5.58, "tier": "tierL0", "unknowns": 158, "terms": 19, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p7"], "h": 4, "secs": 34.14, "tier": "tierL1", "unknowns": 2993, "terms": 59, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p3", "p7", "p8"], "h": 4, "secs": 49.82, "tier": "tierL1", "unknowns": 2047, "terms": 28, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p8"], "h": 4, "secs": 8.03, "tier": "tierL0", "unknowns": 174, "terms": 30, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p4", "p7", "p9"], "h": 4, "secs": 5.01, "tier": "tierL0", "unknowns": 51, "terms": 10, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6"], "h": 4, "secs": 6.19, "tier": "tierL0", "unknowns": 82, "terms": 20, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p6", "p7", "p9"], "h": 4, "secs": 6.4, "tier": "tierL0", "unknowns": 54, "terms": 9, "peak": 2.324}
+{"pair": [1, 0], "U": ["p1", "p10", "p8", "p9"], "h": 4, "secs": 5.69, "tier": "tierL0", "unknowns": 61, "terms": 14, "peak": 2.352}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p7"], "h": 4, "secs": 2.59, "tier": "tierL0", "unknowns": 18, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p2", "p3", "p7", "p8"], "h": 4, "secs": 2.09, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p8"], "h": 4, "secs": 1.41, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p2", "p4", "p7", "p9"], "h": 4, "secs": 1.17, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6"], "h": 4, "secs": 1.17, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p2", "p6", "p7", "p9"], "h": 4, "secs": 3.54, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p10", "p2", "p8", "p9"], "h": 4, "secs": 1.15, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p9"], "h": 4, "secs": 1.21, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p7"], "h": 4, "secs": 0.89, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p8"], "h": 4, "secs": 1.92, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p3", "p7", "p8", "p9"], "h": 4, "secs": 1.16, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p4", "p5", "p7", "p8"], "h": 4, "secs": 8.25, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p7"], "h": 4, "secs": 0.9, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.352}
+{"pair": [1, 0], "U": ["p5", "p6", "p7", "p8"], "h": 4, "secs": 1.52, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.353}
+{"pair": [1, 0], "U": ["p10", "p5", "p7", "p9"], "h": 4, "secs": 1.2, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.353}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p8"], "h": 4, "secs": 6.93, "tier": "tierL0", "unknowns": 154, "terms": 24, "peak": 0.454}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4"], "h": 4, "secs": 6.31, "tier": "tierL0", "unknowns": 122, "terms": 24, "peak": 0.592}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p9"], "h": 4, "secs": 20.62, "tier": "tierL0", "unknowns": 160, "terms": 16, "peak": 1.483}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5"], "h": 4, "secs": 31.06, "tier": "tierL1", "unknowns": 999, "terms": 53, "peak": 1.627}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p8"], "h": 4, "secs": 41.74, "tier": "tierL1", "unknowns": 2530, "terms": 52, "peak": 1.84}
+{"pair": [1, 0], "U": ["p1", "p3", "p7", "p9"], "h": 4, "secs": 7.11, "tier": "tierL0", "unknowns": 105, "terms": 13, "peak": 1.84}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p9"], "h": 4, "secs": 7.58, "tier": "tierL0", "unknowns": 108, "terms": 18, "peak": 1.841}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p7"], "h": 4, "secs": 5.61, "tier": "tierL0", "unknowns": 70, "terms": 15, "peak": 1.847}
+{"pair": [1, 0], "U": ["p1", "p5", "p7", "p8"], "h": 4, "secs": 18.98, "tier": "tierL1", "unknowns": 916, "terms": 38, "peak": 1.877}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p7"], "h": 4, "secs": 6.5, "tier": "tierL0", "unknowns": 73, "terms": 12, "peak": 1.9}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5"], "h": 4, "secs": 0.97, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 1.91}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p8"], "h": 4, "secs": 4.29, "tier": "tierL0", "unknowns": 11, "terms": 1, "peak": 1.926}
+{"pair": [1, 0], "U": ["p2", "p3", "p7", "p9"], "h": 4, "secs": 0.59, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 1.934}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p9"], "h": 4, "secs": 0.65, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.944}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p7"], "h": 4, "secs": 0.52, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.953}
+{"pair": [1, 0], "U": ["p2", "p5", "p7", "p8"], "h": 4, "secs": 1.27, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 1.973}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p7"], "h": 4, "secs": 1.01, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 1.987}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6"], "h": 4, "secs": 0.6, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.998}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6"], "h": 4, "secs": 0.66, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.009}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p8"], "h": 4, "secs": 0.83, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.021}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p9"], "h": 4, "secs": 0.63, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.03}
+{"pair": [1, 0], "U": ["p10", "p3", "p7", "p8"], "h": 4, "secs": 0.75, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.045}
+{"pair": [1, 0], "U": ["p4", "p5", "p7", "p9"], "h": 4, "secs": 0.44, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.054}
+{"pair": [1, 0], "U": ["p4", "p6", "p8", "p9"], "h": 4, "secs": 0.63, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.065}
+{"pair": [1, 0], "U": ["p5", "p6", "p7", "p9"], "h": 4, "secs": 0.7, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.078}
+{"pair": [1, 0], "U": ["p10", "p5", "p8", "p9"], "h": 4, "secs": 0.82, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.09}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p9"], "h": 4, "secs": 8.32, "tier": "tierL0", "unknowns": 121, "terms": 21, "peak": 0.377}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6"], "h": 4, "secs": 23.39, "tier": "tierL1", "unknowns": 532, "terms": 37, "peak": 1.35}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6"], "h": 4, "secs": 6.88, "tier": "tierL0", "unknowns": 308, "terms": 25, "peak": 1.462}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6"], "h": 4, "secs": 4.05, "tier": "tierL0", "unknowns": 79, "terms": 16, "peak": 1.507}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p9"], "h": 4, "secs": 6.03, "tier": "tierL0", "unknowns": 288, "terms": 26, "peak": 1.596}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p7"], "h": 4, "secs": 6.62, "tier": "tierL0", "unknowns": 212, "terms": 24, "peak": 1.662}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5"], "h": 4, "secs": 6.36, "tier": "tierL0", "unknowns": 116, "terms": 20, "peak": 1.664}
+{"pair": [1, 0], "U": ["p1", "p4", "p8", "p9"], "h": 4, "secs": 3.45, "tier": "tierL0", "unknowns": 58, "terms": 14, "peak": 1.674}
+{"pair": [1, 0], "U": ["p1", "p5", "p7", "p9"], "h": 4, "secs": 4.38, "tier": "tierL0", "unknowns": 126, "terms": 22, "peak": 1.691}
+{"pair": [1, 0], "U": ["p1", "p6", "p8", "p9"], "h": 4, "secs": 4.97, "tier": "tierL0", "unknowns": 63, "terms": 13, "peak": 1.709}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6"], "h": 4, "secs": 1.01, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.721}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p9"], "h": 4, "secs": 0.9, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 1.73}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p7"], "h": 4, "secs": 0.86, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 1.74}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5"], "h": 4, "secs": 0.56, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 1.746}
+{"pair": [1, 0], "U": ["p2", "p4", "p8", "p9"], "h": 4, "secs": 0.72, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.755}
+{"pair": [1, 0], "U": ["p2", "p5", "p7", "p9"], "h": 4, "secs": 0.73, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.767}
+{"pair": [1, 0], "U": ["p2", "p6", "p8", "p9"], "h": 4, "secs": 1.87, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.802}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p7"], "h": 4, "secs": 0.49, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.811}
+{"pair": [1, 0], "U": ["p3", "p4", "p7", "p8"], "h": 4, "secs": 0.44, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.818}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p9"], "h": 4, "secs": 0.87, "tier": "tierL0", "unknowns": 11, "terms": 1, "peak": 1.83}
+{"pair": [1, 0], "U": ["p3", "p6", "p7", "p8"], "h": 4, "secs": 0.7, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.839}
+{"pair": [1, 0], "U": ["p10", "p3", "p7", "p9"], "h": 4, "secs": 0.53, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.847}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p7"], "h": 4, "secs": 0.46, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.854}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p8"], "h": 4, "secs": 0.96, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.863}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p7"], "h": 4, "secs": 0.9, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.872}
+{"pair": [1, 0], "U": ["p6", "p7", "p8", "p9"], "h": 4, "secs": 1.05, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.882}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3"], "h": 4, "secs": 4.61, "tier": "tierL0", "unknowns": 123, "terms": 20, "peak": 2.141}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p7"], "h": 4, "secs": 19.46, "tier": "tierL1", "unknowns": 578, "terms": 29, "peak": 2.285}
+{"pair": [1, 0], "U": ["p1", "p2", "p7", "p8"], "h": 4, "secs": 26.01, "tier": "tierL1", "unknowns": 506, "terms": 43, "peak": 2.302}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p7"], "h": 4, "secs": 3.74, "tier": "tierL0", "unknowns": 130, "terms": 25, "peak": 2.312}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5"], "h": 4, "secs": 7.32, "tier": "tierL0", "unknowns": 331, "terms": 31, "peak": 2.364}
+{"pair": [1, 0], "U": ["p1", "p3", "p8", "p9"], "h": 4, "secs": 7.32, "tier": "tierL0", "unknowns": 122, "terms": 19, "peak": 2.431}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p7"], "h": 4, "secs": 4.51, "tier": "tierL0", "unknowns": 53, "terms": 13, "peak": 2.461}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p8"], "h": 4, "secs": 4.06, "tier": "tierL0", "unknowns": 79, "terms": 17, "peak": 2.5}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p7"], "h": 4, "secs": 5.42, "tier": "tierL0", "unknowns": 198, "terms": 33, "peak": 2.508}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p8"], "h": 4, "secs": 2.84, "tier": "tierL0", "unknowns": 53, "terms": 13, "peak": 2.522}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p7"], "h": 4, "secs": 0.65, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.523}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5"], "h": 4, "secs": 0.71, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.525}
+{"pair": [1, 0], "U": ["p2", "p3", "p8", "p9"], "h": 4, "secs": 0.63, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.526}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p7"], "h": 4, "secs": 4.67, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p8"], "h": 4, "secs": 0.52, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p7"], "h": 4, "secs": 0.76, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p8"], "h": 4, "secs": 0.88, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p8"], "h": 4, "secs": 0.62, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p3", "p4", "p7", "p9"], "h": 4, "secs": 0.41, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6"], "h": 4, "secs": 0.44, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p3", "p6", "p7", "p9"], "h": 4, "secs": 0.49, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p3", "p8", "p9"], "h": 4, "secs": 0.7, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p4", "p5", "p8", "p9"], "h": 4, "secs": 0.65, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p9"], "h": 4, "secs": 0.68, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p5", "p6", "p8", "p9"], "h": 4, "secs": 0.76, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p10", "p6", "p7", "p8"], "h": 4, "secs": 1.08, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.527}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5"], "h": 4, "secs": 12.87, "tier": "tierL0", "unknowns": 102, "terms": 23, "peak": 1.925}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p8"], "h": 4, "secs": 4.2, "tier": "tierL0", "unknowns": 75, "terms": 18, "peak": 1.98}
+{"pair": [1, 0], "U": ["p1", "p2", "p7", "p9"], "h": 4, "secs": 3.34, "tier": "tierL0", "unknowns": 72, "terms": 14, "peak": 2.031}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p8"], "h": 4, "secs": 4.23, "tier": "tierL0", "unknowns": 184, "terms": 20, "peak": 2.087}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p7"], "h": 4, "secs": 3.37, "tier": "tierL0", "unknowns": 63, "terms": 14, "peak": 2.125}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p8"], "h": 4, "secs": 5.03, "tier": "tierL0", "unknowns": 234, "terms": 28, "peak": 2.187}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p8"], "h": 4, "secs": 3.21, "tier": "tierL0", "unknowns": 53, "terms": 14, "peak": 2.223}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p9"], "h": 4, "secs": 3.04, "tier": "tierL0", "unknowns": 50, "terms": 13, "peak": 2.293}
+{"pair": [1, 0], "U": ["p1", "p5", "p8", "p9"], "h": 4, "secs": 4.27, "tier": "tierL0", "unknowns": 140, "terms": 22, "peak": 2.335}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p9"], "h": 4, "secs": 3.59, "tier": "tierL0", "unknowns": 88, "terms": 14, "peak": 2.338}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p8"], "h": 4, "secs": 4.17, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.343}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p7"], "h": 4, "secs": 0.79, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.347}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p8"], "h": 4, "secs": 0.82, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.354}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p8"], "h": 4, "secs": 1.64, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.365}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p9"], "h": 4, "secs": 0.81, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.37}
+{"pair": [1, 0], "U": ["p2", "p5", "p8", "p9"], "h": 4, "secs": 0.73, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.376}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p9"], "h": 4, "secs": 2.04, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.396}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p9"], "h": 4, "secs": 0.63, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.402}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p7"], "h": 4, "secs": 0.55, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.402}
+{"pair": [1, 0], "U": ["p3", "p5", "p7", "p8"], "h": 4, "secs": 1.21, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.404}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p7"], "h": 4, "secs": 0.53, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.404}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p7"], "h": 4, "secs": 0.42, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.404}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p8"], "h": 4, "secs": 0.47, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.405}
+{"pair": [1, 0], "U": ["p4", "p7", "p8", "p9"], "h": 4, "secs": 0.57, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.405}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p8"], "h": 4, "secs": 0.48, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.405}
+{"pair": [1, 0], "U": ["p10", "p6", "p7", "p9"], "h": 4, "secs": 0.59, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.405}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6"], "h": 5, "secs": 7.05, "tier": "tierL0", "unknowns": 143, "terms": 22, "peak": 0.48}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p9"], "h": 5, "secs": 6.11, "tier": "tierL0", "unknowns": 114, "terms": 13, "peak": 0.614}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p7"], "h": 5, "secs": 11.49, "tier": "tierL0", "unknowns": 164, "terms": 17, "peak": 1.353}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5"], "h": 5, "secs": 9.0, "tier": "tierL0", "unknowns": 140, "terms": 18, "peak": 1.415}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p8", "p9"], "h": 5, "secs": 11.56, "tier": "tierL0", "unknowns": 114, "terms": 15, "peak": 1.505}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p7", "p9"], "h": 5, "secs": 11.04, "tier": "tierL0", "unknowns": 160, "terms": 16, "peak": 1.595}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p8", "p9"], "h": 5, "secs": 21.63, "tier": "tierL0", "unknowns": 91, "terms": 14, "peak": 1.745}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p7"], "h": 5, "secs": 12.84, "tier": "tierL0", "unknowns": 320, "terms": 47, "peak": 1.762}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p7", "p8"], "h": 5, "secs": 6.62, "tier": "tierL0", "unknowns": 173, "terms": 21, "peak": 1.776}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p9"], "h": 5, "secs": 8.08, "tier": "tierL0", "unknowns": 92, "terms": 14, "peak": 1.795}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p7", "p8"], "h": 5, "secs": 5.11, "tier": "tierL0", "unknowns": 64, "terms": 11, "peak": 1.819}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p7", "p9"], "h": 5, "secs": 5.7, "tier": "tierL0", "unknowns": 122, "terms": 11, "peak": 1.851}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p7"], "h": 5, "secs": 8.63, "tier": "tierL0", "unknowns": 202, "terms": 26, "peak": 1.906}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p8"], "h": 5, "secs": 10.08, "tier": "tierL0", "unknowns": 71, "terms": 13, "peak": 1.96}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p7"], "h": 5, "secs": 6.97, "tier": "tierL0", "unknowns": 86, "terms": 18, "peak": 2.013}
+{"pair": [1, 0], "U": ["p1", "p6", "p7", "p8", "p9"], "h": 5, "secs": 5.89, "tier": "tierL0", "unknowns": 41, "terms": 8, "peak": 2.062}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p9"], "h": 5, "secs": 1.38, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.079}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p7"], "h": 5, "secs": 0.84, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.089}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p7", "p8"], "h": 5, "secs": 2.91, "tier": "tierL0", "unknowns": 22, "terms": 1, "peak": 2.116}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p7"], "h": 5, "secs": 1.03, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.129}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p7"], "h": 5, "secs": 1.11, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.149}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p8"], "h": 5, "secs": 1.23, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.157}
+{"pair": [1, 0], "U": ["p2", "p4", "p7", "p8", "p9"], "h": 5, "secs": 1.01, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.158}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p8"], "h": 5, "secs": 0.83, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.159}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p7", "p9"], "h": 5, "secs": 2.39, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.167}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p7", "p9"], "h": 5, "secs": 0.63, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.17}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p8", "p9"], "h": 5, "secs": 1.1, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.177}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p7", "p9"], "h": 5, "secs": 0.68, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.181}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p8", "p9"], "h": 5, "secs": 1.45, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.187}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p7"], "h": 5, "secs": 0.73, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.191}
+{"pair": [1, 0], "U": ["p4", "p6", "p7", "p8", "p9"], "h": 5, "secs": 1.08, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.196}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p8", "p9"], "h": 5, "secs": 0.8, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.201}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5"], "h": 5, "secs": 8.42, "tier": "tierL0", "unknowns": 170, "terms": 25, "peak": 0.525}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p8"], "h": 5, "secs": 10.92, "tier": "tierL0", "unknowns": 170, "terms": 22, "peak": 1.299}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p7", "p9"], "h": 5, "secs": 4.15, "tier": "tierL0", "unknowns": 74, "terms": 12, "peak": 1.343}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p9"], "h": 5, "secs": 6.71, "tier": "tierL0", "unknowns": 93, "terms": 16, "peak": 1.4}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p7"], "h": 5, "secs": 12.26, "tier": "tierL0", "unknowns": 159, "terms": 19, "peak": 1.477}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p7", "p8"], "h": 5, "secs": 15.98, "tier": "tierL0", "unknowns": 172, "terms": 32, "peak": 1.602}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p7"], "h": 5, "secs": 19.71, "tier": "tierL0", "unknowns": 210, "terms": 16, "peak": 1.702}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6"], "h": 5, "secs": 8.14, "tier": "tierL0", "unknowns": 85, "terms": 13, "peak": 1.706}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6"], "h": 5, "secs": 6.63, "tier": "tierL0", "unknowns": 97, "terms": 15, "peak": 1.728}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p8"], "h": 5, "secs": 8.97, "tier": "tierL0", "unknowns": 120, "terms": 18, "peak": 1.745}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p9"], "h": 5, "secs": 6.42, "tier": "tierL0", "unknowns": 181, "terms": 20, "peak": 1.766}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p7", "p8"], "h": 5, "secs": 11.21, "tier": "tierL0", "unknowns": 307, "terms": 28, "peak": 1.82}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p7", "p9"], "h": 5, "secs": 6.16, "tier": "tierL0", "unknowns": 115, "terms": 14, "peak": 1.86}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p8", "p9"], "h": 5, "secs": 14.73, "tier": "tierL0", "unknowns": 78, "terms": 12, "peak": 1.932}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p7", "p9"], "h": 5, "secs": 5.94, "tier": "tierL0", "unknowns": 52, "terms": 12, "peak": 1.982}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p8", "p9"], "h": 5, "secs": 7.0, "tier": "tierL0", "unknowns": 113, "terms": 17, "peak": 2.039}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p8"], "h": 5, "secs": 2.28, "tier": "tierL0", "unknowns": 13, "terms": 1, "peak": 2.042}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p7", "p9"], "h": 5, "secs": 0.66, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.045}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6"], "h": 5, "secs": 0.7, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.049}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p7", "p9"], "h": 5, "secs": 1.51, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.052}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p8", "p9"], "h": 5, "secs": 1.11, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.058}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p8", "p9"], "h": 5, "secs": 1.19, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.063}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p9"], "h": 5, "secs": 5.25, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.092}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p8", "p9"], "h": 5, "secs": 2.36, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.1}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p7", "p8"], "h": 5, "secs": 1.57, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 2.109}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p7", "p8"], "h": 5, "secs": 1.35, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.118}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p7"], "h": 5, "secs": 0.7, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.123}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p7", "p8"], "h": 5, "secs": 0.94, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.13}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p7", "p9"], "h": 5, "secs": 1.56, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.14}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p7", "p9"], "h": 5, "secs": 0.9, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.147}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p8", "p9"], "h": 5, "secs": 1.81, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.155}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p7", "p9"], "h": 5, "secs": 0.88, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.161}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p7"], "h": 5, "secs": 8.98, "tier": "tierL0", "unknowns": 90, "terms": 18, "peak": 2.216}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5"], "h": 5, "secs": 9.28, "tier": "tierL0", "unknowns": 126, "terms": 22, "peak": 2.239}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p8", "p9"], "h": 5, "secs": 15.11, "tier": "tierL0", "unknowns": 112, "terms": 16, "peak": 2.282}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p7"], "h": 5, "secs": 14.29, "tier": "tierL0", "unknowns": 138, "terms": 16, "peak": 2.39}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p8"], "h": 5, "secs": 11.97, "tier": "tierL0", "unknowns": 131, "terms": 22, "peak": 2.474}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p7"], "h": 5, "secs": 12.11, "tier": "tierL0", "unknowns": 169, "terms": 26, "peak": 2.581}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p8"], "h": 5, "secs": 15.83, "tier": "tierL0", "unknowns": 235, "terms": 24, "peak": 2.582}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p8"], "h": 5, "secs": 34.76, "tier": "tierL1", "unknowns": 1470, "terms": 46, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p7", "p9"], "h": 5, "secs": 2.71, "tier": "tierL0", "unknowns": 68, "terms": 12, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6"], "h": 5, "secs": 3.89, "tier": "tierL0", "unknowns": 113, "terms": 19, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p7", "p9"], "h": 5, "secs": 2.76, "tier": "tierL0", "unknowns": 42, "terms": 8, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p8", "p9"], "h": 5, "secs": 4.74, "tier": "tierL0", "unknowns": 151, "terms": 18, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p8", "p9"], "h": 5, "secs": 5.88, "tier": "tierL0", "unknowns": 167, "terms": 21, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p9"], "h": 5, "secs": 5.34, "tier": "tierL0", "unknowns": 103, "terms": 12, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p8", "p9"], "h": 5, "secs": 9.63, "tier": "tierL0", "unknowns": 72, "terms": 18, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p7", "p8"], "h": 5, "secs": 4.2, "tier": "tierL0", "unknowns": 70, "terms": 9, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5"], "h": 5, "secs": 0.77, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p8", "p9"], "h": 5, "secs": 1.08, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p7", "p9"], "h": 5, "secs": 0.76, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p8", "p9"], "h": 5, "secs": 1.59, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p8"], "h": 5, "secs": 0.83, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p9"], "h": 5, "secs": 0.63, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p7", "p8"], "h": 5, "secs": 0.86, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p9"], "h": 5, "secs": 0.83, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p8", "p9"], "h": 5, "secs": 2.25, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p7"], "h": 5, "secs": 0.84, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p8"], "h": 5, "secs": 1.17, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p7"], "h": 5, "secs": 0.57, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p3", "p6", "p7", "p8", "p9"], "h": 5, "secs": 0.55, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p8", "p9"], "h": 5, "secs": 0.85, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p7", "p8"], "h": 5, "secs": 1.22, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p10", "p5", "p7", "p8", "p9"], "h": 5, "secs": 1.13, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.583}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p8"], "h": 5, "secs": 20.89, "tier": "tierL0", "unknowns": 141, "terms": 20, "peak": 2.228}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p7"], "h": 5, "secs": 10.16, "tier": "tierL0", "unknowns": 119, "terms": 17, "peak": 2.293}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p8"], "h": 5, "secs": 10.74, "tier": "tierL0", "unknowns": 135, "terms": 20, "peak": 2.364}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p8"], "h": 5, "secs": 20.68, "tier": "tierL0", "unknowns": 187, "terms": 24, "peak": 2.551}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p9"], "h": 5, "secs": 9.76, "tier": "tierL0", "unknowns": 163, "terms": 16, "peak": 2.553}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p8", "p9"], "h": 5, "secs": 5.22, "tier": "tierL0", "unknowns": 53, "terms": 10, "peak": 2.554}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p9"], "h": 5, "secs": 20.25, "tier": "tierL0", "unknowns": 140, "terms": 13, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p9"], "h": 5, "secs": 11.33, "tier": "tierL0", "unknowns": 286, "terms": 31, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p7"], "h": 5, "secs": 5.44, "tier": "tierL0", "unknowns": 185, "terms": 25, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p7", "p8"], "h": 5, "secs": 39.85, "tier": "tierL1", "unknowns": 4682, "terms": 43, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p7"], "h": 5, "secs": 4.23, "tier": "tierL0", "unknowns": 82, "terms": 12, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p7"], "h": 5, "secs": 4.46, "tier": "tierL0", "unknowns": 87, "terms": 14, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p8"], "h": 5, "secs": 6.45, "tier": "tierL0", "unknowns": 245, "terms": 24, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p4", "p7", "p8", "p9"], "h": 5, "secs": 3.64, "tier": "tierL0", "unknowns": 51, "terms": 9, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p8"], "h": 5, "secs": 4.89, "tier": "tierL0", "unknowns": 85, "terms": 26, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p7", "p9"], "h": 5, "secs": 5.65, "tier": "tierL0", "unknowns": 56, "terms": 7, "peak": 2.561}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p7"], "h": 5, "secs": 0.88, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p8"], "h": 5, "secs": 1.79, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p7"], "h": 5, "secs": 1.1, "tier": "tierL0", "unknowns": 11, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p8"], "h": 5, "secs": 0.98, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p9"], "h": 5, "secs": 1.81, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p7", "p8"], "h": 5, "secs": 1.6, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p7", "p9"], "h": 5, "secs": 0.82, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p2", "p5", "p7", "p8", "p9"], "h": 5, "secs": 1.11, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p2", "p7", "p8", "p9"], "h": 5, "secs": 0.89, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p8", "p9"], "h": 5, "secs": 1.23, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p9"], "h": 5, "secs": 0.95, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p8", "p9"], "h": 5, "secs": 1.48, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p7", "p8"], "h": 5, "secs": 0.94, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p8"], "h": 5, "secs": 0.69, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p7", "p9"], "h": 5, "secs": 0.76, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p10", "p6", "p7", "p8", "p9"], "h": 5, "secs": 1.05, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.561}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p9"], "h": 5, "secs": 6.28, "tier": "tierL0", "unknowns": 117, "terms": 18, "peak": 0.447}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p8"], "h": 5, "secs": 8.01, "tier": "tierL0", "unknowns": 77, "terms": 19, "peak": 0.605}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p9"], "h": 5, "secs": 10.21, "tier": "tierL0", "unknowns": 108, "terms": 16, "peak": 1.327}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p9"], "h": 5, "secs": 15.25, "tier": "tierL0", "unknowns": 123, "terms": 13, "peak": 1.611}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p7"], "h": 5, "secs": 7.9, "tier": "tierL0", "unknowns": 219, "terms": 27, "peak": 1.717}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p8"], "h": 5, "secs": 8.7, "tier": "tierL0", "unknowns": 106, "terms": 14, "peak": 1.806}
+{"pair": [1, 0], "U": ["p1", "p2", "p7", "p8", "p9"], "h": 5, "secs": 5.82, "tier": "tierL0", "unknowns": 128, "terms": 20, "peak": 1.884}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5"], "h": 5, "secs": 8.44, "tier": "tierL0", "unknowns": 402, "terms": 45, "peak": 1.901}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p8", "p9"], "h": 5, "secs": 3.75, "tier": "tierL0", "unknowns": 109, "terms": 15, "peak": 1.916}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p7", "p9"], "h": 5, "secs": 4.79, "tier": "tierL0", "unknowns": 239, "terms": 27, "peak": 1.944}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p8", "p9"], "h": 5, "secs": 7.91, "tier": "tierL0", "unknowns": 69, "terms": 11, "peak": 1.982}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p8"], "h": 5, "secs": 3.01, "tier": "tierL0", "unknowns": 92, "terms": 15, "peak": 2.026}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p9"], "h": 5, "secs": 3.27, "tier": "tierL0", "unknowns": 95, "terms": 16, "peak": 2.07}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p7", "p8"], "h": 5, "secs": 3.04, "tier": "tierL0", "unknowns": 112, "terms": 19, "peak": 2.119}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p9"], "h": 5, "secs": 3.19, "tier": "tierL0", "unknowns": 79, "terms": 15, "peak": 2.187}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p8", "p9"], "h": 5, "secs": 4.17, "tier": "tierL0", "unknowns": 69, "terms": 11, "peak": 2.23}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p8"], "h": 5, "secs": 0.88, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.231}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p9"], "h": 5, "secs": 0.67, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.236}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p8", "p9"], "h": 5, "secs": 0.87, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.243}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p9"], "h": 5, "secs": 0.96, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.248}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6"], "h": 5, "secs": 0.71, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.255}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p7", "p9"], "h": 5, "secs": 2.17, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p8", "p9"], "h": 5, "secs": 0.6, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p7", "p8"], "h": 5, "secs": 1.17, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p7"], "h": 5, "secs": 0.31, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p8"], "h": 5, "secs": 0.73, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p3", "p4", "p7", "p8", "p9"], "h": 5, "secs": 0.4, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p8"], "h": 5, "secs": 4.29, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p7", "p9"], "h": 5, "secs": 0.38, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p9"], "h": 5, "secs": 0.39, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p8", "p9"], "h": 5, "secs": 0.67, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.27}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4"], "h": 5, "secs": 6.9, "tier": "tierL0", "unknowns": 168, "terms": 21, "peak": 0.498}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p9"], "h": 5, "secs": 8.89, "tier": "tierL0", "unknowns": 87, "terms": 11, "peak": 1.312}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6"], "h": 5, "secs": 26.08, "tier": "tierL1", "unknowns": 920, "terms": 28, "peak": 1.62}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6"], "h": 5, "secs": 12.14, "tier": "tierL0", "unknowns": 338, "terms": 23, "peak": 1.641}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p8"], "h": 5, "secs": 5.77, "tier": "tierL0", "unknowns": 153, "terms": 24, "peak": 1.674}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p9"], "h": 5, "secs": 2.7, "tier": "tierL0", "unknowns": 59, "terms": 13, "peak": 1.691}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p7", "p8"], "h": 5, "secs": 8.56, "tier": "tierL0", "unknowns": 201, "terms": 36, "peak": 1.798}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p7"], "h": 5, "secs": 5.97, "tier": "tierL0", "unknowns": 43, "terms": 12, "peak": 1.827}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p8"], "h": 5, "secs": 4.64, "tier": "tierL0", "unknowns": 249, "terms": 22, "peak": 1.9}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p7"], "h": 5, "secs": 8.72, "tier": "tierL0", "unknowns": 597, "terms": 43, "peak": 2.058}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p8"], "h": 5, "secs": 3.23, "tier": "tierL0", "unknowns": 77, "terms": 13, "peak": 2.058}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p9"], "h": 5, "secs": 4.45, "tier": "tierL0", "unknowns": 111, "terms": 14, "peak": 2.064}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p7", "p8"], "h": 5, "secs": 3.05, "tier": "tierL0", "unknowns": 61, "terms": 9, "peak": 2.077}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p7", "p9"], "h": 5, "secs": 2.68, "tier": "tierL0", "unknowns": 60, "terms": 8, "peak": 2.093}
+{"pair": [1, 0], "U": ["p1", "p5", "p7", "p8", "p9"], "h": 5, "secs": 7.67, "tier": "tierL0", "unknowns": 160, "terms": 19, "peak": 2.123}
+{"pair": [1, 0], "U": ["p1", "p10", "p7", "p8", "p9"], "h": 5, "secs": 3.09, "tier": "tierL0", "unknowns": 62, "terms": 10, "peak": 2.168}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p9"], "h": 5, "secs": 1.1, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.194}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p7"], "h": 5, "secs": 0.68, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.206}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p8"], "h": 5, "secs": 0.88, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 2.221}
+{"pair": [1, 0], "U": ["p2", "p3", "p7", "p8", "p9"], "h": 5, "secs": 0.5, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.23}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p7", "p8"], "h": 5, "secs": 0.86, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.246}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p7"], "h": 5, "secs": 0.99, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.268}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p7", "p8"], "h": 5, "secs": 1.02, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 2.288}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p7", "p9"], "h": 5, "secs": 0.48, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.299}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p8"], "h": 5, "secs": 0.7, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.314}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p9"], "h": 5, "secs": 0.59, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.326}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p7", "p8"], "h": 5, "secs": 0.44, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.337}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p9"], "h": 5, "secs": 0.41, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.346}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p8", "p9"], "h": 5, "secs": 0.84, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.361}
+{"pair": [1, 0], "U": ["p4", "p5", "p7", "p8", "p9"], "h": 5, "secs": 0.57, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.374}
+{"pair": [1, 0], "U": ["p10", "p4", "p7", "p8", "p9"], "h": 5, "secs": 0.69, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.39}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6"], "h": 5, "secs": 7.18, "tier": "tierL0", "unknowns": 263, "terms": 30, "peak": 2.27}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6"], "h": 5, "secs": 5.56, "tier": "tierL0", "unknowns": 206, "terms": 22, "peak": 2.27}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p7"], "h": 5, "secs": 4.74, "tier": "tierL0", "unknowns": 136, "terms": 27, "peak": 2.27}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p7", "p8"], "h": 5, "secs": 6.22, "tier": "tierL0", "unknowns": 138, "terms": 32, "peak": 2.27}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p9"], "h": 5, "secs": 31.83, "tier": "tierL1", "unknowns": 1118, "terms": 33, "peak": 2.546}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p7", "p8"], "h": 5, "secs": 7.48, "tier": "tierL0", "unknowns": 116, "terms": 16, "peak": 2.547}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p7", "p9"], "h": 5, "secs": 2.84, "tier": "tierL0", "unknowns": 77, "terms": 10, "peak": 2.547}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p8"], "h": 5, "secs": 2.82, "tier": "tierL0", "unknowns": 51, "terms": 10, "peak": 2.548}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p9"], "h": 5, "secs": 3.31, "tier": "tierL0", "unknowns": 82, "terms": 13, "peak": 2.549}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p8", "p9"], "h": 5, "secs": 8.51, "tier": "tierL0", "unknowns": 305, "terms": 25, "peak": 2.551}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p9"], "h": 5, "secs": 3.81, "tier": "tierL0", "unknowns": 86, "terms": 10, "peak": 2.556}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6"], "h": 5, "secs": 2.79, "tier": "tierL0", "unknowns": 83, "terms": 18, "peak": 2.558}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p7", "p9"], "h": 5, "secs": 2.98, "tier": "tierL0", "unknowns": 55, "terms": 8, "peak": 2.559}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p8", "p9"], "h": 5, "secs": 3.14, "tier": "tierL0", "unknowns": 70, "terms": 13, "peak": 2.56}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p7", "p8"], "h": 5, "secs": 5.54, "tier": "tierL0", "unknowns": 291, "terms": 31, "peak": 2.562}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6"], "h": 5, "secs": 0.59, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6"], "h": 5, "secs": 0.64, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p8"], "h": 5, "secs": 1.05, "tier": "tierL0", "unknowns": 15, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p9"], "h": 5, "secs": 0.52, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p7", "p8"], "h": 5, "secs": 1.3, "tier": "tierL0", "unknowns": 17, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p7", "p9"], "h": 5, "secs": 0.5, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p8", "p9"], "h": 5, "secs": 2.06, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p7", "p9"], "h": 5, "secs": 0.76, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p8", "p9"], "h": 5, "secs": 0.57, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p9"], "h": 5, "secs": 0.58, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p7", "p8"], "h": 5, "secs": 0.46, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p7", "p9"], "h": 5, "secs": 0.34, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p3", "p5", "p7", "p8", "p9"], "h": 5, "secs": 0.74, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p3", "p7", "p8", "p9"], "h": 5, "secs": 0.62, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p7", "p8"], "h": 5, "secs": 0.68, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p5", "p6", "p7", "p8", "p9"], "h": 5, "secs": 0.68, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.562}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p7"], "h": 5, "secs": 44.88, "tier": "tierL1", "unknowns": 1894, "terms": 70, "peak": 2.807}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p7", "p8"], "h": 5, "secs": 33.49, "tier": "tierL1", "unknowns": 1229, "terms": 40, "peak": 2.813}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p8"], "h": 5, "secs": 4.35, "tier": "tierL0", "unknowns": 82, "terms": 18, "peak": 2.813}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p7", "p9"], "h": 5, "secs": 2.66, "tier": "tierL0", "unknowns": 57, "terms": 12, "peak": 2.815}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6"], "h": 5, "secs": 3.59, "tier": "tierL0", "unknowns": 122, "terms": 27, "peak": 2.816}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p7", "p9"], "h": 5, "secs": 6.84, "tier": "tierL0", "unknowns": 77, "terms": 9, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p8", "p9"], "h": 5, "secs": 4.84, "tier": "tierL0", "unknowns": 116, "terms": 13, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p9"], "h": 5, "secs": 3.86, "tier": "tierL0", "unknowns": 72, "terms": 11, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p7"], "h": 5, "secs": 7.07, "tier": "tierL0", "unknowns": 195, "terms": 38, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p8"], "h": 5, "secs": 11.4, "tier": "tierL0", "unknowns": 547, "terms": 43, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p3", "p7", "p8", "p9"], "h": 5, "secs": 4.9, "tier": "tierL0", "unknowns": 97, "terms": 14, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p7", "p8"], "h": 5, "secs": 4.68, "tier": "tierL0", "unknowns": 213, "terms": 21, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p7"], "h": 5, "secs": 3.12, "tier": "tierL0", "unknowns": 71, "terms": 11, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p7", "p8"], "h": 5, "secs": 5.42, "tier": "tierL0", "unknowns": 138, "terms": 26, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p7", "p9"], "h": 5, "secs": 3.13, "tier": "tierL0", "unknowns": 100, "terms": 15, "peak": 2.817}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p7"], "h": 5, "secs": 0.64, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p7", "p8"], "h": 5, "secs": 0.61, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p9"], "h": 5, "secs": 0.81, "tier": "tierL0", "unknowns": 11, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p7", "p8"], "h": 5, "secs": 0.79, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p7", "p9"], "h": 5, "secs": 0.5, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p7"], "h": 5, "secs": 0.57, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p8"], "h": 5, "secs": 1.05, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p7"], "h": 5, "secs": 0.48, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p2", "p6", "p7", "p8", "p9"], "h": 5, "secs": 1.36, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6"], "h": 5, "secs": 0.39, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p7", "p9"], "h": 5, "secs": 0.3, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p8", "p9"], "h": 5, "secs": 1.01, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p7", "p8"], "h": 5, "secs": 1.62, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p7", "p8"], "h": 5, "secs": 0.6, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p7", "p9"], "h": 5, "secs": 0.48, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p7", "p8"], "h": 5, "secs": 0.69, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.817}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6"], "h": 6, "secs": 6.47, "tier": "tierL0", "unknowns": 172, "terms": 23, "peak": 0.519}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6"], "h": 6, "secs": 4.94, "tier": "tierL0", "unknowns": 173, "terms": 19, "peak": 0.625}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p8"], "h": 6, "secs": 6.53, "tier": "tierL0", "unknowns": 52, "terms": 11, "peak": 1.335}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p9"], "h": 6, "secs": 3.4, "tier": "tierL0", "unknowns": 69, "terms": 11, "peak": 1.379}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p7", "p8"], "h": 6, "secs": 11.09, "tier": "tierL0", "unknowns": 253, "terms": 38, "peak": 1.524}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p7", "p9"], "h": 6, "secs": 3.53, "tier": "tierL0", "unknowns": 67, "terms": 10, "peak": 1.563}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p8", "p9"], "h": 6, "secs": 10.86, "tier": "tierL0", "unknowns": 66, "terms": 12, "peak": 1.593}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p7", "p9"], "h": 6, "secs": 5.75, "tier": "tierL0", "unknowns": 53, "terms": 14, "peak": 1.617}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p8", "p9"], "h": 6, "secs": 2.29, "tier": "tierL0", "unknowns": 29, "terms": 8, "peak": 1.634}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p9"], "h": 6, "secs": 3.48, "tier": "tierL0", "unknowns": 65, "terms": 11, "peak": 1.674}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p7", "p8"], "h": 6, "secs": 2.07, "tier": "tierL0", "unknowns": 46, "terms": 9, "peak": 1.703}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p7", "p9"], "h": 6, "secs": 2.79, "tier": "tierL0", "unknowns": 77, "terms": 10, "peak": 1.74}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p7", "p8", "p9"], "h": 6, "secs": 10.43, "tier": "tierL0", "unknowns": 192, "terms": 16, "peak": 1.832}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p7", "p8", "p9"], "h": 6, "secs": 9.37, "tier": "tierL0", "unknowns": 109, "terms": 12, "peak": 1.881}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p7", "p8"], "h": 6, "secs": 7.58, "tier": "tierL0", "unknowns": 230, "terms": 18, "peak": 1.954}
+{"pair": [1, 0], "U": ["p1", "p5", "p6", "p7", "p8", "p9"], "h": 6, "secs": 5.59, "tier": "tierL0", "unknowns": 30, "terms": 10, "peak": 1.981}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p9"], "h": 6, "secs": 1.23, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 1.981}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p7", "p8"], "h": 6, "secs": 1.07, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.981}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p7", "p9"], "h": 6, "secs": 0.6, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.981}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p7", "p8", "p9"], "h": 6, "secs": 1.03, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.981}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p7", "p8", "p9"], "h": 6, "secs": 1.2, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 1.985}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p7", "p8"], "h": 6, "secs": 1.77, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 1.992}
+{"pair": [1, 0], "U": ["p2", "p5", "p6", "p7", "p8", "p9"], "h": 6, "secs": 0.65, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.997}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p7"], "h": 6, "secs": 0.44, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.0}
+{"pair": [1, 0], "U": ["p3", "p4", "p6", "p7", "p8", "p9"], "h": 6, "secs": 0.54, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.005}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p8", "p9"], "h": 6, "secs": 0.93, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.011}
+{"pair": [1, 0], "U": ["p10", "p4", "p6", "p7", "p8", "p9"], "h": 6, "secs": 1.02, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.019}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p7"], "h": 6, "secs": 6.71, "tier": "tierL0", "unknowns": 199, "terms": 34, "peak": 0.509}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p7", "p8"], "h": 6, "secs": 17.32, "tier": "tierL1", "unknowns": 356, "terms": 24, "peak": 1.375}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p9"], "h": 6, "secs": 5.92, "tier": "tierL0", "unknowns": 102, "terms": 20, "peak": 1.454}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p7", "p8"], "h": 6, "secs": 5.42, "tier": "tierL0", "unknowns": 109, "terms": 12, "peak": 1.519}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p7", "p9"], "h": 6, "secs": 3.39, "tier": "tierL0", "unknowns": 62, "terms": 9, "peak": 1.521}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p7"], "h": 6, "secs": 8.71, "tier": "tierL0", "unknowns": 134, "terms": 19, "peak": 1.535}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p8"], "h": 6, "secs": 10.2, "tier": "tierL0", "unknowns": 252, "terms": 21, "peak": 1.578}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p7"], "h": 6, "secs": 6.18, "tier": "tierL0", "unknowns": 105, "terms": 20, "peak": 1.639}
+{"pair": [1, 0], "U": ["p1", "p2", "p6", "p7", "p8", "p9"], "h": 6, "secs": 8.94, "tier": "tierL0", "unknowns": 50, "terms": 10, "peak": 1.711}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6"], "h": 6, "secs": 4.62, "tier": "tierL0", "unknowns": 72, "terms": 14, "peak": 1.75}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p7", "p9"], "h": 6, "secs": 6.98, "tier": "tierL0", "unknowns": 34, "terms": 7, "peak": 1.778}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p8", "p9"], "h": 6, "secs": 5.55, "tier": "tierL0", "unknowns": 114, "terms": 13, "peak": 1.812}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p7", "p8"], "h": 6, "secs": 14.78, "tier": "tierL0", "unknowns": 498, "terms": 35, "peak": 1.842}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p7", "p8"], "h": 6, "secs": 5.61, "tier": "tierL0", "unknowns": 73, "terms": 10, "peak": 1.865}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p7", "p9"], "h": 6, "secs": 4.38, "tier": "tierL0", "unknowns": 83, "terms": 11, "peak": 1.894}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p7", "p8"], "h": 6, "secs": 8.19, "tier": "tierL0", "unknowns": 126, "terms": 24, "peak": 1.96}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6"], "h": 6, "secs": 0.65, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.969}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p7", "p9"], "h": 6, "secs": 1.35, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.982}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p8", "p9"], "h": 6, "secs": 1.77, "tier": "tierL0", "unknowns": 10, "terms": 1, "peak": 2.002}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p7", "p8"], "h": 6, "secs": 2.45, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 2.022}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p7", "p8"], "h": 6, "secs": 1.71, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 2.04}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p7", "p9"], "h": 6, "secs": 4.51, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.05}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p7", "p8"], "h": 6, "secs": 1.11, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.063}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p8", "p9"], "h": 6, "secs": 1.06, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.078}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p7", "p8"], "h": 6, "secs": 1.21, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.091}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p7", "p8", "p9"], "h": 6, "secs": 2.0, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.116}
+{"pair": [1, 0], "U": ["p10", "p5", "p6", "p7", "p8", "p9"], "h": 6, "secs": 1.16, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.127}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p8"], "h": 6, "secs": 8.78, "tier": "tierL0", "unknowns": 137, "terms": 17, "peak": 2.049}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p7", "p9"], "h": 6, "secs": 3.82, "tier": "tierL0", "unknowns": 49, "terms": 11, "peak": 2.074}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6"], "h": 6, "secs": 12.21, "tier": "tierL0", "unknowns": 160, "terms": 25, "peak": 2.118}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p7", "p9"], "h": 6, "secs": 5.02, "tier": "tierL0", "unknowns": 30, "terms": 7, "peak": 2.16}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p8", "p9"], "h": 6, "secs": 7.16, "tier": "tierL0", "unknowns": 69, "terms": 12, "peak": 2.212}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p8", "p9"], "h": 6, "secs": 5.55, "tier": "tierL0", "unknowns": 52, "terms": 10, "peak": 2.256}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p9"], "h": 6, "secs": 13.81, "tier": "tierL0", "unknowns": 108, "terms": 11, "peak": 2.418}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p8", "p9"], "h": 6, "secs": 10.88, "tier": "tierL0", "unknowns": 105, "terms": 28, "peak": 2.499}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p7", "p8"], "h": 6, "secs": 8.63, "tier": "tierL0", "unknowns": 107, "terms": 13, "peak": 2.524}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p7", "p8"], "h": 6, "secs": 13.01, "tier": "tierL0", "unknowns": 228, "terms": 24, "peak": 2.525}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p7"], "h": 6, "secs": 3.61, "tier": "tierL0", "unknowns": 51, "terms": 10, "peak": 2.535}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p7", "p8"], "h": 6, "secs": 7.41, "tier": "tierL0", "unknowns": 132, "terms": 20, "peak": 2.555}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p7", "p9"], "h": 6, "secs": 3.17, "tier": "tierL0", "unknowns": 121, "terms": 12, "peak": 2.585}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p7", "p9"], "h": 6, "secs": 2.72, "tier": "tierL0", "unknowns": 38, "terms": 7, "peak": 2.586}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p8", "p9"], "h": 6, "secs": 4.13, "tier": "tierL0", "unknowns": 120, "terms": 17, "peak": 2.59}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p7", "p9"], "h": 6, "secs": 2.83, "tier": "tierL0", "unknowns": 38, "terms": 10, "peak": 2.59}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p7", "p8"], "h": 6, "secs": 1.03, "tier": "tierL0", "unknowns": 11, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p7"], "h": 6, "secs": 0.5, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p7", "p8"], "h": 6, "secs": 0.72, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p7", "p9"], "h": 6, "secs": 0.49, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p7", "p9"], "h": 6, "secs": 0.99, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p8", "p9"], "h": 6, "secs": 0.78, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p7", "p9"], "h": 6, "secs": 0.62, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p8"], "h": 6, "secs": 0.56, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p7", "p9"], "h": 6, "secs": 0.4, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p10", "p3", "p6", "p7", "p8", "p9"], "h": 6, "secs": 0.49, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.59}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p9"], "h": 6, "secs": 8.39, "tier": "tierL0", "unknowns": 89, "terms": 11, "peak": 2.186}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p7"], "h": 6, "secs": 7.85, "tier": "tierL0", "unknowns": 109, "terms": 16, "peak": 2.243}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p7", "p8"], "h": 6, "secs": 18.89, "tier": "tierL0", "unknowns": 379, "terms": 44, "peak": 2.271}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p7"], "h": 6, "secs": 7.5, "tier": "tierL0", "unknowns": 129, "terms": 14, "peak": 2.271}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p7"], "h": 6, "secs": 8.64, "tier": "tierL0", "unknowns": 106, "terms": 16, "peak": 2.308}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p8"], "h": 6, "secs": 14.2, "tier": "tierL0", "unknowns": 106, "terms": 14, "peak": 2.377}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p7", "p8", "p9"], "h": 6, "secs": 4.7, "tier": "tierL0", "unknowns": 99, "terms": 14, "peak": 2.436}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p8"], "h": 6, "secs": 5.45, "tier": "tierL0", "unknowns": 80, "terms": 15, "peak": 2.442}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p7", "p9"], "h": 6, "secs": 6.45, "tier": "tierL0", "unknowns": 50, "terms": 7, "peak": 2.464}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p7", "p9"], "h": 6, "secs": 2.72, "tier": "tierL0", "unknowns": 118, "terms": 15, "peak": 2.475}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p8", "p9"], "h": 6, "secs": 4.62, "tier": "tierL0", "unknowns": 48, "terms": 9, "peak": 2.517}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p7", "p9"], "h": 6, "secs": 1.77, "tier": "tierL0", "unknowns": 20, "terms": 8, "peak": 2.518}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p8", "p9"], "h": 6, "secs": 4.13, "tier": "tierL0", "unknowns": 175, "terms": 26, "peak": 2.527}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p7"], "h": 6, "secs": 3.06, "tier": "tierL0", "unknowns": 62, "terms": 13, "peak": 2.532}
+{"pair": [1, 0], "U": ["p1", "p4", "p6", "p7", "p8", "p9"], "h": 6, "secs": 3.64, "tier": "tierL0", "unknowns": 40, "terms": 6, "peak": 2.533}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p8", "p9"], "h": 6, "secs": 3.73, "tier": "tierL0", "unknowns": 56, "terms": 15, "peak": 2.533}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p7", "p9"], "h": 6, "secs": 0.4, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p8", "p9"], "h": 6, "secs": 1.53, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p7", "p9"], "h": 6, "secs": 0.27, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p8", "p9"], "h": 6, "secs": 0.86, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p7"], "h": 6, "secs": 0.46, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p2", "p4", "p6", "p7", "p8", "p9"], "h": 6, "secs": 1.69, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p8", "p9"], "h": 6, "secs": 0.83, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p9"], "h": 6, "secs": 0.4, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p8", "p9"], "h": 6, "secs": 0.72, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p4", "p5", "p6", "p7", "p8", "p9"], "h": 6, "secs": 0.54, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.533}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5"], "h": 6, "secs": 6.38, "tier": "tierL0", "unknowns": 158, "terms": 23, "peak": 0.501}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p8", "p9"], "h": 6, "secs": 7.39, "tier": "tierL0", "unknowns": 107, "terms": 13, "peak": 1.285}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p7", "p9"], "h": 6, "secs": 8.13, "tier": "tierL0", "unknowns": 242, "terms": 30, "peak": 1.367}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p8", "p9"], "h": 6, "secs": 3.39, "tier": "tierL0", "unknowns": 49, "terms": 12, "peak": 1.43}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p8"], "h": 6, "secs": 4.46, "tier": "tierL0", "unknowns": 135, "terms": 21, "peak": 1.518}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p9"], "h": 6, "secs": 3.37, "tier": "tierL0", "unknowns": 64, "terms": 13, "peak": 1.564}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p7", "p8"], "h": 6, "secs": 11.09, "tier": "tierL0", "unknowns": 180, "terms": 25, "peak": 1.669}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p9"], "h": 6, "secs": 5.76, "tier": "tierL0", "unknowns": 111, "terms": 19, "peak": 1.676}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p8", "p9"], "h": 6, "secs": 5.79, "tier": "tierL0", "unknowns": 84, "terms": 12, "peak": 1.701}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p7"], "h": 6, "secs": 5.28, "tier": "tierL0", "unknowns": 361, "terms": 34, "peak": 1.735}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p8"], "h": 6, "secs": 3.04, "tier": "tierL0", "unknowns": 49, "terms": 8, "peak": 1.754}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p7"], "h": 6, "secs": 3.11, "tier": "tierL0", "unknowns": 72, "terms": 17, "peak": 1.79}
+{"pair": [1, 0], "U": ["p1", "p3", "p6", "p7", "p8", "p9"], "h": 6, "secs": 2.84, "tier": "tierL0", "unknowns": 31, "terms": 7, "peak": 1.823}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p8", "p9"], "h": 6, "secs": 7.83, "tier": "tierL0", "unknowns": 69, "terms": 12, "peak": 1.887}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p7", "p8"], "h": 6, "secs": 3.24, "tier": "tierL0", "unknowns": 57, "terms": 7, "peak": 1.944}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p7", "p8", "p9"], "h": 6, "secs": 3.37, "tier": "tierL0", "unknowns": 102, "terms": 26, "peak": 1.99}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p7"], "h": 6, "secs": 0.49, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.999}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p8"], "h": 6, "secs": 0.72, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.014}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p7"], "h": 6, "secs": 0.45, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.024}
+{"pair": [1, 0], "U": ["p2", "p3", "p6", "p7", "p8", "p9"], "h": 6, "secs": 0.32, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.032}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p8", "p9"], "h": 6, "secs": 1.82, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.056}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p7", "p8"], "h": 6, "secs": 0.87, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.075}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p7", "p8", "p9"], "h": 6, "secs": 0.71, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.089}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p7", "p8", "p9"], "h": 6, "secs": 0.72, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.101}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p7", "p8", "p9"], "h": 6, "secs": 0.72, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.113}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p7", "p8"], "h": 6, "secs": 0.85, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.124}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p7"], "h": 6, "secs": 3.68, "tier": "tierL0", "unknowns": 66, "terms": 14, "peak": 0.393}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p8"], "h": 6, "secs": 5.49, "tier": "tierL0", "unknowns": 100, "terms": 16, "peak": 0.608}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p7"], "h": 6, "secs": 12.87, "tier": "tierL0", "unknowns": 248, "terms": 31, "peak": 1.369}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p8"], "h": 6, "secs": 3.46, "tier": "tierL0", "unknowns": 58, "terms": 15, "peak": 1.426}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p9"], "h": 6, "secs": 7.57, "tier": "tierL0", "unknowns": 124, "terms": 23, "peak": 1.554}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p7", "p8"], "h": 6, "secs": 12.01, "tier": "tierL0", "unknowns": 89, "terms": 13, "peak": 1.653}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p7", "p9"], "h": 6, "secs": 2.41, "tier": "tierL0", "unknowns": 52, "terms": 9, "peak": 1.655}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p7", "p8", "p9"], "h": 6, "secs": 4.78, "tier": "tierL0", "unknowns": 75, "terms": 15, "peak": 1.672}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p7", "p8", "p9"], "h": 6, "secs": 5.72, "tier": "tierL0", "unknowns": 91, "terms": 16, "peak": 1.693}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p8", "p9"], "h": 6, "secs": 5.05, "tier": "tierL0", "unknowns": 173, "terms": 23, "peak": 1.715}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p9"], "h": 6, "secs": 5.55, "tier": "tierL0", "unknowns": 79, "terms": 9, "peak": 1.757}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p8", "p9"], "h": 6, "secs": 4.51, "tier": "tierL0", "unknowns": 42, "terms": 10, "peak": 1.798}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p7", "p8"], "h": 6, "secs": 3.97, "tier": "tierL0", "unknowns": 65, "terms": 9, "peak": 1.841}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p8"], "h": 6, "secs": 8.76, "tier": "tierL0", "unknowns": 77, "terms": 16, "peak": 1.89}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p7", "p9"], "h": 6, "secs": 4.88, "tier": "tierL0", "unknowns": 62, "terms": 6, "peak": 1.934}
+{"pair": [1, 0], "U": ["p1", "p10", "p6", "p7", "p8", "p9"], "h": 6, "secs": 4.87, "tier": "tierL0", "unknowns": 36, "terms": 6, "peak": 1.978}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p8", "p9"], "h": 6, "secs": 1.52, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.983}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p9"], "h": 6, "secs": 1.43, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.99}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p8", "p9"], "h": 6, "secs": 0.66, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.994}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p7", "p8"], "h": 6, "secs": 1.11, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 1.999}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p8"], "h": 6, "secs": 0.77, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.004}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p7", "p9"], "h": 6, "secs": 2.16, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 2.013}
+{"pair": [1, 0], "U": ["p10", "p2", "p6", "p7", "p8", "p9"], "h": 6, "secs": 1.53, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.019}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p7", "p8"], "h": 6, "secs": 1.4, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.03}
+{"pair": [1, 0], "U": ["p3", "p5", "p6", "p7", "p8", "p9"], "h": 6, "secs": 0.54, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.034}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p7", "p9"], "h": 6, "secs": 0.49, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.038}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p8"], "h": 6, "secs": 8.82, "tier": "tierL0", "unknowns": 65, "terms": 14, "peak": 2.199}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p9"], "h": 6, "secs": 6.75, "tier": "tierL0", "unknowns": 98, "terms": 14, "peak": 2.203}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p8", "p9"], "h": 6, "secs": 9.52, "tier": "tierL0", "unknowns": 63, "terms": 10, "peak": 2.218}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p9"], "h": 6, "secs": 6.53, "tier": "tierL0", "unknowns": 64, "terms": 9, "peak": 2.231}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6"], "h": 6, "secs": 6.06, "tier": "tierL0", "unknowns": 125, "terms": 21, "peak": 2.256}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p7", "p9"], "h": 6, "secs": 9.18, "tier": "tierL0", "unknowns": 48, "terms": 7, "peak": 2.339}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p8", "p9"], "h": 6, "secs": 8.05, "tier": "tierL0", "unknowns": 120, "terms": 12, "peak": 2.408}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p7", "p8"], "h": 6, "secs": 11.88, "tier": "tierL0", "unknowns": 151, "terms": 25, "peak": 2.503}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p7"], "h": 6, "secs": 4.72, "tier": "tierL0", "unknowns": 84, "terms": 18, "peak": 2.504}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p8"], "h": 6, "secs": 11.87, "tier": "tierL0", "unknowns": 426, "terms": 35, "peak": 2.528}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p7", "p8", "p9"], "h": 6, "secs": 3.02, "tier": "tierL0", "unknowns": 52, "terms": 10, "peak": 2.537}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p8"], "h": 6, "secs": 6.46, "tier": "tierL0", "unknowns": 84, "terms": 18, "peak": 2.556}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p7", "p9"], "h": 6, "secs": 3.56, "tier": "tierL0", "unknowns": 39, "terms": 6, "peak": 2.557}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p9"], "h": 6, "secs": 5.91, "tier": "tierL0", "unknowns": 89, "terms": 12, "peak": 2.558}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p8", "p9"], "h": 6, "secs": 8.72, "tier": "tierL0", "unknowns": 91, "terms": 10, "peak": 2.599}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p7"], "h": 6, "secs": 0.88, "tier": "tierL0", "unknowns": 8, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p8"], "h": 6, "secs": 1.36, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p7", "p8", "p9"], "h": 6, "secs": 0.58, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p8"], "h": 6, "secs": 0.99, "tier": "tierL0", "unknowns": 9, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p7", "p9"], "h": 6, "secs": 0.69, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p9"], "h": 6, "secs": 1.28, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p8", "p9"], "h": 6, "secs": 3.57, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p7", "p8"], "h": 6, "secs": 0.6, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p7", "p9"], "h": 6, "secs": 0.63, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p7", "p8"], "h": 6, "secs": 0.69, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p8", "p9"], "h": 6, "secs": 0.82, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.599}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p9"], "h": 6, "secs": 7.7, "tier": "tierL0", "unknowns": 59, "terms": 10, "peak": 2.065}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p7"], "h": 6, "secs": 21.67, "tier": "tierL0", "unknowns": 310, "terms": 32, "peak": 2.147}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p8"], "h": 6, "secs": 7.65, "tier": "tierL0", "unknowns": 110, "terms": 18, "peak": 2.215}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p7", "p8", "p9"], "h": 6, "secs": 6.13, "tier": "tierL0", "unknowns": 111, "terms": 17, "peak": 2.308}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p7", "p8"], "h": 6, "secs": 8.18, "tier": "tierL0", "unknowns": 118, "terms": 19, "peak": 2.364}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p7"], "h": 6, "secs": 11.37, "tier": "tierL0", "unknowns": 170, "terms": 13, "peak": 2.376}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p7", "p8"], "h": 6, "secs": 8.36, "tier": "tierL0", "unknowns": 101, "terms": 15, "peak": 2.392}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p7", "p9"], "h": 6, "secs": 4.59, "tier": "tierL0", "unknowns": 71, "terms": 12, "peak": 2.405}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p8"], "h": 6, "secs": 4.98, "tier": "tierL0", "unknowns": 66, "terms": 11, "peak": 2.432}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p9"], "h": 6, "secs": 10.75, "tier": "tierL0", "unknowns": 177, "terms": 21, "peak": 2.481}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p7", "p8"], "h": 6, "secs": 8.27, "tier": "tierL0", "unknowns": 250, "terms": 22, "peak": 2.484}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p9"], "h": 6, "secs": 4.66, "tier": "tierL0", "unknowns": 67, "terms": 12, "peak": 2.484}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p8", "p9"], "h": 6, "secs": 4.51, "tier": "tierL0", "unknowns": 52, "terms": 9, "peak": 2.486}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p7", "p8", "p9"], "h": 6, "secs": 5.1, "tier": "tierL0", "unknowns": 88, "terms": 9, "peak": 2.486}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p7", "p8", "p9"], "h": 6, "secs": 3.73, "tier": "tierL0", "unknowns": 49, "terms": 8, "peak": 2.487}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p8"], "h": 6, "secs": 1.63, "tier": "tierL0", "unknowns": 12, "terms": 1, "peak": 2.488}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p9"], "h": 6, "secs": 0.72, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 2.488}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p7", "p8"], "h": 6, "secs": 1.08, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 2.488}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p9"], "h": 6, "secs": 0.71, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 2.488}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p8", "p9"], "h": 6, "secs": 1.07, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.488}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p7", "p8", "p9"], "h": 6, "secs": 0.82, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.489}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p7", "p8", "p9"], "h": 6, "secs": 0.75, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.489}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p7", "p9"], "h": 6, "secs": 0.43, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.489}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p8", "p9"], "h": 6, "secs": 1.45, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 2.49}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p7", "p9"], "h": 6, "secs": 0.4, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 2.49}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p7", "p8", "p9"], "h": 6, "secs": 1.08, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 2.49}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p8"], "h": 7, "secs": 3.48, "tier": "tierL0", "unknowns": 18, "terms": 4, "peak": 0.389}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p9"], "h": 7, "secs": 3.66, "tier": "tierL0", "unknowns": 58, "terms": 8, "peak": 0.48}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p7", "p8"], "h": 7, "secs": 6.54, "tier": "tierL0", "unknowns": 107, "terms": 21, "peak": 0.597}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p9"], "h": 7, "secs": 7.23, "tier": "tierL0", "unknowns": 73, "terms": 16, "peak": 1.305}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p8", "p9"], "h": 7, "secs": 2.46, "tier": "tierL0", "unknowns": 28, "terms": 10, "peak": 1.329}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p7", "p8", "p9"], "h": 7, "secs": 2.89, "tier": "tierL0", "unknowns": 35, "terms": 9, "peak": 1.361}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p7", "p8", "p9"], "h": 7, "secs": 4.03, "tier": "tierL0", "unknowns": 58, "terms": 10, "peak": 1.399}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 7, "secs": 1.66, "tier": "tierL0", "unknowns": 21, "terms": 6, "peak": 1.418}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p8", "p9"], "h": 7, "secs": 2.82, "tier": "tierL0", "unknowns": 75, "terms": 18, "peak": 1.458}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p7", "p9"], "h": 7, "secs": 1.43, "tier": "tierL0", "unknowns": 17, "terms": 7, "peak": 1.479}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p7", "p8", "p9"], "h": 7, "secs": 2.32, "tier": "tierL0", "unknowns": 44, "terms": 10, "peak": 1.526}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p9"], "h": 7, "secs": 0.73, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.535}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p8", "p9"], "h": 7, "secs": 1.5, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.549}
+{"pair": [1, 0], "U": ["p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.48, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.556}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 7, "secs": 0.51, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.564}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7"], "h": 7, "secs": 6.14, "tier": "tierL0", "unknowns": 82, "terms": 13, "peak": 0.417}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p8"], "h": 7, "secs": 5.61, "tier": "tierL0", "unknowns": 81, "terms": 14, "peak": 0.547}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p7", "p8", "p9"], "h": 7, "secs": 3.68, "tier": "tierL0", "unknowns": 58, "terms": 11, "peak": 0.605}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p8"], "h": 7, "secs": 5.92, "tier": "tierL0", "unknowns": 32, "terms": 8, "peak": 1.305}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p7", "p9"], "h": 7, "secs": 2.3, "tier": "tierL0", "unknowns": 17, "terms": 5, "peak": 1.327}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p9"], "h": 7, "secs": 5.88, "tier": "tierL0", "unknowns": 77, "terms": 12, "peak": 1.389}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p8", "p9"], "h": 7, "secs": 6.66, "tier": "tierL0", "unknowns": 47, "terms": 10, "peak": 1.47}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 7, "secs": 2.45, "tier": "tierL0", "unknowns": 45, "terms": 7, "peak": 1.498}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p7", "p9"], "h": 7, "secs": 1.55, "tier": "tierL0", "unknowns": 50, "terms": 10, "peak": 1.538}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p7", "p8"], "h": 7, "secs": 5.33, "tier": "tierL0", "unknowns": 56, "terms": 16, "peak": 1.589}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p8", "p9"], "h": 7, "secs": 4.26, "tier": "tierL0", "unknowns": 46, "terms": 10, "peak": 1.628}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p8"], "h": 7, "secs": 1.3, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 1.628}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p7", "p9"], "h": 7, "secs": 0.65, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.629}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p6", "p7", "p8", "p9"], "h": 7, "secs": 3.23, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.631}
+{"pair": [1, 0], "U": ["p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.42, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.634}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p9"], "h": 7, "secs": 5.7, "tier": "tierL0", "unknowns": 67, "terms": 19, "peak": 1.611}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p7", "p8"], "h": 7, "secs": 8.98, "tier": "tierL0", "unknowns": 84, "terms": 9, "peak": 1.653}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p7", "p9"], "h": 7, "secs": 2.93, "tier": "tierL0", "unknowns": 38, "terms": 8, "peak": 1.654}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p7", "p8", "p9"], "h": 7, "secs": 6.7, "tier": "tierL0", "unknowns": 96, "terms": 13, "peak": 1.663}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p7", "p8", "p9"], "h": 7, "secs": 5.42, "tier": "tierL0", "unknowns": 92, "terms": 14, "peak": 1.673}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p7", "p8"], "h": 7, "secs": 7.8, "tier": "tierL0", "unknowns": 88, "terms": 15, "peak": 1.691}
+{"pair": [1, 0], "U": ["p1", "p2", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 1.95, "tier": "tierL0", "unknowns": 21, "terms": 12, "peak": 1.701}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p7"], "h": 7, "secs": 3.06, "tier": "tierL0", "unknowns": 49, "terms": 12, "peak": 1.724}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 7, "secs": 1.72, "tier": "tierL0", "unknowns": 18, "terms": 5, "peak": 1.74}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p8", "p9"], "h": 7, "secs": 2.39, "tier": "tierL0", "unknowns": 25, "terms": 9, "peak": 1.769}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p6", "p7", "p8", "p9"], "h": 7, "secs": 3.62, "tier": "tierL0", "unknowns": 33, "terms": 4, "peak": 1.802}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 7, "secs": 0.54, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.81}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p7", "p8", "p9"], "h": 7, "secs": 0.67, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.82}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p7", "p8"], "h": 7, "secs": 0.92, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.83}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 7, "secs": 0.37, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.835}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6"], "h": 7, "secs": 5.87, "tier": "tierL0", "unknowns": 112, "terms": 18, "peak": 1.643}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p7", "p9"], "h": 7, "secs": 4.32, "tier": "tierL0", "unknowns": 28, "terms": 6, "peak": 1.648}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p8", "p9"], "h": 7, "secs": 4.35, "tier": "tierL0", "unknowns": 53, "terms": 9, "peak": 1.66}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p7", "p8"], "h": 7, "secs": 12.74, "tier": "tierL0", "unknowns": 286, "terms": 38, "peak": 1.709}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p7", "p8"], "h": 7, "secs": 4.87, "tier": "tierL0", "unknowns": 62, "terms": 9, "peak": 1.743}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p7", "p9"], "h": 7, "secs": 2.88, "tier": "tierL0", "unknowns": 39, "terms": 8, "peak": 1.769}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p7", "p8"], "h": 7, "secs": 7.29, "tier": "tierL0", "unknowns": 45, "terms": 11, "peak": 1.81}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 7, "secs": 2.43, "tier": "tierL0", "unknowns": 22, "terms": 9, "peak": 1.838}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p7", "p8"], "h": 7, "secs": 2.39, "tier": "tierL0", "unknowns": 38, "terms": 7, "peak": 1.863}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p7", "p8", "p9"], "h": 7, "secs": 4.87, "tier": "tierL0", "unknowns": 69, "terms": 12, "peak": 1.887}
+{"pair": [1, 0], "U": ["p1", "p10", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 1.85, "tier": "tierL0", "unknowns": 25, "terms": 10, "peak": 1.887}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p7", "p8"], "h": 7, "secs": 0.68, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.887}
+{"pair": [1, 0], "U": ["p2", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.23, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.887}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p7", "p9"], "h": 7, "secs": 0.59, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.888}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 7, "secs": 0.46, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.893}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p7", "p8"], "h": 7, "secs": 6.68, "tier": "tierL0", "unknowns": 119, "terms": 19, "peak": 0.458}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p7"], "h": 7, "secs": 4.55, "tier": "tierL0", "unknowns": 68, "terms": 11, "peak": 0.542}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p7", "p8"], "h": 7, "secs": 2.72, "tier": "tierL0", "unknowns": 27, "terms": 9, "peak": 0.609}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p7", "p9"], "h": 7, "secs": 4.71, "tier": "tierL0", "unknowns": 41, "terms": 9, "peak": 1.303}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p7", "p9"], "h": 7, "secs": 3.79, "tier": "tierL0", "unknowns": 24, "terms": 8, "peak": 1.349}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p8", "p9"], "h": 7, "secs": 2.1, "tier": "tierL0", "unknowns": 28, "terms": 8, "peak": 1.381}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p7", "p9"], "h": 7, "secs": 4.59, "tier": "tierL0", "unknowns": 36, "terms": 10, "peak": 1.423}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p8"], "h": 7, "secs": 3.28, "tier": "tierL0", "unknowns": 41, "terms": 10, "peak": 1.462}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p7", "p9"], "h": 7, "secs": 2.17, "tier": "tierL0", "unknowns": 30, "terms": 5, "peak": 1.502}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p6", "p7", "p8", "p9"], "h": 7, "secs": 2.58, "tier": "tierL0", "unknowns": 24, "terms": 5, "peak": 1.53}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 7, "secs": 0.69, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.54}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p7", "p9"], "h": 7, "secs": 0.36, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.546}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p7", "p8"], "h": 7, "secs": 0.49, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.554}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p8", "p9"], "h": 7, "secs": 1.61, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.571}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 7, "secs": 0.64, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.582}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p7", "p9"], "h": 7, "secs": 2.14, "tier": "tierL0", "unknowns": 46, "terms": 8, "peak": 0.339}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p8", "p9"], "h": 7, "secs": 3.4, "tier": "tierL0", "unknowns": 28, "terms": 8, "peak": 0.497}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p7", "p9"], "h": 7, "secs": 1.14, "tier": "tierL0", "unknowns": 16, "terms": 9, "peak": 0.532}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p8", "p9"], "h": 7, "secs": 2.13, "tier": "tierL0", "unknowns": 26, "terms": 8, "peak": 0.594}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p7"], "h": 7, "secs": 8.22, "tier": "tierL0", "unknowns": 66, "terms": 13, "peak": 1.316}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p6", "p7", "p8", "p9"], "h": 7, "secs": 6.38, "tier": "tierL0", "unknowns": 31, "terms": 5, "peak": 1.362}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p8", "p9"], "h": 7, "secs": 4.88, "tier": "tierL0", "unknowns": 58, "terms": 17, "peak": 1.414}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p9"], "h": 7, "secs": 3.05, "tier": "tierL0", "unknowns": 53, "terms": 9, "peak": 1.445}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p8", "p9"], "h": 7, "secs": 3.95, "tier": "tierL0", "unknowns": 39, "terms": 7, "peak": 1.51}
+{"pair": [1, 0], "U": ["p1", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 2.94, "tier": "tierL0", "unknowns": 16, "terms": 5, "peak": 1.54}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 7, "secs": 0.36, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.545}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p8", "p9"], "h": 7, "secs": 0.73, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.556}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p7", "p9"], "h": 7, "secs": 0.29, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.561}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p7", "p8", "p9"], "h": 7, "secs": 0.69, "tier": "tierL0", "unknowns": 3, "terms": 1, "peak": 1.571}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.55, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.58}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p7"], "h": 7, "secs": 5.1, "tier": "tierL0", "unknowns": 72, "terms": 19, "peak": 1.627}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p8"], "h": 7, "secs": 5.88, "tier": "tierL0", "unknowns": 36, "terms": 10, "peak": 1.658}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p7"], "h": 7, "secs": 5.28, "tier": "tierL0", "unknowns": 72, "terms": 14, "peak": 1.66}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p6", "p7", "p8", "p9"], "h": 7, "secs": 1.37, "tier": "tierL0", "unknowns": 16, "terms": 8, "peak": 1.662}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p8", "p9"], "h": 7, "secs": 6.87, "tier": "tierL0", "unknowns": 66, "terms": 17, "peak": 1.674}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p7", "p8"], "h": 7, "secs": 6.19, "tier": "tierL0", "unknowns": 67, "terms": 10, "peak": 1.685}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p7", "p8", "p9"], "h": 7, "secs": 3.01, "tier": "tierL0", "unknowns": 34, "terms": 11, "peak": 1.701}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 7, "secs": 2.77, "tier": "tierL0", "unknowns": 61, "terms": 7, "peak": 1.716}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p7", "p8", "p9"], "h": 7, "secs": 2.09, "tier": "tierL0", "unknowns": 56, "terms": 8, "peak": 1.736}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p7", "p8"], "h": 7, "secs": 3.81, "tier": "tierL0", "unknowns": 51, "terms": 10, "peak": 1.767}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p7"], "h": 7, "secs": 0.5, "tier": "tierL0", "unknowns": 5, "terms": 1, "peak": 1.773}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.29, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.778}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p8", "p9"], "h": 7, "secs": 0.35, "tier": "tierL0", "unknowns": 2, "terms": 1, "peak": 1.783}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p6", "p7", "p8", "p9"], "h": 7, "secs": 1.48, "tier": "tierL0", "unknowns": 7, "terms": 1, "peak": 1.798}
+{"pair": [1, 0], "U": ["p10", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.42, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.804}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p8", "p9"], "h": 7, "secs": 4.63, "tier": "tierL0", "unknowns": 44, "terms": 7, "peak": 1.623}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p9"], "h": 7, "secs": 9.1, "tier": "tierL0", "unknowns": 42, "terms": 8, "peak": 1.666}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p8", "p9"], "h": 7, "secs": 2.28, "tier": "tierL0", "unknowns": 28, "terms": 15, "peak": 1.668}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p7", "p8"], "h": 7, "secs": 3.35, "tier": "tierL0", "unknowns": 32, "terms": 9, "peak": 1.674}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p8"], "h": 7, "secs": 6.07, "tier": "tierL0", "unknowns": 67, "terms": 14, "peak": 1.682}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p7", "p9"], "h": 7, "secs": 6.56, "tier": "tierL0", "unknowns": 29, "terms": 5, "peak": 1.695}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p6", "p7", "p8", "p9"], "h": 7, "secs": 3.25, "tier": "tierL0", "unknowns": 26, "terms": 8, "peak": 1.709}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p7", "p8"], "h": 7, "secs": 3.93, "tier": "tierL0", "unknowns": 178, "terms": 17, "peak": 1.745}
+{"pair": [1, 0], "U": ["p1", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 2.59, "tier": "tierL0", "unknowns": 13, "terms": 7, "peak": 1.768}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p7", "p9"], "h": 7, "secs": 2.62, "tier": "tierL0", "unknowns": 35, "terms": 6, "peak": 1.79}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 7, "secs": 0.45, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.797}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p7", "p8"], "h": 7, "secs": 0.99, "tier": "tierL0", "unknowns": 6, "terms": 1, "peak": 1.809}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p7", "p8", "p9"], "h": 7, "secs": 0.72, "tier": "tierL0", "unknowns": 4, "terms": 1, "peak": 1.817}
+{"pair": [1, 0], "U": ["p10", "p2", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.41, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.824}
+{"pair": [1, 0], "U": ["p10", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "secs": 0.54, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.833}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 8, "secs": 1.17, "tier": "tierL0", "unknowns": 10, "terms": 5, "peak": 0.228}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p8", "p9"], "h": 8, "secs": 1.78, "tier": "tierL0", "unknowns": 16, "terms": 5, "peak": 0.33}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p7", "p9"], "h": 8, "secs": 0.85, "tier": "tierL0", "unknowns": 11, "terms": 7, "peak": 0.365}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p7", "p8", "p9"], "h": 8, "secs": 1.01, "tier": "tierL0", "unknowns": 11, "terms": 6, "peak": 0.39}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 8, "secs": 1.0, "tier": "tierL0", "unknowns": 10, "terms": 3, "peak": 0.413}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.24, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.42}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 8, "secs": 1.11, "tier": "tierL0", "unknowns": 6, "terms": 3, "peak": 0.245}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p7", "p9"], "h": 8, "secs": 1.28, "tier": "tierL0", "unknowns": 19, "terms": 6, "peak": 0.296}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p7", "p8"], "h": 8, "secs": 1.13, "tier": "tierL0", "unknowns": 7, "terms": 6, "peak": 0.347}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p8", "p9"], "h": 8, "secs": 2.59, "tier": "tierL0", "unknowns": 22, "terms": 9, "peak": 0.408}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 8, "secs": 0.97, "tier": "tierL0", "unknowns": 10, "terms": 6, "peak": 0.428}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 8, "secs": 0.38, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.437}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p7"], "h": 8, "secs": 3.55, "tier": "tierL0", "unknowns": 50, "terms": 10, "peak": 0.461}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.51, "tier": "tierL0", "unknowns": 8, "terms": 4, "peak": 0.472}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p8", "p9"], "h": 8, "secs": 1.24, "tier": "tierL0", "unknowns": 19, "terms": 12, "peak": 0.491}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p6", "p7", "p8", "p9"], "h": 8, "secs": 2.49, "tier": "tierL0", "unknowns": 11, "terms": 3, "peak": 0.523}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 4.21, "tier": "tierL0", "unknowns": 9, "terms": 6, "peak": 1.29}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.21, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.293}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 8, "secs": 1.09, "tier": "tierL0", "unknowns": 9, "terms": 9, "peak": 0.468}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p7", "p8"], "h": 8, "secs": 2.74, "tier": "tierL0", "unknowns": 18, "terms": 6, "peak": 0.502}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p7", "p8", "p9"], "h": 8, "secs": 3.48, "tier": "tierL0", "unknowns": 44, "terms": 12, "peak": 0.544}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 3.86, "tier": "tierL0", "unknowns": 11, "terms": 8, "peak": 1.294}
+{"pair": [1, 0], "U": ["p1", "p10", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 1.06, "tier": "tierL0", "unknowns": 10, "terms": 4, "peak": 1.304}
+{"pair": [1, 0], "U": ["p10", "p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.24, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.308}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p8"], "h": 8, "secs": 1.63, "tier": "tierL0", "unknowns": 14, "terms": 4, "peak": 0.269}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p7", "p9"], "h": 8, "secs": 2.07, "tier": "tierL0", "unknowns": 15, "terms": 4, "peak": 0.336}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.82, "tier": "tierL0", "unknowns": 10, "terms": 6, "peak": 0.369}
+{"pair": [1, 0], "U": ["p1", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.66, "tier": "tierL0", "unknowns": 5, "terms": 3, "peak": 0.394}
+{"pair": [1, 0], "U": ["p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.24, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.402}
+{"pair": [1, 0], "U": ["p10", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.28, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.41}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p9"], "h": 8, "secs": 3.6, "tier": "tierL0", "unknowns": 54, "terms": 15, "peak": 0.312}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p8", "p9"], "h": 8, "secs": 1.87, "tier": "tierL0", "unknowns": 11, "terms": 6, "peak": 0.361}
+{"pair": [1, 0], "U": ["p1", "p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.66, "tier": "tierL0", "unknowns": 5, "terms": 5, "peak": 0.385}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 8, "secs": 1.31, "tier": "tierL0", "unknowns": 19, "terms": 7, "peak": 0.431}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 8, "secs": 0.32, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.433}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 8, "secs": 1.43, "tier": "tierL0", "unknowns": 23, "terms": 6, "peak": 0.446}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p7", "p8", "p9"], "h": 8, "secs": 1.55, "tier": "tierL0", "unknowns": 23, "terms": 8, "peak": 0.473}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p7", "p8"], "h": 8, "secs": 2.19, "tier": "tierL0", "unknowns": 22, "terms": 7, "peak": 0.502}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 8, "secs": 0.99, "tier": "tierL0", "unknowns": 15, "terms": 4, "peak": 0.515}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 8, "secs": 0.2, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.521}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p7", "p8"], "h": 8, "secs": 2.78, "tier": "tierL0", "unknowns": 62, "terms": 16, "peak": 0.484}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 8, "secs": 0.88, "tier": "tierL0", "unknowns": 8, "terms": 7, "peak": 0.504}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p7", "p9"], "h": 8, "secs": 2.71, "tier": "tierL0", "unknowns": 16, "terms": 5, "peak": 0.533}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 8, "secs": 3.77, "tier": "tierL0", "unknowns": 13, "terms": 8, "peak": 1.291}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 8, "secs": 0.25, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.295}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 9, "secs": 0.37, "tier": "tierL0", "unknowns": 3, "terms": 3, "peak": 0.17}
+{"pair": [1, 0], "U": ["p10", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 9, "secs": 0.13, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 0.181}
+{"pair": [1, 0], "U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 9, "secs": 0.27, "tier": "tierL0", "unknowns": 2, "terms": 2, "peak": 0.152}
+{"pair": [1, 0], "U": ["p1", "p10", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 9, "secs": 0.33, "tier": "tierL0", "unknowns": 4, "terms": 2, "peak": 0.193}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 9, "secs": 0.6, "tier": "tierL0", "unknowns": 9, "terms": 4, "peak": 0.221}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 9, "secs": 0.51, "tier": "tierL0", "unknowns": 7, "terms": 7, "peak": 0.231}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 9, "secs": 0.25, "tier": "tierL0", "unknowns": 2, "terms": 2, "peak": 0.143}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 9, "secs": 0.48, "tier": "tierL0", "unknowns": 6, "terms": 5, "peak": 0.179}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 9, "secs": 0.29, "tier": "tierL0", "unknowns": 3, "terms": 3, "peak": 0.21}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 9, "secs": 0.54, "tier": "tierL0", "unknowns": 6, "terms": 5, "peak": 0.206}
+{"pair": [1, 0], "U": ["p1", "p10", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 10, "secs": 0.11, "tier": "tierL0", "unknowns": 1, "terms": 1, "peak": 1.71}

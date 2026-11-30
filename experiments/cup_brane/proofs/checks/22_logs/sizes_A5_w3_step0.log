@@ -1,0 +1,526 @@
+# watchdog: sage -python 22_sizes.py A 5 3 1 0 --per-size 1000 | mem limit 4.0 GB | timeout 3600 s | start 2026-11-29 15:11:02
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [3s]
+{"U": [], "h": 0, "targets": 1, "complete_unknowns": 1, "bounded_unknowns": 1, "column_products": 1}
+{"U": ["p2"], "h": 1, "targets": 9, "complete_unknowns": 28, "bounded_unknowns": 28, "column_products": 20}
+{"U": ["p3"], "h": 1, "targets": 9, "complete_unknowns": 12, "bounded_unknowns": 12, "column_products": 12}
+{"U": ["p4"], "h": 1, "targets": 9, "complete_unknowns": 28, "bounded_unknowns": 28, "column_products": 20}
+{"U": ["p5"], "h": 1, "targets": 9, "complete_unknowns": 12, "bounded_unknowns": 12, "column_products": 12}
+{"U": ["p6"], "h": 1, "targets": 9, "complete_unknowns": 9, "bounded_unknowns": 9, "column_products": 9}
+{"U": ["p7"], "h": 1, "targets": 9, "complete_unknowns": 12, "bounded_unknowns": 12, "column_products": 12}
+{"U": ["p8"], "h": 1, "targets": 9, "complete_unknowns": 9, "bounded_unknowns": 9, "column_products": 9}
+{"U": ["p9"], "h": 1, "targets": 9, "complete_unknowns": 1, "bounded_unknowns": 1, "column_products": 1}
+{"U": ["p1"], "h": 1, "targets": 9, "complete_unknowns": 34, "bounded_unknowns": 34, "column_products": 34}
+{"U": ["p2", "p3"], "h": 2, "targets": 36, "complete_unknowns": 85, "bounded_unknowns": 85, "column_products": 61}
+{"U": ["p2", "p4"], "h": 2, "targets": 36, "complete_unknowns": 987, "bounded_unknowns": 987, "column_products": 159}
+{"U": ["p3", "p4"], "h": 2, "targets": 36, "complete_unknowns": 242, "bounded_unknowns": 241, "column_products": 106}
+{"U": ["p2", "p5"], "h": 2, "targets": 36, "complete_unknowns": 25, "bounded_unknowns": 25, "column_products": 25}
+{"U": ["p3", "p5"], "h": 2, "targets": 36, "complete_unknowns": 138, "bounded_unknowns": 136, "column_products": 66}
+{"U": ["p4", "p5"], "h": 2, "targets": 36, "complete_unknowns": 25, "bounded_unknowns": 25, "column_products": 25}
+{"U": ["p2", "p6"], "h": 2, "targets": 36, "complete_unknowns": 549, "bounded_unknowns": 547, "column_products": 145}
+{"U": ["p3", "p6"], "h": 2, "targets": 36, "complete_unknowns": 36, "bounded_unknowns": 36, "column_products": 36}
+{"U": ["p4", "p6"], "h": 2, "targets": 36, "complete_unknowns": 441, "bounded_unknowns": 440, "column_products": 117}
+{"U": ["p5", "p6"], "h": 2, "targets": 36, "complete_unknowns": 17, "bounded_unknowns": 17, "column_products": 17}
+{"U": ["p2", "p7"], "h": 2, "targets": 36, "complete_unknowns": 242, "bounded_unknowns": 241, "column_products": 106}
+{"U": ["p3", "p7"], "h": 2, "targets": 36, "complete_unknowns": 87, "bounded_unknowns": 84, "column_products": 55}
+{"U": ["p4", "p7"], "h": 2, "targets": 36, "complete_unknowns": 85, "bounded_unknowns": 85, "column_products": 61}
+{"U": ["p5", "p7"], "h": 2, "targets": 36, "complete_unknowns": 138, "bounded_unknowns": 136, "column_products": 66}
+{"U": ["p6", "p7"], "h": 2, "targets": 36, "complete_unknowns": 66, "bounded_unknowns": 64, "column_products": 58}
+{"U": ["p2", "p8"], "h": 2, "targets": 36, "complete_unknowns": 441, "bounded_unknowns": 440, "column_products": 117}
+{"U": ["p3", "p8"], "h": 2, "targets": 36, "complete_unknowns": 66, "bounded_unknowns": 64, "column_products": 58}
+{"U": ["p4", "p8"], "h": 2, "targets": 36, "complete_unknowns": 549, "bounded_unknowns": 547, "column_products": 145}
+{"U": ["p5", "p8"], "h": 2, "targets": 36, "complete_unknowns": 17, "bounded_unknowns": 17, "column_products": 17}
+{"U": ["p6", "p8"], "h": 2, "targets": 36, "complete_unknowns": 144, "bounded_unknowns": 142, "column_products": 88}
+{"U": ["p7", "p8"], "h": 2, "targets": 36, "complete_unknowns": 36, "bounded_unknowns": 36, "column_products": 36}
+{"U": ["p2", "p9"], "h": 2, "targets": 36, "complete_unknowns": 72, "bounded_unknowns": 72, "column_products": 48}
+{"U": ["p3", "p9"], "h": 2, "targets": 36, "complete_unknowns": 19, "bounded_unknowns": 19, "column_products": 19}
+{"U": ["p4", "p9"], "h": 2, "targets": 36, "complete_unknowns": 72, "bounded_unknowns": 72, "column_products": 48}
+{"U": ["p5", "p9"], "h": 2, "targets": 36, "complete_unknowns": 117, "bounded_unknowns": 113, "column_products": 53}
+{"U": ["p6", "p9"], "h": 2, "targets": 36, "complete_unknowns": 9, "bounded_unknowns": 9, "column_products": 9}
+{"U": ["p7", "p9"], "h": 2, "targets": 36, "complete_unknowns": 19, "bounded_unknowns": 19, "column_products": 19}
+{"U": ["p8", "p9"], "h": 2, "targets": 36, "complete_unknowns": 9, "bounded_unknowns": 9, "column_products": 9}
+{"U": ["p1", "p2"], "h": 2, "targets": 36, "complete_unknowns": 606, "bounded_unknowns": 604, "column_products": 186}
+{"U": ["p1", "p3"], "h": 2, "targets": 36, "complete_unknowns": 186, "bounded_unknowns": 180, "column_products": 130}
+{"U": ["p1", "p4"], "h": 2, "targets": 36, "complete_unknowns": 606, "bounded_unknowns": 604, "column_products": 186}
+{"U": ["p1", "p5"], "h": 2, "targets": 36, "complete_unknowns": 210, "bounded_unknowns": 206, "column_products": 106}
+{"U": ["p1", "p6"], "h": 2, "targets": 36, "complete_unknowns": 199, "bounded_unknowns": 195, "column_products": 135}
+{"U": ["p1", "p7"], "h": 2, "targets": 36, "complete_unknowns": 186, "bounded_unknowns": 180, "column_products": 130}
+{"U": ["p1", "p8"], "h": 2, "targets": 36, "complete_unknowns": 199, "bounded_unknowns": 195, "column_products": 135}
+{"U": ["p1", "p9"], "h": 2, "targets": 36, "complete_unknowns": 51, "bounded_unknowns": 51, "column_products": 51}
+{"U": ["p2", "p3", "p4"], "h": 3, "targets": 84, "complete_unknowns": 2091, "bounded_unknowns": 2088, "column_products": 331}
+{"U": ["p2", "p3", "p5"], "h": 3, "targets": 84, "complete_unknowns": 37, "bounded_unknowns": 37, "column_products": 37}
+{"U": ["p2", "p4", "p5"], "h": 3, "targets": 84, "complete_unknowns": 344, "bounded_unknowns": 344, "column_products": 120}
+{"U": ["p3", "p4", "p5"], "h": 3, "targets": 84, "complete_unknowns": 195, "bounded_unknowns": 192, "column_products": 123}
+{"U": ["p2", "p3", "p6"], "h": 3, "targets": 84, "complete_unknowns": 730, "bounded_unknowns": 726, "column_products": 262}
+{"U": ["p2", "p4", "p6"], "h": 3, "targets": 84, "complete_unknowns": 6780, "bounded_unknowns": 6763, "column_products": 448}
+{"U": ["p3", "p4", "p6"], "h": 3, "targets": 84, "complete_unknowns": 1203, "bounded_unknowns": 1198, "column_products": 267}
+{"U": ["p2", "p5", "p6"], "h": 3, "targets": 84, "complete_unknowns": 189, "bounded_unknowns": 189, "column_products": 117}
+{"U": ["p3", "p5", "p6"], "h": 3, "targets": 84, "complete_unknowns": 103, "bounded_unknowns": 98, "column_products": 63}
+{"U": ["p4", "p5", "p6"], "h": 3, "targets": 84, "complete_unknowns": 81, "bounded_unknowns": 81, "column_products": 57}
+{"U": ["p2", "p3", "p7"], "h": 3, "targets": 84, "complete_unknowns": 319, "bounded_unknowns": 316, "column_products": 183}
+{"U": ["p2", "p4", "p7"], "h": 3, "targets": 84, "complete_unknowns": 2091, "bounded_unknowns": 2088, "column_products": 331}
+{"U": ["p3", "p4", "p7"], "h": 3, "targets": 84, "complete_unknowns": 319, "bounded_unknowns": 316, "column_products": 183}
+{"U": ["p2", "p5", "p7"], "h": 3, "targets": 84, "complete_unknowns": 195, "bounded_unknowns": 192, "column_products": 123}
+{"U": ["p3", "p5", "p7"], "h": 3, "targets": 84, "complete_unknowns": 638, "bounded_unknowns": 603, "column_products": 190}
+{"U": ["p4", "p5", "p7"], "h": 3, "targets": 84, "complete_unknowns": 37, "bounded_unknowns": 37, "column_products": 37}
+{"U": ["p2", "p6", "p7"], "h": 3, "targets": 84, "complete_unknowns": 1746, "bounded_unknowns": 1718, "column_products": 350}
+{"U": ["p3", "p6", "p7"], "h": 3, "targets": 84, "complete_unknowns": 140, "bounded_unknowns": 134, "column_products": 124}
+{"U": ["p4", "p6", "p7"], "h": 3, "targets": 84, "complete_unknowns": 657, "bounded_unknowns": 654, "column_products": 229}
+{"U": ["p5", "p6", "p7"], "h": 3, "targets": 84, "complete_unknowns": 144, "bounded_unknowns": 139, "column_products": 96}
+{"U": ["p2", "p3", "p8"], "h": 3, "targets": 84, "complete_unknowns": 657, "bounded_unknowns": 654, "column_products": 229}
+{"U": ["p2", "p4", "p8"], "h": 3, "targets": 84, "complete_unknowns": 6780, "bounded_unknowns": 6763, "column_products": 448}
+{"U": ["p3", "p4", "p8"], "h": 3, "targets": 84, "complete_unknowns": 1746, "bounded_unknowns": 1718, "column_products": 350}
+{"U": ["p2", "p5", "p8"], "h": 3, "targets": 84, "complete_unknowns": 81, "bounded_unknowns": 81, "column_products": 57}
+{"U": ["p3", "p5", "p8"], "h": 3, "targets": 84, "complete_unknowns": 144, "bounded_unknowns": 139, "column_products": 96}
+{"U": ["p4", "p5", "p8"], "h": 3, "targets": 84, "complete_unknowns": 189, "bounded_unknowns": 189, "column_products": 117}
+{"U": ["p2", "p6", "p8"], "h": 3, "targets": 84, "complete_unknowns": 3058, "bounded_unknowns": 3030, "column_products": 394}
+{"U": ["p3", "p6", "p8"], "h": 3, "targets": 84, "complete_unknowns": 318, "bounded_unknowns": 314, "column_products": 182}
+{"U": ["p4", "p6", "p8"], "h": 3, "targets": 84, "complete_unknowns": 3058, "bounded_unknowns": 3030, "column_products": 394}
+{"U": ["p5", "p6", "p8"], "h": 3, "targets": 84, "complete_unknowns": 23, "bounded_unknowns": 23, "column_products": 23}
+{"U": ["p2", "p7", "p8"], "h": 3, "targets": 84, "complete_unknowns": 1203, "bounded_unknowns": 1198, "column_products": 267}
+{"U": ["p3", "p7", "p8"], "h": 3, "targets": 84, "complete_unknowns": 140, "bounded_unknowns": 134, "column_products": 124}
+{"U": ["p4", "p7", "p8"], "h": 3, "targets": 84, "complete_unknowns": 730, "bounded_unknowns": 726, "column_products": 262}
+{"U": ["p5", "p7", "p8"], "h": 3, "targets": 84, "complete_unknowns": 103, "bounded_unknowns": 98, "column_products": 63}
+{"U": ["p6", "p7", "p8"], "h": 3, "targets": 84, "complete_unknowns": 318, "bounded_unknowns": 314, "column_products": 182}
+{"U": ["p2", "p3", "p9"], "h": 3, "targets": 84, "complete_unknowns": 90, "bounded_unknowns": 90, "column_products": 66}
+{"U": ["p2", "p4", "p9"], "h": 3, "targets": 84, "complete_unknowns": 1634, "bounded_unknowns": 1633, "column_products": 270}
+{"U": ["p3", "p4", "p9"], "h": 3, "targets": 84, "complete_unknowns": 308, "bounded_unknowns": 306, "column_products": 164}
+{"U": ["p2", "p5", "p9"], "h": 3, "targets": 84, "complete_unknowns": 111, "bounded_unknowns": 106, "column_products": 79}
+{"U": ["p3", "p5", "p9"], "h": 3, "targets": 84, "complete_unknowns": 629, "bounded_unknowns": 573, "column_products": 181}
+{"U": ["p4", "p5", "p9"], "h": 3, "targets": 84, "complete_unknowns": 111, "bounded_unknowns": 106, "column_products": 79}
+{"U": ["p2", "p6", "p9"], "h": 3, "targets": 84, "complete_unknowns": 679, "bounded_unknowns": 675, "column_products": 227}
+{"U": ["p3", "p6", "p9"], "h": 3, "targets": 84, "complete_unknowns": 27, "bounded_unknowns": 27, "column_products": 27}
+{"U": ["p4", "p6", "p9"], "h": 3, "targets": 84, "complete_unknowns": 529, "bounded_unknowns": 527, "column_products": 165}
+{"U": ["p5", "p6", "p9"], "h": 3, "targets": 84, "complete_unknowns": 108, "bounded_unknowns": 100, "column_products": 68}
+{"U": ["p2", "p7", "p9"], "h": 3, "targets": 84, "complete_unknowns": 308, "bounded_unknowns": 306, "column_products": 164}
+{"U": ["p3", "p7", "p9"], "h": 3, "targets": 84, "complete_unknowns": 115, "bounded_unknowns": 109, "column_products": 75}
+{"U": ["p4", "p7", "p9"], "h": 3, "targets": 84, "complete_unknowns": 90, "bounded_unknowns": 90, "column_products": 66}
+{"U": ["p5", "p7", "p9"], "h": 3, "targets": 84, "complete_unknowns": 629, "bounded_unknowns": 573, "column_products": 181}
+{"U": ["p6", "p7", "p9"], "h": 3, "targets": 84, "complete_unknowns": 50, "bounded_unknowns": 49, "column_products": 50}
+{"U": ["p2", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 529, "bounded_unknowns": 527, "column_products": 165}
+{"U": ["p3", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 50, "bounded_unknowns": 49, "column_products": 50}
+{"U": ["p4", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 679, "bounded_unknowns": 675, "column_products": 227}
+{"U": ["p5", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 108, "bounded_unknowns": 100, "column_products": 68}
+{"U": ["p6", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 103, "bounded_unknowns": 102, "column_products": 71}
+{"U": ["p7", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 27, "bounded_unknowns": 27, "column_products": 27}
+{"U": ["p1", "p2", "p3"], "h": 3, "targets": 84, "complete_unknowns": 838, "bounded_unknowns": 832, "column_products": 338}
+{"U": ["p1", "p2", "p4"], "h": 3, "targets": 84, "complete_unknowns": 7144, "bounded_unknowns": 7125, "column_products": 548}
+{"U": ["p1", "p3", "p4"], "h": 3, "targets": 84, "complete_unknowns": 1885, "bounded_unknowns": 1854, "column_products": 433}
+{"U": ["p1", "p2", "p5"], "h": 3, "targets": 84, "complete_unknowns": 313, "bounded_unknowns": 308, "column_products": 201}
+{"U": ["p1", "p3", "p5"], "h": 3, "targets": 84, "complete_unknowns": 928, "bounded_unknowns": 872, "column_products": 300}
+{"U": ["p1", "p4", "p5"], "h": 3, "targets": 84, "complete_unknowns": 313, "bounded_unknowns": 308, "column_products": 201}
+{"U": ["p1", "p2", "p6"], "h": 3, "targets": 84, "complete_unknowns": 3767, "bounded_unknowns": 3631, "column_products": 519}
+{"U": ["p1", "p3", "p6"], "h": 3, "targets": 84, "complete_unknowns": 413, "bounded_unknowns": 402, "column_products": 261}
+{"U": ["p1", "p4", "p6"], "h": 3, "targets": 84, "complete_unknowns": 3140, "bounded_unknowns": 3111, "column_products": 452}
+{"U": ["p1", "p5", "p6"], "h": 3, "targets": 84, "complete_unknowns": 206, "bounded_unknowns": 198, "column_products": 150}
+{"U": ["p1", "p2", "p7"], "h": 3, "targets": 84, "complete_unknowns": 1885, "bounded_unknowns": 1854, "column_products": 433}
+{"U": ["p1", "p3", "p7"], "h": 3, "targets": 84, "complete_unknowns": 557, "bounded_unknowns": 507, "column_products": 289}
+{"U": ["p1", "p4", "p7"], "h": 3, "targets": 84, "complete_unknowns": 838, "bounded_unknowns": 832, "column_products": 338}
+{"U": ["p1", "p5", "p7"], "h": 3, "targets": 84, "complete_unknowns": 928, "bounded_unknowns": 872, "column_products": 300}
+{"U": ["p1", "p6", "p7"], "h": 3, "targets": 84, "complete_unknowns": 586, "bounded_unknowns": 558, "column_products": 322}
+{"U": ["p1", "p2", "p8"], "h": 3, "targets": 84, "complete_unknowns": 3140, "bounded_unknowns": 3111, "column_products": 452}
+{"U": ["p1", "p3", "p8"], "h": 3, "targets": 84, "complete_unknowns": 586, "bounded_unknowns": 558, "column_products": 322}
+{"U": ["p1", "p4", "p8"], "h": 3, "targets": 84, "complete_unknowns": 3767, "bounded_unknowns": 3631, "column_products": 519}
+{"U": ["p1", "p5", "p8"], "h": 3, "targets": 84, "complete_unknowns": 206, "bounded_unknowns": 198, "column_products": 150}
+{"U": ["p1", "p6", "p8"], "h": 3, "targets": 84, "complete_unknowns": 1087, "bounded_unknowns": 1062, "column_products": 383}
+{"U": ["p1", "p7", "p8"], "h": 3, "targets": 84, "complete_unknowns": 413, "bounded_unknowns": 402, "column_products": 261}
+{"U": ["p1", "p2", "p9"], "h": 3, "targets": 84, "complete_unknowns": 794, "bounded_unknowns": 790, "column_products": 302}
+{"U": ["p1", "p3", "p9"], "h": 3, "targets": 84, "complete_unknowns": 245, "bounded_unknowns": 234, "column_products": 181}
+{"U": ["p1", "p4", "p9"], "h": 3, "targets": 84, "complete_unknowns": 794, "bounded_unknowns": 790, "column_products": 302}
+{"U": ["p1", "p5", "p9"], "h": 3, "targets": 84, "complete_unknowns": 937, "bounded_unknowns": 849, "column_products": 285}
+{"U": ["p1", "p6", "p9"], "h": 3, "targets": 84, "complete_unknowns": 163, "bounded_unknowns": 161, "column_products": 131}
+{"U": ["p1", "p7", "p9"], "h": 3, "targets": 84, "complete_unknowns": 245, "bounded_unknowns": 234, "column_products": 181}
+{"U": ["p1", "p8", "p9"], "h": 3, "targets": 84, "complete_unknowns": 163, "bounded_unknowns": 161, "column_products": 131}
+{"U": ["p2", "p3", "p4", "p5"], "h": 4, "targets": 126, "complete_unknowns": 317, "bounded_unknowns": 317, "column_products": 137}
+{"U": ["p2", "p3", "p4", "p6"], "h": 4, "targets": 126, "complete_unknowns": 7033, "bounded_unknowns": 7001, "column_products": 567}
+{"U": ["p2", "p3", "p5", "p6"], "h": 4, "targets": 126, "complete_unknowns": 95, "bounded_unknowns": 95, "column_products": 79}
+{"U": ["p2", "p4", "p5", "p6"], "h": 4, "targets": 126, "complete_unknowns": 1329, "bounded_unknowns": 1329, "column_products": 285}
+{"U": ["p3", "p4", "p5", "p6"], "h": 4, "targets": 126, "complete_unknowns": 194, "bounded_unknowns": 191, "column_products": 130}
+{"U": ["p2", "p3", "p4", "p7"], "h": 4, "targets": 126, "complete_unknowns": 2016, "bounded_unknowns": 2012, "column_products": 404}
+{"U": ["p2", "p3", "p5", "p7"], "h": 4, "targets": 126, "complete_unknowns": 184, "bounded_unknowns": 175, "column_products": 128}
+{"U": ["p2", "p4", "p5", "p7"], "h": 4, "targets": 126, "complete_unknowns": 317, "bounded_unknowns": 317, "column_products": 137}
+{"U": ["p3", "p4", "p5", "p7"], "h": 4, "targets": 126, "complete_unknowns": 184, "bounded_unknowns": 175, "column_products": 128}
+{"U": ["p2", "p3", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 1289, "bounded_unknowns": 1265, "column_products": 385}
+{"U": ["p2", "p4", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 7361, "bounded_unknowns": 7315, "column_products": 599}
+{"U": ["p3", "p4", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 996, "bounded_unknowns": 991, "column_products": 304}
+{"U": ["p2", "p5", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 560, "bounded_unknowns": 554, "column_products": 252}
+{"U": ["p3", "p5", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 351, "bounded_unknowns": 312, "column_products": 171}
+{"U": ["p4", "p5", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 53, "bounded_unknowns": 53, "column_products": 45}
+{"U": ["p2", "p3", "p4", "p8"], "h": 4, "targets": 126, "complete_unknowns": 7361, "bounded_unknowns": 7315, "column_products": 599}
+{"U": ["p2", "p3", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 53, "bounded_unknowns": 53, "column_products": 45}
+{"U": ["p2", "p4", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 1329, "bounded_unknowns": 1329, "column_products": 285}
+{"U": ["p3", "p4", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 560, "bounded_unknowns": 554, "column_products": 252}
+{"U": ["p2", "p3", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 2525, "bounded_unknowns": 2501, "column_products": 469}
+{"U": ["p2", "p4", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 20543, "bounded_unknowns": 20341, "column_products": 733}
+{"U": ["p3", "p4", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 4433, "bounded_unknowns": 4373, "column_products": 541}
+{"U": ["p2", "p5", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 434, "bounded_unknowns": 434, "column_products": 206}
+{"U": ["p3", "p5", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 83, "bounded_unknowns": 79, "column_products": 75}
+{"U": ["p4", "p5", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 434, "bounded_unknowns": 434, "column_products": 206}
+{"U": ["p2", "p3", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 996, "bounded_unknowns": 991, "column_products": 304}
+{"U": ["p2", "p4", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 7033, "bounded_unknowns": 7001, "column_products": 567}
+{"U": ["p3", "p4", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 1289, "bounded_unknowns": 1265, "column_products": 385}
+{"U": ["p2", "p5", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 194, "bounded_unknowns": 191, "column_products": 130}
+{"U": ["p3", "p5", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 351, "bounded_unknowns": 312, "column_products": 171}
+{"U": ["p4", "p5", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 95, "bounded_unknowns": 95, "column_products": 79}
+{"U": ["p2", "p6", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 4433, "bounded_unknowns": 4373, "column_products": 541}
+{"U": ["p3", "p6", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 462, "bounded_unknowns": 455, "column_products": 230}
+{"U": ["p4", "p6", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 2525, "bounded_unknowns": 2501, "column_products": 469}
+{"U": ["p5", "p6", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 83, "bounded_unknowns": 79, "column_products": 75}
+{"U": ["p2", "p3", "p4", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1668, "bounded_unknowns": 1665, "column_products": 356}
+{"U": ["p2", "p3", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 146, "bounded_unknowns": 133, "column_products": 98}
+{"U": ["p2", "p4", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 345, "bounded_unknowns": 342, "column_products": 165}
+{"U": ["p3", "p4", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 490, "bounded_unknowns": 445, "column_products": 222}
+{"U": ["p2", "p3", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 451, "bounded_unknowns": 449, "column_products": 215}
+{"U": ["p2", "p4", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 5769, "bounded_unknowns": 5741, "column_products": 519}
+{"U": ["p3", "p4", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 816, "bounded_unknowns": 812, "column_products": 252}
+{"U": ["p2", "p5", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 235, "bounded_unknowns": 226, "column_products": 155}
+{"U": ["p3", "p5", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 338, "bounded_unknowns": 284, "column_products": 150}
+{"U": ["p4", "p5", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 93, "bounded_unknowns": 89, "column_products": 77}
+{"U": ["p2", "p3", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 223, "bounded_unknowns": 222, "column_products": 159}
+{"U": ["p2", "p4", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1668, "bounded_unknowns": 1665, "column_products": 356}
+{"U": ["p3", "p4", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 223, "bounded_unknowns": 222, "column_products": 159}
+{"U": ["p2", "p5", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 490, "bounded_unknowns": 445, "column_products": 222}
+{"U": ["p3", "p5", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1694, "bounded_unknowns": 1429, "column_products": 350}
+{"U": ["p4", "p5", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 146, "bounded_unknowns": 133, "column_products": 98}
+{"U": ["p2", "p6", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1278, "bounded_unknowns": 1254, "column_products": 370}
+{"U": ["p3", "p6", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 89, "bounded_unknowns": 84, "column_products": 81}
+{"U": ["p4", "p6", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 382, "bounded_unknowns": 381, "column_products": 170}
+{"U": ["p5", "p6", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 403, "bounded_unknowns": 346, "column_products": 183}
+{"U": ["p2", "p3", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 382, "bounded_unknowns": 381, "column_products": 170}
+{"U": ["p2", "p4", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 5769, "bounded_unknowns": 5741, "column_products": 519}
+{"U": ["p3", "p4", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1278, "bounded_unknowns": 1254, "column_products": 370}
+{"U": ["p2", "p5", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 93, "bounded_unknowns": 89, "column_products": 77}
+{"U": ["p3", "p5", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 403, "bounded_unknowns": 346, "column_products": 183}
+{"U": ["p4", "p5", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 235, "bounded_unknowns": 226, "column_products": 155}
+{"U": ["p2", "p6", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2058, "bounded_unknowns": 2037, "column_products": 402}
+{"U": ["p3", "p6", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 147, "bounded_unknowns": 146, "column_products": 99}
+{"U": ["p4", "p6", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2058, "bounded_unknowns": 2037, "column_products": 402}
+{"U": ["p5", "p6", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 49, "bounded_unknowns": 44, "column_products": 41}
+{"U": ["p2", "p7", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 816, "bounded_unknowns": 812, "column_products": 252}
+{"U": ["p3", "p7", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 89, "bounded_unknowns": 84, "column_products": 81}
+{"U": ["p4", "p7", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 451, "bounded_unknowns": 449, "column_products": 215}
+{"U": ["p5", "p7", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 338, "bounded_unknowns": 284, "column_products": 150}
+{"U": ["p6", "p7", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 147, "bounded_unknowns": 146, "column_products": 99}
+{"U": ["p1", "p2", "p3", "p4"], "h": 4, "targets": 126, "complete_unknowns": 7578, "bounded_unknowns": 7531, "column_products": 704}
+{"U": ["p1", "p2", "p3", "p5"], "h": 4, "targets": 126, "complete_unknowns": 270, "bounded_unknowns": 257, "column_products": 198}
+{"U": ["p1", "p2", "p4", "p5"], "h": 4, "targets": 126, "complete_unknowns": 1509, "bounded_unknowns": 1506, "column_products": 385}
+{"U": ["p1", "p3", "p4", "p5"], "h": 4, "targets": 126, "complete_unknowns": 956, "bounded_unknowns": 911, "column_products": 412}
+{"U": ["p1", "p2", "p3", "p6"], "h": 4, "targets": 126, "complete_unknowns": 2917, "bounded_unknowns": 2820, "column_products": 609}
+{"U": ["p1", "p2", "p4", "p6"], "h": 4, "targets": 126, "complete_unknowns": 21263, "bounded_unknowns": 20945, "column_products": 857}
+{"U": ["p1", "p3", "p4", "p6"], "h": 4, "targets": 126, "complete_unknowns": 4512, "bounded_unknowns": 4450, "column_products": 604}
+{"U": ["p1", "p2", "p5", "p6"], "h": 4, "targets": 126, "complete_unknowns": 924, "bounded_unknowns": 915, "column_products": 404}
+{"U": ["p1", "p3", "p5", "p6"], "h": 4, "targets": 126, "complete_unknowns": 495, "bounded_unknowns": 441, "column_products": 275}
+{"U": ["p1", "p4", "p5", "p6"], "h": 4, "targets": 126, "complete_unknowns": 503, "bounded_unknowns": 499, "column_products": 267}
+{"U": ["p1", "p2", "p3", "p7"], "h": 4, "targets": 126, "complete_unknowns": 1455, "bounded_unknowns": 1423, "column_products": 487}
+{"U": ["p1", "p2", "p4", "p7"], "h": 4, "targets": 126, "complete_unknowns": 7578, "bounded_unknowns": 7531, "column_products": 704}
+{"U": ["p1", "p3", "p4", "p7"], "h": 4, "targets": 126, "complete_unknowns": 1455, "bounded_unknowns": 1423, "column_products": 487}
+{"U": ["p1", "p2", "p5", "p7"], "h": 4, "targets": 126, "complete_unknowns": 956, "bounded_unknowns": 911, "column_products": 412}
+{"U": ["p1", "p3", "p5", "p7"], "h": 4, "targets": 126, "complete_unknowns": 2195, "bounded_unknowns": 1930, "column_products": 503}
+{"U": ["p1", "p4", "p5", "p7"], "h": 4, "targets": 126, "complete_unknowns": 270, "bounded_unknowns": 257, "column_products": 198}
+{"U": ["p1", "p2", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 5989, "bounded_unknowns": 5729, "column_products": 733}
+{"U": ["p1", "p3", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 756, "bounded_unknowns": 706, "column_products": 388}
+{"U": ["p1", "p4", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 2651, "bounded_unknowns": 2622, "column_products": 547}
+{"U": ["p1", "p5", "p6", "p7"], "h": 4, "targets": 126, "complete_unknowns": 687, "bounded_unknowns": 630, "column_products": 347}
+{"U": ["p1", "p2", "p3", "p8"], "h": 4, "targets": 126, "complete_unknowns": 2651, "bounded_unknowns": 2622, "column_products": 547}
+{"U": ["p1", "p2", "p4", "p8"], "h": 4, "targets": 126, "complete_unknowns": 21263, "bounded_unknowns": 20945, "column_products": 857}
+{"U": ["p1", "p3", "p4", "p8"], "h": 4, "targets": 126, "complete_unknowns": 5989, "bounded_unknowns": 5729, "column_products": 733}
+{"U": ["p1", "p2", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 503, "bounded_unknowns": 499, "column_products": 267}
+{"U": ["p1", "p3", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 687, "bounded_unknowns": 630, "column_products": 347}
+{"U": ["p1", "p4", "p5", "p8"], "h": 4, "targets": 126, "complete_unknowns": 924, "bounded_unknowns": 915, "column_products": 404}
+{"U": ["p1", "p2", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 9766, "bounded_unknowns": 9492, "column_products": 788}
+{"U": ["p1", "p3", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 1424, "bounded_unknowns": 1389, "column_products": 480}
+{"U": ["p1", "p4", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 9766, "bounded_unknowns": 9492, "column_products": 788}
+{"U": ["p1", "p5", "p6", "p8"], "h": 4, "targets": 126, "complete_unknowns": 229, "bounded_unknowns": 224, "column_products": 181}
+{"U": ["p1", "p2", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 4512, "bounded_unknowns": 4450, "column_products": 604}
+{"U": ["p1", "p3", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 756, "bounded_unknowns": 706, "column_products": 388}
+{"U": ["p1", "p4", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 2917, "bounded_unknowns": 2820, "column_products": 609}
+{"U": ["p1", "p5", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 495, "bounded_unknowns": 441, "column_products": 275}
+{"U": ["p1", "p6", "p7", "p8"], "h": 4, "targets": 126, "complete_unknowns": 1424, "bounded_unknowns": 1389, "column_products": 480}
+{"U": ["p1", "p2", "p3", "p9"], "h": 4, "targets": 126, "complete_unknowns": 602, "bounded_unknowns": 600, "column_products": 326}
+{"U": ["p1", "p2", "p4", "p9"], "h": 4, "targets": 126, "complete_unknowns": 6310, "bounded_unknowns": 6281, "column_products": 664}
+{"U": ["p1", "p3", "p4", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1573, "bounded_unknowns": 1543, "column_products": 505}
+{"U": ["p1", "p2", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 749, "bounded_unknowns": 685, "column_products": 361}
+{"U": ["p1", "p3", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2467, "bounded_unknowns": 2096, "column_products": 535}
+{"U": ["p1", "p4", "p5", "p9"], "h": 4, "targets": 126, "complete_unknowns": 749, "bounded_unknowns": 685, "column_products": 361}
+{"U": ["p1", "p2", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2768, "bounded_unknowns": 2671, "column_products": 596}
+{"U": ["p1", "p3", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 249, "bounded_unknowns": 241, "column_products": 193}
+{"U": ["p1", "p4", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2182, "bounded_unknowns": 2161, "column_products": 486}
+{"U": ["p1", "p5", "p6", "p9"], "h": 4, "targets": 126, "complete_unknowns": 573, "bounded_unknowns": 495, "column_products": 297}
+{"U": ["p1", "p2", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 1573, "bounded_unknowns": 1543, "column_products": 505}
+{"U": ["p1", "p3", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 603, "bounded_unknowns": 535, "column_products": 335}
+{"U": ["p1", "p4", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 602, "bounded_unknowns": 600, "column_products": 326}
+{"U": ["p1", "p5", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2467, "bounded_unknowns": 2096, "column_products": 535}
+{"U": ["p1", "p6", "p7", "p9"], "h": 4, "targets": 126, "complete_unknowns": 389, "bounded_unknowns": 370, "column_products": 269}
+{"U": ["p1", "p2", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2182, "bounded_unknowns": 2161, "column_products": 486}
+{"U": ["p1", "p3", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 389, "bounded_unknowns": 370, "column_products": 269}
+{"U": ["p1", "p4", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 2768, "bounded_unknowns": 2671, "column_products": 596}
+{"U": ["p1", "p5", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 573, "bounded_unknowns": 495, "column_products": 297}
+{"U": ["p1", "p6", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 533, "bounded_unknowns": 526, "column_products": 273}
+{"U": ["p1", "p7", "p8", "p9"], "h": 4, "targets": 126, "complete_unknowns": 249, "bounded_unknowns": 241, "column_products": 193}
+{"U": ["p2", "p3", "p4", "p5", "p6"], "h": 5, "targets": 126, "complete_unknowns": 611, "bounded_unknowns": 611, "column_products": 195}
+{"U": ["p2", "p3", "p4", "p5", "p7"], "h": 5, "targets": 126, "complete_unknowns": 118, "bounded_unknowns": 118, "column_products": 78}
+{"U": ["p2", "p3", "p4", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 4039, "bounded_unknowns": 4012, "column_products": 463}
+{"U": ["p2", "p3", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 210, "bounded_unknowns": 202, "column_products": 146}
+{"U": ["p2", "p4", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 692, "bounded_unknowns": 692, "column_products": 228}
+{"U": ["p3", "p4", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 89, "bounded_unknowns": 84, "column_products": 73}
+{"U": ["p2", "p3", "p4", "p5", "p8"], "h": 5, "targets": 126, "complete_unknowns": 692, "bounded_unknowns": 692, "column_products": 228}
+{"U": ["p2", "p3", "p4", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 12382, "bounded_unknowns": 12202, "column_products": 630}
+{"U": ["p2", "p3", "p5", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 157, "bounded_unknowns": 157, "column_products": 109}
+{"U": ["p2", "p4", "p5", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 2530, "bounded_unknowns": 2530, "column_products": 394}
+{"U": ["p3", "p4", "p5", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 498, "bounded_unknowns": 494, "column_products": 230}
+{"U": ["p2", "p3", "p4", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 4039, "bounded_unknowns": 4012, "column_products": 463}
+{"U": ["p2", "p3", "p5", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 89, "bounded_unknowns": 84, "column_products": 73}
+{"U": ["p2", "p4", "p5", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 611, "bounded_unknowns": 611, "column_products": 195}
+{"U": ["p3", "p4", "p5", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 210, "bounded_unknowns": 202, "column_products": 146}
+{"U": ["p2", "p3", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 2228, "bounded_unknowns": 2199, "column_products": 392}
+{"U": ["p2", "p4", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 12382, "bounded_unknowns": 12202, "column_products": 630}
+{"U": ["p3", "p4", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 2228, "bounded_unknowns": 2199, "column_products": 392}
+{"U": ["p2", "p5", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 498, "bounded_unknowns": 494, "column_products": 230}
+{"U": ["p3", "p5", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 143, "bounded_unknowns": 126, "column_products": 111}
+{"U": ["p4", "p5", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 157, "bounded_unknowns": 157, "column_products": 109}
+{"U": ["p2", "p3", "p4", "p5", "p9"], "h": 5, "targets": 126, "complete_unknowns": 200, "bounded_unknowns": 195, "column_products": 136}
+{"U": ["p2", "p3", "p4", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3154, "bounded_unknowns": 3134, "column_products": 426}
+{"U": ["p2", "p3", "p5", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 93, "bounded_unknowns": 83, "column_products": 77}
+{"U": ["p2", "p4", "p5", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 692, "bounded_unknowns": 688, "column_products": 228}
+{"U": ["p3", "p4", "p5", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 194, "bounded_unknowns": 171, "column_products": 130}
+{"U": ["p2", "p3", "p4", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 851, "bounded_unknowns": 850, "column_products": 279}
+{"U": ["p2", "p3", "p5", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 404, "bounded_unknowns": 333, "column_products": 192}
+{"U": ["p2", "p4", "p5", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 200, "bounded_unknowns": 195, "column_products": 136}
+{"U": ["p3", "p4", "p5", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 404, "bounded_unknowns": 333, "column_products": 192}
+{"U": ["p2", "p3", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 517, "bounded_unknowns": 508, "column_products": 233}
+{"U": ["p2", "p4", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3342, "bounded_unknowns": 3319, "column_products": 458}
+{"U": ["p3", "p4", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 361, "bounded_unknowns": 360, "column_products": 157}
+{"U": ["p2", "p5", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 538, "bounded_unknowns": 482, "column_products": 246}
+{"U": ["p3", "p5", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 615, "bounded_unknowns": 473, "column_products": 227}
+{"U": ["p4", "p5", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 53, "bounded_unknowns": 47, "column_products": 45}
+{"U": ["p2", "p3", "p4", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3342, "bounded_unknowns": 3319, "column_products": 458}
+{"U": ["p2", "p3", "p5", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 53, "bounded_unknowns": 47, "column_products": 45}
+{"U": ["p2", "p4", "p5", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 692, "bounded_unknowns": 688, "column_products": 228}
+{"U": ["p3", "p4", "p5", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 538, "bounded_unknowns": 482, "column_products": 246}
+{"U": ["p2", "p3", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 892, "bounded_unknowns": 886, "column_products": 272}
+{"U": ["p2", "p4", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 9945, "bounded_unknowns": 9799, "column_products": 599}
+{"U": ["p3", "p4", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1792, "bounded_unknowns": 1765, "column_products": 372}
+{"U": ["p2", "p5", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 202, "bounded_unknowns": 197, "column_products": 138}
+{"U": ["p3", "p5", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 111, "bounded_unknowns": 88, "column_products": 79}
+{"U": ["p4", "p5", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 202, "bounded_unknowns": 197, "column_products": 138}
+{"U": ["p2", "p3", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 361, "bounded_unknowns": 360, "column_products": 157}
+{"U": ["p2", "p4", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3154, "bounded_unknowns": 3134, "column_products": 426}
+{"U": ["p3", "p4", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 517, "bounded_unknowns": 508, "column_products": 233}
+{"U": ["p2", "p5", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 194, "bounded_unknowns": 171, "column_products": 130}
+{"U": ["p3", "p5", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 615, "bounded_unknowns": 473, "column_products": 227}
+{"U": ["p4", "p5", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 93, "bounded_unknowns": 83, "column_products": 77}
+{"U": ["p2", "p6", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1792, "bounded_unknowns": 1765, "column_products": 372}
+{"U": ["p3", "p6", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 148, "bounded_unknowns": 146, "column_products": 84}
+{"U": ["p4", "p6", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 892, "bounded_unknowns": 886, "column_products": 272}
+{"U": ["p5", "p6", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 111, "bounded_unknowns": 88, "column_products": 79}
+{"U": ["p1", "p2", "p3", "p4", "p5"], "h": 5, "targets": 126, "complete_unknowns": 781, "bounded_unknowns": 776, "column_products": 301}
+{"U": ["p1", "p2", "p3", "p4", "p6"], "h": 5, "targets": 126, "complete_unknowns": 12595, "bounded_unknowns": 12386, "column_products": 715}
+{"U": ["p1", "p2", "p3", "p5", "p6"], "h": 5, "targets": 126, "complete_unknowns": 337, "bounded_unknowns": 327, "column_products": 233}
+{"U": ["p1", "p2", "p4", "p5", "p6"], "h": 5, "targets": 126, "complete_unknowns": 2722, "bounded_unknowns": 2718, "column_products": 490}
+{"U": ["p1", "p3", "p4", "p5", "p6"], "h": 5, "targets": 126, "complete_unknowns": 627, "bounded_unknowns": 604, "column_products": 311}
+{"U": ["p1", "p2", "p3", "p4", "p7"], "h": 5, "targets": 126, "complete_unknowns": 4231, "bounded_unknowns": 4200, "column_products": 559}
+{"U": ["p1", "p2", "p3", "p5", "p7"], "h": 5, "targets": 126, "complete_unknowns": 585, "bounded_unknowns": 514, "column_products": 309}
+{"U": ["p1", "p2", "p4", "p5", "p7"], "h": 5, "targets": 126, "complete_unknowns": 781, "bounded_unknowns": 776, "column_products": 301}
+{"U": ["p1", "p3", "p4", "p5", "p7"], "h": 5, "targets": 126, "complete_unknowns": 585, "bounded_unknowns": 514, "column_products": 309}
+{"U": ["p1", "p2", "p3", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 2782, "bounded_unknowns": 2670, "column_products": 542}
+{"U": ["p1", "p2", "p4", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 13020, "bounded_unknowns": 12774, "column_products": 748}
+{"U": ["p1", "p3", "p4", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 2304, "bounded_unknowns": 2271, "column_products": 444}
+{"U": ["p1", "p2", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 1359, "bounded_unknowns": 1303, "column_products": 467}
+{"U": ["p1", "p3", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 877, "bounded_unknowns": 735, "column_products": 369}
+{"U": ["p1", "p4", "p5", "p6", "p7"], "h": 5, "targets": 126, "complete_unknowns": 221, "bounded_unknowns": 215, "column_products": 165}
+{"U": ["p1", "p2", "p3", "p4", "p8"], "h": 5, "targets": 126, "complete_unknowns": 13020, "bounded_unknowns": 12774, "column_products": 748}
+{"U": ["p1", "p2", "p3", "p5", "p8"], "h": 5, "targets": 126, "complete_unknowns": 221, "bounded_unknowns": 215, "column_products": 165}
+{"U": ["p1", "p2", "p4", "p5", "p8"], "h": 5, "targets": 126, "complete_unknowns": 2722, "bounded_unknowns": 2718, "column_products": 490}
+{"U": ["p1", "p3", "p4", "p5", "p8"], "h": 5, "targets": 126, "complete_unknowns": 1359, "bounded_unknowns": 1303, "column_products": 467}
+{"U": ["p1", "p2", "p3", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 4947, "bounded_unknowns": 4831, "column_products": 623}
+{"U": ["p1", "p2", "p4", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 32897, "bounded_unknowns": 32005, "column_products": 869}
+{"U": ["p1", "p3", "p4", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 8147, "bounded_unknowns": 7891, "column_products": 697}
+{"U": ["p1", "p2", "p5", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 1147, "bounded_unknowns": 1142, "column_products": 415}
+{"U": ["p1", "p3", "p5", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 347, "bounded_unknowns": 324, "column_products": 243}
+{"U": ["p1", "p4", "p5", "p6", "p8"], "h": 5, "targets": 126, "complete_unknowns": 1147, "bounded_unknowns": 1142, "column_products": 415}
+{"U": ["p1", "p2", "p3", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 2304, "bounded_unknowns": 2271, "column_products": 444}
+{"U": ["p1", "p2", "p4", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 12595, "bounded_unknowns": 12386, "column_products": 715}
+{"U": ["p1", "p3", "p4", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 2782, "bounded_unknowns": 2670, "column_products": 542}
+{"U": ["p1", "p2", "p5", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 627, "bounded_unknowns": 604, "column_products": 311}
+{"U": ["p1", "p3", "p5", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 877, "bounded_unknowns": 735, "column_products": 369}
+{"U": ["p1", "p4", "p5", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 337, "bounded_unknowns": 327, "column_products": 233}
+{"U": ["p1", "p2", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 8147, "bounded_unknowns": 7891, "column_products": 697}
+{"U": ["p1", "p3", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 1252, "bounded_unknowns": 1216, "column_products": 380}
+{"U": ["p1", "p4", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 4947, "bounded_unknowns": 4831, "column_products": 623}
+{"U": ["p1", "p5", "p6", "p7", "p8"], "h": 5, "targets": 126, "complete_unknowns": 347, "bounded_unknowns": 324, "column_products": 243}
+{"U": ["p1", "p2", "p3", "p4", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3697, "bounded_unknowns": 3674, "column_products": 585}
+{"U": ["p1", "p2", "p3", "p5", "p9"], "h": 5, "targets": 126, "complete_unknowns": 581, "bounded_unknowns": 489, "column_products": 313}
+{"U": ["p1", "p2", "p4", "p5", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1105, "bounded_unknowns": 1076, "column_products": 413}
+{"U": ["p1", "p3", "p4", "p5", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1525, "bounded_unknowns": 1317, "column_products": 489}
+{"U": ["p1", "p2", "p3", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1158, "bounded_unknowns": 1130, "column_products": 418}
+{"U": ["p1", "p2", "p4", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 10595, "bounded_unknowns": 10416, "column_products": 733}
+{"U": ["p1", "p3", "p4", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1934, "bounded_unknowns": 1905, "column_products": 458}
+{"U": ["p1", "p2", "p5", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 820, "bounded_unknowns": 746, "column_products": 400}
+{"U": ["p1", "p3", "p5", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 888, "bounded_unknowns": 708, "column_products": 364}
+{"U": ["p1", "p4", "p5", "p6", "p9"], "h": 5, "targets": 126, "complete_unknowns": 413, "bounded_unknowns": 382, "column_products": 277}
+{"U": ["p1", "p2", "p3", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 776, "bounded_unknowns": 758, "column_products": 372}
+{"U": ["p1", "p2", "p4", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3697, "bounded_unknowns": 3674, "column_products": 585}
+{"U": ["p1", "p3", "p4", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 776, "bounded_unknowns": 758, "column_products": 372}
+{"U": ["p1", "p2", "p5", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1525, "bounded_unknowns": 1317, "column_products": 489}
+{"U": ["p1", "p3", "p5", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 3694, "bounded_unknowns": 2935, "column_products": 626}
+{"U": ["p1", "p4", "p5", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 581, "bounded_unknowns": 489, "column_products": 313}
+{"U": ["p1", "p2", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 2877, "bounded_unknowns": 2743, "column_products": 593}
+{"U": ["p1", "p3", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 377, "bounded_unknowns": 343, "column_products": 249}
+{"U": ["p1", "p4", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1005, "bounded_unknowns": 999, "column_products": 361}
+{"U": ["p1", "p5", "p6", "p7", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1118, "bounded_unknowns": 909, "column_products": 430}
+{"U": ["p1", "p2", "p3", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1005, "bounded_unknowns": 999, "column_products": 361}
+{"U": ["p1", "p2", "p4", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 10595, "bounded_unknowns": 10416, "column_products": 733}
+{"U": ["p1", "p3", "p4", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 2877, "bounded_unknowns": 2743, "column_products": 593}
+{"U": ["p1", "p2", "p5", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 413, "bounded_unknowns": 382, "column_products": 277}
+{"U": ["p1", "p3", "p5", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1118, "bounded_unknowns": 909, "column_products": 430}
+{"U": ["p1", "p4", "p5", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 820, "bounded_unknowns": 746, "column_products": 400}
+{"U": ["p1", "p2", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 4089, "bounded_unknowns": 3985, "column_products": 621}
+{"U": ["p1", "p3", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 476, "bounded_unknowns": 465, "column_products": 240}
+{"U": ["p1", "p4", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 4089, "bounded_unknowns": 3985, "column_products": 621}
+{"U": ["p1", "p5", "p6", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 229, "bounded_unknowns": 198, "column_products": 181}
+{"U": ["p1", "p2", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1934, "bounded_unknowns": 1905, "column_products": 458}
+{"U": ["p1", "p3", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 377, "bounded_unknowns": 343, "column_products": 249}
+{"U": ["p1", "p4", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 1158, "bounded_unknowns": 1130, "column_products": 418}
+{"U": ["p1", "p5", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 888, "bounded_unknowns": 708, "column_products": 364}
+{"U": ["p1", "p6", "p7", "p8", "p9"], "h": 5, "targets": 126, "complete_unknowns": 476, "bounded_unknowns": 465, "column_products": 240}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p7"], "h": 6, "targets": 84, "complete_unknowns": 145, "bounded_unknowns": 145, "column_products": 81}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p8"], "h": 6, "targets": 84, "complete_unknowns": 714, "bounded_unknowns": 714, "column_products": 198}
+{"U": ["p2", "p3", "p4", "p5", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 145, "bounded_unknowns": 145, "column_products": 81}
+{"U": ["p2", "p3", "p4", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 4031, "bounded_unknowns": 3957, "column_products": 331}
+{"U": ["p2", "p3", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 124, "bounded_unknowns": 122, "column_products": 84}
+{"U": ["p2", "p4", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 714, "bounded_unknowns": 714, "column_products": 198}
+{"U": ["p3", "p4", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 124, "bounded_unknowns": 122, "column_products": 84}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p9"], "h": 6, "targets": 84, "complete_unknowns": 167, "bounded_unknowns": 165, "column_products": 95}
+{"U": ["p2", "p3", "p4", "p5", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 70, "bounded_unknowns": 63, "column_products": 62}
+{"U": ["p2", "p3", "p4", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 940, "bounded_unknowns": 935, "column_products": 220}
+{"U": ["p2", "p3", "p5", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 161, "bounded_unknowns": 125, "column_products": 105}
+{"U": ["p2", "p4", "p5", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 227, "bounded_unknowns": 221, "column_products": 123}
+{"U": ["p3", "p4", "p5", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 80, "bounded_unknowns": 59, "column_products": 56}
+{"U": ["p2", "p3", "p4", "p5", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 227, "bounded_unknowns": 221, "column_products": 123}
+{"U": ["p2", "p3", "p4", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3183, "bounded_unknowns": 3125, "column_products": 335}
+{"U": ["p2", "p3", "p5", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 36, "bounded_unknowns": 34, "column_products": 36}
+{"U": ["p2", "p4", "p5", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 789, "bounded_unknowns": 784, "column_products": 205}
+{"U": ["p3", "p4", "p5", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 173, "bounded_unknowns": 154, "column_products": 117}
+{"U": ["p2", "p3", "p4", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 940, "bounded_unknowns": 935, "column_products": 220}
+{"U": ["p2", "p3", "p5", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 80, "bounded_unknowns": 59, "column_products": 56}
+{"U": ["p2", "p4", "p5", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 167, "bounded_unknowns": 165, "column_products": 95}
+{"U": ["p3", "p4", "p5", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 161, "bounded_unknowns": 125, "column_products": 105}
+{"U": ["p2", "p3", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 463, "bounded_unknowns": 458, "column_products": 147}
+{"U": ["p2", "p4", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3183, "bounded_unknowns": 3125, "column_products": 335}
+{"U": ["p3", "p4", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 463, "bounded_unknowns": 458, "column_products": 147}
+{"U": ["p2", "p5", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 173, "bounded_unknowns": 154, "column_products": 117}
+{"U": ["p3", "p5", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 109, "bounded_unknowns": 80, "column_products": 77}
+{"U": ["p4", "p5", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 36, "bounded_unknowns": 34, "column_products": 36}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6"], "h": 6, "targets": 84, "complete_unknowns": 744, "bounded_unknowns": 742, "column_products": 228}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p7"], "h": 6, "targets": 84, "complete_unknowns": 202, "bounded_unknowns": 195, "column_products": 130}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p7"], "h": 6, "targets": 84, "complete_unknowns": 4146, "bounded_unknowns": 4066, "column_products": 382}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p7"], "h": 6, "targets": 84, "complete_unknowns": 358, "bounded_unknowns": 322, "column_products": 206}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p7"], "h": 6, "targets": 84, "complete_unknowns": 829, "bounded_unknowns": 823, "column_products": 265}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p7"], "h": 6, "targets": 84, "complete_unknowns": 199, "bounded_unknowns": 178, "column_products": 135}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p8"], "h": 6, "targets": 84, "complete_unknowns": 829, "bounded_unknowns": 823, "column_products": 265}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p8"], "h": 6, "targets": 84, "complete_unknowns": 11369, "bounded_unknowns": 10971, "column_products": 491}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p8"], "h": 6, "targets": 84, "complete_unknowns": 291, "bounded_unknowns": 289, "column_products": 171}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p8"], "h": 6, "targets": 84, "complete_unknowns": 2681, "bounded_unknowns": 2676, "column_products": 385}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p8"], "h": 6, "targets": 84, "complete_unknowns": 746, "bounded_unknowns": 727, "column_products": 270}
+{"U": ["p1", "p2", "p3", "p4", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 4146, "bounded_unknowns": 4066, "column_products": 382}
+{"U": ["p1", "p2", "p3", "p5", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 199, "bounded_unknowns": 178, "column_products": 135}
+{"U": ["p1", "p2", "p4", "p5", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 744, "bounded_unknowns": 742, "column_products": 228}
+{"U": ["p1", "p3", "p4", "p5", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 358, "bounded_unknowns": 322, "column_products": 206}
+{"U": ["p1", "p2", "p3", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 2461, "bounded_unknowns": 2391, "column_products": 337}
+{"U": ["p1", "p2", "p4", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 11369, "bounded_unknowns": 10971, "column_products": 491}
+{"U": ["p1", "p3", "p4", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 2461, "bounded_unknowns": 2391, "column_products": 337}
+{"U": ["p1", "p2", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 746, "bounded_unknowns": 727, "column_products": 270}
+{"U": ["p1", "p3", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 307, "bounded_unknowns": 278, "column_products": 179}
+{"U": ["p1", "p4", "p5", "p6", "p7", "p8"], "h": 6, "targets": 84, "complete_unknowns": 291, "bounded_unknowns": 289, "column_products": 171}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p9"], "h": 6, "targets": 84, "complete_unknowns": 438, "bounded_unknowns": 407, "column_products": 246}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3358, "bounded_unknowns": 3298, "column_products": 406}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p9"], "h": 6, "targets": 84, "complete_unknowns": 225, "bounded_unknowns": 183, "column_products": 169}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p9"], "h": 6, "targets": 84, "complete_unknowns": 1003, "bounded_unknowns": 976, "column_products": 307}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p9"], "h": 6, "targets": 84, "complete_unknowns": 406, "bounded_unknowns": 347, "column_products": 230}
+{"U": ["p1", "p2", "p3", "p4", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 1160, "bounded_unknowns": 1155, "column_products": 312}
+{"U": ["p1", "p2", "p3", "p5", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 783, "bounded_unknowns": 599, "column_products": 299}
+{"U": ["p1", "p2", "p4", "p5", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 438, "bounded_unknowns": 407, "column_products": 246}
+{"U": ["p1", "p3", "p4", "p5", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 783, "bounded_unknowns": 599, "column_products": 299}
+{"U": ["p1", "p2", "p3", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 737, "bounded_unknowns": 701, "column_products": 269}
+{"U": ["p1", "p2", "p4", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3600, "bounded_unknowns": 3530, "column_products": 428}
+{"U": ["p1", "p3", "p4", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 545, "bounded_unknowns": 538, "column_products": 205}
+{"U": ["p1", "p2", "p5", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 924, "bounded_unknowns": 762, "column_products": 336}
+{"U": ["p1", "p3", "p5", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 929, "bounded_unknowns": 719, "column_products": 321}
+{"U": ["p1", "p4", "p5", "p6", "p7", "p9"], "h": 6, "targets": 84, "complete_unknowns": 163, "bounded_unknowns": 134, "column_products": 131}
+{"U": ["p1", "p2", "p3", "p4", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3600, "bounded_unknowns": 3530, "column_products": 428}
+{"U": ["p1", "p2", "p3", "p5", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 163, "bounded_unknowns": 134, "column_products": 131}
+{"U": ["p1", "p2", "p4", "p5", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 1003, "bounded_unknowns": 976, "column_products": 307}
+{"U": ["p1", "p3", "p4", "p5", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 924, "bounded_unknowns": 762, "column_products": 336}
+{"U": ["p1", "p2", "p3", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 1091, "bounded_unknowns": 1072, "column_products": 299}
+{"U": ["p1", "p2", "p4", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 9528, "bounded_unknowns": 9198, "column_products": 518}
+{"U": ["p1", "p3", "p4", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 2051, "bounded_unknowns": 1977, "column_products": 375}
+{"U": ["p1", "p2", "p5", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 418, "bounded_unknowns": 392, "column_products": 242}
+{"U": ["p1", "p3", "p5", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 247, "bounded_unknowns": 200, "column_products": 175}
+{"U": ["p1", "p4", "p5", "p6", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 418, "bounded_unknowns": 392, "column_products": 242}
+{"U": ["p1", "p2", "p3", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 545, "bounded_unknowns": 538, "column_products": 205}
+{"U": ["p1", "p2", "p4", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 3358, "bounded_unknowns": 3298, "column_products": 406}
+{"U": ["p1", "p3", "p4", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 737, "bounded_unknowns": 701, "column_products": 269}
+{"U": ["p1", "p2", "p5", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 406, "bounded_unknowns": 347, "column_products": 230}
+{"U": ["p1", "p3", "p5", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 929, "bounded_unknowns": 719, "column_products": 321}
+{"U": ["p1", "p4", "p5", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 225, "bounded_unknowns": 183, "column_products": 169}
+{"U": ["p1", "p2", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 2051, "bounded_unknowns": 1977, "column_products": 375}
+{"U": ["p1", "p3", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 270, "bounded_unknowns": 261, "column_products": 130}
+{"U": ["p1", "p4", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 1091, "bounded_unknowns": 1072, "column_products": 299}
+{"U": ["p1", "p5", "p6", "p7", "p8", "p9"], "h": 6, "targets": 84, "complete_unknowns": 247, "bounded_unknowns": 200, "column_products": 175}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 92, "bounded_unknowns": 92, "column_products": 52}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 7, "targets": 36, "complete_unknowns": 25, "bounded_unknowns": 23, "column_products": 25}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 117, "bounded_unknowns": 115, "column_products": 61}
+{"U": ["p2", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 25, "bounded_unknowns": 23, "column_products": 25}
+{"U": ["p2", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 473, "bounded_unknowns": 464, "column_products": 105}
+{"U": ["p2", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 21, "bounded_unknowns": 17, "column_products": 21}
+{"U": ["p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 117, "bounded_unknowns": 115, "column_products": 61}
+{"U": ["p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 21, "bounded_unknowns": 17, "column_products": 21}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7"], "h": 7, "targets": 36, "complete_unknowns": 105, "bounded_unknowns": 103, "column_products": 65}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p8"], "h": 7, "targets": 36, "complete_unknowns": 420, "bounded_unknowns": 418, "column_products": 124}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 105, "bounded_unknowns": 103, "column_products": 65}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 1905, "bounded_unknowns": 1812, "column_products": 161}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 122, "bounded_unknowns": 118, "column_products": 66}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 420, "bounded_unknowns": 418, "column_products": 124}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 7, "targets": 36, "complete_unknowns": 122, "bounded_unknowns": 118, "column_products": 66}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p9"], "h": 7, "targets": 36, "complete_unknowns": 151, "bounded_unknowns": 143, "column_products": 95}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p7", "p9"], "h": 7, "targets": 36, "complete_unknowns": 121, "bounded_unknowns": 96, "column_products": 89}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p7", "p9"], "h": 7, "targets": 36, "complete_unknowns": 542, "bounded_unknowns": 531, "column_products": 134}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p7", "p9"], "h": 7, "targets": 36, "complete_unknowns": 179, "bounded_unknowns": 129, "column_products": 107}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p7", "p9"], "h": 7, "targets": 36, "complete_unknowns": 216, "bounded_unknowns": 193, "column_products": 112}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 7, "targets": 36, "complete_unknowns": 107, "bounded_unknowns": 78, "column_products": 75}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 216, "bounded_unknowns": 193, "column_products": 112}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 1650, "bounded_unknowns": 1568, "column_products": 186}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 58, "bounded_unknowns": 52, "column_products": 58}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 572, "bounded_unknowns": 551, "column_products": 156}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 187, "bounded_unknowns": 159, "column_products": 115}
+{"U": ["p1", "p2", "p3", "p4", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 542, "bounded_unknowns": 531, "column_products": 134}
+{"U": ["p1", "p2", "p3", "p5", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 107, "bounded_unknowns": 78, "column_products": 75}
+{"U": ["p1", "p2", "p4", "p5", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 151, "bounded_unknowns": 143, "column_products": 95}
+{"U": ["p1", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 179, "bounded_unknowns": 129, "column_products": 107}
+{"U": ["p1", "p2", "p3", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 286, "bounded_unknowns": 276, "column_products": 102}
+{"U": ["p1", "p2", "p4", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 1650, "bounded_unknowns": 1568, "column_products": 186}
+{"U": ["p1", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 286, "bounded_unknowns": 276, "column_products": 102}
+{"U": ["p1", "p2", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 187, "bounded_unknowns": 159, "column_products": 115}
+{"U": ["p1", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 133, "bounded_unknowns": 114, "column_products": 93}
+{"U": ["p1", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 7, "targets": 36, "complete_unknowns": 58, "bounded_unknowns": 52, "column_products": 58}
+{"U": ["p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 6, "bounded_unknowns": 6, "column_products": 6}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8"], "h": 8, "targets": 9, "complete_unknowns": 25, "bounded_unknowns": 25, "column_products": 17}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p9"], "h": 8, "targets": 9, "complete_unknowns": 16, "bounded_unknowns": 12, "column_products": 16}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 45, "bounded_unknowns": 41, "column_products": 29}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 16, "bounded_unknowns": 12, "column_products": 16}
+{"U": ["p1", "p2", "p3", "p4", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 96, "bounded_unknowns": 88, "column_products": 32}
+{"U": ["p1", "p2", "p3", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 15, "bounded_unknowns": 13, "column_products": 15}
+{"U": ["p1", "p2", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 45, "bounded_unknowns": 41, "column_products": 29}
+{"U": ["p1", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 8, "targets": 9, "complete_unknowns": 15, "bounded_unknowns": 13, "column_products": 15}
+{"U": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9"], "h": 9, "targets": 1, "complete_unknowns": 1, "bounded_unknowns": 1, "column_products": 1}
+SUMMARY by |U|: (max complete unknowns, max bounded unknowns, max column products)
+0 1 1 1
+1 34 34 34
+2 987 987 186
+3 7144 7125 548
+4 21263 20945 857
+5 32897 32005 869
+6 11369 10971 518
+7 1905 1812 186
+8 96 88 32
+9 1 1 1
+# watchdog: exit 0 after 403 s, peak resident memory of the process tree 2.77 GB

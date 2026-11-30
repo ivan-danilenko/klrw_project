@@ -1,0 +1,15 @@
+# watchdog: sage -python 22_brane.py D 5 5 --edges 1->0 --bound 4 --lead --workers 2 --worker-mem-gb 2.5 --cache-entries 200000 --negctrl --vertex-log 22_logs/D5_w5_step0_lead_vertices.jsonl | mem limit 12.0 GB | timeout 10800 s | start 2026-11-29 15:00:04
+== D5_w5_edges_1-0: cartan ['D', 5], kL = 5, kR = 4, 10 elements, 16 weights (envelopes), 20 adjacent pairs, 110 pairs J_m < J_k, 2^10 = 1024 vertices per envelope; chains: canonical
+   poset: p1(5) p2(3) p3(2) p4(1) p5(4) p6(3) p7(2) p8(5) p9(3) p10(4)
+   stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 4, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 26}
+   envelopes: d_k^2 = 0 at 5470 sources (all one-stack sub-cubes, 64 sampled mixed) [321s]
+   module maps: 20 generators c*rho_p, all non-zero on H_0; 5 squares commute on H_0 ({'cancel exactly': 5}); scalars {'1': 16, '-1': 4} [8s]
+   precomputed the envelope differentials at 16384 sources [4s, peak 1.70 GB]
+   lift S_1 -> S_0 (order 1): 8748 terms; systems so far 1062, max unknowns 4682 [2042s, peak 1.71 GB]
+   lift: 1 components non-zero of 1 pairs; 1062 local systems (0 skipped: zero right-hand side), max unknowns 4682, max equations 28265 [2042s, peak 1.71 GB]
+   restore + rescale: 13961 gluing terms; envelope monomials: 15 non-trivial; max exponent per parameter {'r_2': 3, 'r_3': 6, 'r_4': 3, 'r_5': 2, 't_1_2': 1, 't_2_1': 2, 't_2_3': 3, 't_3_2': 3, 't_3_4': 3, 't_3_5': 3, 't_4_3': 3, 'u_4': 1, 't_5_3': 3, 'u_5': 1} [3s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 768 of 16384 sources (sample: all |U| <= 1 and random others, seed 2) [26s, peak 1.91 GB]
+   negative control (one coefficient of S_1 -> S_0 at ['p1', 'p3', 'p4', 'p5', 'p7'] -> ['p10', 'p3', 'p4', 'p7', 'p8'] doubled): detected
+   saved /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/22_data/brane_D5_w5_edges_1-0.json.gz: 16384 projectives, 101933 entries, 96400 envelope terms + 13961 gluing terms; 0.8 MB (gzip) [4s]
+== D5_w5_edges_1-0: SUCCESS in 2405s (peak 1.91 GB); gluing terms by order {'order1': 8748}
+# watchdog: exit 0 after 2424 s, peak resident memory of the process tree 7.08 GB

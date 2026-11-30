@@ -1,0 +1,7 @@
+# watchdog: sage -python 22_profile.py A 5 3 --edges 1->0 --bound 4 --skip-env-check --stop-gb 11 --lead --cache-entries 300000 --jsonl 22_logs/profile_A5_w3_edges_1-0_lead.jsonl | mem limit 12.0 GB | timeout 7200 s | start 2026-11-29 14:02:41
+== A5_w3: cartan ['A', 5], kL = 3, kR = 3, 9 elements, 20 weights (envelopes), 30 adjacent pairs, 155 pairs J_m < J_k, 2^9 = 512 vertices per envelope; chains: canonical
+   poset: p1(3) p2(2) p3(1) p4(4) p5(3) p6(2) p7(5) p8(4) p9(3)
+   stack-word regimes (2 per envelope): {'empty': 2, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 36}
+   module maps: 30 generators c*rho_p, all non-zero on H_0; 12 squares commute on H_0 ({'cancel exactly': 12}); scalars {'1': 24, '-1': 6} [2s]
+   setup done [3s, rss 0.40 GB]; caches {'product_on_basis': 2799, 'act_on_bases': 2208, 'braid_degree': 9274, 'pieces': 378, 'piece_elems': 268, 'colcache': 0, 'colcache_entries': 0, 'bpiece': 0, 'env_d': 171, 'env_tcache': 19, 'product_terms': 2987, 'act_terms': 2208}
+# stopped by the agent at |U| = 4 (code superseded by the saturation rounds)

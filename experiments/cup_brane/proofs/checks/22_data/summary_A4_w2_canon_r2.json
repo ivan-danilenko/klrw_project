@@ -1,0 +1,323 @@
+{
+ "tag": "A4_w2_canon_r2",
+ "case": [
+  "A",
+  4,
+  2
+ ],
+ "chains": "brane_A4_w2_canon.json",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 15:31:50",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "6": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "7": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "8": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "9": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 10,
+ "n_elements": 6,
+ "n_pairs": 40,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->1": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->3": {
+   "p": "p2",
+   "word": [
+    2,
+    3
+   ],
+   "scalar": "-1"
+  },
+  "5->3": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "6->4": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "7->4": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "7->5": {
+   "p": "p2",
+   "word": [
+    3,
+    4
+   ],
+   "scalar": "1"
+  },
+  "8->6": {
+   "p": "p5",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "1"
+  },
+  "8->7": {
+   "p": "p4",
+   "word": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "scalar": "-1"
+  },
+  "9->8": {
+   "p": "p6",
+   "word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 4,
+   "mids": [
+    2,
+    3
+   ],
+   "bottom": 1,
+   "elements": [
+    "p3",
+    "p2"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  },
+  {
+   "top": 7,
+   "mids": [
+    4,
+    5
+   ],
+   "bottom": 3,
+   "elements": [
+    "p5",
+    "p2"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  },
+  {
+   "top": 8,
+   "mids": [
+    6,
+    7
+   ],
+   "bottom": 4,
+   "elements": [
+    "p5",
+    "p4"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 1632,
+  "order2": 1224,
+  "order3": 563,
+  "order4": 124
+ },
+ "components_nonzero": 33,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 640,
+   "sources_total": 640,
+   "passed": true,
+   "sample": null
+  },
+  "negctrl_term_doubled_detected": true,
+  "h0": [
+   {
+    "state": "(W2, V2, V3, V1, V2, V4, V3, W3)",
+    "is_L_class": true,
+    "class_size": 5,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 1,
+    "error": ""
+   },
+   {
+    "state": "(V4, V1, V3, V2, W2, W3, V3, V2)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V4, V3, V2, V3, W3, V2, V1)",
+    "is_L_class": false,
+    "class_size": 9,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, V3, W3, V3, V4, V2, V1)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V4, V1, V2, V3, V2, W2, W3, V3)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   }
+  ]
+ },
+ "file": {
+  "projectives": 640,
+  "entries": 5398,
+  "terms": {
+   "envelope": 2056,
+   "gluing": 3771
+  },
+  "bytes": 49363
+ },
+ "status": "SUCCESS",
+ "seconds": 115.1,
+ "peak_gb": 0.85,
+ "timing": {
+  "envelopes": 1.4,
+  "modmaps": 0.1,
+  "lift": 65.9,
+  "restore": 0.5,
+  "verify": 43.5,
+  "h0": 3.2
+ },
+ "stats": {
+  "klrw_cache_clears": 5,
+  "t_rhs": 25.28631329536438,
+  "_last_unknowns": 1,
+  "t_piece": 7.022441625595093,
+  "col_products": 12547,
+  "t_cols": 31.731537580490112,
+  "systems": 1457,
+  "unknowns": 16577,
+  "max_unknowns": 164,
+  "max_rows": 350,
+  "t_solve": 0.30406832695007324,
+  "tier2": 495,
+  "col_cache_hits": 4030,
+  "tier1": 962,
+  "terms_order1": 1632,
+  "zero_rhs": 1091,
+  "terms_order2": 1224,
+  "terms_order3": 563,
+  "terms_order4": 124,
+  "terms_order5": 0,
+  "terms_order6": 0,
+  "components": 33
+ }
+}

@@ -1,0 +1,3 @@
+== A5_w3 whole brane (round 2) Sun Nov 29 15:43:10 PST 2026
+./22_batch_round2.sh: line 8: 20274 Terminated: 15          python3 22_watch.py --mem-gb 12 --timeout ${TIMEOUT:-14400} --log 22_logs/A5_w3_whole_r2.log -- sage -python 22_brane.py A 5 3 --bound 4 --lead --workers 3 --worker-mem-gb 2.5 --cache-entries 200000 --negctrl --h0 module --checkpoint 22_data/ckpt_A5_w3 --vertex-log 22_logs/A5_w3_whole_r2_vertices.jsonl
+== exit 143 Sun Nov 29 18:08:51 PST 2026
