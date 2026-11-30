@@ -1,0 +1,42 @@
+# watchdog: sage -python R23b_envmin.py 15_data/brane_A3_w2.json A 4 --neg | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 18:59:31
+  NEGATIVE CONTROL: dropped 5 internal components out of S_0 vertex ['p1', 'p2', 'p3']
+R23b_envmin brane_A3_w2.json: 96 vertices, 447 components (195 internal, 252 gluing); degree inconsistencies 0; h-violations 0; Delta_q - h values {0: 96}
+  states 56; primitive idempotents per state {2: 24, 1: 32}; total summands in the brane 132
+  types: 34
+  multiplicities by pairing ranks = splitting counts at all 56 states; type assignments consistent
+  WHOLE BRANE: 132 summands -> minimal 100; types in the minimal model 34; types with >1 offset a-h: 0
+    by h: [1, 6, 10, 24, 18, 24, 10, 6, 1]
+  envelopes -> fixed points: {0: ('12', 0), 1: ('13', 1), 2: ('14', 2), 3: ('23', 2), 4: ('24', 3), 5: ('34', 4)}
+  types matched to R23 components by envelope set = fixed set: 34 unique, 0 ambiguous/unmatched
+  S_0 (p = 12, |J| = 0): vertex summands 24 -> minimal 16, types 15; by envelope degree [1, 5, 4, 5, 1]; P1 mismatches 0 []
+  S_1 (p = 13, |J| = 1): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 4, 8, 3, 1]; P1 mismatches 0 []
+  S_2 (p = 14, |J| = 2): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 5, 5, 5, 1]; P1 mismatches 0 []
+  S_3 (p = 23, |J| = 2): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 5, 5, 5, 1]; P1 mismatches 0 []
+  S_4 (p = 24, |J| = 3): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 3, 8, 4, 1]; P1 mismatches 0 []
+  S_5 (p = 34, |J| = 4): vertex summands 24 -> minimal 16, types 15; by envelope degree [1, 5, 4, 5, 1]; P1 mismatches 0 []
+  P1 (own eta, own components): 94 (type, envelope) pairs with p_J in K agree, 0 disagree; of which eta = 2t^e: 2; envelope minimal models non-linear or with offset != cup offset: 0
+  alternative eta(1/t) (opposite cocharacter / Verdier dual) would agree on 20 pairs
+  P1': sum over envelopes of minimal models 100 vs whole-brane minimal model 100; types with a different (h, a)-distribution: 0
+  cup Ext(L, L_T) = t^codim IP(K_T) (own IP via BB sum of own eta): 0 failures of 34 types
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB
+# watchdog: sage -python R23b_envmin.py 15_data/brane_A3_w2.json A 4 --neg | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 18:59:58
+  NEGATIVE CONTROL: dropped 2 internal components out of S_0 vertex ['p2', 'p3']
+R23b_envmin brane_A3_w2.json: 96 vertices, 450 components (198 internal, 252 gluing); degree inconsistencies 0; h-violations 0; Delta_q - h values {0: 96}
+  states 56; primitive idempotents per state {2: 24, 1: 32}; total summands in the brane 132
+  types: 34
+  multiplicities by pairing ranks = splitting counts at all 56 states; type assignments consistent
+  WHOLE BRANE: 132 summands -> minimal 102; types in the minimal model 34; types with >1 offset a-h: 1
+    by h: [1, 7, 11, 24, 18, 24, 10, 6, 1]
+  envelopes -> fixed points: {0: ('12', 0), 1: ('13', 1), 2: ('14', 2), 3: ('23', 2), 4: ('24', 3), 5: ('34', 4)}
+  types matched to R23 components by envelope set = fixed set: 34 unique, 0 ambiguous/unmatched
+  S_0 (p = 12, |J| = 0): vertex summands 24 -> minimal 18, types 15; by envelope degree [1, 6, 5, 5, 1]; P1 mismatches 1 [(16, {1: 2, 2: 1}, {1: 1})]
+  S_1 (p = 13, |J| = 1): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 4, 8, 3, 1]; P1 mismatches 0 []
+  S_2 (p = 14, |J| = 2): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 5, 5, 5, 1]; P1 mismatches 0 []
+  S_3 (p = 23, |J| = 2): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 5, 5, 5, 1]; P1 mismatches 0 []
+  S_4 (p = 24, |J| = 3): vertex summands 21 -> minimal 17, types 16; by envelope degree [1, 3, 8, 4, 1]; P1 mismatches 0 []
+  S_5 (p = 34, |J| = 4): vertex summands 24 -> minimal 16, types 15; by envelope degree [1, 5, 4, 5, 1]; P1 mismatches 0 []
+  P1 (own eta, own components): 93 (type, envelope) pairs with p_J in K agree, 1 disagree; of which eta = 2t^e: 2; envelope minimal models non-linear or with offset != cup offset: 5
+  alternative eta(1/t) (opposite cocharacter / Verdier dual) would agree on 20 pairs
+  P1': sum over envelopes of minimal models 102 vs whole-brane minimal model 102; types with a different (h, a)-distribution: 0
+  cup Ext(L, L_T) = t^codim IP(K_T) (own IP via BB sum of own eta): 1 failures of 34 types
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

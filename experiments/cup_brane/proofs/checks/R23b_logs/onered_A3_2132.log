@@ -1,0 +1,11 @@
+# watchdog: sage -python R23b_onered.py A 3 2 2132 | mem limit 4.0 GB | timeout 1200 s | start 2026-11-29 19:04:00
+R23b_onered A3 red 2 word 2132: 16 vertices, 36 components, Delta_q - h {0: 16}; states 16, summands 24, types 15; minimal model: 15 types, 16 summands, non-linear types 0
+  p_J = 34, |X_J^T| = 6; P2 predicts 15 types / 16 summands; all K through p_J: 15 types
+    t^0                            computed   1   P2   1 
+    t^1                            computed   4   P2   4 
+    t^2                            computed   4   P2   4 
+    t^3                            computed   4   P2   4 
+    t^4                            computed   1   P2   1 
+    t^1 + t^3                      computed   1   P2   1 
+  P2 AGREES (multiset of Ext polynomials)
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.26 GB

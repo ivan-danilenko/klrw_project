@@ -1,0 +1,16 @@
+# watchdog: sage -python R23b_count.py --small | mem limit 4.0 GB | timeout 540 s | start 2026-11-29 19:08:58
+sl_2 w1    A1: |W.omega| = 2 (= dim V, sage), #pos roots 1, dim G/P 1: sum P(nu+nu') = 3
+sl_3 w1    A2: |W.omega| = 3 (= dim V, sage), #pos roots 3, dim G/P 2: sum P(nu+nu') = 7
+sl_4 w1    A3: |W.omega| = 4 (= dim V, sage), #pos roots 6, dim G/P 3: sum P(nu+nu') = 15
+sl_4 w2    A3: |W.omega| = 6 (= dim V, sage), #pos roots 6, dim G/P 4: sum P(nu+nu') = 34
+sl_5 w2    A4: |W.omega| = 10 (= dim V, sage), #pos roots 10, dim G/P 6: sum P(nu+nu') = 143
+sl_6 w2    A5: |W.omega| = 15 (= dim V, sage), #pos roots 15, dim G/P 8: sum P(nu+nu') = 561
+D_4 w1     D4: |W.omega| = 8 (= dim V, sage), #pos roots 12, dim G/P 6: sum P(nu+nu') = 124
+D_4 w3     D4: |W.omega| = 8 (= dim V, sage), #pos roots 12, dim G/P 6: sum P(nu+nu') = 124
+D_4 w4     D4: |W.omega| = 8 (= dim V, sage), #pos roots 12, dim G/P 6: sum P(nu+nu') = 124
+D_5 w1     D5: |W.omega| = 10 (= dim V, sage), #pos roots 20, dim G/P 8: sum P(nu+nu') = 449
+sl_7 w2    A6: |W.omega| = 21 (= dim V, sage), #pos roots 21, dim G/P 10: sum P(nu+nu') = 2122
+sl_4 w2    A3: |W.omega| = 6 (= dim V, sage), #pos roots 6, dim G/P 4: sum P(nu+nu') = 34
+sl_4 w2: dim(U^- (x) V(2w_2))_0 = 19 (dim V(2w_2) = 20); 2*34 - 19 = 49
+affine D_4 (Crawley-Boevey quiver of sl_4 w2): 24 real positive roots <= delta; partitions of delta into real roots 45; + 4 (delta itself, multiplicity 4) = 49
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

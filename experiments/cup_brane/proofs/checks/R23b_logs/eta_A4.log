@@ -1,0 +1,10 @@
+# watchdog: python3 R23b_eta.py A 4 --cmp 23_data/hyp_A4.json | mem limit 4.0 GB | timeout 600 s | start 2026-11-29 18:52:01
+R23b_eta A 4: 34 components (R23 zero fibre); cocharacter as in 23 9.1; repelling set
+  K#2   dim 3 fixed 12,13,14,24,34                           p=14   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#4   dim 3 fixed 12,13,23,24,34                           p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#5   dim 3 fixed 12,14,23,24,34                           p=24   |J|=3  eta = 2t^1                    interp-check True integral True  agree
+  K#13  dim 3 fixed 12,13,14,23,34                           p=13   |J|=1  eta = 2t^-1                   interp-check True integral True  agree
+  K#14  dim 3 fixed 12,13,14,23,24                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#20  dim 3 fixed 13,14,23,24,34                           p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+summary: {'pairs': 94, 'check_ok': 94, 'integral_ok': 94, 'agree': 94, 'bb_checked': 34, '2t^e': 2}; BB/IP failures 0
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

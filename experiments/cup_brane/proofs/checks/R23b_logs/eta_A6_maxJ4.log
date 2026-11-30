@@ -1,0 +1,497 @@
+# watchdog: python3 R23b_eta.py A 6 --maxJ 4 --cmp 23_data/hyp_A6.json | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 19:15:53
+R23b_eta A 6: 561 components (R23 zero fibre); cocharacter as in 23 9.1; repelling set
+  K#0   dim 4 fixed 12,13,14,15,23,24,25                     p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#1   dim 5 fixed 12,13,14,15,23,24,25,35,45               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#1   dim 5 fixed 12,13,14,15,23,24,25,35,45               p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#1   dim 5 fixed 12,13,14,15,23,24,25,35,45               p=25   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#3   dim 5 fixed 12,13,14,15,23,25,34,35,45               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#3   dim 5 fixed 12,13,14,15,23,25,34,35,45               p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#4   dim 5 fixed 12,14,15,23,24,25,34,35,45               p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#4   dim 5 fixed 12,14,15,23,24,25,34,35,45               p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#6   dim 4 fixed 12,15,23,24,25,35,45                     p=25   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#7   dim 5 fixed 12,13,15,23,24,25,34,35,45               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#7   dim 5 fixed 12,13,15,23,24,25,34,35,45               p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#8   dim 4 fixed 12,13,14,15,25,35,45                     p=15   |J|=3  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#10  dim 5 fixed 12,13,14,15,24,25,34,35,45               p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#10  dim 5 fixed 12,13,14,15,24,25,34,35,45               p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#12  dim 3 fixed 12,13,15,25,35                           p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#13  dim 4 fixed 12,13,14,15,23,34,35                     p=13   |J|=1  eta = 2t^-2                   interp-check True integral True  agree
+  K#15  dim 3 fixed 12,15,23,25,35                           p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#16  dim 3 fixed 12,14,15,25,45                           p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#17  dim 3 fixed 12,15,24,25,45                           p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#18  dim 5 fixed 12,13,14,15,23,24,25,34,35               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#18  dim 5 fixed 12,13,14,15,23,24,25,34,35               p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#18  dim 5 fixed 12,13,14,15,23,24,25,34,35               p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#20  dim 4 fixed 12,13,23,24,25,34,35                     p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#21  dim 5 fixed 12,13,14,23,24,25,34,35,45               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#21  dim 5 fixed 12,13,14,23,24,25,34,35,45               p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#21  dim 5 fixed 12,13,14,23,24,25,34,35,45               p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#22  dim 4 fixed 12,14,23,24,25,34,45                     p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#23  dim 3 fixed 12,14,24,25,45                           p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#25  dim 5 fixed 12,13,14,15,23,24,25,34,45               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#25  dim 5 fixed 12,13,14,15,23,24,25,34,45               p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#25  dim 5 fixed 12,13,14,15,23,24,25,34,45               p=24   |J|=3  eta = 2t^1                    interp-check True integral True  agree
+  K#26  dim 5 fixed 12,13,14,15,23,24,34,35,45               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#26  dim 5 fixed 12,13,14,15,23,24,34,35,45               p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#26  dim 5 fixed 12,13,14,15,23,24,34,35,45               p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#28  dim 4 fixed 12,13,14,15,24,34,45                     p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#29  dim 3 fixed 12,14,15,24,45                           p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#30  dim 3 fixed 12,14,23,24,34                           p=24   |J|=3  eta = 2t^1                    interp-check True integral True  agree
+  K#32  dim 3 fixed 12,13,14,24,34                           p=14   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#34  dim 4 fixed 12,14,15,23,24,25,34,35                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#34  dim 4 fixed 12,14,15,23,24,25,34,35                  p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#34  dim 4 fixed 12,14,15,23,24,25,34,35                  p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#34  dim 4 fixed 12,14,15,23,24,25,34,35                  p=25   |J|=4  eta = 2t^2                    interp-check True integral True  agree
+  K#35  dim 4 fixed 12,13,14,15,24,25,34,35                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#35  dim 4 fixed 12,13,14,15,24,25,34,35                  p=13   |J|=1  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#35  dim 4 fixed 12,13,14,15,24,25,34,35                  p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#35  dim 4 fixed 12,13,14,15,24,25,34,35                  p=15   |J|=3  eta = t^0 + t^2               interp-check True integral True  agree
+  K#36  dim 3 fixed 12,14,15,24,25                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#37  dim 6 fixed 12,13,14,15,16,23,24,34,35,36,45,46      p=13   |J|=1  eta = 2t^-4                   interp-check True integral True  agree
+  K#37  dim 6 fixed 12,13,14,15,16,23,24,34,35,36,45,46      p=14   |J|=2  eta = 2t^-2                   interp-check True integral True  agree
+  K#37  dim 6 fixed 12,13,14,15,16,23,24,34,35,36,45,46      p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#38  dim 5 fixed 12,13,14,15,16,24,34,45,46               p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#39  dim 4 fixed 12,14,15,16,24,45,46                     p=14   |J|=2  eta = 2t^-2                   interp-check True integral True  agree
+  K#40  dim 5 fixed 12,13,14,15,16,23,34,35,36               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#43  dim 4 fixed 12,13,15,16,23,35,36                     p=13   |J|=1  eta = 2t^-2                   interp-check True integral True  agree
+  K#46  dim 7 fixed 12,13,14,15,16,23,24,25,34,35,36,45,46,56 p=13   |J|=1  eta = 2t^-5                   interp-check True integral True  agree
+  K#46  dim 7 fixed 12,13,14,15,16,23,24,25,34,35,36,45,46,56 p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#46  dim 7 fixed 12,13,14,15,16,23,24,25,34,35,36,45,46,56 p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#46  dim 7 fixed 12,13,14,15,16,23,24,25,34,35,36,45,46,56 p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#47  dim 6 fixed 12,13,14,15,16,24,25,34,35,45,46,56      p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#47  dim 6 fixed 12,13,14,15,16,24,25,34,35,45,46,56      p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#48  dim 5 fixed 12,14,15,16,24,25,45,46,56               p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#48  dim 5 fixed 12,14,15,16,24,25,45,46,56               p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#49  dim 6 fixed 12,13,14,15,16,23,25,34,35,36,45,56      p=13   |J|=1  eta = 2t^-4                   interp-check True integral True  agree
+  K#49  dim 6 fixed 12,13,14,15,16,23,25,34,35,36,45,56      p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#50  dim 5 fixed 12,13,14,15,16,25,35,45,56               p=15   |J|=3  eta = t^-3 + t^1              interp-check True integral True  agree
+  K#51  dim 4 fixed 12,14,15,16,25,45,56                     p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#52  dim 5 fixed 12,13,15,16,23,25,35,36,56               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#52  dim 5 fixed 12,13,15,16,23,25,35,36,56               p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#53  dim 4 fixed 12,13,15,16,25,35,56                     p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#54  dim 3 fixed 12,15,16,25,56                           p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#55  dim 5 fixed 12,13,14,16,23,24,34,36,46               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#55  dim 5 fixed 12,13,14,16,23,24,34,36,46               p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#55  dim 5 fixed 12,13,14,16,23,24,34,36,46               p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#56  dim 4 fixed 12,13,14,16,24,34,46                     p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#57  dim 3 fixed 12,14,16,24,46                           p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#58  dim 4 fixed 12,13,14,16,23,34,36                     p=13   |J|=1  eta = 2t^-2                   interp-check True integral True  agree
+  K#61  dim 3 fixed 12,13,16,23,36                           p=13   |J|=1  eta = 2t^-1                   interp-check True integral True  agree
+  K#64  dim 3 fixed 12,13,15,23,35                           p=13   |J|=1  eta = 2t^-1                   interp-check True integral True  agree
+  K#67  dim 3 fixed 12,13,14,23,24                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#69  dim 3 fixed 12,13,14,23,34                           p=13   |J|=1  eta = 2t^-1                   interp-check True integral True  agree
+  K#72  dim 3 fixed 12,13,23,24,34                           p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#78  dim 3 fixed 12,13,15,23,25                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#80  dim 3 fixed 12,13,23,25,35                           p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#82  dim 5 fixed 12,13,14,16,23,24,26,36,46               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#82  dim 5 fixed 12,13,14,16,23,24,26,36,46               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#84  dim 5 fixed 12,13,14,16,23,26,34,36,46               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#84  dim 5 fixed 12,13,14,16,23,26,34,36,46               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#85  dim 5 fixed 12,14,16,23,24,26,34,36,46               p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#88  dim 5 fixed 12,13,16,23,24,26,34,36,46               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#89  dim 4 fixed 12,13,14,16,26,36,46                     p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#91  dim 5 fixed 12,13,14,16,24,26,34,36,46               p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#91  dim 5 fixed 12,13,14,16,24,26,34,36,46               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#93  dim 3 fixed 12,13,16,26,36                           p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#95  dim 3 fixed 12,14,16,26,46                           p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#97  dim 7 fixed 12,13,14,15,16,23,24,26,34,35,36,45,46,56 p=13   |J|=1  eta = 2t^-5                   interp-check True integral True  agree
+  K#97  dim 7 fixed 12,13,14,15,16,23,24,26,34,35,36,45,46,56 p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#97  dim 7 fixed 12,13,14,15,16,23,24,26,34,35,36,45,46,56 p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#97  dim 7 fixed 12,13,14,15,16,23,24,26,34,35,36,45,46,56 p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#98  dim 6 fixed 12,13,14,15,16,24,26,34,36,45,46,56      p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#98  dim 6 fixed 12,13,14,15,16,24,26,34,36,45,46,56      p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#99  dim 5 fixed 12,14,15,16,24,26,45,46,56               p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#99  dim 5 fixed 12,14,15,16,24,26,45,46,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#100 dim 6 fixed 12,13,14,15,16,23,26,34,35,36,46,56      p=13   |J|=1  eta = 2t^-4                   interp-check True integral True  agree
+  K#100 dim 6 fixed 12,13,14,15,16,23,26,34,35,36,46,56      p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#101 dim 5 fixed 12,13,14,15,16,26,36,46,56               p=16   |J|=4  eta = t^-3 + t^3              interp-check True integral True  agree
+  K#102 dim 4 fixed 12,14,15,16,26,46,56                     p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#103 dim 5 fixed 12,13,15,16,23,26,35,36,56               p=13   |J|=1  eta = 2t^-3                   interp-check True integral True  agree
+  K#103 dim 5 fixed 12,13,15,16,23,26,35,36,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#104 dim 4 fixed 12,13,15,16,26,36,56                     p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#105 dim 3 fixed 12,15,16,26,56                           p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#106 dim 3 fixed 12,13,16,23,26                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#108 dim 3 fixed 12,13,23,26,36                           p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#110 dim 5 fixed 12,13,14,23,24,26,34,36,46               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#110 dim 5 fixed 12,13,14,23,24,26,34,36,46               p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#110 dim 5 fixed 12,13,14,23,24,26,34,36,46               p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#111 dim 4 fixed 12,14,23,24,26,34,46                     p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#112 dim 4 fixed 12,13,23,24,26,34,36                     p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#114 dim 3 fixed 12,14,24,26,46                           p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#116 dim 4 fixed 12,14,16,23,24,26,34,36                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#116 dim 4 fixed 12,14,16,23,24,26,34,36                  p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#116 dim 4 fixed 12,14,16,23,24,26,34,36                  p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#117 dim 5 fixed 12,13,14,16,23,24,26,34,36               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#117 dim 5 fixed 12,13,14,16,23,24,26,34,36               p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#117 dim 5 fixed 12,13,14,16,23,24,26,34,36               p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#118 dim 4 fixed 12,13,14,16,24,26,34,36                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#118 dim 4 fixed 12,13,14,16,24,26,34,36                  p=13   |J|=1  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#118 dim 4 fixed 12,13,14,16,24,26,34,36                  p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#118 dim 4 fixed 12,13,14,16,24,26,34,36                  p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#119 dim 3 fixed 12,14,16,24,26                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#120 dim 4 fixed 12,13,14,16,23,24,26                     p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#121 dim 5 fixed 12,13,14,16,23,24,26,34,46               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#121 dim 5 fixed 12,13,14,16,23,24,26,34,46               p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#121 dim 5 fixed 12,13,14,16,23,24,26,34,46               p=24   |J|=3  eta = 2t^1                    interp-check True integral True  agree
+  K#122 dim 4 fixed 12,14,15,16,25,26,45,46                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#122 dim 4 fixed 12,14,15,16,25,26,45,46                  p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#122 dim 4 fixed 12,14,15,16,25,26,45,46                  p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#122 dim 4 fixed 12,14,15,16,25,26,45,46                  p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#123 dim 7 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46,56 p=13   |J|=1  eta = 2t^-5                   interp-check True integral True  agree
+  K#123 dim 7 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46,56 p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#123 dim 7 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46,56 p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#124 dim 6 fixed 12,13,14,15,16,25,26,35,36,45,46,56      p=15   |J|=3  eta = t^-4 + t^0              interp-check True integral True  agree
+  K#124 dim 6 fixed 12,13,14,15,16,25,26,35,36,45,46,56      p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#125 dim 5 fixed 12,14,15,16,25,26,45,46,56               p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#125 dim 5 fixed 12,14,15,16,25,26,45,46,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#126 dim 5 fixed 12,13,14,15,16,25,26,35,36,45,46         p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#126 dim 5 fixed 12,13,14,15,16,25,26,35,36,45,46         p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#126 dim 5 fixed 12,13,14,15,16,25,26,35,36,45,46         p=14   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#126 dim 5 fixed 12,13,14,15,16,25,26,35,36,45,46         p=15   |J|=3  eta = t^-3 + t^1              interp-check True integral True  agree
+  K#126 dim 5 fixed 12,13,14,15,16,25,26,35,36,45,46         p=16   |J|=4  eta = t^-1 + t^3              interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=13   |J|=1  eta = 2t^-4 + 2t^-2           interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#127 dim 6 fixed 12,13,14,15,16,23,25,26,34,35,36,45,46   p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#128 dim 5 fixed 12,13,15,16,23,25,26,36,56               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#128 dim 5 fixed 12,13,15,16,23,25,26,36,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#130 dim 5 fixed 12,13,15,16,25,26,35,36,56               p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#130 dim 5 fixed 12,13,15,16,25,26,35,36,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#132 dim 5 fixed 12,15,16,23,25,26,35,36,56               p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#134 dim 5 fixed 12,13,16,23,25,26,35,36,56               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#136 dim 5 fixed 12,13,15,23,25,26,35,36,56               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#136 dim 5 fixed 12,13,15,23,25,26,35,36,56               p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#137 dim 4 fixed 12,15,23,25,26,35,56                     p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#138 dim 4 fixed 12,13,23,25,26,35,36                     p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#140 dim 3 fixed 12,15,25,26,56                           p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#142 dim 4 fixed 12,15,16,23,25,26,35,36                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#142 dim 4 fixed 12,15,16,23,25,26,35,36                  p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#142 dim 4 fixed 12,15,16,23,25,26,35,36                  p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#143 dim 5 fixed 12,13,15,16,23,25,26,35,36               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#143 dim 5 fixed 12,13,15,16,23,25,26,35,36               p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#143 dim 5 fixed 12,13,15,16,23,25,26,35,36               p=23   |J|=2  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#144 dim 4 fixed 12,13,15,16,25,26,35,36                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#144 dim 4 fixed 12,13,15,16,25,26,35,36                  p=13   |J|=1  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#144 dim 4 fixed 12,13,15,16,25,26,35,36                  p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#144 dim 4 fixed 12,13,15,16,25,26,35,36                  p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#145 dim 3 fixed 12,15,16,25,26                           p=12   |J|=0  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#146 dim 4 fixed 12,13,15,16,23,25,26                     p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#147 dim 5 fixed 12,13,15,16,23,25,26,35,56               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#147 dim 5 fixed 12,13,15,16,23,25,26,35,56               p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#147 dim 5 fixed 12,13,15,16,23,25,26,35,56               p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#148 dim 6 fixed 12,13,14,15,16,23,24,25,26,36,46,56      p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#148 dim 6 fixed 12,13,14,15,16,23,24,25,26,36,46,56      p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#149 dim 7 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46,56 p=12   |J|=0  eta = t^-7 + t^-5             interp-check True integral True  agree
+  K#149 dim 7 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46,56 p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#149 dim 7 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46,56 p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#149 dim 7 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46,56 p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#150 dim 7 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46,56 p=24   |J|=3  eta = 2t^-3                   interp-check True integral True  agree
+  K#150 dim 7 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46,56 p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#152 dim 6 fixed 12,15,16,23,24,25,26,35,36,45,46,56      p=25   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#153 dim 7 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46,56 p=23   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#153 dim 7 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46,56 p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#155 dim 7 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46,56 p=14   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#155 dim 7 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46,56 p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#155 dim 7 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46,56 p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#156 dim 5 fixed 12,15,16,24,25,26,45,46,56               p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#157 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,46,56 p=12   |J|=0  eta = t^-7 + t^-5             interp-check True integral True  agree
+  K#157 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,46,56 p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#157 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,46,56 p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#157 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,46,56 p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#159 dim 6 fixed 12,13,16,23,24,25,26,34,35,36,46,56      p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#160 dim 7 fixed 12,13,14,16,23,24,25,26,34,35,36,45,46,56 p=23   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#160 dim 7 fixed 12,13,14,16,23,24,25,26,34,35,36,45,46,56 p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#160 dim 7 fixed 12,13,14,16,23,24,25,26,34,35,36,45,46,56 p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#161 dim 6 fixed 12,14,16,23,24,25,26,34,36,45,46,56      p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#162 dim 5 fixed 12,14,16,24,25,26,45,46,56               p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#164 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,36,45,46,56 p=12   |J|=0  eta = t^-7 + t^-5             interp-check True integral True  agree
+  K#164 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,36,45,46,56 p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#164 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,36,45,46,56 p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#164 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,36,45,46,56 p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#165 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,46,56   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#165 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,46,56   p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#165 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,46,56   p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#165 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,46,56   p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#165 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,46,56   p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#166 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,46,56   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#166 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,46,56   p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#166 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,46,56   p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#166 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,46,56   p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#166 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,46,56   p=16   |J|=4  eta = t^-2 + 2t^0 + t^2       interp-check True integral True  agree
+  K#167 dim 5 fixed 12,14,15,16,24,25,26,46,56               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#167 dim 5 fixed 12,14,15,16,24,25,26,46,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#168 dim 7 fixed 12,13,14,15,23,24,25,26,34,35,36,45,46,56 p=23   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#168 dim 7 fixed 12,13,14,15,23,24,25,26,34,35,36,45,46,56 p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#168 dim 7 fixed 12,13,14,15,23,24,25,26,34,35,36,45,46,56 p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#168 dim 7 fixed 12,13,14,15,23,24,25,26,34,35,36,45,46,56 p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#169 dim 6 fixed 12,14,15,23,24,25,26,34,35,45,46,56      p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#169 dim 6 fixed 12,14,15,23,24,25,26,34,35,45,46,56      p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#170 dim 6 fixed 12,13,15,23,24,25,26,34,35,36,45,56      p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#170 dim 6 fixed 12,13,15,23,24,25,26,34,35,36,45,56      p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#171 dim 5 fixed 12,15,23,24,25,26,35,45,56               p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#172 dim 5 fixed 12,14,15,24,25,26,45,46,56               p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#172 dim 5 fixed 12,14,15,24,25,26,45,46,56               p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#173 dim 4 fixed 12,15,24,25,26,45,56                     p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#174 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,56   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#174 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,56   p=15   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#174 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,56   p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#174 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,56   p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#174 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,56   p=25   |J|=4  eta = 4t^0                    interp-check True integral True  agree
+  K#175 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,56 p=12   |J|=0  eta = t^-7 + t^-5             interp-check True integral True  agree
+  K#175 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,56 p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#175 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,56 p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#175 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,56 p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#175 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,56 p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#176 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,56   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#176 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,56   p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#176 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,56   p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#176 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,56   p=15   |J|=3  eta = 2t^-2 + 2t^0            interp-check True integral True  agree
+  K#176 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,56   p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#176 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,56   p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#177 dim 5 fixed 12,14,15,16,24,25,26,45,56               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#177 dim 5 fixed 12,14,15,16,24,25,26,45,56               p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#177 dim 5 fixed 12,14,15,16,24,25,26,45,56               p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#178 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,45,56      p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#178 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,45,56      p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#178 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,45,56      p=25   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#179 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,45,46,56 p=12   |J|=0  eta = t^-7 + t^-5             interp-check True integral True  agree
+  K#179 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,45,46,56 p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#179 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,45,46,56 p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#179 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,45,46,56 p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#179 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,45,46,56 p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#180 dim 6 fixed 12,13,14,23,24,25,26,34,35,36,45,46      p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#180 dim 6 fixed 12,13,14,23,24,25,26,34,35,36,45,46      p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#180 dim 6 fixed 12,13,14,23,24,25,26,34,35,36,45,46      p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#181 dim 5 fixed 12,14,23,24,25,26,34,45,46               p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#182 dim 5 fixed 12,13,23,24,25,26,34,35,36               p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#184 dim 4 fixed 12,14,24,25,26,45,46                     p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#186 dim 5 fixed 12,13,14,15,16,23,24,25,26               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#187 dim 6 fixed 12,13,14,15,16,23,24,25,26,34,35,36      p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#187 dim 6 fixed 12,13,14,15,16,23,24,25,26,34,35,36      p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#187 dim 6 fixed 12,13,14,15,16,23,24,25,26,34,35,36      p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#188 dim 6 fixed 12,13,14,15,16,23,24,25,26,34,45,46      p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#188 dim 6 fixed 12,13,14,15,16,23,24,25,26,34,45,46      p=14   |J|=2  eta = 2t^-2                   interp-check True integral True  agree
+  K#188 dim 6 fixed 12,13,14,15,16,23,24,25,26,34,45,46      p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#189 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,46 p=12   |J|=0  eta = t^-7 + t^-5             interp-check True integral True  agree
+  K#189 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,46 p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#189 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,46 p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#189 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,46 p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#189 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,46 p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#189 dim 7 fixed 12,13,14,15,16,23,24,25,26,34,35,36,45,46 p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#190 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#190 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46   p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#190 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46   p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#190 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46   p=24   |J|=3  eta = 2t^-2 + 2t^0            interp-check True integral True  agree
+  K#190 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46   p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#190 dim 6 fixed 12,14,15,16,23,24,25,26,34,35,36,45,46   p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=14   |J|=2  eta = t^-4 + 2t^-2 + t^0      interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#191 dim 6 fixed 12,13,14,15,16,24,25,26,34,35,36,45,46   p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#192 dim 5 fixed 12,14,15,16,24,25,26,45,46               p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#192 dim 5 fixed 12,14,15,16,24,25,26,45,46               p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#192 dim 5 fixed 12,14,15,16,24,25,26,45,46               p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#193 dim 5 fixed 12,14,15,16,23,24,25,26,34,35,36         p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#193 dim 5 fixed 12,14,15,16,23,24,25,26,34,35,36         p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#193 dim 5 fixed 12,14,15,16,23,24,25,26,34,35,36         p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#193 dim 5 fixed 12,14,15,16,23,24,25,26,34,35,36         p=25   |J|=4  eta = 2t^1                    interp-check True integral True  agree
+  K#194 dim 5 fixed 12,13,14,15,16,24,25,26,34,35,36         p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#194 dim 5 fixed 12,13,14,15,16,24,25,26,34,35,36         p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#194 dim 5 fixed 12,13,14,15,16,24,25,26,34,35,36         p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#194 dim 5 fixed 12,13,14,15,16,24,25,26,34,35,36         p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#194 dim 5 fixed 12,13,14,15,16,24,25,26,34,35,36         p=16   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#195 dim 4 fixed 12,14,15,16,24,25,26                     p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=12   |J|=0  eta = t^-6 + 2t^-4 + t^-2     interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=24   |J|=3  eta = t^0 + t^2               interp-check True integral True  agree
+  K#196 dim 6 fixed 12,13,14,15,16,23,24,25,26,35,36,45,46   p=25   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#197 dim 5 fixed 12,15,16,23,24,25,26,35,36,45,46         p=12   |J|=0  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#197 dim 5 fixed 12,15,16,23,24,25,26,35,36,45,46         p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#197 dim 5 fixed 12,15,16,23,24,25,26,35,36,45,46         p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#197 dim 5 fixed 12,15,16,23,24,25,26,35,36,45,46         p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#198 dim 6 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46   p=12   |J|=0  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#198 dim 6 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46   p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#198 dim 6 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46   p=23   |J|=2  eta = t^-4 + 2t^-2 + t^0      interp-check True integral True  agree
+  K#198 dim 6 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46   p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#198 dim 6 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46   p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#198 dim 6 fixed 12,13,15,16,23,24,25,26,34,35,36,45,46   p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#199 dim 4 fixed 12,15,16,24,25,26,45,46                  p=12   |J|=0  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#199 dim 4 fixed 12,15,16,24,25,26,45,46                  p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#199 dim 4 fixed 12,15,16,24,25,26,45,46                  p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#201 dim 5 fixed 13,14,15,23,24,25,34,35,45               p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#205 dim 4 fixed 13,14,23,24,34,35,45                     p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#207 dim 3 fixed 13,14,34,35,45                           p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#208 dim 3 fixed 13,14,15,34,45                           p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#209 dim 4 fixed 13,14,15,23,24,25,34,45                  p=14   |J|=2  eta = 2t^-2                   interp-check True integral True  agree
+  K#209 dim 4 fixed 13,14,15,23,24,25,34,45                  p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#209 dim 4 fixed 13,14,15,23,24,25,34,45                  p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#210 dim 3 fixed 13,14,23,24,34                           p=34   |J|=4  eta = t^1 + t^3               interp-check True integral True  agree
+  K#215 dim 4 fixed 13,14,15,23,24,25,35,45                  p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#215 dim 4 fixed 13,14,15,23,24,25,35,45                  p=25   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#217 dim 3 fixed 13,14,15,35,45                           p=15   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#218 dim 4 fixed 13,14,15,23,24,25,34,35                  p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#218 dim 4 fixed 13,14,15,23,24,25,34,35                  p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#218 dim 4 fixed 13,14,15,23,24,25,34,35                  p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#219 dim 3 fixed 13,14,15,34,35                           p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#220 dim 5 fixed 13,14,15,16,23,24,25,26,34,45,46         p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#220 dim 5 fixed 13,14,15,16,23,24,25,26,34,45,46         p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#220 dim 5 fixed 13,14,15,16,23,24,25,26,34,45,46         p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#221 dim 4 fixed 13,14,15,16,34,45,46                     p=14   |J|=2  eta = 2t^-2                   interp-check True integral True  agree
+  K#226 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,45,46,56   p=14   |J|=2  eta = 2t^-4                   interp-check True integral True  agree
+  K#226 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,45,46,56   p=15   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#226 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,45,46,56   p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#226 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,45,46,56   p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#226 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,45,46,56   p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#227 dim 5 fixed 13,14,15,16,34,35,45,46,56               p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#227 dim 5 fixed 13,14,15,16,34,35,45,46,56               p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#228 dim 5 fixed 13,14,15,16,23,24,25,26,35,45,56         p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#228 dim 5 fixed 13,14,15,16,23,24,25,26,35,45,56         p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#229 dim 4 fixed 13,14,15,16,35,45,56                     p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#230 dim 4 fixed 13,15,16,23,25,26,35,56                  p=15   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#230 dim 4 fixed 13,15,16,23,25,26,35,56                  p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#231 dim 3 fixed 13,15,16,35,56                           p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#232 dim 4 fixed 13,14,16,23,24,26,34,46                  p=14   |J|=2  eta = 2t^-2                   interp-check True integral True  agree
+  K#232 dim 4 fixed 13,14,16,23,24,26,34,46                  p=24   |J|=3  eta = 2t^0                    interp-check True integral True  agree
+  K#232 dim 4 fixed 13,14,16,23,24,26,34,46                  p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#233 dim 3 fixed 13,14,16,34,46                           p=14   |J|=2  eta = 2t^-1                   interp-check True integral True  agree
+  K#249 dim 5 fixed 13,14,16,23,24,26,34,36,46               p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#253 dim 4 fixed 13,14,16,23,24,26,36,46                  p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#255 dim 3 fixed 13,14,16,36,46                           p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#256 dim 6 fixed 13,14,15,16,23,24,25,26,34,36,45,46,56   p=14   |J|=2  eta = 2t^-4                   interp-check True integral True  agree
+  K#256 dim 6 fixed 13,14,15,16,23,24,25,26,34,36,45,46,56   p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#256 dim 6 fixed 13,14,15,16,23,24,25,26,34,36,45,46,56   p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#256 dim 6 fixed 13,14,15,16,23,24,25,26,34,36,45,46,56   p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#257 dim 5 fixed 13,14,15,16,34,36,45,46,56               p=14   |J|=2  eta = 2t^-3                   interp-check True integral True  agree
+  K#257 dim 5 fixed 13,14,15,16,34,36,45,46,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#258 dim 5 fixed 13,14,15,16,23,24,25,26,36,46,56         p=16   |J|=4  eta = t^-3 + t^1              interp-check True integral True  agree
+  K#259 dim 4 fixed 13,14,15,16,36,46,56                     p=16   |J|=4  eta = t^-2 + t^2              interp-check True integral True  agree
+  K#260 dim 4 fixed 13,15,16,23,25,26,36,56                  p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#261 dim 3 fixed 13,15,16,36,56                           p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#264 dim 4 fixed 13,14,23,24,34,36,46                     p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#266 dim 3 fixed 13,14,34,36,46                           p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#268 dim 3 fixed 13,14,16,34,36                           p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#269 dim 4 fixed 13,14,16,23,24,26,34,36                  p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#269 dim 4 fixed 13,14,16,23,24,26,34,36                  p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#269 dim 4 fixed 13,14,16,23,24,26,34,36                  p=34   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#270 dim 6 fixed 13,14,15,16,23,24,25,26,35,36,45,46,56   p=15   |J|=3  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#270 dim 6 fixed 13,14,15,16,23,24,25,26,35,36,45,46,56   p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#270 dim 6 fixed 13,14,15,16,23,24,25,26,35,36,45,46,56   p=25   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#271 dim 5 fixed 13,14,15,16,35,36,45,46,56               p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#271 dim 5 fixed 13,14,15,16,35,36,45,46,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#272 dim 4 fixed 13,14,15,16,35,36,45,46                  p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#272 dim 4 fixed 13,14,15,16,35,36,45,46                  p=14   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#272 dim 4 fixed 13,14,15,16,35,36,45,46                  p=15   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#272 dim 4 fixed 13,14,15,16,35,36,45,46                  p=16   |J|=4  eta = t^0 + t^2               interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=15   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=24   |J|=3  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#273 dim 5 fixed 13,14,15,16,23,24,25,26,35,36,45,46      p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#282 dim 3 fixed 13,15,16,35,36                           p=13   |J|=1  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#283 dim 4 fixed 13,15,16,23,25,26,35,36                  p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#283 dim 4 fixed 13,15,16,23,25,26,35,36                  p=23   |J|=2  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#285 dim 7 fixed 13,14,15,16,23,24,25,26,34,35,36,45,46,56 p=34   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#289 dim 6 fixed 13,14,16,23,24,26,34,35,36,45,46,56      p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#291 dim 5 fixed 13,14,16,34,35,36,45,46,56               p=34   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#292 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,46,56   p=13   |J|=1  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#292 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,46,56   p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#292 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,46,56   p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#292 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,46,56   p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#293 dim 5 fixed 13,14,15,16,34,35,36,46,56               p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#293 dim 5 fixed 13,14,15,16,34,35,36,46,56               p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#294 dim 6 fixed 13,14,15,23,24,25,34,35,36,45,46,56      p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#296 dim 5 fixed 13,14,15,34,35,36,45,46,56               p=34   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#298 dim 5 fixed 13,14,23,24,34,35,36,45,46               p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#300 dim 4 fixed 13,14,34,35,36,45,46                     p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#302 dim 5 fixed 13,14,15,16,34,35,36,45,46               p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#302 dim 5 fixed 13,14,15,16,34,35,36,45,46               p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#302 dim 5 fixed 13,14,15,16,34,35,36,45,46               p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#303 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,46   p=13   |J|=1  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#303 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,46   p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#303 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,46   p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#303 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,46   p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#303 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,46   p=34   |J|=4  eta = t^-2 + 2t^0 + t^2       interp-check True integral True  agree
+  K#304 dim 5 fixed 13,14,15,16,23,24,25,26,34,35,36         p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#304 dim 5 fixed 13,14,15,16,23,24,25,26,34,35,36         p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#304 dim 5 fixed 13,14,15,16,23,24,25,26,34,35,36         p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#305 dim 4 fixed 13,14,15,16,34,35,36                     p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#306 dim 5 fixed 13,14,15,16,34,35,36,45,56               p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#306 dim 5 fixed 13,14,15,16,34,35,36,45,56               p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#307 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,56   p=13   |J|=1  eta = t^-6 + t^-4             interp-check True integral True  agree
+  K#307 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,56   p=15   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#307 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,56   p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#307 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,56   p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#307 dim 6 fixed 13,14,15,16,23,24,25,26,34,35,36,45,56   p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#308 dim 5 fixed 13,15,16,23,25,26,34,35,36,45,46         p=13   |J|=1  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#308 dim 5 fixed 13,15,16,23,25,26,34,35,36,45,46         p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#308 dim 5 fixed 13,15,16,23,25,26,34,35,36,45,46         p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#309 dim 4 fixed 13,15,16,34,35,36,45,46                  p=13   |J|=1  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#309 dim 4 fixed 13,15,16,34,35,36,45,46                  p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#314 dim 5 fixed 14,15,16,24,25,26,34,35,36,45,56         p=15   |J|=3  eta = 2t^-3                   interp-check True integral True  agree
+  K#314 dim 5 fixed 14,15,16,24,25,26,34,35,36,45,56         p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#315 dim 4 fixed 14,15,16,34,35,36,45,56                  p=15   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#316 dim 4 fixed 14,15,16,24,25,26,45,56                  p=15   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#316 dim 4 fixed 14,15,16,24,25,26,45,56                  p=25   |J|=4  eta = 2t^0                    interp-check True integral True  agree
+  K#317 dim 3 fixed 14,15,16,45,56                           p=15   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#338 dim 5 fixed 14,15,16,24,25,26,34,35,36,46,56         p=16   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#339 dim 4 fixed 14,15,16,34,35,36,46,56                  p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#340 dim 4 fixed 14,15,16,24,25,26,46,56                  p=16   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#341 dim 3 fixed 14,15,16,46,56                           p=16   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#358 dim 5 fixed 14,15,16,24,25,26,34,35,36,45,46         p=14   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#358 dim 5 fixed 14,15,16,24,25,26,34,35,36,45,46         p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#358 dim 5 fixed 14,15,16,24,25,26,34,35,36,45,46         p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#359 dim 4 fixed 14,15,16,24,25,26,45,46                  p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#359 dim 4 fixed 14,15,16,24,25,26,45,46                  p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#368 dim 4 fixed 14,15,16,34,35,36,45,46                  p=14   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#368 dim 4 fixed 14,15,16,34,35,36,45,46                  p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#369 dim 3 fixed 14,15,16,45,46                           p=14   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#421 dim 3 fixed 23,24,34,35,45                           p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#422 dim 3 fixed 23,24,25,34,45                           p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#426 dim 3 fixed 23,24,25,35,45                           p=25   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#427 dim 3 fixed 23,24,25,34,35                           p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#428 dim 4 fixed 23,24,25,26,34,45,46                     p=24   |J|=3  eta = 2t^-2                   interp-check True integral True  agree
+  K#431 dim 5 fixed 23,24,25,26,34,35,45,46,56               p=24   |J|=3  eta = 2t^-3                   interp-check True integral True  agree
+  K#431 dim 5 fixed 23,24,25,26,34,35,45,46,56               p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#432 dim 4 fixed 23,24,25,26,35,45,56                     p=25   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#433 dim 3 fixed 23,25,26,35,56                           p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#434 dim 3 fixed 23,24,26,34,46                           p=24   |J|=3  eta = 2t^-1                   interp-check True integral True  agree
+  K#446 dim 5 fixed 23,24,25,26,34,36,45,46,56               p=24   |J|=3  eta = 2t^-3                   interp-check True integral True  agree
+  K#450 dim 3 fixed 23,24,34,36,46                           p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#452 dim 3 fixed 23,24,26,34,36                           p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#453 dim 5 fixed 23,24,25,26,35,36,45,46,56               p=25   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#454 dim 4 fixed 23,24,25,26,35,36,45,46                  p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#454 dim 4 fixed 23,24,25,26,35,36,45,46                  p=24   |J|=3  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#454 dim 4 fixed 23,24,25,26,35,36,45,46                  p=25   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#459 dim 3 fixed 23,25,26,35,36                           p=23   |J|=2  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#463 dim 5 fixed 23,24,26,34,35,36,45,46,56               p=34   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#464 dim 5 fixed 23,24,25,26,34,35,36,46,56               p=23   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#465 dim 5 fixed 23,24,25,34,35,36,45,46,56               p=34   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#467 dim 4 fixed 23,24,34,35,36,45,46                     p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#469 dim 5 fixed 23,24,25,26,34,35,36,45,46               p=23   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#469 dim 5 fixed 23,24,25,26,34,35,36,45,46               p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#469 dim 5 fixed 23,24,25,26,34,35,36,45,46               p=34   |J|=4  eta = t^-1 + t^1              interp-check True integral True  agree
+  K#470 dim 4 fixed 23,24,25,26,34,35,36                     p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#471 dim 5 fixed 23,24,25,26,34,35,36,45,56               p=23   |J|=2  eta = t^-5 + t^-3             interp-check True integral True  agree
+  K#471 dim 5 fixed 23,24,25,26,34,35,36,45,56               p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#472 dim 4 fixed 23,25,26,34,35,36,45,46                  p=23   |J|=2  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#472 dim 4 fixed 23,25,26,34,35,36,45,46                  p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#475 dim 4 fixed 24,25,26,34,35,36,45,56                  p=25   |J|=4  eta = 2t^-2                   interp-check True integral True  agree
+  K#476 dim 3 fixed 24,25,26,45,56                           p=25   |J|=4  eta = 2t^-1                   interp-check True integral True  agree
+  K#501 dim 4 fixed 24,25,26,34,35,36,45,46                  p=24   |J|=3  eta = t^-4 + t^-2             interp-check True integral True  agree
+  K#501 dim 4 fixed 24,25,26,34,35,36,45,46                  p=34   |J|=4  eta = t^-2 + t^0              interp-check True integral True  agree
+  K#502 dim 3 fixed 24,25,26,45,46                           p=24   |J|=3  eta = t^-3 + t^-1             interp-check True integral True  agree
+  K#541 dim 3 fixed 34,35,36,45,46                           p=34   |J|=4  eta = t^-3 + t^-1             interp-check True integral True  agree
+summary: {'pairs': 2067, 'check_ok': 2067, 'integral_ok': 2067, 'agree': 2067, 'bb_checked': 74, '2t^e': 126}; BB/IP failures 0
+# watchdog: exit 0 after 18 s, peak resident memory of the process tree 0.77 GB
