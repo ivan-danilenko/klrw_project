@@ -1,0 +1,4 @@
+D4_w1: 948 arrows: canonical 857 (restriction 433, Gysin 424), free 91 ({'mu': 82, 'gysin?': 9}); system rank 124 on 125 unknowns; lambda = +-1 up to trivial rescalings on all canonical arrows: True
+   residual signs on canonical arrows: {1: 476, -1: 381}
+   2-cycle products kappa on canonical divisor pairs (gauge invariant): {-1: 225, 1: 199}
+   commuting squares (all four arrows canonical): {('hol', -1, 'sigma', 1, 'hol = -sigma'): 916, ('hol', 1, 'sigma', -1, 'hol = -sigma'): 116, 'free arrow': 264}

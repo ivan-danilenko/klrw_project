@@ -1,0 +1,23 @@
+# watchdog: python3 23_charsbig.py D5_w1 --chunk 3000 | mem limit 8.0 GB | timeout 5400 s | start 2026-11-30 01:04:13
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_charsbig.py", line 229, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_charsbig.py", line 54, in main
+    names = CH.label_types(types, wt, kof, comps)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_chars.py", line 111, in label_types
+    assert len(cand) == 1, (ty["probe"], fixed, h0, co, cand)
+           ^^^^^^^^^^^^^^
+AssertionError: ('2 W1 1 3 4 5 3 1 W1 2', ('+1', '+2', '+3', '+4', '+5', '-1', '-2', '-3', '-4', '-5'), 1, [1, 2, 3, 4, 4, 3, 2, 1], ['K[F|H|12|345]', 'K[F|H|123|45]'])
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 23_charsbig.py D5_w1 --chunk 3000 | mem limit 8.0 GB | timeout 5400 s | start 2026-11-30 01:04:38
+[   0.4s] types with ambiguous model label (labels within each group may be swapped; irrelevant here): [('K[F|H|12|345]', 'K[F|H|123|45]'), ('K[F|H|12|345]', 'K[F|H|123|45]')]
+[   0.4s] D5_w1: 449 types labelled by model components
+D5_w1: 2560 vertices, 1408 distinct states, 449 types; vertices whose multiplicities differ from another vertex with the same state: 0
+  bijection degrees: 8 bijections per pair; vectorised degrees vs R21c_cert.Algebra.bijections on 200 random pairs: 0 mismatches
+  rank of the vertex-state multiplicity matrix M(q0) over GF(2147483647): 449 of 449 types (rows chosen: 449 of 1408 states)  [0s]
+  degree window width W = 16 (max over pairs; N_0 = 3); coefficient bound 24; evaluation points 17 + 4
+    10 points  [4s]
+    20 points  [7s]
+  interpolation: extra-point mismatches 0; coefficients outside the window 0; coefficients above the bound 0 (a negative or non-integral X would show here)  [7s]
+[  10.5s] block: 226800 states (1408 vertex states); window k in [-12, 12]; 8 bijections

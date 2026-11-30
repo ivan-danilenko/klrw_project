@@ -1,0 +1,18 @@
+# watchdog: sage -python 23_closedD.py D4_w1 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 00:39:51
+[    0.1s] 1. representatives: 124 types; e_s 47, divided-power idempotents 77 (one run 53, two runs 24); states with dim K black strands between the reds: 114 [0s]
+[    0.1s]    arrow pairs (F21c regraded B'_1, element of g_T A g_T'): 948
+[   42.8s] 2. arrows: 948 pairs; lowest non-zero degree of g_T A g_T' one-dimensional at all but 0 [] [43s]
+[   42.8s]    arrow degrees m(T, T') - 1 = c_T - c_T' for one offset per type: inconsistent at 0 arrows; offsets {0: 47, 1: 53, 2: 24}
+[   54.8s] 3. length-2 paths 7526 (519 with product 0), quadratic relations 3565 (F21c: sum dim B'_2 = paths - relations = {'6': 28, '1': 2038, '0': 12662, '2': 488, '4': 24, '5': 27, '9': 16, '3': 64, '8': 9, '7': 20}; here 3961) [55s]
+[   55.6s] 4. Koszul spaces at the cover (over Q, parameters 1): total 554; = dim IH^{h - codim}(K_T) for all (T, h): True [56s]
+[   55.8s]    Laurent monomials forced by a potential Delta(T, h) = Delta_T + h Q (Q = degree of the arrow ('K[F|H+1|234]', 'K[F|H|1234]')): 0 arrows not in the parameter lattice; non-trivial monomials on 673 of 948 arrows
+[   56.1s]    rational Koszul complex: 554 summands, 3843 components; d^2 = 0 over the Laurent ring: True (non-zero at 0), at parameters 1: True (0); 28050 paths
+[   56.3s]    written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_data/kosz_D4_w1.json
+[   57.3s]    commuting squares (2 paths, 1 relation) a a' = sigma b b' with the canonical arrows: 1296; (sigma, number of divided-power corners): {('-1', 2): 54, ('-1', 3): 108, ('-1', 4): 14, ('1', 0): 136, ('1', 1): 96, ('1', 2): 538, ('1', 3): 332, ('1', 4): 18}
+[   57.3s] 5. non-zero (arrow, degree) blocks: KLRW 2862, geometry 2862, common 2862
+[   95.8s]    generated True; path basis a basis geometrically True; zero-pattern mismatches 0; 3290 equations, rank mod 2 824, mod q 824 (arrows 948; kernel 124); all equations verified: True -> isomorphic up to arrow scalars: True [96s]
+[   95.8s]    lambda in the tree gauge (values as small integers mod p, else 'big'): {1: 369, -1: 291, 'big': 277, -2: 6, 2: 5}; 2-cycle products: {-1: 260, 1: 198, 'big': 16}
+[   95.9s] 6. the complex: 554 summands (by h [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1]), 4015 components; d^2 = 0 mod p at parameters 1: True (non-zero at 0 of the targets; 30856 paths)
+[   96.0s]    negative controls: lambda of ('K[F|H+1+4|23]', 'K[F|H+1-2+3+4|]') times 3 -> d^2 non-zero at 87; all lambda = 1 -> non-zero at 8177
+[   96.1s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_data/closedD_D4_w1.json [96s]
+# watchdog: exit 0 after 119 s, peak resident memory of the process tree 3.44 GB

@@ -1,0 +1,7 @@
+# watchdog: sage -python 23_exactK.py D4_w1 23_data/kosz_D4_w1.json --states random:18 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 01:28:14
+[    0.1s] D4_w1: 554 summands (by h {0: 1, 1: 9, 2: 26, 3: 35, 4: 83, 5: 76, 6: 94, 7: 76, 8: 83, 9: 35, 10: 26, 11: 9, 12: 1}); 20 states (support of L: 2); rank Lambda = 6
+[  611.5s]   20 / 20 states: {'control (H_{H-1} without Phi_H) non-zero': 20, 'support': 2, 'acyclic': 18} [611s]
+[  611.5s] RESULT D4_w1: states outside supp(L): C (x)_Lambda Q acyclic at 18, NOT at 0 []
+[  611.5s]    support state W1 1 2 3 4 2 1 W1: dims of H_h(C (x)_Lambda Q) = [1, 6, 15, 20, 15, 6, 1, 0, 0, 0, 0, 0, 0], total 64 (2^rank Lambda = 64), H_0 = 1
+[  611.5s]    support state W1 1 2 4 3 2 1 W1: dims of H_h(C (x)_Lambda Q) = [1, 6, 15, 20, 15, 6, 1, 0, 0, 0, 0, 0, 0], total 64 (2^rank Lambda = 64), H_0 = 1
+# watchdog: exit 0 after 633 s, peak resident memory of the process tree 1.57 GB

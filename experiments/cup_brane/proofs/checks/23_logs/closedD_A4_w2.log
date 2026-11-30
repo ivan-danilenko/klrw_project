@@ -1,0 +1,14 @@
+# watchdog: sage -python 23_closedD.py A4_w2 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 00:36:41
+[    0.1s] 1. representatives: 143 types; e_s 55, divided-power idempotents 88 (one run 60, two runs 28); states with dim K black strands between the reds: 128 [0s]
+[    0.1s]    arrow pairs (F21c regraded B'_1, element of g_T A g_T'): 1126
+[   48.0s] 2. arrows: 1126 pairs; lowest non-zero degree of g_T A g_T' one-dimensional at all but 0 [] [48s]
+[   48.0s]    arrow degrees m(T, T') - 1 = c_T - c_T' for one offset per type: inconsistent at 0 arrows; offsets {0: 55, 1: 60, 2: 28}
+[   59.5s] 3. length-2 paths 9196 (668 with product 0), quadratic relations 4364 (F21c: sum dim B'_2 = paths - relations = {'6': 26, '1': 2458, '0': 17154, '2': 584, '4': 28, '5': 36, '9': 26, '3': 110, '7': 22, '8': 5}; here 4832) [59s]
+[   60.3s] 4. Koszul spaces at the cover (over Q, parameters 1): total 692; = dim IH^{h - codim}(K_T) for all (T, h): True [60s]
+[   60.4s] 5. non-zero (arrow, degree) blocks: KLRW 3304, geometry 3304, common 3304
+[  142.8s]    generated True; path basis a basis geometrically True; zero-pattern mismatches 0; 4471 equations, rank mod 2 983, mod q 983 (arrows 1126; kernel 143); all equations verified: True -> isomorphic up to arrow scalars: True [143s]
+[  142.8s]    lambda in the tree gauge (values as small integers mod p, else 'big'): {1: 586, -1: 540}; 2-cycle products: {1: 311, -1: 252}
+[  142.8s] 6. the complex: 692 summands (by h [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1]), 4990 components; d^2 = 0 mod p at parameters 1: True (non-zero at 0 of the targets; 37301 paths)
+[  143.0s]    negative controls: lambda of ('K[2|13|4]', 'K[2|13|45]') times 3 -> d^2 non-zero at 73; all lambda = 1 -> non-zero at 9161
+[  143.1s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_data/closedD_A4_w2.json [143s]
+# watchdog: exit 0 after 169 s, peak resident memory of the process tree 3.89 GB

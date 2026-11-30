@@ -1,0 +1,1 @@
+A3_w2,D4_w1,A4_w2: 1016 divisor pairs (kappa = -1 at 521); statistics ['bb_adj', 'bb_far', 'bb_same', 'codim_big', 'deg', 'dim_small', 'len', 'one', 'rb_other_L', 'rb_other_R', 'rb_same_L', 'rb_same_R', 'runs_src', 'runs_tgt', 'sing_big']; rules kappa = (-1)^{sum of <= 4 statistics}: none

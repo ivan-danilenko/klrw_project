@@ -1,0 +1,2058 @@
+{
+"K[1|2345]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3",
+"p5"
+],
+"state": "W2 2 3 4 W3 3 2 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[12|345]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p5"
+],
+"state": "2 W2 1 3 4 W3 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|1345]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p4",
+"p6"
+],
+"state": "W2 1 2 3 W3 4 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|2|345]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 1 3 2 4 3 W3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[123|45]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p4",
+"p5"
+],
+"state": "3 2 W2 1 2 4 W3 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|23|45]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 3 2 4 3 W3 1",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[3|1245]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p4",
+"p6"
+],
+"state": "2 W2 1 2 3 W3 4 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|3|245]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p5"
+],
+"state": "W2 2 1 3 4 W3 3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[12|3|45]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "2 W2 1 3 2 4 3 W3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[2|13|45]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 1 3 2 4 3 W3 2",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[2|3|145]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p4",
+"p6"
+],
+"state": "W2 2 1 2 3 W3 4 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|3|45]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 1 3 2 4 3 W3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[1234|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p2",
+"p4",
+"p6"
+],
+"state": "4 3 2 W2 1 2 3 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|234|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3",
+"p5",
+"p6"
+],
+"state": "W2 2 3 4 3 W3 2 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|34|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p5",
+"p6"
+],
+"state": "2 W2 1 3 4 3 W3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|134|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 1 2 4 3 W3 3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|34|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 1 3 2 4 3 W3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[4|1235]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p4",
+"p6"
+],
+"state": "3 2 W2 1 2 3 W3 4",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|4|235]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3",
+"p4",
+"p5"
+],
+"state": "W2 2 3 2 4 W3 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[12|4|35]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"state": "2 W2 1 3 2 4 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[2|4|135]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p3",
+"p4",
+"p6"
+],
+"state": "W2 1 3 2 3 W3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|4|35]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 1 3 2 4 3 W3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[123|4|5]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p4",
+"p5",
+"p6"
+],
+"state": "3 2 W2 1 2 4 3 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|23|4|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 3 2 4 3 W3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|124|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p4",
+"p5",
+"p6"
+],
+"state": "2 W2 1 2 4 3 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|3|24|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p5",
+"p6"
+],
+"state": "W2 2 1 3 4 3 W3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[3|4|125]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p4",
+"p6"
+],
+"state": "2 W2 1 3 2 3 W3 4",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|3|4|25]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"state": "W2 2 1 3 2 4 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[12|3|4|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "2 W2 1 3 2 4 3 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|13|4|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 1 3 2 4 3 W3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|14|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 1 2 4 3 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|4|15]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p6"
+],
+"state": "W2 2 1 3 2 3 W3 4",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|3|4|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 1 3 2 4 3 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|345]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p5"
+],
+"state": "1 2 W2 3 4 W3 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[23|45]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p4",
+"p5"
+],
+"state": "3 1 2 W2 2 4 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|245]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p4",
+"p6"
+],
+"state": "1 2 W2 2 3 W3 4 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|45]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "1 2 W2 3 2 4 3 W3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[234|5]": {
+"pmin": "25",
+"J": [
+"p1",
+"p2",
+"p3",
+"p5"
+],
+"S": [
+"p4",
+"p6"
+],
+"state": "4 3 1 2 W2 2 3 W3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|34|5]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p5",
+"p6"
+],
+"state": "1 2 W2 3 4 3 W3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[4|235]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p4",
+"p6"
+],
+"state": "3 1 2 W2 2 3 W3 4",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|4|35]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p4",
+"p5"
+],
+"state": "1 2 W2 3 2 4 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[23|4|5]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p4",
+"p5",
+"p6"
+],
+"state": "3 1 2 W2 2 4 3 W3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|24|5]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p4",
+"p5",
+"p6"
+],
+"state": "1 2 W2 2 4 3 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|4|25]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p4",
+"p6"
+],
+"state": "1 2 W2 3 2 3 W3 4",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|4|5]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "1 2 W2 3 2 4 3 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|345]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p5"
+],
+"state": "2 W2 3 4 W3 3 2 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[13|45]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p4",
+"p5"
+],
+"state": "3 2 W2 2 4 W3 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|145]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p4",
+"p6"
+],
+"state": "2 W2 2 3 W3 4 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|3|45]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "2 W2 3 2 4 3 W3 1",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[134|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p4",
+"p6"
+],
+"state": "4 3 2 W2 2 3 W3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|34|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p5",
+"p6"
+],
+"state": "2 W2 3 4 3 W3 2 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[4|135]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p4",
+"p6"
+],
+"state": "3 2 W2 2 3 W3 4 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|4|35]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p4",
+"p5"
+],
+"state": "2 W2 3 2 4 W3 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[13|4|5]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p4",
+"p5",
+"p6"
+],
+"state": "3 2 W2 2 4 3 W3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|14|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p4",
+"p5",
+"p6"
+],
+"state": "2 W2 2 4 3 W3 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|4|15]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p4",
+"p6"
+],
+"state": "2 W2 3 2 3 W3 4 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|3|4|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "2 W2 3 2 4 3 W3 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|245]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p5"
+],
+"state": "W2 3 4 W3 3 2 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|45]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p5"
+],
+"state": "3 2 W2 1 4 W3 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|145]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p4",
+"p6"
+],
+"state": "W2 2 3 W3 4 3 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|2|45]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 3 2 4 3 W3 1 2",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[124|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p2",
+"p6"
+],
+"state": "4 3 2 W2 1 3 W3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|24|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p5",
+"p6"
+],
+"state": "W2 3 4 3 W3 2 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[4|125]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p6"
+],
+"state": "3 2 W2 1 3 W3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|4|25]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p4",
+"p5"
+],
+"state": "W2 3 2 4 W3 3 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[12|4|5]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p5",
+"p6"
+],
+"state": "3 2 W2 1 4 3 W3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|14|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 2 4 3 W3 3 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[2|4|15]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p4",
+"p6"
+],
+"state": "W2 3 2 3 W3 4 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|4|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"state": "W2 3 2 4 3 W3 1 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|235]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p5"
+],
+"state": "W2 2 4 W3 3 2 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|35]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p5"
+],
+"state": "2 W2 1 4 W3 3 2 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|135]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p6"
+],
+"state": "W2 1 3 W3 4 2 3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|2|35]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p5",
+"p6"
+],
+"state": "W2 2 1 4 3 W3 2 3",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[123|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p2",
+"p4"
+],
+"state": "4 3 2 W2 1 2 W3 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|23|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p5",
+"p6"
+],
+"state": "W2 2 4 3 W3 2 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|125]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p6"
+],
+"state": "2 W2 1 3 W3 4 2 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|3|25]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p5"
+],
+"state": "W2 2 1 4 W3 3 2 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|3|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p5",
+"p6"
+],
+"state": "2 W2 1 4 3 W3 2 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|13|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p5",
+"p6"
+],
+"state": "W2 1 4 3 W3 2 3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|15]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p6"
+],
+"state": "W2 2 1 3 W3 4 2 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|2|3|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p5",
+"p6"
+],
+"state": "W2 2 1 4 3 W3 2 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|234]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3"
+],
+"state": "W2 2 3 W3 3 4 2 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|34]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3"
+],
+"state": "2 W2 1 3 W3 3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|134]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p4"
+],
+"state": "W2 1 2 W3 3 4 3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|34]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4"
+],
+"state": "W2 2 1 3 2 W3 3 4",
+"smooth": false,
+"whole": false,
+"brane_vertex": false
+},
+"K[123|4]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2",
+"p4"
+],
+"state": "3 2 W2 1 2 W3 3 4",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|23|4]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p3",
+"p4"
+],
+"state": "W2 2 3 2 W3 3 4 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|124]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p4"
+],
+"state": "2 W2 1 2 W3 3 4 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|3|24]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3"
+],
+"state": "W2 2 1 3 W3 3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[12|3|4]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2",
+"p3",
+"p4"
+],
+"state": "2 W2 1 3 2 W3 3 4",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|13|4]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2",
+"p3",
+"p4"
+],
+"state": "W2 1 3 2 W3 3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|14]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p4"
+],
+"state": "W2 2 1 2 W3 3 4 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|3|4]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2",
+"p3",
+"p4"
+],
+"state": "W2 2 1 3 2 W3 3 4",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[3|45]": {
+"pmin": "34",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4"
+],
+"S": [
+"p5"
+],
+"state": "2 3 1 2 W2 4 W3 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[34|5]": {
+"pmin": "35",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"S": [
+"p6"
+],
+"state": "4 2 3 1 2 W2 3 W3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[4|35]": {
+"pmin": "34",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4"
+],
+"S": [
+"p6"
+],
+"state": "2 3 1 2 W2 3 W3 4",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|4|5]": {
+"pmin": "34",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4"
+],
+"S": [
+"p5",
+"p6"
+],
+"state": "2 3 1 2 W2 4 3 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|45]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p5"
+],
+"state": "3 1 2 W2 4 W3 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[24|5]": {
+"pmin": "25",
+"J": [
+"p1",
+"p2",
+"p3",
+"p5"
+],
+"S": [
+"p6"
+],
+"state": "4 3 1 2 W2 3 W3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[4|25]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p6"
+],
+"state": "3 1 2 W2 3 W3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|4|5]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p5",
+"p6"
+],
+"state": "3 1 2 W2 4 3 W3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|35]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p5"
+],
+"state": "1 2 W2 4 W3 3 2 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[23|5]": {
+"pmin": "25",
+"J": [
+"p1",
+"p2",
+"p3",
+"p5"
+],
+"S": [
+"p4"
+],
+"state": "4 3 1 2 W2 2 W3 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|25]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p6"
+],
+"state": "1 2 W2 3 W3 4 2 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[2|3|5]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p5",
+"p6"
+],
+"state": "1 2 W2 4 3 W3 2 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|34]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3"
+],
+"state": "1 2 W2 3 W3 3 4 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[23|4]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [
+"p4"
+],
+"state": "3 1 2 W2 2 W3 3 4",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|24]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p4"
+],
+"state": "1 2 W2 2 W3 3 4 3",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[2|3|4]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [
+"p3",
+"p4"
+],
+"state": "1 2 W2 3 2 W3 3 4",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|45]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p5"
+],
+"state": "3 2 W2 4 W3 3 2 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[14|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p6"
+],
+"state": "4 3 2 W2 3 W3 2 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[4|15]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p6"
+],
+"state": "3 2 W2 3 W3 4 2 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|4|5]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p5",
+"p6"
+],
+"state": "3 2 W2 4 3 W3 2 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|35]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p5"
+],
+"state": "2 W2 4 W3 3 2 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[13|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p4"
+],
+"state": "4 3 2 W2 2 W3 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|15]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p6"
+],
+"state": "2 W2 3 W3 4 2 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|3|5]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p5",
+"p6"
+],
+"state": "2 W2 4 3 W3 2 3 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|34]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3"
+],
+"state": "2 W2 3 W3 3 4 2 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[13|4]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p4"
+],
+"state": "3 2 W2 2 W3 3 4 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[3|14]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p4"
+],
+"state": "2 W2 2 W3 3 4 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|3|4]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p3",
+"p4"
+],
+"state": "2 W2 3 2 W3 3 4 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|25]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p5"
+],
+"state": "W2 4 W3 3 2 3 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [
+"p2"
+],
+"state": "4 3 2 W2 1 W3 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|15]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p6"
+],
+"state": "W2 3 W3 4 2 3 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|2|5]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p5",
+"p6"
+],
+"state": "W2 4 3 W3 2 3 1 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|24]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3"
+],
+"state": "W2 3 W3 3 4 2 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|4]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [
+"p2"
+],
+"state": "3 2 W2 1 W3 3 4 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|14]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p4"
+],
+"state": "W2 2 W3 3 4 3 1 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": false
+},
+"K[1|2|4]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p3",
+"p4"
+],
+"state": "W2 3 2 W3 3 4 1 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|23]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1"
+],
+"state": "W2 2 W3 3 4 2 3 1",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[12|3]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [
+"p2"
+],
+"state": "2 W2 1 W3 3 4 2 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|13]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p2"
+],
+"state": "W2 1 W3 3 4 2 3 2",
+"smooth": true,
+"whole": false,
+"brane_vertex": true
+},
+"K[1|2|3]": {
+"pmin": "12",
+"J": [],
+"S": [
+"p1",
+"p2"
+],
+"state": "W2 2 1 W3 3 4 2 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[4|5]": {
+"pmin": "45",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"S": [],
+"state": "3 4 2 3 1 2 W2 W3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[3|5]": {
+"pmin": "35",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"S": [],
+"state": "4 2 3 1 2 W2 W3 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[3|4]": {
+"pmin": "34",
+"J": [
+"p1",
+"p2",
+"p3",
+"p4"
+],
+"S": [],
+"state": "2 3 1 2 W2 W3 3 4",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|5]": {
+"pmin": "25",
+"J": [
+"p1",
+"p2",
+"p3",
+"p5"
+],
+"S": [],
+"state": "4 3 1 2 W2 W3 3 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|4]": {
+"pmin": "24",
+"J": [
+"p1",
+"p2",
+"p3"
+],
+"S": [],
+"state": "3 1 2 W2 W3 3 4 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[2|3]": {
+"pmin": "23",
+"J": [
+"p1",
+"p2"
+],
+"S": [],
+"state": "1 2 W2 W3 3 4 2 3",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|5]": {
+"pmin": "15",
+"J": [
+"p1",
+"p3",
+"p5"
+],
+"S": [],
+"state": "4 3 2 W2 W3 3 2 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|4]": {
+"pmin": "14",
+"J": [
+"p1",
+"p3"
+],
+"S": [],
+"state": "3 2 W2 W3 3 4 2 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|3]": {
+"pmin": "13",
+"J": [
+"p1"
+],
+"S": [],
+"state": "2 W2 W3 3 4 2 3 1",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+},
+"K[1|2]": {
+"pmin": "12",
+"J": [],
+"S": [],
+"state": "W2 W3 3 4 2 3 1 2",
+"smooth": true,
+"whole": true,
+"brane_vertex": true
+}
+}

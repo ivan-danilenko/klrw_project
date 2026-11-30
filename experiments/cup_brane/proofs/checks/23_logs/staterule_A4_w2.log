@@ -1,0 +1,6 @@
+# watchdog: python3 23_staterule.py A4_w2 | mem limit 4.0 GB | timeout 1200 s | start 2026-11-30 00:27:20
+A4_w2 1. WHOLE: types with an ordinary whole state 55; with only divided whole states 88; with none 0 (of 143); whole states: ordinary 736, divided 1368
+A4_w2 2. CLASSES of whole states per type (modulo invertible swaps): {1: 131, 2: 12}
+A4_w2 3. LEX: 2880 orders x directions x max/min; injective labelling for 2880; best number of types whose extremal state is whole: 64 of 143 (order 1 < 2 < 4 < 3 < W2 < W3, reversed False, max True)
+A4_w2 4. TANGENT: counts by (K smooth at p_min, tangent state whole, brane vertex (p_min, F-S) carries T at h = codim, |S| = dim K): {(False, False, False, False): 12, (True, False, False, True): 18, (True, False, True, True): 64, (True, True, True, True): 49}
+# watchdog: exit 0 after 21 s, peak resident memory of the process tree 0.02 GB

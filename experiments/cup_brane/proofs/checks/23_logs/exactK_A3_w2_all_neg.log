@@ -1,0 +1,16 @@
+# watchdog: sage -python 23_exactK.py A3_w2 23_data/kosz_A3_w2.json --states all --neg | mem limit 2.0 GB | timeout 1200 s | start 2026-11-30 01:16:41
+[    0.0s] NEGATIVE CONTROL: component 4 -> 0 doubled
+[    0.0s] A3_w2: 100 summands (by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}); 180 states (support of L: 2); rank Lambda = 4
+[    3.7s]   20 / 180 states: {'acyclic': 20} [4s]
+[    7.3s]   40 / 180 states: {'acyclic': 40} [7s]
+[   10.9s]   60 / 180 states: {'acyclic': 60} [11s]
+[   14.6s]   80 / 180 states: {'acyclic': 80} [15s]
+[   18.2s]   100 / 180 states: {'acyclic': 100} [18s]
+[   21.7s]   120 / 180 states: {'acyclic': 120} [22s]
+[   25.1s]   140 / 180 states: {'acyclic': 139, 'support': 1} [25s]
+[   28.6s]   160 / 180 states: {'acyclic': 158, 'support': 2} [29s]
+[   32.2s]   180 / 180 states: {'acyclic': 178, 'support': 2} [32s]
+[   32.2s] RESULT A3_w2: states outside supp(L): C (x)_Lambda Q acyclic at 178, NOT at 0 []
+[   32.2s]    support state W2 2 1 3 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+[   32.2s]    support state W2 2 3 1 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+# watchdog: exit 0 after 37 s, peak resident memory of the process tree 0.54 GB

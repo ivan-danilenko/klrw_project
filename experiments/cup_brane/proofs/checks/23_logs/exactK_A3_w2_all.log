@@ -1,0 +1,30 @@
+# watchdog: sage -python 23_exactK.py A3_w2 23_data/kosz_A3_w2.json --states all | mem limit 2.0 GB | timeout 1200 s | start 2026-11-30 01:15:59
+[    0.0s] A3_w2: 100 summands (by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}); 180 states (support of L: 2); rank Lambda = 4
+[    3.6s]   20 / 180 states: {'acyclic': 20} [4s]
+[    7.1s]   40 / 180 states: {'acyclic': 40} [7s]
+[   10.7s]   60 / 180 states: {'acyclic': 60} [11s]
+[   14.3s]   80 / 180 states: {'acyclic': 80} [14s]
+[   18.0s]   100 / 180 states: {'acyclic': 100} [18s]
+[   21.7s]   120 / 180 states: {'acyclic': 120} [22s]
+[   25.2s]   140 / 180 states: {'acyclic': 139, 'support': 1} [25s]
+[   28.8s]   160 / 180 states: {'acyclic': 158, 'support': 2} [29s]
+[   32.4s]   180 / 180 states: {'acyclic': 178, 'support': 2} [32s]
+[   32.4s] RESULT A3_w2: states outside supp(L): C (x)_Lambda Q acyclic at 178, NOT at 0 []
+[   32.4s]    support state W2 2 1 3 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+[   32.4s]    support state W2 2 3 1 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+# watchdog: exit 0 after 38 s, peak resident memory of the process tree 0.54 GB
+# watchdog: sage -python 23_exactK.py A3_w2 23_data/kosz_A3_w2.json --states all | mem limit 2.0 GB | timeout 1200 s | start 2026-11-30 01:17:30
+[    0.0s] A3_w2: 100 summands (by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}); 180 states (support of L: 2); rank Lambda = 4
+[    3.8s]   20 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 20, 'acyclic': 20} [4s]
+[    7.5s]   40 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 40, 'acyclic': 40} [7s]
+[   11.2s]   60 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 60, 'acyclic': 60} [11s]
+[   14.9s]   80 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 80, 'acyclic': 80} [15s]
+[   18.5s]   100 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 100, 'acyclic': 100} [18s]
+[   22.2s]   120 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 120, 'acyclic': 120} [22s]
+[   25.7s]   140 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 140, 'acyclic': 139, 'support': 1} [26s]
+[   29.3s]   160 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 160, 'acyclic': 158, 'support': 2} [29s]
+[   33.1s]   180 / 180 states: {'control (H_{H-1} without Phi_H) non-zero': 180, 'acyclic': 178, 'support': 2} [33s]
+[   33.1s] RESULT A3_w2: states outside supp(L): C (x)_Lambda Q acyclic at 178, NOT at 0 []
+[   33.1s]    support state W2 2 1 3 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+[   33.1s]    support state W2 2 3 1 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+# watchdog: exit 0 after 38 s, peak resident memory of the process tree 0.55 GB

@@ -1,0 +1,11 @@
+# watchdog: sage -python 23_canon.py A 5 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 00:49:10
+[   28.4s] A4_w2: 143 modules built [28s]
+[   28.4s] arrows (from 23_data/ihmod_A4_w2.json): 1126
+[   51.8s]    200 / 1126 arrows [52s]
+[   98.1s]    400 / 1126 arrows [98s]
+[  122.2s]    600 / 1126 arrows [122s]
+[  136.8s]    800 / 1126 arrows [137s]
+[  152.9s]    1000 / 1126 arrows [153s]
+[  156.0s] normalised: {('gysin', True): 508, ('restriction', True): 513, ('gysin', False): 5, ('mu', True): 100}; problems 5 [('K[1234|5]', 'K[12|34|5]', 'Gysin factor', []), ('K[1|2345]', 'K[1|23|45]', 'Gysin factor', []), ('K[2|1345]', 'K[2|13|45]', 'Gysin factor', []), ('K[3|1245]', 'K[12|3|45]', 'Gysin factor', []), ('K[4|1235]', 'K[12|4|35]', 'Gysin factor', [])]
+[  156.1s] written 23_data/ihcanon_A4_w2.json [156s]
+# watchdog: exit 0 after 159 s, peak resident memory of the process tree 1.63 GB

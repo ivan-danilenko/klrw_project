@@ -1,0 +1,19 @@
+# watchdog: sage -python 23_exactD.py D4_w1 23_data/kosz_D4_w1.json --states random:6 --seed 1 | mem limit 8.0 GB | timeout 5400 s | start 2026-11-30 00:59:36
+[    0.1s] D4_w1: 554 summands (by h {0: 1, 1: 9, 2: 26, 3: 35, 4: 83, 5: 76, 6: 94, 7: 76, 8: 83, 9: 35, 10: 26, 11: 9, 12: 1}); 8 states (support of L: 2)
+[    4.8s]   state 1/8 built (5s)
+[    9.1s]   state 2/8 built (9s)
+[   13.6s]   state 3/8 built (13s)
+[   19.0s]   state 4/8 built (19s)
+[   24.3s]   state 5/8 built (24s)
+[   29.3s]   state 6/8 built (29s)
+[   34.7s]   state 7/8 built (35s)
+[   40.7s]   state 8/8 built (41s)
+[   40.7s] Singular script /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_logs/exactD_kosz_D4_w1_random6.sing (621 lines, 31.5 MB); running
+[  872.8s] Singular stderr / unexpected output:  
+[  872.8s] states processed by Singular: 0 of 8
+[  872.8s] d^2 = 0 on the presented complexes: True (bad 0)
+[  872.8s] exact in every degree h >= 1: True (non-exact states 0) []
+[  872.8s] H_0 non-zero at: {}; support of ch(L) (cover): ['W1 1 2 3 4 2 1 W1', 'W1 1 2 4 3 2 1 W1']
+[  872.8s] negative control (H_11 without Phi_12) non-zero at 0 of 0 states
+# watchdog: exit 0 after 882 s, peak resident memory of the process tree 3.34 GB
+# STOPPED by the round-5 agent at 01:14 after 14 min of Singular (2.4 GB) to avoid overlapping with the D_5 character run; the result lines above are VACUOUS (0 states processed)

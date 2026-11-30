@@ -1,0 +1,17 @@
+# watchdog: python3 23_chars.py D4_w1 | mem limit 8.0 GB | timeout 900 s | start 2026-11-30 00:11:15
+[   0.0s] D4_w1: 124 types labelled by model components (fixed set + Ext)
+D4_w1: 512 vertices, 288 distinct states, 124 types; vertices whose multiplicities differ from another vertex with the same state: 0
+  bijection degrees: 4 bijections per pair; vectorised degrees vs R21c_cert.Algebra.bijections on 200 random pairs: 0 mismatches
+  rank of the vertex-state multiplicity matrix M(q0) over GF(2147483647): 124 of 124 types (rows chosen: 124 of 288 states)  [0s]
+  degree window width W = 12 (max over pairs; N_0 = 2); coefficient bound 8; evaluation points 13 + 4
+    10 points  [0s]
+  interpolation: extra-point mismatches 0; coefficients outside the window 0; coefficients above the bound 0 (a negative or non-integral X would show here)  [0s]
+  VERIFY (*) at all 288 x 288 pairs of vertex states, 1 fresh points: 0 mismatches of 82944  [0s]
+[   0.2s] block: 5040 states (288 vertex states)
+[   3.1s] interpolation over 5040 states x 124 types: extra-point mismatches 0; coefficients > 1000000 (non-integral or negative): 0; non-zero at the window edge 0
+[   3.2s] (c) vertex states: computed multiplicities = stored ones at 288 of 288 states
+[   3.2s] (d) identity (12.1) at 400 x 400 random pairs of block states (fresh point, not used in the solve): 0 mismatches
+[   3.2s] states with A e_s indecomposable: 736 of 5040; types with such a state: 47 of 124
+[   3.2s] support sizes of the characters (number of states with e_s L_T != 0): min 1, max 370
+[   3.3s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_data/chars_D4_w1.json
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.77 GB

@@ -1,0 +1,6 @@
+# watchdog: sage -python 23_canon.py A 4 | mem limit 8.0 GB | timeout 1800 s | start 2026-11-30 00:44:53
+[    0.3s] A3_w2: 34 modules built [0s]
+[    0.3s] arrows (from 23_data/ihmod_A3_w2.json): 180
+[    1.0s] normalised: {('gysin', True): 84, ('restriction', True): 84, ('mu', True): 12}; problems 0 []
+[    1.0s] written 23_data/ihcanon_A3_w2.json [1s]
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

@@ -1,0 +1,36 @@
+# watchdog: python3 23_charsbig.py D4_w1 --chunk 2000 | mem limit 4.0 GB | timeout 900 s | start 2026-11-30 01:02:17
+[   0.0s] D4_w1: 124 types labelled by model components
+D4_w1: 512 vertices, 288 distinct states, 124 types; vertices whose multiplicities differ from another vertex with the same state: 0
+  bijection degrees: 4 bijections per pair; vectorised degrees vs R21c_cert.Algebra.bijections on 200 random pairs: 0 mismatches
+  rank of the vertex-state multiplicity matrix M(q0) over GF(2147483647): 124 of 124 types (rows chosen: 124 of 288 states)  [0s]
+  degree window width W = 12 (max over pairs; N_0 = 2); coefficient bound 8; evaluation points 13 + 4
+    10 points  [0s]
+  interpolation: extra-point mismatches 0; coefficients outside the window 0; coefficients above the bound 0 (a negative or non-integral X would show here)  [0s]
+[   0.3s] block: 5040 states (288 vertex states); window k in [-9, 9]; 4 bijections
+[   1.9s]    states 0 - 1999 done
+[   3.2s]    states 2000 - 3999 done
+[   3.8s]    states 4000 - 5039 done
+[   3.8s] interpolation over 5040 states x 124 types: extra-point mismatches 0; coefficients > 10^6 0; window edge 0
+[   3.8s] (c) vertex states: computed = stored multiplicities at 288 of 288
+[   3.8s] (d) identity (12.1) at 300 x 300 random pairs of block states (fresh point): 0 mismatches
+[   3.9s] RESULT D4_w1: types with an ordinary whole state 47; only divided 77; NONE 0 (of 124); whole states: ordinary 736, divided 1368
+[   3.9s] offset rule: c_T(F21c) + k_T - (runs of s_T) over the representatives: {-3: 2, -1: 50, 0: 50, -2: 21, 1: 1} (constant: False); with - k_T: {-1: 53, -2: 24, 0: 47} (constant: False); runs {1: 53, 2: 24, 0: 47}
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.49 GB
+# watchdog: python3 23_charsbig.py D4_w1 --chunk 2000 | mem limit 4.0 GB | timeout 900 s | start 2026-11-30 01:04:03
+[   0.0s] D4_w1: 124 types labelled by model components
+D4_w1: 512 vertices, 288 distinct states, 124 types; vertices whose multiplicities differ from another vertex with the same state: 0
+  bijection degrees: 4 bijections per pair; vectorised degrees vs R21c_cert.Algebra.bijections on 200 random pairs: 0 mismatches
+  rank of the vertex-state multiplicity matrix M(q0) over GF(2147483647): 124 of 124 types (rows chosen: 124 of 288 states)  [0s]
+  degree window width W = 12 (max over pairs; N_0 = 2); coefficient bound 8; evaluation points 13 + 4
+    10 points  [0s]
+  interpolation: extra-point mismatches 0; coefficients outside the window 0; coefficients above the bound 0 (a negative or non-integral X would show here)  [0s]
+[   0.3s] block: 5040 states (288 vertex states); window k in [-9, 9]; 4 bijections
+[   1.4s]    states 0 - 1999 done [1s]
+[   2.0s]    states 2000 - 3999 done [1s]
+[   2.3s]    states 4000 - 5039 done [2s]
+[   2.3s] interpolation over 5040 states x 124 types (mod 3999971): extra-point mismatches 0; coefficients > 10^6 0; window edge 0
+[   2.3s] (c) vertex states: computed = stored multiplicities at 288 of 288
+[   2.4s] (d) identity (12.1) at 300 x 300 random pairs of block states (fresh point): 0 mismatches
+[   2.5s] RESULT D4_w1: types with an ordinary whole state 47; only divided 77; NONE 0 (of 124); whole states: ordinary 736, divided 1368
+[   2.5s] offset rule: c_T(F21c) + k_T - (runs of s_T) over the representatives: {-3: 2, -1: 50, 0: 50, -2: 21, 1: 1} (constant: False); c_T(F21c) - k_T: {0: 124} (constant: True); runs {1: 53, 2: 24, 0: 47}
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

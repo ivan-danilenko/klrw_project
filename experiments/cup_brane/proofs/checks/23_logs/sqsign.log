@@ -1,0 +1,6 @@
+A3_w2: 100 squares (8 with sigma = -1), 180 arrows; GF(2) rank of the square system 84; a sign convention on the arrows making every sigma = +1 exists: True
+A3_w2: statistics ['bb_adj', 'bb_far', 'bb_same', 'deg', 'len', 'rb_other_L', 'rb_other_R', 'rb_same_L', 'rb_same_R', 'runs_src', 'runs_tgt']; smallest uniform sign rules (sigma(square) = (-1)^{sum over its 4 arrows of the chosen statistics}): none with <= 3 statistics
+D4_w1: 1296 squares (176 with sigma = -1), 948 arrows; GF(2) rank of the square system 680; a sign convention on the arrows making every sigma = +1 exists: False
+D4_w1: statistics ['bb_adj', 'bb_far', 'bb_same', 'deg', 'len', 'rb_other_L', 'rb_other_R', 'rb_same_L', 'rb_same_R', 'runs_src', 'runs_tgt']; smallest uniform sign rules (sigma(square) = (-1)^{sum over its 4 arrows of the chosen statistics}): none with <= 3 statistics
+A4_w2: 1324 squares (160 with sigma = -1), 1126 arrows; GF(2) rank of the square system 824; a sign convention on the arrows making every sigma = +1 exists: True
+A4_w2: statistics ['bb_adj', 'bb_far', 'bb_same', 'deg', 'len', 'rb_other_L', 'rb_other_R', 'rb_same_L', 'rb_same_R', 'runs_src', 'runs_tgt']; smallest uniform sign rules (sigma(square) = (-1)^{sum over its 4 arrows of the chosen statistics}): none with <= 3 statistics

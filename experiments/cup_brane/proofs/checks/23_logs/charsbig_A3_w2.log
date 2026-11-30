@@ -1,0 +1,16 @@
+# watchdog: python3 23_charsbig.py A3_w2 --chunk 2000 | mem limit 4.0 GB | timeout 900 s | start 2026-11-30 01:02:16
+[   0.0s] A3_w2: 34 types labelled by model components
+A3_w2: 96 vertices, 56 distinct states, 34 types; vertices whose multiplicities differ from another vertex with the same state: 0
+  bijection degrees: 2 bijections per pair; vectorised degrees vs R21c_cert.Algebra.bijections on 200 random pairs: 0 mismatches
+  rank of the vertex-state multiplicity matrix M(q0) over GF(2147483647): 34 of 34 types (rows chosen: 34 of 56 states)  [0s]
+  degree window width W = 8 (max over pairs; N_0 = 1); coefficient bound 2; evaluation points 9 + 4
+    10 points  [0s]
+  interpolation: extra-point mismatches 0; coefficients outside the window 0; coefficients above the bound 0 (a negative or non-integral X would show here)  [0s]
+[   0.0s] block: 180 states (56 vertex states); window k in [-7, 7]; 2 bijections
+[   0.1s]    states 0 - 179 done
+[   0.1s] interpolation over 180 states x 34 types: extra-point mismatches 0; coefficients > 10^6 0; window edge 0
+[   0.1s] (c) vertex states: computed = stored multiplicities at 56 of 56
+[   0.1s] (d) identity (12.1) at 180 x 180 random pairs of block states (fresh point): 0 mismatches
+[   0.1s] RESULT A3_w2: types with an ordinary whole state 22; only divided 12; NONE 0 (of 34); whole states: ordinary 72, divided 60
+[   0.1s] offset rule: c_T(F21c) + k_T - (runs of s_T) over the representatives: {-1: 12, 0: 22} (constant: False); with - k_T: {-1: 12, 0: 22} (constant: False); runs {1: 12, 0: 22}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

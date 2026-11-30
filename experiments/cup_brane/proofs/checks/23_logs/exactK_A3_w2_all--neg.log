@@ -1,0 +1,16 @@
+# watchdog: sage -python 23_exactK.py A3_w2 23_data/kosz_A3_w2.json --states all --neg | mem limit 2.0 GB | timeout 1200 s | start 2026-11-30 01:18:08
+[    0.0s] NEGATIVE CONTROL: component 4 -> 0 doubled
+[    0.0s] A3_w2: 100 summands (by h {0: 1, 1: 6, 2: 10, 3: 24, 4: 18, 5: 24, 6: 10, 7: 6, 8: 1}); 180 states (support of L: 2); rank Lambda = 4
+[    3.8s]   20 / 180 states: {'d^2 != 0': 14, 'control (H_{H-1} without Phi_H) non-zero': 20, 'acyclic': 20} [4s]
+[    7.6s]   40 / 180 states: {'d^2 != 0': 30, 'control (H_{H-1} without Phi_H) non-zero': 40, 'acyclic': 40} [8s]
+[   11.3s]   60 / 180 states: {'d^2 != 0': 50, 'control (H_{H-1} without Phi_H) non-zero': 60, 'acyclic': 60} [11s]
+[   15.1s]   80 / 180 states: {'d^2 != 0': 70, 'control (H_{H-1} without Phi_H) non-zero': 80, 'acyclic': 80} [15s]
+[   18.8s]   100 / 180 states: {'d^2 != 0': 84, 'control (H_{H-1} without Phi_H) non-zero': 100, 'acyclic': 100} [19s]
+[   22.5s]   120 / 180 states: {'d^2 != 0': 100, 'control (H_{H-1} without Phi_H) non-zero': 120, 'acyclic': 120} [22s]
+[   26.0s]   140 / 180 states: {'d^2 != 0': 114, 'control (H_{H-1} without Phi_H) non-zero': 140, 'acyclic': 139, 'support': 1} [26s]
+[   29.6s]   160 / 180 states: {'d^2 != 0': 127, 'control (H_{H-1} without Phi_H) non-zero': 160, 'acyclic': 158, 'support': 2} [30s]
+[   33.3s]   180 / 180 states: {'d^2 != 0': 144, 'control (H_{H-1} without Phi_H) non-zero': 180, 'acyclic': 178, 'support': 2} [33s]
+[   33.3s] RESULT A3_w2: states outside supp(L): C (x)_Lambda Q acyclic at 178, NOT at 0 []
+[   33.3s]    support state W2 2 1 3 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+[   33.3s]    support state W2 2 3 1 2 W2: dims of H_h(C (x)_Lambda Q) = [1, 4, 6, 4, 1, 0, 0, 0, 0], total 16 (2^rank Lambda = 16), H_0 = 1
+# watchdog: exit 0 after 38 s, peak resident memory of the process tree 0.54 GB
