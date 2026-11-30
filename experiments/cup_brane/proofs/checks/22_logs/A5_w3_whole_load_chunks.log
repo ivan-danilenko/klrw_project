@@ -1,0 +1,27 @@
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 0/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 04:18:31
+brane_A5_w3: slice 0/8, 1280 of 10240 sources [load 40s]
+   566 of 1280 sources done, 0 bad [640s]
+   854 of 1280 sources done, 0 bad [1242s]
+   1141 of 1280 sources done, 0 bad [1843s]
+   1230 of 1280 sources done, 0 bad [2445s]
+slice 0/8: D^2 = 0 from the file alone: PASS at 1280 sources [2873s]
+# watchdog: exit 0 after 2942 s, peak resident memory of the process tree 6.40 GB
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 1/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 05:07:33
+brane_A5_w3: slice 1/8, 1280 of 10240 sources [load 56s]
+   474 of 1280 sources done, 0 bad [657s]
+   645 of 1280 sources done, 0 bad [1279s]
+   783 of 1280 sources done, 0 bad [1885s]
+   897 of 1280 sources done, 0 bad [2505s]
+   1027 of 1280 sources done, 0 bad [3118s]
+   1168 of 1280 sources done, 0 bad [3725s]
+   1225 of 1280 sources done, 0 bad [4331s]
+   1264 of 1280 sources done, 0 bad [4941s]
+slice 1/8: D^2 = 0 from the file alone: PASS at 1280 sources [5001s]
+# watchdog: exit 0 after 5069 s, peak resident memory of the process tree 6.19 GB
+# watchdog: sage -python 22_load_chunks.py 22_data/brane_A5_w3.json.gz --slice 2/8 | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 06:32:02
+brane_A5_w3: slice 2/8, 1280 of 10240 sources [load 62s]
+   474 of 1280 sources done, 0 bad [663s]
+   681 of 1280 sources done, 0 bad [1264s]
+   871 of 1280 sources done, 0 bad [1864s]
+   1042 of 1280 sources done, 0 bad [2466s]
+   1219 of 1280 sources done, 0 bad [3074s]

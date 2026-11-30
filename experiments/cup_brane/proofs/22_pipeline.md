@@ -837,6 +837,19 @@ This is the first whole brane with a colour three times in a stack. As for the o
 `D² = 0` at every source plus the `H_0` test at 5 state classes at parameters 1; it is not a proof of exactness at every
 state or at generic parameters. Not yet checked: the saved file by the independent loader (`22_load.py --check all`).
 
+### R2.5b The whole D_5 ω_5 brane: attempted, stopped on cost [computed; added by the coordinator, 2026-11-30]
+
+`D 5 5`: 16 envelopes of 1024 vertices, 20 adjacent pairs, 110 pairs `J_m < J_k` (`checks/22_batch_D5_w5_whole.sh`,
+log `checks/22_logs/D5_w5_whole.log`). With 2 workers the run was killed at the 12 GB limit after 2692 s with no
+component finished (each worker alone reached about 6 GB on a first-order pair). With 1 worker the first component
+`S_1 → S_0` finished (8748 terms, 1062 local systems, at most 4682 unknowns, 3863 s, peak 9.3 GB; checkpoint
+`checks/22_data/ckpt_D5_w5/g_1_0.json.gz`), and the run was killed at 12.05 GB during the second, `S_2 → S_1`, after
+5660 s: memory is not released between components in one process. At about one hour and 9 GB per first-order pair, with
+a fresh process per pair, the 110 pairs would need more than 110 hours, the higher orders probably more. The run was
+not continued: the minimal resolution of this cup is being built without a brane by front 26, which is the cheaper
+route. To resume: rerun the batch script (it reads the checkpoint); a loop that starts a fresh process per component
+would be needed to stay under 12 GB.
+
 ### R2.6 What remains
 
 * **The irreducible cost is now klrw's multiplication**, not memory or linear algebra: per first-order step-0 component
