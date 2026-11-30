@@ -1,0 +1,29 @@
+# watchdog: sage -python R22_dsq.py check 22_data/brane_A5_w3_edges_1-0.json.gz --envs 0,1 --maxU 3 --max 24 --verbose | mem limit 2.0 GB | timeout 1500 s | start 2026-11-30 01:50:32
+shape: 20 envelopes x [512] vertices, every entry from S_k to S_m with J_m <= J_k, h = |J_k| + |U|: OK
+22_data/brane_A5_w3_edges_1-0.json.gz: 10240 projectives, 55024 entries, 24 sources to check, 576 test monomials in all; variables ('r_1', 'r_2', 'r_3', 'r_4', 'r_5', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 'u_3', 't_4_3', 't_4_5', 'u_4', 't_5_4', 'u_5', 'y1', 'y2', 'y3', 'y4', 'y5', 'y6', 'y7', 'y8', 'y9', 'y10', 'y11')
+   1 of 24 sources [5s], defects so far 0
+   2 of 24 sources [6s], defects so far 0
+   3 of 24 sources [6s], defects so far 0
+   4 of 24 sources [12s], defects so far 0
+   5 of 24 sources [15s], defects so far 0
+   6 of 24 sources [46s], defects so far 0
+   7 of 24 sources [48s], defects so far 0
+   8 of 24 sources [50s], defects so far 0
+   9 of 24 sources [52s], defects so far 0
+   10 of 24 sources [55s], defects so far 0
+   11 of 24 sources [87s], defects so far 0
+   12 of 24 sources [92s], defects so far 0
+   13 of 24 sources [93s], defects so far 0
+   14 of 24 sources [94s], defects so far 0
+   15 of 24 sources [95s], defects so far 0
+   16 of 24 sources [97s], defects so far 0
+   17 of 24 sources [100s], defects so far 0
+   18 of 24 sources [102s], defects so far 0
+   19 of 24 sources [106s], defects so far 0
+   20 of 24 sources [108s], defects so far 0
+   21 of 24 sources [135s], defects so far 0
+   22 of 24 sources [174s], defects so far 0
+   23 of 24 sources [174s], defects so far 0
+   24 of 24 sources [220s], defects so far 0
+D^2 = 0 by the polynomial representation (exact over Q[params], Artin test monomials): PASS at 24 of 10240 sources [220s; 14154 divided differences]
+# watchdog: exit 0 after 223 s, peak resident memory of the process tree 0.31 GB

@@ -1,0 +1,8 @@
+# watchdog: python3 R22_classes.py 22_data/brane_A3_w2.json.gz 22_data/brane_D4_w1_r2.json.gz 22_data/brane_D4_w3_r2.json.gz 22_data/brane_A4_w2_canon_r2.json.gz 22_data/brane_D5_w1.json.gz 22_data/brane_A5_w2.json.gz | mem limit 3.0 GB | timeout 900 s | start 2026-11-29 23:55:31
+A3_w2: 180 states, 54 classes; class of L has 2 states
+D4_w1_r2: 5040 states, 324 classes; class of L has 2 states
+D4_w3_r2: 5040 states, 324 classes; class of L has 2 states
+A4_w2_canon_r2: 5040 states, 378 classes; class of L has 5 states
+D5_w1: 226800 states, 1944 classes; class of L has 2 states
+A5_w2: 226800 states, 2484 classes; class of L has 14 states
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.20 GB

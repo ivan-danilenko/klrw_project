@@ -1,0 +1,593 @@
+{
+ "tag": "A3_w2_r2_whole",
+ "case": [
+  "A",
+  3,
+  2
+ ],
+ "chains": "brane_A3_w2.json",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-30 00:28:05",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 6,
+ "n_elements": 4,
+ "n_pairs": 14,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p3",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p2",
+   "word": [
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->3": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "-1"
+  },
+  "5->4": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 4,
+   "mids": [
+    2,
+    3
+   ],
+   "bottom": 1,
+   "elements": [
+    "p2",
+    "p3"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 158,
+  "order2": 81,
+  "order3": 16
+ },
+ "components_nonzero": 12,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 96,
+   "sources_total": 96,
+   "passed": true,
+   "sample": null
+  },
+  "h0": [
+   {
+    "state": "(W2, V2, V3, V1, V2, W2)",
+    "is_L_class": true,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 1,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, W2, V2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V2, W2, V1, V2)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, V1, V2, W2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, V1, V2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, V3, V2, W2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, V3, V2, W2, W2)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, W2, V3, V2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, V3, V1, V2, W2)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V1, V2, V2, V3)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, W2, V1, V2, V3)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V2, W2, V2, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V2, V2, W2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V2, V3, V2, V1)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, W2, V3, V2, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V2, V2, V3, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V1, V2, V3, V2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, V2, W2, V3, V1)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V2, W2, V1, V2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V1, V2, V2, W2)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V3, V2, V1, V2)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, W2, W2, V3, V2)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V2, V3, V1, V2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V2, W2, W2, V1, V2)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V1, V2, W2, W2, V2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V1, V2, W2, V2, V3)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V2, V1, V2, V3)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V3, V2, V2, V1)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, W2, W2, V2, V3)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, W2, V1, V2, V3)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, W2, V3, V1, V2)",
+    "is_L_class": false,
+    "class_size": 12,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V1, V2, V3, V2)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, W2, V3, V1, V2, V2)",
+    "is_L_class": false,
+    "class_size": 12,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, V3, V2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V1, V2, W2, V2)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V1, V2, W2, V3, V2)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V2, V2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, V2, W2, V3, V1)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, V3, V2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, W2, V2, V3, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, V1, V2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V2, W2, V2, W2, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V2, V1, V2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, V3, V1, V2, W2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V2, V1, V2, W2, W2)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V1, V2, V2, W2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V2, W2, W2, V2, V1)",
+    "is_L_class": false,
+    "class_size": 1,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V3, V1, V2, W2, V2, W2)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, W2, W2, V3, V2, V1)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, V2, W2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, V2, W2, W2, V3, V1)",
+    "is_L_class": false,
+    "class_size": 12,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, W2, V3, V1, V2)",
+    "is_L_class": false,
+    "class_size": 6,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V1, V2, V2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, W2, V2, V3, V1)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   }
+  ]
+ },
+ "status": "SUCCESS",
+ "seconds": 16.2,
+ "peak_gb": 0.41,
+ "timing": {
+  "envelopes": 0.1,
+  "modmaps": 0.0,
+  "lift": 0.6,
+  "restore": 0.0,
+  "verify": 0.1,
+  "h0": 15.2
+ },
+ "stats": {
+  "klrw_cache_clears": 2,
+  "t_rhs": 0.26651477813720703,
+  "_last_unknowns": 1,
+  "t_piece": 0.08994293212890625,
+  "col_products": 442,
+  "t_cols": 0.27506518363952637,
+  "systems": 147,
+  "unknowns": 490,
+  "max_unknowns": 18,
+  "max_rows": 29,
+  "t_solve": 0.009679079055786133,
+  "tier2": 125,
+  "col_cache_hits": 48,
+  "tier1": 22,
+  "terms_order1": 158,
+  "zero_rhs": 71,
+  "terms_order2": 81,
+  "terms_order3": 16,
+  "terms_order4": 0,
+  "components": 12
+ }
+}

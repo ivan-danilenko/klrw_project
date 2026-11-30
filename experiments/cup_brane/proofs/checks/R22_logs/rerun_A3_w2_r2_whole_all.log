@@ -1,0 +1,72 @@
+# watchdog: sage -python R22_rerun.py A 3 2 --chains 15_data/brane_A3_w2.json --tag A3_w2_r2_whole --no-save --h0 whole --h0-classes all | mem limit 4.0 GB | timeout 900 s | start 2026-11-30 00:28:03
+== A3_w2_r2_whole: cartan ['A', 3], kL = 2, kR = 2, 4 elements, 6 weights (envelopes), 6 adjacent pairs, 14 pairs J_m < J_k, 2^4 = 16 vertices per envelope; chains: brane_A3_w2.json
+   poset: p1(2) p2(1) p3(3) p4(2)
+   stack-word regimes (2 per envelope): {'empty': 2, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 10}
+   envelopes: d_k^2 = 0 at 96 sources (all one-stack sub-cubes, all mixed) [0s]
+   module maps: 6 generators c*rho_p, all non-zero on H_0; 1 squares commute on H_0 ({'cancel exactly': 1}); scalars {'1': 5, '-1': 1} [0s]
+   lift S_1 -> S_0 (order 1): 31 terms; systems so far 15, max unknowns 9 [0s, peak 0.27 GB]
+   lift S_2 -> S_1 (order 1): 24 terms; systems so far 30, max unknowns 9 [0s, peak 0.27 GB]
+   lift S_3 -> S_1 (order 1): 24 terms; systems so far 45, max unknowns 9 [0s, peak 0.27 GB]
+   lift S_4 -> S_2 (order 1): 24 terms; systems so far 60, max unknowns 11 [0s, peak 0.27 GB]
+   lift S_4 -> S_3 (order 1): 24 terms; systems so far 75, max unknowns 11 [0s, peak 0.27 GB]
+   lift S_5 -> S_4 (order 1): 31 terms; systems so far 90, max unknowns 18 [0s, peak 0.27 GB]
+   lift: 12 components non-zero of 14 pairs; 147 local systems (71 skipped: zero right-hand side), max unknowns 18, max equations 29 [1s, peak 0.28 GB]
+   restore + rescale: 262 gluing terms; envelope monomials: 5 non-trivial; max exponent per parameter {'r_2': 2, 't_1_2': 1, 't_2_1': 1, 't_2_3': 1, 'u_2': 2, 't_3_2': 1} [0s]
+   VERIFY D^2 = 0 over Q[r,t,u] (envelopes and all gluing components, exact klrw products): PASS at 96 of 96 sources [0s, peak 0.28 GB]
+   H_0 test (whole complex, parameters 1) at (W2, V2, V3, V1, V2, W2) [the class of L]: exact in degrees > 0: True; dim H_0 = 1
+   H_0 test (whole complex, parameters 1) at (V1, V2, W2, V2, W2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V3, V2, W2, V1, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, V1, V2, W2, W2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, V1, V2, W2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, V3, V2, W2, W2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V1, V2, V3, V2, W2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V1, V2, W2, V3, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, V3, V1, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V1, V2, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, W2, V1, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V3, V2, W2, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V2, V2, W2, W2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V2, V3, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, W2, V3, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V2, V2, V3, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V1, V2, V3, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, V2, W2, V3, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V2, W2, V1, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V3, V1, V2, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V3, V2, V1, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V1, V2, W2, W2, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V2, V3, V1, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V2, W2, W2, V1, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V1, V2, W2, W2, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V1, V2, W2, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V2, V1, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V3, V2, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V1, V2, W2, W2, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, W2, V1, V2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, W2, V3, V1, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V1, V2, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, W2, V3, V1, V2, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, V3, V2, W2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V3, V1, V2, W2, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V1, V2, W2, V3, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V3, V2, V2, W2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, V2, W2, V3, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, V3, V2, W2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, W2, V2, V3, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, V1, V2, W2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V2, W2, V2, W2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V3, V2, V1, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, V3, V1, V2, W2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V2, V1, V2, W2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V1, V2, V2, W2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V2, W2, W2, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V3, V1, V2, W2, V2, W2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, W2, W2, V3, V2, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V1, V2, V2, W2, W2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (V2, V2, W2, W2, V3, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, W2, V3, V1, V2): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V1, V2, V2, W2, V3): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test (whole complex, parameters 1) at (W2, V2, W2, V2, V3, V1): exact in degrees > 0: True; dim H_0 = 0
+   H_0 test: PASS (L class: exact, dim 1: True; 53 other classes: exact, H_0 = 0: True) [15s]
+== A3_w2_r2_whole: SUCCESS in 16s (peak 0.41 GB); gluing terms by order {'order1': 158, 'order2': 81, 'order3': 16}
+# watchdog: exit 0 after 20 s, peak resident memory of the process tree 0.41 GB

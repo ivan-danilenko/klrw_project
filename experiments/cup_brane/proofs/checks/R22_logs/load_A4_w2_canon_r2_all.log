@@ -1,0 +1,7 @@
+# watchdog: sage -python 22_load.py 22_data/brane_A4_w2_canon_r2.json.gz --check all --negctrl --klrw | mem limit 4.0 GB | timeout 1800 s | start 2026-11-30 00:29:16
+brane_A4_w2_canon_r2.json.gz: ['A', 4, 2], 640 projectives, 5398 entries, 5827 terms; braids start/end at the right states, every entry homogeneous of degree eq(target) - eq(source), h lowered by 1 [1s]
+D^2 = 0 over Q[r,t,u] from the file alone: PASS at 640 of 640 sources [31s]
+negative control (one gluing coefficient 550 -> 423 doubled): detected
+klrw KLRWPerfectComplex built (constructor asserts d^2 = 0): ranks by homological degree {'9*d_{h}': 49, '6*d_{h}': 114, '7*d_{h}': 104, '11*d_{h}': 7, 'd_{h}': 7, '0': 1, '3*d_{h}': 49, '10*d_{h}': 23, '8*d_{h}': 79, '12*d_{h}': 1, '5*d_{h}': 104, '4*d_{h}': 79, '2*d_{h}': 23} [26s]
+klrw negative control: corrupted differential rejected by KLRWPerfectComplex's d^2 assertion
+# watchdog: exit 0 after 65 s, peak resident memory of the process tree 0.70 GB

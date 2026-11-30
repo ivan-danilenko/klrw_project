@@ -1,0 +1,212 @@
+{
+ "tag": "A3_w2_exact",
+ "case": [
+  "A",
+  3,
+  2
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-29 23:52:52",
+ "regimes": {
+  "0": [
+   "empty",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 6,
+ "n_elements": 4,
+ "n_pairs": 14,
+ "module_maps": {
+  "1->0": {
+   "p": "p1",
+   "word": [
+    1
+   ],
+   "scalar": "1"
+  },
+  "2->1": {
+   "p": "p2",
+   "word": [
+    1,
+    2
+   ],
+   "scalar": "1"
+  },
+  "3->1": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->2": {
+   "p": "p3",
+   "word": [
+    1,
+    2,
+    3
+   ],
+   "scalar": "1"
+  },
+  "4->3": {
+   "p": "p2",
+   "word": [
+    2,
+    3
+   ],
+   "scalar": "-1"
+  },
+  "5->4": {
+   "p": "p4",
+   "word": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "scalar": "1"
+  }
+ },
+ "squares": [
+  {
+   "top": 4,
+   "mids": [
+    2,
+    3
+   ],
+   "bottom": 1,
+   "elements": [
+    "p3",
+    "p2"
+   ],
+   "how": "cancel exactly",
+   "paths_nonzero_on_H0": true,
+   "inv": "-1"
+  }
+ ],
+ "gluing_terms_by_order": {
+  "order1": 167,
+  "order2": 82,
+  "order3": 16
+ },
+ "components_nonzero": 12,
+ "verification": {
+  "dsq_polynomial": {
+   "sources_checked": 96,
+   "sources_total": 96,
+   "passed": true,
+   "sample": null
+  },
+  "negctrl_term_doubled_detected": true,
+  "h0": [
+   {
+    "state": "(W2, V2, V3, V1, V2, W2)",
+    "is_L_class": true,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 1,
+    "error": ""
+   },
+   {
+    "state": "(V1, V2, W2, V2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V3, V2, W2, V1, V2)",
+    "is_L_class": false,
+    "class_size": 4,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(V2, V1, V2, W2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 3,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   },
+   {
+    "state": "(W2, V2, V1, V2, W2, V3)",
+    "is_L_class": false,
+    "class_size": 2,
+    "exact_pos": true,
+    "h0_dim_per_class_rep": 0,
+    "error": ""
+   }
+  ]
+ },
+ "file": {
+  "projectives": 96,
+  "entries": 457,
+  "terms": {
+   "envelope": 200,
+   "gluing": 271
+  },
+  "bytes": 5797
+ },
+ "status": "SUCCESS",
+ "seconds": 1.8,
+ "peak_gb": 0.37,
+ "timing": {
+  "envelopes": 0.1,
+  "modmaps": 0.1,
+  "lift": 1.0,
+  "restore": 0.0,
+  "verify": 0.1,
+  "h0": 0.3
+ },
+ "stats": {
+  "klrw_cache_clears": 2,
+  "t_rhs": 0.30982279777526855,
+  "_last_unknowns": 1,
+  "t_piece": 0.10628271102905273,
+  "col_products": 440,
+  "t_cols": 0.30101990699768066,
+  "systems": 146,
+  "unknowns": 488,
+  "max_unknowns": 18,
+  "max_rows": 29,
+  "exact_solves": 146,
+  "t_solve": 0.2535083293914795,
+  "tier2": 123,
+  "col_cache_hits": 48,
+  "tier1": 23,
+  "terms_order1": 167,
+  "zero_rhs": 72,
+  "terms_order2": 82,
+  "terms_order3": 16,
+  "terms_order4": 0,
+  "components": 12
+ }
+}

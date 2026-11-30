@@ -1,0 +1,137 @@
+{
+ "tag": "E6_w1",
+ "case": [
+  "E",
+  6,
+  1
+ ],
+ "chains": "canonical",
+ "piece": null,
+ "max_order": null,
+ "edges": null,
+ "started": "2026-11-30 00:12:26",
+ "regimes": {
+  "0": [
+   "empty",
+   "CYCLIC (the tree formula is not a differential)"
+  ],
+  "1": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "CYCLIC (the tree formula is not a differential)"
+  ],
+  "2": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "CYCLIC (the tree formula is not a differential)"
+  ],
+  "3": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "4": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "5": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "6": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "7": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "8": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "9": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)"
+  ],
+  "10": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "11": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "12": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "13": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "14": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "15": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "16": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "17": [
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "18": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "19": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "20": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "21": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "22": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "23": [
+   "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "24": [
+   "CYCLIC (the tree formula is not a differential)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "25": [
+   "CYCLIC (the tree formula is not a differential)",
+   "multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)"
+  ],
+  "26": [
+   "CYCLIC (the tree formula is not a differential)",
+   "empty"
+  ]
+ },
+ "n_envelopes": 27,
+ "n_elements": 16,
+ "n_pairs": 324,
+ "status": "FAILED",
+ "seconds": 1.7,
+ "peak_gb": 0.35,
+ "timing": {},
+ "stats": {},
+ "failure": {
+  "stage": "envelopes",
+  "hypothesis": "every stack word cycle-free (tree formula applicable)",
+  "message": "[stage envelopes] hypothesis violated: every stack word cycle-free (tree formula applicable) -- 6 envelopes have a cyclic stack word: [0, 1, 2, 24, 25, 26]. The tree formula is not a differential there; 13's recursion (proofs/13) is implemented for one-stack cubes only and is not wired into two-stack envelopes in this pipeline",
+  "data": {}
+ }
+}

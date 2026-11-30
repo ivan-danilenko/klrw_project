@@ -1,0 +1,3 @@
+# watchdog: sage -python R22_dsq.py validate 22_data/brane_A3_w2.json.gz 300 | mem limit 4.0 GB | timeout 1800 s | start 2026-11-29 23:46:14
+validate: rho(klrw product) = composite of rho at 600 of 600 tests (300 composable pairs sampled, with random dot/parameter monomials and test polynomials)
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.25 GB

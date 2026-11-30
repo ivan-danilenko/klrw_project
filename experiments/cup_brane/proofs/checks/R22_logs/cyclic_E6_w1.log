@@ -1,0 +1,12 @@
+# watchdog: sage -python R22_rerun.py E 6 1 --stop-after setup --no-save | mem limit 2.0 GB | timeout 600 s | start 2026-11-30 00:12:22
+== E6_w1: cartan ['E', 6], kL = 1, kR = 6, 16 elements, 27 weights (envelopes), 36 adjacent pairs, 324 pairs J_m < J_k, 2^16 = 65536 vertices per envelope; chains: canonical
+   poset: p1(1) p2(3) p3(4) p4(2) p5(5) p6(4) p7(3) p8(1) p9(6) p10(5) p11(4) p12(2) p13(3) p14(4) p15(5) p16(6)
+   stack-word regimes (2 per envelope): {'empty': 2, 'CYCLIC (the tree formula is not a differential)': 6, 'multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)': 34, "cycle-free, multiplicity 3 (tree formula: Conjecture C1', computed only)": 12}
+   S_0: left [] empty; right ['p16', 'p15', 'p14', 'p13', 'p12', 'p11', 'p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2', 'p1'] CYCLIC (the tree formula is not a differential)
+   S_1: left ['p1'] multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved); right ['p16', 'p15', 'p14', 'p13', 'p12', 'p11', 'p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3', 'p2'] CYCLIC (the tree formula is not a differential)
+   S_2: left ['p1', 'p2'] multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved); right ['p16', 'p15', 'p14', 'p13', 'p12', 'p11', 'p10', 'p9', 'p8', 'p7', 'p6', 'p5', 'p4', 'p3'] CYCLIC (the tree formula is not a differential)
+   S_24: left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9', 'p10', 'p11', 'p12', 'p13', 'p14'] CYCLIC (the tree formula is not a differential); right ['p16', 'p15'] multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)
+   S_25: left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9', 'p10', 'p11', 'p12', 'p13', 'p14', 'p15'] CYCLIC (the tree formula is not a differential); right ['p16'] multiplicity<=2 (tree formula a differential: PROOFS Thm 9, proved)
+   S_26: left ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9', 'p10', 'p11', 'p12', 'p13', 'p14', 'p15', 'p16'] CYCLIC (the tree formula is not a differential); right [] empty
+== E6_w1: PIPELINE FAILED after 2s: [stage envelopes] hypothesis violated: every stack word cycle-free (tree formula applicable) -- 6 envelopes have a cyclic stack word: [0, 1, 2, 24, 25, 26]. The tree formula is not a differential there; 13's recursion (proofs/13) is implemented for one-stack cubes only and is not wired into two-stack envelopes in this pipeline
+# watchdog: exit 2 after 4 s, peak resident memory of the process tree 0.35 GB

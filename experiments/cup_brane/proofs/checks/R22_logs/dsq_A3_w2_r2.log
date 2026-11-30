@@ -1,0 +1,9 @@
+# watchdog: sage -python R22_dsq.py check 22_data/brane_A3_w2_r2.json.gz --negctrl | mem limit 2.0 GB | timeout 900 s | start 2026-11-29 23:58:05
+shape: 6 envelopes x [16] vertices, every entry from S_k to S_m with J_m <= J_k, h = |J_k| + |U|: OK
+22_data/brane_A3_w2_r2.json.gz: 96 projectives, 451 entries, 96 sources to check, 192 test monomials in all; variables ('r_1', 'r_2', 'r_3', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 'u_3', 'y1', 'y2', 'y3', 'y4', 'y5', 'y6')
+D^2 = 0 by the polynomial representation (exact over Q[params], Artin test monomials): PASS at 96 of 96 sources [28s; 1233 divided differences]
+negative control 0 (term 0 of the gluing entry 50 -> 18 doubled): detected
+negative control 1 (term 0 of the gluing entry 56 -> 22 doubled): detected
+negative control 2 (term 0 of the gluing entry 25 -> 9 doubled): detected
+negative control (sign of an envelope term 46 -> 40 flipped): detected
+# watchdog: exit 0 after 31 s, peak resident memory of the process tree 0.23 GB
