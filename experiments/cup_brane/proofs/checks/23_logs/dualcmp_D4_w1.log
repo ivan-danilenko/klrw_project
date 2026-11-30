@@ -1,0 +1,5 @@
+pairs (start T, target c) compared: 15376; totals equal to sum_p a_T(p) a_c(p): 15376; different: 0
+symmetry e_T K_h e_c = e_c K_h e_T violated at 0 pairs
+total dim of the Koszul spaces: 38450; predicted sum_p A(p)^2 over the targets computed: 38450
+diagonal blocks e_T K e_T (graded) : count  {((0, 1), (2, 1)): 24, ((0, 1), (2, 1), (4, 1)): 32, ((0, 1), (2, 3), (4, 3), (6, 1)): 8, ((0, 1), (2, 3), (4, 4), (6, 3), (8, 1)): 24, ((0, 1), (2, 1), (4, 1), (6, 1)): 16, ((0, 1),): 8, ((0, 1), (2, 2), (4, 2), (6, 3), (8, 1), (10, 1)): 8, ((0, 1), (2, 1), (4, 2), (6, 1), (8, 1)): 1, ((0, 1), (2, 5), (4, 10), (6, 10), (8, 5), (10, 1)): 1, ((0, 1), (2, 2), (4, 1)): 1, ((0, 1), (2, 1), (4, 1), (6, 2), (8, 1), (10, 1), (12, 1)): 1}
+graded check on pairs of linear-space types (80 types): 6400 equal, 0 different

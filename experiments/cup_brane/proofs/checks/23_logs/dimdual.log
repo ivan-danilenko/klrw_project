@@ -1,0 +1,6 @@
+sl_4 omega_2: sum_p A(p) = 100 (= summands 100), A(p) values [16, 17], predicted dim B^! = sum_p A(p)^2 = 1668
+sl_5 omega_2: sum_p A(p) = 692 (= summands 692), A(p) values [64, 69, 72], predicted dim B^! = sum_p A(p)^2 = 47972
+sl_6 omega_2: sum_p A(p) = 4273 (= summands 4273), A(p) values [256, 277, 281, 292, 301], predicted dim B^! = sum_p A(p)^2 = 1220409
+D_4 omega_1: sum_p A(p) = 554 (= summands 554), A(p) values [64, 69, 72], predicted dim B^! = sum_p A(p)^2 = 38450
+D_5 omega_1: sum_p A(p) = 2854 (= summands 2854), A(p) values [256, 277, 292, 301], predicted dim B^! = sum_p A(p)^2 = 817462
+21 section 4.2, sl_4 omega_2, Koszul spaces of all endpoints: 1668

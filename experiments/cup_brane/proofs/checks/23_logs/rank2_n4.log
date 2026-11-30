@@ -1,0 +1,11 @@
+n=4: 34 types predicted, total multiplicity 100
+predicted terms by h: [1, 6, 10, 24, 18, 24, 10, 6, 1]
+  t^0 [1, 1, 2, 1, 1] : 1
+  t^1 [1, 2, 2, 1] : 6
+  t^2 [1, 1, 1] : 8
+  t^2 [1, 2, 1] : 1
+  t^3 [1, 1] : 12
+  t^4 [1] : 6
+data classes not predicted: {}
+data: 34 types, total multiplicity 100
+AGREE

@@ -1,0 +1,3 @@
+GT components 143, model components 143, equal fixed-point families: True
+n=5: 143 computed types, all matched to distinct model components with equal Ext polynomial: True
+model components with no computed type: 0

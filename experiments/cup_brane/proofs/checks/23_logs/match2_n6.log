@@ -1,0 +1,7 @@
+GT components 561, model components 561, equal fixed-point families: True
+n=6: 557 computed types, all matched to distinct model components with equal Ext polynomial: True
+model components with no computed type: 4
+   loops [3, 4] blocks [[1], [2, 5], [6]] dimK 3 codim 5 IP [1, 2, 2, 1] fixed 12 15 16 26 56
+   loops [2, 3, 4] blocks [[1, 5], [6]] dimK 1 codim 7 IP [1, 1] fixed 16 56
+   loops [3, 4, 5] blocks [[1], [2, 6]] dimK 1 codim 7 IP [1, 1] fixed 12 16
+   loops [3, 4, 6] blocks [[1], [2, 5]] dimK 1 codim 7 IP [1, 1] fixed 12 15

@@ -1,0 +1,4 @@
+types mapped to model components: 124 of 124 (distinct: 124)
+computed arrows 948 (total dim 948), symmetric under T <-> T': True
+predicted pairs: inclusions 433 + mu 41 = 474; computed pairs 474
+  computed and predicted: 474

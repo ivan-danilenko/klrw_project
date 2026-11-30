@@ -1,0 +1,158 @@
+# watchdog: sage -python 23_gtD.py 4 --json 23_data/gtD_4.json | mem limit 6.0 GB | timeout 3000 s | start 2026-11-29 16:49:37
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtD.py", line 120, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtD.py", line 106, in main
+    comps = run(n, flag)
+            ^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/23_gtD.py", line 65, in run
+    e = mon[-1]
+        ~~~^^^^
+  File "sage/rings/polynomial/polydict.pyx", line 1630, in sage.rings.polynomial.polydict.ETuple.__getitem__ (build/cythonized/sage/rings/polynomial/polydict.c:24482)
+OverflowError: can't convert negative value to size_t
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.23 GB
+# watchdog: sage -python 23_gtD.py 4 --json 23_data/gtD_4.json | mem limit 6.0 GB | timeout 3000 s | start 2026-11-29 16:49:46
+chart 1: 55 primes; distinct so far 55
+chart 2: 60 primes; distinct so far 85
+chart 3: 63 primes; distinct so far 101
+chart 4: 63 primes; distinct so far 109
+chart -4: 63 primes; distinct so far 117
+chart -3: 63 primes; distinct so far 121
+chart -2: 60 primes; distinct so far 123
+chart -1: 55 primes; distinct so far 124
+D_4 omega_1, flag std: 124 components
+  dim comp 6, dim K 0, #fixed 1 : 8
+  dim comp 6, dim K 1, #fixed 2 : 24
+  dim comp 6, dim K 2, #fixed 3 : 32
+  dim comp 6, dim K 2, #fixed 4 : 1
+  dim comp 6, dim K 3, #fixed 4 : 16
+  dim comp 6, dim K 3, #fixed 5 : 8
+  dim comp 6, dim K 4, #fixed 6 : 25
+  dim comp 6, dim K 5, #fixed 7 : 8
+  dim comp 6, dim K 5, #fixed 8 : 1
+  dim comp 6, dim K 6, #fixed 8 : 1
+K dim 6 fixed +1 +2 +3 +4 -4 -3 -2 -1  ideal ['y4*ym4 + y3*ym3 + y2*ym2 + y1*ym1']
+K dim 5 fixed +1 +2 +3 -4 -3 -2 -1  ideal ['y3*ym3 + y2*ym2 + y1*ym1', 'y4']
+K dim 5 fixed +1 +2 +3 +4 -4 -3 -2  ideal ['y4*ym4 + y3*ym3 + y2*ym2', 'ym1']
+K dim 5 fixed +1 +2 +3 +4 -4 -3 -2 -1  ideal ['y2*ym2 + y1*ym1', 'y4*ym4 + y3*ym3']
+K dim 5 fixed +1 +2 +3 +4 -4 -3 -1  ideal ['y4*ym4 + y3*ym3 + y1*ym1', 'ym2']
+K dim 5 fixed +1 +2 +3 +4 -4 -2 -1  ideal ['y4*ym4 + y2*ym2 + y1*ym1', 'ym3']
+K dim 5 fixed +1 +2 +3 +4 -3 -2 -1  ideal ['y3*ym3 + y2*ym2 + y1*ym1', 'ym4']
+K dim 5 fixed +1 +2 +4 -4 -3 -2 -1  ideal ['y3', 'y4*ym4 + y2*ym2 + y1*ym1']
+K dim 5 fixed +1 +3 +4 -4 -3 -2 -1  ideal ['y2', 'y4*ym4 + y3*ym3 + y1*ym1']
+K dim 5 fixed +2 +3 +4 -4 -3 -2 -1  ideal ['y1', 'y4*ym4 + y3*ym3 + y2*ym2']
+K dim 4 fixed +1 +2 -4 -3 -2 -1  ideal ['y2*ym2 + y1*ym1', 'y3', 'y4']
+K dim 4 fixed +1 +2 +3 -4 -3 -2  ideal ['y3*ym3 + y2*ym2', 'y4', 'ym1']
+K dim 4 fixed +1 +2 +3 -4 -3 -1  ideal ['y3*ym3 + y1*ym1', 'y4', 'ym2']
+K dim 4 fixed +1 +2 +3 -4 -2 -1  ideal ['y2*ym2 + y1*ym1', 'y4', 'ym3']
+K dim 4 fixed +1 +2 +3 +4 -4 -3  ideal ['y4*ym4 + y3*ym3', 'ym1', 'ym2']
+K dim 4 fixed +1 +2 +3 +4 -4 -2  ideal ['y4*ym4 + y2*ym2', 'ym1', 'ym3']
+K dim 4 fixed +1 +2 +3 +4 -4 -1  ideal ['y4*ym4 + y1*ym1', 'ym2', 'ym3']
+K dim 4 fixed +1 +2 +3 +4 -3 -2  ideal ['y3*ym3 + y2*ym2', 'ym1', 'ym4']
+K dim 4 fixed +1 +2 +3 +4 -3 -1  ideal ['y3*ym3 + y1*ym1', 'ym2', 'ym4']
+K dim 4 fixed +1 +2 +3 +4 -2 -1  ideal ['y2*ym2 + y1*ym1', 'ym3', 'ym4']
+K dim 4 fixed +1 +2 +4 -4 -3 -2  ideal ['y3', 'y4*ym4 + y2*ym2', 'ym1']
+K dim 4 fixed +1 +2 +4 -4 -3 -1  ideal ['y3', 'y4*ym4 + y1*ym1', 'ym2']
+K dim 4 fixed +1 +2 +4 -3 -2 -1  ideal ['y2*ym2 + y1*ym1', 'y3', 'ym4']
+K dim 4 fixed +1 +3 -4 -3 -2 -1  ideal ['y2', 'y3*ym3 + y1*ym1', 'y4']
+K dim 4 fixed +1 +3 +4 -4 -3 -2  ideal ['y2', 'y4*ym4 + y3*ym3', 'ym1']
+K dim 4 fixed +1 +3 +4 -4 -2 -1  ideal ['y2', 'y4*ym4 + y1*ym1', 'ym3']
+K dim 4 fixed +1 +3 +4 -3 -2 -1  ideal ['y2', 'y3*ym3 + y1*ym1', 'ym4']
+K dim 4 fixed +1 +4 -4 -3 -2 -1  ideal ['y2', 'y3', 'y4*ym4 + y1*ym1']
+K dim 4 fixed +2 +3 -4 -3 -2 -1  ideal ['y1', 'y3*ym3 + y2*ym2', 'y4']
+K dim 4 fixed +2 +3 +4 -4 -3 -2  ideal ['y1', 'y4*ym4 + y3*ym3 + y2*ym2', 'ym1']
+K dim 4 fixed +2 +3 +4 -4 -3 -1  ideal ['y1', 'y4*ym4 + y3*ym3', 'ym2']
+K dim 4 fixed +2 +3 +4 -4 -2 -1  ideal ['y1', 'y4*ym4 + y2*ym2', 'ym3']
+K dim 4 fixed +2 +3 +4 -3 -2 -1  ideal ['y1', 'y3*ym3 + y2*ym2', 'ym4']
+K dim 4 fixed +2 +4 -4 -3 -2 -1  ideal ['y1', 'y3', 'y4*ym4 + y2*ym2']
+K dim 4 fixed +3 +4 -4 -3 -2 -1  ideal ['y1', 'y2', 'y4*ym4 + y3*ym3']
+K dim 3 fixed -4 -3 -2 -1  ideal ['y1', 'y2', 'y3', 'y4']
+K dim 3 fixed +1 -4 -3 -2  ideal ['y2', 'y3', 'y4', 'ym1']
+K dim 3 fixed +1 +2 -4 -3  ideal ['y3', 'y4', 'ym1', 'ym2']
+K dim 3 fixed +1 +2 +3 -4  ideal ['y4', 'ym1', 'ym2', 'ym3']
+K dim 3 fixed +1 +2 +3 +4  ideal ['ym1', 'ym2', 'ym3', 'ym4']
+K dim 3 fixed +1 +2 +4 -3  ideal ['y3', 'ym1', 'ym2', 'ym4']
+K dim 3 fixed +1 +3 -4 -2  ideal ['y2', 'y4', 'ym1', 'ym3']
+K dim 3 fixed +1 +3 +4 -4 -3  ideal ['y2', 'y4*ym4 + y3*ym3', 'ym1', 'ym2']
+K dim 3 fixed +1 +3 +4 -2  ideal ['y2', 'ym1', 'ym3', 'ym4']
+K dim 3 fixed +1 +4 -3 -2  ideal ['y2', 'y3', 'ym1', 'ym4']
+K dim 3 fixed +2 -4 -3 -1  ideal ['y1', 'y3', 'y4', 'ym2']
+K dim 3 fixed +2 +3 -4 -3 -2  ideal ['y1', 'y3*ym3 + y2*ym2', 'y4', 'ym1']
+K dim 3 fixed +2 +3 -4 -1  ideal ['y1', 'y4', 'ym2', 'ym3']
+K dim 3 fixed +2 +3 +4 -4 -3  ideal ['y1', 'y4*ym4 + y3*ym3', 'ym1', 'ym2']
+K dim 3 fixed +2 +3 +4 -4 -2  ideal ['y1', 'y4*ym4 + y2*ym2', 'ym1', 'ym3']
+K dim 3 fixed +2 +3 +4 -3 -2  ideal ['y1', 'y3*ym3 + y2*ym2', 'ym1', 'ym4']
+K dim 3 fixed +2 +3 +4 -1  ideal ['y1', 'ym2', 'ym3', 'ym4']
+K dim 3 fixed +2 +4 -4 -3 -2  ideal ['y1', 'y3', 'y4*ym4 + y2*ym2', 'ym1']
+K dim 3 fixed +2 +4 -3 -1  ideal ['y1', 'y3', 'ym2', 'ym4']
+K dim 3 fixed +3 -4 -2 -1  ideal ['y1', 'y2', 'y4', 'ym3']
+K dim 3 fixed +3 +4 -4 -3 -2  ideal ['y1', 'y2', 'y4*ym4 + y3*ym3', 'ym1']
+K dim 3 fixed +3 +4 -4 -3 -1  ideal ['y1', 'y2', 'y4*ym4 + y3*ym3', 'ym2']
+K dim 3 fixed +3 +4 -2 -1  ideal ['y1', 'y2', 'ym3', 'ym4']
+K dim 3 fixed +4 -3 -2 -1  ideal ['y1', 'y2', 'y3', 'ym4']
+K dim 2 fixed -4 -3 -2  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 2 fixed -4 -3 -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym2']
+K dim 2 fixed -4 -2 -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym3']
+K dim 2 fixed -3 -2 -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym4']
+K dim 2 fixed +1 -4 -3  ideal ['y2', 'y3', 'y4', 'ym1', 'ym2']
+K dim 2 fixed +1 -4 -2  ideal ['y2', 'y3', 'y4', 'ym1', 'ym3']
+K dim 2 fixed +1 -3 -2  ideal ['y2', 'y3', 'y4', 'ym1', 'ym4']
+K dim 2 fixed +1 +2 -4  ideal ['y3', 'y4', 'ym1', 'ym2', 'ym3']
+K dim 2 fixed +1 +2 -3  ideal ['y3', 'y4', 'ym1', 'ym2', 'ym4']
+K dim 2 fixed +1 +2 +3  ideal ['y4', 'ym1', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +1 +2 +4  ideal ['y3', 'ym1', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +1 +3 -4  ideal ['y2', 'y4', 'ym1', 'ym2', 'ym3']
+K dim 2 fixed +1 +3 -2  ideal ['y2', 'y4', 'ym1', 'ym3', 'ym4']
+K dim 2 fixed +1 +3 +4  ideal ['y2', 'ym1', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +1 +4 -3  ideal ['y2', 'y3', 'ym1', 'ym2', 'ym4']
+K dim 2 fixed +1 +4 -2  ideal ['y2', 'y3', 'ym1', 'ym3', 'ym4']
+K dim 2 fixed +2 -4 -3  ideal ['y1', 'y3', 'y4', 'ym1', 'ym2']
+K dim 2 fixed +2 -4 -1  ideal ['y1', 'y3', 'y4', 'ym2', 'ym3']
+K dim 2 fixed +2 -3 -1  ideal ['y1', 'y3', 'y4', 'ym2', 'ym4']
+K dim 2 fixed +2 +3 -4  ideal ['y1', 'y4', 'ym1', 'ym2', 'ym3']
+K dim 2 fixed +2 +3 -1  ideal ['y1', 'y4', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +2 +3 +4  ideal ['y1', 'ym1', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +2 +4 -3  ideal ['y1', 'y3', 'ym1', 'ym2', 'ym4']
+K dim 2 fixed +2 +4 -1  ideal ['y1', 'y3', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +3 -4 -2  ideal ['y1', 'y2', 'y4', 'ym1', 'ym3']
+K dim 2 fixed +3 -4 -1  ideal ['y1', 'y2', 'y4', 'ym2', 'ym3']
+K dim 2 fixed +3 -2 -1  ideal ['y1', 'y2', 'y4', 'ym3', 'ym4']
+K dim 2 fixed +3 +4 -4 -3  ideal ['y1', 'y2', 'y4*ym4 + y3*ym3', 'ym1', 'ym2']
+K dim 2 fixed +3 +4 -2  ideal ['y1', 'y2', 'ym1', 'ym3', 'ym4']
+K dim 2 fixed +3 +4 -1  ideal ['y1', 'y2', 'ym2', 'ym3', 'ym4']
+K dim 2 fixed +4 -3 -2  ideal ['y1', 'y2', 'y3', 'ym1', 'ym4']
+K dim 2 fixed +4 -3 -1  ideal ['y1', 'y2', 'y3', 'ym2', 'ym4']
+K dim 2 fixed +4 -2 -1  ideal ['y1', 'y2', 'y3', 'ym3', 'ym4']
+K dim 1 fixed -4 -3  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 1 fixed -4 -2  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 1 fixed -4 -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym2']
+K dim 1 fixed -3 -2  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 1 fixed -3 -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym2']
+K dim 1 fixed -2 -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym3']
+K dim 1 fixed +1 -4  ideal ['y2', 'y3', 'y4', 'ym1', 'ym2']
+K dim 1 fixed +1 -3  ideal ['y2', 'y3', 'y4', 'ym1', 'ym2']
+K dim 1 fixed +1 -2  ideal ['y2', 'y3', 'y4', 'ym1', 'ym3']
+K dim 1 fixed +1 +2  ideal ['y3', 'y4', 'ym1', 'ym2', 'ym3']
+K dim 1 fixed +1 +3  ideal ['y2', 'y4', 'ym1', 'ym2', 'ym3']
+K dim 1 fixed +1 +4  ideal ['y2', 'y3', 'ym1', 'ym2', 'ym3']
+K dim 1 fixed +2 -4  ideal ['y1', 'y3', 'y4', 'ym1', 'ym2']
+K dim 1 fixed +2 -3  ideal ['y1', 'y3', 'y4', 'ym1', 'ym2']
+K dim 1 fixed +2 -1  ideal ['y1', 'y3', 'y4', 'ym2', 'ym3']
+K dim 1 fixed +2 +3  ideal ['y1', 'y4', 'ym1', 'ym2', 'ym3']
+K dim 1 fixed +2 +4  ideal ['y1', 'y3', 'ym1', 'ym2', 'ym3']
+K dim 1 fixed +3 -4  ideal ['y1', 'y2', 'y4', 'ym1', 'ym2']
+K dim 1 fixed +3 -2  ideal ['y1', 'y2', 'y4', 'ym1', 'ym3']
+K dim 1 fixed +3 -1  ideal ['y1', 'y2', 'y4', 'ym2', 'ym3']
+K dim 1 fixed +3 +4  ideal ['y1', 'y2', 'ym1', 'ym2', 'ym3']
+K dim 1 fixed +4 -3  ideal ['y1', 'y2', 'y3', 'ym1', 'ym2']
+K dim 1 fixed +4 -2  ideal ['y1', 'y2', 'y3', 'ym1', 'ym3']
+K dim 1 fixed +4 -1  ideal ['y1', 'y2', 'y3', 'ym2', 'ym3']
+K dim 0 fixed -4  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 0 fixed -3  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 0 fixed -2  ideal ['y1', 'y2', 'y3', 'y4', 'ym1']
+K dim 0 fixed -1  ideal ['y1', 'y2', 'y3', 'y4', 'ym2']
+K dim 0 fixed +1  ideal ['y2', 'y3', 'y4', 'ym1', 'ym2']
+K dim 0 fixed +2  ideal ['y1', 'y3', 'y4', 'ym1', 'ym2']
+K dim 0 fixed +3  ideal ['y1', 'y2', 'y4', 'ym1', 'ym2']
+K dim 0 fixed +4  ideal ['y1', 'y2', 'y3', 'ym1', 'ym2']
+# watchdog: exit 0 after 16 s, peak resident memory of the process tree 0.24 GB

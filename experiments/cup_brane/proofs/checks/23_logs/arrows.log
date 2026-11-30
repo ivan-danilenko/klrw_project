@@ -1,0 +1,3 @@
+sl_4 omega_2: 34 types; codim-1 inclusions 84, mu-pairs 6 -> predicted arrows 2(84+6) = 180; computed 180
+sl_5 omega_2: 143 types; codim-1 inclusions 513, mu-pairs 50 -> predicted arrows 2(513+50) = 1126; computed 1126
+D_4 omega_1: 124 types; codim-1 inclusions 433, mu-pairs with S_B a type 41 (all S_B: 42) -> predicted arrows 948 (or 950); computed 948
