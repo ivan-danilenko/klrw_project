@@ -1,0 +1,7 @@
+Gr(2,4)  components    34  pairs (p_min <= p_max):  20  count = P(mu_min - mu_max):  20  differ: 0 []
+Gr(2,5)  components   143  pairs (p_min <= p_max):  50  count = P(mu_min - mu_max):  50  differ: 0 []
+Gr(2,6)  components   561  pairs (p_min <= p_max): 105  count = P(mu_min - mu_max): 105  differ: 0 []
+Gr(3,6)  components  1120  pairs (p_min <= p_max): 175  count = P(mu_min - mu_max): 175  differ: 0 []
+Q^6      components   124  pairs (p_min <= p_max):  35  count = P(mu_min - mu_max):  35  differ: 0 []
+Q^8      components   449  pairs (p_min <= p_max):  54  count = P(mu_min - mu_max):  54  differ: 0 []
+Q^10     components  1624  pairs (p_min <= p_max):  77  count = P(mu_min - mu_max):  77  differ: 0 []

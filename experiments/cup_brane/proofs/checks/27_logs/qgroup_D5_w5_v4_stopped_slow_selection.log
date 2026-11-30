@@ -1,0 +1,2 @@
+# watchdog: sage -python -u 27_qgroup_fast.py D5_w5 --env | mem limit 6.0 GB | timeout 14400 s | start 2026-11-30 08:36:55
+case D5_w5: types 1630, dim 1630, blocks 126, N 10

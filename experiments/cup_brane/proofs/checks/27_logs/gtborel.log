@@ -1,0 +1,8 @@
+Gr(2,4): components 34 | translates by all W: 36 distinct, 34 components | by W_GT (8 words): 36 distinct, 34 components, 2 NOT components, components missed: 0
+   e.g. not components: [['12', '13', '24', '34'], ['12', '14', '23', '34']]
+Gr(2,5): components 143 | translates by all W: 171 distinct, 143 components | by W_GT (16 words): 149 distinct, 129 components, 20 NOT components, components missed: 14
+   e.g. not components: [['12', '13', '24', '34'], ['12', '14', '23', '34'], ['13', '15', '23', '25', '34', '45']]
+Gr(2,6): components 561 | translates by all W: 798 distinct, 560 components | by W_GT (32 words): 530 distinct, 420 components, 110 NOT components, components missed: 141
+   e.g. not components: [['12', '13', '14', '16', '23', '24', '25', '26', '34', '35', '36', '45', '56'], ['12', '13', '14', '15', '23', '24', '25', '26', '34', '35', '36', '46', '56'], ['12', '13', '14', '15', '16', '23', '25', '26', '34', '45', '46']]
+Gr(3,6): components 1120 | translates by all W: 1813 distinct, 1089 components | by W_GT (32 words): 1007 distinct, 725 components, 282 NOT components, components missed: 395
+   e.g. not components: [['124', '125', '134', '135', '145', '146', '156', '234', '235', '246', '256', '345', '456'], ['126', '136', '246', '256', '346', '356'], ['135', '136', '145', '146', '235', '236', '245', '246', '356', '456']]

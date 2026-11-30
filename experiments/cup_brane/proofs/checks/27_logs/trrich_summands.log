@@ -1,0 +1,14 @@
+Gr(2,4)  components    34; W-translates of Richardson varieties:     36 distinct; components among them:    34; with equal IP: 34; components NOT translated Richardson: 0 []
+Gr(2,5)  components   143; W-translates of Richardson varieties:    171 distinct; components among them:   143; with equal IP: 143; components NOT translated Richardson: 0 []
+Gr(2,6)  components   561; W-translates of Richardson varieties:    798 distinct; components among them:   560; with equal IP: 560; components NOT translated Richardson: 1 [('loops [] blocks [[1, 2], [3, 4], [5, 6]]', 5, 12)]
+Gr(3,6)  components  1120; W-translates of Richardson varieties:   1813 distinct; components among them:  1089; with equal IP: 1089; components NOT translated Richardson: 31 [('', 7, 18), ('', 7, 18), ('', 7, 18)]
+Q^6      components   124; W-translates of Richardson varieties:    147 distinct; components among them:   123; with equal IP: 123; components NOT translated Richardson: 1 [('F [] H [] blocks [[1, 2], [3, 4]]', 5, 8)]
+Q^8      components   449; W-translates of Richardson varieties:    618 distinct; components among them:   436; with equal IP: 436; components NOT translated Richardson: 13 [('F [1] H [] blocks [[2, 3], [4, 5]]', 5, 8), ('F [] H [(1, 1)] blocks [[2, 3], [4, 5]]', 6, 9), ('F [] H [(1, -1)] blocks [[2, 3], [4, 5]]', 6, 9)]
+Q^10     components  1624; W-translates of Richardson varieties:   2637 distinct; components among them:  1521; with equal IP: 1521; components NOT translated Richardson: 103 [('', 5, 8), ('', 6, 9), ('', 6, 9)]
+Gr(2,4) summands from translated-Richardson types 100 of 100
+Gr(2,5) summands from translated-Richardson types 692 of 692
+Gr(2,6) summands from translated-Richardson types 4249 of 4273
+Gr(3,6) summands from translated-Richardson types 10830 of 12366
+Q^6 summands from translated-Richardson types 538 of 554
+Q^8 summands from translated-Richardson types 2598 of 2854
+Q^10 summands from translated-Richardson types 11588 of 14020

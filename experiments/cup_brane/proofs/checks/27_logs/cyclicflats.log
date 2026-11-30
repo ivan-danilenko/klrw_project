@@ -1,0 +1,11 @@
+rule R1
+Gr(2,4): components satisfying the rule 34 / 34; translates of Richardson varieties 36: rule says component & is: 34, rule yes but not a component: 0, rule no but component: 0, both no: 2
+Gr(2,5): components satisfying the rule 143 / 143; translates of Richardson varieties 171: rule says component & is: 143, rule yes but not a component: 0, rule no but component: 0, both no: 28
+Gr(2,6): components satisfying the rule 561 / 561; translates of Richardson varieties 798: rule says component & is: 560, rule yes but not a component: 0, rule no but component: 0, both no: 238
+Gr(3,6): components satisfying the rule 1000 / 1120; translates of Richardson varieties 1813: rule says component & is: 999, rule yes but not a component: 0, rule no but component: 90, both no: 724
+   components violating the rule, e.g. [['123', '125', '134', '135', '145', '234'], ['123', '124', '134', '135', '145', '234']]
+rule R2
+Gr(2,4): components satisfying the rule 34 / 34; translates of Richardson varieties 36: rule says component & is: 34, rule yes but not a component: 0, rule no but component: 0, both no: 2
+Gr(2,5): components satisfying the rule 143 / 143; translates of Richardson varieties 171: rule says component & is: 143, rule yes but not a component: 0, rule no but component: 0, both no: 28
+Gr(2,6): components satisfying the rule 561 / 561; translates of Richardson varieties 798: rule says component & is: 560, rule yes but not a component: 0, rule no but component: 0, both no: 238
+Gr(3,6): components satisfying the rule 1120 / 1120; translates of Richardson varieties 1813: rule says component & is: 1089, rule yes but not a component: 145, rule no but component: 0, both no: 579

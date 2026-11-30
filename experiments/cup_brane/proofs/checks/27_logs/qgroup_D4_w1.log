@@ -1,0 +1,7 @@
+case D4_w1: types 124, dim of the zero weight space 124, blocks 35, N 6
+S_beta chosen (0.0 s)
+q = v^-1: x = 1 (x) coev: types whose coefficient is E_T(-q) with 26's Ext: 124 / 124; totals [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1] (sum 554)
+q = v^1: x = 1 (x) coev: types whose coefficient is E_T(-q) with 26's Ext: 124 / 124; totals [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1] (sum 554)
+(interpolation inconsistent, i.e. not a Laurent polynomial in the window: 0)
+per-envelope expansions stored for 8 weights
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_data/qgroup_D4_w1.json

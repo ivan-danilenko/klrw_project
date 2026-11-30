@@ -1,0 +1,17 @@
+  envelope ----+ (|J| = 10): types 622, components found 427, sub-multiset: True, types not yet seen geometrically 195
+  envelope ---+- (|J| = 9): types 708, components found 492, sub-multiset: True, types not yet seen geometrically 216
+  envelope --+-- (|J| = 8): types 783, components found 542, sub-multiset: True, types not yet seen geometrically 241
+  envelope -+--- (|J| = 7): types 822, components found 573, sub-multiset: True, types not yet seen geometrically 249
+  envelope --+++ (|J| = 7): types 822, components found 571, sub-multiset: True, types not yet seen geometrically 251
+  envelope +---- (|J| = 6): types 822, components found 573, sub-multiset: True, types not yet seen geometrically 249
+  envelope -+-++ (|J| = 6): types 861, components found 604, sub-multiset: True, types not yet seen geometrically 257
+  envelope +--++ (|J| = 5): types 861, components found 604, sub-multiset: True, types not yet seen geometrically 257
+  envelope -++-+ (|J| = 5): types 861, components found 605, sub-multiset: True, types not yet seen geometrically 256
+  envelope +-+-+ (|J| = 4): types 861, components found 605, sub-multiset: True, types not yet seen geometrically 256
+  envelope -+++- (|J| = 4): types 822, components found 588, sub-multiset: True, types not yet seen geometrically 234
+  envelope ++--+ (|J| = 3): types 822, components found 572, sub-multiset: True, types not yet seen geometrically 250
+  envelope +-++- (|J| = 3): types 822, components found 588, sub-multiset: True, types not yet seen geometrically 234
+  envelope ++-+- (|J| = 2): types 783, components found 557, sub-multiset: True, types not yet seen geometrically 226
+  envelope +++-- (|J| = 1): types 708, components found 510, sub-multiset: True, types not yet seen geometrically 198
+  envelope +++++ (|J| = 0): types 622, components found 451, sub-multiset: True, types not yet seen geometrically 171
+D5_w5: envelopes where 23's stalks are a sub-multiset of the quantum-group coefficients: 16 / 16

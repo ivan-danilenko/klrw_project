@@ -1,0 +1,43 @@
+  envelope 34 (|J| = 4; lambda = omega - [0, 0, 0]): types 15 (geometry: components through p 15), summands 16, match t=-v^{-1}: True, t=-v: False
+  envelope 24 (|J| = 3; lambda = omega - [0, 1, 0]): types 16 (geometry: components through p 16), summands 17, match t=-v^{-1}: True, t=-v: False
+  envelope 23 (|J| = 2; lambda = omega - [1, 1, 0]): types 16 (geometry: components through p 16), summands 17, match t=-v^{-1}: True, t=-v: False
+  envelope 14 (|J| = 2; lambda = omega - [0, 1, 1]): types 16 (geometry: components through p 16), summands 17, match t=-v^{-1}: True, t=-v: False
+  envelope 13 (|J| = 1; lambda = omega - [1, 1, 1]): types 16 (geometry: components through p 16), summands 17, match t=-v^{-1}: True, t=-v: False
+  envelope 12 (|J| = 0; lambda = omega - [1, 2, 1]): types 15 (geometry: components through p 15), summands 16, match t=-v^{-1}: True, t=-v: False
+A3_w2: envelopes matching the hyperbolic stalks as multisets: t = -v^{-1}: 6 / 6 ; t = -v: 0 / 6
+  envelope -1 (|J| = 6; lambda = omega - [0, 0, 0, 0]): types 55 (geometry: components through p 55), summands 64, match t=-v^{-1}: True, t=-v: False
+  envelope -2 (|J| = 5; lambda = omega - [1, 0, 0, 0]): types 60 (geometry: components through p 60), summands 69, match t=-v^{-1}: True, t=-v: False
+  envelope -3 (|J| = 4; lambda = omega - [1, 1, 0, 0]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope -4 (|J| = 3; lambda = omega - [1, 1, 1, 0]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope +4 (|J| = 3; lambda = omega - [1, 1, 0, 1]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope +3 (|J| = 2; lambda = omega - [1, 1, 1, 1]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope +2 (|J| = 1; lambda = omega - [1, 2, 1, 1]): types 60 (geometry: components through p 60), summands 69, match t=-v^{-1}: True, t=-v: False
+  envelope +1 (|J| = 0; lambda = omega - [2, 2, 1, 1]): types 55 (geometry: components through p 55), summands 64, match t=-v^{-1}: True, t=-v: False
+D4_w1: envelopes matching the hyperbolic stalks as multisets: t = -v^{-1}: 8 / 8 ; t = -v: 0 / 8
+  envelope 45 (|J| = 6; lambda = omega - [0, 0, 0, 0]): types 55 (geometry: components through p 55), summands 64, match t=-v^{-1}: True, t=-v: False
+  envelope 35 (|J| = 5; lambda = omega - [0, 1, 0, 0]): types 60 (geometry: components through p 60), summands 69, match t=-v^{-1}: True, t=-v: False
+  envelope 34 (|J| = 4; lambda = omega - [1, 1, 0, 0]): types 60 (geometry: components through p 60), summands 69, match t=-v^{-1}: True, t=-v: False
+  envelope 25 (|J| = 4; lambda = omega - [0, 1, 1, 0]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope 24 (|J| = 3; lambda = omega - [1, 1, 1, 0]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope 15 (|J| = 3; lambda = omega - [0, 1, 1, 1]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope 23 (|J| = 2; lambda = omega - [1, 2, 1, 0]): types 60 (geometry: components through p 60), summands 69, match t=-v^{-1}: True, t=-v: False
+  envelope 14 (|J| = 2; lambda = omega - [1, 1, 1, 1]): types 63 (geometry: components through p 63), summands 72, match t=-v^{-1}: True, t=-v: False
+  envelope 13 (|J| = 1; lambda = omega - [1, 2, 1, 1]): types 60 (geometry: components through p 60), summands 69, match t=-v^{-1}: True, t=-v: False
+  envelope 12 (|J| = 0; lambda = omega - [1, 2, 2, 1]): types 55 (geometry: components through p 55), summands 64, match t=-v^{-1}: True, t=-v: False
+A4_w2: envelopes matching the hyperbolic stalks as multisets: t = -v^{-1}: 10 / 10 ; t = -v: 0 / 10
+  envelope 56 (|J| = 8; lambda = omega - [0, 0, 0, 0, 0]): types 200 (geometry: components through p 200), summands 256, match t=-v^{-1}: True, t=-v: False
+  envelope 46 (|J| = 7; lambda = omega - [0, 1, 0, 0, 0]): types 220 (geometry: components through p 220), summands 277, match t=-v^{-1}: True, t=-v: False
+  envelope 45 (|J| = 6; lambda = omega - [1, 1, 0, 0, 0]): types 220 (geometry: components through p 220), summands 277, match t=-v^{-1}: True, t=-v: False
+  envelope 36 (|J| = 6; lambda = omega - [0, 1, 1, 0, 0]): types 235 (geometry: components through p 235), summands 292, match t=-v^{-1}: True, t=-v: False
+  envelope 35 (|J| = 5; lambda = omega - [1, 1, 1, 0, 0]): types 235 (geometry: components through p 235), summands 292, match t=-v^{-1}: True, t=-v: False
+  envelope 26 (|J| = 5; lambda = omega - [0, 1, 1, 1, 0]): types 244 (geometry: components through p 244), summands 301, match t=-v^{-1}: True, t=-v: False
+  envelope 34 (|J| = 4; lambda = omega - [1, 2, 1, 0, 0]): types 225 (geometry: components through p 225), summands 281, match t=-v^{-1}: True, t=-v: False
+  envelope 25 (|J| = 4; lambda = omega - [1, 1, 1, 1, 0]): types 244 (geometry: components through p 244), summands 301, match t=-v^{-1}: True, t=-v: False
+  envelope 16 (|J| = 4; lambda = omega - [0, 1, 1, 1, 1]): types 244 (geometry: components through p 244), summands 301, match t=-v^{-1}: True, t=-v: False
+  envelope 24 (|J| = 3; lambda = omega - [1, 2, 1, 1, 0]): types 235 (geometry: components through p 235), summands 292, match t=-v^{-1}: True, t=-v: False
+  envelope 15 (|J| = 3; lambda = omega - [1, 1, 1, 1, 1]): types 244 (geometry: components through p 244), summands 301, match t=-v^{-1}: True, t=-v: False
+  envelope 23 (|J| = 2; lambda = omega - [1, 2, 2, 1, 0]): types 220 (geometry: components through p 220), summands 277, match t=-v^{-1}: True, t=-v: False
+  envelope 14 (|J| = 2; lambda = omega - [1, 2, 1, 1, 1]): types 235 (geometry: components through p 235), summands 292, match t=-v^{-1}: True, t=-v: False
+  envelope 13 (|J| = 1; lambda = omega - [1, 2, 2, 1, 1]): types 220 (geometry: components through p 220), summands 277, match t=-v^{-1}: True, t=-v: False
+  envelope 12 (|J| = 0; lambda = omega - [1, 2, 2, 2, 1]): types 200 (geometry: components through p 200), summands 256, match t=-v^{-1}: True, t=-v: False
+A5_w2: envelopes matching the hyperbolic stalks as multisets: t = -v^{-1}: 15 / 15 ; t = -v: 0 / 15

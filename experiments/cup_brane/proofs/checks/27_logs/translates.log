@@ -1,0 +1,7 @@
+Gr(2,4)  components    34 | family members: S 33, R 20, union 34 | are components: 34, with equal IP: 34 | missing []
+Gr(2,5)  components   143 | family members: S 131, R 50, union 137 | are components: 137, with equal IP: 137 | missing []
+Gr(2,6)  components   561 | family members: S 473, R 105, union 493 | are components: 493, with equal IP: 493 | missing []
+Gr(3,6)  components  1120 | family members: S 883, R 175, union 929 | are components: 929, with equal IP: 929 | missing []
+Q^6      components   124 | family members: S 113, R 35, union 117 | are components: 117, with equal IP: 117 | missing []
+Q^8      components   449 | family members: S 373, R 54, union 382 | are components: 382, with equal IP: 382 | missing []
+Q^10     components  1624 | family members: S 1201, R 77, union 1217 | are components: 1217, with equal IP: 1217 | missing []

@@ -1,0 +1,9 @@
+OGr(5,10)          family members in complete cells:   473; components:   473; IP compared   472, equal   472; failures 0 []
+Gr(3,7) warning: some fixed points never seen in the data; members through them skipped
+Gr(3,7)            family members in complete cells:  2154; components:  2154; IP compared  2154, equal  2154; failures 0 []
+Gr(4,8) new cells warning: some fixed points never seen in the data; members through them skipped
+Gr(4,8) new cells  family members in complete cells:   969; components:   969; IP compared   969, equal   969; failures 0 []
+OGr(6,12) warning: some fixed points never seen in the data; members through them skipped
+OGr(6,12)          family members in complete cells:  1247; components:  1247; IP compared  1244, equal  1244; failures 0 []
+E6/P1 cells 0-16 warning: some fixed points never seen in the data; members through them skipped
+E6/P1 cells 0-16   family members in complete cells:  1144; components:  1144; IP compared  1110, equal  1110; failures 0 []

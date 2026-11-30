@@ -1,0 +1,12 @@
+OGr(5,10)          comps  1479 (min/max issues 0); cells 16, complete 14; pairs: complete & equal 95, in incomplete cells (<=) 31, violations 0; P27.2 comparable 75, equal 73
+      ('P27.2', '+++++', '--+++', (1, 2, 2, 1, 1), (0, 1, 6, 9, 17, 12, 9, 1), (0, 1, 6, 12, 9, 18, 8, 1))
+      ('P27.2', '+++--', '--+--', (1, 2, 2, 1, 1), (0, 1, 6, 9, 17, 12, 9, 1), (0, 1, 6, 12, 9, 18, 8, 1))
+Gr(3,7)            comps  3574 (min/max issues 0); cells 32, complete 31; pairs: complete & equal 360, in incomplete cells (<=) 30, violations 0; P27.2 comparable 0, equal 0
+Gr(4,8) new cells  comps  1410 (min/max issues 0); cells 11, complete 11; pairs: complete & equal 175, in incomplete cells (<=) 0, violations 0; P27.2 comparable 0, equal 0
+OGr(6,12)          comps  2939 (min/max issues 0); cells 23, complete 21; pairs: complete & equal 191, in incomplete cells (<=) 31, violations 0; P27.2 comparable 134, equal 129
+      ('P27.2', '++++++', '+--+++', (0, 1, 2, 2, 1, 1), (0, 1, 6, 9, 17, 12, 9, 1), (0, 1, 6, 12, 9, 18, 8, 1))
+      ('P27.2', '++++--', '+--+--', (0, 1, 2, 2, 1, 1), (0, 1, 6, 9, 17, 12, 9, 1), (0, 1, 6, 12, 9, 18, 8, 1))
+      ('P27.2', '++++++', '-+-+++', (1, 1, 2, 2, 1, 1), (0, 1, 7, 15, 26, 29, 21, 10, 1), (0, 1, 7, 18, 21, 27, 26, 9, 1))
+      ('P27.2', '++++--', '-+-+--', (1, 1, 2, 2, 1, 1), (0, 1, 7, 15, 26, 29, 21, 10, 1), (0, 1, 7, 18, 21, 27, 26, 9, 1))
+      ('P27.2', '++++++', '--++++', (1, 2, 2, 2, 1, 1), (0, 1, 8, 16, 38, 44, 49, 29, 14, 1), (0, 1, 8, 24, 33, 24, 57, 41, 11, 1))
+E6/P1 cells 0-16   comps  1909 (min/max issues 0); cells 17, complete 17; pairs: complete & equal 135, in incomplete cells (<=) 0, violations 0; P27.2 comparable 0, equal 0

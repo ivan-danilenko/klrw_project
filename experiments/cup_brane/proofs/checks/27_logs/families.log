@@ -1,0 +1,28 @@
+== P^n: total (1+t)^n [n+1]_t
+  n=1 types 3 total 4  closed form EQUAL
+  n=2 types 7 total 12  closed form EQUAL
+  n=3 types 15 total 32  closed form EQUAL
+  n=4 types 31 total 80  closed form EQUAL
+  n=5 types 63 total 192  closed form EQUAL
+  n=6 types 127 total 448  closed form EQUAL
+  n=7 types 255 total 1024  closed form EQUAL
+  n=8 types 511 total 2304  closed form EQUAL
+== Q^{2n-2} (D_n omega_1)
+D4_w1      model types   124 summands    554 | 26 data types   124 summands    554 | multiset of Ext polynomials EQUAL
+   closed-form total = model total: True [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1]
+D5_w1      model types   449 summands   2854 | 26 data types   449 summands   2854 | multiset of Ext polynomials EQUAL
+   closed-form total = model total: True [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]
+D6_w1      model types  1624 summands  14020 | 26 data types  1624 summands  14020 | multiset of Ext polynomials EQUAL
+   closed-form total = model total: True [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1]
+  D_3 omega_1: types 34, summands 100, terms [1, 6, 10, 24, 18, 24, 10, 6, 1]
+  D_4 omega_1: types 124, summands 554, terms [1, 9, 26, 35, 83, 76, 94, 76, 83, 35, 26, 9, 1]
+  D_5 omega_1: types 449, summands 2854, terms [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]
+  D_6 omega_1: types 1624, summands 14020, terms [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1]
+  D_7 omega_1: types 5874, summands 66632, terms [1, 18, 131, 499, 1119, 1765, 2531, 3564, 4781, 5252, 5486, 5416, 5506, 5416, 5486, 5252, 4781, 3564, 2531, 1765, 1119, 499, 131, 18, 1]
+  D_8 omega_1: types 21249, summands 309118, terms [1, 21, 184, 876, 2517, 4823, 7334, 10293, 13641, 18082, 20508, 21757, 21687, 21980, 21710, 21980, 21687, 21757, 20508, 18082, 13641, 10293, 7334, 4823, 2517, 876, 184, 21, 1]
+  D_9 omega_1: types -1, summands 1407946, terms [1, 24, 246, 1409, 4999, 11792, 20486, 30367, 41535, 53445, 68680, 79830, 85757, 86861, 87584, 87152, 87610, 87152, 87584, 86861, 85757, 79830, 68680, 53445, 41535, 30367, 20486, 11792, 4999, 1409, 246, 24, 1]
+  D_10 omega_1: types -1, summands 6320984, terms [1, 27, 317, 2125, 9024, 25786, 52911, 86303, 124953, 167194, 211563, 263722, 309846, 337031, 346677, 349300, 349353, 349668, 349382, 349668, 349353, 349300, 346677, 337031, 309846, 263722, 211563, 167194, 124953, 86303, 52911, 25786, 9024, 2125, 317, 27, 1]
+== Gr(2,n) (sl_n omega_2)
+A3_w2      model types    34 summands    100 | 26 data types    34 summands    100 | multiset of Ext polynomials EQUAL
+A4_w2      model types   143 summands    692 | 26 data types   143 summands    692 | multiset of Ext polynomials EQUAL
+A5_w2      model types   561 summands   4273 | 26 data types   561 summands   4273 | multiset of Ext polynomials EQUAL

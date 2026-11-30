@@ -1,0 +1,43 @@
+case A4_w2: types 143, dim of the zero weight space 143, blocks 50, N 6
+S_beta chosen (0.1 s)
+q = v^-1: x = 1 (x) coev: types whose coefficient is E_T(-q) with 26's Ext: 143 / 143; totals [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1] (sum 692)
+q = v^1: x = 1 (x) coev: types whose coefficient is E_T(-q) with 26's Ext: 143 / 143; totals [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1] (sum 692)
+(interpolation inconsistent, i.e. not a Laurent polynomial in the window: 0)
+per-envelope expansions stored for 10 weights
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_data/qgroup_A4_w2.json
+# watchdog: sage -python 27_qgroup.py A4_w2 --env | mem limit 6.0 GB | timeout 600 s | start 2026-11-30 08:27:55
+case A4_w2: types 143, dim of the zero weight space 143, blocks 50, N 6
+S_beta chosen (0.0 s)
+  point 1/27 done (2.0 s)
+  point 2/27 done (0.0 s)
+  point 3/27 done (0.0 s)
+  point 4/27 done (0.0 s)
+  point 5/27 done (0.0 s)
+  point 6/27 done (0.0 s)
+  point 7/27 done (0.0 s)
+  point 8/27 done (0.0 s)
+  point 9/27 done (0.0 s)
+  point 10/27 done (0.0 s)
+  point 11/27 done (0.0 s)
+  point 12/27 done (0.0 s)
+  point 13/27 done (0.0 s)
+  point 14/27 done (0.0 s)
+  point 15/27 done (0.0 s)
+  point 16/27 done (0.0 s)
+  point 17/27 done (0.0 s)
+  point 18/27 done (0.0 s)
+  point 19/27 done (0.0 s)
+  point 20/27 done (0.0 s)
+  point 21/27 done (0.0 s)
+  point 22/27 done (0.0 s)
+  point 23/27 done (0.0 s)
+  point 24/27 done (0.0 s)
+  point 25/27 done (0.0 s)
+  point 26/27 done (0.0 s)
+  point 27/27 done (0.0 s)
+q = v^-1: x = 1 (x) coev: types whose coefficient is E_T(-q) with 26's Ext: 143 / 143; totals [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1] (sum 692)
+q = v^1: x = 1 (x) coev: types whose coefficient is E_T(-q) with 26's Ext: 143 / 143; totals [1, 10, 21, 57, 77, 129, 102, 129, 77, 57, 21, 10, 1] (sum 692)
+(interpolation inconsistent, i.e. not a Laurent polynomial in the window: 0)
+per-envelope expansions stored for 10 weights
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_data/qgroup_A4_w2.json
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.25 GB
