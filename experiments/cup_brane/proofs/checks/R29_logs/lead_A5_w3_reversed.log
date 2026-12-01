@@ -1,0 +1,6 @@
+# watchdog: python3 R29_lead.py A5_w3 26_data/canonfast_A5_w3.json.gz reversed --nogood | mem limit 3.0 GB | timeout 3600 s | start 2026-12-01 09:44:42
+[    0.0s] A5_w3 alphabet (5, 4, 3, 2, 1) labels 1120
+[   95.3s] family Gram: 1120 states, 1120 classes
+[   95.4s] family: [q^<0]C' = 0, [q^0]C' = I, symmetric (degrees <= 12)
+[  225.3s] UNIT-TRIANGULARITY A5_w3 alphabet (5, 4, 3, 2, 1): {'ok': 1120}; classes reached 1120 of 1120; leading states with shifted summands 260
+# watchdog: exit 0 after 225 s, peak resident memory of the process tree 0.45 GB

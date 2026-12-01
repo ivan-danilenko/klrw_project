@@ -1,0 +1,22 @@
+[    0.0s] A5_w3 classes 1120 kinds {'compl': 117, 'whole': 1003} {0.03 GB}
+[    0.0s] lam0 = omega_0 (dim V(lam0) = 1): target dim 20; statuses {'zero': 1100, 'cb+': 20}; surviving classes 20; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.0s]    surviving by kind: {'whole': 19, 'compl': 1}  surviving of the last 160 indices: - {0.03 GB}
+[    0.0s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 0/1 (expected to fail when another summand survives) {0.03 GB}
+[    0.0s]    invariant vector: 20 surviving types with non-zero coefficient (iterations 10) {0.03 GB}
+[    0.0s]    type with constant term (the cover): 832 (whole), E(t) coefficients h=0..18: [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] {0.03 GB}
+[    0.0s] lam0 = omega_1 (dim V(lam0) = 6): target dim 50; statuses {'zero': 1070, 'cb+': 50}; surviving classes 50; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.0s]    surviving by kind: {'whole': 48, 'compl': 2}  surviving of the last 160 indices: - {0.03 GB}
+[    0.0s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 0/2 (expected to fail when another summand survives) {0.03 GB}
+[    0.0s]    invariant vector: 50 surviving types with non-zero coefficient (iterations 12) {0.03 GB}
+[    0.0s]    type with constant term (the cover): 832 (whole), E(t) coefficients h=0..18: [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] {0.03 GB}
+[    0.0s] lam0 = omega_2 (dim V(lam0) = 15): target dim 80; statuses {'zero': 1040, 'cb+': 80}; surviving classes 80; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.0s]    surviving by kind: {'whole': 74, 'compl': 6}  surviving of the last 160 indices: - {0.03 GB}
+[    0.0s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 1/6 (expected to fail when another summand survives) {0.03 GB}
+[    0.1s]    invariant vector: 80 surviving types with non-zero coefficient (iterations 14) {0.03 GB}
+[    0.1s]    type with constant term (the cover): 832 (whole), E(t) coefficients h=0..18: [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] {0.03 GB}
+[    0.1s] lam0 = omega_3 (dim V(lam0) = 20): target dim 93; statuses {'zero': 1027, 'cb+': 93}; surviving classes 93; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.1s]    surviving by kind: {'whole': 89, 'compl': 4}  surviving of the last 160 indices: - {0.03 GB}
+[    0.1s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 2/4 (expected to fail when another summand survives) {0.03 GB}
+[    0.1s]    invariant vector: 93 surviving types with non-zero coefficient (iterations 15) {0.03 GB}
+[    0.1s]    type with constant term (the cover): 832 (whole), E(t) coefficients h=0..18: [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] {0.03 GB}
+[    0.1s] done {0.03 GB}

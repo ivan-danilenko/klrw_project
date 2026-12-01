@@ -1,0 +1,28 @@
+# watchdog: python3 R29_distinct.py D6_w6 29_data/types_D6_w6.json.gz 12 8 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-01 10:00:51
+[    5.4s] reference state 1/24 done {0.74 GB}
+[    6.6s] reference state 2/24 done {0.76 GB}
+[    7.9s] reference state 3/24 done {0.76 GB}
+[    9.0s] reference state 4/24 done {0.76 GB}
+[   10.9s] reference state 5/24 done {0.77 GB}
+[   12.5s] reference state 6/24 done {0.79 GB}
+[   13.7s] reference state 7/24 done {0.79 GB}
+[   15.2s] reference state 8/24 done {0.80 GB}
+[   16.5s] reference state 9/24 done {0.80 GB}
+[   17.9s] reference state 10/24 done {0.80 GB}
+[   19.6s] reference state 11/24 done {0.80 GB}
+[   21.4s] reference state 12/24 done {0.80 GB}
+[   22.6s] reference state 13/24 done {0.80 GB}
+[   23.8s] reference state 14/24 done {0.80 GB}
+[   25.6s] reference state 15/24 done {0.80 GB}
+[   26.8s] reference state 16/24 done {0.80 GB}
+[   28.6s] reference state 17/24 done {0.80 GB}
+[   30.3s] reference state 18/24 done {0.80 GB}
+[   31.5s] reference state 19/24 done {0.80 GB}
+[   33.4s] reference state 20/24 done {0.80 GB}
+[   34.5s] reference state 21/24 done {0.80 GB}
+[   36.3s] reference state 22/24 done {0.80 GB}
+[   37.7s] reference state 23/24 done {0.80 GB}
+[   39.1s] reference state 24/24 done {0.80 GB}
+[   39.2s] classes 32948, distinct fingerprints 32948, collisions 0 [] {1.10 GB}
+[   39.2s] negative fingerprint coefficients (must be 0: <b, m_t> = dim_q Hom(P'_b, P'_t)): 0 {1.14 GB}
+# watchdog: exit 0 after 39 s, peak resident memory of the process tree 1.14 GB

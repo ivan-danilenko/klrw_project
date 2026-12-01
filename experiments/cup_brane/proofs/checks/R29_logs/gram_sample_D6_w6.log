@@ -1,0 +1,38 @@
+[    1.6s] S_new 42 [32791, 32799, 32800, 32803, 32804, 32807, 32810, 32814, 32816, 32820, 32824, 32841, 32842, 32843, 32846, 32847, 32851, 32865, 32870, 32871, 32876, 32880, 32884, 32888, 32892, 32909, 32917, 32918, 32924, 32928, 32930, 32931, 32933, 32934, 32937, 32938, 32939, 32943, 32944, 32945, 32946, 32947] {0.48 GB}
+[    1.6s] S_oth 42 [1134, 3327, 4125, 5203, 5273, 5751, 7844, 8075, 8946, 9216, 9489, 10117, 10144, 10421, 10455, 10597, 11841, 13646, 17033, 17910, 19110, 20471, 20902, 20969, 21561, 22756, 23106, 23433, 25089, 25188, 25666, 25834, 25849, 26026, 26326, 26406, 26582, 27806, 29318, 30580, 32003, 32805] {0.48 GB}
+[    1.6s] 0/2667  <32791,1134> (compl,whole; 2 x 1 states) window <= q^6: {5: 12}  ok  [cache 2] {0.48 GB}
+[    1.8s] 200/2667  <32814,17033> (compl,whole; 2 x 1 states) window <= q^6: {4: 9, 6: 151}  ok  [cache 402] {0.48 GB}
+[    2.1s] 400/2667  <32851,9489> (compl,whole; 2 x 1 states) window <= q^6: {6: 10}  ok  [cache 802] {0.48 GB}
+[    2.3s] 600/2667  <32892,4125> (compl,whole; 2 x 1 states) window <= q^6: {5: 7}  ok  [cache 1202] {0.48 GB}
+[    2.6s] 800/2667  <32799,32871> (compl,compl; 2 x 2 states) window <= q^6: {4: 44, 6: 1236}  ok  [cache 1694] {0.48 GB}
+[    3.0s] 1000/2667  <32824,32841> (compl,compl; 2 x 2 states) window <= q^6: {6: 67}  ok  [cache 2485] {0.48 GB}
+[    3.4s] 1200/2667  <32841,32805> (compl,compl; 2 x 2 states) window <= q^6: {4: 56, 6: 1581}  ok  [cache 3243] {0.48 GB}
+[    4.1s] 1400/2667  <32816,25849> (compl,compl; 2 x 5 states) window <= q^6: {5: 1}  ok  [cache 4459] {0.48 GB}
+[    5.6s] 1600/2667  <32799,25089> (compl,compl; 2 x 12 states) window <= q^6: {3: 1, 5: 27}  ok  [cache 7157] {0.48 GB}
+[    8.6s] 1800/2667  <32876,26582> (compl,compl; 2 x 18 states) window <= q^6: {5: 2}  ok  [cache 12494] {0.48 GB}
+[   14.1s] 2000/2667  <32807,32946> (compl,laurent; 2 x 46 states) window <= q^5: {4: 6}  ok  [cache 22325] {0.48 GB}
+[   23.2s] 2200/2667  <32791,32945> (compl,laurent; 2 x 86 states) window <= q^5: {5: 42}  ok  [cache 38531] {0.48 GB}
+[   50.9s] 2400/2667  <32933,9489> (laurent,whole; 601 x 1 states) window <= q^4: {4: 2}  ok  [cache 86773] {0.48 GB}
+[  141.4s] 2600/2667  <32934,32944> (laurent,laurent; 106 x 40 states) window <= q^4: {4: 1}  ok  [cache 243310] {0.58 GB}
+[  261.0s] 2646/2667  <32933,32944> (laurent,laurent; 601 x 40 states) window <= q^3: {}  ok  [cache 450234] {0.73 GB}
+[  261.7s] 2647/2667  <32937,32944> (laurent,laurent; 643 x 40 states) window <= q^3: {}  ok  [cache 451354] {0.73 GB}
+[  273.9s] 2648/2667  <32933,32946> (laurent,laurent; 601 x 46 states) window <= q^3: {}  ok  [cache 473204] {0.74 GB}
+[  288.9s] 2649/2667  <32933,32003> (laurent,compl; 601 x 46 states) window <= q^4: {}  ok  [cache 499844] {0.76 GB}
+[  289.6s] 2650/2667  <32937,32946> (laurent,laurent; 643 x 46 states) window <= q^3: {}  ok  [cache 500908] {0.76 GB}
+[  290.5s] 2651/2667  <32937,32003> (laurent,compl; 643 x 46 states) window <= q^4: {}  ok  [cache 502196] {0.76 GB}
+[  307.8s] 2652/2667  <32930,32933> (laurent,laurent; 53 x 601 states) window <= q^3: {}  ok  [cache 532671] {0.79 GB}
+[  308.6s] 2653/2667  <32933,32938> (laurent,laurent; 601 x 54 states) window <= q^3: {}  ok  [cache 533821] {0.79 GB}
+[  309.5s] 2654/2667  <32930,32937> (laurent,laurent; 53 x 643 states) window <= q^3: {}  ok  [cache 535305] {0.79 GB}
+[  309.7s] 2655/2667  <32937,32938> (laurent,laurent; 643 x 54 states) window <= q^3: {}  ok  [cache 535361] {0.79 GB}
+[  339.5s] 2656/2667  <32933,32945> (laurent,laurent; 601 x 86 states) window <= q^3: {}  ok  [cache 581361] {0.82 GB}
+[  342.8s] 2657/2667  <32937,32945> (laurent,laurent; 643 x 86 states) window <= q^3: {}  ok  [cache 583601] {0.82 GB}
+[  386.1s] 2658/2667  <32933,32943> (laurent,laurent; 601 x 101 states) window <= q^3: {}  ok  [cache 640526] {0.86 GB}
+[  417.3s] 2659/2667  <32933,32934> (laurent,laurent; 601 x 106 states) window <= q^3: {2: 1}  ok  [cache 695726] {0.90 GB}
+[  447.0s] 2660/2667  <32933,32947> (laurent,laurent; 601 x 106 states) window <= q^3: {}  ok  [cache 745751] {0.98 GB}
+[  448.7s] 2661/2667  <32937,32943> (laurent,laurent; 643 x 101 states) window <= q^3: {}  ok  [cache 748523] {0.98 GB}
+[  450.5s] 2662/2667  <32934,32937> (laurent,laurent; 106 x 643 states) window <= q^3: {}  ok  [cache 751211] {0.98 GB}
+[  452.1s] 2663/2667  <32937,32947> (laurent,laurent; 643 x 106 states) window <= q^3: {}  ok  [cache 753647] {0.98 GB}
+[  547.2s] 2664/2667  <32933,32933> (laurent,laurent; 601 x 601 states) window <= q^2: {0: 1, 2: 24}  ok  [cache 919247] {1.10 GB}
+[  558.2s] 2665/2667  <32933,32937> (laurent,laurent; 601 x 643 states) window <= q^2: {2: 1}  ok  [cache 935347] {1.11 GB}
+[  560.1s] 2666/2667  <32937,32937> (laurent,laurent; 643 x 643 states) window <= q^2: {0: 1, 2: 32}  ok  [cache 935753] {1.11 GB}
+[  560.1s] DONE: 2667 class pairs (42 diagonal), failures 0 {1.11 GB}

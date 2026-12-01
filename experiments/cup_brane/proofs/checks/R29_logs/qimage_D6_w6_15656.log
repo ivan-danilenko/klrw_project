@@ -1,0 +1,10 @@
+# watchdog: python3 R29_qimage.py D6_w6 29_data/types_D6_w6.json.gz 1+5+6+5+6 --terms 29_data/terms_D6_w6.json.gz.partial.gz | mem limit 6.0 GB | timeout 7200 s | start 2026-12-01 09:57:55
+[    1.5s] D6_w6 classes 32948 kinds {'whole': 22764, 'laurent': 18, 'compl': 10166} {0.47 GB}
+[    1.6s] terms file 29_data/terms_D6_w6.json.gz.partial.gz levels 11 cover_type 32805 {0.47 GB}
+[   20.9s] left reds (1, 5, 6, 5, 6): target weight space dim 14720; statuses {'zero': 30611, 'cb+': 2337}; surviving classes 2337; duplicate leads 0; target tensors not hit 12383; leads outside target 0; failures [] {1.93 GB}
+[   20.9s]    surviving by kind: {'whole': 1656, 'compl': 676, 'laurent': 5}  surviving of the last 160 indices: 54 {1.93 GB}
+[  174.2s]    invariant vector: 2337 surviving types with non-zero coefficient (iterations 33) {1.96 GB}
+[  174.3s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 2337, disagree 0; zero both 0, zero only on the quantum side [] {1.96 GB}
+[  174.3s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {1.96 GB}
+[  174.3s] done {1.96 GB}
+# watchdog: exit 0 after 175 s, peak resident memory of the process tree 1.96 GB

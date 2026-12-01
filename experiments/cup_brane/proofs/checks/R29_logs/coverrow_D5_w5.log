@@ -1,0 +1,9 @@
+# watchdog: python3 R29_coverrow.py D5_w5 26_data/canonfast_D5_w5.json.gz 1312 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-01 09:52:38
+[    0.0s] D5_w5 classes 1630 states 1630 {0.03 GB}
+[    0.0s]   cover 1312: state 0/1630 {0.03 GB}
+[    0.1s] ROW of 1312 (whole): [q^<0] = 0 and [q^0] = delta for all 1630 classes: True (violations []) {0.03 GB}
+[    0.1s]    h=1: arrows at 1312: 26 classes, total [q^1] = 26, max entry 1 {0.03 GB}
+[    0.1s]    [q^1]C'_cc = 0, [q^2]C'_cc = 25, sum_U [q^2]C'_Uc = 257 (U != c: 232) {0.03 GB}
+[    0.1s]    Ext^2(L_c... ) diagonal check: #arrows(c) - [q^2]C'_cc = 1 {0.03 GB}
+[    0.1s] done {0.03 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

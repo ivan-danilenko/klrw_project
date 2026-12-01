@@ -1,0 +1,37 @@
+[    0.0s] D5_w5 classes 1630 kinds {'compl': 76, 'whole': 1554} {0.03 GB}
+[    0.0s] left reds 0: target weight space dim 16; statuses {'zero': 1614, 'cb+': 16}; surviving classes 16; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.0s]    surviving by kind: {'whole': 16}  surviving of the last 160 indices: - {0.03 GB}
+[    0.0s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 0/0 (expected to fail when another summand survives) {0.03 GB}
+[    0.0s]    invariant vector: 16 surviving types with non-zero coefficient (iterations 11) {0.03 GB}
+[    0.0s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.03 GB}
+[    0.0s] left reds 1: target weight space dim 48; statuses {'zero': 1582, 'cb+': 48}; surviving classes 48; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.0s]    surviving by kind: {'whole': 48}  surviving of the last 160 indices: - {0.03 GB}
+[    0.0s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 0/0 (expected to fail when another summand survives) {0.03 GB}
+[    0.0s]    invariant vector: 48 surviving types with non-zero coefficient (iterations 14) {0.03 GB}
+[    0.0s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.03 GB}
+[    0.0s] left reds 4: target weight space dim 61; statuses {'zero': 1569, 'cb+': 61}; surviving classes 61; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.0s]    surviving by kind: {'whole': 60, 'compl': 1}  surviving of the last 160 indices: - {0.03 GB}
+[    0.0s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 0/1 (expected to fail when another summand survives) {0.03 GB}
+[    0.0s]    invariant vector: 61 surviving types with non-zero coefficient (iterations 17) {0.03 GB}
+[    0.0s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.03 GB}
+[    0.1s] left reds 5: target weight space dim 61; statuses {'zero': 1569, 'cb+': 61}; surviving classes 61; duplicate leads 0; target tensors not hit 0; leads outside target 0; failures [] {0.03 GB}
+[    0.1s]    surviving by kind: {'whole': 59, 'compl': 2}  surviving of the last 160 indices: - {0.03 GB}
+[    0.1s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 0/2 (expected to fail when another summand survives) {0.03 GB}
+[    0.1s]    invariant vector: 61 surviving types with non-zero coefficient (iterations 15) {0.03 GB}
+[    0.1s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.03 GB}
+[    0.1s] left reds (4, 5): target weight space dim 192; statuses {'zero': 1476, 'cb+': 154}; surviving classes 154; duplicate leads 0; target tensors not hit 38; leads outside target 0; failures [] {0.03 GB}
+[    0.1s]    surviving by kind: {'whole': 145, 'compl': 9}  surviving of the last 160 indices: - {0.03 GB}
+[    0.1s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 3/9 (expected to fail when another summand survives) {0.03 GB}
+[    0.2s]    invariant vector: 154 surviving types with non-zero coefficient (iterations 18) {0.03 GB}
+[    0.2s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.03 GB}
+[    0.3s] left reds (1, 4, 5): target weight space dim 508; statuses {'zero': 1279, 'cb+': 351}; surviving classes 351; duplicate leads 0; target tensors not hit 157; leads outside target 0; failures [] {0.04 GB}
+[    0.3s]    surviving by kind: {'whole': 338, 'compl': 13}  surviving of the last 160 indices: - {0.04 GB}
+[    0.3s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 5/13 (expected to fail when another summand survives) {0.04 GB}
+[    0.7s]    invariant vector: 351 surviving types with non-zero coefficient (iterations 20) {0.04 GB}
+[    0.7s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.04 GB}
+[    0.7s] left reds (5, 5, 4): target weight space dim 401; statuses {'zero': 1459, 'cb+': 171}; surviving classes 171; duplicate leads 0; target tensors not hit 230; leads outside target 0; failures [] {0.04 GB}
+[    0.7s]    surviving by kind: {'whole': 160, 'compl': 11}  surviving of the last 160 indices: - {0.04 GB}
+[    0.7s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 5/11 (expected to fail when another summand survives) {0.04 GB}
+[    1.0s]    invariant vector: 171 surviving types with non-zero coefficient (iterations 21) {0.04 GB}
+[    1.0s]    type with constant term (the cover): 1312 (whole), E(t) coefficients h=0..20: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.04 GB}
+[    1.0s] done {0.04 GB}

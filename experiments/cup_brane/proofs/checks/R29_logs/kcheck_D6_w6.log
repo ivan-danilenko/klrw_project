@@ -1,0 +1,15 @@
+[   7.1s] pairs 400  mismatches 0  (own brute force 0.7 ms/pair; lowest exponents min 0 max 4)
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "<stdin>", line 8, in <listcomp>
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R29_lib.py", line 112, in parse
+    return tuple(-int(x[1:]) if x[0] == "W" else int(x) for x in text.split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R29_lib.py", line 112, in <genexpr>
+    return tuple(-int(x[1:]) if x[0] == "W" else int(x) for x in text.split())
+                                                 ^^^^^^
+ValueError: invalid literal for int() with base 10: 'left'
+Traceback (most recent call last):
+  File "<stdin>", line 24, in <module>
+TypeError: '<' not supported between instances of 'NoneType' and 'int'
+shifted leading states (29_data/shifted_lead_D6_w6.json 'left'): pairs 300 (100 self-pairs), mismatches 0, lowest exponents min -12 max 99 (99 = none <= 4), negative in 139 pairs

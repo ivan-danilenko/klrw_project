@@ -1,0 +1,39 @@
+[    1.6s] D6_w6 classes 32948 kinds {'whole': 22764, 'laurent': 18, 'compl': 10166} {0.48 GB}
+[    1.7s] terms file 29_data/terms_D6_w6.json.gz.partial.gz levels 11 cover_type 32805 {0.48 GB}
+[    2.4s] left reds (5, 6): target weight space dim 768; statuses {'zero': 32366, 'cb+': 582}; surviving classes 582; duplicate leads 0; target tensors not hit 186; leads outside target 0; failures [] {0.48 GB}
+[    2.4s]    surviving by kind: {'whole': 389, 'compl': 191, 'laurent': 2}  surviving of the last 160 indices: 37 {0.48 GB}
+[    2.4s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 116/193 (expected to fail when another summand survives) {0.48 GB}
+[    4.2s]    invariant vector: 582 surviving types with non-zero coefficient (iterations 27) {0.48 GB}
+[    4.2s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 582, disagree 0; zero both 0, zero only on the quantum side [] {0.48 GB}
+[    4.2s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.48 GB}
+[    4.8s] left reds (1, 6): target weight space dim 588; statuses {'zero': 32421, 'cb+': 527}; surviving classes 527; duplicate leads 0; target tensors not hit 61; leads outside target 0; failures [] {0.48 GB}
+[    4.8s]    surviving by kind: {'whole': 393, 'compl': 132, 'laurent': 2}  surviving of the last 160 indices: 36 {0.48 GB}
+[    4.8s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 68/134 (expected to fail when another summand survives) {0.48 GB}
+[    5.7s]    invariant vector: 527 surviving types with non-zero coefficient (iterations 26) {0.48 GB}
+[    5.7s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 527, disagree 0; zero both 0, zero only on the quantum side [] {0.48 GB}
+[    5.7s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.48 GB}
+[    6.3s] left reds (6, 6): target weight space dim 544; statuses {'zero': 32696, 'cb+': 252}; surviving classes 252; duplicate leads 0; target tensors not hit 292; leads outside target 0; failures [] {0.48 GB}
+[    6.3s]    surviving by kind: {'whole': 157, 'compl': 94, 'laurent': 1}  surviving of the last 160 indices: 24 {0.48 GB}
+[    6.3s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 50/95 (expected to fail when another summand survives) {0.48 GB}
+[    7.4s]    invariant vector: 252 surviving types with non-zero coefficient (iterations 27) {0.48 GB}
+[    7.4s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 252, disagree 0; zero both 0, zero only on the quantum side [] {0.48 GB}
+[    7.4s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.48 GB}
+[    9.4s] left reds (1, 5, 6): target weight space dim 2368; statuses {'zero': 31362, 'cb+': 1586}; surviving classes 1586; duplicate leads 0; target tensors not hit 782; leads outside target 0; failures [] {0.50 GB}
+[    9.4s]    surviving by kind: {'whole': 1171, 'compl': 410, 'laurent': 5}  surviving of the last 160 indices: 54 {0.50 GB}
+[    9.5s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 282/415 (expected to fail when another summand survives) {0.50 GB}
+[   19.7s]    invariant vector: 1586 surviving types with non-zero coefficient (iterations 32) {0.51 GB}
+[   19.8s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 1586, disagree 0; zero both 0, zero only on the quantum side [] {0.51 GB}
+[   19.8s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.51 GB}
+[   21.4s] left reds (5, 6, 6): target weight space dim 2044; statuses {'zero': 32230, 'cb+': 718}; surviving classes 718; duplicate leads 0; target tensors not hit 1326; leads outside target 0; failures [] {0.51 GB}
+[   21.4s]    surviving by kind: {'whole': 462, 'compl': 254, 'laurent': 2}  surviving of the last 160 indices: 37 {0.51 GB}
+[   21.4s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 174/256 (expected to fail when another summand survives) {0.51 GB}
+[   29.1s]    invariant vector: 718 surviving types with non-zero coefficient (iterations 30) {0.51 GB}
+[   29.1s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 718, disagree 0; zero both 0, zero only on the quantum side [] {0.51 GB}
+[   29.1s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.51 GB}
+[   29.9s] left reds (1, 1, 6): target weight space dim 993; statuses {'zero': 32421, 'cb+': 527}; surviving classes 527; duplicate leads 0; target tensors not hit 466; leads outside target 0; failures [] {0.51 GB}
+[   29.9s]    surviving by kind: {'whole': 393, 'compl': 132, 'laurent': 2}  surviving of the last 160 indices: 36 {0.51 GB}
+[   29.9s]    controls: sums of two surviving classes detected 50/50; source states of surviving non-whole classes failing 68/134 (expected to fail when another summand survives) {0.51 GB}
+[   31.4s]    invariant vector: 527 surviving types with non-zero coefficient (iterations 26) {0.51 GB}
+[   31.5s]    Ext of surviving types, quantum side vs terms file (h <= 10): agree 527, disagree 0; zero both 0, zero only on the quantum side [] {0.51 GB}
+[   31.5s]    type with constant term (the cover): 32805 (compl), E(t) coefficients h=0..30: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] {0.51 GB}
+[   31.5s] done {0.51 GB}

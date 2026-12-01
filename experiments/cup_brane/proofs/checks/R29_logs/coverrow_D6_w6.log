@@ -1,0 +1,26 @@
+# watchdog: python3 R29_coverrow.py D6_w6 29_data/types_D6_w6.json.gz 32805 17033 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-01 09:52:38
+[    1.7s] D6_w6 classes 32948 states 32948 {0.47 GB}
+[    1.7s]   cover 32805: state 0/32948 {0.47 GB}
+[    7.2s]   cover 32805: state 5000/32948 {0.47 GB}
+[   12.8s]   cover 32805: state 10000/32948 {0.47 GB}
+[   18.3s]   cover 32805: state 15000/32948 {0.47 GB}
+[   23.9s]   cover 32805: state 20000/32948 {0.47 GB}
+[   29.5s]   cover 32805: state 25000/32948 {0.47 GB}
+[   35.1s]   cover 32805: state 30000/32948 {0.47 GB}
+[   40.2s] ROW of 32805 (compl): [q^<0] = 0 and [q^0] = delta for all 32948 classes: True (violations []) {0.47 GB}
+[   40.2s]    h=1: arrows at 32805: 124 classes, total [q^1] = 124, max entry 1 {0.47 GB}
+[   40.2s]    [q^1]C'_cc = 0, [q^2]C'_cc = 123, sum_U [q^2]C'_Uc = 2332 (U != c: 2209) {0.47 GB}
+[   40.2s]    Ext^2(L_c... ) diagonal check: #arrows(c) - [q^2]C'_cc = 1 {0.47 GB}
+[   40.2s]   cover 17033: state 0/32948 {0.47 GB}
+[   43.0s]   cover 17033: state 5000/32948 {0.47 GB}
+[   45.8s]   cover 17033: state 10000/32948 {0.47 GB}
+[   48.6s]   cover 17033: state 15000/32948 {0.47 GB}
+[   51.4s]   cover 17033: state 20000/32948 {0.47 GB}
+[   54.2s]   cover 17033: state 25000/32948 {0.47 GB}
+[   57.0s]   cover 17033: state 30000/32948 {0.47 GB}
+[   60.4s] ROW of 17033 (whole): [q^<0] = 0 and [q^0] = delta for all 32948 classes: True (violations []) {0.47 GB}
+[   60.4s]    h=1: arrows at 17033: 20 classes, total [q^1] = 20, max entry 1 {0.47 GB}
+[   60.4s]    [q^1]C'_cc = 0, [q^2]C'_cc = 13, sum_U [q^2]C'_Uc = 243 (U != c: 230) {0.47 GB}
+[   60.4s]    Ext^2(L_c... ) diagonal check: #arrows(c) - [q^2]C'_cc = 7 {0.47 GB}
+[   60.4s] done {0.47 GB}
+# watchdog: exit 0 after 61 s, peak resident memory of the process tree 0.41 GB
