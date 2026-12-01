@@ -1,0 +1,3 @@
+# watchdog: sage -python 32_gysin_check.py | mem limit 2.0 GB | timeout 900 s | start 2026-12-01 14:31:40
+Lemma 32.C: 26 compositions (n <= 5), failures 0; control (inverse bijection, non-palindromic compositions): detected 18 of 18
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.24 GB

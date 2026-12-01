@@ -1,0 +1,5 @@
+# watchdog: python3 33_minuscule.py E 7 7 all | mem limit 3.0 GB | timeout 7200 s | start 2026-12-01 14:50:34
+progress 500 orders, 18.0s, {'orders': 500, 'roots': 24000, 'nonhom': 126, 'neither': 8, 'patgt1': 126, 'peel_fail': 0, 'count_bad': 0, 'counts': 38000, 'uncert': 0, 'kappa_bad': 0}
+progress 1000 orders, 52.5s, {'orders': 1000, 'roots': 48000, 'nonhom': 150, 'neither': 8, 'patgt1': 150, 'peel_fail': 0, 'count_bad': 0, 'counts': 76000, 'uncert': 0, 'kappa_bad': 0}
+progress 1500 orders, 105.4s, {'orders': 1500, 'roots': 72000, 'nonhom': 338, 'neither': 8, 'patgt1': 338, 'peel_fail': 0, 'count_bad': 0, 'counts': 114000, 'uncert': 0, 'kappa_bad': 0}
+progress 2000 orders, 169.2s, {'orders': 2000, 'roots': 96000, 'nonhom': 934, 'neither': 68, 'patgt1': 934, 'peel_fail': 0, 'count_bad': 0, 'counts': 152000, 'uncert': 0, 'kappa_bad': 0}

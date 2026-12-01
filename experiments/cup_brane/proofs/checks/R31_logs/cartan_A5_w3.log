@@ -1,0 +1,10 @@
+[    0.6s]    0 / 1120 rows; failures {}
+[   11.1s]    50 / 1120 rows; failures {}
+[   21.7s]    100 / 1120 rows; failures {}
+[   32.2s]    150 / 1120 rows; failures {}
+[   42.6s]    200 / 1120 rows; failures {}
+[   53.3s]    250 / 1120 rows; failures {}
+[   64.0s]    300 / 1120 rows; failures {}
+[   74.7s]    350 / 1120 rows; failures {}
+[   85.5s]    400 / 1120 rows; failures {}
+[   96.1s]    450 / 1120 rows; failures {}

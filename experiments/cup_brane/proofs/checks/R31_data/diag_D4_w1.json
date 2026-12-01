@@ -1,0 +1,1 @@
+{"case": "D4_w1", "result": {"D in Z": 50, "Z in D": 116, "K = D": 116, "rigidity certificate (D = sum of the Z_W inside D)": 116, "control unperturbed: not detected (ok)": 116, "('sign of one 2-cycle', 'detected')": 725, "('one 2-cycle times 2', 'detected')": 725, "('random, same support', 'detected')": 230, "D not in Z": 66}, "examples": []}

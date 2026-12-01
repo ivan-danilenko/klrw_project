@@ -1,0 +1,4 @@
+[    0.0s]    0 / 124 rows; failures {}
+[    0.3s]    50 / 124 rows; failures {}
+[    0.5s]    100 / 124 rows; failures {}
+[    0.6s] RESULT D4_w1: 124 types, 15376 pairs; sums [q^1] 948, [q^2] 3961, [q^3] 11636; failures {}

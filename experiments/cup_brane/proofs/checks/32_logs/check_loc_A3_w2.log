@@ -1,0 +1,3 @@
+# watchdog: sage -python 32_check_loc.py A3_w2 1 300 | mem limit 2.0 GB | timeout 900 s | start 2026-12-01 14:30:45
+A3_w2 params kept products checked 300 mismatches 0 ; control (2x product) detected 46 of 46 22.2s
+# watchdog: exit 0 after 24 s, peak resident memory of the process tree 0.26 GB

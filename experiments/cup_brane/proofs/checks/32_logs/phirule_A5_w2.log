@@ -1,0 +1,1 @@
+# watchdog: sage -python 32_phirule.py A5_w2 --nocycle | mem limit 3.0 GB | timeout 14400 s | start 2026-12-01 14:54:31

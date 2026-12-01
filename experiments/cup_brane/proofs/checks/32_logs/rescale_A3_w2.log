@@ -1,0 +1,5 @@
+# watchdog: sage -python 32_rescale.py A3_w2 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-01 14:41:22
+[    2.2s] A3_w2: [('dim D(T) = 0', 6), ('dim D(T) = 1', 21), ('dim D(T) = 2', 1), ('dim D(T) = 3', 6)]; circuits 52
+[    2.2s] ratios |a_U / a_first| over all circuits: [('1', 178)]
+[    2.2s] rescaling to +-1 circuits, per prime: {2: 'trivially solvable (all valuations 0)', 3: 'trivially solvable (all valuations 0)', 5: 'trivially solvable (all valuations 0)', 7: 'trivially solvable (all valuations 0)'}
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.27 GB

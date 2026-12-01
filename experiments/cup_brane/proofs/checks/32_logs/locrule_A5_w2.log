@@ -1,0 +1,18 @@
+# watchdog: sage -python 32_locrule.py A5_w2 | mem limit 6.0 GB | timeout 10800 s | start 2026-12-01 14:43:04
+[  395.6s] A5_w2 (parameters 1): [('both zero', 4), ('ratio NOT constant', 116), ('ratio constant', 5646), ('same-colour inversions in d: 0', 5650), ('same-colour inversions in d: 1', 100), ('same-colour inversions in d: 2', 16)]
+[  395.6s] kappa (data / prediction): [('0/0', 4), ('1', 5646), ('non-constant', 116)]
+[  395.6s] P32.3, inversion arrows with another state of U: kappa [('-1', 50), ('1', 8), ('no inversion-free state in the class of U', 58)]
+[  395.6s] rank test: [('rank(identity components) = rank(2-cycles)', 561)]
+[  395.6s]   mismatch {'T': 7, 'U': 459, 'data': '(-1) * (y2 + y3 + y6)', 'pred': '(-1) * y6 * (y3 - y6) * (y2 + y6)'}
+[  395.6s]   mismatch {'T': 8, 'U': 460, 'data': '(-1) * (y2 + y3 + y6)', 'pred': '(-1) * y6 * (y3 - y6) * (y2 + y6)'}
+[  395.6s]   mismatch {'T': 43, 'U': 459, 'data': '(-1) * y6', 'pred': '(-1) * y5 * (y2 - y5) * (y2 + y6)'}
+[  395.6s]   mismatch {'T': 44, 'U': 460, 'data': '(-1) * y6', 'pred': '(-1) * y5 * (y2 - y5) * (y2 + y6)'}
+[  395.6s]   mismatch {'T': 78, 'U': 470, 'data': '(-1) * (y1 + y2 + y5)', 'pred': '(-1) * y5 * (y2 - y5) * (y1 + y5)'}
+[  395.6s]   mismatch {'T': 79, 'U': 471, 'data': '(-1) * (y1 + y2 + y5)', 'pred': '(-1) * y5 * (y2 - y5) * (y1 + y5)'}
+[  395.6s]   mismatch {'T': 80, 'U': 472, 'data': '(-1) * (y1 + y2 + y5)', 'pred': '(-1) * y5 * (y2 - y5) * (y1 + y5)'}
+[  395.6s]   mismatch {'T': 82, 'U': 532, 'data': 'y1 + y2 + y8', 'pred': '(-y3 + y7) * y8 * (y3 + y8) * (y2 + y7) * (y1 + y8)'}
+[  395.6s]   mismatch {'T': 83, 'U': 554, 'data': 'y1 + y2 + y9', 'pred': '(-y3 + y8) * y9 * (y3 + y9) * (y2 + y8) * (y1 + y9)'}
+[  395.6s]   mismatch {'T': 84, 'U': 524, 'data': '(-1) * (y1 + y2 + y7)', 'pred': '(-1) * y7 * (y2 - y7) * (y1 + y7)'}
+[  395.6s]   mismatch {'T': 85, 'U': 525, 'data': '(-1) * (y1 + y2 + y7)', 'pred': '(-1) * y7 * (y2 - y7) * (y1 + y7)'}
+[  395.6s]   mismatch {'T': 87, 'U': 533, 'data': '(-1) * (y1 + y2 + y6)', 'pred': '(-1) * y6 * (y2 - y6) * (y1 + y6)'}
+# watchdog: exit 0 after 398 s, peak resident memory of the process tree 0.46 GB

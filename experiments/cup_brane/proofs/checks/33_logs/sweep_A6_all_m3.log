@@ -1,0 +1,5 @@
+# watchdog: python3 33_sweep.py A 6 all 3 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-01 14:37:10
+order (1, 2, 3, 4, 5, 6): {'roots': 15, 'nonhom': 0, 'right': 15, 'left': 15, 'neither': 0, 'patgt1': 0, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 45, 'nrel': 0}
+order (6, 5, 4, 3, 2, 1): {'roots': 15, 'nonhom': 0, 'right': 15, 'left': 15, 'neither': 0, 'patgt1': 0, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 45, 'nrel': 0}
+SUMMARY A6 mode=all mmax=3: 720 orders; orders with a non-homogeneous cuspidal: 0; orders with a root extremal from neither side: 0; totals {'roots': 10800, 'nonhom': 0, 'right': 10800, 'left': 10800, 'neither': 0, 'patgt1': 0, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 32400, 'nrel': 20832}; 1.4s
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

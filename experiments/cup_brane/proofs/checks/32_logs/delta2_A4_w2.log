@@ -1,0 +1,8 @@
+# watchdog: sage -python 32_delta2.py A4_w2 | mem limit 2.0 GB | timeout 1200 s | start 2026-12-01 14:48:02
+A4_w2: 143 whole types; number of delta-2 cosets per type: [(0, 66), (1, 46), (2, 5), (3, 26)]
+Lemma 32.0 against [q^2]G_ss (26_whole.G_series): 0 mismatches
+shapes (per moving colour: (#off-diagonal entries, ((source run length, target run length, strands), ...))), counts, example:
+    ((2, ((1, 1, 1), (1, 1, 1))),) 108   e.g. W2 W3 1 2 3 3 2 4
+    ((2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 1, 1), (1, 1, 1)))) 26   e.g. W2 W3 2 1 3 2 4 3
+[0.0s]
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

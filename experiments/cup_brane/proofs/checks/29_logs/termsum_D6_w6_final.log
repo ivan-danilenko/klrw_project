@@ -1,0 +1,17 @@
+file terms_D6_w6.json.gz: case D6_w6, N = 15, cover type 32805, 32948 types, levels 0..16 computed
+terms by h (computed, h = 0..16): [1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490, 82639, 103465, 122548, 137301, 144555, 147102, 144555]
+negative Ext coefficients: 0
+types with both parities of h: 0  -> one parity per type: True
+cover column (h = 0..16): [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3];  P(OGr(6,12))(t^2): [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3]  -> EQUAL
+E_14 = E_16 type by type: True (0 types differ)
+terms by h, h = 0..30, completed by E_h = E_{2N-h} (30 Cor. 30.10(d)) above h = 15: [1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490, 82639, 103465, 122548, 137301, 144555, 147102, 144555, 137301, 122548, 103465, 82639, 62490, 44410, 28878, 17080, 9069, 4472, 1877, 677, 124, 1]
+total number of summands: 1666274
+summands at h = 0 and h = 2N: 1, 1
+cover column completed: [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 2, 0, 1, 0, 1, 0, 1] (= P(OGr(6,12))(t^2): True)
+types that occur (E_U != 0 at some h, i.e. at some h <= N by the symmetry): 32948 of 32948; never: 0
+  of the 160 new types (index >= 32788): 160 occur; of the 18 Laurent (index >= 32930): 18 occur
+first level with E_U != 0, by number of types: {0: 1, 1: 124, 2: 674, 3: 1503, 4: 2373, 5: 3261, 6: 4117, 7: 4561, 8: 4484, 9: 4173, 10: 3200, 11: 2312, 12: 1193, 13: 700, 14: 240, 15: 32}
+middle level h = N = 15: 147102 terms (16666 types)
+distinct Ext polynomials among the occurring types: 149
+Schubert test (24 Prop. 24.6; P26.4(v)) on levels h <= 30: t^codim IP(X_mu)(t^2) occurs with multiplicity >= 2 (top cell >= 1) for 32 of 32 Schubert varieties
+level stats: [{'h': 1, 'pairs_filtered': 35219, 'pairs_exact': 439, 'seconds': 0.4}, {'h': 2, 'pairs_filtered': 3074958, 'pairs_exact': 77401, 'seconds': 11.9}, {'h': 3, 'pairs_filtered': 12421160, 'pairs_exact': 540510, 'seconds': 27.8}, {'h': 4, 'pairs_filtered': 39333411, 'pairs_exact': 2310866, 'seconds': 45.5}, {'h': 5, 'pairs_filtered': 86239961, 'pairs_exact': 8004518, 'seconds': 107.4}, {'h': 6, 'pairs_filtered': 149508745, 'pairs_exact': 19974119, 'seconds': 167.6}, {'h': 7, 'pairs_filtered': 233175451, 'pairs_exact': 45039569, 'seconds': 291.8}, {'h': 8, 'pairs_filtered': 324073209, 'pairs_exact': 83039957, 'seconds': 427.5}, {'h': 9, 'pairs_filtered': 419209873, 'pairs_exact': 142921513, 'seconds': 629.5}, {'h': 10, 'pairs_filtered': 511375489, 'pairs_exact': 214902565, 'seconds': 841.3}, {'h': 11, 'pairs_filtered': 598550150, 'pairs_exact': 307338858, 'seconds': 3630.3}, {'h': 12, 'pairs_filtered': 678984136, 'pairs_exact': 400209477, 'seconds': 1608.3}, {'h': 13, 'pairs_filtered': 749545114, 'pairs_exact': 503022086, 'seconds': 1319.5}, {'h': 14, 'pairs_filtered': 809242969, 'pairs_exact': 593335647, 'seconds': 2311.5}, {'h': 15, 'pairs_filtered': 859150929, 'pairs_exact': 684135968, 'seconds': 6047.6}, {'h': 16, 'pairs_filtered': 898446600, 'pairs_exact': 756489706, 'seconds': 2177.3}]

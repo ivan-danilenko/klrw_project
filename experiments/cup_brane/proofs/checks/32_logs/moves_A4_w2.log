@@ -1,0 +1,7 @@
+# watchdog: sage -python 32_moves.py A4_w2 | mem limit 2.0 GB | timeout 600 s | start 2026-12-01 14:47:11
+(1, ('merge',), True) 392 [(2, 0, 'W2 W3 V1 V2 V3 V3 V2 V4', 'W2 W3 V1 V2 V2 V3 V3 V4'), (2, 5, 'W2 W3 V1 V2 V3 V3 V2 V4', 'W2 W3 V1 V3 V3 V2 V2 V4')]
+(1, ('mergesplit',), False) 24 [(4, 2, 'W2 W3 V1 V3 V2 V2 V4 V3', 'W2 W3 V1 V2 V3 V3 V2 V4'), (4, 3, 'W2 W3 V1 V3 V2 V2 V4 V3', 'W2 W3 V1 V2 V4 V3 V3 V2')]
+(1, ('mergesplit',), True) 24 [(2, 4, 'W2 W3 V1 V2 V3 V3 V2 V4', 'W2 W3 V1 V3 V2 V2 V4 V3'), (2, 24, 'W2 W3 V1 V2 V3 V3 V2 V4', 'W2 V1 V3 W3 V2 V2 V3 V4')]
+(1, ('neutral',), False) 294 [(2, 8, 'W2 W3 V1 V2 V3 V3 V2 V4', 'W2 W3 V2 V1 V3 V3 V2 V4'), (2, 56, 'W2 W3 V1 V2 V3 V3 V2 V4', 'V1 V2 W2 W3 V3 V3 V2 V4')]
+(1, ('split',), False) 392 [(0, 2, 'W2 W3 V1 V2 V2 V3 V3 V4', 'W2 W3 V1 V2 V3 V3 V2 V4'), (0, 7, 'W2 W3 V1 V2 V2 V3 V3 V4', 'W2 W3 V2 V1 V3 V2 V4 V3')]
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

@@ -1,0 +1,10 @@
+[    0.1s]    0 / 449 rows; failures {}
+[    1.5s]    50 / 449 rows; failures {}
+[    3.0s]    100 / 449 rows; failures {}
+[    4.4s]    150 / 449 rows; failures {}
+[    5.9s]    200 / 449 rows; failures {}
+[    7.4s]    250 / 449 rows; failures {}
+[    8.9s]    300 / 449 rows; failures {}
+[   10.4s]    350 / 449 rows; failures {}
+[   11.9s]    400 / 449 rows; failures {}
+[   13.4s] RESULT D5_w1: 449 types, 201601 pairs; sums [q^1] 4412, [q^2] 23152, [q^3] 85364; failures {}

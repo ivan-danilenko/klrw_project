@@ -1,0 +1,6 @@
+[    0.2s] A5_w2: 5766 arrows; 29328 off-diagonal ratio equations; diagonal ratio equations 4746, |ratios| {'1': 4745, '2': 1}
+[   81.6s]    prime 2: rank(off-diagonal) [5205, 5205], rank(all) [5205, 5205], inconsistent rows [1, 1] (mod the two primes)
+[   81.6s]    => NO rescaling makes all these diagonal circuits +-1 while keeping the off-diagonal +-1
+[   81.6s]    prime 3: no diagonal ratio involves 3
+[   81.6s]    prime 5: no diagonal ratio involves 5
+[   81.6s]    prime 7: no diagonal ratio involves 7

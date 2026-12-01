@@ -1,0 +1,6 @@
+# watchdog: python3 33_sweep.py E 7 sample 2 200 | mem limit 6.0 GB | timeout 14400 s | start 2026-12-01 14:41:35
+order (1, 2, 3, 4, 5, 6, 7): {'roots': 56, 'nonhom': 0, 'right': 56, 'left': 56, 'neither': 0, 'patgt1': 0, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 112, 'nrel': 8960}
+order (7, 6, 5, 4, 3, 2, 1): {'roots': 56, 'nonhom': 0, 'right': 56, 'left': 56, 'neither': 0, 'patgt1': 0, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 112, 'nrel': 2454}
+order (4, 1, 7, 3, 6, 2, 5): {'roots': 56, 'nonhom': 2, 'right': 54, 'left': 55, 'neither': 1, 'patgt1': 2, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 112, 'nrel': 503606}
+order (1, 2, 4, 3, 7, 5, 6): {'roots': 56, 'nonhom': 0, 'right': 56, 'left': 56, 'neither': 0, 'patgt1': 0, 'uncert': 0, 'kappa_bad': 0, 'peel_fail': 0, 'count_bad': 0, 'counts': 112, 'nrel': 8972}
+# watchdog: KILLED: resident memory 6.15 GB > 6.0 GB after 51 s, peak resident memory of the process tree 6.15 GB

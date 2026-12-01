@@ -1,0 +1,13 @@
+[    0.1s]    0 / 561 rows; failures {}
+[    2.0s]    50 / 561 rows; failures {}
+[    3.9s]    100 / 561 rows; failures {}
+[    5.8s]    150 / 561 rows; failures {}
+[    7.8s]    200 / 561 rows; failures {}
+[    9.7s]    250 / 561 rows; failures {}
+[   11.6s]    300 / 561 rows; failures {}
+[   13.6s]    350 / 561 rows; failures {}
+[   15.5s]    400 / 561 rows; failures {}
+[   17.4s]    450 / 561 rows; failures {}
+[   19.4s]    500 / 561 rows; failures {}
+[   21.3s]    550 / 561 rows; failures {}
+[   21.7s] RESULT A5_w2: 561 types, 314721 pairs; sums [q^1] 5766, [q^2] 31409, [q^3] 118338; failures {}

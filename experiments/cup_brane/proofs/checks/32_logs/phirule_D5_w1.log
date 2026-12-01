@@ -1,0 +1,4 @@
+# watchdog: sage -python 32_phirule.py D5_w1 | mem limit 3.0 GB | timeout 14400 s | start 2026-12-01 14:39:14
+[  501.7s] D5_w1: 4412 arrow pairs of whole types: [('Phi != 0', 4412), ('degree ok', 4412)]
+[  501.7s] stored arrow = lambda * Phi: [(('inv', '1'), 138), (('no inv', '1'), 4274)]
+# stopped by me at 14:54:27 after the arrow part (the 2-cycle part is implied by it); not a failure

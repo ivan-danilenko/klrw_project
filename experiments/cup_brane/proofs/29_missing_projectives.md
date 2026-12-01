@@ -33,7 +33,8 @@ errors of framing (E2), evidence (E3), assessment (E4) and statement (E6) in 29,
   "positivity"; R29's cyclotomic second proof (`p_0`) and the general form `Ae_{s_c} ≅ P′_c ⊕ Q`, `T^+ ⊗ Q = 0`, added; KIHRT's
   `T^+e_{s_c}` stays indecomposable.
 * **R29-8 (§6 terms).** Status line and R29's independent confirmations added; the `h = 11 … 16` run was resumed in this round
-  (Part A); its outcome is in §6.1.
+  (Part A) and **finished** (14:49): **1 666 274 summands**, every check passed, P29.10 held in every part; the quantum-side
+  check extended to `h ≤ 16` for 2337 types (agree 2337) — §6.1.
 * **R29-9.** §6 "Without (S) …" struck.
 * **R29-10.** STATUS rows — for the coordinator (STATUS not edited here).
 * **Referee's independent checks** recorded in §8 (Status).
@@ -58,7 +59,13 @@ the check was not obtained (one resume for level 16 alone is allowed by the coor
 levels 13–16 need ≈ 4–5 h: level 16 should now fit (end ≈ 16:30). `checks/29_termsum.py [--schubert]` written and tested
 on the checkpoint (levels ≤ 11: all checks pass; Schubert test 32/32 on the truncated levels).
 **11:54** level 13 done (1320 s; 137 301 terms, no negative entry). **12:32** level 14 done (2312 s; 144 555 terms, no
-negative entry).
+negative entry). **14:13** level 15 done (6048 s; 147 102 terms) — everything is now determined: §6.1 written from the
+level-15 checkpoint (1 666 274 summands; all checks pass; log `29_logs/termsum_D6_w6_levels0-15.log`); §0, §8, 26 §§10.3,
+12′ updated. **14:49 the terms job FINISHED** (exit 0, 17 102 s, peak 1.26 GB): level 16 = level 14 type by type
+(`E_14 = E_16`), cover `3` at `h = 16`; final file `29_data/terms_D6_w6.json.gz`. 14:50 `29_termsum.py --schubert` on it (log
+`termsum_D6_w6_final.log`): all checks pass. 14:50–14:52 `29_qcheck.py` (R29's quantum-side check, output redirected;
+`22_watch.py`, 140 s, 1.97 GB): agree 2337 / 2337 types at `h ≤ 16`. §6.1 complete; nothing pending.
+**FINISHED 2026-12-01 ≈ 14:55: Parts A, B, C done; nothing of mine is running** (front 31's jobs are not mine).
 
 **State at the end (2026-12-01 ≈ 01:15):** D_6 ω_6 family complete and certified (32 948, §§4, 6); Conjecture 29.A computed
 in four cases (§§2.1, 4.7, 4.8); the D_6 ω_6 cover state is not whole and the cup's cover is type 32 805 (§4.9); D_6 ω_6
@@ -108,6 +115,11 @@ Chronology (all jobs mine, one heavy job at a time, under `22_watch.py`; `26_*` 
   state is not whole for E_6 ω_1 and sl_8 ω_4 either. **Terms with the right cover, `h ≤ 10`:** `1, 124, 677, 1877, 4472,
   9069, 17 080, 28 878, 44 410, 62 490, 82 639`, no negative coefficient, one parity per type, cover column = `P(OGr(6,12))(t²)`
   so far; levels 11–16 not computed (3–6 h; resume command at the top). 26's D_6 ω_6 terms run used the wrong cover (§6).
+  [after R29, Part A] **All levels now (§6.1): `h = 0 … 15` computed, `16 … 30` by the palindromic symmetry (30 Cor.
+  30.10(d)): `1, 124, 677, 1877, 4472, 9069, 17 080, 28 878, 44 410, 62 490, 82 639, 103 465, 122 548, 137 301, 144 555,
+  147 102, 144 555, …, 124, 1` — 1 666 274 summands**; no negative coefficient, one parity per type, every type occurs,
+  cover column `= P(OGr(6,12))(t²)` at every level, `E_14 = E_16` type by type, Schubert types 32/32; the quantum side
+  agrees type by type for the 2337 types it reaches, all `h ≤ 16`.
 * **Why 26's completion stalled:** its candidates (≤ 2 H_loc defects, `G_ss` free of negative degrees) are too small a set —
   the 38 leftovers all have `d = 2` and can see at most 76 of the 160 (§3). Of the 160, **146 have a leading state with no
   shifted summand that simply was not a candidate**; **14 occur alone only in states where known types sit in non-zero
@@ -131,7 +143,8 @@ Chronology (all jobs mine, one heavy job at a time, under `22_watch.py`; `26_*` 
   Root-block division makes no complement type whole (0 cases).
 * The 160: 146 of them have a leading state with no shifted summand that lay outside 26's ≤ 2-defect candidates; 14 need
   the shifted recipe; 151 have multiplicity-free `π`, 7 have `π = ∅`; they are not otherwise special (§4.7).
-* Predictions: P29.2, P29.8, P29.9 held; P29.10 (terms with the right cover) held for `h ≤ 10`; P29.1, P29.3, P29.4
+* Predictions: P29.2, P29.8, P29.9 held; P29.10 (terms with the right cover) held for `h ≤ 10` [after R29: **held in every
+  part**, all levels, §6.1; P29.9 "held" is partly circular at 158 of the 160 new labels, §4.7′]; P29.1, P29.3, P29.4
   failed; P29.7 partly; P29.6 (stated with the wrong cover in mind) superseded by P29.10;
   see §8.
 
@@ -763,7 +776,7 @@ exactly where 29.A holds.
   of `P(OGr(6,12))(t²) = ∏_{i=1}^{5}(1+t^{2i})`** — P29.10 holds as far as computed. 28 471 of the 32 948 types occur by
   `h = 10`, among them 106 of the 160 new ones. **Stopped by me at the level-10 checkpoint** (level costs 0 … 841 s,
   growing ×1.3–1.5 per level; levels 11–16 estimated 3–6 h more). Not tested: `E_{14} = E_{16}` (palindromicity), the
-  totals, the single summand at `h = 30`. **Resume:** `cd proofs/checks; python3 22_watch.py --mem-gb 8 --timeout 43200
+  totals, the single summand at `h = 30`. [after R29: superseded — levels 11–16 computed, §6.1.] **Resume:** `cd proofs/checks; python3 22_watch.py --mem-gb 8 --timeout 43200
   --log 29_logs/thresh_D6_w6.log -- python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --cover 32805 --hmax 16
   --threads 4 --out 29_data/terms_D6_w6.json.gz --resume`.
   (The first run with the wrong cover 17 033, `1, 20, 229, 2512, 14 712, 48 950, 124 247, 258 540, 456 519`, is withdrawn,
@@ -781,10 +794,73 @@ exactly where 29.A holds.
 * **Against 26's P26.4 (§10.0) for D_6 ω_6:** types `32 948` ✓; the number of non-whole types is `10 184` as predicted ✓
   (but not all from ≤ 2-defect candidates — that part failed, §3); (i) no negative Ext coefficient — ✓ at the computed levels;
   (ii) one parity per type ✓ at the computed levels; (iv) cover column `= P(OGr(6,12))(t²)` ✓ at the computed levels;
-  (iii) palindromicity and (v) Schubert types: only if `h ≤ 16` is reached (see the terms bullet).
+  (iii) palindromicity and (v) Schubert types: only if `h ≤ 16` is reached (see the terms bullet). [after R29: all five
+  now decided — §6.1.]
 * Stored: the type list `29_data/types_D6_w6.json.gz` (26's canonfast format + `new_laurent`: combinations of states with
   Laurent coefficients), arrows `29_data/arrows_D6_w6.json`, terms `29_data/terms_D6_w6.json.gz` (per type, `h ≤ 16`; the
   checkpoint `….partial.gz` while running).
+
+### 6.1 [after R29, Part A] The D_6 ω_6 terms, all levels [computed: `29_thresh.py`, log `29_logs/thresh_D6_w6.log`; summary `checks/29_termsum.py`, logs `29_logs/termsum_D6_w6_*.log`]
+
+*The run.* The command of the RESUME NOTES (`--cover 32805 --hmax 16 --resume`, 4 threads, watchdog 8 GB / 12 h), resumed
+from the level-10 checkpoint at 10:04:26; one job, mine, on a machine shared with front 31's jobs. Level times: `h = 11`:
+3630 s, 12: 1608 s, 13: 1320 s, 14: 2312 s, 15: 6048 s (the variation is CPU contention: the exact pair counts grow
+×1.1–1.4 per level, 307 M → 684 M); 16: 2177 s (756 M exact pairs). **Finished 14:49, exit 0, 17 102 s, peak 1.26 GB**;
+output `29_data/terms_D6_w6.json.gz` (Ext coefficients of every type, `h ≤ 16`).
+
+*Terms by `h`.* Computed for `h = 0 … 15`; **for `h = 16 … 30` by the palindromic symmetry `m_T(h) = m_T(2N − h)` for every type
+`T` and every `h` (`N = 15`), which is a theorem: 30 Cor. 30.10(d)** (from 25 Thm 25.6, 30 Thm 30.1(d′) and Cor. 30.8(b); it does
+not use 30 Thm 30.7(2), 30 §5.3; = 26 Prop. 26.13(b) with every type `⋆`-fixed, 30 Cor. 30.8(b)):
+
+| `h` | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| terms (`= h′ = 30 − h`) | 1 | 124 | 677 | 1877 | 4472 | 9069 | 17 080 | 28 878 | 44 410 | 62 490 | 82 639 | 103 465 | 122 548 | 137 301 | 144 555 | **147 102** |
+| types at level `h` | 1 | 124 | 675 | 1627 | 3048 | 4888 | 7165 | 9449 | 11 649 | 13 622 | 14 849 | 15 934 | 16 042 | 16 634 | 16 282 | 16 666 |
+
+i.e. `1, 124, 677, 1877, 4472, 9069, 17 080, 28 878, 44 410, 62 490, 82 639, 103 465, 122 548, 137 301, 144 555, 147 102, 144 555,
+137 301, 122 548, 103 465, 82 639, 62 490, 44 410, 28 878, 17 080, 9069, 4472, 1877, 677, 124, 1` for `h = 0 … 30`:
+**total 1 666 274 summands** (`= 2·Σ_{h ≤ 14} + T_{15}`), one at `h = 0` (`P′_c`) and one at `h = 30` (`P′_c⟨30⟩`).
+
+*Checks* (`29_termsum.py --schubert` on the level-15 checkpoint, log `29_logs/termsum_D6_w6_levels0-15.log`, and on the final
+file, log `29_logs/termsum_D6_w6_final.log`, identical results; the run's own end-of-run checks in `thresh_D6_w6.log` agree):
+* **no negative Ext coefficient** at any computed level (the script also aborts on one; none at `h ≤ 15`);
+* **one parity of `h` per type** (all 32 948 types; the symmetry `h ↔ 30 − h` preserves parity, so this holds for all `h`);
+* **cover column `E_{32805}` = `1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0` at `h = 0 … 15` = the coefficients of
+  `P(OGr(6,12))(t²) = ∏_{i=1}^{5}(1+t^{2i})` at every computed level**; completed, `1,1,1,2,2,3,3,3,3,3,3,2,2,1,1,1` at
+  `t^0, t^2, …, t^{30}` — the full Poincaré polynomial, and the quantum-side column of R29 §3.4;
+* **every type occurs** (`E_U ≠ 0` for all 32 948, incl. all 160 new and all 18 Laurent ones); first level with `E_U ≠ 0`,
+  by number of types: `0:1, 1:124, 2:674, 3:1503, 4:2373, 5:3261, 6:4117, 7:4561, 8:4484, 9:4173, 10:3200, 11:2312, 12:1193,
+  13:700, 14:240, 15:32`; 149 distinct Ext polynomials;
+* **Schubert types (P26.4(v), 24 Prop. 24.6):** for all 32 Schubert varieties `X_μ` of `OGr(6,12)` the polynomial
+  `t^{15−ℓ(μ)}IP(X_μ)(t²)` (IP from 26's parabolic KL code `26_schubert.ip_polys`, imported read-only) occurs among the completed
+  Ext polynomials with multiplicity `≥ 2` (top cell `≥ 1`): **32 / 32**;
+* **`E_14 = E_16` type by type: holds** (all 32 948 types; level 16 = level 14: 144 555 terms on 16 282 types) — the
+  palindromic symmetry tested at the first pair of levels it relates; the cover column at `h = 16` is `3`, as `P(OGr(6,12))`
+  requires; no negative coefficient at `h = 16` either.
+
+*Prediction P29.10* (§4.10: no negative coefficient; one parity per type; cover column `1,1,1,2,2,3,3,3` at `h = 0, 2, …, 14`
+and `3` at `h = 16`; `E_14 = E_16` type by type; exactly one summand at `h = 30`): **HELD in every part** (no negative
+coefficient at `h ≤ 16`; one parity; the cover column through `h = 16`; `E_14 = E_16` type by type; one summand at `h = 30`).
+*Against P26.4 for D_6 ω_6* (26 §10.0; its first bullet failed, §3): (i) all Ext coefficients `≥ 0` and every type occurs ✓;
+(ii) parity ✓; (iii) palindromic — a theorem (30 Cor. 30.10(d)), tested as `E_14 = E_16` ✓; (iv) cover column ✓;
+(v) Schubert types ✓ (32/32).
+*Independent check from the quantum group alone* [computed: `checks/29_qcheck.py` = R29's `R29_qimage.py` run unchanged
+except for its output path (`29_data/R29qimage_rerun_D6_w6_(1,5,6,5,6).json`; R29's own data file is not overwritten);
+log `29_logs/qcheck_D6_w6_h16.log`, 140 s, 1.97 GB, under `22_watch.py`]: in the projection with left red strands
+`ω_1, ω_5, ω_6, ω_5, ω_6` (R29 §1.4's largest; 2337 surviving classes, all canonical-basis images), the coefficient of
+`q(b_T)` in the image of the invariant vector (`E_T(−q)` by 30 Cor. 30.10(c)) **equals the stored Ext polynomial for
+every one of the 2337 surviving types at every level `h ≤ 16`: agree 2337, disagree 0** (no Gram series, no KLRW input
+except the state expressions of the classes); the cover's column from the quantum side is again `P(OGr(6,12))(t²)` through
+`h = 30`. (R29 had compared `h ≤ 10`.) This covers 2337 of the 32 948 types (7 %); the others are not reachable by
+projections to minuscule weights (R29 §1.4).
+
+*Status.* The terms of the minimal resolution of the D_6 ω_6 cup (`OGr(6,12)`) — 32 948 types, 1 666 274 summands, the table
+above, every Ext polynomial in `29_data/terms_D6_w6.json.gz` (completed by the symmetry) — are a **theorem modulo** 25 Cor.
+25.7, 30 Thm 30.1(d′) / Cor. 30.8 / Cor. 30.10 (linearity, (26.6), palindromicity) **and 29's computations** (the family,
+§§4, 6; `29_thresh.py` levels 1–15, not reproduced in full by anyone). Independently reproduced: R29 §3.4 (levels `h ≤ 10`
+for 1931 types; the cover's column; the totals at `h = 1, 2`); the quantum-side rerun above extends the type-by-type
+agreement to all levels `h ≤ 16` (hence, by the symmetry, all `h`) for 2337 types. Not reproduced independently: the Ext
+polynomials of the other 30 611 types at `h ≥ 3`, and the totals beyond `h = 2`.
 
 ## 7. Cost estimates for E_6 ω_1 and sl_8 ω_4 (nothing run)
 
@@ -827,7 +903,8 @@ as tested); errors of scope, framing and evidence (E2–E4, E6), repaired here.
   1955 and 13 013 repeated-root labels respectively; at D_6 ω_6 partly circular at 158 of the 160 new labels (2 of them with a
   repeated root, types 32 836, 32 933, which have no independent evidence) (§4.7′).
 * **D_6 ω_6 family:** 32 948 classes = the indecomposable projectives = `B_0` (30 Thm 30.1(c)), given 29's computations
-  (certificate; `29_f4.py`). **D_6 ω_6 terms:** §6, §6.1.
+  (certificate; `29_f4.py`). **D_6 ω_6 terms (§6.1): 1 666 274 summands** (levels `h ≤ 15` computed, the rest by 30 Cor.
+  30.10(d)); a theorem modulo 25 Cor. 25.7, 30 Thm 30.1(d′)/Cor. 30.8/Cor. 30.10 and 29's computations.
 * **Independent checks by the referee (R29 §7; own code, exact):** the three threshold self-pairings `[q^0]G_{s_cs_c} = 2` and
   nine controls (`R29_selfpair.py`); own brute-force Gram code vs. the C kernel, 700 pairs, 0 mismatches (`R29_kcheck.py`); the
   Gram certificate on 2667 class pairs of a sample with 42 of the 160 (`R29_gram_sample.py`); canonical-basis membership via
@@ -883,8 +960,8 @@ finish D_6 ω_6: +1 only); P29.7 only partly (the count was reached, but with a 
 label order); my guess that the last types sit at `|γ′| ≥ 7` (r5: nothing there). P26.4 for D_6 ω_6 remains failed as
 a statement about 26's candidate set (its first bullet); the family is now complete by a different method.
 
-**Not checked / not done:** the D_6 ω_6 terms for `h = 11 … 16` (hence palindromicity, the totals and the single summand at
-`h = 30` — P29.6 / P29.10 held only as far as `h ≤ 10`); an explicit idempotent for the cup's cover type 32 805
+**Not checked / not done:** ~~the D_6 ω_6 terms for `h = 11 … 16` (hence palindromicity, the totals and the single summand at
+`h = 30` — P29.6 / P29.10 held only as far as `h ≤ 10`)~~ [after R29: done, §6.1 — 1 666 274 summands]; an explicit idempotent for the cup's cover type 32 805
 (`g_{s_c} − ε_{17033}`), which (F3) in 26's form would want [after R29: no longer wanted — (F3′) of 26 §7.1 needs only
 `L` a quotient of `P′_c`]; explicit idempotents for the 10 166 + 18 non-whole D_6 ω_6 types (would remove (S); klrw products)
 [after R29: (S) is 30 Cor. 30.8(b); idempotents would serve only an explicit complex];
@@ -911,6 +988,8 @@ proof of 29.A [after R29: at repeated-root labels; the route of §5 not carried 
 | `29_labels160.py` | labels of the types beyond index `n0` from a `29_tri2.py` output | — |
 | `29_thresh.py` | terms (26.6) for families with Laurent classes (generalises `26_thresh.py`) | sl_6 ω_3: Ext multiset = 26's (integral and Laurent families) |
 | `29_circ.py` [after R29] | source state of each of the 160 vs. the leading state of its `◁`-label; `π`-shapes of all labels (D_6 ω_6, sl_7 ω_3) — §4.7′ | stored data only; log `29_logs/circ_D6_w6.log` |
+| `29_termsum.py` [after R29] | summary and checks of a `29_thresh.py` output (totals, palindromic completion by 30 Cor. 30.10(d), negativity, parity, cover column, `E_{N−1} = E_{N+1}`, occurring types; `--schubert`: P26.4(v) with `26_schubert.ip_polys`, read-only) — §6.1 | completion branch exercised on synthetic data; agrees with `29_thresh.py`'s own end-of-run checks; logs `termsum_D6_w6_{levels0-15,final}.log` |
+| `29_qcheck.py` [after R29] | runs R29's `R29_qimage.py` unchanged except for the output path (R29's data not overwritten) — §6.1 | log `29_logs/qcheck_D6_w6_h16.log` |
 
 Data (`checks/29_data/`): **`types_D6_w6.json.gz` — the complete D_6 ω_6 type list** (26's canonfast format: `whole`,
 `new` = integral combinations, plus `new_laurent` = combinations with Laurent coefficients `{exponent: coefficient}`);

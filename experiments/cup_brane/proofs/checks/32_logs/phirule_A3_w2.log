@@ -1,0 +1,5 @@
+# watchdog: sage -python 32_phirule.py A3_w2 | mem limit 2.0 GB | timeout 1200 s | start 2026-12-01 14:32:31
+[    5.2s] A3_w2: 180 arrow pairs of whole types: [('Phi != 0', 180), ('degree ok', 180)]
+[    5.2s] stored arrow = lambda * Phi: [(('no inv', '1'), 180)]
+[   13.2s] 2-cycle = kappa * Phi_TU Phi_UT (full operator on run-symmetric inputs): [(('no inv', '0'), 4), (('no inv', '1'), 176)]
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.24 GB

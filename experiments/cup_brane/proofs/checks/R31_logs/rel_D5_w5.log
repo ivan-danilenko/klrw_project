@@ -1,0 +1,18 @@
+# watchdog: python3 R31_rel.py D5_w5 | mem limit 7.0 GB | timeout 3600 s | start 2026-12-01 14:17:19
+[    4.9s] D5_w5: 1630 types, 20108 summands, 318706 components (not rational x monomial x rep arrow: 0), 21354 arrow pairs in d
+[    5.2s] rep arrow vs 31's canonical arrow: 21354 pairs compared, not (rational x monomial) proportional: 0; 31's arrow list 21354, equal to the arrow pairs of d: True
+[    5.2s]    |c_TU| (rep = c x canonical): [('1', 21121), ('2', 217), ('3', 10), ('1/2', 3), ('5/2', 3)]
+[    8.0s] products loaded: 306628 (keys 161983)
+[   27.8s] pairs: 136590 off-diagonal, 1630 diagonal; relations 161005, sum dim B_2 145623; Laurent structure (single monomials, m(path) + n(key)) fails at 0 pairs; zero at 1 but not over Laurent: 0
+[   27.8s] shapes (off-diagonal): {'P': 79144, 'Z': 37548, 'C': 19894, 'F': 4}; pairs outside the shape rule: 0 []
+[   27.8s] shape table (shape, k): [(('C', 3), 12660), (('C', 4), 4682), (('C', 5), 2260), (('C', 6), 292), (('F', 3), 4), (('P', 1), 9688), (('P', 2), 44682), (('P', 3), 21138), (('P', 4), 3276), (('P', 5), 360), (('Z', 1), 36964), (('Z', 2), 584)]
+[   27.8s] off-diagonal |coefficient ratios|, canonical normalisation: [('1', 148092)]
+[   27.8s] off-diagonal |coefficient ratios|, rep normalisation (stored component as arrow): [('1', 142455), ('2', 3125), ('1/2', 2103), ('3', 176), ('1/3', 56), ('5/2', 52)]
+[   27.8s] binomial ratios sigma (canonical): {'-1': 28730, '1': 69496}
+[   27.8s] diagonal relations, |coefficients| of the RREF basis (mids sorted): canonical {'1': 24268, '2': 877, '1/2': 203, '3': 32, '5/2': 3}; rep {'1': 23943, '2': 680, '1/2': 698, '3': 24, '1/3': 23, '2/5': 10, '5/2': 2, '2/3': 2, '4': 1}
+[   27.8s] diagonal circuits (size <= 4; |ratios| canonical): [((2, ('1', '1')), 211), ((3, ('1', '1', '1')), 734), ((4, ('1', '1', '1', '1')), 1338)]
+[   54.9s] faithfulness: {'T=V: all of R seen': 1614, 'T!=V: all of R seen': 126898, 'no relation': 9708}; d^2-vectors outside R(T,V) at 0 pairs; types occurring 1630 of 1630; arrows occurring 21354
+[   54.9s] CONTROL (a): one product doubled at 50 random circuit pairs -> a coefficient ratio != +-1 detected at 50
+[   55.0s] CONTROL (b): components 671 -> 670 doubled at every source of type 671: d^2-vectors outside R: {'vector outside R': 82}
+[   57.5s] written R31_data/rel_D5_w5.json.gz
+# watchdog: exit 0 after 58 s, peak resident memory of the process tree 1.88 GB

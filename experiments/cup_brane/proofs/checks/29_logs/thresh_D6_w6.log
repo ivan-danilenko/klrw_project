@@ -6,3 +6,12 @@
 [ 5243.9s] level h = 12: terms 122548 (types 16042), negative entries 0; edge-filtered pairs 678984136, exact pairs 400209477 [1608s] {maxrss 1.19 GB}
 [ 6563.7s] level h = 13: terms 137301 (types 16634), negative entries 0; edge-filtered pairs 749545114, exact pairs 503022086 [1320s] {maxrss 1.19 GB}
 [ 8875.5s] level h = 14: terms 144555 (types 16282), negative entries 0; edge-filtered pairs 809242969, exact pairs 593335647 [2312s] {maxrss 1.19 GB}
+[14923.5s] level h = 15: terms 147102 (types 16666), negative entries 0; edge-filtered pairs 859150929, exact pairs 684135968 [6048s] {maxrss 1.23 GB}
+[17101.1s] level h = 16: terms 144555 (types 16282), negative entries 0; edge-filtered pairs 898446600, exact pairs 756489706 [2177s] {maxrss 1.23 GB}
+[17101.5s] terms by h (h = 0..16): [1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490, 82639, 103465, 122548, 137301, 144555, 147102, 144555]; cover Ext [1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3], P(G/P) in t^2 = [1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 1]: EQUAL {maxrss 1.23 GB}
+[17101.5s] one parity of h per type: True {maxrss 1.23 GB}
+[17101.5s] E_{N-1} = E_{N+1} type by type: True {maxrss 1.23 GB}
+[17101.5s] terms by h completed by palindromicity: [1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490, 82639, 103465, 122548, 137301, 144555, 147102, 144555, 137301, 122548, 103465, 82639, 62490, 44410, 28878, 17080, 9069, 4472, 1877, 677, 124, 1]; total summands 1666274 {maxrss 1.23 GB}
+[17101.5s] types with E_U = 0 up to h = 16: 0 {maxrss 1.23 GB}
+[17101.8s] written 29_data/terms_D6_w6.json.gz {maxrss 1.23 GB}
+# watchdog: exit 0 after 17102 s, peak resident memory of the process tree 1.26 GB

@@ -1,0 +1,16 @@
+[    0.0s] D4_w1: 124 types, 554 summands, 3888 components (not rational x monomial x rep arrow: 0), 948 arrow pairs in d
+[    0.0s] rep arrow vs 31's canonical arrow: 948 pairs compared, not (rational x monomial) proportional: 0; 31's arrow list 948, equal to the arrow pairs of d: True
+[    0.0s]    |c_TU| (rep = c x canonical): [('1', 940), ('2', 8)]
+[    0.1s] products loaded: 7526 (keys 4062)
+[    0.4s] pairs: 3090 off-diagonal, 124 diagonal; relations 3565, sum dim B_2 3961; Laurent structure (single monomials, m(path) + n(key)) fails at 0 pairs; zero at 1 but not over Laurent: 0
+[    0.4s] shapes (off-diagonal): {'P': 2038, 'Z': 500, 'C': 552}; pairs outside the shape rule: 0 []
+[    0.4s] shape table (shape, k): [(('C', 3), 488), (('C', 4), 64), (('P', 1), 230), (('P', 2), 1296), (('P', 3), 512), (('Z', 1), 500)]
+[    0.4s] off-diagonal |coefficient ratios|, canonical normalisation: [('1', 3488)]
+[    0.4s] off-diagonal |coefficient ratios|, rep normalisation (stored component as arrow): [('1', 3359), ('2', 78), ('1/2', 51)]
+[    0.4s] binomial ratios sigma (canonical): {'-1': 452, '1': 1868}
+[    0.4s] diagonal relations, |coefficients| of the RREF basis (mids sorted): canonical {'1': 807, '2': 32, '1/2': 12}; rep {'1': 817, '2': 18, '1/2': 16}
+[    0.4s] diagonal circuits (size <= 4; |ratios| canonical): [((2, ('1', '1')), 10), ((3, ('1', '1', '1')), 16), ((4, ('1', '1', '1', '1')), 95)]
+[    0.5s] faithfulness: {'T=V: all of R seen': 116, 'T!=V: all of R seen': 2860, 'no relation': 238}; d^2-vectors outside R(T,V) at 0 pairs; types occurring 124 of 124; arrows occurring 948
+[    0.5s] CONTROL (a): one product doubled at 50 random circuit pairs -> a coefficient ratio != +-1 detected at 50
+[    0.6s] CONTROL (b): components 77 -> 67 doubled at every source of type 77: d^2-vectors outside R: {'vector outside R': 38}
+[    0.6s] written R31_data/rel_D4_w1.json.gz

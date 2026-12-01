@@ -1,0 +1,49 @@
+[    0.0s] D4_w1: 948 arrows; squares (P, k=2) 1296 (sigma = +1: 1076); circuits 552; proportional blocks k >= 3: 512
+[    0.0s] SQ-   faces   1296: solvable True (rank 711, inconsistent rows 0)
+[    0.2s] SQ+   faces   1296: solvable False (rank 711, inconsistent rows 6); cubes with all six faces in the system 128, of them witnesses (odd) 0; smallest local witness found: 31 faces (verified: every arrow covered an even number of times, odd number of wrong signs)
+[    0.2s] CIR+  faces   1168: solvable True (rank 752, inconsistent rows 0)
+[    0.5s] KOS   faces   2464: solvable False (rank 824, inconsistent rows 309); cubes with all six faces in the system 2896, of them witnesses (odd) 0; smallest local witness found: 11 faces (verified: every arrow covered an even number of times, odd number of wrong signs)
+[    0.5s] SQ+ minimal witness (31 faces):
+[    0.5s]      face (1 -> {2,6} -> 7): rhs 0; square sigma 1
+[    0.5s]      face (2 -> {7,57} -> 107): rhs 1; square sigma -1
+[    0.5s]      face (2 -> {1,25} -> 3): rhs 0; square sigma 1
+[    0.5s]      face (2 -> {25,57} -> 65): rhs 0; square sigma 1
+[    0.5s]      face (2 -> {1,7} -> 6): rhs 0; square sigma 1
+[    0.5s]      face (6 -> {1,8} -> 3): rhs 0; square sigma 1
+[    0.5s]      face (7 -> {6,15} -> 8): rhs 1; square sigma -1
+[    0.5s]      face (7 -> {15,107} -> 108): rhs 0; square sigma 1
+[    0.5s]      face (11 -> {15,92} -> 108): rhs 0; square sigma 1
+[    0.5s]      face (11 -> {15,21} -> 25): rhs 0; square sigma 1
+[    0.5s]      face (11 -> {41,92} -> 95): rhs 0; square sigma 1
+[    0.5s]      face (11 -> {6,41} -> 14): rhs 0; square sigma 1
+[    0.5s]      face (11 -> {6,21} -> 1): rhs 1; square sigma -1
+[    0.5s]      face (15 -> {8,25} -> 3): rhs 1; square sigma -1
+[    0.5s]      face (21 -> {25,61} -> 65): rhs 0; square sigma 1
+[    0.5s]      face (21 -> {24,61} -> 64): rhs 0; square sigma 1
+[    0.5s]      face (24 -> {6,26} -> 7): rhs 0; square sigma 1
+[    0.5s]      face (24 -> {6,41} -> 14): rhs 0; square sigma 1
+[    0.5s]      face (24 -> {41,64} -> 95): rhs 0; square sigma 1
+[    0.5s]      face (31 -> {32,56} -> 57): rhs 0; square sigma 1
+[    0.5s]      face (31 -> {32,36} -> 37): rhs 0; square sigma 1
+[    0.5s]      face (31 -> {21,36} -> 24): rhs 0; square sigma 1
+[    0.5s]      face (31 -> {21,56} -> 1): rhs 1; square sigma -1
+[    0.5s]      face (32 -> {37,57} -> 107): rhs 1; square sigma -1
+[    0.5s]      face (36 -> {24,37} -> 26): rhs 0; square sigma 1
+[    0.5s]      face (37 -> {26,107} -> 7): rhs 1; square sigma -1
+[    0.5s]      face (56 -> {1,57} -> 2): rhs 0; square sigma 1
+[    0.5s]      face (57 -> {2,107} -> 7): rhs 0; square sigma 1
+[    0.5s]      face (57 -> {65,107} -> 108): rhs 0; square sigma 1
+[    0.5s]      face (61 -> {65,92} -> 108): rhs 0; square sigma 1
+[    0.5s]      face (61 -> {64,92} -> 95): rhs 0; square sigma 1
+[    0.5s] KOS minimal witness (11 faces):
+[    0.5s]      face (21 -> {24,61} -> 64): rhs 1; square sigma 1
+[    0.5s]      face (21 -> {11,44} -> 92): rhs 1; circuit {11: '-1', 44: '1', 61: '1'}
+[    0.5s]      face (21 -> {11,61} -> 92): rhs 1; circuit {11: '-1', 44: '1', 61: '1'}
+[    0.5s]      face (21 -> {11,24} -> 41): rhs 1; circuit {11: '-1', 24: '1', 44: '1'}
+[    0.5s]      face (21 -> {11,44} -> 41): rhs 1; circuit {11: '-1', 24: '1', 44: '1'}
+[    0.5s]      face (36 -> {24,74} -> 64): rhs 1; square sigma 1
+[    0.5s]      face (36 -> {24,44} -> 41): rhs 0; circuit {24: '-1', 44: '-1', 47: '1'}
+[    0.5s]      face (36 -> {44,74} -> 98): rhs 0; circuit {44: '2', 47: '-2', 74: '2'}
+[    0.5s]      face (71 -> {61,74} -> 64): rhs 1; square sigma 1
+[    0.5s]      face (71 -> {44,74} -> 98): rhs 1; circuit {44: '1', 74: '-1', 101: '-1'}
+[    0.5s]      face (71 -> {44,61} -> 92): rhs 1; circuit {44: '2', 61: '-2', 101: '-2'}

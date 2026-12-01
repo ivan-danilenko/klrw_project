@@ -1,0 +1,8 @@
+# watchdog: python3 33_cases.py | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 14:43:52
+A5_w3: nu = (1, 2, 3, 2, 1); (gamma, m) pairs with gamma non-simple, m*gamma <= nu: 13 (max m = 2); orders: all 120; checks: 1560; failures: 0 []; 0.1s
+D5_w5: nu = (1, 2, 3, 2, 2); (gamma, m) pairs with gamma non-simple, m*gamma <= nu: 22 (max m = 2); orders: all 120; checks: 2640; failures: 0 []; 0.2s
+A6_w3: nu = (1, 2, 3, 3, 2, 1); (gamma, m) pairs with gamma non-simple, m*gamma <= nu: 22 (max m = 3); orders: all 720; checks: 15840; failures: 0 []; 0.9s
+D6_w6: nu = (1, 2, 3, 4, 2, 3); (gamma, m) pairs with gamma non-simple, m*gamma <= nu: 41 (max m = 3); orders: all 720; checks: 29520; failures: 0 []; 5.1s
+E6_w1: nu = (2, 2, 3, 4, 3, 2); (gamma, m) pairs with gamma non-simple, m*gamma <= nu: 56 (max m = 3); orders: all 720; checks: 40320; failures: 0 []; 22.0s
+A7_w4: nu = (1, 2, 3, 4, 3, 2, 1); (gamma, m) pairs with gamma non-simple, m*gamma <= nu: 34 (max m = 3); orders: all 5040; checks: 171360; failures: 0 []; 12.7s
+# watchdog: exit 0 after 41 s, peak resident memory of the process tree 0.05 GB

@@ -1,0 +1,4 @@
+[    0.0s]    0 / 143 rows; failures {}
+[    0.3s]    50 / 143 rows; failures {}
+[    0.6s]    100 / 143 rows; failures {}
+[    0.8s] RESULT A4_w2: 143 types, 20449 pairs; sums [q^1] 1126, [q^2] 4832, [q^3] 14350; failures {}

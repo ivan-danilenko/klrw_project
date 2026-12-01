@@ -1,0 +1,13 @@
+# watchdog: python3 33_minuscule.py D 7 7 all | mem limit 3.0 GB | timeout 7200 s | start 2026-12-01 14:50:07
+progress 500 orders, 2.8s, {'orders': 500, 'roots': 11500, 'nonhom': 66, 'neither': 0, 'patgt1': 66, 'peel_fail': 0, 'count_bad': 0, 'counts': 18000, 'uncert': 0, 'kappa_bad': 0}
+progress 1000 orders, 4.9s, {'orders': 1000, 'roots': 23000, 'nonhom': 74, 'neither': 0, 'patgt1': 74, 'peel_fail': 0, 'count_bad': 0, 'counts': 36000, 'uncert': 0, 'kappa_bad': 0}
+progress 1500 orders, 6.9s, {'orders': 1500, 'roots': 34500, 'nonhom': 102, 'neither': 0, 'patgt1': 102, 'peel_fail': 0, 'count_bad': 0, 'counts': 54000, 'uncert': 0, 'kappa_bad': 0}
+progress 2000 orders, 9.3s, {'orders': 2000, 'roots': 46000, 'nonhom': 102, 'neither': 0, 'patgt1': 102, 'peel_fail': 0, 'count_bad': 0, 'counts': 72000, 'uncert': 0, 'kappa_bad': 0}
+progress 2500 orders, 12.5s, {'orders': 2500, 'roots': 57500, 'nonhom': 142, 'neither': 0, 'patgt1': 142, 'peel_fail': 0, 'count_bad': 0, 'counts': 90000, 'uncert': 0, 'kappa_bad': 0}
+progress 3000 orders, 16.1s, {'orders': 3000, 'roots': 69000, 'nonhom': 262, 'neither': 0, 'patgt1': 262, 'peel_fail': 0, 'count_bad': 0, 'counts': 108000, 'uncert': 0, 'kappa_bad': 0}
+progress 3500 orders, 19.7s, {'orders': 3500, 'roots': 80500, 'nonhom': 390, 'neither': 0, 'patgt1': 390, 'peel_fail': 0, 'count_bad': 0, 'counts': 126000, 'uncert': 0, 'kappa_bad': 0}
+progress 4000 orders, 22.2s, {'orders': 4000, 'roots': 92000, 'nonhom': 462, 'neither': 0, 'patgt1': 462, 'peel_fail': 0, 'count_bad': 0, 'counts': 144000, 'uncert': 0, 'kappa_bad': 0}
+progress 4500 orders, 24.4s, {'orders': 4500, 'roots': 103500, 'nonhom': 462, 'neither': 0, 'patgt1': 462, 'peel_fail': 0, 'count_bad': 0, 'counts': 162000, 'uncert': 0, 'kappa_bad': 0}
+progress 5000 orders, 26.6s, {'orders': 5000, 'roots': 115000, 'nonhom': 462, 'neither': 0, 'patgt1': 462, 'peel_fail': 0, 'count_bad': 0, 'counts': 180000, 'uncert': 0, 'kappa_bad': 0}
+SUMMARY D7 omega_7 nu=(1, 2, 3, 4, 5, 3, 3) mode=all: relevant roots (2*gamma <= nu, non-simple) 23, (gamma, m>=2) pairs 36; {'orders': 5040, 'roots': 115920, 'nonhom': 462, 'neither': 0, 'patgt1': 462, 'peel_fail': 0, 'count_bad': 0, 'counts': 181440, 'uncert': 0, 'kappa_bad': 0}; 26.8s
+# watchdog: exit 0 after 27 s, peak resident memory of the process tree 0.02 GB

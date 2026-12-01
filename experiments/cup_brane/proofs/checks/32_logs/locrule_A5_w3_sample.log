@@ -1,0 +1,1 @@
+# watchdog: sage -python 32_locrule.py A5_w3 --sample 150 | mem limit 6.0 GB | timeout 10800 s | start 2026-12-01 14:49:56

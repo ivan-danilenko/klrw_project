@@ -1,0 +1,7 @@
+[    0.0s] A3_w2: 180 arrows, 420 sign bits
+[    0.0s] gauge: 90-dim group of pair-flip arrow flips; image on the bits: dim G = 57
+[    0.0s] pairs joined by 3-paths: 576 (0 s); with bits: 504; sum c3 = 1188
+[    1.2s] pass 1 (complement of the projected gauge in GF(2)^inv, up to 2^16): {'admissible: 1 of 2^0': 84, 'pass 1: ok': 504, 'admissible: 1 of 2^1': 160, 'admissible: 16 of 2^4': 32, 'admissible: 2 of 2^4': 8, 'admissible: 1 of 2^2': 72, 'admissible: 1 of 2^5': 4, 'admissible: 32 of 2^5': 16, 'admissible: 4 of 2^6': 32, 'admissible: 8 of 2^7': 16, 'admissible: 1 of 2^3': 8, 'admissible: 16 of 2^8': 44, 'admissible: 1 of 2^8': 8, 'admissible: 8 of 2^9': 16, 'admissible: 1 of 2^9': 4}
+[    1.2s] pass 1 result: equations 936, rank 358, dim X = 62, dim G = 57, pairs left (complement > 2^16): 0
+[    1.2s] gauge basis vectors violating some equation: 0 of 57
+[    1.2s] RESULT A3_w2: bits 420, equations 936 of rank 358, dim X = 62, dim G = 57, excess 5, pairs never enumerated 0; stats {'admissible: 1 of 2^0': 84, 'pass 1: ok': 504, 'admissible: 1 of 2^1': 160, 'admissible: 16 of 2^4': 32, 'admissible: 2 of 2^4': 8, 'admissible: 1 of 2^2': 72, 'admissible: 1 of 2^5': 4, 'admissible: 32 of 2^5': 16, 'admissible: 4 of 2^6': 32, 'admissible: 8 of 2^7': 16, 'admissible: 1 of 2^3': 8, 'admissible: 16 of 2^8': 44, 'admissible: 1 of 2^8': 8, 'admissible: 8 of 2^9': 16, 'admissible: 1 of 2^9': 4}

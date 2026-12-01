@@ -1,0 +1,1 @@
+{"case": "A3_w2", "stat": {"dim D(T) = 1": 21, "dim D(T) = 0": 6, "dim D(T) = 3": 6, "dim D(T) = 2": 1}, "ncircuits": 52, "ratios": {"1": 178}, "solvable": {"2": "trivially solvable (all valuations 0)", "3": "trivially solvable (all valuations 0)", "5": "trivially solvable (all valuations 0)", "7": "trivially solvable (all valuations 0)"}}

@@ -1,0 +1,12 @@
+# watchdog: sage -python 32_delta2.py A5_w3 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 14:48:16
+A5_w3: 1003 whole types; number of delta-2 cosets per type: [(0, 285), (1, 284), (2, 43), (3, 216), (4, 12), (6, 100), (10, 42), (11, 21)]
+Lemma 32.0 against [q^2]G_ss (26_whole.G_series): 0 mismatches
+shapes (per moving colour: (#off-diagonal entries, ((source run length, target run length, strands), ...))), counts, example:
+    ((2, ((1, 1, 1), (1, 1, 1))),) 1263   e.g. W3 W3 1 2 3 3 2 4 4 3 5
+    ((2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 1, 1), (1, 1, 1)))) 496   e.g. W3 W3 3 2 1 4 3 2 5 4 3
+    ((2, ((1, 2, 1), (2, 1, 1))),) 300   e.g. W3 W3 1 2 3 3 2 4 4 3 5
+    ((2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 2, 1), (2, 1, 1)))) 144   e.g. W3 W3 1 2 3 3 2 4 4 3 5
+    ((2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 1, 1), (1, 1, 1)))) 102   e.g. W3 W3 3 2 1 4 3 2 5 4 3
+    ((2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 1, 1), (1, 1, 1))), (2, ((1, 2, 1), (2, 1, 1)))) 12   e.g. W3 1 2 3 3 W3 2 4 3 5 4
+[0.4s]
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

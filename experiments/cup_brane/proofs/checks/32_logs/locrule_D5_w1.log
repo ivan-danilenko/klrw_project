@@ -1,0 +1,18 @@
+# watchdog: sage -python 32_locrule.py D5_w1 | mem limit 6.0 GB | timeout 10800 s | start 2026-12-01 14:29:12
+[  830.1s] D5_w1 (parameters 1): [('both zero', 55), ('one of data / prediction zero', 19), ('ratio NOT constant', 119), ('ratio constant', 4219), ('same-colour inversions in d: 0', 4274), ('same-colour inversions in d: 1', 114), ('same-colour inversions in d: 2', 24)]
+[  830.1s] kappa (data / prediction): [('0/0', 55), ('1', 4219), ('non-constant', 119)]
+[  830.1s] P32.3, inversion arrows with another state of U: kappa [('-1', 57), ('1', 12), ('no inversion-free state in the class of U', 69)]
+[  830.1s] rank test: [('rank(identity components) = rank(2-cycles)', 449)]
+[  830.1s]   mismatch {'T': 20, 'U': 330, 'data': '(-1) * (y2 + y5)', 'pred': '(-1) * (y2 - y5) * y5^2'}
+[  830.1s]   mismatch {'T': 21, 'U': 331, 'data': '(-1) * (y2 + y5)', 'pred': '(-1) * (y2 - y5) * y5^2'}
+[  830.1s]   mismatch {'T': 22, 'U': 332, 'data': '(-1) * (y2 + y5)', 'pred': '(-1) * (y2 - y5) * y5^2'}
+[  830.1s]   mismatch {'T': 23, 'U': 333, 'data': '(-1) * (y2 + y5)', 'pred': '(-1) * (y2 - y5) * y5^2'}
+[  830.1s]   mismatch {'T': 24, 'U': 334, 'data': '(-1) * (y2 + y5)', 'pred': '(-1) * (y2 - y5) * y5^2'}
+[  830.1s]   mismatch {'T': 25, 'U': 395, 'data': 'y2 + y7', 'pred': '(-y3 + y6) * (y3 + y7) * (y2 + y6) * y7^2'}
+[  830.1s]   mismatch {'T': 27, 'U': 423, 'data': 'y2 + y8', 'pred': '(-y3 + y7) * (y3 + y8) * (y2 + y7) * y8^2'}
+[  830.1s]   mismatch {'T': 28, 'U': 434, 'data': 'y2 + y9', 'pred': '(-y3 + y8) * (y3 + y9) * (y2 + y8) * y9^2'}
+[  830.1s]   mismatch {'T': 29, 'U': 438, 'data': 'y2 + y8', 'pred': '(-y3 + y7) * (y3 + y8) * (y2 + y7) * y8^2'}
+[  830.1s]   mismatch {'T': 30, 'U': 396, 'data': '(-1) * (y2 + y6)', 'pred': '(-1) * (y2 - y6) * y6^2'}
+[  830.1s]   mismatch {'T': 31, 'U': 397, 'data': '(-1) * (y2 + y6)', 'pred': '(-1) * (y2 - y6) * y6^2'}
+[  830.1s]   mismatch {'T': 32, 'U': 398, 'data': '(-1) * (y2 + y6)', 'pred': '(-1) * (y2 - y6) * y6^2'}
+# watchdog: exit 0 after 832 s, peak resident memory of the process tree 0.43 GB

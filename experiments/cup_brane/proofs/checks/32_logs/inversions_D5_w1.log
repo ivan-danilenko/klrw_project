@@ -1,0 +1,7 @@
+# watchdog: sage -python 32_inversions.py D5_w1 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 14:50:21
+395 25 V3 V2 V1 W1 W1 V1 V2 V3 V4 V5 | W1 W1 V1 V2 V3 V3 V2 V1 V4 V5 | alt W1 W1 3 2 1 1 2 3 4 5
+395 135 V3 V2 V1 W1 W1 V1 V2 V3 V4 V5 | W1 V1 V2 V3 V3 V2 V1 W1 V4 V5 | alt W1 3 2 1 1 W1 2 3 4 5
+('-1', 1, (), (2,)) 33
+('-1', 1, (2,), (2, 2)) 24
+('1', 2, (), (2,)) 12
+# watchdog: exit 0 after 16 s, peak resident memory of the process tree 0.31 GB
