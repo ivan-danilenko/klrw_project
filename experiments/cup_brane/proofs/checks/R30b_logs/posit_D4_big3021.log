@@ -1,0 +1,25 @@
+[   0.0 s] D_4: dims of V(om_1), V(om_3), V(om_4) = 8, 8, 8; nu (lowering of lowest weight of V(om_1)) = (2, 2, 1, 1)
+[   0.0 s] W = T (x) V(om_1) (x) V(om_1), BIG = (3, 0, 2, 1): 8 factors, weight space (lowering nu) of dim 452
+[   4.0 s] (P_W) B(W)_nu: 452 elements, triangularity violations 0, Psi(b) != b: 0; coefficients 23168, negative 0, off-diagonal exponent >= 0: 0, leading != 1: 0
+[   4.0 s]   beta (0, 0, 0, 0): dim T_beta 1, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (1, 0, 0, 0): dim T_beta 3, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (0, 0, 0, 1): dim T_beta 1, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (0, 0, 1, 0): dim T_beta 2, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (0, 1, 1, 0): dim T_beta 2, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (0, 0, 1, 1): dim T_beta 2, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (0, 1, 0, 1): dim T_beta 1, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (1, 1, 0, 0): dim T_beta 3, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.0 s]   beta (0, 1, 1, 1): dim T_beta 7, dim V(BIG)_beta 3, #B(T)_beta in V(BIG) 3
+[   4.0 s]   beta (1, 1, 1, 0): dim T_beta 17, dim V(BIG)_beta 3, #B(T)_beta in V(BIG) 3
+[   4.0 s]   beta (1, 1, 0, 1): dim T_beta 10, dim V(BIG)_beta 3, #B(T)_beta in V(BIG) 3
+[   4.0 s]   beta (0, 2, 1, 1): dim T_beta 2, dim V(BIG)_beta 1, #B(T)_beta in V(BIG) 1
+[   4.1 s]   beta (1, 1, 1, 1): dim T_beta 46, dim V(BIG)_beta 7, #B(T)_beta in V(BIG) 7
+[   4.2 s]   beta (1, 2, 1, 1): dim T_beta 46, dim V(BIG)_beta 7, #B(T)_beta in V(BIG) 7
+[   6.8 s]   beta (2, 2, 1, 1): dim T_beta 164, dim V(BIG)_beta 12, #B(T)_beta in V(BIG) 12
+[   6.8 s] (C1) #(B(T)_beta cap V(BIG)) == dim V(BIG)_beta: failures 0 of 15 weights
+[   6.8 s] (P_T) B(T) at 15 weights: coefficients 4330, negative/triangularity/bar failures 0, off-diagonal exponent >= 0: 0, leading != 1: 0
+[   6.9 s] (C2) #(B(W)_nu cap (V(BIG) (x) V (x) V)) = 80, dim (V(BIG) (x) V (x) V)_nu = 80
+[   6.9 s] (P_B) 80 elements: coefficients 556, negative 0, off-diagonal exponent >= 0: 0, not exactly one leading 1: 0; leads distinct: True; elements whose leading B(BIG)-factor is not a pure tensor of T: 68
+[   6.9 s] (N) inverse expansion (B(BIG) (x) B (x) B pure tensors in the canonical basis): 867 coefficients, 429 negative
+[   6.9 s] RESULT {'(C1)': True, '(C2)': True, '(P_T)': True, '(P_W)': True, '(P_B)': True, '(N) control detects signs': True}
+timeout 1200 python3 R30b_posit.py --big $b  6.91s user 0.03s system 99% cpu 6.950 total
