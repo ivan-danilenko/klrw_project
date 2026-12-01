@@ -67,13 +67,21 @@ The full state of every front is `STATUS.md` (one row per write-up); every write
 * Whole `D_5 ω_5` brane: stopped on cost (22 §R2.5b); one component checkpointed.
 * `E_6 ω_1`, `sl_8 ω_4` terms: not started.
 
-## Suggested order on relaunch
+## Order of work after the relaunch (set by the owner, 2026-11-30 about 17:00; replaces the list written at the stop)
 
-1. Resume `R26b`; then a fixer for it. Enter the fibre results and the `D_6 ω_6` failure into 26; referee 26 §§7–12 fully.
-2. Resume the `R27` fixer (canonical-basis test with complements); referee its result.
-3. Referee 28; decide on the braiding test (patch file).
-4. Diagnose the 160 missing `D_6 ω_6` types (second-level complements? a type with multiplicity in a state projective?).
-5. Answered by the owner after the stop (2026-11-30): **agents may apply `glue/patches.py`** (a runtime monkeypatch,
+At most **two agents at a time**; the owner is asked before a new line of work is started.
+1. **Referee loop on 26.** `R26b` finished 2026-11-30 evening (verdicts and the full recomputation through `D_5 ω_5`:
+   `R26b_referee.md`; the "what was running" item 1 above is the state at the stop). Its fixer (repairs R1–R8, §§8.3, 10.3,
+   12′ of 26, the `sl_6 ω_3` fibre rerun) was running when this was written.
+2. **The 160 missing `D_6 ω_6` types** — front 29, `29_missing_projectives.md`, started 2026-11-30 evening. Approach agreed
+   with the owner: a leading state for every type (Kleshchev–Ram good word of the Kostant partition, in divided-power root
+   blocks, then the two red strands with their minuscule words) and a triangular recipe from Gram pairings; tested first
+   on `sl_6 ω_3` and `D_5 ω_5`.
+3. **Canonical-basis test of 27** (the `R27` fixer, item 2 above): not started.
+* **Out of scope by the owner's decision:** braiding and link invariants ("we are after a most-general most-efficient
+  resolution of just the cup brane"), whole branes, gluing formulas, Conjecture H. No reply to the outside expert for now.
+* Lower priority, unassigned: loader slices 6–7 (item 4 above); referee passes for 28, for 22 Round 3, for 21 rounds 7–8.
+* Answered by the owner after the stop (2026-11-30): **agents may apply `glue/patches.py`** (a runtime monkeypatch,
    `import patches; patches.install()`, Gurobi-free replacements for three solver calls; `klrw/` itself stays unmodified)
    — so the braided test of 28 §4.4 can be run; and the tracked files with `_local` in their names **have been renamed**
    (`_local` → `_loc`: 21 files, references updated in 45 write-ups and scripts; contents of old logs left as they were).
