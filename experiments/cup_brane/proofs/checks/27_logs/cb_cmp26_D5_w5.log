@@ -1,0 +1,18 @@
+# watchdog: sage -python -u 27_cb_cmp26.py D5_w5 --gram-points 3 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 20:42:03
+D5_w5: my canonical basis loaded (dim 1630), numeric machinery at 29 fresh points (15 s)
+26's types: 1630 (76 given by a combination of >= 2 states); distinct states involved: 1630 (15 s)
+(a) expansions of 26's classes in B interpolated; inconsistent entries: 0 (39 s)
+(a) 26's classes equal to ONE element of B with coefficient 1: 1630 / 1630 (complements among them: 76 / 76) (39 s)
+(a) bijection type -> B: 1630 types mapped, injective: True, onto: True (39 s)
+(a) E_T (coefficient of [L] in my B) = 26's Ext, type by type: 1630 / 1630 (39 s)
+    stored resolution kosz26L_D5_w5.json.gz: 20108 summands, by degree [1, 26, 109, 211, 496, 773, 1312, 1567, 2253, 2103, 2406, 2103, 2253, 1567, 1312, 773, 496, 211, 109, 26, 1] (41 s)
+(a) summands of the stored resolution per type and degree = E_T of my B: 1630 / 1630  (= 26's Ext: 1630) (41 s)
+    my terms by h [1, 26, 109, 211, 496, 773, 1312, 1567, 2253, 2103, 2406, 2103, 2253, 1567, 1312, 773, 496, 211, 109, 26, 1], total 20108 (41 s)
+(b) point 0: Euler-form Gram of my B (from my structured states) = 26's C' under the bijection: 2656900 / 2656900 entries (56 s)
+    point 0: factorisation of the pairing through VV_0 (200 x 300 pairs, direct vs via the basis): True (65 s)
+(b) point 1: Euler-form Gram of my B (from my structured states) = 26's C' under the bijection: 2656900 / 2656900 entries (78 s)
+    point 1: factorisation of the pairing through VV_0 (200 x 300 pairs, direct vs via the basis): True (87 s)
+(b) point 2: Euler-form Gram of my B (from my structured states) = 26's C' under the bijection: 2656900 / 2656900 entries (99 s)
+    point 2: factorisation of the pairing through VV_0 (200 x 300 pairs, direct vs via the basis): True (109 s)
+done (109 s)
+# watchdog: exit 0 after 109 s, peak resident memory of the process tree 4.26 GB

@@ -1,0 +1,6 @@
+D5_w1: 1944 commutation classes of states (lexicographic normal forms) (1 s)
+run-maximal representatives formed (0 classes changed by merging) (1 s)
+classes with m_{s*} equal to a canonical basis element at both points: 562 (point 0: 562, point 1: 562) (1 s)
+monomial elements of B: 449 of 449; non-monomial: 0.  Exact confirmation (interpolated B-expansion of one representative per element = that element): 449 / 449 (inconsistent interpolations 0) (5 s)
+non-monomial elements by ht beta of their label: {} (5 s)
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_data/cb_mono_D5_w1.json (5 s)

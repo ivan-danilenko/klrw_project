@@ -1,0 +1,6 @@
+A3_w2: 180 states (all of the referee's), my expansions interpolated, inconsistent: 0 (0 s)
+bijection from tight states: 34 of 34 referee elements mapped; conflicts 0; injective True; states tight in one basis but not the other: 0
+expansion of m_s in the two bases equal under the bijection: 180 / 180 states
+E_k equal under the bijection: 34 / 34
+pure-tensor coefficients d_{lambda,k} equal under the bijection: 204 / 204
+done (0 s)

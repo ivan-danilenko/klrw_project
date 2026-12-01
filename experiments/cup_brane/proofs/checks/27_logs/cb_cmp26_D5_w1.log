@@ -1,0 +1,14 @@
+# watchdog: sage -python -u 27_cb_cmp26.py D5_w1 --gram-points 2 | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 20:49:09
+D5_w1: my canonical basis loaded (dim 449), numeric machinery at 29 fresh points (1 s)
+26's types: 449 (0 given by a combination of >= 2 states); distinct states involved: 449 (1 s)
+(a) expansions of 26's classes in B interpolated; inconsistent entries: 0 (3 s)
+(a) 26's classes equal to ONE element of B with coefficient 1: 449 / 449 (complements among them: 0 / 0) (3 s)
+(a) bijection type -> B: 449 types mapped, injective: True, onto: True (3 s)
+(c) non-monomial elements of B (27_cb_mono.py) = images of 26's complement types: True (0 vs 0) (3 s)
+(a) E_T (coefficient of [L] in my B) = 26's Ext, type by type: 449 / 449 (3 s)
+(b) point 0: Euler-form Gram of my B (from my structured states) = 26's C' under the bijection: 201601 / 201601 entries (6 s)
+    point 0: factorisation of the pairing through VV_0 (200 x 300 pairs, direct vs via the basis): True (7 s)
+(b) point 1: Euler-form Gram of my B (from my structured states) = 26's C' under the bijection: 201601 / 201601 entries (7 s)
+    point 1: factorisation of the pairing through VV_0 (200 x 300 pairs, direct vs via the basis): True (8 s)
+done (8 s)
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.64 GB

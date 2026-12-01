@@ -1,0 +1,6 @@
+A4_w2: 378 commutation classes of states (lexicographic normal forms) (0 s)
+run-maximal representatives formed (0 classes changed by merging) (0 s)
+classes with m_{s*} equal to a canonical basis element at both points: 155 (point 0: 155, point 1: 155) (0 s)
+monomial elements of B: 143 of 143; non-monomial: 0.  Exact confirmation (interpolated B-expansion of one representative per element = that element): 143 / 143 (inconsistent interpolations 0) (1 s)
+non-monomial elements by ht beta of their label: {} (1 s)
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_data/cb_mono_A4_w2.json (1 s)

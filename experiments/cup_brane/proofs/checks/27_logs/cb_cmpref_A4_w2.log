@@ -1,0 +1,6 @@
+A4_w2: 5040 states (all of the referee's), my expansions interpolated, inconsistent: 0 (5 s)
+bijection from tight states: 143 of 143 referee elements mapped; conflicts 0; injective True; states tight in one basis but not the other: 0
+expansion of m_s in the two bases equal under the bijection: 5040 / 5040 states
+E_k equal under the bijection: 143 / 143
+pure-tensor coefficients d_{lambda,k} equal under the bijection: 1430 / 1430
+done (5 s)

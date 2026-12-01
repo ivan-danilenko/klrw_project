@@ -1,0 +1,8 @@
+# watchdog: sage -python -u 27_cb_mono.py A5_w3 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 20:44:05
+A5_w3: 9000 commutation classes of states (lexicographic normal forms) (2 s)
+run-maximal representatives formed (0 classes changed by merging) (2 s)
+classes with m_{s*} equal to a canonical basis element at both points: 1251 (point 0: 1251, point 1: 1251) (3 s)
+monomial elements of B: 1003 of 1120; non-monomial: 117.  Exact confirmation (interpolated B-expansion of one representative per element = that element): 1003 / 1003 (inconsistent interpolations 0) (19 s)
+non-monomial elements by ht beta of their label: {0: 1, 1: 3, 2: 6, 3: 8, 4: 13, 5: 21, 6: 31, 7: 22, 8: 8, 9: 4} (19 s)
+written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_data/cb_mono_A5_w3.json (19 s)
+# watchdog: exit 0 after 20 s, peak resident memory of the process tree 1.28 GB

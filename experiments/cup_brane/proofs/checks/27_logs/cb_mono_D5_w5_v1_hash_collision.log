@@ -1,0 +1,11 @@
+# watchdog: sage -python -u 27_cb_mono.py D5_w5 | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 20:41:45
+D5_w5: 22500 commutation classes of states (lexicographic normal forms) (15 s)
+run-maximal representatives formed (0 classes changed by merging) (15 s)
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_cb_mono.py", line 152, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/27_cb_mono.py", line 114, in main
+    assert len(col) == ld.dim, "hash collision among basis columns"
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: hash collision among basis columns
+# watchdog: exit 1 after 17 s, peak resident memory of the process tree 0.98 GB
