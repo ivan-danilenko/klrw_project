@@ -27,7 +27,8 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    82639). Job, from `proofs/checks` (resumes from the per-level checkpoint; `--cover 32805` is essential):
    `python3 22_watch.py --mem-gb 8 --timeout 43200 --log 29_logs/thresh_D6_w6.log -- python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --cover 32805 --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz --resume`
    If the session dies: rerun that command, then finish R29's repair lists (§§5, 6 of `R29_referee.md`) and enter the
-   terms in 29 §6.
+   terms in 29 §6. **Second save, 2026-12-01 afternoon: still running;** levels 11–14 done (103465, 122548, 137301,
+   144555 terms; no negative entries), level 15 in progress, checkpoint committed.
 2. **Front 31, "toward the differential"** (`31_differential.md`, the owner's choice of 2026-12-01): describe the quadratic
    relations of the basic algebra / the differential of the minimal resolution without case-by-case KLRW products.
    **Handed back 2026-12-01 afternoon; nothing of it is running; not refereed** (STATUS row 31): a shape rule for the
@@ -36,9 +37,17 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    elimination, about an hour, would decide it), no rule for the diagonal relations. **Caution:**
    it reads the products of 2-paths from pickles in the session scratchpad (`…/scratchpad/koszul4_parts`, `31_parts`),
    which a reboot may clear; they are recomputable with `checks/31_batch_prod.sh` and `26_koszul4.py`.
+3. **Front 32, "diagonal relations"** (the owner's choice of 2026-12-01 afternoon, taken over the recommended proof of
+   Conjecture 29.A; started in the slot freed by front 31): find a rule for the relations among the 2-cycles
+   `α_{TU}α_{UT}` at one type — the part of the differential for which 31 found none — or describe the obstruction
+   precisely. Write-up `32_diagonal_relations.md` (RESUME NOTES at its top once it exists), scripts `checks/32_*.py`.
+   Plan in its brief: the 2-cycles as explicit elements; classify arrows by move type and look for a closed formula per
+   type (thick calculus); the braid part of `B_2(T,T)`; predictions before blind tests on `D_5 ω_1`, `sl_6 ω_2`, then
+   `sl_6 ω_3`, `D_5 ω_5`; proofs. Just started at this save; nothing written yet. It reads 31's product pickles.
 
 Next, not started (ask the owner before starting; his order so far: referee loop → `D_6` → canonical basis → prove the
-identification → toward the differential): a proof of Conjecture 29.A for repeated roots (route in `R29_referee.md` §2);
+identification → toward the differential → diagonal relations): a referee pass for 31 (with the undecided sign test at
+`D_5 ω_1`); a proof of Conjecture 29.A for repeated roots (route in `R29_referee.md` §2);
 canonical-basis terms at `sl_7 ω_3` / the thresholds by a scalable method (R29's projection test is a start); referee
 passes for 28, 22 Round 3, 21 rounds 7–8; loader slices 6–7. Out of scope by the owner's decision: braiding and link
 invariants, whole branes, gluing formulas, Conjecture H; no reply to the outside experts is being drafted.

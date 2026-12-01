@@ -48,6 +48,17 @@ mine, alone among my jobs; front 31's jobs are not mine). Parts done: **Part B (
 27, 30; nothing in 28) done 10:22**; §6.1 (terms result) and the D_6 ω_6 row of 26 §12′ (totals) — to be entered when the
 job ends. If this session stops before that: rerun the resume command below (it restarts from the last finished level's
 checkpoint `29_data/terms_D6_w6.json.gz.partial.gz`).
+**11:20** (after a network interruption of my session; the job was not affected): level 11 done at 11:05 (3630 s, ×4.3 of
+level 10 although the exact pairs grew only ×1.43 — the CPU is shared with front 31's jobs); 103 465 terms, no negative
+entry. At ×1.4 per level, levels 12–15 end ≈ 21:00 and **level 16 will probably not fit** in the 12 h watchdog limit
+(22:04). Levels 0–15 determine all levels by 30 Cor. 30.10(d); level 16 is only the check `E_14 = E_16`. Plan: if the
+watchdog stops the job in level 16, summarise levels ≤ 15 from the checkpoint with `checks/29_termsum.py` and record that
+the check was not obtained (one resume for level 16 alone is allowed by the coordinator if nothing else heavy of mine runs).
+**11:32** level 12 done (1608 s — faster again; 122 548 terms, no negative entry, 1.19 GB). At ×1.4–1.5 per level from here,
+levels 13–16 need ≈ 4–5 h: level 16 should now fit (end ≈ 16:30). `checks/29_termsum.py [--schubert]` written and tested
+on the checkpoint (levels ≤ 11: all checks pass; Schubert test 32/32 on the truncated levels).
+**11:54** level 13 done (1320 s; 137 301 terms, no negative entry). **12:32** level 14 done (2312 s; 144 555 terms, no
+negative entry).
 
 **State at the end (2026-12-01 ≈ 01:15):** D_6 ω_6 family complete and certified (32 948, §§4, 6); Conjecture 29.A computed
 in four cases (§§2.1, 4.7, 4.8); the D_6 ω_6 cover state is not whole and the cup's cover is type 32 805 (§4.9); D_6 ω_6

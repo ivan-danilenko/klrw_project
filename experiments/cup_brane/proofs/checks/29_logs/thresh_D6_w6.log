@@ -2,3 +2,7 @@
 [    2.3s] D6_w6: N = 15, levels h <= 16; 32948 types (22764 whole; simples 32948); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] ({-2: 2, -1: 658, 0: 32948, 1: 658, 2: 2}) {maxrss 0.56 GB}
 [    5.0s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6; whole classes with lowest exponent <= 0 against it: [17033]; COVER TYPE GIVEN: 32805 {maxrss 0.56 GB}
 [    5.1s] RESUMED: levels 0..10 loaded (terms by h [1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490, 82639]) {maxrss 0.59 GB}
+[ 3635.4s] level h = 11: terms 103465 (types 15934), negative entries 0; edge-filtered pairs 598550150, exact pairs 307338858 [3630s] {maxrss 1.03 GB}
+[ 5243.9s] level h = 12: terms 122548 (types 16042), negative entries 0; edge-filtered pairs 678984136, exact pairs 400209477 [1608s] {maxrss 1.19 GB}
+[ 6563.7s] level h = 13: terms 137301 (types 16634), negative entries 0; edge-filtered pairs 749545114, exact pairs 503022086 [1320s] {maxrss 1.19 GB}
+[ 8875.5s] level h = 14: terms 144555 (types 16282), negative entries 0; edge-filtered pairs 809242969, exact pairs 593335647 [2312s] {maxrss 1.19 GB}
