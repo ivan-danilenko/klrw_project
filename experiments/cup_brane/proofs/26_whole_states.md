@@ -321,6 +321,18 @@ New check script of this round: `checks/26_r3checks.py` (log `26_logs/r3checks.l
 
 ## 0. Summary
 
+* **[after 30 / R30] What front 30 changes here (details in the note at the head of §12′).** (1) **(S) is no longer a
+  hypothesis:** 30 Cor. 30.8(b) — every simple of the block, as the head of its `⊛`-self-dual projective cover in degree 0,
+  is `⊛`-self-dual — and 30 Thm 30.1(d′) — every indecomposable has a unique self-dual shift, and these are positive,
+  `Hom(P′,P″) ∈ δ + qℕ[[q]]` — hold for every minuscule pair over any field of characteristic 0 at any non-zero parameters,
+  modulo 30's literature, **without** Webster's Thm 7.4 (30 §5.3; refereed in R30). So Lemmas 26.7, 26.8 and Algorithms
+  26.9/26.9′ are proved without the hypothesis (S). (2) Hence **the sl_7 ω_3 terms (7914 types, 191 770 summands, the table
+  by `h` in §10.2) are no longer "given (S)"**: they are a theorem given 26's exact computations for sl_7 ω_3 (candidate
+  enumeration, the completion of Algorithm 26.9′ reaching 7914 = Webster's count, the Cartan data, the Ext levels
+  `h ≤ 13`), the palindromic completion above `h = 13` being 30 Cor. 30.10(d); these computations have still **not been
+  reproduced independently**. (3) **(F4) is no longer needed for Theorem 26.12(b)** for 26's families (all in the
+  self-dual normalisation): linearity in that normalisation is 30 Cor. 30.10(b) (positivity Cor. 30.8(a) + 25 Cor. 25.7 (CY)
+  + 24 Prop. 24.19's argument; no Lemma 24.3, no (F4)).
 * **[Round 4, after R26b — current status; the full table is §12′ at the end of the file.]** (1) **Theorem 26.12** (the
   brane-free Koszul complex is the minimal resolution) is a theorem after R26b's repairs, **modulo Cor. 25.7 and Webster's
   positivity (24 Thm 24.2) — positivity *is* used (in (b)), contrary to a sentence of round 2 — and (F2), (F3) [lit]**;
@@ -1604,6 +1616,19 @@ palindromicity (Prop. 26.13).
   this step as "not run") **would make the sl_7 ω_3 terms a theorem given the computation, exactly as for D_5 ω_5**; if some
   `M` were singular, the construction would fail visibly, which would itself be information. Not done in round 4.
   Independent reproduction of the sl_7 ω_3 numbers: none (R26 and R26b did not treat this case).
+* **[after 30 / R30] (S) removed.** The two uses of (S) here — Lemma 26.8 inside Algorithm 26.9′ (the 1278 complement
+  classes) and the palindromic completion above `h = 13` (E9) — are now covered by front 30 without Webster's Thm 7.4:
+  Lemma 26.8 needs that every type's class in the balanced normalisation is bar-invariant (the type's projective is
+  self-dual: 30 Thm 30.1(d′); for whole types also 26 §1.1) and positivity in that normalisation (30 Cor. 30.8(a)); the
+  completion is 30 Cor. 30.10(d) (`m_T(h) = m_T(2N−h)` for every type). **So the sl_7 ω_3 terms — 7914 types, 191 770
+  summands, the table by `h` above — are a theorem given 26's exact computations** (Algorithm 26.9′'s run
+  `26_logs/canondfs_A6_w3_v4.log`: candidates, exact summand tests, 1278 complements, total 7914 = Webster's count, so the
+  type list is complete as computed; `26_thresh.py` for `h ≤ 13`), modulo the literature of 25 Cor. 25.7 and of 30.
+  **Still open:** no independent reproduction of these computations (neither 26's combinatorics for sl_7 ω_3 nor the Ext
+  levels); no explicit complement idempotents (no longer needed for the terms; needed for an explicit complex). An
+  independent route now exists but was **not run**: 30 Cor. 30.10(c) (which uses 30 Thm 30.1(c), i.e. Webster's Thm 7.4 or
+  30's Prop. 30.7′) gives the terms as the coefficients of the invariant vector in Lusztig's canonical basis of `𝕍_0`
+  (27's code has no sl_7 entry). (F4) for sl_7 ω_3 (one component, computed) is no longer needed (30 Cor. 30.10(b)).
 
 ### 10.3 D_6 ω_6 (`OGr(6,12)`, 32 948 simples) — **the completion FAILED; prediction P26.4 failed; no terms exist** (written in round 4 from round 3's logs; R26b E3, §7)
 
@@ -1707,6 +1732,32 @@ for D_6 ω_6** — the combinatorics is the limit there too: step 1(c) does not 
 
 ## 12′. Status (round 4, after R26b; supersedes §§6 and 12)
 
+**[after 30 / R30] Note on what `30_canonical_basis_proof.md` (refereed in R30) establishes for this file.** Statement
+numbers are 30's; "no Thm 7.4" means the statement does not use Webster's Thm 7.4 (WebCB), whose proof is a sketch at one
+condition (30 §5.3, §5.2).
+* **(S) (24 §3.1)** holds for every simple of the block, every minuscule pair, every field of characteristic 0, every
+  non-zero parameter point: 30 Cor. 30.8(b), with `k_T = 0` in the self-dual normalisation; it rests on 30 Thm 30.1(d′)
+  (each indecomposable has a unique `⊛`-self-dual shift; these are positive: `Hom(P′,P″)_{<0} = 0`, `Hom_0 = δκ`) — no Thm
+  7.4. Hence Lemmas 26.7, 26.8 and Algorithms 26.9/26.9′ hold **without** the hypothesis (S) (the positivity they use, in
+  the self-dual normalisation, is 30 Cor. 30.8(a)); for 26's complements, a Ψ-invariant class `m_s − Σc_Tb_T` is the class
+  of a self-dual indecomposable, so all of 26's families are in the self-dual normalisation.
+* **sl_7 ω_3 terms** (7914 types, 191 770 summands, §10.2): no longer "given (S)" — a theorem given 26's exact
+  computations for sl_7 ω_3 (Algorithm 26.9′ run, complete at 7914 = Webster's count; `26_thresh.py` levels `h ≤ 13`) and
+  the literature (25 Cor. 25.7; 30 Cor. 30.8, 30.10(b),(d)); the palindromic completion above `h = 13` is 30 Cor. 30.10(d).
+  Still **not reproduced independently** (no referee has rerun the sl_7 ω_3 combinatorics or Ext levels), and no explicit
+  complement idempotents or complex exist. A second, independent route (Lusztig's canonical basis of `𝕍_0` for sl_7 ω_3,
+  30 Cor. 30.10(c), which needs 30 Thm 30.1(c): Thm 7.4 or 30's Prop. 30.7′) was not run.
+* **(F4)** is no longer needed for Theorem 26.12(b) for families in the self-dual normalisation — i.e. for every family
+  of this file: linearity is 30 Cor. 30.10(b) (30 Cor. 30.8(a) + 25 Cor. 25.7 (CY) + 24 Prop. 24.19's argument; no 24 Lemma
+  24.3, no (F4)); also (F1) for such families is a theorem (30 Thm 30.1(d′)), not only a computation. Theorem 26.12(d),
+  Lemma 26.15 and Corollary 26.16 are unchanged (they still need each case's computed complex).
+* **Prop. 26.13(a) / "closes 25's computed `k = 0`"** (table below): as for 30 Cor. 30.10(a) (R30 E2), what is closed is
+  that `L`, with `e_{s_c}L` in degree 0, is `⊛`-self-dual; that this grading is Webster's geometric positive normalisation
+  (the second half of 25 §2.6's `k = 0`) still needs (F4) or WebCB Prop. 8.6 with Verdier self-duality — and nothing here
+  needs it.
+* With 30 Thm 30.1(c) (Thm 7.4 or 30's Prop. 30.7′), the classes of every family here are Lusztig's canonical basis
+  `B_0` (27 Conjecture 27.1(II), now 30 Thm 30.1(c)); 27 §10 computed this equality in seven cases.
+
 Abbreviations: **[lit]** = 25 Cor. 25.7 (theorem modulo the cited literature, R25), Webster's positivity 24 Thm 24.2
 (characteristic 0), (F2) Webster's count of simples, (F3) KIHRT Lemma 7.3; **comp.** = 26's exact computations for the case
 (enumeration and classes, Cartan data `[q^{≤2}]C′`, (F1), (F4), the Ext column (26.6), and for a complex: idempotents,
@@ -1726,7 +1777,7 @@ stored complexes), conditional on [lit] and comp.
 | sl_6 ω_3 (`Gr(3,6)`, 9) | 1120 / 1120 | 117 (explicit idempotents) | 12 366 | yes: `kosz26L_A5_w3.json.gz` (Laurent) and `kosz26p1_A5_w3.json.gz` (params 1); fibre: **not obtained** (killed at 6 GB after 3 h, no state finished; §8.3) | R26: types, Ext 1120/1120 (+ front 21's brane computation, type by type), `d²` at 300 sources of the **p1** file; **R26b: full recomputation of the Laurent file — all 117 complement idempotents (C0–C4), 1120 `g²=g`, 13 772/13 772 arrows, `d² = 0` at all 12 344 sources, 79 784/79 784 ranks (Σ 89 202), 7725 Koszul blocks**; p1 file: R26's sample only | [lit] + klrw's products (everything else reproduced, Laurent file); no (S), no brane |
 | D_5 ω_5 (`OGr(5,10)`, 10) | 1630 / 1630 | 76 (explicit idempotents) | 20 108 | yes: `kosz26L_D5_w5.json.gz`; Laurent; none (≈ 3 h per state, not run) | R26: types, Ext 1630/1630 (own completion); **R26b: full recomputation — all 76 complement idempotents (C0–C5), all 1630 `g² = g`, all 21 354 arrows, `d² = 0` at all 20 081 sources (Laurent, exact), 138 220/138 220 ranks, 12 291 Koszul blocks** | [lit] + klrw's products (everything else reproduced); no (S), no brane; front 23's geometry agrees on 1354 of 1630 components (§9.2, observed) |
 | D_6 ω_1 (`Q^{10}`, 10) | 1624 / 1624 | 0 | 14 020 | **no** | R26: own full block scan, 1624 classes, 14 020, Ext type by type | [lit] + comp. (types, (F1), (F4)); no (S), no brane; equal to 23's geometric model as a multiset (observed) |
-| sl_7 ω_3 (`Gr(3,7)`, 12) | 7914 / 7914 | 1278 (**combinatorial only**, no idempotents) | 191 770 (levels ≤ 13 computed, rest by palindromicity) | **no** | **none** | **given (S)** (for the 1278 classes and the palindromic completion, E9) + [lit] + comp.; building the 1278 complement idempotents would remove (S) (§10.2) |
+| sl_7 ω_3 (`Gr(3,7)`, 12) | 7914 / 7914 | 1278 (**combinatorial only**, no idempotents) | 191 770 (levels ≤ 13 computed, rest by palindromicity) | **no** | **none** | ~~**given (S)** (for the 1278 classes and the palindromic completion, E9) + [lit] + comp.; building the 1278 complement idempotents would remove (S) (§10.2)~~ **[after 30 / R30]** [lit] (incl. 30 Cor. 30.8, 30.10(b),(d); no Thm 7.4) + comp. (not reproduced independently); (S) no longer needed (note at the head of §12′) |
 | **D_6 ω_6** (`OGr(6,12)`, 15) | **32 788 / 32 948 — FAILED (160 missing)** | 10 024 found (10 184 predicted) | **none** (terms run aborted at `h = 5`, negative coefficients) | **no** | R26b §7 found the failure in the logs | — (no theorem; P26.4 failed, §10.3) |
 | E_6 ω_1 (`E_6/P_1`, 16) | whole classes only: 40 051 / 50 604 | completion not run | none | no | — | — |
 | sl_8 ω_4 (`Gr(4,8)`, 16) | whole classes only: 64 598 / 97 301 | completion not run | none | no | — | — |
@@ -1746,7 +1797,8 @@ stored complexes), conditional on [lit] and comp.
 
 **Theorem given the computation** (conditional as in the table's last column): the terms and, where a file exists, the
 explicit minimal resolution, for sl_4 ω_2, D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2, sl_6 ω_3, D_5 ω_5 (complexes) and D_6 ω_1
-(terms only). **Given (S) in addition:** the sl_7 ω_3 terms.
+(terms only). ~~**Given (S) in addition:** the sl_7 ω_3 terms.~~ **[after 30 / R30]** Also the sl_7 ω_3 terms (no longer
+given (S); the computation is not independently reproduced).
 
 **Computed only (checks of the computation, not of the theory; author's runs, unrefereed):** exactness is proved only at
 the sampled non-support states — D_5 ω_1: 4, sl_6 ω_2: 4 (and D_4 ω_1: 6, round 2); at the cup states (D_4 ω_1: 2, D_5 ω_1: 2,
@@ -1759,7 +1811,8 @@ needed" (false, R26b E1; corrected in §7.1).
 
 **Open.** (1) The 160 missing D_6 ω_6 types — handed to front 29 (`29_missing_projectives.md`), including the table of the
 38 leftover candidates (§10.3 (4): `26_canon_fast.py D6_w6 --out PATH1 --left PATH2`); not started here. (2) E_6 ω_1, sl_8 ω_4 completions.
-(3) The 1278 sl_7 ω_3 complement idempotents (removes (S) for sl_7 ω_3). (4) ~~Referee reproduction of `d²` and arrows
+(3) The 1278 sl_7 ω_3 complement idempotents ~~(removes (S) for sl_7 ω_3)~~ [after 30 / R30: (S) is already removed by 30;
+the idempotents would now serve only an explicit complex and an independent check of the classes]. (4) ~~Referee reproduction of `d²` and arrows
 for 26's D_4 ω_1, sl_5 ω_2 files and the sl_6 ω_3 Laurent file~~ — **done** by R26b after all (18:25–19:18, §§5.5, 6(ii) of
 its final report); open only: a full check of `kosz26_D4_w1.json` (older twin) and any independent check of klrw's
 products themselves. (5) A complex beyond D_5 ω_5 (klrw

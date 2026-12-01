@@ -110,6 +110,16 @@ R27's, in all seven: sl_4 ω_2, D_4 ω_1, sl_5 ω_2, sl_6 ω_2, D_5 ω_1, **sl_6
 §10, predictions recorded before the runs). The round-1 claim of an "independent quantum-group check" was wrong as stated
 (it used front 26's family as the basis; §5.2, E1).
 
+**[after 30 / R30] Status of (II) now.** Conjecture 27.1(II) is **Theorem 30.1(c)** of `30_canonical_basis_proof.md`:
+a theorem modulo the literature listed in 30 §2 — including Webster's *Canonical bases and higher representation theory*
+Thm 7.4, whose proof for tensor products is a sketch at one substantive condition ((II) against the stringy standard
+basis; 30 §5.2) — **or without Thm 7.4**, via 30's Prop. 30.7′ (VV Thm 4.5 + Webster's mixedness Cor. 8.10 + KIHRT's
+standard stratification; the R30 fixer's argument, **not yet refereed**). Theorem 30.1 was refereed in R30 (theorem modulo
+the cited literature, minor repairs, applied). Consequences for (I): Thm 27.1(I)(a) no longer needs (F4) (30 Cor. 30.10(b));
+the transfer step of (I)(b) (Step 2, which took "`r_N` faithful in bounded degree" from KIHRT Prop. 4.39, where it is
+unproved) now rests on 30 Prop. 30.2–30.3 and Thm 30.1(d′) (30 §7, E6 paragraph). The round-1 formula
+`E_T(−q) = (−q)^N[b_T](x)` is 30 Cor. 30.10(c). Which parts of 30 need Thm 7.4 / Prop. 30.7′: 30 §5.3.
+
 **Indexing of the types (Lie-theoretic).** Types ↔ canonical basis `B` of `(U_q^- ⊗ V(ω) ⊗ V(ω*))_0` [after R27: this is
 conjecture (II); computed in the seven cases of §10; the *count* `Σ_{λ,λ′} P(λ+λ′)` is Webster's (KIHRT Prop. 4.39 + the
 simples ↔ crystal, 26 (F2))], counted by `Σ_{λ,λ′} P(λ+λ′)`. Geometrically (23's model), **for every pair of fixed points `p ≤ p′` the components with
@@ -982,8 +992,8 @@ R27, not re-read here; "[lit, memory]" = from memory, not re-read.
 |---|---|
 | **Theorem 27.1(I)(a)** `[L] = Σ_T E_T(−q)[P′_T]` | **proved** given 25 Cor. 25.7 (theorem mod lit., R25), 24 Lemma 24.3, (F4) where a family is computed (26), `q = q_W^{−1} = v^{−1}` [lit, R27] (§5.1′) |
 | **Theorem 27.1(I)(b)** `[L] = Σ_λ (−q)^{ht(λ−w_0ω)} 1⊗v_λ⊗v′_{−λ}` | **proved** given KIHRT Lemma 7.3, Prop. 7.5 + proof, Prop. 4.33, Lemma 4.36, Prop. 4.39 + proof [lit, read], 26 (F3); the normalisation is **derived** (E3), the transfer to `T̃` written out (E4); coefficients `(−q)^{ht}` proved directly (§5.1′ Step 1) and computed in all cases |
-| **Conjecture 27.1(II)** `[P′_T] = b_T` (Lusztig's canonical basis) | **conjecture**; **computed** for sl_4 ω_2, D_4 ω_1, sl_5 ω_2, sl_6 ω_2, D_5 ω_1, **sl_6 ω_3, D_5 ω_5** (§10; the last two with 117 / 76 complements, predictions P27.6 / P27.7 recorded before the runs and held); no source (§10.8); route §11.2 |
-| round-1 formula `E_T(−q) = (−q)^N[b_T](x)` | = (I) + (II): theorem given (II); computed type by type in the seven cases |
+| **Conjecture 27.1(II)** `[P′_T] = b_T` (Lusztig's canonical basis) | ~~**conjecture**~~ **[after 30 / R30] theorem modulo the literature listed in 30 §2** (= 30 Thm 30.1(c); including Webster's WebCB Thm 7.4, whose proof is a sketch at one condition — or without it, via 30 Prop. 30.7′, not yet refereed); **refereed in R30** (route §11.2 carried out in 30); **computed** for sl_4 ω_2, D_4 ω_1, sl_5 ω_2, sl_6 ω_2, D_5 ω_1, **sl_6 ω_3, D_5 ω_5** (§10; the last two with 117 / 76 complements, predictions P27.6 / P27.7 recorded before the runs and held); R30 checked it independently in the cyclotomic model (sl_4 ω_2, sl_5 ω_2) |
+| round-1 formula `E_T(−q) = (−q)^N[b_T](x)` | = (I) + (II): theorem given (II); computed type by type in the seven cases. **[after 30 / R30]** = 30 Cor. 30.10(c): theorem modulo the literature of 30 (same dependence on WebCB Thm 7.4 / Prop. 30.7′ as (II)); (F4) no longer needed for (I)(a) (30 Cor. 30.10(b)); (I)(b)'s transfer step now rests on 30 Props 30.2–30.3, Thm 30.1(d′) (30 §7, E6) |
 | Observation 27.1″ (`d_{J,T}` = Ext of standards = hyperbolic stalks) | the identity `E_T = Σ_J t^{|J|}d_{J,T}` is a theorem given (I); the Ext/stalk readings are **computed** (15 497 pairs, six cases) and need the inputs listed in §5.1′ (E5) |
 | round-1 quantum-group runs §5.3 (`27_qgroup*.py`) | **computed**: the `K_0` identity with 26's family (26's Cartan data + class of `L`); **not** a test of (II) (E1); D_5 ω_5 = a consistency check against public targets (E7); a posteriori about the true basis, since 26's family = `B` in all seven cases (§10.7) |
 | §9 whole states = tight monomials; complements = non-monomial elements | **computed** with the true canonical basis, class by class, seven cases (§10.7); a consequence of (II) + positivity in general (E6) |

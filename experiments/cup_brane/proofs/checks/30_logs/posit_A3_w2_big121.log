@@ -1,0 +1,5 @@
+[   0.0 s] case A3_w2, BIG = (1, 2, 1): 6 factors, weight space of dim 83
+[   0.1 s] canonical basis: 83 elements; triangularity violations 0
+[   0.1 s] (P) Psi(b) = b failures 0; leading coefficient != 1: 0; coefficients checked 1524: negative 0, non-negative exponent off the diagonal 0
+[   0.1 s] (N) inverse expansion (pure tensors in the canonical basis): 713 coefficients, 360 negative
+[   0.1 s] RESULT {'(P) holds': True, '(N) control detects signs': True}

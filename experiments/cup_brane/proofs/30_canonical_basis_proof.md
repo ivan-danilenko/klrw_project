@@ -1,6 +1,45 @@
 # 30 — The indecomposable projectives of `T̃^{(ω,ω*)}` are Lusztig's canonical basis (Conjecture 27.1(II))
 
+## REVISION NOTES (after R30, the referee report `R30_referee.md`; fixer, 2026-11-30 from ~22:45; changed text marked "[after R30]")
+
+**R30's verdict:** Theorem 30.1 is a theorem modulo the cited literature, minor repairs (E1–E8), none touching the logic.
+**All repairs of R30 §10 applied; none declined** (one repair, E8, applied in the strengthened form R30 itself proposes):
+* **E1** (§0 caveat (i), §2 table, Thm 30.7 "How the sources give it", §10): the sketch in WebCB Thm 7.4 is now located
+  where R30 found it — the real sketch is condition (II) against the **stringy** standard basis; the almost-orthogonality
+  sentence is the easy part (three-line argument given, §5.2). Bao–Wang Thm 2.12(1) is described as a second published
+  statement with a one-sentence proof resting on WebCB, not an independent proof. **Dependency map** (checked against the
+  proofs, not copied): §5.3.
+* **Part B (the bypass, new mathematics):** **Proposition 30.7′** (§5.1) proves Thm 30.7(2) — the self-dual indecomposable
+  projectives of the cyclotomic tensor product algebra give Lusztig's canonical basis — **without WebCB Thm 7.4**, from
+  VV Thm 4.5 (one red strand), WebCB Cor. 8.10 (mixedness) and KIHRT's standard stratification (§5 of KIHRT), with no
+  bilinear form at all. It is a variant of the bypass R30 suggested (R30 §4: Thm 1.9 + Prop. 7.7 + VV 4.5); why the variant
+  and not R30's literal route: §5.2. **Status: my argument, checked line by line, NOT refereed.**
+* **E2** (Cor. 30.10(a)): restated for the grading it proves (`L` with `e_{s_c}L` in degree 0); what would identify it with
+  25's normalisation is said, and that nothing needs it.
+* **E3** (Prop. 30.3(i)): the missing line (`P ≇ P⟨k⟩` for `k ≠ 0`).
+* **E4** (§1.4, Lemma 30.5(c)): Fang–He Lemma 3.1 is for `M_ζ ⊗ Λ_λ` only; the several-factor formula is proved by 30's own
+  transport argument.
+* **E5** (§1.2): `q_W = v` from the identical presentations; almost orthonormality is a consistency check.
+* **E6** (Cor. 30.10's proof): one paragraph on exactly what 27 Thm 27.1(I)(b) needs about `T̃` and where it now comes from.
+* **E7** (Thm 30.7): WebCB Thm 5.13 is the ungraded `K_0` statement; the graded identification is KIHRT Thm 4.38.
+* **E8** (Thm 30.1(d)): restated and proved as **(d′)** independently of (c) (self-dual shift defined by Ψ-invariance).
+* **Status** (§10): R30's independent cyclotomic check added; new consistency check `checks/30_posit.py` (§9′).
+
 ## RESUME NOTES (keep at the top; saved after every finished step)
+
+* **Fixer after R30 (2026-11-30 from ~22:45).** Read README_FOR_PROVERS, R30 in full, 30 in full, 27 §0, §5.1′, §11,
+  26 §0, §1.7, §7.1–7.2, §10.2, §12′, 24 §3.1, 25 §2.6. Sources: WebCB v5 and KIHRT v3 TeX (re-read: WebCB §1, §6, §7, §8;
+  KIHRT §4.7 Prop. 4.33, Thm 4.38, Prop. 4.39 and §5 in full up to Prop. 5.26), Bao–Wang (Thm 2.9, 2.12), Fang–He (σ, 14.4.3),
+  **Varagnolo–Vasserot arXiv:0901.3992 (e-print fetched; §0, §4 incl. Thm 4.5 and its proof §4.7 read)**. Theorem numbers
+  recomputed with my own counter on the TeX (WebCB with `\excise` removed; KIHRT numbers also = its `merged.aux`).
+  ~23:05 Part B decided: R30's bypass works in a form-free variant → Prop. 30.7′ (§5.1). ~23:10 `checks/30_posit.py` run
+  (sl_4 ω_2 at BIG = (1,2,1), (2,2,2); sl_5 ω_2 at (1,2,2,1); all pass, control detects signs; logs `checks/30_logs/posit_*`).
+  Then Part A edits, then Part C notes in 26, 27. **Nothing of mine runs.**
+  ~23:40 **Parts A and B done in this file** (REVISION NOTES above; §5.1 Lemma 30.7″ + Prop. 30.7′, §5.2, §5.3 dependency map,
+  §6 (d′), §7 E2/E6/Cor. 30.11 notes, §9′, §10). Next: Part C (27 §0, §11.1; 26 §0, §10.2, §12′).
+  ~23:55 **Part C done** (marked "[after 30 / R30]": 27 §0 paragraph + two §11.1 rows; 26 §0 bullet, §10.2 bullet, §12′
+  head note + sl_7 ω_3 row + two status lines). **Fix finished; nothing of mine runs.** Open: a referee for §5.1
+  (Prop. 30.7′, Lemma 30.7″); STATUS.md left to the coordinator.
 
 * 2026-11-30 start (front 30, prover). Read: README_FOR_PROVERS; 27 REVISION NOTES, §0, §5.1′, §§10–11 (incl. §10.8,
   §11.2, §11.3); R27 in full; 24 §§1–3.1 (Thm 24.2, Lemma 24.3, ⊛); 25 §0.0, §§2.6–2.7; 26 §7.1.
@@ -42,17 +81,31 @@ weight space. The proof follows the route of 27 §11.2, with all its unchecked s
 step is elementary (Lemma 30.4–Prop. 30.6); the conventions are matched (§1.5, §5). It is a proof **modulo cited theorems**:
 * read in the TeX source: KIHRT (arXiv:1309.3796v3) Defs 4.3–4.7, Prop. 4.16, Lemma 4.37, Thm 4.38; WebCB
   (arXiv:1209.0051v5) Cor. 8.10 with Thm 7.4, Prop. 1.10, Prop. 7.3, Prop. 5.16, Thm 5.17, Thm 5.3; and, as an independent
-  published statement of the same cyclotomic input, Bao–Wang (arXiv:1403.0039) Thm 2.9 and Thm 2.12(1);
+  published statement of the same cyclotomic input, Bao–Wang (arXiv:1403.0039) Thm 2.9 and Thm 2.12(1)
+  [after R30: 2.12(1) is a second statement, not an independent proof];
+* **[after R30]** alternatively, **without WebCB Thm 7.4** (Prop. 30.7′, §5.1, fixer's argument, not refereed): WebCB Cor.
+  8.10, Props 5.16, 7.3 (bar part), Thms 7.8, Lemma 8.9; KIHRT Thm 4.38 and §5 (Props 5.6, 5.7, 5.21, 5.26, Thm 5.8, Lemma
+  5.19); Varagnolo–Vasserot (arXiv:0901.3992) Thm 4.5; Bao–Wang Thm 2.9 — all read in the TeX source;
 * **not read in the source** (Lusztig's book was not accessible): four standard facts of Lusztig, *Introduction to quantum
   groups* — 14.4.11 (canonical basis of `V(λ)` = non-zero `b^-v_λ`), the presentation `V(λ) = M(λ)/ΣU^-F_i^{⟨i,λ⟩+1}v_λ`, 4.1.2 /
   24.1.2 (shape and intertwining property of `Θ`), 27.3.2 / 27.3.6 (tensor-product canonical basis, associativity) — each read
   as restated, with Lusztig's numbers, in Fang–He (arXiv:2510.12154v2, §1 "Preliminary"; their Thm 1.4 restates Bao–Wang 2.7) or Bao–Wang (§2).
 
-Two caveats on the cited literature, stated so that nothing is hidden: (i) WebCB's proof of Thm 7.4 (Lusztig's basis is
+Two caveats on the cited literature, stated so that nothing is hidden: ~~(i) WebCB's proof of Thm 7.4 (Lusztig's basis is
 "canonical" in Webster's sense) is, for tensor products of several highest weight modules, the sentence "the same argument
 extends easily to (3)"; Bao–Wang's Thm 2.12(1) states the conclusion we need (projectives = Lusztig-type canonical basis)
 by a different combination (WebCB Props 7.6–7.7 and Thm 8.8 of the version they read, with their Thm 2.9) and is likewise
-a one-paragraph argument. (ii) The project's algebra is identified with KIHRT's `T̃` by the rescaling of 21 Remark 1.2 /
+a one-paragraph argument.~~ **(i) [after R30, E1]** The cyclotomic input Thm 30.7(2) is, in WebCB, Cor. 8.10 + **Thm 7.4**
++ Prop. 1.10. WebCB's proof of Thm 7.4 for case (3) (tensor products of several highest weight modules) is a sketch in
+two places (§5.2): the almost-orthogonality sentence ("the same argument extends easily to (3)" — the easy part, argued
+in three lines in §5.2), and — **the substantive sketch** — condition (II), unitriangularity of Lusztig's basis against
+Webster's *stringy* standard basis ("easily carries over to the more general cases (1-3)" plus an unproved claim about
+the lexicographic order). Bao–Wang Thm 2.12(1) states exactly the conclusion needed, but its proof is one sentence
+("combining [We12] Props 7.6, 7.7, Thm 8.8 with our Thm 2.9"), all categorical content being WebCB's: a second published
+statement, **not an independent proof**. **New in this revision: Prop. 30.7′ (§5.1) proves Thm 30.7(2) without WebCB
+Thm 7.4** (VV Thm 4.5 + WebCB Cor. 8.10 + KIHRT §5's standard stratification; fixer's argument, not refereed). Which
+statements of this file depend on Thm 30.7(2) at all: the dependency map §5.3 (only Thm 30.1(c), Cor. 30.10(c),(e),
+Cor. 30.11(a) (the bijection, not the count), (c) and Remark (iii); Cor. 30.11(b) only as proved here). (ii) The project's algebra is identified with KIHRT's `T̃` by the rescaling of 21 Remark 1.2 /
 24 §1.1 (project-internal, refereed); WebCB Cor. 8.10 allows arbitrary `Q`, so no particular sign convention is needed.
 
 **Theorem 30.1.** Let `g` be simply-laced of finite type, `λ = (λ_1, …, λ_ℓ)` a sequence of dominant weights, `ν ∈ ℕ[I]`
@@ -68,6 +121,10 @@ state `s` (§1.3); it is the map used in 27 §5.1′ (`κ[T̃g_s⟨N_s⟩] = m_s
 (d) Writing `P′_b` (`b ∈ B_μ`) for the indecomposable with `κ[P′_b] = b`: `Hom(P′_b, P′_{b′})_d = 0` for `d < 0` and
 `= δ_{bb′}κ` for `d = 0` (positivity in this normalisation); `P′_b ≅ (P′_b)^⊛` for the diagram-flip duality; every `P′_b` is
 absolutely indecomposable.
+**(d′) [after R30, E8 — the same content, independent of (c)].** Every indecomposable graded projective `P` has exactly
+one shift `P′ = P⟨k⟩` with `P′ ≅ P′^⊛`, and this is the unique shift with `Ψ(κ[P′]) = κ[P′]`. For two such `P′, P″`:
+`Hom(P′, P″)_d = 0` for `d < 0`, `= δ_{P′P″}κ` for `d = 0`; `P′` is absolutely indecomposable. ((d) is (d′) read through the
+bijection of (c).)
 
 For the project (`λ = (ω, ω*)`, `ν = ω + ω*`, `μ = 0`, `T̃ ≅ A` at any non-zero parameters) this is **Conjecture 27.1(II)**:
 the classes `[P′_T]` of the indecomposable projectives, normalised by Ψ-invariance (equivalently: self-dual), are exactly
@@ -108,6 +165,10 @@ the cup: §7, Cor. 30.10.
   (`K_μE_i = q_W^{⟨α_i^∨,μ⟩}E_iK_μ`) and the same coproduct `Δ(E_i) = E_i⊗1 + K̃_i⊗E_i`, `Δ(F_i) = F_i⊗K̃_{−i} + 1⊗F_i` — and WebCB's
   canonical bases are almost orthonormal in `δ + q_W^{−1}ℤ[[q_W^{−1}]]`, which for Lusztig's bases is `δ + v^{−1}ℤ[[v^{−1}]]`
   (WebCB Thm 7.4 citing Lusztig 26.3.1). So `q_W = v`, and the project's **`q = q_W^{−1} = v^{−1}`** (as R27 §1.1 found).
+  **[after R30, E5]** Precisely: `q_W = v` *is* the identification of the two presentations (KIHRT/WebCB's `U_q` is Lusztig's
+  with `v` renamed `q_W`, and `η` is `ℤ[q_W^{±1}]`-linear with `q_W` acting on `K_0` by the shift `(1)`); the
+  almost-orthonormality remark above is only a consistency check of that identification, not a derivation. (R30's control
+  C2, `q = v`, fails and its test T4, `q = v^{−1}`, passes — R30 §5, §7.)
 
 ### 1.3 The quantum side
 
@@ -135,6 +196,9 @@ the cup: §7, Cor. 30.10.
 Equivalent description (Lemma 30.5(c)): `Ψ = Θ ∘ (‾ ⊗ Ψ_{V(λ_1)⊗⋯⊗V(λ_ℓ)})`, `Θ = Σ_ν (−v)^{tr ν} Σ_{b ∈ B_ν} b^- ⊗ b^{*+}` the quasi-R-
 matrix with its `U^-` part acting on `f` by left multiplication — Lusztig's 27.3.1 / Fang–He Lemma 3.1's construction for a
 Verma module `M_ζ ⊗ M′`, which does not depend on `ζ` (R27's code used this form, 27's code the defining property).
+**[after R30, E4]** Fang–He Lemma 3.1 treats `M_ζ ⊗ Λ_λ` (one simple factor) only; for several factors the formula is
+*proved* by the transport argument of Lemma 30.5(c) (`q_M` + associativity, Lusztig 27.3.6 as restated in Bao–Wang §2.3),
+not by Fang–He.
 
 ### 1.5 Dictionary of conventions (step (5) of 27 §11.2)
 
@@ -155,7 +219,10 @@ Verma module `M_ζ ⊗ M′`, which does not depend on `ζ` (R27's code used thi
 |---|---|---|
 | KIHRT = Webster, *Knot invariants and higher representation theory*, arXiv:1309.3796 **v3** | Defs 4.3–4.7 (violated diagrams, degree, `T̃`, `T`, `T^λ_α`); **Prop. 4.16** (basis); §Notation (Δ, `K^0` conventions); **Lemma 4.37** (`[P^κ_i]` span `K_0(T^λ)`); **Thm 4.38** (`η : K_0(T^λ) ≅ V^ℤ_λ`, `[P^κ_i] ↦ p^κ_i`); Prop. 4.39 + proof (read for comparison; *not used*: its claim "`r_N` full, faithful in degree `d`" is stated without proof, Prop. 30.2 proves it) | read, TeX (numbers confirmed by KIHRT's own `merged.aux`, shipped in WebCB's source) |
 | WebCB = Webster, *Canonical bases and higher representation theory*, arXiv:1209.0051 **v5** (Compositio 151 (2015)) | Defs 1.1, 1.2, 1.7, 1.11, 1.12; Lemma 1.3, 1.13; Prop. 1.10 (uniqueness of canonical bases); Thm 5.3 (`hl^λ ≅ T^λ`-pmod); Cor. 5.11; Prop. 5.16, Thm 5.17 (each indecomposable has a unique self-dual shift; humorous); Def. 7.1–7.2, **Prop. 7.3** (orthodox bar = Lusztig's Ψ, orthodox form = Lusztig's form, case (3)), **Thm 7.4** (Lusztig's bases are canonical for the orthodox pre-canonical structure), Prop. 7.5, Thm 7.8 (overfields); Def. 8.1, Thm 8.7, Lemma 8.9, **Cor. 8.10** (finite simply-laced, char 0, any `Q`: orthodox basis of `V^ℤ_λ` canonical) | read, TeX; numbering from the theorem counters with the `\excise{}` blocks removed (§8 contains one excised proposition) |
-| Bao–Wang, *Canonical bases in tensor products revisited*, arXiv:1403.0039 (Amer. J. Math. 138 (2016)) | Thm 2.7, **Thm 2.9** (existence, uniqueness, unitriangularity of tensor-product canonical bases, Lusztig's conventions), associativity paragraph of §2.3, **Thm 2.12(1)** (symmetric type, labels dominant: classes of indecomposable projectives of Webster's category = canonical basis of Thm 2.9) | read, TeX |
+| **[after R30, E1] how complete is WebCB Thm 7.4** | Thm 7.4 (case (3)) is used only in Thm 30.7(2) (dependency map §5.3). Its written proof is a sketch at two points: almost orthogonality ("extends easily to (3)", easy: §5.2) and **condition (II) against the stringy standard basis** ("easily carries over to the more general cases (1-3)", lexicographic-order claim unproved) — the substantive one. Published (Compositio 151 (2015)), widely used, no known problem. **Bypassed by Prop. 30.7′ (§5.1).** | read, TeX |
+| Bao–Wang, *Canonical bases in tensor products revisited*, arXiv:1403.0039 (Amer. J. Math. 138 (2016)) | Thm 2.7, **Thm 2.9** (existence, uniqueness, unitriangularity of tensor-product canonical bases, Lusztig's conventions), associativity paragraph of §2.3, **Thm 2.12(1)** (symmetric type, labels dominant: classes of indecomposable projectives of Webster's category = canonical basis of Thm 2.9) — **[after R30, E1]** 2.12(1) is a second published *statement*; its proof is one sentence combining WebCB Props 7.6, 7.7, Thm 8.8 (their version's numbers) with BW Thm 2.9, so it is **not an independent proof** (it avoids the stringy sketch (II) but leans on WebCB's (II′) paragraph after Thm 8.7, itself a sketch) | read, TeX |
+| **[after R30]** Varagnolo–Vasserot, *Canonical bases and KLR-algebras*, arXiv:0901.3992 (e-print, TeX dated 2010-01; J. reine angew. Math. 659 (2011)) | §0 (field `k` of characteristic 0; `q[M] = [M[1]]`), §4.1–4.4 (KL's isomorphism `γ_𝒜 : _𝒜f → K(R)`, `θ_{i_1}⋯θ_{i_n} ↦ [R1_i]`), **Thm 4.5** (`γ_𝒜` maps `{q^d b : b ∈ B(∞)}` onto the indecomposable projectives; symmetric Cartan datum, geometric choice of `Q`) — used only in Lemma 30.7″ | read: statement and proof §4.7; the geometric input (§§1–3, Thm 3.6, Lemma 4.8) **not checked** |
+| **[after R30]** KIHRT v3 §5 (standard modules; all labels dominant) | Def. of `S^κ_i`, of `𝕊` (after Prop. 5.3); **Prop. 5.6** (`η[S^κ_i] = s^κ_i`); **Prop. 5.7** (`𝕊` exact); **Thm 5.8** + proof (simples `h(L_1,…,L_k) = cosoc 𝕊(⊠L_j)`, `e_α h(L) ≅ ⊠L_j`); **Lemma 5.19, Prop. 5.21** + proof (filtration of `P^κ_i` by the `S^{κ_φ}_{i_φ}`, dimension identity); **Prop. 5.26** + proof (`𝕊` fully faithful; no higher Ext between standards of one root function; `e_β𝕊(M) = 0` unless `β ≤` the root function of `M` — also in the proof of Thm 5.8) — used only in Prop. 30.7′ | read, TeX; numbers by own counter = KIHRT's `merged.aux` |
 | Fang–He, *Canonical bases of tensor products and positivity properties*, arXiv:2510.12154 **v2** | §1 ("Preliminary"; Thm 1.4 = Bao–Wang 2.7): restatements of Lusztig 14.4.6, 14.4.11, the definition of `V(λ)`, the formula for `Θ`, 24.1.2, Bao–Wang 2.7; Lemma 3.1 (canonical basis of `M_ζ ⊗ Λ_λ`); §6.1 eq. (associativity) (Lusztig 27.3.6) | read, TeX |
 | Lusztig, *Introduction to quantum groups* | 3.1.4, 3.5, 4.1.2, 14.4.6, 14.4.11, 24.1.2, 27.3.1–27.3.6 | **not read** (book not accessible); used only as restated in Fang–He / Bao–Wang / WebCB |
 | 21 Remark 1.2, 24 §1.1 (project) | `A ≅ T̃` at non-zero parameters | refereed project results |
@@ -212,7 +279,9 @@ For `A = T̃^λ_ν`, `A′ = T^{(M)}`, `φ = φ_M` all hypotheses hold when `M m
 graded projective is `≅ Ag⟨a⟩` with `g` a primitive idempotent of `A_0` (lying in some `e(s)A_0e(s)`); `End(Ag)_0 ≅ (gAg)_0^{op}` is
 local; `Ag⟨a⟩ ≅ Ag′⟨b⟩` iff there are `x ∈ gAg′`, `y ∈ g′Ag` of opposite degrees `±(a−b)` with `xy = g`, `yx = g′`.
 (i) `φ_0 : A_0 → A′_0` is surjective and injective, an isomorphism of finite-dimensional algebras, so it is a bijection on
-primitive idempotents; `r(Ag) = A′φ(g)`. If `x, y` exhibit `Ag⟨a⟩ ≅ Ag′⟨b⟩`, then `φ(x), φ(y)` exhibit `r` of it. Conversely, given
+primitive idempotents; `r(Ag) = A′φ(g)`. If `x, y` exhibit `Ag⟨a⟩ ≅ Ag′⟨b⟩`, then `φ(x), φ(y)` exhibit `r` of it. [after R30, E3] (`K_0` is free over `ℤ[q^{±1}]` on
+the indecomposables up to shift because `P ≇ P⟨k⟩` for `k ≠ 0`: if `x ∈ (gAg)_k`, `y ∈ (gAg)_{−k}` with `xy = g = yx`, then
+`x^my^m = g` for all `m`, impossible since one of `x^m, y^m` has degree `→ −∞` while `gAg` is bounded below.) Conversely, given
 `x′, y′` for `A′φ(g)⟨a⟩ ≅ A′φ(g′)⟨b⟩`, choose homogeneous preimages and replace them by `gxg′`, `g′yg` (still preimages); then
 `xy − g ∈ (gAg)_0 ∩ ker φ = 0`, and likewise `yx = g′`. So `r` is injective on isomorphism classes; surjective because every
 primitive idempotent of `A′_0` is `φ` of one of `A_0`.
@@ -296,7 +365,8 @@ intertwine right multiplication with the action on `V(Nλ_0)`). The two models d
 ## 5. The cyclotomic input
 
 **Theorem 30.7 [lit, read: WebCB Cor. 8.10 with Thm 7.4, Prop. 1.10, Prop. 7.3, Prop. 5.16/Thm 5.17, Thm 5.3, Def. 8.1;
-KIHRT Thm 4.38; independently Bao–Wang Thm 2.12(1)].** Let `g` be simply-laced of finite type, `λ′ = (λ′_1, …, λ′_k)` dominant,
+KIHRT Thm 4.38; ~~independently~~ [after R30: restated, not independently proved, by] Bao–Wang Thm 2.12(1). [after R30]
+(1), (3) do not use WebCB Thm 7.4; (2) is also Prop. 30.7′ below, without Thm 7.4].** Let `g` be simply-laced of finite type, `λ′ = (λ′_1, …, λ′_k)` dominant,
 `κ` of characteristic 0, `T := T^{λ′}_{ν}` (any admissible `Q`), `η : K_0(T) → V^ℤ_{λ′}` KIHRT's isomorphism (`[Te(s)] ↦ p^{full}_s`,
 with divided powers `[Tg_s⟨N_s⟩] ↦ p_s`; read through `⋆` for left modules, and `ℤ[q^{±1}]`-linear with `q ↦ v^{−1}` by §1.2). Then:
 (1) every indecomposable graded projective `Q` has a unique shift `Q⟨k⟩` with `Q⟨k⟩^⊛ ≅ Q⟨k⟩` (`⊛` = flip duality);
@@ -308,7 +378,12 @@ structure (Cor. 8.10: finite simply-laced, char 0, any `Q` — via Thm 7.8 (fiel
 Lusztig's basis is canonical for the same structure (Thm 7.4, case (3); the structure's bar involution and form are
 Lusztig's by Prop. 7.3); a pre-canonical structure has at most one canonical basis (Prop. 1.10); so they coincide.
 Bao–Wang Thm 2.12(1) states the same conclusion ("under Webster's identification `K^0_q(𝒳^λ) ≅ 𝕋^λ` the can⊕nical basis
-coincides with the canonical basis of Thm 2.9", symmetric type). (3): "canonical" in Def. 8.1 means `⟨o_Q, o_{Q′}⟩ ∈
+coincides with the canonical basis of Thm 2.9", symmetric type). **[after R30, E1]** The proof of Thm 7.4 for case (3) is a
+sketch, the substantive gap being condition (II) against the stringy standard basis (§5.2); Bao–Wang 2.12(1) is a second
+statement, not an independent proof. **(2) is proved without Thm 7.4 in Prop. 30.7′ (§5.1)**, which is the route this file
+now uses; the WebCB route is kept as the published one. **[after R30, E7]** The orthodox basis lives in `K_0` and is read
+in `V^ℤ_{λ′}` through **KIHRT Thm 4.38** (graded `η`); WebCB's own Thm 5.13 is the *ungraded* (`q = 1`) statement (explicit
+remark there), and WebCB's graded identification (Prop. 6.7 there) is KIHRT's. (3): "canonical" in Def. 8.1 means `⟨o_Q, o_{Q′}⟩ ∈
 δ + q_W^{−1}ℤ_{≥0}[[q_W^{−1}]]` for the Euler form `⟨[X],[Y]⟩ = Σ_i q_W^{−i} dim Hom(X, Y(i))`; a degree-0 map `X → Y(i)` raises degrees
 by `i`; so maps of degree `i ≤ 0` vanish except the scalars for `i = 0, Q = Q′` (this is WebCB Lemma 1.13's reformulation,
 "mixed"). Field: Cor. 8.10 holds over any field of characteristic 0.
@@ -323,6 +398,168 @@ direction: `v^{−1}ℤ[v^{−1}]` in WebCB/Bao–Wang (with `q_W = v`), in 27 �
 large strand: WebCB needs all labels dominant, in any order; `(Mλ_0, λ_1, …, λ_ℓ)` qualifies, and the weight space
 `Mλ_0 + μ` is one weight space among all, no restriction.
 
+### 5.1 [after R30] Theorem 30.7(2) without WebCB Thm 7.4: Lemma 30.7″ and Proposition 30.7′
+
+*Status: the fixer's argument (Part B of the R30 repair), checked line by line by me, **not refereed**. It is a variant
+of the bypass R30 §4 suggested; §5.2 says why the variant. Every input is a published statement read in the TeX source
+(numbers from my own theorem counter; for KIHRT also = its `merged.aux`); the only inputs whose proofs I did not check are
+those marked so in §2 (the geometry inside VV and inside WebCB Thm 8.7).*
+
+Setting of Thm 30.7: `g` simply-laced of finite type, `λ′ = (λ′_1, …, λ′_k)` dominant, `κ` of characteristic 0, any
+admissible `Q`, `T := T^{λ′}_ν` (finite-dimensional; left modules via `⋆`, §1.1), `η : K_0(T) ≅ V^ℤ_{λ′}` (KIHRT Thm 4.38),
+`ℤ[q^{±1}]`-linear with `q ↦ v^{−1}`, so `η[X⟨h⟩] = v^{−h}η[X]` (`X⟨h⟩` has its generator in degree `h`, §1.2). `B(λ)` = Lusztig's
+canonical basis of `V(λ)` (§1.3), `S′ := (B(λ′_1) ⊗ ⋯ ⊗ B(λ′_k))` ∩ weight space (pure tensors), `ℒ′ := ℤ[v^{−1}]S′`, `B^Lus` =
+Lusztig's canonical basis of the weight space (Bao–Wang Thm 2.9). "Self-dual" = `⊛`-self-dual; `Hom(X, Y)_d` = maps raising
+degree by `d`.
+
+**Lemma 30.7″ (one red strand) [proved, given VV Thm 4.5, Lusztig 14.4.11 and 14.4.3 (restated in Fang–He v2, read),
+WebCB Thm 7.8 and Lemma 8.9].** For a dominant `λ` and any `ν`: `{η[Q] : Q a self-dual indecomposable graded projective
+T^{(λ)}_ν-module} = B(λ) ∩ V(λ)_{λ−ν}`.
+*Proof.* (i) *Reduction of field and `Q`.* By WebCB Thm 7.8 (the set of classes of self-dual indecomposables — the
+orthodox basis — of `hl^{(λ)} = T^{(λ)}`-pmod does not change under field extension) we may pass from `κ` to `κ̄`, and by
+WebCB Lemma 8.9 (simply-laced finite type, field containing all roots of unity: all choices of `Q` give algebras isomorphic
+by a rescaling of crossings fixing every `e(s)`) to the geometric choice `Q_geo` of WebCB eq. (Q) = VV §3.3. The rescaling
+isomorphism fixes every `e(s)`, hence commutes with `η` (both send `[Te(s)]` to `p^{full}_s`) and with the involution of
+`K_0` induced by `⊛` (on either side it is the antilinear map fixing every `[Te(s)]`); as an indecomposable is self-dual iff
+its class is fixed by that involution, self-dual indecomposables go to self-dual indecomposables. (ii) *KLR side.* Let
+`R = R_ν` be the KLR algebra (`T̃^∅_ν`, no red strand) over `κ̄` with `Q_geo`. VV Thm 4.5 (field of characteristic 0, any): KL's
+`𝒜`-linear `γ_𝒜 : _𝒜f → K(R)`, `θ_{i_1}⋯θ_{i_n} ↦ [R1_{(i_1,…,i_n)}]`, maps `{v^d b : b ∈ B(∞), d ∈ ℤ}` onto the set of classes of
+indecomposable projectives. Put `ι := β∘σ∘γ_𝒜^{−1}`, with `σ` the anti-automorphism of `f` fixing every `θ_i` and `β` = the bar
+involution of `f` or the identity, whichever makes `ι` linear for `q ↦ v^{−1}` (VV's `q` acts by `[M[1]]`, `M[1]_i = M_{i+1}`).
+Then `ι[R1_i] = θ_{i_n}⋯θ_{i_1}` (the left-multiplication model, §1.3), and `ι` maps the indecomposables onto `{v^d b}`, because
+`σ(B(∞)) = B(∞)` (Lusztig 14.4.3, restated in Fang–He v2 §4: "By [Lusztig, Thm 14.4.3], `σ(B) = B`") and `β(v^db) = v^{∓d}b`.
+(iii) *Duality.* The involution of `K(R)` induced by `⊛` is antilinear and fixes every `[R1_i]` (`⋆(1_i) = 1_i`); the bar
+involution of `f` is antilinear and fixes every monomial `θ_{i_n}⋯θ_{i_1}`; these monomials span `f` over `ℚ(v)`, so `ι`
+intertwines the two. If `ι[P] = v^db` then `ι[P^⊛] = v^{−d}b = ι[P⟨2d⟩]` (`ι[X⟨h⟩] = v^{−h}ι[X]`), so `P^⊛ ≅ P⟨2d⟩`
+(indecomposables are determined by their classes), and `P` is self-dual iff `d = 0` (`P ≇ P⟨j⟩` for `j ≠ 0`, E3). Hence **`ι` maps the self-dual indecomposable
+`R`-projectives bijectively onto `B(∞)_ν`.** (iv) *Cyclotomic quotient.* `φ := π∘ι_λ : R → T^{(λ)}` (add a vertical red strand
+`λ` at the far left, then quotient by the violating ideal) is a surjective homomorphism commuting with the flips: this is
+Prop. 30.2(a),(b) with `Mλ_0` replaced by `λ` and no other red strand (the proof uses only the basis theorem and the
+dominance of the label). Hence: for an indecomposable `P = Rg` (`g` primitive in `R_0`), `T^{(λ)} ⊗_R P = T^{(λ)}φ(g)` is zero
+or indecomposable (`End_0` is a quotient of the local ring `(gRg)_0`); it is self-dual if `P` is (proof of Prop. 30.3(iii),
+which does not use injectivity); every indecomposable `T^{(λ)}`-projective is of this form up to shift (idempotents lift
+along the surjection `R_0 → T^{(λ)}_0` of finite-dimensional algebras, and a primitive idempotent of `T^{(λ)}_0` is the image
+of a primitive one), and a self-dual one is the image of a self-dual `P` unshifted (`(T⊗P⟨k⟩)^⊛ ≅ T⊗P⟨−k⟩`). On classes,
+`η∘φ_* = (y ↦ y^-v_λ)∘ι`: both are linear for `q ↦ v^{−1}` and send `[R1_i]` to `F_{i_n}⋯F_{i_1}v_λ = p^{full}_{(λ|i)}`. So the
+classes of the self-dual indecomposables of `T^{(λ)}` are the non-zero `b^-v_λ`, `b ∈ B(∞)_ν`, i.e. `B(λ)_{λ−ν}` (Lusztig
+14.4.11 as restated in Fang–He, §1.3). ∎
+
+**Proposition 30.7′ [proved, given (I1)–(I6); fixer's argument, not refereed].**
+Inputs: **(I1)** mixedness, WebCB Thm 8.7 + Cor. 8.10 (+ Def. 8.1, Lemma 1.13): for self-dual indecomposables `X, Y` of `T`,
+and likewise of each `T^{(λ′_j)}`, `Hom(X, Y)_d = 0` for `d < 0` and `= δ_{XY}κ` for `d = 0` — the proof of Thm 8.7 uses WebCB
+Prop. 8.6 (= WebwKLR 4.9) and Lemmas 1.15, 1.18, **not Thm 7.4**. **(I2)** WebCB Prop. 5.16: every indecomposable has exactly
+one self-dual shift. **(I3)** KIHRT §5 as listed in §2 (all labels dominant). **(I4)** Lemma 30.7″. **(I5)** Bao–Wang Thm 2.9(1):
+for `e ∈ S′` there is a unique Ψ-invariant element of `ℒ′` in `e + v^{−1}ℒ′`, namely `b_e ∈ B^Lus`. **(I6)** `η` intertwines the
+involution induced by `⊛` with Lusztig's `Ψ` (antilinear maps agreeing on the spanning set `η[Te(s)] = p^{full}_s`, which
+`Ψ` fixes — the argument of Lemma 30.5(a), WebCB Prop. 7.3(3) bar part).
+**Statement.** For every self-dual indecomposable graded projective `T`-module `P` there is `e ∈ S′` with
+`η[P] ∈ e + v^{−1}ℤ_{≥0}[v^{−1}]·S′`; hence `η[P] = b_e ∈ B^Lus`, and `P ↦ η[P]` is a bijection from the self-dual indecomposables
+(up to isomorphism) onto `B^Lus`. This is Thm 30.7(2); no bilinear form, no Thm 7.4, no Thm 1.9 / Prop. 1.10 is used.
+*Proof.* **Step 0 (factor algebras).** For a root function `α` (KIHRT §5.1; finitely many occur, partially ordered by the
+dominance order of partial sums) let `A_α := T^{(λ′_1)}_{μ_1} ⊗ ⋯ ⊗ T^{(λ′_k)}_{μ_k}` (`μ_j = λ′_j − α(j)`; `α(0) = 0` in the
+cyclotomic algebra). For self-dual indecomposables `Q_j` of the factors, `⊠_jQ_j` is indecomposable with
+`End(⊠Q_j)_0 = ⊗_j End(Q_j)_0 = κ` (by (I1) for the factors no negative-degree endomorphisms can combine), and every indecomposable
+projective `A_α`-module is some `(⊠Q_j)⟨m⟩` (a summand of some `⊠_jT^{(λ′_j)}e(I_j)⟨m⟩`, which is a sum of such by (I2) and
+Krull–Schmidt). Classes: `M ↦ η[𝕊(M)]` and `M ↦ ⊗_jη_j[M_j]` are additive and `ℤ[q^{±1}]`-linear on projectives and agree on
+the spanning set `⊠_jT^{(λ′_j)}e(I_j)` (KIHRT Prop. 5.6: `𝕊` of it is `S^κ_i`, of class `s^κ_i`; KIHRT Lemma 4.37 for each
+factor), hence **`η[𝕊(⊠Q_j)] = ⊗_jη_j[Q_j] ∈ S′`** for self-dual `Q_j`, by (I4).
+**Step 1 (trace filtration).** Fix a linear order `α_1, …, α_r` of the root functions with `α_a > α_b ⇒ a < b`, put
+`Λ_j := {α_1, …, α_j}` (an upper set) and, for a f.g. projective `X`, `F_j(X) := Te_{Λ_j}X` (sum of the images of all maps
+from `Te(s)⟨m⟩` with `α_s ∈ Λ_j`). `F_•` is functorial and additive. *Claim:* `F_j(X)/F_{j−1}(X) ≅ 𝕊(M_j)` for a f.g.
+projective `A_{α_j}`-module `M_j`. For a state projective `X = P^κ_i` (KIHRT notation, transported by `⋆`) order `Φ` (KIHRT
+Prop. 5.21) linearly, refining its preorder, with all `φ` with `α_φ ∈ Λ_j` first; by Prop. 5.21 and its proof (the map
+`x_φ·` kills `U^{κ_φ}` modulo the earlier terms; dimension identity of Lemma 5.19) the chain of partial sums of the `x_φT`
+has successive quotients `S^{κ_φ}_{i_φ}⟨deg x_φ⟩`. So `G_j := Σ_{α_φ ∈ Λ_j}x_φT ⊆ F_j(X)`, and `X/G_j` is filtered by the
+`S^{κ_φ}` with `α_φ ∉ Λ_j`, which are killed by `e_β` for `β ∈ Λ_j` (KIHRT: `e_βS^{κ_φ} ≠ 0 ⇒ β ≤ α_φ`; `Λ_j` is an upper set);
+hence `F_j(X) = G_j` and `F_j/F_{j−1}` is filtered by the `S^{κ_φ}⟨·⟩` with `α_φ = α_j`, between which there are no
+extensions (KIHRT Prop. 5.26), so it is `⊕S^{κ_φ}⟨·⟩ = 𝕊(free A_{α_j}-module)`. For a summand `X′` of `X`, `F_j(X′)/F_{j−1}(X′)`
+is a summand of `𝕊(M)`, hence `𝕊(M′)` for a summand `M′` of `M` (`𝕊` additive and fully faithful, Prop. 5.26: idempotents of
+`End 𝕊(M) = End M` split on both sides). Every f.g. projective is a sum of such summands. Moreover, for `X = P^κ_i` with
+`α_{i,κ} = α_j`, `X/F_{j−1}(X) = S^κ_i` (the only `φ` with `α_φ = α_{i,κ}` is the identity).
+**Step 2 (the top quotient is an unshifted standard).** Let `P` be self-dual indecomposable, `L` its head (the image of the
+degree-0 generator). `L^⊛ ≅ L`: `Hom(P, L^⊛) ≅ Hom(P^⊛, L)^* = Hom(P, L)^*` (WebCB eq. (star)) is non-zero and concentrated in
+degree 0. By KIHRT Thm 5.8, `L = h(L_1,…,L_k)` for simple factor modules `L_j`, with root function `α = α_{j_0}`, and `e_βL ≠ 0`
+only for `β ≤ α` (`L` is a quotient of `𝕊(⊠L_j)`, a quotient of a standard of root function `α`). So `F_{j_0}(P) = P` (`P` is
+generated by `e_αP ⊄ rad P`) and `K := F_{j_0−1}(P) ≠ P` (else `L` would be generated by `e_{Λ_{j_0−1}}L = 0`, every `β` before `α`
+in the order being either `> α` or incomparable). Thus `P ↠ Δ := P/K ≅ 𝕊(M)` (Step 1), `M ≠ 0`; `Δ` has simple head `L`, so is
+indecomposable, so `M = (⊠Q_j)⟨m⟩` with `Q_j` self-dual (Step 0, full faithfulness). `𝕊` is exact (Prop. 5.7), so `h(hd Q_j)⟨m⟩`
+is a simple quotient of `Δ`, i.e. `L ≅ h(hd Q_j)⟨m⟩`, and `e_αh(hd Q_j) ≅ ⊠_j hd(Q_j)` as graded spaces (proof of Thm 5.8). Each
+`hd(Q_j)` is self-dual (as for `L`), so `dim_q ⊠hd(Q_j)` is palindromic; `dim_q e_αL` is palindromic (`L ≅ L^⊛`, `⋆(e_α) = e_α`);
+and `dim_q e_αL = q^m dim_q(⊠hd Q_j)`. A non-zero palindromic Laurent polynomial times `q^m` is palindromic only for `m = 0`.
+**So `Δ ≅ 𝕊(⊠Q_j)` unshifted, and `K` has a finite filtration with subquotients `𝕊(⊠Q′_j)⟨k′⟩`, `Q′_j` self-dual** (Steps 0–1).
+**Step 2′ (every such standard is a top).** Each `𝕊(⊠Q′_j)` with self-dual `Q′_j` is an indecomposable summand of a standard
+`S^{κ′}_{i′} = P^{κ′}_{i′}/F_{j−1}(P^{κ′}_{i′}) = ⊕_{X} X/F_{j−1}(X)` (sum over the indecomposable summands `X` of `P^{κ′}_{i′}`;
+Step 1, last sentence); a non-zero `X/F_{j−1}(X)` is `Δ(X)` for an `X` whose head has root function `α_j` (the argument of
+Step 2). By Krull–Schmidt `𝕊(⊠Q′_j) ≅ Δ(P_{c′})⟨m′⟩` for a self-dual `P_{c′}`, and by Step 2 `Δ(P_{c′}) ≅ 𝕊(⊠Q″_j)` with self-dual
+`Q″_j`; full faithfulness gives `⊠Q′_j ≅ (⊠Q″_j)⟨m′⟩`, both self-dual, so `m′ = 0`. **So every `𝕊(⊠Q′_j)` is a quotient of a
+self-dual `P_{c′}` by a map of degree 0.**
+**Step 3 (positive shifts).** Let `G := ⊕_cP_c` over the self-dual indecomposables, `B := End_T(G)^{op}` and `Φ := Hom_T(G, −)`
+(graded Morita equivalence, exact, compatible with shifts). By (I1), `Φ(P_c) = ⊕_d Hom(P_d, P_c)` vanishes in negative degrees
+and its degree-0 part is `κ·id`. `Φ(K) ⊊ Φ(P)` cannot contain `id_P`, so `Φ(K)` lives in degrees `≥ 1`. By Step 2′,
+`Φ(𝕊(⊠Q′_j))` is a non-zero quotient of some `Φ(P_{c′})`, hence non-zero in degree 0; so a subquotient `𝕊(⊠Q′_j)⟨k′⟩` of `K`
+has `Φ(·)` non-zero in degree `k′`, and **`k′ ≥ 1`**.
+**Step 4 (the class).** By Steps 0, 2, 3: `η[P] = η[Δ] + Σ η[𝕊(⊠Q′_j)⟨k′⟩] = e + Σ v^{−k′}e′` with `e, e′ ∈ S′`, `k′ ≥ 1`, i.e.
+`η[P] ∈ e + v^{−1}ℤ_{≥0}[v^{−1}]S′ ⊂ ℒ′`. `η[P]` is Ψ-invariant ((I6), `P ≅ P^⊛`). By (I5), `η[P] = b_e`.
+**Step 5 (bijection).** Distinct self-dual indecomposables have distinct classes (the split `K_0` is free on the
+indecomposables up to shift, E3), and their number is `rank K_0 = |S′| = |B^Lus|` ((I2); KIHRT Thm 4.38). So
+`P ↦ η[P]` is a bijection onto `B^Lus`. ∎
+
+*By-products (not used).* Step 4 re-proves Bao–Wang Thm 2.12(3) / WebCB Cor. 8.8: the coefficients of Lusztig's canonical
+basis on pure tensors are in `ℤ_{≥0}[v^{−1}]`; checked in three cyclotomic cases by `checks/30_posit.py` (§9′).
+*What the argument replaces.* It is WebCB's sketched paragraph after Thm 8.7 ("(II′) corresponds to the fact that only
+positive grading shifts of standards occur"), made into a proof: the positivity of the shifts is Steps 2–3 (mixedness plus
+the self-duality of the heads), and the identification of the factor classes is Lemma 30.7″ (VV 4.5).
+
+### 5.2 [after R30] The sketch in WebCB Thm 7.4, Bao–Wang 2.12(1), and R30's suggested bypass
+
+*Where WebCB's proof of Thm 7.4 (case (3)) is a sketch* (WebCB v5 TeX, read again for this revision). It has two parts.
+(i) *Almost orthogonality* of Lusztig's basis for the orthodox form ("proven for cases (1-2) in [26.3.1], and the same
+argument extends easily to (3)"). This is genuinely easy, given the form part of WebCB Prop. 7.3(3) (the orthodox Euler
+form is `⟨x, y⟩ = (Ψx, y)` with `( , )` the product of Lusztig's forms `( , )_{0,λ_j}`): for `b_e = e + Σ c_{e′}e′`,
+`c_{e′} ∈ v^{−1}ℤ[v^{−1}]` (Bao–Wang 2.9(2)), `⟨b_e, b_f⟩ = (Ψb_e, b_f) = (b_e, b_f) = (e, f) + v^{−1}ℤ[[v^{−1}]]`, and pure tensors
+are almost orthonormal for the product of the factor forms because each `B(λ_j)` is (Lusztig 26.3.1 for `( , )_{0,λ}`; not
+read). (ii) *Condition (II)*, unitriangularity of Lusztig's basis against Webster's **stringy** standard basis: "This is
+explicit in the case for a basis vector in `U^+` by [14.3.2(c) & 14.4.2], and easily carries over to the more general cases
+(1-3)", followed by an induction whose key inclusion ("the use of lexicographic ordering implies that …") is asserted
+without proof. **(ii) is the substantive sketch** (R30 §4); the original §0 caveat named only (i).
+*Bao–Wang Thm 2.12(1)* states exactly Thm 30.7(2) for symmetric type and dominant labels; its proof is the sentence
+"combining [We12] Propositions 7.6, 7.7, Theorem 8.8 … with our Theorem 2.9" (read). All categorical content is WebCB's, and
+the step BW's uniqueness theorem needs (orthodox ≡ pure tensor mod `v^{−1}`) is in WebCB only as the (II′) paragraph after
+Thm 8.7, itself a sketch. So 2.12(1) is a second published statement, not an independent proof. Prop. 30.7′ proves that
+step (Steps 2–4).
+*R30's suggested bypass* (R30 §4: WebCB Thm 1.9 + Prop. 7.7 + VV 4.5). I checked it and did not use it as stated:
+(a) Thm 1.9's argument needs Lusztig's basis to be almost orthonormal **for the Euler form**, i.e. part (i) above, hence
+the form part of WebCB Prop. 7.3(3) (cited there as "[Webmerged 2.30]", a number that is not the form statement in KIHRT
+v3; the form statement in v3 is Prop. 4.33 + Thm 4.38, `⟨v, w⟩ = ⟨Θ^{(ℓ)}v, w⟩_{Sha}`, and whether its `Θ^{(ℓ)}` is Lusztig's `Θ` or
+`Θ̄` is not settled by the text: KIHRT calls it Lusztig's, while its τ-Hermitian computation needs `ΘΔ(u) = Δ̄(u)Θ`, which is
+Lusztig's `Θ̄`) and Lusztig's almost-orthonormality of `B(λ)` (book not read); (b) the sign then needs WebCB Prop. 7.7,
+whose proof ("by Corollary 6.8") is the standard filtration of Step 1. Prop. 30.7′ uses the standard filtration with its
+*degrees* (Steps 2–3) and Bao–Wang's uniqueness instead of Thm 1.9, and so needs no form. If the form identification is
+accepted, R30's route also works: Thm 1.9's proof uses only (I) and (III) (checked), and the sign is fixed by Prop. 7.7
+together with Lemma 30.7″ (the coefficient of `b_e` at `e` is `+1`).
+
+### 5.3 [after R30, E1] Dependency map: which statements use Thm 30.7(2) (WebCB Thm 7.4, or now Prop. 30.7′)
+
+Checked against the proofs in §§3–7 (not copied from R30; R30's map agrees except where noted).
+| statement | uses Thm 30.7(2)? | why |
+|---|---|---|
+| Prop. 30.2, 30.3, Lemma 30.4, 30.5, Prop. 30.6 | no | categorical and quantum steps; Prop. 30.6 uses Bao–Wang 2.9 for `V_M` only |
+| Thm 30.1(a), (b) | no | (a) = Prop. 30.6; (b) uses Prop. 30.3(i), KIHRT 4.38, Lemma 30.4 |
+| **Thm 30.1(c)** | **yes** | the identification of `η_M[rP]` (self-dual shift) with `B^Lus_M` |
+| Thm 30.1(d) as first stated | through (c) only | indexed by `b ∈ B_μ` |
+| **Thm 30.1(d′)** | no | self-dual shift via (I2) and `r`; positivity via Prop. 30.3(ii) + Thm 30.7(3) (mixedness) |
+| Cor. 30.8 (a), (b), (c) | no | (a) = (d′); (b) needs only `P′_T` self-dual; (c) needs only `⊛` fixing each `P′_T` |
+| Lemma 30.9 | no | quantum group only |
+| Cor. 30.10 (a), (b), (d) | no | (a): the `k`-argument uses Ψ-invariance of `κ[P′_T]` (from (d′)), Lemma 30.9, 27 Thm 27.1(I)(b); (b): Cor. 30.8(a) + 25 Cor. 25.7 (CY) + 24.19's argument; (d): 25 Thm 25.6 + (d′) + Cor. 30.8(b) |
+| the identity `κ[L] = Σ_T E_T(−q)κ[P′_T] = (−q)^N x` | no | (a)/(b) and 27 Thm 27.1(I)(b) |
+| **Cor. 30.10 (c), (e)** | **yes** | "`[b_T](x)` is a coefficient in Lusztig's canonical basis" = the identity above + Thm 30.1(c) |
+| **Cor. 30.11(a)**: bijection types ↔ `B_0` | **yes** | Thm 30.1(c); *the count* `#types = Σ_{λ,λ′}P(λ+λ′)` = rank `K_0` does **not** (Thm 30.1(b)) |
+| Cor. 30.11(b) (independence of field and parameters) | as proved here, yes (via (c)); **not needed**: WebCB Thm 7.8 + Lemma 8.9 give it for the cyclotomic orthodox bases, and `r` transfers it | R30 lists (b) as independent; true with this alternative proof |
+| **Cor. 30.11(c)**, Remark (iii) | **yes** | "`b_T` computable from Lusztig's definition"; whole states ⟺ `m_s ∈ B_0` |
+| Remarks (i), (ii) ((F4) not needed) | no | Cor. 30.10(b) |
+**With Prop. 30.7′, no statement of this file depends on WebCB Thm 7.4**; the "yes" rows then depend on Prop. 30.7′'s inputs
+(VV Thm 4.5, WebCB Cor. 8.10, KIHRT §5, Bao–Wang 2.9) and on Prop. 30.7′ itself being right (not refereed).
+
 ## 6. Proof of Theorem 30.1
 
 Fix `M` with `M m_0 > n(n−1)` and `Mλ_0^i ≥ ν_i` for all `i` (e.g. `λ_0 = ρ`, `M = n(n−1) + 1`; any larger `M` works as well).
@@ -334,7 +571,8 @@ powers `r(T̃g_s) = T^{(M)}g_{s′}` (`φ_M(g_s) = g_{s′}`) and `κ[T̃g_s⟨N
 of `M`: the `[T̃g_s⟨k⟩]` span `K_0(T̃)` over `ℤ[q^{±1}]` (their `r^*`-images span `K_0(T^{(M)})`, KIHRT Lemma 4.37, and `r^*` is an
 isomorphism), and a `ℤ[q^{±1}]`-linear map is determined on a spanning set. 27 §5.1′ uses the map with exactly these values
 (`[Ae_s] = Π[a]!·m_s`, `[P′_s] = m_s`), so it is `κ`.
-(c) Let `P` be indecomposable. `rP` is indecomposable (Prop. 30.3(i)); by Thm 30.7(1)–(2) there is a unique `k` with
+(c) [after R30: this is the only part of Thm 30.1 that uses Thm 30.7(2) — via WebCB Thm 7.4, or via Prop. 30.7′ (§5.1),
+which this file now uses.] Let `P` be indecomposable. `rP` is indecomposable (Prop. 30.3(i)); by Thm 30.7(1)–(2) there is a unique `k` with
 `η_M[rP⟨k⟩] = η_M[(rP)⟨k⟩] ∈ B^{Lus}_M`; by Prop. 30.6(b), `κ[P⟨k⟩] = q_M^{−1}η_M[r(P⟨k⟩)] ∈ B_μ`. Elements of `B_μ` are Ψ-invariant, and
 `Ψ(q^jb) = q^{−j}b ≠ q^jb` for `j ≠ 0`, so `k` is the unique shift with Ψ-invariant class. Bijectivity: `P ↦ rP` is a bijection on
 indecomposables up to shift (Prop. 30.3(i)), self-dual indecomposables of `T^{(M)}` ↦ `B^{Lus}_M` is a bijection (Thm 30.7(2); distinct
@@ -346,11 +584,22 @@ finitely many degrees in which `Hom(P′_b, P′_{b′})_{≤0}` can be non-zero
 degrees `d ≤ 0` correspond to finitely many internal degrees). Prop. 30.3(ii) and Thm 30.7(3) give `Hom(P′_b, P′_{b′})_d =
 Hom(rP′_b, rP′_{b′})_d`, which is `0` for `d < 0` and `δκ` for `d = 0`. Self-duality: `r((P′_b)^⊛) ≅ (rP′_b)^⊛ ≅ rP′_b` (Prop. 30.3(iii)),
 and `r` is injective on isomorphism classes, so `(P′_b)^⊛ ≅ P′_b`. `End(P′_b)_0 = κ` gives absolute indecomposability. ∎
+(d′) [after R30, E8; no use of (c) or of Thm 30.7(2)] Let `P` be indecomposable, `M` as above. `rP` is indecomposable and has
+exactly one self-dual shift `(rP)⟨k⟩` (Thm 30.7(1) = WebCB Prop. 5.16). Then `r(P⟨k⟩^⊛) ≅ (r(P⟨k⟩))^⊛ ≅ r(P⟨k⟩)` (Prop.
+30.3(iii)), and `r` is injective on isomorphism classes (Prop. 30.3(i)), so `P′ := P⟨k⟩` is self-dual; it is the only self-dual
+shift, since `P⟨k⟩ ≅ P⟨k′⟩` forces `k = k′` (E3). *Ψ-invariance ⟺ self-duality:* the involution of `K_0(T̃)` induced by `⊛`
+is antilinear and fixes every `[T̃e(s)]` (`⋆(e(s)) = e(s)`), and `Ψ` is antilinear and fixes every `κ[T̃e(s)] = m^{full}_s`
+(Def. 30.0); the `[T̃e(s)]` span `K_0(T̃)` over `ℚ(q)`, so `κ∘⊛ = Ψ∘κ`; hence `Ψκ[X] = κ[X]` iff `[X^⊛] = [X]` iff `X^⊛ ≅ X` for
+indecomposable `X`. *Positivity:* for self-dual `P′, P″`, `rP′, rP″` are the self-dual indecomposables of `T^{(M′)}` of their
+orbits, for every admissible `M′`; choose `M′` as in the proof of (d); Prop. 30.3(ii) and Thm 30.7(3) (mixedness, WebCB Cor.
+8.10 — no Thm 7.4) give `Hom(P′, P″)_d = Hom(rP′, rP″)_d = 0` for `d < 0` and `= δκ` for `d = 0`. ∎ (Alternatively WebCB
+Prop. 8.6 + Lemma 1.18 give mixedness of `T̃^λ_μ` itself — inside the proof of WebCB Thm 8.7; R30 §4.)
 
 ## 7. Consequences
 
 **Corollary 30.8 (positivity and self-duality in the canonical normalisation) [proved, from Thm 30.1].** In the setting of
-Thm 30.1, with `P′_T` the indecomposables normalised by `κ[P′_T] ∈ B_μ`:
+Thm 30.1, with `P′_T` the indecomposables normalised by `κ[P′_T] ∈ B_μ` [after R30: i.e. `⊛`-self-dual, Thm 30.1(d′); the
+corollary uses only this normalisation, not (c), hence not Thm 30.7(2) — §5.3]:
 (a) the basic algebra `B := End(⊕_T P′_T)^{op}` is non-negatively graded with `B_0 = Π_T κ`; `dim_q Hom(P′_T, P′_U) ∈ δ_{TU} + qℕ[[q]]`
 (this is 26's (F1), now a theorem for every family of indecomposables in this normalisation);
 (b) every simple `L_T` (head of `P′_T`, in degree 0) is `⊛`-self-dual: `L_T^⊛ ≅ L_T` — property (S) of 24 §3.1, with all `k_T = 0`;
@@ -375,10 +624,20 @@ and Cor. 25.7 (CY), the argument of 24 Prop. 24.19, and 27 Thm 27.1(I)(b)].**
 *Hypotheses:* `g` simply-laced (finite type), `ω` minuscule, `ω* = −w_0ω`, `N = dim G/P_ω`; `κ` a field of characteristic 0; `A` the
 project's algebra at any point of non-zero parameters (≅ `T̃^{(ω,ω*)}_{ω+ω*}`); `L` the cup, graded as in 27 §5.1′ (a quotient of
 `Ae_{s_c}` with `e_{s_c}` in degree 0; 26 (F3)); `P′_T` the indecomposable graded projectives normalised by `κ[P′_T] = b_T ∈ B_0`
-(equivalently `⊛`-self-dual), `L_T` the head of `P′_T` in degree 0; `x` as in Lemma 30.9, `q = v^{−1}`.
+(equivalently `⊛`-self-dual), `L_T` the head of `P′_T` in degree 0; `x` as in Lemma 30.9, `q = v^{−1}`. [after R30: (a), (b),
+(d) and the identity `Σ_T E_T(−q)κ[P′_T] = (−q)^N x` use only the self-dual normalisation (Thm 30.1(d′)); "`b_T ∈ B_0`", i.e.
+Thm 30.1(c), enters only (c) and (e) — §5.3.]
 *Conclusions:*
-(a) `L` is the head of its projective cover `P′_c` **in degree 0**, and `L^⊛ ≅ L` (so 25's normalisation `k = 0` — "computed, not
-proved" in 25 §2.6 — is proved);
+(a) `L` is the head of its projective cover `P′_c` **in degree 0**, and `L^⊛ ≅ L` ~~(so 25's normalisation `k = 0` — "computed, not
+proved" in 25 §2.6 — is proved)~~; **[after R30, E2]** precisely: `L`, graded so that `e_{s_c}L` sits in degree 0 (27 §5.1′, the
+head of `Ae_{s_c}`), is the head of the self-dual `P′_c` unshifted and is `⊛`-self-dual. This proves the first half of 25 §2.6's
+"computed" normalisation (the cup-state part of `L` in degree 0 makes `L` self-dual), for every minuscule pair. It is 25's
+"`k = 0`" *in Webster's geometric positive normalisation* (25 §2.6 places `L` in degree 0 of 24 Thm 24.2's normalisation)
+only if, at the cup's type, Webster's offset equals the self-dual one; by Cor. 30.8(c) the two differ by a constant on each
+connected component of the arrow quiver, and that constant is not determined here — it is 0 given (F4) (computed in the
+seven cases of 26) or given WebCB Prop. 8.6 together with Verdier self-duality of the relevant IC sheaves ("expected, not
+proved", 24 §3.1). Nothing in 26, 27 or here needs that identification: every statement is made in the self-dual
+(canonical) normalisation;
 (b) the minimal graded projective resolution is linear in this normalisation: `P_h ≅ ⊕_T P′_T⟨h⟩^{m_T(h)}`, `m_T(h) = dim
 Ext^h(L, L_T⟨h⟩)`, with `P_0 = P′_c`, `P_{2N} = P′_c⟨2N⟩`;
 (c) **`Σ_h m_T(h)(−q)^h = (−q)^N · [b_T](x)` = the coefficient of `b_T` in `Σ_{λ ∈ wt V(ω)} (−q)^{ht(λ−w_0ω)} 1 ⊗ v_λ ⊗ v′_{−λ}`** — 27's
@@ -405,6 +664,17 @@ On the other hand 27 Thm 27.1(I)(b) (whose map is `κ`, §6(b), and whose Euler-
 `κ[L] = (−q)^N x`, so by Lemma 30.9 `Ψ(κ[L]) = (−q^{−1})^N x = q^{−2N}κ[L]`. Since `κ[L] = q^kκ[L_c]` and `Ψ` is antilinear,
 `Ψ(κ[L]) = q^{−k}q^{−2N}κ[L_c] = q^{−2k}q^{−2N}κ[L]`; so `k = 0`. This is (a); then (b), (d) are the statements for `L_c = L`, (c)
 is `Σ_T E_T(−q)b_T = (−q)^N x` read coefficientwise, and (e) is (c) with `x = Σ_λ (−v)^{ht(ω−λ)}P_λ` (27 §5.1′). ∎
+*[after R30, E6] What 27 Thm 27.1(I)(b) needs about `T̃`, and where it now comes from.* 27's Step 2 (27 §5.1′) shows
+`⟨m_s, x_c⟩ = ⟨m_s, [L]⟩` for every state `s` and concludes `[L] = x_c` by non-degeneracy. It uses three facts about the
+non-cyclotomic algebra, which 27 took from KIHRT Prop. 4.39 (whose key claim, "`r_N` full and faithful in degree `d`", is
+stated there without proof): (α) the Euler form of `T̃` on f.g. projectives is the coefficientwise limit of the Euler forms
+of the cyclotomic `T^{(M)}`: for each `d`, `dim Hom(P, Q)_d = dim Hom(r_MP, r_MQ)_d` once `φ_M` is injective in the finitely many
+relevant degrees — **Prop. 30.3(ii) with Prop. 30.2(c)**; combined with KIHRT Lemma 4.36 (cyclotomic Euler form = KIHRT's form
+on `V_M`) and `q_M(m_s) = p_{s′}` (Lemma 30.4), this is the limit formula 27 uses, on the classes `m_s = κ[T̃g_s⟨N_s⟩]`;
+(β) the map in which 27 computes is `κ` (§6(b)); (γ) non-degeneracy of the Euler form of `T̃` on `K_0(T̃)`: by Thm 30.1(b) the
+classes of the self-dual indecomposables form a `ℤ[q^{±1}]`-basis, and by **Thm 30.1(d′)** their Gram matrix lies in
+`I + qℤ[[q]]`, hence is invertible over `ℤ((q))`. `[L]` lies in `K_0` because `L` has a finite projective resolution (25 Prop.
+25.5). None of (α)–(γ) uses Thm 30.7(2).
 
 **Corollary 30.11 (the types) [proved, from Thm 30.1].** For every minuscule pair: (a) the types (indecomposable graded
 projectives of the weight-0 block up to shift) are in canonical bijection with `B_0`, hence with
@@ -412,12 +682,18 @@ projectives of the weight-0 block up to shift) are in canonical bijection with `
 particular `#types = Σ_{λ,λ′} P(λ+λ′)`; (b) the set of types and the classes `[P′_T]` do not depend on the field of characteristic 0
 or on the non-zero parameters; (c) **"the indecomposable projectives are known": `P′_T` is the unique indecomposable summand (up
 to shift) of the projectives `Ae_s` whose class is `b_T`**, and `b_T` is computable from Lusztig's definition alone.
+[after R30, §5.3] The count in (a) is rank `K_0(T̃) = dim 𝕍_0` (Thm 30.1(b)) and does not use Thm 30.7(2); the bijection with
+`B_0`, and (c), do. (b) as derived here goes through (c); without it: the classes of the self-dual indecomposables of each
+`T^{(M)}` do not depend on the field of characteristic 0 (WebCB Thm 7.8) or on `Q` (Lemma 8.9, after passing to `κ̄`), and `r`
+transfers this to `T̃` (Thm 30.1(d′) and `κ = q_M^{−1}η_Mr^*`).
 
 *Remarks on fronts 26 and 27 (consequences, not used above).* (i) 26 Thm 26.12(a)–(c) used (F1) (computed positivity) and,
 for (b), the connectivity (F4) of the arrow quiver (computed). For any complete family of indecomposables in the canonical
 normalisation, (F1) is now Cor. 30.8(a) and (b) holds **without (F4)** (Cor. 30.10(b)); for 26's whole-state families
 (`[P′_s] = m_s`, Ψ-invariant) the balanced normalisation is the canonical one. (ii) 27 Thm 27.1(I)(a) as written also used
-(F4); Cor. 30.10 removes it. (iii) 27 §9 ("whole states = tight monomials", "complements = non-monomial elements") follows
+(F4); Cor. 30.10 removes it. [after R30: (i), (ii) use only Cor. 30.8(a) and Cor. 30.10(b), not Thm 30.7(2); for 26's
+complements: a class `m_s − Σc_Tb_T` that is Ψ-invariant is the class of a self-dual indecomposable, so 26's families are in
+the self-dual normalisation throughout.] (iii) 27 §9 ("whole states = tight monomials", "complements = non-monomial elements") follows
 in general: `m_s` is the class of `Ag_s⟨N_s⟩`; it is in `B_0` iff that projective is indecomposable (Thm 30.1(c): classes of indecomposables form a basis, and a
 decomposition would write `m_s` as a sum of ≥ 2 terms `q^k b`), i.e. iff `Ag_s` is indecomposable (26's whole states, 26 §1.2).
 
@@ -427,7 +703,7 @@ decomposition would write `m_s` as a sum of ≥ 2 terms `q^k b`), i.e. iff `Ag_s
 |---|---|---|
 | (1) `r_N` full, faithful in bounded degree | [lit, read] — but KIHRT asserts it without proof | **proved** (Prop. 30.2), explicit bound `d < 2(Mm_0 − n(n−1))`; `r_M` is extension of scalars along a surjective algebra map |
 | (2) `r_N P′_T` indecomposable, pairwise non-isomorphic, self-dual | indecomposability via positivity; duality unchecked | **proved** (Prop. 30.3): needs only injectivity in degree 0 (no positivity); duality compatibility proved (30.3(iii)) but **not needed** — the normalisation is characterised by Ψ-invariance of the class |
-| (3) WebCB Thm 8.7 | [lit, R27] | **read**; the needed form is Cor. 8.10 + Thm 7.4 + Prop. 1.10 + Prop. 7.3 (Thm 8.7 alone says "canonical in Webster's sense"); independently Bao–Wang Thm 2.12(1). Order of red strands arbitrary, labels dominant: covered |
+| (3) WebCB Thm 8.7 | [lit, R27] | **read**; the needed form is Cor. 8.10 + Thm 7.4 + Prop. 1.10 + Prop. 7.3 (Thm 8.7 alone says "canonical in Webster's sense"); ~~independently~~ restated by Bao–Wang Thm 2.12(1). Order of red strands arbitrary, labels dominant: covered. **[after R30]** Thm 7.4's proof is a sketch at condition (II) (§5.2); **Prop. 30.7′ replaces Thm 7.4 + Prop. 1.10 + the form part of Prop. 7.3** by VV Thm 4.5, KIHRT §5 and Bao–Wang 2.9 (fixer's argument, not refereed) |
 | (4) quantum side | not written | **proved** (Lemmas 30.4–30.5, Prop. 30.6); simpler than a stability theorem: `q_M` maps the standard basis to the standard basis and `Ψ` to `Ψ_M` exactly, once `Mλ_0^i ≥ ν_i` |
 | (5) conventions | unchecked | **checked** (§1.2, §1.5, §5); KIHRT's right-action display is not used (Remark 30.6′) |
 | uniformity in `N` | open | one `M` for the whole weight space (finitely many states); `M > n(n−1)/m_0` and `Mλ_0^i ≥ ν_i` |
@@ -452,6 +728,22 @@ Prediction of Lemma 30.4 (bijective for `M ≥ max ν_i`) holds; the threshold i
 numbers of types found by 26/27. (This checks only the quantum injectivity threshold and the type count. The claim was written in the script's docstring
 before its first run.)
 
+## 9′. [after R30] Consistency check of Prop. 30.7′'s by-product (`checks/30_posit.py`) [computed]
+
+Prop. 30.7′, Step 4, gives: every element of Lusztig's canonical basis of a tensor product of simple modules with dominant
+labels has coefficients in `ℤ_{≥0}[v^{−1}]` on the pure tensors, coefficient 1 at its leading pure tensor (also WebCB Cor.
+8.8 / Bao–Wang 2.12(3), and in type A Lusztig's positivity — so this tests conventions: coproduct, `q` vs `v`, direction of
+the lattice — not the new argument). `checks/30_posit.py` (plain python3; imports R30's `R30_cyclo.py` read-only, whose `Ψ`
+is computed from Lusztig's characterising properties) checks this on R30's cyclotomic models `W = T ⊗ V(ω) ⊗ V(ω*)` (all
+factors minuscule). Control (N): the inverse expansion (pure tensors in the canonical basis) must show negative coefficients.
+Prediction (in the docstring before the first run): (P) holds and (N) detects signs in both cases below.
+
+| case (log `checks/30_logs/`) | dim weight space | Ψ(b)=b failures | coefficients checked | negative | off-diagonal exponent ≥ 0 | (N): negative / total |
+|---|---|---|---|---|---|---|
+| sl_4 ω_2, BIG = (1,2,1) (`posit_A3_w2_big121.log`) | 83 | 0 | 1524 | 0 | 0 | 360 / 713 |
+| sl_4 ω_2, BIG = (2,2,2) (`posit_A3_w2_big222.log`) | 168 | 0 | 5355 | 0 | 0 | 820 / 1633 |
+| sl_5 ω_2, BIG = (1,2,2,1) (`posit_A4_w2_big1221.log`, 26 s) | 862 | 0 | 80 938 | 0 | 0 | 11 800 / 23 561 |
+
 ## 10. Status
 
 **Proved (modulo the cited literature of §2):**
@@ -464,20 +756,41 @@ before its first run.)
   object is `B_0`) — given WebCB Prop. 7.3, KIHRT 4.37–4.38, Lusztig 4.1.2 / 27.3.1 / 27.3.6 and Bao–Wang Thm 2.9 (restated
   or read).
 * **Theorem 30.1** — given in addition Thm 30.7 (WebCB Cor. 8.10 + Thm 7.4 + Prop. 1.10 + Props 5.16, 7.3; KIHRT Thm 4.38;
-  Bao–Wang Thm 2.12(1)). **Conjecture 27.1(II) is proved.**
+  Bao–Wang Thm 2.12(1)). **Conjecture 27.1(II) is proved.** **[after R30]** Refereed in R30: a theorem modulo the cited
+  literature, minor repairs (applied in this revision). (a), (b), (d′) do not use Thm 30.7(2); (c) does — via WebCB Thm 7.4
+  (published; proof sketched at condition (II), §5.2) **or via Prop. 30.7′** (§5.1; inputs VV Thm 4.5, WebCB Cor. 8.10 and
+  Props 5.16, 7.3 (bar part), KIHRT Thm 4.38 and §5, Bao–Wang 2.9, Lusztig 14.4.3, 14.4.11 as restated — all read; fixer's
+  argument, checked line by line, **not refereed**). Dependency map: §5.3.
+* **[after R30]** Lemma 30.7″ (one red strand: self-dual indecomposables ↦ `B(λ)`) and **Proposition 30.7′** (Thm 30.7(2)
+  without WebCB Thm 7.4) — proved given the inputs just listed; not refereed.
 * Cor. 30.8, Lemma 30.9, Cor. 30.10, Cor. 30.11 — given in addition 25 Thm 25.6, Cor. 25.7, 24 Prop. 24.19's argument, 27
-  Thm 27.1(I)(b).
+  Thm 27.1(I)(b). [after R30] Cor. 30.8, Lemma 30.9, Cor. 30.10(a),(b),(d) and the count in Cor. 30.11(a) do not use
+  Thm 30.7(2); Cor. 30.10(a) is stated for the grading it proves (E2).
 
 **Not read in the source:** Lusztig's book (3.1.4, 3.5, 4.1.2, 14.4.6, 14.4.11, 24.1.2, 27.3.1–27.3.6) — used as restated, with
-Lusztig's numbering, in Fang–He §1 and Bao–Wang §2 (read). WebCB's proof of Thm 7.4 for case (3) is a sketch in the source;
-Bao–Wang Thm 2.12(1) is a second published statement of the conclusion used.
+Lusztig's numbering, in Fang–He §1 and Bao–Wang §2 (read). WebCB's proof of Thm 7.4 for case (3) is a sketch in the source
+[after R30: at two places, the substantive one being condition (II) against the stringy standard basis, §5.2];
+Bao–Wang Thm 2.12(1) is a second published statement of the conclusion used [after R30: with a one-sentence proof resting
+on WebCB — not an independent proof]. [after R30] Inside the inputs of Prop. 30.7′: the geometry of VV (§§1–3, Thm 3.6,
+Lemma 4.8) and of WebCB Thm 8.7 (Prop. 8.6 = WebwKLR 4.9) not checked; CPS-style standard stratification is not used as a
+black box — Step 1 derives what is needed from KIHRT Prop. 5.21 and 5.26.
 
 **Computed:** §9 (S1). Earlier computations now become checks of a theorem: 27 §10 (seven cases, 26's classes = `B_0`), 27
-§10.4–10.6 (Ext = coefficients of `x`), R27 (`Θ`-form of `Ψ` fixes `m_s`).
+§10.4–10.6 (Ext = coefficients of `x`), R27 (`Θ`-form of `Ψ` fixes `m_s`). **[after R30, repair 7]** Checked independently by
+R30 in the cyclotomic model (sl_4 ω_2, sl_5 ω_2): `checks/R30_cyclo.py` (logs `checks/R30_logs/cyclo_*`) — 27's basis and the
+types of 26's stored resolutions map under `q_M` onto Lusztig's canonical basis of the cyclotomic `V(Mλ_0)⊗V(ω)⊗V(ω*)`, Ext
+polynomials = coefficients of the invariant vector type by type; four negative controls fail as they must. **[after R30]**
+§9′ (`checks/30_posit.py`): the positivity by-product of Prop. 30.7′ in three cyclotomic cases, with a sign control.
 
 **What this does not give:** which coefficients `[b_T](x)` are non-zero (i.e. which types occur in the resolution), closed
 forms for them, or the thresholds' numbers without a canonical-basis computation (27 §0 "Thresholds": still as costly as
 computing `B_0`); the readings of `d_{J,T}` as Ext of standard modules / hyperbolic stalks (27 Observation 27.1″).
 
 **Failed attempts:** none. (Avoided: KIHRT's display of the right action, Remark 30.6′; a route through almost-orthonormality
-of `B_0` for the Euler form of `T̃` — not needed.)
+of `B_0` for the Euler form of `T̃` — not needed.) [after R30] Not taken: R30's literal bypass via WebCB Thm 1.9, because it
+needs the identification of the Euler form with Lusztig's form (WebCB Prop. 7.3(3), form part; KIHRT's quasi-R-matrix
+convention unsettled in the text) and Lusztig's almost orthonormality of `B(λ)` (book not read) — §5.2.
+
+**[after R30] What was not checked in the R30 fix:** the geometric inputs named above; Lusztig's book; the published
+(journal) numbering of WebCB, KIHRT and VV (arXiv TeX numbers used throughout); any computation of the categorical side of
+Prop. 30.7′ (standard filtrations, heads) — only its quantum by-product (§9′); no referee has read §5.1.
