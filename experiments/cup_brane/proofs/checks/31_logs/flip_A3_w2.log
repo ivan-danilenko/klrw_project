@@ -1,0 +1,5 @@
+# watchdog: sage -python 31_flip.py A3_w2 | mem limit 2.0 GB | timeout 3000 s | start 2026-12-01 09:31:47
+[    0.2s] A3_w2: 420 sign bits (P: 244, C: 176)
+[    0.2s] gauge-trivial bits (no cycle through them): 0 of 420
+[    0.4s] single flips: {('not gauge-trivial', 'detected'): 420}
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

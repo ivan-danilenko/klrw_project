@@ -1,0 +1,6 @@
+# watchdog: sage -python 31_cubic.py D5_w5 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 09:32:17
+[    5.8s] D5_w5: Cartan matrix to q^3: sum [q^1] 21354, [q^2] 145623, [q^3] 661612
+[   76.7s] relations: 161005 (= sum over pairs of #2-paths - rank)
+[   78.3s] pairs joined by 3-paths: 491348, 3-paths: 4408108
+[  187.4s] pairs: {"dim A_3 = [q^3]C'": 491348}; pairs with [q^3]C' != 0 and no 3-path: 0; sum [q^3]C' = 661612
+# watchdog: exit 0 after 190 s, peak resident memory of the process tree 1.74 GB

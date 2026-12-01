@@ -1,0 +1,11 @@
+# watchdog: sage -python 31_flip.py D4_w1 | mem limit 2.0 GB | timeout 3000 s | start 2026-12-01 09:31:56
+[    1.0s] D4_w1: 3488 sign bits (P: 2320, C: 1168)
+[    1.0s] gauge-trivial bits (no cycle through them): 0 of 3488
+[    1.2s]    500 flips: {('not gauge-trivial', 'detected'): 500}
+[    1.4s]    1000 flips: {('not gauge-trivial', 'detected'): 1000}
+[    1.6s]    1500 flips: {('not gauge-trivial', 'detected'): 1500}
+[    1.8s]    2000 flips: {('not gauge-trivial', 'detected'): 2000}
+[    2.0s]    2500 flips: {('not gauge-trivial', 'detected'): 2500}
+[    2.2s]    3000 flips: {('not gauge-trivial', 'detected'): 3000}
+[    2.4s] single flips: {('not gauge-trivial', 'detected'): 3488}
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.30 GB

@@ -1,0 +1,9 @@
+# watchdog: sage -python 31_prod.py A4_w2 --part 0 1 | mem limit 4.0 GB | timeout 1800 s | start 2026-12-01 09:15:56
+[    0.0s] A4_w2: 143 types (143 whole, 0 complements), cover 34
+[    0.1s]    combinatorial: 1126 arrow pairs, sum [q^2]C' = 4832 [0s]
+[    0.1s] 1. whole idempotents over the Laurent ring: 143 (with a run of length 3: 0) [0s]
+[    0.1s] 2. complement idempotents over the Laurent ring: 0; multiplicities c_T used {}; failed checks {} [0s]
+[    1.2s] 3. arrows 1126 of 1126 pairs (none found at 0) [1s]
+[    1.3s]    arrow multidegrees: 0 arrows not homogeneous [1s]
+[   11.6s] part 0/1: 9196 products saved (Laurent) [12s]
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.39 GB

@@ -1,0 +1,25 @@
+# watchdog: sage -python 31_gen3.py D5_w1 | mem limit 6.0 GB | timeout 7200 s | start 2026-12-01 09:45:00
+[    0.7s] D5_w1: 449 types, 4412 arrows, 45528 2-path products loaded
+[    0.9s] pairs 51084, 3-paths 470124
+[   21.3s]    20000 products
+[   43.4s]    40000 products
+[   77.7s]    60000 products
+[   91.8s]    80000 products
+[  111.1s]    100000 products
+[  131.8s]    120000 products
+[  162.4s]    140000 products
+[  188.3s]    160000 products
+[  212.3s]    180000 products
+[  240.1s]    200000 products
+[  268.7s]    220000 products
+[  282.0s]    240000 products
+[  298.0s]    260000 products
+[  318.4s]    280000 products
+[  337.3s]    300000 products
+[  362.1s]    320000 products
+[  402.2s]    340000 products
+[  420.2s]    360000 products
+[  436.6s]    380000 products
+[  459.7s]    400000 products
+[  496.2s]    420000 products
+# watchdog: KILLED: resident memory 6.00 GB > 6.0 GB after 500 s, peak resident memory of the process tree 6.00 GB

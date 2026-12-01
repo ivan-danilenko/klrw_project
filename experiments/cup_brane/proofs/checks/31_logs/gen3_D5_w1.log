@@ -1,0 +1,14 @@
+# watchdog: sage -python 31_gen3.py D5_w1 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 09:53:50
+[    0.5s] D5_w1: 449 types, 4412 arrows, 45528 2-path products loaded
+[    0.8s] pairs 51084, 3-paths 470124
+[   67.1s]    50000 products
+[  121.8s]    100000 products
+[  189.7s]    150000 products
+[  263.1s]    200000 products
+[  324.2s]    250000 products
+[  377.9s]    300000 products
+[  467.4s]    350000 products
+[  521.0s]    400000 products
+[  609.5s]    450000 products
+[  658.5s] pairs: {"rank = [q^3]C'": 51084}; pairs with [q^3]C' != 0 and no 3-path: 0; first mismatches []
+# watchdog: exit 0 after 714 s, peak resident memory of the process tree 3.98 GB

@@ -1,0 +1,17 @@
+# watchdog: sage -python 31_gen3.py A5_w2 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 10:05:43
+[    0.7s] A5_w2: 561 types, 5766 arrows, 62158 2-path products loaded
+[    1.1s] pairs 74814, 3-paths 669184
+[   73.3s]    50000 products
+[  148.1s]    100000 products
+[  228.0s]    150000 products
+[  315.0s]    200000 products
+[  403.9s]    250000 products
+[  466.2s]    300000 products
+[  542.1s]    350000 products
+[  606.8s]    400000 products
+[  659.9s]    450000 products
+[  732.5s]    500000 products
+[  811.6s]    550000 products
+[  876.2s]    600000 products
+[  977.3s]    650000 products
+[ 1022.8s] pairs: {"rank = [q^3]C'": 74814}; pairs with [q^3]C' != 0 and no 3-path: 0; first mismatches []

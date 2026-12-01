@@ -1,0 +1,4 @@
+# watchdog: sage -python 31_gen3.py A5_w2 | mem limit 6.0 GB | timeout 7200 s | start 2026-12-01 09:53:20
+[    0.8s] A5_w2: 561 types, 5766 arrows, 62158 2-path products loaded
+[    1.3s] pairs 74814, 3-paths 669184
+# watchdog: exit -15 after 23 s, peak resident memory of the process tree 0.76 GB

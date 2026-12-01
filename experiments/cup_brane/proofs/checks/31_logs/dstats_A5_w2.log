@@ -1,0 +1,6 @@
+# watchdog: sage -python 31_dstats.py A5_w2 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 09:25:32
+[    0.8s] A5_w2: 4273 summands, 43054 components; types occurring 561 of 561
+[    1.1s] components not proportional to the canonical arrow: 0; arrows used 5766 of 5766; |scalars| [('1', 41948), ('2', 774), ('3', 288), ('5', 21), ('4', 20), ('9', 3)]
+[   10.0s] visibility of R per pair: {'T=V: all of R seen': 546, 'T!=V: all of R seen': 25126, 'no relation': 1953}
+[   10.0s]    by (dim R, seen): [('T!=V dimR=1 seen=1', 20726), ('T!=V dimR=2 seen=2', 4400), ('T=V dimR=1 seen=1', 198), ('T=V dimR=2 seen=2', 125), ('T=V dimR=3 seen=3', 165), ('T=V dimR=4 seen=4', 12), ('T=V dimR=5 seen=5', 45), ('T=V dimR=7 seen=7', 1)]
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.47 GB

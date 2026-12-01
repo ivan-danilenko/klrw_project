@@ -1,0 +1,4 @@
+# watchdog: python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --cover 32805 --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz --resume | mem limit 8.0 GB | timeout 43200 s | start 2026-12-01 10:04:26
+[    2.3s] D6_w6: N = 15, levels h <= 16; 32948 types (22764 whole; simples 32948); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] ({-2: 2, -1: 658, 0: 32948, 1: 658, 2: 2}) {maxrss 0.56 GB}
+[    5.0s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6; whole classes with lowest exponent <= 0 against it: [17033]; COVER TYPE GIVEN: 32805 {maxrss 0.56 GB}
+[    5.1s] RESUMED: levels 0..10 loaded (terms by h [1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490, 82639]) {maxrss 0.59 GB}

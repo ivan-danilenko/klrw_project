@@ -573,6 +573,10 @@ and a module concentrated in degree 0 is `⊛`-self-dual. That this degree-0 pla
 uses 24's identification of Webster's offsets with the self-dual ones (24 Prop. 24.6, "Normalisation", from R24's data).
 The earlier citation of KIHRT Lemma 7.3 for the support was wrong: Lemma 7.3 gives `L_co` as the head of
 `P^{(0,2ρ^∨)}_{i_λ}`, not its support. **Nothing in Corollary 25.7 or in conclusions 2–4 of §0.0 uses `k = 0`.**
+[after R29, optional note of R29 §6] At D_6 ω_6, E_6 ω_1, sl_8 ω_4 the cup state is not whole (`Ae_{s_c}` has two
+indecomposable summands, 29 §4.9); `e_{s_c}L = Hom(Ae_{s_c}, L)` is still one-dimensional there (exactly one summand has head
+`L`; R29 §3.2). Nothing in this file uses indecomposability of `Ae_{s_c}`; the `k = 0` normalisation is now 30 Cor. 30.10(a) /
+26 Prop. 26.13(a) (first half, for every minuscule pair).
 
 *Proof.*
 1. *Reduction to `T^+`.* The triangle `Γ_+ → A → T^+ →` of `A`-bimodules gives a triangle

@@ -1,0 +1,5 @@
+# watchdog: sage -python 31_signsolve.py D4_w1 --maxbits 10 --cap 16 --rounds 12 | mem limit 4.0 GB | timeout 10800 s | start 2026-12-01 09:59:43
+[    1.0s] D4_w1: 3488 sign bits
+[   14.2s] first pass: {'linear, 64 of 128 assignments': 424, 'linear, 128 of 256 assignments': 320, 'linear, 4 of 4 assignments': 792, 'linear, 256 of 1024 assignments': 592, 'linear, 16 of 16 assignments': 160, 'no bits': 528, 'linear, 8 of 8 assignments': 392, 'linear, 32 of 64 assignments': 192, 'linear, 16 of 32 assignments': 16, 'linear, 32 of 32 assignments': 72, 'linear, 2 of 2 assignments': 8, 'linear, 256 of 512 assignments': 192}; skipped (> 10 bits): 2382
+[   30.1s] round 0: dim X = 1540
+# watchdog: exit -15 after 542 s, peak resident memory of the process tree 0.78 GB

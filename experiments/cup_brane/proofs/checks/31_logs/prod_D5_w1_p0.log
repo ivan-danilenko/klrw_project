@@ -1,0 +1,12 @@
+# watchdog: sage -python 31_prod.py D5_w1 --part 0 2 | mem limit 6.0 GB | timeout 3600 s | start 2026-12-01 09:16:11
+[    0.0s] D5_w1: 449 types (449 whole, 0 complements), cover 136
+[    0.2s]    combinatorial: 4412 arrow pairs, sum [q^2]C' = 23152 [0s]
+[    0.5s] 1. whole idempotents over the Laurent ring: 449 (with a run of length 3: 0) [0s]
+[    0.5s] 2. complement idempotents over the Laurent ring: 0; multiplicities c_T used {}; failed checks {} [0s]
+[    4.9s]    2000 arrows [5s]
+[    9.3s]    4000 arrows [9s]
+[   10.5s] 3. arrows 4412 of 4412 pairs (none found at 0) [10s]
+[   11.0s]    arrow multidegrees: 0 arrows not homogeneous [11s]
+[   60.8s]    20000 products [61s]
+[   71.3s] part 0/2: 22725 products saved (Laurent) [71s]
+# watchdog: exit 0 after 82 s, peak resident memory of the process tree 0.84 GB

@@ -1,0 +1,2 @@
+# watchdog: sage -python 31_signsolve.py A5_w3 --maxbits 10 --sample 2000 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 10:23:06
+[   27.6s] A5_w3: 87600 sign bits

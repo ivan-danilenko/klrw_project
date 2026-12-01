@@ -1,0 +1,7 @@
+# watchdog: sage -python 31_prod.py D5_w1 --part 1 2 | mem limit 6.0 GB | timeout 3600 s | start 2026-12-01 09:17:33
+[    0.0s] D5_w1: 449 types (449 whole, 0 complements), cover 136
+[    0.2s]    combinatorial: 4412 arrow pairs, sum [q^2]C' = 23152 [0s]
+[    0.4s] arrows of part 0 loaded: 4412 [0s]
+[   55.5s]    20000 products [55s]
+[   65.3s] part 1/2: 22803 products saved (Laurent) [65s]
+# watchdog: exit 0 after 75 s, peak resident memory of the process tree 0.83 GB

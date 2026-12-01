@@ -1,4 +1,51 @@
-# Relaunch notes (state saved 2026-11-30, about 10:35 PST)
+# Relaunch notes
+
+## State saved 2026-12-01 (progress save on the owner's request; the session was still running — nothing was stopped)
+
+**Read this section first; the sections below it are the state at the stop of 2026-11-30 10:35 and are history.**
+Everything written up to this save is committed and pushed on `claude/youthful-ride-a6dudi`, including the partial work of
+the two running agents. `STATUS.md` has one row per write-up (rows 26, 27 carry a dated note in the header of the file
+rather than a rewritten row).
+
+Results since the relaunch of 2026-11-30 17:00:
+* **26 (Koszul construction):** refereed (`R26b`) and repaired; the seven stored complexes through `D_5 ω_5` are the minimal
+  resolutions, every computation reproduced independently.
+* **27 (terms):** repaired after `R27`; Lusztig's canonical basis computed from the quantum group alone equals 26's
+  family in all seven cases (`checks/27_cb_*.py`).
+* **30 (new): Theorem 30.1 — the classes of the indecomposable projectives are Lusztig's canonical basis**, for any
+  simply-laced type and dominant red labels; refereed twice (`R30`, `R30b`), repaired; independent of Webster's sketched
+  Thm 7.4. Corollary: for every minuscule pair the terms of the minimal resolution are the coefficients of the invariant
+  vector in the canonical basis; self-dual simples (S) are a theorem.
+* **29 (new): the `D_6 ω_6` type list is complete** (32 948); refereed (`R29`: correct and complete as far as tested).
+  Leading-state rule = Conjecture 29.A (computed in four cases; given 30.1 it is a statement about Lusztig's basis of
+  `U⁻`; Kleshchev–Ram's theorem when no root repeats; repeated roots open). At `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4` the cover
+  state is not whole; the cup's cover is a complement type (class 32 805 at `D_6 ω_6`).
+
+Running at the time of the save (two agents; at most two at a time, by the owner's decision):
+1. **Fixer for `R29`** — repairs in 29 and marked "[after R29]" notes in 25, 26, 27, 30 (in progress, partly written); and
+   the `D_6 ω_6` terms, levels `h = 11–16` (levels ≤ 10 done: 1, 124, 677, 1877, 4472, 9069, 17080, 28878, 44410, 62490,
+   82639). Job, from `proofs/checks` (resumes from the per-level checkpoint; `--cover 32805` is essential):
+   `python3 22_watch.py --mem-gb 8 --timeout 43200 --log 29_logs/thresh_D6_w6.log -- python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --cover 32805 --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz --resume`
+   If the session dies: rerun that command, then finish R29's repair lists (§§5, 6 of `R29_referee.md`) and enter the
+   terms in 29 §6.
+2. **Front 31, "toward the differential"** (`31_differential.md`, the owner's choice of 2026-12-01): describe the quadratic
+   relations of the basic algebra / the differential of the minimal resolution without case-by-case KLRW products.
+   Stage 1 (shape of the relations in the seven stored cases) and Stage 2 (cubic / numerical Koszulity tests) written;
+   sign-rule and degree-3 generation runs in progress (`checks/31_batch_*.sh`). Its RESUME NOTES are current. **Caution:**
+   it reads the products of 2-paths from pickles in the session scratchpad (`…/scratchpad/koszul4_parts`, `31_parts`),
+   which a reboot may clear; they are recomputable with `checks/31_batch_prod.sh` and `26_koszul4.py`.
+
+Next, not started (ask the owner before starting; his order so far: referee loop → `D_6` → canonical basis → prove the
+identification → toward the differential): a proof of Conjecture 29.A for repeated roots (route in `R29_referee.md` §2);
+canonical-basis terms at `sl_7 ω_3` / the thresholds by a scalable method (R29's projection test is a start); referee
+passes for 28, 22 Round 3, 21 rounds 7–8; loader slices 6–7. Out of scope by the owner's decision: braiding and link
+invariants, whole branes, gluing formulas, Conjecture H; no reply to the outside experts is being drafted.
+Large raw files kept only locally are listed in `checks/26_data/README_large_files.txt` and
+`checks/29_data/README_large_files.txt`; `checks/31_data/rel_A5_w3.json` and `rel_D5_w5.json` are committed as `.json.gz`.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Relaunch notes of the stop (state saved 2026-11-30, about 10:35 PST)
 
 All agents and compute jobs of the session were stopped on the owner's request; everything is committed and pushed on
 branch `claude/youthful-ride-a6dudi`. This file says what was running, what is unfinished, and how to resume.

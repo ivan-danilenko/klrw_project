@@ -1,0 +1,3 @@
+# watchdog: python3 26_numkoszul.py D5_w5 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 09:35:27
+[   38.2s] D5_w5: 1630 types; entries of C'(-t)^{-1} up to t^22: negative coefficients 0; highest non-zero degree 20 (2N = 20); total sum over all columns 25436072
+# watchdog: exit 0 after 38 s, peak resident memory of the process tree 2.44 GB

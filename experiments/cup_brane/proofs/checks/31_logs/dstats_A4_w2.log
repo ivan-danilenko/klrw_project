@@ -1,0 +1,4 @@
+[    0.5s] A4_w2: 692 summands, 4847 components; types occurring 143 of 143
+[    0.5s] components not proportional to the canonical arrow: 0; arrows used 1126 of 1126; |scalars| [('1', 4790), ('2', 52), ('3', 5)]
+[    1.6s] visibility of R per pair: {'T=V: all of R seen': 133, 'T!=V: all of R seen': 3398, 'no relation': 428}
+[    1.6s]    by (dim R, seen): [('T!=V dimR=1 seen=1', 2682), ('T!=V dimR=2 seen=2', 716), ('T=V dimR=1 seen=1', 71), ('T=V dimR=2 seen=2', 17), ('T=V dimR=3 seen=3', 40), ('T=V dimR=5 seen=5', 5)]

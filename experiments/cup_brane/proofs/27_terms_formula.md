@@ -1,5 +1,13 @@
 # 27 — A formula for the terms of the minimal resolution of the cup
 
+## REVISION NOTES (after R29 §6, P-27.1; R29 fixer, 2026-12-01; changed text marked "[after R29]")
+
+R29 (on front 29) found that `Ae_{s_c}` is not indecomposable at D_6 ω_6, E_6 ω_1, sl_8 ω_4. Two marked edits in §5.1′, no
+other change: Theorem 27.1(I)'s hypothesis "26 (F3)" now names the only clause used ("`L` is a quotient of `Ae_{s_c}`", KIHRT
+Lemma 7.3); in (b) Step 2 the false and unused clause "and `Ae_{s_c}` has simple head `L`" is replaced by "`L` is the pull-back
+of `L_co`, both being the unique simple killed by `Γ_+ + Γ_−` (24 Prop. 24.1; 25 §2.6 step 3(e))". **Theorem 27.1(I) is
+unaffected** (R29 §§3.2–3.3).
+
 ## REVISION NOTES (after R27, the referee report `R27_referee.md`; fixer = round 2, 2026-11-30 from 20:15; changed text marked "[after R27]")
 
 **Outcome of the new test (Part B).** Lusztig's canonical basis of `𝕍_0 = (U(n⁻) ⊗ V(ω) ⊗ V(ω*))_0` was computed from the
@@ -381,7 +389,9 @@ balanced) [E10]. KIHRT builds the `U^-` factor by *right* multiplication, this f
 models are intertwined by the word-reversing anti-automorphism of `f`, which preserves Lusztig's form and `B(∞)`; nothing
 below depends on the choice (R27 §1.3).
 
-**Theorem 27.1 (I) — coefficient formula [proved here, given 25 Cor. 25.7 (theorem mod lit., R25), 24 Lemma 24.3, 26 (F3),
+**Theorem 27.1 (I) — coefficient formula [proved here, given 25 Cor. 25.7 (theorem mod lit., R25), 24 Lemma 24.3, ~~26 (F3)~~
+[after R29, P-27.1: "`L` is a quotient of `Ae_{s_c}`" (KIHRT Lemma 7.3) — the only clause of 26's (F3) used here; 26's old (F3)
+"`g_c = e_{s_c}`" fails at D_6 ω_6, E_6 ω_1, sl_8 ω_4],
 and KIHRT Lemma 7.3, Prop. 7.5 with its proof, Prop. 4.33, Lemma 4.36, Prop. 4.39 with its proof — all read in the TeX
 source for this round].** For every simply-laced minuscule pair `(ω, ω*)`:
 (a) `[L] = Σ_T E_T(−q) [P′_T]` in `K_0`;
@@ -412,7 +422,9 @@ q^{−1}` — a consistency check of the convention `q = q_W^{−1}`. So the fac
 run (08:59) is derived. (Alternative, R27: `dim_q e_c L = 1`.)
 **Step 2 (transfer to `T̃`, E4).** `L` is the pull-back of `L_co` along `T̃ → T^{(ω,ω*)}` (the quotient by the idempotents with a
 black strand left of the first red strand): `L_co` is a quotient of `P^{(0,N)}_{i_λ}`, which is the image of `Ae_{s_c}` (26 (F3),
-KIHRT's position vector `(0, N)`), and `Ae_{s_c}` has simple head `L`. By KIHRT Prop. 4.39 and its proof, the Euler form
+KIHRT's position vector `(0, N)`), ~~and `Ae_{s_c}` has simple head `L`~~ [after R29, P-27.1: that clause is false at D_6 ω_6,
+E_6 ω_1, sl_8 ω_4, where `Ae_{s_c}` has two indecomposable summands (R29 §3.1), and it is not used; instead:] and `L` is the
+pull-back of `L_co` because both are the unique simple killed by `Γ_+ + Γ_−` (24 Prop. 24.1; 25 §2.6 step 3(e)). By KIHRT Prop. 4.39 and its proof, the Euler form
 `⟨[P],[P′]⟩ = dim_q Hom(P, P′)` of `T̃` is the `q`-adic limit of the Euler forms of `T^{(Nλ_0, ω, ω*)}` and corresponds to
 `⟨u⊗w, u′⊗w′⟩ = lim_N ⟨q_N(u⊗w), q_N(u′⊗w′)⟩`, `q_N(u⊗w) = uv_{Nλ_0}⊗w`, where (Prop. 4.33 `unique-form`, Lemma 4.36) the form
 on `V_{Nλ_0}⊗V(ω)⊗V(ω*)` is `⟨v, v′⟩ = ⟨Θ^{(3)}v, v′⟩_{Sha}` (product of Shapovalov forms, `Θ^{(3)}` the iterated quasi-R-matrix) and

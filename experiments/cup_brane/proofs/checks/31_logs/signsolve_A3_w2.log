@@ -1,0 +1,15 @@
+# watchdog: sage -python 31_signsolve.py A3_w2 --maxbits 10 --cap 16 --rounds 12 | mem limit 3.0 GB | timeout 7000 s | start 2026-12-01 09:57:41
+[    0.2s] A3_w2: 420 sign bits
+[    1.8s] first pass: {'linear, 256 of 256 assignments': 32, 'linear, 64 of 128 assignments': 80, 'linear, 16 of 16 assignments': 32, 'no bits': 72, 'linear, 128 of 256 assignments': 80, 'linear, 32 of 32 assignments': 16, 'linear, 2 of 2 assignments': 4, 'linear, 256 of 1024 assignments': 32, 'linear, 4 of 4 assignments': 32, 'linear, 32 of 1024 assignments': 4, 'linear, 1024 of 1024 assignments': 16, 'linear, 32 of 256 assignments': 8}; skipped (> 10 bits): 168
+[    2.0s] round 0: dim X = 165
+[  104.7s]    {'linear, 256 of 4096': 32, 'linear, 4096 of 65536': 44, 'projection too big': 20, 'linear, 512 of 8192': 16, 'linear, 512 of 2048': 40, 'linear, 256 of 65536': 8, 'linear, 2048 of 16384': 8}
+[  104.8s] round 1: dim X = 64
+[  105.9s]    {'linear, 1024 of 2048': 16, 'linear, 512 of 512': 4}
+[  106.0s] round 2: dim X = 62
+[  106.0s]    {}
+[  106.1s] pairs never decided (projection above the cap): 0
+[  106.2s] gauge: pair flips give 57 dimensions on the bits; all diagonal-preserving arrow flips (96-dim.) give 62
+[  106.2s] bits 420; degree-3 equations 948 of rank 358: solution space X of dimension 62; pair-flip gauge image of dimension 62 (contained in X: True)
+[  106.2s] with the middle-vertex flips: image of dimension 94 (middle flips contained in X: False)
+[  106.2s] => the degree-3 numbers determine the off-diagonal signs up to gauge: True (excess dimension 0)
+# watchdog: exit 0 after 109 s, peak resident memory of the process tree 0.29 GB

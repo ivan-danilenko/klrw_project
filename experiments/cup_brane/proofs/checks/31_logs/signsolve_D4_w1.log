@@ -1,0 +1,20 @@
+# watchdog: sage -python 31_signsolve.py D4_w1 --maxbits 10 --capsched 12,12,14,14,16,16,16,16 --rounds 12 | mem limit 4.0 GB | timeout 10800 s | start 2026-12-01 10:08:50
+[    1.2s] D4_w1: 3488 sign bits
+[   17.3s] first pass: {'linear, 64 of 128 assignments': 424, 'linear, 128 of 256 assignments': 320, 'linear, 4 of 4 assignments': 792, 'linear, 256 of 1024 assignments': 592, 'linear, 16 of 16 assignments': 160, 'no bits': 528, 'linear, 8 of 8 assignments': 392, 'linear, 32 of 64 assignments': 192, 'linear, 16 of 32 assignments': 16, 'linear, 32 of 32 assignments': 72, 'linear, 2 of 2 assignments': 8, 'linear, 256 of 512 assignments': 192}; skipped (> 10 bits): 2382
+[   37.5s] round 0: dim X = 1540
+[   37.5s]    cap 2^12
+[  101.6s]    {'linear, 64 of 4096': 96, 'projection too big': 1406, 'linear, 512 of 1024': 104, 'linear, 512 of 2048': 456, 'linear, 4096 of 4096': 32, 'linear, 512 of 512': 64, 'linear, 1024 of 4096': 128, 'linear, 2048 of 4096': 96}
+[  110.9s] round 1: dim X = 717
+[  110.9s]    cap 2^12
+[  117.6s]    {'projection too big': 1316, 'linear, 512 of 512': 32, 'linear, 4096 of 4096': 32, 'linear, 2048 of 2048': 26}
+[  126.8s] round 2: dim X = 717
+[  126.8s]    cap 2^14
+[  343.5s]    {'projection too big': 760, 'linear, 4096 of 8192': 160, 'linear, 512 of 16384': 32, 'linear, 8192 of 16384': 192, 'linear, 256 of 8192': 16, 'linear, 256 of 16384': 24, 'linear, 4096 of 16384': 128, 'linear, 128 of 16384': 4}
+[  351.2s] round 3: dim X = 575
+[  351.2s]    cap 2^14
+[  406.1s]    {'linear, 4096 of 16384': 64, 'projection too big': 608, 'linear, 16384 of 16384': 4, 'linear, 256 of 256': 4, 'linear, 8192 of 8192': 64, 'linear, 2048 of 2048': 16}
+[  413.6s] round 4: dim X = 557
+[  413.6s]    cap 2^16
+[  572.1s]    {'projection too big': 464, 'linear, 32768 of 32768': 16, 'linear, 16384 of 16384': 48, 'linear, 256 of 32768': 16, 'linear, 2048 of 65536': 16, 'linear, 256 of 65536': 12, 'linear, 4096 of 4096': 32, 'linear, 512 of 65536': 4}
+[  577.8s] round 5: dim X = 422
+[  577.8s]    cap 2^16

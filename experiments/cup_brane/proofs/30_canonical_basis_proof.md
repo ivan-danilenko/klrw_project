@@ -1,5 +1,13 @@
 # 30 — The indecomposable projectives of `T̃^{(ω,ω*)}` are Lusztig's canonical basis (Conjecture 27.1(II))
 
+## REVISION NOTES (after R29 §6, P-30.1; R29 fixer, 2026-12-01; changed text marked "[after R29]")
+
+R29 (on front 29) found that `Ae_{s_c}` is not indecomposable at D_6 ω_6, E_6 ω_1, sl_8 ω_4. Marked edits in Cor. 30.10 only:
+the hypothesis "26 (F3)" replaced by "KIHRT Lemma 7.3 (`L` a quotient of `Ae_{s_c}`)"; in (a) the parenthesis "the head of
+`Ae_{s_c}`" (false at the thresholds, never used) replaced; the optional remark of R29 §3.3 added after the proof (the cover's
+class is the canonical basis element labelled `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`; it is `m_{s_c}` iff `s_c` is whole). **Cor. 30.10 is
+unaffected at the thresholds** (R29 §3.3); no other statement of this file changes.
+
 ## REVISION NOTES (after R30b, the referee report `R30b_referee.md`; fixer, 2026-11-30; changed text marked "[after R30b]")
 
 **R30b's verdict:** Prop. 30.7′ is a proof after minor repairs R1–R4 (no gap, no circularity; WebCB Cor. 8.10 does not use
@@ -773,15 +781,17 @@ Then by Lemma 30.5(c), `Ψ(1 ⊗ x_M) = Θ(1 ⊗ x_M) = 1 ⊗ x_M`, since `U^+_�
 and Cor. 25.7 (CY), the argument of 24 Prop. 24.19, and 27 Thm 27.1(I)(b)].**
 *Hypotheses:* `g` simply-laced (finite type), `ω` minuscule, `ω* = −w_0ω`, `N = dim G/P_ω`; `κ` a field of characteristic 0; `A` the
 project's algebra at any point of non-zero parameters (≅ `T̃^{(ω,ω*)}_{ω+ω*}`); `L` the cup, graded as in 27 §5.1′ (a quotient of
-`Ae_{s_c}` with `e_{s_c}` in degree 0; 26 (F3)); `P′_T` the ~~indecomposable graded projectives normalised by `κ[P′_T] = b_T ∈ B_0`
+`Ae_{s_c}` with `e_{s_c}` in degree 0; ~~26 (F3)~~ [after R29, P-30.1: KIHRT Lemma 7.3 (`L` a quotient of `Ae_{s_c}`); 26's old (F3)
+"`g_c = e_{s_c}`" fails at D_6 ω_6, E_6 ω_1, sl_8 ω_4 and is not used]); `P′_T` the ~~indecomposable graded projectives normalised by `κ[P′_T] = b_T ∈ B_0`
 (equivalently `⊛`-self-dual)~~ **[after R30b, R5]** `⊛`-self-dual indecomposable graded projectives (Thm 30.1(d′)),
 `b_T := κ[P′_T]` (Ψ-invariant by (d′); by Thm 30.1(c), `b_T ∈ B_0`), `L_T` the head of `P′_T` in degree 0; `x` as in Lemma 30.9, `q = v^{−1}`. [after R30: (a), (b),
 (d) and the identity `Σ_T E_T(−q)κ[P′_T] = (−q)^N x` use only the self-dual normalisation (Thm 30.1(d′)); "`b_T ∈ B_0`", i.e.
 Thm 30.1(c), enters only (c) and (e) — §5.3.]
 *Conclusions:*
 (a) `L` is the head of its projective cover `P′_c` **in degree 0**, and `L^⊛ ≅ L` ~~(so 25's normalisation `k = 0` — "computed, not
-proved" in 25 §2.6 — is proved)~~; **[after R30, E2]** precisely: `L`, graded so that `e_{s_c}L` sits in degree 0 (27 §5.1′, the
-head of `Ae_{s_c}`), is the head of the self-dual `P′_c` unshifted and is `⊛`-self-dual. This proves the first half of 25 §2.6's
+proved" in 25 §2.6 — is proved)~~; **[after R30, E2]** precisely: `L`, graded so that `e_{s_c}L` sits in degree 0 (27 §5.1′, ~~the
+head of `Ae_{s_c}`~~ [after R29, P-30.1: `e_{s_c}L` is one-dimensional; `L` is the head of the summand `P′_c` of `Ae_{s_c}`, which at
+D_6 ω_6, E_6 ω_1, sl_8 ω_4 has a second summand — R29 §3.1; the proof below never uses the head of `Ae_{s_c}`]), is the head of the self-dual `P′_c` unshifted and is `⊛`-self-dual. This proves the first half of 25 §2.6's
 "computed" normalisation (the cup-state part of `L` in degree 0 makes `L` self-dual), for every minuscule pair. It is 25's
 "`k = 0`" *in Webster's geometric positive normalisation* (25 §2.6 places `L` in degree 0 of 24 Thm 24.2's normalisation)
 only if, at the cup's type, Webster's offset equals the self-dual one; by Cor. 30.8(c) the two differ by a constant on each
@@ -826,6 +836,12 @@ on `V_M`) and `q_M(m_s) = p_{s′}` (Lemma 30.4), this is the limit formula 27 u
 classes of the self-dual indecomposables form a `ℤ[q^{±1}]`-basis, and by **Thm 30.1(d′)** their Gram matrix lies in
 `I + qℤ[[q]]`, hence is invertible over `ℤ((q))`. `[L]` lies in `K_0` because `L` has a finite projective resolution (25 Prop.
 25.5). None of (α)–(γ) uses Thm 30.7(2).
+*[after R29, P-30.1, optional remark (R29 §3.3); uses (c), hence Thm 30.1(c)] The cover's class.* In `(−q)^Nx = Σ_λ
+(−q)^{ht(λ−w_0ω)} 1 ⊗ v_λ ⊗ v′_{−λ}` exactly one pure tensor has a coefficient with non-zero constant term, `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`
+(`λ = w_0ω`). By (c), `(−q)^Nx = Σ_T E_T(−q)b_T` with `E_T(0) = m_T(0) = δ_{Tc}` (`P_0 = P′_c`), and `b_T ∈ e_T + qℤ[q]S` (`q = v^{−1}`);
+comparing constant terms coefficient by coefficient gives `e_c = 1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`: **the class of the cover is the
+canonical basis element with Lusztig label `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`.** It equals `m_{s_c}` iff `s_c` is whole (Remark (iii)
+below); at D_6 ω_6, E_6 ω_1, sl_8 ω_4 it does not (`[q^0]G_{s_cs_c} = 2`; at D_6 ω_6 `m_{s_c} = b_{32805} + b_{17033}`, 29 §4.9).
 
 **Corollary 30.11 (the types) [proved, from Thm 30.1].** For every minuscule pair: (a) the types (indecomposable graded
 projectives of the weight-0 block up to shift) are in canonical bijection with `B_0`, hence with

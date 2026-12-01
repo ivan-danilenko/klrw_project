@@ -1,5 +1,22 @@
 # 26 — The minimal resolution of the cup from whole states, without a brane
 
+## REVISION NOTES (after R29 §6, the referee report `R29_referee.md` on front 29 with an audit of 26; R29 fixer, 2026-12-01; changed text marked "[after R29]")
+
+R29 found that the cover state `s_c` is **not whole** at D_6 ω_6, E_6 ω_1, sl_8 ω_4 (`[q^0]G_{s_cs_c} = 2`), so the cup's
+projective cover is not `Ae_{s_c}` there (D_6 ω_6: type 32 805, not 17 033). No conclusion of this file changes; small
+marked edits only (R29 P-26.1–4, E7):
+* **P-26.1** §7.1: (F3) replaced by **(F3′)** "`c ∈ 𝒯` with `L` a quotient of `P′_c`" (= `p_0([P′_c]) = v_{w_0ω} ⊗ v′_{ω*}`); the
+  old "`g_c = e_{s_c}`" is unsatisfiable at the three thresholds; "KIHRT's `P^{(0,2ρ^∨)}_{i_λ}` *is* `Ae_{s_c}`" corrected to "is
+  `T^+e_{s_c}`, the image of `Ae_{s_c}`"; citation 25 §2.7 → **25 §2.6** step 3(e) (E7; also in the R26b notes below).
+* **P-26.2** Thm 26.12: stated under (F3′); one sentence that the proof is unchanged.
+* **P-26.3** Prop. 26.13(a): the one-line gap of its proof at the thresholds closed (R29 §3.2's argument; (a) holds for every
+  minuscule pair); the Remark's "`Ae_{s_c}` indecomposable … true in every computed case" struck (false at the three
+  thresholds); the same in §12′ and in the R26b notes' "Optional point".
+* **P-26.4** §10.1: a warning at the terms code — `26_thresh.py` / `26_terms.cover_state` pick the wrong cover at the three
+  thresholds; use `29_thresh.py --cover T` with `T` chosen by (F3′). §10.3 (3): the aborted D_6 ω_6 run also used the wrong
+  cover. §10.3 and §12′: the D_6 ω_6 type list is now complete (front 29, refereed R29); pointers to 29's terms.
+The scripts `26_*.py` are not edited.
+
 ## REVISION NOTES (after R26b, the referee report `R26b_referee.md` on §§7–12; fixer = round 4, 2026-11-30 from 17:00; changed text marked "[after R26b]")
 
 R26b's verdict: Theorem 26.12 is a theorem (modulo the literature behind 25 Cor. 25.7 and (F2), (F3)) after repairs; no step
@@ -32,14 +49,16 @@ declined; no point of disagreement.** Where:
   (a global constant shifts every summand equally). (a)–(c) need only (F1)–(F4), (F5)/(F6) only (d) — stated in the theorem.
   (F1) stated as `[q^{≤0}]C′ = I` and symmetry. Orthogonality of the `ε_T` for different `T`: the char-0 trace argument
   written out (§7.1). (F3): one line identifying KIHRT's `P^{(0,2ρ^∨)}_{i_λ}` with `Ae_{s_c}`, and "head" reduced to "`L` is a
-  quotient of `Ae_{s_c}`". (The identification is R26b's reading of KIHRT together with 25 §2.7 step 3(e); I did not have
+  quotient of `Ae_{s_c}`". (The identification is R26b's reading of KIHRT together with 25 §2.7 step 3(e) [after R29: §2.6
+  step 3(e); and KIHRT's projective is `T^+e_{s_c}`, the image of `Ae_{s_c}`, not `Ae_{s_c}` — §7.1 (F3′)]; I did not have
   the paper's text in this round and did not re-read it.)
 * **R6 (E6).** §8.1: front 21's minimal model is a resolution of `L` because the sl_6 ω_3 brane is one (22 §R3.8, at
   parameters 1, given computed inputs whose loader re-check was at 6 of 8 slices when the session stopped); "by Theorem
   26.12(d) both are minimal resolutions" removed.
 * **Optional point (applied).** Prop. 26.13(a) stated for every minuscule pair (Remark after its proof): it needs only (F3)
   and indecomposability of `Ae_{s_c}`, true whenever `s_c` is whole; this makes 25's "computed" `k = 0` (R25 E2) a theorem
-  there.
+  there. [after R29: `s_c` is not whole at D_6 ω_6, E_6 ω_1, sl_8 ω_4; the proof of (a) is repaired without
+  indecomposability, so (a) holds for every minuscule pair — §7.2.]
 * **sl_7 ω_3 label (R26b §6(iii)).** §10.2, §0, §12′: the sl_7 ω_3 terms hold **only given self-dual simples (S)**; building
   its 1278 complement idempotents (degree-0 klrw products only) would remove that condition, exactly as for D_5 ω_5. Not done.
 * **Part B (logs entered, no new mathematics).** §8.3: the D_5 ω_1 and sl_6 ω_2 fibre results, worded as R26b §7:
@@ -1052,14 +1071,23 @@ P'_s ⊗ F_s` [after R26, E3; was "`Ae_s ≅ Ag_s ⊗ F_s`"], `o_T = N_{s_T}`, s
   coefficients is automatic, since they are dimensions of graded pieces of `Hom` spaces;
 * **(F2) count:** `|𝒯|` = the number of graded simple `A`-modules up to shift (Webster: `dim` of the zero weight space of
   `U(n⁻) ⊗ V(ω) ⊗ V(ω*)`; 23 §10, [lit]);
-* **(F3) cover:** `c ∈ 𝒯` with `g_c = e_{s_c}`, `s_c = W_ω w W_{ω*}` (`w` a linear extension of the minuscule heap; run-free),
-  and `L` is the head of `Ae_{s_c}` ([lit] KIHRT 1309.3796 Lemma 7.3: `L_co` is the head of `P^{(0,2ρ^∨)}_{i_λ}`, R25 §2 E2;
+* **(F3) cover:** ~~`c ∈ 𝒯` with `g_c = e_{s_c}`~~, `s_c = W_ω w W_{ω*}` (`w` a linear extension of the minuscule heap; run-free),
+  and `L` is ~~the head of~~ [after R29: a quotient of] `Ae_{s_c}` ([lit] KIHRT 1309.3796 Lemma 7.3: `L_co` is the head of `P^{(0,2ρ^∨)}_{i_λ}`, R25 §2 E2;
   also computed, 20 §5); `L` is graded so that this head sits in degree 0; [after R26b, E8(iv)] KIHRT's projective
-  `P^{(0,2ρ^∨)}_{i_λ}` *is* `Ae_{s_c}`: KIHRT's position vector (their `κ`, not the field) `(0, 2ρ^∨(ω)) = (0, N)` (`N` =
+  `P^{(0,2ρ^∨)}_{i_λ}` ~~*is* `Ae_{s_c}`~~ [after R29: is the cyclotomic projective `T^+e_{s_c} = Ae_{s_c}/Γ_+e_{s_c}`, the image of
+  `Ae_{s_c}` (as 27 §5.1′ says)]: KIHRT's position vector (their `κ`, not the field) `(0, 2ρ^∨(ω)) = (0, N)` (`N` =
   the number of black strands `= dim G/P`, 25 §2.0) places the first red strand left of all `N` black strands
   and the second right of them, `i_λ` is a reduced path, i.e. a linear extension `w` of the heap, and `⋆` turns KIHRT's
-  right module into the left module `Ae_{s_c}` (25 §2.7 step 3(e)); and only "`L` is a quotient of `Ae_{s_c}`" is used —
+  right module into the left module ~~`Ae_{s_c}`~~ [after R29: `T^+e_{s_c}`] (25 ~~§2.7~~ [after R29: §2.6] step 3(e)); and only "`L` is a quotient of `Ae_{s_c}`" is used —
   (F1) makes `P'_c` indecomposable, so `L` is then its head;
+  **[after R29, P-26.1] (F3′) cover — the form used from now on:** `c ∈ 𝒯` with `L` a quotient of `P′_c` (`L` graded so
+  that this head is in degree 0) — equivalently `p_0([P′_c]) = v_{w_0ω} ⊗ v′_{ω*}` (`p_0` the cyclotomic projection), i.e.
+  `[P′_c]` is the canonical basis element with Lusztig label `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}` (R29 §§3.1, 3.3; 29 Prop. 29.3). When
+  `s_c` is whole this is `g_c = e_{s_c}` (the old form); **the old form is unsatisfiable at D_6 ω_6, E_6 ω_1, sl_8 ω_4**, where
+  `[q^0]G_{s_cs_c} = 2` and `Ae_{s_c} ≅ P′_c ⊕ Q` with `T^+ ⊗_A Q = 0` (R29 §3.1; at D_6 ω_6, `P′_c = P′_{32805}`, `Q = P′_{17033}`).
+  (F3′) holds for every minuscule pair: `L` is a quotient of `Ae_{s_c}` (KIHRT Lemma 7.3), hence of exactly one of its
+  indecomposable summands, the one surviving modulo `Γ_+` (R29 §3.1). Statements below that still say "(F3)" are to be
+  read with (F3′);
 * **(F4) connectivity:** the arrow quiver `{(T, U): [q^1]C′_{TU} ≠ 0}` is connected;
 * **(F5) arrows:** `[q^1]C′ ≤ 1` entrywise, and for every arrow pair an element `0 ≠ α_{TU} ∈ g_TAg_U` of degree
   `1 + o_T − o_U` is given;
@@ -1077,6 +1105,10 @@ in (d)** (this is how D_6 ω_1 and sl_7 ω_3, which have no complex, are used):
 (b) the minimal projective resolution `P_•` of `L` is linear in this normalisation: `P_h = ⊕_U P'_U⟨h⟩^{e_{U,h}}`;
 (c) `E_U(t) := Σ_h e_{U,h}t^h = [C′(−t)^{−1}]_{U c}` (26.6);
 (d) `P^K_• ≅ P_•`; in particular `P^K_•` is exact in degrees `≥ 1` and `H_0(P^K_•) = L`.
+[after R29, P-26.2] **The theorem is stated under (F3′)** (§7.1 above) in place of (F3); as first written it did not apply at
+D_6 ω_6, E_6 ω_1, sl_8 ω_4 (hypothesis unsatisfiable there; nothing false was asserted). **The proof is unchanged:** (a), (b)
+do not use (F3); (c) uses only "`L` is the head of `P′_c` in degree 0", which is (F3′); (d) starts the Koszul recursion at
+`e_c` (`K_0 = κe_c`, the idempotent of `B` at the type `c`), again only (F3′).
 
 *Proof.* (a) A graded decomposition of `P'_T` gives a non-trivial idempotent in `End(P'_T)_0`, which is `κ` by (F1); so
 `P'_T` is indecomposable. If `P'_T ≅ P'_U⟨k⟩` for `T ≠ U`, there are non-zero `φ ∈ Hom(P'_T, P'_U)` of degree `k` and
@@ -1233,11 +1265,21 @@ every type occurs (computed: the five old cups, D_6 ω_1, sl_6 ω_3; D_5 ω_5 in
 computed support of `L` used in 25's parenthetical, R25 E2.) [after R26b §3(a), sharper:] `End(L) = κ` is not needed:
 `e_{s_c}L = ⊕_j Hom(P'_c, L⟨j⟩)` is concentrated in degree 0 because `P'_c` is the projective cover of `L` ((F1)+(F3)) and
 `L⟨j⟩ ≇ L` for `j ≠ 0` (`L` is finite-dimensional); so `L^⊛` (simple) is a degree-0 quotient of `P'_c`, i.e. `L`.
+[after R29, P-26.3 — the first line uses `g_c = e_{s_c}`, which fails at D_6 ω_6, E_6 ω_1, sl_8 ω_4 (§7.1 (F3′)); the gap is
+closed without it:] `e_{s_c}` is `⋆`-fixed, `e_{s_c}L^⊛ = D(e_{s_c}L)`, and `e_{s_c}L = Hom(Ae_{s_c}, L)` is `κ`, in degree 0 (`L` a
+quotient of `Ae_{s_c}`, (F3′), and exactly one indecomposable summand of `Ae_{s_c}` has head `L`, the others having heads not
+killed by `Γ_+`, R29 §3.1). So `L^⊛` is a degree-0 simple quotient of `Ae_{s_c}`, i.e. `L` or the head of another summand; the
+latter is not killed by `Γ_+`, while `L^⊛` is (`⋆` preserves `Γ_+`, the ideal generated by the idempotents of the states with
+a black strand left of the first red strand — `⋆` fixes every `e(s)`); so `L^⊛ ≅ L`. (Also 30 Cor. 30.8(b), 30.10(a).) **(a)
+holds for every minuscule pair.**
 *Remark [after R26b, optional point].* (a) holds **for every minuscule pair**, with or without a family: it uses only that
-`L` is a quotient of `Ae_{s_c}` (KIHRT Lemma 7.3) and that `Ae_{s_c}` is indecomposable (then `L` is its head). `s_c` is always
+`L` is a quotient of `Ae_{s_c}` (KIHRT Lemma 7.3) ~~and that `Ae_{s_c}` is indecomposable (then `L` is its head)~~ [after R29: and the
+argument just given]. `s_c` is always
 run-free (`w` is a reduced word, so no two equal adjacent letters), and `Ae_{s_c}` is indecomposable whenever `s_c` is whole
-(`[q^0]G_{s_cs_c} = 1`, Prop. 26.2) — true in every computed case. So 25's "computed, not proved" normalisation `k = 0` (R25
-E2) is a theorem wherever `s_c` is whole, modulo (F3) [lit].
+(`[q^0]G_{s_cs_c} = 1`, Prop. 26.2) ~~— true in every computed case~~ [after R29: **false in general** — `s_c` is **not** whole
+at D_6 ω_6, E_6 ω_1, sl_8 ω_4 (`[q^0]G_{s_cs_c} = 2`; 29 §4.9, R29 §3.1), where `Ae_{s_c}` has two non-isomorphic indecomposable
+summands; whole in the nine other computed cases]. So 25's "computed, not proved" normalisation `k = 0` (R25
+E2) is a theorem ~~wherever `s_c` is whole~~ [after R29: for every minuscule pair, by the repaired proof of (a)], modulo (F3) [lit] (in the part "`L` with `e_{s_c}L` in degree 0 is `⊛`-self-dual"; see §12′ for the part that is Webster's normalisation).
 (b) [after R26b, E4: the first sentence below was not a proof] ~~`⊛` is an exact contravariant auto-equivalence of
 finite-dimensional graded modules with `(Y⟨a⟩)^⊛ = Y^⊛⟨−a⟩`, so `Ext^k(X, Y) ≅ Ext^k(Y^⊛, X^⊛)`~~ — that gives the statement
 for Yoneda Ext *in the subcategory of finite-dimensional modules*, which is not a priori the `Ext_A` (projective resolutions
@@ -1579,6 +1621,15 @@ the pair series are recomputed at every level. Checks built in: `E_h ≥ 0` (els
 palindromic completion of the totals. *Validation* [computed]: `terms_D5_w5.json` and `terms_A5_w3.json` (round 1, full Cartan
 matrix) reproduced **type by type** for all `h ≤ 2N` (1630/1630, 1120/1120; palindromic type by type; logs
 `26_logs/thresh_{D5_w5,A5_w3}_validate.log`).
+**[after R29, P-26.4] WARNING — the cover.** `26_thresh.py` (and `26_terms.cover_state`) takes as cover "the whole class
+isomorphic to the cover state" `s_c = W_ω w W_{ω*}` (the unique whole class with lowest exponent `≤ 0` against `s_c`). This
+presupposes that `s_c` is whole, i.e. (F3) in its old form; it is **wrong at D_6 ω_6, E_6 ω_1 and sl_8 ω_4**, where `s_c` is
+not whole (`[q^0]G_{s_cs_c} = 2`) and the cover is the *other* summand of `Ae_{s_c}`, a non-whole type (D_6 ω_6: it picks
+17 033; the cover is 32 805 — 29 Prop. 29.3, R29 §3.1). The scripts `26_*.py` are unchanged. **Use `29_thresh.py --cover T`**
+(front 29; `T` = the cover type, given explicitly; `29_thresh.py` without `--cover` behaves like `26_thresh.py`), with `T`
+chosen by (F3′) of §7.1: the type with `p_0(b_T) = v_{w_0ω} ⊗ v′_{ω*}`, i.e. Lusztig label `(ν, 0, ∅)` /
+`1 ⊗ v_{w_0ω} ⊗ v′_{ω*}` (29 §4.9; R29 §3.1 computes `p_0` with `R29_qimage.py`). At the nine other computed cases `s_c` is whole
+and the old choice is correct.
 
 *Test of P26.4(v)* (`checks/26_schubert.py`, computed 05:47, logs `26_logs/schubert_*.log`). `IP(X_μ)` for all Schubert
 varieties of the minuscule `G/P` from the parabolic Kazhdan–Lusztig basis of the module induced from the trivial `H_J`-module
@@ -1634,6 +1685,15 @@ palindromicity (Prop. 26.13).
 
 ### 10.3 D_6 ω_6 (`OGr(6,12)`, 32 948 simples) — **the completion FAILED; prediction P26.4 failed; no terms exist** (written in round 4 from round 3's logs; R26b E3, §7)
 
+[after R29] **Later status (pointer; the record below is unchanged):** the D_6 ω_6 type list is now **complete** — front 29
+found the 160 missing types (146 from leading states outside 26's ≤ 2-defect candidates, 14 by a level algorithm for shifted
+summands; 29 §§3–4) and certified the family (32 948 = Webster's count; (F1) to degree 1 and (F4) for all pairs; 29 §6);
+R29 found it correct and complete as far as tested (own Gram sample, cyclotomic projections of all 32 948 classes, pairwise
+distinctness; R29 §1). By 30 Thm 30.1(c) the classes are Lusztig's canonical basis `B_0`. **The cover is type 32 805, not
+the whole class 17 033 of the cover state** (the cover state is not whole here; 29 Prop. 29.3, R29 §3.1). Terms with that
+cover: `h ≤ 10` in 29 §6 (totals `1, 124, 677, …, 82 639`; R29 reproduced `h = 1, 2` and 1931 types for `h ≤ 10` from the quantum
+side), levels `h = 11 … 16` and the palindromic completion in 29 §6.1.
+
 **Outcome.** Algorithm 26.9′ (`26_canon_fast.py`, the method that completed sl_6 ω_3, D_5 ω_5 and sl_7 ω_3) **does not find
 every type of D_6 ω_6: it stops at 22 764 whole classes + 10 024 complements = 32 788, 160 short of Webster's 32 948.**
 So **P26.4 failed for D_6 ω_6** in its first bullet ("complements predicted from ≤ 2-defect candidates: 10 184") — i.e.
@@ -1672,7 +1732,9 @@ store the leftover candidates (the script logged only their number).
   the Cartan data are wrong"** (the built-in control; it must fire on an incomplete family, since a column of `C′(−t)^{−1}`
   restricted to a proper subset of the types is not the Ext column). Checkpoint `26_data/terms_D6_w6.json.gz.partial.gz`
   (levels ≤ 4). **These level counts are not results**: they are computed from an incomplete family and carry no meaning
-  for the true resolution.
+  for the true resolution. [after R29, P-26.4] **A second reason:** this run also used the **wrong cover** — "the whole class
+  isomorphic to the cover state" (type 17 033) — because the D_6 ω_6 cover state is not whole (`[q^0]G_{s_cs_c} = 2`, `Ae_{s_c} =
+  P′_{17033} ⊕ P′_{32805}`); the cup's projective cover is the complement type 32 805 (29 Prop. 29.3, R29 §3.1).
 
 *(4) The 38 leftover candidates* — not in the stored data (the run logged only their number); **handed to front 29
 (`29_missing_projectives.md`)**, which reruns the identical completion with the output option added in round 4 and
@@ -1780,7 +1842,7 @@ stored complexes), conditional on [lit] and comp.
 | D_5 ω_5 (`OGr(5,10)`, 10) | 1630 / 1630 | 76 (explicit idempotents) | 20 108 | yes: `kosz26L_D5_w5.json.gz`; Laurent; none (≈ 3 h per state, not run) | R26: types, Ext 1630/1630 (own completion); **R26b: full recomputation — all 76 complement idempotents (C0–C5), all 1630 `g² = g`, all 21 354 arrows, `d² = 0` at all 20 081 sources (Laurent, exact), 138 220/138 220 ranks, 12 291 Koszul blocks** | [lit] + klrw's products (everything else reproduced); no (S), no brane; front 23's geometry agrees on 1354 of 1630 components (§9.2, observed) |
 | D_6 ω_1 (`Q^{10}`, 10) | 1624 / 1624 | 0 | 14 020 | **no** | R26: own full block scan, 1624 classes, 14 020, Ext type by type | [lit] + comp. (types, (F1), (F4)); no (S), no brane; equal to 23's geometric model as a multiset (observed) |
 | sl_7 ω_3 (`Gr(3,7)`, 12) | 7914 / 7914 | 1278 (**combinatorial only**, no idempotents) | 191 770 (levels ≤ 13 computed, rest by palindromicity) | **no** | **none** | ~~**given (S)** (for the 1278 classes and the palindromic completion, E9) + [lit] + comp.; building the 1278 complement idempotents would remove (S) (§10.2)~~ **[after 30 / R30]** [lit] (incl. 30 Cor. 30.8, 30.10(b),(d); no Thm 7.4) + comp. (not reproduced independently); (S) no longer needed (note at the head of §12′) |
-| **D_6 ω_6** (`OGr(6,12)`, 15) | **32 788 / 32 948 — FAILED (160 missing)** | 10 024 found (10 184 predicted) | **none** (terms run aborted at `h = 5`, negative coefficients) | **no** | R26b §7 found the failure in the logs | — (no theorem; P26.4 failed, §10.3) |
+| **D_6 ω_6** (`OGr(6,12)`, 15) | **32 788 / 32 948 — FAILED (160 missing)** [after R29: **completed by front 29: 32 948 / 32 948** (22 764 whole + 10 166 integral complements + 18 with Laurent coefficients; `29_data/types_D6_w6.json.gz`); refereed in R29: correct and complete as far as tested] | 10 024 found (10 184 predicted) [after R29: 10 184 non-whole types, of which 160 found by 29's leading states, not by Algorithm 26.9′] | **none** (terms run aborted at `h = 5`, negative coefficients) [after R29: that run also used the **wrong cover** (17 033); with the correct cover 32 805: 29 §6 (`h ≤ 10`, R29-confirmed in part) and §6.1 (`h ≤ 16`, palindromic completion)] | **no** | R26b §7 found the failure in the logs; [after R29] R29 reproduced parts of 29's family and terms (R29 §§1, 3.4) | — (no theorem; P26.4 failed, §10.3) [after R29: the terms are a theorem modulo 25 Cor. 25.7, 30 Thm 30.1(d′)/Cor. 30.8/Cor. 30.10 and 29's computations (29 §6)] |
 | E_6 ω_1 (`E_6/P_1`, 16) | whole classes only: 40 051 / 50 604 | completion not run | none | no | — | — |
 | sl_8 ω_4 (`Gr(4,8)`, 16) | whole classes only: 64 598 / 97 301 | completion not run | none | no | — | — |
 
@@ -1791,8 +1853,11 @@ stored complexes), conditional on [lit] and comp.
   `κ ⊇ ℚ`, and over `ℚ(params)`, given its static facts, which R26b verified for every stored file; and given its
   computations, which R26b's final report reproduced completely for seven files — so the only computational input not
   reproduced independently is klrw's implementation of the KLRW products, common to every computation).
-* Proposition 26.13: (a) `L^⊛ ≅ L` — for every minuscule pair once `Ae_{s_c}` is indecomposable (true whenever `s_c` is whole,
-  in all computed cases), which closes 25's "computed" `k = 0`; (b) with the Tor proof of Ext-duality (E4); (c) with `e_s` (E5).
+* Proposition 26.13: (a) `L^⊛ ≅ L` — for every minuscule pair ~~once `Ae_{s_c}` is indecomposable (true whenever `s_c` is whole,
+  in all computed cases)~~ [after R29: without condition, by the repaired proof (§7.2); `Ae_{s_c}` is **not** indecomposable at
+  D_6 ω_6, E_6 ω_1, sl_8 ω_4], which closes 25's "computed" `k = 0`; (b) with the Tor proof of Ext-duality (E4); (c) with `e_s` (E5).
+* [after R29] Theorem 26.12 is stated under (F3′) (§7.1: `L` a quotient of `P′_c`); the old (F3) "`g_c = e_{s_c}`" fails at the
+  three thresholds; the proof is unchanged.
   Hence (S) for every type of the eight families with explicit idempotents (the first seven rows with a complex, and D_6 ω_1).
 * Round 1's lemmas (§6, with R26's repairs): Lemmas 26.1, 26.2, 26.4, 26.5′, 26.6, 26.7–26.8 (given (S)), 26.11, 26.R1; Props
   26.2, 26.3; Thm 26.5(a).
@@ -1812,7 +1877,9 @@ completion by Algorithm 26.9′ stalls at 32 788 of 32 948 types (§10.3)**; the
 needed" (false, R26b E1; corrected in §7.1).
 
 **Open.** (1) The 160 missing D_6 ω_6 types — handed to front 29 (`29_missing_projectives.md`), including the table of the
-38 leftover candidates (§10.3 (4): `26_canon_fast.py D6_w6 --out PATH1 --left PATH2`); not started here. (2) E_6 ω_1, sl_8 ω_4 completions.
+38 leftover candidates (§10.3 (4): `26_canon_fast.py D6_w6 --out PATH1 --left PATH2`); not started here. [after R29: **closed
+by front 29** — the type list is complete (32 948; 29 §§4, 6; refereed R29); terms in 29 §§6, 6.1.] (2) E_6 ω_1, sl_8 ω_4 completions
+[after R29: any terms run there must take the cover by `p_0` / the label `(ν, 0, ∅)` — the cover state is not whole; §10.1].
 (3) The 1278 sl_7 ω_3 complement idempotents ~~(removes (S) for sl_7 ω_3)~~ [after 30 / R30: (S) is already removed by 30;
 the idempotents would now serve only an explicit complex and an independent check of the classes]. (4) ~~Referee reproduction of `d²` and arrows
 for 26's D_4 ω_1, sl_5 ω_2 files and the sl_6 ω_3 Laurent file~~ — **done** by R26b after all (18:25–19:18, §§5.5, 6(ii) of

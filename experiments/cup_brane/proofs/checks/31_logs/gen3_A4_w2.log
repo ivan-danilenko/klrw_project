@@ -1,0 +1,8 @@
+# watchdog: sage -python 31_gen3.py A4_w2 | mem limit 3.0 GB | timeout 3000 s | start 2026-12-01 09:44:07
+[    0.1s] A4_w2: 143 types, 1126 arrows, 9196 2-path products loaded
+[    0.2s] pairs 7894, 3-paths 75006
+[   11.1s]    20000 products
+[   21.3s]    40000 products
+[   29.8s]    60000 products
+[   39.1s] pairs: {"rank = [q^3]C'": 7894}; pairs with [q^3]C' != 0 and no 3-path: 0; first mismatches []
+# watchdog: exit 0 after 47 s, peak resident memory of the process tree 0.82 GB

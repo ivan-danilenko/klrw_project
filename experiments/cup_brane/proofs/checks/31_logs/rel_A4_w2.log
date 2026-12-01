@@ -1,0 +1,47 @@
+# watchdog: sage -python 31_rel.py A4_w2 | mem limit 4.0 GB | timeout 1800 s | start 2026-12-01 09:21:02
+[    0.1s] A4_w2: 143 types (143 whole, 0 complements), 1126 arrows, 9196 products of 2-paths; parameters ['r_1', 'r_2', 'r_3', 'r_4', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 'u_3', 't_4_3', 'u_4']
+[    0.4s] dot variables ['x_1_1', 'x_2_1', 'x_2_2', 'x_3_1', 'x_3_2', 'x_4_1']; colours [1, 2, 3, 4]
+[    0.5s] pairs joined by 2-paths: 3959 (3816 off-diagonal, 143 diagonal)
+[    1.5s] off-diagonal pairs: {'binomial-spanned': 3122, 'longer': 694}; relations 4114 (zero paths 664, binomial 2756, other 694); sum of ranks 3956; Laurent ratio not (rational x monomial): 0
+[    1.5s] shapes (k paths, zero, classes, rank): [((1, 0, 1, 1), 418), ((1, 1, 0, 0), 664), ((2, 0, 1, 1), 1324), ((3, 0, 1, 1), 716), ((3, 0, 3, 2), 584), ((4, 0, 4, 3), 110)]
+[    1.5s] binomial ratios sigma (p_b = sigma p_a, parameters 1): [('1', 2238), ('-1', 518)]
+[    1.5s] pairs with longer relations: 694; circuit sizes {3: 584, 4: 110}
+[    1.7s] diagonal pairs: {'B2(T,T) = Lambda_2 g_T': 28, 'other (deg 7, rank 6, rank Z 4, joint 6)': 16, 'other (deg 6, rank 5, rank Z 4, joint 5)': 12, 'other (deg 10, rank 9, rank Z 4, joint 9)': 16, 'other (deg 8, rank 5, rank Z 4, joint 5)': 16, 'other (deg 9, rank 9, rank Z 4, joint 9)': 10, 'other (deg 8, rank 6, rank Z 4, joint 6)': 9, 'other (deg 9, rank 8, rank Z 4, joint 8)': 5, 'other (deg 10, rank 5, rank Z 4, joint 5)': 4, 'other (deg 10, rank 7, rank Z 4, joint 7)': 8, 'other (deg 9, rank 7, rank Z 4, joint 7)': 4, 'other (deg 8, rank 7, rank Z 4, joint 7)': 10, 'other (deg 7, rank 5, rank Z 4, joint 5)': 4, 'other (deg 11, rank 6, rank Z 4, joint 6)': 1}; weight vectors 172; w_{TU} != w_{UT}: 0
+[    1.7s] TOTAL relations 4364, sum dim B_2 4832 (2-paths 9196)
+[    1.7s] weight vectors by (support size, values): [((2, ('1',)), 42), ((1, ('1',)), 40), ((2, ('-1',)), 32), ((2, ('-1', '1')), 12), ((3, ('-1', '1')), 12), ((3, ('-1',)), 12), ((1, ('-1',)), 12), ((4, ('-1',)), 6), ((0, ()), 4)]
+[    1.7s] written 31_data/rel_A4_w2.json
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.28 GB
+# watchdog: sage -python 31_rel.py A4_w2 | mem limit 4.0 GB | timeout 1800 s | start 2026-12-01 09:21:57
+[    0.1s] A4_w2: 143 types (143 whole, 0 complements), 1126 arrows, 9196 products of 2-paths; parameters ['r_1', 'r_2', 'r_3', 'r_4', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 'u_3', 't_4_3', 'u_4']
+[    0.4s] dot variables ['x_1_1', 'x_2_1', 'x_2_2', 'x_3_1', 'x_3_2', 'x_4_1']; colours [1, 2, 3, 4]
+[    0.5s] pairs joined by 2-paths: 3959 (3816 off-diagonal, 143 diagonal)
+[    1.6s] off-diagonal pairs: {'binomial-spanned': 3122, 'longer': 694}; relations 4114 (zero paths 664, binomial 2756, other 694); sum of ranks 3956; Laurent ratio not (rational x monomial): 0
+[    1.6s] shapes (k paths, zero, classes, rank): [((1, 0, 1, 1), 418), ((1, 1, 0, 0), 664), ((2, 0, 1, 1), 1324), ((3, 0, 1, 1), 716), ((3, 0, 3, 2), 584), ((4, 0, 4, 3), 110)]
+[    1.6s] binomial ratios sigma (p_b = sigma p_a, parameters 1): [('1', 2238), ('-1', 518)]
+[    1.6s] pairs with longer relations: 694; circuit sizes {3: 584, 4: 110}
+[    2.0s] diagonal pairs: {'B2(T,T) = Lambda_2 g_T': 28, 'other (deg 7, rank 6, rank Z 4, joint 6)': 16, 'other (deg 6, rank 5, rank Z 4, joint 5)': 12, 'other (deg 10, rank 9, rank Z 4, joint 9)': 16, 'other (deg 8, rank 5, rank Z 4, joint 5)': 16, 'other (deg 9, rank 9, rank Z 4, joint 9)': 10, 'other (deg 8, rank 6, rank Z 4, joint 6)': 9, 'other (deg 9, rank 8, rank Z 4, joint 8)': 5, 'other (deg 10, rank 5, rank Z 4, joint 5)': 4, 'other (deg 10, rank 7, rank Z 4, joint 7)': 8, 'other (deg 9, rank 7, rank Z 4, joint 7)': 4, 'other (deg 8, rank 7, rank Z 4, joint 7)': 10, 'other (deg 7, rank 5, rank Z 4, joint 5)': 4, 'other (deg 11, rank 6, rank Z 4, joint 6)': 1}; weight vectors 172; w_{TU} != w_{UT}: 0
+[    2.0s] diagonal shapes (2-cycles, zero, classes, rank): [((5, 0, 5, 4), 12), ((6, 0, 6, 5), 12), ((7, 0, 6, 4), 12), ((7, 0, 7, 5), 4), ((7, 0, 7, 6), 16), ((7, 1, 6, 4), 4), ((8, 0, 7, 5), 12), ((8, 0, 8, 5), 4), ((8, 0, 8, 6), 9), ((8, 0, 8, 7), 10), ((9, 0, 9, 7), 4), ((9, 0, 9, 8), 5), ((9, 0, 9, 9), 10), ((10, 0, 9, 5), 4), ((10, 0, 10, 7), 8), ((10, 0, 10, 9), 16), ((11, 0, 11, 6), 1)]
+[    2.0s] diagonal relations: |coefficients| in the echelon kernel basis: {'1': 1032}
+[    2.0s] whole types: 2-cycles against the run-symmetric dots: {'dots = 2-cycles (dim dots = dim B2)': 66, 'dots in 2-cycles (dim dots < dim B2)': 77}
+[    2.0s] off-diagonal longer relations: |coefficients| in the echelon kernel basis: {'1': 2192}
+[    2.0s] TOTAL relations 4364, sum dim B_2 4832 (2-paths 9196)
+[    2.0s] weight vectors by (support size, values): [((2, ('1',)), 42), ((1, ('1',)), 40), ((2, ('-1',)), 32), ((2, ('-1', '1')), 12), ((3, ('-1', '1')), 12), ((3, ('-1',)), 12), ((1, ('-1',)), 12), ((4, ('-1',)), 6), ((0, ()), 4)]
+[    2.0s] written 31_data/rel_A4_w2.json
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.28 GB
+# watchdog: sage -python 31_rel.py A4_w2 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 09:22:46
+[    0.1s] A4_w2: 143 types (143 whole, 0 complements), 1126 arrows, 9196 products of 2-paths; parameters ['r_1', 'r_2', 'r_3', 'r_4', 't_1_2', 'u_1', 't_2_1', 't_2_3', 'u_2', 't_3_2', 't_3_4', 'u_3', 't_4_3', 'u_4']
+[    0.4s] dot variables ['x_1_1', 'x_2_1', 'x_2_2', 'x_3_1', 'x_3_2', 'x_4_1']; colours [1, 2, 3, 4]
+[    0.5s] pairs joined by 2-paths: 3959 (3816 off-diagonal, 143 diagonal)
+[    1.5s] off-diagonal pairs: {'binomial-spanned': 3122, 'longer': 694}; relations 4114 (zero paths 664, binomial 2756, other 694); sum of ranks 3956; Laurent ratio not (rational x monomial): 0
+[    1.5s] shapes (k paths, zero, classes, rank): [((1, 0, 1, 1), 418), ((1, 1, 0, 0), 664), ((2, 0, 1, 1), 1324), ((3, 0, 1, 1), 716), ((3, 0, 3, 2), 584), ((4, 0, 4, 3), 110)]
+[    1.5s] binomial ratios sigma (p_b = sigma p_a, parameters 1): [('1', 2238), ('-1', 518)]
+[    1.5s] pairs with longer relations: 694; circuit sizes {3: 584, 4: 110}
+[    1.9s] diagonal pairs: {'B2(T,T) = Lambda_2 g_T': 28, 'other (deg 7, rank 6, rank Z 4, joint 6)': 16, 'other (deg 6, rank 5, rank Z 4, joint 5)': 12, 'other (deg 10, rank 9, rank Z 4, joint 9)': 16, 'other (deg 8, rank 5, rank Z 4, joint 5)': 16, 'other (deg 9, rank 9, rank Z 4, joint 9)': 10, 'other (deg 8, rank 6, rank Z 4, joint 6)': 9, 'other (deg 9, rank 8, rank Z 4, joint 8)': 5, 'other (deg 10, rank 5, rank Z 4, joint 5)': 4, 'other (deg 10, rank 7, rank Z 4, joint 7)': 8, 'other (deg 9, rank 7, rank Z 4, joint 7)': 4, 'other (deg 8, rank 7, rank Z 4, joint 7)': 10, 'other (deg 7, rank 5, rank Z 4, joint 5)': 4, 'other (deg 11, rank 6, rank Z 4, joint 6)': 1}; weight vectors 172; w_{TU} != w_{UT}: 0
+[    1.9s] diagonal shapes (2-cycles, zero, classes, rank): [((5, 0, 5, 4), 12), ((6, 0, 6, 5), 12), ((7, 0, 6, 4), 12), ((7, 0, 7, 5), 4), ((7, 0, 7, 6), 16), ((7, 1, 6, 4), 4), ((8, 0, 7, 5), 12), ((8, 0, 8, 5), 4), ((8, 0, 8, 6), 9), ((8, 0, 8, 7), 10), ((9, 0, 9, 7), 4), ((9, 0, 9, 8), 5), ((9, 0, 9, 9), 10), ((10, 0, 9, 5), 4), ((10, 0, 10, 7), 8), ((10, 0, 10, 9), 16), ((11, 0, 11, 6), 1)]
+[    1.9s] diagonal relations: |coefficients| in the echelon kernel basis: {'1': 1032}
+[    1.9s] whole types: 2-cycles against the run-symmetric dots: {'dots = 2-cycles (dim dots = dim B2)': 66, 'dots in 2-cycles (dim dots < dim B2)': 77}
+[    1.9s] off-diagonal longer relations: |coefficients| in the echelon kernel basis: {'1': 2192}
+[    1.9s] TOTAL relations 4364, sum dim B_2 4832 (2-paths 9196)
+[    1.9s] weight vectors by (support size, values): [((2, ('1',)), 42), ((1, ('1',)), 40), ((2, ('-1',)), 32), ((2, ('-1', '1')), 12), ((3, ('-1', '1')), 12), ((3, ('-1',)), 12), ((1, ('-1',)), 12), ((4, ('-1',)), 6), ((0, ()), 4)]
+[    1.9s] written 31_data/rel_A4_w2.json
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.28 GB
