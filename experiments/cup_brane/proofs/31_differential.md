@@ -16,7 +16,7 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
   restriction to a sub-quiver or to a subset of the relations can compute `d`" and "There is no smaller part … that
   computes `d`" are withdrawn, with the withdrawn wording kept in place.
 * R2 ("blind test" on D_5 ω_5) — **applied** (RESUME NOTES P31.1 entry, Observation 31.1, §3.1 title and evidence, §1.4
-  faithfulness label, §4.1 table and paragraph, §5 predictions; §0 bullet 1 in the §0 pass). Checked: `rel_D5_w5.log` was
+  faithfulness label, §4.1 table and paragraph, §5 predictions; §0 bullet 1). Checked: `rel_D5_w5.log` was
   written at 09:24:27 and the first commit containing P31.1 is `0d52cd3` (10:23:38); `rel_A5_w3.log` (09:23:42) shows
   P `k = 4, 5`, C `k = 6`, Z and F `k = 2`. The record of the claim is kept, corrected: D_5 ω_5 is a seventh case of the
   same batch, no record predates the outcome. *Extended by the fixer* (same reasoning, checked against `git log` and log
@@ -24,7 +24,7 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
   P31.6 (commit 12:48) are documented before their outcomes. Stated in §5.
 * R3 (invariant form of the `±1` coefficients; diagonal 2's) — **applied** (§1.2: Observation 31.1's last sentence and a
   new paragraph "Invariant form of `±1`"; Conjecture 31.3 and "What it gives" in §3.1; §1.3 diagonal bullet; §§0, 5 in
-  the final pass). Checked against `R31_logs/rescale_*.log` (ranks 146 / 983 / 824 / 3963 / 5205 = `#arrows − #types`;
+  §§0, 5). Checked against `R31_logs/rescale_*.log` (ranks 146 / 983 / 824 / 3963 / 5205 = `#arrows − #types`;
   46 / 300 / 1 inconsistent rows for the diagonal 2's) and `R31_logs/rel_*.log` (rep-arrow ratios). Reported as
   [computed by the referee]. Added the limits: the uniqueness was computed in five cases, not in sl_6 ω_3 (stopped) and
   D_5 ω_5 (not attempted), so there the invariance of the diagonal 4, 3, 5/2 is not established.
@@ -47,19 +47,47 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
   gauge element acts by an automorphism of the tensor algebra that fixes the diagonal spaces and preserves each
   `e_T V^{⊗3} e_W`, so `dim A_3(T,W)` is invariant under `x ↦ x + G(ε)`; the local admissible set is a union of
   `G_p`-cosets, and a complement meets each coset once. Correct, and in the author's favour.
-* R9 (Rule G's inputs; consequences conditional) — pending.
-* R10 (§3.4: certificate for all perturbations of one `D(T)`; linear recovery) — pending.
-* R11 (§3.5 literature) — pending.
-* R12 (P31.6 decided; cost remark) — pending.
-* R13 (Lemma 31.2: shorter torsion-freeness; injectivity of `F ↦ F(z)`) — pending.
-* §8 items not covered by R1–R13 (§2.3 wording) — pending.
+* R9 (Rule G's inputs; consequences conditional) — **applied** (§3.3″ "What this rule is and is not": Rule G restated
+  with inputs (i)–(iv), the consequence for `R` / `d` labelled conditional on Conjecture 31.3 + Rule G; §4.1 table and
+  "Precise form of the obstruction"; §§1.4, 4.2 where the consequence is used; §§0, 5). Checked: the
+  referee's formulation (R31 §3.3) is what 31's computation actually tests — the diagonal spaces enter in the canonical
+  normalisation.
+* R10 (§3.4: certificate for all perturbations of one `D(T)`; linear recovery) — **applied** (§3.4: rigidity paragraph
+  upgraded with the referee's certificate, "not linearly forced" paragraph corrected, the "non-linear problem" conclusion
+  withdrawn; Question 31.4's evidence updated; §4.1 table; §§0, 5). Checked: `R31_diag.py` lines 139–153 (both forms of
+  the certificate; the first counter includes the second-form types, so 1100 = 1098 + 2 and 1614 = 1609 + 5), the logs
+  `R31_logs/diag_*.log`, and `31_diagforce.py` (its `Z(T)` indeed uses the neighbours' diagonal rows). The rank formula
+  and the certificate are elementary linear algebra and correct; the linear recovery follows from them.
+* R11 (§3.5 literature) — **applied** (§3.5, both bullets; §0 literature bullet). Checked in the TeX
+  sources the referee used (`SCRATCH/lit/w1611_clean.tex` line ≈ 690 and the statement of `thm:Koszul-duality`;
+  `SCRATCH/lit/w1010_clean.tex` line ≈ 1177): the referee's three points are right.
+* R12 (P31.6 decided; cost remark) — **applied** (RESUME NOTES: P31.6 entry and "Final state"; §3.3″ D_5 ω_1 bullet and
+  "What this rule is and is not"; §4.1 table and paragraph; §4.2 "Saved in principle"; §§0, 5). Checked against
+  `R31_logs/ruleg_D5_w1.log` (RESULT line: bits 21 496, equations 70 473 of rank 19 730, `dim X = dim G = 1766`, excess 0;
+  0 of 1766 gauge vectors violate an equation; 529 s, 0.80 GB) and `ruleg_A4_w2.log` (28 s). My failed runs are kept as
+  the record. Reported as [computed by the referee]. Cost remark qualified with the referee's timings; I added that the
+  referee's D_4 ω_1 run (289 s, `--e1 16`) was a completeness run, not a timing comparison, so the comparison is "same
+  order", not "faster".
+* R13 (Lemma 31.2: shorter torsion-freeness; injectivity of `F ↦ F(z)`) — **applied** as remarks after the proof (the
+  original proof is kept; it is correct). I added the one-line reason why every colour occurs (`ω + ω*` is a non-zero
+  dominant weight; positivity of the inverse Cartan matrix), which the referee stated without proof.
+* §8 items not covered by R1–R13 (§2.3 wording) — **applied** (§2.3 first bullet). Also added, from R31's verdict table
+  (§§0, 6), which statements the referee confirmed independently and which only with my data (§§1.4, 2.2, 3.1, 3.2, 3.3′).
+  All §8 rows were checked: each is covered by an item above or by this one.
+
+**Revision finished 2026-12-01 ≈ 15:50: all thirteen items applied, none declined; §0 and §5 brought into line.** Nothing
+in R31 was found wrong in substance. One small imprecision in R31's R12: the "42 s" (sl_5 ω_2) and "210 s" (D_5 ω_1)
+quoted as "products" are the times of the whole complex computation in 26 §4 (arrows, products, Koszul recursion, checks;
+26's table "time, memory"); the text here says so. Nothing of the fixer's is running; no file other than this one was
+edited.
 
 ## RESUME NOTES (keep at the top; saved after every finished stage)
 
 *Started 2026-12-01 09:10.*
 * **Done:** reading (26 §§0, 4, 7.1, 9, 12′; 30 §0; 24 §§0, 3.4, 4; 21 §4; 23 §§5, 11, 14.3, 16, 18.4–18.7).
   **Stage 1 done (written up about 09:40), §1 below.** All products of 2-paths exist for the seven cases (below); relation analysis
-  `31_rel.py` and differential statistics `31_dstats.py` run on all seven; P31.1 and P31.2 tested (all held).
+  `31_rel.py` and differential statistics `31_dstats.py` run on all seven; P31.1 and P31.2 tested (all held) [after R31:
+  P31.1(e) held only in the order of the 2-cycles used, and D_5 ω_5 was not a certified blind case; entry P31.1 below].
 * **Data found (not recomputed):** the products of all 2-paths over the Laurent ring written by `26_koszul4.py` still exist in
   the scratchpad (`SCRATCH/koszul4_parts/{D4_w1_part_*_of_2, A5_w3_part_*_of_3, D5_w5_part_*_of_6}.pkl`, SCRATCH =
   `/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad`).
@@ -178,32 +206,54 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
 
 ## 0. Summary
 
-* **Answer: partly.** A rule for the *shape* of the quadratic relations survived a blind test: for `T ≠ V`, with `k` the
-  number of 2-paths and `b = [q^2]C′_{TV}`, always `b ∈ {0, 1, k−1, k}` — all paths zero, all proportional, one relation
-  on all `k` paths, or none — and every coefficient is `±1` with the canonical arrows (Conjecture 31.3; 7 cases, blind on
-  D_5 ω_5). So off the diagonal `R` is the canonical-basis Gram matrix plus signs.
-* **The signs have no closed rule, but they carry no independent information (Rule G):** given the diagonal relations,
-  the degree-3 Cartan numbers `dim A_3(T,W) = [q^3]C′_{TW}` form a GF(2)-linear system whose solutions are exactly the
-  gauge orbit of the true signs — found on sl_4 ω_2, **tests on D_4 ω_1 and sl_5 ω_2 passed** (P31.4), linearity sampled
-  in sl_6 ω_3 and D_5 ω_5 (P31.5 held); on D_5 ω_1 (P31.6) every local test was consistent but the global solve was
-  killed by the memory limit, so it is undecided there. The natural sign *normalisations*
-  that hold when every colour occurs at most twice (all squares anticommute; all circuits are `Σ p_i = 0`) **fail** for
-  sl_6 ω_3 and D_5 ω_5 (P31.3), and `B^!` is never "commutative". The diagonal relations (among the 2-cycles at a type)
-  have no rule; `C′` up to `q^2` does not fix them, they are not linearly forced by the off-diagonal ones, but every single
-  perturbation of them is detected by the degree-3 numbers (P31.7, P31.8: five cases). Question 31.4: is `B` determined by
-  `C′` mod `q^4` alone?
+*[after R31: this summary was brought into line with the repaired text; the REVISION NOTES at the top list what changed.]*
+
+* **Answer: partly.** A rule for the *shape* of the quadratic relations **holds in seven cases** (confirmed independently by
+  the referee): for `T ≠ V`, with `k` the number of 2-paths and `b = [q^2]C′_{TV}`, always `b ∈ {0, 1, k−1, k}` — all paths
+  zero, all proportional, one relation on all `k` paths, or none (Conjecture 31.3). **There is a rescaling of the arrows in
+  which every off-diagonal coefficient is `±1`; it is unique up to vertex rescaling, one common scalar and signs**
+  (uniqueness [computed by the referee] in five cases), and the canonical arrows are one such choice. So off the diagonal
+  `R` is the canonical-basis Gram matrix plus signs, in that normalisation. [after R31: the earlier summary said the rule
+  "survived a blind test" on D_5 ω_5; D_5 ω_5 was analysed in the same batch, no record of the prediction predates the
+  outcome, and its new shapes but one had been seen in sl_6 ω_3 (§3.1).]
+* **The signs have no closed rule, but they carry no independent information (Rule G):** given the shapes, the `±1`
+  normalisation and the diagonal relations in it, the degree-3 Cartan numbers `dim A_3(T,W) = [q^3]C′_{TW}` form a system
+  whose solutions are exactly the gauge orbit of the true signs — found on sl_4 ω_2, **tests on D_4 ω_1 and sl_5 ω_2 passed**
+  (P31.4), and **on D_5 ω_1 (P31.6) [after R31] decided by the referee: holds** (my own run was killed by the memory limit);
+  all four confirmed independently by the referee, all four with every colour at most twice; untested globally in a
+  triple-colour case. The system was GF(2)-linear wherever tested (an observation; sampled in sl_6 ω_3 and D_5 ω_5,
+  P31.5). [after R31] Every consequence of the form "`R`, hence `d`, is determined up to isomorphism by `C′` mod `q^4` and
+  the diagonal relations" is **conditional on Conjecture 31.3 and Rule G**. The natural sign *normalisations* (all squares
+  anticommute; all circuits are `Σ p_i = 0`) are achievable exactly in the five cases where every colour occurs at most
+  twice and **fail** for sl_6 ω_3 and D_5 ω_5 (P31.3; explicit witnesses found by the referee), and `B^!` is never
+  "commutative".
+* **The diagonal relations** (among the 2-cycles at a type) have no rule. Their echelon coefficients include `2, ½` (in
+  sorted order also 4 in sl_6 ω_3, 3 and 5/2 in D_5 ω_5 — the coefficient set depends on the order of the 2-cycles), and no
+  arrow rescaling keeping the off-diagonal `±1` removes the 2's (referee, three cases). `C′` up to `q^2` does not fix them,
+  and they are not forced in degree 3 by all the other relations. [after R31] **But each single `D(T)` is pinned down by
+  the rest:** every same-dimension replacement of one `D(T)` changes some `dim A_3`, and `D(T)` is recovered *linearly*
+  from the other relations and `[q^3]C′` — at every type of six cases (the referee's certificate; my P31.7, P31.8 had
+  tested samples in five). The earlier conclusion that determining `D(T)` is "a non-linear problem" is withdrawn. Open:
+  the joint problem (all `D(T)` at once); Question 31.4: is `B` determined by `C′` mod `q^4` alone?
 * **The resolution of `L` sees all of `R`** (faithfulness at every pair, 7 cases; confirmed independently by the referee)
   and uses every type and every arrow. [after R31] So in the seven cases `d` and `R` determine each other (`R → d`:
   Theorem 26.12; `d → R`: computed, not proved). Every relation is *visible* in `d`; that does not make every relation
   necessary as input — by Conjecture 31.3 and Rule G (both conditional) `C′` mod `q^4` and the diagonal relations determine
   `d` up to isomorphism. (The earlier "there is no smaller sub-problem" is withdrawn, §1.4.)
 * **Koszulity:** open in the literature; necessary conditions hold everywhere computed (numerical Koszulity of all columns,
-  now also D_5 ω_5; `dim A_3 = [q^3]C′` at every pair; `B_3 = B_1^3` exactly in five cases).
+  now also D_5 ω_5; `dim A_3 = [q^3]C′` at every pair — confirmed independently by the referee in all seven cases;
+  `B_3 = B_1^3` exactly in five cases).
 * **Literature on the dual side:** explicit quadratic presentations exist only in the hypertoric case (BLPW: cube quiver,
-  commuting squares); Webster's Koszul duality identifies `B^!` with a Higgs category O without a presentation.
+  commuting squares; there only the shapes (Z) and (P) with `k ≤ 2` occur off the diagonal [after R31]); Webster's Koszul
+  duality identifies `B^!` with a Higgs category O without a presentation [after R31: under his hypothesis (†) the Koszul
+  dual of the category O is equivalent to `\tilde O_g^!`; under (†′) the category O itself is equivalent to the principal
+  block of `\tilde O_g^!`; §3.5].
 * **Savings:** 10–16 % of the KLRW products are unnecessary given the shape rule; with Rule G only the 2-cycles (one
   product per arrow, 7 % of the products at D_5 ω_5) are needed in principle, but the sign system is at present solved by
-  enumeration, which is slower than the products it replaces; the idempotents and arrows at the thresholds are untouched.
+  enumeration, which is slower than the products it replaces [after R31: implementation-dependent — with the referee's
+  solver it is of the same order as the products at these sizes (sl_5 ω_2 28 s against 42 s, D_5 ω_1 529 s on a loaded
+  machine against 210 s); a closed form of the checks is still missing]; the idempotents and arrows at the thresholds are
+  untouched.
 
 Notation as in 26 §7.1: `B = End_A(⊕_T P′_T)^{op}`, `V = B_1` (arrows; `dim B_1(T,U) = [q^1]C′_{TU} ≤ 1`, so one canonical
 arrow `α_{TU} = g_Tψ_wg_U` per arrow pair, 26 §4), `R = ker(V ⊗_{B_0} V → B_2)`, `R(T,V)` its part in the span of the 2-paths
@@ -350,6 +400,16 @@ polynomials `Λ_2`, then `F = F′`. *Proof.* `F(z)` is central, so `F(z)α_{TU}
 full dot polynomial ring, which is free over its subring of colour-symmetric polynomials), so it is a projective, hence free,
 graded `Λ`-module, and torsion-free; `α_{TU} ≠ 0` forces `F = F′`. ∎
 
+[after R31] *Remarks on the proof (R31 §5.1, R13; the referee checked it line by line and found it correct).*
+(a) *Shorter torsion-freeness:* `g_TAg_U ⊆ e_sAe_t`, and `e_sAe_t` is free over the dot polynomials of `s` (F1), hence over
+`Λ` (a polynomial ring is free over its colour-symmetric subring); a submodule of a free module over a domain is
+torsion-free. The "direct summand ⇒ projective ⇒ free" step is correct (the idempotents commute with `Λ`) but not needed.
+(b) *A step left implicit:* the conclusion `(F − F′)(z) = 0 ⇒ F = F′` needs `F ↦ F(z)` to be injective on `Λ_2`, i.e. the
+`z_c` to be linearly independent, i.e. every colour `c` to occur among the black strands. It does [proved]: the black
+content is `ω + ω*`, a non-zero dominant weight in the root lattice, and the inverse Cartan matrix of a simple Lie algebra
+has positive entries, so every simple root occurs in `ω + ω*` with positive coefficient. (c) The lemma holds verbatim
+for any central `F, F′ ∈ Λ`, not only in degree 2.
+
 ### 1.4 What the resolution of `L` uses
 
 | | sl_4 ω_2 | sl_5 ω_2 | D_4 ω_1 | D_5 ω_1 | sl_6 ω_2 | sl_6 ω_3 | D_5 ω_5 |
@@ -409,6 +469,11 @@ I know no source that proves it for all columns.
   sl_6 ω_3 / D_5 ω_5), `Σ[q^3]C′` = 1188 / 14 350 / 11 636 / 85 364 / 118 338 / 381 282 / 661 612; no pair has
   `[q^3]C′ ≠ 0` without a 3-path. Since `B` is a quotient of `A` in degree 3 iff `B_3 = B_1^3`, this says: at every pair,
   either `B_3 = B_1^3` and there is no cubic relation, or both fail by the same amount.
+  [after R31: **confirmed independently by the referee in all seven cases** — own `C′` to `q^3` from R26b's series code at
+  every pair of types (2 656 900 pairs in D_5 ω_5), own `dim A_3` exact over ℚ from its own relations, 0 failures, the same
+  sums `Σ[q^3]C′`; planted errors detected (`R31_cubic.py`, `R31_cartan.py`, logs `R31_logs/cartan_*.log`; R31 §6). The
+  next item, `B_3 = B_1^3`, and the numerical Koszulity of D_5 ω_5 in §2.1 were checked by the referee with my data only
+  (script logic and logs read, not recomputed).]
 * **Exact, with KLRW products of all 3-paths** (`checks/31_gen3.py`; logs `31_logs/gen3_*.log`): `rank(V^{⊗3} → B_3)(T,W) =
   [q^3]C′_{TW}` at every pair of **sl_4 ω_2 (576 pairs, 5356 products), D_4 ω_1 (6070, 59 664), sl_5 ω_2 (7894, 75 006),
   D_5 ω_1 (51 084, 470 124; 714 s, 4.0 GB), sl_6 ω_2 (74 814, 669 184)**. With the previous item: **in these cases `B` coincides with its quadratic
@@ -418,7 +483,9 @@ I know no source that proves it for all columns.
 ### 2.3 What is established, and what is only necessary
 
 * Established [computed]: in all seven cases, `B` is generated in degree 1 through degree 2, its relation space in degree 3
-  has the size of `RV + VR`, and `C′(−t)^{−1}` is entrywise non-negative; in five cases (sl_4 ω_2, sl_5 ω_2, D_4 ω_1, D_5 ω_1, sl_6 ω_2), `B ≅ A` through degree 3 (not done for sl_6 ω_3,
+  has the size of `RV + VR` [after R31: more precisely, `dim A_3 = dim B_3` at every pair; the relation space of `B` in
+  degree 3 equals `RV + VR` where `B_3 = B_1^3` is known (the five cases below); in sl_6 ω_3 and D_5 ω_5 what is
+  established is "either `B_3 = B_1^3` and no cubic relation, or both fail by the same amount", §2.2], and `C′(−t)^{−1}` is entrywise non-negative; in five cases (sl_4 ω_2, sl_5 ω_2, D_4 ω_1, D_5 ω_1, sl_6 ω_2), `B ≅ A` through degree 3 (not done for sl_6 ω_3,
   D_5 ω_5: 2.4 M and 4.4 M products with complement idempotents).
 * All of these are **necessary** conditions for Koszulity (and for "quadratic"); none is sufficient. Quadratic algebras with
   `H_A(t)H_{A^!}(−t) = 1` that are not Koszul exist, and a finite check in degrees ≤ 3 says nothing about cubic relations in
@@ -484,7 +551,7 @@ changes the sign of every coefficient ratio exactly as flipping the arrow by the
 changes by the product of the signs of the scalars along the paths), so "solvable by arrow signs" = "achievable by some
 rescaling of the arrows"; the rows of the table are statements about `R`, not about the canonical arrows.
 
-**P31.3 (written about 09:46, before the test runs): (a) SQ− solvable — held for D_5 ω_1, sl_6 ω_2, FAILED for sl_6 ω_3 and
+**P31.3 (written about 09:46, before the test runs [after R31: time reconstructed; no record predates the outcome, §5]): (a) SQ− solvable — held for D_5 ω_1, sl_6 ω_2, FAILED for sl_6 ω_3 and
 D_5 ω_5; (b) CIR+ solvable — same pattern, FAILED for sl_6 ω_3, D_5 ω_5; (c) KOS not solvable — held in all four;
 (d) SQ+ solvable for sl_6 ω_2 — FAILED; SQ+ not solvable for D_5 ω_1, D_5 ω_5 — held.** The failure of SQ− in the
 triple-colour cases is not caused by the complement types: restricted to squares with four whole corners it is already
@@ -581,7 +648,8 @@ current solution space onto the bits of each remaining pair (all 168 decided; la
   `31_data/signsample_*.json`; 42 s / 1.1 GB and 639 s / 1.8 GB). Only (a) was tested there: the global solve (b) for
   ~88 000 / ~150 000 bits and 259 000 / 491 000 pairs was not attempted (D_4 ω_1 with 3488 bits took 53 min in this
   implementation).
-* **D_5 ω_1 — P31.6: NOT DECIDED (run killed by the memory watchdog).** 21 496 sign bits, 51 084 pairs. First pass: 3424
+* **D_5 ω_1 — P31.6: NOT DECIDED (run killed by the memory watchdog).** [after R31: not decided *by my runs*; decided by
+  the referee — **HOLDS**, see the end of this bullet.] 21 496 sign bits, 51 084 pairs. First pass: 3424
   pairs without bits, 33 744 enumerated exhaustively, all admissible sets linear. Round 0 in the gauge-quotient mode
   (57 min): of the remaining 14 916 pairs, 14 238 decided — at every one the gauge generators were admissible and the
   admissible set on the complement was a subspace, and at **11 774 of them only the projected gauge itself was admissible**
@@ -660,6 +728,21 @@ vectors with entries in `{±1, ±2}` on the same 2-cycles (twice per type). **Ev
 some pair**: sl_4 ω_2 118 + 53 (finding), D_4 ω_1 725 + 232, sl_5 ω_2 828 + 266 (P31.7), sl_6 ω_3 10 251 + 2199,
 D_5 ω_5 17 594 + 3227 (P31.8) — all detected. So the degree-3 Cartan numbers see every single error in a diagonal relation
 space as well, in all five cases tested, including the triple-colour ones.
+**[after R31] Upgraded to all perturbations of a single `D(T)` [computed by the referee; `checks/R31_diag.py`, logs
+`checks/R31_logs/diag_*.log`; R31 §5.3].** The statement above rests on samples; the referee proved it for every
+same-dimension replacement, in six cases. For a type `T` and an affected pair (`(T, W)` with `W` an out-neighbour, or
+`(X, T)`), let `Z_W` be the space of 2-cycle combinations whose degree-3 rows at that pair are consequences of all *other*
+rows there. For a replacement `D′` of `D(T)` of the same dimension the rank at that pair is
+`rank(other rows) + dim D′ − dim(D′ ∩ Z_W)` [proved: linear algebra], so `D′` is undetected iff
+`dim(D′ ∩ Z_W) = dim(D(T) ∩ Z_W)` at every affected pair. *Certificate* [proved]: if `D(T)` is the sum of those `Z_W`
+that lie in `D(T)`, an undetected `D′` contains each of them, hence `D′ ⊇ D(T)`, so `D′ = D(T)`; likewise if `D(T)` is
+the intersection of those `Z_W` that contain it. The certificate holds at **every** type with `D(T) ≠ 0` in sl_4 ω_2
+(28 types), D_4 ω_1 (116), sl_5 ω_2 (133), D_5 ω_1 (439), sl_6 ω_3 (1100; 2 of them by the second form) and D_5 ω_5
+(1614; 5 by the second form). Hence, in these six cases, **every same-dimension replacement of a single `D(T)` changes
+some `dim A_3`** (a replacement of another dimension is detected already in degree 2, `dim D(T) = |N(T)| − [q^2]C′_{TT}`).
+The referee reproduced my sign-flip counts exactly (118 / 725 / 828 / 10 251 / 17 594) and added the perturbation "one
+2-cycle times 2" (all detected); the unperturbed control was undetected at every type. Simultaneous perturbations at
+several types remain untested (Question 31.4).
 
 **But the diagonal relations are not linearly forced** (`checks/31_diagforce.py`, logs `31_logs/diagforce_*.log`): let `Z(T)`
 be the space of combinations `d` of the 2-cycles at `T` such that, for every arrow `T → W` and `X → T`, `d·α_{TW}` and
@@ -667,12 +750,29 @@ be the space of combinations `d` of the 2-cycles at `T` such that, for every arr
 would follow linearly from the off-diagonal ones. It fails: `D(T) ⊄ Z(T)` at 19 of 34 types of sl_4 ω_2 and 66 of 124 of
 D_4 ω_1 (there `Z(T) = 0`: the diagonal relation rows contribute independently to the rank of `RV + VR`). Determining
 `D(T)` from the numbers would therefore be a non-linear (rank) problem; not attempted.
+**[after R31] Corrections (R31 §5.3, R10).** (i) `Z(T)` is built from **all** other relations at the affected pairs,
+including the diagonal relations of the neighbouring types (`31_diagforce.py` leaves out only the rows of `D(T)` itself),
+so "not linearly forced by the off-diagonal ones" understates what was computed: `D(T)` is **not forced in degree 3 by all
+other relations**. Confirmed by the referee and extended: `D(T) ⊄ Z(T)` at 19 / 66 / 92 / 244 / 905 / 1279 types of
+sl_4 ω_2 / D_4 ω_1 / sl_5 ω_2 / D_5 ω_1 / sl_6 ω_3 / D_5 ω_5 (`R31_logs/diag_*.log`). (ii) **The conclusion "a non-linear
+(rank) problem" is wrong for a single type** (withdrawn). Given all other relations, `dim(D(T) ∩ Z_W)` is read off from
+`[q^3]C′`: it equals `rank(other rows) + dim D(T) − (#3-paths − [q^3]C′)` at that pair, with
+`dim D(T) = |N(T)| − [q^2]C′_{TT}`. By the certificate above, `D(T) = Σ{Z_W : dim(D(T) ∩ Z_W) = dim Z_W}` (or, at the 7
+types of the second form, `⋂{Z_W : dim(D(T) ∩ Z_W) = dim D(T)}`). That is a **linear** recovery of `D(T)` from the other
+relations and `[q^3]C′`, valid at every type of the six cases [the recovery formula is proved given the certificate; the
+certificate is computed by the referee]. What "not forced" does say is that the *rows* of the other relations alone do
+not determine `D(T)`; the *numbers* `[q^3]C′` are needed as well. **The simultaneous problem (all `D(T)` unknown at
+once) is open.**
 
 **Question 31.4 (raised by the data; evidence only local).** Is `B` determined up to isomorphism by `C′` modulo `q^4` —
 i.e. is it the unique quadratic algebra on the arrow quiver with the shapes of Conjecture 31.3 and `dim A_3 = [q^3]C′`?
 Evidence: the shapes (Conj. 31.3), the signs given the diagonal (Rule G, two cases globally), and local rigidity of every
 single sign and every single diagonal relation space (five cases). Against a quick yes: the diagonal relation spaces are
 continuous unknowns, and only single perturbations were tested.
+[after R31: updated evidence — Rule G holds globally in four cases (sl_4 ω_2, D_4 ω_1, sl_5 ω_2, and D_5 ω_1 decided by the
+referee; "two cases" was already out of date in the original); every same-dimension replacement of a single `D(T)` is
+detected, and each single `D(T)` is recovered linearly from the other relations and `[q^3]C′`, in six cases (above). Still
+only perturbations at one type at a time were tested; the joint problem is the open part of the question.]
 
 ### 3.5 The dual side in the literature
 
@@ -684,6 +784,14 @@ continuous unknowns, and only single perturbations were tested.
   under (†) (`thm:Koszul-duality`). There is **no** presentation of the basic algebra `B` (the passage from `A` to its
   idempotent truncation `End(⊕P′_T)` is exactly the non-algorithmic step of the expert's remark) and none of `B^!` by
   quiver and relations: `B^!` is the endomorphism algebra of a projective generator of a category of D-modules.
+  **[after R31] Two corrections (R31 §7; checked by the fixer in the same TeX source, `SCRATCH/lit/w1611_clean.tex`):**
+  (i) in Webster's own organisation (end of the introduction: "On the Higgs side, we call this the Steinberg category …
+  On the Coulomb side, this is supplied by the extended BFN category"), the **Steinberg category is the Higgs-side
+  presentation** and the extended BFN category the Coulomb-side one (`main-iso` matches them); the sentence above put both
+  on the Coulomb side. (ii) `thm:Koszul-duality` has two halves: **under (†′)** the category `\tilde O_ρ` (character `ξ`,
+  flavour `ϕ`) is *equivalent to the principal block* of `\tilde O_g^!`; **under (†)** its *Koszul dual is equivalent to* `\tilde O_g^!`;
+  the sentence above merged them. Neither changes the negative conclusion of this bullet (no quiver-and-relations
+  presentation of `B` or `B^!` is given there; the referee notes it did not search the whole paper, nor did I).
 * **Braden–Licata–Proudfoot–Webster, *Hypertoric category O*, arXiv:1010.2001 [lit, read: §"Quiver description of weight
   modules", the proposition on the deformed category O, the proof of Lemma `Akoszul`].** For hypertoric varieties (here:
   `sl_{n+1}` ω_1) the algebra is explicit: the path algebra `Q_n` of the `n`-cube quiver (vertices = sign vectors, arrows
@@ -693,6 +801,14 @@ continuous unknowns, and only single perturbations were tested.
   `k = 2` and (F) occur off the diagonal, and every 2-cycle is a linear form in the `θ`'s. The seven cases here have, in
   addition, (P) with `k ≥ 3`, (C) with `k = 3 … 6`, (P) with `k = 1`, non-linear diagonal parts, and (§3.2) squares that
   cannot all be made to commute. So the hypertoric presentation is the special case, not the pattern.
+  **[after R31] Corrections (R31 §7; checked by the fixer in `SCRATCH/lit/w1010_clean.tex`, §"Quiver description":
+  "the two paths `α → β → γ` and `α → β′ → γ` are equal in `Q_n`"):** (i) the sentence "only shapes (Z), (P) with `k = 2`
+  and (F) occur off the diagonal" is my reading, not BLPW's statement, and it is inaccurate: in a quotient of (an idempotent
+  truncation of) the cube algebra the 2-paths between two different vertices are equal, so `b ≤ 1` and **(F) and (C)
+  cannot occur**; what occurs off the diagonal is (Z) and (P) with `k ≤ 2`, **including (P) with `k = 1`** (a path whose
+  partner passes through a vertex removed by the idempotent). So the shapes of the seven cases that go beyond the
+  hypertoric ones are (P) with `k ≥ 3`, (C) and (F) — not "(P) with `k = 1`". (ii) "(here: `sl_{n+1}` ω_1)" is the
+  project's identification of the hypertoric case, not a statement of BLPW.
 * **23's geometric model [conjecture; computed in sl_4 ω_2, D_4 ω_1, sl_5 ω_2 (23 §§14.3, 16)]:** `B^!e_L ≅ ⊕_T IH(K_T)` with
   arrows acting by restriction / Gysin / μ-maps, and `R^⊥` = the geometric Yoneda relations. By the faithfulness of §1.4
   this model, if true, would give *all* of `R` from the geometry. It needs the components `K_T` of the GT zero fibre and
@@ -775,16 +891,24 @@ per product), and the Koszul recursion. Fractions of the 2-path products in the 
 
 ## 5. Status
 
-**Proved.** Lemma 31.2 (a 2-cycle that is central at both ends has the same weight from both ends). The reformulation of
-numerical Koszulity through Theorem 30.1 (§2.1: `C′^{−1}` is the Gram matrix of the dual basis).
+*[after R31: this section was brought into line with the repaired text; REVISION NOTES at the top.]*
+
+**Proved.** Lemma 31.2 (a 2-cycle that is central at both ends has the same weight from both ends) [after R31: with the
+step "every colour occurs, so `F ↦ F(z)` is injective" made explicit, §1.3]. The reformulation of
+numerical Koszulity through Theorem 30.1 (§2.1: `C′^{−1}` is the Gram matrix of the dual basis). [after R31] Elementary
+linear algebra used by the revision: the duality dictionary of the shapes (§1.2, corrected); the exactness of the
+gauge-quotient enumeration (§3.3″/RESUME NOTES, R31 §3.1); the rank formula, the two rigidity certificates and the
+linear recovery of `D(T)` given a certificate (§3.4, R31 §5.3).
 
 **Computed (exact over `ℚ`; scripts and logs named at each statement), seven cases sl_4 ω_2, sl_5 ω_2, D_4 ω_1, D_5 ω_1,
 sl_6 ω_2, sl_6 ω_3, D_5 ω_5:**
 * the full relation space `R`, block by block (§1.1); the four shapes (Z), (P), (C), (F), determined by `C′` up to `q^2`
   (Observation 31.1); all off-diagonal coefficients `±1` with the canonical arrows; parameters only through forced
   monomials (binomials checked over the Laurent ring);
-* the diagonal blocks: dots ⊆ `B_2(T,T)`, `B_2(T,T) ⊋ Λ_2g_T` at most types, coefficients `±1, ±2, ±1/2`;
-* the resolution uses every type and every arrow, and `d² = 0` forces all of `R` at every pair (faithfulness);
+* the diagonal blocks: dots ⊆ `B_2(T,T)`, `B_2(T,T) ⊋ Λ_2g_T` at most types, coefficients `±1, ±2, ±1/2` [after R31: in
+  the order of the 2-cycles used; not an invariant set, §1.3];
+* the resolution uses every type and every arrow, and `d² = 0` forces all of `R` at every pair (faithfulness) [after R31:
+  so every relation is visible in `d`; `d → R` is computed in these seven cases, not proved];
 * numerical Koszulity of all columns (D_5 ω_5 new; the other six from 26 §3.5); `dim A_3 = [q^3]C′` at every pair;
   `B_3 = B_1^3` exactly (KLRW products of all 3-paths) in sl_4 ω_2, D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2;
 * sign normalisations (§3.2), single-flip rigidity of the signs (§3.3) and of the diagonal relation spaces (§3.4) in
@@ -793,6 +917,27 @@ sl_6 ω_2, sl_6 ω_3, D_5 ω_5:**
   sl_5 ω_2
   (floating-point ranks in the enumeration, §3.3′); linearity of the local admissible sets on 2000-pair samples of sl_6 ω_3
   and D_5 ω_5.
+
+**[after R31] Confirmed independently by the referee** (`R31_referee.md` §0; own code on R26b's products): the shapes and
+all their counts, the coefficients, faithfulness and "every type and arrow used" (seven cases); Rule G in sl_4 ω_2, D_4 ω_1,
+sl_5 ω_2 (same `dim X`; so floating point did not affect my results); the sign-normalisation table with the same ranks
+(seven); `dim A_3 = [q^3]C′` at every pair with an independent `C′` (seven); Lemma 31.2 (by hand); the literature quotes.
+*With my data only:* `B_3 = B_1^3` (five cases), numerical Koszulity of D_5 ω_5, the arrow elements of the canonical
+normalisation.
+
+**[after R31] Computed by the referee, not by me** (reported here, not re-derived; scripts `checks/R31_*.py`, logs
+`checks/R31_logs/`):
+* **P31.6 holds:** Rule G on D_5 ω_1, `dim X = dim G = 1766`, excess 0 (`R31_ruleg.py`, `ruleg_D5_w1.log`). Rule G is
+  therefore [computed] in four cases, all with every colour at most twice.
+* **Invariant form of `±1`:** a normalisation of the arrows with all off-diagonal coefficients `±1` exists and is unique
+  up to vertex rescaling, one common scalar and signs — uniqueness in sl_4 ω_2, sl_5 ω_2, D_4 ω_1, D_5 ω_1, sl_6 ω_2
+  (`R31_rescale.py`); the diagonal 2's are not removable in D_4 ω_1, D_5 ω_1, sl_6 ω_2.
+* **Monomial factorisation of the parameters at every pair** (circuits and diagonal included), seven cases (`R31_rel.py`).
+* **Diagonal relations:** sorted-order echelon coefficients (4 in sl_6 ω_3; 3, 5/2 in D_5 ω_5); a rigidity certificate
+  at every type of six cases, so every same-dimension replacement of a single `D(T)` is detected and `D(T)` is recovered
+  linearly from the other relations and `[q^3]C′` (`R31_diag.py`).
+* **Sign witnesses:** CIR+ fails with 12-face witnesses in sl_6 ω_3 and D_5 ω_5; SQ− with 547 / 169 squares; SQ− already
+  fails on whole-corner squares without `NH_3` runs (`R31_signs.py`, `R31_sqloc.py`).
 
 **Predictions and their outcomes (all recorded before the test runs; times reconstructed from log stamps, see RESUME
 NOTES).** [after R31] *What is documented:* the only record of the predictions is this file. P31.4 and P31.5 are in its
@@ -817,13 +962,28 @@ forced by the off-diagonal ones (sl_4 ω_2, D_4 ω_1) [after R31: more precisely
 forced in degree 3 by *all other* relations, the neighbours' diagonal relations included (confirmed by the referee in six
 cases); but given all other relations, `D(T)` is recovered **linearly** from `[q^3]C′` (§3.4)].
 
-**Conjectural.** Conjecture 31.3 (shape rule) and Rule G for every minuscule pair; Question 31.4.
+**Conjectural.** Conjecture 31.3 (shape rule) and Rule G for every minuscule pair; Question 31.4. [after R31: every
+statement of the form "`R`, hence `d`, is determined up to isomorphism by `C′` mod `q^4` and the diagonal relations" is
+conditional on Conjecture 31.3 and Rule G (computed in the four cases where Rule G was computed); faithfulness (`d → R`)
+in general is not proved either.]
+
+**[after R31] Withdrawn or corrected after R31** (the original wording is kept in place, marked): "no restriction to a
+sub-quiver or to a subset of the relations can compute `d`" / "There is no smaller part … that computes `d`" (§§1.4, 4.2;
+withdrawn); "survived a blind test" on D_5 ω_5 (§§0, 3.1, 4.1, 5; a seventh case, no record before the outcome);
+P31.1(e) "held" (only in the order used); "a non-linear (rank) problem" for `D(T)` (§3.4; withdrawn); the homogeneity
+argument for the parameters (§1.3; replaced by the referee's direct check); the duality dictionary of the shapes (§1.2;
+corrected); "only when every colour occurs at most twice" (§3.2; now a statement about the seven cases); the
+order-dependent counts of inconsistent equations (§3.2; marked); the BLPW paraphrase and two Webster imprecisions (§3.5;
+corrected); "slower than the products it replaces" (§§0, 3.3″, 4.2; implementation-dependent).
 
 **Not done / not checked.** A closed rule for the signs (a closed form of Rule G's parity checks) or for the diagonal
 relations; Rule G globally in a triple-colour case; the behaviour of the sign data under `⋆`
 and under diagram automorphisms (needs a matching of types); `B_3 = B_1^3` exactly for sl_6 ω_3 and D_5 ω_5 (millions of
 KLRW products with complement idempotents); Koszulity itself (open, §2.3); any threshold case (out of scope: building
 threshold complexes); a second check of the scripts of this front by anyone else (not refereed).
+[after R31: refereed — `R31_referee.md`; "not refereed" no longer applies. Still not done: the uniqueness of the `±1`
+normalisation in sl_6 ω_3 and D_5 ω_5; simultaneous perturbations of several `D(T)` (the joint problem of Question 31.4);
+and, checked by nobody: the `B_2(T,T) = Λ_2g_T` counts, P31.1(d), the weight vectors `w_{TU} = w_{UT}` (R31 §5.4).]
 
 **Files.** `checks/31_prod.py` (products, wrapper of 26_koszul4), `31_rel.py` (Stage 1 relations), `31_dstats.py`
 (differential, faithfulness), `31_cubic.py` (degree-3 dimensions), `31_gen3.py` (exact 3-path products), `31_signs.py`
@@ -831,3 +991,6 @@ threshold complexes); a second check of the scripts of this front by anyone else
 `31_diagforce.py` (diagonal relations); batches `31_batch_*.sh`;
 data `checks/31_data/{rel,dstats,cubic,gen3,signs,flip,signsolve,signsample,diagflip,diagforce}_*.json`; logs `checks/31_logs/`. Product files (large,
 regenerable) in `SCRATCH/31_parts/` and `SCRATCH/koszul4_parts/` (outside the repository).
+[after R31] Results marked [computed by the referee] come from the referee's files: `checks/R31_{lib,rel,ruleg,signs,
+sqloc,diag,rescale,cubic,cartan}.py`, logs `checks/R31_logs/`, data `checks/R31_data/` (see `R31_referee.md`, last
+section). The revision added no script, log or data file.
