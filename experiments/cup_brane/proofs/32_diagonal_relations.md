@@ -35,8 +35,9 @@
 * **State at hand-back (about 15:45):** write-up complete (§§0–7). Still running then: `sh checks/32_batch_phi_triple.sh`, at
   its first part `32_phirule.py A5_w3 --nocycle` (all 11 526 arrows between whole types of sl_6 ω_3; log
   `32_logs/phirule_A5_w3.log`; small memory; pid 87430 under watchdog 87428). Its second part (full D5_w5, hours) will not
-  run: I stopped the batch shell itself at 15:41 (the running A5_w3 job was not touched); the D_5 ω_5 sample result stands. If the A5_w3 log ends with "stored arrow = lambda * Phi: [... '1' ...]" only, P32.4(a) holds for all of sl_6 ω_3;
-  enter that in §5 (sl_6 ω_3 entry) — the write-up currently reports only the sample.
+  run: I stopped the batch shell itself at 15:41 (the running A5_w3 job was not touched); the D_5 ω_5 sample result stands. The A5_w3 run finished at about 15:57 (after the
+  hand-back): P32.4(a) holds for all 11 526 arrows between whole types of sl_6 ω_3 (648 with inversions); entered in §5.
+  **Nothing of mine is running now.**
 * **To resume / extend:** every test is rerunnable from `checks/32_*.py` (usage lines in the docstrings); the product pickles
   are read-only inputs (regenerable, see 31's RESUME NOTES). Natural next steps: a selection rule for the coset of the
   arrows to complement types (§4, exploratory), a proof of P32.2 (injectivity of the identity component).
@@ -393,7 +394,9 @@ from them to whole neighbours; their 171 arrows to complement neighbours skipped
   `ncc = 1`, `κ = +1` for all 4 with `ncc = 2`; 66 have none (no claim).
 * P32.4(a) **held** on the same sample (`32_phirule.py A5_w3 --nocycle --sample 150`, 15:26–15:37, log
   `32_logs/phirule_A5_w3_sample.log`): `Φ_{TU} ≠ 0`, right degree, stored arrow `= Φ_{TU}` for all 1678 arrows (98 with
-  inversions) — NH_3 runs included where the sample has them.
+  inversions) — NH_3 runs included where the sample has them. **And for all of sl_6 ω_3** (`32_phirule.py A5_w3 --nocycle`,
+  14:49–15:57, log `32_logs/phirule_A5_w3.log`, finished after the hand-back): stored arrow `= Φ_{TU}` for all 11 526 arrows
+  between whole types (648 with inversions), `Φ_{TU} ≠ 0`, right degree — P32.4(a) **held** on the whole of sl_6 ω_3.
 * Only a sample: the other 853 whole types were not tested.
 
 **D_5 ω_5 — random sample of 150 of the 1554 whole types** (same seed):

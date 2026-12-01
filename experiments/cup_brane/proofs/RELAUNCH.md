@@ -59,7 +59,7 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    exists. Each agent may run one job above 1 GB at a time under `22_watch.py`.
    **`R31` handed back 2026-12-01 about 15:30** (STATUS row 31 has its verdicts): numbers of 31 confirmed, P31.6
    decided (Rule G holds on `D_5 ω_1`), three statements of 31 wrong or overstated; repair list R1–R13 in
-   `R31_referee.md`; the fixer for 31 **finished about 16:10: all thirteen items applied**, nothing of it is running.
+   `R31_referee.md`; the fixer for 31 **finished about 15:48: all thirteen items applied**, nothing of it is running.
    **Front 33 handed back 2026-12-01 about 15:40** (STATUS row 33): claims 29.A as a theorem modulo literature in all
    six cases of the project for every alphabet order; open only for `D_n` spin, `n ≥ 9`, general orders. Not refereed;
    **referee `R33` started right after** (report `R33_referee.md`, scripts `checks/R33_*`). Nothing of 33 is running.
