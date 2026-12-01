@@ -1,0 +1,35 @@
+sl_4 w_2: nu = [1, 2, 1], #pairs (lam,mu) with lam+mu >= 0: 20, dim V_0 = sum P(lam+mu) = 34; predicted threshold N >= max nu_i = 2
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 33  (NOT bijective; 1 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 34  (bijective; 0 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 34  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 34  (bijective; 0 weights beta with dim < P(beta))
+D_4 w_1: nu = [2, 2, 1, 1], #pairs (lam,mu) with lam+mu >= 0: 35, dim V_0 = sum P(lam+mu) = 124; predicted threshold N >= max nu_i = 2
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 115  (NOT bijective; 4 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 124  (bijective; 0 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 124  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 124  (bijective; 0 weights beta with dim < P(beta))
+sl_5 w_2: nu = [1, 2, 2, 1], #pairs (lam,mu) with lam+mu >= 0: 50, dim V_0 = sum P(lam+mu) = 143; predicted threshold N >= max nu_i = 2
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 133  (NOT bijective; 5 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 143  (bijective; 0 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 143  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 143  (bijective; 0 weights beta with dim < P(beta))
+sl_6 w_2: nu = [1, 2, 2, 2, 1], #pairs (lam,mu) with lam+mu >= 0: 105, dim V_0 = sum P(lam+mu) = 561; predicted threshold N >= max nu_i = 2
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 497  (NOT bijective; 15 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 561  (bijective; 0 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 561  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 561  (bijective; 0 weights beta with dim < P(beta))
+D_5 w_1: nu = [2, 2, 2, 1, 1], #pairs (lam,mu) with lam+mu >= 0: 54, dim V_0 = sum P(lam+mu) = 449; predicted threshold N >= max nu_i = 2
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 395  (NOT bijective; 9 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 449  (bijective; 0 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 449  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 449  (bijective; 0 weights beta with dim < P(beta))
+sl_6 w_3: nu = [1, 2, 3, 2, 1], #pairs (lam,mu) with lam+mu >= 0: 175, dim V_0 = sum P(lam+mu) = 1120; predicted threshold N >= max nu_i = 3
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 943  (NOT bijective; 34 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 1116  (NOT bijective; 1 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 1120  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 1120  (bijective; 0 weights beta with dim < P(beta))
+D_5 w_5: nu = [1, 2, 3, 2, 2], #pairs (lam,mu) with lam+mu >= 0: 126, dim V_0 = sum P(lam+mu) = 1630; predicted threshold N >= max nu_i = 3
+   N=1: dim (V(N rho) x V x V*)_(N rho) = 1277  (NOT bijective; 32 weights beta with dim < P(beta))
+   N=2: dim (V(N rho) x V x V*)_(N rho) = 1622  (NOT bijective; 4 weights beta with dim < P(beta))
+   N=3: dim (V(N rho) x V x V*)_(N rho) = 1630  (bijective; 0 weights beta with dim < P(beta))
+   N=4: dim (V(N rho) x V x V*)_(N rho) = 1630  (bijective; 0 weights beta with dim < P(beta))
