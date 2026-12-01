@@ -1,0 +1,32 @@
+# watchdog: sage -python R26b_full.py 26_data/kosz26L_D5_w5.json.gz D 5 --products --chunks 40 | mem limit 6.0 GB | timeout 21600 s | start 2026-11-30 17:02:46
+[    9.6s] 21354 arrows, 306628 2-paths, 40 chunks
+[  171.3s] chunk 13/40: 7666 products, 8494 klrw basis products so far
+[  339.0s] chunk 14/40: 7666 products, 17011 klrw basis products so far
+[  502.5s] chunk 15/40: 7666 products, 25466 klrw basis products so far
+[  667.5s] chunk 16/40: 7666 products, 33954 klrw basis products so far
+[  835.8s] chunk 17/40: 7666 products, 42563 klrw basis products so far
+[ 1012.0s] chunk 18/40: 7666 products, 51197 klrw basis products so far
+[ 1170.5s] chunk 19/40: 7666 products, 59719 klrw basis products so far
+[ 1333.0s] chunk 20/40: 7666 products, 68240 klrw basis products so far
+[ 1495.2s] chunk 21/40: 7666 products, 76837 klrw basis products so far
+[ 1650.5s] chunk 22/40: 7666 products, 85334 klrw basis products so far
+[ 1816.7s] chunk 23/40: 7666 products, 93810 klrw basis products so far
+[ 1983.9s] chunk 24/40: 7666 products, 102272 klrw basis products so far
+[ 2148.0s] chunk 25/40: 7666 products, 110816 klrw basis products so far
+[ 2307.7s] chunk 26/40: 7666 products, 119362 klrw basis products so far
+[ 2476.8s] chunk 27/40: 7666 products, 127907 klrw basis products so far
+[ 2645.2s] chunk 28/40: 7666 products, 136422 klrw basis products so far
+[ 2809.8s] chunk 29/40: 7665 products, 144972 klrw basis products so far
+[ 2974.3s] chunk 30/40: 7665 products, 153582 klrw basis products so far
+[ 3139.6s] chunk 31/40: 7665 products, 162186 klrw basis products so far
+[ 3307.2s] chunk 32/40: 7665 products, 170736 klrw basis products so far
+[ 3459.0s] chunk 33/40: 7665 products, 179281 klrw basis products so far
+[ 3631.8s] chunk 34/40: 7665 products, 187826 klrw basis products so far
+[ 3794.3s] chunk 35/40: 7665 products, 196337 klrw basis products so far
+[ 3967.1s] chunk 36/40: 7665 products, 204943 klrw basis products so far
+[ 4140.2s] chunk 37/40: 7665 products, 213513 klrw basis products so far
+[ 4295.8s] chunk 38/40: 7665 products, 222004 klrw basis products so far
+[ 4469.3s] chunk 39/40: 7665 products, 230631 klrw basis products so far
+[ 4626.5s] chunk 40/40: 7665 products, 239246 klrw basis products so far
+[ 4626.5s] RESULT products done
+# watchdog: exit 0 after 4717 s, peak resident memory of the process tree 4.99 GB

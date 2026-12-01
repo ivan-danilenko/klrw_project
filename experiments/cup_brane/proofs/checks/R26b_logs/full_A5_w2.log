@@ -1,0 +1,39 @@
+# watchdog: sage -python R26b_full.py 26_data/kosz26_A5_w2.json A 5 --arrows --products --chunks 8 --analyse --terms 26_data/terms_A5_w2.json | mem limit 6.0 GB | timeout 7200 s | start 2026-11-30 18:28:37
+[    2.9s] RESULT idempotents: 561 stored g_T, g^2 != g for 0
+[    5.5s]    2000 / 5766 arrows, failures {}
+[    7.7s]    4000 / 5766 arrows, failures {}
+[    9.7s] RESULT arrows: 5766 arrow elements (one per type pair); failures {}
+[   10.4s] 5766 arrows, 62158 2-paths, 8 chunks
+[   38.7s] chunk 1/8: 7770 products, 7770 klrw basis products so far
+[   67.4s] chunk 2/8: 7770 products, 15540 klrw basis products so far
+[   95.2s] chunk 3/8: 7770 products, 23310 klrw basis products so far
+[  123.2s] chunk 4/8: 7770 products, 31080 klrw basis products so far
+[  151.3s] chunk 5/8: 7770 products, 38850 klrw basis products so far
+[  178.9s] chunk 6/8: 7770 products, 46620 klrw basis products so far
+[  207.9s] chunk 7/8: 7769 products, 54389 klrw basis products so far
+[  235.6s] chunk 8/8: 7769 products, 62158 klrw basis products so far
+[  235.6s] RESULT products done
+[  237.0s] loaded 62158 products of 62158 2-paths
+[  240.3s] RESULT A1: d^2 over Q[params^{+-1}] at ALL 4257 sources with h >= 2 (461517 component 2-paths): non-zero at 0
+[  240.3s] CONTROL A1 (component 2144 -> 1516 doubled): non-zero coefficients 17
+[  243.5s]    A2: 20000 / 27625 pairs
+[  244.3s] RESULT A2: pairs (T, W) with a 2-path 27625; rank != [q^2]C'_TW (own series) at 0; sum of [q^2]C' over these pairs 31409
+[  244.3s]    A3: level 1 done (blocks checked so far 15, mismatches 0)
+[  244.3s]    A3: level 2 done (blocks checked so far 72, mismatches 0)
+[  244.3s]    A3: level 3 done (blocks checked so far 205, mismatches 0)
+[  244.3s]    A3: level 4 done (blocks checked so far 396, mismatches 0)
+[  244.3s]    A3: level 5 done (blocks checked so far 667, mismatches 0)
+[  244.4s]    A3: level 6 done (blocks checked so far 933, mismatches 0)
+[  244.5s]    A3: level 7 done (blocks checked so far 1228, mismatches 0)
+[  244.6s]    A3: level 8 done (blocks checked so far 1494, mismatches 0)
+[  244.8s]    A3: level 9 done (blocks checked so far 1789, mismatches 0)
+[  244.9s]    A3: level 10 done (blocks checked so far 2055, mismatches 0)
+[  245.0s]    A3: level 11 done (blocks checked so far 2350, mismatches 0)
+[  245.1s]    A3: level 12 done (blocks checked so far 2616, mismatches 0)
+[  245.2s]    A3: level 13 done (blocks checked so far 2887, mismatches 0)
+[  245.2s]    A3: level 14 done (blocks checked so far 3078, mismatches 0)
+[  245.2s]    A3: level 15 done (blocks checked so far 3211, mismatches 0)
+[  245.2s]    A3: level 16 done (blocks checked so far 3268, mismatches 0)
+[  245.2s]    A3: level 17 done (blocks checked so far 3283, mismatches 0)
+[  245.2s] RESULT A3: Koszul recursion (mod p, random point) vs stored summand counts: blocks 3283, mismatches 0; level H+1 = 17 empty: True
+# watchdog: exit 0 after 251 s, peak resident memory of the process tree 0.76 GB

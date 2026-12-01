@@ -10,3 +10,37 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^
 AssertionError
 # watchdog: exit 1 after 7 s, peak resident memory of the process tree 0.93 GB
+# watchdog: sage -python R26b_full.py 26_data/kosz26L_D5_w5.json.gz D 5 --analyse --terms 26_data/terms_D5_w5.json | mem limit 6.0 GB | timeout 10800 s | start 2026-11-30 18:21:23
+[    5.4s] loaded 306628 products of 306628 2-paths
+[   50.8s] RESULT A1: d^2 over Q[params^{+-1}] at ALL 20081 sources with h >= 2 (5876518 component 2-paths): non-zero at 0
+[   50.8s] CONTROL A1 (component 10067 -> 7461 doubled): non-zero coefficients 9
+[   70.4s]    A2: 20000 / 138220 pairs
+[   82.2s]    A2: 40000 / 138220 pairs
+[   92.7s]    A2: 60000 / 138220 pairs
+[  105.0s]    A2: 80000 / 138220 pairs
+[  115.2s]    A2: 100000 / 138220 pairs
+[  125.4s]    A2: 120000 / 138220 pairs
+[  160.5s] RESULT A2: pairs (T, W) with a 2-path 138220; rank != [q^2]C'_TW (own series) at 0; sum of [q^2]C' over these pairs 145623
+[  160.6s]    A3: level 1 done (blocks checked so far 26, mismatches 0)
+[  160.6s]    A3: level 2 done (blocks checked so far 171, mismatches 0)
+[  160.6s]    A3: level 3 done (blocks checked so far 504, mismatches 0)
+[  160.6s]    A3: level 4 done (blocks checked so far 1053, mismatches 0)
+[  160.8s]    A3: level 5 done (blocks checked so far 1694, mismatches 0)
+[  161.0s]    A3: level 6 done (blocks checked so far 2503, mismatches 0)
+[  161.5s]    A3: level 7 done (blocks checked so far 3268, mismatches 0)
+[  162.3s]    A3: level 8 done (blocks checked so far 4133, mismatches 0)
+[  163.6s]    A3: level 9 done (blocks checked so far 4898, mismatches 0)
+[  165.1s]    A3: level 10 done (blocks checked so far 5763, mismatches 0)
+[  166.9s]    A3: level 11 done (blocks checked so far 6528, mismatches 0)
+[  168.5s]    A3: level 12 done (blocks checked so far 7393, mismatches 0)
+[  170.1s]    A3: level 13 done (blocks checked so far 8158, mismatches 0)
+[  171.3s]    A3: level 14 done (blocks checked so far 9023, mismatches 0)
+[  172.1s]    A3: level 15 done (blocks checked so far 9788, mismatches 0)
+[  172.5s]    A3: level 16 done (blocks checked so far 10597, mismatches 0)
+[  172.8s]    A3: level 17 done (blocks checked so far 11238, mismatches 0)
+[  172.9s]    A3: level 18 done (blocks checked so far 11787, mismatches 0)
+[  172.9s]    A3: level 19 done (blocks checked so far 12120, mismatches 0)
+[  172.9s]    A3: level 20 done (blocks checked so far 12265, mismatches 0)
+[  172.9s]    A3: level 21 done (blocks checked so far 12291, mismatches 0)
+[  172.9s] RESULT A3: Koszul recursion (mod p, random point) vs stored summand counts: blocks 12291, mismatches 0; level H+1 = 21 empty: True
+# watchdog: exit 0 after 173 s, peak resident memory of the process tree 1.42 GB

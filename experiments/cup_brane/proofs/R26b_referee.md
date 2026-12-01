@@ -40,20 +40,32 @@
      D4_w1L), (`kosz26_A4_w2.json`, A 4, A4_w2, A4_w2), (`kosz26_D5_w1.json`, D 5, D5_w1, D5_w1), (`kosz26_A5_w2.json`,
      A 5, A5_w2, A5_w2), (`kosz26L_A5_w3.json.gz`, A 5, A5_w3, A5_w3L); and before the last one
      `python3 22_watch.py --mem-gb 6 --timeout 7200 --log R26b_logs/compl_A5_w3.log -- sage -python R26b_compl.py 26_data/kosz26L_A5_w3.json.gz 26_data/terms_A5_w3.json A 5 --seed 5`.
-  4. Then fill the table in §6(ii) (marked PENDING) and §5.4.
+  4. Then fill the table in §6(ii) and §5.4 (done at 19:20).
+* **17:02 RESUMED (coordinator: finish (1) D_5 ω_5 recomputation, (2) final verdicts + question 4, (3) final repairs; the
+  other cases' full checks are not requested).** The 12 chunks survived. 17:03 started (background, one job):
+  `--products` (remaining 28 chunks, log `full_D5_w5_products2.log`) then `--analyse` (log `full_D5_w5_analyse.log`,
+  appended after the aborted 10:32 section). New facts read: front 26's fibre logs (D_5 ω_1 6 states, sl_6 ω_2 7 states), §7.
+* 18:20 products DONE: all 306 628 two-path products over the Laurent ring (40 chunks; 4717 s, peak 4.99 GB;
+  `full_D5_w5_products2.log`). 18:21 `--analyse` running (`full_D5_w5_analyse.log`, section starting 18:21).
+* 18:24 D_5 ω_5 analysis DONE (§5.4): `d² = 0` at all 20 081 sources (exact, Laurent), ranks = own `[q²]C′` at all
+  138 220 pairs, own Koszul recursion = stored counts at all 12 291 blocks. 18:25–18:40 the same full check for sl_4 ω_2,
+  D_4 ω_1 (Laurent file), sl_5 ω_2, D_5 ω_1, sl_6 ω_2 (all pass, §5.5), complement idempotents of sl_6 ω_3 (117/117);
+  18:44–19:18 full check of the sl_6 ω_3 Laurent file: all pass (`full_A5_w3L.log`).
+* **19:20 FINAL. No job of mine is running. The report is complete.** (Not done, by decision: direct exactness at a D_5 ω_5
+  state; full check of `kosz26_D4_w1.json` and of the p1 file — static checks only; sl_7 ω_3 not reproduced.)
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Verdict table
 
 | statement | verdict |
 |---|---|
-| **21 Lemma 4.4** (the tool behind Thm 26.12(d)) | **Correct** (re-proved line by line, §2.1): a *linear* minimal resolution of *one* simple is the Koszul complex built from `B_0`, `B_1` and `μ: B_1 ⊗ B_1 → B_2` alone; no Koszulity, quadraticity or degree-1 generation of `B` is used. |
-| **Theorem 26.12** | **Theorem (modulo the literature behind 25 Cor. 25.7 and (F2), (F3)), after repairs R1–R5 (§4).** The logical skeleton is sound; no step fails. Missing as written: the passage from the Laurent ring to a field (R2, closed here by Lemma R26b.2 and the static data), one false sentence about positivity (E1), and small justifications (E4, E5, E7, E8). |
-| **Prop. 26.13** | (a) **theorem, for every minuscule pair** (it uses only (F3) [lit]; this removes the "computed" `k = 0` of 25 / R25 E2). (b) **theorem after repair E4** (the Ext-duality needs the Tor argument). (c) **theorem after repair E5** (use `e_s`, not `g_s`). Unconditional (mod lit + the exact computation) for every family with explicit idempotents: sl_4 ω_2, D_4 ω_1, sl_5 ω_2, sl_6 ω_2, D_5 ω_1, D_6 ω_1, sl_6 ω_3, D_5 ω_5; for sl_7 ω_3 and the thresholds only for whole types, complements given (S). |
-| **§9 D_5 ω_5 complex** | **The stored file is the minimal resolution — theorem given Cor. 25.7, (F2), (F3) [lit] and the exact computations; the computations it needs are now reproduced independently** (§5): see the table there. |
-| **§8 sl_6 ω_3** | §8.1 per-envelope agreement: fine as an observation; one overclaim (E6: front 21's minimal model is a resolution of `L` only if the brane is). §8.2 Laurent complex: see §5.4. §8.3: results were pending (honestly labelled). |
-| **§10 sl_7 ω_3** | The terms (191 770) are a theorem **given (S)** and the exact combinatorial computation (no complex exists). Precisely what is established without (S): §6(iii). |
-| **Status discipline of §§7–12** | Mostly good (predictions timed, failures kept). Defects: E1 (positivity overclaim), E3 (§12 superseded by a non-existent §12′; §10.3–10.5 referenced and missing; §12 lists finished work as pending), E9 (totals "unconditionally" palindromic). |
+| **21 Lemma 4.4** (the tool behind Thm 26.12(d)) | **Correct** (re-proved line by line, §2.1): a *linear* minimal resolution of *one* simple is the Koszul complex built from `B_0`, `B_1` and `μ: B_1 ⊗ B_1 → B_2` alone (`K_•e_c = ((qB)^!e_c)^*` of the quadratic part, acted on by the true `B`); no Koszulity, quadraticity or degree-1 generation of `B` is used; exactness in all internal degrees follows from linearity of the true resolution. 26's implementation computes exactly `K_h = ker(V ⊗ K_{h−1} → B_2 ⊗ K_{h−2})`. |
+| **Theorem 26.12** | **Theorem — modulo the literature behind 25 Cor. 25.7 (refereed R25) and (F2), (F3) [lit] — after repairs R1–R5 (§4).** No step fails. As written: one false sentence (positivity *is* used, E1), the Laurent-ring → field passage missing (E2; closed here by Lemma R26b.2 + verified static facts), minor justifications (E4, E5, E7, E8). Hypothesis list complete otherwise: occurrence of every simple and (S) are not used; char 0 only through Cor. 25.7. |
+| **Prop. 26.13** | (a) **theorem for every minuscule pair** (only (F3) and indecomposability of `Ae_{s_c}`); (b) **theorem after E4**; (c) **theorem after E5**. Unconditional (mod lit + exact computation, no (S)) for sl_4 ω_2, D_4 ω_1, sl_5 ω_2, sl_6 ω_2, D_5 ω_1, D_6 ω_1, sl_6 ω_3, D_5 ω_5; for sl_7 ω_3 and the thresholds only for the whole types. |
+| **§9 D_5 ω_5** | **The stored file (every non-zero specialisation, any field ⊇ ℚ) is the minimal resolution of `L` — a theorem given Cor. 25.7, (F2), (F3) and klrw's products; every computation it needs is now reproduced independently and completely** (R26: types, `C′`, (F4), terms; R26b: all 76 complement idempotents, all 21 354 arrows, all 1630 `g²=g`, `d² = 0` at all 20 081 sources exactly over the Laurent ring, `rank B_1⊗B_1→B_2 = [q²]C′` at all 138 220 pairs, own Koszul recursion = stored counts at all 12 291 `(T,h)`). Direct exactness at a state: not done. |
+| **§8 sl_6 ω_3** | §8.1: fine as an observation, one mis-attribution (E6). §8.2 Laurent complex: see §5.5 / §6(ii). §8.3: front 26's fibre results now exist (D_5 ω_1, sl_6 ω_2) — exact at the sampled non-support states only (§7). |
+| **§10 sl_7 ω_3** | Terms (191 770) = a theorem **given (S)** and the exact combinatorics; not reproduced by any referee; (S) removable by building the 1278 complement idempotents (§6(iii)). |
+| **Status discipline of §§7–12** | Predictions timed and failures kept in rounds 1–2. Defects: E1 (positivity overclaim); E3 (§12′, §10.3 missing; §12 outdated; **the D_6 ω_6 completion failed — P26.4 — and is not reported**); E9. |
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -178,7 +190,7 @@ tensoring over the semisimple `B_0` is exact. Products and kernels at parameters
   `F(M) = ⊕ g_TM` as a left `B`-module and `F(P'_T) = Be_T`). `V = B_1` by (F5); `R` by (F6); the recursion of (F6)
   computes `K_he_c` (§2.1). Back in `A`, `B ⊗_{B_0} K_he_c = ⊕_T P'_T⟨h⟩ ⊗ e_TK_he_c` and the Koszul differential is right
   multiplication by the first letter — exactly the stored convention ("component `a → b` is right multiplication").
-  Gradings: `Hom(P'_T⟨h⟩, P'_U⟨h−1⟩)_0 = (g_TAg_U)_{1+o_T−o_U}` ✔ (checked on all stored arrows, §5.2).
+  Gradings: `Hom(P'_T⟨h⟩, P'_U⟨h−1⟩)_0 = (g_TAg_U)_{1+o_T−o_U}` ✔ (checked on all stored arrows of every file, §§5.4–5.5).
 
 ### 2.3 Question 1(c), 1(e): the role of (F3), (F4) and completeness of the hypothesis list
 
@@ -246,134 +258,44 @@ the arrow of their pair; one monomial per basis key; injectivity at all 9160 `(T
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## 7. Status discipline of §§7–12; what is unfinished (question 5)
+## 4. Final repair list for the fixer (edits to `26_whole_states.md`; Theorem 26.12 is a theorem after R1–R5)
 
-Not waited for (as instructed); read-only inspection of front 26's logs at ≈ 09:10.
-* **§8.3 (fibre checks).** D_5 ω_1 finished 08:34 (`26_logs/fibre_D5_w1.log`): 2 cup states with the pattern
-  `binom(8,k)` and 4 random states with acyclic fibre (exact there, by R24b Lemma R1(a)); the negative control is evaluated
-  per state. sl_6 ω_2 running (5 of 7 states done at ≈ 09:10: 3 cup states with the binomial pattern, 2 acyclic); sl_6 ω_3
-  queued. **Caveat to keep (26's own G1):** at the cup states the binomial pattern is only necessary unless *all*
-  non-support states are acyclic; and at the cup states the negative control is "NOT DETECTED" in the logs (it doubles a
-  component, which can leave the fibre homology unchanged there) — so the cup-state lines are not tests of anything by
-  themselves. Missing from the write-up: all of these results.
-* **§10.3 (D_6 ω_6) — missing, and the logs contain a failed prediction.** `26_logs/canonfast_D6_w6.log` (finished 08:02,
-  after the 07:53 hand-back): **whole 22 764 + complements 10 024 = 32 788 ≠ 32 948 simples: "DIFFERENT"; 38 active
-  candidates with `d(s) > 0` left.** So P26.4's first bullet for D_6 ω_6 ("10 184 complements from ≤ 2-defect candidates")
-  **fails**: Algorithm 26.9′ stalls 160 types short (either the ≤ 2-defect candidate set is incomplete — G3 of R26 — or the
-  remaining sources have `d ≥ 2`). `26_logs/thresh_D6_w6.log` (08:13–08:19): the terms run on the incomplete family
-  aborted at `h = 5` with "negative Ext coefficient: the types or the Cartan data are wrong" — the built-in control fired,
-  as it must for an incomplete family (good). `26_logs/f4_D6_w6.log`: killed by the watchdog at 8 GB (row 11 520 of 32 788).
-  None of this is in 26; §10.0's prediction table must get its outcome ("failed for D_6 ω_6: 32 788 of 32 948"), per the
-  project's rules for predictions.
-* **§12′** does not exist (E3); §12 is outdated.
-* **Not done (honestly labelled in 26):** direct exactness at D_5 ω_5 states; E_6 ω_1, sl_8 ω_4 completions; any complex
-  beyond D_5 ω_5.
-
----------------------------------------------------------------------------------------------------------------------------
-
-## 4. Repair list for the fixer (Theorem 26.12 becomes a theorem as stated after R1–R5)
-
-* **R1 (E1).** Replace "No appeal to Webster's positivity theorem or to (S) is needed for (a)–(d) once the idempotents are
-  explicit" by "(S) is not used; Webster's positivity (24 Thm 24.2) is used in (b) — through Cor. 25.7 and through Lemma
-  24.3, which needs Webster's normalisation to be positive — and hence in (c), (d); (a) uses neither". Add Thm 24.2 to the
-  list of sources in the theorem's header.
-* **R2 (E2).** State Theorem 26.12 for a field `κ ⊇ ℚ` and a parameter point `p ∈ (κ^×)^m`; add Lemma R26b.2 (certificate)
-  and the specialisation paragraph of §2.4; restate §§8.2, 9.1 as: "for every `κ ⊇ ℚ` and every `p ∈ (κ^×)^m`, the
-  specialisation of the stored file at `p` is the minimal graded projective resolution of `L` over `A_p`; the same over
-  `ℚ(params)`". (The static facts it needs are verified for all stored files, §5.1.)
-* **R3 (E3, E9, §7).** Write §12′ (current status): include the §8.3 fibre results with their caveats, the D_6 ω_6
-  outcome (completion stalled at 32 788 of 32 948; P26.4's first bullet **failed** for D_6 ω_6; terms run aborted on the
-  incomplete family; (F4) run killed at 8 GB), and correct "totals palindromic unconditionally" for sl_7 ω_3 (given (S)).
-* **R4 (E4, E5).** Prop. 26.13(b): Ext-duality via `Ext^k_A(X, DM) ≅ D Tor_k^A(M, X)`; (c): use `e_s` for complements.
-* **R5 (E7, E8).** Delete "it is 0 because …" in (b); say (a)–(c) need (F1)–(F4) only; state (F1) as `[q^{≤0}]C′ = I`,
-  symmetric; one sentence on the orthogonality of the `ε_T` (char 0 trace argument, or check it); one line identifying
-  KIHRT's `P^{(0,2ρ^∨)}_{i_λ}` with `Ae_{s_c}`.
-* **R6 (E6).** §8.1: "front 21's minimal model — a resolution of `L` because the sl_6 ω_3 brane is one (22 §R3.8, at
-  parameters 1) — …".
-* Optional: Prop. 26.13(a) can be stated for every minuscule pair (it uses only (F3) and indecomposability of `Ae_{s_c}`),
-  which closes 25's "computed, not proved" `k = 0` (R25 E2) wherever `s_c` is whole.
-
----------------------------------------------------------------------------------------------------------------------------
-
-## 6. What may be claimed (question 4)
-
-**(i) Every minuscule pair — a theorem with finite, checkable inputs (a certifying procedure, not a terminating
-algorithm).**
-> **Theorem.** Let `g` be simply laced, `ω` minuscule, `κ ⊇ ℚ` a field, all parameters in `κ^×`, `A = T̃^{(ω,ω*)}_{ω+ω*}`,
-> `L` the cup, `N = dim G/P_ω`. Let `(g_T, o_T)_{T ∈ 𝒯}` be a finite family of degree-0 idempotents of `A` with integer offsets,
-> `P′_T = Ag_T⟨o_T⟩`, `C′_{TU} = dim_q Hom(P′_T, P′_U)`, such that **(F1)** `[q^{≤0}]C′ = I` and `C′` is symmetric; **(F2)**
-> `|𝒯| = dim(U(n⁻) ⊗ V(ω) ⊗ V(ω*))_0`; **(F3)** `g_c = e_{s_c}` for some `c`, `s_c = W_ω w W_{ω*}` (`w` a linear extension of
-> the minuscule heap); **(F4)** the graph `{(T,U): [q^1]C′_{TU} ≠ 0}` is connected. Then the `P′_T` are all indecomposable
-> graded projectives up to shift, the minimal graded projective resolution of `L` is `P_h = ⊕_T P′_T⟨h⟩^{E_{T,h}}` with
-> `Σ_h E_{T,h}t^h = [C′(−t)^{−1}]_{Tc}` (length `2N`, `P_0 = P_{2N}⟨−2N⟩ = P′_c`), and it is the Koszul complex
-> `B ⊗_{B_0} K_•e_c` of `B = End(⊕P′_T)^{op}` (determined by `B_1` and `B_1 ⊗ B_1 → B_2`). Moreover any complex `X` of the
-> shape `⊕ P′_T⟨h⟩ ⊗ E_h(T)` with components in `B_1`, `d² = 0`, injective generator maps and `dim E_h(T) = E_{T,h}` **is**
-> that resolution (Lemma R26b.2).
-> *Proof:* Thm 26.12 with the repairs of §4, Lemma R26b.2. *Literature:* 25 Cor. 25.7 (KIHRT Lemma 7.3, Props 6.21, 7.11,
-> 8.3; Webster 1611.06541 positivity and graded triangular basis; Brundan 2305.05122 Lemmas 7.2, 11.1), KIHRT `tilde-iso`.
-
-*Finite inputs:* `[q^{≤1}]C′` for all pairs (and `[q^{≤2N}]` of one column for the terms), computable by Lemma 26.1 as
-soon as the `K_0` class of every `P′_T` is a known combination of state classes — true for whole types and for
-complements given as explicit idempotents `g_s − Σε_T`. *What is not guaranteed:* that Construction 26.14 finds all types
-(Algorithm 26.9′'s candidate set is heuristic; it **stalled** for D_6 ω_6, §7). So: when the procedure terminates with
-Webster's count and explicit idempotents, its output is certified; termination is not proved.
-
-**(ii) The computed cases — "the stored file is the minimal resolution".**
-> **Statement.** Let `F` be one of the stored files `26_data/kosz26_A3_w2.json` (sl_4 ω_2), `kosz26_D4_w1.json` and
-> `kosz26L_D4_w1.json.gz` (D_4 ω_1), `kosz26_A4_w2.json` (sl_5 ω_2), `kosz26_D5_w1.json` (D_5 ω_1), `kosz26_A5_w2.json`
-> (sl_6 ω_2), `kosz26L_A5_w3.json.gz` (sl_6 ω_3), `kosz26L_D5_w5.json.gz` (D_5 ω_5). For every field `κ ⊇ ℚ`, every point
-> `p ∈ (κ^×)^m` of the parameters `r_c, t_{cc′}, u_k`, and over `ℚ(params)`, the specialisation `F(p)` is the minimal graded
-> projective resolution of the cup `L` over `A_p` (summands `Ag_T⟨N_{s_T} + h⟩`, components = right multiplications).
-> (`kosz26p1_A5_w3.json`: the same at `p = 1` only.)
->
-> It is a **theorem conditional only on**: (1) 25 Cor. 25.7 (a theorem modulo the cited literature, R25) and (F2), (F3)
-> [lit: KIHRT `tilde-iso`, Lemma 7.3]; (2) the correctness of the following exact computations — (a) the combinatorial
-> Cartan data of the family (`[q^{≤1}]C′`, (F1), (F4)) and the Ext column (26.6); (b) for sl_6 ω_3 and D_5 ω_5 the
-> complement idempotents; (c) `d² = 0` over `ℚ[params^{±1}]` at every source; (d) every component in `B_1(T,U)` (sandwich,
-> degree); (e) injectivity of the generator maps and the counts — through Thm 26.12 + Lemma R26b.2. It does **not** need
-> the computed relations `R` or Koszul spaces to be right, nor any brane, nor (S). Beyond that, it relies on klrw's
-> implementation of the basis theorem (all computations, 26's and the referees', use klrw).
-
-*Which of the needed computations are reproduced independently (state at 10:32):*
-
-| case, file | (a) types, `C′`, (F4), (26.6) | (b) complement idempotents | (c) `d² = 0` | (d) components in `B_1` | (e) injectivity, counts | direct exactness |
-|---|---|---|---|---|---|---|
-| sl_4 ω_2, `kosz26_A3_w2.json` | R26 (own code; 34/34) | — | R26: all 93 sources (random point) | R26 (`g²=g`); R26b: PENDING | R26b static ✔ | **R26: all 180 states** (params 1) |
-| D_4 ω_1, `kosz26(L)_D4_w1` | R26 (124/124) | — | **none for 26's file** (R23e: all sources of 23's `kosz_D4_w1.json`) | PENDING | R26b static ✔ | none for 26's file (R24b: 98 states of 23's) |
-| sl_5 ω_2, `kosz26_A4_w2.json` | R26 (143/143) | — | **none for 26's file** (R23e: 23's file) | PENDING | R26b static ✔ | none for 26's file (R24b: 37 states of 23's) |
-| D_5 ω_1, `kosz26_D5_w1.json` | R26 (449/449) | — | R26: 400 + 40 sources | R26 (`g²=g`, sampled) | R26b static ✔ | 26 §8.3: 6 states (author's, unrefereed) |
-| sl_6 ω_2, `kosz26_A5_w2.json` | R26 (561/561) | — | R26: 400 sources | R26 (sampled) | R26b static ✔ | 26 §8.3 running (author's) |
-| sl_6 ω_3, `kosz26L_A5_w3.json.gz` | R26 (1120/1120, + front 21 type by type) | R26: `g²=g` on sampled summands of the p1 file; R26b PENDING | R26: 300 sources of the **p1** file only; Laurent file **none** | PENDING | R26b static ✔ | none |
-| **D_5 ω_5, `kosz26L_D5_w5.json.gz`** | R26 (1630/1630, own completion) | **R26b: all 76, C0–C5** | **R26b: 460 sources exact over `ℚ[params^{±1}]`**; all sources PENDING | **R26b: all 21 354 arrows, all 1630 `g²=g`** | **R26b static ✔** | none (≈ 3 h/state; not run) |
-
-**Verdict (ii) as of now:** for **sl_4 ω_2** the statement is fully reproduced (R26, incl. direct exactness). For **D_5 ω_5**
-everything is reproduced independently except `d² = 0` at the sources outside the 460-sample (26 reports it for all; my
-full check was stopped at 12/40 product chunks): a theorem given Cor. 25.7, (F2), (F3) and 26's own complete `d²`
-computation, with an independent 460-source confirmation. For D_5 ω_1, sl_6 ω_2: same pattern (R26's 400-source samples;
-arrows not checked by a referee). For **D_4 ω_1, sl_5 ω_2 (26's files) and the sl_6 ω_3 Laurent file**: `d²` and the
-arrows are **not reproduced by any referee** — only 26's own computation and my static checks.
-
-**(iii) sl_7 ω_3 (7914 types, 191 770 summands).**
-> **Statement (conditional).** *Given (S)* (24 §3.1: every simple satisfies `L_T^⊛ ≅ L_T⟨k_T⟩`; a hypothesis), the 7914
-> classes of `26_data/canondfs_A6_w3.json` (6636 whole-state classes + 1278 combinations found by Algorithm 26.9′) are the
-> classes of all indecomposable graded projectives of the block, and the minimal graded projective resolution of the
-> sl_7 ω_3 cup has, type by type, the multiplicities of `26_data/terms_A6_w3.json`: 191 770 summands, by `h = 0…24`
-> `1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, …, 42, 1`.
-> Inputs: Cor. 25.7, (F2), (F3) [lit]; Lemmas 26.7–26.8 / Algorithm 26.9 (positivity + (S)) for the 1278 classes; the
-> exact combinatorial computations of 26 §10 (levels `h ≤ 13` computed, `h ≥ 14` by palindromicity — type by type, which
-> for complements is again (S); (F1) to degree 1 and (F4) computed, `f4_A6_w3.log`).
-
-*What is established without (S)* (mod the literature and the exact enumeration, which no referee has reproduced for
-sl_7 ω_3): the 6636 whole-state classes are pairwise non-isomorphic indecomposable projectives (Props 26.2, 26.3), every
-one of them `⋆`-fixed (Prop. 26.13(c)); 1278 further types exist (Webster's count); the true resolution is linear of
-length 24 with `P_0 = P_{24}⟨−24⟩` the cover and palindromic totals (Cor. 25.7, Prop. 26.13(b)). The *numbers* (which
-types, which multiplicities, 191 770) all depend on the 1278 classes, hence on (S).
-*How to remove (S) cheaply:* Thm 26.12(a)–(c) needs only (F1)–(F4), and (F1) for a complement is certified by its explicit
-idempotent (26 §9 step 2: `g_U = g_s − Σε_T`, `M` invertible). Building the 1278 sl_7 ω_3 complement idempotents — no
-arrows, no 2-path products — would make the sl_7 ω_3 terms a theorem given the computation, exactly as for D_5 ω_5. (If
-some `M` is singular, the construction fails visibly; then (S)-free certification of that class fails, which is itself
-information.)
-*Independent reproduction:* none (R26 did not treat sl_7 ω_3; I did not either).
+Ranked by importance. None changes a number.
+* **R1 (E1, moderate).** §7.1 after the proof: replace "No appeal to Webster's positivity theorem or to (S) is needed for
+  (a)–(d) once the idempotents are explicit" by "(S) is not used. Webster's positivity (24 Thm 24.2) is used in (b) —
+  inside Cor. 25.7 and in Lemma 24.3, which needs Webster's normalisation to be positive — hence in (c), (d); (a) uses
+  neither." Add Thm 24.2 to the sources in the theorem's header.
+* **R2 (E2, moderate).** State Theorem 26.12 over a field `κ ⊇ ℚ` at a parameter point `p ∈ (κ^×)^m`; add the certificate
+  Lemma R26b.2 and the specialisation paragraph (§2.4 here); restate §§8.2, 9.1 (and §0) as "for every `κ ⊇ ℚ`, every
+  `p ∈ (κ^×)^m` and over `ℚ(params)`, the specialisation of the stored file is the minimal graded projective resolution of
+  `L` over `A_p`" — with the static facts this needs (one Laurent monomial per basis key; every component a *rational*
+  multiple of one arrow per type pair), verified for every stored file in R26b §5.1.
+* **R3 (E3, E9; status — moderate).** Write §12′ (current status) and §10.3: (a) **P26.4 failed for D_6 ω_6** — the
+  completion stalled at 22 764 + 10 024 = 32 788 of 32 948 types, 38 candidates with `d ≥ 2` left
+  (`26_logs/canonfast_D6_w6.log`); the terms run on the incomplete family aborted at `h = 5` on its negative-coefficient
+  check (`thresh_D6_w6.log`); `f4_D6_w6` was killed at 8 GB; record this as a failed prediction in §10.0's table, and G3
+  (≤ 2-defect candidate set) as refuted-as-sufficient for D_6 ω_6. (b) The §8.3 fibre results, worded as in R26b §7:
+  *exact* at the 8 sampled non-support states (D_5 ω_1: 4, sl_6 ω_2: 4); at the 5 cup states the binomial pattern is only
+  necessary, and at the 3 sl_6 ω_2 cup states the negative control was not detected. (c) "Totals palindromic
+  unconditionally" (§7.2 Consequence, §10.2): for the *computed* sl_7 ω_3 totals this is "given (S)". (d) Remove "§12
+  superseded by §12′" or supply §12′; drop the finished D_5 ω_5 items from §12's "pending" list.
+* **R4 (E4, E5; minor).** Prop. 26.13(b): justify `Ext^k_A(X,Y) ≅ Ext^k_A(Y^⊛, X^⊛)` by `Ext^k_A(X, DM) ≅ D Tor^A_k(M, X)`
+  (not by "auto-equivalence of finite-dimensional modules"). (c): for complements use `e_s` (`⋆(e_s) = e_s`,
+  `H(Ae_s) = H(Ag_s)`), not `g_s`.
+* **R5 (E7, E8; minor).** (b)'s proof: delete "it is 0 because `P_0 = P'_c` …" (a global constant is harmless). Say that
+  (a)–(c) need (F1)–(F4) only. State (F1) as "`[q^{≤0}]C′ = I`, `C′` symmetric". One sentence: the `ε_T` of different `T`
+  are orthogonal (char 0: idempotents with idempotent sum are orthogonal, trace = rank gradewise) — or check it. One line
+  identifying KIHRT's `P^{(0,2ρ^∨)}_{i_λ}` with `Ae_{s_c}`.
+* **R6 (E6; minor).** §8.1 last sentence: front 21's minimal model resolves `L` because the brane does (22 §R3.8, at
+  parameters 1), not by Theorem 26.12(d).
+* **R7 (labels, after R26b).** §9.1 / §0 / §7.3: D_5 ω_5 — "the stored file is the minimal resolution: theorem given
+  Cor. 25.7, (F2), (F3) [lit] and the correctness of klrw's products; every computation it uses was reproduced
+  independently (types, `C′`, (F4), terms: R26; complement idempotents, all arrows, `d² = 0` at all sources, `rank B_1⊗B_1 →
+  B_2`, all Koszul spaces: R26b)". Likewise the other stored files according to the table of R26b §6(ii).
+* **R8 (sl_7 ω_3; optional but cheap).** Keep "given (S)"; add that building the 1278 complement idempotents (no arrows,
+  no products of 2-paths) would remove (S) from the sl_7 ω_3 terms (Thm 26.12(a)–(c) needs only (F1)–(F4)).
+* Optional: state Prop. 26.13(a) for every minuscule pair (it uses only (F3) and indecomposability of `Ae_{s_c}`); it
+  turns 25's computed `k = 0` (R25 E2) into a proof wherever `s_c` is whole.
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -428,16 +350,174 @@ whole types with a run of length 3 — 315 types — the offset `N_s = 3` is rig
 `x^aψ_{w_0}` with `∂_{w_0}(x^a) = 1`, since `ψ_{w_0}·x^aψ_{w_0} = ψ_{w_0}` puts an element of degree `−2N_s` into `Ag`;
 the arrows and degrees of §5.2/§5.4 confirm the offsets in use.)
 
-### 5.4 Not finished (stopped at 10:32 by the coordinator)
+### 5.4 D_5 ω_5: full independent recomputation of the degree-1 and degree-2 data (`R26b_full.py`)
 
-* `R26b_full.py` on D_5 ω_5: `--arrows` done (§5.2 bullet below); `--products` 12/40 chunks; `--analyse` (d² at all
-  20 081 sources, `rank(B_1⊗B_1→B_2) = [q²]C′` at all pairs, own Koszul recursion vs stored counts at every `(T,h)`) not run.
-  Done part: **all 1630 stored idempotents `g² = g`; all 21 354 arrow elements satisfy `g_Tα = α = αg_U` exactly over the
-  Laurent ring and have degree `1 + o_T − o_U`** (log `full_D5_w5_products.log`, 212 s) — this is (F5) for every arrow.
-* Degree-2 relation spaces vs stored `V_2` (question 3): covered by `--analyse` (A2, A3 at `h = 2`), **not run**. What
-  exists: `d² = 0` at all 460 sampled sources (which puts every sampled stored Koszul vector into the relation space) and
-  injectivity of all generator maps (§5.1); the counts `dim V_2(T)` = (26.6) (§5.1). Missing: my own rank of
-  `B_1⊗B_1→B_2` (i.e. that `V_2` is all of the kernel, not just inside it) — by Lemma R26b.2 this is not needed for the
-  conclusion, only as a check of 26's linear algebra.
-* Direct exactness at a D_5 ω_5 state (fibre criterion, ≈ 10^6 klrw products ≈ 3 h per state): **not done**.
-* The other cases' full checks (commands in the RESUME NOTES): not started.
+Own product loop, exact over `ℚ[params^{±1}]`; the arrow elements are the stored ones (one per type pair, §5.1 S4).
+Logs `full_D5_w5_products.log` (arrows, 10:32 stop), `full_D5_w5_products2.log` (products), `full_D5_w5_analyse.log`
+(section from 18:21).
+
+| check | result |
+|---|---|
+| all 1630 stored idempotents `g_T² = g_T` (exact) | **1630/1630** |
+| all 21 354 arrows: `g_Tα = α = αg_U` exactly, every term of q-degree `1 + o_T − o_U` — (F5) for every arrow | **21 354/21 354** |
+| all 306 628 two-path products `α_{TU}α_{UW}` over `ℚ[params^{±1}]` (341 724 klrw basis products, 40 chunks, 3056 s + 4717 s, ≤ 5.0 GB) | done |
+| **A1: `d² = 0` at every source** (all 20 081 summands with `h ≥ 2`; 5 876 518 component 2-paths), exact over `ℚ[params^{±1}]`, from the stored ratios and my products | **0 non-zero**; control (one component doubled) non-zero |
+| **A2: `rank(B_1 ⊗ B_1 → B_2)(T, W) = [q^2]C′_{TW}`** (my series) at every pair with a 2-path (rank mod `p = 2^31−1` at a random point; rank ≤ `dim B_2 = [q^2]C′`, so equality certifies it) | **138 220/138 220**; `Σ = 145 623` (= 26's `Σ dim B_2`) — `B_2` is generated by `B_1` everywhere |
+| **A3: own Koszul recursion** `K_h(T) = ker(V ⊗ E_{h−1} → B_2 ⊗ E_{h−2})` (stored `E` as bases, my products, mod `p` at a random point) vs the stored number of summands, every `(T, h)`, `h = 1…21` | **12 291 blocks, 0 mismatches; `K_21 = 0`** |
+
+*Meaning.* With §5.1 (injectivity, counts = (26.6) as reproduced by R26) and §5.3 (complements), every hypothesis of
+Lemma R26b.2 is now verified **by referee code, completely, not by sampling**: components in `B_1` (all arrows), `d² = 0`
+(all sources), injective generator maps, counts. A2 + A3 also show, independently of the lemma, that 26's relation spaces
+and Koszul spaces are right: the stored `V_2 = E_2` is all of `ker(B_1⊗B_1→B_2)` at the cover (A3, `h = 2`: 145 blocks), and
+every stored `E_h` has the dimension of the true kernel (by A1 and injectivity it lies inside it, so it equals it). For
+D_5 ω_5 the brief's question "check a sample of the degree-2 relation spaces against the stored `V_2`" is answered for
+**all** of them.
+*Not done:* direct exactness at a D_5 ω_5 state (fibre criterion ≈ 10^6 klrw products ≈ 3 h per state). By Theorem 26.12 +
+Lemma R26b.2 it is not needed for the conclusion; it would test the theoretical chain (Cor. 25.7 etc.), not the computation.
+
+### 5.5 The other stored complexes: the same full recomputation (`R26b_full.py`, logs `full_<TAG>.log`)
+
+| file | idempotents `g²=g` | arrows (sandwich + degree) | A1 `d²=0`, all sources (Laurent, exact) | A2 rank = own `[q²]C′`, all pairs | A3 own Koszul recursion vs stored counts |
+|---|---|---|---|---|---|
+| `kosz26_A3_w2.json` (sl_4 ω_2) | 34/34 | 180/180 | 93 sources (1836 2-paths): 0 | 414/414 (Σ 555) | 130 blocks, 0 mismatches |
+| `kosz26L_D4_w1.json.gz` (D_4 ω_1) | 124/124 | 948/948 | 544 (28 691): 0 | 3214/3214 (Σ 3961) | 641, 0 |
+| `kosz26_A4_w2.json` (sl_5 ω_2) | 143/143 | 1126/1126 | 681 (35 398): 0 | 3959/3959 (Σ 4832) | 691, 0 |
+| `kosz26_D5_w1.json` (D_5 ω_1) | 449/449 | 4412/4412 | 2841 (279 293): 0 | 20 069/20 069 (Σ 23 152) | 2919, 0 |
+| `kosz26_A5_w2.json` (sl_6 ω_2) | 561/561 | 5766/5766 | 4257 (461 517): 0 | 27 625/27 625 (Σ 31 409) | 3283, 0 |
+| `kosz26L_A5_w3.json.gz` (sl_6 ω_3, Laurent) | 1120/1120 | 13 772/13 772 | 12 344 (2 660 582): 0 | 79 784/79 784 (Σ 89 202 = 21 §13.6) | 7725, 0 |
+
+Every control fires. The `Σ dim B_2` values equal F21c's brane values (555, 3961, 4832, 23 152, 31 409) quoted in 26 §4.
+(`kosz26_D4_w1.json`, the older twin of the D_4 ω_1 file, passes the static checks; its full check was not run.)
+**sl_6 ω_3, complement idempotents** (`R26b_compl.py` on `kosz26L_A5_w3.json.gz`, log `compl_A5_w3.log`, 379 s): C0–C4 pass
+for **all 117** complements (435 subtracted pairs, all `c_T = 1` = 26 §8.2's "435 multiplicities"; 39 non-empty negative
+degrees of `g_sAg_s` tested, all 0; `dim(g_UAg_U)_0 = 1` for all). C5 (degree 2) not run for sl_6 ω_3.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## 6. What may be claimed (question 4)
+
+**(i) Every minuscule pair — a theorem with finite, checkable inputs (a certifying procedure, not a terminating
+algorithm).**
+> **Theorem.** Let `g` be simply laced, `ω` minuscule, `κ ⊇ ℚ` a field, all parameters in `κ^×`, `A = T̃^{(ω,ω*)}_{ω+ω*}`,
+> `L` the cup, `N = dim G/P_ω`. Let `(g_T, o_T)_{T ∈ 𝒯}` be a finite family of degree-0 idempotents of `A` with integer offsets,
+> `P′_T = Ag_T⟨o_T⟩`, `C′_{TU} = dim_q Hom(P′_T, P′_U)`, such that **(F1)** `[q^{≤0}]C′ = I` and `C′` is symmetric; **(F2)**
+> `|𝒯| = dim(U(n⁻) ⊗ V(ω) ⊗ V(ω*))_0`; **(F3)** `g_c = e_{s_c}` for some `c`, `s_c = W_ω w W_{ω*}` (`w` a linear extension of
+> the minuscule heap); **(F4)** the graph `{(T,U): [q^1]C′_{TU} ≠ 0}` is connected. Then the `P′_T` are all indecomposable
+> graded projectives up to shift, the minimal graded projective resolution of `L` is `P_h = ⊕_T P′_T⟨h⟩^{E_{T,h}}` with
+> `Σ_h E_{T,h}t^h = [C′(−t)^{−1}]_{Tc}` (length `2N`, `P_0 = P_{2N}⟨−2N⟩ = P′_c`), and it is the Koszul complex
+> `B ⊗_{B_0} K_•e_c` of `B = End(⊕P′_T)^{op}` (determined by `B_1` and `B_1 ⊗ B_1 → B_2`). Moreover any complex `X` of the
+> shape `⊕ P′_T⟨h⟩ ⊗ E_h(T)` with components in `B_1`, `d² = 0`, injective generator maps and `dim E_h(T) = E_{T,h}` **is**
+> that resolution (Lemma R26b.2).
+> *Proof:* Thm 26.12 with the repairs of §4, Lemma R26b.2. *Literature:* 25 Cor. 25.7 (KIHRT Lemma 7.3, Props 6.21, 7.11,
+> 8.3; Webster 1611.06541 positivity and graded triangular basis; Brundan 2305.05122 Lemmas 7.2, 11.1), KIHRT `tilde-iso`.
+
+*Finite inputs:* `[q^{≤1}]C′` for all pairs (and `[q^{≤2N}]` of one column for the terms), computable by Lemma 26.1 as
+soon as the `K_0` class of every `P′_T` is a known combination of state classes — true for whole types and for
+complements given as explicit idempotents `g_s − Σε_T`. *What is not guaranteed:* that Construction 26.14 finds all types
+(Algorithm 26.9′'s candidate set is heuristic; it **stalled** for D_6 ω_6, §7). So: when the procedure terminates with
+Webster's count and explicit idempotents, its output is certified; termination is not proved.
+
+**(ii) The computed cases — "the stored file is the minimal resolution".**
+> **Statement.** Let `F` be one of the stored files `26_data/kosz26_A3_w2.json` (sl_4 ω_2), `kosz26_D4_w1.json` and
+> `kosz26L_D4_w1.json.gz` (D_4 ω_1), `kosz26_A4_w2.json` (sl_5 ω_2), `kosz26_D5_w1.json` (D_5 ω_1), `kosz26_A5_w2.json`
+> (sl_6 ω_2), `kosz26L_A5_w3.json.gz` (sl_6 ω_3), `kosz26L_D5_w5.json.gz` (D_5 ω_5). For every field `κ ⊇ ℚ`, every point
+> `p ∈ (κ^×)^m` of the parameters `r_c, t_{cc′}, u_k`, and over `ℚ(params)`, the specialisation `F(p)` is the minimal graded
+> projective resolution of the cup `L` over `A_p` (summands `Ag_T⟨N_{s_T} + h⟩`, components = right multiplications).
+> (`kosz26p1_A5_w3.json`: the same at `p = 1` only.)
+>
+> It is a **theorem conditional only on**: (1) 25 Cor. 25.7 (a theorem modulo the cited literature, R25) and (F2), (F3)
+> [lit: KIHRT `tilde-iso`, Lemma 7.3]; (2) the correctness of the following exact computations — (a) the combinatorial
+> Cartan data of the family (`[q^{≤1}]C′`, (F1), (F4)) and the Ext column (26.6); (b) for sl_6 ω_3 and D_5 ω_5 the
+> complement idempotents; (c) `d² = 0` over `ℚ[params^{±1}]` at every source; (d) every component in `B_1(T,U)` (sandwich,
+> degree); (e) injectivity of the generator maps and the counts — through Thm 26.12 + Lemma R26b.2. It does **not** need
+> the computed relations `R` or Koszul spaces to be right, nor any brane, nor (S). Beyond that, it relies on klrw's
+> implementation of the basis theorem (all computations, 26's and the referees', use klrw).
+
+*Which of the needed computations are reproduced independently, and by whom (final):*
+
+| case, file | (a) types, `C′`, (F4), (26.6) | (b) complement idempotents | (c) `d² = 0` | (d) components in `B_1` | (e) injectivity, counts; `R`, Koszul spaces | direct exactness |
+|---|---|---|---|---|---|---|
+| sl_4 ω_2, `kosz26_A3_w2.json` | R26 (own code, 34/34) | — | R26 (all 93 sources, random point); **R26b all, Laurent** | **R26b all 180** | **R26b** (static; ranks, recursion) | **R26: all 180 states** (params 1) |
+| D_4 ω_1, `kosz26L_D4_w1.json.gz` | R26 (124/124) | — | **R26b all 544 sources** | **R26b all 948** | **R26b** | none for 26's file (R24b: 98 states of 23's complex) |
+| sl_5 ω_2, `kosz26_A4_w2.json` | R26 (143/143) | — | **R26b all 681** | **R26b all 1126** | **R26b** | none for 26's file (R24b: 37 states of 23's) |
+| D_5 ω_1, `kosz26_D5_w1.json` | R26 (449/449) | — | R26 (440 sampled); **R26b all 2841** | **R26b all 4412** | **R26b** | front 26 §8.3: exact at 4 non-support states (cup states: pattern only) — author's, unrefereed |
+| sl_6 ω_2, `kosz26_A5_w2.json` | R26 (561/561) | — | R26 (400 sampled); **R26b all 4257** | **R26b all 5766** | **R26b** | front 26 §8.3: exact at 4 non-support states — author's, unrefereed |
+| sl_6 ω_3, `kosz26L_A5_w3.json.gz` | R26 (1120/1120, and = front 21 type by type) | **R26b all 117 (C0–C4)** | R26 (300 sampled, **p1** file); **R26b all 12 344 sources of the Laurent file** | **R26b all 13 772** | **R26b** (79 784 ranks, Σ 89 202; 7725 Koszul blocks) | none |
+| **D_5 ω_5, `kosz26L_D5_w5.json.gz`** | R26 (1630/1630, own completion) | **R26b all 76 (C0–C5)** | **R26b all 20 081 (Laurent, exact)** | **R26b all 21 354** | **R26b** (138 220 ranks, 12 291 Koszul blocks) | none (≈ 3 h per state) |
+
+**Verdict (ii).** For every file in the table the statement above is a theorem conditional only on Cor. 25.7, (F2), (F3)
+[lit] and on **klrw's implementation of the KLRW products** (which every computation — 26's, R26's, mine — uses; an
+error there would be common to all). Every *other* computation it needs has been reproduced independently and completely
+— the combinatorics by R26, the idempotents, arrows, `d²`, ranks and Koszul spaces by R26b, for all seven files. For sl_4 ω_2
+there is in addition a direct, complete exactness check (R26). (The parameter-1 file `kosz26p1_A5_w3.json`: R26's
+300-source `d²` sample only; it is superseded by the Laurent file.)
+
+**(iii) sl_7 ω_3 (7914 types, 191 770 summands).**
+> **Statement (conditional).** *Given (S)* (24 §3.1: every simple satisfies `L_T^⊛ ≅ L_T⟨k_T⟩`; a hypothesis), the 7914
+> classes of `26_data/canondfs_A6_w3.json` (6636 whole-state classes + 1278 combinations found by Algorithm 26.9′) are the
+> classes of all indecomposable graded projectives of the block, and the minimal graded projective resolution of the
+> sl_7 ω_3 cup has, type by type, the multiplicities of `26_data/terms_A6_w3.json`: 191 770 summands, by `h = 0…24`
+> `1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, …, 42, 1`.
+> Inputs: Cor. 25.7, (F2), (F3) [lit]; Lemmas 26.7–26.8 / Algorithm 26.9 (positivity + (S)) for the 1278 classes; the
+> exact combinatorial computations of 26 §10 (levels `h ≤ 13` computed, `h ≥ 14` by palindromicity — type by type, which
+> for complements is again (S); (F1) to degree 1 and (F4) computed, `f4_A6_w3.log`).
+
+*What is established without (S)* (mod the literature and the exact enumeration, which no referee has reproduced for
+sl_7 ω_3): the 6636 whole-state classes are pairwise non-isomorphic indecomposable projectives (Props 26.2, 26.3), every
+one of them `⋆`-fixed (Prop. 26.13(c)); 1278 further types exist (Webster's count); the true resolution is linear of
+length 24 with `P_0 = P_{24}⟨−24⟩` the cover and palindromic totals (Cor. 25.7, Prop. 26.13(b)). The *numbers* (which
+types, which multiplicities, 191 770) all depend on the 1278 classes, hence on (S).
+*How to remove (S) cheaply:* Thm 26.12(a)–(c) needs only (F1)–(F4), and (F1) for a complement is certified by its explicit
+idempotent (26 §9 step 2: `g_U = g_s − Σε_T`, `M` invertible). Building the 1278 sl_7 ω_3 complement idempotents — no
+arrows, no 2-path products — would make the sl_7 ω_3 terms a theorem given the computation, exactly as for D_5 ω_5. (If
+some `M` is singular, the construction fails visibly; then (S)-free certification of that class fails, which is itself
+information.)
+*Independent reproduction:* none (R26 did not treat sl_7 ω_3; I did not either).
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## 7. Status discipline of §§7–12; what is unfinished (question 5)
+
+Not waited for (as instructed); read-only inspection of front 26's logs at ≈ 09:10, fibre logs re-read at 17:05.
+* **§8.3 (fibre checks) — front 26's results, read from its logs, not reproduced by me.** `26_logs/fibre_D5_w1.log`
+  (`kosz26_D5_w1.json.gz`, finished 08:34): 4 random non-support states with acyclic fibre — so `e_sP_•` is exact there
+  (R24b Lemma R1(a)) — and both cup states with `H(F_s) = binom(8,k)`; the negative control (one component doubled) is
+  detected at all 6 states. `26_logs/fibre_A5_w2.log` (`kosz26_A5_w2.json.gz`, finished ≈ 09:25): 4 random non-support
+  states acyclic (exact there; control detected), 3 cup states with `binom(8,k)` — **there the negative control is "NOT
+  DETECTED"** (doubling one component left `d² = 0` and the fibre homology unchanged at those states), so the cup-state
+  lines of sl_6 ω_2 test nothing by themselves. Calling these "6 / 7 states, all exact" (as the relaunch message does)
+  overstates them: exactness is *proved* at the 8 sampled non-support states; at the 5 cup states the binomial pattern is
+  only necessary (R24b Lemma R1(b),(c) need *all* non-support states acyclic). As checks of the computation they are
+  consistent with Theorem 26.12, which already gives exactness everywhere. sl_6 ω_3: restarted 17:03
+  (`26_logs/fibre_A5_w3.log`), outcome not known to me. None of this is in 26 yet.
+* **§10.3 (D_6 ω_6) — missing, and the logs contain a failed prediction.** `26_logs/canonfast_D6_w6.log` (finished 08:02,
+  after the 07:53 hand-back): **whole 22 764 + complements 10 024 = 32 788 ≠ 32 948 simples: "DIFFERENT"; 38 active
+  candidates with `d(s) > 0` left.** So P26.4's first bullet for D_6 ω_6 ("10 184 complements from ≤ 2-defect candidates")
+  **fails**: Algorithm 26.9′ stalls 160 types short (either the ≤ 2-defect candidate set is incomplete — G3 of R26 — or the
+  remaining sources have `d ≥ 2`). `26_logs/thresh_D6_w6.log` (08:13–08:19): the terms run on the incomplete family
+  aborted at `h = 5` with "negative Ext coefficient: the types or the Cartan data are wrong" — the built-in control fired,
+  as it must for an incomplete family (good). `26_logs/f4_D6_w6.log`: killed by the watchdog at 8 GB (row 11 520 of 32 788).
+  None of this is in 26; §10.0's prediction table must get its outcome ("failed for D_6 ω_6: 32 788 of 32 948"), per the
+  project's rules for predictions.
+* **§12′** does not exist (E3); §12 is outdated.
+* **Not done (honestly labelled in 26):** direct exactness at D_5 ω_5 states; E_6 ω_1, sl_8 ω_4 completions; any complex
+  beyond D_5 ω_5.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## 8. Scripts and logs (all `checks/R26b_*`; nothing imported from `26_*` / `23_*`; klrw read-only via `alg.py`)
+
+* `R26b_comb.py` — own combinatorics: crossing degrees, colour-preserving bijections, reduced words, `G_st` (Lemma 26.1),
+  `C′` of state combinations. Validated against the stored D_5 ω_5 data (scratch test; whole and complement `C′_UU`, 40 arrow
+  and 40 non-arrow pairs).
+* `R26b_static.py FILE TERMS` — static checks S1–S5 (counts vs terms, structure, one monomial per key, rational ratios,
+  injectivity of `ι_h`). Logs `static_D5_w5.log`, `static_kosz26*_*.log` (all stored files).
+* `R26b_d2.py FILE CT RANK …` — own Laurent element class (`Lau`), `d²` on sampled sources exactly over `ℚ[params^{±1}]`,
+  `g² = g`, sandwich/degree, control. Logs `d2_D5_w5.log`, `d2_D5_w5_trial.log`.
+* `R26b_compl.py FILE TERMS CT RANK [--deg2]` — complement idempotents C0–C5. Logs `compl_D5_w5.log` (all 76),
+  `compl_D5_w5_trial.log`, `compl_A5_w3.log`.
+* `R26b_full.py FILE CT RANK [--arrows] [--products --chunks M] [--analyse --terms TERMS]` — all arrows, all 2-path products
+  (pickled chunks in the session scratchpad `R26b_full/`, resumable), A1 `d²` at all sources, A2 ranks vs own `[q²]C′`, A3
+  own Koszul recursion. Logs `full_D5_w5_products.log` (arrows; products 1–12), `full_D5_w5_products2.log` (products
+  13–40), `full_D5_w5_analyse.log` (the section starting 18:21; the first section is the aborted 10:32 attempt),
+  `full_{A3_w2,D4_w1L,A4_w2,D5_w1,A5_w2,A5_w3L}.log`.

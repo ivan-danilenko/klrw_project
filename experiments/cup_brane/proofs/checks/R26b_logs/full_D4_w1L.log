@@ -1,0 +1,28 @@
+# watchdog: sage -python R26b_full.py 26_data/kosz26L_D4_w1.json.gz D 4 --arrows --products --chunks 4 --analyse --terms 26_data/terms_D4_w1.json | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 18:24:37
+[    2.2s] RESULT idempotents: 124 stored g_T, g^2 != g for 0
+[    2.8s] RESULT arrows: 948 arrow elements (one per type pair); failures {}
+[    2.9s] 948 arrows, 7526 2-paths, 4 chunks
+[    5.9s] chunk 1/4: 1882 products, 1882 klrw basis products so far
+[    8.8s] chunk 2/4: 1882 products, 3764 klrw basis products so far
+[   11.6s] chunk 3/4: 1881 products, 5645 klrw basis products so far
+[   14.4s] chunk 4/4: 1881 products, 7526 klrw basis products so far
+[   14.4s] RESULT products done
+[   14.4s] loaded 7526 products of 7526 2-paths
+[   14.6s] RESULT A1: d^2 over Q[params^{+-1}] at ALL 544 sources with h >= 2 (28691 component 2-paths): non-zero at 0
+[   14.6s] CONTROL A1 (component 282 -> 162 doubled): non-zero coefficients 10
+[   14.9s] RESULT A2: pairs (T, W) with a 2-path 3214; rank != [q^2]C'_TW (own series) at 0; sum of [q^2]C' over these pairs 3961
+[   14.9s]    A3: level 1 done (blocks checked so far 9, mismatches 0)
+[   14.9s]    A3: level 2 done (blocks checked so far 44, mismatches 0)
+[   15.0s]    A3: level 3 done (blocks checked so far 101, mismatches 0)
+[   15.0s]    A3: level 4 done (blocks checked so far 168, mismatches 0)
+[   15.0s]    A3: level 5 done (blocks checked so far 225, mismatches 0)
+[   15.0s]    A3: level 6 done (blocks checked so far 292, mismatches 0)
+[   15.0s]    A3: level 7 done (blocks checked so far 349, mismatches 0)
+[   15.0s]    A3: level 8 done (blocks checked so far 416, mismatches 0)
+[   15.0s]    A3: level 9 done (blocks checked so far 473, mismatches 0)
+[   15.0s]    A3: level 10 done (blocks checked so far 540, mismatches 0)
+[   15.0s]    A3: level 11 done (blocks checked so far 597, mismatches 0)
+[   15.0s]    A3: level 12 done (blocks checked so far 632, mismatches 0)
+[   15.0s]    A3: level 13 done (blocks checked so far 641, mismatches 0)
+[   15.0s] RESULT A3: Koszul recursion (mod p, random point) vs stored summand counts: blocks 641, mismatches 0; level H+1 = 13 empty: True
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.30 GB
