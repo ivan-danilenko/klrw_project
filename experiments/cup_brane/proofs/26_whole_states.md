@@ -322,7 +322,9 @@ New check script of this round: `checks/26_r3checks.py` (log `26_logs/r3checks.l
 ## 0. Summary
 
 * **[after 30 / R30] What front 30 changes here (details in the note at the head of §12′).** (1) **(S) is no longer a
-  hypothesis:** 30 Cor. 30.8(b) — every simple of the block, as the head of its `⊛`-self-dual projective cover in degree 0,
+  hypothesis** [after R30b, N1: in 24 §3.1's form, `L_T^⊛ ≅ L_T⟨k_T⟩`, with `k_T = 0` in the self-dual normalisation; the
+  form "graded characters palindromic in Webster's normalisation" of §1 below is **not** proved and not needed (R30's E2
+  caveat, 30 Cor. 30.10(a))]: 30 Cor. 30.8(b) — every simple of the block, as the head of its `⊛`-self-dual projective cover in degree 0,
   is `⊛`-self-dual — and 30 Thm 30.1(d′) — every indecomposable has a unique self-dual shift, and these are positive,
   `Hom(P′,P″) ∈ δ + qℕ[[q]]` — hold for every minuscule pair over any field of characteristic 0 at any non-zero parameters,
   modulo 30's literature, **without** Webster's Thm 7.4 (30 §5.3; refereed in R30). So Lemmas 26.7, 26.8 and Algorithms

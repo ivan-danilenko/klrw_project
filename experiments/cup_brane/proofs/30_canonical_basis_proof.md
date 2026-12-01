@@ -1,5 +1,36 @@
 # 30 — The indecomposable projectives of `T̃^{(ω,ω*)}` are Lusztig's canonical basis (Conjecture 27.1(II))
 
+## REVISION NOTES (after R30b, the referee report `R30b_referee.md`; fixer, 2026-11-30; changed text marked "[after R30b]")
+
+**R30b's verdict:** Prop. 30.7′ is a proof after minor repairs R1–R4 (no gap, no circularity; WebCB Cor. 8.10 does not use
+Thm 7.4); Lemma 30.7″ is a proof; §5.3 and Thm 30.1(d′) are correct; the notes in 26, 27 are accurate. **Applied** (the
+list given to this fixer):
+* **R1** — new **Lemma 30.7‴** (§5.1, support of standard modules): KIHRT only *asserts* `e_βS ≠ 0 ⇒ β ≤ α_S` (inside the
+  proofs of its Thm 5.8, Prop. 5.17, Prop. 5.26). R30b §4.2's proof, **checked line by line by this fixer**, is written
+  out with the details it leaves implicit (the strict reading of KIHRT's `U^κ_i`; the completing diagram `D_2`; why exactly
+  the inverted pairs cross). Cited in Steps 1, 2 of Prop. 30.7′ and in the §2 row instead of "KIHRT".
+* **R2** — KIHRT Cor. 5.24 (+ Lemma 5.29) cited for the classes of standards and the additivity of `η` along standard
+  filtrations (Steps 0, 4; §0; §2).
+* **R3** — Step 1(a): the chain argument written out (any linear refinement of the preorder; subquotients
+  `S^{κ_φ}⟨deg x_φ⟩` by the dimension count), with the unsigned shifts `⟨deg x_φ⟩`.
+* **R4** — "no bilinear form at all" corrected (statement of Prop. 30.7′, §5.2, the R30 notes below): KIHRT Prop. 5.26's
+  proof uses KIHRT's Euler-form identification, but only in a form insensitive to `Θ` vs `Θ̄`.
+* **R5** — §7: the proofs of Cor. 30.8 and Cor. 30.10 cite (d′); Cor. 30.10's normalisation hypothesis is "`⊛`-self-dual",
+  with `κ[P′_T] ∈ B_0` attributed to Thm 30.1(c). **The same restatement in Cor. 30.8's hypothesis** ("normalised by
+  `κ[P′_T] ∈ B_μ`, i.e. `⊛`-self-dual" also used (c) for "i.e."; not listed in R30b).
+* **R6** — Lemma 30.7″(ii): the hedge "`β` = bar or identity, whichever …" **dropped**, after checking VV's conventions in
+  its TeX (VV §0, (0.2): `q[M] = [M[1]]`, `M[r]_i = M_{i+r}`; (2.15), §3.2: KL's grading; (4.4): `γ_𝒜` is `𝒜`-linear): `ι = σ∘γ_𝒜^{−1}`.
+* **N1** — 26 §0 bullet: (S) is proved in 24 §3.1's form; the "palindromic in Webster's normalisation" form of 26 §1 is
+  not proved and not needed.
+* Status labels "not refereed" for Lemma 30.7″ / Prop. 30.7′ in this file (§0, §5.1, §5.3, §8, §10) → refereed in R30b;
+  **§10 Status** updated: what Thm 30.1(c) now rests on (R30b §8), what nobody has checked.
+
+**Not applied** (not in the list given to this fixer): R7 (WebwKLR numbering — WebCB Prop. 8.6's content is WebwKLR
+Thm 3.5, Thm 4.5, Cor. 4.7 in the latest e-print, not "4.9"; the old citation is still in (I1) and §10); the "not yet
+refereed" labels in 27 §0, §11.1 (R30b item 9; 27 is outside this fix).
+**Found while checking, not in R30b:** KIHRT's proof of Prop. 5.21 states its key inclusion `x_φ·U^{κ_φ}_{i_φ} ⊆ P_{>φ}` in one
+sentence without argument. Step 1(a) and R30b use it as part of the cited Prop. 5.21; it is not re-proved (Step 1(a), §10).
+
 ## REVISION NOTES (after R30, the referee report `R30_referee.md`; fixer, 2026-11-30 from ~22:45; changed text marked "[after R30]")
 
 **R30's verdict:** Theorem 30.1 is a theorem modulo the cited literature, minor repairs (E1–E8), none touching the logic.
@@ -11,9 +42,11 @@
   proofs, not copied): §5.3.
 * **Part B (the bypass, new mathematics):** **Proposition 30.7′** (§5.1) proves Thm 30.7(2) — the self-dual indecomposable
   projectives of the cyclotomic tensor product algebra give Lusztig's canonical basis — **without WebCB Thm 7.4**, from
-  VV Thm 4.5 (one red strand), WebCB Cor. 8.10 (mixedness) and KIHRT's standard stratification (§5 of KIHRT), with no
-  bilinear form at all. It is a variant of the bypass R30 suggested (R30 §4: Thm 1.9 + Prop. 7.7 + VV 4.5); why the variant
-  and not R30's literal route: §5.2. **Status: my argument, checked line by line, NOT refereed.**
+  VV Thm 4.5 (one red strand), WebCB Cor. 8.10 (mixedness) and KIHRT's standard stratification (§5 of KIHRT), ~~with no
+  bilinear form at all~~ [after R30b, R4: overstated — no form beyond the one inside KIHRT Prop. 5.26's proof, which is
+  insensitive to `Θ` vs `Θ̄`; statement of Prop. 30.7′]. It is a variant of the bypass R30 suggested (R30 §4: Thm 1.9 + Prop. 7.7 + VV 4.5); why the variant
+  and not R30's literal route: §5.2. **Status: my argument, checked line by line, NOT refereed.** [after R30b: refereed
+  in R30b — proof after minor repairs R1–R4, applied; see the R30b notes above.]
 * **E2** (Cor. 30.10(a)): restated for the grading it proves (`L` with `e_{s_c}L` in degree 0); what would identify it with
   25's normalisation is said, and that nothing needs it.
 * **E3** (Prop. 30.3(i)): the missing line (`P ≇ P⟨k⟩` for `k ≠ 0`).
@@ -83,9 +116,11 @@ step is elementary (Lemma 30.4–Prop. 30.6); the conventions are matched (§1.5
   (arXiv:1209.0051v5) Cor. 8.10 with Thm 7.4, Prop. 1.10, Prop. 7.3, Prop. 5.16, Thm 5.17, Thm 5.3; and, as an independent
   published statement of the same cyclotomic input, Bao–Wang (arXiv:1403.0039) Thm 2.9 and Thm 2.12(1)
   [after R30: 2.12(1) is a second statement, not an independent proof];
-* **[after R30]** alternatively, **without WebCB Thm 7.4** (Prop. 30.7′, §5.1, fixer's argument, not refereed): WebCB Cor.
+* **[after R30]** alternatively, **without WebCB Thm 7.4** (Prop. 30.7′, §5.1, fixer's argument, ~~not refereed~~ [after
+  R30b: refereed in R30b, proof after minor repairs R1–R4, applied]): WebCB Cor.
   8.10, Props 5.16, 7.3 (bar part), Thms 7.8, Lemma 8.9; KIHRT Thm 4.38 and §5 (Props 5.6, 5.7, 5.21, 5.26, Thm 5.8, Lemma
-  5.19); Varagnolo–Vasserot (arXiv:0901.3992) Thm 4.5; Bao–Wang Thm 2.9 — all read in the TeX source;
+  5.19; [after R30b] also Def. 5.4 / Prop. 5.3 and Cor. 5.24 (+ Lemma 5.29); the support statement that KIHRT only
+  asserts is proved here, Lemma 30.7‴); Varagnolo–Vasserot (arXiv:0901.3992) Thm 4.5; Bao–Wang Thm 2.9 — all read in the TeX source;
 * **not read in the source** (Lusztig's book was not accessible): four standard facts of Lusztig, *Introduction to quantum
   groups* — 14.4.11 (canonical basis of `V(λ)` = non-zero `b^-v_λ`), the presentation `V(λ) = M(λ)/ΣU^-F_i^{⟨i,λ⟩+1}v_λ`, 4.1.2 /
   24.1.2 (shape and intertwining property of `Θ`), 27.3.2 / 27.3.6 (tensor-product canonical basis, associativity) — each read
@@ -103,7 +138,8 @@ Webster's *stringy* standard basis ("easily carries over to the more general cas
 the lexicographic order). Bao–Wang Thm 2.12(1) states exactly the conclusion needed, but its proof is one sentence
 ("combining [We12] Props 7.6, 7.7, Thm 8.8 with our Thm 2.9"), all categorical content being WebCB's: a second published
 statement, **not an independent proof**. **New in this revision: Prop. 30.7′ (§5.1) proves Thm 30.7(2) without WebCB
-Thm 7.4** (VV Thm 4.5 + WebCB Cor. 8.10 + KIHRT §5's standard stratification; fixer's argument, not refereed). Which
+Thm 7.4** (VV Thm 4.5 + WebCB Cor. 8.10 + KIHRT §5's standard stratification; fixer's argument, ~~not refereed~~ [after
+R30b: refereed in R30b, proof after minor repairs, applied]). Which
 statements of this file depend on Thm 30.7(2) at all: the dependency map §5.3 (only Thm 30.1(c), Cor. 30.10(c),(e),
 Cor. 30.11(a) (the bijection, not the count), (c) and Remark (iii); Cor. 30.11(b) only as proved here). (ii) The project's algebra is identified with KIHRT's `T̃` by the rescaling of 21 Remark 1.2 /
 24 §1.1 (project-internal, refereed); WebCB Cor. 8.10 allows arbitrary `Q`, so no particular sign convention is needed.
@@ -222,7 +258,7 @@ not by Fang–He.
 | **[after R30, E1] how complete is WebCB Thm 7.4** | Thm 7.4 (case (3)) is used only in Thm 30.7(2) (dependency map §5.3). Its written proof is a sketch at two points: almost orthogonality ("extends easily to (3)", easy: §5.2) and **condition (II) against the stringy standard basis** ("easily carries over to the more general cases (1-3)", lexicographic-order claim unproved) — the substantive one. Published (Compositio 151 (2015)), widely used, no known problem. **Bypassed by Prop. 30.7′ (§5.1).** | read, TeX |
 | Bao–Wang, *Canonical bases in tensor products revisited*, arXiv:1403.0039 (Amer. J. Math. 138 (2016)) | Thm 2.7, **Thm 2.9** (existence, uniqueness, unitriangularity of tensor-product canonical bases, Lusztig's conventions), associativity paragraph of §2.3, **Thm 2.12(1)** (symmetric type, labels dominant: classes of indecomposable projectives of Webster's category = canonical basis of Thm 2.9) — **[after R30, E1]** 2.12(1) is a second published *statement*; its proof is one sentence combining WebCB Props 7.6, 7.7, Thm 8.8 (their version's numbers) with BW Thm 2.9, so it is **not an independent proof** (it avoids the stringy sketch (II) but leans on WebCB's (II′) paragraph after Thm 8.7, itself a sketch) | read, TeX |
 | **[after R30]** Varagnolo–Vasserot, *Canonical bases and KLR-algebras*, arXiv:0901.3992 (e-print, TeX dated 2010-01; J. reine angew. Math. 659 (2011)) | §0 (field `k` of characteristic 0; `q[M] = [M[1]]`), §4.1–4.4 (KL's isomorphism `γ_𝒜 : _𝒜f → K(R)`, `θ_{i_1}⋯θ_{i_n} ↦ [R1_i]`), **Thm 4.5** (`γ_𝒜` maps `{q^d b : b ∈ B(∞)}` onto the indecomposable projectives; symmetric Cartan datum, geometric choice of `Q`) — used only in Lemma 30.7″ | read: statement and proof §4.7; the geometric input (§§1–3, Thm 3.6, Lemma 4.8) **not checked** |
-| **[after R30]** KIHRT v3 §5 (standard modules; all labels dominant) | Def. of `S^κ_i`, of `𝕊` (after Prop. 5.3); **Prop. 5.6** (`η[S^κ_i] = s^κ_i`); **Prop. 5.7** (`𝕊` exact); **Thm 5.8** + proof (simples `h(L_1,…,L_k) = cosoc 𝕊(⊠L_j)`, `e_α h(L) ≅ ⊠L_j`); **Lemma 5.19, Prop. 5.21** + proof (filtration of `P^κ_i` by the `S^{κ_φ}_{i_φ}`, dimension identity); **Prop. 5.26** + proof (`𝕊` fully faithful; no higher Ext between standards of one root function; `e_β𝕊(M) = 0` unless `β ≤` the root function of `M` — also in the proof of Thm 5.8) — used only in Prop. 30.7′ | read, TeX; numbers by own counter = KIHRT's `merged.aux` |
+| **[after R30]** KIHRT v3 §5 (standard modules; all labels dominant) | Def. of `S^κ_i`, of `𝕊` (after Prop. 5.3); **Prop. 5.6** (`η[S^κ_i] = s^κ_i`); **Prop. 5.7** (`𝕊` exact); **Thm 5.8** + proof (simples `h(L_1,…,L_k) = cosoc 𝕊(⊠L_j)`, `e_α h(L) ≅ ⊠L_j`); **Lemma 5.19, Prop. 5.21** + proof (filtration of `P^κ_i` by the `S^{κ_φ}_{i_φ}`, dimension identity); **Prop. 5.26** + proof (`𝕊` fully faithful; no higher Ext between standards of one root function); ~~`e_β𝕊(M) = 0` unless `β ≤` the root function of `M` — also in the proof of Thm 5.8~~ **[after R30b, R1]** the support statement `e_β𝕊(M) = 0` unless `β ≤` the root function of `M` is only *asserted* in KIHRT (inside the proofs of Thm 5.8, Prop. 5.17, Prop. 5.26), not proved there — it is proved here as **Lemma 30.7‴** (R30b §4.2's argument, from Prop. 4.16); **[after R30b, R2]** **Cor. 5.24** (+ Lemma 5.29, used in its proof): every standard has a finite projective resolution, so modules with a standard filtration have classes in `K_0` and `η` is additive along standard filtrations; Def. 5.4 / Prop. 5.3 (`𝕊`, the factor algebra) — used only in Prop. 30.7′ and Lemma 30.7‴ | read, TeX; numbers by own counter = KIHRT's `merged.aux` |
 | Fang–He, *Canonical bases of tensor products and positivity properties*, arXiv:2510.12154 **v2** | §1 ("Preliminary"; Thm 1.4 = Bao–Wang 2.7): restatements of Lusztig 14.4.6, 14.4.11, the definition of `V(λ)`, the formula for `Θ`, 24.1.2, Bao–Wang 2.7; Lemma 3.1 (canonical basis of `M_ζ ⊗ Λ_λ`); §6.1 eq. (associativity) (Lusztig 27.3.6) | read, TeX |
 | Lusztig, *Introduction to quantum groups* | 3.1.4, 3.5, 4.1.2, 14.4.6, 14.4.11, 24.1.2, 27.3.1–27.3.6 | **not read** (book not accessible); used only as restated in Fang–He / Bao–Wang / WebCB |
 | 21 Remark 1.2, 24 §1.1 (project) | `A ≅ T̃` at non-zero parameters | refereed project results |
@@ -400,10 +436,12 @@ large strand: WebCB needs all labels dominant, in any order; `(Mλ_0, λ_1, …,
 
 ### 5.1 [after R30] Theorem 30.7(2) without WebCB Thm 7.4: Lemma 30.7″ and Proposition 30.7′
 
-*Status: the fixer's argument (Part B of the R30 repair), checked line by line by me, **not refereed**. It is a variant
+*Status: the fixer's argument (Part B of the R30 repair), checked line by line by me, ~~**not refereed**~~. It is a variant
 of the bypass R30 §4 suggested; §5.2 says why the variant. Every input is a published statement read in the TeX source
 (numbers from my own theorem counter; for KIHRT also = its `merged.aux`); the only inputs whose proofs I did not check are
-those marked so in §2 (the geometry inside VV and inside WebCB Thm 8.7).*
+those marked so in §2 (the geometry inside VV and inside WebCB Thm 8.7).* **[after R30b]** *Refereed in R30b: Lemma 30.7″ is
+a proof; Prop. 30.7′ is a proof after minor repairs R1–R4 (no gap, no circularity), applied in this revision: Lemma 30.7‴
+(R1) is new; Steps 0, 1, 2, 4 changed (R1–R3); the statement's remark on bilinear forms corrected (R4).*
 
 Setting of Thm 30.7: `g` simply-laced of finite type, `λ′ = (λ′_1, …, λ′_k)` dominant, `κ` of characteristic 0, any
 admissible `Q`, `T := T^{λ′}_ν` (finite-dimensional; left modules via `⋆`, §1.1), `η : K_0(T) ≅ V^ℤ_{λ′}` (KIHRT Thm 4.38),
@@ -413,7 +451,7 @@ Lusztig's canonical basis of the weight space (Bao–Wang Thm 2.9). "Self-dual" 
 degree by `d`.
 
 **Lemma 30.7″ (one red strand) [proved, given VV Thm 4.5, Lusztig 14.4.11 and 14.4.3 (restated in Fang–He v2, read),
-WebCB Thm 7.8 and Lemma 8.9].** For a dominant `λ` and any `ν`: `{η[Q] : Q a self-dual indecomposable graded projective
+WebCB Thm 7.8 and Lemma 8.9; [after R30b] refereed in R30b: proof].** For a dominant `λ` and any `ν`: `{η[Q] : Q a self-dual indecomposable graded projective
 T^{(λ)}_ν-module} = B(λ) ∩ V(λ)_{λ−ν}`.
 *Proof.* (i) *Reduction of field and `Q`.* By WebCB Thm 7.8 (the set of classes of self-dual indecomposables — the
 orthodox basis — of `hl^{(λ)} = T^{(λ)}`-pmod does not change under field extension) we may pass from `κ` to `κ̄`, and by
@@ -424,10 +462,20 @@ isomorphism fixes every `e(s)`, hence commutes with `η` (both send `[Te(s)]` to
 its class is fixed by that involution, self-dual indecomposables go to self-dual indecomposables. (ii) *KLR side.* Let
 `R = R_ν` be the KLR algebra (`T̃^∅_ν`, no red strand) over `κ̄` with `Q_geo`. VV Thm 4.5 (field of characteristic 0, any): KL's
 `𝒜`-linear `γ_𝒜 : _𝒜f → K(R)`, `θ_{i_1}⋯θ_{i_n} ↦ [R1_{(i_1,…,i_n)}]`, maps `{v^d b : b ∈ B(∞), d ∈ ℤ}` onto the set of classes of
-indecomposable projectives. Put `ι := β∘σ∘γ_𝒜^{−1}`, with `σ` the anti-automorphism of `f` fixing every `θ_i` and `β` = the bar
-involution of `f` or the identity, whichever makes `ι` linear for `q ↦ v^{−1}` (VV's `q` acts by `[M[1]]`, `M[1]_i = M_{i+1}`).
+indecomposable projectives. Put ~~`ι := β∘σ∘γ_𝒜^{−1}`, with `σ` the anti-automorphism of `f` fixing every `θ_i` and `β` = the bar
+involution of `f` or the identity, whichever makes `ι` linear for `q ↦ v^{−1}` (VV's `q` acts by `[M[1]]`, `M[1]_i = M_{i+1}`).~~
+**[after R30b, R6]** `ι := σ∘γ_𝒜^{−1}`, with `σ` the (`ℚ(v)`-linear) anti-automorphism of `f` fixing every `θ_i`. *Conventions,
+checked in VV's TeX:* VV's `q` acts on `K(R)` by `q[M] = [M[1]]` with `M[r]_i = M_{i+r}` (VV §0, (0.2)), i.e. `M[1] = M⟨−1⟩` in
+the project's notation (§1.2); VV's grading of `R` is KL's — dots of degree 2, `σ_i(l)` of degree `a_i(l) = −i_l·i_{l+1}`
+(`−2` for equal colours) (VV (2.15), §3.2) — the same as KIHRT's and the project's; `γ_𝒜` is `𝒜`-linear (VV (4.4)), VV's `f`,
+`B` being Lusztig's with VV's `q` in the role of Lusztig's `v` (VV §4.4, §4.6). Hence
+`γ_𝒜^{−1}[P⟨1⟩] = γ_𝒜^{−1}(q^{−1}_{VV}[P]) = v^{−1}γ_𝒜^{−1}[P]`, i.e. `ι` is linear for `q ↦ v^{−1}` with no bar involution.
+(Were VV's `q` Lusztig's `v^{−1}` instead, nothing below would change: the bar involution fixes every element of `B(∞)`.)
+`σ` is there because VV's (4.3)–(4.4) send a product `θ_ĩθ_ĩ′` to the induced module `R_{ĩĩ′}` (concatenation of the
+sequences, `i_1` first), while the left-multiplication model reads a state `i` as `θ_{i_n}⋯θ_{i_1}` (R30b §3(ii)); as
+`σ(B(∞)) = B(∞)`, the image `{v^d b}` of the indecomposables below would be the same without it.
 Then `ι[R1_i] = θ_{i_n}⋯θ_{i_1}` (the left-multiplication model, §1.3), and `ι` maps the indecomposables onto `{v^d b}`, because
-`σ(B(∞)) = B(∞)` (Lusztig 14.4.3, restated in Fang–He v2 §4: "By [Lusztig, Thm 14.4.3], `σ(B) = B`") and `β(v^db) = v^{∓d}b`.
+`σ(B(∞)) = B(∞)` (Lusztig 14.4.3, restated in Fang–He v2 §4: "By [Lusztig, Thm 14.4.3], `σ(B) = B`") and `σ` is `ℚ(v)`-linear.
 (iii) *Duality.* The involution of `K(R)` induced by `⊛` is antilinear and fixes every `[R1_i]` (`⋆(1_i) = 1_i`); the bar
 involution of `f` is antilinear and fixes every monomial `θ_{i_n}⋯θ_{i_1}`; these monomials span `f` over `ℚ(v)`, so `ι`
 intertwines the two. If `ι[P] = v^db` then `ι[P^⊛] = v^{−d}b = ι[P⟨2d⟩]` (`ι[X⟨h⟩] = v^{−h}ι[X]`), so `P^⊛ ≅ P⟨2d⟩`
@@ -444,17 +492,78 @@ of a primitive one), and a self-dual one is the image of a self-dual `P` unshift
 classes of the self-dual indecomposables of `T^{(λ)}` are the non-zero `b^-v_λ`, `b ∈ B(∞)_ν`, i.e. `B(λ)_{λ−ν}` (Lusztig
 14.4.11 as restated in Fang–He, §1.3). ∎
 
-**Proposition 30.7′ [proved, given (I1)–(I6); fixer's argument, not refereed].**
+**Lemma 30.7‴ (support of standard modules) [after R30b, R1; proved, given KIHRT Prop. 4.16 and KIHRT's definition of
+`S^κ_i` (§5.1 there); the proof is R30b §4.2's, checked line by line by the R30b fixer and written out here].** KIHRT
+asserts this statement inside the proofs of its Thm 5.8, Prop. 5.17 and Prop. 5.26 without proving it; Prop. 30.7′ (Steps
+1, 2) needs it exactly when `β` is incomparable to the root function of the standard.
+*Conventions (KIHRT v3, read).* Right modules; `ab` = `a` on top of `b`, so `P̃^κ_i := e(i,κ)T̃` is spanned by the diagrams
+with top `(i,κ)`, and `e(i,κ)T̃e(t)` by those with top `(i,κ)` and bottom `t`; the algebra `T̃ = T̃^{λ′}_ν` has red strands
+`1, …, k` (labels dominant, as in Thm 30.7; the dominance is not used in the proof). A black strand of a slice lies in **block** `p` (`0 ≤ p ≤ k`) if exactly `p` red strands are to its
+left. Root functions are ordered by dominance of partial sums: `α_s ≤ α_{s′}` iff for every red strand `j` the black weight
+left of `j` in `s` is `≤` that in `s′` ("higher = black strands further left"); this is a partial order on root functions.
+`U^κ_i ⊆ P̃^κ_i` is the submodule generated by the images of all maps `P̃_{s′} → P̃^κ_i` (left multiplication by elements of
+`e(i,κ)T̃e(s′)`) with `α_{s′} > α_{(i,κ)}` **strictly**, and `S^κ_i := P̃^κ_i/U^κ_i`. (KIHRT's definition writes `≥`; the strict
+reading is forced — with `≥` the identity map would give `U^κ_i = P̃^κ_i` — and is the one of KIHRT's equivalent description
+by right crossings, of its definition of `S_α`, and of R30b §4.1.)
+**(a)** If `α_t ≰ α_{(i,κ)}`, then `e(i,κ)T̃e(t) ⊆ U^κ_i`; hence `S^κ_ie(t) = 0`. The same holds for `S^κ_i` as a module over the
+cyclotomic quotient `T` (KIHRT's definition, `κ(1) = 0`), and, transported by `⋆` (which fixes every `e(t)`), for the left
+standard modules of §5.1: `e(t)·S = 0`.
+**(b)** If a module `X` has a finite filtration whose subquotients are quotients of shifts of standards `S^{κ′}_{i′}` with
+root functions in a set `𝒜`, then `e_βX ≠ 0` only if `β ≤ α′` for some `α′ ∈ 𝒜`. In particular, for a module `M` over the
+factor algebra `A_α` of KIHRT Prop. 5.3 (Step 0 of Prop. 30.7′ below), `e_β𝕊(M) ≠ 0 ⇒ β ≤ α`, and the same for every quotient
+of `𝕊(M)`: `M` is a quotient of a free module `F`, `𝕊 = − ⊗ S` is right exact, and `𝕊(A_α) = S_α = ⊕_{α_{(i′,κ′)} = α}S^{κ′}_{i′}`
+(the images of maps from higher projectives into a direct sum are the direct sum of the images in the summands).
+*Proof.* (a) By KIHRT Prop. 4.16, `e(i,κ)T̃e(t)` has the basis `{ψ_w y^a}`: `w` runs over the label-preserving bijections from
+the black strands of `t` to those of `(i,κ)`, `y^a` over the dot monomials (at the bottom), and `ψ_w` is a **chosen** Stendhal
+diagram from `t` (bottom) to `(i,κ)` (top) inducing `w`, whose black–black crossings form a reduced word of `w` and in which no
+red–black pair crosses twice. Prop. 4.16 holds for **every** such choice, made independently for each `w` (KIHRT: "this
+choice is very far from unique"). Since `U^κ_i` is a right submodule, it suffices to choose, for each `w`, a `ψ_w ∈ U^κ_i`.
+Fix `w`. Each black strand `b` has a top block `p_top(b)` (in `(i,κ)`) and a bottom block `p_bot(b)` (in `t`).
+*Some strand moves to a block on its left going down.* If `p_bot(b) ≥ p_top(b)` for every `b`, then for every red strand `j`
+the black strands left of `j` at the bottom are among those left of `j` at the top; weights being sums of simple roots,
+the black weight left of `j` is `≤` at the bottom, i.e. `α_t ≤ α_{(i,κ)}`, contrary to the hypothesis.
+*Choice of a strand.* Let `p` be the top block of a strand with `p_bot < p_top` (so `p ≥ 1`), and let `b` be the **leftmost**
+black strand of top block `p` with `p_bot(b) < p`. Let `c_1, …, c_r` (`r ≥ 0`, left to right) be the black strands of top
+block `p` left of `b` at the top, i.e. between red strand `p` and `b`. By the choice of `b`, `p_bot(c_m) ≥ p > p_bot(b)`: at
+the bottom every `c_m` is right of red strand `p`, and `b` is left of it. So each of the pairs `(b, c_m)` and `(b, red strand
+p)` is in opposite order at the top and at the bottom.
+*Choice of `ψ_w`.* Let `s″` be the slice obtained from `(i,κ)` by moving `b` to the left past `c_r, …, c_1` and red strand
+`p` (`b` becomes the rightmost black strand of block `p−1`; all other strands keep their order). Let `D_1` be the diagram
+from `s″` (bottom) to `(i,κ)` (top) in which, going up, `b` crosses red strand `p` and then `c_1, …, c_r`, and nothing else
+crosses. Let `D_2` be any diagram from `t` to `s″`, inducing the matching of strands given by `w`, in which two strands cross
+at most once and cross iff their order at `t` and at `s″` differs (e.g. all strands, red ones included, drawn as straight
+segments and perturbed into general position; two red strands never cross, their order being the same at `t` and `s″`).
+The pairs whose order differs between `s″` and `(i,κ)` are exactly `(b, c_m)` and `(b, red p)`; by the previous paragraph
+their order at `s″` is their order at `t`, so they do not cross in `D_2`; every other pair has the same order at `s″` as at
+`(i,κ)`. Hence in `ψ_w := D_1D_2` (`D_1` on top) every pair of strands crosses at most once, and a pair crosses iff its order
+at `t` and at `(i,κ)` differs. So the black–black crossings are `ℓ(w)` transpositions (one per inverted black pair) with
+product `w` — a reduced word — and no red–black pair crosses twice: `ψ_w` is an admissible choice in Prop. 4.16.
+*`ψ_w ∈ U^κ_i`.* The black weight left of red strand `p` is larger in `s″` than in `(i,κ)` by `α_{i_b} ≠ 0`, and left of every
+other red strand it is the same; so `α_{s″} > α_{(i,κ)}` strictly. `ψ_wy^a = D_1·(D_2y^a)` is the image of `D_2y^a ∈ P̃_{s″}`
+under left multiplication by `D_1 ∈ e(i,κ)T̃e(s″)`, a map `P̃_{s″} → P̃^κ_i`; so `ψ_wy^a ∈ U^κ_i`. Hence `e(i,κ)T̃e(t) ⊆ U^κ_i`,
+and `S^κ_ie(t) = e(i,κ)T̃e(t)/U^κ_ie(t) = 0`. The cyclotomic statement is the image under `T̃ → T`, the left-module statement
+the image under `⋆`.
+(b) `X ↦ Xe(t)` is exact, so `Xe(t) ≠ 0` only if `Ye(t) ≠ 0` for some subquotient `Y`, and then `S^{κ′}_{i′}e(t) ≠ 0` for the
+standard of which `Y` is a quotient of a shift; by (a), `α_t ≤ α_{(i′,κ′)} ∈ 𝒜`. Take `e_β = Σ_{α_t = β}e(t)`. ∎
+
+**Proposition 30.7′ [proved, given (I1)–(I6) and Lemma 30.7‴; fixer's argument, ~~not refereed~~ [after R30b] refereed in
+R30b: proof after minor repairs R1–R4, applied].**
 Inputs: **(I1)** mixedness, WebCB Thm 8.7 + Cor. 8.10 (+ Def. 8.1, Lemma 1.13): for self-dual indecomposables `X, Y` of `T`,
 and likewise of each `T^{(λ′_j)}`, `Hom(X, Y)_d = 0` for `d < 0` and `= δ_{XY}κ` for `d = 0` — the proof of Thm 8.7 uses WebCB
 Prop. 8.6 (= WebwKLR 4.9) and Lemmas 1.15, 1.18, **not Thm 7.4**. **(I2)** WebCB Prop. 5.16: every indecomposable has exactly
-one self-dual shift. **(I3)** KIHRT §5 as listed in §2 (all labels dominant). **(I4)** Lemma 30.7″. **(I5)** Bao–Wang Thm 2.9(1):
+one self-dual shift. **(I3)** KIHRT §5 as listed in §2 (all labels dominant) [after R30b: including Cor. 5.24 (+ Lemma
+5.29) and Def. 5.4 / Prop. 5.3; the support statement KIHRT only asserts is Lemma 30.7‴]. **(I4)** Lemma 30.7″. **(I5)** Bao–Wang Thm 2.9(1):
 for `e ∈ S′` there is a unique Ψ-invariant element of `ℒ′` in `e + v^{−1}ℒ′`, namely `b_e ∈ B^Lus`. **(I6)** `η` intertwines the
 involution induced by `⊛` with Lusztig's `Ψ` (antilinear maps agreeing on the spanning set `η[Te(s)] = p^{full}_s`, which
 `Ψ` fixes — the argument of Lemma 30.5(a), WebCB Prop. 7.3(3) bar part).
 **Statement.** For every self-dual indecomposable graded projective `T`-module `P` there is `e ∈ S′` with
 `η[P] ∈ e + v^{−1}ℤ_{≥0}[v^{−1}]·S′`; hence `η[P] = b_e ∈ B^Lus`, and `P ↦ η[P]` is a bijection from the self-dual indecomposables
-(up to isomorphism) onto `B^Lus`. This is Thm 30.7(2); no bilinear form, no Thm 7.4, no Thm 1.9 / Prop. 1.10 is used.
+(up to isomorphism) onto `B^Lus`. This is Thm 30.7(2); ~~no bilinear form,~~ no Thm 7.4, no Thm 1.9 / Prop. 1.10 is used.
+**[after R30b, R4]** *Bilinear forms:* none is used beyond the one inside the proof of KIHRT Prop. 5.26 (full faithfulness
+of `𝕊`, used in Steps 1, 2, 2′). That proof computes `dim_q End(S_α) = ⟨[S_α],[S_α]⟩` through KIHRT's Euler-form
+identification (Lemma 4.36, `⟨v,w⟩ = ⟨Θ^{(ℓ)}v,w⟩_{Sha}`) and its multiplicativity on pure tensors of matching weights
+("upper-triangularity of `Θ^{(2)}`" there), which uses only `Θ ∈ 1⊗1 + (weight-changing terms)` — true for `Θ` and `Θ̄`
+alike. So the `Θ`-versus-`Θ̄` question that §5.2 raises against R30's route does not affect Prop. 30.7′.
 *Proof.* **Step 0 (factor algebras).** For a root function `α` (KIHRT §5.1; finitely many occur, partially ordered by the
 dominance order of partial sums) let `A_α := T^{(λ′_1)}_{μ_1} ⊗ ⋯ ⊗ T^{(λ′_k)}_{μ_k}` (`μ_j = λ′_j − α(j)`; `α(0) = 0` in the
 cyclotomic algebra). For self-dual indecomposables `Q_j` of the factors, `⊠_jQ_j` is indecomposable with
@@ -462,26 +571,59 @@ cyclotomic algebra). For self-dual indecomposables `Q_j` of the factors, `⊠_jQ
 projective `A_α`-module is some `(⊠Q_j)⟨m⟩` (a summand of some `⊠_jT^{(λ′_j)}e(I_j)⟨m⟩`, which is a sum of such by (I2) and
 Krull–Schmidt). Classes: `M ↦ η[𝕊(M)]` and `M ↦ ⊗_jη_j[M_j]` are additive and `ℤ[q^{±1}]`-linear on projectives and agree on
 the spanning set `⊠_jT^{(λ′_j)}e(I_j)` (KIHRT Prop. 5.6: `𝕊` of it is `S^κ_i`, of class `s^κ_i`; KIHRT Lemma 4.37 for each
-factor), hence **`η[𝕊(⊠Q_j)] = ⊗_jη_j[Q_j] ∈ S′`** for self-dual `Q_j`, by (I4).
+factor), hence **`η[𝕊(⊠Q_j)] = ⊗_jη_j[Q_j] ∈ S′`** for self-dual `Q_j`, by (I4). **[after R30b, R2]** Here `η[𝕊(M)]` (`M`
+projective) is defined because `𝕊(M)` is a summand of a finite sum of shifted standards `S^κ_i` and every standard has a
+finite projective resolution (**KIHRT Cor. 5.24**, whose proof glues resolutions by Lemma 5.29); classes of modules with
+finite projective resolutions lie in the split `K_0` (alternating sums of the terms) and are additive along short exact
+sequences of such modules (horseshoe lemma). The same justifies the sums of classes along standard filtrations in Steps 1
+and 4. (KIHRT states the consequence after Cor. 5.24: "any module with a standard filtration has a well-defined class in
+`K_0`".)
 **Step 1 (trace filtration).** Fix a linear order `α_1, …, α_r` of the root functions with `α_a > α_b ⇒ a < b`, put
 `Λ_j := {α_1, …, α_j}` (an upper set) and, for a f.g. projective `X`, `F_j(X) := Te_{Λ_j}X` (sum of the images of all maps
 from `Te(s)⟨m⟩` with `α_s ∈ Λ_j`). `F_•` is functorial and additive. *Claim:* `F_j(X)/F_{j−1}(X) ≅ 𝕊(M_j)` for a f.g.
-projective `A_{α_j}`-module `M_j`. For a state projective `X = P^κ_i` (KIHRT notation, transported by `⋆`) order `Φ` (KIHRT
+projective `A_{α_j}`-module `M_j`. For a state projective `X = P^κ_i` (KIHRT notation, transported by `⋆`) ~~order `Φ` (KIHRT
 Prop. 5.21) linearly, refining its preorder, with all `φ` with `α_φ ∈ Λ_j` first; by Prop. 5.21 and its proof (the map
 `x_φ·` kills `U^{κ_φ}` modulo the earlier terms; dimension identity of Lemma 5.19) the chain of partial sums of the `x_φT`
-has successive quotients `S^{κ_φ}_{i_φ}⟨deg x_φ⟩`. So `G_j := Σ_{α_φ ∈ Λ_j}x_φT ⊆ F_j(X)`, and `X/G_j` is filtered by the
-`S^{κ_φ}` with `α_φ ∉ Λ_j`, which are killed by `e_β` for `β ∈ Λ_j` (KIHRT: `e_βS^{κ_φ} ≠ 0 ⇒ β ≤ α_φ`; `Λ_j` is an upper set);
+has successive quotients `S^{κ_φ}_{i_φ}⟨deg x_φ⟩`~~:
+*Step 1(a) [after R30b, R3]: the chain with standard subquotients.* KIHRT (subsection "Standard stratification", before Lemma
+5.19) indexes by `Φ` the permutations `φ` of the top terminals of `(i,κ)` that move no black strand into a block on its
+right (going down), are minimal coset representatives for the permutations within the blocks at the bottom, and have
+non-violating bottom `(i_φ, κ_φ)`; `Φ` is preordered by the bottoms; `x_φ` is a diagram of a chosen reduced word of `φ`;
+`P_{>φ} := Σ_{φ′>φ}x_{φ′}T`, `P_{≥φ} := P_{>φ} + x_φT`. **KIHRT Prop. 5.21:** `P_{≥φ}/P_{>φ} ≅ S^{κ_φ}_{i_φ}⟨deg x_φ⟩` — the shift (KIHRT's `(−deg x_φ)`,
+omitted in its statement, visible in Lemma 5.19's `q^{−deg x_φ}`) because `x_φ·` raises degrees by `deg x_φ`; it has no sign
+(black crossings have degree −2), and no sign is used below. This is not yet a chain. Order `Φ` linearly as
+`φ_1, …, φ_m` so that `α_{φ_a} = α_c`, `α_{φ_b} = α_d`, `c < d` imply `a < b` (ties broken arbitrarily). This refines the
+preorder (`φ′ > φ` ⇒ `α_{φ′} > α_φ` ⇒ `φ′` comes first), and `{φ : α_φ ∈ Λ_j}` is an initial segment for every `j`. Put
+`C_a := Σ_{b≤a}x_{φ_b}T`; `C_0 = 0`, and `C_m = X` (`id ∈ Φ`, `x_id = e(i,κ)`; if `(i,κ)` is violating, `X = 0` in `T`). Since every `φ′ > φ_a` comes before `φ_a`,
+`P_{>φ_a} ⊆ C_{a−1}` and `C_a = C_{a−1} + P_{≥φ_a}`; so `C_a/C_{a−1} ≅ P_{≥φ_a}/(P_{≥φ_a} ∩ C_{a−1})` is a quotient of
+`P_{≥φ_a}/P_{>φ_a} ≅ S^{κ_{φ_a}}_{i_{φ_a}}⟨deg x_{φ_a}⟩`. Hence, coefficientwise,
+`dim_q X = Σ_a dim_q(C_a/C_{a−1}) ≤ Σ_φ q^{deg x_φ}dim_q S^{κ_φ}_{i_φ}`. The right side is `dim_q X`: KIHRT Lemma 5.19
+(`v^κ_i = Σ_φ q_W^{−deg x_φ}s^{κ_φ}_{i_φ}`), Prop. 5.6 (`η[S^{κ_φ}_{i_φ}] = s^{κ_φ}_{i_φ}`, the class defined by Cor. 5.24, Step 0)
+and injectivity of `η` give `[X] = Σ_φ[S^{κ_φ}_{i_φ}⟨deg x_φ⟩]` in `K_0(T)`, and for a module `Y` with a finite projective
+resolution `dim_q Y = Σ_s dim_q Ye(s) = Σ_s dim_q Hom(e(s)T, Y)` depends only on `[Y]` (`Hom(e(s)T, −)` is exact). Equal totals
+with non-negative coefficients force equality termwise: **every chain quotient `C_a/C_{a−1}` is `≅ S^{κ_{φ_a}}_{i_{φ_a}}⟨deg x_{φ_a}⟩`**
+(the surjection from `P_{≥φ_a}/P_{>φ_a}` is an isomorphism). This is the dimension count of KIHRT's proof of Prop. 5.21,
+applied to a chain. (KIHRT's proof of Prop. 5.21 states its key inclusion `x_φ·U^{κ_φ}_{i_φ} ⊆ P_{>φ}` in one sentence without
+further argument; it is used here, as in R30b, as part of the cited Prop. 5.21 — see §10.)
+*Step 1(b): the trace filtration.*
+So `G_j := Σ_{α_φ ∈ Λ_j}x_φT` (a partial sum `C_a`, by the choice of the order) `⊆ F_j(X)` (`x_φT` is the image of `x_φ·` from the
+state projective of `(i_φ,κ_φ)`, `α_φ ∈ Λ_j`), and `X/G_j` is filtered by the
+`S^{κ_φ}⟨deg x_φ⟩` with `α_φ ∉ Λ_j`, which are killed by `e_β` for `β ∈ Λ_j` (~~KIHRT: `e_βS^{κ_φ} ≠ 0 ⇒ β ≤ α_φ`; `Λ_j` is an upper set~~
+**[after R30b, R1] Lemma 30.7‴(a),(b)**: `β ∈ Λ_j`, `α_φ ∉ Λ_j` and `Λ_j` an upper set give `β ≰ α_φ` — including `β`
+incomparable to `α_φ`); so `Xe_β ⊆ G_j` for `β ∈ Λ_j`, i.e. `F_j(X) ⊆ G_j` (in KIHRT's right-module form `F_j(X) = Xe_{Λ_j}T`);
 hence `F_j(X) = G_j` and `F_j/F_{j−1}` is filtered by the `S^{κ_φ}⟨·⟩` with `α_φ = α_j`, between which there are no
 extensions (KIHRT Prop. 5.26), so it is `⊕S^{κ_φ}⟨·⟩ = 𝕊(free A_{α_j}-module)`. For a summand `X′` of `X`, `F_j(X′)/F_{j−1}(X′)`
 is a summand of `𝕊(M)`, hence `𝕊(M′)` for a summand `M′` of `M` (`𝕊` additive and fully faithful, Prop. 5.26: idempotents of
 `End 𝕊(M) = End M` split on both sides). Every f.g. projective is a sum of such summands. Moreover, for `X = P^κ_i` with
-`α_{i,κ} = α_j`, `X/F_{j−1}(X) = S^κ_i` (the only `φ` with `α_φ = α_{i,κ}` is the identity).
+`α_{i,κ} = α_j`, `X/F_{j−1}(X) = S^κ_i` (the only `φ` with `α_φ = α_{i,κ}` is the identity; [after R30b] every other `φ` moves
+a black strand into a block on its left, so `α_φ > α_j` and `α_φ ∈ Λ_{j−1}`).
 **Step 2 (the top quotient is an unshifted standard).** Let `P` be self-dual indecomposable, `L` its head (the image of the
 degree-0 generator). `L^⊛ ≅ L`: `Hom(P, L^⊛) ≅ Hom(P^⊛, L)^* = Hom(P, L)^*` (WebCB eq. (star)) is non-zero and concentrated in
 degree 0. By KIHRT Thm 5.8, `L = h(L_1,…,L_k)` for simple factor modules `L_j`, with root function `α = α_{j_0}`, and `e_βL ≠ 0`
-only for `β ≤ α` (`L` is a quotient of `𝕊(⊠L_j)`, a quotient of a standard of root function `α`). So `F_{j_0}(P) = P` (`P` is
+only for `β ≤ α` (`L` is a quotient of `𝕊(⊠L_j)`, a quotient of a standard of root function `α`; [after R30b, R1] Lemma
+30.7‴(b)). So `F_{j_0}(P) = P` (`P` is
 generated by `e_αP ⊄ rad P`) and `K := F_{j_0−1}(P) ≠ P` (else `L` would be generated by `e_{Λ_{j_0−1}}L = 0`, every `β` before `α`
-in the order being either `> α` or incomparable). Thus `P ↠ Δ := P/K ≅ 𝕊(M)` (Step 1), `M ≠ 0`; `Δ` has simple head `L`, so is
+in the order being either `> α` or incomparable, so `β ≰ α` [after R30b: Lemma 30.7‴(b) again]). Thus `P ↠ Δ := P/K ≅ 𝕊(M)` (Step 1), `M ≠ 0`; `Δ` has simple head `L`, so is
 indecomposable, so `M = (⊠Q_j)⟨m⟩` with `Q_j` self-dual (Step 0, full faithfulness). `𝕊` is exact (Prop. 5.7), so `h(hd Q_j)⟨m⟩`
 is a simple quotient of `Δ`, i.e. `L ≅ h(hd Q_j)⟨m⟩`, and `e_αh(hd Q_j) ≅ ⊠_j hd(Q_j)` as graded spaces (proof of Thm 5.8). Each
 `hd(Q_j)` is self-dual (as for `L`), so `dim_q ⊠hd(Q_j)` is palindromic; `dim_q e_αL` is palindromic (`L ≅ L^⊛`, `⋆(e_α) = e_α`);
@@ -498,7 +640,9 @@ self-dual `P_{c′}` by a map of degree 0.**
 and its degree-0 part is `κ·id`. `Φ(K) ⊊ Φ(P)` cannot contain `id_P`, so `Φ(K)` lives in degrees `≥ 1`. By Step 2′,
 `Φ(𝕊(⊠Q′_j))` is a non-zero quotient of some `Φ(P_{c′})`, hence non-zero in degree 0; so a subquotient `𝕊(⊠Q′_j)⟨k′⟩` of `K`
 has `Φ(·)` non-zero in degree `k′`, and **`k′ ≥ 1`**.
-**Step 4 (the class).** By Steps 0, 2, 3: `η[P] = η[Δ] + Σ η[𝕊(⊠Q′_j)⟨k′⟩] = e + Σ v^{−k′}e′` with `e, e′ ∈ S′`, `k′ ≥ 1`, i.e.
+**Step 4 (the class).** By Steps 0, 2, 3 (and additivity of `η` along the finite filtration of `P` by `Δ` and the
+`𝕊(⊠Q′_j)⟨k′⟩`, all of which have finite projective resolutions: KIHRT Cor. 5.24 (+ Lemma 5.29), Step 0 [after R30b, R2]):
+`η[P] = η[Δ] + Σ η[𝕊(⊠Q′_j)⟨k′⟩] = e + Σ v^{−k′}e′` with `e, e′ ∈ S′`, `k′ ≥ 1`, i.e.
 `η[P] ∈ e + v^{−1}ℤ_{≥0}[v^{−1}]S′ ⊂ ℒ′`. `η[P]` is Ψ-invariant ((I6), `P ≅ P^⊛`). By (I5), `η[P] = b_e`.
 **Step 5 (bijection).** Distinct self-dual indecomposables have distinct classes (the split `K_0` is free on the
 indecomposables up to shift, E3), and their number is `rank K_0 = |S′| = |B^Lus|` ((I2); KIHRT Thm 4.38). So
@@ -534,7 +678,9 @@ v3; the form statement in v3 is Prop. 4.33 + Thm 4.38, `⟨v, w⟩ = ⟨Θ^{(ℓ
 `Θ̄` is not settled by the text: KIHRT calls it Lusztig's, while its τ-Hermitian computation needs `ΘΔ(u) = Δ̄(u)Θ`, which is
 Lusztig's `Θ̄`) and Lusztig's almost-orthonormality of `B(λ)` (book not read); (b) the sign then needs WebCB Prop. 7.7,
 whose proof ("by Corollary 6.8") is the standard filtration of Step 1. Prop. 30.7′ uses the standard filtration with its
-*degrees* (Steps 2–3) and Bao–Wang's uniqueness instead of Thm 1.9, and so needs no form. If the form identification is
+*degrees* (Steps 2–3) and Bao–Wang's uniqueness instead of Thm 1.9, and so needs no form [after R30b, R4: no form beyond
+the Euler-form identification inside the proof of KIHRT Prop. 5.26, which is insensitive to `Θ` vs `Θ̄` — so the question
+in (a) above does not touch Prop. 30.7′; see its statement]. If the form identification is
 accepted, R30's route also works: Thm 1.9's proof uses only (I) and (III) (checked), and the sign is fixed by Prop. 7.7
 together with Lemma 30.7″ (the coefficient of `b_e` at `e` is `+1`).
 
@@ -558,7 +704,9 @@ Checked against the proofs in §§3–7 (not copied from R30; R30's map agrees e
 | **Cor. 30.11(c)**, Remark (iii) | **yes** | "`b_T` computable from Lusztig's definition"; whole states ⟺ `m_s ∈ B_0` |
 | Remarks (i), (ii) ((F4) not needed) | no | Cor. 30.10(b) |
 **With Prop. 30.7′, no statement of this file depends on WebCB Thm 7.4**; the "yes" rows then depend on Prop. 30.7′'s inputs
-(VV Thm 4.5, WebCB Cor. 8.10, KIHRT §5, Bao–Wang 2.9) and on Prop. 30.7′ itself being right (not refereed).
+(VV Thm 4.5, WebCB Cor. 8.10, KIHRT §5, Bao–Wang 2.9) and on Prop. 30.7′ itself being right (~~not refereed~~ [after R30b]
+refereed in R30b: proof after minor repairs, applied; R30b §5 checked every row of this map and found it correct; the
+citations it flagged in the proofs of Cor. 30.8, 30.10 (R5) are repaired in §7).
 
 ## 6. Proof of Theorem 30.1
 
@@ -598,14 +746,16 @@ Prop. 8.6 + Lemma 1.18 give mixedness of `T̃^λ_μ` itself — inside the proof
 ## 7. Consequences
 
 **Corollary 30.8 (positivity and self-duality in the canonical normalisation) [proved, from Thm 30.1].** In the setting of
-Thm 30.1, with `P′_T` the indecomposables normalised by `κ[P′_T] ∈ B_μ` [after R30: i.e. `⊛`-self-dual, Thm 30.1(d′); the
+Thm 30.1, with `P′_T` the ~~indecomposables normalised by `κ[P′_T] ∈ B_μ`~~ **[after R30b, R5]** `⊛`-self-dual indecomposables
+(one in each shift orbit, Thm 30.1(d′); by Thm 30.1(c) they are the ones with `κ[P′_T] ∈ B_μ`, which is not used here)
+[after R30: ~~i.e. `⊛`-self-dual, Thm 30.1(d′);~~ the
 corollary uses only this normalisation, not (c), hence not Thm 30.7(2) — §5.3]:
 (a) the basic algebra `B := End(⊕_T P′_T)^{op}` is non-negatively graded with `B_0 = Π_T κ`; `dim_q Hom(P′_T, P′_U) ∈ δ_{TU} + qℕ[[q]]`
 (this is 26's (F1), now a theorem for every family of indecomposables in this normalisation);
 (b) every simple `L_T` (head of `P′_T`, in degree 0) is `⊛`-self-dual: `L_T^⊛ ≅ L_T` — property (S) of 24 §3.1, with all `k_T = 0`;
 (c) the arrows of `B` are symmetric (`B_1(T,U) ≅ B_1(U,T)` via `⊛`), so by 24 Lemma 24.3 Webster's geometric positive
 normalisation (24 Thm 24.2) differs from this one by a constant on each connected component of the arrow quiver.
-*Proof.* (a) is Thm 30.1(d). (b) For f.g. graded projective `P` and finite-dimensional `X`, `Hom(P^⊛, X) ≅ Hom(P, X^⊛)^*` (WebCB eq.
+*Proof.* (a) is Thm 30.1~~(d)~~(d′) [after R30b, R5]. (b) For f.g. graded projective `P` and finite-dimensional `X`, `Hom(P^⊛, X) ≅ Hom(P, X^⊛)^*` (WebCB eq.
 (star); for `P = Ag`: both sides are `(γ(g)X)`, resp. `(gX^⊛)^*`, in matching degrees). With `P = P′_U⟨j⟩` (so `P^⊛ = P′_U⟨−j⟩`) and
 `X = L_T^⊛`: `Hom(P′_U⟨−j⟩, L_T^⊛) ≅ Hom(P′_U⟨j⟩, L_T)^* = δ_{UT}δ_{j0}κ`, so the simple module `L_T^⊛` is `L_T`. (c) `⊛` is a
 contravariant equivalence fixing each `P′_T`. ∎
@@ -623,8 +773,9 @@ Then by Lemma 30.5(c), `Ψ(1 ⊗ x_M) = Θ(1 ⊗ x_M) = 1 ⊗ x_M`, since `U^+_�
 and Cor. 25.7 (CY), the argument of 24 Prop. 24.19, and 27 Thm 27.1(I)(b)].**
 *Hypotheses:* `g` simply-laced (finite type), `ω` minuscule, `ω* = −w_0ω`, `N = dim G/P_ω`; `κ` a field of characteristic 0; `A` the
 project's algebra at any point of non-zero parameters (≅ `T̃^{(ω,ω*)}_{ω+ω*}`); `L` the cup, graded as in 27 §5.1′ (a quotient of
-`Ae_{s_c}` with `e_{s_c}` in degree 0; 26 (F3)); `P′_T` the indecomposable graded projectives normalised by `κ[P′_T] = b_T ∈ B_0`
-(equivalently `⊛`-self-dual), `L_T` the head of `P′_T` in degree 0; `x` as in Lemma 30.9, `q = v^{−1}`. [after R30: (a), (b),
+`Ae_{s_c}` with `e_{s_c}` in degree 0; 26 (F3)); `P′_T` the ~~indecomposable graded projectives normalised by `κ[P′_T] = b_T ∈ B_0`
+(equivalently `⊛`-self-dual)~~ **[after R30b, R5]** `⊛`-self-dual indecomposable graded projectives (Thm 30.1(d′)),
+`b_T := κ[P′_T]` (Ψ-invariant by (d′); by Thm 30.1(c), `b_T ∈ B_0`), `L_T` the head of `P′_T` in degree 0; `x` as in Lemma 30.9, `q = v^{−1}`. [after R30: (a), (b),
 (d) and the identity `Σ_T E_T(−q)κ[P′_T] = (−q)^N x` use only the self-dual normalisation (Thm 30.1(d′)); "`b_T ∈ B_0`", i.e.
 Thm 30.1(c), enters only (c) and (e) — §5.3.]
 *Conclusions:*
@@ -657,7 +808,7 @@ argument of 24 Prop. 24.19 — which uses only positivity of the normalisation (
 §2.1 checked — then gives `j = h` whenever `Ext^h(L_c, L_T⟨j⟩) ≠ 0`: `P_h(L_c) = ⊕_T P′_T⟨h⟩^{m_T(h)}`. The end terms are 25 Cor.
 25.7's. Palindromicity: by 25 Thm 25.6 (shift-equivariant in `L`; the shift `2N` is intrinsic, `Ext^{2N}(L, L⟨2N⟩) ≠ 0`),
 `Hom(P_•(L_c), A)^⋆` is the minimal resolution of `L_c^⊛⟨−2N⟩`, placed in homological
-degrees `2N − h`; its terms are `⊕ (P′_T)^⊛⟨−h⟩^{m_T(h)} = ⊕ P′_T⟨−h⟩^{m_T(h)}` (Thm 30.1(d)); with `L_c^⊛ ≅ L_c` (Cor. 30.8(b)) and
+degrees `2N − h`; its terms are `⊕ (P′_T)^⊛⟨−h⟩^{m_T(h)} = ⊕ P′_T⟨−h⟩^{m_T(h)}` (Thm 30.1~~(d)~~(d′) [after R30b, R5]); with `L_c^⊛ ≅ L_c` (Cor. 30.8(b)) and
 uniqueness of minimal resolutions, `m_T(h) = m_T(2N−h)`. Euler characteristic in `K_0`: `[L_c] = Σ_T E_T(−q)[P′_T]`,
 `E_T(t) := Σ_h m_T(h)t^h`, hence `κ[L_c] = Σ_T E_T(−q)b_T` and, by palindromicity, `Ψ(κ[L_c]) = q^{−2N}κ[L_c]`.
 On the other hand 27 Thm 27.1(I)(b) (whose map is `κ`, §6(b), and whose Euler-form transfer is Prop. 30.3(ii)) gives
@@ -703,7 +854,7 @@ decomposition would write `m_s` as a sum of ≥ 2 terms `q^k b`), i.e. iff `Ag_s
 |---|---|---|
 | (1) `r_N` full, faithful in bounded degree | [lit, read] — but KIHRT asserts it without proof | **proved** (Prop. 30.2), explicit bound `d < 2(Mm_0 − n(n−1))`; `r_M` is extension of scalars along a surjective algebra map |
 | (2) `r_N P′_T` indecomposable, pairwise non-isomorphic, self-dual | indecomposability via positivity; duality unchecked | **proved** (Prop. 30.3): needs only injectivity in degree 0 (no positivity); duality compatibility proved (30.3(iii)) but **not needed** — the normalisation is characterised by Ψ-invariance of the class |
-| (3) WebCB Thm 8.7 | [lit, R27] | **read**; the needed form is Cor. 8.10 + Thm 7.4 + Prop. 1.10 + Prop. 7.3 (Thm 8.7 alone says "canonical in Webster's sense"); ~~independently~~ restated by Bao–Wang Thm 2.12(1). Order of red strands arbitrary, labels dominant: covered. **[after R30]** Thm 7.4's proof is a sketch at condition (II) (§5.2); **Prop. 30.7′ replaces Thm 7.4 + Prop. 1.10 + the form part of Prop. 7.3** by VV Thm 4.5, KIHRT §5 and Bao–Wang 2.9 (fixer's argument, not refereed) |
+| (3) WebCB Thm 8.7 | [lit, R27] | **read**; the needed form is Cor. 8.10 + Thm 7.4 + Prop. 1.10 + Prop. 7.3 (Thm 8.7 alone says "canonical in Webster's sense"); ~~independently~~ restated by Bao–Wang Thm 2.12(1). Order of red strands arbitrary, labels dominant: covered. **[after R30]** Thm 7.4's proof is a sketch at condition (II) (§5.2); **Prop. 30.7′ replaces Thm 7.4 + Prop. 1.10 + the form part of Prop. 7.3** by VV Thm 4.5, KIHRT §5 and Bao–Wang 2.9 (fixer's argument, ~~not refereed~~ [after R30b] refereed in R30b: proof after minor repairs R1–R4, applied; with Lemma 30.7‴ for the support statement KIHRT only asserts) |
 | (4) quantum side | not written | **proved** (Lemmas 30.4–30.5, Prop. 30.6); simpler than a stability theorem: `q_M` maps the standard basis to the standard basis and `Ψ` to `Ψ_M` exactly, once `Mλ_0^i ≥ ν_i` |
 | (5) conventions | unchecked | **checked** (§1.2, §1.5, §5); KIHRT's right-action display is not used (Remark 30.6′) |
 | uniformity in `N` | open | one `M` for the whole weight space (finitely many states); `M > n(n−1)/m_0` and `Mλ_0^i ≥ ν_i` |
@@ -760,9 +911,27 @@ Prediction (in the docstring before the first run): (P) holds and (N) detects si
   literature, minor repairs (applied in this revision). (a), (b), (d′) do not use Thm 30.7(2); (c) does — via WebCB Thm 7.4
   (published; proof sketched at condition (II), §5.2) **or via Prop. 30.7′** (§5.1; inputs VV Thm 4.5, WebCB Cor. 8.10 and
   Props 5.16, 7.3 (bar part), KIHRT Thm 4.38 and §5, Bao–Wang 2.9, Lusztig 14.4.3, 14.4.11 as restated — all read; fixer's
-  argument, checked line by line, **not refereed**). Dependency map: §5.3.
+  argument, checked line by line, ~~**not refereed**~~ [after R30b] **refereed in R30b: proof after minor repairs R1–R4,
+  applied**). Dependency map: §5.3 (R30b: correct).
+* **[after R30b] What Theorem 30.1(c) now rests on** (R30b §8; Prop. 30.7′ replaces WebCB Thm 7.4 + Prop. 1.10 + the form
+  part of Prop. 7.3 — **Thm 30.1(c) no longer rests on WebCB Thm 7.4**):
+  * KIHRT Prop. 4.16 (basis), Lemma 4.37, Thm 4.38 (graded `η`);
+  * KIHRT §5: Def. 5.4, Props 5.3, 5.6, 5.7, Thm 5.8, Lemma 5.19, Prop. 5.21, Cor. 5.24 (+ Lemma 5.29), Prop. 5.26 — the
+    support statement `e_βS ≠ 0 ⇒ β ≤ α_S`, which KIHRT only asserts, is now Lemma 30.7‴ (proved here);
+  * WebCB Cor. 8.10 ← Thm 8.7 ← Lemmas 1.13, 1.15, 1.18 and Prop. 8.6 (= WebwKLR: Ext-algebra of semisimple perverse
+    sheaves, formality/purity — **geometry**); Thm 7.8 (← Cor. 5.11, Lemma 5.10); Lemma 8.9;
+  * WebCB Prop. 5.16 (unique self-dual shift); Lemma 1.3, eq. (star);
+  * WebCB Prop. 7.3(3), bar part (for (I6)); Lusztig 4.1.2, 24.1.2 (shape of `Θ`), as restated;
+  * VV Thm 4.5 (through Lemma 30.7″; **geometry**: VV §§1–3, Thm 3.6, Lemma 4.8);
+  * Lusztig 14.4.3 (`σ(B) = B`), 14.4.11, 3.5 (presentation of `V(λ)`), as restated in Fang–He;
+  * Bao–Wang Thm 2.9 (= Lusztig 27.3.2 iterated, 27.3.6);
+  * Props 30.2–30.6 and the rest of Thm 30.1's proof (refereed in R30).
+  Every item is a published theorem or proved in this file.
 * **[after R30]** Lemma 30.7″ (one red strand: self-dual indecomposables ↦ `B(λ)`) and **Proposition 30.7′** (Thm 30.7(2)
-  without WebCB Thm 7.4) — proved given the inputs just listed; not refereed.
+  without WebCB Thm 7.4) — proved given the inputs just listed; ~~not refereed~~ [after R30b] refereed in R30b: Lemma 30.7″ a
+  proof (hedge in (ii) removed, R6), Prop. 30.7′ a proof after minor repairs R1–R4 (applied).
+* **[after R30b]** **Lemma 30.7‴** (support of standard modules: `S^κ_ie(t) = 0` unless `α_t ≤ α_{(i,κ)}`) — proved from
+  KIHRT Prop. 4.16 alone (R30b §4.2's argument, checked line by line by the R30b fixer; not yet read by a second referee).
 * Cor. 30.8, Lemma 30.9, Cor. 30.10, Cor. 30.11 — given in addition 25 Thm 25.6, Cor. 25.7, 24 Prop. 24.19's argument, 27
   Thm 27.1(I)(b). [after R30] Cor. 30.8, Lemma 30.9, Cor. 30.10(a),(b),(d) and the count in Cor. 30.11(a) do not use
   Thm 30.7(2); Cor. 30.10(a) is stated for the grading it proves (E2).
@@ -773,7 +942,10 @@ Lusztig's numbering, in Fang–He §1 and Bao–Wang §2 (read). WebCB's proof o
 Bao–Wang Thm 2.12(1) is a second published statement of the conclusion used [after R30: with a one-sentence proof resting
 on WebCB — not an independent proof]. [after R30] Inside the inputs of Prop. 30.7′: the geometry of VV (§§1–3, Thm 3.6,
 Lemma 4.8) and of WebCB Thm 8.7 (Prop. 8.6 = WebwKLR 4.9) not checked; CPS-style standard stratification is not used as a
-black box — Step 1 derives what is needed from KIHRT Prop. 5.21 and 5.26.
+black box — Step 1 derives what is needed from KIHRT Prop. 5.21 and 5.26 [after R30b: and Lemma 30.7‴; Step 1(a) writes
+out the chain]. **[after R30b]** Two one-line assertions inside KIHRT's §5 proofs: the support statement (now proved,
+Lemma 30.7‴) and, in the proof of Prop. 5.21, the inclusion `x_φ·U^{κ_φ}_{i_φ} ⊆ P_{>φ}` (stated without argument; used
+through Prop. 5.21 by Step 1(a) as cited, **not re-proved** here or in R30b).
 
 **Computed:** §9 (S1). Earlier computations now become checks of a theorem: 27 §10 (seven cases, 26's classes = `B_0`), 27
 §10.4–10.6 (Ext = coefficients of `x`), R27 (`Θ`-form of `Ψ` fixes `m_s`). **[after R30, repair 7]** Checked independently by
@@ -793,4 +965,13 @@ convention unsettled in the text) and Lusztig's almost orthonormality of `B(λ)`
 
 **[after R30] What was not checked in the R30 fix:** the geometric inputs named above; Lusztig's book; the published
 (journal) numbering of WebCB, KIHRT and VV (arXiv TeX numbers used throughout); any computation of the categorical side of
-Prop. 30.7′ (standard filtrations, heads) — only its quantum by-product (§9′); no referee has read §5.1.
+Prop. 30.7′ (standard filtrations, heads) — only its quantum by-product (§9′); no referee has read §5.1. [after R30b:
+R30b has read §5.1; R30b's own test `checks/R30b_posit.py` (type D_4, a non-minuscule factor) again checks only the
+quantum-side conclusion.]
+
+**[after R30b] Not checked by anyone in the project:** the geometry inside the two cited geometric theorems — VV Thm 4.5
+(§§1–3, Thm 3.6, Lemma 4.8 there) and WebCB Prop. 8.6 = WebwKLR (proof of its Thm 4.5: equivariant Borel–Moore homology,
+formality, purity); Lusztig's book (used only as restated in Fang–He, Bao–Wang); the categorical side of Prop. 30.7′
+numerically (no standard filtration, trace filtration or head has been computed); KIHRT Prop. 5.5's proof (skimmed only by
+R30b) and the inclusion in KIHRT's proof of Prop. 5.21 named above; the journal numbering of the sources (arXiv TeX numbers
+throughout).
