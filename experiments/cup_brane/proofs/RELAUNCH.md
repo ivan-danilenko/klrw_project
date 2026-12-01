@@ -27,7 +27,7 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    82639). Job, from `proofs/checks` (resumes from the per-level checkpoint; `--cover 32805` is essential):
    `python3 22_watch.py --mem-gb 8 --timeout 43200 --log 29_logs/thresh_D6_w6.log -- python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --cover 32805 --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz --resume`
    If the session dies: rerun that command, then finish R29's repair lists (§§5, 6 of `R29_referee.md`) and enter the
-   terms in 29 §6. **FINISHED 2026-12-01 about 15:30; handed back; nothing of it is running.** The `D_6 ω_6` minimal
+   terms in 29 §6. **FINISHED 2026-12-01 early afternoon; handed back; nothing of it is running.** The `D_6 ω_6` minimal
    resolution has 1 666 274 summands (levels in STATUS row 29 and 29 §6.1; file `checks/29_data/terms_D6_w6.json.gz`);
    all of R29's repair lists applied (29, and marked notes in 25, 26, 27, 30). The command above need not be rerun.
 2. **Front 31, "toward the differential"** (`31_differential.md`, the owner's choice of 2026-12-01): describe the quadratic
@@ -45,16 +45,22 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    Plan in its brief: the 2-cycles as explicit elements; classify arrows by move type and look for a closed formula per
    type (thick calculus); the braid part of `B_2(T,T)`; predictions before blind tests on `D_5 ω_1`, `sl_6 ω_2`, then
    `sl_6 ω_3`, `D_5 ω_5`; proofs. Just started at this save; nothing written yet. It reads 31's product pickles.
+   **Handed back 2026-12-01 about 15:40** (STATUS row 32; not refereed; **referee `R32` started right after**, report
+   `R32_referee.md`): a rule for the diagonal relations at whole types all of whose neighbours are whole (arrows =
+   push–pull elements written from the states; 2-cycles by a Gysin formula), blind tests held; complement types not
+   covered; no sign rule for arrows with same-colour inversions. One job of front 32 was still running at hand-back:
+   `32_phirule.py A5_w3 --nocycle` (under the watchdog; log `checks/32_logs/phirule_A5_w3.log`; it tests "canonical
+   arrow = push–pull element" on all 11 526 whole arrows of `sl_6 ω_3`; the write-up has only the sample).
 4. **Front 33, proof of Conjecture 29.A for repeated roots** and 5. **referee `R31` for front 31** — both started
    2026-12-01 about 14:15 on the owner's explicit request ("Start agents working on the proof you recommended, and a
    referee pass for front 4"), so four agents run at once for now. Write-ups `33_leading_state_proof.md` (route:
    `R29_referee.md` §§2.4–2.5; literature read verbatim from arXiv sources) and `R31_referee.md` (own recomputation of
    the relation spaces; is to decide the open sign test P31.6 at `D_5 ω_1`). Each has RESUME NOTES at its top once it
    exists. Each agent may run one job above 1 GB at a time under `22_watch.py`.
-   **`R31` handed back 2026-12-01 about 17:00** (STATUS row 31 has its verdicts): numbers of 31 confirmed, P31.6
+   **`R31` handed back 2026-12-01 about 15:30** (STATUS row 31 has its verdicts): numbers of 31 confirmed, P31.6
    decided (Rule G holds on `D_5 ω_1`), three statements of 31 wrong or overstated; repair list R1–R13 in
    `R31_referee.md`; a fixer for 31 was started right after (edits `31_differential.md` only, marked "[after R31]").
-   **Front 33 handed back 2026-12-01 about 17:30** (STATUS row 33): claims 29.A as a theorem modulo literature in all
+   **Front 33 handed back 2026-12-01 about 15:40** (STATUS row 33): claims 29.A as a theorem modulo literature in all
    six cases of the project for every alphabet order; open only for `D_n` spin, `n ≥ 9`, general orders. Not refereed;
    **referee `R33` started right after** (report `R33_referee.md`, scripts `checks/R33_*`). Nothing of 33 is running.
 

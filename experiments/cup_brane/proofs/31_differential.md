@@ -31,10 +31,22 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
 * R4 (diagonal echelon coefficients depend on the order) — **applied** (§1.3 diagonal bullet; RESUME NOTES P31.1 entry:
   "(e) held in the order used; it is not an invariant statement"; §1.1 table row; §3.4; §4.1; §5). Checked against the
   referee's logs (`rel_A5_w3.log`: `'4': 1`; `rel_D5_w5.log`: `'3': 32, '5/2': 3`, mids sorted).
-* R5 (parameters: direct check instead of the homogeneity argument) — pending.
-* R6 (duality dictionary of the shapes) — pending.
-* R7 (§3.2: order-dependent counts; witnesses; case statement) — pending.
-* R8 (linearity is an observation; the gauge-quotient mode is exact) — pending.
+* R5 (parameters: direct check instead of the homogeneity argument) — **applied** (§1.3 Parameters bullet, §4.1 table row,
+  §5). Checked: every `R31_logs/rel_*.log` reports "Laurent structure (single monomials, m(path) + n(key)) fails at 0
+  pairs; zero at 1 but not over Laurent: 0". The original argument is kept in place and marked withdrawn.
+* R6 (duality dictionary of the shapes) — **applied** (§1.2, after Observation 31.1). Checked by hand (`dim B^!_2 = k − b`,
+  `dim R^⊥ = b`; the four cases written out in the text); the referee's dictionary is right and the old one was wrong
+  for (Z) `k = 2` and (P) `k ≤ 2`.
+* R7 (§3.2: order-dependent counts; witnesses; case statement) — **applied** (§3.2: table cells qualified and ranks
+  added, a note on the counts, invariance of the sign statements, corrections (i)–(iv) with the referee's witnesses).
+  Checked against `31_logs/signs_test.log` (my ranks) and `R31_logs/signs_*.log`, `sqloc_*.log` (same ranks, other row
+  counts; witnesses with 12 / 12 / 547 / 169 faces, whole-corner no-run-3 subsystems inconsistent). The counts are kept in
+  the table, marked order-dependent.
+* R8 (linearity is an observation; the gauge-quotient mode is exact) — **applied** (§3.3 "Global question", §3.3′ first
+  bullet and "Exactness" bullet, RESUME NOTES on the gauge-quotient mode). Checked the referee's exactness argument: a
+  gauge element acts by an automorphism of the tensor algebra that fixes the diagonal spaces and preserves each
+  `e_T V^{⊗3} e_W`, so `dim A_3(T,W)` is invariant under `x ↦ x + G(ε)`; the local admissible set is a union of
+  `G_p`-cosets, and a complement meets each coset once. Correct, and in the author's favour.
 * R9 (Rule G's inputs; consequences conditional) — pending.
 * R10 (§3.4: certificate for all perturbations of one `D(T)`; linear recovery) — pending.
 * R11 (§3.5 literature) — pending.
@@ -119,6 +131,9 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
   P31.4(a) and (b) hold for D_5 ω_1 (run with exhaustive enumeration up to `2^16` in the first rounds and, from round 3
   on, randomised identification of the admissible subspaces for larger projections; the randomised step is labelled as
   such in the outcome).
+  **[after R31] Outcome: HOLDS — decided by the referee, not by me** (`R31_ruleg.py`, log `R31_logs/ruleg_D5_w1.log`:
+  `dim X = dim G = 1766`, excess 0; linearity at every pair enumerated; no randomised step; §3.3″, R31 §3.4). My own runs
+  did not decide it (below).
 * **Finding (11:18–11:19, sl_4 ω_2, `31_diagflip.py`, `31_diagforce.py`):** every perturbation of a single diagonal
   relation space (118 sign changes of one 2-cycle, 53 random replacements) changes some `dim A_3` — local rigidity of the
   diagonal relations too; but they are **not** linearly forced by the off-diagonal relations (for 19 of 34 types `D(T)` is
@@ -136,7 +151,12 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
   `dim X` 6182 → 3458, 4348 pairs still above the cap, peak 7.0 GB; log `…_v2_stopped_slow.log`) and **restarted 11:49 with a
   faster, equivalent enumeration** (`--gaugequot 0`): for a pair whose projection is large, only a complement of the
   projected gauge image is enumerated (the admissible set is a subspace containing the projected gauge — checked on the gauge
-  generators at every pair; this uses linearity (a), which is then only checked on the complement). Validated on sl_4 ω_2:
+  generators at every pair; this uses linearity (a), which is then only checked on the complement). [after R31: this caveat
+  is unnecessary — the enumeration of a complement is **exact by gauge invariance**, without linearity: a gauge element
+  `ε` maps the system with bits `x` to the system with bits `x + G(ε)` by the automorphism `α ↦ (−1)^{ε_α}α` of the
+  tensor algebra (which preserves the diagonal spaces by the definition of the gauge), so every local admissible set is a
+  union of cosets of the projected gauge `G_p` and equals `G_p + (A ∩ C)` for any complement `C` of `G_p`; R31 §3.1.
+  Linearity of `A ∩ C` then gives linearity of `A`.] Validated on sl_4 ω_2:
   identical result in 2 s instead of 109 s (`31_logs/signsolve_A3_w2_gaugequot_check.log`), and on D_4 ω_1: identical
   result (`dim X = 357` = gauge, excess 0) in 4 min instead of 53 min (`31_logs/signsolve_D4_w1_gaugequot_check.log`).
 * **Rule breach (my oversight), recorded:** between 11:20 and 11:33 three of my jobs ran at once — `signsolve A4_w2`
@@ -147,6 +167,9 @@ this revision. Section numbers are unchanged. Status of each item (ticked off as
   local round (all consistent; 11 774 of 14 238 pairs admit only the gauge) and was killed at 9.06 GB while assembling the
   global system (`31_logs/signsolve_D5_w1_v3_killed_mem.log`); §3.3″. To finish it: store the equations per pair to disk and
   eliminate with python-int bitsets (`31_signs.GF2`) instead of a Sage matrix built from a dict.
+  [after R31: no longer needed — the referee decided P31.6 (holds), §3.3″.]
+* **[after R31] Revision (≈ 15:35 onwards):** repairs R1–R13 of `R31_referee.md` applied by a fixer; see REVISION NOTES at
+  the top. No computation was run for the revision.
 * **To resume:** if `SCRATCH/31_parts/*` is missing, rerun `sh checks/31_batch_prod.sh` (≈ 6 min, ≤ 1.1 GB per job);
   if `SCRATCH/koszul4_parts` is missing, rerun `26_koszul4.py CASE --part k M` for D4_w1 (M = 2), A5_w3 (3), D5_w5 (6)
   with its PARTDIR redirected (as 31_prod.py does) — about 1.5 h and 6 GB for D5_w5. Then `sh checks/31_batch_rel.sh`
@@ -248,9 +271,20 @@ against 420 / 4254 / 3488 / 21 496 / 29 328 equations — so its solutions are e
 dimensions on a connected quiver) and the common scalar. These are thousands of independent multiplicative conditions,
 all satisfied. *Not computed* for sl_6 ω_3 (the referee's run was stopped as too slow, `rescale_A5_w3_stopped_slow.log`)
 and D_5 ω_5 (not attempted): there only the existence of the normalisation (the canonical arrows) is established, not its
-uniqueness. Under quadratic duality the shapes are exchanged as (Z) ↔ `k = 1` (P),
+uniqueness.
+
+*Quadratic duality* (sentence of the original §1.2, which followed Observation 31.1 directly): Under quadratic duality the
+shapes are exchanged as (Z) ↔ `k = 1` (P),
 (P) ↔ (C) (a block of `k` proportional paths of `B` is a block with one `k`-term relation of `B^!`, and conversely), (F) ↔
 (Z); the sign of a square flips (`p_2 = σp_1` in `B` ⟺ `p_2^∨ = −σ^{−1}p_1^∨` in `B^!`, the Koszul sign).
+**[after R31] Correction of this dictionary (R31 §8, R6):** at a pair with `k` 2-paths, `dim B^!_2 = dim R = k − b` and
+`dim R^⊥ = b`, so the shapes are exchanged as **(Z) `k = 1` ↔ (P) `k = 1`; (Z) `k ≥ 2` ↔ (F) `k ≥ 2`; (P) `k = 2` ↔ (P)
+`k = 2`; (P) `k ≥ 3` ↔ (C) `k ≥ 3`** [proved: the dual of the `k − 1` binomials `p_i − σ_ip_1` (`σ_1 = 1`) is spanned by
+`Σ σ_ip_i^∨`, one relation on all `k` dual paths — (C) for `k ≥ 3`, a binomial, i.e. (P), for `k = 2`; the dual of one
+relation `Σ c_ip_i` with `b = k − 1` is the `(k−1)`-dimensional space of functionals vanishing on it, leaving a
+one-dimensional `B^!_2` in which every `p_i^∨` is non-zero (its image is `c_i` times a generator) — (P); (Z) has
+`R^⊥ = 0` — (F) for `k ≥ 2`, (P) with `k = 1` for `k = 1`]. The dictionary above was wrong for (Z) with `k = 2` (it goes
+to (F), not to (P)) and for (P) with `k ≤ 2`. The sign rule for a square is unchanged.
 
 **What `R` does *not* contain.** No relation between two independent non-zero paths with a third (no rank-2 block among
 three paths outside (C)), no relation with coefficient other than `±1` off the diagonal, no relation of more than six
@@ -268,6 +302,15 @@ from the others; they only have more and larger blocks (P with `k = 4, 5`, C wit
   relations are those at parameters 1, rescaled by monomials fixed by the multidegrees (the same mechanism as 23 Lemma 18.3
   for the components of `d`). The statement over the Laurent ring is checked for the binomials only; for the circuits and
   the diagonal it follows from the same homogeneity argument (each circuit is a connected set of paths sharing basis keys).
+  **[after R31] Replaced by a direct check; the homogeneity argument is withdrawn as an argument** (it rests on the
+  linear independence of the parameter degrees, checked in sl_4 ω_2 only, and is not needed). *Direct check
+  [computed by the referee; `R31_rel.py`, logs `R31_logs/rel_*.log`; R31 §1.1]:* at **every** pair `(T, V)` of the seven
+  cases, diagonal included, every coefficient of every 2-path product on a basis key is a single Laurent monomial (times
+  a rational number) with exponent `m(path) + n(key)`, and no 2-path that is zero at parameters 1 is non-zero over the
+  Laurent ring (0 exceptions in all seven cases). Hence the matrix of the 2-paths at `(T, V)` at any parameter point is
+  `D_1M(1)D_2` with `D_1, D_2` diagonal monomial matrices, and at every point with non-zero parameters the ranks, the shapes
+  and the relation spaces are those at parameters 1, the relations rescaled by monomials. This is what "the parameters
+  carry no information about `R`" now rests on: a computation at every pair of the seven cases, not an argument.
 * **Duality `⋆` and diagram automorphisms.** Not tested separately: the counts above are invariant under `⋆` trivially
   (26 Prop. 26.13: every type is `⋆`-fixed, so `⋆` acts on the quiver as an anti-automorphism `α_{TU} ↦ α_{UT}` up to scalar,
   and it maps `R(T,V)` to `R(V,T)` with the same shape); the sign data were not compared under `⋆` or under the diagram
@@ -425,11 +468,21 @@ action on all sign bits = `#arrows − #types` in every case (only the vertex ga
 
 | hypothesis (in some gauge) | sl_4 ω_2 | sl_5 ω_2 | D_4 ω_1 | **D_5 ω_1** | **sl_6 ω_2** | **sl_6 ω_3** | **D_5 ω_5** |
 |---|---|---|---|---|---|---|---|
-| SQ−: every square of `B` anticommutes | yes | yes | yes | yes | yes | **no** (2189 inconsistent) | **no** (4927) |
+| SQ−: every square of `B` anticommutes | yes | yes | yes | yes | yes | **no** (2189 inconsistent) [after R31: rank 12 122; 2189 = rows reducing to `0 = 1` in one elimination order] | **no** (4927) [after R31: rank 18 958; order-dependent count] |
 | SQ+: every square commutes | yes | yes | no | no | **no** | no | no |
-| CIR+: every circuit is `Σ p_i = 0` | yes | yes | yes | yes | yes | **no** (4812) | **no** (10 382) |
+| CIR+: every circuit is `Σ p_i = 0` | yes | yes | yes | yes | yes | **no** (4812) [after R31: rank 12 290; order-dependent count] | **no** (10 382) [after R31: rank 19 234; order-dependent count] |
 | KOS = SQ− ∧ CIR+ ("`B^!` commutative") | no | no | no | no | no | no | no |
 | PAR+: every proportional block has all ratios `+1` | yes | no | no | no | no | no | no |
+
+[after R31] *On the numbers in brackets:* "2189 inconsistent", "4927", "4812", "10 382" (and "599", "3530" below) are the
+numbers of rows that reduced to `0 = 1` in one elimination order; they are **not invariants** (the referee's order gives
+1819, 6209, 7326, 12 908, 263, 3072 for the same six systems; R31 §4, logs `R31_logs/signs_*.log`, `sqloc_*.log`). Only
+"solvable / not solvable" and the ranks are meaningful. The whole table, with the same GF(2) ranks, was **reproduced
+independently by the referee** in all seven cases (`R31_signs.py`; e.g. sl_6 ω_3: SQ− 12 122, SQ+ 12 122, CIR+ 12 290,
+KOS 12 652; D_5 ω_5: 18 958 / 18 958 / 19 234 / 19 724). *Invariance* (R31 §4): rescaling an arrow by a non-zero scalar
+changes the sign of every coefficient ratio exactly as flipping the arrow by the sign of the scalar (the sign of a ratio
+changes by the product of the signs of the scalars along the paths), so "solvable by arrow signs" = "achievable by some
+rescaling of the arrows"; the rows of the table are statements about `R`, not about the canonical arrows.
 
 **P31.3 (written about 09:46, before the test runs): (a) SQ− solvable — held for D_5 ω_1, sl_6 ω_2, FAILED for sl_6 ω_3 and
 D_5 ω_5; (b) CIR+ solvable — same pattern, FAILED for sl_6 ω_3, D_5 ω_5; (c) KOS not solvable — held in all four;
@@ -440,6 +493,25 @@ complement are consistent by themselves (7080, 7016). (SQ+ on D_4 ω_1 fails as 
 hypertoric picture (BLPW 1010.2001: all squares of the cube quiver commute on both sides of the duality, after a sign twist)
 **does not extend**: in `B`, squares can be made to anticommute only when every colour occurs at most twice, and `B^!`
 cannot be made commutative in any of the seven cases.
+[after R31] *Corrections and additions (R31 §4, R7):* (i) "599", "3530" are order-dependent row counts (above); the
+sub-claims themselves (whole-corner squares inconsistent, squares touching a complement consistent) were confirmed by the
+referee. (ii) **New [computed by the referee; `R31_sqloc.py`, logs `R31_logs/sqloc_{A5_w3,D5_w5}.log`]:** SQ− is already
+inconsistent on the whole-corner squares none of whose corners has a run of length 3 (sl_6 ω_3: 16 396 squares;
+D_5 ω_5: 28 014), so the failure comes neither from the complement types nor from the types with an `NH_3` run.
+(iii) "squares can be made to anticommute only when every colour occurs at most twice" extrapolates from two
+triple-colour cases; it should read: **in the seven cases, SQ− (and CIR+) is solvable exactly in the five where every
+colour occurs at most twice.** (iv) **Explicit witnesses [computed by the referee; `R31_signs.py`, `R31_sqloc.py`; each
+verified directly: a set of faces covering every arrow an even number of times with an odd number of "wrong" signs]:**
+  - **CIR+ fails in D_5 ω_5**: 12 circuit faces, all corners whole types (sources 60, 61, 86, 155, 160; e.g. the circuit at
+    `(155, 159)` has coefficients `{86: 2, 160: −2, 178: 2, 238: −2}` in the referee's normalisation of that row),
+    5 wrong signs; listed with the states in `R31_logs/sqloc_D5_w5.log`. **CIR+ fails in sl_6 ω_3**: 12 faces, 7 wrong
+    signs, using the complement types 1010, 1041 (`R31_logs/sqloc_A5_w3.log`).
+  - **SQ− fails**: smallest witnesses found have 547 squares (sl_6 ω_3) and 169 squares (D_5 ω_5); no cube is a witness
+    (10 304 / 16 164 cubes with six square faces, all of even parity), so the obstruction is a larger closed surface of
+    squares. Stored in `R31_data/signs_A5_w3.json`, `R31_data/signs_D5_w5.json` (a longer search over 400 seed balls in
+    D_5 ω_5, `R31_logs/signs_D5_w5_SQm_400seeds.log`, found nothing smaller than 169).
+  - KOS fails in all seven cases with witnesses of 9–11 faces; SQ+, where it fails, with 21–454 faces (D_4 ω_1: 31,
+    D_5 ω_1: 21, sl_6 ω_2: 23).
 
 ### 3.3 Do the Cartan numbers see the signs?
 
@@ -455,7 +527,11 @@ constraints `dim A_3(T,W) = [q^3]C′_{TW}` (diagonal relations kept as computed
 (exhaustively up to 10 bits, then on the projection of the current `X`); **every such set found is a linear subspace**
 (so the constraints are GF(2)-linear, "holonomy" conditions; in sl_4 ω_2 / D_4 ω_1 a basis of them has checks on 2 to 11 /
 2 to 13 bits, so they are not just "cube" conditions), and `X` is their intersection; the gauge is the group of arrow sign
-changes that preserve every diagonal relation space.
+changes that preserve every diagonal relation space. [after R31: the linearity is **an observation** at every pair
+enumerated — confirmed by the referee where it enumerated (every pair, on the full space of its bits, in sl_4 ω_2 and
+D_4 ω_1; projections otherwise) — **not a proved property**; no reason is known why the rank condition
+`dim A_3(T,W) = [q^3]C′_{TW}` should cut out a subspace. "So the constraints are GF(2)-linear" means: they were
+GF(2)-linear wherever tested.]
 
 ### 3.3′ The degree-3 numbers determine the signs — sl_4 ω_2 [computed; ranks in floating point, see below]
 
@@ -464,7 +540,8 @@ changes that preserve every diagonal relation space.
 bit. Exhaustive enumeration for the 336 pairs with ≤ 10 bits, then (three rounds) enumeration of the projection of the
 current solution space onto the bits of each remaining pair (all 168 decided; largest enumeration `2^16`).
 * **Every admissible set is a linear subspace** (no exception among the 504 pairs with bits): the condition
-  `dim A_3(T,W) = [q^3]C′_{TW}` is a system of GF(2)-linear "holonomy" equations on the signs.
+  `dim A_3(T,W) = [q^3]C′_{TW}` is a system of GF(2)-linear "holonomy" equations on the signs. [after R31: an observation
+  at the 504 pairs, not a proved property (§3.3).]
 * 948 equations of rank 358: **the solution space `X` has dimension 62 = the dimension of the image of the gauge** —
   the arrow-sign changes that preserve every diagonal relation space (a 96-dimensional group of arrow flips; the pair flips
   `α_{TU}, α_{UT} ↦ −α_{TU}, −α_{UT}` alone give 57; the extra 5 come from 2-cycles that split off in the matroid of the
@@ -477,7 +554,10 @@ current solution space onto the bits of each remaining pair (all 168 decided; la
   entries `0, ±1, ±2, ±1/2` and at most ~60 columns; the true assignment, where the rank is known exactly from §2.2, was
   always admissible (asserted), and the first, slower version of the script (exact rational ranks; log
   `…_v1_stopped_gauge_fix.log`) produced identical first-pass counts for all 336 pairs with ≤ 10 bits and the same
-  `dim X = 165` after the first pass.
+  `dim X = 165` after the first pass. [after R31: the referee's own solver (`R31_ruleg.py`; sl_4 ω_2 with every
+  admissible verdict re-checked exactly over ℚ, `R31_logs/ruleg_A3_w2_exactall.log`; D_4 ω_1 and sl_5 ω_2 with certified
+  one-sided modular ranks) gives the same `dim X` in the three cases, so no floating-point error affected these results;
+  R31 §3.2.]
 * P31.4 (written before the run on D_4 ω_1, sl_5 ω_2): see RESUME NOTES; outcome in §3.3″.
 
 ### 3.3″ Tests of P31.4 – P31.6
@@ -510,16 +590,50 @@ current solution space onto the bits of each remaining pair (all 168 decided; la
   an implementation defect, not a property of the problem; logs `31_logs/signsolve_D5_w1_v{1,2,3}_*.log`). So (a) holds
   wherever tested in D_5 ω_1 and (b) is consistent with every local test, but the global equality `X = gauge` was **not**
   established for D_5 ω_1. Rerunning needs the equations stored incrementally and a bitset elimination (about 1 h).
+  **[after R31] P31.6 was decided by the referee: it HOLDS** [computed by the referee; `R31_ruleg.py D5_w1 --e1 10 --cap 16
+  --rounds 8` under the watchdog, log `R31_logs/ruleg_D5_w1.log`, 529 s, peak 0.80 GB, on a machine with load ≈ 29; data
+  `R31_data/ruleg_D5_w1.json`, `R31_data/dimA3_D5_w1.json.gz`; R31 §3.4]. Gauge: a 2215-dimensional group of
+  diagonal-preserving arrow flips with image `G` of dimension 1766 on the 21 496 bits (= my number). Pass 1: 44 532 pairs
+  enumerated on the full space of their bits (complement of the projected gauge ≤ `2^10`), every admissible set a linear
+  subspace, `dim X = 2376`. Round 0: the remaining 3128 pairs, each projected onto the current, incrementally reduced `X`;
+  after 2121 of them (all linear on the projection) `dim X = 1766 = dim G`, and the last 1007 pairs were not needed.
+  70 473 equations of rank 19 730; every gauge basis vector satisfies every equation; **`dim X = dim G = 1766`, excess 0.**
+  Every equation collected is satisfied by every globally admissible assignment, so `G ⊆ X_true ⊆ X`, and `dim X = dim G`
+  proves `X_true = G` although 1007 pairs were never enumerated. Ranks were taken modulo `2^31 − 1`; no rank fell below the
+  true rank, so every "inadmissible" verdict was certain, and an erroneous "admissible" verdict could only have enlarged
+  `X`. So **P31.6(b) holds exactly; P31.6(a) (linearity) holds at every pair enumerated** (44 532 on the full space, 2121
+  on projections) and was not tested at the 1007 pairs not needed. Why my run failed (R31 §3.4): memory (a dense Sage
+  matrix built from a dict of ≈ 10^5 equations) and, for the time, a fixed `X` during each round; with an incrementally
+  reduced `X` and an early stop the referee's round 0 took 30 s.
 
 **What this rule is and is not.** *Rule G (signs from the Gram matrix):* given the diagonal relations, the off-diagonal
 signs of `R` are the unique solution, up to the arrow-sign gauge, of the GF(2)-linear system "`dim A_3(T,W) = [q^3]C′_{TW}`
 for all `T, W`"; hence `R` up to isomorphism — and with it, by Theorem 26.12, the minimal resolution of `L` — is determined
 by `C′` up to `q^3` (Theorem 30.1: the canonical-basis Gram matrix) and the 2-cycle relations. *Status:* [computed] in
 sl_4 ω_2 (found), D_4 ω_1 and sl_5 ω_2 (tests, passed); linearity part sampled in the triple-colour cases; [conjecture]
-in general. It
+in general.
+**[after R31] Rule G stated with its inputs (R31 §3.3, R9).** *Rule G:* given (i) the shapes of the off-diagonal blocks,
+(ii) the normalisation of §1.2 in which every off-diagonal coefficient is `±1` (realised by the canonical arrows),
+(iii) the diagonal relation spaces `D(T)` in that normalisation, and (iv) `[q^3]C′`, the off-diagonal signs of `R` are the
+unique solution, up to the group of arrow-sign changes preserving every `D(T)`, of the system "`dim A_3(T,W) =
+[q^3]C′_{TW}` for all `T, W`". Input (iii) presupposes the canonical arrows as elements of `A` (the 2-cycles are KLRW
+products; §4.2). *The consequence* "hence `R` up to isomorphism — and with it, by Theorem 26.12, the minimal resolution of
+`L` — is determined by `C′` up to `q^3` and the 2-cycle relations" is **conditional on Conjecture 31.3 and Rule G**; it is a
+computed fact only in the cases where both were computed (the four below), and a conjecture otherwise.
+*Status after R31:* [computed] in **four** cases — sl_4 ω_2 (found), D_4 ω_1, sl_5 ω_2 (tests, passed) and **D_5 ω_1 (P31.6,
+decided by the referee: holds)** — and confirmed independently by the referee in all four (`R31_ruleg.py`, R31 §3.2); all
+four are cases in which every colour occurs at most twice. The linearity part is sampled in the triple-colour cases; Rule G
+is **untested globally in a triple-colour case**; [conjecture] in general. It
 is a structural statement (the signs carry no independent information), not yet a fast algorithm: the equations were found
 by enumeration (D_4 ω_1: 53 min by plain enumeration, 4 min when only a complement of the gauge is enumerated — against
 21 s for all its KLRW products), and no closed form of the parity checks was extracted. A direct description of the checks ("holonomy around each degree-3 configuration") would make it one.
+[after R31] *The cost comparison is implementation-dependent (R12):* with the gauge quotient from the start and incremental
+rounds (the referee's `R31_ruleg.py`), sl_5 ω_2 takes 28 s (`R31_logs/ruleg_A4_w2.log`) against 42 s for its whole complex
+in 26 §4 (arrows, products, recursion), and D_5 ω_1 529 s on a machine with load ≈ 29 against 210 s. (The referee's
+D_4 ω_1 run, 289 s, enumerated every pair on the full space of its bits for a complete linearity test and is not a timing
+comparison.) So at these sizes the enumeration is of the same order as the products — faster in sl_5 ω_2, slower in
+D_5 ω_1 — not uniformly "slower than the products it replaces"; how either cost grows towards the thresholds was not
+measured.
 *A first look at the checks (sl_4 ω_2, greedy sparse basis of the 358 independent checks; scratch analysis, not a stored
 script):* supports of 2–6 bits (87, 135, 97, 31, 8 checks of sizes 2, 3, 4, 5, 6); by the kinds of blocks involved the most
 frequent are {C3, C3, P3} (82), {C3, P2} (45), {C3, C3, P2} (27), {C3, P3, P3} (26), …, {P2, P2} (19). The {P2, P2} checks
@@ -600,8 +714,8 @@ split `R` into:
 | part of `R` | determined by | status |
 |---|---|---|
 | which blocks `(T,V)`, `T ≠ V`, carry relations, how many, and their shape (zero / proportional / one circuit / free) | `C′` up to `q^2` (Theorem 30.1: Gram matrix of the canonical basis) | Conjecture 31.3; [computed] 7 cases, confirmed independently by the referee [after R31: "blind on D_5 ω_5" withdrawn — a seventh case of the same batch, no record before the outcome] |
-| the off-diagonal coefficients | one sign per binomial and per circuit coefficient (`±1`, canonical arrows); **up to gauge, by `C′` up to `q^3` and the diagonal relations** (Rule G) | Rule G: [computed] sl_4 ω_2 (found), D_4 ω_1 and sl_5 ω_2 (tests passed), linearity part sampled in sl_6 ω_3, D_5 ω_5; no closed rule; the natural sign normalisations (§3.2) fail when a colour occurs three times |
-| dependence on the parameters | Laurent monomials forced by the multidegrees | [computed] + homogeneity argument (§1.3) |
+| the off-diagonal coefficients | one sign per binomial and per circuit coefficient (`±1`, canonical arrows); **up to gauge, by `C′` up to `q^3` and the diagonal relations** (Rule G) | Rule G: [computed] sl_4 ω_2 (found), D_4 ω_1 and sl_5 ω_2 (tests passed), linearity part sampled in sl_6 ω_3, D_5 ω_5; no closed rule; the natural sign normalisations (§3.2) fail when a colour occurs three times [after R31: also D_5 ω_1 (P31.6, decided by the referee: holds); all four confirmed independently by the referee; inputs and conditional status as stated in §3.3″; `±1` is the normalisation of §1.2, unique up to vertex rescaling, a common scalar and signs (five cases); the normalisations fail in sl_6 ω_3 and D_5 ω_5 — "when a colour occurs three times" is the case statement for these seven cases] |
+| dependence on the parameters | Laurent monomials forced by the multidegrees | [computed] + homogeneity argument (§1.3) [after R31: the argument is withdrawn; the monomial factorisation was checked directly at every pair, circuits and diagonal included, in the seven cases by the referee] |
 | diagonal relations (among the 2-cycles at a type) | not by `C′` up to `q^2`; not linearly by the off-diagonal relations [after R31: not forced in degree 3 by all other relations; but, given all other relations, each single `D(T)` is recovered linearly from `[q^3]C′` (six cases, §3.4)] | coefficients `±1, ±2, ±1/2` [after R31: in the order used; sorted order also 4, 3, 5/2]; no rule; locally rigid for the degree-3 numbers (5 cases; §3.4, Question 31.4) [after R31: every same-dimension replacement of a single `D(T)` is detected, six cases, computed by the referee] |
 
 So **the answer to the question of the front is "partly"**: there is a rule for the *shape* of the quadratic relations,
@@ -611,14 +725,16 @@ analysed in the same batch, no record of the prediction predates the outcome, an
 had been seen in sl_6 ω_3 — RESUME NOTES, P31.1]; it fixes `R` up to signs off the diagonal, in the normalisation of §1.2
 in which every off-diagonal coefficient is `±1`. The signs are then fixed,
 up to isomorphism, by the degree-3 Gram numbers once the diagonal relations are known (Rule G; found on sl_4 ω_2, passed on
-D_4 ω_1 and sl_5 ω_2; not tested globally in a triple-colour case). Every *closed* sign rule I tried that held in the multiplicity-two
+D_4 ω_1 and sl_5 ω_2 [after R31: and on D_5 ω_1, P31.6, decided by the referee]; not tested globally in a triple-colour
+case). Every *closed* sign rule I tried that held in the multiplicity-two
 cases failed in the two triple-colour cases. **What is genuinely case-dependent, and what the resolution of `L` sees in
 full, is the diagonal part: the linear relations among the 2-cycles `α_{TU}α_{UT}` at each type** (and, in practice, the
 signs until the parity checks of Rule G have a closed form).
 
 **Precise form of the obstruction.** Write `D(T) ⊂ ℚ^{N(T)}` for the relation space among the 2-cycles at `T` (`N(T)` the
 neighbours). Conjecture 31.3 + Rule G say: `B`, hence the minimal resolution of `L`, is determined up to isomorphism by
-`C′` modulo `q^4` and the family `(D(T))_T`. `dim D(T) = |N(T)| − [q^2]C′_{TT}` is known; the subspace is not, and in the
+`C′` modulo `q^4` and the family `(D(T))_T` [after R31: a conditional statement — computed in the four cases where Rule G
+was computed, conjectural otherwise; the `D(T)` are taken in the `±1` normalisation of §1.2]. `dim D(T) = |N(T)| − [q^2]C′_{TT}` is known; the subspace is not, and in the
 data it is not of a single kind (coefficients `±1, ±2, ±1/2` [after R31: in the order used; sorted order also 4, 3,
 5/2], braid parts at most types, §§1.3, 3.4). Its size is
 `Σ_T dim D(T)` = 41, 250, 193, 810, 1223, 3276, 4753 relations in the seven cases — 3–10 % of `dim R`.
@@ -639,12 +755,16 @@ per product), and the Koszul recursion. Fractions of the 2-path products in the 
 
 * **Saved for certain (given Conjecture 31.3):** 10–16 % of the products, and every rank computation of the off-diagonal
   blocks (their rank is `[q^2]C′`).
-* **Saved in principle by Rule G** (§3.3″; computed in three cases): about 80 % of the products — only the 2-cycles (one
+* **Saved in principle by Rule G** (§3.3″; computed in three cases [after R31: four — D_5 ω_1 decided by the referee]):
+  about 80 % of the products — only the 2-cycles (one
   product per arrow, ~7 % at D_5 ω_5) are needed, plus `[q^3]C′` on pairs at distance ≤ 3 and a GF(2) system. **In
   practice not yet:** the parity checks were found by enumeration (D_4 ω_1: 4 min with the gauge-quotient enumeration,
   against 21 s for all its KLRW products in 26 §4 — the cost of one product grows with the number of strands, the cost of one
   rank test of the enumeration does not); the saving needs a closed description of the checks (they involve 2–13 bits per check in a reduced basis), which
-  I did not find.
+  I did not find. [after R31: the comparison is implementation-dependent — with the referee's solver (gauge quotient from
+  the start, incremental rounds) sl_5 ω_2 takes 28 s against 42 s for its whole complex in 26 §4, D_5 ω_1 529 s on a
+  loaded machine against 210 s (§3.3″); so the enumeration is of the same order as the products at these sizes, and a
+  closed form of the checks is still what would make the saving reliable.]
 * **Not saved by anything found here:** the types with explicit idempotents and the arrows. These are the real bottleneck at
   the thresholds (26 §5, §10.3; 29), and the shape rule needs only `C′` but the 2-cycles need the arrows as elements of `A`.
 * **[after R31] What the resolution of `L` sees:** all of `R` (faithfulness, §1.4: every relation is visible in `d`;

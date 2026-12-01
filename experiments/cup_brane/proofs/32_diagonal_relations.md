@@ -28,24 +28,18 @@
 * **Predictions P32.1–P32.3 recorded at 14:29**, P32.4 at about 14:35, P32.3′ at 14:46 (section PREDICTIONS below).
 * **Written (§§1–4):** Lemma 32.0, 32.1, 32.2, 32.A–C, **Prop. 32.4 (localization rule, proved for inversion-free moves)**,
   Cor. 32.5–32.6, Findings 32.3 (canonical arrow = push–pull `Φ_{TU}`), 32.7, Rule 32.8, the coefficient-2 example.
-* **Outcomes so far:** D_5 ω_1 (`32_logs/locrule_D5_w1.log`): P32.1(a),(b) and P32.2 held; P32.3 failed for 12 of 69 (exactly the
-  arrows with two inversions; κ = +1) → P32.3′. Side question (i): `checks/32_rescale.py` (logs `32_logs/rescale_*`): in D_4 ω_1 the
-  diagonal circuits can be made ±1 by rescaling, but not jointly with the off-diagonal relations.
-* **Done since:** sl_6 ω_2 locrule (P32.1, P32.2 held; P32.3 failed in part), P32.3′ held on sl_6 ω_2
-  (`32_logs/inversions_A5_w2.log`); P32.4(a) held on D_5 ω_1 (its redundant 2-cycle part stopped by me at 14:54);
-  §§0, 4–7 drafted.
-* **Done since:** sl_6 ω_3 sample (P32.1, P32.2, P32.3′ held; §5); D_4 ω_1 with parameters kept; P32.4(a) on sl_6 ω_2 (held)
-  and on the D_5 ω_5 sample (held); D_5 ω_5 sample of the rule (P32.1, P32.2 held; **P32.3′ failed for 2 of 69**). Running
-  (15:30): `32_inversions.py D5_w5` (all inversion arrows, to locate the exceptions; heavy, alone; log
-  `32_logs/inversions_D5_w5.log`), `32_phirule.py A5_w3 --nocycle` (full) and `--sample 150` (logs `phirule_A5_w3*.log`).
-* **Running (14:58), all under the watchdog:** `sh checks/32_batch_phi_triple.sh` (P32.4(a) on all whole arrows of A5_w3, then
-  D5_w5, `--nocycle`, small; the D5_w5 part may take hours — if unfinished at hand-back, report the sample run instead);
-  `sh checks/32_batch_triple.sh`, now at its second part (P32.1–P32.3′ on 150 sampled whole types of D5_w5; heavy, the only
-  heavy job; log `32_logs/locrule_D5_w5_sample.log`); `32_phirule.py A5_w2 --nocycle` (log `32_logs/phirule_A5_w2.log`);
-  `32_phirule.py D5_w5 --nocycle --sample 150` (log `32_logs/phirule_D5_w5_sample.log`).
-* **Coordinator's message on R31 (about 15:31) handled:** §6(iv) and §0 relate the results to `R31_referee.md` §§1.2, 5.
-* **Next:** enter the remaining outcomes (sl_6 ω_3 P32.4(a); the D_5 ω_5 inversion exceptions) in §5 / §0 / §7; stop the
-  full D5_w5 part of `32_batch_phi_triple.sh` if it has started (it would take hours; the sample result stands); hand back.
+* **Outcomes (all in §5):** P32.1 and P32.2 held on D_5 ω_1, sl_6 ω_2 (all) and on 150-type samples of sl_6 ω_3, D_5 ω_5;
+  P32.3 failed (two-inversion arrows) → P32.3′, which held on sl_6 ω_2 and the sl_6 ω_3 sample but failed on D_5 ω_5 (18 of
+  513); P32.4(a) held on D_5 ω_1, sl_6 ω_2 (all) and both samples. Side question (i) (`32_rescale.py`): no normalization makes
+  all relations ±1 in D_4 ω_1 (agrees with R31 §1.2). Coordinator's message on R31 (about 15:31) handled in §6(iv) and §0.
+* **State at hand-back (about 15:45):** write-up complete (§§0–7). Still running then: `sh checks/32_batch_phi_triple.sh`, at
+  its first part `32_phirule.py A5_w3 --nocycle` (all 11 526 arrows between whole types of sl_6 ω_3; log
+  `32_logs/phirule_A5_w3.log`; small memory; pid 87430 under watchdog 87428). Its second part (full D5_w5, hours) will not
+  run: I stopped the batch shell itself at 15:41 (the running A5_w3 job was not touched); the D_5 ω_5 sample result stands. If the A5_w3 log ends with "stored arrow = lambda * Phi: [... '1' ...]" only, P32.4(a) holds for all of sl_6 ω_3;
+  enter that in §5 (sl_6 ω_3 entry) — the write-up currently reports only the sample.
+* **To resume / extend:** every test is rerunnable from `checks/32_*.py` (usage lines in the docstrings); the product pickles
+  are read-only inputs (regenerable, see 31's RESUME NOTES). Natural next steps: a selection rule for the coset of the
+  arrows to complement types (§4, exploratory), a proof of P32.2 (injectivity of the identity component).
 * My own temporary files: `SCRATCH/32_parts/` (exploration scripts only; everything cited is either stored under `checks/32_*`
   or named as a scratch script).
 
@@ -113,8 +107,8 @@ the operator of `α_{TU}α_{UT}` on run-symmetric polynomials of `s_T` (01 Def. 
   **D_5 ω_5** — the same on all 1801 inversion-free arrows and 150 types; canonical arrow = `Φ_{TU}` on all 1678 resp. 1947
   sampled arrows.
 * **What failed.** P32.3 (sign `−1` for inversion arrows via another state of `U`) failed for the arrows with two inversions;
-  the corrected P32.3′ (`(−1)^{ncc}`) held blind on sl_6 ω_2 and on the sl_6 ω_3 sample but **failed on the D_5 ω_5 sample
-  (2 of 69 arrows)** — so there is no sign rule of that form; the constant exists (it is `±1` in every case seen) but is not
+  the corrected P32.3′ (`(−1)^{ncc}`) held blind on sl_6 ω_2 and on the sl_6 ω_3 sample but **failed on D_5 ω_5** (2 of 69 in the
+  sample; 18 of 513 among all its inversion arrows with an alternative state) — so there is no sign rule of that form; the constant exists (it is `±1` in every case seen) but is not
   predicted. Prop. 32.4's formula is false for moves with same-colour
   inversions (24/948, 16/1126, 138/4412, 116/5766 arrows in D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2: 1.4–3.1 %; 146/1947 =
   7.5 % in the D_5 ω_5 sample); there the algorithmic form `c_{TU} = Φ_{TU}Φ_{UT}` is available (equal to the stored 2-cycle in
@@ -335,7 +329,7 @@ the closed formula of Prop. 32.4(b); for a split or neutral move it is multiplic
 the one with `δ = 1` (Lemma 32.1); its run-minimal `d`, the pieces, `ncc(d)`. If `ncc = 0`: `Id_U := r^{f_T+f_U}π^T_*(E_{TU}/e^U_K)`
 (Prop. 32.4(c)). If `ncc > 0`: compute `Φ_{TU}Φ_{UT}` in the polynomial representation (`32_phirule.py`) and take its
 identity component. (Taking an inversion-free whole state `s′` of the class of `U` and `±r^{…}π^T_*(E_{T s′}/e^{s′}_K)` gives
-the same up to a sign; the sign `(−1)^{ncc}` of P32.3′ is right in most cases but failed twice in the D_5 ω_5 sample, §5, so it
+the same up to a sign; the sign `(−1)^{ncc}` of P32.3′ is right in most cases but fails for 18 of 513 arrows of D_5 ω_5, §5, so it
 cannot be used blindly.) Then `D(T)` = the kernel of `U ↦ Id_U`, computed exactly by
 evaluating the rational functions at `≥ |N(T)|` random integer points (P32.2). All of this is `checks/32_locrule.py`'s
 `prediction()` plus linear algebra. For inversion-free arrows the formula holds over `ℚ(params)` (proved; checked with all
@@ -412,6 +406,12 @@ from them to whole neighbours; their 171 arrows to complement neighbours skipped
   types (95 with only whole neighbours, 55 with complement neighbours — there only on the whole-neighbour 2-cycles).
 * **P32.3′ FAILED for 2 arrows**: of the 146 inversion arrows, 69 have an inversion-free alternative state of `U`; `κ = +1` for
   all 8 with `ncc = 2`, but for the 61 with `ncc = 1`, `κ = −1` for 59 and `κ = +1` for 2. (77 have no alternative state.)
+  **All inversion arrows of D_5 ω_5** (run after the failure, to locate it; `checks/32_inversions.py D5_w5`, 15:29–15:40, log
+  `32_logs/inversions_D5_w5.log`, peak 0.60 GB): of the arrows between whole types with an inversion-free alternative state of
+  `U`, `κ = +1` for all 105 with `ncc = 2`; for `ncc = 1`, `κ = −1` for 390 and `κ = +1` for 18 — the 18 all go from a state with
+  two runs of length 2 to a state with two or three such runs (e.g. `1 3 2 2 4 3 5 5 W5 3 4 W4 → 1 2 3 3 2 4 4 3 5 5 W5 W4`,
+  types 131 → 44; 8 examples in the log). So the sign is not a function of `ncc`; it presumably depends on the isomorphism
+  `P′_U ≅ P′_{s′}` (not examined).
 
 ## 6. Side questions
 
@@ -489,7 +489,7 @@ examined.
 * for inversion arrows: `c_{TU} = Φ_{TU}Φ_{UT}` exactly (D_4 ω_1, sl_5 ω_2 directly; elsewhere through P32.4(a)); with an
   inversion-free state of `U` the closed formula holds up to a constant `±1` (parameters 1; `±` a Laurent monomial with
   parameters, D_4 ω_1), which is `(−1)^{ncc}` in all cases of D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2 and the sl_6 ω_3 sample but
-  not in 2 of 69 of the D_5 ω_5 sample;
+  not in 18 of the 513 cases of D_5 ω_5;
 * the classification of the `δ = 2` cosets in all seven cases (`checks/32_delta2.py`, logs `32_logs/delta2_*.log`): single-strand
   exchanges between two runs of lengths (1,1) or (1,2), alone or simultaneously in up to four colours;
 * side question (i) for sl_4 ω_2 and D_4 ω_1.
@@ -497,7 +497,7 @@ examined.
 **Predictions and outcomes** (recorded before the runs, times in the PREDICTIONS section): P32.1(a),(b) — **held** on D_5 ω_1
 and sl_6 ω_2 (all arrows) and on the 150-type samples of sl_6 ω_3 and D_5 ω_5; P32.2 — **held** in the same four; **P32.3 —
 failed** on D_5 ω_1 (12 of 69) and sl_6 ω_2 (8 of 58), exactly at the arrows with two inversions; **P32.3′ — held** on sl_6 ω_2
-(58 of 58) and the sl_6 ω_3 sample (32 of 32), **failed** on the D_5 ω_5 sample (2 of 69); P32.4(a) — **held** on sl_5 ω_2,
+(58 of 58) and the sl_6 ω_3 sample (32 of 32), **failed** on the D_5 ω_5 sample (2 of 69; 18 of 513 over all of D_5 ω_5); P32.4(a) — **held** on sl_5 ω_2,
 D_5 ω_1, sl_6 ω_2 (all arrows) and the samples of sl_6 ω_3 and D_5 ω_5.
 
 **Conjectural.** That `Φ_{TU} ≠ 0` and `α_{TU} = Φ_{TU}` for every arrow between whole types of every minuscule pair (the
@@ -511,7 +511,9 @@ was not checked separately); a proof of P32.2; a second check of the scripts of 
 
 **Rules.** No file outside `proofs/` and the scratchpad written; nothing under `klrw/` touched; no git command; the job
 `29_thresh.py` not touched. Jobs above 1 GB: only one at a time (the `32_rescale.py D4_w1` run peaked at 1.01 GB while two
-small jobs of mine (< 0.5 GB) ran; the triple-colour sampled runs ran alone among my heavy jobs).
+small jobs of mine (< 0.5 GB) ran; `32_locrule.py D5_w5 --sample 150` peaked at 2.53 GB as my only heavy job; all jobs under
+the watchdog). Processes stopped: only my own (the 2-cycle part of `phirule D5_w1` at 14:54 — redundant; the batch shell of
+`32_batch_phi_triple.sh` at 15:41, so that its multi-hour D_5 ω_5 part never started).
 
 **Files.** Write-up `proofs/32_diagonal_relations.md`. Scripts `checks/32_cycles.py` (2-cycles as elements, cosets),
 `32_moves.py` (move kinds), `32_loc.py` (localized polynomial representation), `32_check_loc.py` (validation against klrw),
