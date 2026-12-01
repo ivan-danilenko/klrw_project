@@ -1,0 +1,4 @@
+# watchdog: sage -python 31_diagflip.py A3_w2 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-01 11:18:49
+[    0.2s]    type 0: {('sign', 'detected'): 4, ('random', 'detected'): 2}
+[    0.2s] A3_w2: perturbations of single diagonal relation spaces: {('sign', 'detected'): 118, ('random', 'detected'): 53}
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

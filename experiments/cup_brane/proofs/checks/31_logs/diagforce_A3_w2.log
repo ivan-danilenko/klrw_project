@@ -1,0 +1,27 @@
+# watchdog: sage -python 31_diagforce.py A3_w2 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-01 11:19:29
+[    0.6s] A3_w2: diagonal relation spaces against the degree-3 forced spaces: {'D(T) not in Z(T)': 19, 'D(T) = Z(T)': 15}; first exceptions (T, dim D, dim Z, D<=Z): [(0, 1, 0, False), (1, 1, 0, False), (3, 1, 0, False), (4, 1, 0, False), (6, 3, 0, False), (7, 3, 0, False), (9, 3, 0, False), (12, 3, 0, False), (14, 3, 0, False), (16, 1, 0, False)]
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/31_diagforce.py", line 105, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/31_diagforce.py", line 100, in main
+    json.dump(dict(case=case, result=dict(res), exceptions=bad[:200]),
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Integer is not JSON serializable
+# watchdog: exit 1 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python 31_diagforce.py A3_w2 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-01 11:19:35
+[    0.6s] A3_w2: diagonal relation spaces against the degree-3 forced spaces: {'D(T) not in Z(T)': 19, 'D(T) = Z(T)': 15}; first exceptions (T, dim D, dim Z, D<=Z): [(0, 1, 0, False), (1, 1, 0, False), (3, 1, 0, False), (4, 1, 0, False), (6, 3, 0, False), (7, 3, 0, False), (9, 3, 0, False), (12, 3, 0, False), (14, 3, 0, False), (16, 1, 0, False)]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

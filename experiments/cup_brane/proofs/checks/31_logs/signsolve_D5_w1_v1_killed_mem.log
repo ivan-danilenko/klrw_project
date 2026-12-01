@@ -1,0 +1,4 @@
+# watchdog: sage -python 31_signsolve.py D5_w1 --maxbits 10 --capsched 12,12,14,16,16,16,16,16,16,16,16,16 --sampling 3 --rounds 12 | mem limit 4.0 GB | timeout 21600 s | start 2026-12-01 11:17:12
+[    3.8s] D5_w1: 21496 sign bits
+[  130.1s] first pass: {'linear, 64 of 128 assignments': 2600, 'linear, 256 of 512 assignments': 912, 'linear, 4 of 4 assignments': 8552, 'linear, 256 of 1024 assignments': 8480, 'linear, 32 of 64 assignments': 6200, 'linear, 16 of 16 assignments': 1440, 'no bits': 3424, 'linear, 2 of 2 assignments': 268, 'linear, 8 of 8 assignments': 2676, 'linear, 128 of 256 assignments': 528, 'linear, 16 of 32 assignments': 104, 'linear, 32 of 32 assignments': 152, 'linear, 512 of 1024 assignments': 832}; skipped (> 10 bits): 14916
+# watchdog: KILLED: resident memory 4.53 GB > 4.0 GB after 178 s, peak resident memory of the process tree 4.53 GB

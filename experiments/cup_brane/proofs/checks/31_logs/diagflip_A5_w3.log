@@ -1,0 +1,26 @@
+# watchdog: sage -python 31_diagflip.py A5_w3 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 11:20:10
+[   16.1s]    type 0: {('sign', 'detected'): 8, ('random', 'detected'): 2}
+[   16.8s]    type 50: {('sign', 'detected'): 425, ('random', 'detected'): 102}
+[   17.4s]    type 100: {('sign', 'detected'): 821, ('random', 'detected'): 200}
+[   18.3s]    type 150: {('sign', 'detected'): 1325, ('random', 'detected'): 300}
+[   19.2s]    type 200: {('sign', 'detected'): 1879, ('random', 'detected'): 400}
+[   20.0s]    type 250: {('sign', 'detected'): 2370, ('random', 'detected'): 499}
+[   21.0s]    type 300: {('sign', 'detected'): 2929, ('random', 'detected'): 599}
+[   21.7s]    type 350: {('sign', 'detected'): 3324, ('random', 'detected'): 697}
+[   22.5s]    type 400: {('sign', 'detected'): 3703, ('random', 'detected'): 793}
+[   23.4s]    type 450: {('sign', 'detected'): 4209, ('random', 'detected'): 893}
+[   24.1s]    type 500: {('sign', 'detected'): 4627, ('random', 'detected'): 989}
+[   24.8s]    type 550: {('sign', 'detected'): 5055, ('random', 'detected'): 1087}
+[   25.7s]    type 600: {('sign', 'detected'): 5560, ('random', 'detected'): 1183}
+[   26.6s]    type 650: {('sign', 'detected'): 6059, ('random', 'detected'): 1281}
+[   27.3s]    type 700: {('sign', 'detected'): 6441, ('random', 'detected'): 1379}
+[   28.0s]    type 750: {('sign', 'detected'): 6869, ('random', 'detected'): 1475}
+[   29.0s]    type 800: {('sign', 'detected'): 7412, ('random', 'detected'): 1573}
+[   30.0s]    type 850: {('sign', 'detected'): 7924, ('random', 'detected'): 1671}
+[   30.7s]    type 900: {('sign', 'detected'): 8340, ('random', 'detected'): 1767}
+[   31.6s]    type 950: {('sign', 'detected'): 8817, ('random', 'detected'): 1865}
+[   32.3s]    type 1000: {('sign', 'detected'): 9219, ('random', 'detected'): 1961}
+[   33.1s]    type 1050: {('sign', 'detected'): 9676, ('random', 'detected'): 2061}
+[   33.9s]    type 1100: {('sign', 'detected'): 10100, ('random', 'detected'): 2161}
+[   34.1s] A5_w3: perturbations of single diagonal relation spaces: {('sign', 'detected'): 10251, ('random', 'detected'): 2199}
+# watchdog: exit 0 after 36 s, peak resident memory of the process tree 1.02 GB

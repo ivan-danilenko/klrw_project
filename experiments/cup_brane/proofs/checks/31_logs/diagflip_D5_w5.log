@@ -1,0 +1,35 @@
+# watchdog: sage -python 31_diagflip.py D5_w5 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 11:20:46
+[   31.4s]    type 0: {('sign', 'detected'): 8, ('random', 'detected'): 2}
+[   32.9s]    type 50: {('sign', 'detected'): 458, ('random', 'detected'): 101}
+[   34.2s]    type 100: {('sign', 'detected'): 904, ('random', 'detected'): 197}
+[   36.3s]    type 150: {('sign', 'detected'): 1466, ('random', 'detected'): 297}
+[   37.8s]    type 200: {('sign', 'detected'): 1960, ('random', 'detected'): 395}
+[   39.4s]    type 250: {('sign', 'detected'): 2482, ('random', 'detected'): 495}
+[   40.9s]    type 300: {('sign', 'detected'): 3001, ('random', 'detected'): 593}
+[   42.6s]    type 350: {('sign', 'detected'): 3548, ('random', 'detected'): 691}
+[   44.5s]    type 400: {('sign', 'detected'): 4167, ('random', 'detected'): 791}
+[   46.4s]    type 450: {('sign', 'detected'): 4790, ('random', 'detected'): 889}
+[   47.8s]    type 500: {('sign', 'detected'): 5281, ('random', 'detected'): 989}
+[   49.0s]    type 550: {('sign', 'detected'): 5742, ('random', 'detected'): 1087}
+[   50.5s]    type 600: {('sign', 'detected'): 6248, ('random', 'detected'): 1185}
+[   52.7s]    type 650: {('sign', 'detected'): 6907, ('random', 'detected'): 1283}
+[   54.4s]    type 700: {('sign', 'detected'): 7458, ('random', 'detected'): 1381}
+[   57.5s]    type 800: {('sign', 'detected'): 8509, ('random', 'detected'): 1577}
+[   59.1s]    type 850: {('sign', 'detected'): 9045, ('random', 'detected'): 1675}
+[   60.8s]    type 900: {('sign', 'detected'): 9612, ('random', 'detected'): 1773}
+[   62.4s]    type 950: {('sign', 'detected'): 10156, ('random', 'detected'): 1871}
+[   63.9s]    type 1000: {('sign', 'detected'): 10678, ('random', 'detected'): 1971}
+[   65.6s]    type 1050: {('sign', 'detected'): 11243, ('random', 'detected'): 2071}
+[   67.3s]    type 1100: {('sign', 'detected'): 11814, ('random', 'detected'): 2171}
+[   69.1s]    type 1150: {('sign', 'detected'): 12428, ('random', 'detected'): 2271}
+[   70.7s]    type 1200: {('sign', 'detected'): 12982, ('random', 'detected'): 2371}
+[   72.7s]    type 1250: {('sign', 'detected'): 13602, ('random', 'detected'): 2471}
+[   74.5s]    type 1300: {('sign', 'detected'): 14176, ('random', 'detected'): 2571}
+[   76.1s]    type 1350: {('sign', 'detected'): 14742, ('random', 'detected'): 2671}
+[   77.5s]    type 1400: {('sign', 'detected'): 15212, ('random', 'detected'): 2771}
+[   79.0s]    type 1450: {('sign', 'detected'): 15723, ('random', 'detected'): 2871}
+[   80.4s]    type 1500: {('sign', 'detected'): 16217, ('random', 'detected'): 2971}
+[   81.7s]    type 1550: {('sign', 'detected'): 16701, ('random', 'detected'): 3069}
+[   83.5s]    type 1600: {('sign', 'detected'): 17280, ('random', 'detected'): 3169}
+[   84.5s] D5_w5: perturbations of single diagonal relation spaces: {('sign', 'detected'): 17594, ('random', 'detected'): 3227}
+# watchdog: exit 0 after 87 s, peak resident memory of the process tree 1.52 GB

@@ -1,0 +1,39 @@
+# watchdog: sage -python 31_signsolve.py A4_w2 --maxbits 10 --capsched 12,12,14,14,16,16,16,16 --rounds 12 | mem limit 4.0 GB | timeout 10800 s | start 2026-12-01 11:02:13
+[    1.3s] A4_w2: 4254 sign bits
+[   61.7s] first pass: {'linear, 256 of 512 assignments': 512, 'linear, 4 of 4 assignments': 1072, 'linear, 128 of 256 assignments': 264, 'no bits': 1008, 'linear, 16 of 16 assignments': 268, 'linear, 8 of 8 assignments': 320, 'linear, 64 of 128 assignments': 528, 'linear, 256 of 1024 assignments': 520, 'linear, 32 of 64 assignments': 216, 'linear, 64 of 64 assignments': 32, 'linear, 32 of 32 assignments': 72, 'linear, 2 of 2 assignments': 54, 'linear, 128 of 128 assignments': 36, 'linear, 64 of 1024 assignments': 16}; skipped (> 10 bits): 2976
+[  224.0s] round 0: dim X = 1979
+[  224.0s]    cap 2^12
+[  607.3s]    {'projection too big': 1972, 'linear, 512 of 2048': 676, 'linear, 512 of 1024': 48, 'linear, 1024 of 4096': 256, 'linear, 64 of 4096': 8, 'linear, 512 of 512': 8, 'linear, 2048 of 4096': 8}
+[  667.4s] round 1: dim X = 951
+[  667.4s]    cap 2^12
+[  745.5s]    {'projection too big': 1628, 'linear, 2048 of 2048': 96, 'linear, 4096 of 4096': 216, 'linear, 2048 of 4096': 32}
+[  754.6s] round 2: dim X = 935
+[  754.6s]    cap 2^14
+[  858.0s]    {'projection too big': 1064, 'linear, 8192 of 8192': 176, 'linear, 512 of 16384': 48, 'linear, 4096 of 8192': 96, 'linear, 4096 of 4096': 80, 'linear, 128 of 16384': 8, 'linear, 16384 of 16384': 48, 'linear, 4096 of 16384': 80, 'linear, 256 of 16384': 4, 'linear, 2048 of 16384': 8, 'linear, 1024 of 16384': 16}
+[  866.0s] round 3: dim X = 760
+[  866.0s]    cap 2^14
+[  885.5s]    {'projection too big': 930, 'linear, 4096 of 8192': 32, 'linear, 8192 of 8192': 102}
+[  893.6s] round 4: dim X = 757
+[  893.6s]    cap 2^16
+[ 1096.4s]    {'linear, 4096 of 65536': 48, 'projection too big': 746, 'linear, 1024 of 32768': 16, 'linear, 32768 of 32768': 24, 'linear, 8192 of 32768': 32, 'linear, 512 of 32768': 8, 'linear, 65536 of 65536': 24, 'linear, 2048 of 32768': 16, 'linear, 16384 of 65536': 8, 'linear, 2048 of 65536': 8}
+[ 1103.4s] round 5: dim X = 638
+[ 1103.4s]    cap 2^16
+[ 1242.1s]    {'projection too big': 586, 'linear, 2048 of 16384': 16, 'linear, 4096 of 65536': 16, 'linear, 8192 of 16384': 16, 'linear, 16384 of 16384': 40, 'linear, 2048 of 65536': 16, 'linear, 8192 of 8192': 8, 'linear, 2048 of 8192': 8, 'linear, 16384 of 65536': 16, 'linear, 65536 of 65536': 16, 'linear, 512 of 8192': 8}
+[ 1248.1s] round 6: dim X = 552
+[ 1248.1s]    cap 2^16
+[ 1312.8s]    {'projection too big': 510, 'linear, 16384 of 65536': 16, 'linear, 8192 of 16384': 8, 'linear, 32768 of 65536': 4, 'linear, 16384 of 16384': 16, 'linear, 2048 of 8192': 24, 'linear, 2048 of 65536': 4, 'linear, 1024 of 1024': 4}
+[ 1318.4s] round 7: dim X = 527
+[ 1318.4s]    cap 2^16
+[ 1527.6s]    {'linear, 16384 of 16384': 20, 'projection too big': 362, 'linear, 16384 of 32768': 24, 'linear, 32768 of 32768': 16, 'linear, 8192 of 65536': 16, 'linear, 1024 of 65536': 16, 'linear, 4096 of 65536': 16, 'linear, 4096 of 8192': 8, 'linear, 8192 of 32768': 16, 'linear, 32768 of 65536': 12, 'linear, 2048 of 65536': 4}
+[ 1532.5s] round 8: dim X = 443
+[ 1532.5s]    cap 2^16
+[ 1717.8s]    {'linear, 16384 of 16384': 24, 'linear, 2048 of 2048': 16, 'projection too big': 82, 'linear, 1024 of 32768': 24, 'linear, 32768 of 32768': 52, 'linear, 4096 of 65536': 16, 'linear, 4096 of 4096': 60, 'linear, 8192 of 8192': 80, 'linear, 65536 of 65536': 8}
+[ 1722.3s] round 9: dim X = 421
+[ 1722.3s]    cap 2^16
+[ 1802.4s]    {'linear, 32768 of 32768': 28, 'linear, 16384 of 16384': 8, 'linear, 4096 of 4096': 24, 'linear, 65536 of 65536': 10, 'linear, 8192 of 8192': 12}
+[ 1802.6s] pairs never decided (projection above the cap): 0
+[ 1809.5s] gauge: pair flips give 421 dimensions on the bits; all diagonal-preserving arrow flips (564-dim.) give 421
+[ 1809.5s] bits 4254; degree-3 equations 9568 of rank 3833: solution space X of dimension 421; pair-flip gauge image of dimension 421 (contained in X: True)
+[ 1809.8s] with the middle-vertex flips: image of dimension 562 (middle flips contained in X: False)
+[ 1809.8s] => the degree-3 numbers determine the off-diagonal signs up to gauge: True (excess dimension 0)
+# watchdog: exit 0 after 1859 s, peak resident memory of the process tree 1.22 GB

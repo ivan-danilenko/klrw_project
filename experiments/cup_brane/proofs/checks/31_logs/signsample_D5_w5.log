@@ -1,0 +1,5 @@
+# watchdog: sage -python 31_signsolve.py D5_w5 --maxbits 10 --sample 2000 | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 10:23:48
+[  223.1s] D5_w5: 148092 sign bits
+[  238.4s] first pass: {'linear, 2 of 2 assignments': 144, 'linear, 4 of 4 assignments': 680, 'linear, 8 of 8 assignments': 283, 'linear, 512 of 1024 assignments': 35, 'no bits': 613, 'linear, 256 of 1024 assignments': 169, 'linear, 256 of 512 assignments': 49, 'linear, 32 of 32 assignments': 27, 'linear, 64 of 128 assignments': 91, 'linear, 16 of 16 assignments': 212, 'linear, 64 of 64 assignments': 75, 'linear, 128 of 256 assignments': 35, 'linear, 32 of 64 assignments': 163, 'linear, 128 of 128 assignments': 16, 'linear, 512 of 512 assignments': 1, 'linear, 1024 of 1024 assignments': 9, 'linear, 256 of 256 assignments': 9, 'linear, 16 of 32 assignments': 2}; skipped (> 10 bits): 1199
+[  238.4s] sample mode: 2000 pairs with bits enumerated; not linear: 0
+# watchdog: exit 0 after 639 s, peak resident memory of the process tree 1.77 GB

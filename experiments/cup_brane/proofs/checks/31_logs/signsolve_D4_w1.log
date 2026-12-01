@@ -18,3 +18,16 @@
 [  572.1s]    {'projection too big': 464, 'linear, 32768 of 32768': 16, 'linear, 16384 of 16384': 48, 'linear, 256 of 32768': 16, 'linear, 2048 of 65536': 16, 'linear, 256 of 65536': 12, 'linear, 4096 of 4096': 32, 'linear, 512 of 65536': 4}
 [  577.8s] round 5: dim X = 422
 [  577.8s]    cap 2^16
+[ 1597.1s]    {'projection too big': 228, 'linear, 2048 of 65536': 28, 'linear, 32768 of 32768': 64, 'linear, 16384 of 16384': 36, 'linear, 512 of 16384': 4, 'linear, 2048 of 2048': 32, 'linear, 4096 of 65536': 8, 'linear, 1024 of 65536': 16, 'linear, 16384 of 32768': 16, 'linear, 4096 of 32768': 32}
+[ 1603.0s] round 6: dim X = 359
+[ 1603.0s]    cap 2^16
+[ 3085.3s]    {'linear, 4096 of 4096': 18, 'linear, 32768 of 32768': 40, 'linear, 8192 of 8192': 136, 'linear, 32768 of 65536': 8, 'linear, 2048 of 2048': 8, 'linear, 2048 of 4096': 16, 'linear, 65536 of 65536': 2}
+[ 3130.7s] round 7: dim X = 357
+[ 3130.7s]    cap 2^16
+[ 3130.7s]    {}
+[ 3133.2s] pairs never decided (projection above the cap): 0
+[ 3199.2s] gauge: pair flips give 351 dimensions on the bits; all diagonal-preserving arrow flips (481-dim.) give 357
+[ 3199.2s] bits 3488; degree-3 equations 8968 of rank 3131: solution space X of dimension 357; pair-flip gauge image of dimension 357 (contained in X: True)
+[ 3199.7s] with the middle-vertex flips: image of dimension 479 (middle flips contained in X: False)
+[ 3199.7s] => the degree-3 numbers determine the off-diagonal signs up to gauge: True (excess dimension 0)
+# watchdog: exit 0 after 3203 s, peak resident memory of the process tree 0.88 GB

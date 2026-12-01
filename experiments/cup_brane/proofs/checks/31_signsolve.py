@@ -226,9 +226,54 @@ def main():
         json.dump(dict(case=case, sample=sample, stat=dict(stat)), open(os.path.join(HERE, "31_data", "signsample_%s.json" % case), "w"))
         return
     # refinement: for a skipped pair, only the projection of the current solution space X onto its bits is enumerated
+    def diag_gauge():
+        # the gauge that preserves every diagonal relation space R(T,T): arrow flips E such that, at every T, the set of
+        # 2-cycles changing sign (U with E_TU + E_UT = 1) is a union of connected components of the matroid of the 2-cycle
+        # vectors at T (a sign change D preserves a subspace iff the subspace splits along the flipped set)
+        aidx = {x: i for i, x in enumerate(arrows)}
+        rows = []
+        for (x, z), rl in Rel.items():
+            if x != z:
+                continue
+            parent = {}
+
+            def find(u):
+                while parent.get(u, u) != u:
+                    u = parent[u]
+                return u
+            for r in rl:
+                us = list(r)
+                for u in us[1:]:
+                    a_, b_ = find(us[0]), find(u)
+                    if a_ != b_:
+                        parent[a_] = b_
+            comp = defaultdict(list)
+            for r in rl:
+                for u in r:
+                    comp[find(u)].append(u)
+            for c_ in comp.values():
+                c_ = sorted(set(c_))
+                for u in c_[1:]:
+                    rows.append([aidx[(x, c_[0])], aidx[(c_[0], x)], aidx[(x, u)], aidx[(u, x)]])
+        Dm = matrix(F, len(rows), len(arrows), sparse=False)
+        for i, rw in enumerate(rows):
+            for j in rw:
+                Dm[i, j] += 1
+        Ek = Dm.right_kernel().basis_matrix()          # admissible arrow flips
+        Ga = matrix(F, nb, len(arrows), sparse=False)
+        for j, ((x, z), ri, y, y1) in enumerate(bits):
+            for e in ((x, y), (y, z), (x, y1), (y1, z)):
+                Ga[j, aidx[e]] += 1
+        G = Ga * Ek.transpose()
+        return G, Ek
+
+    Gq = None
+    if "--gaugequot" in a:
+        Gq, _ = diag_gauge()
+        log("gauge image computed in advance: rank %d" % Gq.rank())
     cap = int(a[a.index("--cap") + 1]) if "--cap" in a else 12
     for rnd in range(int(a[a.index("--rounds") + 1]) if "--rounds" in a else 12):
-        M = matrix(F, len(eqs), nb, {(i, j): 1 for i, e in enumerate(eqs) for j in e}, sparse=True)
+        M = matrix(F, len(eqs), nb, {(i, j): 1 for i, e in enumerate(eqs) for j in e}, sparse=False)
         Kb = M.right_kernel().basis_matrix()
         log("round %d: dim X = %d" % (rnd, Kb.nrows()))
         new_eqs, still, rstat = [], [], Counter()
@@ -240,6 +285,49 @@ def main():
             P = Kb.matrix_from_columns(inv).echelon_form()
             P = P.matrix_from_rows([i for i in range(P.nrows()) if not P.row(i).is_zero()])
             dp = P.nrows()
+            if Gq is not None and rnd >= int(a[a.index("--gaugequot") + 1]):
+                # enumerate only a complement of the gauge projection: the admissible set is a linear subspace containing
+                # the projection of the gauge image (gauge flips are automorphisms); checked on the gauge generators
+                Gp = Gq.matrix_from_rows(inv).transpose().echelon_form()
+                Gp = Gp.matrix_from_rows([i for i in range(Gp.nrows()) if not Gp.row(i).is_zero()])
+                nl = len(inv)
+                gok = all(member(T, Wt, ps, inv, tuple(int(c) for c in Gp.row(i))) for i in range(Gp.nrows()))
+                if not gok:
+                    rstat["gauge generator not admissible (!)"] += 1
+                    continue
+                comp_rows, cur = [], Gp
+                for i in range(dp):
+                    st = cur.stack(P.row(i)) if cur.nrows() else matrix(F, [P.row(i)])
+                    if st.rank() > (cur.rank() if cur.nrows() else 0):
+                        comp_rows.append(P.row(i))
+                        cur = st
+                e = len(comp_rows)
+                if e > cap:
+                    still.append((T, Wt, ps, inv))
+                    rstat["quotient too big"] += 1
+                    continue
+                crow = [int("".join(str(int(y)) for y in r), 2) for r in comp_rows]
+                Sq = set()
+                for m in range(2 ** e):
+                    x = 0
+                    i = 0
+                    mm = m
+                    while mm:
+                        if mm & 1:
+                            x ^= crow[i]
+                        mm >>= 1
+                        i += 1
+                    v = tuple(int(c) for c in format(x, "0%db" % nl))
+                    if member(T, Wt, ps, inv, v):
+                        Sq.add(v)
+                if not is_subspace(Sq):
+                    rstat["quotient set not linear"] += 1
+                    continue
+                rstat["gauge-quotient: %d of %d" % (len(Sq), 2 ** e)] += 1
+                if len(Sq) < 2 ** e:
+                    A_ = [tuple(int(c) for c in Gp.row(i)) for i in range(Gp.nrows())] + list(Sq)
+                    new_eqs.extend(equations_from(set(A_) | {tuple([0] * nl)}, inv))
+                continue
             if dp > cap and "--sampling" in a and rnd >= int(a[a.index("--sampling") + 1]):
                 # randomised: the admissible set is a linear subspace of the projection (checked exhaustively wherever
                 # enumerated); collect admissible random vectors until 64 consecutive ones add nothing to their span
@@ -323,56 +411,19 @@ def main():
         if not new_eqs and (last_cap or not skipped):
             break
         eqs.extend(new_eqs)
-    M = matrix(F, len(eqs), nb, {(i, j): 1 for i, e in enumerate(eqs) for j in e}, sparse=True)
+    M = matrix(F, len(eqs), nb, {(i, j): 1 for i, e in enumerate(eqs) for j in e}, sparse=False)
     rkX = M.rank()
     dimX = nb - rkX
     log("pairs never decided (projection above the cap): %d" % len(skipped))
     # gauge: flip alpha_{TU} and alpha_{UT} together (keeps every 2-cycle); effect on the bits
     edges = sorted(set(tuple(sorted(e)) for e in arrows))
     eidx = {e: i for i, e in enumerate(edges)}
-    G = matrix(F, nb, len(edges), sparse=True)
+    G = matrix(F, nb, len(edges), sparse=False)
     for j, ((x, z), ri, y, y1) in enumerate(bits):
         for e in ((x, y), (y, z), (x, y1), (y1, z)):
             G[j, eidx[tuple(sorted(e))]] += 1
     rkG0 = G.rank()
-    # the gauge that preserves every diagonal relation space R(T,T): arrow flips E such that, at every T, the set of
-    # 2-cycles changing sign (U with E_TU + E_UT = 1) is a union of connected components of the matroid of the 2-cycle
-    # vectors at T (a sign change D preserves a subspace iff the subspace splits along the flipped set)
-    aidx = {x: i for i, x in enumerate(arrows)}
-    rows = []
-    for (x, z), rl in Rel.items():
-        if x != z:
-            continue
-        parent = {}
-
-        def find(u):
-            while parent.get(u, u) != u:
-                u = parent[u]
-            return u
-        for r in rl:
-            us = list(r)
-            for u in us[1:]:
-                a_, b_ = find(us[0]), find(u)
-                if a_ != b_:
-                    parent[a_] = b_
-        comp = defaultdict(list)
-        for r in rl:
-            for u in r:
-                comp[find(u)].append(u)
-        for c_ in comp.values():
-            c_ = sorted(set(c_))
-            for u in c_[1:]:
-                rows.append([aidx[(x, c_[0])], aidx[(c_[0], x)], aidx[(x, u)], aidx[(u, x)]])
-    Dm = matrix(F, len(rows), len(arrows), sparse=True)
-    for i, rw in enumerate(rows):
-        for j in rw:
-            Dm[i, j] += 1
-    Ek = Dm.right_kernel().basis_matrix()          # admissible arrow flips
-    Ga = matrix(F, nb, len(arrows), sparse=True)
-    for j, ((x, z), ri, y, y1) in enumerate(bits):
-        for e in ((x, y), (y, z), (x, y1), (y1, z)):
-            Ga[j, aidx[e]] += 1
-    G = Ga * Ek.transpose()
+    G, Ek = diag_gauge()
     rkG = G.rank()
     inX = (M * G).is_zero()
     log("gauge: pair flips give %d dimensions on the bits; all diagonal-preserving arrow flips (%d-dim.) give %d" % (
@@ -382,7 +433,7 @@ def main():
     # middle-vertex flips: change the sign of every off-diagonal 2-path through a given middle vertex (= the effect on the
     # off-diagonal bits of flipping all arrows OUT of that vertex; the same flip also changes the 2-cycles at its neighbours,
     # which the test keeps fixed)
-    Hm = matrix(F, nb, nT, sparse=True)
+    Hm = matrix(F, nb, nT, sparse=False)
     for j, ((x, z), ri, y, y1) in enumerate(bits):
         Hm[j, y] += 1
         Hm[j, y1] += 1

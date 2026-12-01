@@ -1,0 +1,15 @@
+# watchdog: sage -python 31_signsolve.py D5_w1 --maxbits 10 --capsched 12,12,14,16,16,16,16,16,16,16,16,16 --sampling 3 --rounds 12 | mem limit 8.0 GB | timeout 14400 s | start 2026-12-01 11:22:28
+[    3.8s] D5_w1: 21496 sign bits
+[  127.7s] first pass: {'linear, 64 of 128 assignments': 2600, 'linear, 256 of 512 assignments': 912, 'linear, 4 of 4 assignments': 8552, 'linear, 256 of 1024 assignments': 8480, 'linear, 32 of 64 assignments': 6200, 'linear, 16 of 16 assignments': 1440, 'no bits': 3424, 'linear, 2 of 2 assignments': 268, 'linear, 8 of 8 assignments': 2676, 'linear, 128 of 256 assignments': 528, 'linear, 16 of 32 assignments': 104, 'linear, 32 of 32 assignments': 152, 'linear, 512 of 1024 assignments': 832}; skipped (> 10 bits): 14916
+[  273.6s] round 0: dim X = 6182
+[  273.6s]    cap 2^12
+[  488.0s]    {'projection too big': 10156, 'linear, 512 of 1024': 560, 'linear, 512 of 2048': 3640, 'linear, 1024 of 1024': 128, 'linear, 512 of 512': 112, 'linear, 1024 of 4096': 160, 'linear, 2048 of 4096': 128, 'linear, 2048 of 2048': 32}
+[  598.9s] round 1: dim X = 3972
+[  598.9s]    cap 2^12
+[  799.6s]    {'projection too big': 7432, 'linear, 4096 of 4096': 2264, 'linear, 2048 of 2048': 460}
+[  911.0s] round 2: dim X = 3972
+[  911.0s]    cap 2^14
+[ 1446.1s]    {'linear, 128 of 16384': 256, 'projection too big': 4348, 'linear, 8192 of 8192': 2476, 'linear, 16384 of 16384': 256, 'linear, 8192 of 16384': 48, 'linear, 4096 of 8192': 48}
+[ 1546.8s] round 3: dim X = 3458
+[ 1546.8s]    cap 2^16
+# watchdog: exit -15 after 1616 s, peak resident memory of the process tree 7.03 GB

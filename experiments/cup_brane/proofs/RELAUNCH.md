@@ -30,8 +30,10 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    terms in 29 §6.
 2. **Front 31, "toward the differential"** (`31_differential.md`, the owner's choice of 2026-12-01): describe the quadratic
    relations of the basic algebra / the differential of the minimal resolution without case-by-case KLRW products.
-   Stage 1 (shape of the relations in the seven stored cases) and Stage 2 (cubic / numerical Koszulity tests) written;
-   sign-rule and degree-3 generation runs in progress (`checks/31_batch_*.sh`). Its RESUME NOTES are current. **Caution:**
+   **Handed back 2026-12-01 afternoon; nothing of it is running; not refereed** (STATUS row 31): a shape rule for the
+   off-diagonal relations (Conjecture 31.3, blind test held), signs determined up to gauge by the degree-3 Cartan numbers
+   in three cases (no closed rule; undecided on `D_5 ω_1`, where the global solve was killed at 9 GB — a leaner
+   elimination, about an hour, would decide it), no rule for the diagonal relations. **Caution:**
    it reads the products of 2-paths from pickles in the session scratchpad (`…/scratchpad/koszul4_parts`, `31_parts`),
    which a reboot may clear; they are recomputable with `checks/31_batch_prod.sh` and `26_koszul4.py`.
 

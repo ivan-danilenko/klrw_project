@@ -1,0 +1,16 @@
+# watchdog: sage -python 31_signsolve.py D4_w1 --maxbits 10 --cap 16 --gaugequot 0 --rounds 12 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 12:07:45
+[    1.3s] D4_w1: 3488 sign bits
+[   17.3s] first pass: {'linear, 64 of 128 assignments': 424, 'linear, 128 of 256 assignments': 320, 'linear, 4 of 4 assignments': 792, 'linear, 256 of 1024 assignments': 592, 'linear, 16 of 16 assignments': 160, 'no bits': 528, 'linear, 8 of 8 assignments': 392, 'linear, 32 of 64 assignments': 192, 'linear, 16 of 32 assignments': 16, 'linear, 32 of 32 assignments': 72, 'linear, 2 of 2 assignments': 8, 'linear, 256 of 512 assignments': 192}; skipped (> 10 bits): 2382
+[   18.0s] gauge image computed in advance: rank 357
+[   26.6s] round 0: dim X = 1540
+[   26.6s]    cap 2^16
+[  221.3s]    {'gauge-quotient: 1 of 64': 96, 'gauge-quotient: 8 of 512': 64, 'gauge-quotient: 1 of 2': 200, 'gauge-quotient: 1 of 4': 616, 'gauge-quotient: 64 of 64': 40, 'gauge-quotient: 1 of 4096': 8, 'gauge-quotient: 32 of 32': 24, 'gauge-quotient: 128 of 128': 32, 'gauge-quotient: 1 of 16': 384, 'gauge-quotient: 2 of 256': 32, 'gauge-quotient: 1 of 2048': 52, 'gauge-quotient: 256 of 4096': 4, 'gauge-quotient: 256 of 256': 16, 'gauge-quotient: 16 of 1024': 32, 'gauge-quotient: 1 of 1': 64, 'gauge-quotient: 2 of 128': 40, 'gauge-quotient: 2 of 1024': 24, 'gauge-quotient: 1 of 256': 32, 'gauge-quotient: 64 of 32768': 32, 'gauge-quotient: 32 of 8192': 64, 'gauge-quotient: 1 of 8': 170, 'gauge-quotient: 64 of 4096': 96, 'gauge-quotient: 128 of 8192': 32, 'gauge-quotient: 2 of 32768': 8, 'gauge-quotient: 2 of 8192': 8, 'gauge-quotient: 8 of 2048': 40, 'gauge-quotient: 2 of 2048': 24, 'gauge-quotient: 1 of 512': 40, 'gauge-quotient: 1 of 128': 4, 'gauge-quotient: 1 of 65536': 2, 'gauge-quotient: 4 of 2048': 8, 'gauge-quotient: 4 of 512': 8, 'gauge-quotient: 2 of 4096': 2, 'gauge-quotient: 4 of 1024': 32, 'gauge-quotient: 128 of 2048': 12, 'gauge-quotient: 8 of 1024': 32, 'gauge-quotient: 1 of 1024': 8}
+[  225.3s] round 1: dim X = 357
+[  225.3s]    cap 2^16
+[  225.3s]    {}
+[  227.6s] pairs never decided (projection above the cap): 0
+[  228.3s] gauge: pair flips give 351 dimensions on the bits; all diagonal-preserving arrow flips (481-dim.) give 357
+[  228.3s] bits 3488; degree-3 equations 12556 of rank 3131: solution space X of dimension 357; pair-flip gauge image of dimension 357 (contained in X: True)
+[  228.3s] with the middle-vertex flips: image of dimension 479 (middle flips contained in X: False)
+[  228.3s] => the degree-3 numbers determine the off-diagonal signs up to gauge: True (excess dimension 0)
+# watchdog: exit 0 after 232 s, peak resident memory of the process tree 0.75 GB

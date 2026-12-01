@@ -15,3 +15,4 @@
 [  876.2s]    600000 products
 [  977.3s]    650000 products
 [ 1022.8s] pairs: {"rank = [q^3]C'": 74814}; pairs with [q^3]C' != 0 and no 3-path: 0; first mismatches []
+# watchdog: exit 0 after 1099 s, peak resident memory of the process tree 5.13 GB
