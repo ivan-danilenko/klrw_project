@@ -9,7 +9,7 @@ stored arrow.  Checks:
       kappa a constant (reported); also the stored arrow alpha_TU = lambda_TU * Phi_TU (lambda reported).
 Output 32_data/phirule_CASE.json.
 
-    sage -python 32_phirule.py CASE [--max N] [--nocycle]     (--nocycle: only (1), (2) and alpha = lambda Phi)
+    sage -python 32_phirule.py CASE [--max N] [--nocycle] [--sample N]     (--nocycle: only (1), (2) and alpha = lambda Phi)
 """
 import os
 import sys
@@ -94,6 +94,14 @@ def main():
     S = lambda X: C.parse(st[X].replace("V", ""))
     Lc = LOC.Loc(C, len(S(0)), PN, keep_params=False)
     arrows = sorted(tuple(x) for x in P0["arrows"] if x[0] < nW and x[1] < nW)
+    tag = ""
+    if "--sample" in sys.argv:
+        # the same random sample of whole types as 32_locrule.py --sample N (random.seed(32)); arrows out of them
+        import random as _r
+        _r.seed(32)
+        samp = set(_r.sample(list(range(nW)), min(int(sys.argv[sys.argv.index("--sample") + 1]), nW)))
+        arrows = [a for a in arrows if a[0] in samp]
+        tag = "_sample"
     gop = {}
 
     def G(X):
@@ -147,7 +155,7 @@ def main():
     log("2-cycle = kappa * Phi_TU Phi_UT (full operator on run-symmetric inputs): %s" % sorted(kap.items()))
     json.dump(dict(case=case, stat=dict(stat), lam={"%s|%s" % k: v for k, v in lam.items()},
                    kappa={"%s|%s" % k: v for k, v in kap.items()}),
-              open(os.path.join(HERE, "32_data", "phirule_%s.json" % case), "w"))
+              open(os.path.join(HERE, "32_data", "phirule_%s%s.json" % (case, tag)), "w"))
 
 
 if __name__ == "__main__":

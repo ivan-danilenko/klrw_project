@@ -1,0 +1,10 @@
+[    5.8s]    50000 pairs
+[    9.1s]    100000 pairs
+[   12.8s]    150000 pairs
+[   16.7s]    200000 pairs
+[   20.3s]    250000 pairs
+[   24.0s]    300000 pairs
+[   27.6s]    350000 pairs
+[   31.2s]    400000 pairs
+[   34.5s]    450000 pairs
+[   39.3s] RESULT D5_w5: pairs joined by 3-paths 491348, 3-paths 4408108, sum dim A_3 661612

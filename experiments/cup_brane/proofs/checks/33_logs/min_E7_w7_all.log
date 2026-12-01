@@ -3,3 +3,11 @@ progress 500 orders, 18.0s, {'orders': 500, 'roots': 24000, 'nonhom': 126, 'neit
 progress 1000 orders, 52.5s, {'orders': 1000, 'roots': 48000, 'nonhom': 150, 'neither': 8, 'patgt1': 150, 'peel_fail': 0, 'count_bad': 0, 'counts': 76000, 'uncert': 0, 'kappa_bad': 0}
 progress 1500 orders, 105.4s, {'orders': 1500, 'roots': 72000, 'nonhom': 338, 'neither': 8, 'patgt1': 338, 'peel_fail': 0, 'count_bad': 0, 'counts': 114000, 'uncert': 0, 'kappa_bad': 0}
 progress 2000 orders, 169.2s, {'orders': 2000, 'roots': 96000, 'nonhom': 934, 'neither': 68, 'patgt1': 934, 'peel_fail': 0, 'count_bad': 0, 'counts': 152000, 'uncert': 0, 'kappa_bad': 0}
+progress 2500 orders, 315.3s, {'orders': 2500, 'roots': 120000, 'nonhom': 2470, 'neither': 120, 'patgt1': 2470, 'peel_fail': 0, 'count_bad': 0, 'counts': 190000, 'uncert': 0, 'kappa_bad': 0}
+progress 3000 orders, 508.0s, {'orders': 3000, 'roots': 144000, 'nonhom': 3664, 'neither': 188, 'patgt1': 3664, 'peel_fail': 0, 'count_bad': 0, 'counts': 228000, 'uncert': 0, 'kappa_bad': 0}
+progress 3500 orders, 751.6s, {'orders': 3500, 'roots': 168000, 'nonhom': 5404, 'neither': 356, 'patgt1': 5404, 'peel_fail': 0, 'count_bad': 0, 'counts': 266000, 'uncert': 0, 'kappa_bad': 0}
+progress 4000 orders, 1110.8s, {'orders': 4000, 'roots': 192000, 'nonhom': 6090, 'neither': 372, 'patgt1': 6090, 'peel_fail': 0, 'count_bad': 0, 'counts': 304000, 'uncert': 0, 'kappa_bad': 0}
+progress 4500 orders, 1154.9s, {'orders': 4500, 'roots': 216000, 'nonhom': 6366, 'neither': 372, 'patgt1': 6366, 'peel_fail': 0, 'count_bad': 0, 'counts': 342000, 'uncert': 0, 'kappa_bad': 0}
+progress 5000 orders, 1181.3s, {'orders': 5000, 'roots': 240000, 'nonhom': 6646, 'neither': 380, 'patgt1': 6646, 'peel_fail': 0, 'count_bad': 0, 'counts': 380000, 'uncert': 0, 'kappa_bad': 0}
+SUMMARY E7 omega_7 nu=(2, 3, 4, 6, 5, 4, 3) mode=all: relevant roots (2*gamma <= nu, non-simple) 48, (gamma, m>=2) pairs 76; {'orders': 5040, 'roots': 241920, 'nonhom': 6650, 'neither': 380, 'patgt1': 6650, 'peel_fail': 0, 'count_bad': 0, 'counts': 383040, 'uncert': 0, 'kappa_bad': 0}; 1182.6s
+# watchdog: exit 0 after 1183 s, peak resident memory of the process tree 0.32 GB

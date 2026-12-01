@@ -53,6 +53,11 @@ def main():
     b2 = {k: len(mids[k]) - dimR[k] for k in mids}
     A3 = {tuple(int(x) for x in k.split(",")): v for k, v in
           json.load(gzip.open(os.path.join(HERE, "R31_data", "dimA3_%s.json.gz" % case), "rt")).items()}
+    if "--control" in sys.argv:
+        k0 = sorted(A3)[len(A3) // 2]
+        A3[k0] += 1                      # planted error: one dim A_3 off by one
+        b2[sorted(b2)[len(b2) // 3]] += 1  # planted error: one rank off by one
+        log("CONTROL: dim A_3 at %s and one rank perturbed by +1" % (k0,))
     bad = Counter()
     tot = Counter()
     for T in range(nT):

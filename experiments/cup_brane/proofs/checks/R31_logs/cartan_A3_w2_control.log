@@ -1,0 +1,3 @@
+[    0.0s] CONTROL: dim A_3 at (17, 3) and one rank perturbed by +1
+[    0.0s]    0 / 34 rows; failures {}
+[    0.1s] RESULT A3_w2: 34 types, 1156 pairs; sums [q^1] 180, [q^2] 555, [q^3] 1188; failures {'[q^2] != rank of 2-paths': 1, '[q^3] != dim A_3': 1}

@@ -1,1 +1,1 @@
-{"case": "A3_w2", "params": false, "stat": {"same-colour inversions in d: 0": 180, "ratio constant": 176, "rank test: pole hit": 5, "both zero": 4}, "kappa": {"1": 176, "0/0": 4}, "rank": {"rank(identity components) = rank(2-cycles)": 29}, "mismatches": []}
+{"case": "A3_w2", "params": false, "stat": {"same-colour inversions in d: 0": 180, "ratio constant": 176, "both zero": 4}, "kappa": {"1": 176, "0/0": 4}, "kappa_alt": {}, "rank": {"rank(identity components) = rank(2-cycles)": 34}, "mismatches": []}

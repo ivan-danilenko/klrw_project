@@ -2,44 +2,14 @@
 [    0.0s] SQ-   faces    100: solvable True (rank 84, inconsistent rows 0)
 [    0.0s] SQ+   faces    100: solvable True (rank 84, inconsistent rows 0)
 [    0.0s] CIR+  faces    176: solvable True (rank 121, inconsistent rows 0)
-[    0.0s] KOS   faces    276: solvable False (rank 146, inconsistent rows 40); cubes with all six faces in the system 32, of them witnesses (odd) 0; minimal inconsistent subsystem of 39 faces
-[    0.0s] KOS minimal witness (39 faces):
-[    0.0s]      face (0 -> {2,8} -> 3): rhs 0; square sigma -1
-[    0.0s]      face (1 -> {5,19} -> 16): rhs 1; square sigma 1
-[    0.0s]      face (4 -> {2,13} -> 1): rhs 1; square sigma 1
-[    0.0s]      face (4 -> {10,31} -> 24): rhs 1; square sigma 1
-[    0.0s]      face (10 -> {9,24} -> 22): rhs 1; square sigma 1
-[    0.0s]      face (11 -> {9,26} -> 22): rhs 1; square sigma 1
+[    0.0s] KOS   faces    276: solvable False (rank 146, inconsistent rows 40); cubes with all six faces in the system 32, of them witnesses (odd) 0; smallest local witness found: 9 faces (verified: every arrow covered an even number of times, odd number of wrong signs)
+[    0.0s] KOS minimal witness (9 faces):
+[    0.0s]      face (5 -> {9,16} -> 22): rhs 1; square sigma 1
+[    0.0s]      face (5 -> {6,16} -> 17): rhs 0; circuit {6: '1', 7: '-1', 16: '1'}
+[    0.0s]      face (5 -> {6,9} -> 11): rhs 0; circuit {6: '1', 7: '-1', 9: '1'}
+[    0.0s]      face (8 -> {9,21} -> 22): rhs 1; square sigma 1
+[    0.0s]      face (8 -> {6,9} -> 11): rhs 1; circuit {6: '1', 9: '-1', 12: '-1'}
+[    0.0s]      face (8 -> {6,21} -> 25): rhs 1; circuit {6: '1', 12: '-1', 21: '-1'}
 [    0.0s]      face (15 -> {16,21} -> 22): rhs 1; square sigma 1
-[    0.0s]      face (16 -> {5,15} -> 0): rhs 1; square sigma 1
-[    0.0s]      face (16 -> {15,22} -> 21): rhs 1; square sigma 1
-[    0.0s]      face (21 -> {8,15} -> 0): rhs 1; square sigma 1
-[    0.0s]      face (22 -> {9,21} -> 8): rhs 1; square sigma 1
-[    0.0s]      face (22 -> {9,26} -> 11): rhs 1; square sigma 1
-[    0.0s]      face (32 -> {26,30} -> 22): rhs 1; square sigma 1
-[    0.0s]      face (0 -> {2,5} -> 1): rhs 1; square sigma 1
-[    0.0s]      face (4 -> {13,31} -> 30): rhs 1; square sigma 1
-[    0.0s]      face (9 -> {5,22} -> 16): rhs 1; square sigma 1
-[    0.0s]      face (9 -> {13,22} -> 30): rhs 1; square sigma 1
-[    0.0s]      face (17 -> {16,26} -> 22): rhs 1; square sigma 1
-[    0.0s]      face (19 -> {16,30} -> 22): rhs 1; square sigma 1
-[    0.0s]      face (26 -> {22,32} -> 30): rhs 1; square sigma 1
-[    0.0s]      face (30 -> {22,32} -> 26): rhs 1; square sigma 1
-[    0.0s]      face (31 -> {24,30} -> 22): rhs 1; square sigma 1
-[    0.0s]      face (1 -> {13,19} -> 30): rhs 1; square sigma 1
-[    0.0s]      face (4 -> {2,10} -> 3): rhs 0; square sigma -1
-[    0.0s]      face (21 -> {15,22} -> 16): rhs 1; square sigma 1
-[    0.0s]      face (5 -> {0,9} -> 8): rhs 1; circuit {0: '1', 6: '-1', 9: '-1'}
-[    0.0s]      face (5 -> {1,9} -> 13): rhs 1; circuit {1: '-1', 7: '1', 9: '1'}
-[    0.0s]      face (8 -> {3,12} -> 23): rhs 1; circuit {3: '1', 12: '-1', 21: '-1'}
-[    0.0s]      face (8 -> {0,6} -> 5): rhs 1; circuit {0: '1', 6: '-1', 9: '-1'}
-[    0.0s]      face (8 -> {6,12} -> 11): rhs 1; circuit {6: '1', 9: '-1', 12: '-1'}
-[    0.0s]      face (10 -> {3,12} -> 23): rhs 1; circuit {3: '-1', 12: '1', 24: '1'}
-[    0.0s]      face (10 -> {9,12} -> 11): rhs 0; circuit {9: '1', 12: '1', 14: '-1'}
-[    0.0s]      face (11 -> {6,7} -> 5): rhs 1; circuit {6: '1', 7: '-1', 9: '1'}
-[    0.0s]      face (11 -> {6,9} -> 5): rhs 0; circuit {6: '1', 7: '-1', 9: '1'}
-[    0.0s]      face (11 -> {7,26} -> 32): rhs 1; circuit {7: '-1', 14: '1', 26: '1'}
-[    0.0s]      face (13 -> {1,7} -> 5): rhs 1; circuit {1: '1', 7: '-1', 9: '-1'}
-[    0.0s]      face (13 -> {7,30} -> 32): rhs 1; circuit {7: '1', 14: '-1', 30: '-1'}
-[    0.0s]      face (17 -> {6,26} -> 11): rhs 0; circuit {6: '1', 7: '-1', 26: '1'}
-[    0.0s]      face (17 -> {6,16} -> 5): rhs 0; circuit {6: '1', 7: '-1', 16: '1'}
+[    0.0s]      face (15 -> {6,21} -> 25): rhs 1; circuit {6: '-1', 18: '1', 21: '1'}
+[    0.0s]      face (15 -> {6,16} -> 17): rhs 1; circuit {6: '-1', 16: '1', 18: '1'}

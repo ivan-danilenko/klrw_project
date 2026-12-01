@@ -550,50 +550,74 @@ def main():
     log("pass 1 (complement of the projected gauge in GF(2)^inv, up to 2^%d): %s" % (e1, dict(stats)))
     log("pass 1 result: equations %d, rank %d, dim X = %d, dim G = %d, pairs left (complement > 2^%d): %d" % (
         neq, X.rank(), dimX, dimG, e1, len(still)))
-    # rounds: projections of X
+    # rounds: projections of X.  The full RREF of X's equations is maintained incrementally, the pairs are processed in
+    # order of increasing size of the enumeration, each projection is taken with the CURRENT X, and the run stops as soon
+    # as dim X = dim G (then X_true = G by the robust argument; the remaining pairs are not needed).
+    piv = dict(X.piv)
+    pivmask = 0
+    for hb in piv:
+        pivmask |= 1 << hb
+    for hb in sorted(piv):
+        row = piv[hb]
+        m = row & ((1 << hb) - 1) & pivmask
+        while m:
+            b = m.bit_length() - 1
+            row ^= piv[b]          # piv[b] is fully reduced: bit b plus free bits only
+            m &= ~(1 << b)
+        piv[hb] = row
+    state = {"mask": pivmask}
+
+    def add_full(row):
+        m = row & state["mask"]
+        while m:
+            b = m.bit_length() - 1
+            row ^= piv[b]
+            m &= ~(1 << b)
+        if not row:
+            return False
+        h = row.bit_length() - 1
+        for k in list(piv):
+            if (piv[k] >> h) & 1:
+                piv[k] ^= row
+        piv[h] = row
+        state["mask"] |= 1 << h
+        return True
+
+    def proj_basis(p):
+        forms = [(piv[j] & ~(1 << j)) if j in piv else (1 << j) for j in p.inv]
+        dep = []
+        pv = {}
+        for t, f in enumerate(forms):
+            v, tag = f, 1 << t
+            while v:
+                h = v.bit_length() - 1
+                if h in pv:
+                    v ^= pv[h][0]
+                    tag ^= pv[h][1]
+                else:
+                    pv[h] = (v, tag)
+                    break
+            if not v:
+                dep.append(tag)
+        return annihilator(dep, len(p.inv)) if dep else [1 << t for t in range(len(p.inv))]
+
+    def esize(p):
+        Pb = proj_basis(p)
+        Gl = gauge_local(p)
+        return len(span_basis(Gl + Pb)) - len(span_basis(Gl))
     for rnd in range(rounds):
         if dimX == dimG or not still:
             break
-        # full RREF of X's equations
-        piv = dict(X.piv)
-        pivmask = 0
-        for hb in piv:
-            pivmask |= 1 << hb
-        for hb in sorted(piv):
-            row = piv[hb]
-            m = row & ((1 << hb) - 1) & pivmask
-            while m:
-                b = m.bit_length() - 1
-                row ^= piv[b]          # piv[b] is fully reduced: bit b plus free bits only
-                m &= ~(1 << b)
-            piv[hb] = row
+        t1 = time.time()
+        still.sort(key=esize)
+        log("round %d: %d pairs sorted by enumeration size (%.0f s)" % (rnd, len(still), time.time() - t1))
         rstat = Counter()
         nxt = []
-        for p in still:
-            # linear forms over the free variables for each j in inv
-            forms = []
-            for j in p.inv:
-                if j in piv:
-                    forms.append(piv[j] & ~(1 << j))
-                else:
-                    forms.append(1 << j)
-            # dependencies among the forms -> annihilator of the projection; projection = annihilator of those
-            dep = []
-            pv = {}
-            for t, f in enumerate(forms):
-                v, tag = f, 1 << t
-                while v:
-                    h = v.bit_length() - 1
-                    if h in pv:
-                        v ^= pv[h][0]
-                        tag ^= pv[h][1]
-                    else:
-                        pv[h] = (v, tag)
-                        break
-                if not v:
-                    dep.append(tag)
-            Pb = annihilator(dep, len(p.inv)) if dep else [1 << t for t in range(len(p.inv))]
-            st, res = solve_pair(p, gauge_local(p), Pb, cap, exact_all, stats)
+        for cnt, p in enumerate(still):
+            if nb - len(piv) == dimG:
+                rstat["not needed (dim X = dim G reached)"] += len(still) - cnt
+                break
+            st, res = solve_pair(p, gauge_local(p), proj_basis(p), cap, exact_all, stats)
             rstat[st] += 1
             if st == "big":
                 nxt.append(p)
@@ -608,8 +632,13 @@ def main():
                         row |= 1 << j
                 neq += 1
                 X.add(row)
+                add_full(row)
+            if (cnt + 1) % 100 == 0:
+                log("   round %d: %d / %d pairs, dim X = %d (dim G = %d), %.0f s" % (
+                    rnd, cnt + 1, len(still), nb - len(piv), dimG, time.time() - t1))
         still = nxt
         dimX = nb - X.rank()
+        assert dimX == nb - len(piv)
         log("round %d (projections of X, cap 2^%d): %s; dim X = %d (dim G = %d); pairs left %d" % (
             rnd, cap, dict(rstat), dimX, dimG, len(still)))
     # G <= X ?

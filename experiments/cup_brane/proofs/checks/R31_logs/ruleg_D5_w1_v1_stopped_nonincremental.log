@@ -1,0 +1,15 @@
+# watchdog: python3 R31_ruleg.py D5_w1 --e1 10 --cap 16 --rounds 8 | mem limit 8.0 GB | timeout 14400 s | start 2026-12-01 14:35:30
+[    0.2s] D5_w1: 4412 arrows, 21496 sign bits
+[   22.5s] gauge: 2215-dim group of diagonal-preserving arrow flips; image on the bits: dim G = 1766
+[   32.6s]    pass 1: 5000 pairs with bits, dim X = 16499, 10 s
+[   40.4s]    pass 1: 10000 pairs with bits, dim X = 12615, 18 s
+[   50.8s]    pass 1: 15000 pairs with bits, dim X = 9123, 28 s
+[   58.4s]    pass 1: 20000 pairs with bits, dim X = 7017, 36 s
+[   77.6s]    pass 1: 30000 pairs with bits, dim X = 4138, 55 s
+[   88.7s]    pass 1: 35000 pairs with bits, dim X = 2753, 66 s
+[   98.0s]    pass 1: 40000 pairs with bits, dim X = 2516, 75 s
+[  111.0s]    pass 1: 45000 pairs with bits, dim X = 2384, 89 s
+[  117.9s] pairs joined by 3-paths: 51084; with bits: 47660; sum c3 = 85364
+[  118.1s] pass 1 (complement of the projected gauge in GF(2)^inv, up to 2^10): {'admissible: 1 of 2^7': 256, 'pass 1: ok': 44532, 'pass 1: big': 3128, 'admissible: 1 of 2^1': 11176, 'admissible: 1 of 2^0': 13088, 'admissible: 1 of 2^2': 13528, 'admissible: 1 of 2^8': 144, 'admissible: 1 of 2^9': 304, 'admissible: 1 of 2^4': 4580, 'admissible: 2 of 2^9': 80, 'admissible: 512 of 2^9': 64, 'admissible: 256 of 2^8': 64, 'admissible: 2 of 2^8': 96, 'admissible: 1 of 2^10': 84, 'admissible: 1024 of 2^10': 32, 'admissible: 2 of 2^10': 112, 'admissible: 1 of 2^3': 876, 'admissible: 8 of 2^10': 32, 'admissible: 4 of 2^10': 16}
+[  118.1s] pass 1 result: equations 68372, rank 19120, dim X = 2376, dim G = 1766, pairs left (complement > 2^10): 3128
+# watchdog: exit -15 after 1640 s, peak resident memory of the process tree 1.05 GB

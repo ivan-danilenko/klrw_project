@@ -1,0 +1,1 @@
+# watchdog: sage -python 32_inversions.py D5_w5 | mem limit 6.0 GB | timeout 7200 s | start 2026-12-01 15:28:53

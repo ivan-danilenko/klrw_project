@@ -34,10 +34,15 @@
 * **Done since:** sl_6 ω_2 locrule (P32.1, P32.2 held; P32.3 failed in part), P32.3′ held on sl_6 ω_2
   (`32_logs/inversions_A5_w2.log`); P32.4(a) held on D_5 ω_1 (its redundant 2-cycle part stopped by me at 14:54);
   §§0, 4–7 drafted.
-* **Running (14:55), all under the watchdog:** `sh checks/32_batch_phi_triple.sh` (P32.4(a) on A5_w3 then D5_w5, `--nocycle`,
-  small); `sh checks/32_batch_triple.sh` (P32.1–P32.3′ on a sample of 150 whole types of A5_w3, then D5_w5; heavy, sequential;
-  logs `32_logs/locrule_{A5_w3,D5_w5}_sample.log`, data `32_data/locrule_*_sample.json`); `32_phirule.py A5_w2 --nocycle`
-  (P32.4(a) on sl_6 ω_2, log `32_logs/phirule_A5_w2.log`).
+* **Done since:** sl_6 ω_3 sample (P32.1, P32.2, P32.3′ held; §5); D_4 ω_1 with parameters kept; P32.4(a) on sl_6 ω_2 (held)
+  and on the D_5 ω_5 sample (held); D_5 ω_5 sample of the rule (P32.1, P32.2 held; **P32.3′ failed for 2 of 69**). Running
+  (15:30): `32_inversions.py D5_w5` (all inversion arrows, to locate the exceptions; heavy, alone; log
+  `32_logs/inversions_D5_w5.log`), `32_phirule.py A5_w3 --nocycle` (full) and `--sample 150` (logs `phirule_A5_w3*.log`).
+* **Running (14:58), all under the watchdog:** `sh checks/32_batch_phi_triple.sh` (P32.4(a) on all whole arrows of A5_w3, then
+  D5_w5, `--nocycle`, small; the D5_w5 part may take hours — if unfinished at hand-back, report the sample run instead);
+  `sh checks/32_batch_triple.sh`, now at its second part (P32.1–P32.3′ on 150 sampled whole types of D5_w5; heavy, the only
+  heavy job; log `32_logs/locrule_D5_w5_sample.log`); `32_phirule.py A5_w2 --nocycle` (log `32_logs/phirule_A5_w2.log`);
+  `32_phirule.py D5_w5 --nocycle --sample 150` (log `32_logs/phirule_D5_w5_sample.log`).
 * **Next:** enter those outcomes in §5 and in §0 / §7 (marked "see §5" there); then hand back.
 * My own temporary files: `SCRATCH/32_parts/` (exploration scripts only; everything cited is either stored under `checks/32_*`
   or named as a scratch script).
@@ -90,15 +95,23 @@ the operator of `α_{TU}α_{UT}` on run-symmetric polynomials of `s_T` (01 Def. 
   3. *Diagonal relations (Rule 32.8).* `D(T)` = the linear relations among these operators; in all computed types the
      identity components already suffice (P32.2), so `D(T)` is the kernel of a list of rational functions written down from
      the states. This explains 31's observations: the run-symmetric dots in the span, braid parts only from merges with
-     `δ = 2` exchange cosets, zero 2-cycles, and the coefficients `±2, ±½` (an exchange's antisymmetric dot `y_a − y_b` in a
-     basis containing `y_a` and `y_a + y_b`, §4).
+     `δ = 2` exchange cosets, zero 2-cycles, and — in the example worked out, §4 — the coefficients `±2, ±½` (an exchange's
+     antisymmetric dot `y_a − y_b` in a basis containing `y_a` and `y_a + y_b`).
 * **Tests (§5).** Found on sl_4 ω_2 (all parameters kept), D_4 ω_1, sl_5 ω_2. Blind, all arrows and types: **D_5 ω_1** (4412
   arrows, 449 types) and **sl_6 ω_2** (5766, 561) — LR exact with scalar 1 on every inversion-free arrow, identity components of
-  full rank at every type, canonical arrow = `Φ_{TU}` for every arrow (D_5 ω_1; sl_6 ω_2 see §5). Triple-colour cases: see §5.
+  full rank at every type, canonical arrow = `Φ_{TU}` for every arrow. Triple-colour cases, blind on random samples of 150
+  whole types each (1678 resp. 1947 arrows to whole neighbours; NH_3 runs and two new kinds of exchange coset included):
+  **sl_6 ω_3** — LR exact with scalar 1 on all 1580 inversion-free arrows, identity components of full rank at all 150 types;
+  **D_5 ω_5** — the same on all 1801 inversion-free arrows and 150 types, and canonical arrow = `Φ_{TU}` on all 1947 arrows
+  (sl_6 ω_3: §5).
 * **What failed.** P32.3 (sign `−1` for inversion arrows via another state of `U`) failed for the arrows with two inversions;
-  the corrected P32.3′ (`(−1)^{ncc}`) held blind on sl_6 ω_2. Prop. 32.4's formula is false for moves with same-colour
-  inversions (2–3 % of the arrows); there only the algorithmic form `c_{TU} = Φ_{TU}Φ_{UT}` is available (computed equal in all
-  tested cases), and at their run-free end the closed formula with another state of `U` and the sign `(−1)^{ncc}`.
+  the corrected P32.3′ (`(−1)^{ncc}`) held blind on sl_6 ω_2 and on the sl_6 ω_3 sample but **failed on the D_5 ω_5 sample
+  (2 of 69 arrows)** — so there is no sign rule of that form; the constant exists (it is `±1` in every case seen) but is not
+  predicted. Prop. 32.4's formula is false for moves with same-colour
+  inversions (24/948, 16/1126, 138/4412, 116/5766 arrows in D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2: 1.4–3.1 %; 146/1947 =
+  7.5 % in the D_5 ω_5 sample); there the algorithmic form `c_{TU} = Φ_{TU}Φ_{UT}` is available (equal to the stored 2-cycle in
+  every tested case, P32.4), and where `U` has an inversion-free state the closed formula holds up to a sign `±1` that is
+  computed, not predicted.
 * **Not covered.** Complement types and whole types adjacent to them (in sl_6 ω_3 the rule gives `D(T)` at 463 of 1120 types,
   in D_5 ω_5 at 930 of 1630); no closed formula for the inversion arrows without an inversion-free alternative state; the
   injectivity of the identity component (P32.2) is computed, not proved.
@@ -115,7 +128,8 @@ Notation and conventions as in 31 (`B = End_A(⊕_T P′_T)^{op}`, arrows `α_{T
 `A` is the KLRW algebra at non-zero parameters over a field `κ ⊇ ℚ`; computations are exact over `ℚ` at parameters 1 unless
 "parameters kept" is said (then over `ℚ(r, t, u)`). Products `ab` = first `a`, then `b` (README). **Whole types only**,
 unless said otherwise: `s_T` is the stored whole state of `T` (`26_data/terms_CASE.json`), `g_T` its divided-power
-idempotent (26 §4).
+idempotent (26 §4). `κ` alone is the field; the constant `κ_{TU}` of the PREDICTIONS section is `λ_{TU}λ_{UT}` of §3 (the
+product of the scalars relating the canonical arrows to the push–pull elements).
 
 ## 1. The diagonal block `B_2(T,T)` of a whole type
 
@@ -133,6 +147,16 @@ The `#runs` part is spanned by the run-symmetric dots `e_1(R)g_T` (one per run `
 occur are: the exchange of two singleton strands of one colour (`c^{(1)} u c^{(1)}` with `wt_c(u) = 2`, the boundary case of
 26 Thm 26.5's local condition), and simultaneous exchanges of two such pairs of two adjacent colours (D_4 ω_1: 16, sl_5 ω_2:
 26 cosets); none involves a run of length ≥ 2 in these three cases.
+**[computed, all seven cases, states only; `checks/32_delta2.py`, logs `32_logs/delta2_CASE.log`]** Lemma 32.0's count agrees
+with `[q²]G_ss` (26's series, brute force) at every whole type (0 mismatches in all seven cases — a check of the enumeration).
+The `δ = 2` cosets are always single-strand exchanges between two runs of one colour, alone or simultaneously in several
+colours: in D_5 ω_1 and sl_6 ω_2 exchanges of singletons in 1, 2 or 3 colours; in sl_6 ω_3 and D_5 ω_5 also the exchange of
+one strand between a singleton and a run of length 2 (`c u c^{(2)}`, `wt_c(u) = 3`: 300 resp. 469 cosets), and simultaneous
+exchanges in up to 3 resp. 4 colours; up to 11 resp. 15 such cosets at one type. For a one-colour exchange of the facing end
+strands of consecutive runs `c^{(a)} u c^{(b)}` one computes `δ = 2(wt_c(u) − a − b + 1)` [proved: the two strands cross `u`
+and each other, `N_s − N_d = (a−1) + (b−1)`], so `δ = 2` exactly at the boundary `wt_c(u) = a + b` of 26 Thm 26.5's local
+condition; that every observed one-colour coset is of this consecutive kind, and what the several-colour cosets are in these
+terms, was not checked.
 
 ## 2. The arrows between whole types are push–pull elements
 
@@ -234,13 +258,15 @@ and for `U → T` (`d^{−1}` is the run-minimal representative of `D_{UT} = D_{
 then `c_{TU} = λ_{TU}λ_{UT} r^{f_T} · π^s_*(E_{TU}) · g_T`: a run-symmetric polynomial of degree 2 (in the run sums `e_1(R)`),
 no braid part. *Proof.* (b) with `π^t_*` trivial is multiplication by `F = π^s_*(E_{TU})` (`π^s_*` is `M_s`-linear), and `F g_T`
 acts in the same way; faithfulness (Lemma 32.A). ∎
-In particular (**one strand leaves a run `R` of length `k`**, crossing letters with bigons `t_i x + t′_i z_i`, `i = 1..k` — by
-Lemma 32.2 exactly `k` essential crossings): with `P(x) = Π_i (t_i x + t′_i z_i)`, `π^s_*(E) = ±` the divided difference of `P` at
+In particular (**one strand leaves a run `R` of length `k` and becomes a singleton, and it is the only strand with essential
+crossings**, crossing letters with bigons `t_i x + t′_i z_i`; by Lemma 32.2, `ess = 1 + f_T = k`, so `i = 1..k`): with `P(x) = Π_i (t_i x + t′_i z_i)`, `π^s_*(E) = ±` the divided difference of `P` at
 the `k` variables of `R`, i.e.
     **`c_{TU} = ± λλ′ r_c^{k−1} · ( (Π_i t_i) · e_1(R) + Σ_i t′_i z_i Π_{l≠i} t_l )`**,
 sign `+` if the strand leaves at the left end of the run, `(−1)^{k−1}` at the right end (orientation of `e^T_K`); for a red letter
 `W_c` the factor is `u_c x` (`t_i = u_c`, `t′_i = 0`). This is the formula the brief anticipated ("`t·e_1(run) + t′·x`"); e.g.
-sl_4 ω_2, `T = W2 W2 1 2 2 3 → U = W2 2 W2 1 2 3`: `c = r_2u_2(t_{21}e_1(22) + t_{12}x_1)` (data: `32_cycles`, type 0).
+sl_4 ω_2, `T = W2 W2 1 2 2 3 → U = W2 2 W2 1 2 3`: `c = r_2u_2(t_{21}e_1(22) + t_{12}x_1)` (data: `32_cycles`, type 0);
+signs: `W2 W2 2 2 1 3 → 2 W2 W2 2 1 3` (left end) gives `+r_2u_2²e_1(22)`, `1 2 2 W2 W2 3 → 1 2 W2 W2 2 3` (right end, `k = 2`)
+gives `−r_2u_2²e_1(22)` (types 3 → 23 and 18 → 15 of `32_data/cycles_A3_w2.json`).
 
 **Corollary 32.6 (merge of two singletons) [proved].** If `s_T` has singleton strands `a < b` of colour `c` that the move merges
 into one run of length 2 of `s_U`, and nothing else is split or merged, then `Id(c_{TU}) = λλ′ r_c E_{TU}/(y_a − y_b)`, and the
@@ -254,9 +280,14 @@ parameters kept in sl_4 ω_2): `checks/32_locrule.py`, data `32_data/locrule_{A3
 14:20–14:23 by the file times, console output not logged; the data files hold the counts) (sl_4 ω_2 with parameters: 176 arrows exact, 4 zero on both sides; D_4 ω_1: 909 exact + 15 zero; sl_5 ω_2:
 1106 exact + 4 zero). The remaining arrows (24 in D_4 ω_1, 16 in sl_5 ω_2) are exactly those with a same-colour inversion,
 where Prop. 32.4 does not apply (and its formula is indeed wrong). For them `32_phirule.py` shows `c_{TU} = Φ_{TU}Φ_{UT}` exactly
-as well (D_4 ω_1: 20 + 4 zero; sl_5 ω_2: see §5), so the rule in the form "`c_{TU} = Φ_{TU}Φ_{UT}`" covers them; a closed
+as well (D_4 ω_1: 20 + 4 zero of 24; sl_5 ω_2: 16 of 16; logs `32_logs/phirule_{D4_w1,A4_w2}.log`), so the rule in the form "`c_{TU} = Φ_{TU}Φ_{UT}`" covers them; a closed
 formula for their identity component was not derived (at their run-free end, another whole state of the class of `U` removes
 the inversion and Prop. 32.4 applies there with `λλ′ = −1` relative to that state: 12 / 8 arrows, `SCRATCH/32_parts/t_alt.py`).
+**With all parameters kept in D_4 ω_1** (`32_locrule.py D4_w1 --params`, log `32_logs/locrule_D4_w1_params.log`): Prop. 32.4(c)
+again exact with `λλ′ = 1` for all 924 inversion-free arrows (909 + 15 zero); for the 12 inversion arrows evaluated through
+another state of `U` the constant is `−t_{21}t_{12}r_1r_2` (a sign times a Laurent monomial, as 31 §1.3's homogeneity argument
+predicts; `SCRATCH/32_parts/t_inv_params.py`, a parameter-keeping copy of `32_inversions.py`). So the signs `(−1)^{ncc}` of
+P32.3′ are statements at parameters 1.
 
 ## 4. The rule for the diagonal relations
 
@@ -271,8 +302,9 @@ the closed formula of Prop. 32.4(b); for a split or neutral move it is multiplic
   inversions); `λ_{TU} = 1` for the canonical arrows is **[computed]** (Finding 32.3, P32.4). Without it the rule determines
   `D(T)` up to the rescaling `μ_U ↦ μ_U/(λ_{TU}λ_{UT})` — which is exactly the freedom of rescaling the arrows, so `B` up to
   isomorphism is unaffected.
-* *Identity components suffice* **[computed; P32.2 for the test cases]**: at every whole type of sl_4 ω_2 (29 types tested
-  + 5 where the random evaluation hit a pole; not retested), D_4 ω_1 (124 of 124), sl_5 ω_2 (143 of 143), the identity
+* *Identity components suffice* **[computed; P32.2 for the test cases]**: at every whole type of sl_4 ω_2 (34 of 34; rerun
+  with evaluation points in `[−10⁶, 10⁶]`, log `32_logs/locrule_A3_w2.log` — the first run had 5 pole hits with points in
+  `[−50, 50]`), D_4 ω_1 (124 of 124), sl_5 ω_2 (143 of 143), the identity
   components of the 2-cycles have the rank of the 2-cycles (`32_locrule.py`, random evaluation at `3|N(T)| + 6` integer
   points). So `D(T) = ker(U ↦ Id(c_{TU}))`, and for inversion-free arrows `Id(c_{TU}) = r^{f_T+f_U}π^s_*(E_{TU}/e^U_K)` — **a rational
   function written down from the two states.** I have no proof that the identity component is injective on `B_2(T,T)` in
@@ -289,10 +321,25 @@ the closed formula of Prop. 32.4(b); for a split or neutral move it is multiplic
   elements (or, twice, the same element up to sign). So the push–pull description extends to complements once one knows which
   coset to take and the idempotent `g_U` — neither of which is given by the states alone. Not pursued.
 
+**Algorithm 32.9 (the diagonal relations at a whole type, without KLRW products).** Input: the state `s_T` and the states
+`s_U` of the neighbours `U` (all whole; arrows from `[q^1]C′`). For each `U`: enumerate the double cosets `s_T → s_U` and take
+the one with `δ = 1` (Lemma 32.1); its run-minimal `d`, the pieces, `ncc(d)`. If `ncc = 0`: `Id_U := r^{f_T+f_U}π^T_*(E_{TU}/e^U_K)`
+(Prop. 32.4(c)). If `ncc > 0`: compute `Φ_{TU}Φ_{UT}` in the polynomial representation (`32_phirule.py`) and take its
+identity component. (Taking an inversion-free whole state `s′` of the class of `U` and `±r^{…}π^T_*(E_{T s′}/e^{s′}_K)` gives
+the same up to a sign; the sign `(−1)^{ncc}` of P32.3′ is right in most cases but failed twice in the D_5 ω_5 sample, §5, so it
+cannot be used blindly.) Then `D(T)` = the kernel of `U ↦ Id_U`, computed exactly by
+evaluating the rational functions at `≥ |N(T)|` random integer points (P32.2). All of this is `checks/32_locrule.py`'s
+`prediction()` plus linear algebra. For inversion-free arrows the formula holds over `ℚ(params)` (proved; checked with all
+parameters in sl_4 ω_2 and D_4 ω_1); for inversion arrows the `Φ_{TU}Φ_{UT}` route is exact at any parameters (operator
+computation), the alternative-state route has a constant that is `±1` at parameters 1 and `±` a Laurent monomial in general
+(§3).
+
 **What the rule explains.** (1) *Pure-dot 2-cycles* (31 §1.3: "at every whole type the run-symmetric dots lie in the span of
-the 2-cycles"): split and neutral moves give polynomials (Cor. 32.5), and they span the dot part. (2) *Braid parts* come
-exactly from merges (`f_U > 0`) whose exchange coset has `δ = 2` (§1(ii); in 31's example `T = W1 W1 1 1 2 3 4 2` of D_4 ω_1 the
-braid `ψ_3ψ_5ψ_6ψ_7ψ_6ψ_5` is the exchange of the two 2's). (3) *Zero 2-cycles* (4 / 19 / 4 in the three finding cases):
+the 2-cycles"): split and neutral moves give polynomials (Cor. 32.5); that they span the dot part is the computed fact of 31.
+(2) *Braid parts* come only from merges (`f_U > 0`; Cor. 32.5, proved); in the three finding cases every merge gives one
+except the 24 + 24 "merge-and-split" moves of D_4 ω_1 / sl_5 ω_2 whose merged pair has no `δ = 2` exchange coset at `T`
+(`32_moves.py`, logs `32_logs/moves_*.log`). In 31's example `T = W1 W1 1 1 2 3 4 2` of D_4 ω_1 the braid
+`ψ_3ψ_5ψ_6ψ_7ψ_6ψ_5` is, apart from the run crossing `ψ_3`, the exchange `ψ_5ψ_6ψ_7ψ_6ψ_5` of the two 2's (positions 5 and 8). (3) *Zero 2-cycles* (4 / 19 / 4 in the three finding cases):
 `π^s_*(E_{TU}/e^U_K) = 0`, e.g. when the move's bigon product is symmetric in the split run. (4) *The coefficients `±2, ±1/2`* — a verified example [computed from the rule, parameters 1,
 `SCRATCH/32_parts/t_two.py D4_w1`; the kernel agrees with the data because every 2-cycle at these types equals its prediction,
 Finding 32.7]: D_4 ω_1, `T = W1 W1 1 1 2 3 4 2` (variables `y_2, y_3` the run `11`, `y_4, y_7` the two 2's). The four merges of
@@ -328,6 +375,31 @@ All runs exact over `ℚ` at parameters 1, under the watchdog (`22_watch.py`), w
 * P32.3 **failed in part** again: of 116 inversion arrows, 58 have an inversion-free alternative state of `U`; `κ = −1` for 50,
   `κ = +1` for 8. **P32.3′ held** (`checks/32_inversions.py A5_w2`, log `32_logs/inversions_A5_w2.log`): the 50 are exactly the
   arrows with `ncc = 1` (26 from a run-free `s_T`, 24 from `s_T` with one 2-run), the 8 exactly those with `ncc = 2`.
+* P32.4(a) **held** (`32_phirule.py A5_w2 --nocycle`, 14:54–15:13, log `32_logs/phirule_A5_w2.log`): `Φ_{TU} ≠ 0`, right degree,
+  and stored arrow `= Φ_{TU}` for all 5766 arrows (116 with inversions). (b) follows, since the stored 2-cycles are the
+  composites of the stored arrows (`32_check_loc.py`).
+
+**sl_6 ω_3 — random sample of 150 of the 1003 whole types** (`sh checks/32_batch_triple.sh`, first part, 14:50–14:55, log
+`32_logs/locrule_A5_w3_sample.log`, data `32_data/locrule_A5_w3_sample.json`; sample fixed by `random.seed(32)`; the 1678 arrows
+from them to whole neighbours; their 171 arrows to complement neighbours skipped):
+* P32.1(a) **held** (1678 of 1678). P32.1(b) **held**: all 1580 inversion-free arrows, `κ = 1` (1569 exact, 11 zero on both
+  sides).
+* P32.2 **held** at all 150 sampled types (64 with only whole neighbours; at the 86 with complement neighbours the test covers
+  the 2-cycles through whole neighbours only).
+* **P32.3′ held**: of the 98 inversion arrows, 32 have an inversion-free alternative state of `U`, and `κ = −1` for all 28 with
+  `ncc = 1`, `κ = +1` for all 4 with `ncc = 2`; 66 have none (no claim).
+* Only a sample: the other 853 whole types were not tested.
+
+**D_5 ω_5 — random sample of 150 of the 1554 whole types** (same seed):
+* P32.4(a) **held** (`32_phirule.py D5_w5 --nocycle --sample 150`, 14:57–15:26, log `32_logs/phirule_D5_w5_sample.log`):
+  `Φ_{TU} ≠ 0`, right degree, and stored arrow `= Φ_{TU}` for all 1947 arrows from the sampled types to whole neighbours (146
+  with inversions).
+* (`sh checks/32_batch_triple.sh`, second part, 14:55–15:28, log `32_logs/locrule_D5_w5_sample.log`, peak 2.53 GB, the only
+  heavy job of mine at the time; 87 arrows to complement neighbours skipped.) P32.1(a) **held** (1947 of 1947). P32.1(b)
+  **held**: all 1801 inversion-free arrows, `κ = 1` (1800 exact, 1 zero on both sides). P32.2 **held** at all 150 sampled
+  types (95 with only whole neighbours, 55 with complement neighbours — there only on the whole-neighbour 2-cycles).
+* **P32.3′ FAILED for 2 arrows**: of the 146 inversion arrows, 69 have an inversion-free alternative state of `U`; `κ = +1` for
+  all 8 with `ncc = 2`, but for the 61 with `ncc = 1`, `κ = −1` for 59 and `κ = +1` for 2. (77 have no alternative state.)
 
 ## 6. Side questions
 
@@ -367,23 +439,27 @@ examined.
 
 **Computed** (exact, parameters 1 unless said; scripts and logs at each statement):
 * the canonical arrows equal `Φ_{TU}` (scalar 1) for every arrow between whole types of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 (finding),
-  D_5 ω_1 and sl_6 ω_2 (blind) — see §5 for the triple-colour cases; hence `λ_{TU}λ_{UT} = 1` and Prop. 32.4(c) holds exactly
-  (with all parameters kept in sl_4 ω_2);
-* identity components have the rank of the 2-cycles at every whole type of all five cases with only whole types (P32.2);
-* for inversion arrows: `c_{TU} = Φ_{TU}Φ_{UT}` exactly (sl_4 ω_2 has none; D_4 ω_1, sl_5 ω_2), and with an inversion-free
-  state of `U` the closed formula holds up to `(−1)^{ncc}` (D_4 ω_1, sl_5 ω_2, D_5 ω_1 found; sl_6 ω_2 blind);
+  D_5 ω_1 and sl_6 ω_2 (blind), and on the arrows out of 150 sampled whole types of D_5 ω_5 (blind; sl_6 ω_3: §5); hence
+  `λ_{TU}λ_{UT} = 1` and Prop. 32.4(c) holds exactly there (with all parameters kept in sl_4 ω_2 and D_4 ω_1);
+* identity components have the rank of the 2-cycles at every whole type of the five cases with only whole types, and at the
+  150 sampled types of sl_6 ω_3 and of D_5 ω_5 (P32.2);
+* for inversion arrows: `c_{TU} = Φ_{TU}Φ_{UT}` exactly (D_4 ω_1, sl_5 ω_2 directly; elsewhere through P32.4(a)); with an
+  inversion-free state of `U` the closed formula holds up to a constant `±1` (parameters 1; `±` a Laurent monomial with
+  parameters, D_4 ω_1), which is `(−1)^{ncc}` in all cases of D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2 and the sl_6 ω_3 sample but
+  not in 2 of 69 of the D_5 ω_5 sample;
 * the classification of the `δ = 2` cosets in all seven cases (`checks/32_delta2.py`, logs `32_logs/delta2_*.log`): single-strand
   exchanges between two runs of lengths (1,1) or (1,2), alone or simultaneously in up to four colours;
 * side question (i) for sl_4 ω_2 and D_4 ω_1.
 
-**Predictions and outcomes** (recorded before the runs, times in the PREDICTIONS section): P32.1(a),(b) — held on D_5 ω_1 and
-sl_6 ω_2 (triple-colour: §5); P32.2 — held on D_5 ω_1, sl_6 ω_2 (triple-colour: §5); **P32.3 — failed** on D_5 ω_1 (12 of 69)
-and sl_6 ω_2 (8 of 58), exactly at the arrows with two inversions; P32.3′ — held on sl_6 ω_2 (triple-colour: §5); P32.4(a) —
-held on D_5 ω_1 (others: §5).
+**Predictions and outcomes** (recorded before the runs, times in the PREDICTIONS section): P32.1(a),(b) — **held** on D_5 ω_1
+and sl_6 ω_2 (all arrows) and on the 150-type samples of sl_6 ω_3 and D_5 ω_5; P32.2 — **held** in the same four; **P32.3 —
+failed** on D_5 ω_1 (12 of 69) and sl_6 ω_2 (8 of 58), exactly at the arrows with two inversions; **P32.3′ — held** on sl_6 ω_2
+(58 of 58) and the sl_6 ω_3 sample (32 of 32), **failed** on the D_5 ω_5 sample (2 of 69); P32.4(a) — **held** on sl_5 ω_2,
+D_5 ω_1, sl_6 ω_2 (all arrows) and the D_5 ω_5 sample (sl_6 ω_3: §5).
 
 **Conjectural.** That `Φ_{TU} ≠ 0` and `α_{TU} = Φ_{TU}` for every arrow between whole types of every minuscule pair (the
 second is a statement about klrw's choice of basis braid as much as about the algebra); that the identity component is
-injective on `B_2(T,T)`; the sign `(−1)^{ncc}` in general.
+injective on `B_2(T,T)`. (The sign `(−1)^{ncc}` is *not* conjectured: it failed, §5.)
 
 **Not done / not checked.** Complement types (only an exploratory sample, §4); a closed formula for inversion arrows without
 an inversion-free alternative state; `⋆`; side question (i) beyond D_4 ω_1; the localization rule with parameters kept beyond

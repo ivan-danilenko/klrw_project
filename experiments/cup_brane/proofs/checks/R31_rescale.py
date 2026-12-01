@@ -115,6 +115,8 @@ def main():
                         diag[p].append(({k_: v for k_, v in r.items() if v}, vp(ratio, p)))
     log("%s: %d arrows; %d off-diagonal ratio equations; diagonal ratio equations %d, |ratios| %s" % (
         case, len(arrows), len(off), len(diag[2]), dict(vals)))
+    log("   rank of the off-diagonal |ratio| system: %s (mod the two primes); #arrows - #types = %d" % (
+        [consistent(off, len(arrows), P)[0] for P in PR], len(arrows) - len(set(a for a, _ in arrows))))
     for p in (2, 3, 5, 7):
         if not any(b for _, b in diag[p]):
             log("   prime %d: no diagonal ratio involves %d" % (p, p))

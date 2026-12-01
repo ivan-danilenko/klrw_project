@@ -1,0 +1,2 @@
+# watchdog: python3 33_minuscule.py D 9 9 sample 20000 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-01 15:30:43
+progress 500 orders, 92.9s, {'orders': 500, 'roots': 23500, 'nonhom': 408, 'neither': 57, 'patgt1': 408, 'peel_fail': 0, 'count_bad': 0, 'counts': 50500, 'uncert': 0, 'kappa_bad': 0}

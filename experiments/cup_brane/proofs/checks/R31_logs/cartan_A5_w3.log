@@ -8,3 +8,17 @@
 [   74.7s]    350 / 1120 rows; failures {}
 [   85.5s]    400 / 1120 rows; failures {}
 [   96.1s]    450 / 1120 rows; failures {}
+[  107.1s]    500 / 1120 rows; failures {}
+[  118.0s]    550 / 1120 rows; failures {}
+[  128.7s]    600 / 1120 rows; failures {}
+[  139.5s]    650 / 1120 rows; failures {}
+[  150.4s]    700 / 1120 rows; failures {}
+[  161.4s]    750 / 1120 rows; failures {}
+[  172.1s]    800 / 1120 rows; failures {}
+[  183.1s]    850 / 1120 rows; failures {}
+[  194.1s]    900 / 1120 rows; failures {}
+[  205.3s]    950 / 1120 rows; failures {}
+[  216.7s]    1000 / 1120 rows; failures {}
+[  237.6s]    1050 / 1120 rows; failures {}
+[  257.6s]    1100 / 1120 rows; failures {}
+[  266.3s] RESULT A5_w3: 1120 types, 1254400 pairs; sums [q^1] 13772, [q^2] 89202, [q^3] 381282; failures {}

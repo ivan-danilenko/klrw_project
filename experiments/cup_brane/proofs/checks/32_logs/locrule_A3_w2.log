@@ -1,0 +1,6 @@
+# watchdog: sage -python 32_locrule.py A3_w2 | mem limit 2.0 GB | timeout 900 s | start 2026-12-01 14:55:33
+[    2.1s] A3_w2 (parameters 1): [('both zero', 4), ('ratio constant', 176), ('same-colour inversions in d: 0', 180)]
+[    2.1s] kappa (data / prediction): [('0/0', 4), ('1', 176)]
+[    2.1s] P32.3, inversion arrows with another state of U: kappa []
+[    2.1s] rank test: [('rank(identity components) = rank(2-cycles)', 34)]
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.26 GB

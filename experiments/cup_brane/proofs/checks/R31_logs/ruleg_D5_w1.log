@@ -1,14 +1,42 @@
-# watchdog: python3 R31_ruleg.py D5_w1 --e1 10 --cap 16 --rounds 8 | mem limit 8.0 GB | timeout 14400 s | start 2026-12-01 14:35:30
-[    0.2s] D5_w1: 4412 arrows, 21496 sign bits
-[   22.5s] gauge: 2215-dim group of diagonal-preserving arrow flips; image on the bits: dim G = 1766
-[   32.6s]    pass 1: 5000 pairs with bits, dim X = 16499, 10 s
-[   40.4s]    pass 1: 10000 pairs with bits, dim X = 12615, 18 s
-[   50.8s]    pass 1: 15000 pairs with bits, dim X = 9123, 28 s
-[   58.4s]    pass 1: 20000 pairs with bits, dim X = 7017, 36 s
-[   77.6s]    pass 1: 30000 pairs with bits, dim X = 4138, 55 s
-[   88.7s]    pass 1: 35000 pairs with bits, dim X = 2753, 66 s
-[   98.0s]    pass 1: 40000 pairs with bits, dim X = 2516, 75 s
-[  111.0s]    pass 1: 45000 pairs with bits, dim X = 2384, 89 s
-[  117.9s] pairs joined by 3-paths: 51084; with bits: 47660; sum c3 = 85364
-[  118.1s] pass 1 (complement of the projected gauge in GF(2)^inv, up to 2^10): {'admissible: 1 of 2^7': 256, 'pass 1: ok': 44532, 'pass 1: big': 3128, 'admissible: 1 of 2^1': 11176, 'admissible: 1 of 2^0': 13088, 'admissible: 1 of 2^2': 13528, 'admissible: 1 of 2^8': 144, 'admissible: 1 of 2^9': 304, 'admissible: 1 of 2^4': 4580, 'admissible: 2 of 2^9': 80, 'admissible: 512 of 2^9': 64, 'admissible: 256 of 2^8': 64, 'admissible: 2 of 2^8': 96, 'admissible: 1 of 2^10': 84, 'admissible: 1024 of 2^10': 32, 'admissible: 2 of 2^10': 112, 'admissible: 1 of 2^3': 876, 'admissible: 8 of 2^10': 32, 'admissible: 4 of 2^10': 16}
-[  118.1s] pass 1 result: equations 68372, rank 19120, dim X = 2376, dim G = 1766, pairs left (complement > 2^10): 3128
+# watchdog: python3 R31_ruleg.py D5_w1 --e1 10 --cap 16 --rounds 8 | mem limit 8.0 GB | timeout 14400 s | start 2026-12-01 15:02:57
+[    0.3s] D5_w1: 4412 arrows, 21496 sign bits
+[   50.0s] gauge: 2215-dim group of diagonal-preserving arrow flips; image on the bits: dim G = 1766
+[   71.2s]    pass 1: 5000 pairs with bits, dim X = 16499, 21 s
+[  154.8s]    slow pair (70,90): bits 2, dim Gp 2, e 0, rows 4, paths 3: 78.4 s
+[  165.4s]    pass 1: 10000 pairs with bits, dim X = 12615, 115 s
+[  304.8s]    slow pair (106,94): bits 11, dim Gp 9, e 2, rows 11, paths 10: 138.0 s
+[  324.9s]    pass 1: 15000 pairs with bits, dim X = 9123, 275 s
+[  338.8s]    pass 1: 20000 pairs with bits, dim X = 7017, 289 s
+[  371.2s]    pass 1: 30000 pairs with bits, dim X = 4138, 321 s
+[  388.9s]    pass 1: 35000 pairs with bits, dim X = 2753, 339 s
+[  403.4s]    pass 1: 40000 pairs with bits, dim X = 2516, 353 s
+[  424.5s]    pass 1: 45000 pairs with bits, dim X = 2384, 375 s
+[  435.8s] pairs joined by 3-paths: 51084; with bits: 47660; sum c3 = 85364
+[  436.1s] pass 1 (complement of the projected gauge in GF(2)^inv, up to 2^10): {'admissible: 1 of 2^7': 256, 'pass 1: ok': 44532, 'pass 1: big': 3128, 'admissible: 1 of 2^1': 11176, 'admissible: 1 of 2^0': 13088, 'admissible: 1 of 2^2': 13528, 'admissible: 1 of 2^8': 144, 'admissible: 1 of 2^9': 304, 'admissible: 1 of 2^4': 4580, 'admissible: 2 of 2^9': 80, 'admissible: 512 of 2^9': 64, 'admissible: 256 of 2^8': 64, 'admissible: 2 of 2^8': 96, 'admissible: 1 of 2^10': 84, 'admissible: 1024 of 2^10': 32, 'admissible: 2 of 2^10': 112, 'admissible: 1 of 2^3': 876, 'admissible: 8 of 2^10': 32, 'admissible: 4 of 2^10': 16}
+[  436.1s] pass 1 result: equations 68372, rank 19120, dim X = 2376, dim G = 1766, pairs left (complement > 2^10): 3128
+[  437.5s] round 0: 3128 pairs sorted by enumeration size (1 s)
+[  438.2s]    round 0: 100 / 3128 pairs, dim X = 2375 (dim G = 1766), 2 s
+[  439.8s]    round 0: 200 / 3128 pairs, dim X = 2309 (dim G = 1766), 3 s
+[  440.9s]    round 0: 300 / 3128 pairs, dim X = 2273 (dim G = 1766), 4 s
+[  441.7s]    round 0: 400 / 3128 pairs, dim X = 2268 (dim G = 1766), 5 s
+[  442.7s]    round 0: 500 / 3128 pairs, dim X = 2255 (dim G = 1766), 6 s
+[  443.9s]    round 0: 600 / 3128 pairs, dim X = 2215 (dim G = 1766), 7 s
+[  445.4s]    round 0: 700 / 3128 pairs, dim X = 2163 (dim G = 1766), 9 s
+[  446.4s]    round 0: 800 / 3128 pairs, dim X = 2155 (dim G = 1766), 10 s
+[  447.2s]    round 0: 900 / 3128 pairs, dim X = 2147 (dim G = 1766), 11 s
+[  448.9s]    round 0: 1000 / 3128 pairs, dim X = 2086 (dim G = 1766), 12 s
+[  450.8s]    round 0: 1100 / 3128 pairs, dim X = 1998 (dim G = 1766), 14 s
+[  452.4s]    round 0: 1200 / 3128 pairs, dim X = 1947 (dim G = 1766), 16 s
+[  453.5s]    round 0: 1300 / 3128 pairs, dim X = 1915 (dim G = 1766), 17 s
+[  454.9s]    round 0: 1400 / 3128 pairs, dim X = 1884 (dim G = 1766), 18 s
+[  456.3s]    round 0: 1500 / 3128 pairs, dim X = 1867 (dim G = 1766), 20 s
+[  457.6s]    round 0: 1600 / 3128 pairs, dim X = 1845 (dim G = 1766), 21 s
+[  459.4s]    round 0: 1700 / 3128 pairs, dim X = 1796 (dim G = 1766), 23 s
+[  460.5s]    round 0: 1800 / 3128 pairs, dim X = 1790 (dim G = 1766), 24 s
+[  461.4s]    round 0: 1900 / 3128 pairs, dim X = 1789 (dim G = 1766), 25 s
+[  462.5s]    round 0: 2000 / 3128 pairs, dim X = 1784 (dim G = 1766), 26 s
+[  463.8s]    round 0: 2100 / 3128 pairs, dim X = 1774 (dim G = 1766), 27 s
+[  464.1s] round 0 (projections of X, cap 2^16): {'ok': 2121, 'not needed (dim X = dim G reached)': 1007}; dim X = 1766 (dim G = 1766); pairs left 0
+[  529.1s] gauge basis vectors violating some equation: 0 of 1766
+[  529.1s] RESULT D5_w1: bits 21496, equations 70473 of rank 19730, dim X = 1766, dim G = 1766, excess 0, pairs never enumerated 0; stats {'admissible: 1 of 2^7': 268, 'pass 1: ok': 44532, 'pass 1: big': 3128, 'admissible: 1 of 2^1': 11184, 'admissible: 1 of 2^0': 14167, 'admissible: 1 of 2^2': 13545, 'admissible: 1 of 2^8': 146, 'admissible: 1 of 2^9': 304, 'admissible: 1 of 2^4': 4607, 'admissible: 2 of 2^9': 80, 'admissible: 512 of 2^9': 64, 'admissible: 256 of 2^8': 64, 'admissible: 2 of 2^8': 96, 'admissible: 1 of 2^10': 84, 'admissible: 1024 of 2^10': 32, 'admissible: 2 of 2^10': 112, 'admissible: 1 of 2^3': 878, 'admissible: 8 of 2^10': 32, 'admissible: 4 of 2^10': 16, 'admissible: 2 of 2^1': 612, 'admissible: 1 of 2^5': 7, 'admissible: 2 of 2^4': 1, 'admissible: 2 of 2^3': 5, 'admissible: 4 of 2^4': 10, 'admissible: 4 of 2^2': 234, 'admissible: 1 of 2^6': 14, 'admissible: 4 of 2^3': 40, 'admissible: 8 of 2^3': 9, 'admissible: 4 of 2^7': 2, 'admissible: 2 of 2^6': 10, 'admissible: 2 of 2^5': 12, 'admissible: 2 of 2^2': 6, 'admissible: 2 of 2^7': 8, 'admissible: 16 of 2^4': 4}
+# watchdog: exit 0 after 529 s, peak resident memory of the process tree 0.80 GB

@@ -165,7 +165,8 @@ def main():
         out[T].append(U)
     outs = {T: set(v) for T, v in out.items()}
     res = {}
-    for kind in ("SQ-", "SQ+", "CIR+", "KOS"):
+    kinds = [a[a.index("--only") + 1]] if "--only" in a else ["SQ-", "SQ+", "CIR+", "KOS"]
+    for kind in kinds:
         F = faces(kind)
         ok, rk, bad = solvable(F)
         line = "%-5s faces %6d: solvable %s (rank %d, inconsistent rows %d)" % (kind, len(F), ok, rk, bad)
@@ -281,7 +282,8 @@ def main():
                 desc = ("square sigma %s" % sq[(T, V)][2]) if (T, V) in sq else (
                     "circuit %s" % {U: str(c) for U, c in sorted(circ[(T, V)].items())})
                 log("     face (%d -> {%d,%d} -> %d): rhs %d; %s" % (T, Ua, Ub, V, rhs, desc))
-    json.dump(res, open(os.path.join(HERE, "R31_data", "signs_%s.json" % case), "w"), default=str)
+    tag = ("_" + a[a.index("--only") + 1].replace("-", "m").replace("+", "p")) if "--only" in a else ""
+    json.dump(res, open(os.path.join(HERE, "R31_data", "signs_%s%s.json" % (case, tag)), "w"), default=str)
 
 
 if __name__ == "__main__":

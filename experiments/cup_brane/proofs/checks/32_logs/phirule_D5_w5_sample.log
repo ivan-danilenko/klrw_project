@@ -1,0 +1,5 @@
+# watchdog: sage -python 32_phirule.py D5_w5 --nocycle --sample 150 | mem limit 3.0 GB | timeout 14400 s | start 2026-12-01 14:57:14
+[ 1741.7s] D5_w5: 1947 arrow pairs of whole types: [('Phi != 0', 1947), ('degree ok', 1947)]
+[ 1741.7s] stored arrow = lambda * Phi: [(('inv', '1'), 146), (('no inv', '1'), 1801)]
+[ 1741.7s] 2-cycle = kappa * Phi_TU Phi_UT (full operator on run-symmetric inputs): []
+# watchdog: exit 0 after 1743 s, peak resident memory of the process tree 0.36 GB

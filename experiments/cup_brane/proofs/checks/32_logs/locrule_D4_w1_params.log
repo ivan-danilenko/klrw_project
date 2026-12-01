@@ -1,0 +1,18 @@
+# watchdog: sage -python 32_locrule.py D4_w1 --params | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 14:55:53
+[   29.4s] D4_w1 (parameters kept): [('both zero', 15), ('one of data / prediction zero', 4), ('ratio NOT constant', 20), ('ratio constant', 909), ('same-colour inversions in d: 0', 924), ('same-colour inversions in d: 1', 24)]
+[   29.4s] kappa (data / prediction): [('0/0', 15), ('1', 909), ('non-constant', 20)]
+[   29.4s] P32.3, inversion arrows with another state of U: kappa [('no inversion-free state in the class of U | ncc=1', 12), ('non-constant | ncc=1', 12)]
+[   29.4s] rank test: []
+[   29.4s]   mismatch {'T': 5, 'U': 90, 'data': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 + y5) * u_1^2 * r_1^2', 'pred': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 - y5) * u_1^2 * y5^2'}
+[   29.4s]   mismatch {'T': 7, 'U': 107, 'data': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 + y6) * u_1^2 * r_1^2', 'pred': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 - y6) * u_1^2 * y6^2'}
+[   29.4s]   mismatch {'T': 8, 'U': 114, 'data': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 + y7) * u_1^2 * r_1^2', 'pred': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 - y7) * u_1^2 * y7^2'}
+[   29.4s]   mismatch {'T': 9, 'U': 117, 'data': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 + y6) * u_1^2 * r_1^2', 'pred': '(-1) * t_2_1 * t_1_2 * r_2 * (y2 - y6) * u_1^2 * y6^2'}
+[   29.4s]   mismatch {'T': 35, 'U': 90, 'data': '0', 'pred': '-y1^2*y4*r_2*t_1_2*u_1^2*t_2_1 + y1*y4^2*r_2*t_1_2*u_1^2*t_2_1'}
+[   29.4s]   mismatch {'T': 37, 'U': 107, 'data': '0', 'pred': '-y1^2*y5*r_2*t_1_2*u_1^2*t_2_1 + y1*y5^2*r_2*t_1_2*u_1^2*t_2_1'}
+[   29.4s]   mismatch {'T': 38, 'U': 114, 'data': '0', 'pred': '-y1^2*y6*r_2*t_1_2*u_1^2*t_2_1 + y1*y6^2*r_2*t_1_2*u_1^2*t_2_1'}
+[   29.4s]   mismatch {'T': 39, 'U': 117, 'data': '0', 'pred': '-y1^2*y5*r_2*t_1_2*u_1^2*t_2_1 + y1*y5^2*r_2*t_1_2*u_1^2*t_2_1'}
+[   29.4s]   mismatch {'T': 85, 'U': 90, 'data': 't_2_1 * t_1_2 * r_2 * (y0 + y3) * u_1^2 * r_1^2', 'pred': '(-y0 + y3) * t_2_1 * t_1_2 * r_2 * u_1^2 * y0^2'}
+[   29.4s]   mismatch {'T': 87, 'U': 107, 'data': 't_2_1 * t_1_2 * r_2 * (y0 + y4) * u_1^2 * r_1^2', 'pred': '(-y0 + y4) * t_2_1 * t_1_2 * r_2 * u_1^2 * y0^2'}
+[   29.4s]   mismatch {'T': 88, 'U': 114, 'data': 't_2_1 * t_1_2 * r_2 * (y0 + y5) * u_1^2 * r_1^2', 'pred': '(-y0 + y5) * t_2_1 * t_1_2 * r_2 * u_1^2 * y0^2'}
+[   29.4s]   mismatch {'T': 89, 'U': 117, 'data': 't_2_1 * t_1_2 * r_2 * (y0 + y4) * u_1^2 * r_1^2', 'pred': '(-y0 + y4) * t_2_1 * t_1_2 * r_2 * u_1^2 * y0^2'}
+# watchdog: exit 0 after 31 s, peak resident memory of the process tree 0.27 GB

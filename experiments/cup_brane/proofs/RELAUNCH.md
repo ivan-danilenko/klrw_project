@@ -51,6 +51,9 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    `R29_referee.md` §§2.4–2.5; literature read verbatim from arXiv sources) and `R31_referee.md` (own recomputation of
    the relation spaces; is to decide the open sign test P31.6 at `D_5 ω_1`). Each has RESUME NOTES at its top once it
    exists. Each agent may run one job above 1 GB at a time under `22_watch.py`.
+   **`R31` handed back 2026-12-01 about 17:00** (STATUS row 31 has its verdicts): numbers of 31 confirmed, P31.6
+   decided (Rule G holds on `D_5 ω_1`), three statements of 31 wrong or overstated; repair list R1–R13 in
+   `R31_referee.md`; a fixer for 31 was started right after (edits `31_differential.md` only, marked "[after R31]").
 
 Next, not started (ask the owner before starting; his order so far: referee loop → `D_6` → canonical basis → prove the
 identification → toward the differential → diagonal relations): a referee pass for 31 (with the undecided sign test at
