@@ -1,0 +1,6 @@
+[   0.0 s] case A3_w2: sl_4, omega = omega_2, omega* = omega_2, nu = (1, 2, 1), N = 4; BIG = (1, 2, 1); Lemma 30.4 threshold BIG_i >= nu_i: True; OPPOSITE COPRODUCT (control)
+[   0.0 s] W = V(BIG-factors) (x) V(omega) (x) V(omega*): 6 factors; weight space (lowering nu) of dim 83
+[   0.0 s] Psi recursion: independent of the choice of i at the last factor: 6 / 6 choices agree
+[   0.0 s] NO canonical basis: the triangular solve has no bar-invariant solution (('r not anti-invariant', (0, 5, 0, 0, 0, 0), (2, 3, 0, 0, 0,); triangularity violations 0; Psi^2 = 1 failures 16 / 83
+[   0.0 s] RESULT {'canonical basis': False}
+exit 0

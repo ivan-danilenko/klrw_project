@@ -1,0 +1,18 @@
+[   0.0 s] case A3_w2: sl_4, omega = omega_2, omega* = omega_2, nu = (1, 2, 1), N = 4; BIG = (1, 1, 1); Lemma 30.4 threshold BIG_i >= nu_i: False
+[   0.0 s] W = V(BIG-factors) (x) V(omega) (x) V(omega*): 5 factors; weight space (lowering nu) of dim 49
+[   0.0 s] Psi recursion: independent of the choice of i at the last factor: 4 / 4 choices agree
+[   0.0 s] Psi unitriangular in the pure-tensor basis (key = lowering heights, last factor first): violations 0
+[   0.0 s] Psi^2 = 1 on 49 basis vectors: failures 0;  Psi E_i = E_i Psi (not built in): 147 checks, failures 0
+[   0.1 s] canonical basis of the weight space: 49 elements; Psi(b) = b failures: 0
+[   0.1 s] T1: stored basis of VV_0 (34 elements) under q_M: 33 are canonical basis elements of W, 33 distinct
+[   0.1 s] T1: rank of q_M(VV_0) at a point = 33 (dim VV_0 = 34); canonical basis elements of W inside the image: 33
+[   0.1 s] C1 (control, words reversed = right-multiplication model): 4 / 34 canonical, 4 distinct
+[   0.1 s] stored resolution: 100 summands, 34 types; terms by h [1, 6, 10, 24, 18, 24, 10, 6, 1]
+[   0.1 s] T2: 33 / 34 types: p_{s'} (class of r_M P'_T) is a canonical basis element of W; distinct elements: 33
+[   0.1 s] T2': the canonical basis elements of the types = the images of the stored basis of VV_0: True
+[   0.1 s] invariant vector of V(omega) (x) V(omega*) found by propagation; Delta(E_i) x = 0 for all i: True
+[   0.1 s] T3: sum_summands (-q)^h p_{s'_T} == v_BIG (x) x (= q_M((-q)^N x_30)) : True
+[   0.1 s] T4: coefficient of b_T in v_BIG (x) x equals E_T(-q) = sum_h m_T(h)(-q)^h for 33 / 34 types; canonical basis elements in the support not of a type: 0
+[   0.1 s] C2 (control, q = v instead of v^-1): coefficient = E_T(-v) for 0 / 34 types
+[   0.1 s] RESULT {'T1': False, 'T2': False, 'T3': True, 'T4': False}
+exit 0
