@@ -418,7 +418,9 @@ def finish(case, types, nT, cover, Cq, t0, arrowset, prod, kidx, arrow_json, g_j
 
     def scaled(js, c_):
         return [dict(x, coeff=str(QQ(x["coeff"]) * c_)) for x in js]
-    json.dump(dict(source="26_koszul3.py (Koszul complex from whole states and complements; parameters 1; no brane)",
+    # [after R26b] written gzipped (kosz26p1_CASE.json.gz) when above 2 MB, as the repository keeps it; readers use 26_jsonio
+    kfile = importlib.import_module("26_jsonio").dump(dict(
+                   source="26_koszul3.py (Koszul complex from whole states and complements; parameters 1; no brane)",
                    case=case, parameters="all parameters = 1",
                    conventions="klrw: products first-then, dots at the source (left); a component a -> b is right "
                                "multiplication P_a -> P_b",
@@ -426,7 +428,7 @@ def finish(case, types, nT, cover, Cq, t0, arrowset, prod, kidx, arrow_json, g_j
                              for kk, (T, h, r) in enumerate(ksumm)],
                    differential=[dict(src=s_, tgt=t_, arrow="%s->%s" % (ar[1], ar[0]),
                                       element=scaled(arrow_json["%d->%d" % ar], c_))
-                                 for (s_, t_), (c_, ar) in sorted(kcomp.items())]), open(kfile, "w"))
+                                 for (s_, t_), (c_, ar) in sorted(kcomp.items())]), kfile)
     log("written %s [%.0fs]" % (kfile, time.time() - t0))
 
 

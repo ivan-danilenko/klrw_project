@@ -408,14 +408,15 @@ def main():
     nL, n1 = d2(negc)
     log("   negative control (component %s doubled): d^2 non-zero at %d targets (Laurent), %d (parameters 1)" % (k0, nL, n1))
     kfile = os.path.join(HERE, "26_data", "kosz26_%s.json" % case)
-    json.dump(dict(source="26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)", case=case,
+    # [after R26b] written gzipped (kosz26_CASE.json.gz) when above 2 MB, as the repository keeps it; readers use 26_jsonio
+    kfile = importlib.import_module("26_jsonio").dump(dict(source="26_koszul.py (Koszul complex B (x) K_. e_cover from whole states; no brane)", case=case,
                    conventions="klrw: products first-then, dots at the source (left), element = coeff * laurent * dots * "
                                "braid; a component a -> b is right multiplication P_a -> P_b",
                    summands=[dict(id=k, type=T, h=h, koszul_index=r, state=L.json_state(st[T]),
                                   idempotent=L.terms_json(g[T])) for k, (T, h, r) in enumerate(ksumm)],
                    differential=[dict(src=s_, tgt=t_, arrow="%s->%s" % (ar[1], ar[0]),
                                       element=L.terms_json(L.mono_mul(L.scal(arrow[ar], c_), monoA[ar] or ZP)))
-                                 for (s_, t_), (c_, ar) in sorted(kcomp.items())]), open(kfile, "w"))
+                                 for (s_, t_), (c_, ar) in sorted(kcomp.items())]), kfile)
     log("written %s [%.0fs]" % (kfile, time.time() - t0))
 
 

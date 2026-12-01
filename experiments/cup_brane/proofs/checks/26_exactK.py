@@ -81,7 +81,7 @@ def main():
                 sign = -sign
             out[i1] = e
         return sign, tuple(out)
-    d = json.load(open(FILE))
+    d = importlib.import_module("26_jsonio").load(FILE)   # [after R26b] FILE or FILE.gz (repository keeps > 2 MB gzipped)
     S = {s["id"]: s for s in d["summands"]}
     ids = sorted(S)
     st = {x: L.state(S[x]["state"]) for x in ids}

@@ -62,7 +62,8 @@ def main():
     seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 1
     F = GF(P_)
     C = W.Case(case)
-    d = json.load(gzip.open(FILE, "rt") if FILE.endswith(".gz") else open(FILE))
+    # [after R26b] X.json and X.json.gz are interchangeable (the repository keeps files above 2 MB gzipped only)
+    d = importlib.import_module("26_jsonio").load(FILE)
     L.init([C.t, C.n], C.fmt(TM.cover_state(C)))
     KZ.L = L
     KZ.W = W

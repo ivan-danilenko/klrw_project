@@ -32,11 +32,18 @@ def main():
             break
     nW = sum(1 for t in terms["types"] if t["member"])
     srcs = [x["source"] for x in canon["new"]] if canon else []
-    kz = os.path.join(HERE, "26_data", "kosz26L_%s.json.gz" % name)
+    # [after R26b] any stored complex of the case, plain or gzipped (the repository keeps files above 2 MB gzipped only)
+    JIO = importlib.import_module("26_jsonio")
     kcount = None
-    if os.path.exists(kz):
-        d = json.load(gzip.open(kz, "rt"))
+    kz = None
+    for p in ("kosz26L_%s.json.gz", "kosz26_%s.json", "kosz26p1_%s.json"):
+        try:
+            kz = JIO.resolve(os.path.join(HERE, "26_data", p % name))
+        except FileNotFoundError:
+            continue
+        d = JIO.load(kz)
         kcount = Counter((s["type"], s["h"]) for s in d["summands"])
+        break
     out = []
     bad = 0
     for T, t in enumerate(terms["types"]):
@@ -72,7 +79,8 @@ def main():
             "= multiplicity of P_T<h> in the minimal resolution of the cup L (formula (26.6), a theorem by Theorem 26.12; "
             "linear by Cor. 25.7). ext_shape: ext = t^z P(t^2), P palindromic, z + deg P = N (expected geometric shape "
             "t^codim IP(K_T)). explicit_complex_summands_by_h: the same multiplicities read off the explicit complex "
-            "26_data/kosz26L_CASE.json.gz (Koszul complex over Q[params^{+-1}], idempotents included there). No vertex "
+            "26_data/" + (os.path.basename(kz) if kcount is not None else "kosz26L_CASE.json.gz") + " (Koszul complex; "
+            "kosz26L = over Q[params^{+-1}], kosz26p1 = at parameters 1; idempotents included there). No vertex "
             "footprint: there is no brane for this cup."),
         mismatches_complex_vs_ext=bad,
         types=out)

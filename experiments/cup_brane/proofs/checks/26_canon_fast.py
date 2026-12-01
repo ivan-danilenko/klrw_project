@@ -13,7 +13,12 @@ same mathematics as 26_canon_dfs.py (round 1), faster exact pair tests.
     remaining candidates are [q^0]<m_s, m_t> - sum c_T [q^0]<b_T, m_t> (kernel), restricted by the invariant filter of b_U.
 Output 26_data/canonfast_CASE.json.gz (same format as canondfs_CASE.json).
 
-    python3 26_canon_fast.py CASE [--maxdef 2] [--nref 60] [--threads 4]
+    python3 26_canon_fast.py CASE [--maxdef 2] [--nref 60] [--threads 4] [--out PATH] [--left PATH]
+
+[after R26b] --out PATH: write the classes to PATH instead of 26_data/canonfast_CASE.json.gz (for a rerun that must not
+overwrite the stored result).  --left PATH: also write the candidates that are still active at the end (d(s) != 0 after
+the loop), with [q^0]G_ss, d(s) after the whole classes, d(s) at the end, and the number of whole / new classes found as
+degree-0 summands of A g_s -- the run's own bookkeeping, no new search.  Nothing else changes.
 """
 import sys
 import os
@@ -211,7 +216,24 @@ def main():
     tot = nK + len(new)
     log("RESULT %s: whole %d + complements %d = %d; simples %s: %s; active candidates with d(s) > 0 left: %d" % (
         name, nK, len(new), tot, pred, "EQUAL" if tot == pred else "DIFFERENT", left))
-    with gzip.open(os.path.join(HERE, "26_data", "canonfast_%s.json.gz" % name), "wt") as fh:
+    if "--left" in a:
+        lpath = a[a.index("--left") + 1]
+        rows = []
+        for j in act:
+            if dd[j] == 0:
+                continue
+            rows.append(dict(state=case.fmt(cst[j]), q0_Gss=int(q0s[j]), d_after_whole=int(dvec[j]), d_final=int(dd[j]),
+                             n_whole_summand_classes=int(H.indptr[j + 1] - H.indptr[j]),
+                             n_new_summand_classes=len(extra.get(j, {}))))
+        rows.sort(key=lambda r: (-r["d_final"], r["state"]))
+        with open(lpath, "w") as fh:
+            json.dump(dict(case=name, whole=nK, complements=len(new), total=tot, simples=pred,
+                           n_active_with_d_nonzero=len(rows), n_negative_d=sum(1 for r in rows if r["d_final"] < 0),
+                           left=rows), fh, indent=1)
+        log("left candidates written to %s: %d (d(s) by value %s)" % (
+            lpath, len(rows), dict(Counter(r["d_final"] for r in rows))))
+    opath = a[a.index("--out") + 1] if "--out" in a else os.path.join(HERE, "26_data", "canonfast_%s.json.gz" % name)
+    with gzip.open(opath, "wt") as fh:
         json.dump(dict(case=name, nwhole=nK, whole=[case.fmt(s) for s in known],
                        new=[dict(source=case.fmt(s), combination=[[case.fmt(k), int(x)] for k, x in basis[U].items()])
                             for (s, U) in new]), fh)

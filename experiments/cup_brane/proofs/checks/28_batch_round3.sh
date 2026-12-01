@@ -4,6 +4,6 @@
 cd "$(dirname "$0")"
 until grep -q ROUND2_DONE 28_logs/batch_round2.out; do sleep 10; done
 python3 22_watch.py --mem-gb 2 --timeout 600 --log 28_logs/env.log -- sage -python 28_env.py
-python3 22_watch.py --mem-gb 8 --timeout 3600 --log 28_logs/klrw_export_D5_w1.log -- sage -python 28_hom.py 26_data/kosz26_D5_w1.json klrw_ebrane
-python3 22_watch.py --mem-gb 8 --timeout 3600 --log 28_logs/klrw_export_A5_w2.log -- sage -python 28_hom.py 26_data/kosz26_A5_w2.json klrw_ebrane
+python3 22_watch.py --mem-gb 8 --timeout 3600 --log 28_logs/klrw_export_D5_w1.log -- sage -python 28_hom.py 26_data/kosz26_D5_w1.json.gz klrw_ebrane
+python3 22_watch.py --mem-gb 8 --timeout 3600 --log 28_logs/klrw_export_A5_w2.log -- sage -python 28_hom.py 26_data/kosz26_A5_w2.json.gz klrw_ebrane
 echo ROUND3_DONE
