@@ -12,12 +12,12 @@
   `33_cases.py`, `33_scope.py`, `33_minuscule.py`; logs `checks/33_logs/`. Batch 1 (sweeps) finished; the E_7 part of
   batch 1 was stopped by me (too slow as designed) and replaced by `33_minuscule.py` (batch 2). 29's `29_tri.py` run once
   on D_5 ω_5 with order (2,4,5,1,3) (output in `checks/33_data/`), P33.5 confirmed.
-* **State of the write-up (≈ 15:20):** complete — §0 (theorem + scope), §P outcomes, §§1–12. Coordinator's message of
-  ≈ 15:00 (29 repaired; use 29 §5's Conjecture 29.A and Lemma 29.4; repeated-root D_6 ω_6 labels without evidence; KR
-  ordering vs colour numbering) addressed in §8 and §6. E_7 ω_7 all orders finished (0 failures). Only the D_8/D_9/D_10
-  rows of §7.2 wait for batch 2 (`33_logs/min_D{8,9,10}_*.log`); if interrupted, copy the SUMMARY lines into the table.
-* **Running:** `checks/33_logs/33_batch2.sh` (nohup; `33_minuscule.py` for D_7 ω_7, E_7 ω_7, D_8 ω_8 all orders, D_9 ω_9
-  and D_10 ω_10 samples; each under `22_watch.py`, ≤ 3 GB, logs `33_logs/min_*.log`, `33_logs/batch2.out`). Mine.
+* **FINISHED ≈ 15:40.** Write-up complete — §0 (theorem + scope), §P outcomes, §§1–12. Coordinator's message of ≈ 15:00
+  (29 repaired; use 29 §5's Conjecture 29.A and Lemma 29.4; repeated-root D_6 ω_6 labels without evidence; KR ordering vs
+  colour numbering) addressed in §§6, 8. Batch 2: D_7 ω_7, E_7 ω_7, D_8 ω_8 all orders finished (0 failures); the D_9
+  sample was stopped by me after 2000 orders (0 failures), D_10 not run.
+* **Nothing of mine is running.** (Process 87428, a `22_watch.py` of front 32, `32_phirule.py`, is not mine and was not
+  touched.)
 
 ---
 
@@ -490,7 +490,7 @@ non-negativity of both gives `c = 1`. ∎
 
 ### 7.2 Results
 
-| run (script, log in `checks/33_logs/`) | orders | roots tested | non-homogeneous `L_γ` | extremal from neither side | `|Pat| > 1` | peeling fails | count ≠ `(m!)^{ht}` | `κ ≠ 1` | uncertified |
+| run (script, log in `checks/33_logs/`) | orders | roots tested | non-homogeneous `L_γ` | extremal from neither side | `#Pat > 1` | peeling fails | count ≠ `(m!)^{ht}` | `κ ≠ 1` | uncertified |
 |---|---|---|---|---|---|---|---|---|---|
 | `33_sweep.py A 5 all 3` (`sweep_A5_all_m3.log`) | 120 | all 10 non-simple, `m ≤ 3` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `A 6 all 3` | 720 | 15, `m ≤ 3` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -504,8 +504,8 @@ non-negativity of both gives `c = 1`. ∎
 | `33_minuscule.py D 7 7 all` (`min_D7_w7_all.log`) | 5040 | the 23 roots with `2γ ≤ ν`; 36 pairs `m ≥ 2` | 462 | 0 | 462 | 0 | 0 | 0 | 0 |
 | `33_minuscule.py E 7 7 all` (`min_E7_w7_all.log`) | **all 5040** | the 48 roots with `2γ ≤ ν`; 76 pairs `m ≥ 2` | 6650 | 380 | 6650 | **0** | 0 | 0 | 0 |
 | `33_minuscule.py D 8 8 all` (`min_D8_w8_all.log`) | **all 40320** | the 34 roots with `2γ ≤ ν`; 62 pairs `m ≥ 2` | 13872 | 832 | 13872 | **0** | 0 | 0 | 0 |
-| `33_minuscule.py D 9 9 sample 20000` (`min_D9_w9_sample.log`) | D9_ORDERS | 47 roots | D9_NONHOM | D9_NEITHER | D9_PAT | D9_PEEL | D9_COUNT | D9_KAPPA | D9_UNC |
-| `33_minuscule.py D 10 10 sample 5000` (`min_D10_w10_sample.log`) | D10_ORDERS | 62 roots | D10_NONHOM | D10_NEITHER | D10_PAT | D10_PEEL | D10_COUNT | D10_KAPPA | D10_UNC |
+| `33_minuscule.py D 9 9 sample 20000` (`min_D9_w9_sample.log`; **stopped by me after 2000 orders**: natural, reversed and 1998 random, seed 33) | 2000 of 362 880 | the 47 roots with `2γ ≤ ν` | 1524 | 210 | 1524 | **0** | 0 | 0 | 0 |
+| `D 10 10 sample` | not run (batch stopped) | | | | | | | | |
 | 29's own `29_tri.py D5_w5 --variant V2 --order 2,4,5,1,3` (`tri_D5_w5_V2_o24513.log`) | 1 (non-homogeneous) | all 1630 labels, KLRW level | — | — | — | — | — | — | `{'ok': 1630}` |
 
 Reading the table: "peeling fails = 0" in a row means `(U_root)(γ, m)` for **every** `m` for every root tested in that row (Cor.
@@ -612,7 +612,7 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
   `33_minuscule.py` (roots with `2γ ≤ ν`, all orders or a sample), `33_lexonly.py` (the highest-word bound alone does not
   suffice, §5).
 * Logs (`proofs/checks/33_logs/`): `sweep_{A5,A6,D4,D5,D6}_all_m3.log`, `sweep_{E6,D7,A7}_all_m2.log`, `cases.log`, `scope.log`,
-  `min_D7_w7_all.log`, `min_E7_w7_all.log`, `min_D8_w8_all.log`, `min_D9_w9_sample.log`, `min_D10_w10_sample.log`,
+  `min_D7_w7_all.log`, `min_E7_w7_all.log`, `min_D8_w8_all.log`, `min_D9_w9_sample.log` (partial, stopped),
   `tri_D5_w5_V2_o24513.log`, `lexonly.log`; batch drivers `33_batch1.sh`, `33_batch2.sh`, `batch{1,2}.out`; `sweep_E7_sample_m2.log` is the
   stopped first E_7 attempt (4 orders, superseded by `min_E7_w7_all.log`).
 * Data: `proofs/checks/33_data/tri_D5_w5_V2_o24513.json.gz` (output of 29's `29_tri.py`, run read-only).

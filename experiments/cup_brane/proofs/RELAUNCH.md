@@ -54,6 +54,9 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    **`R31` handed back 2026-12-01 about 17:00** (STATUS row 31 has its verdicts): numbers of 31 confirmed, P31.6
    decided (Rule G holds on `D_5 ω_1`), three statements of 31 wrong or overstated; repair list R1–R13 in
    `R31_referee.md`; a fixer for 31 was started right after (edits `31_differential.md` only, marked "[after R31]").
+   **Front 33 handed back 2026-12-01 about 17:30** (STATUS row 33): claims 29.A as a theorem modulo literature in all
+   six cases of the project for every alphabet order; open only for `D_n` spin, `n ≥ 9`, general orders. Not refereed;
+   **referee `R33` started right after** (report `R33_referee.md`, scripts `checks/R33_*`). Nothing of 33 is running.
 
 Next, not started (ask the owner before starting; his order so far: referee loop → `D_6` → canonical basis → prove the
 identification → toward the differential → diagonal relations): a referee pass for 31 (with the undecided sign test at

@@ -43,7 +43,9 @@
   `sh checks/32_batch_triple.sh`, now at its second part (P32.1–P32.3′ on 150 sampled whole types of D5_w5; heavy, the only
   heavy job; log `32_logs/locrule_D5_w5_sample.log`); `32_phirule.py A5_w2 --nocycle` (log `32_logs/phirule_A5_w2.log`);
   `32_phirule.py D5_w5 --nocycle --sample 150` (log `32_logs/phirule_D5_w5_sample.log`).
-* **Next:** enter those outcomes in §5 and in §0 / §7 (marked "see §5" there); then hand back.
+* **Coordinator's message on R31 (about 15:31) handled:** §6(iv) and §0 relate the results to `R31_referee.md` §§1.2, 5.
+* **Next:** enter the remaining outcomes (sl_6 ω_3 P32.4(a); the D_5 ω_5 inversion exceptions) in §5 / §0 / §7; stop the
+  full D5_w5 part of `32_batch_phi_triple.sh` if it has started (it would take hours; the sample result stands); hand back.
 * My own temporary files: `SCRATCH/32_parts/` (exploration scripts only; everything cited is either stored under `checks/32_*`
   or named as a scratch script).
 
@@ -84,7 +86,8 @@ the operator of `α_{TU}α_{UT}` on run-symmetric polynomials of `s_T` (01 Def. 
      (Lemma 32.1, proved); with `d` its run-minimal representative and `w^U` the reversal of the blocks inside the runs of
      `s_U`, the canonical arrow **is** the push–pull element `Φ_{TU} = g_Tψ_dψ_{w^U}g_U` (up to a non-zero scalar this is
      proved — Lemma 32.2 + `dim Hom¹ = 1` + non-vanishing — for moves without same-colour inversions; the scalar is 1 for
-     all arrows of sl_4 ω_2, D_4 ω_1, sl_5 ω_2, and blind for D_5 ω_1 and sl_6 ω_2, P32.4).
+     all arrows of sl_4 ω_2, D_4 ω_1, sl_5 ω_2, and blind for all arrows of D_5 ω_1, sl_6 ω_2 and for the sampled arrows of
+     sl_6 ω_3, D_5 ω_5, P32.4).
   2. *Localization rule (Prop. 32.4, proved for inversion-free moves).* On run-symmetric polynomials of `s_T` the 2-cycle
      acts by an explicit push–pull operator; its identity component is
      **`Id(α_{TU}α_{UT}) = r^{f_T+f_U} · π^T_*( E_{TU} / e^U_K )`** — the Gysin push-forward to the runs of `s_T` of the
@@ -95,15 +98,20 @@ the operator of `α_{TU}α_{UT}` on run-symmetric polynomials of `s_T` (01 Def. 
   3. *Diagonal relations (Rule 32.8).* `D(T)` = the linear relations among these operators; in all computed types the
      identity components already suffice (P32.2), so `D(T)` is the kernel of a list of rational functions written down from
      the states. This explains 31's observations: the run-symmetric dots in the span, braid parts only from merges with
-     `δ = 2` exchange cosets, zero 2-cycles, and — in the example worked out, §4 — the coefficients `±2, ±½` (an exchange's
-     antisymmetric dot `y_a − y_b` in a basis containing `y_a` and `y_a + y_b`).
+     `δ = 2` exchange cosets, zero 2-cycles, and — in the example worked out, §4 — a circuit coefficient 2 (an exchange's
+     antisymmetric dot `y_a − y_b` in a basis containing `y_a` and `y_a + y_b`). (31's echelon-coefficient set is
+     order-dependent, R31 §5.2; circuit ratios are invariants once the off-diagonal coefficients are `±1`, R31 §1.2.)
+* **Relation to the referee's report on 31 (§6(iv)).** R31 shows that a single `D(T)` is recovered *linearly* from all other
+  relations and `[q³]C′`; Rule 32.8 instead computes `D(T)` from the states alone (covered types). They are complementary, but
+  combining them does not close the gap: every type not covered by the rule has an uncovered neighbour (sl_6 ω_3, D_5 ω_5).
+  R31's rescaling result confirms side question (i).
 * **Tests (§5).** Found on sl_4 ω_2 (all parameters kept), D_4 ω_1, sl_5 ω_2. Blind, all arrows and types: **D_5 ω_1** (4412
   arrows, 449 types) and **sl_6 ω_2** (5766, 561) — LR exact with scalar 1 on every inversion-free arrow, identity components of
   full rank at every type, canonical arrow = `Φ_{TU}` for every arrow. Triple-colour cases, blind on random samples of 150
   whole types each (1678 resp. 1947 arrows to whole neighbours; NH_3 runs and two new kinds of exchange coset included):
   **sl_6 ω_3** — LR exact with scalar 1 on all 1580 inversion-free arrows, identity components of full rank at all 150 types;
-  **D_5 ω_5** — the same on all 1801 inversion-free arrows and 150 types, and canonical arrow = `Φ_{TU}` on all 1947 arrows
-  (sl_6 ω_3: §5).
+  **D_5 ω_5** — the same on all 1801 inversion-free arrows and 150 types; canonical arrow = `Φ_{TU}` on all 1678 resp. 1947
+  sampled arrows.
 * **What failed.** P32.3 (sign `−1` for inversion arrows via another state of `U`) failed for the arrows with two inversions;
   the corrected P32.3′ (`(−1)^{ncc}`) held blind on sl_6 ω_2 and on the sl_6 ω_3 sample but **failed on the D_5 ω_5 sample
   (2 of 69 arrows)** — so there is no sign rule of that form; the constant exists (it is `±1` in every case seen) but is not
@@ -116,7 +124,8 @@ the operator of `α_{TU}α_{UT}` on run-symmetric polynomials of `s_T` (01 Def. 
   in D_5 ω_5 at 930 of 1630); no closed formula for the inversion arrows without an inversion-free alternative state; the
   injectivity of the identity component (P32.2) is computed, not proved.
 * **Side questions.** (i) D_4 ω_1: the diagonal coefficients `2, ½` can be removed by rescaling the arrows, but not while
-  keeping the off-diagonal relations `±1` — no normalization makes all quadratic relations `±1` (§6). (ii) `⋆`: not computed.
+  keeping the off-diagonal relations `±1` — no normalization makes all quadratic relations `±1` (§6; independently R31 §1.2,
+  also for D_5 ω_1 and sl_6 ω_2). (ii) `⋆`: not computed.
   (iii) Q31.4: the diagonal relations are determined by the states, not examined via `C′`.
 * **What this means for the resolution.** With 31's Conjecture 31.3 (shapes from `C′`) and Rule G (signs from `C′` mod `q³`
   given the diagonal relations), the diagonal relations were the missing piece; at whole types with whole neighbours they are
@@ -388,6 +397,9 @@ from them to whole neighbours; their 171 arrows to complement neighbours skipped
   the 2-cycles through whole neighbours only).
 * **P32.3′ held**: of the 98 inversion arrows, 32 have an inversion-free alternative state of `U`, and `κ = −1` for all 28 with
   `ncc = 1`, `κ = +1` for all 4 with `ncc = 2`; 66 have none (no claim).
+* P32.4(a) **held** on the same sample (`32_phirule.py A5_w3 --nocycle --sample 150`, 15:26–15:37, log
+  `32_logs/phirule_A5_w3_sample.log`): `Φ_{TU} ≠ 0`, right degree, stored arrow `= Φ_{TU}` for all 1678 arrows (98 with
+  inversions) — NH_3 runs included where the sample has them.
 * Only a sample: the other 853 whole types were not tested.
 
 **D_5 ω_5 — random sample of 150 of the 1554 whole types** (same seed):
@@ -411,7 +423,9 @@ All circuits were enumerated (52 and 274). sl_4 ω_2: all circuit coefficients a
 condition is linear in the 2-adic valuations. **Answer for D_4 ω_1: yes for the diagonal relations alone, but no jointly** — no
 rescaling makes all diagonal circuits `±1` *and* keeps every off-diagonal relation of 31 (all `±1` for the canonical arrows)
 `±1` (the joint valuation system is inconsistent at `p = 2`; primes 3, 5, 7 do not occur). So in D_4 ω_1 the quadratic
-relations of `B` cannot all be given coefficients `±1` by any normalization of the arrows. Not run on the larger cases.
+relations of `B` cannot all be given coefficients `±1` by any normalization of the arrows. Not run on the larger cases here;
+the referee of 31 (R31 §1.2, own code) reaches the same conclusion and also for D_5 ω_1 and sl_6 ω_2, and proves the
+off-diagonal `±1` normalization unique up to vertex rescalings, a common scalar and signs.
 
 **(ii) `⋆` and norms.** Not computed. What the results here give: `Hom¹(P′_U, P′_T)` is one-dimensional and every type is
 `⋆`-fixed (26 Prop. 26.13), so `α_{TU}^⋆ ∈ κ^× α_{UT}` automatically; the scalar was not determined. The push–pull form
@@ -423,6 +437,35 @@ suggests the symmetric statement directly: `Φ_{UT}` is the push–pull along `d
 with whole neighbours the diagonal relations are determined by the **states** (Rule 32.8; the arrows by Finding 32.3), i.e. by
 the combinatorics of the block, without the canonical-basis Gram matrix. Whether `C′` mod `q⁴` alone determines them was not
 examined.
+
+**(iv) Relation to the referee's report on 31 (`R31_referee.md`, received while this front was running; read: §1.2, §5,
+"Errors, ranked"; its scripts not rerun here).**
+* *Linear recovery of one `D(T)` (R31 §5.3).* The referee shows, in six cases, that `D(T)` is the sum of the spaces `Z_W` lying
+  in it (or the intersection of those containing it), where `Z_W` is defined from **all other** quadratic relations —
+  off-diagonal ones and the diagonal relations of the neighbouring types — and the degree-3 numbers `[q³]C′`. That is a
+  certificate that a single `D(T)` is determined, linearly, by everything else. Rule 32.8 is of a different kind: it computes
+  `D(T)` directly from the states `s_T, s_U`, without any other relation and without `C′`, but only at whole types whose
+  neighbours are whole. The two are complementary, and they agree where both apply (the rule reproduces the stored `D(T)`
+  exactly, Finding 32.7 / P32.4, and the referee's certificate is a property of those same `D(T)`).
+* *Does the combination close the gap?* Not directly. One would like to take `D(T)` from Rule 32.8 at the covered types and
+  recover the rest by the certificate. But the certificate at an uncovered `T` uses the diagonal relations of `T`'s
+  neighbours, and **no uncovered type has all its neighbours covered**: in sl_6 ω_3 the 657 uncovered types (117 complements
+  and 540 whole types adjacent to a complement) and in D_5 ω_5 the 700 uncovered types each have an uncovered neighbour
+  (`SCRATCH/32_parts/cover2.py`, counts from the stored arrow lists). So the uncovered region would have to be solved
+  simultaneously — the global problem that R31 leaves open. Not attempted.
+* *Rescaling (R31 §1.2).* The referee proves computationally that a rescaling making every off-diagonal coefficient `±1` is
+  unique up to vertex rescalings, one common scalar and signs; hence the diagonal ratios are invariants, and the diagonal 2's
+  cannot be removed. My side question (i) reached the same conclusion for D_4 ω_1 with independent code (the joint valuation
+  system is inconsistent) — consistent with R31 (which also covers D_5 ω_1 and sl_6 ω_2).
+* *Coefficients (R31 §5.2).* 31's set `{±1, ±2, ±½}` of echelon coefficients depends on the order of the 2-cycles (sorted order
+  gives also 4 in sl_6 ω_3 and 3, 5/2 in D_5 ω_5). Nothing here uses that set as an invariant: the example of §4(4) is a
+  **circuit** (a minimal relation, unique up to a common factor, so its coefficient ratios do not depend on any ordering),
+  and by R31 §1.2 its ratio 2 is invariant under every rescaling that keeps the off-diagonal coefficients `±1`.
+* *Rule G* (31 §3.3; R31 now also confirms it on D_5 ω_1): the off-diagonal signs follow from `[q³]C′` once *all* diagonal
+  relations are known. In the cases with only whole types (sl_4 ω_2 … sl_6 ω_2, D_4 ω_1, D_5 ω_1) Rule 32.8 supplies all of
+  them, so there Conjecture 31.3 + Rule G + Rule 32.8 together describe `B` up to isomorphism from the states and `C′` mod `q³`
+  alone — conjecturally, since 31.3 and Rule G are computed rules, not theorems. With complement types this chain is broken
+  at the uncovered types.
 
 ## 7. Status
 
@@ -439,7 +482,7 @@ examined.
 
 **Computed** (exact, parameters 1 unless said; scripts and logs at each statement):
 * the canonical arrows equal `Φ_{TU}` (scalar 1) for every arrow between whole types of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 (finding),
-  D_5 ω_1 and sl_6 ω_2 (blind), and on the arrows out of 150 sampled whole types of D_5 ω_5 (blind; sl_6 ω_3: §5); hence
+  D_5 ω_1 and sl_6 ω_2 (blind), and on the arrows out of 150 sampled whole types of sl_6 ω_3 and of D_5 ω_5 (blind); hence
   `λ_{TU}λ_{UT} = 1` and Prop. 32.4(c) holds exactly there (with all parameters kept in sl_4 ω_2 and D_4 ω_1);
 * identity components have the rank of the 2-cycles at every whole type of the five cases with only whole types, and at the
   150 sampled types of sl_6 ω_3 and of D_5 ω_5 (P32.2);
@@ -455,7 +498,7 @@ examined.
 and sl_6 ω_2 (all arrows) and on the 150-type samples of sl_6 ω_3 and D_5 ω_5; P32.2 — **held** in the same four; **P32.3 —
 failed** on D_5 ω_1 (12 of 69) and sl_6 ω_2 (8 of 58), exactly at the arrows with two inversions; **P32.3′ — held** on sl_6 ω_2
 (58 of 58) and the sl_6 ω_3 sample (32 of 32), **failed** on the D_5 ω_5 sample (2 of 69); P32.4(a) — **held** on sl_5 ω_2,
-D_5 ω_1, sl_6 ω_2 (all arrows) and the D_5 ω_5 sample (sl_6 ω_3: §5).
+D_5 ω_1, sl_6 ω_2 (all arrows) and the samples of sl_6 ω_3 and D_5 ω_5.
 
 **Conjectural.** That `Φ_{TU} ≠ 0` and `α_{TU} = Φ_{TU}` for every arrow between whole types of every minuscule pair (the
 second is a statement about klrw's choice of basis braid as much as about the algebra); that the identity component is

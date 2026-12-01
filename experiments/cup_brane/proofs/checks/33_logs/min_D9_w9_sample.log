@@ -1,2 +1,6 @@
 # watchdog: python3 33_minuscule.py D 9 9 sample 20000 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-01 15:30:43
 progress 500 orders, 92.9s, {'orders': 500, 'roots': 23500, 'nonhom': 408, 'neither': 57, 'patgt1': 408, 'peel_fail': 0, 'count_bad': 0, 'counts': 50500, 'uncert': 0, 'kappa_bad': 0}
+progress 1000 orders, 182.2s, {'orders': 1000, 'roots': 47000, 'nonhom': 766, 'neither': 114, 'patgt1': 766, 'peel_fail': 0, 'count_bad': 0, 'counts': 101000, 'uncert': 0, 'kappa_bad': 0}
+progress 1500 orders, 264.5s, {'orders': 1500, 'roots': 70500, 'nonhom': 1103, 'neither': 162, 'patgt1': 1103, 'peel_fail': 0, 'count_bad': 0, 'counts': 151500, 'uncert': 0, 'kappa_bad': 0}
+progress 2000 orders, 346.5s, {'orders': 2000, 'roots': 94000, 'nonhom': 1524, 'neither': 210, 'patgt1': 1524, 'peel_fail': 0, 'count_bad': 0, 'counts': 202000, 'uncert': 0, 'kappa_bad': 0}
+# stopped by front 33 (kill of its own batch shell, watchdog and job) at 2026-12-01 15:38:05 after the progress line above (2000+ of 20002 orders; 0 failures in the first 2000); D_10 sample not started
