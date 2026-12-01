@@ -1,0 +1,6 @@
+# watchdog: python3 29_shift.py D6_w6 --family 29_data/complete_D6_w6_r4.json.gz --cand 29_data/shifted_lead_D6_w6_tail7.json --maxK 8 --maxcols 15000 --out 29_data/shift_D6_w6_r5.json.gz | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 21:52:34
+[    4.6s] D6_w6: family 32942; 978 candidates; K by candidate {1: 721, 2: 231, 3: 25, 4: 1} {maxrss 0.59 GB}
+[    4.6s]    at candidate 0 of 978; new so far 0; done 0; columns cached 0 {maxrss 0.59 GB}
+[  506.3s]    at candidate 500 of 978; new so far 0; done 500; columns cached 1546 {maxrss 3.13 GB}
+[ 1027.0s] RESULT D6_w6: family 32942 + new 0 = 32942; simples 32948: DIFFERENT {maxrss 3.44 GB}
+# watchdog: exit 0 after 1036 s, peak resident memory of the process tree 3.44 GB

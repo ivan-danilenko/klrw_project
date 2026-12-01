@@ -1,0 +1,14 @@
+# watchdog: python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --cover 32805 --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz | mem limit 8.0 GB | timeout 43200 s | start 2026-12-01 01:28:28
+[    2.3s] D6_w6: N = 15, levels h <= 16; 32948 types (22764 whole; simples 32948); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] ({-2: 2, -1: 658, 0: 32948, 1: 658, 2: 2}) {maxrss 0.57 GB}
+[    4.8s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6; whole classes with lowest exponent <= 0 against it: [17033]; COVER TYPE GIVEN: 32805 {maxrss 0.57 GB}
+[    5.3s] level h = 1: terms 124 (types 124), negative entries 0; edge-filtered pairs 35219, exact pairs 439 [0s] {maxrss 0.64 GB}
+[   17.3s] level h = 2: terms 677 (types 675), negative entries 0; edge-filtered pairs 3074958, exact pairs 77401 [12s] {maxrss 0.69 GB}
+[   45.1s] level h = 3: terms 1877 (types 1627), negative entries 0; edge-filtered pairs 12421160, exact pairs 540510 [28s] {maxrss 0.72 GB}
+[   90.7s] level h = 4: terms 4472 (types 3048), negative entries 0; edge-filtered pairs 39333411, exact pairs 2310866 [45s] {maxrss 0.74 GB}
+[  198.2s] level h = 5: terms 9069 (types 4888), negative entries 0; edge-filtered pairs 86239961, exact pairs 8004518 [107s] {maxrss 0.76 GB}
+[  366.1s] level h = 6: terms 17080 (types 7165), negative entries 0; edge-filtered pairs 149508745, exact pairs 19974119 [168s] {maxrss 0.78 GB}
+[  658.0s] level h = 7: terms 28878 (types 9449), negative entries 0; edge-filtered pairs 233175451, exact pairs 45039569 [292s] {maxrss 0.83 GB}
+[ 1085.7s] level h = 8: terms 44410 (types 11649), negative entries 0; edge-filtered pairs 324073209, exact pairs 83039957 [428s] {maxrss 0.90 GB}
+[ 1715.5s] level h = 9: terms 62490 (types 13622), negative entries 0; edge-filtered pairs 419209873, exact pairs 142921513 [630s] {maxrss 0.97 GB}
+[ 2557.1s] level h = 10: terms 82639 (types 14849), negative entries 0; edge-filtered pairs 511375489, exact pairs 214902565 [841s] {maxrss 1.04 GB}
+# watchdog: exit -15 after 2575 s, peak resident memory of the process tree 1.06 GB

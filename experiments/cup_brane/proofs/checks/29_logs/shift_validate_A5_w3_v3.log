@@ -1,0 +1,12 @@
+# watchdog: python3 29_shift.py A5_w3 --family /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/A5_w3_reduced.json.gz --cand /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/A5_w3_lead.json --checknorm --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/shift_validate_A5_w3_v3.json.gz | mem limit 2.0 GB | timeout 1800 s | start 2026-11-30 20:15:10
+[    0.1s] A5_w3: family 1112; 1120 candidates; K by candidate {0: 860, 2: 25, 1: 233, 3: 2} {maxrss 0.08 GB}
+[    2.1s] candidate 43 4 5 3 4 3 2 3 1 2 W3 W3: K=1, NEW (1 new so far) NEW class 1112 (Laurent, sign +1) {maxrss 0.15 GB}
+[    3.6s] candidate 72 3 4 5 3 2 3 4 1 2 W3 W3: K=1, NEW (2 new so far) NEW class 1113 (Laurent, sign +1) {maxrss 0.16 GB}
+[    4.3s] candidate 126 4 5 2 3 4 2 3 1 W3 3 W3: K=1, NEW (3 new so far) NEW class 1114 (Laurent, sign +1) {maxrss 0.17 GB}
+[    5.2s] candidate 184 2 3 4 5 2 3 1 W3 3 4 W3: K=1, NEW (4 new so far) NEW class 1115 (Laurent, sign +1) {maxrss 0.17 GB}
+[    5.7s] candidate 206 4 5 3 4 3 1 2 W3 3 2 W3: K=1, NEW (5 new so far) NEW class 1116 (Laurent, sign +1) {maxrss 0.17 GB}
+[    6.6s] candidate 256 3 4 5 3 1 2 W3 3 2 4 W3: K=1, NEW (6 new so far) NEW class 1117 (Laurent, sign +1) {maxrss 0.17 GB}
+[    7.1s] candidate 270 4 5 3 4 3 2 W3 3 2 1 W3: K=1, NEW (7 new so far) NEW class 1118 (Laurent, sign +1) {maxrss 0.17 GB}
+[    7.9s] candidate 312 3 4 5 3 2 W3 3 2 1 4 W3: K=1, NEW (8 new so far) NEW class 1119 (Laurent, sign +1) {maxrss 0.17 GB}
+[   17.2s] RESULT A5_w3: family 1112 + new 8 = 1120; simples 1120: EQUAL {maxrss 0.18 GB}
+# watchdog: exit 0 after 18 s, peak resident memory of the process tree 0.18 GB

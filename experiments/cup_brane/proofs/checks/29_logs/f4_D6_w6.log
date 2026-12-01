@@ -1,0 +1,27 @@
+# watchdog: python3 29_f4.py D6_w6 --family 29_data/types_D6_w6.json.gz --emin -2 --block 2000 --out 29_data/arrows_D6_w6.json | mem limit 8.0 GB | timeout 14400 s | start 2026-11-30 23:20:30
+[    4.3s] D6_w6: 32948 classes ({'whole': 22764, 'compl': 10166, 'laurent': 18}); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] {maxrss 0.46 GB}
+[   23.7s]    states 0-2000 of 32930: 7161378 pairs {maxrss 0.90 GB}
+[   33.4s]    states 2000-4000 of 32930: 11029236 pairs {maxrss 0.99 GB}
+[   46.1s]    states 4000-6000 of 32930: 14050533 pairs {maxrss 1.09 GB}
+[   59.5s]    states 6000-8000 of 32930: 14363947 pairs {maxrss 1.15 GB}
+[   74.8s]    states 8000-10000 of 32930: 15981980 pairs {maxrss 1.18 GB}
+[  100.1s]    states 10000-12000 of 32930: 24431191 pairs {maxrss 1.44 GB}
+[  122.1s]    states 12000-14000 of 32930: 21744112 pairs {maxrss 1.47 GB}
+[  143.3s]    states 14000-16000 of 32930: 19956873 pairs {maxrss 1.50 GB}
+[  160.9s]    states 16000-18000 of 32930: 18261311 pairs {maxrss 1.50 GB}
+[  186.8s]    states 18000-20000 of 32930: 26715324 pairs {maxrss 1.74 GB}
+[  207.0s]    states 20000-22000 of 32930: 19766544 pairs {maxrss 1.74 GB}
+[  230.2s]    states 22000-24000 of 32930: 22860792 pairs {maxrss 1.74 GB}
+[  256.1s]    states 24000-26000 of 32930: 25314992 pairs {maxrss 1.76 GB}
+[  283.3s]    states 26000-28000 of 32930: 24382001 pairs {maxrss 1.76 GB}
+[  310.6s]    states 28000-30000 of 32930: 24423520 pairs {maxrss 1.76 GB}
+[  336.7s]    states 30000-32000 of 32930: 21877788 pairs {maxrss 1.76 GB}
+[  347.2s]    states 32000-32930 of 32930: 8777711 pairs {maxrss 1.76 GB}
+[  414.2s] Laurent columns: 18 {maxrss 1.85 GB}
+[  414.2s] (F1) [q^-2] C': non-zero entries 0 {maxrss 1.85 GB}
+[  414.2s] (F1) [q^-1] C': non-zero entries 0 {maxrss 1.85 GB}
+[  414.2s] (F1) [q^0] C' - I: non-zero entries 0 {maxrss 1.85 GB}
+[  414.2s] [q^1] C': 715130 non-zero entries (arrows, ordered pairs), max 1, negative 0, asymmetric entries 0 {maxrss 1.85 GB}
+[  414.2s] (F4) arrow quiver: 1 connected component(s); sizes {32948: 1} {maxrss 1.85 GB}
+[  414.2s] RESULT D6_w6: (F1) to degree 1 HOLDS; (F4) HOLDS; [q^1]C' <= 1: True {maxrss 1.85 GB}
+# watchdog: exit 0 after 415 s, peak resident memory of the process tree 1.89 GB

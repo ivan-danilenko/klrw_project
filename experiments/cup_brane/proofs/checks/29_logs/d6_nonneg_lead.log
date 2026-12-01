@@ -1,0 +1,6 @@
+# watchdog: python3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/d6nonneg.py | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 19:55:42
+[    4.0s] family 32788 states 32788 {maxrss 0.37 GB}
+[   12.2s] nonneg leading states 5477 {maxrss 0.37 GB}
+[  109.7s] pairs tested 79985382 {maxrss 1.62 GB}
+d distribution {0: 5328, 1: 134, 2: 15}
+# watchdog: exit 0 after 110 s, peak resident memory of the process tree 1.62 GB

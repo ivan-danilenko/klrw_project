@@ -1,0 +1,4 @@
+# watchdog: python3 29_f4.py D6_w6 --family 29_data/types_D6_w6.json.gz --emin -2 --block 2000 --out 29_data/arrows_D6_w6.json | mem limit 8.0 GB | timeout 14400 s | start 2026-11-30 23:19:49
+[    4.3s] D6_w6: 32948 classes ({'whole': 22764, 'compl': 10166, 'laurent': 18}); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] {maxrss 0.44 GB}
+[   31.4s]    states 0-2000 of 32948: 16927164 pairs {maxrss 1.22 GB}
+# watchdog: exit -15 after 36 s, peak resident memory of the process tree 1.49 GB

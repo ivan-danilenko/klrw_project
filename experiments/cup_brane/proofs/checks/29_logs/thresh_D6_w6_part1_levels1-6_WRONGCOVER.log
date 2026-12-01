@@ -1,0 +1,10 @@
+# watchdog: python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz | mem limit 8.0 GB | timeout 43200 s | start 2026-11-30 23:27:41
+[    2.3s] D6_w6: N = 15, levels h <= 16; 32948 types (22764 whole; simples 32948); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] ({-2: 2, -1: 658, 0: 32948, 1: 658, 2: 2}) {maxrss 0.59 GB}
+[    4.8s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6 -> type 17033 (W6 2 1 4 6 6 4 3 3 3 2 5 5 4 4 6 W6) {maxrss 0.59 GB}
+[    5.0s] level h = 1: terms 20 (types 20), negative entries 0; edge-filtered pairs 11088, exact pairs 67 [0s] {maxrss 0.61 GB}
+[   13.7s] level h = 2: terms 229 (types 186), negative entries 0; edge-filtered pairs 873708, exact pairs 19219 [9s] {maxrss 0.71 GB}
+[   38.8s] level h = 3: terms 2512 (types 1198), negative entries 0; edge-filtered pairs 7295928, exact pairs 244318 [25s] {maxrss 0.72 GB}
+[   90.0s] level h = 4: terms 14712 (types 4192), negative entries 0; edge-filtered pairs 40253444, exact pairs 1638685 [51s] {maxrss 0.73 GB}
+[  235.1s] level h = 5: terms 48950 (types 8032), negative entries 0; edge-filtered pairs 119677106, exact pairs 7636332 [145s] {maxrss 0.75 GB}
+[  480.9s] level h = 6: terms 124247 (types 11563), negative entries 0; edge-filtered pairs 224910587, exact pairs 22404396 [246s] {maxrss 0.80 GB}
+# watchdog: exit -15 after 492 s, peak resident memory of the process tree 0.80 GB

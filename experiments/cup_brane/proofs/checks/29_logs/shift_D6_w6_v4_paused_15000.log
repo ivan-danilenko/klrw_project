@@ -1,0 +1,16 @@
+# watchdog: python3 29_shift.py D6_w6 --family 29_data/complete_D6_w6_r3.json.gz --cand 29_data/shifted_lead_D6_w6.json --maxK 8 --start 13000 --maxcols 15000 --out 29_data/shift_D6_w6.json.gz | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 21:17:33
+[    6.1s] D6_w6: family 32930; 27471 candidates; K by candidate {2: 8825, 1: 12388, 4: 1597, 5: 482, 3: 3970, 6: 153, 7: 49, 8: 7} {maxrss 0.64 GB}
+[    6.1s]    at candidate 13000 of 27471; new so far 0; done 13000; columns cached 0 {maxrss 0.64 GB}
+[  143.3s] candidate 13323 5 4 3 2 3 4 6 5 4 2 3 1 W6 6 4 W6 6: K=1, NEW (1 new so far) NEW class 32930 (Laurent, sign +1) {maxrss 2.67 GB}
+[  190.9s]    at candidate 13500 of 27471; new so far 1; done 13500; columns cached 979 {maxrss 3.38 GB}
+[  334.5s] candidate 13894 4 3 2 3 4 6 5 4 2 3 1 W6 6 4 5 W6 6: K=1, NEW (2 new so far) NEW class 32931 (Laurent, sign +1) {maxrss 3.78 GB}
+[  389.1s]    at candidate 14000 of 27471; new so far 2; done 14000; columns cached 1935 {maxrss 3.78 GB}
+[  486.3s] candidate 14138 5 4 6 4 5 3 4 2 3 1 2 W6 6 4 3 W6 6: K=1, NEW (3 new so far) NEW class 32932 (Laurent, sign +1) {maxrss 3.80 GB}
+[  636.6s] candidate 14342 6 5 4 4 3 4 2 3 1 2 W6 6 4 3 5 W6 6: K=2, NEW (4 new so far) NEW class 32933 (Laurent, sign +1) {maxrss 3.97 GB}
+[  756.6s] candidate 14367 6 4 5 4 3 4 2 3 1 2 W6 6 4 3 5 W6 6: K=2, NEW (5 new so far) NEW class 32934 (Laurent, sign +1) {maxrss 5.79 GB}
+[  822.4s] candidate 14414 5 4 6 4 3 4 2 3 1 2 W6 6 4 3 5 W6 6: K=2, NEW (6 new so far) NEW class 32935 (Laurent, sign +1) {maxrss 5.85 GB}
+[  918.4s]    at candidate 14500 of 27471; new so far 6; done 14500; columns cached 2771 {maxrss 5.85 GB}
+[  959.5s] candidate 14544 4 3 4 6 5 4 2 3 1 2 W6 6 4 3 5 W6 6: K=1, NEW (7 new so far) NEW class 32936 (Laurent, sign +1) {maxrss 5.85 GB}
+[ 1328.4s] candidate 14824 6 5 3 4 2 3 4 1 2 W6 6 4 3 5 4 W6 6: K=1, NEW (8 new so far) NEW class 32937 (Laurent, sign +1) {maxrss 5.95 GB}
+[ 1487.6s]    at candidate 15000 of 27471; new so far 8; done 15000; columns cached 3458 {maxrss 6.01 GB}
+# watchdog: exit -15 after 1598 s, peak resident memory of the process tree 6.02 GB

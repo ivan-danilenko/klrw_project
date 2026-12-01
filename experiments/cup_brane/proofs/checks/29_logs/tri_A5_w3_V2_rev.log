@@ -1,0 +1,14 @@
+# watchdog: python3 29_tri.py A5_w3 --variant V2 --order 5,4,3,2,1 --out 29_data/tri_A5_w3_V2_rev.json.gz | mem limit 5.0 GB | timeout 1800 s | start 2026-11-30 20:03:59
+[    0.1s] A5_w3: family 1120 classes (1003 whole, 117 complements); 1120 labels; variant V2 {maxrss 0.03 GB}
+[    0.2s] family states 1120, leading states 1120 {maxrss 0.05 GB}
+[    0.3s] family state pairs with edge bound <= 12: 623829 {maxrss 0.08 GB}
+[    1.6s] state-level Gram done (lowest exponent among family state pairs 0) {maxrss 0.61 GB}
+[    1.7s] C' degree 0 = I: max deviation 0; symmetric: max asym 0 {maxrss 0.73 GB}
+[    1.7s] family x leading pairs with edge bound <= 12: 1253450 {maxrss 0.73 GB}
+[    3.7s] leading Gram done; lowest exponent of a (family state, leading state) pair: -3 {maxrss 1.27 GB}
+[    4.7s] decomposition done; max distance to an integer 0 {maxrss 1.86 GB}
+[    4.7s] palindromic in degrees 1..4: True; negative coefficients: 0 {maxrss 1.86 GB}
+[    4.7s] UNIT-TRIANGULARITY A5_w3 V2: {'ok': 1120}; classes reached 1120 of 1120 {maxrss 1.86 GB}
+[    4.8s] leading states by kind of their type and shifts: {('whole', 'all summands in degree 0'): 751, ('whole', 'some summand shifted'): 252, ('compl', 'some summand shifted'): 8, ('compl', 'all summands in degree 0'): 109} {maxrss 1.86 GB}
+[    4.9s] written 29_data/tri_A5_w3_V2_rev.json.gz {maxrss 1.86 GB}
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 1.17 GB

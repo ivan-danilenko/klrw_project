@@ -1,0 +1,15 @@
+# watchdog: python3 29_complete.py D6_w6 --family 26_data/canonfast_D6_w6.json.gz --out 29_data/complete_D6_w6_r1.json.gz | mem limit 6.0 GB | timeout 3600 s | start 2026-11-30 19:58:12
+[    4.2s] D6_w6: family 32788 classes (32788 states); simples 32948; deficit 160 {maxrss 0.42 GB}
+[   12.4s] leading states: 32948; with G_ss free of negative degrees: 5477; lowest exponents {-16: 7, -14: 49, -12: 153, -10: 482, -8: 1597, -6: 3970, -4: 8825, -2: 12388, 0: 5477} {maxrss 0.49 GB}
+[  109.9s] q0 pairings with the family: 79985382 exact pair tests {maxrss 1.72 GB}
+[  109.9s] candidates with d > 0 after the family: 149; by d {1: 134, 2: 15} {maxrss 1.72 GB}
+[  110.0s]    20 new classes {maxrss 1.73 GB}
+[  110.1s]    40 new classes {maxrss 1.73 GB}
+[  110.1s]    60 new classes {maxrss 1.73 GB}
+[  110.2s]    80 new classes {maxrss 1.73 GB}
+[  110.2s]    100 new classes {maxrss 1.73 GB}
+[  110.3s]    120 new classes {maxrss 1.73 GB}
+[  110.3s]    140 new classes {maxrss 1.73 GB}
+[  110.3s] RESULT D6_w6: family 32788 + new 141 = 32929; simples 32948: DIFFERENT; candidates with d != 0 left: 8 {2: 8} {maxrss 1.73 GB}
+[  119.3s] written 29_data/complete_D6_w6_r1.json.gz {maxrss 1.73 GB}
+# watchdog: exit 0 after 120 s, peak resident memory of the process tree 1.73 GB

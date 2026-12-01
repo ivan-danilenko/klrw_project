@@ -1,0 +1,5 @@
+# watchdog: python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --hmax 16 --threads 4 --out 29_data/terms_D6_w6.json.gz --resume | mem limit 8.0 GB | timeout 43200 s | start 2026-12-01 01:25:32
+[    2.3s] D6_w6: N = 15, levels h <= 16; 32948 types (22764 whole; simples 32948); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] ({-2: 2, -1: 658, 0: 32948, 1: 658, 2: 2}) {maxrss 0.58 GB}
+[    4.8s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6 -> type 17033 (W6 2 1 4 6 6 4 3 3 3 2 5 5 4 4 6 W6) {maxrss 0.58 GB}
+[    4.9s] RESUMED: levels 0..8 loaded (terms by h [1, 20, 229, 2512, 14712, 48950, 124247, 258540, 456519]) {maxrss 0.60 GB}
+# watchdog: exit -15 after 144 s, peak resident memory of the process tree 0.91 GB

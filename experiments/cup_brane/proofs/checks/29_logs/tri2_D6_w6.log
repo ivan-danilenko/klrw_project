@@ -1,0 +1,22 @@
+# watchdog: python3 29_tri2.py D6_w6 --family 29_data/types_D6_w6.json.gz --normcheck 97 --threads 4 --out 29_data/tri2_D6_w6.json.gz | mem limit 7.0 GB | timeout 21600 s | start 2026-11-30 23:35:55
+[   12.4s] D6_w6: family 32948 ({'whole': 22764, 'compl': 10166, 'laurent': 18}); 32948 labels; order None; K by label {0: 5477, 1: 12388, 2: 8825, 3: 3970, 4: 1597, 5: 482, 6: 153, 7: 49, 8: 7} {maxrss 0.53 GB}
+[   26.5s]    label 0 of 32948: {'ok': 1}; columns cached 1 {maxrss 0.58 GB}
+[  142.8s]    label 2000 of 32948: {'ok': 2001}; columns cached 1447 {maxrss 1.46 GB}
+[  272.2s]    label 4000 of 32948: {'ok': 4001}; columns cached 3059 {maxrss 1.63 GB}
+[  547.1s]    label 6000 of 32948: {'ok': 6001}; columns cached 4415 {maxrss 2.23 GB}
+[  726.5s]    label 8000 of 32948: {'ok': 8001}; columns cached 5619 {maxrss 2.44 GB}
+[  930.3s]    label 10000 of 32948: {'ok': 10001}; columns cached 6692 {maxrss 2.52 GB}
+[ 1090.4s]    label 12000 of 32948: {'ok': 12001}; columns cached 7960 {maxrss 2.57 GB}
+[ 1886.3s]    label 14000 of 32948: {'ok': 14001}; columns cached 9318 {maxrss 5.10 GB}
+[ 2259.3s]    label 16000 of 32948: {'ok': 16001}; columns cached 10515 {maxrss 5.14 GB}
+[ 2574.0s]    label 18000 of 32948: {'ok': 18001}; columns cached 11610 {maxrss 5.21 GB}
+[ 2803.6s]    label 20000 of 32948: {'ok': 20001}; columns cached 12771 {maxrss 5.25 GB}
+[ 3047.8s]    label 22000 of 32948: {'ok': 22001}; columns cached 13634 {maxrss 5.29 GB}
+[ 3340.4s]    label 24000 of 32948: {'ok': 24001}; columns cached 14647 {maxrss 5.32 GB}
+[ 3591.8s]    label 26000 of 32948: {'ok': 26001}; columns cached 15500 {maxrss 5.36 GB}
+[ 4073.7s]    label 28000 of 32948: {'ok': 28001}; columns cached 16495 {maxrss 5.42 GB}
+[ 4649.7s]    label 30000 of 32948: {'ok': 30001}; columns cached 17482 {maxrss 5.46 GB}
+[ 5137.8s]    label 32000 of 32948: {'ok': 32001}; columns cached 18581 {maxrss 5.50 GB}
+[ 5344.5s] UNIT-TRIANGULARITY D6_w6 V2 order None: {'ok': 32948}; classes reached 32948 of 32948; residual-norm checks failed: 0 (of 340) {maxrss 5.51 GB}
+[ 5344.5s] by kind of the label's class and shifts: {('whole', 'deg0'): 3655, ('whole', 'shifted'): 19109, ('compl', 'shifted'): 8349, ('compl', 'deg0'): 1817, ('laurent', 'shifted'): 13, ('laurent', 'deg0'): 5} {maxrss 5.51 GB}
+# watchdog: exit 0 after 5352 s, peak resident memory of the process tree 5.54 GB

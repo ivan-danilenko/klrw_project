@@ -1,0 +1,9 @@
+# watchdog: python3 29_complete.py D6_w6 --family 29_data/shift_D6_w6_ck15000.json.gz --extra 29_data/left_D6_w6_r3.json --out 29_data/complete_D6_w6_r4.json.gz | mem limit 8.0 GB | timeout 3600 s | start 2026-11-30 21:44:13
+[    4.5s] D6_w6: family 32938 classes (32938 states); simples 32948; deficit 10 {maxrss 0.56 GB}
+[   12.6s] leading states: 32948; with G_ss free of negative degrees: 5477; lowest exponents {-16: 7, -14: 49, -12: 153, -10: 482, -8: 1597, -6: 3970, -4: 8825, -2: 12388, 0: 5477} {maxrss 0.61 GB}
+[   12.6s] extra candidates: 103 given, 95 with G_ss free of negative degrees and new {maxrss 0.61 GB}
+[  279.5s] q0 pairings with the family: 128287598 exact pair tests {maxrss 3.17 GB}
+[  279.5s] candidates with d > 0 after the family: 46; by d {1: 44, 2: 2} {maxrss 3.18 GB}
+[  280.5s] RESULT D6_w6: family 32938 + new 4 = 32942; simples 32948: DIFFERENT; candidates with d != 0 left: 2 {2: 2} {maxrss 3.18 GB}
+[  289.6s] written 29_data/complete_D6_w6_r4.json.gz {maxrss 3.18 GB}
+# watchdog: exit 0 after 290 s, peak resident memory of the process tree 3.18 GB

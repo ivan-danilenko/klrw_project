@@ -1,0 +1,32 @@
+# watchdog: python3 29_shift.py D6_w6 --family 29_data/shift_D6_w6_r6_ck500.json.gz --skipfile 29_data/shift_D6_w6_r6_ck500.json.gz --cand 29_data/shifted_lead_D6_w6_mid.json --maxK 8 --maxcols 15000 --out 29_data/shift_D6_w6_r6.json.gz | mem limit 8.0 GB | timeout 21600 s | start 2026-11-30 22:32:52
+[    5.1s] D6_w6: family 32942; 11493 candidates; K by candidate {4: 309, 3: 1148, 2: 3527, 1: 6465, 5: 43, 6: 1} {maxrss 0.64 GB}
+[    5.4s]    at candidate 500 of 11493; new so far 0; done 500; columns cached 0 {maxrss 0.76 GB}
+[  102.9s]    at candidate 1000 of 11493; new so far 0; done 1000; columns cached 1069 {maxrss 1.05 GB}
+[  195.4s]    at candidate 1500 of 11493; new so far 0; done 1500; columns cached 1562 {maxrss 1.18 GB}
+[  251.0s]    at candidate 2000 of 11493; new so far 0; done 2000; columns cached 2353 {maxrss 1.19 GB}
+[  317.8s]    at candidate 2500 of 11493; new so far 0; done 2500; columns cached 3049 {maxrss 1.28 GB}
+[  383.9s]    at candidate 3000 of 11493; new so far 0; done 3000; columns cached 3555 {maxrss 1.29 GB}
+[  432.9s] candidate 3243 6 5 3 4 2 3 1 2 W6 6 4 3 5 4 W6 6 4: K=1, NEW (1 new so far) NEW class 32942 (Laurent, sign +1) {maxrss 1.58 GB}
+[  491.8s]    at candidate 3500 of 11493; new so far 1; done 3500; columns cached 3912 {maxrss 1.68 GB}
+[  566.8s]    at candidate 4000 of 11493; new so far 1; done 4000; columns cached 4401 {maxrss 1.69 GB}
+[  714.1s]    at candidate 4500 of 11493; new so far 1; done 4500; columns cached 5147 {maxrss 1.70 GB}
+[  798.9s]    at candidate 5000 of 11493; new so far 1; done 5000; columns cached 5839 {maxrss 1.70 GB}
+[  836.0s] candidate 5178 6 3 4 2 3 1 2 W6 6 4 3 5 4 W6 6 4 5: K=1, NEW (2 new so far) NEW class 32943 (Laurent, sign +1) {maxrss 1.70 GB}
+[  915.8s]    at candidate 5500 of 11493; new so far 2; done 5500; columns cached 6262 {maxrss 1.72 GB}
+[ 1030.3s]    at candidate 6000 of 11493; new so far 2; done 6000; columns cached 6811 {maxrss 1.74 GB}
+[ 1099.0s]    at candidate 6500 of 11493; new so far 2; done 6500; columns cached 7370 {maxrss 1.74 GB}
+[ 1152.5s]    at candidate 7000 of 11493; new so far 2; done 7000; columns cached 7654 {maxrss 1.74 GB}
+[ 1287.1s]    at candidate 7500 of 11493; new so far 2; done 7500; columns cached 8210 {maxrss 1.74 GB}
+[ 1362.1s]    at candidate 8000 of 11493; new so far 2; done 8000; columns cached 8798 {maxrss 1.75 GB}
+[ 1572.9s]    at candidate 8500 of 11493; new so far 2; done 8500; columns cached 9252 {maxrss 1.77 GB}
+[ 1654.4s] candidate 8906 6 5 4 3 1 2 W6 6 4 3 5 4 W6 6 4 3 2: K=1, NEW (3 new so far) NEW class 32944 (Laurent, sign +1) {maxrss 1.78 GB}
+[ 1698.4s]    at candidate 9000 of 11493; new so far 3; done 9000; columns cached 9685 {maxrss 1.79 GB}
+[ 1767.0s]    at candidate 9500 of 11493; new so far 3; done 9500; columns cached 10144 {maxrss 1.79 GB}
+[ 2012.4s]    at candidate 10000 of 11493; new so far 3; done 10000; columns cached 10706 {maxrss 1.79 GB}
+[ 2034.0s] candidate 10061 6 4 3 1 2 W6 6 4 3 5 4 W6 6 4 3 2 5: K=1, NEW (4 new so far) NEW class 32945 (Laurent, sign +1) {maxrss 1.79 GB}
+[ 2264.3s]    at candidate 10500 of 11493; new so far 4; done 10500; columns cached 11187 {maxrss 1.85 GB}
+[ 2278.4s] candidate 10555 6 5 4 3 2 W6 6 4 3 5 4 W6 6 4 3 2 1: K=1, NEW (5 new so far) NEW class 32946 (Laurent, sign +1) {maxrss 1.85 GB}
+[ 2386.7s]    at candidate 11000 of 11493; new so far 5; done 11000; columns cached 11608 {maxrss 1.85 GB}
+[ 2605.1s] candidate 11468 6 4 3 2 W6 6 4 3 5 4 W6 6 4 3 2 1 5: K=1, NEW (6 new so far) NEW class 32947 (Laurent, sign +1) {maxrss 1.89 GB}
+[ 2646.5s] RESULT D6_w6: family 32942 + new 6 = 32948; simples 32948: EQUAL {maxrss 1.89 GB}
+# watchdog: exit 0 after 2656 s, peak resident memory of the process tree 1.89 GB

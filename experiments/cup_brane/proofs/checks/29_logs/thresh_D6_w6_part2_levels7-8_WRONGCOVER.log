@@ -1,0 +1,11 @@
+# watchdog: python3 29_thresh.py D6_w6 --family 29_data/types_D6_w6.json.gz --hmax 8 --threads 4 --out 29_data/terms_D6_w6.json.gz --resume | mem limit 8.0 GB | timeout 7200 s | start 2026-12-01 01:07:38
+[    2.3s] D6_w6: N = 15, levels h <= 8; 32948 types (22764 whole; simples 32948); 32948 states; coefficient shifts [-2, -1, 0, 1, 2] ({-2: 2, -1: 658, 0: 32948, 1: 658, 2: 2}) {maxrss 0.57 GB}
+[    4.8s] cover state W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6 -> type 17033 (W6 2 1 4 6 6 4 3 3 3 2 5 5 4 4 6 W6) {maxrss 0.57 GB}
+[    4.9s] RESUMED: levels 0..6 loaded (terms by h [1, 20, 229, 2512, 14712, 48950, 124247]) {maxrss 0.60 GB}
+[  467.8s] level h = 7: terms 258540 (types 14390), negative entries 0; edge-filtered pairs 340119681, exact pairs 56311756 [463s] {maxrss 0.81 GB}
+[ 1061.3s] level h = 8: terms 456519 (types 15762), negative entries 0; edge-filtered pairs 454028774, exact pairs 110318616 [593s] {maxrss 0.88 GB}
+[ 1061.6s] terms by h (h = 0..8): [1, 20, 229, 2512, 14712, 48950, 124247, 258540, 456519]; cover Ext [1, 0, 7, 0, 31, 0, 75, 0, 129], P(G/P) in t^2 = [1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 1]: DIFFERENT {maxrss 0.88 GB}
+[ 1061.7s] one parity of h per type: True {maxrss 0.88 GB}
+[ 1061.7s] types with E_U = 0 up to h = 8: 2796 {maxrss 0.88 GB}
+[ 1061.9s] written 29_data/terms_D6_w6.json.gz {maxrss 0.88 GB}
+# watchdog: exit 0 after 1062 s, peak resident memory of the process tree 0.88 GB

@@ -1,0 +1,3 @@
+# watchdog: python3 29_shift.py D6_w6 --family 29_data/complete_D6_w6_r3.json.gz --cand /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/d6_shift_sample.json --maxK 1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/d6_shift_sample_out.json.gz | mem limit 6.0 GB | timeout 1200 s | start 2026-11-30 20:21:58
+[    4.8s] D6_w6: family 32930; 300 candidates; K by candidate {1: 300} {maxrss 0.58 GB}
+# watchdog: exit -15 after 239 s, peak resident memory of the process tree 1.58 GB

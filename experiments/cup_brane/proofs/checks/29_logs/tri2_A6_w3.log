@@ -1,0 +1,9 @@
+# watchdog: python3 29_tri2.py A6_w3 --family 26_data/canonfast_A6_w3.json.gz --normcheck 41 --threads 4 --out 29_data/tri2_A6_w3.json.gz | mem limit 7.0 GB | timeout 7200 s | start 2026-12-01 01:05:42
+[    1.6s] A6_w3: family 7914 ({'whole': 6636, 'compl': 1278}); 7914 labels; order None; K by label {0: 4012, 1: 3030, 2: 705, 3: 142, 4: 23, 5: 2} {maxrss 0.10 GB}
+[    1.6s]    label 0 of 7914: {'ok': 1}; columns cached 1 {maxrss 0.10 GB}
+[    7.7s]    label 2000 of 7914: {'ok': 2001}; columns cached 963 {maxrss 0.16 GB}
+[   13.3s]    label 4000 of 7914: {'ok': 4001}; columns cached 1681 {maxrss 0.18 GB}
+[   18.7s]    label 6000 of 7914: {'ok': 6001}; columns cached 2254 {maxrss 0.21 GB}
+[   23.7s] UNIT-TRIANGULARITY A6_w3 V2 order None: {'ok': 7914}; classes reached 7914 of 7914; residual-norm checks failed: 0 (of 194) {maxrss 0.22 GB}
+[   23.7s] by kind of the label's class and shifts: {('whole', 'deg0'): 3156, ('whole', 'shifted'): 3480, ('compl', 'shifted'): 422, ('compl', 'deg0'): 856} {maxrss 0.22 GB}
+# watchdog: exit 0 after 25 s, peak resident memory of the process tree 0.23 GB

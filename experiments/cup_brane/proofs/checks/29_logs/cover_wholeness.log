@@ -1,0 +1,9 @@
+A3_w2 cover state W2 2 1 3 2 W2 G_cc series {0: 1, 2: 5, 4: 14} whole N = 4
+D4_w1 cover state W1 1 2 3 4 2 1 W1 G_cc series {0: 1, 2: 8, 4: 34} whole N = 6
+A4_w2 cover state W2 2 1 3 2 4 3 W3 G_cc series {0: 1, 2: 9, 4: 39} whole N = 6
+A5_w2 cover state W2 2 1 3 2 4 3 5 4 W4 G_cc series {0: 1, 2: 14, 4: 85} whole N = 8
+D5_w1 cover state W1 1 2 3 4 5 3 2 1 W1 G_cc series {0: 1, 2: 11, 4: 63} whole N = 8
+D6_w1 cover state W1 1 2 3 4 5 6 4 3 2 1 W1 G_cc series {0: 1, 2: 14, 4: 101} whole N = 10
+A6_w3 cover state W3 3 2 1 4 3 2 5 4 3 6 5 4 W4 G_cc series {0: 1, 2: 41, 4: 509} whole N = 12
+E6_w1 cover state W1 1 3 4 2 5 4 3 1 6 5 4 2 3 4 5 6 W6 G_cc series {0: 2, 2: 212, 4: 4718} NOT whole N = 16
+A7_w4 cover state W4 4 3 2 1 5 4 3 2 6 5 4 3 7 6 5 4 W4 G_cc series {0: 2, 2: 156, 4: 3118} NOT whole N = 16
