@@ -191,9 +191,13 @@ def main():
                 waiting.add((p.T, p.W))
                 continue
             process(p, e1)
-        if T % 200 == 0:
-            log("   round 0: source %d / %d; pairs %d; pinned bits %d / %d; deferred %d; inconsistent %d; %s (%.0f s)" % (
-                T, nT, npairs, pinned_count(), C.nb, len(deferred), S.inconsistent, dict(stats), time.time() - t0))
+        if T % 300 == 299:
+            t1 = time.time()
+            rk = S.eliminate_residual()
+            log("   round 0: source %d / %d; pairs %d; pinned bits %d / %d; deferred %d; residual eqs %d (rank %d, "
+                "elimination %.0f s); inconsistent %d; %s (%.0f s)" % (
+                    T + 1, nT, npairs, pinned_count(), C.nb, len(deferred), len(S.res), rk, time.time() - t1,
+                    S.inconsistent, dict(stats), time.time() - t0))
     log("round 0 done: pairs joined by 3-paths %d; waiting for unknown D's %d; deferred (enumeration > 2^%d) %d; "
         "equations %d, residual %d; pinned bits %d / %d; inconsistent %d; %s (%.0f s)" % (
             npairs, len(waiting), e1, len(deferred), S.neq, len(S.res), pinned_count(), C.nb, S.inconsistent,

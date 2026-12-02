@@ -512,38 +512,56 @@ class Solver:
         r, p = self.find(v)
         return (p if r == self.Z else None)
 
-    def eliminate_residual(self):
+    def eliminate_residual(self, batch=30000):
         """Gaussian elimination on the residual equations (over their roots); feeds every derived equation with <= 2
-        unknowns back into the union-find; repeats until stable.  Returns the rank of the final residual system."""
+        unknowns back into the union-find; repeats until stable.  Returns the rank of the final residual system.
+        Reduced row echelon form by M4RI (sage's dense GF(2) matrices; batches stacked on the current basis, all in C)
+        when sage is importable, otherwise by python bitsets.  Every derived row is a GF(2) combination of collected
+        equations, hence valid.  The residual list itself keeps the original (sparse) equations."""
         while True:
             items = list(self.res.items())
             if not items:
+                self.last_rank = 0
                 return 0
             roots = sorted(set(r for _, (S, _) in items for r in S))
             ridx = {r: i for i, r in enumerate(roots)}
+            nc = len(roots)
             nroots_before = len(set(self.find(v)[0] for v in roots) - {self.Z})
-            rows = []
-            for _, (S, acc) in items:
-                row = acc << len(roots)
-                for r in S:
-                    row |= 1 << ridx[r]
-                rows.append(row)
-            # full reduction
+            eqs = [([ridx[r] for r in S], acc) for _, (S, acc) in items]
+            rank, shortrows, ninc = self._rref(eqs, nc, batch)
+            self.inconsistent += ninc
+            self.last_rank = rank
+            short = [([roots[t] for t in lin], rhs) for lin, rhs in shortrows]
+            if not short:
+                return rank
+            for vs, c in short:
+                self._add(vs, c)
+            self._drain()
+            if len(set(self.find(v)[0] for v in roots) - {self.Z}) == nroots_before:
+                return rank
+
+    @staticmethod
+    def _rref(eqs, nc, batch):
+        """eqs: list of (list of column indices, rhs).  Returns (rank, rows of the RREF with at most two unknowns as
+        (columns, rhs), number of inconsistent rows 0 = 1 (0 or 1))."""
+        try:
+            from sage.all import matrix, GF
+        except Exception:
+            matrix = None
+        if matrix is None:
             piv = {}
-            mask = (1 << len(roots)) - 1
-            for row in rows:
-                m = row & mask
-                while m:
-                    h = m.bit_length() - 1
-                    if h in piv:
-                        row ^= piv[h]
-                        m = row & mask
-                    else:
-                        break
-                m = row & mask
+            bad = 0
+            for cols, rhs in eqs:
+                row = rhs << nc
+                for c in cols:
+                    row ^= 1 << c
+                for b in sorted(piv, reverse=True):
+                    if (row >> b) & 1:
+                        row ^= piv[b]
+                m = row & ((1 << nc) - 1)
                 if not m:
                     if row:
-                        self.inconsistent += 1
+                        bad = 1
                     continue
                 h = m.bit_length() - 1
                 for k in list(piv):
@@ -551,25 +569,50 @@ class Solver:
                         piv[k] ^= row
                 piv[h] = row
             short = []
-            for h, row in piv.items():
-                m = row & mask
+            for k, row in piv.items():
+                m = row & ((1 << nc) - 1)
                 if bin(m).count("1") <= 2:
-                    vs = [roots[t] for t in range(len(roots)) if (m >> t) & 1]
-                    short.append((vs, (row >> len(roots)) & 1))
-            if not short:
-                return len(piv)
-            for vs, c in short:
-                self._add(vs, c)
-            self._drain()
-            if len(set(self.find(v)[0] for v in roots) - {self.Z}) == nroots_before:
-                # the short consequences were already implied: the residual system is in final form
-                return len(piv)
+                    short.append(([t for t in range(nc) if (m >> t) & 1], (row >> nc) & 1))
+            return len(piv), short, bad
+        F2 = GF(2)
+        cur = None
+        for s0 in range(0, len(eqs), batch):
+            ch = eqs[s0:s0 + batch]
+            B = matrix(F2, len(ch), nc + 1, sparse=False)
+            for i, (cols, rhs) in enumerate(ch):
+                for c in cols:
+                    B[i, c] = 1
+                if rhs:
+                    B[i, nc] = 1
+            M = B if cur is None else cur.stack(B)
+            M.echelonize()
+            pv = M.pivots()
+            cur = M.matrix_from_rows(range(len(pv)))
+            del M, B
+        pv = list(cur.pivots())
+        bad = 1 if (pv and pv[-1] == nc) else 0
+        rank = len(pv) - bad
+        short = []
+        for i in range(cur.nrows()):
+            row = cur.row(i)
+            w = row.hamming_weight()
+            rhs = int(row[nc])
+            if w - rhs <= 2 and w - rhs >= 1:
+                short.append(([c for c in row.nonzero_positions() if c < nc], rhs))
+        return rank, short, bad
 
     def free_dim(self):
         """dimension of the solution set = #roots (other than Z) - rank(residual)"""
+        self.eliminate_residual()
         roots = set(self.find(v)[0] for v in range(self.nv))
         roots.discard(self.Z)
-        return len(roots) - self.eliminate_residual()
+        items = list(self.res.values())
+        if not items:
+            return len(roots)
+        rr = sorted(set(r for S, _ in items for r in S))
+        ridx = {r: i for i, r in enumerate(rr)}
+        rank, _, _ = self._rref([([ridx[r] for r in S], acc) for S, acc in items], len(rr), 30000)
+        return len(roots) - rank
 
 
 # ================================================================================================= certificate (R31 §5.3)

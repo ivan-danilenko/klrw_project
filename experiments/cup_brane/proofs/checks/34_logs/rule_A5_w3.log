@@ -9,3 +9,14 @@
 [  409.3s]    600 / 1003 types; {'uncovered whole: certificate rank(Id) = dim B_2(T,T) holds': 219, 'uncovered whole: inversion-free': 220, 'covered: certificate rank(Id) = dim B_2(T,T) holds': 261, 'covered: inversion-free': 195, 'uncovered whole: with inversion arrows': 119, 'covered: with inversion arrows': 66, 'uncovered whole: certificate rank(Id) = dim B_2(T,T) fails': 120}
 [  468.5s]    700 / 1003 types; {'uncovered whole: certificate rank(Id) = dim B_2(T,T) holds': 253, 'uncovered whole: inversion-free': 269, 'covered: certificate rank(Id) = dim B_2(T,T) holds': 289, 'covered: inversion-free': 219, 'uncovered whole: with inversion arrows': 142, 'covered: with inversion arrows': 70, 'uncovered whole: certificate rank(Id) = dim B_2(T,T) fails': 158}
 [  523.7s]    800 / 1003 types; {'uncovered whole: certificate rank(Id) = dim B_2(T,T) holds': 265, 'uncovered whole: inversion-free': 293, 'covered: certificate rank(Id) = dim B_2(T,T) holds': 353, 'covered: inversion-free': 268, 'uncovered whole: with inversion arrows': 154, 'covered: with inversion arrows': 85, 'uncovered whole: certificate rank(Id) = dim B_2(T,T) fails': 182}
+[  617.4s]    900 / 1003 types; {'uncovered whole: certificate rank(Id) = dim B_2(T,T) holds': 274, 'uncovered whole: inversion-free': 310, 'covered: certificate rank(Id) = dim B_2(T,T) holds': 418, 'covered: inversion-free': 324, 'uncovered whole: with inversion arrows': 172, 'covered: with inversion arrows': 94, 'uncovered whole: certificate rank(Id) = dim B_2(T,T) fails': 208}
+[ 1302.1s]    1000 / 1003 types; {'uncovered whole: certificate rank(Id) = dim B_2(T,T) holds': 295, 'uncovered whole: inversion-free': 347, 'covered: certificate rank(Id) = dim B_2(T,T) holds': 462, 'covered: inversion-free': 354, 'uncovered whole: with inversion arrows': 191, 'covered: with inversion arrows': 108, 'uncovered whole: certificate rank(Id) = dim B_2(T,T) fails': 243}
+[ 1303.0s] RESULT A5_w3:
+[ 1303.0s]    covered: certificate rank(Id) = dim B_2(T,T) holds: 463
+[ 1303.0s]    covered: inversion-free: 355
+[ 1303.0s]    covered: with inversion arrows: 108
+[ 1303.0s]    uncovered whole: certificate rank(Id) = dim B_2(T,T) fails: 243
+[ 1303.0s]    uncovered whole: certificate rank(Id) = dim B_2(T,T) holds: 297
+[ 1303.0s]    uncovered whole: inversion-free: 348
+[ 1303.0s]    uncovered whole: with inversion arrows: 192
+# watchdog: exit 0 after 1303 s, peak resident memory of the process tree 0.32 GB

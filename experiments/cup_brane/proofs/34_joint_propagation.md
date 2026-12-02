@@ -22,7 +22,30 @@
 - Rule overlap (recorded): `prop D5_w1` (224 s, 0.63 GB) ran while `rule A5_w3` (0.3 GB, ~16 min) was running — two
   jobs of "a few minutes" at once. Then the batch shell was stopped by me (kill of my own `sh 34_batch_rule.sh`, pid 322)
   so that `rule D5_w5` does not start by itself; `rule A5_w3` continues alone (pid 2312).
-- ORDER from here (one job at a time): rule A5_w3 (running) -> prop/verify A5_w2 -> prop/verify A5_w3 -> rule D5_w5
+- ~10:00 added `--partial` (gauge also preserves the partial-rule subspaces) and `--oracle FILE` (extra input from the
+  stored truth, labelled NOT products-free; writer `34_oracle.py`) to 34_prop; written `34_flip.py` (single-flip
+  rigidity control on a reconstruction).
+- **Network interruption ~10:15; resumed 10:36** (coordinator's message). `rule A5_w3` had finished by itself
+  (exit 0 after 1303 s, 0.32 GB; data `34_data/rule_A5_w3.json.gz` 10:13): certificate holds at all 463 covered types;
+  at uncovered whole types the partial rule (whole-neighbour 2-cycles span `B_2(T,T)`) holds at 297 of 540.
+  Nothing of mine running at 10:36. Files up to ~10:00 were committed by the coordinator.
+- 10:37–10:44 prop/verify A5_w2: complete, EQUAL (P34.1 held in all four test cases; §3).
+- 10:44 first A5_w3 run started; P34.3 (controls) written 10:44. **10:50 that run was stopped by me in round 0**
+  (log kept: `34_logs/prop_A5_w3_v1_stopped_solverbug.log`; no outcome had been read beyond round-0 progress lines):
+  a unit test of the GF(2) solver (`SCRATCH/34_parts/t_solver*.py`, against brute force and sage) showed that
+  `free_dim` was wrong and the residual RREF was not maintained correctly (sound — every row a valid consequence — but
+  pinned-bit detection could be incomplete). Fixed: residual elimination by M4RI (sage), compaction of the residual to
+  its RREF, periodic elimination every 100 sources; tests now 300/300 and 200/200. The all-whole runs were not affected
+  in substance (their residual was empty: every bit was pinned by the union-find alone; free_dim 0 is then correct).
+- 10:53 second start; **stopped by me at 10:56** (elimination too slow: the dense RREF rows were extracted into python;
+  log `34_logs/prop_A5_w3_v2_stopped_slow_elimination.log`, round-0 progress only). Fixed: the RREF stays in C (M4RI;
+  only rank and rows with ≤ 2 unknowns are read), residual keeps the sparse original equations; elimination every 300
+  sources. Tests 300/300, 200/200 again.
+- ~10:58 third start, RUNNING: prop + verify A5_w3 (`python3 proofs/checks/22_watch.py --mem-gb 6 --timeout 14400 --log
+  proofs/checks/34_logs/prop_A5_w3.log -- sage -python proofs/checks/34_prop.py A5_w3 --pred P34_2`, then
+  `python3 proofs/checks/34_verify.py A5_w3` into `34_logs/verify_A5_w3.log`). If interrupted: rerun both (from
+  experiments/cup_brane). 34_prop must now run under `sage -python` (M4RI).
+- ORDER from here (one job at a time): rule A5_w3 (DONE) -> prop/verify A5_w2 (DONE) -> prop/verify A5_w3 -> rule D5_w5
   (`python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 10800 --log proofs/checks/34_logs/rule_D5_w5.log -- sage
   -python proofs/checks/34_rule.py D5_w5`, ~50 min) -> prop/verify D5_w5 -> controls.
 
@@ -160,16 +183,21 @@ a products-free version of Rule G (R31's runs used the stored `D(T)` and measure
 
 | | sl_4 ω_2 | sl_5 ω_2 | D_4 ω_1 | D_5 ω_1 | sl_6 ω_2 |
 |---|---|---|---|---|---|
-| sign bits | 420 | 4254 | 3488 | 21 496 | pending |
-| `G₀` (generators; image on the bits = slice size) | 96; 62 | 564; 421 | 481; 357 | 2215; 1766 | |
-| pairs joined by 3-paths (with bits) | 576 (504) | 7894 (6886) | 6070 (5542) | 51 084 (47 660) | |
-| admissible sets enumerated / affine | 504 / 504 | 6886 / 6886 | 5542 / 5542 | 47 660 / 47 660 | |
-| bits pinned in the slice | 420 / 420 | 4254 / 4254 | 3488 / 3488 | 21 496 / 21 496 | |
-| existence: `dim A_3(R′) = [q^3]C′` | 576 / 576 | 7894 / 7894 | 6070 / 6070 | 51 084 / 51 084 | |
-| `R′` = stored `R` up to arrow signs (`34_verify.py`) | yes | yes | yes | yes | |
-| time, memory | 1 s | 30 s | 17 s | 224 s, 0.63 GB | |
+| sign bits | 420 | 4254 | 3488 | 21 496 | 29 328 |
+| `G₀` (generators; image on the bits = slice size) | 96; 62 | 564; 421 | 481; 357 | 2215; 1766 | 2884; 2323 |
+| pairs joined by 3-paths (with bits) | 576 (504) | 7894 (6886) | 6070 (5542) | 51 084 (47 660) | 74 814 (67 060) |
+| admissible sets enumerated / affine | 504 / 504 | 6886 / 6886 | 5542 / 5542 | 47 660 / 47 660 | 67 060 / 67 060 |
+| bits pinned in the slice | 420 / 420 | 4254 / 4254 | 3488 / 3488 | 21 496 / 21 496 | 29 328 / 29 328 |
+| existence: `dim A_3(R′) = [q^3]C′` | 576 / 576 | 7894 / 7894 | 6070 / 6070 | 51 084 / 51 084 | 74 814 / 74 814 |
+| `R′` = stored `R` up to arrow signs (`34_verify.py`) | yes | yes | yes | yes | yes |
+| time, memory | 1 s | 30 s | 17 s | 224 s, 0.63 GB | 414 s, 0.80 GB |
 
 The slice sizes 62, 421, 357, 1766 are R31's gauge-image dimensions `dim G` (R31 §3.2), as they must be (same group).
+**Outcome of P34.1: held in all four test cases** ((a)–(e); and in the finding case sl_4 ω_2). In particular **Rule G
+holds globally on sl_6 ω_2** (first test there; R31 had four cases): with the `D(T)` from the states, the degree-3 numbers
+pin all 29 328 sign bits up to the 2323-dimensional diagonal-preserving gauge. "Admissible sets affine" here is on the
+domain actually enumerated (the current projection of the solution set, modulo the local gauge), not on the full space of
+each pair's bits; for pairs enumerated while few bits were pinned this is the full space modulo gauge.
 Verifier controls (sl_4 ω_2): one bit of `R′` flipped → 32 inconsistent equations; one 2-cycle sign flipped in `D′(0)`
 → 3; both reported as mismatches. Single-flip rigidity of the reconstruction (`34_flip.py D4_w1`): 300 / 300 random bit
 flips and 116 / 116 single 2-cycle sign flips change some `dim A_3` (direct exact ranks, not the solver).
@@ -191,3 +219,10 @@ flips and 116 / 116 single 2-cycle sign flips change some `dim A_3` (direct exac
   Control: with `--no-rule` nothing is certified (≥ 1000 types unknown). Subjective confidence: (b) ≈ 65 %, (e) ≈ 80 %,
   (f) ≈ 70 %. Written before any `34_prop.py` run on either case (only `34_cartan.py`, `34_rescale.py` had run; `34_rule.py`
   was running on sl_6 ω_3).
+* **P34.3** (negative controls; written 2026-12-02 10:44, file `checks/34_data/pred_P34_3.txt`, SHA-256
+  `d812c19a4f2cf3edf1b96560349b082d76c70f1e9dc178c0b46660aa48ed67a9`; written 20 s after the start of the main sl_6 ω_3
+  run, whose output had not been read; before any control run): on sl_6 ω_3 (i) `--seed-wrong-D 2` (one 2-cycle sign
+  flipped in the rule space of the covered type 2, next to unknown types) is detected as an inconsistency; (ii)
+  `--seed-wrong-c3 1003,2` (`[q^3]C′` + 1 at a non-adjacent pair from a complement type) is detected; (iii) `--no-rule`
+  stalls with ≥ 1000 types unknown; (iv) `34_flip.py` on the reconstruction: every sampled single bit flip and single
+  2-cycle sign flip changes some `dim A_3`. The same (i), (ii), (iv) for D_5 ω_5 with the analogous choices.

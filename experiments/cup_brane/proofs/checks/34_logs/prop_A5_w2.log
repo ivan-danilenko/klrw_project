@@ -1,0 +1,27 @@
+# watchdog: python3 proofs/checks/34_prop.py A5_w2 --pred P34_1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-02 10:36:37
+[    0.0s] command: python3 34_prop.py A5_w2 --pred P34_1
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_1.txt  SHA-256 5a14d03db17d87756d81a35e7e7c08e7645cb099404d716ace105d28e93f8f84
+[    0.0s]    | P34.1 (front 34; written 2026-12-02 before 34_prop.py / 34_verify.py were run on D4_w1, A4_w2, D5_w1, A5_w2;
+[    0.0s]    | only A3_w2 had been run, as a test of the code, and is a finding case).
+[    0.0s]    | In each of the all-whole cases D_4 w1, sl_5 w2, D_5 w1, sl_6 w2, the products-free procedure 34_prop.py
+[    0.0s]    | (input: C' mod q^4 from the states, shape rule 31.3 with +-1 coefficients, Rule 32.8 at every type) gives:
+[    0.0s]    |  (a) no inconsistency (no empty admissible set, solver consistent);
+[    0.0s]    |  (b) every sign bit pinned in the slice of the gauge (remaining sign freedom 0), D(T) known at every type by Rule 32.8;
+[    0.0s]    |  (c) existence check: dim A_3 of the reconstruction = [q^3]C' at every pair joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py: the reconstruction equals the stored relation space R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) every admissible set enumerated is affine.
+[    0.0s]    | For sl_6 w2 (A5_w2) this is the first global test of Rule G (R31 ran D4_w1, A4_w2, D5_w1, A3_w2 only).
+[    0.1s] A5_w2: 561 types (561 whole, 0 complements), 5766 arrows, 561 covered; 29328 sign bits; shapes {'P': 16160, 'Z': 4950, 'C': 4016, 'F': 1938}; outside the shape rule: 0
+[    0.1s] known diagonal spaces at the start: 561 ({'rule 32.8': 546, 'dim 0': 15}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    0.2s] gauge G_0 (sign changes preserving the 561 known D's): 2883 edges, 1 classes -> 2884 generators; image on the bits: dim 2323; slice = 2323 bits set to 0 (0 s)
+[    1.2s]    round 0: source 0 / 561; pairs 125; pinned bits 2323 / 29328; deferred 1; inconsistent 0; {'enumerated, affine': 103, 'pairs without bits': 21} (1 s)
+[  271.6s]    round 0: source 200 / 561; pairs 26579; pinned bits 7622 / 29328; deferred 389; inconsistent 0; {'enumerated, affine': 23442, 'pairs without bits': 2748, 'pairs fully pinned before enumeration': 226} (271 s)
+[  389.5s]    round 0: source 400 / 561; pairs 53654; pinned bits 17951 / 29328; deferred 508; inconsistent 0; {'enumerated, affine': 47598, 'pairs without bits': 5548, 'pairs fully pinned before enumeration': 3528} (389 s)
+[  408.3s] round 0 done: pairs joined by 3-paths 74814; waiting for unknown D's 0; deferred (enumeration > 2^12) 508; equations 134534, residual 0; pinned bits 29328 / 29328; inconsistent 0; {'enumerated, affine': 66552, 'pairs without bits': 7754, 'pairs fully pinned before enumeration': 16935} (408 s)
+[  409.5s] round 1: deferred processed 508 (left 0); newly certified D's 0 ({}); known 561 / 561; pairs newly usable 0 (still waiting 0); pinned bits 29328 / 29328; residual eqs 0; inconsistent 0; certificate stats {} (1 s)
+[  409.5s] round 2: deferred processed 0 (left 0); newly certified D's 0 ({}); known 561 / 561; pairs newly usable 0 (still waiting 0); pinned bits 29328 / 29328; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[  409.5s] FINAL: known D 561 / 561 (unknown: 0, of them complements 0); pinned bits 29328 / 29328; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples []
+[  409.5s] stats {'enumerated, affine': 67060, 'pairs without bits': 7754, 'pairs fully pinned before enumeration': 17443}
+[  413.9s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 74814 of 74814 pairs (exact over Q); failures [] (4 s)
+[  414.0s] RESULT A5_w2: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A5_w2.json.gz
+# watchdog: exit 0 after 414 s, peak resident memory of the process tree 0.80 GB

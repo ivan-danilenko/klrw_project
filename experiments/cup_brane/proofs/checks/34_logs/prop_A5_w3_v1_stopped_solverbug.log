@@ -1,0 +1,26 @@
+# watchdog: python3 proofs/checks/34_prop.py A5_w3 --pred P34_2 | mem limit 6.0 GB | timeout 10800 s | start 2026-12-02 10:43:56
+[    0.0s] command: python3 34_prop.py A5_w3 --pred P34_2
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_2.txt  SHA-256 8a6586b80b75031ed1372d170a45b0dac2655a611aa7fb700a92fc5bc58d82d5
+[    0.0s]    | P34.2 (front 34; written 2026-12-02 at 09:52, before 34_prop.py was ever run on sl_6 w3 (A5_w3) or D_5 w5 (D5_w5);
+[    0.0s]    | nothing of either case had been run except 34_cartan.py and 34_rescale.py; the Rule-32.8 run 34_rule.py was still
+[    0.0s]    | in progress for A5_w3 and not started for D5_w5).
+[    0.0s]    | Joint propagation, products-free input only (C' mod q^4 from the states; shape rule 31.3 with +-1 coefficients;
+[    0.0s]    | Rule 32.8 at the covered types; D = 0 / D = all where forced), in BOTH triple-colour cases sl_6 w3 and D_5 w5:
+[    0.0s]    |  (a) no inconsistency (no empty admissible set; solver and certificate checks consistent);
+[    0.0s]    |  (b) complete: D(T) certified at every type (1120 / 1630; complements included) and every sign bit pinned in the
+[    0.0s]    |      slice of the gauge G_0 (remaining sign freedom 0) -- i.e. S cap slice is a single point: the relations are
+[    0.0s]    |      determined up to an arrow sign change by the input;
+[    0.0s]    |  (c) existence: dim A_3 of the reconstruction = [q^3]C' at every pair joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py: the reconstruction equals the stored R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) every admissible set enumerated is affine;
+[    0.0s]    |  (f) at most 6 propagation rounds after round 0.
+[    0.0s]    | Control prediction: with --no-rule (Rule 32.8 not used; only the types with D = 0 / all known) the certificate step
+[    0.0s]    | certifies no type, i.e. the procedure stalls with >= 1000 types unknown in both cases.
+[    0.0s]    | Confidence (subjective): (a),(c),(d) given (b): high; (b): about 65 %; (e): about 80 %; (f): about 70 %.
+[    0.4s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
+[    0.4s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
+[    0.6s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)
+[    0.7s]    round 0: source 0 / 1120; pairs 173; pinned bits 9019 / 87600; deferred 0; inconsistent 0; {'enumerated, affine': 120, 'pairs without bits': 45, 'pairs fully pinned before enumeration': 4} (0 s)
+[   82.3s]    round 0: source 200 / 1120; pairs 44645; pinned bits 9055 / 87600; deferred 235; inconsistent 0; {'enumerated, affine': 34861, 'pairs without bits': 7616, 'pairs fully pinned before enumeration': 153} (82 s)
+[  204.9s]    round 0: source 400 / 1120; pairs 91697; pinned bits 9071 / 87600; deferred 642; inconsistent 0; {'enumerated, affine': 71529, 'pairs without bits': 15596, 'pairs fully pinned before enumeration': 257} (204 s)
+# watchdog: exit -15 after 359 s, peak resident memory of the process tree 1.16 GB

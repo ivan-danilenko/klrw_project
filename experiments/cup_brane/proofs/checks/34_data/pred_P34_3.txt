@@ -1,0 +1,15 @@
+P34.3 (front 34; negative controls; written 2026-12-02 at 10:44, while the main sl_6 w3 run (P34.2) was in round 0
+and before any of its output beyond the header had been read; before any control run).
+On sl_6 w3 (A5_w3), with the products-free procedure 34_prop.py:
+ (i)   --seed-wrong-D 2: D(2) (a covered type next to unknown types) replaced by the space with one 2-cycle sign flipped
+       -> DETECTED: the run reports an inconsistency (empty admissible set, solver contradiction or certificate
+       inconsistency) -- unless the flipped space is gauge-equivalent to the true one given the other inputs, which
+       34_verify would then show; prediction: detected.
+ (ii)  --seed-wrong-c3 1003,2: [q^3]C' at the non-adjacent pair (complement 1003, type 2) increased by 1 -> DETECTED
+       (empty admissible set at that pair or inconsistency).
+ (iii) --no-rule: stalls with >= 1000 of 1120 types unknown (already part of P34.2).
+ (iv)  34_flip.py on the reconstruction (if P34.2(b) holds): every sampled single bit flip (random and in blocks
+       through complement types) and every sampled single 2-cycle sign flip of a D(T) (rule and certificate types)
+       changes some dim A_3 (detected), by direct exact ranks.
+The same (i), (ii), (iv) are predicted for D_5 w5 with the analogous choices (first covered type with D != 0 next to an
+unknown type; first complement type's first non-adjacent pair with bits and [q^3] > 0).
