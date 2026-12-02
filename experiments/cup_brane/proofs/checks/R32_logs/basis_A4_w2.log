@@ -1,0 +1,5 @@
+# watchdog: sage -python R32_basis.py A4_w2 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 18:03:26
+[  10.8s] A4_w2: 143 whole types
+   basis certified by identity components: 143
+   delta=2 coset element of element degree 2: 134
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.23 GB

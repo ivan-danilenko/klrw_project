@@ -11,9 +11,10 @@
   `checks/R31_data/rel_*.json.gz`, `26_data/{terms,iso,kosz26*}`. R31's loader `R31_ruleg.build` / `R31_lib` used only in
   `R32_combo.py` (the question there is about R31's certificate).
 - The author's job `32_phirule.py A5_w3 --nocycle` (pid 87430) finished by itself at 15:57 (see §3). Not touched.
-- Running at the last save (17:30): only `R32_inj.py D5_w5 --complement-nb-only` (watchdog, < 0.6 GB) — it locates the one
-  whole type of D_5 ω_5 with complement neighbours where the identity components lost rank in `R32_rule.py D5_w5
-  --wholeall` (§4). Everything else is final. A 120-type `R32_prop.py D5_w5` run was stopped by me as redundant.
+- 17:58: found and fixed an evaluation bug of mine (`int()` truncation of non-integral rational values; §4); all
+  evaluation-based runs redone, the first ones moved to `R32_logs/superseded_int_eval/`.
+- Nothing of mine is running (last job finished 18:22). A 120-type `R32_prop.py D5_w5` run and a first `R32_inj.py`
+  run were stopped by me (redundant / superseded); noted in their logs.
 
 ## §0 Verdicts
 
@@ -28,7 +29,7 @@ the constant is not a function of the arrow (it depends on which alternative sta
 
 | statement / claim | verdict |
 |---|---|
-| Lemma 32.0 (`dim B_2(T,T) = #runs + #{δ = 2}`) | confirmed independently (proof; count = rank of the stored 2-cycles at every type of six cases [D_5 ω_5 pending]); **weaker than the brief/STATUS say**: a dimension, not a basis (an explicit basis certified by computation, not proved) |
+| Lemma 32.0 (`dim B_2(T,T) = #runs + #{δ = 2}`) | confirmed independently (proof; count = rank of the stored 2-cycles at every whole type of all seven cases); **weaker than the brief/STATUS say**: a dimension, not a basis (an explicit basis certified by computation, not proved) |
 | Lemma 32.1 (unique `δ = 1` coset) | confirmed independently (proof; brute force / enumeration at every whole arrow of all seven cases); **gap in the statement**: "exactly one" needs `[q^1]C′_{TU} = 1` ((F5), computed) |
 | positivity dependency of 32.1 | stated correctly (finite computation in the seven cases; 30 Thm 30.1(d′) mod lit. in general) |
 | Lemma 32.2 (degree of `Φ_{TU}`) | confirmed independently |
@@ -39,7 +40,7 @@ the constant is not a function of the arrow (it depends on which alternative sta
 | Finding 32.3 / P32.4 (`α = Φ`, `λ = 1`) | confirmed independently (element level through klrw on samples of five cases incl. all inversion arrows of D_4 ω_1, sl_6 ω_2; operator level on all arrows of four cases); all 11 526 arrows of sl_6 ω_3 with the author's run only; `λ = 1` is observed, `λ ≠ 0` proved for inversion-free moves |
 | Finding 32.7 | confirmed independently |
 | Rule 32.8 (`D(T)` from the states) | confirmed independently: equals R31's `D(T)` at every type of the five all-whole cases and at all 463 / 930 covered types of sl_6 ω_3 / D_5 ω_5 |
-| P32.2 (identity components suffice) | confirmed independently **with a certificate** at the same types, and injectivity of `Id` at all 1003 whole types of sl_6 ω_3; not proved in general |
+| P32.2 (identity components suffice) | confirmed independently **with a certificate** at the same types, and injectivity of `Id` on `B_2(T,T)` at **every whole type** of sl_6 ω_3 (1003) and D_5 ω_5 (1554), complement neighbours included; not proved in general |
 | Algorithm 32.9's exactness ("≥ |N(T)| points") | weaker than stated (needs the rank certificate) |
 | §1 (ii) braid terms of the 2-cycles | confirmed, except "without dots": **wrong** (run-idempotent dots) |
 | coefficient-2 example (§4(4)) | confirmed independently (as operators, and equal to R31's `D(T)`) |
@@ -69,8 +70,8 @@ the parity Lemma 26.4 (`δ(D) ≡ deg ψ_id = 0`). `[q²]H_{S_s} = n − Σ_runs
 products-free certificate at every covered type). (ii) "The `#runs` part is spanned by `e_1(R)g_T`": there is no canonical
 "part"; read it as "these `#runs` elements are independent (faithfulness) and lie in the identity-coset piece". The count
 agrees with the rank of the stored 2-cycles (R31's data) at every type of the five all-whole cases and at every whole type
-of sl_6 ω_3 [computed; `R32_rule.py`, logs `R32_logs/rule_*.log`, own code for the count]. (iii) It is a dimension
-formula; the brief and STATUS row 32 call it "a basis indexed by the runs and the `δ = 2` cosets". A basis of that shape
+of sl_6 ω_3 and D_5 ω_5 [computed; `R32_rule.py`, logs `R32_logs/rule_*.log`, own code for the count]. (iii) It is a dimension
+formula; the referee brief and STATUS row 32 call it "a basis indexed by the runs and the `δ = 2` cosets". A basis of that shape
 exists in the cases checked — `e_1(R)g_T` and the push–pull element `Ψ_D = g_Tψ_{d_D}ψ_{w_D}g_T` of each `δ = 2` coset
 (degree 2) — certified by identity components at every whole type of the five all-whole cases and at 200 random whole
 types each of sl_6 ω_3 and D_5 ω_5 [computed; `R32_basis.py`, `R32_logs/basis*.log`], not proved.
@@ -242,8 +243,8 @@ with `λ ≠ 0` for inversion-free moves (one-dimensionality + `Φ ≠ 0`); `λ 
   out of 25 random whole types (94 inversion arrows).
 * **The author's full sl_6 ω_3 run** (the job running at my start; `32_logs/phirule_A5_w3.log`, finished 15:57):
   `Φ ≠ 0`, degree right, stored arrow `= 1·Φ` for **all 11 526** arrows between whole types (648 with inversions). So
-  P32.4(a) holds on all whole arrows of sl_6 ω_3 (author's code; my element-level sample agrees). 32 §5 reports only the
-  sample and should be updated.
+  P32.4(a) holds on all whole arrows of sl_6 ω_3 (author's code; my element-level sample agrees). The author added this
+  to 32 §5 after the hand-back (commit `5224d75`); §0 and §7 still speak of the sample.
 * Blind status: P32.4 is recorded in commit `8bb96b7` (14:54:41); the sl_6 ω_2 run started 14:54:31 and its log in that
   commit has only the header, so sl_6 ω_2 is a verifiable blind test; the sl_6 ω_3 / D_5 ω_5 samples (15:26, 14:57) too;
   D_5 ω_1 (run 14:39–14:47) and sl_5 ω_2 (started 14:35:56, prediction "14:35:51") are the author's word only (§5).
@@ -255,6 +256,14 @@ with `λ ≠ 0` for inversion-free moves (one-dimensionality + `Φ ≠ 0`); `λ 
 *What 32's rank test is.* `32_locrule.py` evaluates the identity components and the full operators of the **stored**
 2-cycles at `3|N(T)| + 6` random integer points in `[−10⁶, 10⁶]`, exact over ℚ, and compares the two ranks. Both are lower
 bounds of true ranks, so equality is strong evidence but not a certificate; there is no negative control for it in 32.
+
+*A bug of mine, found and fixed (17:58).* My first evaluation of the rational functions at integer points truncated
+`numerator(p)` with `int()`; a numerator of a fraction-field element can have non-integral rational coefficients (this
+happens for the stored 2-cycles through complements, whose rep arrows carry scalars ½, 2), so values could be wrong. It
+showed up as an impossible rank (7 > dim B_2 = 6) at one whole type of D_5 ω_5 with a complement neighbour (`T = 312`), at
+which R31's relations were satisfied exactly by my operators. Fixed (`R32_lib.qev`); **every evaluation-based run
+(`R32_rule.py`, `R32_basis.py`) was redone**; the first runs are kept in `R32_logs/superseded_int_eval/`. The numbers
+below are from the reruns.
 
 *My recomputation.* At every covered type: `Id_U` from the closed formula (own code) for inversion-free arrows and from my
 own operator of `Φ_{TU}Φ_{UT}` for inversion arrows (no stored 2-cycle used); evaluation at `|N(T)| + 8` random integer
@@ -269,7 +278,7 @@ the kernel compared with R31's `D(T)` (from R26b's products; canonical normalisa
 | `D_rule(T) = D_R31(T)` | 34 | 124 | 143 | 449 | 561 | 463 | 930 |
 | control (n1) one 2-cycle's sign flipped: detected | 28/28 | 116/116 | 133/133 | 439/439 | 546/546 | 463/463 | 919/924 |
 | control (n2) closed formula used at an inversion arrow: detected | — | 12/16 | 8/10 | 82/88 | 62/71 | 90/108 | 313/344 |
-| whole types with complement neighbours: `rank(Id of all 2-cycles) = dim B_2(T,T)` (2-cycles through complements from R26b's products) | — | — | — | — | — | 540/540 | [pending] |
+| whole types with complement neighbours: `rank(Id of all 2-cycles) = dim B_2(T,T)` (2-cycles through complements from R26b's products) | — | — | — | — | — | 540/540 | 624/624 |
 
 (n1) is applied at every type with `D(T) ≠ 0`; its 5 non-detections in D_5 ω_5 are exactly the types where the flipped
 2-cycle is a zero 2-cycle (`e_U ∈ D(T)`, invariant under the sign change; checked against R31's `D(T)`). (n2) is not
@@ -282,7 +291,8 @@ equals the stored `D(T)`**, and P32.2 holds there **with a
 certificate** (not only by a random-point rank comparison). Moreover at **all 1003 whole types of sl_6 ω_3** — including
 the 540 with a complement neighbour, whose 2-cycles through complements I read from R26b's products — the identity
 components of all 2-cycles have rank `dim B_2(T,T)`: `Id` is injective on `B_2(T,T)` at every whole type there (32 tested
-150 types, 86 of them only partially). D_5 ω_5: [pending].
+150 types, 86 of them only partially); the same at **all 1554 whole types of D_5 ω_5** (624 with a complement neighbour)
+(D_5 ω_5 run in three type ranges, logs `R32_logs/rule_D5_w5_wholeall_{0_520,520_1040,1040_1630}.log`).
 
 *A proof of P32.2?* Not found. A route that looks workable: write `b ∈ B_2(T,T)` as `p(y)g_T + Σ_D β_D b_D` over the
 `δ = 2` cosets (one-dimensional each, Lemma 32.0); `Id(b_D)` should have simple poles exactly along the divisors
@@ -431,7 +441,7 @@ R31's `D(T)` (one row, coefficients `1, −1, 1, −1, −1, −2, −1`). Contr
    modulo exact arithmetic (no klrw product), and degree-2 generation at `(T,T)` follows.
 4. **Unstated hypothesis `[q^1]C′_{TU} = 1`** in Lemma 32.1 ("exactly one") and Prop. 32.4(b), (c) (one-dimensionality).
    It is (F5), computed in the seven cases, not known in general. The general statement is `#{δ = 1 cosets} = [q^1]C′_{TU}`.
-5. **Lemma 32.0 is a dimension count, not a basis.** The brief and STATUS row 32 call it "a basis of `B_2(T,T)` indexed
+5. **Lemma 32.0 is a dimension count, not a basis.** The referee brief and STATUS row 32 call it "a basis of `B_2(T,T)` indexed
    by the runs and the `δ = 2` double cosets (proved)". 32's text states only the dimension. An explicit basis does exist in
    the cases I checked: `{e_1(R)g_T} ∪ {Ψ_D = g_Tψ_{d_D}ψ_{w_D}g_T : δ(D) = 2}` (the push–pull element of each coset), certified
    by identity components (rank of the identity components at points = `#runs + #{δ = 2}`) at every whole type of
@@ -444,8 +454,9 @@ R31's `D(T)` (one row, coefficients `1, −1, 1, −1, −1, −2, −1`). Contr
    the author's word only; the first commit with the predictions (14:54:41) postdates them. The sample runs and P32.4 on
    sl_6 ω_2 are verifiably blind. sl_5 ω_2 is both a finding case (Finding 32.3, §0) and a test case (P32.4). The `--sample`
    option of `32_phirule.py` was added after the record (same seed; harmless).
-8. **Not updated:** P32.4 holds on **all** 11 526 arrows between whole types of sl_6 ω_3 (the author's own run, finished
-   15:57); §§0, 5, 7 report only the sample.
+8. **Partly updated:** P32.4 holds on **all** 11 526 arrows between whole types of sl_6 ω_3 (the author's own run,
+   finished 15:57). The author entered this in §5 (commit `5224d75`, 15:57:56), but §0 (item 1, "sampled arrows of
+   sl_6 ω_3"), §7 ("on the arrows out of 150 sampled whole types of sl_6 ω_3") and the outcome list still say "sample".
 9. **Smaller overstatements in §0/§4:** the §0 formula `Id(α_{TU}α_{UT}) = r^{f_T+f_U}π^T_*(E/e^U_K)` omits `λλ′` (true
    with the canonical arrows only because `λ = 1` is computed); "merges give poles … braid parts (Cor. 32.6)" — Cor. 32.6
    is the merge of two singletons, and 32's own §4(2) lists 24 + 24 merges without braid part; "Braid parts come only from
@@ -490,7 +501,8 @@ R7. Lemma 32.C: replace "The order of composition in this argument is the delica
     proof that pieces are intervals before Prop. 32.4, and that `ψ_dψ_{w^U}` is reduced.
 R8. Prop. 32.4: list the hypotheses as in R32 §1 and define "identity component" with the coset decomposition and Artin's
     lemma; note that (a) needs neither the arrow nor `[q^1]C′ = 1`.
-R9. §5 and §0: enter the full sl_6 ω_3 result of `32_phirule.py` (11 526 arrows, 648 with inversions, `λ = 1`, `Φ ≠ 0`);
+R9. §0 and §7: carry over the full sl_6 ω_3 result of `32_phirule.py` already entered in §5 (11 526 arrows, 648 with
+    inversions, `λ = 1`, `Φ ≠ 0`);
     mark D_5 ω_1 / sl_6 ω_2 (P32.1–P32.3), D_5 ω_1 / sl_5 ω_2 (P32.4) and sl_6 ω_2 (P32.3′) as "blind by the author's word",
     the others as verifiable against commit `8bb96b7`; make sl_5 ω_2 a finding case for P32.4.
 R10. §0 smaller items (Errors 9): put `λ_{TU}λ_{UT}` into the §0 formula; restrict "merges give braid parts" and "braid
@@ -513,6 +525,10 @@ operator level on all arrows of four cases; Rule 32.8 = R31's `D(T)` with a cert
 at every covered type of the two triple cases; the scope numbers; the R31-combination question (refuted 32's conclusion); P32.3's failure; the
 coefficient-2 example; the blind-test time stamps against the git history.
 *With the author's data only:* P32.4 on all of sl_6 ω_3 (the author's run; my element-level sample of 120 agrees).
+*Scripts* (all `checks/`): `R32_lib.py` (library), `R32_validate.py`, `R32_prop.py`, `R32_cor.py`, `R32_klrw_lambda.py`,
+`R32_rule.py`, `R32_basis.py`, `R32_cosets.py`, `R32_scope.py`, `R32_combo.py`, `R32_inv.py`, `R32_inv2.py`, `R32_two.py`,
+`R32_sample.py`, `R32_sample2.py`, `R32_inj.py` (diagnostic, superseded by the rerun of `R32_rule.py`); logs in
+`checks/R32_logs/`.
 *Not checked:* side question (i) (rescaling; R31 did it with its own code); `⋆`; the exploratory complement observation
 (§4, scratch script `t_compl.py`, 60 arrows); the parameter-kept P32.3 constant beyond D_4 ω_1; Rule 32.8 with parameters
 kept beyond sl_4 ω_2 and D_4 ω_1 (31's Laurent factorisation, R31 §1.1, makes it follow from parameters 1); 32's

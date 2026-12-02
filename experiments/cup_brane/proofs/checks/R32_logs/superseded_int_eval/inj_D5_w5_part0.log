@@ -1,0 +1,5 @@
+# watchdog: sage -python R32_inj.py D5_w5 --complement-nb-only --part 0/4 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 17:41:10
+[ 933.1s] D5_w5: 156 whole types
+   complement neighbours: rank(2-cycles) [R31] = dim B_2(T,T): 156
+   complement neighbours: rank(Id) = dim B_2(T,T): 156
+# watchdog: exit 0 after 934 s, peak resident memory of the process tree 0.47 GB

@@ -1,7 +1,9 @@
+# watchdog: sage -python R32_rule.py A3_w2 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 18:00:23
 [    0.0s] A3_w2: 34 types, 34 whole, 34 covered (whole with all neighbours whole)
-[    2.2s] RESULT A3_w2:
-[    2.2s]    covered types without inversion arrows: 34
-[    2.2s]    covered: D_rule(T) = D_R31(T): 34
-[    2.2s]    covered: certificate rank(Id) = dim B_2(T,T) (Lemma 32.0) holds: 34
-[    2.2s]    covered: rank(Id) = |N(T)| - dim D_R31(T): 34
-[    2.2s]    control (n1) sign of one 2-cycle flipped: detected: 28
+[    2.5s] RESULT A3_w2:
+[    2.5s]    covered types without inversion arrows: 34
+[    2.5s]    covered: D_rule(T) = D_R31(T): 34
+[    2.5s]    covered: certificate rank(Id) = dim B_2(T,T) (Lemma 32.0) holds: 34
+[    2.5s]    covered: rank(Id) = |N(T)| - dim D_R31(T): 34
+[    2.5s]    control (n1) sign of one 2-cycle flipped: detected: 28
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

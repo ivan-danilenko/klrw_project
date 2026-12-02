@@ -158,7 +158,7 @@ def main():
         cols = []
         for f in ids:
             num, den = f.numerator(), f.denominator()
-            cols.append([Fraction(int(num(p))) / Fraction(int(den(p))) if f else Fraction(0) for p in pts])
+            cols.append([L.qev(f, p) for p in pts])
         rid, ker = rank_and_kernel(cols)
         cert = (rid == dimB2)
         cov = all(whole[U] for U in Us)
@@ -206,7 +206,7 @@ def main():
                 ctrl["(n2) closed formula at an inversion arrow: zero or pole, skipped"] += 1
                 continue
             cols2 = list(cols)
-            cols2[i] = [Fraction(int(wf.numerator()(p))) / Fraction(int(wf.denominator()(p))) for p in pts]
+            cols2[i] = [L.qev(wf, p) for p in pts]
             _, k2 = rank_and_kernel(cols2)
             ctrl["(n2) closed formula at an inversion arrow: " + ("detected" if not same_space(k2, D31, n) else "NOT detected")] += 1
             break

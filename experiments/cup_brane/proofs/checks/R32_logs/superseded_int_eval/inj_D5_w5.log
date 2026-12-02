@@ -1,0 +1,3 @@
+# watchdog: sage -python R32_inj.py D5_w5 --complement-nb-only | mem limit 3.0 GB | timeout 3600 s | start 2026-12-01 17:17:12
+# stopped by me (R32) at 17:41:09 after 24 min without output; rerun in 4 parts with a cheaper pole check (inj_D5_w5_part*.log)
+# watchdog: exit -15 after 1438 s, peak resident memory of the process tree 0.48 GB

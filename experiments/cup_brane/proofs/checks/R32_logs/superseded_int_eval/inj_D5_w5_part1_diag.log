@@ -1,0 +1,2 @@
+# watchdog: sage -python R32_inj.py D5_w5 --complement-nb-only --part 1/4 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 17:56:42
+   T=312 (1 5 W5 3 3 3 2 2 4 4 W4 5): rank(Id) at points = 7, dim B_2 = 6, rank(2-cycles, R31) = 6; R31 relations on my operators: ['zero', 'zero', 'zero', 'zero', 'zero', 'zero']

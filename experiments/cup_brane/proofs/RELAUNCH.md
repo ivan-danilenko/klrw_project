@@ -51,6 +51,13 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    covered; no sign rule for arrows with same-colour inversions. One job of front 32 was still running at hand-back:
    `32_phirule.py A5_w3 --nocycle` (under the watchdog; log `checks/32_logs/phirule_A5_w3.log`; it tests "canonical
    arrow = push–pull element" on all 11 526 whole arrows of `sl_6 ω_3`; the write-up has only the sample).
+   That run finished 15:57 (holds on all 11 526 arrows; entered in 32 §5).
+   **`R32` handed back 2026-12-01 about 18:22** (STATUS row 32 has its verdicts): the rule and its proved core are
+   correct; the conclusion "combining with R31's certificate does not close the gap" is wrong (it reaches every type
+   of `sl_6 ω_3` and `D_5 ω_5`, given the off-diagonal relations and `[q³]C′`); P32.2 certified type by type; P32.3′
+   fails also on `sl_6 ω_3` and is ill-posed; consequences for the resolution overstated. Repair list R1–R12 in
+   `R32_referee.md`; **fixer for 32 started about 18:35** (edits only `32_diagonal_relations.md`, marks changes
+   "[after R32]"). Nothing of R32 is running. With R31, R32 and R33 back, no referee is running.
 4. **Front 33, proof of Conjecture 29.A for repeated roots** and 5. **referee `R31` for front 31** — both started
    2026-12-01 about 14:15 on the owner's explicit request ("Start agents working on the proof you recommended, and a
    referee pass for front 4"), so four agents run at once for now. Write-ups `33_leading_state_proof.md` (route:

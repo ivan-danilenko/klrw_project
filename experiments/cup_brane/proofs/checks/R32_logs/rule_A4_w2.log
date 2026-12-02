@@ -1,12 +1,12 @@
-# watchdog: sage -python R32_rule.py A4_w2 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-01 16:01:37
+# watchdog: sage -python R32_rule.py A4_w2 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 18:00:34
 [    0.0s] A4_w2: 143 types, 143 whole, 143 covered (whole with all neighbours whole)
-[    7.9s] RESULT A4_w2:
-[    7.9s]    covered types with inversion arrows: 10
-[    7.9s]    covered types without inversion arrows: 133
-[    7.9s]    covered: D_rule(T) = D_R31(T): 143
-[    7.9s]    covered: certificate rank(Id) = dim B_2(T,T) (Lemma 32.0) holds: 143
-[    7.9s]    covered: rank(Id) = |N(T)| - dim D_R31(T): 143
-[    7.9s]    control (n1) sign of one 2-cycle flipped: detected: 133
-[    7.9s]    control (n2) closed formula at an inversion arrow: NOT detected: 2
-[    7.9s]    control (n2) closed formula at an inversion arrow: detected: 8
-# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.23 GB
+[    8.2s] RESULT A4_w2:
+[    8.2s]    covered types with inversion arrows: 10
+[    8.2s]    covered types without inversion arrows: 133
+[    8.2s]    covered: D_rule(T) = D_R31(T): 143
+[    8.2s]    covered: certificate rank(Id) = dim B_2(T,T) (Lemma 32.0) holds: 143
+[    8.2s]    covered: rank(Id) = |N(T)| - dim D_R31(T): 143
+[    8.2s]    control (n1) sign of one 2-cycle flipped: detected: 133
+[    8.2s]    control (n2) closed formula at an inversion arrow: NOT detected: 2
+[    8.2s]    control (n2) closed formula at an inversion arrow: detected: 8
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.24 GB

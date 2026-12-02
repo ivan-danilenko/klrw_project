@@ -58,7 +58,7 @@ def main():
             p = [rnd.randint(-10 ** 6, 10 ** 6) for _ in range(len(s))]
             if all(f.denominator()(p) != 0 for f in ids if f):
                 pts.append(p)
-        cols = [[Fraction(int(f.numerator()(p))) / Fraction(int(f.denominator()(p))) if f else Fraction(0) for p in pts] for f in ids]
+        cols = [[L.qev(f, p) for p in pts] for f in ids]
         r, _ = rank_and_kernel(cols)
         if r == dim:
             c["basis certified by identity components"] += 1
@@ -69,7 +69,7 @@ def main():
                 v = []
                 for k in keys:
                     f = op.get(k, R.zero)
-                    v += [Fraction(int(f.numerator()(p))) / Fraction(int(f.denominator()(p))) if f else Fraction(0) for p in pts]
+                    v += [L.qev(f, p) for p in pts]
                 cols.append(v)
             r2, _ = rank_and_kernel(cols)
             c["basis by full operators" if r2 == dim else "NOT independent (rank %d of %d)" % (r2, dim)] += 1

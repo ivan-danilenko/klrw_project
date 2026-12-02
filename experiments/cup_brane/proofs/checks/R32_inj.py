@@ -6,7 +6,7 @@ seeds); rank vs dim B_2(T,T) (Lemma 32.0, own count) and vs the rank of the 2-cy
 where the identity components lose rank: the rank of the FULL operators (all coset components) and the kernel vector(s)
 of the identity components (which combination of 2-cycles has zero identity component).
 
-    sage -python R32_inj.py CASE [--types T1,T2,...] [--complement-nb-only]
+    sage -python R32_inj.py CASE [--types T1,T2,...] [--complement-nb-only] [--part i/m]
 """
 import os
 import sys
@@ -24,9 +24,7 @@ T0 = time.time()
 
 
 def ev(f, p):
-    if not f:
-        return Fraction(0)
-    return Fraction(int(f.numerator()(p))) / Fraction(int(f.denominator()(p)))
+    return L.qev(f, p)
 
 
 def main():
@@ -42,6 +40,9 @@ def main():
     Ts = [T for T in range(len(st)) if whole[T]]
     if "--complement-nb-only" in sys.argv:
         Ts = [T for T in Ts if not all(whole[U] for U in nb[T])]
+    if "--part" in sys.argv:
+        i, m = (int(x) for x in sys.argv[sys.argv.index("--part") + 1].split("/"))
+        Ts = Ts[i::m]
     if "--types" in sys.argv:
         Ts = [int(x) for x in sys.argv[sys.argv.index("--types") + 1].split(",")]
     want = set((T, U, T) for T in Ts for U in nb[T])
@@ -73,14 +74,29 @@ def main():
             pts = []
             while len(pts) < len(Us) + 8:
                 p = [rnd.randint(-10 ** 6, 10 ** 6) for _ in range(len(s))]
-                if all(f.denominator()(p) != 0 for op in ops for f in op.values()):
+                if all(f.denominator()(p) != 0 for f in ids if f):
                     pts.append(p)
             r, ker = rank_and_kernel([[ev(f, p) for p in pts] for f in ids])
             best = max(best, r)
+            if best >= rk2:
+                break
         tag = "covered" if all(whole[U] for U in Us) else "complement neighbours"
         c["%s: rank(Id) %s dim B_2(T,T)" % (tag, "=" if best == dimB2 else "<")] += 1
         c["%s: rank(2-cycles) [R31] %s dim B_2(T,T)" % (tag, "=" if rk2 == dimB2 else "!=")] += 1
+        if best != dimB2 or best != rk2:
+            # R31's relations (canonical normalisation) applied to the stored rep 2-cycles, rescaled: zero as operators?
+            cs = {tuple(int(x) for x in k.split(",")): Fraction(v) for k, v in rel["canon_scalar"].items()}
+            chk = []
+            for row in rel["rel"].get("%d,%d" % (T, T), []):
+                comb = R.lin(*[(R.F(Fraction(cc).numerator) / R.F(Fraction(cc).denominator)
+                                / R.F((cs[(T, int(u))] * cs[(int(u), T)]).numerator)
+                                * R.F((cs[(T, int(u))] * cs[(int(u), T)]).denominator), ops[Us.index(int(u))])
+                               for u, cc in row])
+                chk.append("zero" if not comb else "NON-ZERO (%d components)" % len(comb))
+            print("   T=%d (%s): rank(Id) at points = %d, dim B_2 = %d, rank(2-cycles, R31) = %d; R31 relations on my operators: %s" % (
+                T, L.state_text(s), best, dimB2, rk2, chk), flush=True)
         if best < rk2:
+            pts = [p for p in pts if all(f.denominator()(p) != 0 for op in ops for f in op.values())]
             keys = sorted(set(k for op in ops for k in op))
             rf, _ = rank_and_kernel([sum([[ev(op.get(k, R.zero), p) for p in pts] for k in keys], []) for op in ops])
             info = dict(T=T, s=L.state_text(s), N=len(Us), dimB2=dimB2, rank_2cycles_R31=rk2, rank_Id=best,

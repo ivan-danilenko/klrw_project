@@ -1,5 +1,5 @@
-# watchdog: sage -python R32_basis.py D5_w1 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-01 16:21:04
-[  92.9s] D5_w1: 449 whole types
+# watchdog: sage -python R32_basis.py D5_w1 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-01 18:03:37
+[  67.9s] D5_w1: 449 whole types
    basis certified by identity components: 449
    delta=2 coset element of element degree 2: 601
-# watchdog: exit 0 after 93 s, peak resident memory of the process tree 0.24 GB
+# watchdog: exit 0 after 68 s, peak resident memory of the process tree 0.24 GB

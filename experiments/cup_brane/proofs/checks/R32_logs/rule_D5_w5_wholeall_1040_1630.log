@@ -1,0 +1,16 @@
+# watchdog: sage -python R32_rule.py D5_w5 --wholeall --types 1040:1630 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-01 18:00:23
+[    0.7s] D5_w5: 1630 types, 1554 whole, 930 covered (whole with all neighbours whole)
+[    3.9s] loaded 240 2-cycles through complements
+[ 1332.1s] RESULT D5_w5:
+[ 1332.1s]    complement neighbours: certificate rank(Id) = dim B_2(T,T) (Lemma 32.0) holds: 175
+[ 1332.1s]    complement neighbours: rank(Id) = |N(T)| - dim D_R31(T): 175
+[ 1332.1s]    covered types with inversion arrows: 159
+[ 1332.1s]    covered types without inversion arrows: 180
+[ 1332.1s]    covered: D_rule(T) = D_R31(T): 339
+[ 1332.1s]    covered: certificate rank(Id) = dim B_2(T,T) (Lemma 32.0) holds: 339
+[ 1332.1s]    covered: rank(Id) = |N(T)| - dim D_R31(T): 339
+[ 1332.1s]    control (n1) sign of one 2-cycle flipped: NOT detected: 2
+[ 1332.1s]    control (n1) sign of one 2-cycle flipped: detected: 336
+[ 1332.1s]    control (n2) closed formula at an inversion arrow: NOT detected: 13
+[ 1332.1s]    control (n2) closed formula at an inversion arrow: detected: 146
+# watchdog: exit 0 after 1333 s, peak resident memory of the process tree 0.49 GB

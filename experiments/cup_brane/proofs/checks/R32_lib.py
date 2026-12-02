@@ -609,6 +609,15 @@ class Move:
         return tot * self.rpow("TU")
 
 
+def qev(f, p):
+    """exact value of the rational function f at the integer point p, as a Fraction (numerator and denominator of a
+    fraction-field element may have NON-integral rational coefficients: never truncate with int())"""
+    if not f:
+        return Fraction(0)
+    v = f.numerator()(p) / f.denominator()(p)
+    return Fraction(int(v.numerator()), int(v.denominator()))
+
+
 def load_case(case):
     """P0 (states, arrows, arrow_json, g_json, PN) of the stored part files (31 / 26_koszul4, read-only), the number of
     whole types and the list of whole flags"""
