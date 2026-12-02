@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/34_rule.py D4_w1 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-02 09:49:49
+[    0.0s] D4_w1: arrows from [q^1]C' 948; equal to the part file's arrow list: True
+[    0.0s] D4_w1: 124 types, 124 whole, 124 covered; processing 124
+[    6.7s]    100 / 124 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 100, 'covered: inversion-free': 87, 'covered: with inversion arrows': 13}
+[    7.7s] RESULT D4_w1:
+[    7.7s]    covered: certificate rank(Id) = dim B_2(T,T) holds: 124
+[    7.7s]    covered: inversion-free: 108
+[    7.7s]    covered: with inversion arrows: 16
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.23 GB

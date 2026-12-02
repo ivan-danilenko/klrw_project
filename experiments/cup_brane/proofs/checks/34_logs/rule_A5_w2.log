@@ -1,0 +1,13 @@
+# watchdog: sage -python proofs/checks/34_rule.py A5_w2 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-02 09:51:01
+[    0.1s] A5_w2: arrows from [q^1]C' 5766; equal to the part file's arrow list: True
+[    0.1s] A5_w2: 561 types, 561 whole, 561 covered; processing 561
+[   15.1s]    100 / 561 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 100, 'covered: inversion-free': 85, 'covered: with inversion arrows': 15}
+[   25.7s]    200 / 561 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 200, 'covered: inversion-free': 174, 'covered: with inversion arrows': 26}
+[   36.6s]    300 / 561 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 300, 'covered: inversion-free': 261, 'covered: with inversion arrows': 39}
+[   42.4s]    400 / 561 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 400, 'covered: inversion-free': 357, 'covered: with inversion arrows': 43}
+[   56.2s]    500 / 561 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 500, 'covered: inversion-free': 439, 'covered: with inversion arrows': 61}
+[   64.7s] RESULT A5_w2:
+[   64.7s]    covered: certificate rank(Id) = dim B_2(T,T) holds: 561
+[   64.7s]    covered: inversion-free: 490
+[   64.7s]    covered: with inversion arrows: 71
+# watchdog: exit 0 after 65 s, peak resident memory of the process tree 0.26 GB

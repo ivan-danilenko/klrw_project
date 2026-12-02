@@ -1,0 +1,9 @@
+# watchdog: python3 proofs/checks/34_cartan.py D5_w1 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 09:33:31
+[    0.0s] D5_w1: 449 types (449 whole, 0 complements)
+[    0.0s]    row 0 / 449; arrows 12; checks failed {}
+[    3.5s]    row 100 / 449; arrows 1170; checks failed {}
+[    6.1s]    row 200 / 449; arrows 2258; checks failed {}
+[    7.9s]    row 300 / 449; arrows 3336; checks failed {}
+[    8.8s]    row 400 / 449; arrows 4196; checks failed {}
+[    9.1s] RESULT D5_w1: 449 types, arrows 4412, sum [q^2] 23152 (pairs 16775), sum [q^3] 85364 (pairs 37732); checks failed {}
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.02 GB

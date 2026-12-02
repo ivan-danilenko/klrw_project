@@ -1,0 +1,16 @@
+# watchdog: python3 proofs/checks/34_cartan.py A5_w3 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 09:33:55
+[    0.0s] A5_w3: 1120 types (1003 whole, 117 complements)
+[    0.3s]    row 0 / 1120; arrows 16; checks failed {}
+[   27.5s]    row 100 / 1120; arrows 1628; checks failed {}
+[   52.4s]    row 200 / 1120; arrows 3368; checks failed {}
+[   75.7s]    row 300 / 1120; arrows 4878; checks failed {}
+[   96.9s]    row 400 / 1120; arrows 6386; checks failed {}
+[  116.0s]    row 500 / 1120; arrows 7724; checks failed {}
+[  133.2s]    row 600 / 1120; arrows 9024; checks failed {}
+[  148.3s]    row 700 / 1120; arrows 10390; checks failed {}
+[  160.9s]    row 800 / 1120; arrows 11718; checks failed {}
+[  171.6s]    row 900 / 1120; arrows 12764; checks failed {}
+[  180.2s]    row 1000 / 1120; arrows 13676; checks failed {}
+[  185.1s]    row 1100 / 1120; arrows 13764; checks failed {}
+[  186.2s] RESULT A5_w3: 1120 types, arrows 13772, sum [q^2] 89202 (pairs 62198), sum [q^3] 381282 (pairs 158830); checks failed {}
+# watchdog: exit 0 after 186 s, peak resident memory of the process tree 0.11 GB

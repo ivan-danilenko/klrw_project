@@ -1,0 +1,4 @@
+# watchdog: python3 proofs/checks/34_rescale.py D4_w1 | mem limit 2.0 GB | timeout 600 s | start 2026-12-02 09:48:51
+[    0.0s] D4_w1: 948 arrows, 124 types, 1 connected component(s); 3488 equations (one per sign bit)
+[    0.0s] RESULT D4_w1: rank of M mod 2 = 824; bound #arrows - #types = 824; connected: True -> UNIQUE up to vertex rescaling, a common scalar and signs [rank_2 <= rank_Q <= bound] (0 s)
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

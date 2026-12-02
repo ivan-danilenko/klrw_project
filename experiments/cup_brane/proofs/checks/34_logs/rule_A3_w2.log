@@ -1,0 +1,7 @@
+# watchdog: sage -python proofs/checks/34_rule.py A3_w2 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-02 09:49:39
+[    0.0s] A3_w2: arrows from [q^1]C' 180; equal to the part file's arrow list: True
+[    0.0s] A3_w2: 34 types, 34 whole, 34 covered; processing 34
+[    2.2s] RESULT A3_w2:
+[    2.2s]    covered: certificate rank(Id) = dim B_2(T,T) holds: 34
+[    2.2s]    covered: inversion-free: 34
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

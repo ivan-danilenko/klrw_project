@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/34_cartan.py D4_w1 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 09:33:30
+[    0.0s] D4_w1: 124 types (124 whole, 0 complements)
+[    0.0s]    row 0 / 124; arrows 10; checks failed {}
+[    0.4s]    row 100 / 124; arrows 870; checks failed {}
+[    0.4s] RESULT D4_w1: 124 types, arrows 948, sum [q^2] 3961 (pairs 2714), sum [q^3] 11636 (pairs 4774); checks failed {}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

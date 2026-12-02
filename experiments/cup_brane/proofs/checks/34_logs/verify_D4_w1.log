@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/34_verify.py D4_w1 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-02 09:50:55
+[    0.0s] VERIFICATION of /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_D4_w1.json.gz against the stored relation spaces (R31_data/rel_D4_w1.json.gz)
+[    0.1s] off-diagonal: {'P blocks read': 1808, 'Z blocks equal': 500, 'C blocks read': 552, 'F blocks equal': 230}; sign equations 3488; inconsistent so far 0
+[    0.1s] diagonal: {'D(T) equal up to coordinate signs (sign conditions added)': 124}; inconsistent after the diagonal conditions 0
+[    0.1s] RESULT D4_w1: R' EQUALS the stored R up to an arrow sign change (complete comparison); system: 4146 equations, inconsistent 0; problems []
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

@@ -1,0 +1,10 @@
+P34.1 (front 34; written 2026-12-02 before 34_prop.py / 34_verify.py were run on D4_w1, A4_w2, D5_w1, A5_w2;
+only A3_w2 had been run, as a test of the code, and is a finding case).
+In each of the all-whole cases D_4 w1, sl_5 w2, D_5 w1, sl_6 w2, the products-free procedure 34_prop.py
+(input: C' mod q^4 from the states, shape rule 31.3 with +-1 coefficients, Rule 32.8 at every type) gives:
+ (a) no inconsistency (no empty admissible set, solver consistent);
+ (b) every sign bit pinned in the slice of the gauge (remaining sign freedom 0), D(T) known at every type by Rule 32.8;
+ (c) existence check: dim A_3 of the reconstruction = [q^3]C' at every pair joined by 3-paths;
+ (d) 34_verify.py: the reconstruction equals the stored relation space R (R31_data) up to an arrow sign change;
+ (e) every admissible set enumerated is affine.
+For sl_6 w2 (A5_w2) this is the first global test of Rule G (R31 ran D4_w1, A4_w2, D5_w1, A3_w2 only).

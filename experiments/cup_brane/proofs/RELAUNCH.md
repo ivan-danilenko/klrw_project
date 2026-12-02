@@ -1,5 +1,42 @@
 # Relaunch notes
 
+## State saved 2026-12-02 about 10:00 PST (progress save on the owner's request; the session is running — nothing was stopped)
+
+**Read this section first; everything below it is older and is history (the section of 2026-12-01 still holds for the
+fronts not named here).** Everything written up to this save is committed and pushed on `claude/youthful-ride-a6dudi`,
+including the partial work of the one running agent.
+
+Finished since the save of 2026-12-01 (details in the STATUS rows, each of which begins with a note written after its
+referee):
+* **31 (off-diagonal relations):** refereed (`R31`) and repaired.
+* **32 (diagonal relations):** refereed (`R32`, 2026-12-01 18:22) and repaired (all twelve items). The rule is correct at
+  whole types with whole neighbours; with R31's linear certificate it reaches every type of `sl_6 ω_3` and `D_5 ω_5`
+  *given the off-diagonal relations and `[q³]C′`*; what is missing near the complement types is the off-diagonal signs.
+* **33 (leading-state rule, Conjecture 29.A):** refereed (`R33`, 17:32) and repaired (R1–R7). A theorem modulo the cited
+  literature in all six project cases for every alphabet order; open only for `D_n` spin, `n ≥ 9`, general orders.
+* **29:** the `D_6 ω_6` terms are complete (1 666 274 summands).
+
+Running at this save (one agent; the owner chose "Joint propagation" on 2026-12-02 when asked for the next line of work):
+* **Front 34, joint propagation** — write-up `34_joint_propagation.md` (RESUME NOTES at its top, with the exact order of
+  the remaining runs), scripts `checks/34_*.py`, logs `checks/34_logs/`, data `checks/34_data/`. Question: in `sl_6 ω_3`
+  and `D_5 ω_5`, are all quadratic relations of `B` determined up to rescaling of arrows by the types, states, arrows
+  and `C′` through degree 3, without stored products (shape rule 31.3 + Rule G + Rule 32.8 + R31's certificate)? State
+  at the save, by its notes: `C′` mod `q⁴` recomputed from the states in all seven cases; the propagation reproduces the
+  stored relations up to signs in `sl_4 ω_2`, `sl_5 ω_2`, `D_4 ω_1`, `D_5 ω_1` (prediction P34.1; not yet checked by
+  me or a referee); job running: `34_rule.py A5_w3` under the watchdog (log `34_logs/rule_A5_w3.log`); then, one at a
+  time: propagation and verification at `sl_6 ω_2`, `sl_6 ω_3`, Rule 32.8 at `D_5 ω_5` (about 50 min), propagation
+  there, negative controls. Predictions are in `34_data/pred_*.txt`. The agent recorded one overlap of two jobs.
+  If the session dies: start a fresh agent (model Opus) with `README_FOR_PROVERS.md`, the write-up and its scripts, and
+  let it continue from the RESUME NOTES; the brief is the question above plus the "Rules for agents" under
+  "Standing decisions of the owner" below (write only `34_*` files; no git; heavy jobs alone under `22_watch.py`).
+
+Next, not started (ask the owner before starting; he was offered these on 2026-12-02 and chose only the first):
+joint propagation (running); an end-to-end run of the product-free pipeline in a new all-whole case (`D_6 ω_1` or
+`sl_7 ω_2`); the split–cross–merge form of the arrows at complement types; contracting-homotopy certificates for a Lean
+statement (`sl_4 ω_2`, `D_4 ω_1`). Also open: a referee for 34 once it hands back; referee passes for 28, 22 Round 3,
+21 rounds 7–8; loader slices 6–7. Out of scope by the owner's decision: braiding and link invariants, whole branes,
+gluing formulas, Conjecture H; no reply to the outside experts is being sent.
+
 ## State saved 2026-12-01 (progress save on the owner's request; the session was still running — nothing was stopped)
 
 **Read this section first; the sections below it are the state at the stop of 2026-11-30 10:35 and are history.**

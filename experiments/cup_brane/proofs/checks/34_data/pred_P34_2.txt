@@ -1,0 +1,16 @@
+P34.2 (front 34; written 2026-12-02 at 09:52, before 34_prop.py was ever run on sl_6 w3 (A5_w3) or D_5 w5 (D5_w5);
+nothing of either case had been run except 34_cartan.py and 34_rescale.py; the Rule-32.8 run 34_rule.py was still
+in progress for A5_w3 and not started for D5_w5).
+Joint propagation, products-free input only (C' mod q^4 from the states; shape rule 31.3 with +-1 coefficients;
+Rule 32.8 at the covered types; D = 0 / D = all where forced), in BOTH triple-colour cases sl_6 w3 and D_5 w5:
+ (a) no inconsistency (no empty admissible set; solver and certificate checks consistent);
+ (b) complete: D(T) certified at every type (1120 / 1630; complements included) and every sign bit pinned in the
+     slice of the gauge G_0 (remaining sign freedom 0) -- i.e. S cap slice is a single point: the relations are
+     determined up to an arrow sign change by the input;
+ (c) existence: dim A_3 of the reconstruction = [q^3]C' at every pair joined by 3-paths;
+ (d) 34_verify.py: the reconstruction equals the stored R (R31_data) up to an arrow sign change;
+ (e) every admissible set enumerated is affine;
+ (f) at most 6 propagation rounds after round 0.
+Control prediction: with --no-rule (Rule 32.8 not used; only the types with D = 0 / all known) the certificate step
+certifies no type, i.e. the procedure stalls with >= 1000 types unknown in both cases.
+Confidence (subjective): (a),(c),(d) given (b): high; (b): about 65 %; (e): about 80 %; (f): about 70 %.

@@ -1,0 +1,21 @@
+# watchdog: python3 proofs/checks/34_cartan.py D5_w5 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 09:37:01
+[    0.0s] D5_w5: 1630 types (1554 whole, 76 complements)
+[    0.8s]    row 0 / 1630; arrows 16; checks failed {}
+[   81.1s]    row 100 / 1630; arrows 1824; checks failed {}
+[  157.2s]    row 200 / 1630; arrows 3524; checks failed {}
+[  229.2s]    row 300 / 1630; arrows 4898; checks failed {}
+[  296.3s]    row 400 / 1630; arrows 6668; checks failed {}
+[  359.2s]    row 500 / 1630; arrows 8246; checks failed {}
+[  419.0s]    row 600 / 1630; arrows 9914; checks failed {}
+[  473.9s]    row 700 / 1630; arrows 11578; checks failed {}
+[  524.9s]    row 800 / 1630; arrows 12922; checks failed {}
+[  570.3s]    row 900 / 1630; arrows 14120; checks failed {}
+[  608.0s]    row 1000 / 1630; arrows 15394; checks failed {}
+[  641.0s]    row 1100 / 1630; arrows 16684; checks failed {}
+[  669.9s]    row 1200 / 1630; arrows 18060; checks failed {}
+[  695.0s]    row 1300 / 1630; arrows 19202; checks failed {}
+[  715.0s]    row 1400 / 1630; arrows 20148; checks failed {}
+[  730.6s]    row 1500 / 1630; arrows 21032; checks failed {}
+[  742.2s]    row 1600 / 1630; arrows 21342; checks failed {}
+[  744.7s] RESULT D5_w5: 1630 types, arrows 21354, sum [q^2] 145623 (pairs 100672), sum [q^3] 661612 (pairs 269136); checks failed {}
+# watchdog: exit 0 after 745 s, peak resident memory of the process tree 0.15 GB

@@ -1,0 +1,25 @@
+# watchdog: python3 proofs/checks/34_prop.py D4_w1 --pred P34_1 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-02 09:50:38
+[    0.0s] command: python3 34_prop.py D4_w1 --pred P34_1
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_1.txt  SHA-256 5a14d03db17d87756d81a35e7e7c08e7645cb099404d716ace105d28e93f8f84
+[    0.0s]    | P34.1 (front 34; written 2026-12-02 before 34_prop.py / 34_verify.py were run on D4_w1, A4_w2, D5_w1, A5_w2;
+[    0.0s]    | only A3_w2 had been run, as a test of the code, and is a finding case).
+[    0.0s]    | In each of the all-whole cases D_4 w1, sl_5 w2, D_5 w1, sl_6 w2, the products-free procedure 34_prop.py
+[    0.0s]    | (input: C' mod q^4 from the states, shape rule 31.3 with +-1 coefficients, Rule 32.8 at every type) gives:
+[    0.0s]    |  (a) no inconsistency (no empty admissible set, solver consistent);
+[    0.0s]    |  (b) every sign bit pinned in the slice of the gauge (remaining sign freedom 0), D(T) known at every type by Rule 32.8;
+[    0.0s]    |  (c) existence check: dim A_3 of the reconstruction = [q^3]C' at every pair joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py: the reconstruction equals the stored relation space R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) every admissible set enumerated is affine.
+[    0.0s]    | For sl_6 w2 (A5_w2) this is the first global test of Rule G (R31 ran D4_w1, A4_w2, D5_w1, A3_w2 only).
+[    0.0s] D4_w1: 124 types (124 whole, 0 complements), 948 arrows, 124 covered; 3488 sign bits; shapes {'P': 1808, 'Z': 500, 'C': 552, 'F': 230}; outside the shape rule: 0
+[    0.0s] known diagonal spaces at the start: 124 ({'rule 32.8': 116, 'dim 0': 8}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    0.0s] gauge G_0 (sign changes preserving the 124 known D's): 474 edges, 7 classes -> 481 generators; image on the bits: dim 357; slice = 357 bits set to 0 (0 s)
+[    0.1s]    round 0: source 0 / 124; pairs 40; pinned bits 357 / 3488; deferred 0; inconsistent 0; {'enumerated, affine': 34, 'pairs without bits': 6} (0 s)
+[   16.5s] round 0 done: pairs joined by 3-paths 6070; waiting for unknown D's 0; deferred (enumeration > 2^12) 5; equations 13029, residual 0; pinned bits 3488 / 3488; inconsistent 0; {'enumerated, affine': 5537, 'pairs without bits': 528, 'pairs fully pinned before enumeration': 1541} (16 s)
+[   16.5s] round 1: deferred processed 5 (left 0); newly certified D's 0 ({}); known 124 / 124; pairs newly usable 0 (still waiting 0); pinned bits 3488 / 3488; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[   16.5s] round 2: deferred processed 0 (left 0); newly certified D's 0 ({}); known 124 / 124; pairs newly usable 0 (still waiting 0); pinned bits 3488 / 3488; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[   16.5s] FINAL: known D 124 / 124 (unknown: 0, of them complements 0); pinned bits 3488 / 3488; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples []
+[   16.5s] stats {'enumerated, affine': 5542, 'pairs without bits': 528, 'pairs fully pinned before enumeration': 1546}
+[   17.0s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 6070 of 6070 pairs (exact over Q); failures [] (1 s)
+[   17.0s] RESULT D4_w1: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_D4_w1.json.gz
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.49 GB
