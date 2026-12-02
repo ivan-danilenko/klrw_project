@@ -358,7 +358,47 @@ class Pair:
 
 
 # ================================================================================================= enumeration
-def enumerate_pair(p, Gp, y0, Pbasis, cap, stats):
+def admissible_interval(p, X01, lo, stats):
+    """rank of p's rows (bits X01) in [lo, p.r0]?  Modular ranks are lower bounds of the rational rank: rank_p > r0 =>
+    inadmissible (certain); rank_p in [lo, r0] => counted admissible (an error could only enlarge the admissible set,
+    which weakens, never falsifies, the equations derived); rank_p < lo modulo both primes => decided exactly over Q."""
+    r, c = len(p.rows), p.paths
+    B = X01.shape[0]
+    if r == 0:
+        return np.array([lo <= 0] * B, dtype=bool)
+    M0 = np.zeros((r, c), dtype=np.int64)
+    M02 = np.zeros((r, c), dtype=np.int64)
+    for i, row in enumerate(p.rows):
+        for j, v in row.items():
+            M0[i, j] = RG.fmod(v)
+            M02[i, j] = RG.fmod(v, RG.P2)
+    res = np.zeros(B, dtype=bool)
+    CH = max(1, 2000000 // max(1, r * c))
+    for s0 in range(0, B, CH):
+        Xb = X01[s0:s0 + CH]
+        Bb = Xb.shape[0]
+        sign = np.ones((Bb, r, c), dtype=np.int64)
+        for t, j in enumerate(p.inv):
+            neg = Xb[:, t].astype(bool)
+            for (i, k) in p.ent[j]:
+                sign[neg, i, k] = -1
+        rk = RG.batch_rank((M0[None, :, :] * sign) % RG.P)
+        ok = (rk >= lo) & (rk <= p.r0)
+        low = np.nonzero(rk < lo)[0]
+        if len(low):
+            rk2 = RG.batch_rank((M02[None, :, :] * sign[low]) % RG.P2, RG.P2)
+            for t, i in enumerate(low):
+                if lo <= rk2[t] <= p.r0:
+                    ok[i] = True
+                elif rk2[t] < lo:
+                    stats["interval: exact recheck"] += 1
+                    q = RG.exact_qrank(p, Xb[i])
+                    ok[i] = (lo <= q <= p.r0)
+        res[s0:s0 + Bb] = ok
+    return res
+
+
+def enumerate_pair(p, Gp, y0, Pbasis, cap, stats, lo=None):
     """admissible assignments of p's bits inside the affine space y0 + span(Gp + Pbasis) (ints over positions of p.inv),
     computed EXACTLY by enumerating y0 + C for a complement C of Gp (the admissible set is invariant under Gp).
     Returns ('big', e) | ('empty', None) | ('ok', (equations [(h, rhs)], affine_flag, n_adm, e))."""
@@ -396,7 +436,7 @@ def enumerate_pair(p, Gp, y0, Pbasis, cap, stats):
         X = np.zeros((1, n), dtype=np.int64)
     y0v = np.array([(y0 >> t) & 1 for t in range(n)], dtype=np.int64)
     X = ((X + y0v[None, :]) % 2).astype(np.int8)
-    ok = RG.admissible_batch(p, X, False, stats)
+    ok = RG.admissible_batch(p, X, False, stats) if lo is None else admissible_interval(p, X, lo, stats)
     adm = [int("".join(str(int(b)) for b in row[::-1]), 2) if n else 0 for row in X[ok]]
     if not adm:
         return "empty", None
@@ -513,45 +553,122 @@ class Solver:
         return (p if r == self.Z else None)
 
     def eliminate_residual(self, batch=30000):
-        """Gaussian elimination on the residual equations (over their roots); feeds every derived equation with <= 2
-        unknowns back into the union-find; repeats until stable.  Returns the rank of the final residual system.
-        Reduced row echelon form by M4RI (sage's dense GF(2) matrices; batches stacked on the current basis, all in C)
-        when sage is importable, otherwise by python bitsets.  Every derived row is a GF(2) combination of collected
-        equations, hence valid.  The residual list itself keeps the original (sparse) equations."""
+        """Exact analysis of the residual equations (over their roots): which roots are PINNED (constant on the solution
+        set), fed back into the union-find (whose watch lists re-normalise the residual, so consequences cascade);
+        repeated until stable.  Returns the rank of the residual system (also self.last_rank).
+        Method: (1) PEELING -- an equation containing a root that occurs in no other remaining equation is set aside
+        (removal order recorded); (2) the remaining 2-core is put in reduced row echelon form (M4RI / PLE through sage when
+        importable, python bitsets otherwise); (3) every residual root is written as an affine function of the FREE
+        variables (free columns of the core, and roots occurring only in set-aside equations without being their peeled
+        root): core pivots from their RREF rows, peeled roots by back-substitution in reverse removal order.  A root is
+        pinned iff its function is constant.  This is exact: every assignment of the free variables extends uniquely to a
+        solution of the residual system.  rank = rank(core) + #peeled."""
         while True:
+            # drop duplicate residual equations (same roots, same right-hand side)
+            seen = set()
+            for i, (S, acc) in list(self.res.items()):
+                k = (S, acc)
+                if k in seen:
+                    del self.res[i]
+                    for r in S:
+                        self.watch[r].discard(i)
+                else:
+                    seen.add(k)
+            del seen
             items = list(self.res.items())
             if not items:
                 self.last_rank = 0
                 return 0
-            roots = sorted(set(r for _, (S, _) in items for r in S))
-            ridx = {r: i for i, r in enumerate(roots)}
-            nc = len(roots)
-            nroots_before = len(set(self.find(v)[0] for v in roots) - {self.Z})
-            eqs = [([ridx[r] for r in S], acc) for _, (S, acc) in items]
-            rank, shortrows, ninc = self._rref(eqs, nc, batch)
+            # structured elimination: peeling (a root in one equation only: set that equation aside) and merging (a
+            # root in exactly two equations e1, e2 with |e1| + |e2| - 2 <= MAXW: replace e2 by e1 + e2, after which the
+            # root occurs only in e1, which is peeled).  Row space preserved; rank = rank(core) + #peeled.
+            MAXW = 40
+            eqs = {i: (set(S), acc) for i, (S, acc) in items}
+            col = defaultdict(set)
+            for i, (S, acc) in eqs.items():
+                for r in S:
+                    col[r].add(i)
+            allroots = set(col)
+            peel = []
+            q1 = [r for r, v in col.items() if len(v) == 1]
+            q2 = [r for r, v in col.items() if len(v) == 2]
+            ninc0 = 0
+            while q1 or q2:
+                if q1:
+                    r = q1.pop()
+                    if len(col[r]) != 1:
+                        continue
+                    (i,) = col[r]
+                    S, acc = eqs.pop(i)
+                    peel.append((r, (frozenset(S), acc)))
+                    for s2 in S:
+                        col[s2].discard(i)
+                        n2 = len(col[s2])
+                        if n2 == 1:
+                            q1.append(s2)
+                        elif n2 == 2:
+                            q2.append(s2)
+                    continue
+                r = q2.pop()
+                if len(col[r]) != 2:
+                    continue
+                i1, i2 = sorted(col[r], key=lambda i: len(eqs[i][0]))
+                S1, a1 = eqs[i1]
+                S2, a2 = eqs[i2]
+                if len(S1) + len(S2) - 2 > MAXW:
+                    continue
+                Sn = S1 ^ S2
+                an = a1 ^ a2
+                for s2 in S2 - Sn:
+                    col[s2].discard(i2)
+                for s2 in Sn - S2:
+                    col[s2].add(i2)
+                if not Sn:
+                    del eqs[i2]
+                    if an:
+                        ninc0 += 1
+                else:
+                    eqs[i2] = (Sn, an)
+                for s2 in S1 | S2:
+                    n2 = len(col[s2])
+                    if n2 == 1:
+                        q1.append(s2)
+                    elif n2 == 2:
+                        q2.append(s2)
+            self.inconsistent += ninc0
+            core = list(eqs.values())
+            croots = sorted(set(r for S, _ in core for r in S))
+            ridx = {r: k for k, r in enumerate(croots)}
+            peelroots = set(r for r, _ in peel)
+            extra = sorted(allroots - set(croots) - peelroots)
+            rank_core, ninc, pinned_vals = self._param(
+                [([ridx[r] for r in S], acc) for S, acc in core], len(croots), croots, extra, peel, batch)
+            col = allroots
             self.inconsistent += ninc
-            self.last_rank = rank
-            short = [([roots[t] for t in lin], rhs) for lin, rhs in shortrows]
-            if not short:
-                return rank
-            for vs, c in short:
-                self._add(vs, c)
+            self.last_rank = rank_core + len(peel)
+            self.last_core = (len(core), len(croots), len(peel), len(extra))
+            nroots_before = len(set(self.find(v)[0] for v in col) - {self.Z})
+            new = [(r, c) for r, c in pinned_vals if self.find(r)[0] != self.Z]
+            if not new:
+                return self.last_rank
+            for r, c in new:
+                self._add([r], c)
             self._drain()
-            if len(set(self.find(v)[0] for v in roots) - {self.Z}) == nroots_before:
-                return rank
+            if len(set(self.find(v)[0] for v in col) - {self.Z}) == nroots_before:
+                return self.last_rank
 
     @staticmethod
-    def _rref(eqs, nc, batch):
-        """eqs: list of (list of column indices, rhs).  Returns (rank, rows of the RREF with at most two unknowns as
-        (columns, rhs), number of inconsistent rows 0 = 1 (0 or 1))."""
+    def _param(core, nc, croots, extra, peel, batch):
+        """core: list of (column indices over croots, rhs); peel: [(root, (rootset, rhs))] in removal order.
+        Returns (rank of the core, 1 if the core is inconsistent else 0, [(root, value) for every pinned root])."""
         try:
             from sage.all import matrix, GF
         except Exception:
             matrix = None
-        if matrix is None:
+        if matrix is None or not core:
             piv = {}
             bad = 0
-            for cols, rhs in eqs:
+            for cols, rhs in core:
                 row = rhs << nc
                 for c in cols:
                     row ^= 1 << c
@@ -568,16 +685,36 @@ class Solver:
                     if (piv[k] >> h) & 1:
                         piv[k] ^= row
                 piv[h] = row
-            short = []
-            for k, row in piv.items():
-                m = row & ((1 << nc) - 1)
-                if bin(m).count("1") <= 2:
-                    short.append(([t for t in range(nc) if (m >> t) & 1], (row >> nc) & 1))
-            return len(piv), short, bad
+            fc = [c for c in range(nc) if c not in piv]
+            fidx = {c: t for t, c in enumerate(fc)}
+            expr = {}
+            for c in fc:
+                expr[croots[c]] = (1 << fidx[c], 0)
+            for h, row in piv.items():
+                lin = 0
+                for c in fc:
+                    if (row >> c) & 1:
+                        lin |= 1 << fidx[c]
+                expr[croots[h]] = (lin, (row >> nc) & 1)
+            nf = len(fc)
+            for r in extra:
+                expr[r] = (1 << nf, 0)
+                nf += 1
+            for r, (S, acc) in reversed(peel):
+                lin, cst = 0, acc
+                for s2 in S:
+                    if s2 != r:
+                        a, b = expr[s2]
+                        lin ^= a
+                        cst ^= b
+                expr[r] = (lin, cst)
+            return len(piv), bad, [(r, c) for r, (lin, c) in expr.items() if lin == 0]
         F2 = GF(2)
         cur = None
-        for s0 in range(0, len(eqs), batch):
-            ch = eqs[s0:s0 + batch]
+        if len(core) * (nc + 1) <= 2.4e10:          # one PLE on the whole core (<= 3 GB), else batches
+            batch = len(core)
+        for s0 in range(0, len(core), batch):
+            ch = core[s0:s0 + batch]
             B = matrix(F2, len(ch), nc + 1, sparse=False)
             for i, (cols, rhs) in enumerate(ch):
                 for c in cols:
@@ -585,21 +722,85 @@ class Solver:
                 if rhs:
                     B[i, nc] = 1
             M = B if cur is None else cur.stack(B)
-            M.echelonize()
+            M.echelonize(algorithm="pluq" if M.nrows() * M.ncols() > 10 ** 7 else "heuristic")
             pv = M.pivots()
             cur = M.matrix_from_rows(range(len(pv)))
             del M, B
         pv = list(cur.pivots())
         bad = 1 if (pv and pv[-1] == nc) else 0
-        rank = len(pv) - bad
-        short = []
-        for i in range(cur.nrows()):
-            row = cur.row(i)
-            w = row.hamming_weight()
-            rhs = int(row[nc])
-            if w - rhs <= 2 and w - rhs >= 1:
-                short.append(([c for c in row.nonzero_positions() if c < nc], rhs))
-        return rank, short, bad
+        if bad:
+            pv = pv[:-1]
+        pset = set(pv)
+        fc = [c for c in range(nc) if c not in pset]
+        nf = len(fc) + len(extra)
+        # expression matrix: one row per residual root; columns = the free variables, then the constant (column nf)
+        order = [croots[c] for c in pv] + [croots[c] for c in fc] + list(extra) + [r for r, _ in reversed(peel)]
+        pos = {r: k for k, r in enumerate(order)}
+        E = matrix(F2, len(order), nf + 1, sparse=False)
+        if pv:
+            sub = cur.matrix_from_rows_and_columns(list(range(len(pv))), fc + [nc])
+            if fc:
+                E.set_block(0, 0, sub.matrix_from_columns(list(range(len(fc)))))
+            for i in range(len(pv)):
+                if sub[i, len(fc)]:
+                    E[i, nf] = 1
+        for t, c in enumerate(fc):
+            E[pos[croots[c]], t] = 1
+        for t, r in enumerate(extra):
+            E[pos[r], len(fc) + t] = 1
+        for r, (S, acc) in reversed(peel):
+            k = pos[r]
+            for s2 in S:
+                if s2 != r:
+                    E.add_multiple_of_row(k, pos[s2], 1)
+            if acc:
+                E[k, nf] = E[k, nf] + 1
+        out = []
+        Zm = E.matrix_from_columns(list(range(nf))) if nf else None
+        for k, r in enumerate(order):
+            if nf == 0 or Zm.row(k).is_zero():
+                out.append((r, int(E[k, nf])))
+        return len(pv), bad, out
+
+    def local_pin(self, seeds, maxeq=4000):
+        """SOUND but possibly incomplete pinning: the residual equations reachable from the roots of `seeds` (breadth
+        first, at most about `maxeq` equations) form a subsystem whose solution set contains the projection of the global
+        one; every root pinned in the subsystem (exact analysis as in eliminate_residual) is pinned globally.  Returns the
+        number of roots newly pinned (the consequences are fed into the union-find and cascade)."""
+        Z = self.Z
+        roots = set()
+        for v in seeds:
+            r, _ = self.find(v)
+            if r != Z:
+                roots.add(r)
+        eq_ids = set()
+        frontier = set(roots)
+        while frontier and len(eq_ids) < maxeq:
+            nf = set()
+            for r in frontier:
+                for i in self.watch.get(r, ()):
+                    if i not in eq_ids and i in self.res:
+                        eq_ids.add(i)
+                        for r2 in self.res[i][0]:
+                            if r2 not in roots:
+                                roots.add(r2)
+                                nf.add(r2)
+            frontier = nf
+        if not eq_ids:
+            return 0
+        sub = [self.res[i] for i in eq_ids]
+        sroots = sorted(set(r for S, _ in sub for r in S))
+        ridx = {r: k for k, r in enumerate(sroots)}
+        rank, ninc, pinned_vals = self._param([([ridx[r] for r in S], acc) for S, acc in sub], len(sroots), sroots,
+                                              [], [], 30000)
+        self.inconsistent += ninc
+        n = 0
+        for r, c in pinned_vals:
+            if self.find(r)[0] != Z:
+                self._add([r], c)
+                n += 1
+        self._drain()
+        return n
 
     def free_dim(self):
         """dimension of the solution set = #roots (other than Z) - rank(residual)"""
@@ -611,8 +812,7 @@ class Solver:
             return len(roots)
         rr = sorted(set(r for S, _ in items for r in S))
         ridx = {r: i for i, r in enumerate(rr)}
-        rank, _, _ = self._rref([([ridx[r] for r in S], acc) for S, acc in items], len(rr), 30000)
-        return len(roots) - rank
+        return len(roots) - self.last_rank
 
 
 # ================================================================================================= certificate (R31 §5.3)

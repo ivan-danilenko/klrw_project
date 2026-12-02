@@ -1,4 +1,4 @@
-# watchdog: sage -python proofs/checks/34_prop.py A5_w3 --pred P34_2 | mem limit 6.0 GB | timeout 14400 s | start 2026-12-02 10:53:45
+# watchdog: sage -python proofs/checks/34_prop.py A5_w3 --pred P34_2 | mem limit 7.0 GB | timeout 14400 s | start 2026-12-02 11:50:22
 [    0.0s] command: python3 34_prop.py A5_w3 --pred P34_2
 [    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_2.txt  SHA-256 8a6586b80b75031ed1372d170a45b0dac2655a611aa7fb700a92fc5bc58d82d5
 [    0.0s]    | P34.2 (front 34; written 2026-12-02 at 09:52, before 34_prop.py was ever run on sl_6 w3 (A5_w3) or D_5 w5 (D5_w5);
@@ -17,7 +17,18 @@
 [    0.0s]    | Control prediction: with --no-rule (Rule 32.8 not used; only the types with D = 0 / all known) the certificate step
 [    0.0s]    | certifies no type, i.e. the procedure stalls with >= 1000 types unknown in both cases.
 [    0.0s]    | Confidence (subjective): (a),(c),(d) given (b): high; (b): about 65 %; (e): about 80 %; (f): about 70 %.
-[    0.4s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
-[    0.4s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
-[    0.6s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)
-[  284.2s]    round 0: source 300 / 1120; pairs 69642; pinned bits 10124 / 87600; deferred 527; residual eqs 83317 (rank 41879, elimination 159 s); inconsistent 0; {'enumerated, affine': 54351, 'pairs without bits': 11801, 'pairs fully pinned before enumeration': 201} (284 s)
+[    0.6s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
+[    0.6s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
+[    0.9s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)
+[  437.8s]    round 0: source 400 / 1120; pairs 91517; pinned bits 10931 / 87600; deferred 642; residual eqs 109538 (rank 53377; core rows/cols, peeled, extra free (99384, 46894, 10154, 1021); elimination 171 s); inconsistent 0; {'enumerated, affine': 71392, 'pairs without bits': 15564, 'pairs fully pinned before enumeration': 257} (437 s)
+[ 1410.2s]    round 0: source 800 / 1120; pairs 185120; pinned bits 17472 / 87600; deferred 1823; residual eqs 216338 (rank 58079; core rows/cols, peeled, extra free (215051, 58400, 1287, 93); elimination 552 s); inconsistent 0; {'enumerated, affine': 145613, 'pairs without bits': 30647, 'pairs fully pinned before enumeration': 677} (1409 s)
+[ 1639.6s] round 0 done: pairs joined by 3-paths 258890; waiting for unknown D's 9892; deferred (enumeration > 2^12) 2320; equations 335461, residual 123511; pinned bits 54537 / 87600; inconsistent 0; {'enumerated, affine': 203202, 'pairs without bits': 43476, 'pairs fully pinned before enumeration': 4949} (1639 s)
+[ 1803.0s] round 1: deferred processed 2320 (left 0); newly certified D's 304 ({'certificate (sum)': 294, 'certificate (intersection)': 10}); known 787 / 1120; pairs newly usable 3932 (still waiting 5960); pinned bits 85981 / 87600; residual eqs 26; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 1765, 'not certified': 333} (163 s)
+[ 1823.1s] round 2: deferred processed 0 (left 0); newly certified D's 252 ({'certificate (sum)': 249, 'certificate (intersection)': 3}); known 1039 / 1120; pairs newly usable 4148 (still waiting 1812); pinned bits 86694 / 87600; residual eqs 14; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 874, 'not certified': 81} (20 s)
+[ 1829.2s] round 3: deferred processed 0 (left 0); newly certified D's 51 ({'certificate (sum)': 50, 'certificate (intersection)': 1}); known 1090 / 1120; pairs newly usable 1142 (still waiting 670); pinned bits 86742 / 87600; residual eqs 14; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 534, 'not certified': 30} (6 s)
+[ 1829.4s] round 4: deferred processed 0 (left 0); newly certified D's 2 ({'certificate (sum)': 2}); known 1092 / 1120; pairs newly usable 28 (still waiting 642); pinned bits 86742 / 87600; residual eqs 14; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 484, 'not certified': 28} (0 s)
+[ 1829.5s] round 5: deferred processed 0 (left 0); newly certified D's 0 ({}); known 1092 / 1120; pairs newly usable 0 (still waiting 642); pinned bits 86742 / 87600; residual eqs 14; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 484, 'not certified': 28} (0 s)
+[ 1829.5s] FINAL: known D 1092 / 1120 (unknown: 28, of them complements 1); pinned bits 86742 / 87600; dimension of the remaining sign freedom in the slice 4; deferred pairs 0; waiting pairs 642; inconsistent 0; non-affine/empty examples []
+[ 1829.5s] stats {'enumerated, affine': 214772, 'pairs without bits': 43476, 'pairs fully pinned before enumeration': 14801}
+[ 1830.0s] RESULT A5_w3: complete False; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A5_w3.json.gz
+# watchdog: exit 0 after 1830 s, peak resident memory of the process tree 4.72 GB

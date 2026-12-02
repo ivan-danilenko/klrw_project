@@ -1,0 +1,31 @@
+[    0.0s] A5_w3: 1120 types, 1003 whole, 117 complements
+[    4.4s] canonfast -> koszul map: a permutation [4s]
+[   77.5s] decompositions: source emin 0, leading emin -1 [77s]
+[   77.6s]       4  lead: number of other summands 1
+[   77.6s]      26  lead: number of other summands 2
+[   77.6s]      19  lead: number of other summands 3
+[   77.6s]      23  lead: number of other summands 4
+[   77.6s]      14  lead: number of other summands 5
+[   77.6s]      10  lead: number of other summands 6
+[   77.6s]      15  lead: number of other summands 7
+[   77.6s]       3  lead: number of other summands 8
+[   77.6s]       3  lead: number of other summands 9
+[   77.6s]      51  lead: summand COMPLEMENT, mult 1q^0
+[   77.6s]      15  lead: summand whole, mult 1q^-1+1q^1
+[   77.6s]     425  lead: summand whole, mult 1q^0
+[   77.6s]       8  lead: whole summand: #delta=0 cosets == [q^0]c: False; delta<0 cosets: False; with inversion: True
+[   77.6s]     417  lead: whole summand: #delta=0 cosets == [q^0]c: True; delta<0 cosets: False; with inversion: False
+[   77.6s]      15  lead: whole summand: #delta=0 cosets == [q^0]c: True; delta<0 cosets: True; with inversion: False
+[   77.6s]     117  source == lead: False
+[   77.6s]       3  source: number of other summands 1
+[   77.6s]      30  source: number of other summands 2
+[   77.6s]      23  source: number of other summands 3
+[   77.6s]      31  source: number of other summands 4
+[   77.6s]      16  source: number of other summands 5
+[   77.6s]       5  source: number of other summands 6
+[   77.6s]       6  source: number of other summands 7
+[   77.6s]       3  source: number of other summands 9
+[   77.6s]      53  source: summand COMPLEMENT, mult 1q^0
+[   77.6s]     382  source: summand whole, mult 1q^0
+[   77.6s]     382  source: whole summand: #delta=0 cosets == [q^0]c: True; delta<0 cosets: False; with inversion: False
+[   77.6s] written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/35_data/decomp_A5_w3.json [78s]

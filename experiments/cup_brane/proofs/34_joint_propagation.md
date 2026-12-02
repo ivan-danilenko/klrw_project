@@ -41,7 +41,54 @@
   log `34_logs/prop_A5_w3_v2_stopped_slow_elimination.log`, round-0 progress only). Fixed: the RREF stays in C (M4RI;
   only rank and rows with ≤ 2 unknowns are read), residual keeps the sparse original equations; elimination every 300
   sources. Tests 300/300, 200/200 again.
-- ~10:58 third start, RUNNING: prop + verify A5_w3 (`python3 proofs/checks/22_watch.py --mem-gb 6 --timeout 14400 --log
+- ~10:58 third start; **stopped by me after 33 min** (round 0 at ~600 sources; M4RI's "m4ri" echelon on ~170k x 78k
+  too slow, peak 5.2 GB; log `34_logs/prop_A5_w3_v3_stopped_slow_m4ri.log`; progress lines only: at 300 sources
+  10 124 of 87 600 bits pinned, residual rank 41 879). Fixed: peeling (2-core) before the dense elimination, PLE
+  algorithm, and exact pinning by back-substitution (every residual root as an affine function of the free variables;
+  peeling alone loses pinning information — found by the unit test, 6/200 failures, fixed: 0/200, 0/300, 3 large
+  tests exact against sage).
+- 11:30 fourth start; **stopped by me at 11:50** (the elimination at 600 sources ran > 12 min, 5.4 GB, batches of
+  stacked PLE; log `34_logs/prop_A5_w3_v4_stopped_slow_batches.log`; at 300 sources: pinned 10 124 — the same number as
+  the third run, now with exact pinning, so the low pinning is genuine at that stage, not a solver artefact). Fixed:
+  duplicate residual equations dropped, one PLE on the whole core when it fits in 3 GB, elimination every 400 sources.
+  Added option `--bounds` (step 2′ in §2; NOT used in the baseline run).
+- 12:20 fifth run DONE: STALL (1092/1120 D known, 858 bits unpinned, sign freedom 4); determined part agrees with
+  stored (§4.1). 34_prop.py restructured (Engine class; `--resume RECON`, `--branch K`, bounds applied in rounds;
+  backup of the previous version `SCRATCH/34_parts/34_prop_v1_backup.py`); tested on A3_w2. P34.4 written 12:24
+  (`34_data/pred_P34_4.txt`, SHA-256 d79dd516…aac).
+- 12:25 RUNNING detached: `python3 proofs/checks/22_watch.py --mem-gb 7 --timeout 14400 --log
+  proofs/checks/34_logs/prop_A5_w3_bb.log -- sage -python proofs/checks/34_prop.py A5_w3 --resume
+  proofs/checks/34_data/recon_A5_w3.json.gz --bounds --branch 6 --tag bb --pred P34_4` (from experiments/cup_brane).
+- 12:25 extended run DONE in 45 s: COMPLETE (all bits pinned by the bounded pairs, all 28 remaining D certified),
+  existence at all 258 890 pairs, verify: EQUALS stored up to arrow signs (§4.2).
+- P34.5 (D5_w5, from scratch with `--bounds --branch 8`) written 12:25 (`34_data/pred_P34_5.txt`, SHA-256
+  d506119e…7520), before any rule/prop run on D5_w5.
+- 13:01 rule D5_w5 DONE (2114 s, 0.42 GB): certificate at all 930 covered types (344 with inversion arrows); partial
+  rule at 458 of 624 uncovered whole types. `34_lib` elimination extended by weight-2 merging (structured elimination;
+  tests 0/300, 0/200, 3 large exact). 
+- 13:01 first D5_w5 run (`--bounds --branch 8 --elim-every 2000`): round 0 done after 2646 s (491 348 pairs; 12 574
+  waiting; residual 586 457 equations; **15 admissible sets NOT affine** — affine hull used, valid; no inconsistency);
+  then **KILLED by the watchdog at 8.02 GB** in the global elimination (batched PLE on ~130k columns), 3715 s; log
+  `34_logs/prop_D5_w5_v1_killed_mem.log`. No outcome beyond round 0.
+- Added: `--local MAXEQ` (sound local pinning: exact analysis of the subsystem of <= MAXEQ residual equations reachable
+  from the bits needed by the certificate, then a sweep over all unpinned bits; tested: pins ⊆ global pins, values
+  right, 3 large tests complete), `--save-round0/--load-round0` (pickled round-0 state in SCRATCH/34_parts),
+  `--stop-on-inconsistency` (controls).
+- 14:06 RUNNING detached: `python3 proofs/checks/22_watch.py --mem-gb 8 --timeout 28800 --log
+  proofs/checks/34_logs/prop_D5_w5.log -- sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every
+  100000 --local 4000 --save-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl --pred P34_5`, then `34_verify.py D5_w5`.
+  If interrupted after round 0: rerun with `--load-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl` instead of
+  `--save-round0 …` (same other options).
+- (done) 12:26 `rule D5_w5` (`python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 10800 --log
+  proofs/checks/34_logs/rule_D5_w5.log -- sage -python proofs/checks/34_rule.py D5_w5`, ~50 min). NEXT: `python3
+  proofs/checks/22_watch.py --mem-gb 7 --timeout 21600 --log proofs/checks/34_logs/prop_D5_w5.log -- sage -python
+  proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every 2000 --pred P34_5`, then `34_verify.py D5_w5`.
+- Fifth run, progress (log): 400 sources: pinned 10 931 / 87 600, residual rank 53 377, core 99k x 47k, elim 171 s;
+  800 sources: pinned 17 472, rank 58 079, core 215k x 58k, elim 552 s, no inconsistency, all admissible sets affine.
+- 11:51 fifth start (baseline, P34.2 as predicted: no `--bounds`, no `--partial`), RUNNING detached (no task
+  notification): `python3 proofs/checks/22_watch.py --mem-gb 7 --timeout 14400 --log proofs/checks/34_logs/prop_A5_w3.log
+  -- sage -python proofs/checks/34_prop.py A5_w3 --pred P34_2`, then `34_verify.py A5_w3` into `verify_A5_w3.log`.
+- (third start command) prop + verify A5_w3 (`python3 proofs/checks/22_watch.py --mem-gb 6 --timeout 14400 --log
   proofs/checks/34_logs/prop_A5_w3.log -- sage -python proofs/checks/34_prop.py A5_w3 --pred P34_2`, then
   `python3 proofs/checks/34_verify.py A5_w3` into `34_logs/verify_A5_w3.log`). If interrupted: rerun both (from
   experiments/cup_brane). 34_prop must now run under `sage -python` (M4RI).
@@ -54,6 +101,19 @@
 In the two stored triple-colour cases sl_6 w3 and D_5 w5: can the full quadratic relation
 space R of B be determined up to gauge from the combinatorial input alone (types, states,
 arrows, graded Cartan matrix C' through degree 3), without any stored product of arrows?
+
+## 0. Answer (kept current; details in §§3–4)
+
+* **sl_6 ω_3: yes** — in the precise sense of §1.4: with the input of §2 (C′ mod q⁴ from the states, the shapes of
+  Conj. 31.3 with ±1 coefficients, Rule 32.8 at the 463 covered types) the set of all candidate relation spaces
+  satisfying `dim A_3 = [q^3]C′` at every pair is **one orbit of the arrow-sign group**; its point `R′` was computed
+  (all 87 600 signs, all 1120 diagonal spaces including the 117 complements), satisfies every degree-3 number, and
+  **equals the stored `R` up to an arrow sign change** (verified separately). This needs the rank-interval step 2′
+  (§2), added after the procedure as first predicted (P34.2) had stalled with 28 unknown diagonal spaces and a
+  4-dimensional sign freedom (§4.1); with it, everything is determined without branching (§4.2).
+* **D_5 ω_5: pending** (run in progress; the first run was killed by the memory limit in the elimination).
+* All-whole cases (validation): the procedure reconstructs `R` up to signs in all five (§3), including the first global
+  test of Rule G on sl_6 ω_2.
 
 ## 1. Set-up: unknowns, gauge, and what "determined up to gauge" means
 
@@ -157,6 +217,14 @@ of the arrows between whole types is compatible with the `±1` normalisation (`�
    Pairs whose enumeration exceeds `2^{e1}` are deferred and retried on later, smaller projections (cap `2^{cap}`).
    Solver: GF(2) union-find with parities for equations with ≤ 2 unknowns after substitution, residual longer equations
    watched by their roots and eliminated by Gaussian elimination when needed.
+2′. *Bounded pairs* (option `--bounds`; added at 11:36 after the round-0 numbers of the stopped sl_6 ω_3 runs had
+   shown that few bits get pinned without them — so it is a change of the procedure made after seeing partial output of
+   the decisive case, recorded as such): at a pair whose diagonal space(s) `D(X)` are still unknown, drop those rows;
+   for **every** candidate the rank of the remaining rows lies in `[r0 − Σ dim D(X), r0]` (`r0 = #3-paths − [q^3]C′`;
+   adding the `dim D(X)` rows `D(X) ⊗ α` raises the rank by at most `dim D(X)` and the full rank is `r0`) [proved:
+   elementary]. The affine hull of the bit assignments satisfying this interval (enumerated exactly modulo the local
+   gauge that preserves the *known* diagonal spaces of the pair) is added as equations — a valid relaxation. Modular
+   ranks: above `r0` → inadmissible for certain; below the lower end modulo two primes → decided exactly over ℚ.
 3. *Certificate* (R31 §5.3, R32 §6) at an unknown `T`: for every pair `(T,W)` (resp. `(X,T)`) with `D(W)` (resp. `D(X)`)
    known and **all its bits pinned**, `Z` = the 2-cycle combinations `d` with `d ⊗ α_TW` in the span of the other rows,
    and `m = rank(other rows) + dim D(T) − (#3-paths − [q^3]C′)` — this number equals `dim(D(T) ∩ Z)` for **every**
@@ -202,6 +270,100 @@ Verifier controls (sl_4 ω_2): one bit of `R′` flipped → 32 inconsistent equ
 → 3; both reported as mismatches. Single-flip rigidity of the reconstruction (`34_flip.py D4_w1`): 300 / 300 random bit
 flips and 116 / 116 single 2-cycle sign flips change some `dim A_3` (direct exact ranks, not the solver).
 
+## 4. The triple-colour cases
+
+### 4.1 sl_6 ω_3, the procedure as predicted (P34.2; no `--bounds`, no `--partial`)
+
+[computed; `sage -python 34_prop.py A5_w3 --pred P34_2` (fifth start, the first four were stopped for solver speed /
+a solver bug before any outcome, RESUME NOTES), log `34_logs/prop_A5_w3.log`, 1830 s, 4.7 GB; data
+`34_data/recon_A5_w3.json.gz`; diagnostics `34_diag.py A5_w3`; verification `34_logs/verify_A5_w3.log`].
+* Start: 483 known `D(T)` (463 Rule 32.8, 20 with `D = 0`); 637 unknown (117 complements, 520 whole); 87 600 sign bits;
+  `G₀` image (slice) 9019; no shape outside Conj. 31.3.
+* Round 0 (all 258 890 pairs joined by 3-paths except the 9892 adjacent ones with an unknown diagonal end): 203 202
+  admissible sets enumerated, **all affine**, no empty one; after elimination of the residual system **85 981 of the
+  87 600 bits pinned**.
+* Rounds 1–4: `D(T)` certified at 304, 252, 51, 2 types (sum form 595, intersection form 14); each round's new
+  pairs consistent; **stall after round 4**: known 1092 / 1120, **28 types unknown** (27 whole — 9 of them with a partial
+  rule available — and 1 complement), forming one component of 24 types and 4 isolated types; **858 bits unpinned**,
+  and the remaining sign freedom in the slice has **dimension 4** (the 858 bits are affine functions of 4 free
+  parameters); 642 pairs still wait for an unknown `D`. No inconsistency anywhere.
+* Unpinned bits by block: 798 in blocks touching an unknown type (136 of them through complement types), 60 in blocks
+  whose four types are all known (their pairs involve unknown types).
+* **Verification**: the determined part — 86 742 bits and 1092 diagonal spaces — **agrees with the stored `R` up to an
+  arrow sign change** (`34_verify.py`: 97 962 equations, consistent).
+
+**Outcome of P34.2 for sl_6 ω_3 (baseline procedure): (a) held; (b) FAILED — the propagation stalls with 28 unknown
+diagonal spaces and a 4-dimensional residual sign freedom (it does not show that the input fails to determine `R`, only
+that this procedure does not reach it); (c) not applicable (incomplete); (d) held for the determined part; (e) held
+(every admissible set enumerated was affine); (f) held (4 productive rounds).**
+
+### 4.2 sl_6 ω_3 with the rank-interval step (`--bounds`; P34.4)
+
+[computed; `sage -python 34_prop.py A5_w3 --resume 34_data/recon_A5_w3.json.gz --bounds --branch 6 --tag bb --pred
+P34_4`, log `34_logs/prop_A5_w3_bb.log`, 45 s, 0.47 GB; data `34_data/recon_A5_w3_bb.json.gz`; verification
+`34_logs/verify_A5_w3_bb.log`]. Resumed from the baseline's deductions (its 609 certified `D(T)` and 86 742 pinned bits,
+valid consequences of the same input in the same slice; the 5177 pairs containing an unpinned bit were re-collected).
+* Round 1: the 642 waiting pairs, each with its unknown diagonal rows dropped and the rank interval
+  `[r0 − Σ dim D, r0]` (step 2′): 642 admissible sets, **all affine**; afterwards **all 87 600 bits pinned**; then all 28
+  remaining `D(T)` certified (sum form), the 642 pairs processed exactly — consistent. Round 2: nothing new.
+* **Complete: every `D(T)` (1120, the 117 complements included) known, every bit pinned in the slice; no branching was
+  needed.** Existence: `dim A_3(R′) = [q^3]C′` at **all 258 890** pairs (exact over ℚ).
+* **Verification: `R′` equals the stored `R` up to an arrow sign change** (`34_verify.py`: all 87 600 off-diagonal
+  coefficients compared, all 1120 diagonal spaces equal up to coordinate signs with the same absolute values — so the
+  coefficients `2, ½, 4` of the stored diagonal relations are reproduced — 99 002 equations in the arrow signs,
+  consistent).
+
+**So in sl_6 ω_3 the answer is yes** (in the sense of §1.4): *the candidate set `S` — all relation spaces with the shapes
+of Conj. 31.3 and `±1` off-diagonal coefficients, Rule 32.8's `D(T)` at the 463 covered types, and
+`dim A_3 = [q^3]C′` at every pair — is a single orbit `G₀·R′` of the sign group, and `R′` is the stored `R` up to an
+arrow sign change* [computed: every step is an exact deduction (enumeration modulo gauge, exact ranks or one-sided modular
+ranks, exact GF(2) elimination, the certificate of R31 §5.3), plus the existence check; the hypotheses are those of §2].
+**Outcome of P34.4: (b), (c) held in a stronger form — exactly one point and complete, reached without any branching
+(the branching step, which P34.4 was about, was not needed); (a) void.**
+
+### 4.3 Why the rank-interval step closes the gap (heuristic reading of §§4.1–4.2)
+
+In the baseline, the only information about the signs near an unknown `T` came from pairs not adjacent to `T`; the 642
+pairs adjacent to the 28 last unknown types were skipped altogether, and with them every constraint on the 858 bits that
+only occur there. Dropping the unknown rows `D(T) ⊗ α` from such a pair does not make it useless: a wrong sign typically
+makes the *remaining* rows more independent, pushing their rank above `r0`, which no choice of `D(T)` can repair (adding
+rows never lowers a rank). That one-sided condition pinned all 858 bits at once; with all bits pinned the certificate
+then determined every remaining `D(T)`. (This is an observation about these runs, not a proof that it must happen.)
+
+## 5. Scale of D_6 ω_6 (for the cost estimate; nothing of D_6 ω_6 was run except counting)
+
+[computed, light; from `29_data/arrows_D6_w6.json.gz` and `29_data/types_D6_w6.json.gz`, read-only]:
+32 948 types, 715 130 ordered arrows (connected; = 29's count), maximal degree 139 (sl_6 ω_3: 22; D_5 ω_5: 26),
+`Σ deg² = 19 436 234` 2-paths (D_5 ω_5: 306 628, i.e. ×63) and `5.38·10^8` 3-paths (D_5 ω_5: 4.41·10^6, ×122).
+**Covered types: 248 of 32 948 (0.75 %)** — with the 22 764 whole types at the indices `0 … 22 763` (29's family order:
+`29_fam.py` lists `whole`, then `new`, then `new_laurent`; that the arrow file uses this order is assumed, not traced); sl_6 ω_3: 463 / 1120 (41 %), D_5 ω_5: 930 / 1630
+(57 %). So at D_6 ω_6 the seeds of Rule 32.8 are sparse and the complements are 31 % of the types.
+
+**Cost estimate for D_6 ω_6 (not run).** Measured on sl_6 ω_3 (single core): the enumeration of round 0 runs at about
+250–300 pairs/s (258 890 pairs in ≈ 15 min, ≤ 2^12 points each), the certificate step and the later rounds are minor
+(seconds to minutes), and the dominant cost is the exact GF(2) elimination of the residual system (dense core after
+peeling/merging: 215k × 58k at 800 sources, 552 s; peak 4.7 GB). Scaling to D_6 ω_6:
+1. *Input.* `C′` mod `q^4` at all pairs joined by ≤ 3 arrows. `34_cartan.py` costs 0.56 ms per pair at D_5 ω_5 (12
+   strands); at D_6 ω_6 (17 strands, colour multiplicities up to 4, complement types that are combinations of several
+   states, 18 of them with Laurent coefficients) a pair costs one to two orders of magnitude more, and there are of the
+   order of `10^7–10^8` pairs within distance 3 (`5.4·10^8` 3-paths): **of the order of 10^3 CPU-hours** if done this
+   way (embarrassingly parallel); front 29 computed `C′` for its terms and may already hold it (not checked).
+   Rule 32.8 at the 248 covered types: minutes to an hour (2 s per type at D_5 ω_5, more with 17 strands).
+2. *Sign bits and pairs.* About half of the off-diagonal 2-paths carry a bit: `≈ 9·10^6` bits (D_5 ω_5: 148 092);
+   pairs joined by 3-paths `≈ 5·10^7` (≈ 9–11 3-paths per pair in the computed cases; more per pair at D_6 ω_6 since the
+   degree is larger, so possibly fewer pairs with larger, slower enumerations). Enumeration: `≈ 5·10^7 / 300 s^{-1}
+   ≈ 50` CPU-hours, parallel by source type.
+3. *Elimination.* **This is where the present implementation does not scale**: the dense core would have millions of
+   columns (`(10^6)^2` bits = 125 GB), far beyond memory. A D_6 ω_6 run needs a different exact solver — e.g. the
+   union-find with peeling/merging as here, followed by elimination region by region along the quiver (the equations are
+   local: every equation involves blocks within distance 3 of one pair), or a sparse block-Wiedemann/M4RI-on-blocks
+   scheme. Its cost cannot be estimated reliably without building it.
+4. *Will it even propagate?* Unknown. With 0.75 % of the types covered (sl_6 ω_3: 41 %), the certificate step needs
+   long chains; the partial rule (whole-neighbour 2-cycles spanning `B_2(T,T)`; at sl_6 ω_3 297 / 540 and D_5 ω_5
+   458 / 624 uncovered whole types qualify) would probably be needed as additional products-free input. Not tested.
+So a D_6 ω_6 attempt would cost at least on the order of `10^2–10^3` CPU-hours for input and enumeration, plus a new
+elimination method, with no guarantee that the propagation reaches all types.
+
 ## Predictions
 
 * **P34.1** (written 2026-12-02 09:44, file `checks/34_data/pred_P34_1.txt`, SHA-256
@@ -226,3 +388,17 @@ flips and 116 / 116 single 2-cycle sign flips change some `dim A_3` (direct exac
   `--seed-wrong-c3 1003,2` (`[q^3]C′` + 1 at a non-adjacent pair from a complement type) is detected; (iii) `--no-rule`
   stalls with ≥ 1000 types unknown; (iv) `34_flip.py` on the reconstruction: every sampled single bit flip and single
   2-cycle sign flip changes some `dim A_3`. The same (i), (ii), (iv) for D_5 ω_5 with the analogous choices.
+* **P34.4** (written 2026-12-02 12:24 after the baseline sl_6 ω_3 stall, before any `--bounds`/`--branch` run; file
+  `checks/34_data/pred_P34_4.txt`, SHA-256 `d79dd51665350d4c35d158c2425673a6828bd43198feedd011c68498ac8daaac`; the first
+  hash `2b975c61…` belonged to the same text with the clock time wrongly "about 12:45", corrected within the minute
+  before the run): resumed from the baseline with `--bounds --branch 6`, exactly one branch survives, complete,
+  existence holds, equal to the stored `R` up to signs. **Outcome: held in a stronger form (complete without branching),
+  §4.2.**
+* **P34.5** (written 2026-12-02 12:25, before any `34_rule.py` / `34_prop.py` run on D_5 ω_5; file
+  `checks/34_data/pred_P34_5.txt`, SHA-256 `d506119eadd77601ec21cd5b816bdd25b155876e19f95c157d60f22605587520`): D_5 ω_5 from
+  scratch with `--bounds --branch 8`: (a) no inconsistency; (b) complete without branching; (c) existence at every pair;
+  (d) equal to the stored `R` up to signs; (e) every admissible set affine. Confidence (b) ≈ 70 %.
+  **Outcome so far: (e) FAILED** — round 0 of the first (killed) run already found 15 admissible sets that are not
+  affine (`34_logs/prop_D5_w5_v1_killed_mem.log`); the procedure uses their affine hulls, which is valid but weaker.
+  Since the run used for the outcome adds `--local 4000 --elim-every 100000` (a different, sound but possibly
+  incomplete pinning method, forced by the memory limit), (b) is tested for that variant.

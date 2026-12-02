@@ -1,0 +1,4 @@
+# watchdog: sage -python proofs/checks/35_cycles.py A5_w3 --types C | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 14:35:40
+[  369.4s] A5_w3: idempotents built; C' to degree 2 {0.60 GB}
+[  369.7s] types to test: 117 {0.64 GB}
+[stopped by me after 10 min of testing without progress output; v2 logs every type]

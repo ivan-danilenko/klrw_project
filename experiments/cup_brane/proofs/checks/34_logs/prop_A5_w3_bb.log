@@ -1,0 +1,25 @@
+# watchdog: sage -python proofs/checks/34_prop.py A5_w3 --resume proofs/checks/34_data/recon_A5_w3.json.gz --bounds --branch 6 --tag bb --pred P34_4 | mem limit 7.0 GB | timeout 14400 s | start 2026-12-02 12:24:22
+[    0.0s] command: python3 34_prop.py A5_w3 --resume proofs/checks/34_data/recon_A5_w3.json.gz --bounds --branch 6 --tag bb --pred P34_4
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_4.txt  SHA-256 d79dd51665350d4c35d158c2425673a6828bd43198feedd011c68498ac8daaac
+[    0.0s]    | P34.4 (front 34; written 2026-12-02 at 12:24, after the baseline sl_6 w3 run (P34.2) had stalled -- 28 unknown D's,
+[    0.0s]    | 858 unpinned bits, remaining sign freedom of dimension 4 -- and before any run with --bounds or --branch on sl_6 w3).
+[    0.0s]    | Extended procedure on sl_6 w3, resumed from the baseline state (34_prop.py A5_w3 --resume recon_A5_w3.json.gz
+[    0.0s]    | --bounds --branch 6): rank-interval equations at the 642 waiting pairs, then branching on the remaining sign freedom.
+[    0.0s]    |  (a) no branch is inconsistent before all its bits are pinned (the freedom is real sign freedom of the slice);
+[    0.0s]    |  (b) of the at most 2^4 = 16 leaves (fewer if --bounds already pins some of the freedom), EXACTLY ONE survives, and it is
+[    0.0s]    |      complete (all 1120 D(T) certified, all bits pinned); all other leaves end in an inconsistency once their D(T) are
+[    0.0s]    |      certified and the waiting pairs are checked;
+[    0.0s]    |  (c) the surviving leaf passes the existence check and equals the stored R up to an arrow sign change (34_verify.py).
+[    0.0s]    | Confidence (subjective): (b) about 60 %; alternative outcomes: several surviving complete leaves (a genuine
+[    0.0s]    | non-uniqueness of the joint problem), or leaves that stall with unknown D's even with all bits pinned.
+[    0.6s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
+[    0.6s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
+[    0.9s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)
+[   12.7s] RESUMED from proofs/checks/34_data/recon_A5_w3.json.gz: 609 certified D's and 86742 pinned bits taken over; 5177 pairs re-collected (of 258890); waiting 642; pinned bits now 86742 / 87600; inconsistent 0 (12 s)
+[   18.9s] round 1: deferred processed 0 (left 0); bounded pairs processed 642; newly certified D's 28 ({'certificate (sum)': 28}); known 1120 / 1120; pairs newly usable 642 (still waiting 0); pinned bits 87600 / 87600; residual eqs 0; inconsistent 0; certificate stats {} (6 s)
+[   18.9s] round 2: deferred processed 0 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 1120 / 1120; pairs newly usable 0 (still waiting 0); pinned bits 87600 / 87600; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[   19.0s] FINAL: known D 1120 / 1120 (unknown: 0, of them complements 0); pinned bits 87600 / 87600; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples []
+[   19.0s] stats {'enumerated, affine': 5819, 'bounded pair enumerated, affine': 642, 'pairs fully pinned before enumeration': 642}
+[   43.9s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 258890 of 258890 pairs (exact over Q); failures [] (25 s)
+[   44.4s] RESULT A5_w3 [bb]: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A5_w3_bb.json.gz
+# watchdog: exit 0 after 45 s, peak resident memory of the process tree 0.47 GB

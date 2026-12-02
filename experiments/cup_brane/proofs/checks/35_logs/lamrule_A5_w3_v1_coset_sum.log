@@ -1,0 +1,20 @@
+# watchdog: sage -python proofs/checks/35_lamrule.py A5_w3 proofs/checks/35_data/idem_A5_w3_params_0_117.json | mem limit 1.0 GB | timeout 300 s | start 2026-12-02 13:05:20
+   234    ... ambiguous: actual / determined part is a polynomial: True
+   234  RULE M ambiguous at some bigon
+   148  RULE M: monomial == predicted: True
+signs: {'1': 69, '-1': 79}
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python proofs/checks/35_lamrule.py A5_w3 proofs/checks/35_data/idem_A5_w3_params_0_117.json | mem limit 1.0 GB | timeout 300 s | start 2026-12-02 13:06:38
+   234    ... ambiguous: actual / determined part is a polynomial: True
+   344  RULE A (pure split): #assignments 1
+    38  RULE A (pure split): #assignments 2
+   382  RULE A (pure split): value == lambda: True
+   196  RULE A: integral of an assigned y-monomial = -1
+    38  RULE A: integral of an assigned y-monomial = 0
+   186  RULE A: integral of an assigned y-monomial = 1
+   234  RULE M ambiguous at some bigon
+   148  RULE M: monomial == predicted: True
+   382  moves with a merge (f_x > 0): False
+signs: {'1': 69, '-1': 79}
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.24 GB
+[v1: integrals computed with the coset-representative sum, which is not well defined on non-symmetric monomials; v2 uses pi~ (sum over all of S_t divided by |S_K|)]

@@ -1,0 +1,75 @@
+# watchdog: sage -python proofs/checks/35_arrows.py A5_w3 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 13:05:15
+[  268.9s] A5_w3: 117 complement idempotents built from the formula (parameters 1) {0.29 GB}
+[  268.9s] arrows involving a complement: 2246 (of 13772) {0.29 GB}
+[  352.6s]   200 arrows {0.29 GB}
+[  450.2s]   400 arrows {0.31 GB}
+[  597.3s]   600 arrows {0.31 GB}
+[  748.9s]   800 arrows {0.31 GB}
+[  905.7s]   1000 arrows {0.31 GB}
+[ 1079.4s]   1200 arrows {0.32 GB}
+[ 1252.9s]   1400 arrows {0.32 GB}
+[ 1497.4s]   1600 arrows {0.32 GB}
+[ 1760.9s]   1800 arrows {0.33 GB}
+[ 1986.8s]   2000 arrows {0.33 GB}
+[ 2258.8s]   2200 arrows {0.33 GB}
+[ 2316.8s]       4  C->C: #delta=1 cosets 10, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       4  C->C: #delta=1 cosets 2, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      24  C->C: #delta=1 cosets 3, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      12  C->C: #delta=1 cosets 4, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      32  C->C: #delta=1 cosets 5, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       8  C->C: #delta=1 cosets 5, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       4  C->C: #delta=1 cosets 7, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      88  C->C: all kappa proportional (no 'NOT PROPORTIONAL') {0.33 GB}
+[ 2316.8s]      88  C->C: kappa at the coset of the stored leading braid = 1 {0.33 GB}
+[ 2316.8s]      88  C->C: kappa at the shortest non-zero coset = 1 (ties 1) {0.33 GB}
+[ 2316.8s]      88  C->C: kappa values ['0', '1'] {0.33 GB}
+[ 2316.8s]     537  C->W: #delta=1 cosets 1, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       3  C->W: #delta=1 cosets 10, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]     242  C->W: #delta=1 cosets 2, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      18  C->W: #delta=1 cosets 2, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]     149  C->W: #delta=1 cosets 3, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      41  C->W: #delta=1 cosets 3, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      27  C->W: #delta=1 cosets 4, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       8  C->W: #delta=1 cosets 4, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       2  C->W: #delta=1 cosets 4, #non-zero 3, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      20  C->W: #delta=1 cosets 5, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      11  C->W: #delta=1 cosets 5, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       1  C->W: #delta=1 cosets 5, #non-zero 3, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       5  C->W: #delta=1 cosets 6, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       4  C->W: #delta=1 cosets 6, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       5  C->W: #delta=1 cosets 6, #non-zero 3, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       6  C->W: #delta=1 cosets 8, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]    1079  C->W: all kappa proportional (no 'NOT PROPORTIONAL') {0.33 GB}
+[ 2316.8s]      10  C->W: kappa at the coset of the stored leading braid = -1 {0.33 GB}
+[ 2316.8s]    1069  C->W: kappa at the coset of the stored leading braid = 1 {0.33 GB}
+[ 2316.8s]    1079  C->W: kappa at the shortest non-zero coset = 1 (ties 1) {0.33 GB}
+[ 2316.8s]       6  C->W: kappa values ['-1', '0', '1'] {0.33 GB}
+[ 2316.8s]       4  C->W: kappa values ['-1', '1'] {0.33 GB}
+[ 2316.8s]     518  C->W: kappa values ['0', '1'] {0.33 GB}
+[ 2316.8s]     551  C->W: kappa values ['1'] {0.33 GB}
+[ 2316.8s]     537  W->C: #delta=1 cosets 1, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       3  W->C: #delta=1 cosets 10, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]     242  W->C: #delta=1 cosets 2, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      18  W->C: #delta=1 cosets 2, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]     149  W->C: #delta=1 cosets 3, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      41  W->C: #delta=1 cosets 3, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      27  W->C: #delta=1 cosets 4, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       8  W->C: #delta=1 cosets 4, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       2  W->C: #delta=1 cosets 4, #non-zero 3, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      20  W->C: #delta=1 cosets 5, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]      11  W->C: #delta=1 cosets 5, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       1  W->C: #delta=1 cosets 5, #non-zero 3, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       5  W->C: #delta=1 cosets 6, #non-zero 1, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       4  W->C: #delta=1 cosets 6, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       5  W->C: #delta=1 cosets 6, #non-zero 3, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]       6  W->C: #delta=1 cosets 8, #non-zero 2, delta<=0 cosets 0 {0.33 GB}
+[ 2316.8s]    1079  W->C: all kappa proportional (no 'NOT PROPORTIONAL') {0.33 GB}
+[ 2316.8s]      10  W->C: kappa at the coset of the stored leading braid = -1 {0.33 GB}
+[ 2316.8s]    1069  W->C: kappa at the coset of the stored leading braid = 1 {0.33 GB}
+[ 2316.8s]    1079  W->C: kappa at the shortest non-zero coset = 1 (ties 1) {0.33 GB}
+[ 2316.8s]       6  W->C: kappa values ['-1', '0', '1'] {0.33 GB}
+[ 2316.8s]       4  W->C: kappa values ['-1', '1'] {0.33 GB}
+[ 2316.8s]     518  W->C: kappa values ['0', '1'] {0.33 GB}
+[ 2316.8s]     551  W->C: kappa values ['1'] {0.33 GB}
+[ 2316.8s] done {0.33 GB}
+# watchdog: exit 0 after 2317 s, peak resident memory of the process tree 0.33 GB

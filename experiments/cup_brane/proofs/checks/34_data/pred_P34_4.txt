@@ -1,0 +1,11 @@
+P34.4 (front 34; written 2026-12-02 at 12:24, after the baseline sl_6 w3 run (P34.2) had stalled -- 28 unknown D's,
+858 unpinned bits, remaining sign freedom of dimension 4 -- and before any run with --bounds or --branch on sl_6 w3).
+Extended procedure on sl_6 w3, resumed from the baseline state (34_prop.py A5_w3 --resume recon_A5_w3.json.gz
+--bounds --branch 6): rank-interval equations at the 642 waiting pairs, then branching on the remaining sign freedom.
+ (a) no branch is inconsistent before all its bits are pinned (the freedom is real sign freedom of the slice);
+ (b) of the at most 2^4 = 16 leaves (fewer if --bounds already pins some of the freedom), EXACTLY ONE survives, and it is
+     complete (all 1120 D(T) certified, all bits pinned); all other leaves end in an inconsistency once their D(T) are
+     certified and the waiting pairs are checked;
+ (c) the surviving leaf passes the existence check and equals the stored R up to an arrow sign change (34_verify.py).
+Confidence (subjective): (b) about 60 %; alternative outcomes: several surviving complete leaves (a genuine
+non-uniqueness of the joint problem), or leaves that stall with unknown D's even with all bits pinned.

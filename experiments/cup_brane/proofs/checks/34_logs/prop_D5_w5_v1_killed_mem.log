@@ -1,0 +1,20 @@
+# watchdog: sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every 2000 --pred P34_5 | mem limit 8.0 GB | timeout 21600 s | start 2026-12-02 13:01:25
+[    0.0s] command: python3 34_prop.py D5_w5 --bounds --branch 8 --elim-every 2000 --pred P34_5
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_5.txt  SHA-256 d506119eadd77601ec21cd5b816bdd25b155876e19f95c157d60f22605587520
+[    0.0s]    | P34.5 (front 34; written 2026-12-02 at 12:25, after the sl_6 w3 results (baseline stalled with 28 unknown D's and a
+[    0.0s]    | 4-dimensional sign freedom; with the rank-interval step --bounds, resumed, complete and equal to the stored R up to an
+[    0.0s]    | arrow sign change), and BEFORE any run of 34_rule.py or 34_prop.py on D_5 w5).
+[    0.0s]    | D_5 w5, extended procedure from scratch: sage -python 34_prop.py D5_w5 --bounds --branch 8 (products-free input:
+[    0.0s]    | C' mod q^4 from the states, shapes of Conj. 31.3 with +-1 coefficients, Rule 32.8 at the 930 covered types):
+[    0.0s]    |  (a) no inconsistency;
+[    0.0s]    |  (b) complete without branching: every D(T) (1630) certified and every sign bit pinned in the slice;
+[    0.0s]    |  (c) existence check holds at every pair joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py: equal to the stored R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) every admissible set enumerated is affine.
+[    0.0s]    | Confidence (subjective): (b) about 70 % (if not: stall at a small set of types near complements, closed by branching
+[    0.0s]    | or not); (d) given (b): high.
+[    0.8s] D5_w5: 1630 types (1554 whole, 76 complements), 21354 arrows, 930 covered; 148092 sign bits; shapes {'P': 69456, 'Z': 37548, 'F': 9692, 'C': 19894}; outside the shape rule: 0
+[    0.8s] known diagonal spaces at the start: 940 ({'rule 32.8': 924, 'dim 0': 16}); unknown: 690 (complements 76, whole 614); partial-rule types available: 458 (used: False)
+[    1.2s] gauge G_0 (sign changes preserving the 940 known D's): 10677 edges, 3349 classes -> 14026 generators; image on the bits: dim 12396; slice = 12396 bits set to 0 (0 s)
+[ 2646.1s] round 0 done: pairs joined by 3-paths 491348; waiting for unknown D's 12574; deferred (enumeration > 2^12) 7214; equations 631802, residual 586457; pinned bits 18893 / 148092; inconsistent 0; {'bounded pair enumerated, affine': 11644, 'enumerated, affine': 394461, 'pairs without bits': 77084, 'pairs fully pinned before enumeration': 4158, 'enumerated, NOT affine': 15} (2645 s)
+# watchdog: KILLED: resident memory 8.02 GB > 8.0 GB after 3715 s, peak resident memory of the process tree 8.02 GB

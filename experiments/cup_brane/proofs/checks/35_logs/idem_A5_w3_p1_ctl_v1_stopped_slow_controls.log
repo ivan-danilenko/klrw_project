@@ -1,0 +1,20 @@
+# watchdog: sage -python proofs/checks/35_idem.py A5_w3 --controls | mem limit 3.0 GB | timeout 3600 s | start 2026-12-02 12:27:02
+[    2.0s] A5_w3: complements 0..117 of 117, parameters 1 {0.27 GB}
+[    7.4s] U=1003 x=W3 W3 2 1 3 2 4 3 3 5 4: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[   13.0s] U=1004 x=W3 W3 2 1 3 4 3 2 5 4 3: 3 summands, lambdas ['1', '-1', '1'], == stored: True, idempotent: True {0.27 GB}
+[   18.4s] U=1005 x=W3 W3 3 2 1 4 3 2 3 5 4: 3 summands, lambdas ['1', '-1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[   42.9s] U=1006 x=W3 W3 3 4 3 2 1 5 4 3 2: 4 summands, lambdas ['1', '1', '-1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[   65.0s] U=1007 x=W3 3 W3 1 4 3 2 5 4 3 2: 4 summands, lambdas ['-1', '-1', '-1', '1'], == stored: True, idempotent: True {0.27 GB}
+[   73.5s] U=1008 x=W3 3 W3 2 1 3 2 3 4 4 5: 3 summands, lambdas ['-1', '1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[  150.8s] U=1009 x=W3 3 W3 2 1 3 2 3 4 5 4: 7 summands, lambdas ['1', '-1', '-1', '1', '1', '-1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[  181.3s] U=1010 x=W3 3 W3 4 3 2 1 3 2 5 4: 4 summands, lambdas ['-1', '1', '1', '1'], == stored: True, idempotent: True {0.27 GB}
+[  191.1s] U=1011 x=W3 2 3 W3 1 2 3 3 4 4 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[  279.2s] U=1012 x=W3 2 3 W3 1 2 3 3 4 5 4: 5 summands, lambdas ['-1', '1', '1', '-1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[  281.2s] U=1013 x=W3 2 3 W3 1 4 3 2 3 5 4: 2 summands, lambdas ['-1', '1'], == stored: True, idempotent: True {0.27 GB}
+[  285.0s] U=1014 x=W3 2 3 W3 2 1 4 3 3 5 4: 2 summands, lambdas ['-1', '1'], == stored: True, idempotent: True {0.27 GB}
+[  303.9s] U=1015 x=W3 2 3 W3 4 3 2 1 3 5 4: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True {0.27 GB}
+[  313.7s] U=1016 x=W3 4 3 W3 1 5 4 3 3 2 2: 2 summands, lambdas ['-1', '1'], == stored: True, idempotent: True {0.27 GB}
+[  319.1s] U=1017 x=W3 4 3 W3 2 1 3 2 3 4 5: 3 summands, lambdas ['-1', '1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[  324.4s] U=1018 x=W3 4 3 W3 2 1 3 2 3 5 4: 3 summands, lambdas ['-1', '1', '-1'], == stored: True, idempotent: True {0.27 GB}
+[  341.5s] U=1019 x=W3 4 3 W3 2 1 3 4 3 2 5: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True {0.27 GB}
+[stopped by me at U=1020: controls rebuilt every summand (quadratic cost); rerun with cached summands, v2]

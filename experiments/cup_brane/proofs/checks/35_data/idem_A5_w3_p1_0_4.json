@@ -1,0 +1,129 @@
+{
+"case": "A5_w3",
+"keep": false,
+"rows": [
+{
+"U": 1003,
+"x": "W3 W3 2 1 3 2 4 3 3 5 4",
+"eq": true,
+"idem": true,
+"summands": {
+"3": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "1",
+"closed_ok": true,
+"lam": "1"
+},
+"47": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "-1",
+"closed_ok": true,
+"lam": "-1"
+}
+}
+},
+{
+"U": 1004,
+"x": "W3 W3 2 1 3 4 3 2 5 4 3",
+"eq": true,
+"idem": true,
+"summands": {
+"35": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "1",
+"closed_ok": true,
+"lam": "1"
+},
+"36": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "-1",
+"closed_ok": true,
+"lam": "-1"
+},
+"40": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "1",
+"closed_ok": true,
+"lam": "1"
+}
+}
+},
+{
+"U": 1005,
+"x": "W3 W3 3 2 1 4 3 2 3 5 4",
+"eq": true,
+"idem": true,
+"summands": {
+"16": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "1",
+"closed_ok": true,
+"lam": "1"
+},
+"40": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "-1",
+"closed_ok": true,
+"lam": "-1"
+},
+"63": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "-1",
+"closed_ok": true,
+"lam": "-1"
+}
+}
+},
+{
+"U": 1006,
+"x": "W3 W3 3 4 3 2 1 5 4 3 2",
+"eq": true,
+"idem": true,
+"summands": {
+"29": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "1",
+"closed_ok": true,
+"lam": "1"
+},
+"68": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "1",
+"closed_ok": true,
+"lam": "1"
+},
+"69": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "-1",
+"closed_ok": true,
+"lam": "-1"
+},
+"78": {
+"whole": true,
+"ncc": 0,
+"lam_closed": "-1",
+"closed_ok": true,
+"lam": "-1"
+}
+}
+}
+],
+"stats": {
+"g_U(formula) == stored: True": 4,
+"g_U(formula) idempotent: True": 4,
+"whole summand: closed Gysin formula == lambda: True": 12,
+"whole summand lambda = 1": 6,
+"whole summand lambda = -1": 6
+}
+}

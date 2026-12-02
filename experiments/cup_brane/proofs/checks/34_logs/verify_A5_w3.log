@@ -1,0 +1,14 @@
+# watchdog: python3 proofs/checks/34_verify.py A5_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-02 12:20:52
+[    0.0s] VERIFICATION of /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A5_w3.json.gz against the stored relation spaces (R31_data/rel_A5_w3.json.gz)
+[    0.0s]    reconstruction incomplete: only the determined part is compared
+[    2.6s] off-diagonal: {'P blocks read': 41072, 'Z blocks equal': 17586, 'F blocks equal': 7714, 'C blocks read': 12292, 'bits not compared': 858}; sign equations 86742; inconsistent so far 0
+[    2.8s] diagonal: {'D(T) equal up to coordinate signs (sign conditions added)': 1092, "D unknown in R'": 28}; inconsistent after the diagonal conditions 0
+[   14.0s] RESULT A5_w3: R' does NOT (fully) match the stored R up to an arrow sign change (partial); system: 97962 equations, inconsistent 0; problems []
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.94 GB
+# watchdog: python3 proofs/checks/34_verify.py A5_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-02 12:21:35
+[    0.0s] VERIFICATION of /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A5_w3.json.gz against the stored relation spaces (R31_data/rel_A5_w3.json.gz)
+[    0.0s]    reconstruction incomplete: only the determined part is compared
+[    2.6s] off-diagonal: {'P blocks read': 41072, 'Z blocks equal': 17586, 'F blocks equal': 7714, 'C blocks read': 12292, 'bits not compared': 858}; sign equations 86742; inconsistent so far 0
+[    2.7s] diagonal: {'D(T) equal up to coordinate signs (sign conditions added)': 1092, "D unknown in R'": 28}; inconsistent after the diagonal conditions 0
+[   13.7s] RESULT A5_w3: R' is INCOMPLETE; its determined part (86742 bits, 1092 diagonal spaces) AGREES with the stored R up to an arrow sign change; system: 97962 equations, inconsistent 0; problems []
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.94 GB

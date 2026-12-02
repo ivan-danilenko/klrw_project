@@ -1,0 +1,12 @@
+P34.5 (front 34; written 2026-12-02 at 12:25, after the sl_6 w3 results (baseline stalled with 28 unknown D's and a
+4-dimensional sign freedom; with the rank-interval step --bounds, resumed, complete and equal to the stored R up to an
+arrow sign change), and BEFORE any run of 34_rule.py or 34_prop.py on D_5 w5).
+D_5 w5, extended procedure from scratch: sage -python 34_prop.py D5_w5 --bounds --branch 8 (products-free input:
+C' mod q^4 from the states, shapes of Conj. 31.3 with +-1 coefficients, Rule 32.8 at the 930 covered types):
+ (a) no inconsistency;
+ (b) complete without branching: every D(T) (1630) certified and every sign bit pinned in the slice;
+ (c) existence check holds at every pair joined by 3-paths;
+ (d) 34_verify.py: equal to the stored R (R31_data) up to an arrow sign change;
+ (e) every admissible set enumerated is affine.
+Confidence (subjective): (b) about 70 % (if not: stall at a small set of types near complements, closed by branching
+or not); (d) given (b): high.

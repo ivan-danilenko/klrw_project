@@ -1,0 +1,22 @@
+# watchdog: sage -python proofs/checks/35_d6.py --alt | mem limit 3.0 GB | timeout 2400 s | start 2026-12-02 12:51:19
+[    0.2s] 29's class 32805 = [['W6 6 4 3 2 1 5 4 3 2 6 4 3 5 4 6 W6', 1], ['W6 2 1 4 6 6 4 3 3 3 2 5 5 4 4 6 W6', -1]] {0.21 GB}
+[    0.5s] [q^0] by 26_whole.g0 (value, lowest exponent): s_c s_c (2, 0), s_c t (1, 0), t t (1, 0) {0.24 GB}
+[    0.5s] G_{s_c s_c} (low terms): {0: 2, 2: 154, 4: 2962, 6: 30650, 8: 216942} {0.24 GB}
+[    0.5s] G_{s_c t}   (low terms): {0: 1, 2: 22} {0.24 GB}
+[    0.5s] G_{t t}     (low terms): {} (t whole iff [q^0] = 1) {0.24 GB}
+[    1.8s] double cosets s_c -> t with delta <= 2: deltas [0, 2, 2, 2, 2, 2, 2, 2] {0.44 GB}
+[    1.8s] move d (strand at p goes to d[p]) = [0, 4, 6, 7, 1, 2, 11, 3, 8, 10, 5, 13, 9, 12, 14, 15, 16] ; ncc = 1 {0.44 GB}
+[    1.8s]   word of psi_d (bubble sort, 1-based) = [4, 5, 7, 8, 9, 10, 12, 13, 3, 4, 6, 9, 11, 2, 3, 5, 8, 10, 4, 7, 6] {0.44 GB}
+[    1.8s]   word of psi_{w^t} = [5, 8, 9, 12, 14, 8] {0.44 GB}
+[    1.8s]   word of psi_{d^-1} = [4, 6, 7, 8, 10, 11, 13, 3, 5, 6, 9, 10, 12, 2, 4, 5, 9, 3, 4, 8, 7] ; psi_{w^{s_c}} = [] {0.44 GB}
+[    1.8s]   runs of t: [(2, 1, 1), (1, 2, 1), (4, 3, 1), (6, 4, 2), (4, 6, 1), (3, 7, 3), (2, 10, 1), (5, 11, 2), (4, 13, 2), (6, 15, 1)] ; N_t = 6 ; N_{s_c} = 0 {0.44 GB}
+[   33.6s] operators: a 96 terms, b 2 terms {0.45 GB}
+[   34.8s] lambda (operator of b a on M_t) = 2*r_3^3*r_4^3*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 ; Gysin formula = -y1*y3*r_3^3*r_4*r_5*r_6*t_2_3*t_3_2*t_3_4^2*t_4_5*t_4_6*t_5_4*t_6_4 + y1*y6*r_3^3*r_4*r_5*r_6*t_2_3*t_3_2*t_3_4^2*t_4_5*t_4_6*t_5_4*t_6_4 + y3*y10*r_3^3*r_4*r_5*r_6*t_2_3*t_3_2*t_3_4^2*t_4_5*t_4_6*t_5_4*t_6_4 - y6*y10*r_3^3*r_4*r_5*r_6*t_2_3*t_3_2*t_3_4^2*t_4_5*t_4_6*t_5_4*t_6_4 - 2*y3^2*r_3^3*r_4*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 + 2*y3*y6*r_3^3*r_4*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 + y3*y13*r_3^3*r_4*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 - y6*y13*r_3^3*r_4*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 + y3*y14*r_3^3*r_4*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 - y6*y14*r_3^3*r_4*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4 ; equal: False {0.45 GB}
+[   94.6s] eps = a b / lambda: 48 terms; idempotent: True {0.54 GB}
+[  212.8s] g_c = e - eps idempotent: True ; g_c eps = 0: True {0.58 GB}
+[  271.4s] control: lambda -> -lambda: eps' idempotent? False (must be False) {0.59 GB}
+[  283.0s] control: delta = 2 coset: b'a' is not a multiple of g_t (not a constant: -y1*y3*r_3^3*r_4*r_5*r_6*t_2_3*t_3_2*t_3_4^2) -- detected {0.59 GB}
+[  283.0s] commutation class of t: 4492 states (BFS capped at 4000) {0.59 GB}
+[  443.6s] alternative states with an inversion-free move tested: 0 {0.59 GB}
+[  443.6s] done {0.59 GB}
+# watchdog: exit 0 after 444 s, peak resident memory of the process tree 0.59 GB

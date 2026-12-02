@@ -1,0 +1,46 @@
+# watchdog: sage -python proofs/checks/35_lead.py A5_w3 | mem limit 3.0 GB | timeout 5400 s | start 2026-12-02 14:00:30
+[  261.0s] A5_w3: source idempotents rebuilt (formula of 35_idem) {0.28 GB}
+[  262.6s] U=1003 lead=2 1 W3 3 W3 3 2 4 3 5 4: 3 slots [(37, 0), (38, 0), (180, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  263.5s] U=1004 lead=4 5 2 1 W3 3 W3 3 2 4 3: 2 slots [(40, 0), (192, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  272.3s] U=1005 lead=W3 3 W3 3 2 1 4 3 2 5 4: 5 slots [(24, 0), (25, 0), (73, 0), (74, 0), (271, 0)], lambdas ['-1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  274.1s] U=1006 lead=4 5 W3 3 W3 3 2 1 4 3 2: 3 slots [(29, 0), (78, 0), (301, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  281.2s] U=1007 lead=3 1 W3 3 2 4 5 W3 3 2 4: 5 slots [(137, 0), (145, 0), (146, 0), (476, 0), (479, 0)], lambdas ['-1', '-1', '1', '1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  287.3s] U=1008 lead=3 W3 3 2 1 4 W3 3 2 4 5: 5 slots [(145, 0), (272, 0), (286, 0), (872, 0), (875, 0)], lambdas ['1', '-1', '-1', '-1', '1'], idempotent True, iso c = 1 {0.28 GB}
+[  294.2s] U=1009 lead=5 3 W3 3 2 1 4 W3 3 2 4: 5 slots [(146, 0), (273, 0), (287, 0), (873, 0), (876, 0)], lambdas ['1', '-1', '-1', '-1', '1'], idempotent True, iso c = 1 {0.28 GB}
+[  300.8s] U=1010 lead=3 W3 3 2 4 5 W3 3 2 1 4: 5 slots [(276, 0), (286, 0), (287, 0), (879, 0), (882, 0)], lambdas ['-1', '-1', '1', '1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  302.9s] U=1011 lead=2 3 1 W3 3 2 4 W3 3 4 5: 4 slots [(181, 0), (187, 0), (596, 0), (599, 0)], lambdas ['-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.28 GB}
+[  305.5s] U=1012 lead=5 2 3 1 W3 3 2 4 W3 3 4: 4 slots [(182, 0), (188, 0), (597, 0), (600, 0)], lambdas ['-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.28 GB}
+[  307.3s] U=1013 lead=2 3 1 W3 3 4 5 W3 3 2 4: 3 slots [(187, 0), (188, 0), (601, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  313.0s] U=1014 lead=2 3 2 1 W3 3 4 5 W3 3 4: 4 slots [(202, 0), (203, 0), (656, 0), (794, 0)], lambdas ['1', '-1', '1', '1'], idempotent True, iso c = -1 {0.28 GB}
+[  314.9s] U=1015 lead=2 3 W3 3 4 5 W3 3 2 1 4: 3 slots [(219, 0), (220, 0), (696, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  317.2s] U=1016 lead=4 5 3 1 W3 3 2 4 W3 3 2: 4 slots [(156, 0), (159, 0), (523, 0), (524, 0)], lambdas ['-1', '1', '1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  319.0s] U=1017 lead=4 3 W3 3 2 1 W3 3 2 4 5: 3 slots [(158, 0), (306, 0), (954, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  320.9s] U=1018 lead=4 5 3 W3 3 2 1 W3 3 2 4: 3 slots [(159, 0), (307, 0), (955, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  323.9s] U=1020 lead=4 5 3 W3 3 2 4 W3 3 2 1: 4 slots [(304, 0), (307, 0), (959, 0), (960, 0)], lambdas ['-1', '1', '1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  343.4s] U=1021 lead=2 1 2 3 W3 3 4 5 W3 3 4: 7 slots [(86, 0), (87, 0), (202, 0), (203, 0), (326, 0), (656, 0), (1014, 0)], lambdas ['-1', '1', '1', '-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.28 GB}
+[  345.4s] U=1022 lead=1 2 3 W3 3 4 5 W3 3 2 4: 3 slots [(103, 0), (104, 0), (366, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  346.0s] U=1023 lead=4 2 3 1 W3 3 2 W3 3 4 5: 2 slots [(193, 0), (630, 0)], lambdas ['1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  346.7s] U=1024 lead=4 5 2 3 1 W3 3 2 W3 3 4: 2 slots [(194, 0), (631, 0)], lambdas ['1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  347.7s] U=1026 lead=4 5 2 3 1 W3 3 4 W3 3 2: 2 slots [(194, 0), (633, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  350.2s] U=1027 lead=4 5 2 3 2 1 W3 3 4 W3 3: 3 slots [(205, 0), (666, 0), (939, 0)], lambdas ['-1', '1', '1'], idempotent True, iso c = -1 {0.28 GB}
+[  351.0s] U=1028 lead=4 5 2 3 W3 3 4 W3 3 2 1: 2 slots [(225, 0), (721, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  353.0s] U=1029 lead=5 4 3 W3 3 2 1 W3 3 2 4: 3 slots [(165, 0), (314, 0), (990, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  356.4s] U=1030 lead=5 4 4 3 W3 3 2 1 W3 3 2: 3 slots [(168, 0), (317, 0), (999, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  364.1s] U=1031 lead=4 5 2 1 2 3 W3 3 4 W3 3: 5 slots [(89, 0), (205, 0), (336, 0), (666, 0), (1027, 0)], lambdas ['1', '-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.28 GB}
+[  365.1s] U=1032 lead=4 5 1 2 3 W3 3 4 W3 3 2: 2 slots [(109, 0), (391, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  365.8s] U=1033 lead=5 4 2 3 1 W3 3 2 W3 3 4: 2 slots [(196, 0), (643, 0)], lambdas ['1', '-1'], idempotent True, iso c = -1 {0.28 GB}
+[  367.5s] U=1034 lead=5 4 4 2 3 1 W3 3 2 W3 3: 2 slots [(197, 0), (646, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.28 GB}
+[  377.0s] U=1035 lead=3 W3 3 2 1 4 3 2 5 4 W3: 5 slots [(145, 0), (146, 0), (286, 0), (287, 0), (885, 0)], lambdas ['-1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  378.8s] U=1036 lead=2 3 1 W3 3 2 4 3 5 4 W3: 3 slots [(187, 0), (188, 0), (604, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  380.8s] U=1037 lead=4 5 3 W3 3 2 1 4 3 2 W3: 3 slots [(159, 0), (307, 0), (961, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  381.7s] U=1038 lead=4 5 2 3 1 W3 3 2 4 3 W3: 2 slots [(194, 0), (634, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  391.6s] U=1045: not built (no pair with b a = lambda g_V, lambda != 0, at slot (530, -1)) {0.29 GB}
+[  401.4s] U=1046: not built (no pair with b a = lambda g_V, lambda != 0, at slot (967, -1)) {0.29 GB}
+[  404.0s] U=1047 lead=3 2 3 4 1 W3 W3 3 2 4 5: 4 slots [(602, 0), (611, 0), (872, 0), (875, 0)], lambdas ['-1', '1', '-1', '1'], idempotent True, iso c = 1 {0.29 GB}
+[  407.5s] U=1048 lead=5 3 2 3 4 1 W3 W3 3 2 4: 4 slots [(603, 0), (612, 0), (873, 0), (876, 0)], lambdas ['-1', '1', '-1', '1'], idempotent True, iso c = 1 {0.29 GB}
+[  409.2s] U=1053 lead=4 5 3 3 1 2 W3 W3 3 2 4: 2 slots [(522, 0), (530, 0)], lambdas ['-1', '1'], idempotent True, iso c = 1 {0.29 GB}
+[  410.3s] U=1054 lead=4 3 3 1 2 W3 W3 3 2 4 5: 2 slots [(521, 0), (529, 0)], lambdas ['-1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[  411.9s] U=1056 lead=4 3 3 2 W3 W3 3 2 1 4 5: 2 slots [(957, 0), (966, 0)], lambdas ['-1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[  413.7s] U=1057 lead=4 5 3 3 2 W3 W3 3 2 1 4: 2 slots [(958, 0), (967, 0)], lambdas ['-1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[  415.7s] U=1059 lead=3 2 3 4 5 1 W3 3 2 4 W3: 3 slots [(611, 0), (612, 0), (885, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[v2 stopped by me at 1045: the slot (V,-1) also needs the dot at the source end (g_x x_p psi_d psi_w g_V); v3 adds it]

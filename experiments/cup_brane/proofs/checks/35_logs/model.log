@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/35_model.py | mem limit 2.0 GB | timeout 600 s | start 2026-12-02 12:46:22
+cosets x -> t: deltas [0]
+move d = [0, 2, 1] ncc = 0
+lambda (operator) = -r_1*t_1_2 ; Gysin formula = -r_1*t_1_2 ; equal: True
+lambda == -r_1 t_12: True
+g_T == psi1 psi2 psi1/(r_1 t_12): True
+eps == -psi2 psi1 psi2/(r_1 t_12): True
+g_T idempotent: True ; eps idempotent: True ; orthogonal: True
+control (wrong sign of lambda) detected: True
+other summand (through 2 1 1): lambda = r_1*t_1_2 ; e - eps' == psi2 psi1 psi2/(-r_1 t_12): True
+control (summand through 2 1 1 in place of 1 1 2) detected: True
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

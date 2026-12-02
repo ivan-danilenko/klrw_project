@@ -146,9 +146,15 @@ def main():
     log("diagonal: %s; inconsistent after the diagonal conditions %d" % (dict(dst), S.inconsistent))
     S.eliminate_residual()
     ok = (S.inconsistent == 0 and not bad and dst.get("D unknown in R'", 0) == 0 and st.get("bits not compared", 0) == 0)
-    log("RESULT %s%s: R' %s the stored R up to an arrow sign change (%s); system: %d equations, inconsistent %d; "
-        "problems %s" % (case, (" [" + tag + "]") if tag else "", "EQUALS" if ok else "does NOT (fully) match",
-                         "complete comparison" if rec["complete"] else "partial", S.neq, S.inconsistent, bad[:5]))
+    if ok:
+        verdict = "EQUALS the stored R up to an arrow sign change (complete comparison)"
+    elif S.inconsistent == 0 and not bad:
+        verdict = ("is INCOMPLETE; its determined part (%d bits, %d diagonal spaces) AGREES with the stored R up to an "
+                   "arrow sign change" % (nq, dst.get("D(T) equal up to coordinate signs (sign conditions added)", 0)))
+    else:
+        verdict = "does NOT match the stored R up to an arrow sign change"
+    log("RESULT %s%s: R' %s; system: %d equations, inconsistent %d; problems %s" % (
+        case, (" [" + tag + "]") if tag else "", verdict, S.neq, S.inconsistent, bad[:5]))
 
 
 if __name__ == "__main__":
