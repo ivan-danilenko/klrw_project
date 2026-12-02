@@ -1,0 +1,1 @@
+SUMMARY D4 orders=all omega=0 nu=None roots/order=8: {'orders': 24, 'roots': 192, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 0, 'patgt1': 0, 'notvertex': 0, 'counts': 384, 'count_bad': 0, 'brute': 360, 'brute_bad': 0, 'hyp3311': 192}; 0.2s

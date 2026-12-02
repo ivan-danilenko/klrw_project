@@ -1,0 +1,18 @@
+# watchdog: sage -python R32_prop.py D5_w1 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-01 16:03:54
+[  994.5s] D5_w1 (parameters 1): 4412 arrow pairs of whole types
+[  994.5s]    (a) formula = operator of Phi: 4274
+[  994.5s]    L1 brute: min delta >= 1 and exactly one delta=1 coset: 4412
+[  994.5s]    L1 run-minimal construction agrees with brute force: 4412
+[  994.5s]    L2 degree ok: 4412
+[  994.5s]    LA g acts as identity on M_s: 449
+[  994.5s]    Phi != 0: 4412
+[  994.5s]    Phi independent of the reduced word of d (inv0): 1701
+[  994.5s]    Phi independent of the reduced word of d (inv1): 76
+[  994.5s]    Phi independent of the reduced word of d (inv2): 16
+[  994.5s]    stored canonical arrow = lambda * Phi_TU: [(('inv0', '1'), 4274), (('inv1', '1'), 114), (('inv2', '1'), 24)]
+[ 1990.7s]    (b) closed formula = operator of Phi_TU Phi_UT: 4274
+[ 1990.7s]    (c) identity component = r^(fT+fU) pi_*(E/e^U): 4274
+[ 1990.7s]    (c) non-zero: 4219
+[ 1990.7s]    (c) zero: 55
+[ 1990.7s]    stored 2-cycle (R26b product of the rep arrows) = kappa * Phi_TU Phi_UT: [(('inv0', '-1'), 2079), (('inv0', '-2'), 34), (('inv0', '0'), 55), (('inv0', '1'), 2078), (('inv0', '1/2'), 2), (('inv0', '2'), 26), (('inv1', '-1'), 57), (('inv1', '0'), 15), (('inv1', '1'), 42), (('inv2', '-1'), 12), (('inv2', '0'), 4), (('inv2', '1'), 8)]
+# watchdog: exit 0 after 1991 s, peak resident memory of the process tree 0.32 GB

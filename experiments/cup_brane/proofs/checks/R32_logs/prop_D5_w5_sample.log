@@ -1,0 +1,3 @@
+# watchdog: sage -python R32_prop.py D5_w5 --sample 120 --seed 3232 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-01 16:37:05
+# watchdog: exit -15 after 17 s, peak resident memory of the process tree 0.27 GB
+# stopped by me (R32) at 16:37:24: redundant with prop_D5_w5_sample25.log (same seed, 25 types); not a failure

@@ -1,0 +1,5 @@
+# watchdog: python3 R32_combo.py D5_w5 --norule | mem limit 4.0 GB | timeout 5400 s | start 2026-12-01 16:15:19
+[   3.7s] round 1: 0 newly certified
+D5_w5: 1630 types; covered by Rule 32.8: 0; with D(T) = 0: 16; known at start: 16; certified by R31's certificate from known neighbours: 0 (rounds [0]); still unknown: 1614 (complements 76, whole 1538)
+   uncovered types with at least one covered neighbour: 0 of 1630
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.35 GB

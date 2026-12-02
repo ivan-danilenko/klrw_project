@@ -1,0 +1,27 @@
+# watchdog: python3 R33_e2e_np.py D 5 2,4,5,1,3 2,4,4,2,2 --prec 70 --low 24 --procs 1 | mem limit 5.0 GB | timeout 9000 s | start 2026-12-01 16:21:05
+D5 order (2, 4, 5, 1, 3) nu (2, 4, 4, 2, 2): |KP| = 1128, window [-24, 70]
+  gram rows 100/1128 389s
+  gram rows 200/1128 727s
+  gram rows 300/1128 975s
+  gram rows 400/1128 1161s
+  gram rows 500/1128 1322s
+  gram rows 600/1128 1459s
+  gram rows 700/1128 1573s
+  gram rows 800/1128 1663s
+  gram rows 900/1128 1729s
+  gram rows 1000/1128 1771s
+  gram rows 1100/1128 1789s
+gram done 1790s
+  processed 100/1128  1791s  min precision 46
+  processed 200/1128  1793s  min precision 42
+  processed 300/1128  1794s  min precision 34
+  processed 400/1128  1797s  min precision 30
+  processed 500/1128  1800s  min precision 30
+  processed 600/1128  1802s  min precision 28
+  processed 700/1128  1805s  min precision 22
+  processed 800/1128  1808s  min precision 18
+  processed 900/1128  1811s  min precision 16
+  processed 1000/1128  1814s  min precision 16
+  processed 1100/1128  1817s  min precision 16
+D5 order (2, 4, 5, 1, 3) nu (2, 4, 4, 2, 2): |KP(nu)| = 1128, failures 0 [], max |deg c| 8, min precision 12, monomials with a correction 1112, gram 1790s, total 1818s
+# watchdog: exit 0 after 1818 s, peak resident memory of the process tree 2.69 GB

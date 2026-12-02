@@ -1,0 +1,6 @@
+# watchdog: python3 R33_cusp.py D 6 all --mmax 3 | mem limit 4.0 GB | timeout 3000 s | start 2026-12-01 15:57:26
+progress 200/720 59s {'orders': 200, 'roots': 4800, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 18, 'patgt1': 18, 'notvertex': 0, 'counts': 9600, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 4200}
+progress 400/720 122s {'orders': 400, 'roots': 9600, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 106, 'patgt1': 106, 'notvertex': 0, 'counts': 19200, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 8400}
+progress 600/720 183s {'orders': 600, 'roots': 14400, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 150, 'patgt1': 150, 'notvertex': 0, 'counts': 28800, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 12600}
+SUMMARY D6 orders=all omega=0 nu=None roots/order=24: {'orders': 720, 'roots': 17280, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 150, 'patgt1': 150, 'notvertex': 0, 'counts': 34560, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 15120}; 217.8s
+# watchdog: exit 0 after 218 s, peak resident memory of the process tree 0.11 GB

@@ -1,0 +1,25 @@
+D4 order (1, 2, 3, 4) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.6s, total 3.9s
+D4 order (1, 2, 4, 3) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.6s, total 4.0s
+D4 order (1, 3, 2, 4) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.5s, total 3.6s
+D4 order (1, 3, 4, 2) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 32, monomials with a correction 100, gram 1.3s, total 3.5s
+D4 order (1, 4, 2, 3) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.4s, total 3.9s
+D4 order (1, 4, 3, 2) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 32, monomials with a correction 100, gram 1.5s, total 3.7s
+D4 order (2, 1, 3, 4) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 34, monomials with a correction 100, gram 1.3s, total 3.5s
+D4 order (2, 1, 4, 3) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 34, monomials with a correction 100, gram 1.3s, total 3.7s
+D4 order (2, 3, 1, 4) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 34, monomials with a correction 100, gram 1.6s, total 4.6s
+D4 order (2, 3, 4, 1) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 34, monomials with a correction 100, gram 1.7s, total 4.8s
+D4 order (2, 4, 1, 3) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 34, monomials with a correction 100, gram 1.8s, total 4.5s
+D4 order (2, 4, 3, 1) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 34, monomials with a correction 100, gram 1.5s, total 4.2s
+D4 order (3, 1, 2, 4) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.5s, total 4.0s
+D4 order (3, 1, 4, 2) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 32, monomials with a correction 100, gram 1.5s, total 4.0s
+D4 order (3, 2, 1, 4) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.5s, total 3.9s
+D4 order (3, 2, 4, 1) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.5s, total 4.0s
+D4 order (3, 4, 1, 2) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 32, monomials with a correction 100, gram 1.5s, total 3.8s
+D4 order (3, 4, 2, 1) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.4s, total 4.0s
+D4 order (4, 1, 2, 3) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.4s, total 3.7s
+D4 order (4, 1, 3, 2) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 32, monomials with a correction 100, gram 1.4s, total 3.7s
+D4 order (4, 2, 1, 3) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.4s, total 3.7s
+D4 order (4, 2, 3, 1) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.4s, total 3.6s
+D4 order (4, 3, 1, 2) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 4, min precision 32, monomials with a correction 100, gram 1.4s, total 3.7s
+D4 order (4, 3, 2, 1) nu (2, 4, 2, 2): |KP(nu)| = 108, bijections/pair 192, failures 0 [], max |deg c| 5, min precision 34, monomials with a correction 100, gram 1.4s, total 3.7s
+SUMMARY D4 nu=(2, 4, 2, 2) orders=24 plant=None failures=0 94.1s

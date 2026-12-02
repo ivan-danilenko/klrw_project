@@ -1,0 +1,2 @@
+# watchdog: python3 R33_cusp.py E 6 all --mmax 2 | mem limit 6.0 GB | timeout 9000 s | start 2026-12-01 16:01:04
+# watchdog: exit -15 after 997 s, peak resident memory of the process tree 0.55 GB

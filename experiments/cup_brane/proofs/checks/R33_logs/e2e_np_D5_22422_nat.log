@@ -1,0 +1,13 @@
+# watchdog: python3 R33_e2e_np.py D 5 1,2,3,4,5 2,2,4,2,2 --prec 60 --low 20 --procs 1 | mem limit 2.0 GB | timeout 600 s | start 2026-12-01 16:20:22
+D5 order (1, 2, 3, 4, 5) nu (2, 2, 4, 2, 2): |KP| = 405, window [-20, 60]
+  gram rows 100/405 15s
+  gram rows 200/405 26s
+  gram rows 300/405 32s
+  gram rows 400/405 34s
+gram done 34s
+  processed 100/405  35s  min precision 42
+  processed 200/405  35s  min precision 36
+  processed 300/405  35s  min precision 36
+  processed 400/405  36s  min precision 34
+D5 order (1, 2, 3, 4, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 34s, total 36s
+# watchdog: exit 0 after 36 s, peak resident memory of the process tree 0.23 GB

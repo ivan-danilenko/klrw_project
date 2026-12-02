@@ -1,0 +1,12 @@
+D5_w5 sample of 120 whole types (seed 3232); overlap with 32's sample (seed 32): 6 types
+   arrows: 1535
+   inversion-free, a 3-run in s_T or s_U: 409
+   inversion-free, a 3-run of s_T split: 195
+   inversion-free, a 3-run of s_U merged: 172
+   inversion-free: merge: 513
+   inversion-free: neutral: 176
+   inversion-free: split: 448
+   inversion-free: split+merge: 276
+   ncc=0: 1413
+   ncc=1: 105
+   ncc=2: 17

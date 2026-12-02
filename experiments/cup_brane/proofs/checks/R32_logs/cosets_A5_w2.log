@@ -1,0 +1,13 @@
+# watchdog: python3 R32_cosets.py A5_w2 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-01 16:12:43
+A5_w2
+   delta=2 cosets occurring with dots: 284
+   delta=2 cosets occurring with exactly one basis braid: 788
+   delta=2 cosets occurring with several basis braids: 0
+   types: 561
+   types where every delta=2 coset occurs: 561
+   types where some delta=2 coset does not occur: 0
+   types with a braid term outside identity / delta=2 cosets: 0
+   delta=2 coset kind: moved strands per colour [2, 2, 2], colours 3, run lengths of moved strands ((1, 6),): 57
+   delta=2 coset kind: moved strands per colour [2, 2], colours 2, run lengths of moved strands ((1, 4),): 144
+   delta=2 coset kind: moved strands per colour [2], colours 1, run lengths of moved strands ((1, 2),): 587
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

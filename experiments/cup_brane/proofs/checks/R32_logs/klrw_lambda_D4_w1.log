@@ -1,0 +1,4 @@
+[   0.3s] D4_w1: 84 arrows (24 with inversions + 60 random others)
+   ncc=0: Phi_TU == canonical arrow (exact, Laurent): 60
+   ncc=1: Phi_TU == canonical arrow (exact, Laurent): 24
+   control (psi_{w^U} omitted, arrows with a merge): differs from the canonical arrow at 18 of 18

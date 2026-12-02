@@ -63,6 +63,10 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    **Front 33 handed back 2026-12-01 about 15:40** (STATUS row 33): claims 29.A as a theorem modulo literature in all
    six cases of the project for every alphabet order; open only for `D_n` spin, `n ≥ 9`, general orders. Not refereed;
    **referee `R33` started right after** (report `R33_referee.md`, scripts `checks/R33_*`). Nothing of 33 is running.
+   **`R33` handed back 2026-12-01 about 17:32** (STATUS row 33 has its verdicts): no mathematical error in 33; 29.A is
+   a theorem modulo the cited literature in the six project cases for every alphabet order; six minor defects, repair
+   list R1–R8 in `R33_referee.md` §11; **fixer for 33 started about 17:40** (edits only `33_leading_state_proof.md`,
+   marks changes "[after R33]"). Nothing of R33 is running.
 
 Next, not started (ask the owner before starting; his order so far: referee loop → `D_6` → canonical basis → prove the
 identification → toward the differential → diagonal relations): a referee pass for 31 (with the undecided sign test at

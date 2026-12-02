@@ -1,0 +1,4 @@
+[  31.0s] D4_w1 (parameters kept): 150 2-paths: 150 equal, 0 mismatches (138 non-zero products); control 2x product detected at 138 of 138 non-zero
+   control (t_ab <-> t_ba in the bigon): detected at 35 of 138 non-zero 2-paths
+   control (r_c -> -r_c in the same-colour letter): detected at 78 of 138 non-zero 2-paths
+exit 0

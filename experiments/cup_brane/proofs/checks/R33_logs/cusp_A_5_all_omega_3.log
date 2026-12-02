@@ -1,0 +1,1 @@
+SUMMARY A5 orders=all omega=3 nu=(1, 2, 3, 2, 1) roots/order=3: {'orders': 120, 'roots': 360, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 0, 'patgt1': 0, 'notvertex': 0, 'counts': 360, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 360}; 0.1s

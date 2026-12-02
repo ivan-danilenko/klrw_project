@@ -1,0 +1,4 @@
+# watchdog: python3 R33_cusp.py E 7 sample:30 --omega 7 --maxwords 600000 | mem limit 4.0 GB | timeout 6000 s | start 2026-12-01 16:29:20
+skipped roots (more than 600000 words): [(1, 1, 2, 2, 2, 2, 1), (1, 1, 2, 3, 2, 1, 1), (1, 1, 2, 3, 2, 2, 1)]
+SUMMARY E7 orders=sample:30 omega=7 nu=(2, 3, 4, 6, 5, 4, 3) roots/order=45: {'orders': 32, 'roots': 1440, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 30, 'patgt1': 30, 'notvertex': 0, 'counts': 2336, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 1056}; 356.9s
+# watchdog: exit 0 after 357 s, peak resident memory of the process tree 0.44 GB

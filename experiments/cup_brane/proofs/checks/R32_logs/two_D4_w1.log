@@ -1,0 +1,18 @@
+T = 1 W1 W1 1 1 2 3 4 2 neighbours [0, 2, 3, 4, 6, 21, 56]
+U=  0 W1 W1 1 1 2 2 3 4      ncc=0 fT=0 fU=1 lambda=1  Id = (y4 - y7)^-1 * (y6 + y7) * (y5 + y7)   other components: ['(0, 1, 2, 3, 7, 5, 6, 4)']
+U=  2 W1 W1 1 1 3 2 2 4      ncc=0 fT=0 fU=1 lambda=1  Id = (y4 - y7)^-1 * (y6 + y7) * (y4 + y5)   other components: ['(0, 1, 2, 3, 7, 5, 6, 4)']
+U=  3 W1 W1 1 1 3 4 2 2      ncc=0 fT=0 fU=1 lambda=1  Id = (y4 - y7)^-1 * (y4 + y6) * (y4 + y5)   other components: ['(0, 1, 2, 3, 7, 5, 6, 4)']
+U=  4 W1 W1 1 1 4 2 2 3      ncc=0 fT=0 fU=1 lambda=1  Id = (y4 - y7)^-1 * (y5 + y7) * (y4 + y6)   other components: ['(0, 1, 2, 3, 7, 5, 6, 4)']
+U=  6 W1 W1 1 2 3 4 2 1      ncc=0 fT=1 fU=0 lambda=1  Id = (-1) * (y2 + y3 + y4 + y7)   other components: []
+U= 21 W1 1 W1 2 1 3 4 2      ncc=0 fT=1 fU=0 lambda=1  Id = y4   other components: []
+U= 56 1 W1 W1 1 2 3 4 2      ncc=0 fT=1 fU=0 lambda=1  Id = y2 + y3   other components: []
+R31 D(T): [[[0, '1'], [2, '-1'], [3, '1'], [4, '-1'], [6, '-1'], [21, '-2'], [56, '-1']]]
+claimed relation c_0 - c_2 + c_3 - c_4 - c_6 - 2c_21 - c_56 as operators: ZERO
+control (coefficient 1 at c_21): non-zero (detected)
+numerators N_0, N_2, N_3, N_4: [(y6 + y7) * (y5 + y7), (y6 + y7) * (y4 + y5), (y4 + y6) * (y4 + y5), (y5 + y7) * (y4 + y6)]
+N_0 - N_2 + N_3 - N_4 = (y4 - y7)^2
+c_0 - c_2 + c_3 - c_4 (operator): {(0, 1, 2, 3, 4, 5, 6, 7): y4 - y7}
+c_6: {(0, 1, 2, 3, 4, 5, 6, 7): -y2 - y3 - y4 - y7}
+c_21: {(0, 1, 2, 3, 4, 5, 6, 7): y4}
+c_56: {(0, 1, 2, 3, 4, 5, 6, 7): y2 + y3}
+exit 0

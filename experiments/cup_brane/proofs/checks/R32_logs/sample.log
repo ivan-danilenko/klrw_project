@@ -1,0 +1,32 @@
+A5_w3 sample (first 10): [0, 1, 6, 9, 20, 24, 33, 36, 37, 39]
+   arrows to complements                                          sample    171   all whole types   1079
+   arrows to whole merging into a 3-run of s_U                    sample    171   all whole types   1125
+   arrows to whole splitting a 3-run of s_T                       sample    187   all whole types   1125
+   arrows to whole touching a run of length 3 (in s_T or s_U)     sample    383   all whole types   2418
+   arrows to whole: merge                                         sample    574   all whole types   3911
+   arrows to whole: ncc=0                                         sample   1580   all whole types  10878
+   arrows to whole: ncc=1                                         sample     90   all whole types    616
+   arrows to whole: ncc=2                                         sample      8   all whole types     32
+   arrows to whole: neutral                                       sample    295   all whole types   1872
+   arrows to whole: split                                         sample    523   all whole types   3911
+   arrows to whole: split+merge                                   sample    286   all whole types   1832
+   covered types                                                  sample     64   all whole types    463
+   types                                                          sample    150   all whole types   1003
+   types with a run of length 2                                   sample    122   all whole types    832
+   types with a run of length 3                                   sample     26   all whole types    147
+D5_w5 sample (first 10): [1, 2, 13, 18, 19, 41, 49, 56, 67, 72]
+   arrows to complements                                          sample     87   all whole types    965
+   arrows to whole merging into a 3-run of s_U                    sample    226   all whole types   2304
+   arrows to whole splitting a 3-run of s_T                       sample    203   all whole types   2304
+   arrows to whole touching a run of length 3 (in s_T or s_U)     sample    484   all whole types   5124
+   arrows to whole: merge                                         sample    730   all whole types   6294
+   arrows to whole: ncc=0                                         sample   1801   all whole types  18190
+   arrows to whole: ncc=1                                         sample    132   all whole types    984
+   arrows to whole: ncc=2                                         sample     14   all whole types    210
+   arrows to whole: neutral                                       sample    237   all whole types   2454
+   arrows to whole: split                                         sample    563   all whole types   6294
+   arrows to whole: split+merge                                   sample    417   all whole types   4342
+   covered types                                                  sample     95   all whole types    930
+   types                                                          sample    150   all whole types   1554
+   types with a run of length 2                                   sample    134   all whole types   1419
+   types with a run of length 3                                   sample     28   all whole types    315

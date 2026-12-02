@@ -1,0 +1,3 @@
+# watchdog: python3 R33_cusp.py D 8 sample:100 --omega 8 | mem limit 4.0 GB | timeout 6000 s | start 2026-12-01 16:20:01
+SUMMARY D8 orders=sample:100 omega=8 nu=(1, 2, 3, 4, 5, 6, 3, 4) roots/order=34: {'orders': 102, 'roots': 3468, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 35, 'patgt1': 35, 'notvertex': 0, 'counts': 6324, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 2958}; 559.1s
+# watchdog: exit 0 after 559 s, peak resident memory of the process tree 0.40 GB

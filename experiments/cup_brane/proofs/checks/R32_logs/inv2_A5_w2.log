@@ -1,0 +1,9 @@
+[   9.1s] A5_w2: 58 inversion arrows between whole types with an inversion-free alternative state
+   over all alternatives: ncc=1, 1 alternative(s): kappas ['-1']: 50
+   over all alternatives: ncc=1, kappa = -1: 50
+   over all alternatives: ncc=2, 1 alternative(s): kappas ['1']: 8
+   over all alternatives: ncc=2, kappa = 1: 8
+   first alternative (26_data/iso order): ncc=1, kappa(first alternative) = -1: 50
+   first alternative (26_data/iso order): ncc=2, kappa(first alternative) = 1: 8
+   example ('ncc1', '-1'): {'T': 459, 'U': 7, 'sT': '3 2 W2 W4 1 2 3 4 4 5', 'sU': 'W2 W4 1 2 3 3 2 4 4 5', 'alts': ['W2 W4 1 3 2 2 3 4 4 5'], 'kappas': ['-1'], 'Id': '(-1) * (y1 - y5)^-1 * y1 * (y1 + y4)'}
+   example ('ncc2', '1'): {'T': 532, 'U': 82, 'sT': '4 3 2 W2 1 2 3 4 W4 5', 'sU': 'W2 1 2 3 4 4 W4 3 2 5', 'alts': ['W2 1 4 3 2 2 3 4 W4 5'], 'kappas': ['1'], 'Id': '(y2 - y5)^-1 * y2 * (y2 + y4)'}

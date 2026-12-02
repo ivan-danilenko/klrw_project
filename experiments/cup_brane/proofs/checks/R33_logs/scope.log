@@ -1,0 +1,179 @@
+== all minuscule cases ==
+A1 omega_1 nu=(1,): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A2 omega_1 nu=(1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A2 omega_2 nu=(1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A3 omega_1 nu=(1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A3 omega_2 nu=(1, 2, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A3 omega_3 nu=(1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A4 omega_1 nu=(1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A4 omega_2 nu=(1, 2, 2, 1): #roots 2g<=nu: 1, max m 2, Prop33.11 hypothesis fails for 0
+A4 omega_3 nu=(1, 2, 2, 1): #roots 2g<=nu: 1, max m 2, Prop33.11 hypothesis fails for 0
+A4 omega_4 nu=(1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A5 omega_1 nu=(1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A5 omega_2 nu=(1, 2, 2, 2, 1): #roots 2g<=nu: 3, max m 2, Prop33.11 hypothesis fails for 0
+A5 omega_3 nu=(1, 2, 3, 2, 1): #roots 2g<=nu: 3, max m 2, Prop33.11 hypothesis fails for 0
+A5 omega_4 nu=(1, 2, 2, 2, 1): #roots 2g<=nu: 3, max m 2, Prop33.11 hypothesis fails for 0
+A5 omega_5 nu=(1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A6 omega_1 nu=(1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A6 omega_2 nu=(1, 2, 2, 2, 2, 1): #roots 2g<=nu: 6, max m 2, Prop33.11 hypothesis fails for 0
+A6 omega_3 nu=(1, 2, 3, 3, 2, 1): #roots 2g<=nu: 6, max m 3, Prop33.11 hypothesis fails for 0
+A6 omega_4 nu=(1, 2, 3, 3, 2, 1): #roots 2g<=nu: 6, max m 3, Prop33.11 hypothesis fails for 0
+A6 omega_5 nu=(1, 2, 2, 2, 2, 1): #roots 2g<=nu: 6, max m 2, Prop33.11 hypothesis fails for 0
+A6 omega_6 nu=(1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A7 omega_1 nu=(1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A7 omega_2 nu=(1, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 10, max m 2, Prop33.11 hypothesis fails for 0
+A7 omega_3 nu=(1, 2, 3, 3, 3, 2, 1): #roots 2g<=nu: 10, max m 3, Prop33.11 hypothesis fails for 0
+A7 omega_4 nu=(1, 2, 3, 4, 3, 2, 1): #roots 2g<=nu: 10, max m 3, Prop33.11 hypothesis fails for 0
+A7 omega_5 nu=(1, 2, 3, 3, 3, 2, 1): #roots 2g<=nu: 10, max m 3, Prop33.11 hypothesis fails for 0
+A7 omega_6 nu=(1, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 10, max m 2, Prop33.11 hypothesis fails for 0
+A7 omega_7 nu=(1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A8 omega_1 nu=(1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A8 omega_2 nu=(1, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 15, max m 2, Prop33.11 hypothesis fails for 0
+A8 omega_3 nu=(1, 2, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 15, max m 3, Prop33.11 hypothesis fails for 0
+A8 omega_4 nu=(1, 2, 3, 4, 4, 3, 2, 1): #roots 2g<=nu: 15, max m 4, Prop33.11 hypothesis fails for 0
+A8 omega_5 nu=(1, 2, 3, 4, 4, 3, 2, 1): #roots 2g<=nu: 15, max m 4, Prop33.11 hypothesis fails for 0
+A8 omega_6 nu=(1, 2, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 15, max m 3, Prop33.11 hypothesis fails for 0
+A8 omega_7 nu=(1, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 15, max m 2, Prop33.11 hypothesis fails for 0
+A8 omega_8 nu=(1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A9 omega_1 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A9 omega_2 nu=(1, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 21, max m 2, Prop33.11 hypothesis fails for 0
+A9 omega_3 nu=(1, 2, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 21, max m 3, Prop33.11 hypothesis fails for 0
+A9 omega_4 nu=(1, 2, 3, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 21, max m 4, Prop33.11 hypothesis fails for 0
+A9 omega_5 nu=(1, 2, 3, 4, 5, 4, 3, 2, 1): #roots 2g<=nu: 21, max m 4, Prop33.11 hypothesis fails for 0
+A9 omega_6 nu=(1, 2, 3, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 21, max m 4, Prop33.11 hypothesis fails for 0
+A9 omega_7 nu=(1, 2, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 21, max m 3, Prop33.11 hypothesis fails for 0
+A9 omega_8 nu=(1, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 21, max m 2, Prop33.11 hypothesis fails for 0
+A9 omega_9 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A10 omega_1 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A10 omega_2 nu=(1, 2, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 28, max m 2, Prop33.11 hypothesis fails for 0
+A10 omega_3 nu=(1, 2, 3, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 28, max m 3, Prop33.11 hypothesis fails for 0
+A10 omega_4 nu=(1, 2, 3, 4, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 28, max m 4, Prop33.11 hypothesis fails for 0
+A10 omega_5 nu=(1, 2, 3, 4, 5, 5, 4, 3, 2, 1): #roots 2g<=nu: 28, max m 5, Prop33.11 hypothesis fails for 0
+A10 omega_6 nu=(1, 2, 3, 4, 5, 5, 4, 3, 2, 1): #roots 2g<=nu: 28, max m 5, Prop33.11 hypothesis fails for 0
+A10 omega_7 nu=(1, 2, 3, 4, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 28, max m 4, Prop33.11 hypothesis fails for 0
+A10 omega_8 nu=(1, 2, 3, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 28, max m 3, Prop33.11 hypothesis fails for 0
+A10 omega_9 nu=(1, 2, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 28, max m 2, Prop33.11 hypothesis fails for 0
+A10 omega_10 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A11 omega_1 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A11 omega_2 nu=(1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 36, max m 2, Prop33.11 hypothesis fails for 0
+A11 omega_3 nu=(1, 2, 3, 3, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 36, max m 3, Prop33.11 hypothesis fails for 0
+A11 omega_4 nu=(1, 2, 3, 4, 4, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 36, max m 4, Prop33.11 hypothesis fails for 0
+A11 omega_5 nu=(1, 2, 3, 4, 5, 5, 5, 4, 3, 2, 1): #roots 2g<=nu: 36, max m 5, Prop33.11 hypothesis fails for 0
+A11 omega_6 nu=(1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1): #roots 2g<=nu: 36, max m 5, Prop33.11 hypothesis fails for 0
+A11 omega_7 nu=(1, 2, 3, 4, 5, 5, 5, 4, 3, 2, 1): #roots 2g<=nu: 36, max m 5, Prop33.11 hypothesis fails for 0
+A11 omega_8 nu=(1, 2, 3, 4, 4, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 36, max m 4, Prop33.11 hypothesis fails for 0
+A11 omega_9 nu=(1, 2, 3, 3, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 36, max m 3, Prop33.11 hypothesis fails for 0
+A11 omega_10 nu=(1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 36, max m 2, Prop33.11 hypothesis fails for 0
+A11 omega_11 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A12 omega_1 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+A12 omega_2 nu=(1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 45, max m 2, Prop33.11 hypothesis fails for 0
+A12 omega_3 nu=(1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 45, max m 3, Prop33.11 hypothesis fails for 0
+A12 omega_4 nu=(1, 2, 3, 4, 4, 4, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 45, max m 4, Prop33.11 hypothesis fails for 0
+A12 omega_5 nu=(1, 2, 3, 4, 5, 5, 5, 5, 4, 3, 2, 1): #roots 2g<=nu: 45, max m 5, Prop33.11 hypothesis fails for 0
+A12 omega_6 nu=(1, 2, 3, 4, 5, 6, 6, 5, 4, 3, 2, 1): #roots 2g<=nu: 45, max m 6, Prop33.11 hypothesis fails for 0
+A12 omega_7 nu=(1, 2, 3, 4, 5, 6, 6, 5, 4, 3, 2, 1): #roots 2g<=nu: 45, max m 6, Prop33.11 hypothesis fails for 0
+A12 omega_8 nu=(1, 2, 3, 4, 5, 5, 5, 5, 4, 3, 2, 1): #roots 2g<=nu: 45, max m 5, Prop33.11 hypothesis fails for 0
+A12 omega_9 nu=(1, 2, 3, 4, 4, 4, 4, 4, 4, 3, 2, 1): #roots 2g<=nu: 45, max m 4, Prop33.11 hypothesis fails for 0
+A12 omega_10 nu=(1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 1): #roots 2g<=nu: 45, max m 3, Prop33.11 hypothesis fails for 0
+A12 omega_11 nu=(1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1): #roots 2g<=nu: 45, max m 2, Prop33.11 hypothesis fails for 0
+A12 omega_12 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1): #roots 2g<=nu: 0, max m 1, Prop33.11 hypothesis fails for 0
+D4 omega_1 nu=(2, 2, 1, 1): #roots 2g<=nu: 1, max m 2, Prop33.11 hypothesis fails for 0
+D4 omega_3 nu=(1, 2, 2, 1): #roots 2g<=nu: 1, max m 2, Prop33.11 hypothesis fails for 0
+D4 omega_4 nu=(1, 2, 1, 2): #roots 2g<=nu: 1, max m 2, Prop33.11 hypothesis fails for 0
+D5 omega_1 nu=(2, 2, 2, 1, 1): #roots 2g<=nu: 3, max m 2, Prop33.11 hypothesis fails for 0
+D5 omega_4 nu=(1, 2, 3, 2, 2): #roots 2g<=nu: 7, max m 2, Prop33.11 hypothesis fails for 0
+D5 omega_5 nu=(1, 2, 3, 2, 2): #roots 2g<=nu: 7, max m 2, Prop33.11 hypothesis fails for 0
+D6 omega_1 nu=(2, 2, 2, 2, 1, 1): #roots 2g<=nu: 6, max m 2, Prop33.11 hypothesis fails for 0
+D6 omega_5 nu=(1, 2, 3, 4, 3, 2): #roots 2g<=nu: 14, max m 3, Prop33.11 hypothesis fails for 0
+D6 omega_6 nu=(1, 2, 3, 4, 2, 3): #roots 2g<=nu: 14, max m 3, Prop33.11 hypothesis fails for 0
+D7 omega_1 nu=(2, 2, 2, 2, 2, 1, 1): #roots 2g<=nu: 10, max m 2, Prop33.11 hypothesis fails for 0
+D7 omega_6 nu=(1, 2, 3, 4, 5, 3, 3): #roots 2g<=nu: 23, max m 4, Prop33.11 hypothesis fails for 2 e.g. (0, 0, 1, 2, 2, 1, 1)
+D7 omega_7 nu=(1, 2, 3, 4, 5, 3, 3): #roots 2g<=nu: 23, max m 4, Prop33.11 hypothesis fails for 2 e.g. (0, 0, 1, 2, 2, 1, 1)
+D8 omega_1 nu=(2, 2, 2, 2, 2, 2, 1, 1): #roots 2g<=nu: 15, max m 2, Prop33.11 hypothesis fails for 0
+D8 omega_7 nu=(1, 2, 3, 4, 5, 6, 4, 3): #roots 2g<=nu: 34, max m 5, Prop33.11 hypothesis fails for 5 e.g. (0, 0, 0, 1, 2, 2, 1, 1)
+D8 omega_8 nu=(1, 2, 3, 4, 5, 6, 3, 4): #roots 2g<=nu: 34, max m 5, Prop33.11 hypothesis fails for 5 e.g. (0, 0, 0, 1, 2, 2, 1, 1)
+D9 omega_1 nu=(2, 2, 2, 2, 2, 2, 2, 1, 1): #roots 2g<=nu: 21, max m 2, Prop33.11 hypothesis fails for 0
+D9 omega_8 nu=(1, 2, 3, 4, 5, 6, 7, 4, 4): #roots 2g<=nu: 47, max m 6, Prop33.11 hypothesis fails for 9 e.g. (0, 0, 0, 0, 1, 2, 2, 1, 1)
+D9 omega_9 nu=(1, 2, 3, 4, 5, 6, 7, 4, 4): #roots 2g<=nu: 47, max m 6, Prop33.11 hypothesis fails for 9 e.g. (0, 0, 0, 0, 1, 2, 2, 1, 1)
+D10 omega_1 nu=(2, 2, 2, 2, 2, 2, 2, 2, 1, 1): #roots 2g<=nu: 28, max m 2, Prop33.11 hypothesis fails for 0
+D10 omega_9 nu=(1, 2, 3, 4, 5, 6, 7, 8, 5, 4): #roots 2g<=nu: 62, max m 7, Prop33.11 hypothesis fails for 14 e.g. (0, 0, 0, 0, 0, 1, 2, 2, 1, 1)
+D10 omega_10 nu=(1, 2, 3, 4, 5, 6, 7, 8, 4, 5): #roots 2g<=nu: 62, max m 7, Prop33.11 hypothesis fails for 14 e.g. (0, 0, 0, 0, 0, 1, 2, 2, 1, 1)
+D11 omega_1 nu=(2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1): #roots 2g<=nu: 36, max m 2, Prop33.11 hypothesis fails for 0
+D11 omega_10 nu=(1, 2, 3, 4, 5, 6, 7, 8, 9, 5, 5): #roots 2g<=nu: 79, max m 8, Prop33.11 hypothesis fails for 20 e.g. (0, 0, 0, 0, 0, 0, 1, 2, 2, 1, 1)
+D11 omega_11 nu=(1, 2, 3, 4, 5, 6, 7, 8, 9, 5, 5): #roots 2g<=nu: 79, max m 8, Prop33.11 hypothesis fails for 20 e.g. (0, 0, 0, 0, 0, 0, 1, 2, 2, 1, 1)
+D12 omega_1 nu=(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1): #roots 2g<=nu: 45, max m 2, Prop33.11 hypothesis fails for 0
+D12 omega_11 nu=(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 6, 5): #roots 2g<=nu: 98, max m 9, Prop33.11 hypothesis fails for 27 e.g. (0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 1, 1)
+D12 omega_12 nu=(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 5, 6): #roots 2g<=nu: 98, max m 9, Prop33.11 hypothesis fails for 27 e.g. (0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 1, 1)
+E6 omega_1 nu=(2, 2, 3, 4, 3, 2): #roots 2g<=nu: 23, max m 3, Prop33.11 hypothesis fails for 0
+E6 omega_6 nu=(2, 2, 3, 4, 3, 2): #roots 2g<=nu: 23, max m 3, Prop33.11 hypothesis fails for 0
+E7 omega_7 nu=(2, 3, 4, 6, 5, 4, 3): #roots 2g<=nu: 48, max m 5, Prop33.11 hypothesis fails for 15 e.g. (0, 1, 1, 2, 2, 1, 0)
+== the six project cases ==
+sl6 w3: nu=(1, 2, 3, 2, 1), non-simple roots with 2g<=nu: 3, (g,m>=2) pairs: 3, max m 2, (g,m>=1) pairs: 13, hypothesis fails: 0
+     (0, 0, 1, 1, 0) max m = 2
+     (0, 1, 1, 0, 0) max m = 2
+     (0, 1, 1, 1, 0) max m = 2
+D5 w5: nu=(1, 2, 3, 2, 2), non-simple roots with 2g<=nu: 7, (g,m>=2) pairs: 7, max m 2, (g,m>=1) pairs: 22, hypothesis fails: 0
+     (0, 0, 1, 0, 1) max m = 2
+     (0, 0, 1, 1, 0) max m = 2
+     (0, 1, 1, 0, 0) max m = 2
+     (0, 0, 1, 1, 1) max m = 2
+     (0, 1, 1, 0, 1) max m = 2
+     (0, 1, 1, 1, 0) max m = 2
+     (0, 1, 1, 1, 1) max m = 2
+sl7 w3: nu=(1, 2, 3, 3, 2, 1), non-simple roots with 2g<=nu: 6, (g,m>=2) pairs: 7, max m 3, (g,m>=1) pairs: 22, hypothesis fails: 0
+     (0, 0, 0, 1, 1, 0) max m = 2
+     (0, 0, 1, 1, 0, 0) max m = 3
+     (0, 1, 1, 0, 0, 0) max m = 2
+     (0, 0, 1, 1, 1, 0) max m = 2
+     (0, 1, 1, 1, 0, 0) max m = 2
+     (0, 1, 1, 1, 1, 0) max m = 2
+D6 w6: nu=(1, 2, 3, 4, 2, 3), non-simple roots with 2g<=nu: 14, (g,m>=2) pairs: 17, max m 3, (g,m>=1) pairs: 41, hypothesis fails: 0
+     (0, 0, 0, 1, 0, 1) max m = 3
+     (0, 0, 0, 1, 1, 0) max m = 2
+     (0, 0, 1, 1, 0, 0) max m = 3
+     (0, 1, 1, 0, 0, 0) max m = 2
+     (0, 0, 0, 1, 1, 1) max m = 2
+     (0, 0, 1, 1, 0, 1) max m = 3
+     (0, 0, 1, 1, 1, 0) max m = 2
+     (0, 1, 1, 1, 0, 0) max m = 2
+     (0, 0, 1, 1, 1, 1) max m = 2
+     (0, 1, 1, 1, 0, 1) max m = 2
+     (0, 1, 1, 1, 1, 0) max m = 2
+     (0, 0, 1, 2, 1, 1) max m = 2
+     (0, 1, 1, 1, 1, 1) max m = 2
+     (0, 1, 1, 2, 1, 1) max m = 2
+E6 w1: nu=(2, 2, 3, 4, 3, 2), non-simple roots with 2g<=nu: 23, (g,m>=2) pairs: 26, max m 3, (g,m>=1) pairs: 56, hypothesis fails: 0
+     (0, 0, 0, 0, 1, 1) max m = 2
+     (0, 0, 0, 1, 1, 0) max m = 3
+     (0, 0, 1, 1, 0, 0) max m = 3
+     (0, 1, 0, 1, 0, 0) max m = 2
+     (1, 0, 1, 0, 0, 0) max m = 2
+     (0, 0, 0, 1, 1, 1) max m = 2
+     (0, 0, 1, 1, 1, 0) max m = 3
+     (0, 1, 0, 1, 1, 0) max m = 2
+     (0, 1, 1, 1, 0, 0) max m = 2
+     (1, 0, 1, 1, 0, 0) max m = 2
+     (0, 0, 1, 1, 1, 1) max m = 2
+     (0, 1, 0, 1, 1, 1) max m = 2
+     (0, 1, 1, 1, 1, 0) max m = 2
+     (1, 0, 1, 1, 1, 0) max m = 2
+     (1, 1, 1, 1, 0, 0) max m = 2
+     (0, 1, 1, 1, 1, 1) max m = 2
+     (0, 1, 1, 2, 1, 0) max m = 2
+     (1, 0, 1, 1, 1, 1) max m = 2
+     (1, 1, 1, 1, 1, 0) max m = 2
+     (0, 1, 1, 2, 1, 1) max m = 2
+     (1, 1, 1, 1, 1, 1) max m = 2
+     (1, 1, 1, 2, 1, 0) max m = 2
+     (1, 1, 1, 2, 1, 1) max m = 2
+sl8 w4: nu=(1, 2, 3, 4, 3, 2, 1), non-simple roots with 2g<=nu: 10, (g,m>=2) pairs: 13, max m 3, (g,m>=1) pairs: 34, hypothesis fails: 0
+     (0, 0, 0, 0, 1, 1, 0) max m = 2
+     (0, 0, 0, 1, 1, 0, 0) max m = 3
+     (0, 0, 1, 1, 0, 0, 0) max m = 3
+     (0, 1, 1, 0, 0, 0, 0) max m = 2
+     (0, 0, 0, 1, 1, 1, 0) max m = 2
+     (0, 0, 1, 1, 1, 0, 0) max m = 3
+     (0, 1, 1, 1, 0, 0, 0) max m = 2
+     (0, 0, 1, 1, 1, 1, 0) max m = 2
+     (0, 1, 1, 1, 1, 0, 0) max m = 2
+     (0, 1, 1, 1, 1, 1, 0) max m = 2

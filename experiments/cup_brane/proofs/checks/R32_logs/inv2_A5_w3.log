@@ -1,0 +1,22 @@
+# watchdog: sage -python R32_inv2.py A5_w3 --examples 2 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-01 16:29:26
+[  36.8s] A5_w3: 228 inversion arrows between whole types with an inversion-free alternative state
+   over all alternatives: ncc=1, 1 alternative(s): kappas ['-1']: 156
+   over all alternatives: ncc=1, 1 alternative(s): kappas ['1']: 8
+   over all alternatives: ncc=1, 2 alternative(s): kappas ['-1', '1']: 48
+   over all alternatives: ncc=1, kappa = -1: 204
+   over all alternatives: ncc=1, kappa = 1: 56
+   over all alternatives: ncc=2, 1 alternative(s): kappas ['1']: 16
+   over all alternatives: ncc=2, kappa = 1: 16
+   first alternative (26_data/iso order): ncc=1, kappa(first alternative) = -1: 204
+   first alternative (26_data/iso order): ncc=1, kappa(first alternative) = 1: 8
+   first alternative (26_data/iso order): ncc=2, kappa(first alternative) = 1: 16
+   ncc=1, 2 alternatives: kappa DEPENDS on the alternative: 48
+   example dep: {'T': 135, 'U': 120, 'sT': 'W3 1 3 3 W3 2 2 3 4 4 5', 'sU': 'W3 1 3 W3 2 3 4 4 3 2 5', 'alts': ['W3 1 3 W3 2 4 3 3 2 4 5', 'W3 1 3 W3 4 3 2 2 3 4 5'], 'kappas': ['-1', '1']}
+   example dep: {'T': 136, 'U': 121, 'sT': 'W3 1 3 3 W3 2 2 3 5 4 4', 'sU': 'W3 1 3 W3 2 3 5 4 4 3 2', 'alts': ['W3 1 3 W3 2 5 4 3 3 2 4', 'W3 1 3 W3 5 4 3 2 2 3 4'], 'kappas': ['-1', '1']}
+   example ('ncc1', '-1'): {'T': 135, 'U': 120, 'sT': 'W3 1 3 3 W3 2 2 3 4 4 5', 'sU': 'W3 1 3 W3 2 3 4 4 3 2 5', 'alts': ['W3 1 3 W3 2 4 3 3 2 4 5', 'W3 1 3 W3 4 3 2 2 3 4 5'], 'kappas': ['-1', '1'], 'Id': '(-1) * (y2 + y3 + y7 + y8 + y9)'}
+   example ('ncc1', '-1'): {'T': 136, 'U': 121, 'sT': 'W3 1 3 3 W3 2 2 3 5 4 4', 'sU': 'W3 1 3 W3 2 3 5 4 4 3 2', 'alts': ['W3 1 3 W3 2 5 4 3 3 2 4', 'W3 1 3 W3 5 4 3 2 2 3 4'], 'kappas': ['-1', '1'], 'Id': '(-1) * (y2 + y3 + y7 + y9 + y10)'}
+   example ('ncc1', '1'): {'T': 455, 'U': 374, 'sT': '1 3 2 2 4 3 W3 W3 3 4 5', 'sU': '1 2 3 3 2 4 4 3 W3 W3 5', 'alts': ['1 3 2 2 4 3 3 W3 W3 4 5'], 'kappas': ['1'], 'Id': '(y5 - y8)^-1 * y8^2'}
+   example ('ncc1', '1'): {'T': 462, 'U': 375, 'sT': '1 3 2 2 5 4 3 W3 W3 3 4', 'sU': '1 2 3 3 2 5 4 4 3 W3 W3', 'alts': ['1 3 2 2 5 4 3 3 W3 W3 4'], 'kappas': ['1'], 'Id': '(y6 - y9)^-1 * y9^2'}
+   example ('ncc2', '1'): {'T': 254, 'U': 101, 'sT': 'W3 3 2 1 4 3 W3 2 3 4 5', 'sU': 'W3 1 2 3 3 2 4 4 3 W3 5', 'alts': ['W3 1 3 2 2 4 3 3 W3 4 5'], 'kappas': ['1'], 'Id': '(-1) * (-y2 + y7)^-1 * (y5 - y8)^-1 * y8 * (y5 + y7) * (y2 + y3)'}
+   example ('ncc2', '1'): {'T': 254, 'U': 217, 'sT': 'W3 3 2 1 4 3 W3 2 3 4 5', 'sU': 'W3 2 3 3 2 1 4 4 3 W3 5', 'alts': ['W3 3 2 2 1 4 3 3 W3 4 5'], 'kappas': ['1'], 'Id': '(-1) * (-y2 + y7)^-1 * (y5 - y8)^-1 * y8 * (y5 + y7) * (y3 + y7)'}
+# watchdog: exit 0 after 37 s, peak resident memory of the process tree 0.39 GB

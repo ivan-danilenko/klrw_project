@@ -1,0 +1,11 @@
+control: genuine ch L_gamma, D5 order (2, 4, 5, 1, 3) root (1, 2, 2, 1, 1) l=(2, 3, 5, 4, 2, 3, 1): failures []
+P1 perturb one coefficient at (2, 3, 2, 5, 4, 1, 3): failures ['(i) Serre']
+P2 times [2]: failures ['(iv) unit']
+P3 times q: failures ['(iv) unit', '(v) palindromic/positive']
+P4 delete word (2, 3, 2, 5, 4, 1, 3): failures ['(i) Serre']
+P5 plant = E*_{l(b1)} (sh) E*_{l(b2)}, b1=(1, 1, 1, 0, 0) b2=(0, 1, 1, 1, 1), max word (2, 3, 1, 2, 3, 5, 4) (good, not Lyndon): failures ['(ii) max word', '(v) palindromic/positive']
+P6 Lyndon words of content (1, 2, 2, 1, 1): 179, smaller than l: 179, larger: 0
+P6-R33 smaller non-good Lyndon word (2, 3, 5, 2, 3, 1, 4): nullity 0
+P6-33  smaller non-good Lyndon word (2, 3, 5, 2, 3, 1, 4): KeyError: (2, 3, 5, 2, 3, 1)
+P7 q=1 character with d((2, 3, 2, 5, 4, 1, 3))+1: violated relations 10 (0 would mean undetected)
+R33 info for the genuine root: {'words': 1260, 'classes_nonzero': 13, 'relations': 49, 'nullity': 1, 'extremal_right': (2, 3, 5, 4, 2, 3, 1), 'extremal_left': (2, 2, 1, 3, 4, 5, 3), 'normalisations_agree': True, 'kappa1': 1, 'exact_checks': True}

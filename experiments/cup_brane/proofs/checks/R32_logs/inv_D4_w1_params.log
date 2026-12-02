@@ -1,0 +1,5 @@
+[    6.0s] D4_w1 (parameters kept): inversion arrows between whole types
+[    6.0s]    over all alternatives: ncc=1, kappa = -r_1*r_2*t_1_2*t_2_1: 12
+[    6.0s]    over all alternatives: ncc=1: no inversion-free alternative state: 12
+[    6.0s]    first alternative of the iso list: ncc=1, kappa(first alternative) = -r_1*r_2*t_1_2*t_2_1: 12
+[    6.0s]    example ('ncc1', '-r_1*r_2*t_1_2*t_2_1'): {'T': 90, 'U': 5, 'sT': '2 1 W1 W1 1 2 3 4', 'sU': 'W1 W1 1 2 2 1 3 4', 'alts': ['W1 W1 2 1 1 2 3 4'], 'kappas': ['-r_1*r_2*t_1_2*t_2_1'], 'd': [3, 5, 0, 1, 2, 4, 6, 7], 'Id': '(-1) * (y1 - y4)^-1 * t_2_1 * t_1_2 * r_2 * u_1^2 * r_1^2 * y1^2', 'LR': '(y1 - y4)^-1 * r_1 * u_1^2 * y1^2'}

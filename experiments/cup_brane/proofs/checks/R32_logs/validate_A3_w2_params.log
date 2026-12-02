@@ -1,0 +1,4 @@
+[  15.3s] A3_w2 (parameters kept): 150 2-paths: 150 equal, 0 mismatches (137 non-zero products); control 2x product detected at 137 of 137 non-zero
+   control (t_ab <-> t_ba in the bigon): detected at 36 of 137 non-zero 2-paths
+   control (r_c -> -r_c in the same-colour letter): detected at 76 of 137 non-zero 2-paths
+exit 0

@@ -1,0 +1,42 @@
+A3_w2: 34 types (34 whole, 0 complements); covered 34; uncovered 0 (0 complements, 0 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 34; with at least one inversion arrow: 0
+   arrows between whole types: 180, with same-colour inversions: 0 ({})
+   inversion arrows by alternative states: []
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 180, of them through inversion arrows: 0
+D4_w1: 124 types (124 whole, 0 complements); covered 124; uncovered 0 (0 complements, 0 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 108; with at least one inversion arrow: 16
+   arrows between whole types: 948, with same-colour inversions: 24 ({1: 24})
+   inversion arrows by alternative states: [('ncc=1: has 1 inversion-free alternative state(s)', 12), ('ncc=1: no alternative', 12)]
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 948, of them through inversion arrows: 24
+A4_w2: 143 types (143 whole, 0 complements); covered 143; uncovered 0 (0 complements, 0 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 133; with at least one inversion arrow: 10
+   arrows between whole types: 1126, with same-colour inversions: 16 ({1: 16})
+   inversion arrows by alternative states: [('ncc=1: has 1 inversion-free alternative state(s)', 8), ('ncc=1: no alternative', 8)]
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 1126, of them through inversion arrows: 16
+D5_w1: 449 types (449 whole, 0 complements); covered 449; uncovered 0 (0 complements, 0 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 361; with at least one inversion arrow: 88
+   arrows between whole types: 4412, with same-colour inversions: 138 ({1: 114, 2: 24})
+   inversion arrows by alternative states: [('ncc=1: has 1 inversion-free alternative state(s)', 57), ('ncc=1: no alternative', 57), ('ncc=2: has 1 inversion-free alternative state(s)', 12), ('ncc=2: no alternative', 12)]
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 4412, of them through inversion arrows: 138
+A5_w2: 561 types (561 whole, 0 complements); covered 561; uncovered 0 (0 complements, 0 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 490; with at least one inversion arrow: 71
+   arrows between whole types: 5766, with same-colour inversions: 116 ({1: 100, 2: 16})
+   inversion arrows by alternative states: [('ncc=1: has 1 inversion-free alternative state(s)', 50), ('ncc=1: no alternative', 50), ('ncc=2: has 1 inversion-free alternative state(s)', 8), ('ncc=2: no alternative', 8)]
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 5766, of them through inversion arrows: 116
+A5_w3: 1120 types (1003 whole, 117 complements); covered 463; uncovered 657 (117 complements, 540 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 355; with at least one inversion arrow: 108
+   arrows between whole types: 11526, with same-colour inversions: 648 ({1: 616, 2: 32})
+   inversion arrows by alternative states: [('ncc=1: has 1 inversion-free alternative state(s)', 164), ('ncc=1: has 2 inversion-free alternative state(s)', 48), ('ncc=1: no alternative', 404), ('ncc=2: has 1 inversion-free alternative state(s)', 16), ('ncc=2: no alternative', 16)]
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 5716, of them through inversion arrows: 308
+D5_w5: 1630 types (1554 whole, 76 complements); covered 930; uncovered 700 (76 complements, 624 whole with a complement neighbour)
+   covered types with only inversion-free arrows: 586; with at least one inversion arrow: 344
+   arrows between whole types: 19384, with same-colour inversions: 1194 ({1: 984, 2: 210})
+   inversion arrows by alternative states: [('ncc=1: has 1 inversion-free alternative state(s)', 232), ('ncc=1: has 2 inversion-free alternative state(s)', 152), ('ncc=1: has 3 inversion-free alternative state(s)', 24), ('ncc=1: no alternative', 576), ('ncc=2: has 1 inversion-free alternative state(s)', 105), ('ncc=2: no alternative', 105)]
+   uncovered types all of whose neighbours are covered: 0
+   2-cycles at covered types: 12037, of them through inversion arrows: 817

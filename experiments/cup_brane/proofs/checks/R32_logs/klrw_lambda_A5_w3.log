@@ -1,0 +1,5 @@
+[   3.2s] A5_w3: 120 arrows (80 with inversions + 40 random others)
+   ncc=0: Phi_TU == canonical arrow (exact, Laurent): 40
+   ncc=1: Phi_TU == canonical arrow (exact, Laurent): 76
+   ncc=2: Phi_TU == canonical arrow (exact, Laurent): 4
+   control (psi_{w^U} omitted, arrows with a merge): differs from the canonical arrow at 40 of 40

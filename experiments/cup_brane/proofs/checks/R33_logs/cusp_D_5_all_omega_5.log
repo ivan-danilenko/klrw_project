@@ -1,0 +1,1 @@
+SUMMARY D5 orders=all omega=5 nu=(1, 2, 3, 2, 2) roots/order=7: {'orders': 120, 'roots': 840, 'lyn_mismatch': 0, 'nullity_bad': 0, 'norm_disagree': 0, 'kappa_bad': 0, 'char_mismatch': 0, 'nonhom': 0, 'patgt1': 0, 'notvertex': 0, 'counts': 840, 'count_bad': 0, 'brute': 0, 'brute_bad': 0, 'hyp3311': 840}; 0.3s

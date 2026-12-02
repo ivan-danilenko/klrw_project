@@ -1,0 +1,29 @@
+A3_w2
+   delta=2 cosets occurring with dots: 0
+   delta=2 cosets occurring with exactly one basis braid: 15
+   delta=2 cosets occurring with several basis braids: 0
+   types: 34
+   types where every delta=2 coset occurs: 34
+   types where some delta=2 coset does not occur: 0
+   types with a braid term outside identity / delta=2 cosets: 0
+   delta=2 coset kind: moved strands per colour [2], colours 1, run lengths of moved strands ((1, 2),): 15
+D4_w1
+   delta=2 cosets occurring with dots: 26
+   delta=2 cosets occurring with exactly one basis braid: 112
+   delta=2 cosets occurring with several basis braids: 0
+   types: 124
+   types where every delta=2 coset occurs: 124
+   types where some delta=2 coset does not occur: 0
+   types with a braid term outside identity / delta=2 cosets: 0
+   delta=2 coset kind: moved strands per colour [2, 2], colours 2, run lengths of moved strands ((1, 4),): 16
+   delta=2 coset kind: moved strands per colour [2], colours 1, run lengths of moved strands ((1, 2),): 96
+A4_w2
+   delta=2 cosets occurring with dots: 24
+   delta=2 cosets occurring with exactly one basis braid: 134
+   delta=2 cosets occurring with several basis braids: 0
+   types: 143
+   types where every delta=2 coset occurs: 143
+   types where some delta=2 coset does not occur: 0
+   types with a braid term outside identity / delta=2 cosets: 0
+   delta=2 coset kind: moved strands per colour [2, 2], colours 2, run lengths of moved strands ((1, 4),): 26
+   delta=2 coset kind: moved strands per colour [2], colours 1, run lengths of moved strands ((1, 2),): 108

@@ -1,0 +1,15 @@
+[   11.3s] A3_w2 (parameters kept): 180 arrow pairs of whole types
+[   11.3s]    (a) formula = operator of Phi: 180
+[   11.3s]    L1 brute: min delta >= 1 and exactly one delta=1 coset: 180
+[   11.3s]    L1 run-minimal construction agrees with brute force: 180
+[   11.3s]    L2 degree ok: 180
+[   11.3s]    LA g acts as identity on M_s: 34
+[   11.3s]    Phi != 0: 180
+[   11.3s]    Phi independent of the reduced word of d (inv0): 48
+[   11.3s]    stored canonical arrow = lambda * Phi_TU: [(('inv0', '1'), 180)]
+[   17.4s]    (b) closed formula = operator of Phi_TU Phi_UT: 180
+[   17.4s]    (c) identity component = r^(fT+fU) pi_*(E/e^U): 180
+[   17.4s]    (c) non-zero: 176
+[   17.4s]    (c) zero: 4
+[   17.4s]    stored 2-cycle (R26b product of the rep arrows) = kappa * Phi_TU Phi_UT: [(('inv0', '+-monomial'), 176), (('inv0', '0'), 4)]
+exit 0

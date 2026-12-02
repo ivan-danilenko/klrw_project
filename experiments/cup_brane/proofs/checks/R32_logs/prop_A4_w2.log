@@ -1,0 +1,16 @@
+[  129.0s] A4_w2 (parameters 1): 1126 arrow pairs of whole types
+[  129.0s]    (a) formula = operator of Phi: 1110
+[  129.0s]    L1 brute: min delta >= 1 and exactly one delta=1 coset: 1126
+[  129.0s]    L1 run-minimal construction agrees with brute force: 1126
+[  129.0s]    L2 degree ok: 1126
+[  129.0s]    LA g acts as identity on M_s: 143
+[  129.0s]    Phi != 0: 1126
+[  129.0s]    Phi independent of the reduced word of d (inv0): 463
+[  129.0s]    Phi independent of the reduced word of d (inv1): 10
+[  129.0s]    stored canonical arrow = lambda * Phi_TU: [(('inv0', '1'), 1110), (('inv1', '1'), 16)]
+[  228.5s]    (b) closed formula = operator of Phi_TU Phi_UT: 1110
+[  228.5s]    (c) identity component = r^(fT+fU) pi_*(E/e^U): 1110
+[  228.5s]    (c) non-zero: 1106
+[  228.5s]    (c) zero: 4
+[  228.5s]    stored 2-cycle (R26b product of the rep arrows) = kappa * Phi_TU Phi_UT: [(('inv0', '-1'), 606), (('inv0', '0'), 4), (('inv0', '1'), 500), (('inv1', '-1'), 8), (('inv1', '1'), 8)]
+exit 0

@@ -1,0 +1,9 @@
+# watchdog: python3 R33_e2e.py D 5 sample:4 2,2,4,2,2 | mem limit 2.0 GB | timeout 7200 s | start 2026-12-01 16:05:12
+D5 order (1, 2, 3, 4, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 28.3s, total 81.6s
+D5 order (5, 4, 3, 2, 1) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 27.9s, total 87.4s
+D5 order (3, 4, 1, 5, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 30.1s, total 85.6s
+D5 order (4, 2, 3, 1, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 32.2s, total 88.7s
+D5 order (4, 3, 2, 5, 1) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 32, monomials with a correction 389, gram 31.3s, total 83.2s
+D5 order (4, 5, 3, 1, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 33.1s, total 87.1s
+SUMMARY D5 nu=(2, 2, 4, 2, 2) orders=6 plant=None failures=0 514.6s
+# watchdog: exit 0 after 515 s, peak resident memory of the process tree 0.48 GB

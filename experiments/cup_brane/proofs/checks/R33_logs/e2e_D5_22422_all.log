@@ -1,0 +1,28 @@
+# watchdog: python3 R33_e2e.py D 5 all 2,2,4,2,2 | mem limit 2.0 GB | timeout 14400 s | start 2026-12-01 16:15:36
+D5 order (1, 2, 3, 4, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 29.0s, total 83.9s
+D5 order (1, 2, 3, 5, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 29.2s, total 86.8s
+D5 order (1, 2, 4, 3, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 32, monomials with a correction 389, gram 28.6s, total 83.2s
+D5 order (1, 2, 4, 5, 3) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 30, monomials with a correction 389, gram 29.1s, total 91.1s
+D5 order (1, 2, 5, 3, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 32, monomials with a correction 389, gram 34.5s, total 100.4s
+D5 order (1, 2, 5, 4, 3) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 30, monomials with a correction 389, gram 36.6s, total 104.5s
+D5 order (1, 3, 2, 4, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 26, monomials with a correction 389, gram 37.1s, total 103.2s
+D5 order (1, 3, 2, 5, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 26, monomials with a correction 389, gram 37.5s, total 104.4s
+D5 order (1, 3, 4, 2, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 26, monomials with a correction 389, gram 37.6s, total 105.4s
+D5 order (1, 3, 4, 5, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 26, monomials with a correction 389, gram 36.2s, total 100.9s
+D5 order (1, 3, 5, 2, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 26, monomials with a correction 389, gram 33.2s, total 91.4s
+D5 order (1, 3, 5, 4, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 26, monomials with a correction 389, gram 32.4s, total 87.8s
+D5 order (1, 4, 2, 3, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 32, monomials with a correction 389, gram 30.1s, total 80.8s
+D5 order (1, 4, 2, 5, 3) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 30, monomials with a correction 389, gram 27.5s, total 77.9s
+D5 order (1, 4, 3, 2, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 26, monomials with a correction 389, gram 25.1s, total 68.2s
+D5 order (1, 4, 3, 5, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 26, monomials with a correction 389, gram 24.8s, total 68.3s
+D5 order (1, 4, 5, 2, 3) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 24, monomials with a correction 389, gram 25.0s, total 69.9s
+D5 order (1, 4, 5, 3, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 24, monomials with a correction 389, gram 24.8s, total 68.7s
+D5 order (1, 5, 2, 3, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 32, monomials with a correction 389, gram 25.0s, total 69.9s
+D5 order (1, 5, 2, 4, 3) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 30, monomials with a correction 389, gram 25.0s, total 69.7s
+D5 order (1, 5, 3, 2, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 26, monomials with a correction 389, gram 25.1s, total 68.1s
+D5 order (1, 5, 3, 4, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 6, min precision 26, monomials with a correction 389, gram 25.0s, total 68.5s
+D5 order (1, 5, 4, 2, 3) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 24, monomials with a correction 389, gram 24.9s, total 69.7s
+D5 order (1, 5, 4, 3, 2) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 24, monomials with a correction 389, gram 25.0s, total 68.7s
+D5 order (2, 1, 3, 4, 5) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 25.2s, total 67.1s
+D5 order (2, 1, 3, 5, 4) nu (2, 2, 4, 2, 2): |KP(nu)| = 405, bijections/pair 384, failures 0 [], max |deg c| 5, min precision 32, monomials with a correction 389, gram 25.2s, total 66.8s
+# watchdog: exit -15 after 2177 s, peak resident memory of the process tree 0.52 GB
