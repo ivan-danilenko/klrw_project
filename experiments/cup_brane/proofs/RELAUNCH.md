@@ -16,7 +16,7 @@ referee):
   literature in all six project cases for every alphabet order; open only for `D_n` spin, `n ≥ 9`, general orders.
 * **29:** the `D_6 ω_6` terms are complete (1 666 274 summands).
 
-Running at this save (one agent; the owner chose "Joint propagation" on 2026-12-02 when asked for the next line of work):
+Running (two agents since about 11:25; at the save of 10:00 only the first; the owner chose "Joint propagation" on 2026-12-02 when asked for the next line of work):
 * **Front 34, joint propagation** — write-up `34_joint_propagation.md` (RESUME NOTES at its top, with the exact order of
   the remaining runs), scripts `checks/34_*.py`, logs `checks/34_logs/`, data `checks/34_data/`. Question: in `sl_6 ω_3`
   and `D_5 ω_5`, are all quadratic relations of `B` determined up to rescaling of arrows by the types, states, arrows
@@ -29,6 +29,16 @@ Running at this save (one agent; the owner chose "Joint propagation" on 2026-12-
   If the session dies: start a fresh agent (model Opus) with `README_FOR_PROVERS.md`, the write-up and its scripts, and
   let it continue from the RESUME NOTES; the brief is the question above plus the "Rules for agents" under
   "Standing decisions of the owner" below (write only `34_*` files; no git; heavy jobs alone under `22_watch.py`).
+
+* **Front 35, complement types** — started 2026-12-02 about 11:25 after the owner's "Can you start another agent if it
+  makes sense?" (my choice among the lines offered: it is on the critical path, since the cover of the cup at all three
+  threshold cases is a complement type, and it does not depend on front 34's code). Write-up `35_complement_types.md`
+  (RESUME NOTES at its top once it exists), scripts `checks/35_*.py`, logs `checks/35_logs/`, data `checks/35_data/`.
+  Question: explicit idempotents for complement types (leading-state divided-power idempotent minus the other
+  summands, each split off by a push–pull pair) and explicit degree-1 maps into and out of them; derive on `sl_6 ω_3`,
+  blind test on `D_5 ω_5`; extension of Rule 32.8 to types with complement neighbours; the formula for the cover type
+  32805 of `D_6 ω_6`. Jobs of this agent: at most 4 GB under the watchdog. Front 34 had one network interruption
+  (about 10:15, resumed 10:36 with its context).
 
 Next, not started (ask the owner before starting; he was offered these on 2026-12-02 and chose only the first):
 joint propagation (running); an end-to-end run of the product-free pipeline in a new all-whole case (`D_6 ω_1` or
