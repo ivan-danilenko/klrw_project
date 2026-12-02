@@ -56,7 +56,7 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    correct; the conclusion "combining with R31's certificate does not close the gap" is wrong (it reaches every type
    of `sl_6 ω_3` and `D_5 ω_5`, given the off-diagonal relations and `[q³]C′`); P32.2 certified type by type; P32.3′
    fails also on `sl_6 ω_3` and is ill-posed; consequences for the resolution overstated. Repair list R1–R12 in
-   `R32_referee.md`; **fixer for 32 ran about 18:35–18:50: all twelve items applied** (changes marked
+   `R32_referee.md`; **fixer for 32 ran about 18:27–18:42: all twelve items applied** (changes marked
    "[after R32]" in `32_diagonal_relations.md`). Nothing of R32 or of the fixer is running. With R31, R32 and R33
    back and repaired, fronts 31, 32, 33 are refereed.
    **2026-12-02 about 09:30: front 34 started on the owner's choice ("Joint propagation")** — write-up
