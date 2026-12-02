@@ -18,6 +18,62 @@
   sample was stopped by me after 2000 orders (0 failures), D_10 not run.
 * **Nothing of mine is running.** (Process 87428, a `22_watch.py` of front 32, `32_phirule.py`, is not mine and was not
   touched.)
+* **[after R33] 2026-12-01 ≈ 17:35 revision started** by the fixer after the referee report `R33_referee.md` (verdict: no
+  mathematical error; six minor defects E1–E6; repair list R1–R8 in R33 §11). Items R1–R7 and the wording table of R33 §9
+  are handled here — see REVISION NOTES below (one line per item: applied / not applied, and why). R8 concerns the status
+  file and is not part of this file. Every change in the text is marked "[after R33]"; weakened or corrected statements
+  are kept on record. No new computation was run for the revision (only reads of the KR TeX and of R33's logs).
+* **[after R33] ≈ 17:40 revision FINISHED.** R1–R7 and the §9 wording items applied (none declined); see REVISION NOTES.
+  Only this file was edited. **Nothing of mine is running** (I started no process; `R32_inj.py` and other jobs are not
+  mine and were not touched).
+
+## REVISION NOTES (after R33)
+
+* R1 (E1, graded product formula of §0(a)) — **applied**: Prop. 33.4 has a new item (iii′) (graded statement and proof),
+  and §0(a) now cites (iii′) and keeps on record that the first version proved the identity only at `q = 1`. I checked
+  R33's one-line argument myself before writing it as proved: exactness of `e(j)` on graded modules; exactly one
+  composition factor contributes to `e(j)` ((i), (ii)); outer tensor products have total grading; `[j]! = ∏[j^{(k)}]!` as
+  quantum factorials (Lemma 33.1); bar-invariance of `c_π` and of each `c_{π_k}` (Prop. 33.3 applied to `π` and to each
+  `π_k`); `∏c_{π_k} ≠ 0` — so `q^{s}P = q^{−s}P` forces `s = 0`. No gap found.
+* R2 (E2, "the extremal-word route fails" in §0, §8(b), §10) — **applied**: a marked qualification after each of the three
+  passages (original wording kept): the failures are general; in the six project cases every root with `2γ ≤ ν` has a
+  homogeneous cuspidal in every order (the referee's computation, attributed), so the route fails there only for roots
+  needed with `m = 1`. I added, from 33's own §7.2 table, that outside the six cases neither-side extremality does occur
+  for roots with `2γ ≤ ν` (`E_7 ω_7` 380, `D_8` spin 832, `D_9` sample 210 pairs) — so the qualification is stated for the six
+  cases only, not "for the project's types" in general; and that Kleshchev's affine hypothesis remains an objection.
+* R3 (E3, outcome of P33.5) — **applied**: §P′ keeps the original sentence and adds the reworded reading (confirms
+  Lemma 33.6 and the dictionary for a non-homogeneous cuspidal entering only with `m = 1`; not a test of `m ≥ 2`), with a
+  pointer to the referee's `m = 2` stress test. The prediction P33.5 itself (recorded before the run) is unchanged. Also in
+  §5 (Cor. 33.8, "Relation to the referee's route") a one-line pointer to the E2 qualification was added.
+* R4 (E4, KR subsection numbers) — **applied** and **verified against the source** (the KR TeX `090910arxivsub.tex` in the
+  scratchpad copy `R33_sources/kr/x/`, whose e-print has the same byte size as 33's own copy per R33): §3 subsections
+  counted in the TeX — 3.3 "Basic representation theory" (definition of `P_L`), 3.5 "Induction and restriction", 3.6
+  "Divided power functors" (`P(i^n) ≅ [n]!P(i^{(n)})`); "This will be done for a certain natural ordering on `I`" lies in
+  §6.3 "Existence of cuspidal modules"; "From now on we always assume that the elements of `I` are naturally ordered" ends
+  §8.2 "Natural orderings". Changed: (D1) §3.4→§3.6, (D3) §3.1→§3.3, (D6) §3.3→§3.5, §8(d) §6.2→§6.3; KR §8.2 added to (C6)
+  and §8(d); old numbers kept on record. Not flagged by R33: §1.5's reading list "KR §§3.1–3.4" seems to be in the same
+  shifted numbering; I annotated it rather than changed it (what was read is the author's record). The other KR
+  subsection numbers in 33 (§3.2, §4.1, §4.2 `EQSh`, §5.1, §5.2, §6.1 `ECanBasisWeight`, §8.7 type D) are correct in the TeX.
+* R5 (E5, §6 table header) — **applied** as worded in R33 §9; old header kept on record in the cell.
+* R6 (E6, detection of a wrong Lyndon word, §7.1) — **applied**: a marked paragraph after the certificate bullet of §7.1
+  (wrong character → certificate; wrong Lyndon word → `KeyError` crash of the co-standard step), attributed to R33 §6.
+  *Fixer's remark, not refereed and not added to the text:* a run that passes the certificate also certifies the word.
+  The recursion in `33_lib.System.__init__` builds `l` as `l(β_1)l(β_2)` with `l(β_1) < l(β_2)` both Lyndon, so `l` is
+  Lyndon; (i) and (ii) make `l` the maximal word of a non-zero element of `f*`, i.e. good (KR §5.3, definition of good
+  words, read in the TeX); and a good Lyndon word of degree `γ` is `l(γ)` ((W1)). So Lemma 33.9's tacit premise that the
+  word in (ii) is the true `l(γ)` is met by every certified run.
+* R7 (referee's finding and end-to-end tests, recorded as the referee's) — **applied**: new §7.3 "Computed by the referee,
+  not by me" (attribution box; the finding of R33 §1.10/§5.2; the referee's recomputation in one line; the end-to-end tests
+  of R33 §7/§13 with controls and the referee's coverage statement; pointers to `R33_referee.md` sections and to the logs in
+  `checks/R33_logs/`, whose final lines I read to confirm the pointers). One-line pointers to §7.3 added after Prop.
+  33.11 (§5) and after the project table (§6). Not added to 33's own claims, tags or Status as the author's results.
+* R33 §9 wording table — row by row: §0(a),(b) dependency tag → **applied** ("proved modulo the literature listed in
+  §11"; old tag kept on record; (b) says "modulo the same literature" and so follows); §0(a) graded formula → R1;
+  §0(c) → no change (R33: "fine"); §7.2 "this proves" → **applied** ("establishes, by certified computation,"; old wording
+  kept), and I added that for the `D_9` row this holds only for the sampled orders (a clarification, weaker, not flagged
+  by R33); §P′ P33.4 → **not changed** (R33: "acceptable as is"); §0/§8(b)/§10 → R2; P33.5 → R3; §6 header → R5.
+  Also §11 Status: "Not refereed" replaced by the referee's verdict, old line kept on record.
+* R8 (status file) — not mine (the coordinator applies it).
 
 ---
 
@@ -28,14 +84,19 @@
 cuspidal module of the KLR algebra `R(γ)` (Kleshchev–Ram §6), and `l(γ)⟨m⟩` the word in which every letter of `l(γ)` is
 repeated `m` times.
 
-**(a) The reduction [proved, modulo KR, BKM, VV and 30 Thm 30.1; §§2–5].** For every order, the triangularity part of
+**(a) The reduction [proved modulo the literature listed in §11; §§2–5].** *[after R33: the tag read "proved, modulo KR, BKM,
+VV and 30 Thm 30.1", which names only part of the dependencies; the full list — including Leclerc Thm 28's proof, Rosso's
+convexity (Leclerc Prop. 26, not proved there), Papi, McNamara's Thm 3.1 behind BKM Thms 2.8–2.9, BKM Cor. 4.3, 29 Lemma
+29.4 and 30's own literature — is §11 ("Relies on", "Not checked"), which R33 §9 found complete.]* For every order, the triangularity part of
 29.A holds. Conjecture 29.A holds for `(g, ω, <)` **if and only if**, for every non-simple positive root `γ` and every
 `m ≥ 2` with `mγ ≤ ν`,
   `(U_root)(γ, m)`:  `dim e(l(γ)⟨m⟩) L_γ^{∘m} = (m!)^{ht γ}`  (ungraded dimension of a word space),
 equivalently (Lemma 33.7): the only way to write `m·(1,…,1)` as a sum of `m` *pattern vectors* of `L_γ` (§5) is the trivial
 one. For `m = 1` the condition always holds (Brundan–Kleshchev–McNamara Lemma 4.5: `κ_{l(γ)} = 1` for every order).
 More precisely, for every Kostant partition `π = β_1^{m_1}⋯β_r^{m_r}` the coefficient of `b_π` in `θ^{(a_π)}` is the product
-over the blocks of the coefficients of `b_{β_k^{m_k}}` in `θ^{(l(β_k)⟨m_k⟩)}` (Prop. 33.4).
+over the blocks of the coefficients of `b_{β_k^{m_k}}` in `θ^{(l(β_k)⟨m_k⟩)}` (Prop. 33.4(iii′)). *[after R33: in the first
+version this graded identity was asserted here but Prop. 33.4 proved it only at `q = 1` (R33, E1); the graded argument has
+been added as Prop. 33.4(iii′). The criterion above never depended on it: it uses only the value at `q = 1`.]*
 
 **(b) Proved cases [proved, modulo the same literature].** `(U_root)(γ, m)` holds for all `m` whenever every simple root
 occurs in `γ` with coefficient ≤ 2 and at most one with coefficient 2 (Prop. 33.11, a three-line lexicographic argument),
@@ -62,7 +123,13 @@ irrelevant to the project) `(f-UT)` is open for repeated roots with non-homogene
 Lemma 5.9 (any order, any finite type). The referee's route through Kleshchev's extremal words is **not** the right
 general criterion — `l(γ)` is extremal from neither side for some roots in 8 orders of `D_6`, 30 of `E_6`, 204 of `D_7`,
 and Kleshchev's §2 is stated only for untwisted *affine* Cartan matrices — but the unit coefficient holds anyway; the
-correct criterion is the pattern-vector condition of Lemma 33.7, an exact equivalence. The coefficients are more than
+correct criterion is the pattern-vector condition of Lemma 33.7, an exact equivalence. *[after R33] Qualification (R33,
+E2): the failures just listed are failures in general; they do not occur where the project needs `m ≥ 2`. For every root
+`γ` with `2γ ≤ ν` in the six project cases, `L_γ` is homogeneous in every alphabet order (computed by the referee, R33 §5.2;
+see §7.3 below), so there `l(γ)` is extremal from both sides and the extremal-word criterion (in its finite-type form, Cor.
+33.8(3)–(4); Kleshchev's affine-type statements remain not citable as such) would suffice; in the six project cases the
+route fails only for roots that 29.A needs with `m = 1`, where Lemma 33.6 settles them. Outside the six cases it does fail
+for some roots with `2γ ≤ ν` (`E_7 ω_7`, `D_8` spin, the `D_9` sample; §7.2 table).]* The coefficients are more than
 unit-triangular: `c_{ππ′} = dim_q e(j_π)L(i_{π′})/[j_π]!` (graded dimensions of word spaces of irreducible KLR modules, §9).
 
 ## P. Predictions, recorded 2026-12-01 ≈ 14:20 (before any computation of cuspidal characters)
@@ -104,6 +171,11 @@ natural, reversed and (3,1,5,2,4), all three with homogeneous cuspidals.)
 * **P33.5 holds** (`33_logs/tri_D5_w5_V2_o24513.log`): `UNIT-TRIANGULARITY D5_w5 V2: {'ok': 1630}; classes reached 1630 of
   1630` — an independent confirmation, at the level of the KLRW algebra and 26's certified family, on an order whose
   highest-root cuspidal is not homogeneous.
+  *[after R33] Outcome reworded (R33, E3).* The sentence above is true but suggests more than the test covers. Correct
+  reading: the run **confirms Lemma 33.6 (`κ = 1`) and the dictionary (§1.2) at the KLRW level for a non-homogeneous
+  cuspidal, which enters D_5 ω_5 only with `m = 1`** (the highest root `(1,2,2,1,1)` has `2γ ≰ ν = (1,2,3,2,2)`). It does not
+  exercise the root-power case `m ≥ 2` (Lemma 33.7, Prop. 33.11). A test of a non-homogeneous cuspidal with `m = 2` is the
+  referee's end-to-end stress test (D_5, order `(2,4,5,1,3)`, `ν = 2·`highest root), recorded in §7.3.
 
 ---
 
@@ -137,13 +209,13 @@ field is ours. `R(β)` = the KLR algebra (KR §3.2). For simply-laced finite typ
 30.7″(i)); such isomorphisms preserve characters, induction, restriction and classes, so KR's results (any field, their
 `Q`) and Varagnolo–Vasserot's theorem (characteristic 0, geometric `Q`) are about the same algebra.
 
-* **(D1)** [lit: KR Thm 4.2 (Khovanov–Lauda), §3.4; read verbatim] `γ : f_𝒜 ≅ [Proj R]`, `γ(xθ_i^{(n)}) = θ_i^{(n)}γ(x) :=
+* **(D1)** [lit: KR Thm 4.2 (Khovanov–Lauda), §3.6 (divided power functors) *[after R33: was "§3.4"; corrected, E4]*; read verbatim] `γ : f_𝒜 ≅ [Proj R]`, `γ(xθ_i^{(n)}) = θ_i^{(n)}γ(x) :=
   [Ind(γ(x) ⊠ P(i^{(n)}))]`, and `P(i^n) ≅ [n]!·P(i^{(n)})`. Hence `γ(θ^{(j)}) = [Re^{(j)}]` with `Re^{(j)} :=
   Ind(P(y_1^{(r_1)}) ⊠ ⋯ ⊠ P(y_k^{(r_k)}))` and `Re(j) ≅ [j]!·Re^{(j)}`.
 * **(D2)** [lit: Varagnolo–Vasserot arXiv:0901.3992 Thm 4.5, exactly as used and convention-checked in 30 Lemma 30.7″(ii),
   (iii); not re-read here] `γ` maps `B(∞)` bijectively onto the classes of the self-dual indecomposable projectives. For
   `b ∈ B(∞)` let `P_b` be that projective and `L_b` its (self-dual) head.
-* **(D3)** [KR §3.1 (definition of `P_L`: `qdim HOM(P_L, S) = q^{−n}` if `S ≅ L⟨n⟩`, else 0), read; elementary] For a
+* **(D3)** [KR §3.3 *[after R33: was "§3.1"; corrected, E4]* (definition of `P_L`: `qdim HOM(P_L, S) = q^{−n}` if `S ≅ L⟨n⟩`, else 0), read; elementary] For a
   finitely generated graded projective `P`, `[P] = Σ_b qdim HOM(P, L_b)·[P_b]`; and `HOM(Re(j), M) ≅ e(j)M`. With (D1),
   (D2):
   `(∗)   θ^{(j)} = Σ_{b ∈ B(∞)} (qdim e(j)L_b / [j]!) · b`,  each coefficient `= qdim HOM(Re^{(j)}, L_b) ∈ ℕ[q^{±1}]`
@@ -156,7 +228,7 @@ field is ours. `R(β)` = the KLR algebra (KR §3.2). For simply-laced finite typ
   §5.2 that shuffles are counted as permutations; read verbatim] `ch(M_1∘⋯∘M_m) = ch M_1 ∘ ⋯ ∘ ch M_m`; at `q = 1`:
   `dim e(v)(M_1∘⋯∘M_m) = Σ_{(S_1,…,S_m)} ∏_t dim e(v|_{S_t})M_t`, over ordered set partitions of the positions of `v` with
   `|S_t| = ht(deg M_t)`.
-* **(D6)** [lit: KR §3.3, read] `Ind` is left adjoint to `Res`; `Res_{β_1,…,β_r}M = e_{β_1,…,β_r}M`, so
+* **(D6)** [lit: KR §3.5 (induction and restriction) *[after R33: was "§3.3"; corrected, E4]*, read] `Ind` is left adjoint to `Res`; `Res_{β_1,…,β_r}M = e_{β_1,…,β_r}M`, so
   `e(u^{(1)}⋯u^{(r)})Res M = e(u^{(1)}⋯u^{(r)})M` for words `u^{(k)}` of degree `β_k`.
 * **(D7)** [lit: BKM, paragraph after Thm 2.9, citing Khovanov–Lauda Cor. 3.9; read in BKM, KL not read] irreducible KLR
   modules are absolutely irreducible; hence the irreducible graded `R(β_1)⊗⋯⊗R(β_r)`-modules are the `L(i_{τ_1})⊠⋯⊠L(i_{τ_r})`
@@ -185,7 +257,9 @@ field is ours. `R(β)` = the KLR algebra (KR §3.2). For simply-laced finite typ
   κ_λ`"; read verbatim; the proofs of Thm 4.2/Cor. 4.3 not checked.]
 * **(C6)** [lit: KR Thm 8.2 (from Kleshchev–Ram, homogeneous representations), Lemma 8.3, Prop. 8.4, for KR's *natural*
   ordering (KR §6.3 last paragraph: "This will be done for a certain natural ordering on `I`, see §8.2", and the end of
-  §8.3: "for the natural ordering of `I`"; the hypothesis is not repeated inside Lemma 8.3 / Prop. 8.4); read verbatim] For types A, D, E
+  §8.3: "for the natural ordering of `I`"; the hypothesis is not repeated inside Lemma 8.3 / Prop. 8.4; *[after R33, E4:]* the
+  explicit statement of the hypothesis is at the end of KR §8.2: "From now on we always assume that the elements of `I` are
+  naturally ordered"); read verbatim] For types A, D, E
   (except twelve roots of `E_8`) the cuspidal module `L_α` is homogeneous: its words form one component `C` of the weight graph,
   each with multiplicity one, and every word satisfies (ENC) — in particular **no word has two equal adjacent letters**.
 
@@ -199,7 +273,7 @@ has several such parses). `(U_root)(γ, m)`: `dim e(w⟨m⟩)L_γ^{∘m} = ∏_k
 
 | source (arXiv e-print = latest version, TeX read) | read verbatim | numbering check |
 |---|---|---|
-| Kleshchev–Ram 0909.1984**v1** (only version) | §§3.1–3.4, §4 (Thm 4.2, Thm 4.4, Cors 4.5, 4.6), §5 (Lemmas 5.1–5.9 with proofs), §6 (6.1–6.6), §7 (7.1, Thm 7.2 with proof, Conj. 7.3, Prop. 7.4, Cor. 7.5), §8 (8.1–8.4, types A, D, E) | theorem-like environments share one counter per section (`\newtheorem{…}[Proposition]`, `[section]`); counted in the TeX: 5.8 = `LCon`, 5.9 = `LFishy2`, 6.2 = `LKappa`, 6.4 = `LCuspCan`, 6.6 = `LPower`, 7.2 = `TMainIrr`, 8.2 = `Thomog`, 8.3 = `LLec`, 8.4 = `PCuspHomog` (matches R29's numbers) |
+| Kleshchev–Ram 0909.1984**v1** (only version) | §§3.1–3.4 *[after R33: in the TeX, §3 has six subsections — 3.1 preliminary data, 3.2 definition, 3.3 basic representation theory (`P_L`), 3.4 pairings and dualities, 3.5 induction and restriction, 3.6 divided power functors; the subsections cited in §1.2 are §§3.2, 3.3, 3.5, 3.6 (numbers corrected there, E4). This range was apparently written in the same shifted numbering (then = §§3.3–3.6); the record does not say more, so it is left as written]*, §4 (Thm 4.2, Thm 4.4, Cors 4.5, 4.6), §5 (Lemmas 5.1–5.9 with proofs), §6 (6.1–6.6), §7 (7.1, Thm 7.2 with proof, Conj. 7.3, Prop. 7.4, Cor. 7.5), §8 (8.1–8.4, types A, D, E) | theorem-like environments share one counter per section (`\newtheorem{…}[Proposition]`, `[section]`); counted in the TeX: 5.8 = `LCon`, 5.9 = `LFishy2`, 6.2 = `LKappa`, 6.4 = `LCuspCan`, 6.6 = `LPower`, 7.2 = `TMainIrr`, 8.2 = `Thomog`, 8.3 = `LLec`, 8.4 = `PCuspHomog` (matches R29's numbers) |
 | Leclerc math/0209133**v3** | §2 (the quantum shuffle, TeX labels `eq:1.4`–`eq:1.6`), §3 (Lyndon words, co-standard factorisation, Lemma `costandard`, Props 17, 18, 24, 25), §4 (Prop. 26, Cor. 27, Thm 28 with proof, §§4.5–4.6), §5 (Thm 40, Cor. 41, §5.5 algorithm with the display `kappal`), §8 (types D, E, Prop. 56 with proof and the closing remark); sections counted with the Introduction as §1, consistent with KR's citations "[Lec, §5.5]", "[Lec, §8]" | one global counter (`[example]`), counted: 17 `factgood`, 18 bijection, 25 recursion, 26 convexity, 27 `smallest`, 28 `RossoPBW`, 40 `th7`, 41 `E*_l = b*_l`, 56 `coeff1` (matches KR's citations) |
 | Brundan–Kleshchev–McNamara 1210.6900**v4** | §§2.3–2.5 conventions (convex orderings and Papi, root vectors, KP, `\bar Δ`, the remark on KR's orientation), Thms 2.2, 2.8, 2.9, Lemmas 2.10–2.12, §4.1 (minimal pairs), Cor. 4.3, §4.2 (Leclerc's algorithm, `i_α`, `κ_α`), Lemma 4.5 with proof | counted in the TeX (one counter per section): 2.2 `ct`, 2.8 `mac1`, 2.9 `mac2`, 2.10 `maclem`, 2.11 `pl`, 2.12 `sc`, 4.1 `Cases`, 4.2 `sf`, 4.3 `chprop`, 4.5 `rtheory` |
 | McNamara 1207.5860**v3** | §2.1 (convexity Lemma 2.1), §3 (Thm 3.1, Lemmas 3.2–3.4 with proofs) | not needed beyond BKM's restatements |
@@ -297,13 +371,17 @@ order, at every label `L = (γ, γ′, π)`: `[P′_{s(L)}] = c_π·b_{U(L)} + �
 
 ## 4. The leading coefficient factorises over the root-power blocks; the exact criterion
 
-**Proposition 33.4 [proved, given (C2)–(C4), (D3)–(D7), Lemmas 33.1, 33.2].** Let `π = β_1^{m_1}⋯β_r^{m_r}`, `π_k := (β_k^{m_k})`,
+**Proposition 33.4 [proved, given (C2)–(C4), (D3)–(D7), Lemmas 33.1, 33.2; for (iii′) also Prop. 33.3 [after R33]].** Let `π = β_1^{m_1}⋯β_r^{m_r}`, `π_k := (β_k^{m_k})`,
 `j = j_π`. Then
 (i) `Res_{m_1β_1,…,m_rβ_r} L(i_π)` has exactly one composition factor isomorphic, up to shift, to
     `L(l(β_1)^{m_1}) ⊠ ⋯ ⊠ L(l(β_r)^{m_r})`;
 (ii) every composition factor `S` of that restriction with `e(j)S ≠ 0` is of this form;
 (iii) `dim e(j)L(i_π) = ∏_k dim e(j^{(k)}) L(l(β_k)^{m_k})` (ungraded), and `c_π = 1` iff `c_{π_k} = 1` for every `k`, where
     `c_{π_k}` is the coefficient of `b_{π_k}` in `θ^{(j^{(k)})}` (in `f_{m_kβ_k}`). Every `c_{π_k}` is non-zero; so `c_π ≠ 0`.
+(iii′) **[after R33]** *Graded:* `qdim e(j)L(i_π) = ∏_k qdim e(j^{(k)}) L(l(β_k)^{m_k})` (each `L(l(β_k)^{m_k})` self-dual), and
+    `c_π = ∏_k c_{π_k}` in `ℕ[q^{±1}]`. *(The first version stated the graded product only in §0(a) and proved it only at
+    `q = 1`, i.e. `c_π(1) = ∏_k c_{π_k}(1)`; gap E1 of R33, closed by the argument below, which is R33's (§10, E1), checked
+    line by line by the fixer.)*
 *Proof.* (ii) Prop. 33.3's argument with `σ = π`: `i_π ≤ i_{τ_1}⋯i_{τ_r} ≤ i_π`, so `τ_k = π_k` for all `k`.
 (i) *At least one:* `L(i_π)` is a quotient of `Δ(i_π) = Ind(L_{β_1}^{∘m_1}⊠⋯⊠L_{β_r}^{∘m_r})⟨s⟩` (C3), so by adjunction (D6)
 `Hom(L_{β_1}^{∘m_1}⊠⋯⟨s⟩, Res L(i_π)) ≠ 0`, and the source is irreducible ((C2), (D7)), hence a composition factor; it is
@@ -315,7 +393,16 @@ the factor of (i) contributes, with `dim e(j)(⊠_k L(l(β_k)^{m_k})) = ∏_k di
 (`[j]! = ∏[j^{(k)}]!`): `c_π(1) = ∏_k c_{π_k}(1)`. Each `c_{π_k}` is non-zero: `j^{(k)}` is a shuffle of `m_k` copies of `l(β_k)`, a word
 of `L_{β_k}`, so by (D5) a word of `L_{β_k}^{∘m_k} = L(l(β_k)^{m_k})` (up to shift). A non-zero bar-invariant element of `ℕ[q^{±1}]`
 with value 1 at `q = 1` is `1`; a non-zero element of `ℕ[q^{±1}]` has value `≥ 1`. Hence `c_π = 1 ⟺ c_π(1) = 1 ⟺ all c_{π_k}(1) = 1 ⟺
-all c_{π_k} = 1`. ∎
+all c_{π_k} = 1`.
+(iii′) **[after R33]** `e(j)` is a degree-0 idempotent, so `M ↦ e(j)M` is exact and `qdim e(j)(·)` is additive along a graded
+composition series of the graded module `Res L(i_π)`, whose factors are shifts of the modules of (D7). By (ii) and (i) exactly
+one factor contributes to `e(j)`, namely `(⊠_k L(l(β_k)^{m_k}))⟨s⟩` for some `s ∈ ℤ`; the grading of an outer tensor product is
+the total degree, so `qdim e(j)L(i_π) = q^{s′}∏_k qdim e(j^{(k)})L(l(β_k)^{m_k})` with `s′ = ±s` (a fixed grading shift in the
+convention for `Res`, if any, is absorbed in `s′`). Divide by `[j]! = ∏_k [j^{(k)}]!` (Lemma 33.1; an identity of quantum
+factorials, the maximal runs of `j` being those of the `j^{(k)}`) and use (∗) for `π` and for each `π_k` (`i_{π_k} = l(β_k)^{m_k}`, so
+`L_{b_{π_k}} ≅ L(l(β_k)^{m_k})`): `c_π = q^{s′}P`, `P := ∏_k c_{π_k}`. Now `c_π` is bar-invariant (Prop. 33.3), `P` is bar-invariant
+(Prop. 33.3 applied to `β = m_kβ_k`, `π = π_k`, for each `k`), and `P ≠ 0` (each `c_{π_k} ≠ 0`; `ℤ[q^{±1}]` is a domain). So
+`q^{s′}P = c_π = \bar{c_π} = q^{−s′}P`, hence `q^{2s′} = 1`, `s′ = 0` and `c_π = ∏_k c_{π_k}`. ∎
 
 **Theorem 33.5 (the exact criterion) [proved, given the above and 29 Lemma 29.4].** For a total order `<` and `β ∈ Q⁺`:
 `(f-UT)_β` holds ⟺ `c_{(γ^m)} = 1` for every non-simple positive root `γ` and every `m ≥ 1` with `mγ ≤ β` ⟺ `(U_root)(γ, m)` for all
@@ -390,6 +477,7 @@ Two caveats: Kleshchev's §2 is stated for untwisted **affine** Cartan matrices 
 untwisted affine type", §2.1, read verbatim), so it is not citable as stated for finite type — Lemma 33.7 replaces it; and,
 more importantly, (3) **fails** for some roots in some orders (§7: `l(γ)` extremal from neither side for some root in 8 of 720
 orders of D_6, 30 of 720 of E_6, 204 of 5040 of D_7), whereas (2) never failed. Extremality is sufficient, not necessary.
+*[after R33: in the six project cases these failures concern only roots with `2γ ≰ ν`; see the qualification in §0 and §7.3.]*
 
 **Proposition 33.11 (one doubled letter) [proved, given KR Thm 7.2(ii) and Lemma 33.6].** Let `γ` have all simple-root
 coefficients `≤ 2` and at most one equal to 2. Then for every order `(P_m)` holds for every `m`, hence `(U_root)(γ, m)` for every
@@ -403,6 +491,9 @@ Every word of `L_γ` is `≤ w` (KR Thm 7.2(ii): `w` is the highest word). `u₊
 where `w` has `w_{p+1} ≠ z`: so `u₊ ∈ L_γ` forces `z < w_{p+1}`. `u₋` agrees with `w` up to `p−1` and has `w_{p+1}` at position `p`
 (note `p+1 < p′`) where `w` has `z`: so `u₋ ∈ L_γ` forces `w_{p+1} < z`. Both cannot hold; so `Pat(γ) ⊆ {a, a+δ}` or `⊆ {a, a−δ}`,
 and `a` is a vertex. ∎
+*[after R33] Computed by the referee, not by me (§7.3):* in the six project cases the non-trivial branch `|Pat(γ)| = 2` of
+this proof never occurs for a root that 29.A needs with `m ≥ 2` — all those cuspidals are homogeneous in every order. The
+proposition remains the proof; the referee's computation is a cross-check.
 
 **Conjecture 33.C [conjecture; computed evidence §7].** For every simply-laced finite type, every order and every positive
 root `γ`, `a = (1,…,1)` is a vertex of `conv Pat(γ)` (equivalently `(U_root)(γ, m)` for all `m`). Evidence: the peeling
@@ -439,7 +530,7 @@ the project's labels: §8(c).) ∎
 
 **The project's cases, version by version.**
 
-| case | `ν` | non-simple `(γ, m)` with `mγ ≤ ν`, `m ≥ 2` (roots; max `m`) | Thm 33.0(b)(i): every order | (b)(ii): KR natural order (= project alphabet) | computed, every order (`33_cases.py`, direct count) |
+| case | `ν` | non-simple `(γ, m)` with `mγ ≤ ν`, `m ≥ 2` (roots; max `m`) | Thm 33.0(b)(i): every order | (b)(ii): KR natural order (project alphabet for A, E; reversed for D) *[after R33: header was "(= project alphabet)", wrong for the D rows (E5); the cells were right]* | computed, every order (`33_cases.py`, direct count) |
 |---|---|---|---|---|---|
 | sl_6 ω_3 = A_5 ω_3 | (1,2,3,2,1) | 3 roots; 2 | yes (type A) | yes (natural) | yes (120 orders) |
 | D_5 ω_5 | (1,2,3,2,2) | 7 roots; 2 | yes (all `γ` multiplicity-free) | yes (reversed `(5,4,3,2,1)`) | yes (120) |
@@ -450,6 +541,9 @@ the project's labels: §8(c).) ∎
 
 (The column counts the non-simple `γ` with `2γ ≤ ν` — computed with `33_cases.nu_of` and `33_lib.positive_roots`, as in
 `33_scope.py`; for type A these are the segments of length ≥ 2 inside the support of `ν/2`, e.g. 6 = 3+2+1 for A_6 ω_3.)
+*[after R33]* The referee's independent checks of these six cases — all needed cuspidals homogeneous in every order, and
+end-to-end tests of `(f-UT)` from Lusztig's form alone for the D_4 and D_5 sub-roots with a coefficient 2 — are recorded,
+as the referee's, in §7.3. The scope and counts of this table were recomputed by the referee and agree (R33 §4).
 
 **About the two D_6 ω_6 labels with a repeated root and no independent evidence (classes 32 836, 32 933; 29 §4.7′).** They
 are now covered by proof: Theorem 33.0(b)(i) gives 29.A for D_6 ω_6 in every order, in particular the natural one used by
@@ -480,6 +574,13 @@ and a non-maximal splitting of a run multiplies by a quantum binomial), so `c �
 non-negativity of both gives `c = 1`. ∎
   `33_lib.serre_check`, `integrality_unit_check` and assertions in `compute_cuspidal` check (i)–(v) for **every** character
   used below (0 failures in all runs, `uncert = 0` in all logs).
+  *[after R33] How an error is detected (R33 §6, negative controls run by the referee with 33's code, imported read-only;
+  E6).* A **wrong character** is detected by the certificate (one coefficient increased by 1, or one word deleted, fails (i); the
+  character multiplied by `[2]` or by `q` fails (iv), resp. (iv) and (v); a genuine element of `f*` with the wrong maximal
+  word fails (ii) and (v)). A **wrong Lyndon word** (a non-good Lyndon word fed in, below or above `l(γ)`) is detected by a
+  **crash** of the co-standard step (`KeyError` in `compute_cuspidal`: its co-standard factor is not a good Lyndon word, so
+  `root_of` has no entry), not by a failure of the certificate. "Every character is checked" above is to be read with
+  this: for a wrong word, the detection mechanism is the crash.
 * **External check of the code against the literature:** for KR's natural order of `D_5` (the project's `(5,4,3,2,1)`), the
   computed character of the highest root is exactly KR §8.7's (type D) 5-word set `X` (`(1,3,4,5,2,3,4), …`) transported by the label
   map of §8(c): `{(5,3,2,1,4,3,2), (5,3,2,4,1,3,2), (5,3,2,4,3,1,2), (5,3,4,2,1,3,2), (5,3,4,2,3,1,2)}`.
@@ -509,14 +610,60 @@ non-negativity of both gives `c = 1`. ∎
 | 29's own `29_tri.py D5_w5 --variant V2 --order 2,4,5,1,3` (`tri_D5_w5_V2_o24513.log`) | 1 (non-homogeneous) | all 1630 labels, KLRW level | — | — | — | — | — | — | `{'ok': 1630}` |
 
 Reading the table: "peeling fails = 0" in a row means `(U_root)(γ, m)` for **every** `m` for every root tested in that row (Cor.
-33.8(2)); with Lemma 33.6 and Theorem 33.5 this proves 29.A for **every** order and every minuscule `ω` of `D_7`, and (rows
-`min_*`) of the cases listed, modulo the certified computation. The rows `33_cases.py` are an independent direct check of
+33.8(2)); with Lemma 33.6 and Theorem 33.5 this establishes, by certified computation, 29.A for **every** order and every
+minuscule `ω` of `D_7`, and (rows `min_*`) of the cases listed. *[after R33: the sentence read "this proves 29.A … modulo
+the certified computation"; reworded as suggested in R33 §9 — the conclusion rests on the computation, not on a proof.
+For the `D_9` row it holds only for the 2000 sampled orders, not for every order (as §0(c), (d) say).]* The rows `33_cases.py` are an independent direct check of
 exactly the condition of Theorem 33.5 for the project's cases, without the peeling argument.
 
 * **Side finding (literature).** Leclerc's closing remark of §8 ("We believe that Proposition 56 [`b*_l = Σ_{w∼l} w`, all
   coefficients 1] also holds for all other total orderings") is **false**: `D_5`, order `(2,4,5,1,3)`, highest root: `b*_l`
   has words with coefficient `q + q^{−1}` (e.g. `(2,2,3,1,5,4,3)`) [computed, certified by Lemma 33.9]. (KR §8.3 already
   corrected Prop. 56 for twelve roots of `E_8` in the natural order.)
+
+### 7.3 Computed by the referee, not by me [after R33]
+
+> **Attribution.** Everything in this subsection was computed by the **referee of 33** with the referee's own code
+> (`checks/R33_*.py`, no import of 33's code except read-only for comparisons) and is reported in `R33_referee.md`. It is
+> recorded here because it bears on the statements of 33; it is **not** a result of 33's author, and it was not re-run for
+> this revision. Tags below are the referee's. Pointers: R33 §1.10, §5.1–5.2, §7, §13; logs `checks/R33_logs/`.
+
+* **Finding (R33 §1.10, §5.2) [computed by the referee].** In all six project cases (sl_6 ω_3, D_5 ω_5, sl_7 ω_3, D_6 ω_6,
+  E_6 ω_1, sl_8 ω_4), in **every** alphabet order (120, 120, 720, 720, 720, 5040 orders), every non-simple root `γ` with
+  `2γ ≤ ν` (3, 7, 6, 14, 23, 10 roots) — i.e. every root that 29.A needs with `m ≥ 2` — has a **homogeneous** cuspidal
+  `L_γ`, so `Pat(γ) = {a}`: 0 non-homogeneous, 0 with `|Pat| > 1`, 0 counts `≠ (m!)^{ht γ}` (method: ungraded characters as
+  null spaces of the classical Serre conditions, independent of Leclerc's algorithm, R33 §5.1; script `R33_cusp.py`; logs
+  `checks/R33_logs/cusp_A_5_all_omega_3.log`, `cusp_D_5_all_omega_5.log`, `cusp_A_6_all_omega_3.log`,
+  `cusp_D_6_all_omega_6.log`, `cusp_E_6_all_omega_1.log`, `cusp_A_7_all_omega_4.log`). The referee's reading: within the
+  project, 29.A's repeated-root condition is the trivial case `Pat = {a}` of Lemma 33.7 (Cor. 33.8(1)) in every order; the
+  non-trivial branch of Prop. 33.11 (`|Pat| = 2`) never occurs where 29.A needs it; non-trivial behaviour (`|Pat| > 1`,
+  non-extremal `l(γ)`) occurs, in these six cases, only for roots that 29.A needs with `m = 1`. **Prop. 33.11 remains the proof** of Thm
+  33.0(b)(i); this finding is a computed cross-check of it, not a replacement.
+* **Independent recomputation (R33 §5.2) [computed by the referee].** The referee's characters agree with 33's at `q = 1`
+  (0 mismatches, `κ(1) = 1` throughout) on D_4, D_5, D_6 (all orders, all roots), the six project cases (all orders, roots
+  with `2γ ≤ ν`), D_7 ω_7 (all 5040 orders), and samples of E_6 (all roots, 102 orders), D_8 ω_8 (102 orders), E_7 ω_7 (32
+  orders, 45 of the 48 roots); R33 §5.2 table.
+* **End-to-end tests (R33 §7, §13) [computed by the referee].** A test of `(f-UT)_ν` that uses none of 33's argument: only
+  Lusztig's algebra `f`, his bilinear form, the bar involution and Lusztig 14.2.3 (`±B` = bar-invariant elements of `_𝒜f` with
+  `(b, b) ∈ 1 + v^{−1}ℤ[[v^{−1}]]`); the letter-wise monomials `θ^{(j_π)}` are processed by decreasing `i_π` and the unique
+  bar-invariant correction is tested at each step (no KLR algebra, no cuspidal modules).
+  - D_4, `ν = (2,4,2,2) = 2·`highest root, `|KP(ν)| = 108`: `(f-UT)_ν` holds in **all 24 orders** (`R33_e2e.py`; log
+    `checks/R33_logs/e2e_D4_all.log`).
+  - D_5, `ν = (2,2,4,2,2) = 2·(1,1,2,1,1)`, `|KP(ν)| = 405`: holds in **all 120 orders** (exact version `R33_e2e.py`: logs
+    `e2e_D5_22422.log`, 6 orders, and `e2e_D5_22422_all.log`, 26 orders, stopped by the referee; numpy version
+    `R33_e2e_np.py`, modulo `2^31 − 1`: `e2e_np_D5_22422_rest.log`, the remaining 94 orders; the union checked by the referee:
+    120 distinct orders).
+  - **Stress test:** D_5, order `(2,4,5,1,3)`, `ν = (2,4,4,2,2) = 2·`highest root, whose cuspidal is non-homogeneous (`|Pat| > 1`,
+    `l(γ)` only right-extremal, two coefficients 2 — outside Prop. 33.11), `|KP(ν)| = 1128`: `(f-UT)_ν` holds, all 1128 steps
+    (`R33_e2e_np.py`; log `e2e_np_D5_24422_o24513.log`). For this root the unit coefficient with `m = 2` is otherwise only
+    33's computed claim (§7.2, row `D 5 all 3`).
+  - Controls (R33 §7 table): the numpy and exact versions agree on D_4 and D_5 natural; with the plain KR word `i_π` in
+    place of `j_π` the test fails at the first repeated non-simple root, and processing by increasing `i_π` fails at the
+    second step (D_4 natural).
+  - Coverage (R33 §11, R7, the referee's statement): the D_4 and D_5 `(2,2,4,2,2)` tests cover, in every induced order, every
+    root with a coefficient 2 that 29.A needs with `m = 2` in D_6 ω_6 and E_6 ω_1, except `(1,1,1,2,1,1)` of E_6 (as
+    sub-roots: `(0,0,1,2,1,1)` of D_6, `(0,1,1,2,1,0)` of E_6 are D_4 highest roots; `(0,1,1,2,1,1)` of D_6 and E_6 and
+    `(1,1,1,2,1,0)` of E_6 are the D_5 root `(1,1,2,1,1)`). (`(f-UT)_{2γ}` gives `c_{(γ^2)} = 1` by Theorem 33.5, direction ⟹.)
 
 ---
 
@@ -529,7 +676,10 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
   criterion: Lemma 33.7. `m = 1`: always (Lemma 33.6, BKM). `m ≥ 2`: proved for at most one coefficient 2 (Prop. 33.11) and
   for homogeneous / one-sided extremal cuspidals (Cor. 33.8); computed far beyond the project's needs (§7); open in general
   (Conj. 33.C). Kleshchev's Lemma 2.28 / Prop. 2.31: stated for untwisted affine type only (hypothesis read verbatim), and
-  their hypothesis (an extremal word) fails for some roots and orders; not used.
+  their hypothesis (an extremal word) fails for some roots and orders; not used. *[after R33] Qualification (R33, E2):
+  these failures are general, not failures where the project needs `m ≥ 2` — for every root with `2γ ≤ ν` in the six project cases `L_γ` is homogeneous in
+  every order (computed by the referee, R33 §5.2; §7.3), so there the extremal-word criterion (finite-type form: Cor.
+  33.8(3)–(4)) would work; in the six project cases it fails only for roots that 29.A needs with `m = 1`.]*
 * **(c) KR §8's ordering vs the project's alphabets.** The project's colour numbering is Bourbaki's (26_whole.cartan =
   29_lib = R29_lib = 33_lib: A chain; D: chain `1−⋯−(n−1)`, `n` attached to `n−2`; E: `1−3−4−5−6(−7−8)`, `2` attached to `4`).
   KR §8.2's natural orderings are `1 < 2 < ⋯ < ℓ` in KR's labels: type A = Bourbaki; type E = Bourbaki (KR's picture: `1−3−4−5−⋯`,
@@ -541,7 +691,8 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
   example of KR §8.7 (§7.1). For the project's cases the identification is no longer needed: Theorem 33.0(b)(i) covers all
   orders.
 * **(d) What was read verbatim, and the exact hypotheses.** §1.5. Hypotheses that matter: KR's Prop. 8.4 is for the
-  natural ordering (stated in KR §6.2 and §8.3, not inside the proposition); Kleshchev 1210.6556 §2 is affine; BKM Lemma 4.5
+  natural ordering (stated in KR §6.3 *[after R33: was "§6.2"; corrected, E4]*, §8.2 — explicitly: "From now on we always
+  assume that the elements of `I` are naturally ordered" *[after R33, added]* — and §8.3, not inside the proposition); Kleshchev 1210.6556 §2 is affine; BKM Lemma 4.5
   holds for any convex order and any choice of minimal pairs (read); KR Lemma 5.9 has no hypothesis beyond finite type.
 * **Coordinator's points.** (1) 29 Lemma 29.4 is the version checked in §2. (2) The target is 29 §5's quantified Conjecture
   29.A with `◁` as defined there; Theorem 33.0 is stated for it (via 29 Lemma 29.4(c), the choice of admissible order is
@@ -568,7 +719,11 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
 * **R29 §2.5, 29 §5:** the route "unit multiplicity follows if `l(β)` is an extremal word (Kleshchev Lemma 2.28, Prop.
   2.31)" — (i) Kleshchev's §2 assumes an untwisted **affine** Cartan matrix; (ii) `l(β)` is extremal from neither side for some
   roots in 8/720 orders of D_6, 30/720 of E_6, 204/5040 of D_7, and for some roots with `2γ ≤ ν` in `E_7 ω_7` (§7); so the route
-  cannot give all orders. Replaced by Lemma 33.7 (exact) and Prop. 33.11.
+  cannot give all orders. Replaced by Lemma 33.7 (exact) and Prop. 33.11. *[after R33] Qualification (R33, E2): "cannot give
+  all orders" holds in general (with `2γ ≤ ν`: `E_7 ω_7`, also `D_8` spin and the `D_9` sample, §7.2 table), but not for the six
+  project cases: there every root with `2γ ≤ ν` has a homogeneous cuspidal in every order (computed by the referee, R33 §5.2;
+  §7.3), so objection (ii) does not apply to them — the route would work there, and fails only for roots that 29.A needs
+  with `m = 1`; objection (i) (Kleshchev's affine hypothesis) remains, with Cor. 33.8(3)–(4) as the finite-type replacement.]*
 * **R29 §2.5 (R1):** the reason given for "runs never merge at block junctions" is incomplete (Lemma 33.1 supplies the missing
   comparison and the one-letter case); and (R1) as stated is only the "if" direction — the coefficient in fact factorises
   (Prop. 33.4).
@@ -587,7 +742,8 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
 
 ## 11. Status
 
-* **Proved here** (given the cited statements): Lemma 33.1, Lemma 33.2, Prop. 33.3, Cor. 33.3′, Prop. 33.4, Theorem 33.5,
+* **Proved here** (given the cited statements): Lemma 33.1, Lemma 33.2, Prop. 33.3, Cor. 33.3′, Prop. 33.4 (incl. the graded
+  item (iii′), added [after R33]), Theorem 33.5,
   Lemma 33.6 (given BKM), Lemma 33.7, Cor. 33.8, Lemma 33.9, Prop. 33.11, Theorem 33.0(a), (b); check of Lemma 29.4 (§2).
 * **Relies on** [lit]: Kleshchev–Ram 0909.1984v1 Thm 4.2, Cor. 4.6, Lemmas 5.6–5.9, 6.2, 6.4, 6.6, Thm 7.2 (and its proof),
   Thm 8.2, Lemma 8.3, Prop. 8.4 — read verbatim; Leclerc math/0209133v3 Props 17, 18, 25, 26 (Rosso), Thm 28 (proof), §4.5 (Papi)
@@ -602,7 +758,10 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
   repeated non-homogeneous cuspidals.
 * **Not checked:** the geometric input of VV Thm 4.5; Rosso's convexity and Papi's theorem (used through Leclerc §4.5 and KR
   Lemma 5.8); the proofs of BKM Thm 4.2 / Cor. 4.3 and of McNamara's results behind BKM Thms 2.8–2.9; KL Cor. 3.9.
-* **Not refereed.**
+* ~~Not refereed.~~ *[after R33: this line read "Not refereed."]* **Refereed: `R33_referee.md`** — no mathematical error
+  found; Conjecture 29.A a theorem modulo the cited literature in all six project cases for every alphabet order (R33 §0,
+  §9 for the precise statement and its dependency list); six minor defects E1–E6, repaired here (REVISION NOTES at the
+  top). The referee's own computations (finding on homogeneity, end-to-end tests) are recorded, as the referee's, in §7.3.
 
 ## 12. Files
 
@@ -616,3 +775,5 @@ exactly the condition of Theorem 33.5 for the project's cases, without the peeli
   `tri_D5_w5_V2_o24513.log`, `lexonly.log`; batch drivers `33_batch1.sh`, `33_batch2.sh`, `batch{1,2}.out`; `sweep_E7_sample_m2.log` is the
   stopped first E_7 attempt (4 orders, superseded by `min_E7_w7_all.log`).
 * Data: `proofs/checks/33_data/tri_D5_w5_V2_o24513.json.gz` (output of 29's `29_tri.py`, run read-only).
+* *[after R33]* Referee's files (not 33's; cited in §7.3): `proofs/R33_referee.md`, scripts `proofs/checks/R33_*.py`, logs
+  `proofs/checks/R33_logs/`.
