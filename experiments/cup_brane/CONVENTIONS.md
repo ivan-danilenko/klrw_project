@@ -27,6 +27,35 @@ ring `R` itself (the definition, the basis theorem, the gluing data after rescal
 field in which all parameters are non-zero ("generic parameters"; the work on the minimal resolution,
 where idempotents divide by monomials in `r` and `t`).
 
+### Are `t_{cc'}` and `t_{c'c}` related? (remark added 2026-12-02; not refereed)
+
+No. They are two independent variables of `R`, and no relation between them is needed: the condition
+for a basis theorem in Rouquier's setting, `Q_{cc'}(u, v) = Q_{c'c}(v, u)`, holds for any values, because
+each coefficient is attached to the dot of its own colour (§3). The usual choice in the literature is
+`t_{c'c} = −t_{cc'}`, so that the bigon is a difference of dots.
+
+When the parameters are invertible, the choice is a normalisation. Rescale the generators of §2 by
+non-zero scalars: `x ↦ λ_c x` for a dot on colour `c`, `ψ ↦ μ_c ψ` for a crossing of two strands of
+colour `c`, and the crossings of adjacent colours `c`, `c'` (resp. of colour `c` with a red strand of
+colour `c`) so that the product of the two crossings of a bigon is multiplied by `A_{cc'} = A_{c'c}`
+(resp. `B_c`). The relations of §3 keep their form, with new parameters
+
+    r_c ↦ λ_c μ_c r_c,     t_{cc'} ↦ A_{cc'} t_{cc'} / λ_c,     u_c ↦ B_c u_c / λ_c
+
+(the defects `r_c t_{cc'}` and `r_c u_c` of the braid relation then change by `μ_c A_{cc'}` and `μ_c B_c`,
+as they must). In particular the ratio `t_{cc'}/t_{c'c}` is multiplied by `λ_{c'}/λ_c`. Since the Dynkin
+diagram is a tree, the `λ_c` can be chosen from a root outwards to give every ratio any prescribed
+non-zero value; then `A`, `μ`, `B` set one `t` of each edge, every `r_c` and every `u_c` to `1`. So over
+a ring in which the parameters are invertible, the algebras for all values of the parameters are
+isomorphic, and `t_{c'c} = −t_{cc'}` and `t_{c'c} = t_{cc'}` give the same algebra. This agrees with the
+remark of Aganagic–LePage–Rapčák quoted in §7. On a diagram with a cycle the product of the ratios
+around the cycle would be an invariant.
+
+Over the polynomial ring `R` the rescaling is not available and the parameters are independent: for
+instance one of `t_{cc'}`, `t_{c'c}` can be sent to zero and not the other. The isomorphism above also
+changes the normalisation of every generator, so formulas with explicit coefficients (differentials,
+gluing maps) have to be transported by it, not read off with the parameters replaced by `1`.
+
 ## 2. Generators, products, diagrams
 
 * A **state** `s` is a sequence of colours and red strands, read left to right.
