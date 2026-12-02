@@ -56,8 +56,14 @@ Running at the time of the save (two agents; at most two at a time, by the owner
    correct; the conclusion "combining with R31's certificate does not close the gap" is wrong (it reaches every type
    of `sl_6 ω_3` and `D_5 ω_5`, given the off-diagonal relations and `[q³]C′`); P32.2 certified type by type; P32.3′
    fails also on `sl_6 ω_3` and is ill-posed; consequences for the resolution overstated. Repair list R1–R12 in
-   `R32_referee.md`; **fixer for 32 started about 18:35** (edits only `32_diagonal_relations.md`, marks changes
-   "[after R32]"). Nothing of R32 is running. With R31, R32 and R33 back, no referee is running.
+   `R32_referee.md`; **fixer for 32 ran about 18:35–18:50: all twelve items applied** (changes marked
+   "[after R32]" in `32_diagonal_relations.md`). Nothing of R32 or of the fixer is running. With R31, R32 and R33
+   back and repaired, fronts 31, 32, 33 are refereed.
+   **2026-12-02 about 09:30: front 34 started on the owner's choice ("Joint propagation")** — write-up
+   `34_joint_propagation.md`, scripts `checks/34_*`: in `sl_6 ω_3` and `D_5 ω_5`, can the off-diagonal signs and the
+   diagonal relations at and near the complement types be determined together from the states and `C′` alone (Conj.
+   31.3 shapes + Rule G + Rule 32.8 + R31's linear certificate), without KLRW products; checked against stored data.
+   It is the only agent running.
 4. **Front 33, proof of Conjecture 29.A for repeated roots** and 5. **referee `R31` for front 31** — both started
    2026-12-01 about 14:15 on the owner's explicit request ("Start agents working on the proof you recommended, and a
    referee pass for front 4"), so four agents run at once for now. Write-ups `33_leading_state_proof.md` (route:
