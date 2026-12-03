@@ -45,6 +45,25 @@ machine is awake.
   (log `checks/34_logs/prop_D5_w5.log`, wall-clock limit 21600 s) and had about two minutes of CPU time by 09:00;
   earlier attempts are kept as `prop_D5_w5_v1…v5_*.log`. Its RESUME NOTES begin with a "CURRENT STATE" block.
 
+**Update 2026-12-03 about 12:45.** The machine is on mains power. **Front 34: the propagation is complete at
+`D_5 ω_5`** (all 1630 diagonal spaces and 148 092 signs; equal to the stored relations up to an arrow sign change;
+`checks/34_logs/prop_D5_w5.log`, `verify_D5_w5.log`, final lines read by the coordinator; 4.2 h, 5.6 GB; it used random
+compression in the elimination and met 21 non-affine admissible sets — the agent is to say in what sense this is a
+determination). The agent is writing up (controls, cost estimate for `D_6 ω_6`, final report). Referee `R35` is running
+(its battery finishing the blind test of 35 at `D_5 ω_5`; proofs not yet checked).
+**Decision of the owner, 2026-12-03 (asked "What agents should run next?", chose three of four lines offered):**
+1. *End-to-end in a new case*: build a minimal resolution entirely by the new method (types, idempotents, maps,
+   relations from the rules; then `d² = 0` and exactness) in a case never computed by brute force — `D_6 ω_1` first
+   (all types whole), then `sl_7 ω_3` (first new case with complement types).
+2. *Local sign rule*: a closed or local rule for the off-diagonal signs (and a proof of Rule G), from the two fully
+   reconstructed triple-colour cases; the propagation's cost (4.2 h for 1630 types) puts `D_6 ω_6` (32 948 types) out of
+   reach as it stands.
+3. *Proofs of the computed rules*: the shape rule 31.3, "identity components suffice" (P32.2), Rule SHORT of 35, the
+   scalar 1 of the push–pull arrows.
+Not chosen: contracting-homotopy certificates for Lean. Order of starting, two agents at a time (the owner's earlier
+decision): referee `R34` when 34 hands back; fixer for 35 when `R35` hands back; then lines 1, 2, 3 as slots free up
+(1 and 2 use 34's code and data, so after its hand-back).
+
 If the session dies: for each front start a fresh agent (model Opus) with `README_FOR_PROVERS.md`, the write-up and its
 scripts, and let it continue from the RESUME NOTES; briefs and rules as in the section of 10:00 below and under
 "Standing decisions of the owner".
