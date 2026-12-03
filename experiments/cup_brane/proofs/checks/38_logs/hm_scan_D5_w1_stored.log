@@ -1,0 +1,17 @@
+# D5_w1: 449 whole classes, scanning 449 (seed 38)
+[    0.1s] RESULT D5_w1
+   (HC) every pair in a component inverted / same source run / same target run: holds: 601
+   (HI) d is an involution: holds: 601
+   (HM) matching: holds: 601
+   (HR) and d = product of the reversals of the components: yes: 601
+   (HR) every component a clique: holds: 601
+   d maps every component onto itself (Lemma 38.3): yes: 601
+   delta=2 cosets: 601
+   delta=2 cosets with component sizes (2, 2): 88
+   delta=2 cosets with component sizes (2, 2, 2): 32
+   delta=2 cosets with component sizes (2,): 481
+   delta=2 cosets with k=1 same-colour inverted pairs: 481
+   delta=2 cosets with k=2 same-colour inverted pairs: 88
+   delta=2 cosets with k=3 same-colour inverted pairs: 32
+   every component meets every run at most once: yes: 601
+   types: 449

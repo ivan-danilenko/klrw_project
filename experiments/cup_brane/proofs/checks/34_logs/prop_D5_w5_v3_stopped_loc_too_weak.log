@@ -1,0 +1,32 @@
+# watchdog: sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --local 4000 --load-round0 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/34_parts/round0_D5_w5_bounds.pkl --pred P34_5 | mem limit 8.0 GB | timeout 28800 s | start 2026-12-02 15:38:33
+[    0.0s] command: python3 34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --local 4000 --load-round0 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/34_parts/round0_D5_w5_bounds.pkl --pred P34_5
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_5.txt  SHA-256 d506119eadd77601ec21cd5b816bdd25b155876e19f95c157d60f22605587520
+[    0.0s]    | P34.5 (front 34; written 2026-12-02 at 12:25, after the sl_6 w3 results (baseline stalled with 28 unknown D's and a
+[    0.0s]    | 4-dimensional sign freedom; with the rank-interval step --bounds, resumed, complete and equal to the stored R up to an
+[    0.0s]    | arrow sign change), and BEFORE any run of 34_rule.py or 34_prop.py on D_5 w5).
+[    0.0s]    | D_5 w5, extended procedure from scratch: sage -python 34_prop.py D5_w5 --bounds --branch 8 (products-free input:
+[    0.0s]    | C' mod q^4 from the states, shapes of Conj. 31.3 with +-1 coefficients, Rule 32.8 at the 930 covered types):
+[    0.0s]    |  (a) no inconsistency;
+[    0.0s]    |  (b) complete without branching: every D(T) (1630) certified and every sign bit pinned in the slice;
+[    0.0s]    |  (c) existence check holds at every pair joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py: equal to the stored R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) every admissible set enumerated is affine.
+[    0.0s]    | Confidence (subjective): (b) about 70 % (if not: stall at a small set of types near complements, closed by branching
+[    0.0s]    | or not); (d) given (b): high.
+[    1.1s] D5_w5: 1630 types (1554 whole, 76 complements), 21354 arrows, 930 covered; 148092 sign bits; shapes {'P': 69456, 'Z': 37548, 'F': 9692, 'C': 19894}; outside the shape rule: 0
+[    1.1s] known diagonal spaces at the start: 940 ({'rule 32.8': 924, 'dim 0': 16}); unknown: 690 (complements 76, whole 614); partial-rule types available: 458 (used: False)
+[    1.7s] gauge G_0 (sign changes preserving the 940 known D's): 10677 edges, 3349 classes -> 14026 generators; image on the bits: dim 12396; slice = 12396 bits set to 0 (1 s)
+[    3.1s] ROUND 0 LOADED from checkpoint /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/34_parts/round0_D5_w5_bounds.pkl (same input and options; written by an earlier run): 631802 equations, residual 586457, waiting 12574, deferred 7214
+[   39.8s]       local pinning: 100 unknown types done, 1413 roots newly pinned (37 s)
+[   71.2s]       local pinning: 200 unknown types done, 2415 roots newly pinned (68 s)
+[  100.1s]       local pinning: 300 unknown types done, 3248 roots newly pinned (97 s)
+[  127.9s]       local pinning: 400 unknown types done, 4008 roots newly pinned (125 s)
+[  153.7s]       local pinning: 500 unknown types done, 4411 roots newly pinned (151 s)
+[  178.1s]       local pinning: 600 unknown types done, 4668 roots newly pinned (175 s)
+[  185.4s]       local sweep: 0 / 119027 unpinned bits visited, 4679 roots newly pinned (182 s)
+[  223.7s]       local sweep: 20000 / 119027 unpinned bits visited, 4804 roots newly pinned (221 s)
+[  264.0s]       local sweep: 40000 / 119027 unpinned bits visited, 4911 roots newly pinned (261 s)
+[  300.9s]       local sweep: 60000 / 119027 unpinned bits visited, 4973 roots newly pinned (298 s)
+[  336.5s]       local sweep: 80000 / 119027 unpinned bits visited, 5046 roots newly pinned (333 s)
+[  374.8s]       local sweep: 100000 / 119027 unpinned bits visited, 5123 roots newly pinned (372 s)
+[  404.1s]    local pinning (subsystems of <= 4000 equations): 5176 roots newly pinned; unpinned bits now 117810 (401 s)

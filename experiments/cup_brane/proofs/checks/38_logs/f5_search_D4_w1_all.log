@@ -1,0 +1,8 @@
+# D4_w1: 124 whole classes, 124 sampled (seed 38)
+[    0.1s] 50 states done; {'pairs (s, t)': 1553, 'pairs with >= 1 coset of delta 1': 707, 'pairs with >= 2 cosets of delta 1': 266, '   ... of which t not whole or min delta <= 0': 266}
+[    0.3s] 100 states done; {'pairs (s, t)': 3058, 'pairs with >= 1 coset of delta 1': 1483, 'pairs with >= 2 cosets of delta 1': 586, '   ... of which t not whole or min delta <= 0': 586}
+[    0.3s] RESULT D4_w1
+      ... of which t not whole or min delta <= 0: 661
+   pairs (s, t): 3693
+   pairs with >= 1 coset of delta 1: 1718
+   pairs with >= 2 cosets of delta 1: 661

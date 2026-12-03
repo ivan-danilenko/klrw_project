@@ -1,0 +1,8 @@
+# watchdog: sage -python proofs/checks/36_rule.py D6_w1 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 13:12:07
+[    0.1s] D6_w1: arrows from [q^1]C' 19366
+[    0.1s] D6_w1: 1624 types, 1624 whole, 1624 covered; processing 1624
+[   47.7s]    100 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 100, 'covered: inversion-free': 75, 'covered: with inversion arrows': 25}
+[  122.3s]    200 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 200, 'covered: inversion-free': 126, 'covered: with inversion arrows': 74}
+[  137.0s]    300 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 300, 'covered: inversion-free': 221, 'covered: with inversion arrows': 79}
+[  155.8s]    400 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 400, 'covered: inversion-free': 307, 'covered: with inversion arrows': 93}
+[  183.2s]    500 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 500, 'covered: inversion-free': 388, 'covered: with inversion arrows': 112}

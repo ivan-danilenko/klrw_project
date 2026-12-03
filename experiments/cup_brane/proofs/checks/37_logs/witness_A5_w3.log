@@ -1,0 +1,42 @@
+# watchdog: sage -python proofs/checks/37_witness.py A5_w3 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-03 13:20:02
+A5_w3: SQ- witness of R31: 547 squares, sum of bits 453
+   witness: pair with a complement type; sigma None; R31 bit 0: 94
+   witness: pair with a complement type; sigma None; R31 bit 1: 453
+   all squares: 1 term(s) | 1 term(s); sigma 1: 13780
+   all squares: 1 term(s) | 2 term(s), temporary merge; sigma -1: 560
+   all squares: 1 term(s) | 2 term(s); sigma -1: 100
+   all squares: 1 term(s) | 2 term(s); sigma 1: 100
+   all squares: 1 term(s) | 4 term(s), temporary merge; sigma -1: 24
+   all squares: 1 term(s) | 4 term(s), temporary merge; sigma 1: 24
+   all squares: 1 term(s) | 4 term(s); sigma -1: 8
+   all squares: 1 term(s) | 4 term(s); sigma 1: 8
+   all squares: 1 term(s) | inversion move; sigma -1: 1148
+   all squares: 1 term(s) | inversion move; sigma 1: 572
+   all squares: 2 term(s) | 2 term(s), temporary merge; sigma -1: 132
+   all squares: 2 term(s) | 2 term(s), temporary merge; sigma 1: 132
+   all squares: 2 term(s) | 2 term(s); sigma -1: 236
+   all squares: 2 term(s) | 2 term(s); sigma 1: 116
+   all squares: 2 term(s) | 4 term(s); sigma -1: 16
+   all squares: 2 term(s) | 4 term(s); sigma 1: 16
+   all squares: 2 term(s) | 8 term(s); sigma -1: 8
+   all squares: 2 term(s) | 8 term(s); sigma 1: 8
+   all squares: 2 term(s) | inversion move; sigma -1: 28
+   all squares: 2 term(s) | inversion move; sigma 1: 12
+   all squares: 2 term(s), temporary merge | 4 term(s); sigma -1: 8
+   all squares: 2 term(s), temporary merge | 4 term(s); sigma 1: 8
+   all squares: 2 term(s), temporary merge | inversion move; sigma -1: 16
+   all squares: 2 term(s), temporary merge | inversion move; sigma 1: 48
+   all squares: 4 term(s) | 4 term(s), temporary merge; sigma -1: 20
+   all squares: 4 term(s) | 4 term(s), temporary merge; sigma 1: 36
+   all squares: 4 term(s) | 4 term(s); sigma 1: 8
+   all squares: 4 term(s) | 8 term(s); sigma -1: 4
+   all squares: 4 term(s) | 8 term(s); sigma 1: 4
+   all squares: 4 term(s) | inversion move; sigma -1: 8
+   all squares: 4 term(s) | inversion move; sigma 1: 8
+   all squares: 8 term(s) | 8 term(s), temporary merge; sigma -1: 4
+   all squares: 8 term(s) | 8 term(s), temporary merge; sigma 1: 4
+   all squares: delta2 coset with inversion; sigma -1: 576
+   all squares: delta2 coset with inversion; sigma 1: 1816
+   all squares: inversion move | inversion move; sigma -1: 32
+   all squares: inversion move | inversion move; sigma 1: 32
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.38 GB

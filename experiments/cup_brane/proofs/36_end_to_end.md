@@ -2,14 +2,22 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-03 13:13)
+### CURRENT STATE (2026-12-03 13:18)
 
-* **Dry run D_5 ω_1 DONE, all of P36.1 held** (logs `checks/36_logs/{rule,prop,gauge,koszul,verify,compare,klrw}_D5_w1.log`,
-  controls `ctl_*_D5_w1.log`): relations of the explicit arrows equal the stored ones exactly (20 069 blocks), complex
-  isomorphic to `kosz26_D5_w1.json`, d² = 0, klrw sample exact. Write-up §2 to be written.
-* P36.2 (D_6 ω_1) written 13:07 (`36_data/pred_D6_w1.txt`, SHA-256 fa4db37b…029f).
-* Next: D_6 ω_1: `36_rule.py D6_w1`, `36_prop.py D6_w1 --pred D6_w1`, `36_gauge.py D6_w1`, `36_koszul.py D6_w1`,
-  `36_verify.py D6_w1 --pred D6_w1`, controls, `36_klrw.py D6_w1 …`.
+* **Dry run D_5 ω_1 DONE, all of P36.1 held** (§2 written).
+* P36.2 (D_6 ω_1) written 13:07 (`36_data/pred_D6_w1.txt`, SHA-256 fa4db37b…029f). Done on D6_w1: types, cartan.
+* Session restart ~13:15 cut `36_rule.py D6_w1` at 500 / 1624 types (log kept as
+  `36_logs/rule_D6_w1_v1_cut_session_restart.log`; nothing read from it but progress lines, all certificates holding).
+* `36_rule.py D6_w1` rerun 13:18–13:27: certificate at all 1624 types (log `rule_D6_w1.log`).
+* **RUNNING (mine, alone), from 13:28:** `sh proofs/checks/36_batch_D6.sh > proofs/checks/36_logs/batch_D6.out` (from
+  `experiments/cup_brane`): prop, gauge, koszul, verify, the two controls, klrw sample, each under the watchdog with
+  `caffeinate -i`; skips steps whose log ends with "# watchdog: exit 0", renames a cut log. If interrupted: rerun the
+  same command.
+* Next, one at a time (same wrapper, from `experiments/cup_brane`): `sage -python proofs/checks/36_prop.py D6_w1 --pred
+  D6_w1` (log `prop_D6_w1.log`, --mem-gb 6, timeout 14400); `36_gauge.py D6_w1`; `36_koszul.py D6_w1`; `36_verify.py D6_w1
+  --pred D6_w1`; controls (`36_koszul.py D6_w1 --flip-rel T,V,k --tag ctl` + `36_verify.py D6_w1 --tag ctl --skip-B`;
+  `36_verify.py D6_w1 --ctl-double --skip-B`); `36_klrw.py D6_w1 60 60 20`; `36_export.py D6_w1`; full exact check
+  `36_klrw_full.py D6_w1 --part k M --check-koszul` (k = 0..M−1); front 28's tools on `36_data/kosz36_D6_w1.json.gz`.
 
 ### CURRENT STATE (2026-12-03 13:01; superseded)
 
@@ -99,6 +107,60 @@ evaluation, not of the data: with 8 value sets the ranks reached `[q²]C′_TT`)
 the diagonal blocks (`36_verify.py`; first run kept in `verify_D5_w1.log` above the final one). Zero tests are not
 affected: one random point per identity suffices for Schwartz–Zippel.
 
+## 3. The new case D_6 ω_1 (P36.2)
+
+`so_12`, `ω = ω* = ω_1` (vector representation), `G/P = Q^{10}`; red strands `W1 … W1`, black content
+`2α_1 + 2α_2 + 2α_3 + 2α_4 + α_5 + α_6` (10 black strands; colours 1–4 twice, 5 and 6 once; `|G| = 16` colour-preserving
+bijections). Labelling of `D_6` as in 26 (edges `(i, i+1)`, `i ≤ 4`, and `(4, 6)`). No complex of this cup had been
+computed (STATUS row 26: "D_6 ω_1: terms only").
+
+**3.1 Combinatorial input** [computed, exact; logs `36_logs/types_D6_w1` (console), `cartan_D6_w1.log`, `rule_D6_w1.log`].
+* Types: 26's 1624 classes, **all whole** (each one state); (F2): the number of simples, computed here from the root
+  system as `Σ_{λ,μ} K(λ+μ)` over the 12 × 12 weights of `V(ω_1) ⊗ V(ω_1)`, is **1624**. Cover state
+  `W1 1 2 3 4 5 6 4 3 2 1 W1` (run-free, so `g_c = e_{s_c}`). Run lengths ≤ 2; offsets `o_T ∈ {0, …, 4}`.
+* `C′` mod `q⁴` (263 s, 0.08 GB): **19 366 arrows** (= 26's count), `Σ[q²] = 122 045`, `Σ[q³] = 538 464`; `[q⁰] = δ`, no
+  negative power, `[q¹] ≤ 1` at all pairs; **arrow quiver connected** (F4). 244 302 two-paths in 110 608 blocks,
+  3 099 182 three-paths.
+* Rule 32.8 (596 s, 0.33 GB; a first run was cut at 500 types by a session restart and rerun): **certificate
+  `rank(Id) = dim B₂(T,T)` at all 1624 types** (1267 inversion-free, 357 with inversion arrows) — P36.2(a) held.
+* Shapes (Conj. 31.3): all 110 608 blocks have one of the four shapes (P 74 964, Z 18 112, C 13 064, F 2844; none
+  outside); 115 952 sign bits; `G₀` (sign changes preserving the 1624 diagonal spaces) has image of dimension 8070 on
+  the bits.
+
+## 5. sl_7 ω_3: count and cost estimate (not run)
+
+[computed, light; from `26_data/terms_A6_w3.json` and `26_data/arrows_A6_w3.json.gz`, read-only; console run 13:19]
+
+| | D_5 ω_5 (34's largest run) | **sl_7 ω_3** | factor |
+|---|---|---|---|
+| types (whole + complements) | 1630 (1554 + 76) | **7914 (6636 + 1278)** | 4.9 |
+| arrows | 21 354 | **132 140** (32 996 with a complement end) | 6.2 |
+| 2-paths / blocks | 306 628 / — | **2 418 982 / 1 115 500** | 7.9 |
+| 3-paths | 4.41·10⁶ | **4.47·10⁷** | 10 |
+| pairs joined by 3-paths | 491 348 | **5 429 424** | 11 |
+| sign bits (upper bound `Σ(k−1)` over blocks with `k ≥ 2`) | 148 092 (exact) | **≤ 1 303 482** | ≤ 8.8 |
+| types covered by Rule 32.8 (whole, all neighbours whole) | 930 (57 %) | **1204 (15 %)** | — |
+| states in a complement's combination | 2–8 (sl_6 ω_3) | **2–91** | — |
+
+Estimate of each step (single core, measured rates of 34 and of this front):
+1. *`C′` mod `q⁴`* at the ≈ 5.4·10⁶ pairs within distance 3 (plus the arrow pairs): 14 strands, `|G| = 144`
+   colour-preserving bijections per pair of states, complements combinations of up to 91 states — at 34's D_5 ω_5 rate
+   scaled by the bijection count, of the order of 10–30 CPU-hours (parallelisable).
+2. *Idempotents and arrows* of the 1278 complement types: 35's formula (Thm 35.2; claimed proved, not refereed) and Rule
+   SHORT (computed only) for 32 996 arrows with a complement end — each needs products in degree 0/1 (sandwiches); the
+   new method has no product-free form of these.
+3. *Propagation*: round 0 ≈ 5.4·10⁶ pairs at 34's ≈ 160 pairs/s ≈ 10 h; the residual GF(2) system would be ≈ 10× that
+   of D_5 ω_5 (586 457 equations on 108 085 roots, whose exact dense core, 7.9 GB, already did not fit; 34 §4.4), i.e. a
+   dense core of the order of 10¹² bits (≈ 10² GB) — **beyond memory even with 34's random compression** (whose
+   matrix would have ≈ 10⁶ × 10⁶ bits). With 15 % of the types covered, the certificate rounds would also have to
+   propagate much further than in D_5 ω_5 (57 %).
+4. *Verification*: 2.4·10⁶ two-path products; the evaluation form with `|G| = 144` needs a sparse composition (the dense
+   one is `144³` per product).
+
+**Verdict: out of reach in a few hours.** The bottleneck is step 3 — the exact GF(2) elimination of front 34's
+propagation, as 34 §5 found for D_6 ω_6 — together with the product-based steps 2 for the complements; step 1 is
+long but routine. Not attempted.
+
 ## 4. The method as an algorithm, with its hypotheses (task item 4)
 
 **Input:** a simply-laced `g`, a minuscule `ω` with dual `ω*`; nothing else. **Output:** a complex `X` of projective
@@ -140,4 +202,13 @@ Schwartz–Zippel verification (§1.2) unless the full exact klrw check of §3 h
 
 ## Status
 
-(to be written)
+(written at the end; see the RESUME NOTES for the current state)
+
+**Files of this front** (all new): write-up `proofs/36_end_to_end.md`; scripts `checks/36_lib.py` (shared library,
+evaluation form of the polynomial representation), `36_types.py`, `36_cartan.py` (copy of 34_cartan), `36_rule.py`
+(copy of 34_rule), `36_lib34.py` + `36_prop.py` (frozen copies of 34_lib / 34_prop), `36_gauge.py`, `36_koszul.py`,
+`36_verify.py`, `36_klrw.py`, `36_klrw_full.py`, `36_compare.py` (dry run), `36_exact.py`, `36_export.py`, batches
+`36_batch_D6.sh`, `36_batch_D6b.sh`; logs `checks/36_logs/`; data `checks/36_data/` (types, cartan, rule, recon, rel,
+kosz, kosz36 = export, pred files); scratch `36_parts/` (tests `t_eval.py`, `t_diag.py`, `t_ops.py`; regenerable).
+Imported read-only: `R32_lib.py` (case table extended in memory), `R26b_comb.py`, `R26b_d2.py`, `R31_lib.py`,
+`R31_ruleg.py`, `22_watch.py`.

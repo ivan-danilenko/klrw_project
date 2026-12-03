@@ -22,6 +22,9 @@
 - 13:07 battery finished (all five steps "exit 0"): **blind test held in full** (§4). 13:2x: my own queue
   `R35_parts/run_R35.sh` started (one job at a time; logs `R35_logs/{idem,arrows,lead,cycles}_*`; `R35_logs/queue.done`
   at the end). If interrupted: rerun the missing lines of run_R35.sh.
+- 13:17 coordinator restart; my queue unaffected (still running, sh pid 95981; first job `R35_idem.py A5_w3 --controls`).
+  W150 log ends "# watchdog: exit 0" (150/150). New: (H3) fails at ALL complement summands (53/53, 38/38;
+  `R35_h3.py`, `R35_logs/h3.log`).
 - Done and written: §2 (proofs), §4 (blind test), §8 (blind status, wording), §5 (errors), §6 (repairs), §7 (verified / not). D done by computation
   (`R35_logs/d6.log`, λ confirmed for three reduced words); klrw element level done (`R35_logs/klrw_*.log`, 70/70 and
   38/38). Still to write: §3 (recomputations) when the queue ends, §0 verdict table, §8.

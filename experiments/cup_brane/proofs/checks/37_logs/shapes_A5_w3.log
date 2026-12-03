@@ -1,0 +1,56 @@
+# watchdog: sage -python proofs/checks/37_shapes.py A5_w3 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-03 13:21:28
+A5_w3
+     C: #non-zero coordinates per 2-path {1: 2, 2: 1}: 4964
+     C: #non-zero coordinates per 2-path {1: 2, 2: 2}: 1228
+     C: #non-zero coordinates per 2-path {1: 2, 2: 3, 4: 1}: 8
+     C: #non-zero coordinates per 2-path {1: 2, 2: 3}: 184
+     C: #non-zero coordinates per 2-path {1: 3, 2: 1, 3: 1, 4: 1}: 8
+     C: #non-zero coordinates per 2-path {1: 3, 2: 1, 3: 1}: 272
+     C: #non-zero coordinates per 2-path {1: 3, 2: 2, 3: 1}: 56
+     C: #non-zero coordinates per 2-path {1: 3, 2: 2, 5: 1}: 8
+     C: #non-zero coordinates per 2-path {1: 3, 3: 1}: 804
+     C: #non-zero coordinates per 2-path {1: 4, 4: 1}: 72
+     C: inversion-free coset hit by 2 of 3 2-paths: 4740
+     C: inversion-free coset hit by 2 of 4 2-paths: 1920
+     C: inversion-free coset hit by 2 of 5 2-paths: 448
+     C: inversion-free coset hit by 2 of 6 2-paths: 80
+     F: #non-zero coordinates per 2-path {1: 1, 2: 1}: 16
+     F: #non-zero coordinates per 2-path {1: 2}: 72
+     P: #non-zero coordinates per 2-path {1: 1}: 6228
+     P: #non-zero coordinates per 2-path {1: 2}: 19660
+     P: #non-zero coordinates per 2-path {1: 3}: 7896
+     P: #non-zero coordinates per 2-path {1: 4}: 1464
+     P: #non-zero coordinates per 2-path {1: 5}: 156
+     P: inversion-free coset hit by 1 of 1 2-paths: 1578
+     P: inversion-free coset hit by 2 of 2 2-paths: 17268
+     P: inversion-free coset hit by 3 of 3 2-paths: 7520
+     P: inversion-free coset hit by 4 of 4 2-paths: 1464
+     P: inversion-free coset hit by 5 of 5 2-paths: 156
+   C k=3 b=2: 0 inversion-free delta2 coset(s); some move with inversion: 224
+   C k=3 b=2: 1 inversion-free delta2 coset(s): 4036
+   C k=3 b=2: 1 inversion-free delta2 coset(s); some move with inversion: 704
+   C k=4 b=3: 0 inversion-free delta2 coset(s); some move with inversion: 112
+   C k=4 b=3: 1 inversion-free delta2 coset(s): 1416
+   C k=4 b=3: 1 inversion-free delta2 coset(s); some move with inversion: 504
+   C k=5 b=4: 0 inversion-free delta2 coset(s); some move with inversion: 80
+   C k=5 b=4: 1 inversion-free delta2 coset(s): 272
+   C k=5 b=4: 1 inversion-free delta2 coset(s); some move with inversion: 176
+   C k=6 b=5: 1 inversion-free delta2 coset(s): 40
+   C k=6 b=5: 1 inversion-free delta2 coset(s); some move with inversion: 40
+   F k=2 b=2: 0 inversion-free delta2 coset(s): 40
+   F k=2 b=2: 0 inversion-free delta2 coset(s); some move with inversion: 48
+   P k=1 b=1: 0 inversion-free delta2 coset(s): 4090
+   P k=1 b=1: 0 inversion-free delta2 coset(s); some move with inversion: 560
+   P k=1 b=1: 1 inversion-free delta2 coset(s): 1578
+   P k=2 b=1: 0 inversion-free delta2 coset(s); some move with inversion: 2392
+   P k=2 b=1: 1 inversion-free delta2 coset(s): 15364
+   P k=2 b=1: 1 inversion-free delta2 coset(s); some move with inversion: 1904
+   P k=3 b=1: 0 inversion-free delta2 coset(s); some move with inversion: 376
+   P k=3 b=1: 1 inversion-free delta2 coset(s): 6056
+   P k=3 b=1: 1 inversion-free delta2 coset(s); some move with inversion: 1464
+   P k=4 b=1: 1 inversion-free delta2 coset(s): 1064
+   P k=4 b=1: 1 inversion-free delta2 coset(s); some move with inversion: 400
+   P k=5 b=1: 1 inversion-free delta2 coset(s): 156
+   Z k=1: 12772
+   Z k=2: 160
+# watchdog: exit 0 after 18 s, peak resident memory of the process tree 0.38 GB

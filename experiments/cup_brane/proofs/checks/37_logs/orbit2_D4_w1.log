@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/37_orbit2.py D4_w1 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-03 13:18:58
+[3.1s] RESULT D4_w1 (POST HOC):
+   generalised orbit rule: terms = distinct images True, sum = x True, |orbit| 1: 2976
+   generalised orbit rule: terms = distinct images True, sum = x True, |orbit| 2: 760
+   generalised orbit rule: terms = distinct images True, sum = x True, |orbit| 4: 128
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB

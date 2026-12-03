@@ -1,0 +1,8 @@
+# watchdog: python3 proofs/checks/36_types.py D6_w1 | mem limit 1.0 GB | timeout 300 s | start 2026-12-03 13:34:35
+[    0.0s] D6_w1: 26's type list: 1624 types, 1624 whole (single state), 0 complements
+[    0.0s] (F2) number of simples = sum_{lambda, mu} K(lambda + mu) from the root system: 1624; equal to |types|: True
+[    0.0s] cover type 1000, state W1 1 2 3 4 5 6 4 3 2 1 W1: red strands at the two ends: True; run-free: True
+[    0.1s] idempotents: divided powers of the runs; run lengths over all types {1: 10288, 2: 2976}; offsets o_T = N_s: {0: 193, 1: 434, 2: 545, 3: 356, 4: 96}
+[    0.1s] predicted terms (26's Ext polynomials, (26.6)): 14020 summands, by h [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1, 0, 0]; cover Ext [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 2, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0]
+[    0.1s] written 36_data/types_D6_w1.json.gz
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

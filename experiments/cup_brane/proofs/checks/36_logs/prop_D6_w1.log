@@ -1,0 +1,28 @@
+# watchdog: sage -python proofs/checks/36_prop.py D6_w1 --pred D6_w1 | mem limit 6.0 GB | timeout 21600 s | start 2026-12-03 13:27:40
+[    0.0s] command: python3 34_prop.py D6_w1 --pred D6_w1
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/pred_D6_w1.txt  SHA-256 fa4db37b098b523b9a5e4a1301244128901cbd27551ca683045ff20cf6bc029f
+[    0.0s]    | P36.2 (new case D_6 omega_1 = so_12, vector representation, quadric Q^10; written 2026-12-03 13:07 PST, before any run
+[    0.0s]    | of 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify / 36_klrw on D6_w1.  Already run on D6_w1: 36_types.py (1624
+[    0.0s]    | types, all whole, (F2) count = 1624 from the root system) and 36_cartan.py (19 366 arrows, connected, [q^0] = delta,
+[    0.0s]    | [q^1] <= 1; 244 302 2-paths in 110 608 blocks, 3 099 182 3-paths).  The dry run on D_5 omega_1 (P36.1) has not finished.)
+[    0.0s]    | No complex of the D_6 omega_1 cup has ever been computed (STATUS row 26: "D_6 omega_1: terms only").
+[    0.0s]    | Predicted:
+[    0.0s]    |  (a) Rule 32.8: certificate rank(Id) = dim B_2(T,T) at all 1624 types (all covered: every type whole);
+[    0.0s]    |  (b) propagation (copy of 34): no inconsistency, complete (every sign bit pinned, freedom 0), existence dim A_3 = [q^3]C'
+[    0.0s]    |      at every pair, every admissible set affine;
+[    0.0s]    |  (c) gauge fixing: every pivot bit read from the explicit arrows is +-1 (no other ratio);
+[    0.0s]    |  (d) Koszul spaces from the relations = the terms of (26.6) at every (T, h): 14 020 summands, by h
+[    0.0s]    |      1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1;
+[    0.0s]    |      iota_h injective at every (T, h); number of components between 100 000 and 200 000;
+[    0.0s]    |  (e) Ext^*(L, L) (cover-type summands by h) = Poincare polynomial of Q^10: 1,1,1,1,1,2,1,1,1,1,1 in degrees 0,2,...,20;
+[    0.0s]    |  (f) evaluation form: every g_T idempotent, every Phi_TU non-zero, of degree 1 + o_T - o_U; every relation of R(Phi)
+[    0.0s]    |      holds; rank of the 2-path products = #paths - dim R at every block; d^2 = 0 at every source;
+[    0.0s]    |  (g) klrw (exact): sampled arrows equal 36's operators; sampled blocks: every relation holds, rank as in (f); d^2 = 0 at
+[    0.0s]    |      sampled sources;
+[    0.0s]    |  (h) negative controls: one component doubled -> d^2 != 0; one relation coefficient flipped -> the Koszul counts differ
+[    0.0s]    |      from (26.6) or d^2 != 0.
+[    0.0s]    | Confidence: (a) 90 %, (b) 85 %, (c) 90 %, (d)-(g) 85 % given (a)-(c), (h) 95 %.
+[    0.0s]    | Cost guess: propagation 20-60 min, < 4 GB; verification < 30 min.
+[    0.9s] D6_w1: 1624 types (1624 whole, 0 complements), 19366 arrows, 1624 covered; 115952 sign bits; shapes {'P': 74964, 'Z': 18112, 'C': 13064, 'F': 2844}; outside the shape rule: 0
+[    0.9s] known diagonal spaces at the start: 1624 ({'rule 32.8': 1612, 'dim 0': 12}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    1.3s] gauge G_0 (sign changes preserving the 1624 known D's): 9683 edges, 11 classes -> 9694 generators; image on the bits: dim 8070; slice = 8070 bits set to 0 (0 s)

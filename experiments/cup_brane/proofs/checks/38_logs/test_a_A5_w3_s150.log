@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/38_test_a.py A5_w3 --max 150 | mem limit 2.5 GB | timeout 1500 s | start 2026-12-03 13:31:44
+[    2.9s] A5_w3: 150 whole types tested (seed 38, parameters 1)
+[  121.0s] RESULT A5_w3
+[  121.0s]    (HI) d an involution: yes: 392
+[  121.0s]    (L1) support in double cosets <= D: yes: 392
+[  121.0s]    (L2') c'_d = c_[d] gamma_e^d and c'_e = c_[e] gamma_e: yes: 392
+[  121.0s]    (L2) coefficient of [d] = r^f top(d)/e_K, non-zero: yes: 392
+[  121.0s]    (L3) V_s-level denominators divide Delta_c: yes: 392
+[  121.0s]    (L4) rho(c'_d) != 0: yes: 392
+[  121.0s]    (L4) rho(c'_v) = sign(v) rho(c'_e) on W_Lambda: yes: 392
+[  121.0s]    control (n1) D-part alone: relation fails (detected): 392
+[  121.0s]    control (n2) trivial character instead of sign: fails (detected): 392
+[  121.0s]    delta=2 cosets: 392
+# watchdog: exit 0 after 121 s, peak resident memory of the process tree 0.26 GB

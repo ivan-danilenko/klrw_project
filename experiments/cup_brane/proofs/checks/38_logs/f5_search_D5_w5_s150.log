@@ -1,0 +1,10 @@
+# D5_w5: 1554 whole classes, 150 sampled (seed 38)
+[    1.9s] 50 states done; {'pairs (s, t)': 3547, 'pairs with >= 1 coset of delta 1': 1478, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 464, 'pairs with >= 2 cosets of delta 1': 725, '   ... of which t not whole or min delta <= 0': 725}
+[    4.6s] 100 states done; {'pairs (s, t)': 7146, 'pairs with >= 1 coset of delta 1': 3183, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 945, 'pairs with >= 2 cosets of delta 1': 1665, '   ... of which t not whole or min delta <= 0': 1665}
+[    5.6s] 150 states done; {'pairs (s, t)': 10361, 'pairs with >= 1 coset of delta 1': 4440, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 1413, 'pairs with >= 2 cosets of delta 1': 2177, '   ... of which t not whole or min delta <= 0': 2177}
+[    5.6s] RESULT D5_w5
+      ... of which t not whole or min delta <= 0: 2177
+   arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1: 1413
+   pairs (s, t): 10361
+   pairs with >= 1 coset of delta 1: 4440
+   pairs with >= 2 cosets of delta 1: 2177

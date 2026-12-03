@@ -82,6 +82,10 @@ agents' notes: 34 — `D_5 ω_5` done, controls running, hand-back near; R35 —
 `D_6 ω_1` next; 37 — in the three small cases the kernel of the `δ = 2` components of the 2-paths equals the stored
 `R(T,V)` at every pair, signs included, and a basis statement (Prop. 37.2) is written; blind tests on four cases
 started; 38 — a basis theorem for `B_2(T,T)` and `Φ_TU ≠ 0` for every move announced, proofs not yet in the file.
+**Front 37 handed back about 13:45** (STATUS row 37; write-up renamed and now committed): a local rule for the
+off-diagonal relations with signs, claimed proved under stated hypotheses, equal to the stored relations at every pair
+tested (all pairs of six cases, the whole pairs of `D_5 ω_5`); one sub-prediction failed (P37.2(b)). Nothing of 37 is
+running. **Referee `R37` started about 13:55** (report `R37_referee.md`, scripts `checks/R37_*`).
 Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
 under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
 

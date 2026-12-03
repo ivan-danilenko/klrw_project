@@ -1,8 +1,24 @@
-# watchdog: sage -python proofs/checks/36_rule.py D6_w1 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 13:12:07
+# watchdog: sage -python proofs/checks/36_rule.py D6_w1 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 13:17:33
 [    0.1s] D6_w1: arrows from [q^1]C' 19366
 [    0.1s] D6_w1: 1624 types, 1624 whole, 1624 covered; processing 1624
-[   47.7s]    100 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 100, 'covered: inversion-free': 75, 'covered: with inversion arrows': 25}
-[  122.3s]    200 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 200, 'covered: inversion-free': 126, 'covered: with inversion arrows': 74}
-[  137.0s]    300 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 300, 'covered: inversion-free': 221, 'covered: with inversion arrows': 79}
-[  155.8s]    400 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 400, 'covered: inversion-free': 307, 'covered: with inversion arrows': 93}
-[  183.2s]    500 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 500, 'covered: inversion-free': 388, 'covered: with inversion arrows': 112}
+[   43.1s]    100 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 100, 'covered: inversion-free': 75, 'covered: with inversion arrows': 25}
+[  110.4s]    200 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 200, 'covered: inversion-free': 126, 'covered: with inversion arrows': 74}
+[  123.5s]    300 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 300, 'covered: inversion-free': 221, 'covered: with inversion arrows': 79}
+[  138.9s]    400 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 400, 'covered: inversion-free': 307, 'covered: with inversion arrows': 93}
+[  160.6s]    500 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 500, 'covered: inversion-free': 388, 'covered: with inversion arrows': 112}
+[  229.4s]    600 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 600, 'covered: inversion-free': 464, 'covered: with inversion arrows': 136}
+[  245.6s]    700 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 700, 'covered: inversion-free': 553, 'covered: with inversion arrows': 147}
+[  314.7s]    800 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 800, 'covered: inversion-free': 625, 'covered: with inversion arrows': 175}
+[  437.8s]    900 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 900, 'covered: inversion-free': 691, 'covered: with inversion arrows': 209}
+[  468.9s]    1000 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1000, 'covered: inversion-free': 765, 'covered: with inversion arrows': 235}
+[  502.1s]    1100 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1100, 'covered: inversion-free': 817, 'covered: with inversion arrows': 283}
+[  513.7s]    1200 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1200, 'covered: inversion-free': 917, 'covered: with inversion arrows': 283}
+[  527.5s]    1300 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1300, 'covered: inversion-free': 1017, 'covered: with inversion arrows': 283}
+[  539.1s]    1400 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1400, 'covered: inversion-free': 1117, 'covered: with inversion arrows': 283}
+[  586.1s]    1500 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1500, 'covered: inversion-free': 1143, 'covered: with inversion arrows': 357}
+[  593.2s]    1600 / 1624 types; {'covered: certificate rank(Id) = dim B_2(T,T) holds': 1600, 'covered: inversion-free': 1243, 'covered: with inversion arrows': 357}
+[  595.3s] RESULT D6_w1:
+[  595.3s]    covered: certificate rank(Id) = dim B_2(T,T) holds: 1624
+[  595.3s]    covered: inversion-free: 1267
+[  595.3s]    covered: with inversion arrows: 357
+# watchdog: exit 0 after 596 s, peak resident memory of the process tree 0.33 GB

@@ -1,0 +1,15 @@
+# A4_w2: 143 whole classes, scanning 143 (seed 38)
+[    0.0s] RESULT A4_w2
+   (HC) every pair in a component inverted / same source run / same target run: holds: 134
+   (HI) d is an involution: holds: 134
+   (HM) matching: holds: 134
+   (HR) and d = product of the reversals of the components: yes: 134
+   (HR) every component a clique: holds: 134
+   d maps every component onto itself (Lemma 38.3): yes: 134
+   delta=2 cosets: 134
+   delta=2 cosets with component sizes (2, 2): 26
+   delta=2 cosets with component sizes (2,): 108
+   delta=2 cosets with k=1 same-colour inverted pairs: 108
+   delta=2 cosets with k=2 same-colour inverted pairs: 26
+   every component meets every run at most once: yes: 134
+   types: 143

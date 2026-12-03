@@ -1,0 +1,65 @@
+# watchdog: sage -python proofs/checks/37_witness.py D5_w5 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-03 13:37:56
+D5_w5: SQ- witness of R31: 169 squares, sum of bits 131
+   witness: pair with a complement type; sigma None; R31 bit 0: 38
+   witness: pair with a complement type; sigma None; R31 bit 1: 131
+   all squares: 1 term(s) | 1 term(s); sigma 1: 23984
+   all squares: 1 term(s) | 2 term(s), temporary merge; sigma -1: 1326
+   all squares: 1 term(s) | 2 term(s); sigma -1: 342
+   all squares: 1 term(s) | 2 term(s); sigma 1: 416
+   all squares: 1 term(s) | 4 term(s), temporary merge; sigma -1: 150
+   all squares: 1 term(s) | 4 term(s), temporary merge; sigma 1: 180
+   all squares: 1 term(s) | 4 term(s); sigma -1: 22
+   all squares: 1 term(s) | 4 term(s); sigma 1: 76
+   all squares: 1 term(s) | inversion move; sigma -1: 2208
+   all squares: 1 term(s) | inversion move; sigma 1: 1322
+   all squares: 12 term(s) | 3 term(s); sigma -1: 8
+   all squares: 12 term(s) | 3 term(s); sigma 1: 8
+   all squares: 12 term(s) | 6 term(s), temporary merge; sigma -1: 2
+   all squares: 12 term(s) | 6 term(s), temporary merge; sigma 1: 2
+   all squares: 12 term(s), temporary merge | 3 term(s), temporary merge; sigma 1: 8
+   all squares: 2 term(s) | 2 term(s), temporary merge; sigma -1: 326
+   all squares: 2 term(s) | 2 term(s), temporary merge; sigma 1: 306
+   all squares: 2 term(s) | 2 term(s); sigma -1: 492
+   all squares: 2 term(s) | 2 term(s); sigma 1: 194
+   all squares: 2 term(s) | 4 term(s), temporary merge; sigma 1: 24
+   all squares: 2 term(s) | 4 term(s); sigma -1: 78
+   all squares: 2 term(s) | 4 term(s); sigma 1: 92
+   all squares: 2 term(s) | 8 term(s); sigma -1: 16
+   all squares: 2 term(s) | 8 term(s); sigma 1: 32
+   all squares: 2 term(s) | inversion move; sigma -1: 126
+   all squares: 2 term(s) | inversion move; sigma 1: 64
+   all squares: 2 term(s), temporary merge | 2 term(s), temporary merge; sigma 1: 8
+   all squares: 2 term(s), temporary merge | 4 term(s); sigma -1: 40
+   all squares: 2 term(s), temporary merge | 4 term(s); sigma 1: 30
+   all squares: 2 term(s), temporary merge | inversion move; sigma -1: 38
+   all squares: 2 term(s), temporary merge | inversion move; sigma 1: 48
+   all squares: 24 term(s) | 6 term(s); sigma -1: 4
+   all squares: 24 term(s) | 6 term(s); sigma 1: 4
+   all squares: 24 term(s), temporary merge | 6 term(s), temporary merge; sigma 1: 4
+   all squares: 3 term(s) | 3 term(s), temporary merge; sigma -1: 4
+   all squares: 3 term(s) | 6 term(s); sigma -1: 12
+   all squares: 3 term(s) | 6 term(s); sigma 1: 12
+   all squares: 3 term(s), temporary merge | 6 term(s); sigma -1: 4
+   all squares: 3 term(s), temporary merge | 6 term(s); sigma 1: 16
+   all squares: 4 term(s) | 4 term(s), temporary merge; sigma -1: 16
+   all squares: 4 term(s) | 4 term(s), temporary merge; sigma 1: 74
+   all squares: 4 term(s) | 4 term(s); sigma -1: 26
+   all squares: 4 term(s) | 4 term(s); sigma 1: 6
+   all squares: 4 term(s) | 8 term(s); sigma -1: 10
+   all squares: 4 term(s) | 8 term(s); sigma 1: 14
+   all squares: 4 term(s) | inversion move; sigma -1: 22
+   all squares: 4 term(s) | inversion move; sigma 1: 28
+   all squares: 4 term(s), temporary merge | 8 term(s); sigma -1: 36
+   all squares: 4 term(s), temporary merge | 8 term(s); sigma 1: 40
+   all squares: 6 term(s) | 6 term(s), temporary merge; sigma -1: 2
+   all squares: 6 term(s) | 6 term(s), temporary merge; sigma 1: 2
+   all squares: 6 term(s) | 6 term(s); sigma -1: 24
+   all squares: 6 term(s) | 6 term(s); sigma 1: 16
+   all squares: 8 term(s) | 8 term(s), temporary merge; sigma -1: 12
+   all squares: 8 term(s) | 8 term(s), temporary merge; sigma 1: 16
+   all squares: 8 term(s) | 8 term(s); sigma -1: 4
+   all squares: delta2 coset with inversion; sigma -1: 1410
+   all squares: delta2 coset with inversion; sigma 1: 3506
+   all squares: inversion move | inversion move; sigma -1: 186
+   all squares: inversion move | inversion move; sigma 1: 188
+# watchdog: exit 0 after 27 s, peak resident memory of the process tree 0.52 GB

@@ -14,6 +14,10 @@
   sl_6 ω_3 wrong D (7,17), then wrong `[q^3]C′` at (1003,2); each wrapped in `caffeinate -i` under the watchdog,
   `--stop-on-inconsistency`; logs `34_logs/ctl_A5_w3_*.log`). If it dies: rerun the script (each run is independent).
 * Then: §6, final notes, hand-back.
+* 13:15 the coordinator's session restarted; 13:17 resumed. The control batch was unaffected (round 0 of the wrong-D
+  run, ~35 CPU-min, no outcome yet). Renamed the two logs with `_local` in their names (git-ignored):
+  `prop_D5_w5_v2_stopped_slow_loc.log`, `prop_D5_w5_v3_stopped_loc_too_weak.log`; scratch test `t_local.py` →
+  `t_locpin.py`; references updated.
 
 ### CURRENT STATE as of 2026-12-03 06:47 (superseded)
 
@@ -134,10 +138,10 @@
 - 15:01 round 0 of the second D5_w5 run done (identical numbers to the first: deterministic), checkpoint written
   (42 MB). 15:01–15:38 local pinning without visible progress (subsystems uncapped inside a BFS layer: roots of large
   union-find classes pulled in very many equations); **stopped by me at 15:38**, log
-  `34_logs/prop_D5_w5_v2_stopped_slow_local.log`. Fixed: strict cap of the subsystem size, progress lines; batched
+  `34_logs/prop_D5_w5_v2_stopped_slow_loc.log` (renamed from `…_slow_local.log` on 2026-12-03 13:17: `_local` names are git-ignored). Fixed: strict cap of the subsystem size, progress lines; batched
   global elimination now in one re-used matrix (constant memory; tested).
 - 15:39–15:46 third D5_w5 run (from the checkpoint, `--local 4000`): local pinning too weak — only 5176 roots
-  newly pinned, 117 810 bits still unpinned; **stopped by me** (log `34_logs/prop_D5_w5_v3_stopped_local_too_weak.log`).
+  newly pinned, 117 810 bits still unpinned; **stopped by me** (log `34_logs/prop_D5_w5_v3_stopped_loc_too_weak.log` (renamed from `…_local_too_weak.log` for the same reason)).
   Structure of the round-0 residual (scratch analysis `SCRATCH/34_parts/t_core.py`, log `t_core.log`): 586 457
   equations of length 3–17 on 108 085 roots, every root in ≥ 7 equations (so no peeling/merging possible); a dense
   core of 6.3·10^10 bits (7.9 GB). Added `--compress` (rows = random GF(2) combinations of the equations, each equation
@@ -196,6 +200,12 @@ arrows, graded Cartan matrix C' through degree 3), without any stored product of
   fails in D_5 ω_5 (21 non-affine admissible sets).
 * All-whole cases (validation): the procedure reconstructs `R` up to signs in all five (§3), including the first global
   test of Rule G on sl_6 ω_2.
+* **The five sub-questions of the brief, in one line each:** (1) unknowns, gauge and the checkable statement: §1
+  (effective gauge = arrow signs, by the uniqueness of the `±1` normalisation, now computed in all seven cases; arrows
+  at complements carry no normalisation beyond it; non-`±1` coefficients occur only in the diagonal spaces);
+  (2) procedure: §2 (slice, exact sign equations, certificate, step 2′), stall and its cure: §§4.1–4.3; (3) verified
+  against the stored relations in all seven cases: §§3, 4.2, 4.4; (4) negative controls: §6; (5) algorithm with its
+  hypotheses: §7, cost at D_6 ω_6: §5.
 * **What is proved and what is assumed.** "The candidate set is one sign-orbit" is an exact computation (every step a
   valid deduction; §§1.4, 2, 4.4) about the class of relation spaces with the shapes of Conj. 31.3 and `±1` off-diagonal
   coefficients. That the *true* `R` of `B` lies in that class with Rule 32.8's `D(T)` at the covered types — so that
@@ -635,4 +645,4 @@ on small cases but not needed / not used in a decisive run.
 `34_verify.py` (verification only), `34_flip.py`, `34_diag.py`, `34_oracle.py` (not used), batches
 `34_batch_cartan.sh`, `34_batch_rule.sh`, `34_batch_controls.sh`; data `checks/34_data/` (cartan, rule, recon, pred
 files); logs `checks/34_logs/`; scratch (regenerable) `SCRATCH/34_parts/` (round-0 checkpoint, solver unit tests
-`t_solver*.py`, `t_local.py`, `t_core.py`).
+`t_solver*.py`, `t_locpin.py`, `t_core.py`).

@@ -1,0 +1,9 @@
+[    2.2s] A3_w2: 180 arrows between whole types (seed 38, parameters kept)
+[   17.3s] RESULT A3_w2
+[   17.3s]    (B1) inversion-free: coefficient of [d] = r^f top(d)/e_K != 0: yes: 180
+[   17.3s]    (B2) inversion-free: second reduced word of d gives the same Phi: yes: 48
+[   17.3s]    (B2) inversion-free: second word equal to the first (no test): 132
+[   17.3s]    (B3) inversion-free: stored arrow = lambda Phi, lambda = 1: 180
+[   17.3s]    (B4) inversion-free: g_T psi_canon(x_0) g_U = Phi: yes: 180
+[   17.3s]    (B5) inversion-free: a basis element with fewer crossings than x_0 has a non-zero sandwich: no: 180
+[   17.3s]    inversion-free arrows: 180

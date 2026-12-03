@@ -1,0 +1,8 @@
+('t not whole (min self delta -2)', 'min delta of d2 S_s d1^-1 (nontrivial) = -2') 44
+('t not whole (min self delta -2)', 'min delta of d2 S_s d1^-1 (nontrivial) = 0') 40
+('t not whole (min self delta -2)', 'min delta of d2 S_s d1^-1 (nontrivial) = 2') 57
+('t not whole (min self delta -2)', 'min delta of d2 S_s d1^-1 (nontrivial) = 4') 7
+('t not whole (min self delta -4)', 'min delta of d2 S_s d1^-1 (nontrivial) = -4') 6
+('t not whole (min self delta 0)', 'min delta of d2 S_s d1^-1 (nontrivial) = 0') 599
+('t not whole (min self delta 0)', 'min delta of d2 S_s d1^-1 (nontrivial) = 2') 372
+('t not whole (min self delta 0)', 'min delta of d2 S_s d1^-1 (nontrivial) = 4') 29

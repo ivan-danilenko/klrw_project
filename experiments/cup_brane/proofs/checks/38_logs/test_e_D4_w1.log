@@ -1,0 +1,7 @@
+[    0.1s] RESULT D4_w1
+   Cor 38.11(b) hypothesis (every delta=2 coset s->v preserves the cut): holds; b = 1: 260
+   control p_U1 + p_U2 in R(T,V): no (detected): 260
+   p_U1 - p_U2 in R(T,V): yes: 260
+   separated squares: 260
+   separated squares at pairs with k = 2 2-paths: 252
+   separated squares at pairs with k = 3 2-paths: 8

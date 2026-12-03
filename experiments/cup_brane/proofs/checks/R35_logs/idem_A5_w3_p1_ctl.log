@@ -12,3 +12,37 @@
 [  439.4s] U=1012 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1', '-1', '-1'] {0.27 GB}
 [  444.8s] U=1013 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
 [  460.1s] U=1014 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[  502.8s] U=1015 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[  514.5s] U=1016 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[  523.3s] U=1017 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1'] {0.27 GB}
+[  531.7s] U=1018 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1'] {0.27 GB}
+[  580.8s] U=1019 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[  737.3s] U=1020 |S|=6 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '-1', '1', '1', '-1'] {0.27 GB}
+[  743.4s] U=1021 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[  780.8s] U=1022 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[  790.1s] U=1023 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1'] {0.27 GB}
+[  798.9s] U=1024 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1'] {0.27 GB}
+[  915.2s] U=1025 |S|=6 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1', '1', '-1'] {0.27 GB}
+[  936.6s] U=1026 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[  956.5s] U=1027 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[ 1094.8s] U=1028 |S|=6 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1', '-1', '1', '1'] {0.27 GB}
+[ 1105.2s] U=1029 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1'] {0.27 GB}
+[ 1162.8s] U=1030 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 1180.0s] U=1031 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[ 1304.0s] U=1032 |S|=6 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1', '-1', '1', '1'] {0.27 GB}
+[ 1315.6s] U=1033 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1'] {0.27 GB}
+[ 1460.4s] U=1034 |S|=6 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1', '1', '-1'] {0.27 GB}
+[ 1466.6s] U=1035 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 1477.2s] U=1036 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1'] {0.27 GB}
+[ 1495.4s] U=1037 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[ 1534.3s] U=1038 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1', '-1', '1'] {0.27 GB}
+[ 1538.3s] U=1039 |S|=1 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1'] {0.27 GB}
+[ 1594.8s] U=1040 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '-1', '1', '1'] {0.27 GB}
+[ 1639.9s] U=1041 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1', '-1'] {0.27 GB}
+[ 2234.7s] U=1042 |S|=9 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '-1', '1', '-1', '1', '1', '1', '-1'] {0.27 GB}
+[ 2240.2s] U=1043 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 2279.3s] U=1044 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '-1', '1', '-1'] {0.27 GB}
+[ 2292.4s] U=1045 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1'] {0.27 GB}
+[ 2299.4s] U=1046 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1'] {0.27 GB}
+[ 2304.6s] U=1047 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 2342.5s] U=1048 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '-1', '1', '-1'] {0.27 GB}

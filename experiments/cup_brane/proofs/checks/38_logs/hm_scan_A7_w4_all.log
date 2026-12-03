@@ -1,0 +1,133 @@
+# watchdog: python3 proofs/checks/38_hm_scan.py A7_w4 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 13:24:22
+# A7_w4: 64598 whole classes, scanning 64598 (seed 38)
+[    3.1s] 2000 types done
+[   10.4s] 4000 types done
+[   27.4s] 6000 types done
+[   36.3s] 8000 types done
+[   49.7s] 10000 types done
+[   58.5s] 12000 types done
+[   67.9s] 14000 types done
+[   76.7s] 16000 types done
+[   86.7s] 18000 types done
+[   95.7s] 20000 types done
+[  116.3s] 22000 types done
+[  127.8s] 24000 types done
+[  132.1s] 26000 types done
+[  135.2s] 28000 types done
+[  152.2s] 30000 types done
+[  169.3s] 32000 types done
+[  195.3s] 34000 types done
+[  205.6s] 36000 types done
+[  211.8s] 38000 types done
+[  247.9s] 40000 types done
+[  260.9s] 42000 types done
+[  278.3s] 44000 types done
+[  302.4s] 46000 types done
+[  325.1s] 48000 types done
+[  327.8s] 50000 types done
+[  331.3s] 52000 types done
+[  335.7s] 54000 types done
+[  337.7s] 56000 types done
+[  343.5s] 58000 types done
+[  352.4s] 60000 types done
+[  356.7s] 62000 types done
+[  357.9s] 64000 types done
+[  358.3s] RESULT A7_w4
+   (HC) every pair in a component inverted / same source run / same target run: FAILS: 11236
+   (HC) every pair in a component inverted / same source run / same target run: holds: 399183
+   (HI) d is an involution: holds: 410419
+   (HM) matching: fails: 125044
+   (HM) matching: holds: 285375
+   (HR) and d = product of the reversals of the components: yes: 388527
+   (HR) every component a clique: FAILS: 21892
+   (HR) every component a clique: holds: 388527
+   d maps every component onto itself (Lemma 38.3): yes: 410419
+   delta=2 cosets: 410419
+   delta=2 cosets with component sizes (2, 2): 78447
+   delta=2 cosets with component sizes (2, 2, 2): 32762
+   delta=2 cosets with component sizes (2, 2, 2, 2): 9702
+   delta=2 cosets with component sizes (2, 2, 2, 2, 2): 2366
+   delta=2 cosets with component sizes (2, 2, 2, 2, 2, 2): 62
+   delta=2 cosets with component sizes (2, 2, 2, 2, 2, 3): 18
+   delta=2 cosets with component sizes (2, 2, 2, 2, 3): 1504
+   delta=2 cosets with component sizes (2, 2, 2, 2, 4): 172
+   delta=2 cosets with component sizes (2, 2, 2, 3): 7404
+   delta=2 cosets with component sizes (2, 2, 2, 3, 3): 444
+   delta=2 cosets with component sizes (2, 2, 2, 3, 4): 180
+   delta=2 cosets with component sizes (2, 2, 2, 4): 1746
+   delta=2 cosets with component sizes (2, 2, 3): 19578
+   delta=2 cosets with component sizes (2, 2, 3, 3): 2484
+   delta=2 cosets with component sizes (2, 2, 3, 3, 3): 36
+   delta=2 cosets with component sizes (2, 2, 3, 3, 4): 72
+   delta=2 cosets with component sizes (2, 2, 3, 4): 1230
+   delta=2 cosets with component sizes (2, 2, 4): 4498
+   delta=2 cosets with component sizes (2, 3): 31100
+   delta=2 cosets with component sizes (2, 3, 3): 5452
+   delta=2 cosets with component sizes (2, 3, 3, 3): 288
+   delta=2 cosets with component sizes (2, 3, 3, 4): 288
+   delta=2 cosets with component sizes (2, 3, 4): 2650
+   delta=2 cosets with component sizes (2, 4): 7154
+   delta=2 cosets with component sizes (2,): 162036
+   delta=2 cosets with component sizes (3, 3): 4922
+   delta=2 cosets with component sizes (3, 3, 3): 414
+   delta=2 cosets with component sizes (3, 3, 4): 272
+   delta=2 cosets with component sizes (3, 4): 1756
+   delta=2 cosets with component sizes (3,): 25200
+   delta=2 cosets with component sizes (4,): 6182
+   delta=2 cosets with k=1 same-colour inverted pairs: 162036
+   delta=2 cosets with k=10 same-colour inverted pairs: 1560
+   delta=2 cosets with k=11 same-colour inverted pairs: 708
+   delta=2 cosets with k=12 same-colour inverted pairs: 316
+   delta=2 cosets with k=13 same-colour inverted pairs: 120
+   delta=2 cosets with k=2 same-colour inverted pairs: 78447
+   delta=2 cosets with k=3 same-colour inverted pairs: 57962
+   delta=2 cosets with k=4 same-colour inverted pairs: 40802
+   delta=2 cosets with k=5 same-colour inverted pairs: 28126
+   delta=2 cosets with k=6 same-colour inverted pairs: 18902
+   delta=2 cosets with k=7 same-colour inverted pairs: 11478
+   delta=2 cosets with k=8 same-colour inverted pairs: 6242
+   delta=2 cosets with k=9 same-colour inverted pairs: 3720
+   every component meets every run at most once: NO: 10656
+   every component meets every run at most once: yes: 399763
+   types: 64598
+   (HR) failure: ('HC', 243, '1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: (243, '1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 243, '1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: (243, '1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 244, '1 2 2 3 3 4 5 5 4 W4 7 6 6 5 4 W4 3 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: (244, '1 2 2 3 3 4 5 5 4 W4 7 6 6 5 4 W4 3 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 244, '1 2 2 3 3 4 5 5 4 W4 7 6 6 5 4 W4 3 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: (244, '1 2 2 3 3 4 5 5 4 W4 7 6 6 5 4 W4 3 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 245, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 5 4 7 6', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: (245, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 5 4 7 6', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 245, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 5 4 7 6', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: (245, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 5 4 7 6', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 246, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 6 5 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: (246, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 6 5 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 246, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 6 5 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: (246, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 6 6 5 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 247, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 7 6 6 5 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: (247, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 7 6 6 5 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 247, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 7 6 6 5 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: (247, '1 2 2 3 3 4 5 5 4 W4 W4 4 3 7 6 6 5 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 252, '1 2 2 3 3 4 5 6 6 5 4 W4 W4 4 3 5 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 252, '1 2 2 3 3 4 5 6 6 5 4 W4 W4 4 3 5 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 253, '1 2 2 3 3 4 5 7 6 6 5 4 W4 W4 4 3 5 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 253, '1 2 2 3 3 4 5 7 6 6 5 4 W4 W4 4 3 5 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 254, '1 2 2 3 3 4 6 5 5 4 W4 W4 4 3 7 6 5 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 254, '1 2 2 3 3 4 6 5 5 4 W4 W4 4 3 7 6 5 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 260, '1 2 2 3 3 4 W4 5 4 6 6 5 5 4 W4 3 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 260, '1 2 2 3 3 4 W4 5 4 6 6 5 5 4 W4 3 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 261, '1 2 2 3 3 4 W4 5 4 7 6 6 5 5 4 W4 3 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 261, '1 2 2 3 3 4 W4 5 4 7 6 6 5 5 4 W4 3 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 262, '1 2 2 3 3 4 W4 5 4 W4 6 5 4 3 7 6 5 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 262, '1 2 2 3 3 4 W4 5 4 W4 6 5 4 3 7 6 5 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 276, '1 2 2 3 3 4 W4 W4 4 5 5 4 3 6 6 5 4 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 276, '1 2 2 3 3 4 W4 W4 4 5 5 4 3 6 6 5 4 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 277, '1 2 2 3 3 4 W4 W4 4 5 5 4 3 7 6 6 5 4', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 277, '1 2 2 3 3 4 W4 W4 4 5 5 4 3 7 6 6 5 4', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 571, '1 2 2 3 4 5 5 4 3 6 6 5 4 W4 W4 4 3 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 571, '1 2 2 3 4 5 5 4 3 6 6 5 4 W4 W4 4 3 7', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 571, '1 2 2 3 4 5 5 4 3 6 6 5 4 W4 W4 4 3 7', {'k': 5, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (4,), 'cols': (4, 4, 4, 4, 4)})
+   (HR) failure: ('HC', 572, '1 2 2 3 4 5 5 4 3 7 6 6 5 4 W4 W4 4 3', {'k': 6, 'hm': False, 'hr': False, 'hc': False, 'hi': True, 'stable': True, 'revprod': False, 'onerun': True, 'sizes': (2, 4), 'cols': (3, 4, 4, 4, 4, 4)})
+# watchdog: exit 0 after 359 s, peak resident memory of the process tree 0.09 GB

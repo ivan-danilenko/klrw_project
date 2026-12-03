@@ -18,7 +18,7 @@ component sizes, and the
 minimum of delta over D != S_s (> 0 for whole states -- a check of the input).  Pure combinatorics; no KLRW product.
 Double-coset enumeration: R32_lib.double_cosets (read-only import; the referee's code, validated in R32).
 
-    python3 38_hm_scan.py CASE [--max N] [--seed S]
+    python3 38_hm_scan.py CASE [--max N] [--seed S] [--stored]   (--stored: the stored whole states of the part files)
 """
 import os
 import sys
@@ -108,8 +108,13 @@ def main():
     mx = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else None
     seed = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else 38
     adj = adjacency(case)
-    z = json.load(gzip.open(os.path.join(HERE, "26_data", "iso_%s.json.gz" % case), "rt"))
-    states = [L.parse_state(cl[0]) for cl in z["classes"]]
+    if "--stored" in sys.argv:
+        # the stored whole states of the part files (the states used by 32, R32, 35; read-only)
+        P0, whole = L.load_case(case)
+        states = [L.parse_state(x) for x, w in zip(P0["states"], whole) if w]
+    else:
+        z = json.load(gzip.open(os.path.join(HERE, "26_data", "iso_%s.json.gz" % case), "rt"))
+        states = [L.parse_state(cl[0]) for cl in z["classes"]]
     idx = list(range(len(states)))
     if mx and mx < len(idx):
         idx = sorted(random.Random(seed).sample(idx, mx))

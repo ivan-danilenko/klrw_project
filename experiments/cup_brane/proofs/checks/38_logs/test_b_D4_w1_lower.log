@@ -1,0 +1,16 @@
+[    2.5s] D4_w1: 948 arrows between whole types (seed 38, parameters 1)
+[  140.9s] RESULT D4_w1
+[  140.9s]    (B1) inversion-free: coefficient of [d] = r^f top(d)/e_K != 0: yes: 924
+[  140.9s]    (B1) inversion: coefficient of [d] = r^f top(d)/e_K != 0: yes: 24
+[  140.9s]    (B2) inversion-free: second reduced word of d gives the same Phi: yes: 333
+[  140.9s]    (B2) inversion-free: second word equal to the first (no test): 591
+[  140.9s]    (B2) inversion: second reduced word of d gives the same Phi: yes: 16
+[  140.9s]    (B2) inversion: second word equal to the first (no test): 8
+[  140.9s]    (B3) inversion-free: stored arrow = lambda Phi, lambda = 1: 924
+[  140.9s]    (B3) inversion: stored arrow = lambda Phi, lambda = 1: 24
+[  140.9s]    (B4) inversion-free: g_T psi_canon(x_0) g_U = Phi: yes: 924
+[  140.9s]    (B4) inversion: g_T psi_canon(x_0) g_U = Phi: yes: 24
+[  140.9s]    (B5) inversion-free: a basis element with fewer crossings than x_0 has a non-zero sandwich: no: 924
+[  140.9s]    (B5) inversion: a basis element with fewer crossings than x_0 has a non-zero sandwich: no: 24
+[  140.9s]    inversion arrows: 24
+[  140.9s]    inversion-free arrows: 924
