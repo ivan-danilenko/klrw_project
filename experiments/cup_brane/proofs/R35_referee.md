@@ -2,45 +2,82 @@
 
 ## RESUME NOTES (keep current; referee may be interrupted)
 
-- Started 2026-12-03 09:23 PST.
-- **Running (mine):** battery `R35_parts/run_D5c.sh` started 10:00:07 under `caffeinate -i` (pid of sh 71519): the author's
-  scripts, unchanged, through symlinks in `R35_parts/mirror/checks/` whose `35_data/` is my own (a copy of
-  `decomp_D5_w5.json`; outputs land there, nothing of the author's is overwritten), each through `35_blind.py` with the
-  author's prediction file (SHA-256 8819c9f0…dc61, checked unchanged at 09:47) under the watchdog; order: arrows (P35.4),
-  arrowrule, lead (P35.5), cycles C, cycles W150 (P35.6). Logs `checks/R35_logs/{arrows,arrowrule,lead,cycles}_D5_w5*.log`;
-  `R35_logs/battery_D5_w5c.done` when finished. If interrupted: rerun only the missing steps (lines of run_D5c.sh).
-- Scratch: `/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/`.
-- Own files: this report, `checks/R35_*.py`, `checks/R35_logs/`, `checks/R35_data/`.
-- 12:40 (after a network interruption 10:20–12:40): battery steps 1–4 finished with "# watchdog: exit 0"
-  (arrows 5219 s, arrowrule, lead 2332 s, cycles C 1385 s); cycles W150 running. Outcomes so far: P35.4 HELD 1970/1970,
-  P35.5 HELD 76/76, P35.6 (C part) HELD 76/76 — details §4 below.
-- Own code: `checks/R35_lib.py` (own polynomial representation, elements applied to polynomials; nothing from 35_*/R32_lib),
-  `R35_selftest.py` (log `R35_logs/selftest.log`: relations incl. braid defects with parameters kept, stored whole g =
-  own g_s, stored complement g in g_xAg_x), `R35_idem.py` (Theorem 35.2 recomputed; tested on 5 types of sl_6 ω_3: equal).
-  **Found:** (H3) FAILS at complement summands (e.g. U = 1010 of sl_6 ω_3: a δ = 0 coset x ↔ s_V has a same-colour
-  inversion) — contradicts 35 §3.1 "(H3) … checked in §3.2"; the conclusion of 35.2(b) still holds there by computation.
-- 13:07 battery finished (all five steps "exit 0"): **blind test held in full** (§4). 13:2x: my own queue
-  `R35_parts/run_R35.sh` started (one job at a time; logs `R35_logs/{idem,arrows,lead,cycles}_*`; `R35_logs/queue.done`
-  at the end). If interrupted: rerun the missing lines of run_R35.sh.
-- 13:17 coordinator restart; my queue unaffected (still running, sh pid 95981; first job `R35_idem.py A5_w3 --controls`).
-  W150 log ends "# watchdog: exit 0" (150/150). New: (H3) fails at ALL complement summands (53/53, 38/38;
-  `R35_h3.py`, `R35_logs/h3.log`).
-- 14:39 own sl_6 ω_3 idempotent run done (117/117 equal, "exit 0"; written in §3.1); queue now on
-  `R35_arrows.py A5_w3` (116 arrows incl. 35's 58), then D_5 idem (δ = 2 control fixed before it), D_5 arrows, leads,
-  params samples, cycles samples.
-- ~14:55 R37's pointer (37 Lemma 37.6) checked: confirmed by hand and by `R35_d0.py` (`R35_logs/d0.log`); written in
-  §2.5′, E2, repairs 2–3. Queues waiting behind the main one: `run_R35_2.sh` (arrows rerun with the 58 + 20 arrows,
-  klrw D_6 check) and `run_R35_3.sh` (`R35_span.py`, spanning of several push–pulls); each waits for the previous
-  `.done` file in `R35_logs/`.
-- Done and written: §2 (proofs), §4 (blind test), §8 (blind status, wording), §5 (errors), §6 (repairs), §7 (verified / not). D done by computation
-  (`R35_logs/d6.log`, λ confirmed for three reduced words); klrw element level done (`R35_logs/klrw_*.log`, 70/70 and
-  38/38). Still to write: §3 (recomputations) when the queue ends, §0 verdict table, §8.
+### CURRENT STATE (save point 2026-12-03 15:40 PST)
 
-(Sections below are filled as work proceeds.)
+**Verdicts so far** (details in the sections named):
+* **Blind test at D_5 ω_5: HELD IN FULL** — P35.1–P35.3 (author, 12-02), P35.4 1970/1970 arrows, P35.5 76/76,
+  P35.6 76/76 complement + 150/150 whole types; my battery with the author's scripts, all five logs "exit 0" (§4).
+* **Theorem 35.2 (idempotent formula): a theorem modulo 30 Thm 30.1(d′)** for whole summands; at complement summands
+  (H3) fails everywhere (53/53, 38/38) — and by 37 Lemma 37.6 cannot hold when there are ≥ 2 `δ = 0` cosets — so there
+  the non-vanishing of the sandwiches is a computed input (E1). (H2) incomplete (E3). Canonicity: correct.
+* Prop. 35.3, Lemma 35.5, Certificate 35.6: correct. Lemma 35.1(d): correct but vacuous; Prop. 35.4(b) empty beyond
+  one coset, (c)'s existence clause proved only at 576/2246 and 794/1970 arrows (E2; R37's pointer confirmed, §2.5′).
+* Independent recomputation (own code `R35_lib.py`, polynomial evaluation, other reduced words): sl_6 ω_3 117/117
+  formula = stored, (H1) certified 117/117, λ counts as 35 (§3.1); **klrw element level 70/70 + 38/38** (§3.2); Rule
+  SHORT κ = 1 at 109/109 decided sl_6 arrows incl. 52 of 35's 58 (§3.4); **D_6 ω_6 λ reproduced exactly, three reduced
+  words** (§3.5). Errors E1–E8 (§5), repairs (§6); blind status (§8.1): git proves predictions only from 2da77b5,
+  which already contains P35.1–P35.3 outcomes.
+
+**Running (mine), one job at a time, all under `caffeinate -i` and the watchdog:**
+* queue 1 `R35_parts/run_R35.sh` (sh pid 95981): now `R35_idem.py D5_w5 --controls` (pid 15523, watchdog 15522; log
+  `checks/R35_logs/idem_D5_w5_p1_ctl.log`, 26/76 types at 15:39, all equal); then `R35_arrows.py D5_w5 --sample 60`,
+  `R35_lead.py D5_w5/A5_w3 --sample 10`, `R35_idem.py A5_w3/D5_w5 --keep --sample 30/15`, `R35_cycles.py D5_w5
+  --types C/W --sample 4`; writes `R35_logs/queue.done`.
+* queue 2 `R35_parts/run_R35_2.sh` (sh pid 16246, waits for `queue.done`): `R35_arrows.py A5_w3 --zero35 --minus35
+  --deg 5`, `R35_klrw_d6.py`; writes `queue2.done`.
+* queue 3 `R35_parts/run_R35_3.sh` (sh pid 33874, waits for `queue2.done`): `R35_span.py A5_w3`, `R35_span.py D5_w5`;
+  writes `queue3.done`.
+
+**To resume** (from `experiments/cup_brane`; `SP` = the scratchpad): if the queues died, rerun only the lines of
+`$SP/R35_parts/run_R35.sh`, `run_R35_2.sh`, `run_R35_3.sh` whose logs do not end with "# watchdog: exit 0", e.g.
+`caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 21600 --log proofs/checks/R35_logs/idem_D5_w5_p1_ctl.log
+-- sage -python proofs/checks/R35_idem.py D5_w5 --controls` (delete or rename the partial log first). Then fill the
+"(pending)" subsections of §3 from the logs, run `sage -python proofs/checks/R35_cmp_lambda.py A5_w3` (and `D5_w5`) after
+the `--keep` runs, write §0's table, hand back.
+
+### History (short)
+* 09:23 start; 10:00:07 battery `R35_parts/run_D5c.sh` (author's scripts through symlinks in
+  `R35_parts/mirror/checks/`, whose `35_data/` is mine; author's prediction file read-only, SHA-256 8819c9f0…dc61);
+  10:20–12:40 network interruption; 13:07:23 battery finished, all "exit 0".
+* Own code written and validated (`R35_selftest.py`, `R35_logs/selftest.log`); D_6 λ (`d6.log`), klrw element level
+  (`klrw_*.log`), (H3) count (`h3.log`), Lemma 37.6 check (`d0.log`) done in minutes; queue 1 started 13:08.
+* 13:17 coordinator restart (my jobs unaffected); 14:39 sl_6 idem done; 14:48 sl_6 Rule SHORT sample done; ~14:55 R37's
+  pointer handled.
+* Own files: this report, `checks/R35_*.py`, `checks/R35_logs/`, `checks/R35_data/`; scratch `$SP/R35_parts/`.
 
 ## 0. Verdict
 
-(table filled at the end)
+**Bottom line.** The idempotent formula (Theorem 35.2) is a theorem modulo 30 Thm 30.1(d′) (positivity in the
+self-dual normalisation) and the computed decomposition (H1) — **for whole summands**. At complement summands its
+hypothesis (H3) fails in every case (53/53, 38/38; structurally impossible as soon as there are two `δ = 0` cosets, by
+37 Lemma 37.6), so there the non-vanishing of the two sandwiches is a computed input; given it, the rest of the proof
+(pairing, orthogonality, canonicity) is correct. The formula was confirmed independently: own code at all 117
+complements of sl_6 ω_3 and (in progress) D_5 ω_5, and **as klrw elements** at the 70 + 38 complements with only whole
+summands. **The blind test at D_5 ω_5 held in full** (P35.1–P35.6, every clause; P35.4 on all 1970 arrows). No
+mathematical error that changes a result; the errors are about hypotheses (E1–E3) and wording (E4–E8).
+
+| statement of 35 | verdict |
+|---|---|
+| Lemma 35.1 (a)–(c) | correct (32 Prop. 32.4 needs no wholeness; runs ≤ 3 unstated) |
+| Lemma 35.1 (d) | correct but **vacuous** (one inversion-free coset per pair, 37 Lemma 37.6; R37's pointer confirmed) |
+| Thm 35.2 (a) whole summands | **correct, modulo (d′)**; (H3) holds at all 382 + 291 whole summands (the `δ = 0` coset is `D_0`) — confirmed independently |
+| Thm 35.2 (b) complement summands | **weaker than stated**: (H3) fails at 53/53 and 38/38; spanning never proved; non-vanishing computed (it holds); (H2) incomplete (E1, E3) |
+| Thm 35.2 (c) formula, canonicity | correct; canonicity justified (stored `g_U ∈ (g_xAg_x)_0` checked) |
+| Remark (1) "a check, not a normalisation" | correct |
+| Prop. 35.3 (triangular version) | correct |
+| Lemma 35.5 (pure split scalar) | correct |
+| Prop. 35.4 (a) | correct |
+| Prop. 35.4 (b), (c) | (b) correct but empty beyond one coset; (c) "such `D` exist" proved only at 576/2246 and 794/1970 arrows, computed elsewhere (E2) |
+| Certificate 35.6 | correct |
+| §3.2 formula = stored, sl_6 ω_3 (117) | **confirmed independently** (own code; klrw element level for 70) |
+| §3.3 λ with parameters, signed monomials | spot check pending (§3.3) |
+| P35.2 formula = stored, D_5 ω_5 (76) | confirmed with the author's data; independent run in progress (26/76 equal at 15:39); klrw element level 38/38 |
+| §5.1 Rule SHORT, sl_6 ω_3 (2246) | **confirmed independently on a sample** (109/109 decided incl. 52 of the 58; the 20 `κ = −1` arrows pending); "58 shortest gives 0" inaccurate (22 + 36 ties, E4) |
+| §4 leading states | confirmed with the author's scripts at D_5 ω_5 (76/76); own spot check pending (§3.6) |
+| §6 Rule 32.8 at complement / mixed types | confirmed with the author's scripts at D_5 ω_5 (76 + 150); own spot check pending (§3.7); sl_6 ω_3 not checked |
+| §7 D_6 ω_6 cover | derivation correct; **λ confirmed independently** (3 reduced words); klrw check pending (§3.8) |
+| Blind test D_5 ω_5 | **held in full** (§4); blind w.r.t. git for P35.4–6; for P35.1–3 self-certified (§8.1) |
+| §0 "exactly as for whole types", "in a few places" | overstated (E5) |
 
 ## 1. What was read, and the tools
 
@@ -235,6 +272,9 @@ itself from the stored combinations and own `[q^0]G_{sx}` (26 Lemma 26.2 with th
   in place of the `δ = 0` one") was **broken in this run** (for complement summands it silently did nothing — 9 "not
   detected" are those; for whole summands it was counted as "not applicable" when `b′a′` is not a constant, which is
   detection); fixed before the D_5 ω_5 run, so it is reported only there.
+
+**D_5 ω_5, all 76 complements, parameters 1** (`R35_logs/idem_D5_w5_p1_ctl.log`): running; at 15:39, 26 of 76 types
+done, all with (H1) certified, formula = stored, idempotent, separating tests. (Final counts below when finished.)
 
 ### 3.2 Element level in klrw [computed: `R35_klrw.py`, logs `R35_logs/klrw_A5_w3.log`, `klrw_D5_w5.log`]
 

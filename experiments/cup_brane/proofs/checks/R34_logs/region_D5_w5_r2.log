@@ -38,3 +38,6 @@
 [ 1025.0s] first pass: {'exact pairs': 177088, 'affine': 178828, 'interval pairs': 3100, 'NOT affine': 32}; deferred (q > 10) 1328; equations 241220 (1024 s)
 [ 1086.9s] solve 1: consistent True, rank 32339, dim of the solution space of the free bits 1925
 [ 1103.8s]    deferred pairs processed inside the projection: 1328; still too large 0; {'exact pairs': 177088, 'affine': 178828, 'interval pairs': 3100, 'NOT affine': 32, 'deferred: affine': 1328}
+[ 1166.8s] solve 2: consistent True, rank 32339, dim of the solution space of the free bits 1925
+[ 1166.9s] R' (free bits at its values) violates 0 of 258752 equations
+# watchdog: KILLED: resident memory 4.26 GB > 4.0 GB after 1168 s, peak resident memory of the process tree 4.26 GB
