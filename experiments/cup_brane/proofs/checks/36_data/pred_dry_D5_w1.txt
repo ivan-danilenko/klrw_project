@@ -1,0 +1,17 @@
+P36.1 (dry run on D_5 omega_1; written 2026-12-03 13:00 PST, before any 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify
+run on D5_w1; only 36_types.py and 36_cartan.py had run on D5_w1, the latter's file equal to 34's cartan_D5_w1).
+Pipeline: 26's states -> divided-power idempotents -> C' mod q^4 -> Rule 32.8 at all 449 types -> 34's propagation (copy)
+-> gauge fixed by the pivot bits of the explicit arrows Phi_TU -> Koszul spaces from the relations alone -> complex.
+Predicted:
+ (a) Rule 32.8 certificate at all 449 types; propagation complete (all sign bits pinned, freedom 0), existence at every pair
+     (as front 34 found with 34's own files);
+ (b) every pivot bit is +-1 (no ratio outside +-1); the relation spaces R(Phi) of the explicit arrows EQUAL the stored
+     relation spaces (R31_data/rel_D5_w1.json.gz, from klrw products of the canonical arrows) block by block, exactly,
+     with no gauge (because the canonical arrows equal Phi_TU with scalar 1 on all D_5 omega_1 arrows, R32);
+ (c) Koszul spaces = the terms of (26.6) at every (T, h) (2854 summands, by h 1,12,52,105,145,279,316,352,330,352,...);
+     iota_h injective everywhere;
+ (d) d^2 = 0 at every source (evaluation form of the polynomial representation); every relation of R(Phi) holds; rank of
+     the 2-path products = #paths - dim R at every block; negative control (one component doubled) detected;
+ (e) the complex is isomorphic to the stored kosz26_D5_w1.json by a change of basis of the multiplicity spaces E_h(T)
+     (stored components = c * Phi_TU).
+Confidence: (a) 95 %, (b) 85 % (risk: a convention mismatch in the gauge step), (c)-(e) 85 %.

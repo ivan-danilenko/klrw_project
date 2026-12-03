@@ -1,0 +1,74 @@
+# watchdog: sage -python proofs/checks/37_rule.py A5_w2 --pred proofs/checks/37_data/pred_P37_1.txt | mem limit 4.0 GB | timeout 21600 s | start 2026-12-03 13:08:46
+# prediction file: proofs/checks/37_data/pred_P37_1.txt
+# SHA-256: 71a41149e446a59dd46b2cce88ac8fe4588abe69b4eb0a5432424e2bf59c6a01
+# ---- contents ----
+Front 37 -- predictions P37.1 and P37.2, written 2026-12-03 about 13:07 PST.
+Found on sl_4 w2, D_4 w1, sl_5 w2 (finding cases) only.  Before this file was written, no script of front 37 had been
+run on sl_6 w2, sl_6 w3, D_5 w5; on D_5 w1 ONE profiling run of 37_rule.py on a random sample of 300 pairs (seed 37) had
+been run at about 13:01 and its outcome seen (300/300 equal to the stored R): those 300 pairs are NOT blind; the other
+pairs of D_5 w1 are.  (37_scope.py, which reads no relation and computes no coordinate, was started on sl_6 w3 and
+D_5 w5 at 13:06 for the cost estimate.)
+
+Notation of 37_local_relations.md.  Whole pair = (T, V), T != V joined by 2-paths, T, V and every middle U whole.
+Test cases: D_5 w1 and sl_6 w2 (all pairs are whole pairs); sl_6 w3 and D_5 w5 (their whole pairs).
+
+P37.1 (the local rule; script 37_rule.py, stored relations R31_data/rel_CASE.json.gz read only for the comparison):
+ (a) at every whole pair: #{delta = 2 cosets s_T -> s_V} = [q^2]C'_TV and every coset has delta >= 1
+     (Lemma 37.0 -- proved given positivity; this is a check of the code);
+ (b) at every whole pair with b > 0 a point p with det N(p) != 0 is found (certificate: the push-pulls Psi_D of the
+     delta=2 cosets are a basis of B_2(T,V)); N is diagonal at every pair whose delta=2 cosets are inversion-free;
+ (c) the coordinates x(U) computed at two independent points agree for every 2-path (constancy, Prop. 37.2);
+ (d) every coordinate x_D(U) lies in {0, 1, -1};
+ (e) the rule's relation space equals the stored R(T,V) (canonical normalisation, signs included) at EVERY whole
+     pair of all four test cases;
+ (f) every pair all of whose delta=2 cosets are inversion-free has b <= 1 (D_5 w1, sl_6 w2; for sl_6 w3 and D_5 w5
+     no prediction on (f)).
+ Confidence: (a) 99 %, (b) 95 %, (c) 98 %, (d) 90 %, (e) 90 % for D_5 w1, sl_6 w2, 80 % for sl_6 w3 and D_5 w5
+ (lambda = 1 is only sampled at D_5 w5), (f) 70 %.
+
+P37.2 (structure of the coordinates of inversion-free 2-paths at pairs whose delta=2 cosets are all inversion-free;
+script 37_struct.py):
+ (a) every such coordinate is non-zero, and the identity Mackey term (composite d2 o d1) lies in D;
+ (b) ORBIT RULE: the Mackey terms landing at D are exactly the images of the identity term under the group generated
+     by the swaps of its excursion pairs (extra Euler pairs whose two strands come from one run of s_T), and these
+     pairs are disjoint;
+ (c) EXCURSION SIGN RULE: when the identity term has no extra Euler factor other than excursion pairs,
+     x_D(U) = permanent of M, M[e][t] = [i_e in l_t] - [j_e in l_t] (e = excursion pairs (y_i - y_j) as oriented in the
+     identity term, t = extra bigon factors l_t); in particular x_D(U) = +1 when there is no excursion.
+ Test cases for P37.2: D_5 w1, sl_6 w2, and the whole pairs of sl_6 w3, D_5 w5.
+ Confidence: (a) 85 %, (b) 70 %, (c) 65 % (triple-colour cases: lower, 3-runs may give non-disjoint pairs).
+
+# ---- end of prediction file ----
+[    2.5s] A5_w2: 561 types (561 whole), 5766 arrows, 27064 pairs T != V joined by 2-paths; 27064 to do
+[    2.6s]   0 / 27064 pairs; {'whole pairs': 1, "b = [q^2]C'": 1, 'min delta >= 1': 1, 'x(U) constant (equal at two points)': 1, 'rank X = b': 1, 'path: fast': 1, 'R_rule(T,V) = stored R(T,V)': 1}
+[    8.3s]   2000 / 27064 pairs; {'whole pairs': 2001, "b = [q^2]C'": 2001, 'min delta >= 1': 2001, 'x(U) constant (equal at two points)': 1398, 'rank X = b': 1398, 'path: fast': 1096, 'R_rule(T,V) = stored R(T,V)': 2001, 'path: b=0': 603, 'slow: N diagonal': 86, 'path: slow': 302, 'slow: N not diagonal': 216}
+[   14.1s]   4000 / 27064 pairs; {'whole pairs': 4001, "b = [q^2]C'": 4001, 'min delta >= 1': 4001, 'x(U) constant (equal at two points)': 2954, 'rank X = b': 2954, 'path: fast': 2228, 'R_rule(T,V) = stored R(T,V)': 4001, 'path: b=0': 1047, 'slow: N diagonal': 245, 'path: slow': 726, 'slow: N not diagonal': 481}
+[   19.2s]   6000 / 27064 pairs; {'whole pairs': 6001, "b = [q^2]C'": 6001, 'min delta >= 1': 6001, 'x(U) constant (equal at two points)': 4537, 'rank X = b': 4537, 'path: fast': 3417, 'R_rule(T,V) = stored R(T,V)': 6001, 'path: b=0': 1464, 'slow: N diagonal': 358, 'path: slow': 1120, 'slow: N not diagonal': 762}
+[   25.7s]   8000 / 27064 pairs; {'whole pairs': 8001, "b = [q^2]C'": 8001, 'min delta >= 1': 8001, 'x(U) constant (equal at two points)': 6177, 'rank X = b': 6177, 'path: fast': 4541, 'R_rule(T,V) = stored R(T,V)': 8001, 'path: b=0': 1824, 'slow: N diagonal': 553, 'path: slow': 1636, 'slow: N not diagonal': 1083}
+[   32.5s]   10000 / 27064 pairs; {'whole pairs': 10001, "b = [q^2]C'": 10001, 'min delta >= 1': 10001, 'x(U) constant (equal at two points)': 7747, 'rank X = b': 7747, 'path: fast': 5688, 'R_rule(T,V) = stored R(T,V)': 10001, 'path: b=0': 2254, 'slow: N diagonal': 677, 'path: slow': 2059, 'slow: N not diagonal': 1382}
+[   39.0s]   12000 / 27064 pairs; {'whole pairs': 12001, "b = [q^2]C'": 12001, 'min delta >= 1': 12001, 'x(U) constant (equal at two points)': 9301, 'rank X = b': 9301, 'path: fast': 6834, 'R_rule(T,V) = stored R(T,V)': 12001, 'path: b=0': 2700, 'slow: N diagonal': 774, 'path: slow': 2467, 'slow: N not diagonal': 1693}
+[   45.4s]   14000 / 27064 pairs; {'whole pairs': 14001, "b = [q^2]C'": 14001, 'min delta >= 1': 14001, 'x(U) constant (equal at two points)': 10907, 'rank X = b': 10907, 'path: fast': 7944, 'R_rule(T,V) = stored R(T,V)': 14001, 'path: b=0': 3094, 'slow: N diagonal': 982, 'path: slow': 2963, 'slow: N not diagonal': 1981}
+[   52.8s]   16000 / 27064 pairs; {'whole pairs': 16001, "b = [q^2]C'": 16001, 'min delta >= 1': 16001, 'x(U) constant (equal at two points)': 12538, 'rank X = b': 12538, 'path: fast': 9180, 'R_rule(T,V) = stored R(T,V)': 16001, 'path: b=0': 3463, 'slow: N diagonal': 1111, 'path: slow': 3358, 'slow: N not diagonal': 2247}
+[   58.8s]   18000 / 27064 pairs; {'whole pairs': 18001, "b = [q^2]C'": 18001, 'min delta >= 1': 18001, 'x(U) constant (equal at two points)': 14373, 'rank X = b': 14373, 'path: fast': 10597, 'R_rule(T,V) = stored R(T,V)': 18001, 'path: b=0': 3628, 'slow: N diagonal': 1276, 'path: slow': 3776, 'slow: N not diagonal': 2500}
+[   65.3s]   20000 / 27064 pairs; {'whole pairs': 20001, "b = [q^2]C'": 20001, 'min delta >= 1': 20001, 'x(U) constant (equal at two points)': 16100, 'rank X = b': 16100, 'path: fast': 11765, 'R_rule(T,V) = stored R(T,V)': 20001, 'path: b=0': 3901, 'slow: N diagonal': 1428, 'path: slow': 4335, 'slow: N not diagonal': 2907}
+[   69.3s]   22000 / 27064 pairs; {'whole pairs': 22001, "b = [q^2]C'": 22001, 'min delta >= 1': 22001, 'x(U) constant (equal at two points)': 17611, 'rank X = b': 17611, 'path: fast': 12855, 'R_rule(T,V) = stored R(T,V)': 22001, 'path: b=0': 4390, 'slow: N diagonal': 1595, 'path: slow': 4756, 'slow: N not diagonal': 3161}
+[   76.6s]   24000 / 27064 pairs; {'whole pairs': 24001, "b = [q^2]C'": 24001, 'min delta >= 1': 24001, 'x(U) constant (equal at two points)': 19504, 'rank X = b': 19504, 'path: fast': 14046, 'R_rule(T,V) = stored R(T,V)': 24001, 'path: b=0': 4497, 'slow: N diagonal': 1911, 'path: slow': 5458, 'slow: N not diagonal': 3547}
+[   82.1s]   26000 / 27064 pairs; {'whole pairs': 26001, "b = [q^2]C'": 26001, 'min delta >= 1': 26001, 'x(U) constant (equal at two points)': 21240, 'rank X = b': 21240, 'path: fast': 15138, 'R_rule(T,V) = stored R(T,V)': 26001, 'path: b=0': 4761, 'slow: N diagonal': 2231, 'path: slow': 6102, 'slow: N not diagonal': 3871}
+[   84.8s] RESULT A5_w2:
+[   84.8s]    R_rule(T,V) = stored R(T,V): 27064
+[   84.8s]    b = [q^2]C': 27064
+[   84.8s]    min delta >= 1: 27064
+[   84.8s]    path: b=0: 4950
+[   84.8s]    path: fast: 15654
+[   84.8s]    path: slow: 6460
+[   84.8s]    rank X = b: 22114
+[   84.8s]    slow: N diagonal: 2444
+[   84.8s]    slow: N not diagonal: 4016
+[   84.8s]    whole pairs: 27064
+[   84.8s]    x(U) constant (equal at two points): 22114
+[   84.8s]    coordinate values x_D(U): {'1': 47154, '-1': 9040, '0': 11600}
+[   84.8s]    shapes (whole pairs): {'C k=3': 3592, 'C k=4': 112, 'C k=5': 312, 'P k=1': 1938, 'P k=2': 11760, 'P k=3': 4400, 'Z k=1': 4950}
+[   84.8s]    control (c1) one 2-path negated: detected: 20176
+[   84.8s]    control (c2) Euler classes of one move reversed: detected: 6348
+[   85.1s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/37_data/rule_A5_w2.json.gz
+# watchdog: exit 0 after 85 s, peak resident memory of the process tree 0.39 GB

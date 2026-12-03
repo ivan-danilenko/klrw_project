@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/36_verify.py D5_w1 --tag ctl --skip-B | mem limit 4.0 GB | timeout 1800 s | start 2026-12-03 13:10:24
+[    2.7s] D5_w1 [ctl]: 449 types, 4412 arrows; complex: 535 summands, 2996 components; EvalRep: |G| = 8, 6 moduli
+[    8.3s] (A) idempotents and arrows: {'g^2 = g': 449, 'Phi != 0': 4412, 'degree 1 + o_T - o_U': 4412, 'inversion-free': 4274, 'g Phi g = Phi': 4412, 'with same-colour inversions': 138} [8s]
+[    9.7s]    200 / 449 source types; products 20228; relation failures 0; d^2 checks 2738, non-zero 1; {} [10s]
+[   11.1s]    400 / 449 source types; products 40580; relation failures 0; d^2 checks 6761, non-zero 1; {} [11s]
+[   11.4s] (B) relations of R(Phi): {}; failing 0 []
+[   11.4s] (C) d^2: 8028 (source, target) components checked, non-zero at 1 [(13, 0)]; 2-path products computed 45528 [11s]
+[   11.4s] RESULT D5_w1 [ctl]: (A) ok; (B) relations hold skipped, rank = complement True; (C) d^2 = 0 at every source: False (1 sources with d^2 != 0) [11s, 0.35 GB]
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.32 GB

@@ -1,0 +1,85 @@
+# watchdog: sage -python proofs/checks/37_struct.py A5_w2 --pred proofs/checks/37_data/pred_P37_1.txt --show 3 | mem limit 4.0 GB | timeout 10800 s | start 2026-12-03 13:10:11
+# prediction file: proofs/checks/37_data/pred_P37_1.txt
+# SHA-256: 71a41149e446a59dd46b2cce88ac8fe4588abe69b4eb0a5432424e2bf59c6a01
+# ---- contents ----
+Front 37 -- predictions P37.1 and P37.2, written 2026-12-03 about 13:07 PST.
+Found on sl_4 w2, D_4 w1, sl_5 w2 (finding cases) only.  Before this file was written, no script of front 37 had been
+run on sl_6 w2, sl_6 w3, D_5 w5; on D_5 w1 ONE profiling run of 37_rule.py on a random sample of 300 pairs (seed 37) had
+been run at about 13:01 and its outcome seen (300/300 equal to the stored R): those 300 pairs are NOT blind; the other
+pairs of D_5 w1 are.  (37_scope.py, which reads no relation and computes no coordinate, was started on sl_6 w3 and
+D_5 w5 at 13:06 for the cost estimate.)
+
+Notation of 37_local_relations.md.  Whole pair = (T, V), T != V joined by 2-paths, T, V and every middle U whole.
+Test cases: D_5 w1 and sl_6 w2 (all pairs are whole pairs); sl_6 w3 and D_5 w5 (their whole pairs).
+
+P37.1 (the local rule; script 37_rule.py, stored relations R31_data/rel_CASE.json.gz read only for the comparison):
+ (a) at every whole pair: #{delta = 2 cosets s_T -> s_V} = [q^2]C'_TV and every coset has delta >= 1
+     (Lemma 37.0 -- proved given positivity; this is a check of the code);
+ (b) at every whole pair with b > 0 a point p with det N(p) != 0 is found (certificate: the push-pulls Psi_D of the
+     delta=2 cosets are a basis of B_2(T,V)); N is diagonal at every pair whose delta=2 cosets are inversion-free;
+ (c) the coordinates x(U) computed at two independent points agree for every 2-path (constancy, Prop. 37.2);
+ (d) every coordinate x_D(U) lies in {0, 1, -1};
+ (e) the rule's relation space equals the stored R(T,V) (canonical normalisation, signs included) at EVERY whole
+     pair of all four test cases;
+ (f) every pair all of whose delta=2 cosets are inversion-free has b <= 1 (D_5 w1, sl_6 w2; for sl_6 w3 and D_5 w5
+     no prediction on (f)).
+ Confidence: (a) 99 %, (b) 95 %, (c) 98 %, (d) 90 %, (e) 90 % for D_5 w1, sl_6 w2, 80 % for sl_6 w3 and D_5 w5
+ (lambda = 1 is only sampled at D_5 w5), (f) 70 %.
+
+P37.2 (structure of the coordinates of inversion-free 2-paths at pairs whose delta=2 cosets are all inversion-free;
+script 37_struct.py):
+ (a) every such coordinate is non-zero, and the identity Mackey term (composite d2 o d1) lies in D;
+ (b) ORBIT RULE: the Mackey terms landing at D are exactly the images of the identity term under the group generated
+     by the swaps of its excursion pairs (extra Euler pairs whose two strands come from one run of s_T), and these
+     pairs are disjoint;
+ (c) EXCURSION SIGN RULE: when the identity term has no extra Euler factor other than excursion pairs,
+     x_D(U) = permanent of M, M[e][t] = [i_e in l_t] - [j_e in l_t] (e = excursion pairs (y_i - y_j) as oriented in the
+     identity term, t = extra bigon factors l_t); in particular x_D(U) = +1 when there is no excursion.
+ Test cases for P37.2: D_5 w1, sl_6 w2, and the whole pairs of sl_6 w3, D_5 w5.
+ Confidence: (a) 85 %, (b) 70 %, (c) 65 % (triple-colour cases: lower, 3-runs may give non-disjoint pairs).
+
+# ---- end of prediction file ----
+[    2.2s]   EX mismatch T=2 U=4 V=3 x=-1 pred=-2 s=[W2 W4 1 2 2 3 4 4 3 5] u=[W2 W4 1 2 2 4 3 3 5 4] v=[W2 W4 1 2 2 3 5 4 4 3] d1=[0, 1, 2, 3, 4, 6, 5, 9, 7, 8] d2=[0, 1, 2, 3, 4, 7, 5, 9, 6, 8] dD=[0, 1, 2, 3, 4, 5, 7, 8, 9, 6]
+[    2.2s]      term0 num [('+', 9, 8), ('+', 5, 7)] den [('-', 5, 9), ('-', 7, 8)] | Psi_D num [] den []; 2 Mackey terms
+[    2.2s]         term num [('+', 9, 8), ('+', 5, 7)] den [('-', 5, 9), ('-', 7, 8)]
+[    2.2s]         term num [('+', 9, 7), ('+', 5, 8)] den [('-', 5, 9), ('-', 8, 7)]
+[    2.2s]   EX mismatch T=2 U=71 V=69 x=-1 pred=-2 s=[W2 W4 1 2 2 3 4 4 3 5] u=[W2 1 2 2 4 W4 3 3 4 5] v=[W2 1 2 2 3 4 4 W4 3 5] d1=[0, 5, 1, 2, 3, 6, 4, 8, 7, 9] d2=[0, 1, 2, 3, 5, 7, 4, 8, 6, 9] dD=[0, 7, 1, 2, 3, 4, 5, 6, 8, 9]
+[    2.2s]      term0 num [('1', 5), ('+', 8, 6), ('+', 4, 5), ('1', 6)] den [('-', 4, 8), ('-', 5, 6)] | Psi_D num [('1', 5), ('1', 6)] den []; 2 Mackey terms
+[    2.2s]         term num [('1', 5), ('+', 8, 6), ('+', 4, 5), ('1', 6)] den [('-', 4, 8), ('-', 5, 6)]
+[    2.2s]         term num [('1', 6), ('+', 8, 5), ('+', 4, 6), ('1', 5)] den [('-', 4, 8), ('-', 6, 5)]
+[    2.3s]   EX mismatch T=3 U=4 V=2 x=-1 pred=-2 s=[W2 W4 1 2 2 3 5 4 4 3] u=[W2 W4 1 2 2 4 3 3 5 4] v=[W2 W4 1 2 2 3 4 4 3 5] d1=[0, 1, 2, 3, 4, 6, 8, 5, 9, 7] d2=[0, 1, 2, 3, 4, 6, 5, 8, 9, 7] dD=[0, 1, 2, 3, 4, 5, 9, 6, 7, 8]
+[    2.3s]      term0 num [('+', 6, 9), ('+', 8, 7), ('+', 5, 6), ('+', 7, 9)] den [('-', 5, 8), ('-', 6, 7)] | Psi_D num [('+', 6, 9), ('+', 7, 9)] den []; 2 Mackey terms
+[    2.3s]         term num [('+', 6, 9), ('+', 8, 7), ('+', 5, 6), ('+', 7, 9)] den [('-', 5, 8), ('-', 6, 7)]
+[    2.3s]         term num [('+', 7, 9), ('+', 8, 6), ('+', 5, 7), ('+', 6, 9)] den [('-', 5, 8), ('-', 7, 6)]
+[   11.8s] RESULT A5_w2:
+[   11.8s]    (I2) pairs examined: 16290
+[   11.8s]    (I2) pairs with b = 1: 16290
+[   11.8s]    2-paths with an inversion move (not examined): 636
+[   11.8s]    P37.2(a): x != 0 and the identity term in D: 35502
+[   11.8s]    P37.2(b): orbit sum = x and orbit size = #Mackey terms: 35502
+[   11.8s]    P37.2(c) [no other extra Euler factor]: x = perm M: 35082
+[   11.8s]    excursion rule: classified, 0 excursion(s); 0 other extra Euler factor(s); x = prediction: 28326
+[   11.8s]    excursion rule: classified, 1 excursion(s); 0 other extra Euler factor(s); x = prediction: 4992
+[   11.8s]    excursion rule: classified, 2 excursion(s); 0 other extra Euler factor(s); x = prediction: 1324
+[   11.8s]    excursion rule: classified, 2 excursion(s); 1 other extra Euler factor(s); x != prediction: 368
+[   11.8s]    excursion rule: classified, 3 excursion(s); 0 other extra Euler factor(s); x = prediction: 440
+[   11.8s]    excursion rule: classified, 3 excursion(s); 1 other extra Euler factor(s); x != prediction: 52
+[   11.8s]    orbit rule (0 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 28326
+[   11.8s]    orbit rule (1 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 4992
+[   11.8s]    orbit rule (1 excursion(s), 1 other extra Euler factor(s)): x = orbit sum: 368
+[   11.8s]    orbit rule (2 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 1324
+[   11.8s]    orbit rule (2 excursion(s), 1 other extra Euler factor(s)): x = orbit sum: 52
+[   11.8s]    orbit rule (3 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 440
+[   11.8s]    orbit size 1 vs #Mackey terms 1: 28326
+[   11.8s]    orbit size 2 vs #Mackey terms 2: 5360
+[   11.8s]    orbit size 4 vs #Mackey terms 4: 1376
+[   11.8s]    orbit size 8 vs #Mackey terms 8: 440
+[   11.8s]    pairs with a delta2 coset with inversions (not examined): 5824
+[   11.8s]    x = -1; in Mackey set True; 2 terms: 2870
+[   11.8s]    x = -1; in Mackey set True; 4 terms: 716
+[   11.8s]    x = -1; in Mackey set True; 8 terms: 220
+[   11.8s]    x = 1; in Mackey set True; 1 terms: 28326
+[   11.8s]    x = 1; in Mackey set True; 2 terms: 2490
+[   11.8s]    x = 1; in Mackey set True; 4 terms: 660
+[   11.8s]    x = 1; in Mackey set True; 8 terms: 220
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.32 GB

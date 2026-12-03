@@ -1,0 +1,33 @@
+# watchdog: sage -python proofs/checks/37_struct.py A3_w2 --show 3 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:06:52
+[    2.5s] RESULT A3_w2:
+[    2.5s]    (I2) pairs examined: 200
+[    2.5s]    (I2) pairs with b = 1: 200
+[    2.5s]    excursion rule: classified, 0 excursion(s); x = prediction: 340
+[    2.5s]    excursion rule: classified, 1 excursion(s); x = prediction: 104
+[    2.5s]    orbit rule (0 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 340
+[    2.5s]    orbit rule (1 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 104
+[    2.5s]    orbit size 1 vs #Mackey terms 1: 340
+[    2.5s]    orbit size 2 vs #Mackey terms 2: 104
+[    2.5s]    pairs with a delta2 coset with inversions (not examined): 128
+[    2.5s]    x = -1; in Mackey set True; 2 terms: 52
+[    2.5s]    x = 1; in Mackey set True; 1 terms: 340
+[    2.5s]    x = 1; in Mackey set True; 2 terms: 52
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python proofs/checks/37_struct.py A3_w2 --show 3 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:07:37
+[    2.0s] RESULT A3_w2:
+[    2.0s]    (I2) pairs examined: 200
+[    2.0s]    (I2) pairs with b = 1: 200
+[    2.0s]    P37.2(a): x != 0 and the identity term in D: 444
+[    2.0s]    P37.2(b): orbit sum = x and orbit size = #Mackey terms: 444
+[    2.0s]    P37.2(c) [no other extra Euler factor]: x = perm M: 444
+[    2.0s]    excursion rule: classified, 0 excursion(s); 0 other extra Euler factor(s); x = prediction: 340
+[    2.0s]    excursion rule: classified, 1 excursion(s); 0 other extra Euler factor(s); x = prediction: 104
+[    2.0s]    orbit rule (0 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 340
+[    2.0s]    orbit rule (1 excursion(s), 0 other extra Euler factor(s)): x = orbit sum: 104
+[    2.0s]    orbit size 1 vs #Mackey terms 1: 340
+[    2.0s]    orbit size 2 vs #Mackey terms 2: 104
+[    2.0s]    pairs with a delta2 coset with inversions (not examined): 128
+[    2.0s]    x = -1; in Mackey set True; 2 terms: 52
+[    2.0s]    x = 1; in Mackey set True; 1 terms: 340
+[    2.0s]    x = 1; in Mackey set True; 2 terms: 52
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

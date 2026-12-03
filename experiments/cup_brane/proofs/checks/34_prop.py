@@ -90,15 +90,21 @@ def main():
         return
     # ---------------------------------------------------------------- negative controls (input corruptions)
     if "--seed-wrong-D" in sys.argv:
-        T = arg("--seed-wrong-D", None, int)
+        spec = arg("--seed-wrong-D").split(",")
+        T = int(spec[0])
         assert C.D[T] is not None and C.Dsrc[T] == "rule 32.8", "control needs a covered type with a rule space"
         D0 = C.D[T]
         dD = len(D0)
-        for U in sorted(set(u for r in D0 for u in r)):
+        cand = [int(spec[1])] if len(spec) > 1 else sorted(set(u for r in D0 for u in r))
+        for U in cand:
             D2 = [{u: (-c if u == U else c) for u, c in r.items()} for r in D0]
             if L.qrank(D2 + D0) > dD:
                 C.D[T] = D2
-                log("CONTROL: D(%d) replaced by the space with the sign of the 2-cycle through %d flipped" % (T, U))
+                gauge_like = C.D[U] is not None and [T] in C.components(U)
+                log("CONTROL: D(%d) replaced by the space with the sign of the 2-cycle through %d flipped (%s)" % (
+                    T, U, "GAUGE-LIKE: {%d} is a singleton component of D(%d), so this is a sign change of the input, "
+                    "not an error" % (T, U) if gauge_like else "not a gauge change: %d lies in a component of size >= 2 "
+                    "of D(%d), or D(%d) is unknown" % (T, U, U)))
                 break
         else:
             log("CONTROL: no sign flip changes D(%d); control void" % T)

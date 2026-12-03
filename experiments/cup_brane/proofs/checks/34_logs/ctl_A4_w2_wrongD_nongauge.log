@@ -1,0 +1,25 @@
+# watchdog: sage -python proofs/checks/34_prop.py A4_w2 --seed-wrong-D 0,18 --stop-on-inconsistency --tag ctl_wrongD_nongauge --pred P34_6 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 12:40:39
+[    0.0s] command: python3 34_prop.py A4_w2 --seed-wrong-D 0,18 --stop-on-inconsistency --tag ctl_wrongD_nongauge --pred P34_6
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_6.txt  SHA-256 5aee8e345356ce858a379641172b28791be95901bf37f3dfbb6a8ef16973d1a8
+[    0.0s]    | P34.6 (front 34; written 2026-12-03 at 12:40, after the D_5 w5 result and after the sl_5 w2 controls of 02:35-02:48,
+[    0.0s]    | before any of the runs below).  Context: the sl_5 w2 "wrong D(0)" control flipped a 2-cycle (0,2) with {0} a singleton
+[    0.0s]    | matroid component of D(2): a gauge change of the input, not an error (undetectable in principle).  P34.3(i) as written
+[    0.0s]    | (sl_6 w3, --seed-wrong-D 2, automatic choice U = 7) is of the same kind ({2} is a singleton component of D(7)); it is
+[    0.0s]    | therefore replaced by a non-gauge flip.  Predictions:
+[    0.0s]    |  (a) sl_5 w2, --seed-wrong-D 0,18 (0 lies in the component {0,1,59} of D(18)): DETECTED (inconsistency reported);
+[    0.0s]    |  (b) sl_6 w3, --seed-wrong-D 7,17 (non-gauge; type 7 is next to unknown types): DETECTED;
+[    0.0s]    |  (c) sl_6 w3, --seed-wrong-c3 1003,2 (= P34.3(ii)): DETECTED;
+[    0.0s]    |  (d) 34_flip.py on the complete reconstructions of sl_6 w3 and D_5 w5: every sampled single sign-bit flip and every
+[    0.0s]    |      sampled single non-gauge 2-cycle sign flip changes some dim A_3 (detected) -- a flip that is gauge-like may stay
+[    0.0s]    |      undetected and is reported separately.
+[    0.0s] A4_w2: 143 types (143 whole, 0 complements), 1126 arrows, 143 covered; 4254 sign bits; shapes {'P': 2040, 'Z': 664, 'C': 694, 'F': 418}; outside the shape rule: 0
+[    0.0s] CONTROL: D(0) replaced by the space with the sign of the 2-cycle through 18 flipped (not a gauge change: 0 lies in a component of size >= 2 of D(18), or D(18) is unknown)
+[    0.0s] known diagonal spaces at the start: 143 ({'rule 32.8': 133, 'dim 0': 10}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    0.0s] gauge G_0 (sign changes preserving the 143 known D's): 563 edges, 1 classes -> 564 generators; image on the bits: dim 421; slice = 421 bits set to 0 (0 s)
+[   22.4s]    round 0: INCONSISTENCY detected while processing source 49 (pairs so far 2765; {'enumerated, affine': 2400, 'pairs without bits': 353, 'pairs fully pinned before enumeration': 18, 'EMPTY admissible set (inconsistent)': 4}); stopping
+[   25.5s] round 1: deferred processed 8 (left 2); bounded pairs processed 0; newly certified D's 0 ({}); known 143 / 143; pairs newly usable 0 (still waiting 0); pinned bits 1701 / 4254; residual eqs 1432; inconsistent 122; certificate stats {} (3 s)
+[   25.5s] INCONSISTENCY detected
+[   25.5s] FINAL: known D 143 / 143 (unknown: 0, of them complements 0); pinned bits 1701 / 4254; dimension of the remaining sign freedom in the slice -1; deferred pairs 2; waiting pairs 0; inconsistent 122; non-affine/empty examples [('empty', 49, 28), ('empty', 49, 30), ('empty', 49, 64), ('empty', 49, 73), ('empty', 32, 38), ('empty', 38, 32)]
+[   25.5s] stats {'enumerated, affine': 2406, 'pairs without bits': 353, 'pairs fully pinned before enumeration': 18, 'EMPTY admissible set (inconsistent)': 6}
+[   25.5s] RESULT A4_w2 [ctl_wrongD_nongauge]: complete False; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A4_w2_ctl_wrongD_nongauge.json.gz
+# watchdog: exit 0 after 26 s, peak resident memory of the process tree 0.78 GB

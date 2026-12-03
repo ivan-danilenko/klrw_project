@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/37_fastcheck.py D4_w1 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 12:57:48
+[   41.2s] RESULT D4_w1 (1640 pairs):
+[   41.2s]    c_D(Psi_D): fast == sage: 1640
+[   41.2s]    c_D(U): fast == sage: 3720
+[   41.2s]    g formula == stored g: 124
+# watchdog: exit 0 after 42 s, peak resident memory of the process tree 0.23 GB

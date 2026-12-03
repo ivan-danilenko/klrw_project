@@ -1,0 +1,11 @@
+P34.6 (front 34; written 2026-12-03 at 12:40, after the D_5 w5 result and after the sl_5 w2 controls of 02:35-02:48,
+before any of the runs below).  Context: the sl_5 w2 "wrong D(0)" control flipped a 2-cycle (0,2) with {0} a singleton
+matroid component of D(2): a gauge change of the input, not an error (undetectable in principle).  P34.3(i) as written
+(sl_6 w3, --seed-wrong-D 2, automatic choice U = 7) is of the same kind ({2} is a singleton component of D(7)); it is
+therefore replaced by a non-gauge flip.  Predictions:
+ (a) sl_5 w2, --seed-wrong-D 0,18 (0 lies in the component {0,1,59} of D(18)): DETECTED (inconsistency reported);
+ (b) sl_6 w3, --seed-wrong-D 7,17 (non-gauge; type 7 is next to unknown types): DETECTED;
+ (c) sl_6 w3, --seed-wrong-c3 1003,2 (= P34.3(ii)): DETECTED;
+ (d) 34_flip.py on the complete reconstructions of sl_6 w3 and D_5 w5: every sampled single sign-bit flip and every
+     sampled single non-gauge 2-cycle sign flip changes some dim A_3 (detected) -- a flip that is gauge-like may stay
+     undetected and is reported separately.

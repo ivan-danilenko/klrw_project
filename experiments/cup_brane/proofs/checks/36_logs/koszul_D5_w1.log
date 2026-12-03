@@ -1,0 +1,28 @@
+# watchdog: sage -python proofs/checks/36_koszul.py D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:07:25
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_koszul.py", line 55
+    rel[(T, V)] = [[[u, (str(-Fraction(c)) if u == U else c) for u, c in r0]]] + rows[1:]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: did you forget parentheses around the comprehension target?
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: sage -python proofs/checks/36_koszul.py D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:07:29
+[    6.3s] (a) quotients V(x)V/R: 20069 blocks; dim = [q^2]C' at all blocks with 2-paths except 0 [] [4s]
+[    6.4s]    h = 2: 52 types, 52 vectors [4s]
+[    6.5s]    h = 3: 103 types, 105 vectors [5s]
+[    6.7s]    h = 4: 125 types, 145 vectors [5s]
+[    7.0s]    h = 5: 193 types, 279 vectors [5s]
+[    7.3s]    h = 6: 206 types, 316 vectors [5s]
+[    7.6s]    h = 7: 233 types, 352 vectors [6s]
+[    8.0s]    h = 8: 216 types, 330 vectors [6s]
+[    8.4s]    h = 9: 233 types, 352 vectors [6s]
+[    8.8s]    h = 10: 206 types, 316 vectors [7s]
+[    9.2s]    h = 11: 193 types, 279 vectors [7s]
+[    9.5s]    h = 12: 125 types, 145 vectors [7s]
+[    9.7s]    h = 13: 103 types, 105 vectors [8s]
+[    9.9s]    h = 14: 52 types, 52 vectors [8s]
+[   10.0s]    h = 15: 12 types, 12 vectors [8s]
+[   10.0s]    h = 16: 1 types, 1 vectors [8s]
+[   10.1s] (b) Koszul spaces at the cover: total 2854; = predicted terms (26.6) at every (T, h): True (differences at 0: []); by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]
+[   10.1s] (c) generator maps iota_h injective at every (T, h): True (failures 0)
+[   10.1s] complex: 2854 summands, 27217 components; arrows used 4412 of 4412 [8s]
+[   10.3s] RESULT D5_w1: terms equal (26.6): True; injective: True; quotient dims = [q^2]C': True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/kosz_D5_w1.json.gz [8s]
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.31 GB

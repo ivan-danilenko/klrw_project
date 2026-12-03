@@ -1,0 +1,7 @@
+# watchdog: python3 proofs/checks/38_hm_scan.py D6_w6 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 13:15:07
+# D6_w6: 22764 whole classes, scanning 22764 (seed 38)
+[    7.1s] 2000 types done
+[   15.6s] 4000 types done
+[   22.2s] 6000 types done
+[   30.7s] 8000 types done
+[   43.3s] 10000 types done

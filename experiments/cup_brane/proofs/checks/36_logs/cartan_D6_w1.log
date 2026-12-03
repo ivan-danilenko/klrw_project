@@ -1,0 +1,13 @@
+# watchdog: python3 proofs/checks/36_cartan.py D6_w1 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 12:56:22
+[    0.0s] D6_w1: 1624 types (1624 whole, 0 complements)
+[    0.3s]    row 0 / 1624; arrows 14; checks failed {}
+[   59.1s]    row 200 / 1624; arrows 3004; checks failed {}
+[  114.9s]    row 400 / 1624; arrows 5928; checks failed {}
+[  157.9s]    row 600 / 1624; arrows 8806; checks failed {}
+[  194.0s]    row 800 / 1624; arrows 11144; checks failed {}
+[  228.1s]    row 1000 / 1624; arrows 13178; checks failed {}
+[  246.3s]    row 1200 / 1624; arrows 15816; checks failed {}
+[  257.0s]    row 1400 / 1624; arrows 17718; checks failed {}
+[  260.9s]    row 1600 / 1624; arrows 19316; checks failed {}
+[  262.5s] RESULT D6_w1: 1624 types, arrows 19366, sum [q^2] 122045 (pairs 92496), sum [q^3] 538464 (pairs 258910); checks failed {}; (F4) arrow quiver connected: True (1624 of 1624 types reached from the cover)
+# watchdog: exit 0 after 263 s, peak resident memory of the process tree 0.08 GB

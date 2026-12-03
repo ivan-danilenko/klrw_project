@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/36_gauge.py D5_w1 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-03 13:07:15
+[    0.2s] D5_w1: 21496 sign bits; G_0 from 449 known diagonal spaces, image dim 1766 (= slice of the propagation: 1766); propagation complete: True
+[    4.3s] true pivot bits: 1766 of 1766 determined from 1515 blocks ({'P blocks': 1269, 'C blocks': 246}) with 3395 products of 2-paths; not +-1 / failed: 0 [] (4 s)
+[    4.3s] gauge element: 9318 of 21496 bits of R' change; R(Phi) = g . R'
+[    4.8s] RESULT D5_w1: relation spaces of the explicit arrows written (36_data/rel_D5_w1.json.gz); gauge fixing used 3395 products of 2-paths (of 45528 2-paths in all) (5 s)
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.30 GB

@@ -115,3 +115,96 @@ Recorded: 2026-12-02 15:45:07 PST
 [  615.5s]   T=561 (whole): |N(T)| = 13, dim B_2 = 7, rank(Id) = 7, certificate True, kernel == D_R31 True {1.02 GB}
 [  620.4s]   T=568 (whole): |N(T)| = 18, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.02 GB}
 [  637.1s]   T=576 (whole): |N(T)| = 9, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[  641.9s]   T=591 (whole): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[  674.2s]   T=597 (whole): |N(T)| = 26, dim B_2 = 25, rank(Id) = 25, certificate True, kernel == D_R31 True {1.02 GB}
+[  678.7s]   T=601 (whole): |N(T)| = 15, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.02 GB}
+[  685.9s]   T=625 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[  699.9s]   T=639 (whole): |N(T)| = 21, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[  704.1s]   T=666 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[  730.6s]   T=688 (whole): |N(T)| = 26, dim B_2 = 25, rank(Id) = 25, certificate True, kernel == D_R31 True {1.02 GB}
+[  803.8s]   T=696 (whole): |N(T)| = 21, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[  811.4s]   T=728 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[  818.6s]   T=732 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[  821.4s]   T=776 (whole): |N(T)| = 12, dim B_2 = 9, rank(Id) = 9, certificate True, kernel == D_R31 True {1.02 GB}
+[  834.9s]   T=784 (whole): |N(T)| = 16, dim B_2 = 15, rank(Id) = 15, certificate True, kernel == D_R31 True {1.02 GB}
+[  843.0s]   T=805 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[  855.0s]   T=806 (whole): |N(T)| = 21, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[  866.0s]   T=810 (whole): |N(T)| = 11, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[  906.2s]   T=813 (whole): |N(T)| = 6, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[  982.9s]   T=815 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[  990.1s]   T=817 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1017.9s]   T=818 (whole): |N(T)| = 12, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1024.4s]   T=821 (whole): |N(T)| = 10, dim B_2 = 7, rank(Id) = 7, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1042.3s]   T=828 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1061.9s]   T=835 (whole): |N(T)| = 18, dim B_2 = 15, rank(Id) = 15, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1068.1s]   T=841 (whole): |N(T)| = 18, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1078.9s]   T=847 (whole): |N(T)| = 21, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1089.4s]   T=849 (whole): |N(T)| = 21, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1092.5s]   T=852 (whole): |N(T)| = 10, dim B_2 = 9, rank(Id) = 9, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1104.2s]   T=865 (whole): |N(T)| = 12, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1182.6s]   T=868 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1244.2s]   T=874 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1284.4s]   T=877 (whole): |N(T)| = 22, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1300.6s]   T=881 (whole): |N(T)| = 18, dim B_2 = 15, rank(Id) = 15, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1333.3s]   T=889 (whole): |N(T)| = 26, dim B_2 = 25, rank(Id) = 25, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1354.0s]   T=896 (whole): |N(T)| = 12, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1364.8s]   T=899 (whole): |N(T)| = 22, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1380.0s]   T=900 (whole): |N(T)| = 18, dim B_2 = 15, rank(Id) = 15, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1388.1s]   T=908 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1411.9s]   T=909 (whole): |N(T)| = 12, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1446.9s]   T=912 (whole): |N(T)| = 26, dim B_2 = 25, rank(Id) = 25, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1450.6s]   T=931 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1471.2s]   T=932 (whole): |N(T)| = 12, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1480.1s]   T=959 (whole): |N(T)| = 12, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1486.0s]   T=993 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1493.0s]   T=1034 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1567.3s]   T=1047 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1583.0s]   T=1051 (whole): |N(T)| = 9, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1590.5s]   T=1070 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1596.1s]   T=1077 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1602.1s]   T=1080 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1615.4s]   T=1082 (whole): |N(T)| = 12, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1626.5s]   T=1090 (whole): |N(T)| = 18, dim B_2 = 15, rank(Id) = 15, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1636.1s]   T=1096 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1639.1s]   T=1106 (whole): |N(T)| = 13, dim B_2 = 9, rank(Id) = 9, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1647.9s]   T=1116 (whole): |N(T)| = 13, dim B_2 = 7, rank(Id) = 7, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1655.7s]   T=1122 (whole): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1664.2s]   T=1129 (whole): |N(T)| = 18, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1671.6s]   T=1131 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1693.1s]   T=1145 (whole): |N(T)| = 9, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1758.9s]   T=1146 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1833.5s]   T=1157 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1840.8s]   T=1171 (whole): |N(T)| = 12, dim B_2 = 9, rank(Id) = 9, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1846.3s]   T=1198 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1864.5s]   T=1202 (whole): |N(T)| = 21, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1869.6s]   T=1206 (whole): |N(T)| = 18, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1897.0s]   T=1251 (whole): |N(T)| = 26, dim B_2 = 25, rank(Id) = 25, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1903.5s]   T=1265 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1909.1s]   T=1296 (whole): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1939.9s]   T=1305 (whole): |N(T)| = 26, dim B_2 = 25, rank(Id) = 25, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1947.6s]   T=1308 (whole): |N(T)| = 13, dim B_2 = 7, rank(Id) = 7, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1962.7s]   T=1309 (whole): |N(T)| = 12, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[ 1969.2s]   T=1310 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2003.6s]   T=1311 (whole): |N(T)| = 12, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2018.0s]   T=1318 (whole): |N(T)| = 22, dim B_2 = 20, rank(Id) = 20, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2023.8s]   T=1325 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2035.0s]   T=1331 (whole): |N(T)| = 12, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2114.6s]   T=1347 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2130.7s]   T=1370 (whole): |N(T)| = 9, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2148.9s]   T=1407 (whole): |N(T)| = 9, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2153.0s]   T=1422 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2156.3s]   T=1442 (whole): |N(T)| = 12, dim B_2 = 9, rank(Id) = 9, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2164.0s]   T=1443 (whole): |N(T)| = 13, dim B_2 = 7, rank(Id) = 7, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2201.3s]   T=1447 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2217.5s]   T=1458 (whole): |N(T)| = 9, dim B_2 = 6, rank(Id) = 6, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2220.5s]   T=1492 (whole): |N(T)| = 11, dim B_2 = 8, rank(Id) = 8, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2226.0s]   T=1546 (whole): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2300.0s]   T=1553 (whole): |N(T)| = 8, dim B_2 = 5, rank(Id) = 5, certificate True, kernel == D_R31 True {1.02 GB}
+[ 2300.0s]     150  whole T: certificate with Id components: True {1.02 GB}
+[ 2300.0s]     150  whole T: kernel == D_R31(T): True (certified True) {1.02 GB}
+[ 2300.0s]     149  control (n1) one 2-cycle negated: detected True {1.02 GB}
+[ 2300.0s]      73  control (n2) complement idempotent omitted in one 2-cycle: detected False {1.02 GB}
+[ 2300.0s]      61  control (n2) complement idempotent omitted in one 2-cycle: detected True {1.02 GB}
+[ 2300.0s]     134  control (n3) wrong summand (eps_W of another summand of the neighbour's source in place of g_U): detected True {1.02 GB}
+[ 2300.0s] done {1.02 GB}
+# watchdog: exit 0 after 2300 s, peak resident memory of the process tree 1.03 GB

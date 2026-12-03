@@ -1,0 +1,82 @@
+# watchdog: sage -python proofs/checks/36_verify.py D5_w1 --pred dry_D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:07:44
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/pred_dry_D5_w1.txt  SHA-256 6549d164301c81799807004b3ac0cef6b8e486eb7fca258cafd04a5874942a81
+[    0.0s]    | P36.1 (dry run on D_5 omega_1; written 2026-12-03 13:00 PST, before any 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify
+[    0.0s]    | run on D5_w1; only 36_types.py and 36_cartan.py had run on D5_w1, the latter's file equal to 34's cartan_D5_w1).
+[    0.0s]    | Pipeline: 26's states -> divided-power idempotents -> C' mod q^4 -> Rule 32.8 at all 449 types -> 34's propagation (copy)
+[    0.0s]    | -> gauge fixed by the pivot bits of the explicit arrows Phi_TU -> Koszul spaces from the relations alone -> complex.
+[    0.0s]    | Predicted:
+[    0.0s]    |  (a) Rule 32.8 certificate at all 449 types; propagation complete (all sign bits pinned, freedom 0), existence at every pair
+[    0.0s]    |      (as front 34 found with 34's own files);
+[    0.0s]    |  (b) every pivot bit is +-1 (no ratio outside +-1); the relation spaces R(Phi) of the explicit arrows EQUAL the stored
+[    0.0s]    |      relation spaces (R31_data/rel_D5_w1.json.gz, from klrw products of the canonical arrows) block by block, exactly,
+[    0.0s]    |      with no gauge (because the canonical arrows equal Phi_TU with scalar 1 on all D_5 omega_1 arrows, R32);
+[    0.0s]    |  (c) Koszul spaces = the terms of (26.6) at every (T, h) (2854 summands, by h 1,12,52,105,145,279,316,352,330,352,...);
+[    0.0s]    |      iota_h injective everywhere;
+[    0.0s]    |  (d) d^2 = 0 at every source (evaluation form of the polynomial representation); every relation of R(Phi) holds; rank of
+[    0.0s]    |      the 2-path products = #paths - dim R at every block; negative control (one component doubled) detected;
+[    0.0s]    |  (e) the complex is isomorphic to the stored kosz26_D5_w1.json by a change of basis of the multiplicity spaces E_h(T)
+[    0.0s]    |      (stored components = c * Phi_TU).
+[    0.0s]    | Confidence: (a) 95 %, (b) 85 % (risk: a convention mismatch in the gauge step), (c)-(e) 85 %.
+[    2.6s] D5_w1: 449 types, 4412 arrows; complex: 2854 summands, 27217 components; EvalRep: |G| = 8, 6 moduli
+[    7.4s] (A) idempotents and arrows: {'g^2 = g': 449, 'Phi != 0': 4412, 'degree 1 + o_T - o_U': 4412, 'inversion-free': 4274, 'g Phi g = Phi': 4412, 'with same-colour inversions': 138} [7s]
+[   10.5s]    200 / 449 source types; products 20228; relation failures 0; d^2 checks 70935, non-zero 0; {'relations checked': 10369, 'blocks: rank SMALLER': 200, 'blocks: rank of products = #paths - dim R': 8815} [10s]
+[   12.9s]    400 / 449 source types; products 40580; relation failures 0; d^2 checks 117895, non-zero 0; {'relations checked': 20167, 'blocks: rank SMALLER': 400, 'blocks: rank of products = #paths - dim R': 17498} [13s]
+[   13.3s] (B) relations of R(Phi): {'relations checked': 22376, 'blocks: rank SMALLER': 449, 'blocks: rank of products = #paths - dim R': 19620}; failing 0 []
+[   13.3s] (C) d^2: 125384 (source, target) components checked, non-zero at 0 []; 2-path products computed 45528 [13s]
+[   13.3s] RESULT D5_w1: (A) ok; (B) relations hold True, rank = complement False; (C) d^2 = 0 at every source: True (0 sources with d^2 != 0) [13s, 0.36 GB]
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.34 GB
+# watchdog: sage -python proofs/checks/36_verify.py D5_w1 --pred dry_D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:08:12
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/pred_dry_D5_w1.txt  SHA-256 6549d164301c81799807004b3ac0cef6b8e486eb7fca258cafd04a5874942a81
+[    0.0s]    | P36.1 (dry run on D_5 omega_1; written 2026-12-03 13:00 PST, before any 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify
+[    0.0s]    | run on D5_w1; only 36_types.py and 36_cartan.py had run on D5_w1, the latter's file equal to 34's cartan_D5_w1).
+[    0.0s]    | Pipeline: 26's states -> divided-power idempotents -> C' mod q^4 -> Rule 32.8 at all 449 types -> 34's propagation (copy)
+[    0.0s]    | -> gauge fixed by the pivot bits of the explicit arrows Phi_TU -> Koszul spaces from the relations alone -> complex.
+[    0.0s]    | Predicted:
+[    0.0s]    |  (a) Rule 32.8 certificate at all 449 types; propagation complete (all sign bits pinned, freedom 0), existence at every pair
+[    0.0s]    |      (as front 34 found with 34's own files);
+[    0.0s]    |  (b) every pivot bit is +-1 (no ratio outside +-1); the relation spaces R(Phi) of the explicit arrows EQUAL the stored
+[    0.0s]    |      relation spaces (R31_data/rel_D5_w1.json.gz, from klrw products of the canonical arrows) block by block, exactly,
+[    0.0s]    |      with no gauge (because the canonical arrows equal Phi_TU with scalar 1 on all D_5 omega_1 arrows, R32);
+[    0.0s]    |  (c) Koszul spaces = the terms of (26.6) at every (T, h) (2854 summands, by h 1,12,52,105,145,279,316,352,330,352,...);
+[    0.0s]    |      iota_h injective everywhere;
+[    0.0s]    |  (d) d^2 = 0 at every source (evaluation form of the polynomial representation); every relation of R(Phi) holds; rank of
+[    0.0s]    |      the 2-path products = #paths - dim R at every block; negative control (one component doubled) detected;
+[    0.0s]    |  (e) the complex is isomorphic to the stored kosz26_D5_w1.json by a change of basis of the multiplicity spaces E_h(T)
+[    0.0s]    |      (stored components = c * Phi_TU).
+[    0.0s]    | Confidence: (a) 95 %, (b) 85 % (risk: a convention mismatch in the gauge step), (c)-(e) 85 %.
+[    2.1s] D5_w1: 449 types, 4412 arrows; complex: 2854 summands, 27217 components; EvalRep: |G| = 8, 6 moduli
+[    5.7s] (A) idempotents and arrows: {'g^2 = g': 449, 'Phi != 0': 4412, 'degree 1 + o_T - o_U': 4412, 'inversion-free': 4274, 'g Phi g = Phi': 4412, 'with same-colour inversions': 138} [6s]
+[    8.7s]    200 / 449 source types; products 20228; relation failures 0; d^2 checks 70935, non-zero 0; {'relations checked': 10369, 'blocks: rank SMALLER': 200, 'blocks: rank of products = #paths - dim R': 8815} [9s]
+[   11.3s]    400 / 449 source types; products 40580; relation failures 0; d^2 checks 117895, non-zero 0; {'relations checked': 20167, 'blocks: rank SMALLER': 400, 'blocks: rank of products = #paths - dim R': 17498} [11s]
+[   11.9s] (B) relations of R(Phi): {'relations checked': 22376, 'blocks: rank SMALLER': 449, 'blocks: rank of products = #paths - dim R': 19620}; failing 0 []
+[   11.9s] (C) d^2: 125384 (source, target) components checked, non-zero at 0 []; 2-path products computed 45528 [12s]
+[   11.9s] RESULT D5_w1: (A) ok; (B) relations hold True, rank = complement False; (C) d^2 = 0 at every source: True (0 sources with d^2 != 0) [12s, 0.36 GB]
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.33 GB
+# watchdog: sage -python proofs/checks/36_verify.py D5_w1 --pred dry_D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:09:25
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/pred_dry_D5_w1.txt  SHA-256 6549d164301c81799807004b3ac0cef6b8e486eb7fca258cafd04a5874942a81
+[    0.0s]    | P36.1 (dry run on D_5 omega_1; written 2026-12-03 13:00 PST, before any 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify
+[    0.0s]    | run on D5_w1; only 36_types.py and 36_cartan.py had run on D5_w1, the latter's file equal to 34's cartan_D5_w1).
+[    0.0s]    | Pipeline: 26's states -> divided-power idempotents -> C' mod q^4 -> Rule 32.8 at all 449 types -> 34's propagation (copy)
+[    0.0s]    | -> gauge fixed by the pivot bits of the explicit arrows Phi_TU -> Koszul spaces from the relations alone -> complex.
+[    0.0s]    | Predicted:
+[    0.0s]    |  (a) Rule 32.8 certificate at all 449 types; propagation complete (all sign bits pinned, freedom 0), existence at every pair
+[    0.0s]    |      (as front 34 found with 34's own files);
+[    0.0s]    |  (b) every pivot bit is +-1 (no ratio outside +-1); the relation spaces R(Phi) of the explicit arrows EQUAL the stored
+[    0.0s]    |      relation spaces (R31_data/rel_D5_w1.json.gz, from klrw products of the canonical arrows) block by block, exactly,
+[    0.0s]    |      with no gauge (because the canonical arrows equal Phi_TU with scalar 1 on all D_5 omega_1 arrows, R32);
+[    0.0s]    |  (c) Koszul spaces = the terms of (26.6) at every (T, h) (2854 summands, by h 1,12,52,105,145,279,316,352,330,352,...);
+[    0.0s]    |      iota_h injective everywhere;
+[    0.0s]    |  (d) d^2 = 0 at every source (evaluation form of the polynomial representation); every relation of R(Phi) holds; rank of
+[    0.0s]    |      the 2-path products = #paths - dim R at every block; negative control (one component doubled) detected;
+[    0.0s]    |  (e) the complex is isomorphic to the stored kosz26_D5_w1.json by a change of basis of the multiplicity spaces E_h(T)
+[    0.0s]    |      (stored components = c * Phi_TU).
+[    0.0s]    | Confidence: (a) 95 %, (b) 85 % (risk: a convention mismatch in the gauge step), (c)-(e) 85 %.
+[    3.5s] D5_w1: 449 types, 4412 arrows; complex: 2854 summands, 27217 components; EvalRep: |G| = 8, 6 moduli
+[    9.6s] (A) idempotents and arrows: {'g^2 = g': 449, 'Phi != 0': 4412, 'degree 1 + o_T - o_U': 4412, 'inversion-free': 4274, 'g Phi g = Phi': 4412, 'with same-colour inversions': 138} [10s]
+[   13.9s]    200 / 449 source types; products 20228; relation failures 0; d^2 checks 70935, non-zero 0; {'relations checked': 10369, 'off-diagonal blocks: rank of products = #paths - dim R': 8815} [14s]
+[   17.5s]    400 / 449 source types; products 40580; relation failures 0; d^2 checks 117895, non-zero 0; {'relations checked': 20167, 'off-diagonal blocks: rank of products = #paths - dim R': 17498} [17s]
+[   36.7s]    diagonal ranks done [37s]
+[   36.7s] (B) relations of R(Phi): {'relations checked': 22376, 'off-diagonal blocks: rank of products = #paths - dim R': 19620, 'diagonal blocks: rank of 2-cycles = |N(T)| - dim D(T)': 449}; failing 0 []
+[   36.7s] (C) d^2: 125384 (source, target) components checked, non-zero at 0 []; 2-path products computed 45528 [37s]
+[   36.7s] RESULT D5_w1: (A) ok; (B) relations hold True, rank = complement True; (C) d^2 = 0 at every source: True (0 sources with d^2 != 0) [37s, 0.55 GB]
+# watchdog: exit 0 after 37 s, peak resident memory of the process tree 0.51 GB

@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R35_idem.py A5_w3 --controls | mem limit 3.0 GB | timeout 21600 s | start 2026-12-03 13:08:44
+[    2.1s] A5_w3: 117 complement types to test; parameters 1 {0.27 GB}
+[   10.1s] U=1003 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1'] {0.27 GB}
+[   19.9s] U=1004 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[   29.9s] U=1005 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '-1'] {0.27 GB}
+[   63.3s] U=1006 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '1', '-1', '-1'] {0.27 GB}
+[  102.1s] U=1007 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '-1', '1'] {0.27 GB}
+[  116.7s] U=1008 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1'] {0.27 GB}
+[  226.0s] U=1009 |S|=7 (H1) True  formula==stored True  idempotent True  separating False  lambdas ['1', '-1', '-1', '1', '1', '-1', '-1'] {0.27 GB}
+[  345.4s] U=1010 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1', '1'] {0.27 GB}
+[  356.3s] U=1011 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1'] {0.27 GB}
+[  439.4s] U=1012 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1', '-1', '-1'] {0.27 GB}
+[  444.8s] U=1013 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[  460.1s] U=1014 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}

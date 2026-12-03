@@ -1,0 +1,18 @@
+# watchdog: sage -python proofs/checks/34_prop.py A5_w3 --bounds --elim-every 100000 --seed-wrong-D 7,17 --stop-on-inconsistency --tag ctl_wrongD_7_17 --pred P34_6 | mem limit 8.0 GB | timeout 5400 s | start 2026-12-03 12:41:32
+[    0.0s] command: python3 34_prop.py A5_w3 --bounds --elim-every 100000 --seed-wrong-D 7,17 --stop-on-inconsistency --tag ctl_wrongD_7_17 --pred P34_6
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_6.txt  SHA-256 5aee8e345356ce858a379641172b28791be95901bf37f3dfbb6a8ef16973d1a8
+[    0.0s]    | P34.6 (front 34; written 2026-12-03 at 12:40, after the D_5 w5 result and after the sl_5 w2 controls of 02:35-02:48,
+[    0.0s]    | before any of the runs below).  Context: the sl_5 w2 "wrong D(0)" control flipped a 2-cycle (0,2) with {0} a singleton
+[    0.0s]    | matroid component of D(2): a gauge change of the input, not an error (undetectable in principle).  P34.3(i) as written
+[    0.0s]    | (sl_6 w3, --seed-wrong-D 2, automatic choice U = 7) is of the same kind ({2} is a singleton component of D(7)); it is
+[    0.0s]    | therefore replaced by a non-gauge flip.  Predictions:
+[    0.0s]    |  (a) sl_5 w2, --seed-wrong-D 0,18 (0 lies in the component {0,1,59} of D(18)): DETECTED (inconsistency reported);
+[    0.0s]    |  (b) sl_6 w3, --seed-wrong-D 7,17 (non-gauge; type 7 is next to unknown types): DETECTED;
+[    0.0s]    |  (c) sl_6 w3, --seed-wrong-c3 1003,2 (= P34.3(ii)): DETECTED;
+[    0.0s]    |  (d) 34_flip.py on the complete reconstructions of sl_6 w3 and D_5 w5: every sampled single sign-bit flip and every
+[    0.0s]    |      sampled single non-gauge 2-cycle sign flip changes some dim A_3 (detected) -- a flip that is gauge-like may stay
+[    0.0s]    |      undetected and is reported separately.
+[    0.6s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
+[    0.6s] CONTROL: D(7) replaced by the space with the sign of the 2-cycle through 17 flipped (not a gauge change: 7 lies in a component of size >= 2 of D(17), or D(17) is unknown)
+[    0.6s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
+[    0.9s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)

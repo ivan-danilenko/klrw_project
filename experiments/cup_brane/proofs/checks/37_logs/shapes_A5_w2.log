@@ -1,0 +1,32 @@
+# watchdog: sage -python proofs/checks/37_shapes.py A5_w2 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:13:27
+A5_w2
+     C: #non-zero coordinates per 2-path {1: 2, 2: 1}: 3592
+     C: #non-zero coordinates per 2-path {1: 2, 2: 2}: 70
+     C: #non-zero coordinates per 2-path {1: 2, 2: 3}: 100
+     C: #non-zero coordinates per 2-path {1: 3, 2: 1, 3: 1}: 164
+     C: #non-zero coordinates per 2-path {1: 3, 3: 1}: 42
+     C: #non-zero coordinates per 2-path {1: 4, 4: 1}: 48
+     C: inversion-free coset hit by 2 of 3 2-paths: 3576
+     C: inversion-free coset hit by 2 of 4 2-paths: 112
+     C: inversion-free coset hit by 2 of 5 2-paths: 312
+     P: #non-zero coordinates per 2-path {1: 1}: 1938
+     P: #non-zero coordinates per 2-path {1: 2}: 11760
+     P: #non-zero coordinates per 2-path {1: 3}: 4400
+     P: inversion-free coset hit by 1 of 1 2-paths: 842
+     P: inversion-free coset hit by 2 of 2 2-paths: 11048
+     P: inversion-free coset hit by 3 of 3 2-paths: 4400
+   C k=3 b=2: 0 inversion-free delta2 coset(s); some move with inversion: 16
+   C k=3 b=2: 1 inversion-free delta2 coset(s): 3480
+   C k=3 b=2: 1 inversion-free delta2 coset(s); some move with inversion: 96
+   C k=4 b=3: 1 inversion-free delta2 coset(s): 112
+   C k=5 b=4: 1 inversion-free delta2 coset(s): 312
+   P k=1 b=1: 0 inversion-free delta2 coset(s): 1044
+   P k=1 b=1: 0 inversion-free delta2 coset(s); some move with inversion: 52
+   P k=1 b=1: 1 inversion-free delta2 coset(s): 842
+   P k=2 b=1: 0 inversion-free delta2 coset(s); some move with inversion: 712
+   P k=2 b=1: 1 inversion-free delta2 coset(s): 10520
+   P k=2 b=1: 1 inversion-free delta2 coset(s); some move with inversion: 528
+   P k=3 b=1: 1 inversion-free delta2 coset(s): 4292
+   P k=3 b=1: 1 inversion-free delta2 coset(s); some move with inversion: 108
+   Z k=1: 4950
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.29 GB

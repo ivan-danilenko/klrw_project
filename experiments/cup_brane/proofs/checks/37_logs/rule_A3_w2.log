@@ -1,0 +1,20 @@
+# watchdog: sage -python proofs/checks/37_rule.py A3_w2 --slowcheck 4 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:06:11
+[    2.2s] A3_w2: 34 types (34 whole), 180 arrows, 380 pairs T != V joined by 2-paths; 380 to do
+[    2.3s]   0 / 380 pairs; {'whole pairs': 1, "b = [q^2]C'": 1, 'min delta >= 1': 1, 'slow: N diagonal': 1, 'x(U) constant (equal at two points)': 1, 'rank X = b': 1, 'path: slow': 1, 'R_rule(T,V) = stored R(T,V)': 1}
+[    3.0s] RESULT A3_w2:
+[    3.0s]    R_rule(T,V) = stored R(T,V): 380
+[    3.0s]    b = [q^2]C': 380
+[    3.0s]    min delta >= 1: 380
+[    3.0s]    path: b=0: 52
+[    3.0s]    path: fast: 151
+[    3.0s]    path: slow: 177
+[    3.0s]    rank X = b: 328
+[    3.0s]    slow: N diagonal: 89
+[    3.0s]    slow: N not diagonal: 88
+[    3.0s]    whole pairs: 380
+[    3.0s]    x(U) constant (equal at two points): 328
+[    3.0s]    coordinate values x_D(U): {'1': 696, '-1': 140, '0': 176}
+[    3.0s]    shapes (whole pairs): {'C k=3': 88, 'P k=1': 68, 'P k=2': 100, 'P k=3': 72, 'Z k=1': 52}
+[    3.0s]    control (c1) one 2-path negated: detected: 260
+[    3.1s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/37_data/rule_A3_w2.json.gz
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.23 GB

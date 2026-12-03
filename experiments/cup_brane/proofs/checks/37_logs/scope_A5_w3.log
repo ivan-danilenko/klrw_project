@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/37_scope.py A5_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:06:23
+A5_w3 (17 s):
+   pairs T != V: 78664
+   pairs with a complement type: 22636
+   whole pairs: 56028
+   whole pairs with b = 0: 12932
+   whole pairs, b > 0, fast (no inversion anywhere): 24218
+   whole pairs, b > 0, slow (inversion in a delta2 coset or a move): 18878
+   2-paths T != V: 166580
+   2-paths of pairs with a complement type: 51300
+   2-paths of whole pairs: 115280
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.36 GB

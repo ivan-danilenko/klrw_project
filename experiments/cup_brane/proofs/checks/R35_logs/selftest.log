@@ -1,0 +1,39 @@
+[   2.4s] ('A', 5) bigon                                              0
+[   2.4s] ('A', 5) bigon tested                                       400
+[   2.4s] ('A', 5) braid (c,c',c) adjacent FAIL                       0
+[   2.4s] ('A', 5) braid (c,c',c) adjacent control (wrong sign) detected 20
+[   2.4s] ('A', 5) braid (c,c',c) adjacent tested                     20
+[   2.4s] ('A', 5) braid (k,W_k,k) FAIL                               0
+[   2.4s] ('A', 5) braid (k,W_k,k) control (wrong sign) detected      1
+[   2.4s] ('A', 5) braid (k,W_k,k) tested                             1
+[   2.4s] ('A', 5) braid exact FAIL                                   0
+[   2.4s] ('A', 5) braid exact tested                                 376
+[   2.4s] ('A', 5) dot passes (different colours)                     0
+[   2.4s] ('A', 5) dot slide psi x_i - x_{i+1} psi = r                0
+[   2.4s] ('A', 5) dot slide x_i psi - psi x_{i+1} = r                0
+[   2.4s] ('A', 5) dot slides tested                                  59
+[   2.6s] ('D', 5) bigon                                              0
+[   2.6s] ('D', 5) bigon tested                                       396
+[   2.6s] ('D', 5) braid (c,c',c) adjacent FAIL                       0
+[   2.6s] ('D', 5) braid (c,c',c) adjacent control (wrong sign) detected 19
+[   2.6s] ('D', 5) braid (c,c',c) adjacent tested                     19
+[   2.6s] ('D', 5) braid exact FAIL                                   0
+[   2.6s] ('D', 5) braid exact tested                                 373
+[   2.6s] ('D', 5) dot passes (different colours)                     0
+[   2.6s] ('D', 5) dot slide psi x_i - x_{i+1} psi = r                0
+[   2.6s] ('D', 5) dot slide x_i psi - psi x_{i+1} = r                0
+[   2.6s] ('D', 5) dot slides tested                                  71
+[   2.6s] ('A', 5) state 2 3 2 1 4 psi1psi2psi1 - psi2psi1psi2 = r_2*t_2_3
+[   2.6s] ('A', 5) state 3 W3 3 1 2 psi1psi2psi1 - psi2psi1psi2 = r_3*u_3
+[   2.6s] ('A', 5) state 3 3 2 1 4 psi1psi2psi1 - psi2psi1psi2 = 0
+[   2.6s] ('A', 5) state 2 3 3 1 4 psi1psi2psi1 - psi2psi1psi2 = 0
+[   2.6s] ('A', 5) state 3 W2 3 1 1 psi1psi2psi1 - psi2psi1psi2 = 0
+[   2.6s] ('D', 5) state 2 3 2 1 4 psi1psi2psi1 - psi2psi1psi2 = r_2*t_2_3
+[   2.6s] ('D', 5) state 3 W3 3 1 2 psi1psi2psi1 - psi2psi1psi2 = r_3*u_3
+[   2.6s] ('D', 5) state 3 3 2 1 4 psi1psi2psi1 - psi2psi1psi2 = 0
+[   2.6s] ('D', 5) state 2 3 3 1 4 psi1psi2psi1 - psi2psi1psi2 = 0
+[   2.6s] ('D', 5) state 3 W2 3 1 1 psi1psi2psi1 - psi2psi1psi2 = 0
+[   3.0s] A5_w3 whole types: stored g_T == R35 run idempotent g_s on random non-symmetric polys: mismatches 0 of 75
+[   7.0s] A5_w3 stored complement idempotents (12 random types): {'g.f == g(g_x f)': 24, 'g.f == g_x(g f)': 24, 'idempotent on f': 24, 'tested': 24}
+[   7.3s] D5_w5 whole types: stored g_T == R35 run idempotent g_s on random non-symmetric polys: mismatches 0 of 75
+[  10.4s] D5_w5 stored complement idempotents (12 random types): {'g.f == g(g_x f)': 24, 'g.f == g_x(g f)': 24, 'idempotent on f': 24, 'tested': 24}

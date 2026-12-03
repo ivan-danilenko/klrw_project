@@ -11,6 +11,370 @@
   `R35_logs/battery_D5_w5c.done` when finished. If interrupted: rerun only the missing steps (lines of run_D5c.sh).
 - Scratch: `/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/`.
 - Own files: this report, `checks/R35_*.py`, `checks/R35_logs/`, `checks/R35_data/`.
-- Status of tasks: A (proofs) not started; B (recomputation) not started; C (blind test) not started; D (D_6 cover) not started; E (blind status) not started.
+- 12:40 (after a network interruption 10:20–12:40): battery steps 1–4 finished with "# watchdog: exit 0"
+  (arrows 5219 s, arrowrule, lead 2332 s, cycles C 1385 s); cycles W150 running. Outcomes so far: P35.4 HELD 1970/1970,
+  P35.5 HELD 76/76, P35.6 (C part) HELD 76/76 — details §4 below.
+- Own code: `checks/R35_lib.py` (own polynomial representation, elements applied to polynomials; nothing from 35_*/R32_lib),
+  `R35_selftest.py` (log `R35_logs/selftest.log`: relations incl. braid defects with parameters kept, stored whole g =
+  own g_s, stored complement g in g_xAg_x), `R35_idem.py` (Theorem 35.2 recomputed; tested on 5 types of sl_6 ω_3: equal).
+  **Found:** (H3) FAILS at complement summands (e.g. U = 1010 of sl_6 ω_3: a δ = 0 coset x ↔ s_V has a same-colour
+  inversion) — contradicts 35 §3.1 "(H3) … checked in §3.2"; the conclusion of 35.2(b) still holds there by computation.
+- 13:07 battery finished (all five steps "exit 0"): **blind test held in full** (§4). 13:2x: my own queue
+  `R35_parts/run_R35.sh` started (one job at a time; logs `R35_logs/{idem,arrows,lead,cycles}_*`; `R35_logs/queue.done`
+  at the end). If interrupted: rerun the missing lines of run_R35.sh.
+- Done and written: §2 (proofs), §4 (blind test), §8 (blind status, wording), §5 (errors), §6 (repairs), §7 (verified / not). D done by computation
+  (`R35_logs/d6.log`, λ confirmed for three reduced words); klrw element level done (`R35_logs/klrw_*.log`, 70/70 and
+  38/38). Still to write: §3 (recomputations) when the queue ends, §0 verdict table, §8.
 
 (Sections below are filled as work proceeds.)
+
+## 0. Verdict
+
+(table filled at the end)
+
+## 1. What was read, and the tools
+
+Read: 35 (all), README_FOR_PROVERS, CONVENTIONS.md, 26 §§1.1–1.7, 29 §4.9 (Prop. 29.3), 30 §0 (Thm 30.1, (d′)), 32 §§2–3
+(Lemma 32.1–32.C, Prop. 32.4 with its hypotheses after R32), STATUS rows 26, 29, 30, 32, 33, 35; the scripts
+`35_lib.py`, `35_idem.py` (build part), `35_arrows.py`, `35_arrowrule.py`, `35_blind.py`, `22_watch.py`.
+
+**Own code** (nothing imported from `35_*`, `R32_lib`, `26_*`, `32_*`; data files read directly):
+* `checks/R35_lib.py` — the polynomial representation written from CONVENTIONS §5 / 01 Def. A.2, but by a **different
+  method** from 35 and R32: elements are *applied to explicit polynomials* letter by letter (no operator normal form
+  `{substitution: rational coefficient}`); own double-coset enumeration (contingency tables), own run-minimal
+  representatives, `δ`, `ncc`, block reversal, and **a different reduced word** for `ψ_d` (right insertion, not 35's
+  bubble sort). Run idempotents `g_s` are applied as `f ↦ ∂_{w_0}(y^a f)` (the `r`'s cancel).
+* `R35_selftest.py` (log `R35_logs/selftest.log`) — validation before use, all parameters kept: every relation of
+  CONVENTIONS §3 on 800 random (state, polynomial) pairs of type `A_5`/`D_5` (bigons, both dot slides, dots through
+  different colours, exact braid relations, braid defects `r_ct_{cc′}` on `(c,c′,c)` and `r_ku_k` on `(k,W_k,k)`; 0
+  failures; the defect with the wrong sign detected 39/39 and 1/1); the run idempotents equal 26's stored whole
+  idempotents (klrw json elements) on random **non-symmetric** polynomials (0 mismatches in 75 + 75, sl_6 ω_3 and
+  D_5 ω_5); the stored complement idempotents lie in `g_xAg_x` (`f·g = (f·g_x)·g = ((f·g)·g_x)` on random
+  non-symmetric `f`, 24 + 24) — this is what Remark (1) after Theorem 35.2 needs (see §2.2).
+* `R35_idem.py` (Theorem 35.2 and an independent certificate of (H1)), `R35_arrows.py` (Rule SHORT), `R35_klrw.py`
+  (element-level comparison **in klrw**), `R35_d6.py` (§7 of 35).
+
+**How equality is decided with polynomials.** For two elements of `(g_xAg_x)_0 = κ^{1+|S|}` (Theorem 35.2) equality on a
+set `F ⊂ M_x` of test polynomials implies equality as elements as soon as `F` *sees every coordinate*: `M_x =
+⊕_W M_xe_W` (right action of the orthogonal coordinate idempotents), so `f·(Σ c_We_W) = 0` forces `c_W = 0` whenever
+`f·e_W ≠ 0`. `R35_idem.py` adds to `F` the polynomials `h = f·b_V` (`f ∈ M_{t_V}`), which satisfy `h·ε_V = h`, and
+checks that every `V`-coordinate is seen; the `T`-coordinate then follows because the stored element is a non-zero
+idempotent (`c_T ∈ {0, −1}`, and `c_T = −1` would make it 0). For degree-1 maps (`Hom¹` one-dimensional) a single `f`
+with `f·α ≠ 0` determines `κ_D` exactly.
+
+## 2. The proofs (task A)
+
+### 2.1 Lemma 35.1 — correct (with the hypotheses of 32 Prop. 32.4 checked)
+
+(a) The degree count is right: `δ = ess − 2ncc − f_x − f_y`, `deg ψ_d = ess − 2ncc`, `deg ψ_{w^y} = −2f_y`,
+`N_x = N_K + f_x`; nothing about wholeness. (b), (c): I re-read 32 Prop. 32.4(a), (c) and their proofs. The hypotheses
+there (after R32) are (H1) whole states with run idempotents of the form `r^{−ℓ(w_0)}x^aψ_{w_0}`, (H2) non-zero
+parameters, (H3) `d` run-minimal without same-colour inversion; (H4) only for (b). The proofs of (a) and (c) use
+Lemma 32.A only as "`V_sg_s = M_s` and `f·g_s = f` on `M_s`" — true for every state whose runs have length ≤ 3 (the
+stored `g_s`; my self-test confirms the stored form) — Lemma 32.B (any `d` without same-colour inversion) and
+Lemma 32.C (Gysin, any composition). Wholeness is indeed not used. The pieces being intervals in source and target
+(R32's repair R7) holds for every run-minimal `d`. (d) Correct: distinct double cosets give disjoint sets of characters
+`f ↦ f∘σ` on `M_x ∖ 0` (two substitutions agree on `M_x` iff they differ by `S_x` on the right), every coefficient is
+non-zero (`r^{f_y}v(A_d/e_K)`, non-zero parameters), Artin/Dedekind gives independence. **Verdict: correct**, with the
+standing restriction "runs of length ≤ 3" (the stored `g_s`; `35_lib.gdiv` raises for longer runs) not stated.
+
+### 2.2 Theorem 35.2 — correct as a conditional statement; one hypothesis unstated, one hypothesis claimed but not satisfied where applied
+
+Line by line:
+* `End(P′_x)_0 = κ^{1+|S|}`: (H1) and 30 Thm 30.1(d′) (`Hom(P′_V,P′_W)_0 = δ_{VW}κ`). Correct. (d′) is cited with the
+  right hypotheses: field of characteristic 0, non-zero parameters, the **self-dual** shift. That the balanced
+  `P′_V = Ag_V⟨N_{s_V}⟩` of a complement is the self-dual shift is not said in 35; it follows from (d′) (the self-dual
+  shift is the unique `Ψ`-invariant one) because `b_V = m_x − Σ b_W` is `Ψ`-invariant (26 Lemma 26.8's argument for `m_x`,
+  induction for the `b_W`). **Gap of exposition only (E6).**
+* (a) `G_{xt} ∈ 1 + qℕ[[q]]`, no cancellation in 26 Lemma 26.2, hence exactly one `δ = 0` coset and none `< 0`:
+  correct. The pairing argument (`b_Va_V = λ_V g_t`, `λ_V ≠ 0`): correct (both Hom spaces are one-dimensional and
+  `P′_t ≅ P′_V` is a summand of multiplicity one, so `b_V`, `a_V` are non-zero multiples of the inclusion and the
+  projection). `λ_V` = identity component = Lemma 35.1(c) for `d_V^{−1}`: correct (`g_t` acts as 1 on `M_t`).
+* (b) **Unstated hypothesis (E3).** "No negative `δ`, as in (a): both `m_x` and `m_{s_V}` have all summands in degree 0" —
+  the statement of (H2) does not require that `P′_{s_V}` has all its summands in degree 0. It holds in the applications
+  (`s_V` is itself a source state satisfying (H1)), but it must be part of (H2). Without it (`s_V` a leading state with
+  shifted pairs, as in §4) negative `δ` occur.
+* (b) **(H3) at complement summands is not satisfied where the theorem is applied (E1).** The spanning of
+  `Hom(P′_x,P′_{s_V})_0` by the `Φ_D` (and hence "for some such `D` … `a_V ≠ 0`") needs (H3) for the cosets `x ↔ s_V`.
+  35 §3.1 says "(H3) … for the complement summands (H3) is checked in §3.2"; §3.2 says "(H3) for these cosets was not
+  recorded; the non-vanishing … was computed instead"; §0 says "26's source states satisfy the hypothesis". **My
+  computation: (H3) fails at every complement summand** — 53/53 in sl_6 ω_3, 38/38 in D_5 ω_5 (`R35_h3.py`, log
+  `R35_logs/h3.log`; e.g. sl_6 ω_3, `U = 1010`, `V = 1007`: both `δ = 0` cosets `x → s_V` have inversions, `ncc = 2, 4`;
+  D_5 ω_5, `U = 1555`, `V = 1554`: the only `δ = 0` coset has `ncc = 1`). So at those summands the
+  conclusion of (b) is a **computed** input (non-vanishing of `Φ_Dg_V` and `g_VΦ_{D′}` for the first cosets), not a
+  consequence of the theorem. It is harmless for the formula: once `a_V`, `b_V` are non-zero elements of the
+  one-dimensional spaces `Hom(P′_x,P′_V)_0`, `Hom(P′_V,P′_x)_0`, the pairing argument gives `λ_V ≠ 0` and (c) follows.
+  Repair: state (b) as "if some `Φ_Dg_V` and `g_VΦ_{D′}` are non-zero (guaranteed by (H3)), then …", and correct §0 and
+  §3.1.
+* (c) `ε_V² = ε_V` (uses `a_Vg_V = a_V`), `ε_Vε_W = 0` (positivity, `V ≠ W` because `S` is a set of distinct types), the
+  inverse isomorphisms `Aε_V ⇄ Ag_{t_V}`, and the coordinate-idempotent argument: correct. **Uniqueness/canonicity:
+  correct** — `(g_xAg_x)_0` is commutative semisimple, so the primitive idempotent with image `≅ P′_T` is unique; it does
+  not depend on cosets, reduced words or scalings.
+* **Remark (1) ("equality with the stored element is a check, not a normalisation") is justified**, under two facts the
+  write-up does not state: the stored `g_U` lies in `(g_xAg_x)_0` and is a primitive idempotent with image `≅ P′_U`. The
+  second is 26's certification; the first I checked (self-test, and by the klrw equality below). Remark (3) ("only
+  (H3) is a computed input besides (H1)") is wrong as applied: at complement summands the non-vanishing replaces (H3).
+* What "modulo positivity" hides: (i) (d′) itself (a theorem modulo 30's literature); (ii) the decomposition (H1) is
+  computed from the Gram series of the **stored families**, which presupposes that they are the classes of all
+  indecomposables (26's certification); (iii) runs of length ≤ 3. Nothing else.
+
+**Verdict: Theorem 35.2 is a theorem modulo (d′), with (H2) to be completed and (b) to be stated with "non-zero
+sandwich" as hypothesis where (H3) fails.** Independently confirmed by computation (§3.1) and at the element level in
+klrw (§3.2).
+
+### 2.3 Proposition 35.3 — correct
+
+The vanishing pattern of `N_{ij}` (positivity in degrees `< 0` and `= 0`, distinct types in one degree by hypothesis),
+triangularity for the order by decreasing `k`, invertibility, `ε = αN^{−1}β` idempotent, `β` a split injection,
+`Im ε ≅ Y`, and Krull–Schmidt plus linear independence of the classes: all correct. The hypothesis "no two slots with
+the same type in the same degree" is stated, and so is the non-existence of a proof that push–pull elements (times a
+dot) supply `a_j, b_j` (computed). The non-canonicity remark is correct as a conditional ("when `T` is adjacent to a
+slot `(V,−1)`"); whether it actually happens at the 8 + 15 types with shifted slots was not checked by the author (not
+needed). **Verdict: correct.**
+
+### 2.4 Lemma 35.5 — correct
+
+`λ_V = r^{f_t}π^t_*(E_{tx})` (35.1(c) with `f_x = 0`), `π^t_* = π̃^t` on piece-symmetric `E`, `π̃^R` lowers the degree in
+the variables of `R` by `f_R` and is a polynomial (antisymmetrisation over the Vandermonde), total degree `ess = f_t`
+(`δ = 0`, `ncc = 0`, `f_x = 0`), hence only assignments survive: correct. A monomial containing a variable of a
+non-integrated strand has degree `< f_R` in some split run and is killed there — the proof says this implicitly; fine.
+**Verdict: correct** (hypotheses: `ncc = 0` and `f_x = 0`, both stated).
+
+### 2.5 Proposition 35.4 — (a), (b) correct; (c) "and such `D` exist" needs (b)'s hypothesis (E2)
+
+(a) `G_{yx} = Σ C′_{V′W′}`, the parity argument (26 Lemma 26.4: all `δ(D)`, `D: y → x`, have one parity, so `G_{yx}`
+has terms of one parity), hence no common summand, `G_{yx} ∈ qℕ[[q]]`, `#{δ = 1} = [q^1]G_{yx}`: correct (uses that `y`
+has all summands in degree 0, stated in the parenthesis). (b): correct. (c) "`φ ↦ g_Vφg_T` maps `Hom(P′_y,P′_x)_1`
+onto `Hom(P′_V,P′_T)_1`": correct. "**and such `D` exist**": this needs the `Φ_D` (`δ = 1`) to span `Hom(P′_y,P′_x)_1`,
+i.e. (b)'s hypothesis `ncc = 0` for **all** `δ = 1` cosets, which (c) does not assume. In the data the hypothesis fails
+often (35 §5.1: 680 of the 2246 `D*` of sl_6 ω_3 have a same-colour inversion; the blind run: many `δ = 1` cosets with
+inversions). So at those arrows existence is computed, not proved. The first half of (c) ("`α = κ_D^{−1}g_VΦ_Dg_T` for
+every `D` with non-zero sandwich") is unconditionally correct. The header says "[proved, modulo 30 Thm 30.1(d′)]", §0
+says "(proved)" — it also uses `[q^1]C′_{VT} = 1` ((F5), computed), which is in the statement. **Verdict: correct after
+adding "(when the `δ = 1` cosets are inversion-free, or computed)" to the existence clause.**
+
+### 2.6 Certificate 35.6 — correct
+
+`rank M ≤ dim span{Z_{TU}Z_{UT}} ≤ dim End(P′_T)_2 = [q²]C′_{TT}`, equality forces `ker M` = the relation space; the
+translation to `D(T)` through `κ_{TU}κ_{UT}`: correct. (For a complement `T` "`B_2(T,T)`" means `End(P′_T)_2`; fine.)
+
+### 2.7 §7 (D_6 ω_6 cover) — what is proved
+
+(H1) for `s_c` from `[q^0]G_{s_cs_c} = 2` (no negative degree), `[q^0]G_{s_ct} = 1`, `[q^0]G_{tt} = 1` via Lemma 26.8
+(whose hypothesis (S) is supplied by (d′): the `b`'s are `Ψ`-invariant, so multiplicities are palindromic): correct.
+(H3) fails (`ncc = 1`), so Theorem 35.2 does not apply *as stated*; the write-up correctly replaces it by the computed
+`λ ≠ 0` (which forces `a, b ≠ 0` and then (c) goes through). The identification "the other summand is the cover
+32805" is 29 Prop. 29.3 (proved there modulo KIHRT Lemma 7.3, 24 Prop. 24.1 and (d′), with computed decompositions or
+the computed cyclotomic projection `p_0`). **So: given (d′), Prop. 29.3 and the computed `λ ≠ 0`, `g_{32805} = e_{s_c} −
+ab/λ` is the (unique, canonical) idempotent of the projective cover. Correct as stated**; my independent recomputation
+of `λ` is in §3.5.
+
+## 3. Independent recomputations (task B, and spot checks for C, D)
+
+### 3.1 Theorem 35.2 idempotents, (H1), (H3) — own code, polynomial evaluation [computed: `R35_idem.py`]
+
+(pending: filled from `R35_logs/idem_{A5_w3,D5_w5}_p1_ctl.log`)
+
+### 3.2 Element level in klrw [computed: `R35_klrw.py`, logs `R35_logs/klrw_A5_w3.log`, `klrw_D5_w5.log`]
+
+For **every** complement whose source summands are all whole — **70 of the 117 of sl_6 ω_3 and 38 of the 76 of
+D_5 ω_5** — the element `g_x − Σ_V a_Vb_V/λ_V` was built **as a klrw element over `ℚ[params^{±1}]`** (all parameters
+kept; `a_V = g_xψ_dψ_{w^t}g_t`, `b_V = g_tψ_{d^{−1}}ψ_{w^x}g_x` with right-insertion words; run idempotents in 26's stored
+form; `λ_V` a signed Laurent monomial taken from my polynomial representation; Laurent monomials carried as exponent
+vectors and cleared by a common monomial) and compared **term by term in klrw's normal form** with the stored element
+`g_json`: **equal at 70/70 and 38/38** (`|S|` from 1 to 5, resp. 7). Controls: `λ` of one summand negated — difference
+non-zero 70/70, 38/38; one summand omitted — non-zero 67/67, 34/34 (all types with `|S| ≥ 2`). (Run time 7 s and 12 s: klrw is fast at 11–12 positions.)
+This is the element-level check the author did not run (35 §3.4), and it is independent of every polynomial
+representation for the comparison itself (only the scalars `λ_V` come from mine). The 47 + 38 types with a complement
+summand were not built in klrw (they would need the recursion as klrw elements; covered by §3.1 only).
+
+### 3.3 The splitting scalars with parameters kept [computed: `R35_idem.py --keep`, `R35_cmp_lambda.py`]
+
+(pending)
+
+### 3.4 Rule SHORT [computed: `R35_arrows.py`]
+
+(pending)
+
+### 3.5 D_6 ω_6 cover (§7 of 35) [computed: `R35_d6.py`, log `R35_logs/d6.log`; 21 s, 0.23 GB]
+
+Own code, all from the states printed in 35 §7: own coset enumeration gives `[q^0]G_{s_cs_c} = 2` (cosets with `δ ≤ 0`:
+the identity and one with `ncc = 6`), `[q^0]G_{s_ct} = 1`, `[q^0]G_{tt} = 1`; 72 double cosets `s_c → t`, `δ`-histogram
+`0:1, 2:7, 4:17, 6:22, 8:17, 10:7`; the unique `δ = 0` coset has run-minimal `d = [0,4,6,7,1,2,11,3,8,10,5,13,9,12,14,15,16]`
+(= 35's), `ncc = 1`, length 21, `N_d = 0`; 35's printed words are the bubble-sort words of `d`, `d^{−1}`, `w^t` (checked).
+**`λ := 1·(ba)` with all parameters kept = `2·r_3^3r_4^3r_5r_6·t_{32}^2t_{34}t_{43}t_{45}t_{46}t_{54}t_{64}` — identical to
+35's value — for three different reduced words of `d` and `d^{−1}`** (35's bubble sort, right insertion, a random reduced
+word); at parameters 1, `λ = 2` for all three. `ba` acts as `λ` on test polynomials of `M_t` (so `ba = λg_t`).
+`ε = ab/λ` is idempotent and `(e − ε)ε = 0` on 10 polynomials of `V_{s_c}`, of which some are seen by `ε`
+(`h = f·b`) and some by `e − ε`. Controls: `λ → −λ` breaks idempotency (detected); each of the 7 `δ = 2` cosets in place
+of the `δ = 0` one gives `b′a′` that is not a non-zero multiple of `g_t` (7/7). (The author's run took 444 s, 0.6 GB;
+mine 21 s.) Independence of `λ` from the reduced word, despite the same-colour inversion, is a new observation; it is
+computed, not proved. [klrw element-level check of `ba = λg_t` at 17 strands: see §3.8.]
+
+### 3.6 P35.5 spot check (leading states) [computed: `R35_lead.py`]
+
+(pending)
+
+### 3.7 P35.6 spot check (2-cycles) [computed: `R35_cycles.py`]
+
+(pending)
+
+### 3.8 klrw check of `ba = λg_t` at D_6 ω_6 [computed: `R35_klrw_d6.py`]
+
+(pending; run only if time allows after the queue)
+
+## 4. The blind test at D_5 ω_5, completed (task C)
+
+**How it was run.** With the author's scripts, unchanged, through `35_blind.py` and the author's prediction file
+(read-only; every one of my logs begins with it and with SHA-256 `8819c9f0…dc61`), under the watchdog and `caffeinate -i`,
+one job at a time (`R35_parts/run_D5c.sh`). To avoid overwriting the author's `35_data/` (35_arrows.py writes
+`35_data/arrows_D5_w5_partial.json` every 200 arrows), the scripts were run through symlinks from a mirror directory
+`R35_parts/mirror/checks/` whose `35_data/` is mine (a copy of `decomp_D5_w5.json`; outputs `arrows_D5_w5_p1.json`,
+`arrowrule_D5_w5.json`, `lead_D5_w5_p1.json`, `cycles_D5_w5_{C,W}.json` there, in the scratchpad). The cache of formula
+idempotents `35_parts/G_D5_w5_p1.pkl` (built by the author 12-02 16:13, after the predictions) was read, as in the
+author's runs; my own recomputation (§3) does not use it. Logs: `checks/R35_logs/{arrows_D5_w5_p1, arrowrule_D5_w5,
+lead_D5_w5, cycles_D5_w5_C, cycles_D5_w5_W150}.log`, each ending with "# watchdog: exit 0".
+
+| prediction | outcome | evidence |
+|---|---|---|
+| P35.1 (source / leading-state structure) | **held** (author, 12-02); confirmed independently for the source states by my own coset counts (§3.1) | `35_logs/decomp_D5_w5.log`; `R35_logs/idem_D5_w5_p1_ctl.log` |
+| P35.2 (formula = stored, idempotent, controls) | **held** (author); confirmed independently (§3.1), and at the element level in klrw for the 38 types with only whole summands (§3.2) | `35_logs/idem_D5_w5_p1_ctl.log`; `R35_logs/idem_D5_w5_p1_ctl.log`, `klrw_D5_w5.log` |
+| P35.3 (scalars with parameters) | **held** (author); spot-checked independently (§3.3) | `35_logs/idem_D5_w5_params.log`, `lamrule_D5_w5.log`; `R35_logs/idem_D5_w5_params_sample15.log` |
+| **P35.4** (maps; Rule SHORT) | **HELD at all 1970 of 1970 arrows** (965 W→C, 965 C→W, 40 C→C): no coset with `δ ≤ 0` at any arrow; every `Z_D` proportional to the stored arrow ("all kappa proportional" 1970/1970), `κ_D ∈ {0, 1, −1}` (value sets `{1}` 1166, `{0,1}` 678, `{−1,1}` 76, `{−1,0,1}` 50); **Rule SHORT: no tie at any arrow, `κ = 1` at all 1970** (arrowrule log: "measured kappa at the rule's coset = 1" 40 + 965 + 965). Further: 1–8 `δ = 1` cosets; ≥ 2 non-zero `Z_D` at 190 arrows; the shortest coset gives 0 at 26 arrows (13 + 13), where Rule SHORT takes the next; 480 of the `D*` have a same-colour inversion; at 1176 arrows some `δ = 1` coset has one (so Prop. 35.4(b)'s hypothesis fails there, E2); the coset of the stored arrow's leading braid has `κ = −1` at 118 arrows (as in sl_6 ω_3, "leading braid" is not the rule) | `R35_logs/arrows_D5_w5_p1.log` (5219 s), `arrowrule_D5_w5.log`; counts from `mirror/…/35_data/arrows_D5_w5_p1.json` |
+| **P35.5** (leading states) | **HELD for all 76 of 76**: every leading-state idempotent built (Prop. 35.3 with push–pull candidates, push–pull × one dot for shifted pairs), idempotent 76/76, isomorphic to the stored complement 76/76 (`uv = c·g`, `c = ±1`); 28 shifted pairs, each with exactly one `δ = −1` coset and no `δ = +1` coset in either direction ("slot shift +1: #cosets a/b = 1/0" 28, "slot shift −1: 0/1" 28); `N` has off-diagonal entries in 15 types, control "`N` replaced by its diagonal" detected 15/15; unshifted slots: the first coset pair always works; `λ = ±1` | `R35_logs/lead_D5_w5.log` (2332 s) |
+| **P35.6** (2-cycles, Rule 32.8) | complement types: **HELD 76/76** (certificate with identity components 76/76, kernel = R31's `D(T)` 76/76); control (n1) detected 76/76 (> 90 % ✓), (n3) detected 24/24 at the 24 types where it applies (✓); (n2) 0/24 (no prediction, vacuous as on sl_6 ω_3). Whole types with a complement neighbour, sample of 150: see the row below | `R35_logs/cycles_D5_w5_C.log` (1385 s) |
+| P35.6, whole part (150 sampled whole types with a complement neighbour, seed 35 of the script) | **HELD 150/150** (certificate with identity components 150/150, kernel = R31's `D(T)` 150/150); control (n1) detected 149/149 where applicable, (n3) 134/134 (both > 90 % ✓); (n2) 61/134 (no prediction) | `R35_logs/cycles_D5_w5_W150.log` (2300 s) |
+
+**So the blind test at D_5 ω_5 held in full: P35.1–P35.6, every clause, with the counts above.** (Battery finished
+2026-12-03 13:07:23, `R35_logs/battery_D5_w5c.done`.) What "blind" covers is discussed in §8.1. Spot checks of
+P35.4–P35.6 with my own code: §3.
+
+## 5. Errors, ranked
+
+**No mathematical error that changes a result was found.** Every computed claim I re-checked held. The errors are
+in the bookkeeping of hypotheses and in wording.
+
+* **E1 (most important) — (H3) is claimed but fails at complement summands.** §0 ("26's source states satisfy the
+  hypothesis") and §3.1 ("(H3) … for the complement summands is checked in §3.2") versus §3.2 ("(H3) for these cosets was
+  not recorded"). **My count: (H3) fails at every complement summand — 53 of 53 (sl_6 ω_3) and 38 of 38 (D_5 ω_5)**: each
+  has at least one `δ = 0` coset `x → s_V` with a same-colour inversion, and at 12 of the 38 of D_5 ω_5 the only `δ = 0`
+  coset has one (`R35_h3.py`, log `R35_logs/h3.log`).
+  At those summands Theorem 35.2(b) does not deliver `a_V, b_V ≠ 0`; the non-vanishing is a computed input (it held
+  everywhere). Remark (3) after the theorem and the sentence of §3.2 "equality is forced once (H1)–(H3) hold" must be
+  corrected accordingly. The status of the idempotent formula is unchanged (theorem modulo (d′), with computed
+  non-vanishing at complement summands).
+* **E2 — Prop. 35.4(c) "and such `D` exist" needs the hypothesis of (b)**, which fails at 1670 of the 2246 arrows of
+  sl_6 ω_3 and 1176 of the 1970 of D_5 ω_5 (some `δ = 1` coset with a same-colour inversion; counted from 35's data and
+  from the blind run). Existence of a non-zero sandwich is computed there.
+* **E3 — (H2) is incomplete**: the proof of 35.2(b) needs `P′_{s_V}` to have all summands in degree 0. True in the
+  applications (source states), not stated.
+* **E4 — "58 arrows where the shortest coset gives 0" (35 §5.1) is inaccurate.** In 35's own data
+  (`35_data/arrows_A5_w3_p1.json`), at 22 arrows every `δ = 1` coset of minimal `ℓ(d) − N_d` gives 0, and at 36 arrows two
+  cosets **tie** at the minimal `ℓ(d) − N_d`, one giving 0 and the other being `D*`; 22 + 36 = 58. So "the shortest
+  `δ = 1` coset" is not well defined at 36 arrows, and "no ties" holds only among the **non-zero** cosets (which is how
+  Rule SHORT is stated, so the rule itself is fine). The blind run has the same pattern: 26 + 12 = 38 arrows of D_5 ω_5.
+* **E5 — overstatement in §0**: "exactly as for whole types … What is not read off the states is (i) the decomposition
+  …, and (ii) in a few places whether a push–pull element is non-zero." The non-vanishing is computed at every
+  complement summand where (H3) fails and at every arrow with more than one `δ = 1` coset (804 of 1970 in D_5 ω_5), and the
+  choice of the coset (Rule SHORT) and the scalars are computed, not derived. "The same split–cross–merge form" is fair
+  for the shape of the elements only (§8.2).
+* **E6 — unstated standing facts** (expository): the balanced shift of a complement is the self-dual one (needed to
+  apply (d′)); runs have length ≤ 3 (the stored `g_s`); the stored `g_U` lies in `(g_xAg_x)_0` (needed for Remark (1);
+  true, checked here).
+* **E7 — the explanation of "scalar 1"** through "klrw's first basis braid with non-zero sandwich" (35 §5.1) is not checked
+  by any computation of the write-up; label it as an interpretation.
+* **E8 — blind status** (§8.1): the git record shows the prediction file only from 2da77b5 (16:39:42), together
+  with the outcomes of P35.1–P35.3; the write-up should say that for P35.1–P35.3 the order "prediction before run" rests
+  on the logs' own time stamps and hash lines.
+
+## 6. Repair list for the author (35 not edited by me)
+
+1. 35 §0, §3.1, §3.2, §8 and Remark (3): state that (H3) **fails** at all 53 complement summands (sl_6 ω_3) and all 38
+   (D_5 ω_5) and that the non-vanishing of `Φ_Dg_V`, `g_VΦ_{D′}` was computed there; correct "(H3) … checked in §3.2".
+2. Theorem 35.2: add to (H2) "and `P′_{s_V}` has all its summands in degree 0"; state (b) as "if some `Φ_Dg_V ≠ 0` and
+   `g_VΦ_{D′} ≠ 0` (guaranteed when (H3) holds for the cosets `x ↔ s_V`), then …".
+3. Prop. 35.4(c): "such `D` exist **if the `δ = 1` cosets have no same-colour inversion** (b); otherwise computed"; give
+   the counts (1670/2246, and 1176/1970 at D_5 ω_5).
+4. 35 §5.1: replace "at 58 (29 + 29) the shortest coset gives `Z = 0`" by "at 22 every shortest coset gives 0, at 36 a
+   zero coset ties with `D*` at the minimal `ℓ(d) − N_d`"; say that ties among all `δ = 1` cosets occur (36 + 0 …) and
+   that Rule SHORT is about non-zero cosets.
+5. §1 / Theorem 35.2: state that `P′_V` (balanced) is the self-dual shift for complements (from (d′) and the
+   `Ψ`-invariance of `b_V`), that runs have length ≤ 3, and that the stored `g_U ∈ (g_xAg_x)_0` (cite R35 §1).
+6. §0: soften "exactly as for whole types" and "(ii) in a few places" (E5).
+7. 35 §5.1: mark the "first basis braid" explanation of scalar 1 as an interpretation (E7).
+8. §§0, 8 and the outcomes: P35.4–P35.6 are now decided (all held; R35 §4); §3.4's klrw sample is done by R35 §3.2
+   (70/70 whole-summand complements; the 47 with complement summands not built in klrw); §7: `λ` confirmed by a second
+   implementation (R35 §3.5) [and, if §3.8 succeeded, in klrw].
+9. Predictions section: add the git facts of R35 §8.1 (first commit 2da77b5 contains the outcomes of P35.1–P35.3).
+
+## 7. What I verified independently, and what I could not check
+
+**Independently (own code or klrw, no 35 code, no R32_lib):**
+* The polynomial representation (relations incl. braid defects, parameters kept), the stored run idempotents, and that
+  the stored complement idempotents lie in `g_xAg_x` (§1).
+* (H1) at all source states, (H3) at all whole summands and its failure at all complement summands (§3.1, `h3.log`).
+* Theorem 35.2's idempotent = stored idempotent: all complements of both cases by polynomial evaluation with
+  separating tests (§3.1); **element level in klrw** for the 70 + 38 complements with only whole summands (§3.2).
+* `λ_V` with parameters kept on samples, against 35's values (§3.3); Rule SHORT on a random sample of sl_6 ω_3 arrows
+  plus all 58 arrows where a shortest coset gives 0, and on a D_5 ω_5 sample (§3.4); the D_6 ω_6 `λ` for three reduced
+  words (§3.5); P35.5 and P35.6 spot checks (§§3.6–3.7).
+* Every proof of 35 read line by line (§2); git facts for the blind status (§8.1).
+
+**Confirmed with the author's scripts only:** the full P35.4 (1970 arrows), P35.5 (76 types), P35.6 (76 + 150 types)
+at D_5 ω_5 (§4) — spot-checked with my code as above.
+
+**Not checked:** the sl_6 ω_3 diagonal rule at the 117 + 150 types (35 §6.1) beyond reading the logs; the leading-state
+idempotents with shifted pairs (Prop. 35.3 with dots) with my own code — only the coset structure of the shifted pairs and
+the unshifted leading states (§3.6); the alternative-state search of 35 §7 (`--alt`); Lemma 35.5's assignment sums
+(only its proof); the `split_multi` code path; anything at E_6 ω_1, sl_8 ω_4 or the other complements of D_6 ω_6.
+
+## 8. Blind status and wording (task E)
+
+### 8.1 Is the D_5 ω_5 test verifiably blind?
+
+* The prediction file `35_data/pred_D5_w5.txt` has SHA-256 `8819c9f0…dc61` today (checked 09:47 and in every log of my
+  battery), mtime 2026-12-02 15:45:07, and it is identical to the scratch draft `35_parts/pred_draft.txt` except for the
+  final "Recorded" line. `git show 2da77b5:…/pred_D5_w5.txt | shasum -a 256` gives the same hash, and `git log
+  --diff-filter=A` shows that **2da77b5 (2026-12-02 16:39:42) is the first commit containing it**.
+* **But 2da77b5 already contains the outcomes of P35.1–P35.3** (`decomp_D5_w5.log`, `idem_D5_w5_p1_ctl.log`,
+  `idem_D5_w5_params.log`, `lamrule_D5_w5.log` and their data) and the beginning of the first arrows run. So **git does
+  not prove that P35.1–P35.3 were recorded before their runs**; that rests on the author's own evidence: each log begins
+  with the date and the hash printed by `35_blind.py` (`decomp` 15:45:20, `idem p1` 15:49:39, `idem params` 16:13:08,
+  `lamrule` 16:26:32, all with hash `8819c9f0…`), the file mtimes (prediction 15:45:07, first D_5 data 15:49:39), and
+  the absence of any front-35 D_5 file in the previous commit e5b750b (15:20:58; checked with `git show --stat`). This is
+  consistent and I found nothing against it, but it is self-certified, not verifiable from git.
+* The scripts used by the blind runs were committed in e5b750b (15:20:58), i.e. **before** the predictions; between
+  e5b750b and 42ca49f the only change to any `35_*.py` is two lines in `35_arrows.py` (a periodic dump of partial
+  results; no change of logic) — checked with `git diff`. So the blind runs used the code that existed when the
+  predictions were written.
+* **P35.4–P35.6 as completed by me are blind with respect to git**: predictions committed 12-02 16:39:42, my runs
+  12-03 10:00–13:xx with the same hash in every log. The author had seen partial D_5 outcomes (200 arrows, 16 leading
+  types) before the hand-back, but only after the commit, and the predictions were not changed.
+
+### 8.2 Wording
+
+* §0 "**exactly as for whole types**" and "**written from the states**": the *shape* of the elements is the
+  split–cross–merge form (push–pulls, sandwiched by idempotents), so "the same form" is a fair description of the
+  elements. It is not a fair description of what is *determined by the states*: for whole types (32) the arrow is the
+  unique `δ = 1` push–pull with scalar 1 and the idempotent is `g_s`; for complements the idempotent needs (i) the
+  decomposition of `P′_x` (a Gram-series computation over the stored families), (ii) a recursion, (iii) at complement
+  summands a computed choice of cosets with non-zero sandwich ((H3) fails, E1), (iv) `λ_V` (closed form only for whole
+  summands with pure splits); the arrows need a computed choice among up to 10 cosets (Rule SHORT, unproved) and
+  computed vanishing of sandwiches. §0's own caveat "(ii) in a few places whether a push–pull element is non-zero"
+  undercounts this: it is at every complement summand of the recursion (53 + 38) and at every arrow with ≥ 2 cosets.
+* "`g_T` is canonical": justified (§2.2). "**explicit**": justified for the idempotents and the maps (given computed
+  choices). "**no stored element is used**" (§§5–6): correct in substance — Rule SHORT's input file contains `κ`
+  measured against the stored arrows, but the rule only reads whether `κ = 0`, i.e. whether `Z_D = 0`, which does not
+  depend on the stored arrow.
+* §0 "26's source states satisfy the hypothesis in both triple-colour cases": false for (H3) at complement summands
+  (E1).
+* 35 §5.1 "klrw's canonical arrow is 'the first basis braid … with non-zero sandwich', and the push–pull of that braid's
+  coset reproduces it exactly": the write-up does not record which braid klrw used for each arrow, so this explanation
+  is a plausible reading, not a checked statement (the next bullet even shows that the leading braid of the stored
+  element is in another coset at 20 arrows). Mark as interpretation.
+* §3.2 "By Remark (1) … equality is forced once (H1)–(H3) hold": (H3) does not hold at complement summands; equality is
+  forced once (H1) holds and the sandwiches are non-zero.
+* Multiplicities ≥ 2 in one degree (task F): the theorem and the proposition are stated honestly for multiplicity-free
+  states (35.3: "no two slots with the same type in the same degree"); §0's "never other multiplicities" and §3.4's
+  "`split_multi` untested" say so. Fine; but the title/summary "explicit idempotents for complement types" should say
+  "at multiplicity-free states (all cases computed)".

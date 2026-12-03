@@ -1,0 +1,5 @@
+# watchdog: python3 proofs/checks/34_flip.py D5_w5 --nbits 300 --ntypes 200 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-03 12:41:21
+[    1.1s] D5_w5: 148092 bits, 23186 of them in blocks touching a complement type; sample 300 random bits + 300 complement bits
+[    1.9s] bit flips: {'random bit flipped: detected': 300, 'complement-block bit flipped: detected': 300}
+[    2.1s] RESULT D5_w5: bit flips {'random bit flipped: detected': 300, 'complement-block bit flipped: detected': 300}; diagonal 2-cycle sign flips {'rule 32.8: 2-cycle sign flipped: detected': 106, 'certificate: 2-cycle sign flipped: detected': 94}
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

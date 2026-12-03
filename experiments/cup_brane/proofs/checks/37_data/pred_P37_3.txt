@@ -1,0 +1,15 @@
+Front 37 -- prediction P37.3 (pairs involving complement types), written 2026-12-03 13:09 PST, before any run of
+37_compl.py (or any other script of front 37 that computes a relation at a pair involving a complement type).
+
+Case: sl_6 w3 (the only case with a complete arrow table for complements, 35_data/arrowrule_A5_w3.json).
+Pairs: every pair (T, V), T != V, joined by 2-paths, such that T, V or some middle U is a complement type (22 636 pairs).
+Method (37_compl.py): complement idempotents of 35 Thm 35.2 (front 35's cache), arrows Z_TU = G_T Phi_D G_U with Rule
+SHORT's coset, 2-path operators in the polynomial representation; components at the delta <= 2 cosets x_T -> x_V
+(all components if needed); exact evaluation at integer points.
+ (a) certificate: the rank of the evaluated 2-path components equals [q^2]C'_TV at every such pair;
+ (b) the kernel equals the stored R(T,V) (R31, canonical normalisation, signs included) at every such pair;
+ (c) the components at the delta <= 2 cosets of the source states suffice (no fall-back to all keys) at >= 95 % of the
+     pairs with b > 0.
+Confidence: (a) 90 %, (b) 85 % (Rule SHORT and kappa = 1 were computed by 35 at all 2246 complement arrows of sl_6 w3),
+(c) 60 %.
+No prediction for D_5 w5 (no arrow table for its 1970 complement arrows; not run here).

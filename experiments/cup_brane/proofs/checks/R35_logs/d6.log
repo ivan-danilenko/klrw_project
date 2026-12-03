@@ -1,0 +1,17 @@
+[    0.1s] [q^0]G_{s_c s_c} = 2; cosets with delta <= 0: [(0, 0), (0, 6)] {0.02 GB}
+[    0.2s] [q^0]G_{s_c t} = 1; cosets with delta <= 0: [(0, 1)] {0.02 GB}
+[    0.2s] [q^0]G_{t t} = 1; cosets with delta <= 0: [(0, 0)] {0.02 GB}
+[    0.2s] cosets s_c -> t: 72; delta histogram [(0, 1), (2, 7), (4, 17), (6, 22), (8, 17), (10, 7)] {0.02 GB}
+[    0.2s] delta = 0 coset: d = [0, 4, 6, 7, 1, 2, 11, 3, 8, 10, 5, 13, 9, 12, 14, 15, 16], ncc = 1, length 21, N_d = 0 {0.02 GB}
+[    0.2s] front 35's printed words: psi_d word gives t: True; = bubble sort of d: True; psi_{d^-1} word gives s_c: True; = bubble of d^-1: True {0.02 GB}
+[    0.2s] w^t word (bubble) [5, 8, 9, 12, 14, 8]; front 35 printed psi_5 psi_8 psi_9 psi_12 psi_14 psi_8 {0.02 GB}
+[    2.2s] params kept, words 35 bubble       : lambda = 2*r_3^3*r_4^3*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4   (constant True; b a = lambda g_t on 4 tests: True) {0.23 GB}
+[    2.4s] params kept, words right insertion : lambda = 2*r_3^3*r_4^3*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4   (constant True; b a = lambda g_t on 4 tests: True) {0.23 GB}
+[    2.5s] params kept, words random          : lambda = 2*r_3^3*r_4^3*r_5*r_6*t_3_2^2*t_3_4*t_4_3*t_4_5*t_4_6*t_5_4*t_6_4   (constant True; b a = lambda g_t on 4 tests: True) {0.23 GB}
+[    3.1s] params 1, words 35 bubble       : lambda = 2   (constant True; b a = lambda g_t on 4 tests: True) {0.23 GB}
+[    3.8s] params 1, words right insertion : lambda = 2   (constant True; b a = lambda g_t on 4 tests: True) {0.23 GB}
+[    4.5s] params 1, words random          : lambda = 2   (constant True; b a = lambda g_t on 4 tests: True) {0.23 GB}
+[   14.6s] parameters 1: eps = a b / lambda idempotent on 10 random polys of V_{s_c}: True; (e - eps) eps = 0: True; eps != 0 and e - eps != 0 on tests: True, True {0.23 GB}
+[   17.7s] control lambda -> -lambda: still idempotent? False (detected = True) {0.23 GB}
+[   20.6s] control delta = 2 cosets in place of the delta = 0 one: b'a' not a non-zero multiple of g_t at 7 of 7 {0.23 GB}
+[   20.6s] done {0.23 GB}

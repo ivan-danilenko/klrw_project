@@ -1,0 +1,7 @@
+# watchdog: python3 proofs/checks/36_cartan.py D5_w1 | mem limit 2.0 GB | timeout 1200 s | start 2026-12-03 12:56:08
+[    0.0s] D5_w1: 449 types (449 whole, 0 complements)
+[    0.1s]    row 0 / 449; arrows 12; checks failed {}
+[    7.8s]    row 200 / 449; arrows 2258; checks failed {}
+[   10.5s]    row 400 / 449; arrows 4196; checks failed {}
+[   10.9s] RESULT D5_w1: 449 types, arrows 4412, sum [q^2] 23152 (pairs 16775), sum [q^3] 85364 (pairs 37732); checks failed {}; (F4) arrow quiver connected: True (449 of 449 types reached from the cover)
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.03 GB

@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/37_fastcheck.py A3_w2 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:06:07
+[    3.3s] RESULT A3_w2 (200 pairs):
+[    3.3s]    Rep2.sub == R32_lib Rep.sub: 236
+[    3.3s]    c_D(Psi_D): fast == sage: 200
+[    3.3s]    c_D(U): fast == sage: 444
+[    3.3s]    g formula == stored g: 34
+[    3.3s]    path_at == path (component): 444
+[    3.3s]    phi formula == phi words: 180
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.23 GB

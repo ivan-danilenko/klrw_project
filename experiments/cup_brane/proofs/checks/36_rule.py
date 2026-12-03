@@ -1,0 +1,141 @@
+"""
+36 -- step 4: Rule 32.8 (32 §3; R32 §4), the diagonal relation spaces D(T) from the states.  COPY of 34_rule.py (front 34,
+2026-12-02 09:34, SHA-256 prefix d70c315791c53d54); the only change of substance: the states and the idempotents g_T are
+36's own (36_data/types_CASE.json.gz: 26's states, divided-power idempotents written from the runs, 36_types.py) instead of
+the stored part files of 26/31 (which do not exist for a new case).  R32_lib imported read-only (case table extended in
+memory by 36_lib.r32()).
+
+For every WHOLE type T with neighbours N(T) (arrows from 36_data/cartan_CASE.json.gz):
+  * Id_U: identity component of the 2-cycle through a WHOLE neighbour U: closed formula r^{f_T+f_U} pi_*(E/e_K)
+    (32 Prop. 32.4(c)) for inversion-free moves; identity component of the operator of Phi_TU Phi_UT (polynomial
+    representation, exact) at moves with same-colour inversions;
+  * evaluation at |N(T)| + 8 random integer points (exact over Q), more if the rank is short;
+  * dim B_2(T,T) = #runs + #{delta = 2 self double cosets} (Lemma 32.0);
+  * covered T: certificate rank(Id) = dim B_2(T,T)  =>  D_rule(T) := kernel (R32 §4).
+Output 36_data/rule_CASE.json.gz (34's format).
+
+    sage -python 36_rule.py CASE
+"""
+import os
+import sys
+import time
+import json
+import gzip
+import random
+from collections import Counter, defaultdict
+from fractions import Fraction
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import importlib  # noqa: E402
+X = importlib.import_module("36_lib")
+L = X.r32()
+log = X.log
+
+
+def rank_and_kernel(cols):
+    from sage.all import matrix, QQ
+    if not cols:
+        return 0, []
+    M = matrix(QQ, [list(c) for c in cols]).transpose()
+    K = M.right_kernel().basis()
+    return M.rank(), [{i: Fraction(int(v[i].numerator()), int(v[i].denominator())) for i in range(len(v)) if v[i]}
+                      for v in K]
+
+
+def lemma320(adj, s):
+    cos = L.double_cosets(adj, s, s)
+    nid = sum(1 for c in cos if c["delta"] == 0)
+    n2 = sum(1 for c in cos if c["delta"] == 2)
+    return len(L.runs(s)) + n2, nid
+
+
+def main():
+    case = sys.argv[1]
+    ty = X.jload(os.path.join(X.DATA, "types_%s.json.gz" % case))
+    whole = ty["whole"]
+    st = [L.parse_state(x) for x in ty["states"]]
+    with gzip.open(os.path.join(X.DATA, "cartan_%s.json.gz" % case), "rt") as f:
+        cart = json.load(f)
+    arrows = sorted(tuple(a) for a in cart["arrows"])
+    assert cart["whole"] == whole
+    log("%s: arrows from [q^1]C' %d" % (case, len(arrows)))
+    nb = defaultdict(list)
+    for (a, b) in arrows:
+        nb[a].append(b)
+    types = [T for T in range(len(st)) if whole[T]]
+    covered = [T for T in types if all(whole[U] for U in nb[T])]
+    todo = covered if "--covered-only" in sys.argv else types
+    log("%s: %d types, %d whole, %d covered; processing %d" % (case, len(st), len(types), len(covered), len(todo)))
+    R = L.Rep(case, len(st[0]), keep=False)
+    gop = {}
+
+    def G(Xt):
+        if Xt not in gop:
+            gop[Xt] = R.from_json(st[Xt], ty["g_json"][Xt])
+        return gop[Xt]
+    phic = {}
+
+    def Phi(T, U, M):
+        if (T, U) not in phic:
+            opd, _ = R.word(st[T], L.bubble(M.d))
+            opw, _ = R.word(st[U], L.bubble(M.wU))
+            phic[(T, U)] = R.comp(R.comp(G(T), opd), R.comp(opw, G(U)))
+            if len(phic) > 4000:
+                phic.clear()
+        return phic[(T, U)]
+    stat = Counter()
+    rnd = random.Random(34)
+    out = {}
+    for cnt, T in enumerate(todo):
+        s = st[T]
+        Us = sorted(nb[T])
+        n = len(Us)
+        dimB2, nid = lemma320(R.adj, s)
+        assert nid == 1
+        ids = []
+        idx = []
+        ninv = 0
+        for i, U in enumerate(Us):
+            if not whole[U]:
+                continue
+            M = L.Move(R, s, st[U])
+            assert M.ok
+            if not M.ncc:
+                ids.append(M.id_formula())
+            else:
+                ninv += 1
+                MU = L.Move(R, st[U], s)
+                cyc = R.sym(R.comp(Phi(T, U, M), Phi(U, T, MU)), s)
+                ids.append(cyc.get(R.ident, R.zero))
+            idx.append(i)
+        cov = (len(idx) == n)
+        rid, ker = 0, []
+        for attempt in range(4):
+            m = len(idx) + 8 + 8 * attempt
+            pts = []
+            while len(pts) < m:
+                p = [rnd.randint(-10 ** 6, 10 ** 6) for _ in range(len(s))]
+                if all(f.denominator()(p) != 0 for f in ids):
+                    pts.append(p)
+            cols = [[L.qev(f, p) for p in pts] for f in ids]
+            rid, ker = rank_and_kernel(cols)
+            if rid >= dimB2 or rid == len(idx):
+                break
+        cert = (rid == dimB2)
+        kerU = [{idx[i]: c for i, c in row.items()} for row in ker]
+        tag = "covered" if cov else "uncovered whole"
+        stat["%s: certificate rank(Id) = dim B_2(T,T) %s" % (tag, "holds" if cert else "fails")] += 1
+        stat["%s: with inversion arrows" % tag if ninv else "%s: inversion-free" % tag] += 1
+        out[str(T)] = dict(nbrs=Us, covered=cov, whole_idx=idx, dimB2=dimB2, rank=rid, cert=cert, ninv=ninv,
+                           ker=[[[i, str(c)] for i, c in sorted(row.items())] for row in kerU])
+        if (cnt + 1) % 100 == 0:
+            log("   %d / %d types; %s" % (cnt + 1, len(todo), dict(stat)))
+    with gzip.open(os.path.join(X.DATA, "rule_%s.json.gz" % case), "wt") as f:
+        json.dump(dict(case=case, types=out, stat=dict(stat)), f)
+    log("RESULT %s:" % case)
+    for k, v in sorted(stat.items()):
+        log("   %s: %d" % (k, v))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,7 @@
+# watchdog: sage -python proofs/checks/36_compare.py D5_w1 proofs/checks/26_data/kosz26_D5_w1.json | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:10:55
+[   11.6s] (1) relation spaces R(Phi) of 36 vs the stored R (R31_data, klrw products): {'diagonal blocks: equal': 449, 'off-diagonal blocks: equal': 19620}; differences [] [8s]
+[   43.3s] (2a) stored components: {'stored component = c * Phi': 27217} [40s]
+[   43.4s] (2b) terms: same multiplicities at every (T, h): True (2854 / 2854 summands)
+[   45.0s] (2c) change of basis of the multiplicity spaces: 2066 (T, h) blocks; failures 0 [] [42s]
+[   45.0s] RESULT D5_w1: relations equal to the stored ones (exactly, no gauge): True; complexes isomorphic by a change of basis of the multiplicity spaces (identity on the arrows Phi): True
+# watchdog: exit 0 after 46 s, peak resident memory of the process tree 0.40 GB

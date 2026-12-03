@@ -1,0 +1,36 @@
+# watchdog: python3 proofs/checks/38_hm_scan.py A6_w3 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 13:15:00
+# A6_w3: 6636 whole classes, scanning 6636 (seed 38)
+[    1.9s] 2000 types done
+[    4.6s] 4000 types done
+[    6.6s] 6000 types done
+[    6.8s] RESULT A6_w3
+   (HC) every pair in a component inverted / same source run / same target run: holds: 24241
+   (HI) d is an involution: holds: 24241
+   (HM) matching: fails: 4634
+   (HM) matching: holds: 19607
+   (HR) and d = product of the reversals of the components: yes: 24241
+   (HR) every component a clique: holds: 24241
+   d maps every component onto itself (Lemma 38.3): yes: 24241
+   delta=2 cosets: 24241
+   delta=2 cosets with component sizes (2, 2): 5432
+   delta=2 cosets with component sizes (2, 2, 2): 1710
+   delta=2 cosets with component sizes (2, 2, 2, 2): 295
+   delta=2 cosets with component sizes (2, 2, 2, 3): 141
+   delta=2 cosets with component sizes (2, 2, 3): 726
+   delta=2 cosets with component sizes (2, 2, 3, 3): 72
+   delta=2 cosets with component sizes (2, 3): 1686
+   delta=2 cosets with component sizes (2, 3, 3): 246
+   delta=2 cosets with component sizes (2,): 12170
+   delta=2 cosets with component sizes (3, 3): 213
+   delta=2 cosets with component sizes (3,): 1550
+   delta=2 cosets with k=1 same-colour inverted pairs: 12170
+   delta=2 cosets with k=2 same-colour inverted pairs: 5432
+   delta=2 cosets with k=3 same-colour inverted pairs: 3260
+   delta=2 cosets with k=4 same-colour inverted pairs: 1981
+   delta=2 cosets with k=5 same-colour inverted pairs: 726
+   delta=2 cosets with k=6 same-colour inverted pairs: 354
+   delta=2 cosets with k=7 same-colour inverted pairs: 246
+   delta=2 cosets with k=8 same-colour inverted pairs: 72
+   every component meets every run at most once: yes: 24241
+   types: 6636
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.03 GB

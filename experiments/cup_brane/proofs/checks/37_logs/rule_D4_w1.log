@@ -1,0 +1,22 @@
+# watchdog: sage -python proofs/checks/37_rule.py D4_w1 --slowcheck 4 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:06:21
+[    2.6s] D4_w1: 124 types (124 whole), 948 arrows, 3090 pairs T != V joined by 2-paths; 3090 to do
+[    2.6s]   0 / 3090 pairs; {'whole pairs': 1, "b = [q^2]C'": 1, 'min delta >= 1': 1, 'slow: N diagonal': 1, 'x(U) constant (equal at two points)': 1, 'rank X = b': 1, 'path: slow': 1, 'R_rule(T,V) = stored R(T,V)': 1}
+[    7.6s]   2000 / 3090 pairs; {'whole pairs': 2001, "b = [q^2]C'": 2001, 'min delta >= 1': 2001, 'slow: N diagonal': 466, 'x(U) constant (equal at two points)': 1636, 'rank X = b': 1636, 'path: slow': 813, 'R_rule(T,V) = stored R(T,V)': 2001, 'path: b=0': 365, 'path: fast': 823, 'slow: N not diagonal': 347}
+[   10.2s] RESULT D4_w1:
+[   10.2s]    R_rule(T,V) = stored R(T,V): 3090
+[   10.2s]    b = [q^2]C': 3090
+[   10.2s]    min delta >= 1: 3090
+[   10.2s]    path: b=0: 500
+[   10.2s]    path: fast: 1241
+[   10.2s]    path: slow: 1349
+[   10.2s]    rank X = b: 2590
+[   10.2s]    slow: N diagonal: 797
+[   10.2s]    slow: N not diagonal: 552
+[   10.2s]    whole pairs: 3090
+[   10.2s]    x(U) constant (equal at two points): 2590
+[   10.2s]    coordinate values x_D(U): {'-1': 1188, '1': 5506, '0': 1360}
+[   10.2s]    shapes (whole pairs): {'C k=3': 488, 'C k=4': 64, 'P k=1': 230, 'P k=2': 1296, 'P k=3': 512, 'Z k=1': 500}
+[   10.2s]    control (c1) one 2-path negated: detected: 2360
+[   10.2s]    control (c2) Euler classes of one move reversed: detected: 422
+[   10.3s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/37_data/rule_D4_w1.json.gz
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.25 GB

@@ -2,7 +2,20 @@
 
 ## RESUME NOTES (keep current)
 
-### CURRENT STATE (updated 2026-12-03 06:47)
+### CURRENT STATE (updated 2026-12-03 12:42)
+
+* **D_5 ω_5 DONE**: the 06:46 run finished by itself (log `34_logs/prop_D5_w5.log`, wall 15 011 s — mostly machine
+  sleep; 5.56 GB): COMPLETE (1630/1630 D, 148 092/148 092 bits, freedom 0), existence at all 491 348 pairs, verify
+  EQUALS stored up to arrow signs (`34_logs/verify_D5_w5.log`). §4.4.
+* 12:40 P34.6 written (`34_data/pred_P34_6.txt`, SHA-256 5aee8e34…d1a8). Controls done: sl_5 ω_2 non-gauge wrong D
+  (0,18) DETECTED (`34_logs/ctl_A4_w2_wrongD_nongauge.log`); single flips on the sl_6 ω_3 / D_5 ω_5 reconstructions all
+  detected (`34_logs/flip_{A5_w3,D5_w5}.log`).
+* **RUNNING (mine, alone), from 12:41:** `sh proofs/checks/34_batch_controls.sh` (from `experiments/cup_brane`;
+  sl_6 ω_3 wrong D (7,17), then wrong `[q^3]C′` at (1003,2); each wrapped in `caffeinate -i` under the watchdog,
+  `--stop-on-inconsistency`; logs `34_logs/ctl_A5_w3_*.log`). If it dies: rerun the script (each run is independent).
+* Then: §6, final notes, hand-back.
+
+### CURRENT STATE as of 2026-12-03 06:47 (superseded)
 
 * **Cause of the lost runs since 16:45:** the machine sleeps after one minute of idle time; jobs stall while the
   watchdog's wall clock keeps counting. Every long job is now wrapped in `caffeinate -i` (coordinator's instruction).
@@ -173,9 +186,23 @@ arrows, graded Cartan matrix C' through degree 3), without any stored product of
   **equals the stored `R` up to an arrow sign change** (verified separately). This needs the rank-interval step 2′
   (§2), added after the procedure as first predicted (P34.2) had stalled with 28 unknown diagonal spaces and a
   4-dimensional sign freedom (§4.1); with it, everything is determined without branching (§4.2).
-* **D_5 ω_5: pending** (run in progress; the first run was killed by the memory limit in the elimination).
+* **D_5 ω_5: yes**, in the same sense: with the same input (Rule 32.8 at 930 covered types) and step 2′, the candidate
+  set is one sign-orbit; its point (148 092 signs, 1630 diagonal spaces including the 76 complements) satisfies every
+  degree-3 number and **equals the stored `R` up to an arrow sign change** (§4.4). The exact elimination did not fit in
+  8 GB; a sound random-compression elimination was used, and because it nevertheless ended with everything pinned, the
+  conclusion is exact (§4.4, "In which sense"). 21 admissible sets were not affine (affine hulls used, valid).
+* **Rule G** (signs from `[q^3]C′` given the diagonal spaces) is thereby confirmed globally in both triple-colour
+  cases as part of the joint problem (R31 had it in four multiplicity-two cases only) — but its "linearity" observation
+  fails in D_5 ω_5 (21 non-affine admissible sets).
 * All-whole cases (validation): the procedure reconstructs `R` up to signs in all five (§3), including the first global
   test of Rule G on sl_6 ω_2.
+* **What is proved and what is assumed.** "The candidate set is one sign-orbit" is an exact computation (every step a
+  valid deduction; §§1.4, 2, 4.4) about the class of relation spaces with the shapes of Conj. 31.3 and `±1` off-diagonal
+  coefficients. That the *true* `R` of `B` lies in that class with Rule 32.8's `D(T)` at the covered types — so that
+  `R′ ≅ R` follows without any product — rests on Conj. 31.3, on `dim A_3 = [q^3]C′` for `B`, and on Rule 32.8 with its
+  normalisation (all computed in the seven cases, conjectural in general; §7). The comparison with the stored `R`
+  (made only after the reconstruction, `34_verify.py`) confirms it in both cases. Uniqueness of the `±1` normalisation
+  in both cases: §1.5.
 
 ## 1. Set-up: unknowns, gauge, and what "determined up to gauge" means
 
@@ -410,9 +437,33 @@ regenerable with the command in the RESUME NOTES and `--save-round0`].
   residual roots from 108 085 to 78 246 in two passes — the remainder of that run (round 1: 7214 deferred pairs with
   cap 2^16) did not finish in 45 min and was stopped; the reruns with cap 2^12 have been stalled by the machine sleeping
   (RESUME NOTES).
-* **Status of the answer for D_5 ω_5:** see the latest entry of the RESUME NOTES and §0; as long as no run has passed
-  round 1, **D_5 ω_5 is undecided** (neither a stall nor a completion has been observed; no inconsistency has appeared
-  either).
+* **The run that decided it** (`sage -python 34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --cap 12
+  --compress --elim-once-per-round --load-round0 … --pred P34_5`, log `34_logs/prop_D5_w5.log`, started 06:46, wall
+  15 011 s of which most was machine sleep, peak 5.56 GB; data `34_data/recon_D5_w5.json.gz`):
+  - compressed elimination of the round-0 residual (two passes; roots 108 085 → 78 246);
+  - round 1: 7214 deferred pairs (990 still > 2^12), 930 bounded pairs; **559 `D(T)` certified** (526 sum form, 33
+    intersection form); known 1499 / 1630; 9474 pairs newly usable; **147 840 / 148 092 bits pinned**; consistent;
+  - round 2: the 990 deferred pairs; **121 more `D(T)`**; known 1620; **all 148 092 bits pinned**; round 3: the last
+    **10 `D(T)`**; round 4: nothing new;
+  - **COMPLETE: all 1630 diagonal spaces (the 76 complements included) and all 148 092 signs, remaining sign freedom
+    0, no branching**; inconsistent 0; 21 of the 426 838 exact admissible sets (plus 12 574 bounded ones) were **not
+    affine** (pairs such as (135, 136), (136, 279), (650, 651), (651, 854), (1388, 1395): 3 admissible points in a
+    domain of dimension 4–11; their affine hulls were used);
+  - **existence: `dim A_3(R′) = [q^3]C′` at all 491 348 pairs** (exact over ℚ);
+  - **verification (`34_verify.py D5_w5`, log `34_logs/verify_D5_w5.log`): `R′` equals the stored `R` up to an arrow
+    sign change** — all 148 092 off-diagonal coefficients and all 1630 diagonal spaces (same pivots, supports and
+    absolute values, so the stored coefficients `3, 5/2, 2, ½` are reproduced), 168 722 equations in the arrow signs,
+    consistent.
+* **In which sense this is a determination.** Every deduction of the run is valid for every candidate in the slice:
+  (i) an affine hull of an admissible set contains the set, whether or not the set is affine — so the 21 non-affine
+  sets weaken the equations, never falsify them; (ii) a row produced by the random compression is a GF(2) sum of
+  collected equations, hence a valid equation — compression can only make the elimination *miss* consequences (fewer
+  pins), never produce a false one; (iii) one-sided modular ranks only err towards "admissible". The procedure ended with
+  *every* bit pinned and *every* `D(T)` certified, so whatever compression may have missed was not needed: the slice
+  contains at most the one point `R′`, and the existence check shows it contains `R′`. **Hence `S ∩ slice = {R′}`
+  exactly, in the same sense as for sl_6 ω_3** — the weaker tools affect only whether completeness is reached, not the
+  strength of the conclusion once it is. (Randomness: the compression uses a fixed seed; nothing depends on it except
+  the speed of reaching the conclusion.)
 
 ## 5. Scale of D_6 ω_6 (for the cost estimate; nothing of D_6 ω_6 was run except counting)
 
@@ -423,10 +474,13 @@ regenerable with the command in the RESUME NOTES and `--save-round0`].
 `29_fam.py` lists `whole`, then `new`, then `new_laurent`; that the arrow file uses this order is assumed, not traced); sl_6 ω_3: 463 / 1120 (41 %), D_5 ω_5: 930 / 1630
 (57 %). So at D_6 ω_6 the seeds of Rule 32.8 are sparse and the complements are 31 % of the types.
 
-**Cost estimate for D_6 ω_6 (not run).** Measured on sl_6 ω_3 (single core): the enumeration of round 0 runs at about
-250–300 pairs/s (258 890 pairs in ≈ 15 min, ≤ 2^12 points each), the certificate step and the later rounds are minor
-(seconds to minutes), and the dominant cost is the exact GF(2) elimination of the residual system (dense core after
-peeling/merging: 215k × 58k at 800 sources, 552 s; peak 4.7 GB). Scaling to D_6 ω_6:
+**Cost estimate for D_6 ω_6 (not run).** Measured, single core: sl_6 ω_3 — round 0 at about 250–300 pairs/s (258 890
+pairs in ≈ 15 min, ≤ 2^12 points each), elimination of the residual (dense core 215k × 58k) 552 s, peak 4.7 GB, total
+≈ 30 min; D_5 ω_5 — round 0 ≈ 45–55 min (491 348 pairs plus 11 644 bounded pairs, ≈ 160 pairs/s), residual 586 457
+equations on 108 085 roots (exact dense core 7.9 GB: does not fit in 8 GB), compressed elimination ≈ 510 s per pass,
+rounds 1–3 ≈ 15–20 min, existence check 34 s, peak 5.6 GB, total ≈ 1.5 CPU-hours. So the cost grows faster than the
+number of pairs (×1.9 pairs, ×3 time) and the elimination becomes the binding constraint already at D_5 ω_5.
+Scaling to D_6 ω_6:
 1. *Input.* `C′` mod `q^4` at all pairs joined by ≤ 3 arrows. `34_cartan.py` costs 0.56 ms per pair at D_5 ω_5 (12
    strands); at D_6 ω_6 (17 strands, colour multiplicities up to 4, complement types that are combinations of several
    states, 18 of them with Laurent coefficients) a pair costs one to two orders of magnitude more, and there are of the
@@ -454,7 +508,13 @@ elimination method, with no guarantee that the propagation reaches all types.
   in one `D′(T)` → mismatch (3). [computed; console runs, §2 step 6]
 * **Single-flip rigidity of a reconstruction** (`34_flip.py`, direct exact ranks, independent of the solver): D_4 ω_1:
   300 / 300 random bit flips and 116 / 116 single 2-cycle sign flips change some `dim A_3` (console run, not logged).
-  sl_6 ω_3: see below (pending / not run).
+  **sl_6 ω_3** (`34_logs/flip_A5_w3.log`, reconstruction `recon_A5_w3_bb`): 300 / 300 random bits, 300 / 300 bits of
+  blocks through complement types, 200 / 200 single 2-cycle sign flips (79 at rule types, 121 at certified types)
+  detected. **D_5 ω_5** (`34_logs/flip_D5_w5.log`): 300 / 300, 300 / 300, 200 / 200 (106 rule, 94 certified) detected.
+  [P34.6(d): held]
+* **Wrong diagonal space, non-gauge, sl_5 ω_2** (`--seed-wrong-D 0,18`; 0 lies in the component `{0, 1, 59}` of `D(18)`;
+  log `34_logs/ctl_A4_w2_wrongD_nongauge.log`): **detected** in round 0 at source 49 (empty admissible sets at
+  (49, 28), (49, 30), (49, 64), (49, 73), (32, 38), …). [P34.6(a): held]
 * **Wrong input, sl_5 ω_2** (`34_prop.py A4_w2 --seed-wrong-c3 5,3`, log `34_logs/ctl_A4_w2_wrongc3.log`): `[q^3]C′` at
   the non-adjacent pair (5, 3) raised by one → **detected**: the admissible set of that pair is empty, the run reports
   an inconsistency and does not produce a reconstruction.
@@ -525,10 +585,19 @@ uniqueness statement "`S` is one orbit" needs none of these beyond the definitio
   `checks/34_data/pred_P34_5.txt`, SHA-256 `d506119eadd77601ec21cd5b816bdd25b155876e19f95c157d60f22605587520`): D_5 ω_5 from
   scratch with `--bounds --branch 8`: (a) no inconsistency; (b) complete without branching; (c) existence at every pair;
   (d) equal to the stored `R` up to signs; (e) every admissible set affine. Confidence (b) ≈ 70 %.
-  **Outcome so far: (e) FAILED** — round 0 of the first (killed) run already found 15 admissible sets that are not
-  affine (`34_logs/prop_D5_w5_v1_killed_mem.log`); the procedure uses their affine hulls, which is valid but weaker.
-  The runs after round 0 use `--compress --cap 12 --elim-once-per-round` (sound but possibly incomplete pinning,
-  forced by the 8 GB limit; `--local 4000` was tried and found too weak, §4.4); (b) is tested for that variant.
+  **Outcome (run `34_logs/prop_D5_w5.log`, verification `verify_D5_w5.log`): (a) HELD — no inconsistency anywhere;
+  (b) HELD — complete without branching (1630 / 1630, 148 092 / 148 092, freedom 0), in 3 productive rounds after round
+  0; (c) HELD — existence at all 491 348 pairs; (d) HELD — equal to the stored `R` up to an arrow sign change;
+  (e) FAILED — 21 admissible sets were not affine (15 already in round 0).** Deviations from the predicted command, all
+  recorded in the RESUME NOTES: the run that decided it resumed from the round-0 checkpoint of an earlier run of the same
+  command, and used `--cap 12 --compress --elim-once-per-round` (forced by memory and time; `--compress` is sound but
+  may miss pins, which did not matter because everything was pinned, §4.4); `--branch 8` was not triggered.
+* **P34.6** (controls; written 2026-12-03 12:40 after the D_5 ω_5 result and the sl_5 ω_2 controls of 02:35–02:48,
+  before the runs below; file `checks/34_data/pred_P34_6.txt`, SHA-256
+  `5aee8e345356ce858a379641172b28791be95901bf37f3dfbb6a8ef16973d1a8`): P34.3(i) as written is a gauge change (void) and is
+  replaced by (b); (a) sl_5 ω_2 `--seed-wrong-D 0,18` detected; (b) sl_6 ω_3 `--seed-wrong-D 7,17` detected; (c) sl_6 ω_3
+  `--seed-wrong-c3 1003,2` (= P34.3(ii)) detected; (d) every sampled single flip on the two complete triple-colour
+  reconstructions detected. Outcomes in §6.
 
 ## 8. Status
 
@@ -546,7 +615,7 @@ and of the rank-interval relaxation (step 2′); the certificate identity `dim(D
   cases; first global test of Rule G on sl_6 ω_2).
 * **sl_6 ω_3: the candidate set is a single sign-orbit and equals the stored `R` up to signs** (§4.2), with step 2′; the
   procedure without step 2′ stalls (§4.1).
-* D_5 ω_5: round 0 complete and consistent (§4.4); the rest: see §4.4 / RESUME NOTES.
+* **D_5 ω_5: the same** (§4.4), with step 2′ and a sound random-compression elimination; 21 non-affine admissible sets.
 * Controls: §6.
 
 **Conjectural inputs** (used, not proved): Conj. 31.3 (shapes and existence of the `±1` normalisation), `dim A_3 =

@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/36_klrw.py D5_w1 40 40 15 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:11:45
+[    3.3s] (i) arrows: {"klrw Phi = 36's operator": 40, 'klrw Phi != 0': 40} [0s]
+[    4.3s] (ii) relations of R(Phi), brute-force klrw spot check on 40 blocks: {'relation holds (klrw, exact)': 49, 'rank of products = #paths - dim R': 40, 'blocks (T,V), T != V': 40, 'control (one sign flipped) detected': 1} [1s]
+[    7.6s] (iii) d^2 at 15 random sources (h >= 2): {'d^2 = 0 at the source (klrw, exact)': 15} [5s, 0.35 GB]
+[    7.6s] RESULT D5_w1: klrw sample checks all passed: True
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.32 GB

@@ -1,0 +1,35 @@
+Front 37 -- predictions P37.1 and P37.2, written 2026-12-03 about 13:07 PST.
+Found on sl_4 w2, D_4 w1, sl_5 w2 (finding cases) only.  Before this file was written, no script of front 37 had been
+run on sl_6 w2, sl_6 w3, D_5 w5; on D_5 w1 ONE profiling run of 37_rule.py on a random sample of 300 pairs (seed 37) had
+been run at about 13:01 and its outcome seen (300/300 equal to the stored R): those 300 pairs are NOT blind; the other
+pairs of D_5 w1 are.  (37_scope.py, which reads no relation and computes no coordinate, was started on sl_6 w3 and
+D_5 w5 at 13:06 for the cost estimate.)
+
+Notation of 37_local_relations.md.  Whole pair = (T, V), T != V joined by 2-paths, T, V and every middle U whole.
+Test cases: D_5 w1 and sl_6 w2 (all pairs are whole pairs); sl_6 w3 and D_5 w5 (their whole pairs).
+
+P37.1 (the local rule; script 37_rule.py, stored relations R31_data/rel_CASE.json.gz read only for the comparison):
+ (a) at every whole pair: #{delta = 2 cosets s_T -> s_V} = [q^2]C'_TV and every coset has delta >= 1
+     (Lemma 37.0 -- proved given positivity; this is a check of the code);
+ (b) at every whole pair with b > 0 a point p with det N(p) != 0 is found (certificate: the push-pulls Psi_D of the
+     delta=2 cosets are a basis of B_2(T,V)); N is diagonal at every pair whose delta=2 cosets are inversion-free;
+ (c) the coordinates x(U) computed at two independent points agree for every 2-path (constancy, Prop. 37.2);
+ (d) every coordinate x_D(U) lies in {0, 1, -1};
+ (e) the rule's relation space equals the stored R(T,V) (canonical normalisation, signs included) at EVERY whole
+     pair of all four test cases;
+ (f) every pair all of whose delta=2 cosets are inversion-free has b <= 1 (D_5 w1, sl_6 w2; for sl_6 w3 and D_5 w5
+     no prediction on (f)).
+ Confidence: (a) 99 %, (b) 95 %, (c) 98 %, (d) 90 %, (e) 90 % for D_5 w1, sl_6 w2, 80 % for sl_6 w3 and D_5 w5
+ (lambda = 1 is only sampled at D_5 w5), (f) 70 %.
+
+P37.2 (structure of the coordinates of inversion-free 2-paths at pairs whose delta=2 cosets are all inversion-free;
+script 37_struct.py):
+ (a) every such coordinate is non-zero, and the identity Mackey term (composite d2 o d1) lies in D;
+ (b) ORBIT RULE: the Mackey terms landing at D are exactly the images of the identity term under the group generated
+     by the swaps of its excursion pairs (extra Euler pairs whose two strands come from one run of s_T), and these
+     pairs are disjoint;
+ (c) EXCURSION SIGN RULE: when the identity term has no extra Euler factor other than excursion pairs,
+     x_D(U) = permanent of M, M[e][t] = [i_e in l_t] - [j_e in l_t] (e = excursion pairs (y_i - y_j) as oriented in the
+     identity term, t = extra bigon factors l_t); in particular x_D(U) = +1 when there is no excursion.
+ Test cases for P37.2: D_5 w1, sl_6 w2, and the whole pairs of sl_6 w3, D_5 w5.
+ Confidence: (a) 85 %, (b) 70 %, (c) 65 % (triple-colour cases: lower, 3-runs may give non-disjoint pairs).

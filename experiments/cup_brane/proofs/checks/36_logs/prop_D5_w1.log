@@ -1,0 +1,32 @@
+# watchdog: sage -python proofs/checks/36_prop.py D5_w1 --pred dry_D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 13:02:09
+[    0.0s] command: python3 34_prop.py D5_w1 --pred dry_D5_w1
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/pred_dry_D5_w1.txt  SHA-256 6549d164301c81799807004b3ac0cef6b8e486eb7fca258cafd04a5874942a81
+[    0.0s]    | P36.1 (dry run on D_5 omega_1; written 2026-12-03 13:00 PST, before any 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify
+[    0.0s]    | run on D5_w1; only 36_types.py and 36_cartan.py had run on D5_w1, the latter's file equal to 34's cartan_D5_w1).
+[    0.0s]    | Pipeline: 26's states -> divided-power idempotents -> C' mod q^4 -> Rule 32.8 at all 449 types -> 34's propagation (copy)
+[    0.0s]    | -> gauge fixed by the pivot bits of the explicit arrows Phi_TU -> Koszul spaces from the relations alone -> complex.
+[    0.0s]    | Predicted:
+[    0.0s]    |  (a) Rule 32.8 certificate at all 449 types; propagation complete (all sign bits pinned, freedom 0), existence at every pair
+[    0.0s]    |      (as front 34 found with 34's own files);
+[    0.0s]    |  (b) every pivot bit is +-1 (no ratio outside +-1); the relation spaces R(Phi) of the explicit arrows EQUAL the stored
+[    0.0s]    |      relation spaces (R31_data/rel_D5_w1.json.gz, from klrw products of the canonical arrows) block by block, exactly,
+[    0.0s]    |      with no gauge (because the canonical arrows equal Phi_TU with scalar 1 on all D_5 omega_1 arrows, R32);
+[    0.0s]    |  (c) Koszul spaces = the terms of (26.6) at every (T, h) (2854 summands, by h 1,12,52,105,145,279,316,352,330,352,...);
+[    0.0s]    |      iota_h injective everywhere;
+[    0.0s]    |  (d) d^2 = 0 at every source (evaluation form of the polynomial representation); every relation of R(Phi) holds; rank of
+[    0.0s]    |      the 2-path products = #paths - dim R at every block; negative control (one component doubled) detected;
+[    0.0s]    |  (e) the complex is isomorphic to the stored kosz26_D5_w1.json by a change of basis of the multiplicity spaces E_h(T)
+[    0.0s]    |      (stored components = c * Phi_TU).
+[    0.0s]    | Confidence: (a) 95 %, (b) 85 % (risk: a convention mismatch in the gauge step), (c)-(e) 85 %.
+[    0.1s] D5_w1: 449 types (449 whole, 0 complements), 4412 arrows, 449 covered; 21496 sign bits; shapes {'P': 12732, 'Z': 3294, 'C': 2816, 'F': 778}; outside the shape rule: 0
+[    0.1s] known diagonal spaces at the start: 449 ({'rule 32.8': 439, 'dim 0': 10}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    0.2s] gauge G_0 (sign changes preserving the 449 known D's): 2206 edges, 9 classes -> 2215 generators; image on the bits: dim 1766; slice = 1766 bits set to 0 (0 s)
+[  282.5s]    round 0: source 400 / 449; pairs 45547; pinned bits 21073 / 21496; deferred 123; residual eqs 0 (rank 0; core rows/cols, peeled, extra free None; elimination 0 s); inconsistent 0; {'enumerated, affine': 42446, 'pairs without bits': 2978, 'pairs fully pinned before enumeration': 9947} (282 s)
+[  287.4s] round 0 done: pairs joined by 3-paths 51084; waiting for unknown D's 0; deferred (enumeration > 2^12) 123; equations 101051, residual 0; pinned bits 21496 / 21496; inconsistent 0; {'enumerated, affine': 47537, 'pairs without bits': 3424, 'pairs fully pinned before enumeration': 15031} (287 s)
+[  287.9s] round 1: deferred processed 123 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 449 / 449; pairs newly usable 0 (still waiting 0); pinned bits 21496 / 21496; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[  287.9s] round 2: deferred processed 0 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 449 / 449; pairs newly usable 0 (still waiting 0); pinned bits 21496 / 21496; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[  287.9s] FINAL: known D 449 / 449 (unknown: 0, of them complements 0); pinned bits 21496 / 21496; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples []
+[  287.9s] stats {'enumerated, affine': 47660, 'pairs without bits': 3424, 'pairs fully pinned before enumeration': 15154}
+[  293.8s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 51084 of 51084 pairs (exact over Q); failures [] (6 s)
+[  293.9s] RESULT D5_w1: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/recon_D5_w1.json.gz
+# watchdog: exit 0 after 294 s, peak resident memory of the process tree 0.77 GB

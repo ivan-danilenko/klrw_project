@@ -1,0 +1,29 @@
+# watchdog: python3 proofs/checks/37_cost.py | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:10:40
+A3_w2: {'pairs': 380, '2-paths': 800, 'whole pairs': 380, '2-paths at whole pairs': 800, 'arrows (ordered)': 180, 'max 2-paths at one pair': 3, 'types': 34, 'whole types': 34, 'sum deg^2': 980}
+A4_w2: {'pairs': 3816, '2-paths': 8070, 'whole pairs': 3816, '2-paths at whole pairs': 8070, 'arrows (ordered)': 1126, 'max 2-paths at one pair': 4, 'types': 143, 'whole types': 143, 'sum deg^2': 9196}
+D4_w1: {'pairs': 3090, '2-paths': 6578, 'whole pairs': 3090, '2-paths at whole pairs': 6578, 'arrows (ordered)': 948, 'max 2-paths at one pair': 4, 'types': 124, 'whole types': 124, 'sum deg^2': 7526}
+D5_w1: {'pairs': 19620, '2-paths': 41116, 'whole pairs': 19620, '2-paths at whole pairs': 41116, 'arrows (ordered)': 4412, 'max 2-paths at one pair': 5, 'types': 449, 'whole types': 449, 'sum deg^2': 45528}
+A5_w2: {'pairs': 27064, '2-paths': 56392, 'whole pairs': 27064, '2-paths at whole pairs': 56392, 'arrows (ordered)': 5766, 'max 2-paths at one pair': 5, 'types': 561, 'whole types': 561, 'sum deg^2': 62158}
+A5_w3: {'pairs': 78664, '2-paths': 166580, 'whole pairs': 56028, '2-paths at whole pairs': 115280, 'arrows (ordered)': 13772, 'max 2-paths at one pair': 6, 'types': 1120, 'whole types': 1003, 'sum deg^2': 180352}
+D5_w5: {'pairs': 136590, '2-paths': 285274, 'whole pairs': 113296, '2-paths at whole pairs': 230194, 'arrows (ordered)': 21354, 'max 2-paths at one pair': 6, 'types': 1630, 'whole types': 1554, 'sum deg^2': 306628}
+D6_w6: {'pairs': 9543130, '2-paths': 18721104, 'whole pairs': 2366244, '2-paths at whole pairs': 4250556, 'arrows (ordered)': 715130, 'max 2-paths at one pair': 31, 'types': 32948, 'whole types': 22764, 'sum deg^2': 19436234}
+D6_w6 whole states by longest run: {1: 87, 2: 7946, 3: 12331, 4: 2400}
+D6_w6 strands per state: 17
+time 13.5 s
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.45 GB
+# watchdog: python3 proofs/checks/37_cost.py | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 13:14:03
+A3_w2: {'pairs': 380, '2-paths': 800, 'whole pairs': 380, '2-paths at whole pairs': 800, 'arrows (ordered)': 180, 'max 2-paths at one pair': 3, 'types': 34, 'whole types': 34, 'sum deg^2': 980}
+A4_w2: {'pairs': 3816, '2-paths': 8070, 'whole pairs': 3816, '2-paths at whole pairs': 8070, 'arrows (ordered)': 1126, 'max 2-paths at one pair': 4, 'types': 143, 'whole types': 143, 'sum deg^2': 9196}
+D4_w1: {'pairs': 3090, '2-paths': 6578, 'whole pairs': 3090, '2-paths at whole pairs': 6578, 'arrows (ordered)': 948, 'max 2-paths at one pair': 4, 'types': 124, 'whole types': 124, 'sum deg^2': 7526}
+D5_w1: {'pairs': 19620, '2-paths': 41116, 'whole pairs': 19620, '2-paths at whole pairs': 41116, 'arrows (ordered)': 4412, 'max 2-paths at one pair': 5, 'types': 449, 'whole types': 449, 'sum deg^2': 45528}
+A5_w2: {'pairs': 27064, '2-paths': 56392, 'whole pairs': 27064, '2-paths at whole pairs': 56392, 'arrows (ordered)': 5766, 'max 2-paths at one pair': 5, 'types': 561, 'whole types': 561, 'sum deg^2': 62158}
+A5_w3: {'pairs': 78664, '2-paths': 166580, 'whole pairs': 56028, '2-paths at whole pairs': 115280, 'arrows (ordered)': 13772, 'max 2-paths at one pair': 6, 'types': 1120, 'whole types': 1003, 'sum deg^2': 180352}
+D5_w5: {'pairs': 136590, '2-paths': 285274, 'whole pairs': 113296, '2-paths at whole pairs': 230194, 'arrows (ordered)': 21354, 'max 2-paths at one pair': 6, 'types': 1630, 'whole types': 1554, 'sum deg^2': 306628}
+D6_w6: {'pairs': 9543130, '2-paths': 18721104, 'whole pairs': 2366244, '2-paths at whole pairs': 4250556, 'arrows (ordered)': 715130, 'max 2-paths at one pair': 31, 'types': 32948, 'whole types': 22764, 'sum deg^2': 19436234}
+D6_w6: ordered arrows with a complement end: 349266 of 715130
+A5_w3: ordered arrows with a complement end: 2246 of 13772
+D5_w5: ordered arrows with a complement end: 1970 of 21354
+D6_w6 whole states by longest run: {1: 87, 2: 7946, 3: 12331, 4: 2400}
+D6_w6 strands per state: 17
+time 12.7 s
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.46 GB
