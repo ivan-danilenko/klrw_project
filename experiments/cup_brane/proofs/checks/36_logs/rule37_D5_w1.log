@@ -1,0 +1,30 @@
+# watchdog: sage -python proofs/checks/36_rule37.py D5_w1 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-03 15:19:11
+[    2.1s] D5_w1: 449 types (449 whole), 4412 arrows, 19620 pairs T != V joined by 2-paths; 19620 to do
+[    2.1s]   0 / 19620 pairs; {'whole pairs': 1, "b = [q^2]C'": 1, 'min delta >= 1': 1, 'x(U) constant (equal at two points)': 1, 'rank X = b': 1, 'path: fast': 1, 'R_rule(T,V) = stored R(T,V)': 1}
+[    6.1s]   2000 / 19620 pairs; {'whole pairs': 2001, "b = [q^2]C'": 2001, 'min delta >= 1': 2001, 'x(U) constant (equal at two points)': 1586, 'rank X = b': 1586, 'path: fast': 1182, 'R_rule(T,V) = stored R(T,V)': 2001, 'path: b=0': 415, 'slow: N diagonal': 225, 'path: slow': 404, 'slow: N not diagonal': 179}
+[   10.9s]   4000 / 19620 pairs; {'whole pairs': 4001, "b = [q^2]C'": 4001, 'min delta >= 1': 4001, 'x(U) constant (equal at two points)': 3228, 'rank X = b': 3228, 'path: fast': 2394, 'R_rule(T,V) = stored R(T,V)': 4001, 'path: b=0': 773, 'slow: N diagonal': 325, 'path: slow': 834, 'slow: N not diagonal': 509}
+[   14.6s]   6000 / 19620 pairs; {'whole pairs': 6001, "b = [q^2]C'": 6001, 'min delta >= 1': 6001, 'x(U) constant (equal at two points)': 4726, 'rank X = b': 4726, 'path: fast': 3484, 'R_rule(T,V) = stored R(T,V)': 6001, 'path: b=0': 1275, 'slow: N diagonal': 492, 'path: slow': 1242, 'slow: N not diagonal': 750}
+[   19.2s]   8000 / 19620 pairs; {'whole pairs': 8001, "b = [q^2]C'": 8001, 'min delta >= 1': 8001, 'x(U) constant (equal at two points)': 6414, 'rank X = b': 6414, 'path: fast': 4644, 'R_rule(T,V) = stored R(T,V)': 8001, 'path: b=0': 1587, 'slow: N diagonal': 660, 'path: slow': 1770, 'slow: N not diagonal': 1110}
+[   23.1s]   10000 / 19620 pairs; {'whole pairs': 10001, "b = [q^2]C'": 10001, 'min delta >= 1': 10001, 'x(U) constant (equal at two points)': 8025, 'rank X = b': 8025, 'path: fast': 5833, 'R_rule(T,V) = stored R(T,V)': 10001, 'path: b=0': 1976, 'slow: N diagonal': 830, 'path: slow': 2192, 'slow: N not diagonal': 1362}
+[   27.3s]   12000 / 19620 pairs; {'whole pairs': 12001, "b = [q^2]C'": 12001, 'min delta >= 1': 12001, 'x(U) constant (equal at two points)': 9713, 'rank X = b': 9713, 'path: fast': 7054, 'R_rule(T,V) = stored R(T,V)': 12001, 'path: b=0': 2288, 'slow: N diagonal': 1006, 'path: slow': 2659, 'slow: N not diagonal': 1653}
+[   31.2s]   14000 / 19620 pairs; {'whole pairs': 14001, "b = [q^2]C'": 14001, 'min delta >= 1': 14001, 'x(U) constant (equal at two points)': 11301, 'rank X = b': 11301, 'path: fast': 8251, 'R_rule(T,V) = stored R(T,V)': 14001, 'path: b=0': 2700, 'slow: N diagonal': 1138, 'path: slow': 3050, 'slow: N not diagonal': 1912}
+[   36.0s]   16000 / 19620 pairs; {'whole pairs': 16001, "b = [q^2]C'": 16001, 'min delta >= 1': 16001, 'x(U) constant (equal at two points)': 13166, 'rank X = b': 13166, 'path: fast': 9410, 'R_rule(T,V) = stored R(T,V)': 16001, 'path: b=0': 2835, 'slow: N diagonal': 1489, 'path: slow': 3756, 'slow: N not diagonal': 2267}
+[   40.5s]   18000 / 19620 pairs; {'whole pairs': 18001, "b = [q^2]C'": 18001, 'min delta >= 1': 18001, 'x(U) constant (equal at two points)': 14932, 'rank X = b': 14932, 'path: fast': 10567, 'R_rule(T,V) = stored R(T,V)': 18001, 'path: b=0': 3069, 'slow: N diagonal': 1792, 'path: slow': 4365, 'slow: N not diagonal': 2573}
+[   44.5s] RESULT D5_w1:
+[   44.5s]    R_rule(T,V) = stored R(T,V): 19620
+[   44.5s]    b = [q^2]C': 19620
+[   44.5s]    min delta >= 1: 19620
+[   44.5s]    path: b=0: 3294
+[   44.5s]    path: fast: 11306
+[   44.5s]    path: slow: 5020
+[   44.5s]    rank X = b: 16326
+[   44.5s]    slow: N diagonal: 2204
+[   44.5s]    slow: N not diagonal: 2816
+[   44.5s]    whole pairs: 19620
+[   44.5s]    x(U) constant (equal at two points): 16326
+[   44.5s]    coordinate values x_D(U): {'-1': 6668, '1': 34378, '0': 7584}
+[   44.5s]    shapes (whole pairs): {'C k=3': 2568, 'C k=4': 88, 'C k=5': 160, 'P k=1': 778, 'P k=2': 10008, 'P k=3': 2724, 'Z k=1': 3294}
+[   44.5s]    control (c1) one 2-path negated: detected: 15548
+[   44.5s]    control (c2) Euler classes of one move reversed: detected: 5151
+[   44.8s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/rule37_D5_w1.json.gz
+# watchdog: exit 0 after 45 s, peak resident memory of the process tree 0.34 GB

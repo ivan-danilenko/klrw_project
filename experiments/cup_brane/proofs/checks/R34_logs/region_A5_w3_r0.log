@@ -2,3 +2,20 @@
 [    0.4s] region radius 0: Sigma 28 types [3, 26, 33, 34, 82, 83, 84, 85, 86, 87, 88, 91, 93, 160, 166, 169, 170, 177, 191, 318, 319, 323, 335, 625, 637, 642, 645, 1031]; free bits 7132 (baseline-unpinned 858 included); fixed bits 80468
 [   24.0s]    5000 pairs with free bits processed; {'exact pairs': 4821, 'affine': 4992, 'interval pairs': 179} (23 s)
 [   65.1s]    10000 pairs with free bits processed; {'exact pairs': 9688, 'affine': 9901, 'interval pairs': 312} (64 s)
+[  122.4s]    15000 pairs with free bits processed; {'exact pairs': 14596, 'affine': 14843, 'interval pairs': 404} (122 s)
+[  152.9s]    20000 pairs with free bits processed; {'exact pairs': 19528, 'affine': 19818, 'interval pairs': 472} (152 s)
+[  188.0s]    25000 pairs with free bits processed; {'exact pairs': 24424, 'affine': 24749, 'interval pairs': 576} (187 s)
+[  215.7s]    30000 pairs with free bits processed; {'exact pairs': 29370, 'affine': 29734, 'interval pairs': 630} (215 s)
+[  217.3s] first pass: {'exact pairs': 30386, 'affine': 30762, 'interval pairs': 642}; deferred (q > 10) 266; equations 49774 (217 s)
+[  218.0s] solve 1: consistent True, rank 6770, dim of the solution space of the free bits 362
+[  218.9s]    deferred pairs processed inside the projection: 266; still too large 0; {'exact pairs': 30386, 'affine': 30762, 'interval pairs': 642, 'deferred: affine': 266}
+[  219.6s] solve 2: consistent True, rank 6770, dim of the solution space of the free bits 362
+[  219.6s] R' (free bits at its values) violates 0 of 53400 equations
+[  228.6s] gauge H: dim 1482; image on the free bits dim 362; generators violating a homogeneous equation: 0
+[  228.6s] SIGNS: UNIQUE up to H, = R' (solution space of the free bits dim 362 = dim image(H) 362: True)
+[  230.5s] certificate iteration 1: 28 new D's (now unknown 0)
+[  230.5s] certificate iteration 2: 0 new D's (now unknown 0)
+[  230.5s] D at Sigma: certified 28 of 28; equal to R's D: 28; {'exact pairs': 30386, 'affine': 30762, 'interval pairs': 642, 'deferred: affine': 266}
+[  230.7s] pairs involving D(Sigma), exact check with the certified D's: 0 of 642 fail
+[  230.7s] RESULT region radius 0: R' is the ONLY solution up to H in the region
+# watchdog: exit 0 after 231 s, peak resident memory of the process tree 1.62 GB

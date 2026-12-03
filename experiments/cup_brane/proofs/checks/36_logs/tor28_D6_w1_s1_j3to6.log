@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/28_hom.py proofs/checks/36_data/kosz36_D6_w1.json.gz tor W1 1 2 3 4 5 6 4 3 2 1 W1 --jmin 3 --jmax 6 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 15:20:30
+[    1.4s] kosz36_D6_w1.json.gz: {"case": "D6_w1", "kind": "minres", "summands": 14020, "entries": 167086, "terms": 167086, "nontrivial_idempotents": 12768, "by_h": [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1], "types": 1624}
+[    8.6s] parameter point: all 1
+[   15.7s]   j =   3: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [7.1s, 0 products]
+[   19.9s]   j =   4: chain dims {0: 101, 1: 197, 2: 112, 3: 17, 4: 1} -> homology {} | state complex P^st: {1: 13} = P {} + Q {1: 13}: OK [4.2s, 1138 products]
+[   20.1s]   j =   5: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 1138 products]
+[   54.6s]   j =   6: chain dims {0: 504, 1: 1346, 2: 1307, 3: 591, 4: 144, 5: 19, 6: 1} -> homology {} | state complex P^st: {1: 169, 2: 142, 3: 15} = P {} + Q {1: 169, 2: 142, 3: 15}: OK [34.5s, 15071 products]
+[   54.6s] Tor_h(e_u A, L)_j at u = W1 1 2 3 4 5 6 4 3 2 1 W1, j in [3, 6]: non-zero only at {}; total chain dimension 4340; adapter P^st = P + Q at every j: True [46.0s, 15071 klrw products]
+# watchdog: exit 0 after 63 s, peak resident memory of the process tree 1.34 GB

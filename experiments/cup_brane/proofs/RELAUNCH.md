@@ -98,6 +98,10 @@ components suffice" under a combinatorial hypothesis (HI) checked in twelve case
 criterion for the arrows at complement types, commuting separated squares; `[q¹]C′ ≤ 1` not proved. If these stand they
 remove computed hypotheses from 32, 35 and 37. Nothing of 38 is running. **Referee `R38` started about 15:17** (report
 `R38_referee.md`, scripts `checks/R38_*`).
+**Front 36 handed back about 15:30** (STATUS row 36): the minimal resolution of the cup for `D_6 ω_1` (never computed
+before; 1624 types, 14 020 summands) built by the new method at parameters 1 and verified (`d² = 0` exactly through
+klrw at every relation; the conditions of 26 Lemma 26.15); `sl_7 ω_3` out of reach with the global propagation.
+Nothing of 36 is running. **Referee `R36` started about 15:40** (report `R36_referee.md`, scripts `checks/R36_*`).
 Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
 under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
 

@@ -30,8 +30,11 @@ region_A5_w3_r0_v1_stopped_qmax16_slow.log).
 (15:14) region run v2 KILLED at 4.49 GB in the gauge-H step (sparse kernel); log kept as
 region_A5_w3_r0_v2_killed_mem_sparse_kernel.log; its sign stage: 49 774 equations, solution space of the 7132 free
 bits has dim 362 (after the 266 deferred pairs too). Code changed to dense kernels / RREF-based kernel.
-RUNNING (mine): `sage -python proofs/checks/R34_region.py --radius 0 --qmax 10` under watchdog + caffeinate
-(log R34_logs/region_A5_w3_r0.log), restarted ~15:14. If it dies: rerun the same from experiments/cup_brane.
+(15:20) region sl_6 w3 radius 0 DONE: unique up to H (362 = 362), all 28 D certified = R' (log region_A5_w3_r0.log);
+§2.4 written for it.
+RUNNING (mine): `sage -python proofs/checks/R34_region.py --case D5_w5 --sigma-rounds 2 --radius 0 --qmax 10` under
+watchdog + caffeinate (log R34_logs/region_D5_w5_r2.log), started 15:20:29. If it dies: rerun the same from
+experiments/cup_brane (add --refine if signs come out non-unique).
 NEXT: §2.4 with its result; then (one at a time) `R34_region.py --case D5_w5 --sigma-rounds 2 --radius 0 --qmax 10`
 (131 types = all certified in rounds 2-3, 34 264 free bits; log region_D5_w5_r2.log), then A5_w3 `--radius 1`
 (29 244 free bits; log region_A5_w3_r1.log) if time permits. Then final pass over §0 and hand-back.
@@ -51,7 +54,7 @@ scratch R34_parts/ in the session scratchpad.
 | all-whole cases: `R` determined up to arrow signs and = stored | **confirmed independently** in sl_4 ω_2, D_4 ω_1, sl_5 ω_2 with stored `D`'s (own full-local-space determination, one `G₀`-orbit = the stored one) (§2.2); D_5 ω_1, sl_6 ω_2 with the author's data only |
 | sl_6 ω_3, D_5 ω_5: existence (`R′` satisfies every degree-3 number) | **confirmed independently**, exact, at **all** 258 890 / 491 348 pairs (§2.3) |
 | sl_6 ω_3, D_5 ω_5: `R′` = stored `R` up to an arrow sign change (diagonal coefficients 2, ½, 4 / 3, 5/2 included) | **confirmed independently** (own GF(2) solve, then exact block-by-block comparison) (§2.3) |
-| sl_6 ω_3, D_5 ω_5: `S` is a single orbit (uniqueness) | **sound procedure, author's runs**; confirmed independently **on a region** (§2.4): see there |
+| sl_6 ω_3, D_5 ω_5: `S` is a single orbit (uniqueness) | **every step valid (§1); global statement with the author's runs only**; **confirmed independently on regions** (§2.4): sl_6 ω_3 — all 7132 bits touching the 28 stall types and their 28 `D`'s free, the rest fixed at `R′`: `R′` is the only solution up to gauge |
 | D_5 ω_5: 21 non-affine admissible sets ("linearity of Rule G fails") | **confirmed independently and exactly** at the 10 listed pairs (3 classes each); as computed by 34 it was a modular superset, not exact (§2.5) |
 | Rule G "not assumed; decided", confirmed globally in the triple-colour cases | **right**, needs a one-line corollary argument (§5.4) |
 | list of conjectural inputs (§8) | **incomplete**: (H-λ), "2-cycles span `B_2(T,T)`" at uncovered types, positivity / `[q¹]C′ ≤ 1`, Rule 32.8's own inputs missing there (§5.5) |
@@ -155,7 +158,7 @@ exceeds `r0` — certain; (b) admit when it lies in the target range — possibl
 admissible set and weakens the equations; (c) recompute over `ℚ` whenever it is below the lower end modulo both primes.
 **Only the safe direction is used for exclusions.** The consequence that the write-up overlooks: the *admissible sets*
 are supersets, so "21 admissible sets are NOT affine" is not an exact statement (a false admission can turn a 2-point
-set into a 3-point set) — I re-decided this exactly, §2.6.
+set into a 3-point set) — I re-decided this exactly, §2.5.
 
 ### 1.6 Random compression (D_5 ω_5)
 
@@ -313,7 +316,21 @@ certificate (Lemma R34.4: `Z` from an exact left kernel; lower bound `Σ{Z : m =
 then every pair involving a `D(X)` checked exactly. This re-derives the decisive step of 34 (from the stall to
 completion) with independent code, on a region eight times larger than the 858 bits that step pinned.
 
-(result: being run; see RESUME NOTES)
+**Result, sl_6 ω_3** [computed; `R34_logs/region_A5_w3_r0.log`, 231 s, 1.6 GB; two earlier attempts of mine stopped /
+killed for speed and memory, logs kept with the reason in their names]:
+* 31 028 pairs contain a free bit: 30 386 with known `D`'s (exact condition), **642 adjacent to Σ (rank interval —
+  the same 642 pairs as 34's "waiting" pairs)**; 30 762 enumerated on the full local space (`q ≤ 10`), 266 more inside
+  the projection of the solution space; **every admissible set affine**; 53 400 equations, consistent;
+* the solution space of the 7132 free bits has dimension **362 = dim image(H)** (`H` of dimension 1482), `image(H)`
+  lies in its direction space, `R′` satisfies every equation: **the signs in the region are unique up to `H`, equal to
+  `R′`'s**;
+* my certificate then determines **all 28 `D(X)`, `X ∈ Σ`, in one iteration (sum form), each equal to `R′`'s**, and all
+  642 pairs involving them hold exactly.
+
+**So no solution of (i)–(iii) other than `R′` (up to gauge) differs from `R′` only in the bits touching the 28 stall
+types and in their diagonal spaces.** This independently confirms the decisive step of 34 (the rank-interval step
+closing the stall) and the soundness of its outcome on that region. It does *not* exclude a second candidate that
+differs from `R′` also outside the region; global uniqueness rests on 34's runs (whose steps are all valid, §1).
 
 ### 2.5 The non-affine admissible sets of D_5 ω_5, decided exactly
 
@@ -524,7 +541,7 @@ No mathematical error was found in the deduction: every step is valid (§1), and
 cases: one orbit, the stored one); existence of `R′` at every pair and its equality with the stored `R` up to an arrow
 sign change (both triple-colour cases); non-affineness at ten D_5 ω_5 pairs; the gauge status of every seeded-`D`
 control; agreement with front 37 at all whole pairs; the D_6 ω_6 counts; the soundness of each step (proofs, §1);
-regional uniqueness (§2.4).
+regional uniqueness (§2.4: sl_6 ω_3 around the 28 stall types; D_5 ω_5 around the 131 types certified last).
 **With the author's data only:** uniqueness on all of sl_6 ω_3 and D_5 ω_5 outside my regions (the author's runs); the
 all-whole cases D_5 ω_1 and sl_6 ω_2; the remaining eleven non-affine sets; P34.1 for three cases, P34.4, P34.5.
 **Not checked:** the baseline's lost `34_lib.py` version; the D_4 ω_1 flip run and the verifier controls (no logs);

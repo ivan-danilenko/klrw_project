@@ -6,3 +6,8 @@
 [   96.4s]    10000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 10000} [94s, 1.00 GB]
 [  119.0s]    12000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 12000} [117s, 1.12 GB]
 [  135.3s]    14000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 14000} [133s, 1.21 GB]
+[  155.1s]    16000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 16000} [153s, 1.32 GB]
+[  174.2s]    18000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 18000} [172s, 1.40 GB]
+[  187.6s] arrows: 19366 expanded in klrw at parameters 1; {"klrw expansion = 36's operator": 19366} [185s]
+[  192.9s] RESULT D6_w1: written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/kosz36_D6_w1.json.gz (14020 summands, 167086 components) [191s, 1.58 GB]
+# watchdog: exit 0 after 197 s, peak resident memory of the process tree 1.47 GB

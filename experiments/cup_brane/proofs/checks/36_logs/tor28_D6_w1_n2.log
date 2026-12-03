@@ -1,0 +1,15 @@
+# watchdog: sage -python proofs/checks/28_hom.py proofs/checks/36_data/kosz36_D6_w1.json.gz tor W1 2 1 3 4 5 6 4 3 2 1 W1 --jmin -2 --jmax 7 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 15:28:05
+[    1.2s] kosz36_D6_w1.json.gz: {"case": "D6_w1", "kind": "minres", "summands": 14020, "entries": 167086, "terms": 167086, "nontrivial_idempotents": 12768, "by_h": [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1], "types": 1624}
+[    8.3s] parameter point: all 1
+[   15.1s]   j =  -2: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [6.8s, 0 products]
+[   16.0s]   j =  -1: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.8s, 0 products]
+[   16.1s]   j =   0: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[   16.3s]   j =   1: chain dims {0: 2, 1: 2} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 4 products]
+[   16.5s]   j =   2: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 4 products]
+[   18.0s]   j =   3: chain dims {0: 26, 1: 50, 2: 27, 3: 3} -> homology {} | state complex P^st: {1: 2} = P {} + Q {1: 2}: OK [1.5s, 236 products]
+[   18.2s]   j =   4: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 236 products]
+[   33.4s]   j =   5: chain dims {0: 176, 1: 470, 2: 453, 3: 197, 4: 41, 5: 3} -> homology {} | state complex P^st: {1: 46, 2: 36, 3: 3} = P {} + Q {1: 46, 2: 36, 3: 3}: OK [15.3s, 4597 products]
+[   33.6s]   j =   6: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 4597 products]
+[  159.4s]   j =   7: chain dims {0: 832, 1: 2728, 2: 3546, 3: 2439, 4: 1046, 5: 307, 6: 54, 7: 4} -> homology {} | state complex P^st: {1: 418, 2: 625, 3: 270, 4: 60, 5: 3} = P {} + Q {1: 418, 2: 625, 3: 270, 4: 60, 5: 3}: OK [125.8s, 51050 products]
+[  159.5s] Tor_h(e_u A, L)_j at u = W1 2 1 3 4 5 6 4 3 2 1 W1, j in [-2, 7]: non-zero only at {}; total chain dimension 12406; adapter P^st = P + Q at every j: True [151.1s, 51050 klrw products]
+# watchdog: exit 0 after 176 s, peak resident memory of the process tree 2.19 GB

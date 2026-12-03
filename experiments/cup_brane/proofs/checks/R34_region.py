@@ -194,7 +194,7 @@ def main():
         p.Gp, p.lo, p.miss = Gp, lo, miss
         st["interval pairs" if miss else "exact pairs"] += 1
         if len(comp) > QMAX:
-            deferred.append(p)
+            deferred.append((T, W, Gp, lo))      # template recomputed later (memory)
             continue
         res = enum_iv(p, Gp, comp, 0, lo)
         if res is None:
@@ -227,7 +227,12 @@ def main():
                 Kcols.setdefault(int(v), []).append(i)
         nd = []
         progress = False
-        for p in deferred:
+        for (T_, W_, Gp_, lo_) in deferred:
+            npth, rows0, flips, fb, miss = M.pair_template(T_, W_, bv, FREE, D)
+            p = P()
+            p.T, p.W, p.paths, p.rows0, p.flips, p.bits = T_, W_, npth, rows0, flips, fb
+            p.r0 = npth - M.c3.get((T_, W_), 0)
+            p.Gp, p.lo = Gp_, lo_
             loc = [fidx[j] for j in p.bits]
             pr = {}
             for t, v in enumerate(loc):
@@ -251,7 +256,7 @@ def main():
                         comp.append(b)
                         break
             if len(comp) > QMAX:
-                nd.append(p)
+                nd.append((T_, W_, Gp_, lo_))
                 continue
             res = enum_iv(p, p.Gp, comp, y0, p.lo)
             progress = True
