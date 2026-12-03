@@ -92,7 +92,7 @@ to `D_6 ω_6`. Nothing of 34 is running. **Referee `R34` started about 14:50** (
 `checks/R34_*`).
 **`R37` handed back about 15:00** (STATUS row 37 has its verdicts): proofs correct; the local rule is a theorem in a
 conditional form and reproduces the stored relations with signs wherever checked (independent code); overstatements
-listed; 14 repair items, **fixer for 37 started about 15:10**. Nothing of R37 is running.
+listed; 14 repair items, **all applied by the fixer (about 15:10–15:35)**. Nothing of R37 or its fixer is running.
 **Front 38 handed back 15:16** (STATUS row 38): a basis theorem for `B_2(T,T)`, `Φ ≠ 0` for every move, "identity
 components suffice" under a combinatorial hypothesis (HI) checked in twelve cases incl. the three thresholds, a
 criterion for the arrows at complement types, commuting separated squares; `[q¹]C′ ≤ 1` not proved. If these stand they

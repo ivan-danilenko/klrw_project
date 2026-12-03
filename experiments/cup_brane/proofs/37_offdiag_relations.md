@@ -322,6 +322,11 @@ cancellation); 26 Lemma 26.4: one parity. (Pos) and `T ≠ V`: `[q^{≤0}]C′_{
 `[q^2]G = #{δ = 2} + Σ_{δ(D) = 0}[q^2]H_D = #{δ = 2}`. ∎ (The same argument as 32 Lemma 32.1 one degree higher.)
 [computed check of the code: `b = #{δ = 2}` and `min δ ≥ 1` at every pair `T ≠ V` joined by 2-paths of the three finding
 cases, `37_logs/rule_*.log`.]
+[after R37: proof confirmed independently by the referee (R37 §1.1), who adds: (Pos) enters only through "`min δ ≥ 1`";
+if that finite check on the cosets is verified at a pair, the lemma holds there with the basis theorem as the only input
+(the step `[q^2]G = #{δ = 2}` then uses only `H_D ∈ 1 + q²ℕ[[q²]]`; the parity clause is not needed for the count).
+`37_rule.py` performs this check at every pair it ran, so at every computed pair Lemma 37.0 is unconditional. This is
+the form used as (H-a) in Theorem 37.3′.]
 
 **Lemma 37.1 [proved; 35 Lemma 35.1].** For any states `s, v` and any double coset `D: s → v`: (a) `Ψ_D` has balanced
 degree `δ(D)`; (b) if `ncc(d_D) = 0`, `Ψ_D ≠ 0` and its operator on `M_s` is
@@ -382,8 +387,8 @@ So `R(T,V)` is the kernel of a matrix of **numbers**, each computed from the thr
 (klrw is never called), but the operators are compositions of words in the faithful polynomial representation, i.e.
 products computed in another model; "no global elimination" stands (R37 §5).]
 
-**Theorem 37.3′ (the rule, conditional form) [after R37, R1; formulation of R37 §0, proof = that of Prop. 37.2(a) and
-Cor. 37.3, confirmed by the referee].** Let `T ≠ V` be whole types and suppose
+**Theorem 37.3′ (the rule, conditional form) [proved, given (H-a)–(H-d); after R37, R1 — formulation of R37 §0, proof =
+that of Prop. 37.2(a) and Cor. 37.3, confirmed by the referee; no new mathematics].** Let `T ≠ V` be whole types and suppose
 * **(H-a)** every double coset `D: s_T → s_V` has `δ(D) ≥ 1`;
 * **(H-b)** every arrow `T → U`, `U → V` used (`U` a middle) has `[q^1]C′ = 1`;
 * **(H-c)** `Φ_{TU} ≠ 0` and `Φ_{UV} ≠ 0` at every arrow used;
@@ -856,8 +861,10 @@ sl_6 ω_2, sl_6 ω_3 and the cut D_5 ω_5 log.
 * P37.3's first hash "with a wrong clock time" (13:09:27) rests on the author's word only (that version is not kept);
   nothing contradicts it.
 *Checked by the fixer:* the SHA-256 of `37_data/pred_P37_1.txt` and `pred_P37_3.txt` recomputed (`71a41149…6a01`,
-`861c57ae…0803`, as stated; file times 13:06:40 and 13:09:33), and the hash headers at the top of
-`37_logs/rule_D5_w1.log` and `rule_D5_w5.log`. The commit times are the referee's.
+`861c57ae…0803`, as stated; file times 13:06:40 and 13:09:33), the hash headers at the top of
+`37_logs/rule_D5_w1.log` and `rule_D5_w5.log`, and that each of `37_logs/rule_{D5_w1,A5_w2,A5_w3,D5_w5}.log`,
+`rule_D5_w5_cut_by_restart.log`, `struct_D5_w5.log`, `compl_A5_w3.log` contains exactly one watchdog run, started
+13:07:49, 13:08:46, 13:10:24, 13:17:35, 13:15:38, 13:35:10, 13:36:12 respectively. The commit times are the referee's.
 
 ### Outcomes (recorded as they come; the predictions above unchanged)
 

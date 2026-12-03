@@ -267,6 +267,75 @@ def main():
         deferred = nd
         if not progress:
             break
+    if "--refine" in sys.argv and cons_ok:
+        # 34's rounds, own code: certify D(X), X in Sigma, from pairs whose free bits are all PINNED (constant on the
+        # current solution space of the hull system, values valid for every candidate), then re-process exactly the
+        # pairs whose dropped D's became known; repeat.  Every added equation is valid (Lemmas R34.3, R34.4).
+        Dr = dict(D)
+        while True:
+            cons_ok, sol, rk, basis = RL.gf2_solve(eqs, nf, want_basis=True)
+            if not cons_ok:
+                break
+            Kb = basis.matrix_from_columns(list(range(nf))).right_kernel_matrix()
+            notp = set(int(v) for i in range(Kb.nrows()) for v in Kb.row(i).nonzero_positions())
+            pinned = set(range(nf)) - notp
+            bfun = lambda j: (sol[fidx[j]] if j in FREE else bv(j))  # noqa: E731
+            new = {}
+            for X in sorted(x for x in Sig if Dr[x] is None):
+                NX = M.N[X]
+                inside = []
+                for (a_, b_) in [(X, W) for W in NX if Dr[W] is not None] + [(Y, X) for Y in NX if Dr[Y] is not None]:
+                    if any(fidx[j] not in pinned for j in M.bits_of_pair(a_, b_) if j in FREE):
+                        continue
+                    npth, rows0, _, _, miss = M.pair_template(a_, b_, bfun, set(), Dr)
+                    ps = M.pair_paths(a_, b_)
+                    idx = {pp: i for i, pp in enumerate(ps)}
+                    Ecols = [idx[(U, X)] for U in NX] if a_ == X else [idx[(X, U)] for U in NX]
+                    Z = zspace(rows0, Ecols, npth, NX)
+                    m = RL.qrank(rows0, npth) + M.dimD[X] - (npth - M.c3.get((a_, b_), 0))
+                    if Z and m == len(Z):
+                        inside.extend(Z)
+                Lo = RL.qrref(inside, NX) if inside else []
+                if len(Lo) == M.dimD[X]:
+                    new[X] = Lo
+            for X, Lo in new.items():
+                Dr[X] = Lo
+            nre = 0
+            if new:
+                for (T, W) in dpairs:
+                    if not ({T, W} & set(new)):
+                        continue
+                    npth, rows0, flips, fb, miss = M.pair_template(T, W, bv, FREE, Dr)
+                    if not fb:
+                        continue
+                    p = P()
+                    p.T, p.W, p.paths, p.rows0, p.flips, p.bits = T, W, npth, rows0, flips, fb
+                    p.r0 = npth - M.c3.get((T, W), 0)
+                    lo = p.r0 - sum(M.dimD[X] for X in miss)
+                    # inside the projection of the current solution space (no local gauge reduction needed)
+                    loc = [fidx[j] for j in fb]
+                    pr = {}
+                    for t, v in enumerate(loc):
+                        for i in range(Kb.nrows()):
+                            if Kb[i, v]:
+                                pr[i] = pr.get(i, 0) | (1 << t)
+                    proj = list(BR.reduce_basis([y for y in pr.values() if y]).values())
+                    if len(proj) > 16:
+                        continue
+                    y0 = sum(sol[v] << t for t, v in enumerate(loc))
+                    res = enum_iv(p, [], proj, y0, lo)
+                    if res is None:
+                        st["EMPTY (inconsistent, refinement)"] += 1
+                        continue
+                    nre += 1
+                    for (h, rhs) in res[0]:
+                        eqs.append(([fidx[fb[t]] for t in range(len(fb)) if (h >> t) & 1], rhs))
+            log("refinement: pinned free bits %d / %d; newly certified D's %d (unknown now %d); pairs re-processed %d" % (
+                len(pinned), nf, len(new), sum(1 for x in Sig if Dr[x] is None), nre))
+            if not new:
+                break
+        cons_ok, sol, rk = RL.gf2_solve(eqs, nf)
+        log("after refinement: consistent %s, dim of the solution space of the free bits %d" % (cons_ok, nf - rk))
     # R' satisfies the equations?
     badR = sum(1 for (vs, rhs) in eqs if (sum(bv(fl[v]) for v in vs) & 1) != rhs)
     log("R' (free bits at its values) violates %d of %d equations" % (badR, len(eqs)))
