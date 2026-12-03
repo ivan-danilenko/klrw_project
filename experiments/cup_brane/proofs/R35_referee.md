@@ -28,6 +28,10 @@
 - 14:39 own sl_6 ω_3 idempotent run done (117/117 equal, "exit 0"; written in §3.1); queue now on
   `R35_arrows.py A5_w3` (116 arrows incl. 35's 58), then D_5 idem (δ = 2 control fixed before it), D_5 arrows, leads,
   params samples, cycles samples.
+- ~14:55 R37's pointer (37 Lemma 37.6) checked: confirmed by hand and by `R35_d0.py` (`R35_logs/d0.log`); written in
+  §2.5′, E2, repairs 2–3. Queues waiting behind the main one: `run_R35_2.sh` (arrows rerun with the 58 + 20 arrows,
+  klrw D_6 check) and `run_R35_3.sh` (`R35_span.py`, spanning of several push–pulls); each waits for the previous
+  `.done` file in `R35_logs/`.
 - Done and written: §2 (proofs), §4 (blind test), §8 (blind status, wording), §5 (errors), §6 (repairs), §7 (verified / not). D done by computation
   (`R35_logs/d6.log`, λ confirmed for three reduced words); klrw element level done (`R35_logs/klrw_*.log`, 70/70 and
   38/38). Still to write: §3 (recomputations) when the queue ends, §0 verdict table, §8.
@@ -81,8 +85,10 @@ stored `g_s`; my self-test confirms the stored form) — Lemma 32.B (any `d` wit
 Lemma 32.C (Gysin, any composition). Wholeness is indeed not used. The pieces being intervals in source and target
 (R32's repair R7) holds for every run-minimal `d`. (d) Correct: distinct double cosets give disjoint sets of characters
 `f ↦ f∘σ` on `M_x ∖ 0` (two substitutions agree on `M_x` iff they differ by `S_x` on the right), every coefficient is
-non-zero (`r^{f_y}v(A_d/e_K)`, non-zero parameters), Artin/Dedekind gives independence. **Verdict: correct**, with the
-standing restriction "runs of length ≤ 3" (the stored `g_s`; `35_lib.gdiv` raises for longer runs) not stated.
+non-zero (`r^{f_y}v(A_d/e_K)`, non-zero parameters), Artin/Dedekind gives independence — **but (d) is vacuous**: a pair
+of states has only one inversion-free coset (37 Lemma 37.6; §2.5′), so `m ≤ 1`. **Verdict: (a)–(c) correct, (d) correct
+and empty**, with the standing restriction "runs of length ≤ 3" (the stored `g_s`; `35_lib.gdiv` raises for longer
+runs) not stated.
 
 ### 2.2 Theorem 35.2 — correct as a conditional statement; one hypothesis unstated, one hypothesis claimed but not satisfied where applied
 
@@ -146,11 +152,12 @@ the variables of `R` by `f_R` and is a polynomial (antisymmetrisation over the V
 non-integrated strand has degree `< f_R` in some split run and is killed there — the proof says this implicitly; fine.
 **Verdict: correct** (hypotheses: `ncc = 0` and `f_x = 0`, both stated).
 
-### 2.5 Proposition 35.4 — (a), (b) correct; (c) "and such `D` exist" needs (b)'s hypothesis (E2)
+### 2.5 Proposition 35.4 — (a) correct; (b) correct but empty beyond one coset (§2.5′); (c) "and such `D` exist" needs (b)'s hypothesis (E2)
 
 (a) `G_{yx} = Σ C′_{V′W′}`, the parity argument (26 Lemma 26.4: all `δ(D)`, `D: y → x`, have one parity, so `G_{yx}`
 has terms of one parity), hence no common summand, `G_{yx} ∈ qℕ[[q]]`, `#{δ = 1} = [q^1]G_{yx}`: correct (uses that `y`
-has all summands in degree 0, stated in the parenthesis). (b): correct. (c) "`φ ↦ g_Vφg_T` maps `Hom(P′_y,P′_x)_1`
+has all summands in degree 0, stated in the parenthesis). (b): correct, but its hypothesis can hold only when there is a
+single `δ = 1` coset, namely `D_0` (§2.5′), so "basis" means "one non-zero element". (c) "`φ ↦ g_Vφg_T` maps `Hom(P′_y,P′_x)_1`
 onto `Hom(P′_V,P′_T)_1`": correct. "**and such `D` exist**": this needs the `Φ_D` (`δ = 1`) to span `Hom(P′_y,P′_x)_1`,
 i.e. (b)'s hypothesis `ncc = 0` for **all** `δ = 1` cosets, which (c) does not assume. In the data the hypothesis fails
 often (35 §5.1: 680 of the 2246 `D*` of sl_6 ω_3 have a same-colour inversion; the blind run: many `δ = 1` cosets with
@@ -158,6 +165,34 @@ inversions). So at those arrows existence is computed, not proved. The first hal
 every `D` with non-zero sandwich") is unconditionally correct. The header says "[proved, modulo 30 Thm 30.1(d′)]", §0
 says "(proved)" — it also uses `[q^1]C′_{VT} = 1` ((F5), computed), which is in the statement. **Verdict: correct after
 adding "(when the `δ = 1` cosets are inversion-free, or computed)" to the existence clause.**
+
+### 2.5′ R37's pointer (37 Lemma 37.6): Lemma 35.1(d), Prop. 35.4(b) and (H3) of 35.2(b) are (nearly) vacuous — confirmed
+
+**Claim (37 Lemma 37.6).** For two states `s, v` with the same content, exactly one double coset `s → v` has a
+run-minimal representative without a same-colour inversion: the coset `D_0` of the colour-increasing bijection `d_0`.
+**Checked by hand — correct:** a colour-preserving bijection with no same-colour inversion is increasing on the strands
+of each colour, hence equals `d_0`; `d_0` is increasing on every run of `s` and `d_0^{−1}` on every run of `v`, so `d_0`
+is the run-minimal representative of its coset (26 Lemma 26.2: that representative is unique); every other coset's
+representative differs from `d_0`, hence has a same-colour inversion. **Checked by computation** (`R35_d0.py`, log
+`R35_logs/d0.log`, own coset enumeration): exactly one inversion-free coset, and it is `D_0`, at all 435 + 329
+(source state, summand) pairs, all 2246 + 1970 arrows with a complement end, and 2000 + 2000 random pairs of states.
+
+**Consequences for 35 [proved]:**
+* **Lemma 35.1(d) is vacuous**: its hypothesis ("distinct cosets with `ncc = 0`") allows `m ≤ 1`, and for `m = 1` it says
+  only `Φ_D ≠ 0`, which is (b). It is correct but proves nothing beyond (b).
+* **Theorem 35.2(b)'s spanning claim** ("the `Φ_D` … span `Hom(P′_x,P′_{s_V})_0`, by Lemma 35.1(d) and (H3)") **can only
+  apply when there is a single `δ = 0` coset `x → s_V` and it is `D_0`**. In the data this never happens: sl_6 ω_3 has
+  2–6 `δ = 0` cosets at every complement summand (53/53), D_5 ω_5 has ≥ 2 at 26 of 38 and a single coset, **not** `D_0`,
+  at the other 12. This is the structural reason for my count "(H3) fails at 53/53 and 38/38" (E1): (H3) at a complement
+  summand is impossible as soon as `x` and `s_V` share a second summand.
+* **Prop. 35.4(b) ("the `Φ_D`, `δ(D) = 1`, are a basis")** has a non-empty hypothesis only at arrows with a **single**
+  `δ = 1` coset that is `D_0`, where the "basis" is one element: 576 of the 2246 arrows of sl_6 ω_3 and 794 of the 1970
+  of D_5 ω_5 (`d0.log`); at the other 1670 / 1176 arrows (1172 / 804 with ≥ 2 cosets, 498 / 372 with one coset that is
+  not `D_0`) it says nothing. Consequently (c)'s "and such `D` exist" is proved only at those 576 / 794 arrows (E2).
+* Theorem 35.2(a) and Lemma 35.5 are not affected: there the hypothesis is that the **unique** `δ = 0` coset
+  `x → t_V` is inversion-free, i.e. that it is `D_0` — true at all 382 + 291 whole summands (`d0.log`).
+* Whether the push–pulls of several cosets **do** span (true but unproved, or false) is a separate question; I test it
+  by computation in §3.9 (rank of the evaluated push–pulls).
 
 ### 2.6 Certificate 35.6 — correct
 
@@ -262,7 +297,11 @@ computed, not proved. [klrw element-level check of `ba = λg_t` at 17 strands: s
 
 ### 3.8 klrw check of `ba = λg_t` at D_6 ω_6 [computed: `R35_klrw_d6.py`]
 
-(pending; run only if time allows after the queue)
+(pending; queued after the main queue, `R35_parts/run_R35_2.sh`)
+
+### 3.9 Do the push–pulls of several cosets span? [computed: `R35_span.py`]
+
+(pending; queued in `R35_parts/run_R35_3.sh`, logs `R35_logs/span_{A5_w3,D5_w5}.log`)
 
 ## 4. The blind test at D_5 ω_5, completed (task C)
 
@@ -304,9 +343,12 @@ in the bookkeeping of hypotheses and in wording.
   everywhere). Remark (3) after the theorem and the sentence of §3.2 "equality is forced once (H1)–(H3) hold" must be
   corrected accordingly. The status of the idempotent formula is unchanged (theorem modulo (d′), with computed
   non-vanishing at complement summands).
-* **E2 — Prop. 35.4(c) "and such `D` exist" needs the hypothesis of (b)**, which fails at 1670 of the 2246 arrows of
-  sl_6 ω_3 and 1176 of the 1970 of D_5 ω_5 (some `δ = 1` coset with a same-colour inversion; counted from 35's data and
-  from the blind run). Existence of a non-zero sandwich is computed there.
+* **E2 — Lemma 35.1(d) is vacuous and the spanning/basis clauses built on it are empty in the multi-coset case**
+  (R37's pointer, confirmed, §2.5′): by 37 Lemma 37.6 only one coset of a pair of states is inversion-free. So Thm
+  35.2(b)'s spanning (via (H3)) can apply only to a single `δ = 0` coset — never in the data; Prop. 35.4(b)'s "basis"
+  only to a single `δ = 1` coset that is `D_0` (576 / 2246 and 794 / 1970 arrows); and **Prop. 35.4(c) "and such `D`
+  exist"**, which needs (b), is proved only there. At the other 1670 / 1176 arrows the existence of a non-zero sandwich
+  is computed (it held everywhere). The statements read as if they covered several cosets; they do not.
 * **E3 — (H2) is incomplete**: the proof of 35.2(b) needs `P′_{s_V}` to have all summands in degree 0. True in the
   applications (source states), not stated.
 * **E4 — "58 arrows where the shortest coset gives 0" (35 §5.1) is inaccurate.** In 35's own data
@@ -333,9 +375,12 @@ in the bookkeeping of hypotheses and in wording.
 1. 35 §0, §3.1, §3.2, §8 and Remark (3): state that (H3) **fails** at all 53 complement summands (sl_6 ω_3) and all 38
    (D_5 ω_5) and that the non-vanishing of `Φ_Dg_V`, `g_VΦ_{D′}` was computed there; correct "(H3) … checked in §3.2".
 2. Theorem 35.2: add to (H2) "and `P′_{s_V}` has all its summands in degree 0"; state (b) as "if some `Φ_Dg_V ≠ 0` and
-   `g_VΦ_{D′} ≠ 0` (guaranteed when (H3) holds for the cosets `x ↔ s_V`), then …".
-3. Prop. 35.4(c): "such `D` exist **if the `δ = 1` cosets have no same-colour inversion** (b); otherwise computed"; give
-   the counts (1670/2246, and 1176/1970 at D_5 ω_5).
+   `g_VΦ_{D′} ≠ 0`, then …", and drop (H3) for complement summands (by 37 Lemma 37.6 it can hold only when `x` and `s_V`
+   share no summand other than `V` and the unique `δ = 0` coset is `D_0`; it never holds in the data).
+3. Lemma 35.1(d): delete, or note that it is vacuous (at most one inversion-free coset, 37 Lemma 37.6). Prop. 35.4(b):
+   "if there is a single `δ = 1` coset and it is `D_0`, then `Φ_D` spans"; (c): "such `D` exist in that case; otherwise
+   computed"; give the counts (576 / 2246 and 794 / 1970 proved; 1670 / 1176 computed). If the spanning of several
+   push–pulls is wanted, it needs a different argument (R35 §3.9 tests it by computation).
 4. 35 §5.1: replace "at 58 (29 + 29) the shortest coset gives `Z = 0`" by "at 22 every shortest coset gives 0, at 36 a
    zero coset ties with `D*` at the minimal `ℓ(d) − N_d`"; say that ties among all `δ = 1` cosets occur (36 + 0 …) and
    that Rule SHORT is about non-zero cosets.

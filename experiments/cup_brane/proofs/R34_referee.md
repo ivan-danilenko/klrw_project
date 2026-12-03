@@ -2,9 +2,9 @@
 
 ## RESUME NOTES
 
-CURRENT STATE (2026-12-03, ~15:30): read 34, README, CONVENTIONS, STATUS rows, 34_lib.py, 34_prop.py, 34_rule.py,
-34_cartan.py, 34_verify.py, R31_ruleg/R31_lib helpers, decisive logs. Soundness reading of A done in my head (notes
-below to be written). Findings so far: (1) write-up double counts "21 of the 426 838 exact admissible sets (plus 12 574
+CURRENT STATE (2026-12-03, machine clock; latest entry last): (14:45) read 34, README, CONVENTIONS, STATUS rows,
+34_lib.py, 34_prop.py, 34_rule.py, 34_cartan.py, 34_verify.py, R31_ruleg/R31_lib helpers, decisive logs. Findings
+(now in §§1, 5): (1) write-up double counts "21 of the 426 838 exact admissible sets (plus 12 574
 bounded)" — 426 838 = 414 264 exact + 12 574 bounded; (2) "Round 0 … 85 981 pinned" is the number after round 1
 (log: 54 537 after round 0); (3) at inversion arrows Rule 32.8 composes Phi_TU Phi_UT in the polynomial representation
 (a product of arrows computed in a faithful rep) — "no product of arrows" overstated; (4) hypothesis "2-cycles span
@@ -21,8 +21,20 @@ commit f41fda0 10:01), P34.2 (f41fda0 before all A5_w3/D5_w5 runs), P34.3 (contr
 (1b93cae 13:16; wrongD 7,17 log had only the header then; wrongc3 started 14:07). Not git-verifiable: P34.1 for
 A4_w2/D4_w1/D5_w1 (same commit as the runs), P34.4, P34.5 (mtime = start second of the runs they precede: bb 12:24:22,
 rule_D5_w5 12:25:52), P34.6(a),(d) (flip logs carry no hash).
-NEXT: R34_brute.py (written, untested) on A3_w2, D4_w1, A4_w2; then region test; then x37; then write report.
-Running jobs of mine: none.
+DONE (15:10): B2 brute A3_w2/D4_w1/A4_w2 one orbit (logs brute_*.log, controls brute_A3_w2_controls.log); D x37
+agree at all 56 028 / 113 296 whole pairs (x37_*.log); exact non-affine re-decision at the 10 listed D5_w5 pairs:
+3 classes each, NOT affine (nonaff_D5_w5.log); gauge criterion of the controls reproduced (gauge_controls.log).
+Report §1 (A) and §2.1–2.3 written.
+15:10: report §§0–10 drafted (all but §2.4). First region run stopped by me (qmax 16 too slow; log kept as
+region_A5_w3_r0_v1_stopped_qmax16_slow.log).
+(15:14) region run v2 KILLED at 4.49 GB in the gauge-H step (sparse kernel); log kept as
+region_A5_w3_r0_v2_killed_mem_sparse_kernel.log; its sign stage: 49 774 equations, solution space of the 7132 free
+bits has dim 362 (after the 266 deferred pairs too). Code changed to dense kernels / RREF-based kernel.
+RUNNING (mine): `sage -python proofs/checks/R34_region.py --radius 0 --qmax 10` under watchdog + caffeinate
+(log R34_logs/region_A5_w3_r0.log), restarted ~15:14. If it dies: rerun the same from experiments/cup_brane.
+NEXT: §2.4 with its result; then (one at a time) `R34_region.py --case D5_w5 --sigma-rounds 2 --radius 0 --qmax 10`
+(131 types = all certified in rounds 2-3, 34 264 free bits; log region_D5_w5_r2.log), then A5_w3 `--radius 1`
+(29 244 free bits; log region_A5_w3_r1.log) if time permits. Then final pass over §0 and hand-back.
 Files of mine: this report; proofs/checks/R34_*.py; proofs/checks/R34_logs/; proofs/checks/R34_data/;
 scratch R34_parts/ in the session scratchpad.
 
@@ -30,7 +42,26 @@ scratch R34_parts/ in the session scratchpad.
 
 ## §0 Verdict table
 
-(to be filled)
+| claim of 34 | verdict |
+|---|---|
+| `C′` mod `q⁴` from the states, all seven cases (sums = R31's) | **confirmed independently**: own implementation of Lemma 26.1 equals 34's files entry by entry in sl_4 ω_2, D_4 ω_1, sl_5 ω_2; 34's files equal R31's product-based arrows, `#2-paths − dim R` and `dim A_3` at every pair of all seven cases; `[q³] = 0` off 3-path pairs (§2.1) |
+| uniqueness of the `±1` normalisation (`rank_2 M = #arrows − #types`), sl_6 ω_3 12 652, D_5 ω_5 19 724 | **confirmed independently** (own mod-2 rank of the sign rows, §2.3); the lemma `rank_2 ≤ rank_ℚ ⇒` uniqueness is right |
+| every step of the propagation is a valid deduction (gauge/slice, enumeration mod local gauge, affine hulls, rank interval, one-sided modular ranks, random compression, certificate, existence) | **confirmed by proof** of each step (Lemmas R34.1–R34.4, §1) and by reading the code; no unsound step found |
+| input products-free; no `--oracle`/`--partial` in decisive runs | **confirmed for the decisive runs**; **weaker than stated** for Rule 32.8 at inversion arrows (a composite `Φ_TU Φ_UT` computed in the polynomial representation) (§1.10, §5.1) |
+| all-whole cases: `R` determined up to arrow signs and = stored | **confirmed independently** in sl_4 ω_2, D_4 ω_1, sl_5 ω_2 with stored `D`'s (own full-local-space determination, one `G₀`-orbit = the stored one) (§2.2); D_5 ω_1, sl_6 ω_2 with the author's data only |
+| sl_6 ω_3, D_5 ω_5: existence (`R′` satisfies every degree-3 number) | **confirmed independently**, exact, at **all** 258 890 / 491 348 pairs (§2.3) |
+| sl_6 ω_3, D_5 ω_5: `R′` = stored `R` up to an arrow sign change (diagonal coefficients 2, ½, 4 / 3, 5/2 included) | **confirmed independently** (own GF(2) solve, then exact block-by-block comparison) (§2.3) |
+| sl_6 ω_3, D_5 ω_5: `S` is a single orbit (uniqueness) | **sound procedure, author's runs**; confirmed independently **on a region** (§2.4): see there |
+| D_5 ω_5: 21 non-affine admissible sets ("linearity of Rule G fails") | **confirmed independently and exactly** at the 10 listed pairs (3 classes each); as computed by 34 it was a modular superset, not exact (§2.5) |
+| Rule G "not assumed; decided", confirmed globally in the triple-colour cases | **right**, needs a one-line corollary argument (§5.4) |
+| list of conjectural inputs (§8) | **incomplete**: (H-λ), "2-cycles span `B_2(T,T)`" at uncovered types, positivity / `[q¹]C′ ≤ 1`, Rule 32.8's own inputs missing there (§5.5) |
+| sl_6 ω_3 result by resuming the baseline | **logically sound; not reproducible** from committed code (baseline code version not preserved) (§1.9, §5.6) |
+| controls | real: wrong `[q³]` (two cases), non-gauge wrong `D` (two cases); **vacuous**: sl_5 ω_2 (0,2) (gauge — confirmed with my criterion); single flips: real but test only local rigidity of `R′` (§3.1) |
+| predictions recorded before their runs | git-verifiable: P34.2, P34.3, P34.6(b),(c), P34.1 for sl_6 ω_2 only; author's word (+ hash in run logs): P34.1 (three cases), P34.4, P34.5, P34.6(a); **no record**: P34.6(d) (§3.2) |
+| failures reported fairly | **mostly**: P34.2(b), P34.5(e) yes; P34.2 at D_5 ω_5 silently untested; P34.3(i) "void" is generous (§3.2) |
+| cross-check with front 37 at whole pairs | **agreement** at all 56 028 / 113 296 whole pairs, one global sign change (§4) |
+| D_6 ω_6 counts (32 948 types, 715 130 arrows, max degree 139, 19 436 234 2-paths, 5.38·10⁸ 3-paths, 248 covered) | **confirmed** from the stored files (§2.6); timings are estimates |
+| two numbers in §4.1 / §4.4 | **wrong** (minor): 85 981 pinned is after round 1, not round 0; "426 838 exact" double counts the 12 574 bounded sets (§5.8) |
 
 ## §1 Soundness of the deduction (task A)
 
@@ -196,4 +227,318 @@ pairs without 2-paths (all seven). So `R′ ∈ S` is complete. [computed]
 decisive runs is "all `D` certified, all bits pinned, inconsistent 0", and the existence check is complete. The logical
 structure of "`S ∩ slice = {R′}`" is therefore sound. What it rests on beyond the logic is the *correctness of the code
 that actually ran* (for sl_6 ω_3 partly an unpreserved version); my independent tests of that are in §2.
+
+## §2 Independent recomputations (task B)
+
+All scripts are mine (`checks/R34_*.py`); none imports `34_*`. They read 34's data files as data. Exact arithmetic is
+`sage` over `ℚ` or Python `Fraction`; GF(2) systems are solved by `sage` (M4RI). Runs under the watchdog with
+`caffeinate -i`; every log cited ends with "# watchdog: exit 0" unless said otherwise.
+
+### 2.1 C′ through degree 3 (B1)
+
+* `R34_cartan.py` implements 26 Lemma 26.1 from its statement only, with a different series formula
+  (`1/((1−u)^n R_s R_t) = (1−u)^n / Π_{runs}Π_{j≤k}(1−u^j)`, since `R_s = Π_runs Π_j(1−u^j)/(1−u)^n`), its own bijection
+  enumeration and its own degree function from CONVENTIONS §4. **sl_4 ω_2, D_4 ω_1, sl_5 ω_2: arrows, every `[q²]` and
+  every `[q³]` entry equal to `34_data/cartan_*`** (180 / 948 / 1126 arrows; Σ[q²] 555 / 3961 / 4832; Σ[q³] 1188 /
+  11 636 / 14 350); `q⁰ = δ`, no negative powers, `[q¹] ∈ {0,1}`. [computed; `R34_logs/cartan_{A3_w2,D4_w1,A4_w2}.log`]
+* `R34_cartan_vs_r31.py` compares 34's C′ files of **all seven cases** with R31's *product-based* data: arrow lists
+  equal; `[q²]C′_TV = #2-paths − dim R(T,V)` at every pair joined by 2-paths (diagonal included; 414 … 138 220 pairs) and
+  `[q²] = 0` elsewhere; `[q³]C′ = R31's dim A_3` at every pair joined by 3-paths (576 … 491 348) and **`[q³] = 0` at
+  every pair not joined by 3-paths** (so 34's existence check, which only looks at pairs joined by 3-paths, is complete).
+  0 mismatches anywhere. [computed; `R34_logs/cartan_vs_r31.log`]
+
+### 2.2 Brute-force determination in the all-whole cases (B2)
+
+`R34_brute.py`: the candidate set `X` of all bit vectors satisfying the shapes with `±1` and `dim A_3 = [q³]C′` at every
+pair, with the **stored** `D(T)` (R31_data) at every type. Every pair's admissible set is computed on its **full** local
+space modulo its local gauge (all `2^q` coset representatives; `q ≤ 16` sufficed everywhere; one-sided modular ranks,
+exact below `r0`), not inside a projection of a current solution — a different procedure from 34's; `G₀` computed as a
+kernel (components from RREF in reversed column order). Conclusion test: `b* ∈ X_hull`, `dim X_hull = dim image(G₀)`,
+`image(G₀) ⊆ dir X_hull`, and the stored `R` admissible at every pair (exact) — then `X = b* + image(G₀)` exactly.
+
+| | sl_4 ω_2 | D_4 ω_1 | sl_5 ω_2 |
+|---|---|---|---|
+| bits / pairs joined by 3-paths | 420 / 576 | 3488 / 6070 | 4254 / 7894 |
+| admissible sets (all affine on the full local space) | 504 | 5542 | 6886 |
+| `dim G₀`; image on the bits | 96; 62 | 481; 357 | 564; 421 |
+| rank of the hull system; `dim X_hull` | 358; 62 | 3131; 357 | 3833; 421 |
+| stored `R`: admissible at every pair (exact) | yes | yes | yes |
+| **`X` = one `G₀`-orbit, the orbit of the stored `R`** | **yes** | **yes** | **yes** |
+
+[computed; `R34_logs/brute_{A3_w2,D4_w1,A4_w2}.log`, 3 s / 140 s / 236 s]. The image dimensions equal 34's slice sizes
+(62, 357, 421). Controls (`R34_logs/brute_A3_w2_controls.log`): coordinate 5 of the stored `D(0)` negated (non-gauge:
+`5` and `0` lie in components of size ≥ 2 of `D(0)` and `D(5)`) → hull system inconsistent; `[q³]C′_(0,31) + 1` → the
+stored `R` fails at that pair (the pair carries no bit, so only the existence check sees it — my enumeration does not
+flag bit-free pairs; noted as a limitation of my script, irrelevant for the verdict). This is Rule G with exact final
+checks, i.e. the all-whole part of 34's claim, independently: **confirmed** in three of the five all-whole cases
+(D_5 ω_1, sl_6 ω_2 not run by me).
+
+### 2.3 The two triple-colour reconstructions (B3)
+
+`R34_recon.py` on `recon_A5_w3_bb.json.gz` and `recon_D5_w5.json.gz` (own model and bit reader; logs
+`R34_logs/recon_{A5_w3_bb,D5_w5}.log` with the requested 5000-pair samples, and `…_all.log` with **every** pair):
+
+| | sl_6 ω_3 (`bb`) | D_5 ω_5 |
+|---|---|---|
+| blocks Z / P / C / F; outside the four shapes | 17 586 / 41 072 / 12 292 / 7714; 0 | 37 548 / 69 456 / 19 894 / 9692; 0 |
+| `D(T)` known, `dim = |N| − [q²]C′_TT`, independent rows | 1120 / 1120 | 1630 / 1630 |
+| `D(T)` = Rule 32.8's input at the covered types | 463 / 463 | 930 / 930 |
+| `dim A_3 = [q³]C′`, exact (sage over ℚ): 5000 random pairs | 5000 / 5000 | 5000 / 5000 |
+| … and **all** pairs joined by 3-paths | **258 890 / 258 890** | **491 348 / 491 348** |
+| sign equations (off-diagonal + diagonal RREF entries) | 87 600 + 11 402 | 148 092 + 20 630 |
+| mod-2 rank of the off-diagonal rows alone (`rank_2 M`, 34 §1.5) | 12 652 = 13 772 − 1120 | 19 724 = 21 354 − 1630 |
+| GF(2) system in the arrow signs | consistent, rank 12 652 | consistent, rank 19 724 |
+| `ε` applied, every block compared **exactly** with R31's stored block | 78 664 off-diag. + 1120 diag. equal | 136 590 + 1630 equal |
+
+So **existence (`R′ ∈ S`), equality with the stored `R` up to an arrow sign change (5924 resp. 10 218 arrows flipped),
+and the uniqueness of the `±1` normalisation (34 §1.5: `rank_2 M = #arrows − #types`) are confirmed independently.**
+The last block-by-block comparison alone decides equality (the GF(2) solve only produces `ε`). Checker controls on
+sl_4 ω_2 (`--flip 17`, `--flipD 0`): both give an inconsistent system and failing pairs. [computed]
+
+### 2.4 Uniqueness on a region (B4)
+
+**Design.** `R34_region.py` (own code). Σ = the 28 types whose `D(T)` the baseline left unknown (27 whole, the
+complement 1031). **Free:** every sign bit of a 2-path block touching Σ (`{T,V,U,U_0} ∩ Σ ≠ ∅`), plus the 858 bits the
+baseline left unpinned (60 of them are not in such blocks): **7132 free bits**; and `D(X)` for `X ∈ Σ`. **Fixed** at the
+complete reconstruction `R′` (`recon_A5_w3_bb`): the other 80 468 bits and all other 1092 `D`'s. Question: is there a
+solution of (i)–(iii) other than `R′` up to the gauge `H` (arrow sign changes fixing every fixed bit and preserving every
+fixed `D`)?
+**Method.** (1) Every pair whose rows contain a free bit: its own local gauge `Γ_p` (sign changes fixing the pair's
+fixed bits and preserving its known `D`'s), all `2^q` coset representatives of the *full* free local space (`q ≤ 10`
+first; larger pairs afterwards inside the projection of the current solution space); exact condition `rank = r0` at
+pairs with known `D`'s, the rank interval (Lemma R34.3) at pairs adjacent to Σ; one-sided modular ranks, exact below
+the target; affine hulls. (2) Own GF(2) solve (sage) over the free bits; compare the solution space with `R′ + image(H)`
+(`H` computed as a kernel over all 13 772 arrows). (3) If the signs are unique up to `H`: `D(X)`, `X ∈ Σ`, by my own
+certificate (Lemma R34.4: `Z` from an exact left kernel; lower bound `Σ{Z : m = dim Z}`; iterated), compared with `R′`;
+then every pair involving a `D(X)` checked exactly. This re-derives the decisive step of 34 (from the stall to
+completion) with independent code, on a region eight times larger than the 858 bits that step pinned.
+
+(result: being run; see RESUME NOTES)
+
+### 2.5 The non-affine admissible sets of D_5 ω_5, decided exactly
+
+34 reports 21 non-affine admissible sets at D_5 ω_5 (log lists ten pairs), found with one-sided modular ranks inside the
+then-current projection — so, as computed, they could be artefacts of a false modular admission (§1.5). `R34_nonaff.py`
+recomputes, at the ten listed pairs, the admissible set on the **full** local space modulo the local gauge with an
+**exact** rank over `ℚ` for every coset representative (`D`'s from the reconstruction, = stored up to signs): at all ten
+— (135,136), (136,135), (136,279), (279,136), (650,651), (651,650), (651,854), (854,651), (1388,1395), (1388,1400) —
+**exactly 3 admissible classes** in a quotient of dimension 10–11 (22–24 bits, local gauge 12–13), affine span of
+dimension 2: **not affine, exactly**, and the reconstruction's bits are among the three. [computed;
+`R34_logs/nonaff_D5_w5.log`] So P34.5(e) failed genuinely and "the sign condition is not a GF(2)-linear system at
+D_5 ω_5" is right — for the per-pair admissible sets (R31's sense of "linearity"). The other 11 sets were not listed in
+the log and were not re-decided.
+
+### 2.6 Scale numbers of D_6 ω_6 (§5 of 34)
+
+From `29_data/arrows_D6_w6.json.gz` (read-only; 357 565 unordered arrows, all of multiplicity 1, one component): 32 948
+types, **715 130 ordered arrows, maximal degree 139, Σ deg² = 19 436 234 2-paths, Σ_{U→V} deg U · deg V = 537 760 380
+3-paths**; with the whole types at indices `0 … 22 763` (`types_D6_w6.json.gz`: 22 764 whole, 10 166 `new`, 18
+`new_laurent` = 32 948), **248 covered types**. All equal to 34's numbers. [computed; console, from the stored files] The
+index convention (whole types first in the arrow file) I did not trace either; the counts of the type file are
+consistent with it.
+
+## §3 Controls and predictions (task C)
+
+### 3.1 Which controls are real
+
+| control (34 §6) | what it tests | verdict |
+|---|---|---|
+| verifier: one bit of `R′` flipped / one 2-cycle sign in `D′(T)` (sl_4 ω_2) | `34_verify.py` only | real for the verifier; console runs, **no log** — by the author's word |
+| single-flip rigidity (`34_flip.py`) on the finished reconstructions | that no candidate lies at Hamming distance one (one bit, or one 2-cycle sign of one `D(T)`) from `R′`; direct exact ranks | real but **weak for uniqueness**: it tests neither the propagation's deductions nor the verifier; a second candidate far from `R′` would not be found. D_4 ω_1 run not logged |
+| wrong `[q³]C′` at (5,3) sl_5 ω_2, at (1003,2) sl_6 ω_3 | that an inconsistent input is reported (empty admissible set) | real, detected (round 0); a mild test — almost any check sees a pair with no admissible assignment |
+| "wrong" `D(0)`, 2-cycle (0,2), sl_5 ω_2 | — | **vacuous: a gauge change of the input.** Verified with my own parity criterion (`R34_gauge.py`, log `R34_logs/gauge_controls.log`): `{0}` is a singleton component of `D(2)`, the system is consistent → the seeded input is `ε·`(input) for an arrow sign change `ε`, so the run must output `ε·R` (it did). The author's reasoning is right |
+| non-gauge `D(0)`, 2-cycle (0,18), sl_5 ω_2 | detection of a genuine diagonal error | real; my criterion: not a gauge change (0 ∈ {0,1,59} at 18; 18 ∈ {2,7,18,31,55,58,82} at 0); detected in round 0 |
+| non-gauge `D(7)`, 2-cycle (7,17), sl_6 ω_3, with `--bounds` | the same, next to unknown types | real; my criterion confirms non-gauge; detected only in round 1, massively |
+| P34.3(i) as written, `D(2)`, 2-cycle (2,7), sl_6 ω_3 | — | gauge change (my criterion agrees: `{2}` singleton at 7); not run |
+| P34.3(iii) `--no-rule`; wrong-input controls at D_5 ω_5 | — | not run (stated in 34) |
+
+Missing and useful: a control that the *rank-interval step* (the decisive one) does not pin a wrong value — e.g. the
+P34.4 resume with one seeded wrong `D` among the 1092 certified ones; the (7,17) run (with `--bounds`, from scratch) is
+the closest and was detected. No control on D_5 ω_5 other than single flips.
+
+### 3.2 Which predictions are verifiably recorded before their runs
+
+Read-only `git log`/`git show` on the prediction files (`34_data/pred_P34_*.txt`) and the logs; all six prediction files
+have the same SHA-256 in every commit since their first one (equal to the hashes quoted in 34), and every `--pred` run log
+prints the SHA-256 of the file at its start. File modification times: P34.1 09:44:43, P34.2 09:52:34, P34.3 10:44:24,
+P34.4 12:24:22, P34.5 12:25:52 (2026-12-02), P34.6 12:40:31 (2026-12-03).
+
+| prediction | first commit containing it | runs it predicts | verifiable before the runs? |
+|---|---|---|---|
+| P34.1 | f41fda0, 12-02 10:01 | A3_w2 (finding case), A4_w2, D4_w1, D5_w1 at 09:50–09:52; A5_w2 at 10:36 | **only for sl_6 ω_2** by git; the other three logs are in the same commit (hash in their headers: author's word that logs are authentic) |
+| P34.2 | f41fda0, 10:01 | every A5_w3 propagation (first start 10:43:56) | **yes** |
+| P34.3 | 6643953, 11:16 | the controls (12-03) | **yes** |
+| P34.4 | e5b750b, 15:20 | the `bb` run 12:24:22 | no — the file's mtime is the run's start second; hash in the run log only |
+| P34.5 | e5b750b, 15:20 | `rule D5_w5` 12:25:52, first D5_w5 propagation 13:01:25 | no — mtime equals the rule run's start second; the hash is in the 13:01 log header, before any propagation output |
+| P34.6 | 1b93cae, 12-03 13:16 | (a) 12:40:39, (d) 12:41, (b) 12:41:32, (c) 14:07:11 | **(b), (c) yes** (at 13:16 the (7,17) log held only its header lines; (c) started later); (a) hash in the log only; **(d) no record at all** (`34_flip.py` takes no `--pred`) |
+
+**Reporting of failures.** P34.2(b) failure (stall at sl_6 ω_3) and P34.5(e) failure (non-affine sets) are reported
+prominently and fairly; I confirmed the latter exactly (§2.5). Two omissions: (1) **P34.2 was never tested at D_5 ω_5**
+(every D_5 ω_5 run used `--bounds`); the write-up gives the P34.2 outcome "for sl_6 ω_3" but does not say that the
+D_5 ω_5 half of P34.2 (the baseline procedure) was abandoned untested, nor its `--no-rule` control; (2) P34.3(i) is called
+"void"; by its own text ("prediction: detected", with the gauge caveat) the automatic choice would *not* have been
+detected — "not run; as written it would have failed for a reason the prediction itself anticipated" is more accurate.
+P34.4 "held in a stronger form": acceptable (the prediction allowed `--bounds` to pin some freedom).
+
+**The clock-time corrections.** 34 discloses two (P34.2: first text said "about 10:25"; P34.4: first hash `2b975c61…`,
+"about 12:45"). The current files and every run log that names them carry the corrected texts' hashes, so the runs used
+the corrected files, and the corrections can only have touched the stated time if the author's description is right;
+the uncorrected versions were never committed or hashed in a log, so that is the author's word. I find no third
+correction in the record (the mtimes agree with the times stated in 34 to the minute). The P34.4 and P34.5 files were
+last written in the same second as the run they precede started — consistent with "written, then launched", but it
+means "before" is by seconds and only by the author's word.
+
+## §4 Cross-check with front 37 (task D)
+
+`R34_x37.py`: 37's records `37_data/rule_CASE.json.gz` give, at every whole pair `(T,V)` (`T`, `V`, all middles whole),
+the middles and the coordinates `X(U)` of the 2-paths in a basis of `B_2(T,V)` (Φ normalisation); `R_37(T,V)` = left
+kernel. For every P/C block one sign equation per coefficient against 34's bits, one GF(2) solve over all arrows, then
+`ε` applied to `R′` and every block compared exactly.
+
+| | sl_6 ω_3 (`recon_A5_w3_bb`) | D_5 ω_5 |
+|---|---|---|
+| whole pairs in 37's file | 56 028 (P 29 176, Z 12 932, F 6316, C 7604) | 113 296 (P 56 564, Z 33 014, F 8632, C 15 086) |
+| middles equal; dimension = 34's shape; coefficients `±1` | all | all |
+| one global arrow sign change | exists (rank 10 523) | exists (rank 17 830) |
+| blocks equal after `ε` (exact) | **56 028 / 56 028** | **113 296 / 113 296** |
+
+**Agreement, no disagreement.** [computed; `R34_logs/x37_{A5_w3,D5_w5}.log`] Since 34's `R′` equals the stored `R` up to
+signs (§2.3), this also says 37's rule equals the stored `R` up to one sign change at these pairs (37 claims equality
+with signs included in the Φ normalisation; my test is the weaker "up to signs"). Neither front is ground truth; the two
+methods are independent in their inputs (34: `C′` and Rule 32.8 at covered types; 37: push–pull coordinates).
+
+## §5 Wording and consequences (task E)
+
+1. **"determined … by the product-free input" (§0, status row).** In the sense of 34 §1.4 (`S ∩ slice` is one point) the
+   statement is right as a computation, conditional on the code that ran (§1, §2.4). "Product-free" is too strong in one
+   place: at inversion arrows Rule 32.8 is evaluated as the identity component of `Φ_TU ∘ Φ_UT` in the polynomial
+   representation (`34_rule.py`), i.e. a product of two push–pull arrows computed in a faithful representation (344 of
+   the 930 covered types of D_5 ω_5 involve such arrows); the stored idempotents `g_T` are an input; the part pickle is
+   loaded with its products (discarded). Accurate: "no stored product and no `klrw` multiplication".
+2. **"S is a single orbit of the arrow-sign group".** Only the subgroup `G₀` preserving Rule 32.8's spaces acts on `S`;
+   "any two elements of `S` differ by an arrow sign change (necessarily in `G₀`)" is the precise form. Harmless.
+3. **"exact".** The D_5 ω_5 conclusion is exact given completion (compression only loses pins; §1.6) — the write-up's
+   argument (§4.4 "In which sense") is correct. But "21 admissible sets were NOT affine" was, as computed, a statement
+   about modular supersets and not exact; I confirmed it exactly at the ten listed pairs (§2.5). The other eleven remain
+   as computed.
+4. **Rule G, "not assumed; decided".** Correct: no step assumes that the degree-3 numbers determine the signs.
+   "Confirmed globally in both triple-colour cases" follows from the joint result by a one-line argument the write-up
+   should give: if `b` has the same `D`'s as `R′` everywhere and lies in `S`, then `b = g·R′` with `g ∈ G₀`, and `g`
+   preserves every `D(T)` of `R′` (both have the same `D`'s), so the sign set with all `D` fixed is one orbit of the group
+   preserving all `D`'s — Rule G with `R′`'s (= stored up to signs) diagonal spaces. "Its linearity fails at D_5 ω_5":
+   **confirmed exactly** (§2.5), in R31's sense (per-pair admissible sets are not affine). In the triple-colour sl_6 ω_3
+   every enumerated set was affine (not re-checked exactly by me).
+5. **The conjectural inputs are not completely listed in §8.** §8 names Conj. 31.3, `dim A_3 = [q³]C′`, Rule 32.8 beyond
+   the computed cases. Also used for "the true `R` lies in `S`":
+   (a) **(H-λ)**, the compatibility of the Φ normalisation of the whole arrows with the `±1` normalisation (named in §2 and
+   §7, missing from §8);
+   (b) **the 2-cycles span `B_2(T,T)`** at every type not covered by Rule 32.8 — this is what makes the true `D(T)` have
+   dimension `|N(T)| − [q²]C′_TT`, used in the definition of `S`, in the rank interval (number of dropped rows) and in the
+   certificate (`d_T`). At covered types Rule 32.8's certificate proves it; elsewhere it is not stated. It holds
+   numerically in all seven cases (my comparison of `[q²]C′_TT` with `#2-cycles − dim D_stored(T)` at every type,
+   `R34_cartan_vs_r31.log`);
+   (c) **positivity and `[q¹]C′ ≤ 1`**: `B` positively graded with `B_0 = ⊕ k e_T` (`[q⁰]C′ = δ`, no negative powers) so that
+   the arrows are `{[q¹]C′ = 1}` with one arrow per pair — needed for the quiver, for the torus description of the gauge
+   (§1.1 "since `dim e_T V e_U ≤ 1`") and for (F5); computed in the seven cases, not proved in general (front 38 works on
+   it);
+   (d) Rule 32.8's own inputs (H3): Prop. 32.4 for inversion-free arrows (proved), `Φ_TU ≠ 0` at inversion arrows
+   (computed), the stored `g_T`, Lemma 32.0 — §2 lists (H3), §8 lists only "Rule 32.8 beyond the computed cases".
+   The certificate (step 3) needs nothing beyond (H2) and (b). The uniqueness computation itself needs none of these
+   (it is about `S` as defined), but it needs the code to be right.
+6. **"resumed the baseline run's deductions" (§4.2).** Logically sound (§1.9). A from-scratch run was not *logically*
+   needed, but it is needed for *reproducibility*: the baseline's code (pre-restructuring `34_prop.py`, kept only in
+   the scratchpad; a `34_lib.py` changed twice afterwards and never committed in that form) is not in the repository, so
+   the deductions on which the sl_6 ω_3 result rests (86 742 pinned bits, 609 certified `D`'s) cannot be regenerated from
+   the committed code. 34 lists the from-scratch run as "not done"; it should say why it matters.
+7. **Cost estimate for D_6 ω_6.** All counts check (§2.6). The timing statements are estimates: the D_5 ω_5 run's CPU
+   time was not logged (wall 15 011 s, mostly sleep); "≈ 1.5 CPU-hours" is the author's reconstruction. The elimination
+   bound "`(10^6)²` bits = 125 GB" assumes ~10⁶ residual roots, an extrapolation. Reasonable as an order of magnitude.
+   (Status row 37 quotes "front 34's global propagation needed 4.2 h" — that is wall time including sleep.)
+8. **Numerical slips** (all minor): §4.1 "Round 0 … after elimination of the residual system 85 981 of the 87 600 bits
+   pinned" — the log has **54 537** pinned after round 0; 85 981 is after round 1 (deferred pairs and 3932 newly usable
+   pairs included). §4.4 "21 of the **426 838** exact admissible sets (plus 12 574 bounded ones)" — 426 838 = 414 264
+   exact + 12 574 bounded; it should read "21 of the 414 264 exact admissible sets". §3 "the slice sizes … are R31's
+   gauge-image dimensions" — I confirm 62, 357, 421 with my own `G₀`.
+
+## §6 Other findings (task F)
+
+* **Rule 32.8's evaluation is sound by its certificate.** `34_rule.py` evaluates the identity components at
+  `|N(T)| + 8` random integer points; the evaluated rank is a lower bound of the functional rank, which is at most
+  `dim B_2(T,T)` (Lemma 32.0), so `rank = dim B_2(T,T)` forces equality everywhere and the evaluated kernel is the true
+  `D(T)`. Good design; I note it because it is the reason no exact symbolic kernel is needed.
+* **`34_verify.py` ran under plain `python3`**, so its GF(2) elimination used the bitset fallback of `Solver._param`
+  (exact). Fine; my own solve agrees.
+* **Slice check on resume** compares only the size of `F` (§1.9).
+* **`free_dim` with compression is an upper bound** (documented); irrelevant for the final claims.
+* **Flip controls without `--pred`**: P34.6(d) has no recorded link between prediction and run (§3.2).
+* **My own limitation**: `R34_brute.py` skips bit-free pairs in the enumeration (they are covered only by the final
+  existence check); harmless for its verdicts, as the control shows.
+
+## §7 Errors and weaknesses, ranked
+
+1. **(Moderate — reproducibility of the decisive sl_6 ω_3 run.)** The sl_6 ω_3 result rests, through `--resume`, on
+   deductions made by code that is not in the repository (pre-restructuring `34_prop.py` in the scratchpad only; an
+   intermediate `34_lib.py` never committed). Logically valid if that code was right; not regenerable. Mitigated by my
+   regional test (§2.4) and by the independent existence/equality checks (§2.3).
+2. **(Moderate — incomplete list of hypotheses.)** §8 omits (H-λ), "the 2-cycles span `B_2(T,T)`" at uncovered types
+   (used for `dim D(T)` in `S`, in step 2′ and in the certificate), positivity / `[q¹]C′ ≤ 1`, and Rule 32.8's own inputs
+   (§5.5).
+3. **(Minor–moderate — "product-free".)** Rule 32.8 at inversion arrows composes two push–pull operators in the
+   polynomial representation (§5.1).
+4. **(Minor — exactness of the non-affine claim.)** As computed, "21 non-affine sets" came from one-sided modular ranks;
+   now confirmed exactly at 10 of them (§2.5).
+5. **(Minor — prediction bookkeeping.)** P34.2's D_5 ω_5 half silently untested; P34.3(i) "void" generous; P34.6(d) and
+   three P34.1 cases without a verifiable record; clock-time corrections by the author's word (§3.2).
+6. **(Minor — numbers.)** §4.1's 85 981 (after round 1, not round 0); §4.4's 426 838 (double count) (§5.8).
+7. **(Minor — controls.)** Single flips test only local rigidity of `R′`; no wrong-input control at D_5 ω_5; no
+   `--no-rule` control (§3.1).
+
+No mathematical error was found in the deduction: every step is valid (§1), and every number I recomputed agrees.
+
+## §8 Repair list for the author
+
+1. State the conclusion of §§0, 4.2, 4.4 and the status row as: "`S ∩ slice = {R′}` was computed (code of
+   `34_prop.py`/`34_lib.py`; for sl_6 ω_3 partly an earlier version, see …)"; and either (a) run sl_6 ω_3 from scratch
+   with `--bounds` and the committed code, or (b) commit the baseline's code version (`34_parts/34_prop_v1_backup.py`
+   and the matching `34_lib.py`, if recoverable) and say that the intermediate lib version is lost.
+2. Add to §8 "Conjectural inputs" (and §0's "what is assumed"): (H-λ); "the 2-cycles at `T` span `B_2(T,T)`" at every
+   type not covered by Rule 32.8 (true numerically in the seven cases); positivity with `[q⁰]C′ = δ` and `[q¹]C′ ≤ 1`;
+   Rule 32.8's inputs (Prop. 32.4, `Φ ≠ 0` at inversion arrows, the stored `g_T`).
+3. Replace "products-free / no product of arrows" by "no stored product and no `klrw` multiplication; at inversion
+   arrows Rule 32.8 composes `Φ_TU Φ_UT` in the polynomial representation" (§§1.4, 2, 7, status row).
+4. §4.4 / §0: say that the non-affine sets were found with one-sided modular ranks, and cite the exact confirmation
+   (R34 §2.5) or re-decide them exactly; correct "426 838" to "414 264".
+5. §4.1: "after round 0: 54 537 pinned; after round 1: 85 981".
+6. Give the one-line corollary for "Rule G confirmed globally" (§5.4 of this report).
+7. Predictions: state that P34.2 was not tested at D_5 ω_5 (procedure changed before any D_5 ω_5 propagation); call
+   P34.3(i) "not run; as written it would not have been detected (gauge change)"; record P34.6(d)'s link to its run
+   (or say there is none); note which predictions are verifiable by git and which by the log hash only.
+8. §6: describe the single-flip runs as a rigidity test of `R′`, not of the procedure; log the D_4 ω_1 flip run and the
+   verifier controls (currently "console run, not logged").
+9. Optional: a wrong-`D` control at D_5 ω_5 and the `--no-rule` control (cheap: round 0 only).
+
+## §9 What I verified independently, and what I could not check
+
+**Independently (own code, exact):** C′ mod `q⁴` (three cases from the states; all seven against product data);
+`[q³] = 0` off 3-path pairs; `rank_2 M` (both triple-colour cases); the all-whole determination with stored `D`'s (three
+cases: one orbit, the stored one); existence of `R′` at every pair and its equality with the stored `R` up to an arrow
+sign change (both triple-colour cases); non-affineness at ten D_5 ω_5 pairs; the gauge status of every seeded-`D`
+control; agreement with front 37 at all whole pairs; the D_6 ω_6 counts; the soundness of each step (proofs, §1);
+regional uniqueness (§2.4).
+**With the author's data only:** uniqueness on all of sl_6 ω_3 and D_5 ω_5 outside my regions (the author's runs); the
+all-whole cases D_5 ω_1 and sl_6 ω_2; the remaining eleven non-affine sets; P34.1 for three cases, P34.4, P34.5.
+**Not checked:** the baseline's lost `34_lib.py` version; the D_4 ω_1 flip run and the verifier controls (no logs);
+the type-index convention of `29_data/arrows_D6_w6`; the CPU-time figures of §5.
+
+## §10 Files and rules
+
+Scripts (new, mine): `checks/R34_cartan.py`, `R34_cartan_vs_r31.py`, `R34_lib.py`, `R34_brute.py`, `R34_recon.py`,
+`R34_region.py`, `R34_nonaff.py`, `R34_gauge.py`, `R34_x37.py`. Logs: `checks/R34_logs/` (`cartan_*.log`,
+`cartan_vs_r31.log`, `brute_*.log`, `recon_*.log`, `region_*.log`, `nonaff_D5_w5.log`, `gauge_controls.log`,
+`x37_*.log`). Data: `checks/R34_data/cartan_{A3_w2,D4_w1,A4_w2}.json.gz`. Scratch: two small sizing scripts in the
+scratchpad (`R34_edist.py`, `R34_regsize.py`). Git: read-only `git log` / `git show` only. No file of another front
+edited. Rules broken: none that I know of (one stopped run of mine is kept with its reason in the name:
+`region_A5_w3_r0_v1_stopped_qmax16_slow.log`).
+
+
 

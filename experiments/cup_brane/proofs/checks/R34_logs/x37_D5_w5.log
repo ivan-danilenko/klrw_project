@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/R34_x37.py D5_w5 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 15:04:19
+[   63.6s] D5_w5: 37's whole pairs 113296; {'pairs P': 56564, 'pairs Z': 33014, 'pairs F': 8632, 'pairs C': 15086}; sign equations 116390; first problems []
+[   76.3s] one global arrow sign change: consistent True (rank 17830)
+[   79.1s] eps applied, blocks compared exactly with R_37: {'equal': 113296}; first differences []
+[   79.1s] RESULT D5_w5: front 34's R' and front 37's rule AGREE up to one arrow sign change at the 113296 whole pairs
+# watchdog: exit 0 after 80 s, peak resident memory of the process tree 1.06 GB

@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/R34_nonaff.py D5_w5 135,136 136,135 136,279 279,136 650,651 651,650 651,854 854,651 1388,1395 1388,1400 --qmax 16 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 15:05:47
+[    3.1s] (135,136): 22 bits, local gauge dim 12, quotient dim 10; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    3.2s] (136,135): 22 bits, local gauge dim 12, quotient dim 10; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    3.5s] (136,279): 24 bits, local gauge dim 13, quotient dim 11; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    3.8s] (279,136): 24 bits, local gauge dim 13, quotient dim 11; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    4.0s] (650,651): 22 bits, local gauge dim 12, quotient dim 10; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    4.1s] (651,650): 22 bits, local gauge dim 12, quotient dim 10; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    4.4s] (651,854): 24 bits, local gauge dim 13, quotient dim 11; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    4.8s] (854,651): 24 bits, local gauge dim 13, quotient dim 11; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    5.1s] (1388,1395): 24 bits, local gauge dim 13, quotient dim 11; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+[    5.2s] (1388,1400): 22 bits, local gauge dim 12, quotient dim 10; EXACT admissible classes 3 -> NOT AFFINE (affine span of the classes has dim 2); R' admissible here: True
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.40 GB

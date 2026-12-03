@@ -1,0 +1,4 @@
+# watchdog: sage -python proofs/checks/36_export.py D6_w1 | mem limit 5.0 GB | timeout 7200 s | start 2026-12-03 15:15:36
+[   22.3s]    2000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 2000} [20s, 0.56 GB]
+[   39.2s]    4000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 4000} [37s, 0.67 GB]
+[   54.4s]    6000 / 19366 arrows expanded; {"klrw expansion = 36's operator": 6000} [52s, 0.76 GB]

@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R34_region.py --radius 0 --qmax 10 | mem limit 4.0 GB | timeout 14400 s | start 2026-12-03 15:09:13
+[    0.4s] region radius 0: Sigma 28 types [3, 26, 33, 34, 82, 83, 84, 85, 86, 87, 88, 91, 93, 160, 166, 169, 170, 177, 191, 318, 319, 323, 335, 625, 637, 642, 645, 1031]; free bits 7132 (baseline-unpinned 858 included); fixed bits 80468
+[   26.5s]    5000 pairs with free bits processed; {'exact pairs': 4821, 'affine': 4992, 'interval pairs': 179} (26 s)
+[   69.1s]    10000 pairs with free bits processed; {'exact pairs': 9688, 'affine': 9901, 'interval pairs': 312} (68 s)
+[  130.3s]    15000 pairs with free bits processed; {'exact pairs': 14596, 'affine': 14843, 'interval pairs': 404} (130 s)
+[  161.3s]    20000 pairs with free bits processed; {'exact pairs': 19528, 'affine': 19818, 'interval pairs': 472} (161 s)
+[  201.6s]    25000 pairs with free bits processed; {'exact pairs': 24424, 'affine': 24749, 'interval pairs': 576} (201 s)
+[  231.4s]    30000 pairs with free bits processed; {'exact pairs': 29370, 'affine': 29734, 'interval pairs': 630} (231 s)
+[  233.0s] first pass: {'exact pairs': 30386, 'affine': 30762, 'interval pairs': 642}; deferred (q > 10) 266; equations 49774 (232 s)
+[  233.7s] solve 1: consistent True, rank 6770, dim of the solution space of the free bits 362
+[  239.1s]    deferred pairs processed inside the projection: 266; still too large 0; {'exact pairs': 30386, 'affine': 30762, 'interval pairs': 642, 'deferred: affine': 266}
+[  239.8s] solve 2: consistent True, rank 6770, dim of the solution space of the free bits 362
+[  239.8s] R' (free bits at its values) violates 0 of 53400 equations
+# watchdog: KILLED: resident memory 4.49 GB > 4.0 GB after 312 s, peak resident memory of the process tree 4.49 GB

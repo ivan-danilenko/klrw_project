@@ -284,12 +284,15 @@ def qrank_l(rows, cols):
     return qrank([{ci[c]: v for c, v in r.items()} for r in rows], len(cols))
 
 
-def gf2_solve(eqs, nv):
-    """eqs: list of (list of variable indices, rhs).  Returns (consistent, a particular solution as list of 0/1, rank).
-    Sage/M4RI, chunked: keep the RREF of the rows seen so far."""
+def gf2_solve(eqs, nv, want_basis=False):
+    """eqs: list of (list of variable indices, rhs).  Returns (consistent, a particular solution as list of 0/1, rank)
+    (and the RREF basis matrix with the rhs column if want_basis).  Sage/M4RI, chunked: keep the RREF of the rows seen
+    so far."""
     from sage.all import matrix, GF
     F = GF(2)
     if not eqs:
+        if want_basis:
+            return True, [0] * nv, 0, matrix(F, 0, nv + 1)
         return True, [0] * nv, 0
     CH = 20000
     basis = None
@@ -312,4 +315,6 @@ def gf2_solve(eqs, nv):
     if consistent:
         for i, p in enumerate(piv):
             sol[p] = int(basis[i, nv])
+    if want_basis:
+        return consistent, sol, len(piv) - (0 if consistent else 1), basis
     return consistent, sol, len(piv) - (0 if consistent else 1)

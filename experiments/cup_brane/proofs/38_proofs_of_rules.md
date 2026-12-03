@@ -2,12 +2,15 @@
 
 ## RESUME NOTES (keep at the top; updated after every step)
 
-### CURRENT STATE (`date`: 2026-12-03 14:52 PST)
+### CURRENT STATE (`date`: 2026-12-03 15:16 PST) — HANDED BACK
 
-* **14:52:** all of batch 3 done and entered except the last job, `38_cert_a.py A7_w4` (one `sl_8 ω_4` state; started
-  14:50 under the watchdog, timeout 2400 s; log `checks/38_logs/cert_a_A7_w4.log`). The write-up is otherwise complete
-  (§6 Status). If interrupted: read that log's last line; if it did not finish, it is optional (rerun the last line of
-  `SCRATCH/38_parts/run_batch3.sh`).
+* **15:16: front 38 finished and handed back. Nothing of mine is running.** All runs ended with "watchdog: exit 0" and
+  are entered (§§1.4, 2, 3.1, 4.1, 5.1); §6 is the status. Not refereed. Summary: (a) basis theorem (no hypothesis) and
+  identity-component injectivity under (HI) — unconditional when every colour occurs at most twice, (HI) verified at
+  every whole class of twelve cases; (b) `Φ ≠ 0` for every move, word independence given `[q¹]C′ = 1`, `λ = 1` reduced
+  to (P1)–(P3) (computed, not proved); (c) not proved, no counterexample; (d) criterion Prop. 38.9 (proved), tested
+  332/332; (e) Lemma 38.10 / Cor. 38.11 (proved), tested on 15 140 squares.
+* **14:52:** all of batch 3 done and entered except the last job, `38_cert_a.py A7_w4` — finished 15:15, entered.
 
 * **14:21:** batch 2 finished (all "exit 0"); §§4.1, 5.1 filled. **Running (started 14:20):**
   `sh SCRATCH/38_parts/run_batch3.sh` — under the watchdog, one at a time: `38_test_b.py` on `sl_5 ω_2` (`--lower`),
@@ -350,8 +353,9 @@ additive either. Not pursued further.
   integer points `= #runs + #{δ = 2}`): at the three `D_6 ω_6` whole states `1 2 2 4 3 5 4 6 6 W6 W6 4 5 6 4 3 3`,
   `1 2 2 3 3 4 5 5 4 6 6 W6 W6 4 3 6 4`, `1 2 2 3 3 4 5 6 W6 W6 4 6 6 4 3 5 4` — chosen because (HC) and (HR) fail there —
   `dim B_2 = 41, 26, 41` (12 / 11 / 12 runs, 29 / 15 / 29 cosets of `δ = 2`, all involutions) and `rank(Id) = 41, 26, 41`:
-  the identity component is injective on `B_2(T,T)`, as Theorem 38.4 predicts. (One `sl_8 ω_4` state: §1.4 end, if it
-  finished.)
+  the identity component is injective on `B_2(T,T)`, as Theorem 38.4 predicts. Likewise at the `sl_8 ω_4` whole state
+  `1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7` ((HC) fails there): `dim B_2 = 27`, `rank(Id) = 27` (log
+  `checks/38_logs/cert_a_A7_w4.log`, 1481 s, exit 0).
 
 ## 2. Statement (b): the push–pull arrow
 

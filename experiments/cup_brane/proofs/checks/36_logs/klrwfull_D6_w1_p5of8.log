@@ -6,3 +6,9 @@
 [  123.5s]    part 5/8: 80 / 203 source types; 11694 products; {'relation holds (exact)': 6036, 'rank = #paths - dim R': 5406} [121s, 0.94 GB]
 [  151.6s]    part 5/8: 100 / 203 source types; 14634 products; {'relation holds (exact)': 7399, 'rank = #paths - dim R': 6707} [149s, 1.05 GB]
 [  183.6s]    part 5/8: 120 / 203 source types; 17569 products; {'relation holds (exact)': 8948, 'rank = #paths - dim R': 8101} [181s, 1.12 GB]
+[  212.3s]    part 5/8: 140 / 203 source types; 20753 products; {'relation holds (exact)': 10489, 'rank = #paths - dim R': 9515} [210s, 1.21 GB]
+[  242.7s]    part 5/8: 160 / 203 source types; 24350 products; {'relation holds (exact)': 12267, 'rank = #paths - dim R': 11081} [240s, 1.26 GB]
+[  270.0s]    part 5/8: 180 / 203 source types; 27102 products; {'relation holds (exact)': 13816, 'rank = #paths - dim R': 12404} [267s, 1.29 GB]
+[  294.6s]    part 5/8: 200 / 203 source types; 29558 products; {'relation holds (exact)': 15068, 'rank = #paths - dim R': 13544} [292s, 1.33 GB]
+[  301.8s] RESULT D6_w1 part 5/8: 13733 blocks, 29947 products; {'relation holds (exact)': 15281, 'rank = #paths - dim R': 13733}; failures [] [299s, 1.34 GB]
+# watchdog: exit 0 after 311 s, peak resident memory of the process tree 1.24 GB

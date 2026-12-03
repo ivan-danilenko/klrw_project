@@ -221,7 +221,12 @@ degrees (that is Lemma 26.15).
 
 **3.5 Full exact check in klrw** (`36_klrw_full.py`, 8 parts; logs `klrwfull_D6_w1_p{0..7}of8.log`): every relation of
 `R(Φ)` at every block, by klrw products of all 244 302 two-paths, exact over ℚ at parameters 1; and the Koszul coefficient
-vectors of every `d²` component re-checked to lie in `R(Φ)`. (Result below when finished.)
+vectors of every `d²` component re-checked to lie in `R(Φ)`. **Result: all 110 608 blocks, all 244 302 two-path
+products, all 122 257 relations hold exactly over ℚ; `rank_ℚ(products) = #paths − dim R(Φ)` at all 110 608 blocks (so
+`R(Φ)` is the whole relation space, and `B₁·B₁` has dimension `[q²]C′` at every pair); all 983 942 coefficient vectors
+of `d²` lie in `R(Φ)`. Hence `d² = 0` exactly** (the argument in the docstring of `36_klrw_full.py`: the vector of
+coefficients of `d²(x)` at a target `z`, indexed by the middle types, lies in `R(Φ)(T,V)` by the exact construction
+of `K_h`, re-checked here, and every relation of `R(Φ)` holds in `A`). 8 × ≈ 5 min, ≤ 1.35 GB each, 14:36–15:15.
 
 ## 5. sl_7 ω_3: count and cost estimate (not run)
 
@@ -304,9 +309,9 @@ representation) — a case for which no complex had ever been computed — at th
 g_Tψ_dψ_{w^U}g_U` an explicit KLRW element (file `36_data/kosz_D6_w1.json.gz`; arrows as products of generators by
 `36_lib.PhiData`; KLRW-basis export `36_data/kosz36_D6_w1.json.gz`, §3.5). **Standard of verification:** the four
 conditions of 26 Lemma 26.15 are checked — components in `B₁(T,U)` (by construction, degree checked, `Φ_TU ≠ 0` exact),
-`ι_h` injective (exact rational ranks), counts = (26.6) (exact), and `d² = 0` (by multiplication of the explicit elements:
-everywhere in the evaluation form of the faithful polynomial representation — a Schwartz–Zippel certificate — and
-everywhere exactly in klrw if §3.4's full run completes, see there) — together with (F1)–(F4) for the family; so by
+`ι_h` injective (exact rational ranks), counts = (26.6) (exact), and **`d² = 0` exactly** (by multiplication of the
+explicit elements: every relation used, at every block, by klrw over ℚ, §3.5; independently everywhere in the
+evaluation form of the faithful polynomial representation, §3.3) — together with (F1)–(F4) for the family; so by
 Lemma 26.15 the complex **is** the minimal graded projective resolution of `L` over `A` at that point, modulo the
 literature behind Theorem 26.12 (Cor. 25.7, Webster's positivity, (F2), (F3′)) and, for the exact `d²`, the correctness
 of klrw's products. This conclusion does **not** depend on the status of the rules used to find the complex (Conj. 31.3,

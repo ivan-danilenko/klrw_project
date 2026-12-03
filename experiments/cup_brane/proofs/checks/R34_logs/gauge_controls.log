@@ -1,0 +1,6 @@
+A4_w2: flip of the 2-cycle (0,2) in D(0): component of 2 in D(0): [[2, 7, 18, 31, 55, 58, 82]]; component of 0 in D(2): [[0]]; -> GAUGE CHANGE of the input (undetectable)
+A4_w2: flip of the 2-cycle (0,18) in D(0): component of 18 in D(0): [[2, 7, 18, 31, 55, 58, 82]]; component of 0 in D(18): [[0, 1, 59]]; -> NOT a gauge change (genuine error)
+A4_w2: flip of the 2-cycle (2,0) in D(2): component of 0 in D(2): [[0]]; component of 2 in D(0): [[2, 7, 18, 31, 55, 58, 82]]; -> GAUGE CHANGE of the input (undetectable)
+A5_w3: flip of the 2-cycle (2,7) in D(2): component of 7 in D(2): [[7, 33, 82, 149, 169, 318, 384, 619]]; component of 2 in D(7): [[2]]; -> GAUGE CHANGE of the input (undetectable)
+A5_w3: flip of the 2-cycle (7,17) in D(7): component of 17 in D(7): [[16, 17, 93, 115, 343]]; component of 7 in D(17): [[7, 19, 26, 33, 60, 118, 384]]; -> NOT a gauge change (genuine error)
+A5_w3: flip of the 2-cycle (8,18) in D(8): component of 18 in D(8): [[16, 18, 93, 116, 344]]; component of 8 in D(18): [[8, 20, 26, 34, 60, 119, 397]]; -> NOT a gauge change (genuine error)

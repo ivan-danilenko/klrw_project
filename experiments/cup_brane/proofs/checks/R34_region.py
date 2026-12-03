@@ -98,12 +98,19 @@ def enum_iv(p, Gp, comp, y0, lo):
 def main():
     radius = int(sys.argv[sys.argv.index("--radius") + 1]) if "--radius" in sys.argv else 0
     QMAX = int(sys.argv[sys.argv.index("--qmax") + 1]) if "--qmax" in sys.argv else 16
-    case = "A5_w3"
+    case = sys.argv[sys.argv.index("--case") + 1] if "--case" in sys.argv else "A5_w3"
     M = RL.Model(case)
-    rec_s = RL.jl(os.path.join(HERE, "34_data", "recon_A5_w3.json.gz"))
-    _, bits, Dfull = M.read_recon(os.path.join(HERE, "34_data", "recon_A5_w3_bb.json.gz"))
-    Sig = set(rec_s["unknownD"])
-    unp = set(j for j, ch in enumerate(rec_s["bits"]) if ch == "?")
+    if case == "A5_w3":
+        rec_s = RL.jl(os.path.join(HERE, "34_data", "recon_A5_w3.json.gz"))
+        _, bits, Dfull = M.read_recon(os.path.join(HERE, "34_data", "recon_A5_w3_bb.json.gz"))
+        Sig = set(rec_s["unknownD"])
+        unp = set(j for j, ch in enumerate(rec_s["bits"]) if ch == "?")
+    else:
+        # Sigma = the types certified in round >= K of the decisive run (Dsrc of the complete reconstruction)
+        K = int(sys.argv[sys.argv.index("--sigma-rounds") + 1])
+        rec, bits, Dfull = M.read_recon(os.path.join(HERE, "34_data", "recon_%s.json.gz" % case))
+        Sig = set(int(T) for T, s in rec["Dsrc"].items() if "round" in s and int(s.split("round")[1].split()[0]) >= K)
+        unp = set()
     S1 = set(Sig)
     if radius >= 1:
         for T in Sig:
@@ -207,29 +214,26 @@ def main():
     rnd = 0
     while True:
         rnd += 1
-        cons_ok, sol, rk = RL.gf2_solve(eqs, nf)
+        cons_ok, sol, rk, basis = RL.gf2_solve(eqs, nf, want_basis=True)
         log("solve %d: consistent %s, rank %d, dim of the solution space of the free bits %d" % (rnd, cons_ok, rk,
                                                                                                nf - rk))
         if not deferred or not cons_ok:
             break
-        # kernel of the system, to project onto the deferred pairs
-        E = matrix(F2, len(eqs), nf, sparse=True)
-        for i, (vs, rhs) in enumerate(eqs):
-            for v in vs:
-                E[i, v] += 1
-        Kb = E.right_kernel_matrix()
+        # kernel of the system (from its RREF basis), to project onto the deferred pairs
+        Kb = basis.matrix_from_columns(list(range(nf))).right_kernel_matrix()
+        Kcols = {}
+        for i in range(Kb.nrows()):
+            for v in Kb.row(i).nonzero_positions():
+                Kcols.setdefault(int(v), []).append(i)
         nd = []
         progress = False
         for p in deferred:
             loc = [fidx[j] for j in p.bits]
-            proj = []
-            for i in range(Kb.nrows()):
-                y = 0
-                for t, v in enumerate(loc):
-                    if Kb[i, v]:
-                        y |= 1 << t
-                if y:
-                    proj.append(y)
+            pr = {}
+            for t, v in enumerate(loc):
+                for i in Kcols.get(v, ()):
+                    pr[i] = pr.get(i, 0) | (1 << t)
+            proj = [y for y in pr.values() if y]
             y0 = 0
             for t, v in enumerate(loc):
                 if sol[v]:
@@ -280,23 +284,24 @@ def main():
             for u, u2 in zip(cc, cc[1:]):
                 rows.append([A[(T, u)], A[(u, T)], A[(T, u2)], A[(u2, T)]])
     na = len(M.arrows)
-    K = matrix(F2, len(rows), na, sparse=True)
+    K = matrix(F2, len(rows), na, sparse=False)
     for i, vs in enumerate(rows):
         for v in vs:
             K[i, v] += 1
     kerH = K.right_kernel_matrix()
-    Mf = matrix(F2, nf, na, sparse=True)
+    del K
+    Mf = matrix(F2, nf, na, sparse=False)
     for i, j in enumerate(fl):
         (a, b, c0, d0) = M.bits[j]
         for ar in ((a, c0), (c0, b), (a, d0), (d0, b)):
             Mf[i, A[ar]] += 1
     Img = (Mf * kerH.transpose()).transpose() if kerH.nrows() else matrix(F2, 0, nf)
     dimH = Img.rank() if Img.nrows() else 0
-    badg = 0
-    for i in range(Img.nrows()):
-        nz = set(int(x) for x in Img.row(i).nonzero_positions())
-        if any(len(nz.intersection(vs)) & 1 for (vs, rhs) in eqs):
-            badg += 1
+    # image(H) inside the direction space of the solution set  <=>  (homogeneous RREF rows) * Img^T = 0
+    _, _, _, bas = RL.gf2_solve(eqs, nf, want_basis=True)
+    Hom = bas.matrix_from_columns(list(range(nf)))
+    prod = Hom * Img.transpose() if Img.nrows() else None
+    badg = 0 if prod is None else len(set(int(c) for (r, c) in prod.nonzero_positions()))
     log("gauge H: dim %d; image on the free bits dim %d; generators violating a homogeneous equation: %d" % (
         kerH.nrows(), dimH, badg))
     sign_unique = cons_ok and badR == 0 and badg == 0 and (nf - rk) == dimH and not deferred

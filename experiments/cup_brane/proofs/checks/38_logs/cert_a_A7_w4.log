@@ -1,1 +1,3 @@
 # watchdog: sage -python proofs/checks/38_cert_a.py A7_w4 1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7 | mem limit 2.5 GB | timeout 2400 s | start 2026-12-03 14:50:49
+[ 1480.8s] A7_w4  1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7: #runs 12, delta=2 cosets 15 (non-involutions 0), dim B_2 = 27; rank(Id) = 27 -> certificate HOLDS
+# watchdog: exit 0 after 1481 s, peak resident memory of the process tree 0.61 GB

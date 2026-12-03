@@ -1,0 +1,25 @@
+== A5_w3
+  1172  arrow: #cosets with delta = 1 is 1: False; that coset is D_0: False
+   498  arrow: #cosets with delta = 1 is 1: True; that coset is D_0: False
+   576  arrow: #cosets with delta = 1 is 1: True; that coset is D_0: True
+  2246  arrow: number of inversion-free cosets = 1
+  2246  arrow: the inversion-free coset is d_0: True
+  2000  random: number of inversion-free cosets = 1
+  2000  random: the inversion-free coset is d_0: True
+    53  summand: #cosets with delta = 0 is 1: False; that coset is D_0: False
+   382  summand: #cosets with delta = 0 is 1: True; that coset is D_0: True
+   435  summand: number of inversion-free cosets = 1
+   435  summand: the inversion-free coset is d_0: True
+== D5_w5
+   804  arrow: #cosets with delta = 1 is 1: False; that coset is D_0: False
+   372  arrow: #cosets with delta = 1 is 1: True; that coset is D_0: False
+   794  arrow: #cosets with delta = 1 is 1: True; that coset is D_0: True
+  1970  arrow: number of inversion-free cosets = 1
+  1970  arrow: the inversion-free coset is d_0: True
+  2000  random: number of inversion-free cosets = 1
+  2000  random: the inversion-free coset is d_0: True
+    26  summand: #cosets with delta = 0 is 1: False; that coset is D_0: False
+    12  summand: #cosets with delta = 0 is 1: True; that coset is D_0: False
+   291  summand: #cosets with delta = 0 is 1: True; that coset is D_0: True
+   329  summand: number of inversion-free cosets = 1
+   329  summand: the inversion-free coset is d_0: True

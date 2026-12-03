@@ -2,3 +2,11 @@
 [    2.0s] D5_w5: 76 complement types to test; parameters 1 {0.27 GB}
 [   33.6s] U=1554 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '1', '1', '-1'] {0.27 GB}
 [  120.4s] U=1555 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '1', '1'] {0.27 GB}
+[ 1072.5s] U=1556 |S|=10 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '1', '1', '-1', '-1', '-1', '-1', '1', '1', '1'] {0.27 GB}
+[ 1103.5s] U=1557 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '1', '-1', '-1'] {0.27 GB}
+[ 1221.4s] U=1558 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '1', '1', '1', '-1', '-1'] {0.27 GB}
+[ 1617.4s] U=1559 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '1', '1', '-1', '-1', '1'] {0.27 GB}
+[ 1632.5s] U=1560 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '-1'] {0.27 GB}
+[ 1642.4s] U=1561 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1'] {0.27 GB}
+[ 1657.0s] U=1562 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '-1'] {0.27 GB}
+[ 1730.6s] U=1563 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '-1', '1', '1'] {0.27 GB}

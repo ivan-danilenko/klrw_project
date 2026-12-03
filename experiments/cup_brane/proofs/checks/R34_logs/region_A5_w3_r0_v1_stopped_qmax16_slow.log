@@ -1,0 +1,4 @@
+# watchdog: sage -python proofs/checks/R34_region.py --radius 0 | mem limit 4.0 GB | timeout 14400 s | start 2026-12-03 15:05:57
+[    0.4s] region radius 0: Sigma 28 types [3, 26, 33, 34, 82, 83, 84, 85, 86, 87, 88, 91, 93, 160, 166, 169, 170, 177, 191, 318, 319, 323, 335, 625, 637, 642, 645, 1031]; free bits 7132 (baseline-unpinned 858 included); fixed bits 80468
+[  111.4s]    5000 pairs with free bits processed; {'exact pairs': 4821, 'affine': 4998, 'interval pairs': 179} (111 s)
+# watchdog: exit -15 after 188 s, peak resident memory of the process tree 1.01 GB
