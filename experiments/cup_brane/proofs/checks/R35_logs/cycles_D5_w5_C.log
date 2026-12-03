@@ -1,0 +1,135 @@
+# watchdog: python3 proofs/checks/35_blind.py proofs/checks/35_data/pred_D5_w5.txt -- sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/mirror/checks/35_cycles.py D5_w5 --types C | mem limit 3.0 GB | timeout 43200 s | start 2026-12-03 12:05:58
+# blind test, started 2026-12-03T12:05:58
+# prediction file proofs/checks/35_data/pred_D5_w5.txt  SHA-256 8819c9f075c2131736fc533effba57d1741d54e66e6b5e314887a1c0c4f6dc61
+# ---------------- prediction (verbatim) ----------------
+FRONT 35 -- PREDICTIONS P35.1-P35.6 for D_5 w5 (recorded 2026-12-02, see the date line at the end).
+Derived on sl_6 w3 only (35 sections 3-6).  Recorded before any D_5 w5 complement data was read and before any front-35
+script was run on D_5 w5.
+
+Notation.  U = one of the 76 stored complement types of D_5 w5 (26_data/terms_D5_w5.json, canon_D5_w5.json; stored
+idempotents and arrows in the part-0 file of 26_koszul4); x = its stored source state (26); l = its leading state
+(29_data/tri_D5_w5_V2.json.gz); "summand" = another indecomposable summand of P'_x resp. P'_l, with its graded
+multiplicity (35_decomp.py); parameters 1 unless said otherwise.
+
+P35.1 (structure at the source states; 35_decomp.py).  At every one of the 76 source states x: every other summand has
+  multiplicity exactly 1, in degree 0; every whole summand V has exactly one double coset x -> t_V with delta = 0, none
+  with delta < 0, and that coset has no same-colour inversion.  At least one complement occurs as a summand of the
+  source state of another complement (so the recursion is needed).
+  At the leading states: every multiplicity is 1 (degree 0) or q + q^-1.
+
+P35.2 (idempotents; 35_idem.py --controls).  For all 76: g_U := g_x - sum_V a_V b_V / lambda_V (Theorem 35.2 with the
+  recursion; the first delta = 0 cosets with non-zero sandwich for complement summands) EQUALS the stored g_U exactly
+  (operators on M_x) and is idempotent; every negative control is detected (lambda doubled, summand omitted, delta = 2
+  coset in place of the delta = 0 one).
+
+P35.3 (scalars; 35_idem.py --keep, 35_lamrule.py).  At parameters 1 every lambda_V (whole and complement summands) is
+  +1 or -1.  With all parameters kept: the formula again equals the stored g_U for all 76; every lambda_V is a signed
+  monomial in r, t, u; the closed Gysin formula equals lambda_V at every whole summand; every delta = 0 move from a whole
+  summand is a pure split (f_x = 0), and the assignment sum of Lemma 35.5 equals lambda_V, every non-zero assignment
+  integral being +1 or -1.
+
+P35.4 (maps; 35_arrows.py, 35_arrowrule.py).  For every stored arrow of D_5 w5 with at least one complement end (stored
+  states, formula idempotents): no double coset with delta <= 0; every Z_D = g Phi_D g with delta(D) = 1 is kappa_D times
+  the stored arrow with kappa_D in {0, 1, -1}; RULE SHORT -- the delta = 1 coset D with Z_D != 0 and l(d) - N_d minimal --
+  has no tie and gives the stored canonical arrow exactly (kappa = 1), at every such arrow.
+
+P35.5 (leading states; 35_lead.py).  For all 76 complement types: the idempotent built at the leading state by
+  Proposition 35.3 (push-pull candidates of delta = -k cosets for the slot (V, k); for shifted slots also push-pull
+  times one dot, at the target end for b of (V,+1) and at the source end for a of (V,-1)) exists (some candidate pair
+  with non-zero pairing in every slot), is idempotent, and is isomorphic to the stored complement (u v = c g, c != 0).
+  Shifted pairs come with exactly one delta = -1 coset and no delta = +1 coset.
+
+P35.6 (2-cycles; 35_cycles.py, arrows by RULE SHORT with kappa := 1, i.e. no stored arrow used).  At every complement
+  type T (all 76) and at a random sample of 150 whole types with a complement neighbour: the identity components of
+  the 2-cycles reach rank [q^2]C'_TT (certificate 35.6 with identity components, no fall-back to full operators
+  needed), and their kernel equals R31's stored D(T).  Controls: (n1) one 2-cycle negated and (n3) the idempotent of
+  another summand of the neighbour's source state in place of g_U are each detected at more than 90 % of the types
+  where they apply (no prediction for (n2), which was found vacuous in part on sl_6 w3).
+Recorded: 2026-12-02 15:45:07 PST
+
+# ---------------- test command: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/mirror/checks/35_cycles.py D5_w5 --types C ----------------
+[   30.2s] D5_w5: idempotents built; C' to degree 2 {0.92 GB}
+[   30.6s] types to test: 76 {0.98 GB}
+[   35.6s]   T=1554 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {0.99 GB}
+[   44.3s]   T=1555 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[   62.8s]   T=1556 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {0.99 GB}
+[   81.9s]   T=1557 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[   95.1s]   T=1558 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {0.99 GB}
+[  140.3s]   T=1559 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[  148.5s]   T=1560 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {0.99 GB}
+[  161.2s]   T=1561 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[  168.7s]   T=1562 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[  187.7s]   T=1563 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {0.99 GB}
+[  196.0s]   T=1564 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {0.99 GB}
+[  243.5s]   T=1565 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[  248.5s]   T=1566 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {0.99 GB}
+[  255.7s]   T=1567 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {0.99 GB}
+[  264.1s]   T=1568 (complement): |N(T)| = 11, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  283.7s]   T=1569 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  296.0s]   T=1570 (complement): |N(T)| = 13, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  338.9s]   T=1571 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  344.1s]   T=1572 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  348.0s]   T=1573 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  366.3s]   T=1574 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  376.0s]   T=1575 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  380.1s]   T=1576 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  393.3s]   T=1577 (complement): |N(T)| = 15, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  397.7s]   T=1578 (complement): |N(T)| = 15, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  416.2s]   T=1579 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  434.3s]   T=1580 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  437.8s]   T=1581 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  452.0s]   T=1582 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  469.7s]   T=1583 (complement): |N(T)| = 15, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  487.2s]   T=1584 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  531.5s]   T=1585 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  573.7s]   T=1586 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  619.9s]   T=1587 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  628.0s]   T=1588 (complement): |N(T)| = 15, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  674.0s]   T=1589 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  683.3s]   T=1590 (complement): |N(T)| = 15, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  701.6s]   T=1591 (complement): |N(T)| = 15, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  727.5s]   T=1592 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  740.3s]   T=1593 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  757.7s]   T=1594 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  783.2s]   T=1595 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  796.0s]   T=1596 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  821.4s]   T=1597 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  866.3s]   T=1598 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  879.8s]   T=1599 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.00 GB}
+[  897.4s]   T=1600 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  905.4s]   T=1601 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[  913.6s]   T=1602 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  932.0s]   T=1603 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  950.8s]   T=1604 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  969.3s]   T=1605 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.00 GB}
+[  981.5s]   T=1606 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.00 GB}
+[ 1017.6s]   T=1607 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1025.0s]   T=1608 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1062.1s]   T=1609 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1071.6s]   T=1610 (complement): |N(T)| = 15, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1081.0s]   T=1611 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1087.3s]   T=1612 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1105.4s]   T=1613 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1113.2s]   T=1614 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1161.9s]   T=1615 (complement): |N(T)| = 13, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1171.7s]   T=1616 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1187.3s]   T=1617 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1207.8s]   T=1618 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1217.6s]   T=1619 (complement): |N(T)| = 13, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1226.7s]   T=1620 (complement): |N(T)| = 13, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1232.8s]   T=1621 (complement): |N(T)| = 14, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1258.5s]   T=1622 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1272.5s]   T=1623 (complement): |N(T)| = 14, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1292.2s]   T=1624 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1301.9s]   T=1625 (complement): |N(T)| = 13, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1318.2s]   T=1626 (complement): |N(T)| = 11, dim B_2 = 10, rank(Id) = 10, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1324.5s]   T=1627 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1371.2s]   T=1628 (complement): |N(T)| = 12, dim B_2 = 11, rank(Id) = 11, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1384.2s]   T=1629 (complement): |N(T)| = 13, dim B_2 = 12, rank(Id) = 12, certificate True, kernel == D_R31 True {1.01 GB}
+[ 1384.2s]      76  complement T: certificate with Id components: True {1.01 GB}
+[ 1384.2s]      76  complement T: kernel == D_R31(T): True (certified True) {1.01 GB}
+[ 1384.2s]      76  control (n1) one 2-cycle negated: detected True {1.01 GB}
+[ 1384.2s]      24  control (n2) complement idempotent omitted in one 2-cycle: detected False {1.01 GB}
+[ 1384.2s]      24  control (n3) wrong summand (eps_W of another summand of the neighbour's source in place of g_U): detected True {1.01 GB}
+[ 1384.2s] done {1.01 GB}
+# watchdog: exit 0 after 1385 s, peak resident memory of the process tree 1.02 GB

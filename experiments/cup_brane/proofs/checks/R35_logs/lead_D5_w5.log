@@ -1,0 +1,151 @@
+# watchdog: python3 proofs/checks/35_blind.py proofs/checks/35_data/pred_D5_w5.txt -- sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/mirror/checks/35_lead.py D5_w5 | mem limit 3.0 GB | timeout 43200 s | start 2026-12-03 11:27:06
+# blind test, started 2026-12-03T11:27:06
+# prediction file proofs/checks/35_data/pred_D5_w5.txt  SHA-256 8819c9f075c2131736fc533effba57d1741d54e66e6b5e314887a1c0c4f6dc61
+# ---------------- prediction (verbatim) ----------------
+FRONT 35 -- PREDICTIONS P35.1-P35.6 for D_5 w5 (recorded 2026-12-02, see the date line at the end).
+Derived on sl_6 w3 only (35 sections 3-6).  Recorded before any D_5 w5 complement data was read and before any front-35
+script was run on D_5 w5.
+
+Notation.  U = one of the 76 stored complement types of D_5 w5 (26_data/terms_D5_w5.json, canon_D5_w5.json; stored
+idempotents and arrows in the part-0 file of 26_koszul4); x = its stored source state (26); l = its leading state
+(29_data/tri_D5_w5_V2.json.gz); "summand" = another indecomposable summand of P'_x resp. P'_l, with its graded
+multiplicity (35_decomp.py); parameters 1 unless said otherwise.
+
+P35.1 (structure at the source states; 35_decomp.py).  At every one of the 76 source states x: every other summand has
+  multiplicity exactly 1, in degree 0; every whole summand V has exactly one double coset x -> t_V with delta = 0, none
+  with delta < 0, and that coset has no same-colour inversion.  At least one complement occurs as a summand of the
+  source state of another complement (so the recursion is needed).
+  At the leading states: every multiplicity is 1 (degree 0) or q + q^-1.
+
+P35.2 (idempotents; 35_idem.py --controls).  For all 76: g_U := g_x - sum_V a_V b_V / lambda_V (Theorem 35.2 with the
+  recursion; the first delta = 0 cosets with non-zero sandwich for complement summands) EQUALS the stored g_U exactly
+  (operators on M_x) and is idempotent; every negative control is detected (lambda doubled, summand omitted, delta = 2
+  coset in place of the delta = 0 one).
+
+P35.3 (scalars; 35_idem.py --keep, 35_lamrule.py).  At parameters 1 every lambda_V (whole and complement summands) is
+  +1 or -1.  With all parameters kept: the formula again equals the stored g_U for all 76; every lambda_V is a signed
+  monomial in r, t, u; the closed Gysin formula equals lambda_V at every whole summand; every delta = 0 move from a whole
+  summand is a pure split (f_x = 0), and the assignment sum of Lemma 35.5 equals lambda_V, every non-zero assignment
+  integral being +1 or -1.
+
+P35.4 (maps; 35_arrows.py, 35_arrowrule.py).  For every stored arrow of D_5 w5 with at least one complement end (stored
+  states, formula idempotents): no double coset with delta <= 0; every Z_D = g Phi_D g with delta(D) = 1 is kappa_D times
+  the stored arrow with kappa_D in {0, 1, -1}; RULE SHORT -- the delta = 1 coset D with Z_D != 0 and l(d) - N_d minimal --
+  has no tie and gives the stored canonical arrow exactly (kappa = 1), at every such arrow.
+
+P35.5 (leading states; 35_lead.py).  For all 76 complement types: the idempotent built at the leading state by
+  Proposition 35.3 (push-pull candidates of delta = -k cosets for the slot (V, k); for shifted slots also push-pull
+  times one dot, at the target end for b of (V,+1) and at the source end for a of (V,-1)) exists (some candidate pair
+  with non-zero pairing in every slot), is idempotent, and is isomorphic to the stored complement (u v = c g, c != 0).
+  Shifted pairs come with exactly one delta = -1 coset and no delta = +1 coset.
+
+P35.6 (2-cycles; 35_cycles.py, arrows by RULE SHORT with kappa := 1, i.e. no stored arrow used).  At every complement
+  type T (all 76) and at a random sample of 150 whole types with a complement neighbour: the identity components of
+  the 2-cycles reach rank [q^2]C'_TT (certificate 35.6 with identity components, no fall-back to full operators
+  needed), and their kernel equals R31's stored D(T).  Controls: (n1) one 2-cycle negated and (n3) the idempotent of
+  another summand of the neighbour's source state in place of g_U are each detected at more than 90 % of the types
+  where they apply (no prediction for (n2), which was found vacuous in part on sl_6 w3).
+Recorded: 2026-12-02 15:45:07 PST
+
+# ---------------- test command: sage -python /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/mirror/checks/35_lead.py D5_w5 ----------------
+[    1.7s] D5_w5: source idempotents rebuilt (formula of 35_idem) {0.29 GB}
+[    5.7s] U=1554 lead=4 3 2 3 1 2 W5 5 W4 4 3 5: 6 slots [(1059, 0), (1060, 0), (1123, 0), (1125, 0), (1297, 0), (1298, 0)], lambdas ['-1', '1', '-1', '1', '1', '-1'], idempotent True, iso c = -1 {0.29 GB}
+[   11.9s] U=1555 lead=4 2 3 1 W5 5 3 2 W4 4 3 5: 4 slots [(1123, 0), (1125, 0), (1129, 0), (1554, 0)], lambdas ['1', '-1', '1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[   15.7s] U=1557 lead=4 3 3 2 1 W5 5 W4 4 3 2 5: 3 slots [(1062, 0), (1295, 0), (1300, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[   27.7s] U=1558 lead=4 3 W5 5 3 2 1 W4 4 3 2 5: 6 slots [(1062, 0), (1068, 0), (1295, 0), (1300, 0), (1308, 0), (1557, 0)], lambdas ['-1', '1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[   29.4s] U=1574 lead=5 4 3 3 1 2 W5 5 W4 4 3 2: 2 slots [(274, 0), (276, 0)], lambdas ['-1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[   30.1s] U=1575 lead=5 4 2 2 3 3 1 W5 5 W4 4 3: 1 slots [(493, 0)], lambdas ['1'], idempotent True, iso c = -1 {0.29 GB}
+[   31.1s] U=1576 lead=5 4 3 2 3 1 2 W5 W4 4 3 5: 3 slots [(273, 0), (427, 0), (842, 0)], lambdas ['-1', '1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[   32.2s] U=1577 lead=5 4 3 2 3 1 2 W5 5 3 W4 4: 3 slots [(275, 0), (427, 0), (844, 0)], lambdas ['-1', '1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[   32.9s] U=1578 lead=5 4 3 2 3 1 W5 5 W4 4 3 2: 2 slots [(427, 0), (841, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[   35.1s] U=1579 lead=5 4 4 3 2 3 1 2 W5 5 3 W4: 3 slots [(254, 0), (418, 0), (817, 0)], lambdas ['-1', '1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[   37.1s] U=1580 lead=5 5 4 3 2 3 1 2 W5 W4 4 3: 3 slots [(262, 0), (422, 0), (825, 0)], lambdas ['-1', '1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[   38.3s] U=1582 lead=5 4 3 3 2 1 W5 W4 4 3 2 5: 2 slots [(276, 0), (845, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[   39.4s] U=1583 lead=5 4 3 3 2 1 W5 5 3 2 W4 4: 2 slots [(276, 0), (845, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[   41.0s] U=1584 lead=5 4 3 3 2 W5 5 W4 4 3 2 1: 2 slots [(843, 0), (845, 0)], lambdas ['-1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[   43.3s] U=1585 lead=5 4 4 3 3 2 1 W5 5 3 2 W4: 2 slots [(255, 0), (818, 0)], lambdas ['1', '-1'], idempotent True, iso c = -1 {0.29 GB}
+[   45.6s] U=1586 lead=5 5 4 3 3 2 1 W5 W4 4 3 2: 2 slots [(263, 0), (826, 0)], lambdas ['1', '-1'], idempotent True, iso c = -1 {0.29 GB}
+[   79.6s] U=1587 lead=5 3 4 3 1 2 W5 5 3 2 W4 4: 8 slots [(276, 1), (263, 0), (275, 0), (310, 0), (312, 0), (326, 0), (1071, 0), (276, -1)], lambdas ['-1', '-1', '-1', '1', '1', '-1', '1', '-1'], idempotent True, iso c = -1 {0.29 GB}
+[  123.0s] U=1588 lead=5 3 4 3 2 3 1 2 W5 5 W4 4: 9 slots [(276, 1), (845, 1), (312, 0), (326, 0), (427, 0), (909, 0), (932, 0), (276, -1), (845, -1)], lambdas ['-1', '1', '1', '-1', '1', '-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[  156.4s] U=1589 lead=5 3 4 3 2 W5 5 3 2 1 W4 4: 8 slots [(845, 1), (826, 0), (844, 0), (907, 0), (909, 0), (932, 0), (1311, 0), (845, -1)], lambdas ['-1', '-1', '-1', '1', '1', '-1', '1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  158.7s] U=1590 lead=5 3 2 3 4 1 2 3 W5 5 W4 4: 4 slots [(309, 0), (449, 0), (458, 0), (906, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = -1 {0.29 GB}
+[  160.5s] U=1591 lead=5 3 2 3 4 1 W5 5 3 2 W4 4: 3 slots [(449, 0), (458, 0), (903, 0)], lambdas ['-1', '1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  194.2s] U=1592 lead=5 2 3 4 2 3 1 W5 5 3 W4 4: 8 slots [(493, 1), (491, 0), (500, 0), (503, 0), (893, 0), (895, 0), (1155, 0), (493, -1)], lambdas ['-1', '1', '-1', '1', '-1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.29 GB}
+[  208.8s] U=1593 lead=5 3 2 3 4 W5 5 3 2 1 W4 4: 6 slots [(582, 0), (588, 0), (907, 0), (909, 0), (932, 0), (1589, 0)], lambdas ['-1', '1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.29 GB}
+[  289.8s] U=1594 lead=5 5 3 4 3 2 3 1 2 W5 W4 4: 9 slots [(263, 1), (826, 1), (289, 0), (293, 0), (422, 0), (868, 0), (874, 0), (263, -1), (826, -1)], lambdas ['-1', '1', '1', '-1', '1', '-1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  308.6s] U=1595 lead=5 2 3 1 2 3 4 W5 5 3 W4 4: 6 slots [(36, 0), (39, 0), (448, 0), (500, 0), (503, 0), (1592, 0)], lambdas ['-1', '1', '-1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  323.5s] U=1596 lead=5 3 1 2 3 4 W5 5 3 2 W4 4: 6 slots [(118, 0), (124, 0), (310, 0), (312, 0), (326, 0), (1587, 0)], lambdas ['-1', '1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  327.1s] U=1597 lead=5 5 3 2 3 4 1 2 3 W5 W4 4: 4 slots [(288, 0), (435, 0), (438, 0), (867, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  328.3s] U=1599 lead=5 4 3 3 2 1 W5 5 3 2 4 W4: 2 slots [(268, 0), (833, 0)], lambdas ['1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  332.9s] U=1600 lead=5 3 2 3 4 1 2 W5 5 3 4 W4: 6 slots [(308, 0), (311, 0), (447, 0), (449, 0), (905, 0), (908, 0)], lambdas ['1', '-1', '-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.31 GB}
+[  334.1s] U=1601 lead=5 4 3 2 3 1 2 W5 5 3 4 W4: 3 slots [(267, 0), (424, 0), (832, 0)], lambdas ['-1', '1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  335.1s] U=1604 lead=3 5 4 3 3 2 2 1 W5 5 W4 4: 1 slots [(845, 0)], lambdas ['1'], idempotent True, iso c = 1 {0.31 GB}
+[  507.3s] U=1605 lead=3 5 3 4 2 3 4 1 2 W5 5 W4: 11 slots [(312, 1), (909, 1), (189, 0), (449, 0), (694, 0), (713, 0), (901, 0), (1025, 0), (1243, 0), (312, -1), (909, -1)], lambdas ['-1', '1', '1', '1', '1', '-1', '-1', '-1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  540.8s] U=1607 lead=4 3 5 3 1 2 W5 W4 4 3 2 5: 8 slots [(276, 1), (237, 0), (239, 0), (255, 0), (273, 0), (335, 0), (1062, 0), (276, -1)], lambdas ['-1', '1', '1', '-1', '-1', '1', '-1', '-1'], idempotent True, iso c = -1 {0.31 GB}
+[  583.9s] U=1608 lead=4 3 5 3 2 3 1 2 W5 5 W4 4: 9 slots [(276, 1), (845, 1), (239, 0), (427, 0), (796, 0), (1062, 0), (1300, 0), (276, -1), (845, -1)], lambdas ['-1', '1', '1', '1', '-1', '-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.31 GB}
+[  617.1s] U=1609 lead=4 3 5 3 2 W5 W4 4 3 2 1 5: 8 slots [(845, 1), (794, 0), (796, 0), (818, 0), (842, 0), (943, 0), (1300, 0), (845, -1)], lambdas ['-1', '1', '1', '-1', '-1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  627.0s] U=1610 lead=3 2 3 5 4 3 1 2 W5 5 W4 4: 5 slots [(367, 0), (368, 0), (696, 0), (1097, 0), (1423, 0)], lambdas ['1', '-1', '-1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  675.7s] U=1612 lead=3 2 3 5 4 3 2 1 W5 5 W4 4: 10 slots [(517, 0), (518, 0), (706, 0), (713, 0), (714, 0), (1162, 0), (1243, 0), (1463, 0), (1511, 0), (1604, 0)], lambdas ['1', '-1', '1', '-1', '1', '-1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  756.7s] U=1613 lead=4 4 3 5 3 2 3 1 2 W5 5 W4: 9 slots [(255, 1), (818, 1), (250, 0), (418, 0), (813, 0), (1045, 0), (1275, 0), (255, -1), (818, -1)], lambdas ['-1', '1', '1', '1', '-1', '-1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  800.4s] U=1614 lead=4 3 5 3 2 3 4 1 2 W5 5 W4: 9 slots [(268, 1), (833, 1), (238, 0), (424, 0), (795, 0), (1040, 0), (1267, 0), (268, -1), (833, -1)], lambdas ['-1', '1', '1', '1', '-1', '-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.31 GB}
+[  808.8s] U=1615 lead=3 2 3 5 4 1 2 3 4 W5 5 W4: 7 slots [(180, 0), (186, 0), (360, 0), (367, 0), (704, 0), (710, 0), (1097, 0)], lambdas ['1', '-1', '-1', '-1', '-1', '1', '1'], idempotent True, iso c = -1 {0.31 GB}
+[  811.0s] U=1616 lead=4 3 2 3 5 1 2 3 W5 5 W4 4: 4 slots [(236, 0), (407, 0), (793, 0), (1125, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = -1 {0.31 GB}
+[  812.7s] U=1617 lead=4 3 2 3 5 1 W5 W4 4 3 2 5: 3 slots [(407, 0), (788, 0), (1125, 0)], lambdas ['-1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  846.3s] U=1618 lead=4 2 3 5 2 3 1 W5 W4 4 3 5: 8 slots [(493, 1), (481, 0), (487, 0), (507, 0), (776, 0), (778, 0), (1151, 0), (493, -1)], lambdas ['-1', '-1', '1', '-1', '-1', '1', '1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  861.1s] U=1619 lead=4 3 2 3 5 W5 W4 4 3 2 1 5: 6 slots [(551, 0), (794, 0), (796, 0), (1185, 0), (1300, 0), (1609, 0)], lambdas ['-1', '1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  864.7s] U=1622 lead=4 4 3 2 3 5 1 2 3 W5 5 W4: 4 slots [(249, 0), (415, 0), (812, 0), (1115, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  867.1s] U=1623 lead=4 3 2 3 5 1 2 3 4 W5 5 W4: 4 slots [(235, 0), (406, 0), (792, 0), (1111, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  885.9s] U=1624 lead=4 2 3 1 2 3 5 W5 W4 4 3 5: 6 slots [(17, 0), (405, 0), (481, 0), (957, 0), (1151, 0), (1618, 0)], lambdas ['-1', '-1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  901.1s] U=1625 lead=4 3 1 2 3 5 W5 W4 4 3 2 5: 6 slots [(87, 0), (237, 0), (239, 0), (991, 0), (1062, 0), (1607, 0)], lambdas ['-1', '1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  944.7s] U=1627 lead=5 3 4 3 2 3 5 1 2 W5 W4 4: 9 slots [(258, 1), (821, 1), (283, 0), (284, 0), (420, 0), (859, 0), (860, 0), (258, -1), (821, -1)], lambdas ['-1', '1', '1', '-1', '1', '-1', '1', '-1', '1'], idempotent True, iso c = -1 {0.31 GB}
+[  953.0s] U=1628 lead=3 2 3 5 4 1 2 3 5 W5 W4 4: 7 slots [(177, 0), (181, 0), (361, 0), (367, 0), (368, 0), (701, 0), (705, 0)], lambdas ['-1', '1', '-1', '-1', '1', '1', '-1'], idempotent True, iso c = -1 {0.31 GB}
+[  955.3s] U=1629 lead=5 3 2 3 4 1 2 3 5 W5 W4 4: 4 slots [(281, 0), (431, 0), (432, 0), (857, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.31 GB}
+[  960.9s] U=1556 lead=5 4 2 3 1 W5 5 3 2 W4 4 3: 4 slots [(422, 0), (426, 0), (1130, 0), (1580, 0)], lambdas ['-1', '-1', '1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  974.1s] U=1559 lead=5 4 3 W5 5 3 2 1 W4 4 3 2: 6 slots [(263, 0), (826, 0), (841, 0), (1071, 0), (1311, 0), (1586, 0)], lambdas ['-1', '1', '-1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.31 GB}
+[  998.3s] U=1561 lead=3 2 3 4 1 2 3 5 W5 5 W4 4: 9 slots [(177, 0), (367, 0), (368, 0), (701, 0), (1022, 0), (1097, 0), (1240, 0), (1423, 0), (1628, 0)], lambdas ['1', '1', '-1', '-1', '-1', '-1', '1', '1', '-1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1084.4s] U=1563 lead=5 3 W5 5 3 2 1 4 3 2 W4 4: 10 slots [(289, 0), (293, 0), (868, 0), (874, 0), (903, 0), (1083, 0), (1334, 0), (1413, 0), (1553, 0), (1594, 0)], lambdas ['1', '-1', '-1', '1', '-1', '-1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1099.8s] U=1564 lead=2 3 1 W5 5 3 2 4 3 5 W4 4: 6 slots [(1095, 0), (1097, 0), (1134, 0), (1423, 0), (1443, 0), (1561, 0)], lambdas ['1', '1', '-1', '-1', '1', '-1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1115.3s] U=1565 lead=5 2 3 1 W5 5 3 2 4 3 W4 4: 6 slots [(435, 0), (438, 0), (448, 0), (1137, 0), (1446, 0), (1597, 0)], lambdas ['1', '-1', '-1', '-1', '1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1125.7s] U=1566 lead=5 3 2 3 1 2 W5 5 3 4 W4 4: 7 slots [(311, 0), (325, 0), (449, 0), (458, 0), (908, 0), (931, 0), (1600, 0)], lambdas ['1', '-1', '-1', '1', '-1', '1', '-1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1131.4s] U=1567 lead=5 2 3 1 W5 W4 4 3 2 5 3 4: 4 slots [(457, 0), (458, 0), (462, 0), (1566, 0)], lambdas ['1', '-1', '1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1136.3s] U=1568 lead=5 4 2 3 1 W5 W4 4 3 2 5 3: 4 slots [(418, 0), (426, 0), (463, 0), (1579, 0)], lambdas ['-1', '-1', '1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1149.4s] U=1571 lead=5 4 3 W5 W4 4 3 2 1 5 3 2: 6 slots [(255, 0), (335, 0), (818, 0), (841, 0), (943, 0), (1585, 0)], lambdas ['-1', '1', '1', '-1', '-1', '-1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1153.3s] U=1572 lead=5 4 2 3 1 2 3 W5 5 W4 4 3: 4 slots [(29, 0), (426, 0), (493, 0), (1575, 0)], lambdas ['1', '-1', '-1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1157.2s] U=1573 lead=5 4 3 1 2 3 W5 5 W4 4 3 2: 4 slots [(105, 0), (274, 0), (276, 0), (1574, 0)], lambdas ['1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1161.1s] U=1581 lead=5 4 3 2 3 W5 5 W4 4 3 2 1: 4 slots [(569, 0), (843, 0), (845, 0), (1584, 0)], lambdas ['1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1170.6s] U=1598 lead=5 3 4 3 2 1 W5 5 3 2 4 W4: 6 slots [(268, 0), (312, 0), (833, 0), (902, 0), (909, 0), (1599, 0)], lambdas ['1', '-1', '-1', '1', '1', '1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1589.4s] U=1602 lead=3 5 3 2 3 4 1 2 W5 5 W4 4: 19 slots [(312, 1), (326, 1), (909, 1), (932, 1), (189, 0), (190, 0), (449, 0), (458, 0), (713, 0), (714, 0), (1025, 0), (1243, 0), (1386, 0), (1511, 0), (1605, 0), (312, -1), (326, -1), (909, -1), (932, -1)], lambdas ['1', '-1', '-1', '1', '-1', '1', '-1', '1', '1', '-1', '1', '-1', '-1', '1', '-1', '1', '-1', '-1', '1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1592.0s] U=1603 lead=3 5 4 3 3 2 1 2 W5 5 W4 4: 3 slots [(276, 0), (845, 0), (1604, 0)], lambdas ['1', '-1', '-1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1615.2s] U=1606 lead=3 2 3 5 1 2 3 4 W5 5 W4 4: 9 slots [(186, 0), (187, 0), (367, 0), (368, 0), (710, 0), (711, 0), (1097, 0), (1423, 0), (1615, 0)], lambdas ['1', '-1', '1', '-1', '-1', '1', '-1', '1', '-1'], idempotent True, iso c = -1 {0.32 GB}
+[ 1618.2s] U=1611 lead=2 3 5 4 3 2 3 1 W5 5 W4 4: 4 slots [(493, 0), (569, 0), (657, 0), (1612, 0)], lambdas ['-1', '-1', '1', '1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1705.2s] U=1620 lead=2 3 1 2 3 5 4 3 W5 5 W4 4: 10 slots [(0, 0), (1, 0), (362, 0), (464, 0), (465, 0), (944, 0), (1138, 0), (1335, 0), (1447, 0), (1611, 0)], lambdas ['1', '-1', '-1', '-1', '1', '-1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1754.9s] U=1621 lead=3 1 2 3 5 4 3 2 W5 5 W4 4: 10 slots [(53, 0), (54, 0), (182, 0), (189, 0), (190, 0), (968, 0), (1025, 0), (1351, 0), (1386, 0), (1603, 0)], lambdas ['1', '-1', '1', '-1', '1', '-1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.32 GB}
+[ 1810.5s] U=1626 lead=3 5 3 4 2 3 5 1 2 W5 W4 4: 10 slots [(189, 0), (190, 0), (283, 0), (284, 0), (695, 0), (713, 0), (714, 0), (859, 0), (860, 0), (1627, 0)], lambdas ['1', '-1', '-1', '1', '1', '-1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 2236.7s] U=1560 lead=3 4 3 2 3 5 1 2 W5 5 W4 4: 19 slots [(239, 1), (796, 1), (1062, 1), (1300, 1), (189, 0), (190, 0), (407, 0), (713, 0), (714, 0), (1025, 0), (1125, 0), (1243, 0), (1386, 0), (1511, 0), (1626, 0), (239, -1), (796, -1), (1062, -1), (1300, -1)], lambdas ['1', '-1', '-1', '1', '-1', '1', '-1', '1', '-1', '1', '1', '-1', '-1', '1', '-1', '1', '-1', '-1', '1'], idempotent True, iso c = -1 {0.32 GB}
+[ 2308.4s] U=1562 lead=3 W5 5 3 2 1 4 3 2 5 W4 4: 10 slots [(1025, 0), (1078, 0), (1236, 0), (1243, 0), (1326, 0), (1386, 0), (1410, 0), (1511, 0), (1548, 0), (1560, 0)], lambdas ['1', '-1', '1', '-1', '1', '-1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.32 GB}
+[ 2320.5s] U=1569 lead=5 3 3 2 1 W5 5 3 2 4 W4 4: 5 slots [(312, 0), (326, 0), (909, 0), (932, 0), (1598, 0)], lambdas ['-1', '1', '1', '-1', '1'], idempotent True, iso c = 1 {0.32 GB}
+[ 2332.0s] U=1570 lead=5 3 W5 W4 4 3 2 1 5 3 2 4: 6 slots [(326, 0), (332, 0), (928, 0), (932, 0), (940, 0), (1569, 0)], lambdas ['-1', '1', '1', '1', '-1', '-1'], idempotent True, iso c = 1 {0.32 GB}
+[ 2332.0s]      61  N off-diagonal entries: none {0.32 GB}
+[ 2332.0s]      15  N off-diagonal entries: some {0.32 GB}
+[ 2332.0s]      15  control (N replaced by its diagonal) detected (not idempotent): True {0.32 GB}
+[ 2332.0s]      76  idempotent: True {0.32 GB}
+[ 2332.0s]      76  iso with the stored complement (u v = c g, c != 0): True {0.32 GB}
+[ 2332.0s]      23  slot complement, shift +0: lambda = -1 {0.32 GB}
+[ 2332.0s]      11  slot complement, shift +0: lambda = 1 {0.32 GB}
+[ 2332.0s]     358  slot shift +0: chosen coset pair = first (True); #cosets a/b = 1/1 {0.32 GB}
+[ 2332.0s]       1  slot shift +0: chosen coset pair = first (True); #cosets a/b = 12/12 {0.32 GB}
+[ 2332.0s]      11  slot shift +0: chosen coset pair = first (True); #cosets a/b = 2/2 {0.32 GB}
+[ 2332.0s]      11  slot shift +0: chosen coset pair = first (True); #cosets a/b = 3/3 {0.32 GB}
+[ 2332.0s]       4  slot shift +0: chosen coset pair = first (True); #cosets a/b = 4/4 {0.32 GB}
+[ 2332.0s]       6  slot shift +0: chosen coset pair = first (True); #cosets a/b = 5/5 {0.32 GB}
+[ 2332.0s]       4  slot shift +0: chosen coset pair = first (True); #cosets a/b = 7/7 {0.32 GB}
+[ 2332.0s]      28  slot shift +1: chosen coset pair = first (False); #cosets a/b = 1/0 {0.32 GB}
+[ 2332.0s]      28  slot shift -1: chosen coset pair = first (False); #cosets a/b = 0/1 {0.32 GB}
+[ 2332.0s]     174  slot whole, shift +0: lambda = -1 {0.32 GB}
+[ 2332.0s]     187  slot whole, shift +0: lambda = 1 {0.32 GB}
+[ 2332.0s]      17  slot whole, shift +1: lambda = -1 {0.32 GB}
+[ 2332.0s]      11  slot whole, shift +1: lambda = 1 {0.32 GB}
+[ 2332.0s]      17  slot whole, shift -1: lambda = -1 {0.32 GB}
+[ 2332.0s]      11  slot whole, shift -1: lambda = 1 {0.32 GB}
+[ 2332.0s] done {0.32 GB}
+# watchdog: exit 0 after 2332 s, peak resident memory of the process tree 0.34 GB

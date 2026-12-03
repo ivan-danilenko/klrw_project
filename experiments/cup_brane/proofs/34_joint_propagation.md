@@ -448,6 +448,49 @@ peeling/merging: 215k × 58k at 800 sources, 552 s; peak 4.7 GB). Scaling to D_6
 So a D_6 ω_6 attempt would cost at least on the order of `10^2–10^3` CPU-hours for input and enumeration, plus a new
 elimination method, with no guarantee that the propagation reaches all types.
 
+## 6. Negative controls
+
+* **Verifier** (sl_4 ω_2): one bit of `R′` flipped → mismatch (32 inconsistent sign equations); one 2-cycle sign flipped
+  in one `D′(T)` → mismatch (3). [computed; console runs, §2 step 6]
+* **Single-flip rigidity of a reconstruction** (`34_flip.py`, direct exact ranks, independent of the solver): D_4 ω_1:
+  300 / 300 random bit flips and 116 / 116 single 2-cycle sign flips change some `dim A_3` (console run, not logged).
+  sl_6 ω_3: see below (pending / not run).
+* **Wrong input, sl_5 ω_2** (`34_prop.py A4_w2 --seed-wrong-c3 5,3`, log `34_logs/ctl_A4_w2_wrongc3.log`): `[q^3]C′` at
+  the non-adjacent pair (5, 3) raised by one → **detected**: the admissible set of that pair is empty, the run reports
+  an inconsistency and does not produce a reconstruction.
+* **"Wrong" diagonal space, sl_5 ω_2** (`--seed-wrong-D 0`, log `34_logs/ctl_A4_w2_wrongD.log`): the sign of the
+  2-cycle through type 2 flipped in `D_rule(0)` → **not detected, and rightly so**: the run is complete and consistent
+  and its output equals the stored `R` up to an arrow sign change (`34_verify.py A4_w2 --tag ctl_wrongD`). Reason
+  [proved: §1.2]: `{0}` is a singleton matroid component of `D(2)` (components at 2: `{0}, {4,5,21,56}, {8}, {24}`),
+  so flipping `ε_{0→2} + ε_{2→0}` changes `D(0)` exactly by this coordinate sign and leaves every other `D` unchanged —
+  the "wrong" input is a gauge transform of the right one. Lesson for controls: a seeded diagonal error is an error
+  only if the flipped 2-cycle `(T, U)` lies in a component of size ≥ 2 at `U` as well (here `U = 18` or `31`).
+  A control of that kind and the controls (i)–(iii) of P34.3 on sl_6 ω_3 are listed in §8 as not run / run, as the case may be.
+
+## 7. The procedure as an algorithm (what a D_6 ω_6 attempt would run)
+
+**Input:** the type list (states / integer combinations of states), the idempotents `g_T` of the whole types; nothing
+else. **Output:** either relation spaces `R′` (signs and all `D(T)`) together with a certificate that every candidate
+is a sign transform of `R′`, or the exact set of undetermined data.
+1. `C′` mod `q^4` at all pairs within quiver distance 3 (Lemma 26.1 series); arrows `= {[q^1]C′ = 1}`.
+2. Shapes of the off-diagonal blocks from `(k, [q^2]C′)` (Conj. 31.3 — **conjecture**); abort if a block is outside
+   the four shapes. Check uniqueness of the `±1` normalisation by the mod-2 rank (§1.5; **computed**, here exact).
+3. Rule 32.8 at the covered types, with R32's certificate `rank(Id) = dim B_2(T,T)` (**proved** for inversion-free
+   arrows given Prop. 32.4; `Φ ≠ 0` at inversion arrows **computed**); `D = 0` / `D = all` where forced.
+4. Gauge `G₀` and slice (§1.4).
+5. Round 0: exact admissible sets of every pair with known diagonal spaces; rank-interval sets (step 2′) of the others;
+   affine hulls as GF(2) equations.
+6. Exact GF(2) elimination (union-find + peeling/merging + dense core), pinned bits.
+7. Rounds: certificates (R31 §5.3) at unknown types from pairs with pinned bits and known other end; newly usable pairs
+   exactly; deferred pairs; elimination; until nothing changes.
+8. If incomplete and the remaining sign freedom is small: branch (each branch propagated; inconsistent branches
+   discarded).
+9. Existence: `dim A_3(R′) = [q^3]C′` at every pair.
+**Hypotheses for "`R′` ≅ the true `R`":** Conj. 31.3 (shapes and `±1`), `dim A_3 = [q^3]C′` for the true `B` (computed
+in the seven cases; would follow from Koszulity), Rule 32.8's correctness at the covered types and the compatibility
+(H-λ) of its normalisation with the `±1` one (computed). **Not a hypothesis:** Rule G — the procedure decides it. The
+uniqueness statement "`S` is one orbit" needs none of these beyond the definition of `S`; it is a computation.
+
 ## Predictions
 
 * **P34.1** (written 2026-12-02 09:44, file `checks/34_data/pred_P34_1.txt`, SHA-256
@@ -484,5 +527,43 @@ elimination method, with no guarantee that the propagation reaches all types.
   (d) equal to the stored `R` up to signs; (e) every admissible set affine. Confidence (b) ≈ 70 %.
   **Outcome so far: (e) FAILED** — round 0 of the first (killed) run already found 15 admissible sets that are not
   affine (`34_logs/prop_D5_w5_v1_killed_mem.log`); the procedure uses their affine hulls, which is valid but weaker.
-  Since the run used for the outcome adds `--local 4000 --elim-every 100000` (a different, sound but possibly
-  incomplete pinning method, forced by the memory limit), (b) is tested for that variant.
+  The runs after round 0 use `--compress --cap 12 --elim-once-per-round` (sound but possibly incomplete pinning,
+  forced by the 8 GB limit; `--local 4000` was tried and found too weak, §4.4); (b) is tested for that variant.
+
+## 8. Status
+
+**Proved** (elementary, in this file): the gauge description (§1.1–1.2); the slice lemma (every `G₀`-orbit meets the
+slice once, §1.4); exactness of the enumeration modulo the local gauge (R31 §3.1, restated); validity of affine hulls
+and of the rank-interval relaxation (step 2′); the certificate identity `dim(D ∩ Z) = rank(other) + dim D − (#paths −
+[q^3]C′)` (R31 §5.3); `rank_2 ≤ rank_ℚ` for the uniqueness of the `±1` normalisation (§1.5).
+
+**Computed** (exact; scripts and logs named at each statement):
+* `C′` mod `q^4` from the states in all seven cases (sums = R31's); Rule 32.8 certificates at every covered type of all
+  seven cases (and the partial rule at 297 / 540 and 458 / 624 uncovered whole types of sl_6 ω_3 / D_5 ω_5).
+* Uniqueness of the `±1` normalisation (up to vertex rescaling, common scalar, signs) in all seven cases — new for
+  sl_6 ω_3 and D_5 ω_5; hence the diagonal coefficients `4` (sl_6 ω_3) and `3, 5/2` (D_5 ω_5) are invariants up to sign.
+* All-whole cases: the products-free procedure determines `R` up to arrow signs and reproduces the stored `R` (five
+  cases; first global test of Rule G on sl_6 ω_2).
+* **sl_6 ω_3: the candidate set is a single sign-orbit and equals the stored `R` up to signs** (§4.2), with step 2′; the
+  procedure without step 2′ stalls (§4.1).
+* D_5 ω_5: round 0 complete and consistent (§4.4); the rest: see §4.4 / RESUME NOTES.
+* Controls: §6.
+
+**Conjectural inputs** (used, not proved): Conj. 31.3 (shapes and existence of the `±1` normalisation), `dim A_3 =
+[q^3]C′` for the true `B` in general (computed in the seven cases), Rule 32.8 beyond the computed cases.
+
+**Failed or withdrawn:** P34.2(b) for the procedure as first designed (stall on sl_6 ω_3); P34.5(e) (non-affine
+admissible sets exist in D_5 ω_5); my first solver (`free_dim` wrong, incomplete pinning; found by unit tests and
+fixed before any outcome was used); four stopped sl_6 ω_3 starts and five stopped / killed D_5 ω_5 runs (RESUME NOTES).
+
+**Not checked / not done:** the D_6 ω_6 run (out of scope; §5 estimates); the uniqueness statement in any case without
+the slice formalism being re-derived by a referee; the P34.3 controls (i)–(iii) on sl_6 ω_3 unless reported in §6; a
+from-scratch sl_6 ω_3 run with step 2′ (the complete result was obtained by resuming the baseline's deductions);
+the 15 non-affine admissible sets of D_5 ω_5 were not analysed; `--partial` and `--branch` were implemented and tested
+on small cases but not needed / not used in a decisive run.
+
+**Files** (all new): scripts `checks/34_cartan.py`, `34_rule.py`, `34_rescale.py`, `34_lib.py`, `34_prop.py`,
+`34_verify.py` (verification only), `34_flip.py`, `34_diag.py`, `34_oracle.py` (not used), batches
+`34_batch_cartan.sh`, `34_batch_rule.sh`, `34_batch_controls.sh`; data `checks/34_data/` (cartan, rule, recon, pred
+files); logs `checks/34_logs/`; scratch (regenerable) `SCRATCH/34_parts/` (round-0 checkpoint, solver unit tests
+`t_solver*.py`, `t_local.py`, `t_core.py`).
