@@ -1,0 +1,22 @@
+# watchdog: sage -python proofs/checks/34_prop.py A5_w3 --bounds --elim-every 100000 --seed-wrong-c3 1003,2 --stop-on-inconsistency --tag ctl_wrongc3 --pred P34_3 | mem limit 8.0 GB | timeout 5400 s | start 2026-12-03 14:07:11
+[    0.0s] command: python3 34_prop.py A5_w3 --bounds --elim-every 100000 --seed-wrong-c3 1003,2 --stop-on-inconsistency --tag ctl_wrongc3 --pred P34_3
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_3.txt  SHA-256 d812c19a4f2cf3edf1b96560349b082d76c70f1e9dc178c0b46660aa48ed67a9
+[    0.0s]    | P34.3 (front 34; negative controls; written 2026-12-02 at 10:44, while the main sl_6 w3 run (P34.2) was in round 0
+[    0.0s]    | and before any of its output beyond the header had been read; before any control run).
+[    0.0s]    | On sl_6 w3 (A5_w3), with the products-free procedure 34_prop.py:
+[    0.0s]    |  (i)   --seed-wrong-D 2: D(2) (a covered type next to unknown types) replaced by the space with one 2-cycle sign flipped
+[    0.0s]    |        -> DETECTED: the run reports an inconsistency (empty admissible set, solver contradiction or certificate
+[    0.0s]    |        inconsistency) -- unless the flipped space is gauge-equivalent to the true one given the other inputs, which
+[    0.0s]    |        34_verify would then show; prediction: detected.
+[    0.0s]    |  (ii)  --seed-wrong-c3 1003,2: [q^3]C' at the non-adjacent pair (complement 1003, type 2) increased by 1 -> DETECTED
+[    0.0s]    |        (empty admissible set at that pair or inconsistency).
+[    0.0s]    |  (iii) --no-rule: stalls with >= 1000 of 1120 types unknown (already part of P34.2).
+[    0.0s]    |  (iv)  34_flip.py on the reconstruction (if P34.2(b) holds): every sampled single bit flip (random and in blocks
+[    0.0s]    |        through complement types) and every sampled single 2-cycle sign flip of a D(T) (rule and certificate types)
+[    0.0s]    |        changes some dim A_3 (detected), by direct exact ranks.
+[    0.0s]    | The same (i), (ii), (iv) are predicted for D_5 w5 with the analogous choices (first covered type with D != 0 next to an
+[    0.0s]    | unknown type; first complement type's first non-adjacent pair with bits and [q^3] > 0).
+[    0.5s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
+[    0.5s] CONTROL: [q^3]C'_(1003,2) increased by 1
+[    0.5s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
+[    0.7s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)

@@ -1,0 +1,53 @@
+A3_w2_p1
+   (I2) pairs: b = 1: 200
+   (I2) pairs: no zero coordinate: 200
+   C k=3: D_0 present, met by 2 paths: 88
+   P: no zero 2-path: 240
+   coordinates in {0, +-1}: 328
+D4_w1_p1
+   (I2) pairs: b = 1: 1776
+   (I2) pairs: no zero coordinate: 1776
+   C k=3: D_0 present, met by 2 paths: 488
+   C k=4: D_0 present, met by 2 paths: 64
+   P: no zero 2-path: 2038
+   coordinates in {0, +-1}: 2590
+A4_w2_p1
+   (I2) pairs: b = 1: 2154
+   (I2) pairs: no zero coordinate: 2154
+   C k=3: D_0 present, met by 2 paths: 584
+   C k=4: D_0 present, met by 2 paths: 110
+   P: no zero 2-path: 2458
+   coordinates in {0, +-1}: 3152
+D5_w1_all
+   (I2) pairs: b = 1: 12004
+   (I2) pairs: no zero coordinate: 12004
+   C k=3: D_0 present, met by 2 paths: 2552
+   C k=3: no inversion-free coset (inversion move present: True): 16
+   C k=4: D_0 present, met by 2 paths: 88
+   C k=5: D_0 present, met by 2 paths: 160
+   P: no zero 2-path: 13510
+   coordinates in {0, +-1}: 16326
+A5_w2_all
+   (I2) pairs: b = 1: 16290
+   (I2) pairs: no zero coordinate: 16290
+   C k=3: D_0 present, met by 2 paths: 3576
+   C k=3: no inversion-free coset (inversion move present: True): 16
+   C k=4: D_0 present, met by 2 paths: 112
+   C k=5: D_0 present, met by 2 paths: 312
+   P: no zero 2-path: 18098
+   coordinates in {0, +-1}: 22114
+D5_w5_s2000
+   (I2) pairs: b = 1: 951
+   (I2) pairs: no zero coordinate: 951
+   C k=3: D_0 present, met by 2 paths: 158
+   C k=3: no inversion-free coset (inversion move present: False): 1
+   C k=3: no inversion-free coset (inversion move present: True): 14
+   C k=4: D_0 present, met by 2 paths: 44
+   C k=4: no inversion-free coset (inversion move present: True): 3
+   C k=5: D_0 present, met by 2 paths: 25
+   C k=5: no inversion-free coset (inversion move present: True): 7
+   C k=6: D_0 present, met by 2 paths: 7
+   C k=6: no inversion-free coset (inversion move present: True): 1
+   F k=3: D_0 present, met by 1 paths: 4
+   P: no zero 2-path: 1188
+   coordinates in {0, +-1}: 1452

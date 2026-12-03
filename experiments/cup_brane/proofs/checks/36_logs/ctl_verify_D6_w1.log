@@ -1,0 +1,5 @@
+# watchdog: sage -python proofs/checks/36_verify.py D6_w1 --tag ctl --skip-B | mem limit 6.0 GB | timeout 7200 s | start 2026-12-03 14:21:43
+[    1.8s] D6_w1 [ctl]: 1624 types, 19366 arrows; complex: 2135 summands, 15003 components; EvalRep: |G| = 16, 6 moduli
+[   53.3s] (A) idempotents and arrows: {'g^2 = g': 1624, 'Phi != 0': 19366, 'degree 1 + o_T - o_U': 19366, 'inversion-free': 18784, 'g Phi g = Phi': 19366, 'with same-colour inversions': 582} [53s]
+[   57.8s]    200 / 1624 source types; products 26597; relation failures 0; d^2 checks 83, non-zero 1; {} [58s]
+[   62.9s]    400 / 1624 source types; products 57928; relation failures 0; d^2 checks 658, non-zero 1; {} [63s]

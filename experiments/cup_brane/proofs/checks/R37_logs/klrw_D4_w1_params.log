@@ -1,0 +1,92 @@
+# watchdog: sage -python proofs/checks/R37_klrw.py D4_w1 80 --params | mem limit 2.0 GB | timeout 3000 s | start 2026-12-03 14:02:38
+[    0.1s]   (40, 46, 97) b=3, inversion coset: True
+[    0.1s]   (60, 63, 64) b=2, inversion coset: True
+[    0.1s]   (70, 73, 97) b=3, inversion coset: True
+[    0.1s]   (40, 23, 5) b=2, inversion coset: True
+[    0.1s]   (8, 18, 52) b=2, inversion coset: True
+[    0.1s]   (28, 34, 31) b=2, inversion coset: True
+[    0.1s]   (52, 119, 122) b=2, inversion coset: True
+[    0.1s]   (22, 23, 42) b=3, inversion coset: True
+[    0.2s]   (42, 54, 47) b=2, inversion coset: True
+[    0.2s]   (99, 73, 72) b=3, inversion coset: True
+[    0.2s]   (37, 50, 48) b=2, inversion coset: True
+[    0.2s]   (25, 3, 1) b=2, inversion coset: True
+[    0.2s]   (40, 43, 20) b=3, inversion coset: True
+[    0.2s]   (75, 33, 78) b=3, inversion coset: True
+[    0.2s]   (42, 29, 24) b=2, inversion coset: True
+[    0.2s]   (94, 63, 96) b=2, inversion coset: True
+[    0.2s]   (75, 33, 38) b=2, inversion coset: True
+[    0.2s]   (31, 32, 20) b=2, inversion coset: True
+[    0.3s]   (65, 66, 107) b=2, inversion coset: True
+[    0.3s]   (28, 68, 59) b=2, inversion coset: True
+[    0.3s]   (98, 101, 71) b=2, inversion coset: True
+[    0.3s]   (97, 76, 87) b=2, inversion coset: True
+[    0.3s]   (110, 50, 97) b=3, inversion coset: True
+[    0.3s]   (97, 73, 85) b=2, inversion coset: True
+[    0.4s]   (36, 35, 45) b=2, inversion coset: True
+[    0.4s]   (109, 112, 94) b=2, inversion coset: True
+[    0.4s]   (70, 60, 57) b=2, inversion coset: True
+[    0.4s]   (70, 71, 31) b=2, inversion coset: True
+[    0.4s]   (35, 73, 70) b=2, inversion coset: True
+[    0.4s]   (62, 55, 90) b=2, inversion coset: True
+[    0.4s]   (37, 49, 75) b=2, inversion coset: True
+[    0.4s]   (72, 79, 74) b=2, inversion coset: True
+[    0.4s]   (47, 41, 52) b=2, inversion coset: True
+[    0.4s]   (97, 76, 37) b=2, inversion coset: True
+[    0.4s]   (22, 23, 20) b=3, inversion coset: True
+[    0.4s]   (75, 77, 74) b=2, inversion coset: True
+[    0.5s]   (40, 50, 48) b=3, inversion coset: True
+[    0.5s]   (110, 50, 48) b=3, inversion coset: True
+[    0.5s]   (18, 8, 6) b=2, inversion coset: True
+[    0.5s]   (72, 30, 35) b=2, inversion coset: True
+[    0.5s]   (55, 56, 57) b=1: True
+[    0.5s]   (4, 59, 34) b=1: True
+[    0.5s]   (36, 31, 30) b=1: True
+[    0.5s]   (93, 92, 44) b=1: True
+[    0.5s]   (16, 7, 107) b=1: True
+[    0.5s]   (71, 31, 30) b=1: True
+[    0.5s]   (98, 97, 113) b=1: True
+[    0.5s]   (95, 64, 67) b=1: True
+[    0.6s]   (111, 88, 116) b=1: True
+[    0.6s]   (106, 98, 101) b=1: True
+[    0.6s]   (66, 109, 112) b=1: True
+[    0.6s]   (95, 105, 14) b=1: True
+[    0.6s]   (66, 109, 95) b=1: True
+[    0.6s]   (2, 1, 21) b=1: True
+[    0.6s]   (104, 85, 86) b=1: True
+[    0.6s]   (63, 90, 91) b=1: True
+[    0.6s]   (84, 89, 117) b=1: True
+[    0.6s]   (62, 69, 119) b=1, inversion coset: True
+[    0.6s]   (77, 67, 119) b=1: True
+[    0.6s]   (93, 90, 5) b=1, inversion coset: True
+[    0.7s]   (111, 75, 76) b=1: True
+[    0.7s]   (68, 61, 71) b=1: True
+[    0.7s]   (123, 120, 116) b=1: True
+[    0.7s]   (97, 76, 75) b=1, inversion coset: True
+[    0.7s]   (50, 48, 51) b=1: True
+[    0.7s]   (116, 88, 111) b=1: True
+[    0.7s]   (52, 41, 11) b=1: True
+[    0.7s]   (63, 23, 22) b=1: True
+[    0.7s]   (67, 109, 66) b=1: True
+[    0.7s]   (41, 14, 17) b=1: True
+[    0.7s]   (37, 107, 66) b=1: True
+[    0.7s]   (56, 59, 34) b=1: True
+[    0.7s]   (83, 75, 65) b=1: True
+[    0.8s]   (98, 101, 111) b=1: True
+[    0.8s]   (116, 110, 109) b=1: True
+[    0.8s]   (60, 66, 109) b=1, inversion coset: True
+[    0.8s]   (46, 103, 94) b=1: True
+[    0.8s]   (44, 43, 91) b=1: True
+[    0.8s]   (6, 14, 105) b=1, inversion coset: True
+[    0.8s]   (49, 110, 77) b=1: True
+[    0.8s] RESULT D4_w1 (parameters kept, exact Laurent): 80 2-paths
+[    0.8s]    b=1, inversion coset: identity HOLDS (exact): 5
+[    0.8s]    b=1: identity HOLDS (exact): 35
+[    0.8s]    b=2, inversion coset: identity HOLDS (exact): 30
+[    0.8s]    b=3, inversion coset: identity HOLDS (exact): 10
+[    0.8s]    control c1 (x_D negated): detected: 80
+[    0.8s]    control c2 (psi_w omitted): detected: 28
+[    0.8s]    control c2: vacuous (no merge): 52
+[    0.8s]    control c3 (wrong coset): detected: 61
+[    0.8s]    control c3: vacuous (one coset only): 19
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

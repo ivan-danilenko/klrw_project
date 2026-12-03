@@ -1,1 +1,7 @@
 start prop_D6_w1 13:27:40
+start gauge_D6_w1 14:13:52
+start koszul_D6_w1 14:14:27
+start verify_D6_w1 14:15:04
+control block 166,1000,1
+start ctl_koszul_D6_w1 14:21:22
+start ctl_verify_D6_w1 14:21:43

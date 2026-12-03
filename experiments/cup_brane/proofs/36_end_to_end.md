@@ -2,17 +2,34 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-03 13:18)
+### CURRENT STATE (2026-12-03 14:22)
+
+* D_6 ω_1 done so far (batch `36_batch_D6.sh`, logs `36_logs/{prop,gauge,koszul,verify}_D6_w1.log`): propagation
+  COMPLETE (115 952 / 115 952 bits, freedom 0, all admissible sets affine, existence at 362 454 / 362 454 pairs; 2772 s,
+  2.9 GB); gauge: 8070 pivot bits from 15 548 two-path products, all ±1; Koszul: 14 020 summands = (26.6) at every
+  (T, h), ι_h injective, 167 086 components; Ext(L, L) = P(Q^10) (console count); verification: (A), (B) all hold,
+  d² = 0 at all 983 942 components (378 s, 4.0 GB). Batch still running: controls, klrw sample.
+
+### CURRENT STATE (2026-12-03 13:18; superseded)
 
 * **Dry run D_5 ω_1 DONE, all of P36.1 held** (§2 written).
 * P36.2 (D_6 ω_1) written 13:07 (`36_data/pred_D6_w1.txt`, SHA-256 fa4db37b…029f). Done on D6_w1: types, cartan.
 * Session restart ~13:15 cut `36_rule.py D6_w1` at 500 / 1624 types (log kept as
   `36_logs/rule_D6_w1_v1_cut_session_restart.log`; nothing read from it but progress lines, all certificates holding).
 * `36_rule.py D6_w1` rerun 13:18–13:27: certificate at all 1624 types (log `rule_D6_w1.log`).
+* 13:45 coordinator: front 37 (local rule for the off-diagonal relations, not refereed) to be used as an independent
+  cross-check. Copied to `36_lib37.py` / `36_rule37.py` (provenance in the headers; data from 36's own files; comparison
+  with 36's `R(Φ)`, exact, no gauge). Test on D5_w1, 300 sampled pairs: 300 / 300 equal (console run 13:50). The full
+  D6_w1 run is step 0 of `36_batch_D6b.sh` (after the first batch).
 * **RUNNING (mine, alone), from 13:28:** `sh proofs/checks/36_batch_D6.sh > proofs/checks/36_logs/batch_D6.out` (from
   `experiments/cup_brane`): prop, gauge, koszul, verify, the two controls, klrw sample, each under the watchdog with
   `caffeinate -i`; skips steps whose log ends with "# watchdog: exit 0", renames a cut log. If interrupted: rerun the
-  same command.
+  same command. The propagation runs at ≈ 57 pairs/s (400 / 1624 sources, 85 906 pairs at 1506 s; 362 454 pairs in
+  all), expected to end ≈ 15:30; it has NO round-0 checkpoint — if it is cut, consider adding `--save-round0
+  SCRATCH/36_parts/round0_D6_w1.pkl` in the batch, or using 37's local rule (`36_rule37.py`) as the primary source of
+  the off-diagonal relations (coordinator's permission of 13:45) with the propagation as the check.
+* Then: `sh proofs/checks/36_batch_D6b.sh > proofs/checks/36_logs/batch_D6b.out` (37 cross-check, exactness by degree,
+  full exact klrw check in 8 parts, export).
 * Next, one at a time (same wrapper, from `experiments/cup_brane`): `sage -python proofs/checks/36_prop.py D6_w1 --pred
   D6_w1` (log `prop_D6_w1.log`, --mem-gb 6, timeout 14400); `36_gauge.py D6_w1`; `36_koszul.py D6_w1`; `36_verify.py D6_w1
   --pred D6_w1`; controls (`36_koszul.py D6_w1 --flip-rel T,V,k --tag ctl` + `36_verify.py D6_w1 --tag ctl --skip-B`;
@@ -65,6 +82,16 @@ each read from the products `Φ_TXΦ_XV` of one block (`P` shape: compare two pr
 block's products). This is the one place where products of arrows enter the construction, and they are few (D_5 ω_1:
 3395 of 45 528 two-path products, 7.5 %; D_6 ω_1: §3). A ratio other than `±1` would have falsified (H-λ) / Conj. 31.3;
 none occurred. A local sign rule (another front's task) would remove this step.
+
+**1.1′ Cross-check by front 37's local rule (added 13:50 on the coordinator's request).** Front 37 (not refereed)
+computes `R(T,V)`, `T ≠ V`, pair by pair from the three states: the coordinates of the 2-paths `Φ_TUΦ_UV` in the basis of
+push–pull elements `Ψ_D` of the `δ = 2` double cosets (a Mackey sum evaluated at one point, or a composition of
+operators where a move has a same-colour inversion), and `R(T,V)` = the left kernel of the coordinate matrix — in the
+`Φ` normalisation, so no gauge is left. 36's copies `36_lib37.py`, `36_rule37.py` (provenance in their headers) read
+36's own states and `C′`; `36_rel37.py` assembles the relation spaces from it (with Rule 32.8 on the diagonal) and
+compares them with 36's `R(Φ)` (propagation + gauge fixing) block by block, exactly. Note that 37's rule also computes
+(components of) products of arrows, in the polynomial representation, at every pair; it replaces the global
+propagation and the gauge fixing, not the products.
 
 **1.2 Verification (not used to build anything).**
 * *Evaluation form of the faithful polynomial representation* (`36_lib.EvalRep`, my own code; validated against the

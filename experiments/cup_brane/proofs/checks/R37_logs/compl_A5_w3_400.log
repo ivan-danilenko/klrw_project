@@ -1,0 +1,60 @@
+# watchdog: sage -python proofs/checks/R37_compl.py A5_w3 400 --seed 3733 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:06:50
+[    2.3s] A5_w3: 22636 pairs with a complement type; kinds {'CC-midC': 60, 'CC-midW': 980, 'CW-midC': 728, 'CW-midW': 5759, 'WC-midC': 728, 'WC-midW': 5759, 'WW-midC': 8622}; sample 400 {0.44 GB}
+[    2.3s]   1 / 400 pairs {0.44 GB}
+[    4.6s]   26 / 400 pairs {0.45 GB}
+[    7.1s]   51 / 400 pairs {0.45 GB}
+[   12.1s]   76 / 400 pairs {0.45 GB}
+[   15.1s]   101 / 400 pairs {0.46 GB}
+[   20.4s]   126 / 400 pairs {0.46 GB}
+[   23.4s]   151 / 400 pairs {0.46 GB}
+[   27.4s]   176 / 400 pairs {0.46 GB}
+[   30.2s]   201 / 400 pairs {0.46 GB}
+[   35.7s]   226 / 400 pairs {0.46 GB}
+[   37.6s]   251 / 400 pairs {0.46 GB}
+[   45.3s]   276 / 400 pairs {0.47 GB}
+[   48.4s]   301 / 400 pairs {0.47 GB}
+[   54.6s]   326 / 400 pairs {0.47 GB}
+[   58.7s]   351 / 400 pairs {0.47 GB}
+[   63.6s]   376 / 400 pairs {0.47 GB}
+[   68.0s] RESULT A5_w3 (400 pairs with a complement type, sample seed 3733) {0.47 GB}
+[   68.0s]    CC-midC: certificate rank = [q^2]C' holds: 26 {0.47 GB}
+[   68.0s]    CC-midC: kernel = stored R(T,V): True: 26 {0.47 GB}
+[   68.0s]    CC-midW: b=0, all 2-paths zero: True: 7 {0.47 GB}
+[   68.0s]    CC-midW: certificate rank = [q^2]C' holds: 39 {0.47 GB}
+[   68.0s]    CC-midW: kernel = stored R(T,V): True: 39 {0.47 GB}
+[   68.0s]    CW-midC: certificate rank = [q^2]C' holds: 38 {0.47 GB}
+[   68.0s]    CW-midC: kernel = stored R(T,V): True: 38 {0.47 GB}
+[   68.0s]    CW-midW: b=0, all 2-paths zero: True: 29 {0.47 GB}
+[   68.0s]    CW-midW: certificate rank = [q^2]C' holds: 83 {0.47 GB}
+[   68.0s]    CW-midW: kernel = stored R(T,V): True: 83 {0.47 GB}
+[   68.0s]    WC-midC: certificate rank = [q^2]C' holds: 31 {0.47 GB}
+[   68.0s]    WC-midC: kernel = stored R(T,V): True: 31 {0.47 GB}
+[   68.0s]    WC-midW: b=0, all 2-paths zero: True: 20 {0.47 GB}
+[   68.0s]    WC-midW: certificate rank = [q^2]C' holds: 78 {0.47 GB}
+[   68.0s]    WC-midW: kernel = stored R(T,V): True: 78 {0.47 GB}
+[   68.0s]    WW-midC: b=0, all 2-paths zero: True: 11 {0.47 GB}
+[   68.0s]    WW-midC: certificate rank = [q^2]C' holds: 105 {0.47 GB}
+[   68.0s]    WW-midC: kernel = stored R(T,V): True: 105 {0.47 GB}
+[   68.0s]    arrow: Rule SHORT coset = 2-th shortest: 10 {0.47 GB}
+[   68.0s]    arrow: Rule SHORT coset = shortest: 747 {0.47 GB}
+[   68.0s]    arrow: Z = kappa * stored canonical arrow, kappa = 1: 757 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 1: 347 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 10: 7 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 2: 152 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 3: 137 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 4: 38 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 5: 60 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 6: 12 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 7: 2 {0.47 GB}
+[   68.0s]    arrow: delta=1 cosets: 8: 2 {0.47 GB}
+[   68.0s]    arrow: tie in l(d) - N_d only with zero sandwiches: 6 {0.47 GB}
+[   68.0s]    mode b=0: 67 {0.47 GB}
+[   68.0s]    mode delta<=2 keys: 333 {0.47 GB}
+[   68.0s]    control (c1) one 2-path negated: detected: 299 {0.47 GB}
+[   68.0s]    control (c2) complement idempotents dropped: NOT detected: 216 {0.47 GB}
+[   68.0s]    control (c2) complement idempotents dropped: detected: 117 {0.47 GB}
+[   68.0s]    control (c3) other coset at a complement arrow: NOT detected: 44 {0.47 GB}
+[   68.0s]    control (c3) other coset at a complement arrow: detected: 223 {0.47 GB}
+[   68.0s]    control (c3) other coset at a complement arrow: vacuous (one delta=1 coset only): 32 {0.47 GB}
+[   68.0s]    35's formula idempotent (cache) = stored g_json on M_x: 112 of 112 complement types met {0.47 GB}
+# watchdog: exit 0 after 68 s, peak resident memory of the process tree 0.47 GB

@@ -1,0 +1,13 @@
+# watchdog: sage -python proofs/checks/R37_shape_d6.py --sample 20000 | mem limit 3.0 GB | timeout 3000 s | start 2026-12-03 14:10:09
+[  24.0s] 20000 / 20000 {'pairs': 20000, 'min delta >= 1': 20000, 'b <= k': 20000, 'shape C': 1915, 'inversion-free delta=2 cosets: 1': 10003, 'shape Z': 6995, 'inversion-free delta=2 cosets: 0': 9997, 'shape P': 10980, 'shape F': 110}
+[  24.0s] D6_w6 whole pairs examined: 20000
+   b <= k: 20000
+   inversion-free delta=2 cosets: 0: 9997
+   inversion-free delta=2 cosets: 1: 10003
+   min delta >= 1: 20000
+   pairs: 20000
+   shape C: 1915
+   shape F: 110
+   shape P: 10980
+   shape Z: 6995
+# watchdog: exit 0 after 24 s, peak resident memory of the process tree 0.46 GB

@@ -1,0 +1,11 @@
+# watchdog: sage -python proofs/checks/R37_rule.py A5_w3 --tag A5_w3_all | mem limit 4.0 GB | timeout 43200 s | start 2026-12-03 14:12:53
+[    2.3s] A5_w3 (parameters 1): 56028 whole pairs of 78664 pairs; 56028 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A5_w3_all.jsonl) {0.37 GB}
+[   62.3s]   pair 4933 / 56028 {0.40 GB}
+[  122.4s]   pair 9840 / 56028 {0.41 GB}
+[  182.4s]   pair 13327 / 56028 {0.41 GB}
+[  242.4s]   pair 16935 / 56028 {0.41 GB}
+[  302.4s]   pair 20160 / 56028 {0.41 GB}
+[  362.4s]   pair 24074 / 56028 {0.41 GB}
+[  422.4s]   pair 28060 / 56028 {0.41 GB}
+[  482.4s]   pair 31725 / 56028 {0.41 GB}
+[  542.5s]   pair 35331 / 56028 {0.41 GB}

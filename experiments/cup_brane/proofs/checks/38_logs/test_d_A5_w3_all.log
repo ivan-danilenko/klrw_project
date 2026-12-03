@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/38_test_d.py A5_w3 | mem limit 1.5 GB | timeout 3000 s | start 2026-12-03 14:09:11
+[    2.0s] A5_w3: 332 W->C arrows with >= 2 delta=1 cosets and whole multiplicity-free source summands
+[  634.3s] RESULT A5_w3
+[  634.3s]    P monomial (each product = multiple of one Phi_D): no: 90
+[  634.3s]    P monomial (each product = multiple of one Phi_D): yes: 242
+[  634.3s]    arrows: 332
+[  634.3s]    control (n1) one non-zero kappa negated: detected: 24
+[  634.3s]    entries of P: -1,0,1: 82
+[  634.3s]    entries of P: -1,1: 4
+[  634.3s]    entries of P: 0,1: 242
+[  634.3s]    entries of P: 1: 4
+[  634.3s]    ker P one-dimensional and spanned by 35's kappa: yes: 332
+[  634.3s]    m - n = 1 (Prop. 35.4(a) predicts 1): 332
+# watchdog: exit 0 after 635 s, peak resident memory of the process tree 0.33 GB

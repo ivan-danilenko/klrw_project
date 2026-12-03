@@ -1,0 +1,29 @@
+# watchdog: sage -python proofs/checks/R37_rule.py D4_w1 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:01:01
+[    1.6s] D4_w1 (parameters 1): 3090 whole pairs of 3090 pairs; 3090 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_D4_w1_p1.jsonl) {0.23 GB}
+[   12.8s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_D4_w1_p1.jsonl {0.25 GB}
+[   12.8s]       ... N diagonal: 262 {0.25 GB}
+[   12.8s]       ... N not diagonal: 552 {0.25 GB}
+[   12.8s]    37's certificate det N(p) != 0: 2590 {0.25 GB}
+[   12.8s]    Phi != 0 at all arrows used: 3090 {0.25 GB}
+[   12.8s]    Psi_D all non-zero: 2590 {0.25 GB}
+[   12.8s]    R_rule = stored R (params 1): 3090 {0.25 GB}
+[   12.8s]    b > 0: 2590 {0.25 GB}
+[   12.8s]    b > 0 with an inversion coset: 814 {0.25 GB}
+[   12.8s]    b > 0 with an inversion move: 272 {0.25 GB}
+[   12.8s]    control n1: detected: 2360 {0.25 GB}
+[   12.8s]    control n1: vacuous (stored R is 0 or everything): 730 {0.25 GB}
+[   12.8s]    control n2: detected: 1566 {0.25 GB}
+[   12.8s]    control n2: vacuous (no other coset or no non-zero coordinate): 1024 {0.25 GB}
+[   12.8s]    control n2b: detected: 916 {0.25 GB}
+[   12.8s]    control n2b: vacuous (no merge in a used coset): 1674 {0.25 GB}
+[   12.8s]    control n3: detected: 2360 {0.25 GB}
+[   12.8s]    control n3: vacuous (stored R is 0 or everything): 730 {0.25 GB}
+[   12.8s]    min delta >= 1: 3090 {0.25 GB}
+[   12.8s]    moves ok (one delta=1 coset, min delta >= 1): 3090 {0.25 GB}
+[   12.8s]    pairs: 3090 {0.25 GB}
+[   12.8s]    rank X = b: 2590 {0.25 GB}
+[   12.8s]    status: b=0, all paths zero: 500 {0.25 GB}
+[   12.8s]    status: ok: 2590 {0.25 GB}
+[   12.8s]    coordinate values: {'-1': 1188, '1': 5506, '0': 1360} {0.25 GB}
+[   12.8s]    shapes: {'C k=3': 488, 'C k=4': 64, 'P k=1': 230, 'P k=2': 1296, 'P k=3': 512, 'Z k=1': 500} {0.25 GB}
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.25 GB

@@ -1,0 +1,39 @@
+# watchdog: sage -python proofs/checks/36_verify.py D6_w1 --pred D6_w1 | mem limit 6.0 GB | timeout 10800 s | start 2026-12-03 14:15:04
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/pred_D6_w1.txt  SHA-256 fa4db37b098b523b9a5e4a1301244128901cbd27551ca683045ff20cf6bc029f
+[    0.0s]    | P36.2 (new case D_6 omega_1 = so_12, vector representation, quadric Q^10; written 2026-12-03 13:07 PST, before any run
+[    0.0s]    | of 36_rule / 36_prop / 36_gauge / 36_koszul / 36_verify / 36_klrw on D6_w1.  Already run on D6_w1: 36_types.py (1624
+[    0.0s]    | types, all whole, (F2) count = 1624 from the root system) and 36_cartan.py (19 366 arrows, connected, [q^0] = delta,
+[    0.0s]    | [q^1] <= 1; 244 302 2-paths in 110 608 blocks, 3 099 182 3-paths).  The dry run on D_5 omega_1 (P36.1) has not finished.)
+[    0.0s]    | No complex of the D_6 omega_1 cup has ever been computed (STATUS row 26: "D_6 omega_1: terms only").
+[    0.0s]    | Predicted:
+[    0.0s]    |  (a) Rule 32.8: certificate rank(Id) = dim B_2(T,T) at all 1624 types (all covered: every type whole);
+[    0.0s]    |  (b) propagation (copy of 34): no inconsistency, complete (every sign bit pinned, freedom 0), existence dim A_3 = [q^3]C'
+[    0.0s]    |      at every pair, every admissible set affine;
+[    0.0s]    |  (c) gauge fixing: every pivot bit read from the explicit arrows is +-1 (no other ratio);
+[    0.0s]    |  (d) Koszul spaces from the relations = the terms of (26.6) at every (T, h): 14 020 summands, by h
+[    0.0s]    |      1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1;
+[    0.0s]    |      iota_h injective at every (T, h); number of components between 100 000 and 200 000;
+[    0.0s]    |  (e) Ext^*(L, L) (cover-type summands by h) = Poincare polynomial of Q^10: 1,1,1,1,1,2,1,1,1,1,1 in degrees 0,2,...,20;
+[    0.0s]    |  (f) evaluation form: every g_T idempotent, every Phi_TU non-zero, of degree 1 + o_T - o_U; every relation of R(Phi)
+[    0.0s]    |      holds; rank of the 2-path products = #paths - dim R at every block; d^2 = 0 at every source;
+[    0.0s]    |  (g) klrw (exact): sampled arrows equal 36's operators; sampled blocks: every relation holds, rank as in (f); d^2 = 0 at
+[    0.0s]    |      sampled sources;
+[    0.0s]    |  (h) negative controls: one component doubled -> d^2 != 0; one relation coefficient flipped -> the Koszul counts differ
+[    0.0s]    |      from (26.6) or d^2 != 0.
+[    0.0s]    | Confidence: (a) 90 %, (b) 85 %, (c) 90 %, (d)-(g) 85 % given (a)-(c), (h) 95 %.
+[    0.0s]    | Cost guess: propagation 20-60 min, < 4 GB; verification < 30 min.
+[    2.3s] D6_w1: 1624 types, 19366 arrows; complex: 14020 summands, 167086 components; EvalRep: |G| = 16, 6 moduli
+[   52.7s] (A) idempotents and arrows: {'g^2 = g': 1624, 'Phi != 0': 19366, 'degree 1 + o_T - o_U': 19366, 'inversion-free': 18784, 'g Phi g = Phi': 19366, 'with same-colour inversions': 582} [53s]
+[   61.2s]    200 / 1624 source types; products 26597; relation failures 0; d^2 checks 83852, non-zero 0; {'relations checked': 13198, 'off-diagonal blocks: rank of products = #paths - dim R': 12054} [61s]
+[   71.2s]    400 / 1624 source types; products 57928; relation failures 0; d^2 checks 211480, non-zero 0; {'relations checked': 28892, 'off-diagonal blocks: rank of products = #paths - dim R': 25937} [71s]
+[   81.8s]    600 / 1624 source types; products 91556; relation failures 0; d^2 checks 343614, non-zero 0; {'relations checked': 45431, 'off-diagonal blocks: rank of products = #paths - dim R': 40527} [82s]
+[   90.8s]    800 / 1624 source types; products 121380; relation failures 0; d^2 checks 425648, non-zero 0; {'relations checked': 59848, 'off-diagonal blocks: rank of products = #paths - dim R': 53691} [91s]
+[  100.2s]    1000 / 1624 source types; products 150517; relation failures 0; d^2 checks 545216, non-zero 0; {'relations checked': 74574, 'off-diagonal blocks: rank of products = #paths - dim R': 66989} [100s]
+[  112.6s]    1200 / 1624 source types; products 185817; relation failures 0; d^2 checks 757340, non-zero 0; {'relations checked': 92220, 'off-diagonal blocks: rank of products = #paths - dim R': 82360} [113s]
+[  123.2s]    1400 / 1624 source types; products 217334; relation failures 0; d^2 checks 917284, non-zero 0; {'relations checked': 108604, 'off-diagonal blocks: rank of products = #paths - dim R': 96528} [123s]
+[  130.3s]    1600 / 1624 source types; products 241493; relation failures 0; d^2 checks 976722, non-zero 0; {'relations checked': 120789, 'off-diagonal blocks: rank of products = #paths - dim R': 107624} [130s]
+[  377.1s]    diagonal ranks done [377s]
+[  377.1s] (B) relations of R(Phi): {'relations checked': 122257, 'off-diagonal blocks: rank of products = #paths - dim R': 108984, 'diagonal blocks: rank of 2-cycles = |N(T)| - dim D(T)': 1624}; failing 0 []
+[  377.1s] (C) d^2: 983942 (source, target) components checked, non-zero at 0 []; 2-path products computed 244302 [377s]
+[  377.1s] RESULT D6_w1: (A) ok; (B) relations hold True, rank = complement True; (C) d^2 = 0 at every source: True (0 sources with d^2 != 0) [377s, 4.35 GB]
+# watchdog: exit 0 after 378 s, peak resident memory of the process tree 4.03 GB

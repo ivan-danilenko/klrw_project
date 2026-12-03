@@ -1,0 +1,2 @@
+# watchdog: sage -python proofs/checks/38_test_b.py A5_w3 --inv-only --max 150 | mem limit 2.5 GB | timeout 2400 s | start 2026-12-03 14:22:37
+[    2.9s] A5_w3: 150 arrows between whole types (seed 38, parameters 1)

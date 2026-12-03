@@ -14,6 +14,8 @@ run() {  # name memGB timeout cmd...
   caffeinate -i python3 proofs/checks/22_watch.py --mem-gb $mem --timeout $to --log $L/$name.log -- "$@"
   tail -1 $L/$name.log | grep -q "^# watchdog: exit 0" || { echo "STOP: $name did not exit 0"; exit 1; }
 }
+# 0. cross-check of the off-diagonal relations by front 37's local rule (36's copy; not refereed), all pairs, exact comparison
+run rule37_$C 4 7200 sage -python proofs/checks/36_rule37.py $C
 # 1. degree-wise exactness (evaluation form) at the two support states and three states outside the support
 run exact_${C}_s1 4 7200 sage -python proofs/checks/36_exact.py $C "W1 1 2 3 4 5 6 4 3 2 1 W1" -2 4 --nsets 48
 run exact_${C}_s2 4 7200 sage -python proofs/checks/36_exact.py $C "W1 1 2 3 4 6 5 4 3 2 1 W1" -2 4 --nsets 48

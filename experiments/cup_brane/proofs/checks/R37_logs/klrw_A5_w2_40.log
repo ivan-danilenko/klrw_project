@@ -1,0 +1,52 @@
+# watchdog: sage -python proofs/checks/R37_klrw.py A5_w2 40 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:08:02
+[    0.2s]   (491, 183, 169) b=2, inversion coset: True
+[    0.2s]   (358, 360, 354) b=2, inversion coset: True
+[    0.2s]   (68, 72, 4) b=2, inversion coset: True
+[    0.2s]   (40, 38, 142) b=2, inversion coset: True
+[    0.2s]   (79, 66, 118) b=2, inversion coset: True
+[    0.3s]   (464, 511, 512) b=2, inversion coset: True
+[    0.3s]   (321, 366, 351) b=2, inversion coset: True
+[    0.3s]   (313, 323, 207) b=2, inversion coset: True
+[    0.3s]   (441, 417, 418) b=2, inversion coset: True
+[    0.3s]   (553, 531, 536) b=4, inversion coset: True
+[    0.4s]   (452, 509, 555) b=2, inversion coset: True
+[    0.4s]   (20, 24, 60) b=2, inversion coset: True
+[    0.4s]   (273, 270, 305) b=2, inversion coset: True
+[    0.4s]   (168, 180, 179) b=2, inversion coset: True
+[    0.4s]   (271, 272, 274) b=4, inversion coset: True
+[    0.5s]   (520, 183, 169) b=2, inversion coset: True
+[    0.5s]   (473, 172, 115) b=2, inversion coset: True
+[    0.5s]   (520, 513, 480) b=2, inversion coset: True
+[    0.5s]   (503, 453, 538) b=2, inversion coset: True
+[    0.5s]   (375, 376, 377) b=2, inversion coset: True
+[    0.5s]   (401, 280, 270) b=1, inversion coset: True
+[    0.6s]   (105, 225, 213) b=1: True
+[    0.6s]   (43, 45, 54) b=1: True
+[    0.6s]   (212, 72, 76) b=1: True
+[    0.6s]   (533, 455, 451) b=1, inversion coset: True
+[    0.6s]   (230, 274, 110) b=1: True
+[    0.6s]   (95, 169, 126) b=1: True
+[    0.6s]   (148, 378, 376) b=1: True
+[    0.6s]   (525, 159, 173) b=1: True
+[    0.7s]   (131, 33, 31) b=1: True
+[    0.7s]   (361, 363, 415) b=1: True
+[    0.7s]   (142, 144, 343) b=1: True
+[    0.7s]   (358, 411, 409) b=1: True
+[    0.7s]   (451, 521, 549) b=1: True
+[    0.7s]   (429, 436, 404) b=1: True
+[    0.7s]   (139, 152, 153) b=1: True
+[    0.7s]   (70, 343, 349) b=1: True
+[    0.7s]   (535, 534, 479) b=1: True
+[    0.7s]   (237, 311, 313) b=1: True
+[    0.8s]   (10, 206, 204) b=1: True
+[    0.8s] RESULT A5_w2 (parameters 1): 40 2-paths
+[    0.8s]    b=1, inversion coset: identity HOLDS (exact): 2
+[    0.8s]    b=1: identity HOLDS (exact): 18
+[    0.8s]    b=2, inversion coset: identity HOLDS (exact): 18
+[    0.8s]    b=4, inversion coset: identity HOLDS (exact): 2
+[    0.8s]    control c1 (x_D negated): detected: 40
+[    0.8s]    control c2 (psi_w omitted): detected: 19
+[    0.8s]    control c2: vacuous (no merge): 21
+[    0.8s]    control c3 (wrong coset): detected: 35
+[    0.8s]    control c3: vacuous (one coset only): 5
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

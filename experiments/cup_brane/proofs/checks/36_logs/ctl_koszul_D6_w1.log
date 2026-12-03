@@ -1,0 +1,18 @@
+# watchdog: sage -python proofs/checks/36_koszul.py D6_w1 --flip-rel 166,1000,1 --tag ctl | mem limit 6.0 GB | timeout 7200 s | start 2026-12-03 14:21:22
+[    2.1s] CONTROL: in the block (166, 1000) the coefficient of the 2-path through 925 of the first relation flipped: [[211, '1'], [925, '1'], [1190, '-1']] -> [[211, '1'], [925, '-1'], [1190, '-1']]
+[   17.4s] (a) quotients V(x)V/R: 110608 blocks; dim = [q^2]C' at all blocks with 2-paths except 0 [] [16s]
+[   17.4s]    h = 2: 87 types, 87 vectors [16s]
+[   17.7s]    h = 3: 237 types, 238 vectors [16s]
+[   18.0s]    h = 4: 333 types, 347 vectors [16s]
+[   18.5s]    h = 5: 304 types, 364 vectors [17s]
+[   19.1s]    h = 6: 333 types, 427 vectors [17s]
+[   19.6s]    h = 7: 344 types, 370 vectors [18s]
+[   20.0s]    h = 8: 200 types, 203 vectors [18s]
+[   20.3s]    h = 9: 69 types, 69 vectors [19s]
+[   20.4s]    h = 10: 13 types, 13 vectors [19s]
+[   20.4s]    h = 11: 1 types, 1 vectors [19s]
+[   20.5s] (b) Koszul spaces at the cover: total 2135; = predicted terms (26.6) at every (T, h): False (differences at 7831: [(0, 6), (0, 8), (0, 10), (0, 12), (0, 14), (1, 7)]); by h [1, 15, 87, 238, 347, 364, 427, 370, 203, 69, 13, 1]
+[   20.5s] (c) generator maps iota_h injective at every (T, h): True (failures 0)
+[   20.5s] complex: 2135 summands, 15003 components; arrows used 9530 of 19366 [19s]
+[   20.6s] RESULT D6_w1 [ctl]: terms equal (26.6): False; injective: True; quotient dims = [q^2]C': True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/kosz_D6_w1_ctl.json.gz [19s]
+# watchdog: exit 0 after 21 s, peak resident memory of the process tree 0.56 GB

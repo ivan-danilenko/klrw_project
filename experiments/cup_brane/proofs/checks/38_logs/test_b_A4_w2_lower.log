@@ -1,0 +1,18 @@
+# watchdog: sage -python proofs/checks/38_test_b.py A4_w2 --lower | mem limit 2.5 GB | timeout 2400 s | start 2026-12-03 14:20:03
+[    1.8s] A4_w2: 1126 arrows between whole types (seed 38, parameters 1)
+[  104.6s] RESULT A4_w2
+[  104.6s]    (B1) inversion-free: coefficient of [d] = r^f top(d)/e_K != 0: yes: 1110
+[  104.6s]    (B1) inversion: coefficient of [d] = r^f top(d)/e_K != 0: yes: 16
+[  104.6s]    (B2) inversion-free: second reduced word of d gives the same Phi: yes: 463
+[  104.6s]    (B2) inversion-free: second word equal to the first (no test): 647
+[  104.6s]    (B2) inversion: second reduced word of d gives the same Phi: yes: 10
+[  104.6s]    (B2) inversion: second word equal to the first (no test): 6
+[  104.6s]    (B3) inversion-free: stored arrow = lambda Phi, lambda = 1: 1110
+[  104.6s]    (B3) inversion: stored arrow = lambda Phi, lambda = 1: 16
+[  104.6s]    (B4) inversion-free: g_T psi_canon(x_0) g_U = Phi: yes: 1110
+[  104.6s]    (B4) inversion: g_T psi_canon(x_0) g_U = Phi: yes: 16
+[  104.6s]    (B5) inversion-free: a basis element with fewer crossings than x_0 has a non-zero sandwich: no: 1110
+[  104.6s]    (B5) inversion: a basis element with fewer crossings than x_0 has a non-zero sandwich: no: 16
+[  104.6s]    inversion arrows: 16
+[  104.6s]    inversion-free arrows: 1110
+# watchdog: exit 0 after 105 s, peak resident memory of the process tree 0.23 GB

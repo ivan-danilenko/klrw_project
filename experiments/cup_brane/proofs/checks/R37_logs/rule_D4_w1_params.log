@@ -1,0 +1,28 @@
+# watchdog: sage -python proofs/checks/R37_rule.py D4_w1 --params | mem limit 4.0 GB | timeout 21600 s | start 2026-12-03 14:01:30
+[    1.6s] D4_w1 (parameters kept): 3090 whole pairs of 3090 pairs; 3090 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_D4_w1_params.jsonl) {0.23 GB}
+[    2.7s] stored relations with parameters (R26b Laurent products) built for 3090 pairs {0.25 GB}
+[   13.2s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_D4_w1_params.jsonl {0.26 GB}
+[   13.2s]       ... N diagonal: 262 {0.26 GB}
+[   13.2s]       ... N not diagonal: 552 {0.26 GB}
+[   13.2s]    37's certificate det N(p) != 0: 2590 {0.26 GB}
+[   13.2s]    Phi != 0 at all arrows used: 3090 {0.26 GB}
+[   13.2s]    Psi_D all non-zero: 2590 {0.26 GB}
+[   13.2s]    R_rule = stored R (params 1): 3090 {0.26 GB}
+[   13.2s]    R_rule = stored R with parameters kept: 3090 {0.26 GB}
+[   13.2s]    b > 0: 2590 {0.26 GB}
+[   13.2s]    b > 0 with an inversion coset: 814 {0.26 GB}
+[   13.2s]    b > 0 with an inversion move: 272 {0.26 GB}
+[   13.2s]    control n1: detected: 2360 {0.26 GB}
+[   13.2s]    control n1: vacuous (stored R is 0 or everything): 730 {0.26 GB}
+[   13.2s]    control n3: detected: 2360 {0.26 GB}
+[   13.2s]    control n3: vacuous (stored R is 0 or everything): 730 {0.26 GB}
+[   13.2s]    coordinates signed Laurent monomials: 2590 {0.26 GB}
+[   13.2s]    min delta >= 1: 3090 {0.26 GB}
+[   13.2s]    moves ok (one delta=1 coset, min delta >= 1): 3090 {0.26 GB}
+[   13.2s]    pairs: 3090 {0.26 GB}
+[   13.2s]    rank X = b: 2590 {0.26 GB}
+[   13.2s]    status: b=0, all paths zero: 500 {0.26 GB}
+[   13.2s]    status: ok: 2590 {0.26 GB}
+[   13.2s]    coordinate values: {'-mono': 1188, '+mono': 5506, '0': 1360} {0.26 GB}
+[   13.2s]    shapes: {'C k=3': 488, 'C k=4': 64, 'P k=1': 230, 'P k=2': 1296, 'P k=3': 512, 'Z k=1': 500} {0.26 GB}
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.26 GB

@@ -11,8 +11,9 @@
   (0,18) DETECTED (`34_logs/ctl_A4_w2_wrongD_nongauge.log`); single flips on the sl_6 ω_3 / D_5 ω_5 reconstructions all
   detected (`34_logs/flip_{A5_w3,D5_w5}.log`).
 * **RUNNING (mine, alone), from 12:41:** `sh proofs/checks/34_batch_controls.sh` (from `experiments/cup_brane`;
-  sl_6 ω_3 wrong D (7,17), then wrong `[q^3]C′` at (1003,2); each wrapped in `caffeinate -i` under the watchdog,
-  `--stop-on-inconsistency`; logs `34_logs/ctl_A5_w3_*.log`). If it dies: rerun the script (each run is independent).
+  sl_6 ω_3 wrong D (7,17) — DONE 14:07, detected in round 1 (§6) — then wrong `[q^3]C′` at (1003,2), running since
+  14:07; each wrapped in `caffeinate -i` under the watchdog, `--stop-on-inconsistency`; logs `34_logs/ctl_A5_w3_*.log`).
+  If it dies: rerun only the second line of the script. Added `checks/34_gaugecheck.py` (gauge criterion, §6).
 * Then: §6, final notes, hand-back.
 * 13:15 the coordinator's session restarted; 13:17 resumed. The control batch was unaffected (round 0 of the wrong-D
   run, ~35 CPU-min, no outcome yet). Renamed the two logs with `_local` in their names (git-ignored):
@@ -535,7 +536,18 @@ elimination method, with no guarantee that the propagation reaches all types.
   so flipping `ε_{0→2} + ε_{2→0}` changes `D(0)` exactly by this coordinate sign and leaves every other `D` unchanged —
   the "wrong" input is a gauge transform of the right one. Lesson for controls: a seeded diagonal error is an error
   only if the flipped 2-cycle `(T, U)` lies in a component of size ≥ 2 at `U` as well (here `U = 18` or `31`).
-  A control of that kind and the controls (i)–(iii) of P34.3 on sl_6 ω_3 are listed in §8 as not run / run, as the case may be.
+  **Exact criterion** (`checks/34_gaugecheck.py`, products-free): the flip of the 2-cycle `(T, U)` in `D(T)` is a gauge
+  change of the input iff the parity system "`s` constant on every matroid component of every *known* `D(X)`, `X ≠ T`;
+  `s + [e = {T,U}]` constant on every component of `D(T)`" in the edge variables `s_e = ε_a + ε_{a′}` is consistent
+  (unknown `D`'s impose nothing — an error there is absorbed into the unknowns). Results: sl_5 ω_2 `(0, 2)` gauge,
+  `(0, 18)` genuine; sl_6 ω_3 `(2, 7)` gauge (so P34.3(i) as written would have been void), `(7, 17)` genuine,
+  `(8, 18)` genuine.
+* **Wrong diagonal space, non-gauge, sl_6 ω_3** (`--seed-wrong-D 7,17 --bounds`, log `34_logs/ctl_A5_w3_wrongD_7_17.log`,
+  5139 s, 4.9 GB): round 0 (258 890 pairs, 9376 bounded) and the first elimination raised nothing — the error sits next
+  to unknown types and is not caught by round-0 equations alone; in **round 1 it is detected massively**: 765 certificate
+  checks `dim(D ∩ Z)` out of range, 12 lower bounds larger than `dim D`, 1 lower bound outside the upper bound, empty
+  admissible sets (e.g. pairs (93, 132), (115, 118), (118, 123), …), and 96 269 contradictory GF(2) equations; no
+  reconstruction is produced. [P34.6(b): held — detected, though only in round 1]
 
 ## 7. The procedure as an algorithm (what a D_6 ω_6 attempt would run)
 
@@ -635,8 +647,11 @@ and of the rank-interval relaxation (step 2′); the certificate identity `dim(D
 admissible sets exist in D_5 ω_5); my first solver (`free_dim` wrong, incomplete pinning; found by unit tests and
 fixed before any outcome was used); four stopped sl_6 ω_3 starts and five stopped / killed D_5 ω_5 runs (RESUME NOTES).
 
-**Not checked / not done:** the D_6 ω_6 run (out of scope; §5 estimates); the uniqueness statement in any case without
-the slice formalism being re-derived by a referee; the P34.3 controls (i)–(iii) on sl_6 ω_3 unless reported in §6; a
+**Not checked / not done:** the D_6 ω_6 run (out of scope; §5 estimates); a referee's re-derivation of the slice
+formalism and of the scripts; P34.3(i) as written (shown to be a gauge change, hence void, and replaced by the non-gauge
+control (7, 17), §6); P34.3(iii) (`--no-rule` on sl_6 ω_3: not run within the time box — R32's combination run already
+showed that without Rule 32.8 the certificate does not start); wrong-input controls on D_5 ω_5 (only the single-flip
+controls on its reconstruction were run); a
 from-scratch sl_6 ω_3 run with step 2′ (the complete result was obtained by resuming the baseline's deductions);
 the 15 non-affine admissible sets of D_5 ω_5 were not analysed; `--partial` and `--branch` were implemented and tested
 on small cases but not needed / not used in a decisive run.

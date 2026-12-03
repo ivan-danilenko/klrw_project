@@ -15,7 +15,7 @@ the off-diagonal block (T, V) before the recursion; output tagged ctl.
 
 Output 36_data/kosz_CASE[_TAG].json.gz: summands [type, h, r], components [src, tgt, coeff, T0, T1].
 
-    sage -python 36_koszul.py CASE [--flip-rel T,V,k] [--tag TAG]
+    sage -python 36_koszul.py CASE [--flip-rel T,V,k] [--tag TAG] [--rel rel|rel37]
 """
 import os
 import sys
@@ -37,7 +37,8 @@ def main():
     t0 = time.time()
     ty = X.jload(os.path.join(X.DATA, "types_%s.json.gz" % case))
     cart = X.jload(os.path.join(X.DATA, "cartan_%s.json.gz" % case))
-    relf = X.jload(os.path.join(X.DATA, "rel_%s.json.gz" % case))
+    relname = sys.argv[sys.argv.index("--rel") + 1] if "--rel" in sys.argv else "rel"     # rel (propagation) | rel37
+    relf = X.jload(os.path.join(X.DATA, "%s_%s.json.gz" % (relname, case)))
     nT = ty["n"]
     cover = ty["cover"]
     arrowset = set(tuple(a) for a in cart["arrows"])

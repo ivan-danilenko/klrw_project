@@ -20,3 +20,9 @@
 [ 2852.1s]       elimination: 393 s; core (62780, 7398, 0, 0); compressed eliminations so far 0
 [ 3010.3s]       deferred pairs: 1000 / 2466 processed (551 s)
 [ 3915.5s]       deferred pairs: 2000 / 2466 processed (1456 s)
+[ 5138.2s] round 1: deferred processed 2466 (left 2420); bounded pairs processed 516; newly certified D's 30 ({'certificate (sum)': 27, 'certificate (intersection)': 3}); known 513 / 1120; pairs newly usable 246 (still waiting 9646); pinned bits 70776 / 87600; residual eqs 14606; inconsistent 96269; certificate stats {'pair skipped: bits not pinned': 3364, 'not certified': 594, 'INCONSISTENT: lower bound larger than dim D': 12, 'INCONSISTENT dim(D cap Z)': 765, 'INCONSISTENT: lower bound not inside upper bound': 1} (2679 s)
+[ 5138.2s] INCONSISTENCY detected
+[ 5138.2s] FINAL: known D 513 / 1120 (unknown: 607, of them complements 117); pinned bits 70776 / 87600; dimension of the remaining sign freedom in the slice -1; deferred pairs 2420; waiting pairs 9646; inconsistent 96269; non-affine/empty examples [('empty', 93, 132), ('empty', 93, 177), ('empty', 115, 118), ('empty', 116, 119), ('empty', 118, 115), ('empty', 118, 123), ('empty', 118, 151), ('empty', 118, 172), ('empty', 118, 407), ('empty', 119, 116)]
+[ 5138.2s] stats {'enumerated, affine': 203162, 'bounded pair enumerated, affine': 9436, 'pairs without bits': 43476, 'pairs fully pinned before enumeration': 2202, 'EMPTY admissible set (inconsistent)': 2565, 'EMPTY admissible set (bounded pair; inconsistent)': 455}
+[ 5138.3s] RESULT A5_w3 [ctl_wrongD_7_17]: complete False; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A5_w3_ctl_wrongD_7_17.json.gz
+# watchdog: exit 0 after 5139 s, peak resident memory of the process tree 4.94 GB

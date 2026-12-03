@@ -1,0 +1,9 @@
+# watchdog: python3 proofs/checks/38_test_e.py D5_w1 | mem limit 1.5 GB | timeout 3000 s | start 2026-12-03 14:19:47
+[    0.6s] RESULT D5_w1
+   Cor 38.11(b) hypothesis (every delta=2 coset s->v preserves the cut): holds; b = 1: 2760
+   control p_U1 + p_U2 in R(T,V): no (detected): 2760
+   p_U1 - p_U2 in R(T,V): yes: 2760
+   separated squares: 2760
+   separated squares at pairs with k = 2 2-paths: 2714
+   separated squares at pairs with k = 3 2-paths: 46
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

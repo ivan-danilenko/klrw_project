@@ -1,0 +1,71 @@
+# watchdog: sage -python proofs/checks/R37_klrw.py A3_w2 60 --params | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 14:02:18
+[    0.0s]   (2, 9, 10) b=2, inversion coset: True
+[    0.1s]   (10, 4, 13) b=2, inversion coset: True
+[    0.1s]   (11, 14, 13) b=2, inversion coset: True
+[    0.1s]   (27, 33, 28) b=2, inversion coset: True
+[    0.1s]   (10, 12, 11) b=2, inversion coset: True
+[    0.1s]   (2, 9, 5) b=2, inversion coset: True
+[    0.1s]   (25, 29, 28) b=2, inversion coset: True
+[    0.1s]   (8, 0, 5) b=2, inversion coset: True
+[    0.1s]   (32, 7, 11) b=2, inversion coset: True
+[    0.1s]   (28, 18, 25) b=2, inversion coset: True
+[    0.1s]   (31, 4, 13) b=2, inversion coset: True
+[    0.1s]   (13, 7, 32) b=2, inversion coset: True
+[    0.1s]   (10, 3, 8) b=2, inversion coset: True
+[    0.1s]   (23, 12, 27) b=2, inversion coset: True
+[    0.1s]   (17, 6, 15) b=2, inversion coset: True
+[    0.1s]   (5, 16, 15) b=2, inversion coset: True
+[    0.1s]   (32, 30, 31) b=2, inversion coset: True
+[    0.1s]   (25, 21, 8) b=2, inversion coset: True
+[    0.1s]   (13, 9, 11) b=2, inversion coset: True
+[    0.1s]   (11, 26, 27) b=2, inversion coset: True
+[    0.1s]   (27, 33, 31) b=2, inversion coset: True
+[    0.1s]   (32, 33, 28) b=2, inversion coset: True
+[    0.1s]   (13, 4, 10) b=2, inversion coset: True
+[    0.1s]   (13, 1, 2) b=2, inversion coset: True
+[    0.1s]   (25, 29, 23) b=2, inversion coset: True
+[    0.1s]   (5, 7, 17) b=2, inversion coset: True
+[    0.1s]   (23, 3, 10) b=2, inversion coset: True
+[    0.2s]   (11, 6, 25) b=2, inversion coset: True
+[    0.2s]   (32, 7, 13) b=2, inversion coset: True
+[    0.2s]   (5, 9, 11) b=2, inversion coset: True
+[    0.2s]   (11, 6, 15) b=1, inversion coset: True
+[    0.2s]   (2, 3, 23) b=1, inversion coset: True
+[    0.2s]   (18, 17, 6) b=1: True
+[    0.2s]   (1, 5, 7) b=1: True
+[    0.2s]   (30, 22, 26) b=1: True
+[    0.2s]   (24, 27, 26) b=1: True
+[    0.2s]   (10, 9, 22) b=1: True
+[    0.2s]   (13, 9, 8) b=1: True
+[    0.2s]   (24, 22, 16) b=1: True
+[    0.2s]   (9, 22, 24) b=1: True
+[    0.2s]   (12, 11, 14) b=1: True
+[    0.2s]   (10, 9, 5) b=1: True
+[    0.2s]   (5, 9, 10) b=1: True
+[    0.2s]   (26, 11, 14) b=1: True
+[    0.2s]   (6, 25, 12) b=1: True
+[    0.2s]   (30, 19, 16) b=1: True
+[    0.2s]   (23, 12, 11) b=1, inversion coset: True
+[    0.2s]   (21, 22, 26) b=1: True
+[    0.2s]   (15, 0, 2) b=1, inversion coset: True
+[    0.2s]   (21, 25, 6) b=1: True
+[    0.2s]   (26, 25, 12) b=1: True
+[    0.2s]   (23, 21, 22) b=1: True
+[    0.2s]   (17, 16, 22) b=1: True
+[    0.2s]   (28, 18, 15) b=1, inversion coset: True
+[    0.2s]   (24, 22, 30) b=1: True
+[    0.2s]   (31, 24, 23) b=1: True
+[    0.2s]   (6, 8, 9) b=1: True
+[    0.2s]   (30, 31, 24) b=1: True
+[    0.2s]   (27, 14, 13) b=1, inversion coset: True
+[    0.2s]   (9, 22, 26) b=1: True
+[    0.2s] RESULT A3_w2 (parameters kept, exact Laurent): 60 2-paths
+[    0.2s]    b=1, inversion coset: identity HOLDS (exact): 6
+[    0.2s]    b=1: identity HOLDS (exact): 24
+[    0.2s]    b=2, inversion coset: identity HOLDS (exact): 30
+[    0.2s]    control c1 (x_D negated): detected: 60
+[    0.2s]    control c2 (psi_w omitted): detected: 3
+[    0.2s]    control c2: vacuous (no merge): 57
+[    0.2s]    control c3 (wrong coset): detected: 52
+[    0.2s]    control c3: vacuous (one coset only): 8
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

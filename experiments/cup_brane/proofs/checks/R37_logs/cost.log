@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/R37_cost.py --sample 2000 | mem limit 3.0 GB | timeout 3000 s | start 2026-12-03 14:09:25
+types 32948, whole 22764, new 10166, new_laurent 18 (sum 32948)
+unordered arrow records 357565 (multiplicities {1: 357565}); ordered arrows 715130
+counts: {'pairs': 9543130, '2-paths': 18721104, 'whole pairs': 2366244, '2-paths at whole pairs': 4250556, 'arrows with a complement end': 349266}; max k 31
+whole states by longest run: {1: 87, 2: 7946, 3: 12331, 4: 2400}; strands 17
+type-order check: {'arrow: one delta=1 coset, min delta >= 1': 300, 'non-arrow: no delta=1 coset': 300}; control (target index shifted by 1): violated at 97 of 100
+D6_w6 sample of 2000 whole pairs: {'b=0': 697, 'b=1': 1102, 'b=10': 1, 'b=2': 126, 'b=3': 56, 'b=4': 13, 'b=5': 3, 'b=6': 1, 'b=8': 1, 'b>0, closed formula (no inversion)': 779, 'b>0, needs operators (inversion coset or move)': 524, 'k=1': 864, 'k=2': 779, 'k=3': 262, 'k=4': 73, 'k=5': 16, 'k=6': 3, 'k=7': 1, 'k>=9': 2, 'kind: b=0': 697}
+time 21.4 s
+# watchdog: exit 0 after 22 s, peak resident memory of the process tree 0.54 GB

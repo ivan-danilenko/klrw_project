@@ -1,0 +1,17 @@
+# watchdog: python3 proofs/checks/38_f5_search.py A6_w3 --max 400 | mem limit 1.5 GB | timeout 3000 s | start 2026-12-03 14:08:43
+# A6_w3: 6636 whole classes, 400 sampled (seed 38)
+[    2.8s] 50 states done; {'pairs (s, t)': 5036, 'pairs with >= 1 coset of delta 1': 2193, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 647, 'pairs with >= 2 cosets of delta 1': 974, '   ... of which t not whole or min delta <= 0': 974}
+[    5.4s] 100 states done; {'pairs (s, t)': 9948, 'pairs with >= 1 coset of delta 1': 4164, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 1182, 'pairs with >= 2 cosets of delta 1': 1896, '   ... of which t not whole or min delta <= 0': 1896}
+[   10.8s] 150 states done; {'pairs (s, t)': 15230, 'pairs with >= 1 coset of delta 1': 6429, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 1806, 'pairs with >= 2 cosets of delta 1': 3068, '   ... of which t not whole or min delta <= 0': 3068}
+[   15.4s] 200 states done; {'pairs (s, t)': 20193, 'pairs with >= 1 coset of delta 1': 8570, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 2498, 'pairs with >= 2 cosets of delta 1': 4077, '   ... of which t not whole or min delta <= 0': 4077}
+[   20.5s] 250 states done; {'pairs (s, t)': 25434, 'pairs with >= 1 coset of delta 1': 10940, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 3161, 'pairs with >= 2 cosets of delta 1': 5275, '   ... of which t not whole or min delta <= 0': 5275}
+[   25.2s] 300 states done; {'pairs (s, t)': 30626, 'pairs with >= 1 coset of delta 1': 13398, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 3795, 'pairs with >= 2 cosets of delta 1': 6605, '   ... of which t not whole or min delta <= 0': 6605}
+[   26.8s] 350 states done; {'pairs (s, t)': 35417, 'pairs with >= 1 coset of delta 1': 15362, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 4455, 'pairs with >= 2 cosets of delta 1': 7345, '   ... of which t not whole or min delta <= 0': 7345}
+[   28.4s] 400 states done; {'pairs (s, t)': 40015, 'pairs with >= 1 coset of delta 1': 17136, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 4988, 'pairs with >= 2 cosets of delta 1': 8116, '   ... of which t not whole or min delta <= 0': 8116}
+[   28.4s] RESULT A6_w3
+      ... of which t not whole or min delta <= 0: 8116
+   arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1: 4988
+   pairs (s, t): 40015
+   pairs with >= 1 coset of delta 1: 17136
+   pairs with >= 2 cosets of delta 1: 8116
+# watchdog: exit 0 after 29 s, peak resident memory of the process tree 0.03 GB

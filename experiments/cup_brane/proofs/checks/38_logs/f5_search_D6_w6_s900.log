@@ -10,3 +10,18 @@
 [  468.5s] 400 states done; {'pairs (s, t)': 56055, 'pairs with >= 1 coset of delta 1': 24290, 'pairs with >= 2 cosets of delta 1': 14263, '   ... of which t not whole or min delta <= 0': 14263, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 4993}
 [  503.3s] 450 states done; {'pairs (s, t)': 62842, 'pairs with >= 1 coset of delta 1': 27107, 'pairs with >= 2 cosets of delta 1': 15954, '   ... of which t not whole or min delta <= 0': 15954, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 5559}
 [  618.8s] 500 states done; {'pairs (s, t)': 70287, 'pairs with >= 1 coset of delta 1': 30597, 'pairs with >= 2 cosets of delta 1': 18207, '   ... of which t not whole or min delta <= 0': 18207, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 6228}
+[  743.1s] 550 states done; {'pairs (s, t)': 77567, 'pairs with >= 1 coset of delta 1': 33921, 'pairs with >= 2 cosets of delta 1': 20555, '   ... of which t not whole or min delta <= 0': 20555, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 6733}
+[  751.2s] 600 states done; {'pairs (s, t)': 84161, 'pairs with >= 1 coset of delta 1': 36641, 'pairs with >= 2 cosets of delta 1': 22089, '   ... of which t not whole or min delta <= 0': 22089, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 7319}
+[  760.4s] 650 states done; {'pairs (s, t)': 90681, 'pairs with >= 1 coset of delta 1': 39228, 'pairs with >= 2 cosets of delta 1': 23504, '   ... of which t not whole or min delta <= 0': 23504, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 7831}
+[  771.1s] 700 states done; {'pairs (s, t)': 97210, 'pairs with >= 1 coset of delta 1': 42048, 'pairs with >= 2 cosets of delta 1': 24913, '   ... of which t not whole or min delta <= 0': 24913, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 8549}
+[  797.4s] 750 states done; {'pairs (s, t)': 104059, 'pairs with >= 1 coset of delta 1': 44960, 'pairs with >= 2 cosets of delta 1': 26615, '   ... of which t not whole or min delta <= 0': 26615, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 9229}
+[  805.7s] 800 states done; {'pairs (s, t)': 110272, 'pairs with >= 1 coset of delta 1': 47440, 'pairs with >= 2 cosets of delta 1': 27900, '   ... of which t not whole or min delta <= 0': 27900, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 9742}
+[  811.2s] 850 states done; {'pairs (s, t)': 116354, 'pairs with >= 1 coset of delta 1': 49673, 'pairs with >= 2 cosets of delta 1': 28946, '   ... of which t not whole or min delta <= 0': 28946, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 10267}
+[  818.3s] 900 states done; {'pairs (s, t)': 122504, 'pairs with >= 1 coset of delta 1': 51974, 'pairs with >= 2 cosets of delta 1': 30178, '   ... of which t not whole or min delta <= 0': 30178, 'arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1': 10796}
+[  818.3s] RESULT D6_w6
+      ... of which t not whole or min delta <= 0: 30178
+   arrows found (control): t whole, min delta >= 1, exactly one coset of delta 1: 10796
+   pairs (s, t): 122504
+   pairs with >= 1 coset of delta 1: 51974
+   pairs with >= 2 cosets of delta 1: 30178
+# watchdog: exit 0 after 818 s, peak resident memory of the process tree 0.07 GB

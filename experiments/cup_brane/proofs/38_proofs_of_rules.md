@@ -2,7 +2,16 @@
 
 ## RESUME NOTES (keep at the top; updated after every step)
 
-### CURRENT STATE (`date`: 2026-12-03 13:46 PST)
+### CURRENT STATE (`date`: 2026-12-03 14:21 PST)
+
+* **14:21:** batch 2 finished (all "exit 0"); §§4.1, 5.1 filled. **Running (started 14:20):**
+  `sh SCRATCH/38_parts/run_batch3.sh` — under the watchdog, one at a time: `38_test_b.py` on `sl_5 ω_2` (`--lower`),
+  `D_5 ω_1` (inversion arrows), `sl_6 ω_3`, `D_5 ω_5` (150 inversion arrows each), then `38_cert_a.py` at three
+  `D_6 ω_6` states and one `sl_8 ω_4` state (logs `checks/38_logs/test_b_*.log`, `cert_a_*.log`). Remaining: enter these
+  in §§2.1–2.2, 1.4; final report.
+
+* **14:10:** §3.1 filled (no (F5) counterexample in samples of `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4`, `sl_7 ω_3`). Batch 2 now
+  at `38_test_d.py A5_w3` (332 arrows, started 14:09), then `38_test_e.py` on four cases; batch 3 not started.
 
 * **Started** 2026-12-03 12:44 PST (by `date`). Session restarted by the coordinator at about 13:15; resumed 13:17.
   Read: README_FOR_PROVERS, CONVENTIONS, STATUS rows 26, 30–35, 32 and R32 (all), 26 §§1, 4, 7.1, 35 §§1, 2, 5,
@@ -447,6 +456,23 @@ known): see §3.1 when the runs have finished.
 
 ### 3.1 Counterexample search (filled in when the runs finish)
 
+[computed, `checks/38_f5_search.py`: whole states `s` sampled from the whole classes (seed 38), every `t` obtained by
+moving one black strand; a counterexample would be `t` whole, `min δ(s→t) ≥ 1`, two or more `δ = 1` cosets. The
+control line counts the arrows found (`t` whole, exactly one `δ = 1` coset). Limitation: single-strand moves only.]
+
+| case (log) | sampled whole classes | pairs `(s,t)` | `≥ 1` coset of `δ = 1` | `≥ 2` cosets (all with `t` non-whole or `min δ ≤ 0`) | arrows found (control) | counterexamples |
+|---|---|---|---|---|---|---|
+| `D_5 ω_5` (`f5_search_D5_w5_s150.log`, F5 known) | 150 | 10 361 | 4440 | 2177 | 1413 | 0 |
+| `D_6 ω_6` (`f5_search_D6_w6_s900.log`, 818 s, exit 0) | 900 | 122 504 | 51 974 | 30 178 | 10 796 | **0** |
+| `E_6 ω_1` (`f5_search_E6_w1_s600.log`, 443 s, exit 0) | 600 | 88 768 | 37 762 | 22 023 | 7098 | **0** |
+| `sl_8 ω_4` (`f5_search_A7_w4_s600.log`, 623 s, exit 0) | 600 | 99 373 | 42 414 | 24 070 | 9479 | **0** |
+| `sl_7 ω_3` (`f5_search_A6_w3_s400.log`, 29 s, exit 0; F5 known from 26_f4) | 400 | 40 015 | 17 136 | 8116 | 4988 | 0 |
+
+So in the three threshold cases, where (F5) had not been computed, no counterexample among 2100 sampled whole classes
+and their single-strand moves (27 373 arrows met); pairs with two or more `δ = 1` cosets are frequent (about one pair in
+four) but always end at a non-whole state. This is evidence, not a proof; moves of several strands at once were not
+searched.
+
 ## 4. Statement (d): the arrows at complement types (Rule SHORT of 35 §5)
 
 Setting of 35 §§2, 5. `T` a type with a state `x` and an idempotent `g_T ∈ (g_xAg_x)_0` such that
@@ -497,7 +523,18 @@ statement about klrw's normal form of the same kind as (P1)–(P3) of §2.2; it 
 one-dimensional and spanned by 35's stored `κ` at 12/12; `P` monomial at 8, with entries in `{0, ±1}` at all 12; full run
 in §4.1.]
 
-### 4.1 Computations for (d) (filled in when the runs finish)
+### 4.1 Computations for (d)
+
+[computed, `checks/38_test_d.py A5_w3`, log `checks/38_logs/test_d_A5_w3_all.log` (635 s, exit 0); parameters 1; 35's
+stored `κ` (`35_data/arrows_A5_w3_p1.json`, computed by 35 with its formula idempotents) read only to compare.] All
+332 whole → complement arrows of `sl_6 ω_3` with at least two `δ = 1` cosets and whole, multiplicity-free source
+summands (the scope of Prop. 38.9(c)): `m − n = 1` at all (35 Prop. 35.4(a)); the coordinates of the products are
+constants (two points agree) at all; **`ker P` is one-dimensional and spanned by 35's `κ` at 332 / 332**. `P` is
+monomial at 242 (entries `0, 1`), not monomial at 90 (entries `{−1,0,1}` at 82, `{−1,1}` at 4, `{1}` at 4); control —
+one non-zero `κ` negated — detected at all 24 arrows with two or more non-zero `κ`. So at this scope the zero pattern
+and the signs of the non-zero sandwiches are computed from the states alone (products of two push–pulls in the
+polynomial representation), as Prop. 38.9 says. Not run: complement → whole arrows (the mirror case of (c)),
+complement → complement arrows, `D_5 ω_5`, arrows whose source state has a complement summand.
 
 ## 5. Statement (e): squares of two moves on separated segments
 
@@ -552,7 +589,26 @@ every separated square among the stored whole states (detected with the segment-
 (8 at pairs with `k = 3`), `sl_5 ω_2` 252/252 (4 with `k = 3`) (logs `checks/38_logs/test_e_{A3_w2,D4_w1,A4_w2}.log`);
 the hypothesis of Cor. 38.11(b) holds and `b = 1` at all of them; the other four cases in §5.1.]
 
-### 5.1 Computations for (e) (filled in when the runs finish)
+### 5.1 Computations for (e)
+
+[computed, `checks/38_test_e.py`, logs `checks/38_logs/test_e_CASE.log`, each "exit 0"; R31's relation spaces,
+canonical normalisation.] Separated squares among the stored whole states, `p_{U_1} − p_{U_2} ∈ R(T,V)` / control
+`p_{U_1} + p_{U_2} ∉ R(T,V)` / hypothesis of Cor. 38.11(b) and `b = 1`:
+
+| case | separated squares | at pairs with `k` = 2 / 3 / 4 | `p_{U_1} = p_{U_2}` | control detected | Cor. 38.11(b) hyp., `b = 1` |
+|---|---|---|---|---|---|
+| `sl_4 ω_2` | 16 | 16 / 0 / 0 | 16 | 16 | 16 |
+| `D_4 ω_1` | 260 | 252 / 8 / 0 | 260 | 260 | 260 |
+| `sl_5 ω_2` | 252 | 248 / 4 / 0 | 252 | 252 | 252 |
+| `sl_6 ω_2` | 3060 | 3030 / 30 / 0 | 3060 | 3060 | 3060 |
+| `D_5 ω_1` | 2760 | 2714 / 46 / 0 | 2760 | 2760 | 2760 |
+| `sl_6 ω_3` | 4052 | 3864 / 172 / 16 | 4052 | 4052 | 4052 |
+| `D_5 ω_5` | 4740 | 4318 / 422 / 0 | 4740 | 4740 | 4740 |
+
+The relation predicted by Lemma 38.10 holds with sign `+1` in the canonical normalisation at all 15 140 separated squares
+(which also confirms `λ_{TU_1}λ_{U_1V} = λ_{TU_2}λ_{U_2V}` there); the hypothesis of Cor. 38.11(b) held at all of them.
+(Squares are detected only when the stored states themselves have the separated form; squares that are separated only
+for other representatives of the types are not counted.)
 
 ## 6. Status
 

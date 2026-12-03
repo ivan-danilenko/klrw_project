@@ -1,0 +1,31 @@
+# watchdog: sage -python proofs/checks/R37_rule.py A5_w2 --tag A5_w2_all | mem limit 4.0 GB | timeout 21600 s | start 2026-12-03 14:10:07
+[    2.0s] A5_w2 (parameters 1): 27064 whole pairs of 27064 pairs; 27064 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A5_w2_all.jsonl) {0.28 GB}
+[   62.0s]   pair 11036 / 27064 {0.30 GB}
+[  122.0s]   pair 20492 / 27064 {0.30 GB}
+[  165.4s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A5_w2_all.jsonl {0.31 GB}
+[  165.4s]       ... N diagonal: 1808 {0.31 GB}
+[  165.4s]       ... N not diagonal: 4016 {0.31 GB}
+[  165.4s]    37's certificate det N(p) != 0: 22114 {0.31 GB}
+[  165.4s]    Phi != 0 at all arrows used: 27064 {0.31 GB}
+[  165.4s]    Psi_D all non-zero: 22114 {0.31 GB}
+[  165.4s]    R_rule = stored R (params 1): 27064 {0.31 GB}
+[  165.4s]    b > 0: 22114 {0.31 GB}
+[  165.4s]    b > 0 with an inversion coset: 5824 {0.31 GB}
+[  165.4s]    b > 0 with an inversion move: 1512 {0.31 GB}
+[  165.4s]    control n1: detected: 20176 {0.31 GB}
+[  165.4s]    control n1: vacuous (stored R is 0 or everything): 6888 {0.31 GB}
+[  165.4s]    control n2: detected: 16794 {0.31 GB}
+[  165.4s]    control n2: vacuous (no other coset or no non-zero coordinate): 5320 {0.31 GB}
+[  165.4s]    control n2b: detected: 10330 {0.31 GB}
+[  165.4s]    control n2b: vacuous (no merge in a used coset): 11784 {0.31 GB}
+[  165.4s]    control n3: detected: 20176 {0.31 GB}
+[  165.4s]    control n3: vacuous (stored R is 0 or everything): 6888 {0.31 GB}
+[  165.4s]    min delta >= 1: 27064 {0.31 GB}
+[  165.4s]    moves ok (one delta=1 coset, min delta >= 1): 27064 {0.31 GB}
+[  165.4s]    pairs: 27064 {0.31 GB}
+[  165.4s]    rank X = b: 22114 {0.31 GB}
+[  165.4s]    status: b=0, all paths zero: 4950 {0.31 GB}
+[  165.4s]    status: ok: 22114 {0.31 GB}
+[  165.4s]    coordinate values: {'1': 47154, '-1': 9040, '0': 11600} {0.31 GB}
+[  165.4s]    shapes: {'C k=3': 3592, 'C k=4': 112, 'C k=5': 312, 'P k=1': 1938, 'P k=2': 11760, 'P k=3': 4400, 'Z k=1': 4950} {0.31 GB}
+# watchdog: exit 0 after 166 s, peak resident memory of the process tree 0.31 GB

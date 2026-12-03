@@ -26,3 +26,17 @@
 [    0.9s] D6_w1: 1624 types (1624 whole, 0 complements), 19366 arrows, 1624 covered; 115952 sign bits; shapes {'P': 74964, 'Z': 18112, 'C': 13064, 'F': 2844}; outside the shape rule: 0
 [    0.9s] known diagonal spaces at the start: 1624 ({'rule 32.8': 1612, 'dim 0': 12}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
 [    1.3s] gauge G_0 (sign changes preserving the 1624 known D's): 9683 edges, 11 classes -> 9694 generators; image on the bits: dim 8070; slice = 8070 bits set to 0 (0 s)
+[ 1505.8s]    round 0: source 400 / 1624; pairs 85906; pinned bits 14303 / 115952; deferred 971; residual eqs 90711 (rank 41881; core rows/cols, peeled, extra free (66778, 21644, 23933, 3999); elimination 30 s); inconsistent 0; {'enumerated, affine': 80171, 'pairs without bits': 4764, 'pairs fully pinned before enumeration': 591} (1505 s)
+[ 2463.1s]    round 0: source 800 / 1624; pairs 178084; pinned bits 32882 / 115952; deferred 1985; residual eqs 148485 (rank 40708; core rows/cols, peeled, extra free (132028, 26665, 16457, 558); elimination 75 s); inconsistent 0; {'enumerated, affine': 166924, 'pairs without bits': 9175, 'pairs fully pinned before enumeration': 2127} (2462 s)
+[ 2696.1s]    round 0: source 1200 / 1624; pairs 273441; pinned bits 102104 / 115952; deferred 2153; residual eqs 6770 (rank 1062; core rows/cols, peeled, extra free (6692, 1115, 78, 10); elimination 0 s); inconsistent 0; {'enumerated, affine': 256937, 'pairs without bits': 14351, 'pairs fully pinned before enumeration': 24451} (2695 s)
+[ 2740.4s]    round 0: source 1600 / 1624; pairs 357951; pinned bits 115952 / 115952; deferred 2155; residual eqs 0 (rank 0; core rows/cols, peeled, extra free (6692, 1115, 78, 10); elimination 0 s); inconsistent 0; {'enumerated, affine': 336711, 'pairs without bits': 19085, 'pairs fully pinned before enumeration': 99776} (2739 s)
+[ 2742.3s] round 0 done: pairs joined by 3-paths 362454; waiting for unknown D's 0; deferred (enumeration > 2^12) 2155; equations 622571, residual 0; pinned bits 115952 / 115952; inconsistent 0; {'enumerated, affine': 340883, 'pairs without bits': 19416, 'pairs fully pinned before enumeration': 103948} (2741 s)
+[ 2745.2s]       deferred pairs: 1000 / 2155 processed (3 s)
+[ 2748.0s]       deferred pairs: 2000 / 2155 processed (6 s)
+[ 2748.5s] round 1: deferred processed 2155 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 1624 / 1624; pairs newly usable 0 (still waiting 0); pinned bits 115952 / 115952; residual eqs 0; inconsistent 0; certificate stats {} (6 s)
+[ 2748.5s] round 2: deferred processed 0 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 1624 / 1624; pairs newly usable 0 (still waiting 0); pinned bits 115952 / 115952; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[ 2748.5s] FINAL: known D 1624 / 1624 (unknown: 0, of them complements 0); pinned bits 115952 / 115952; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples []
+[ 2748.5s] stats {'enumerated, affine': 343038, 'pairs without bits': 19416, 'pairs fully pinned before enumeration': 106103}
+[ 2771.0s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 362454 of 362454 pairs (exact over Q); failures [] (22 s)
+[ 2771.4s] RESULT D6_w1: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/recon_D6_w1.json.gz
+# watchdog: exit 0 after 2772 s, peak resident memory of the process tree 2.92 GB

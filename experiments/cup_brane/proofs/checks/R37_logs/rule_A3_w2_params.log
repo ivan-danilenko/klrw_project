@@ -1,0 +1,27 @@
+# watchdog: sage -python proofs/checks/R37_rule.py A3_w2 --params | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:00:58
+[    1.6s] A3_w2 (parameters kept): 380 whole pairs of 380 pairs; 380 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A3_w2_params.jsonl) {0.23 GB}
+[    1.7s] stored relations with parameters (R26b Laurent products) built for 380 pairs {0.24 GB}
+[    2.8s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A3_w2_params.jsonl {0.24 GB}
+[    2.8s]       ... N diagonal: 40 {0.24 GB}
+[    2.8s]       ... N not diagonal: 88 {0.24 GB}
+[    2.8s]    37's certificate det N(p) != 0: 328 {0.24 GB}
+[    2.8s]    Phi != 0 at all arrows used: 380 {0.24 GB}
+[    2.8s]    Psi_D all non-zero: 328 {0.24 GB}
+[    2.8s]    R_rule = stored R (params 1): 380 {0.24 GB}
+[    2.8s]    R_rule = stored R with parameters kept: 380 {0.24 GB}
+[    2.8s]    b > 0: 328 {0.24 GB}
+[    2.8s]    b > 0 with an inversion coset: 128 {0.24 GB}
+[    2.8s]    control n1: detected: 260 {0.24 GB}
+[    2.8s]    control n1: vacuous (stored R is 0 or everything): 120 {0.24 GB}
+[    2.8s]    control n3: detected: 260 {0.24 GB}
+[    2.8s]    control n3: vacuous (stored R is 0 or everything): 120 {0.24 GB}
+[    2.8s]    coordinates signed Laurent monomials: 328 {0.24 GB}
+[    2.8s]    min delta >= 1: 380 {0.24 GB}
+[    2.8s]    moves ok (one delta=1 coset, min delta >= 1): 380 {0.24 GB}
+[    2.8s]    pairs: 380 {0.24 GB}
+[    2.8s]    rank X = b: 328 {0.24 GB}
+[    2.8s]    status: b=0, all paths zero: 52 {0.24 GB}
+[    2.8s]    status: ok: 328 {0.24 GB}
+[    2.8s]    coordinate values: {'+mono': 696, '-mono': 140, '0': 176} {0.24 GB}
+[    2.8s]    shapes: {'C k=3': 88, 'P k=1': 68, 'P k=2': 100, 'P k=3': 72, 'Z k=1': 52} {0.24 GB}
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.24 GB

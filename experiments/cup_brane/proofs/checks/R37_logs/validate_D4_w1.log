@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R37_validate.py D4_w1 | mem limit 3.0 GB | timeout 3000 s | start 2026-12-03 13:58:20
+[   2.1s] D4_w1: 4038 pairs / arrows checked
+   V1 = R32_lib.double_cosets: 4038
+   V1 control (N_d omitted) detected: 1208
+   V1 coset set = brute force: 4038
+   V1 delta = brute-force min: 4038
+   V1 rep = unique run-minimal element: 4038
+   V2 exactly one inversion-free coset, = d_0: 4038
+   V3 #(delta=1) = 1 at arrows: 948
+   V3 #(delta=2) = [q^2]C': 3090
+   V3 min delta >= 1 (whole T != V): 4038
+   V4 stored g_T = identity on M_{s_T}: 124 of 124 whole types
+[   2.2s] done
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB
