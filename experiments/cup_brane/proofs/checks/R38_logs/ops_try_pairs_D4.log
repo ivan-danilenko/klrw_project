@@ -1,0 +1,25 @@
+# watchdog: python3 proofs/checks/R38_ops.py pairs D4_w1 30 --params | mem limit 2.0 GB | timeout 600 s | start 2026-12-03 15:39:22
+[    0.0s] # pairs D4_w1 N=30 seed=3838 params=random maxcos=0
+[    0.0s] 20 pairs
+[    0.0s] RESULT pairs D4_w1
+   cosets: 73
+   cosets with delta 1: 4
+   cosets with delta 2: 10
+   cosets with delta <= 0: 3
+   cosets with delta >= 3: 56
+   pair (L1) support in double cosets <= D (ncc=0): yes: 30
+   pair (L1) support in double cosets <= D (ncc>0): yes: 43
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc=0): yes: 30
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 43
+   pair (n1) flipped same-colour sign: detected (ncc odd): 34
+   pair (n1) flipped same-colour sign: not detected (ncc even): 39
+   pair (n2) e_K omitted: detected: 18
+   pair (n3) Psi_D has classes outside D (ncc>0): 43
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc=0): yes: 30
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc>0): yes: 43
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc=0): yes: 30
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc>0): yes: 43
+   pair Phi_D != 0 (ncc=0): yes: 30
+   pair Phi_D != 0 (ncc>0): yes: 43
+   pairs: 30
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

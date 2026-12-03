@@ -1,5 +1,7 @@
 # Proof effort: state of play
 
+> **Progress saved 2026-12-03 about 15:40 (session running): rows 34–38 are current — 37 refereed and repaired; 34, 35, 36, 38 handed back with their referees running; row 36 is the first resolution in a new case (`D_6 ω_1`, parameters 1, not refereed). See the first section of `RELAUNCH.md`.**
+>
 > **Progress saved 2026-12-02 about 16:40 (session running): rows 34 and 35 updated (both in progress); see the first section of `RELAUNCH.md`.**
 >
 > **Progress saved 2026-12-02 about 10:00 (session running): rows 31, 32, 33 are refereed and repaired (each row begins with the note written after its referee); row 34 (joint propagation) is in progress; see the first section of `RELAUNCH.md`.**

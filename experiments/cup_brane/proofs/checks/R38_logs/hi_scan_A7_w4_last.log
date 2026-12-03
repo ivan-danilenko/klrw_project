@@ -1,0 +1,41 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py A7_w4 --which last | mem limit 2.0 GB | timeout 3000 s | start 2026-12-03 15:38:04
+# A7_w4: 64598 whole classes, scanning 64598 (which=last, seed 3838)
+[    3.4s] 5000 states
+[    7.0s] 10000 states
+[   10.5s] 15000 states
+[   14.0s] 20000 states
+[   17.6s] 25000 states
+[   21.0s] 30000 states
+[   25.0s] 35000 states
+[   29.3s] 40000 states
+[   34.3s] 45000 states
+[   38.5s] 50000 states
+[   41.3s] 55000 states
+[   44.4s] 60000 states
+[   46.7s] RESULT A7_w4 which=last
+   (HCyc): yes: 410419
+   (HI) d an involution: yes: 410419
+   classes with a second listed state (used): 29166
+   cycle type (2, 2): 121657
+   cycle type (2, 2, 2): 64494
+   cycle type (2, 2, 2, 2): 24440
+   cycle type (2, 2, 2, 2, 2): 6238
+   cycle type (2, 2, 2, 2, 2, 2): 172
+   cycle type (2,): 193418
+   delta=2 cosets: 410419
+   input: whole (no non-identity coset with delta <= 0): yes: 64598
+   same-colour inversions ncc = 1: 162036
+   same-colour inversions ncc = 10: 1560
+   same-colour inversions ncc = 11: 708
+   same-colour inversions ncc = 12: 316
+   same-colour inversions ncc = 13: 120
+   same-colour inversions ncc = 2: 78447
+   same-colour inversions ncc = 3: 57962
+   same-colour inversions ncc = 4: 40802
+   same-colour inversions ncc = 5: 28126
+   same-colour inversions ncc = 6: 18902
+   same-colour inversions ncc = 7: 11478
+   same-colour inversions ncc = 8: 6242
+   same-colour inversions ncc = 9: 3720
+   states: 64598
+# watchdog: exit 0 after 47 s, peak resident memory of the process tree 0.06 GB

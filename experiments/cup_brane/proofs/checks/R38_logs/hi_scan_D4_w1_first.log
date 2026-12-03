@@ -1,0 +1,13 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py D4_w1 | mem limit 2.0 GB | timeout 1500 s | start 2026-12-03 15:35:42
+# D4_w1: 124 whole classes, scanning 124 (which=first, seed 3838)
+[    0.1s] RESULT D4_w1 which=first
+   (HCyc): yes: 112
+   (HI) d an involution: yes: 112
+   cycle type (2, 2): 16
+   cycle type (2,): 96
+   delta=2 cosets: 112
+   input: whole (no non-identity coset with delta <= 0): yes: 124
+   same-colour inversions ncc = 1: 96
+   same-colour inversions ncc = 2: 16
+   states: 124
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

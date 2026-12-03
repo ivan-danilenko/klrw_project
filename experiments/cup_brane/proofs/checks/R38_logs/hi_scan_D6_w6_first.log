@@ -1,0 +1,30 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py D6_w6 | mem limit 2.0 GB | timeout 3000 s | start 2026-12-03 15:35:56
+# D6_w6: 22764 whole classes, scanning 22764 (which=first, seed 3838)
+[    2.9s] 5000 states
+[    5.9s] 10000 states
+[    9.1s] 15000 states
+[   11.7s] 20000 states
+[   12.9s] RESULT D6_w6 which=first
+   (HCyc): yes: 117218
+   (HI) d an involution: yes: 117218
+   cycle type (2, 2): 33478
+   cycle type (2, 2, 2): 17053
+   cycle type (2, 2, 2, 2): 6768
+   cycle type (2, 2, 2, 2, 2): 1947
+   cycle type (2, 2, 2, 2, 2, 2): 253
+   cycle type (2,): 57719
+   delta=2 cosets: 117218
+   input: whole (no non-identity coset with delta <= 0): yes: 22764
+   same-colour inversions ncc = 1: 51068
+   same-colour inversions ncc = 10: 126
+   same-colour inversions ncc = 11: 14
+   same-colour inversions ncc = 2: 25184
+   same-colour inversions ncc = 3: 16274
+   same-colour inversions ncc = 4: 9982
+   same-colour inversions ncc = 5: 6471
+   same-colour inversions ncc = 6: 4097
+   same-colour inversions ncc = 7: 2398
+   same-colour inversions ncc = 8: 1110
+   same-colour inversions ncc = 9: 494
+   states: 22764
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.04 GB

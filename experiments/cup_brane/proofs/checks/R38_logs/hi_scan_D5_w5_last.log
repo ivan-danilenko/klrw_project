@@ -1,0 +1,19 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py D5_w5 --which last | mem limit 2.0 GB | timeout 3000 s | start 2026-12-03 15:37:19
+# D5_w5: 1554 whole classes, scanning 1554 (which=last, seed 3838)
+[    0.5s] RESULT D5_w5 which=last
+   (HCyc): yes: 4065
+   (HI) d an involution: yes: 4065
+   classes with a second listed state (used): 413
+   cycle type (2, 2): 1239
+   cycle type (2, 2, 2): 397
+   cycle type (2, 2, 2, 2): 6
+   cycle type (2,): 2423
+   delta=2 cosets: 4065
+   input: whole (no non-identity coset with delta <= 0): yes: 1554
+   same-colour inversions ncc = 1: 2235
+   same-colour inversions ncc = 2: 1015
+   same-colour inversions ncc = 3: 506
+   same-colour inversions ncc = 4: 230
+   same-colour inversions ncc = 5: 79
+   states: 1554
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

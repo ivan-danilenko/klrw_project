@@ -1,0 +1,67 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py A5_w3 | mem limit 2.0 GB | timeout 1500 s | start 2026-12-03 15:35:30
+# A5_w3: 1003 whole classes, scanning 1003 (which=first, seed 3838)
+[    0.4s] RESULT A5_w3 which=first
+   (HCyc): yes: 2317
+   (HI) d an involution: NO: 2317
+   cycle type (2, 2): 640
+   cycle type (2, 2, 2): 114
+   cycle type (2,): 1563
+   delta=2 cosets: 2317
+   input: whole (no non-identity coset with delta <= 0): yes: 1003
+   same-colour inversions ncc = 1: 1390
+   same-colour inversions ncc = 2: 496
+   same-colour inversions ncc = 3: 251
+   same-colour inversions ncc = 4: 144
+   same-colour inversions ncc = 5: 36
+   states: 1003
+   NON-INVOLUTION: ('1 2 2 3 3 W3 4 4 3 W3 5', (0, 1, 2, 3, 8, 5, 6, 7, 4, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 3 W3 5 4 4 3 W3', (0, 1, 2, 3, 9, 5, 6, 7, 8, 4, 10))
+   NON-INVOLUTION: ('1 2 2 3 3 W3 W3 4 3 5 4', (0, 1, 2, 3, 4, 5, 6, 10, 8, 9, 7))
+   NON-INVOLUTION: ('1 2 2 3 3 W3 W3 4 3 5 4', (0, 1, 2, 3, 8, 5, 6, 10, 4, 9, 7))
+   NON-INVOLUTION: ('1 2 2 3 3 W3 W3 4 3 5 4', (0, 1, 2, 3, 8, 5, 6, 7, 4, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 4 4 3 W3 W3 3 5', (0, 1, 2, 9, 4, 5, 6, 7, 8, 3, 10))
+   NON-INVOLUTION: ('1 2 2 3 4 4 3 W3 W3 3 5', (0, 1, 2, 6, 4, 5, 3, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 4 4 3 W3 W3 3 5', (0, 1, 2, 3, 4, 5, 9, 7, 8, 6, 10))
+   NON-INVOLUTION: ('1 2 2 3 5 4 4 3 W3 W3 3', (0, 1, 2, 10, 4, 5, 6, 7, 8, 9, 3))
+   NON-INVOLUTION: ('1 2 2 3 5 4 4 3 W3 W3 3', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 5 4 4 3 W3 W3 3', (0, 1, 2, 3, 4, 5, 6, 10, 8, 9, 7))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 3 W3 5 4 3', (0, 1, 2, 3, 4, 9, 6, 7, 8, 5, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 3 W3 5 4 3', (0, 1, 2, 10, 4, 5, 6, 7, 8, 9, 3))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 3 W3 5 4 3', (0, 1, 2, 6, 4, 9, 3, 7, 8, 5, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 3 W3 5 4 3', (0, 1, 2, 6, 4, 5, 3, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 3 W3 5 4 3', (0, 1, 2, 3, 4, 9, 10, 7, 8, 5, 6))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 3 W3 5 4 3', (0, 1, 2, 3, 4, 5, 10, 7, 8, 9, 6))
+   NON-INVOLUTION: ('1 2 2 3 W3 4 4 3 3 W3 5', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 5 4 4 3 3 W3', (0, 1, 2, 8, 4, 5, 6, 7, 3, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 3 4 4 3 5', (0, 1, 2, 9, 4, 5, 6, 7, 8, 3, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 3 4 4 3 5', (0, 1, 2, 6, 4, 5, 3, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 3 4 4 3 5', (0, 1, 2, 3, 4, 5, 9, 7, 8, 6, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 3 5 4 4 3', (0, 1, 2, 10, 4, 5, 6, 7, 8, 9, 3))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 3 5 4 4 3', (0, 1, 2, 6, 4, 5, 3, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 3 5 4 4 3', (0, 1, 2, 3, 4, 5, 10, 7, 8, 9, 6))
+   NON-INVOLUTION: ('1 2 2 3 W3 W3 4 3 3 5 4', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 2 4 3 3 W3 W3 5 4 3', (0, 1, 2, 3, 4, 10, 6, 7, 8, 9, 5))
+   NON-INVOLUTION: ('1 2 2 4 3 W3 W3 5 4 3 3', (0, 1, 2, 8, 4, 5, 6, 7, 3, 9, 10))
+   NON-INVOLUTION: ('1 2 2 4 3 W3 W3 5 4 3 3', (0, 1, 2, 8, 9, 5, 6, 7, 3, 4, 10))
+   NON-INVOLUTION: ('1 2 2 4 3 W3 W3 5 4 3 3', (0, 1, 2, 3, 9, 5, 6, 7, 8, 4, 10))
+   NON-INVOLUTION: ('1 2 3 3 2 4 4 3 W3 W3 5', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 2 4 4 3 W3 W3 5', (0, 4, 2, 7, 1, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 2 4 4 3 W3 W3 5', (0, 4, 2, 3, 1, 5, 6, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 2 5 4 4 3 W3 W3', (0, 1, 2, 8, 4, 5, 6, 7, 3, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 2 5 4 4 3 W3 W3', (0, 4, 2, 8, 1, 5, 6, 7, 3, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 2 5 4 4 3 W3 W3', (0, 4, 2, 3, 1, 5, 6, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 3 W3 5 4', (0, 1, 2, 3, 4, 5, 10, 7, 8, 9, 6))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 3 W3 5 4', (0, 1, 2, 7, 4, 5, 10, 3, 8, 9, 6))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 3 W3 5 4', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 3 W3 5 4', (0, 5, 2, 7, 4, 1, 10, 3, 8, 9, 6))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 3 W3 5 4', (0, 5, 2, 7, 4, 1, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 3 W3 5 4', (0, 5, 2, 3, 4, 1, 6, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 4 4 3 W3 5', (0, 5, 2, 3, 4, 1, 6, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 2 5 4 4 3 W3', (0, 5, 2, 3, 4, 1, 6, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 4 4 3 W3 2 5', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 5 4 4 3 W3 2', (0, 1, 2, 8, 4, 5, 6, 7, 3, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 W3 2 3 4 4 5', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 W3 2 3 4 4 5', (0, 6, 2, 7, 4, 5, 1, 3, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 W3 2 3 4 4 5', (0, 6, 2, 3, 4, 5, 1, 7, 8, 9, 10))
+   NON-INVOLUTION: ('1 2 3 3 W3 W3 2 3 5 4 4', (0, 1, 2, 7, 4, 5, 6, 3, 8, 9, 10))
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

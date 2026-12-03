@@ -1,0 +1,26 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py A3_w2 | mem limit 2.0 GB | timeout 1500 s | start 2026-12-03 15:35:29
+# A3_w2: 34 whole classes, scanning 34 (which=first, seed 3838)
+[    0.1s] RESULT A3_w2 which=first
+   (HCyc): yes: 15
+   (HI) d an involution: NO: 15
+   cycle type (2,): 15
+   delta=2 cosets: 15
+   input: whole (no non-identity coset with delta <= 0): yes: 34
+   same-colour inversions ncc = 1: 15
+   states: 34
+   NON-INVOLUTION: ('1 2 W2 3 2 W2', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('1 2 W2 W2 2 3', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('1 3 2 W2 W2 2', (0, 1, 5, 3, 4, 2))
+   NON-INVOLUTION: ('2 1 3 2 W2 W2', (3, 1, 2, 0, 4, 5))
+   NON-INVOLUTION: ('2 W2 1 2 W2 3', (3, 1, 2, 0, 4, 5))
+   NON-INVOLUTION: ('2 W2 3 2 W2 1', (3, 1, 2, 0, 4, 5))
+   NON-INVOLUTION: ('2 W2 W2 2 1 3', (3, 1, 2, 0, 4, 5))
+   NON-INVOLUTION: ('3 2 W2 1 2 W2', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('3 2 W2 W2 2 1', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('W2 1 2 W2 3 2', (0, 1, 5, 3, 4, 2))
+   NON-INVOLUTION: ('W2 2 1 3 2 W2', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('W2 2 W2 1 2 3', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('W2 2 W2 3 2 1', (0, 4, 2, 3, 1, 5))
+   NON-INVOLUTION: ('W2 3 2 W2 1 2', (0, 1, 5, 3, 4, 2))
+   NON-INVOLUTION: ('W2 W2 2 1 3 2', (0, 1, 5, 3, 4, 2))
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

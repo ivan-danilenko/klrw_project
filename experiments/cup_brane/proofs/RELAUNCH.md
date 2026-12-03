@@ -1,5 +1,40 @@
 # Relaunch notes
 
+## State saved 2026-12-03 about 15:40 PST (progress save on the owner's request; the session is running — nothing was stopped)
+
+**Read this section first; the sections below are older and are history (the updates of 2026-12-03 inside the section
+of 2026-12-02 16:40 give the details and the briefs of the fronts started since).** Everything on disk is committed and
+pushed on `claude/youthful-ride-a6dudi`. The machine is on mains power; every long job is wrapped in `caffeinate -i`
+under the watchdog. If the coordinator's session is restarted, the agents stop with it and can be resumed with their
+context by a message to each (their jobs keep running).
+
+Handed back since the save of 2026-12-02 (each has a STATUS row beginning with the current verdicts):
+| front | subject | state |
+|---|---|---|
+| 34 | joint propagation of the relations | handed back 14:40; **referee `R34` running** |
+| 35 | complement types: idempotents and maps | handed back 09:00; blind test at `D_5 ω_5` completed by the referee (all held, by its notes); **referee `R35` running** |
+| 36 | end-to-end: the minimal resolution for `D_6 ω_1` (new case) at parameters 1 | handed back 15:30; **referee `R36` running** |
+| 37 | local rule for the off-diagonal relations | refereed (`R37`) and repaired |
+| 38 | proofs of the computed rules | handed back 15:16; **referee `R38` running** |
+
+Running at this save: the four referees `R34`, `R35`, `R36`, `R38` (reports `R3x_referee.md`, each with RESUME NOTES at
+its top; scripts `checks/R3x_*`). Each was asked at 15:40 to bring its notes up to date. When a referee hands back:
+verify its key claims against the logs, update the STATUS row, commit, and start a fixer for the write-up (brief as for
+the fixers of 32, 33, 37: apply the repair list, edit only the write-up, mark changes "[after R3x]", keep withdrawn
+statements on record).
+
+Where the project stands (unrefereed parts marked): terms — theorem (30); leading-state rule — theorem modulo
+literature in the six project cases (33); idempotents at complement types — explicit formula (35, referee running);
+relations — a local rule at whole pairs, a conditional theorem (37), global determination in the two stored
+triple-colour cases (34, referee running); proofs removing computed hypotheses (38, referee running); **first new
+resolution by the new method: `D_6 ω_1` at parameters 1 (36, referee running)**. Not reached: any case with complement
+types beyond the stored ones (`sl_7 ω_3` is out of reach of the global propagation; the local rule plus 35's elements
+is the route), the three threshold cases, parameters kept in the new case, Lean.
+
+Next, not started (ask the owner): fixers after the four referees; then, by the outcome, `sl_7 ω_3` by the local rule
+with 35's elements (the first new case with complement types); a consolidation of the hypotheses across 32, 35, 37, 38
+if `R38` confirms the proofs; a Laurent (parameters kept) version of the `D_6 ω_1` complex.
+
 ## State saved 2026-12-02 about 16:40 PST (progress save on the owner's request; the session is running — nothing was stopped)
 
 **Read this section first; the sections below are older (the section of 10:00 the same day describes how fronts 34 and

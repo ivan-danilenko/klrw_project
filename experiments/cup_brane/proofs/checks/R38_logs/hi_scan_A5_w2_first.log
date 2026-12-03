@@ -1,0 +1,15 @@
+# watchdog: python3 proofs/checks/R38_hi_scan.py A5_w2 | mem limit 2.0 GB | timeout 1500 s | start 2026-12-03 15:35:43
+# A5_w2: 561 whole classes, scanning 561 (which=first, seed 3838)
+[    0.2s] RESULT A5_w2 which=first
+   (HCyc): yes: 788
+   (HI) d an involution: yes: 788
+   cycle type (2, 2): 144
+   cycle type (2, 2, 2): 57
+   cycle type (2,): 587
+   delta=2 cosets: 788
+   input: whole (no non-identity coset with delta <= 0): yes: 561
+   same-colour inversions ncc = 1: 587
+   same-colour inversions ncc = 2: 144
+   same-colour inversions ncc = 3: 57
+   states: 561
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

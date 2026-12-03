@@ -1,0 +1,15 @@
+# watchdog: python3 proofs/checks/R38_selftest.py D4_w1 60 | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 15:34:49
+[    0.1s] RESULT D4_w1
+   Bruhat (rank criterion) vs subword order on S_5, disagreements: 0
+   Bruhat pairs tested: 14400
+   LowDelta(bound -2) = filter: yes: 60
+   LowDelta(bound 0) = filter: yes: 60
+   LowDelta(bound 2) = filter: yes: 60
+   LowDelta(bound 4) = filter: yes: 60
+   coset sets equal (contingency vs brute force): yes: 60
+   cosets: 162
+   d of maximal degree and minimal length in its coset: yes: 162
+   pairs: 60
+   reduced words: yes: 324
+   |D| = |S_s||S_t|/|S_d|: yes: 162
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
