@@ -60,9 +60,21 @@ determination). The agent is writing up (controls, cost estimate for `D_6 ω_6`,
    reach as it stands.
 3. *Proofs of the computed rules*: the shape rule 31.3, "identity components suffice" (P32.2), Rule SHORT of 35, the
    scalar 1 of the push–pull arrows.
-Not chosen: contracting-homotopy certificates for Lean. Order of starting, two agents at a time (the owner's earlier
-decision): referee `R34` when 34 hands back; fixer for 35 when `R35` hands back; then lines 1, 2, 3 as slots free up
-(1 and 2 use 34's code and data, so after its hand-back).
+Not chosen: contracting-homotopy certificates for Lean.
+**All three were started 2026-12-03 about 12:55 on the owner's instruction ("For the next 12 hours we don't have to
+worry about tokens. Start all three agents I selected now"), so five agents run at once for now:**
+* **Front 36, end-to-end** — `36_end_to_end.md`, `checks/36_*`: dry run of the whole product-free pipeline on a stored
+  case, then `D_6 ω_1` (new), then `sl_7 ω_3` if in reach; verification by `d² = 0`, the tests of 28 and brute-force
+  spot checks. Jobs up to 6 GB.
+* **Front 37, local rule for the off-diagonal relations** — `37_local_relations.md`, `checks/37_*`: components of the
+  2-paths `Φ_TU Φ_UV` over the double cosets between the states of `T` and `V`; `R(T,V)` as a kernel, signs included;
+  the shape rule and a closed sign formula; cost at `D_6 ω_6`. Jobs up to 4 GB.
+* **Front 38, proofs of the computed rules** — `38_proofs_of_rules.md`, `checks/38_*` (small computations only):
+  (a) identity components suffice (P32.2), (b) the scalar of the push–pull arrow and `Φ ≠ 0` at inversion arrows,
+  (c) `[q¹]C′_TU ≤ 1`, (d) the arrow rule at complement types, (e) the simplest case of the shape rule.
+* still running: front 34 (writing up; hand-back expected) and referee `R35`.
+Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
+under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
 
 If the session dies: for each front start a fresh agent (model Opus) with `README_FOR_PROVERS.md`, the write-up and its
 scripts, and let it continue from the RESUME NOTES; briefs and rules as in the section of 10:00 below and under
