@@ -66,13 +66,22 @@ worry about tokens. Start all three agents I selected now"), so five agents run 
 * **Front 36, end-to-end** — `36_end_to_end.md`, `checks/36_*`: dry run of the whole product-free pipeline on a stored
   case, then `D_6 ω_1` (new), then `sl_7 ω_3` if in reach; verification by `d² = 0`, the tests of 28 and brute-force
   spot checks. Jobs up to 6 GB.
-* **Front 37, local rule for the off-diagonal relations** — `37_local_relations.md`, `checks/37_*`: components of the
+* **Front 37, local rule for the off-diagonal relations** — `37_offdiag_relations.md`, `checks/37_*`: components of the
   2-paths `Φ_TU Φ_UV` over the double cosets between the states of `T` and `V`; `R(T,V)` as a kernel, signs included;
   the shape rule and a closed sign formula; cost at `D_6 ω_6`. Jobs up to 4 GB.
 * **Front 38, proofs of the computed rules** — `38_proofs_of_rules.md`, `checks/38_*` (small computations only):
   (a) identity components suffice (P32.2), (b) the scalar of the push–pull arrow and `Φ ≠ 0` at inversion arrows,
   (c) `[q¹]C′_TU ≤ 1`, (d) the arrow rule at complement types, (e) the simplest case of the shape rule.
 * still running: front 34 (writing up; hand-back expected) and referee `R35`.
+**2026-12-03 about 13:15: the coordinator's session was restarted; all five agents were stopped with it and resumed
+at 13:20 with their context** (their jobs under the watchdog had kept running). The write-up of front 37 was first
+named `37_local_relations.md` by the coordinator's mistake; that name is git-ignored (`*_local*`), so the agent was told
+to rename it to `37_offdiag_relations.md`; until it has, the file exists only on disk. State at the restart, by the
+agents' notes: 34 — `D_5 ω_5` done, controls running, hand-back near; R35 — blind predictions P35.4 (1970/1970), P35.5
+(76/76) and the complement part of P35.6 (76/76) held, proofs not yet checked; 36 — dry run on `D_5 ω_1` held (P36.1),
+`D_6 ω_1` next; 37 — in the three small cases the kernel of the `δ = 2` components of the 2-paths equals the stored
+`R(T,V)` at every pair, signs included, and a basis statement (Prop. 37.2) is written; blind tests on four cases
+started; 38 — a basis theorem for `B_2(T,T)` and `Φ_TU ≠ 0` for every move announced, proofs not yet in the file.
 Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
 under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
 
