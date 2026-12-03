@@ -2,7 +2,28 @@
 
 ## RESUME NOTES (keep current)
 
-- (Times below: clock times of the machine, checked against the watchdog headers of the logs.)
+### CURRENT STATE (updated 2026-12-02 20:50, after the machine slept ~16:45–20:40)
+
+* **Done:** all-whole validation (P34.1 held, §3); sl_6 ω_3 baseline stalled (§4.1), sl_6 ω_3 with `--bounds`
+  COMPLETE and EQUAL to stored up to arrow signs (§4.2); C′ (all seven), Rule 32.8 (all seven), ±1-uniqueness (all
+  seven). D_5 ω_5: round 0 done and checkpointed (`SCRATCH/34_parts/round0_D5_w5_bounds.pkl`, SCRATCH = the session
+  scratchpad `/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad`).
+* **RUNNING (mine, alone):** pid 48555 under the watchdog (pid 48554), started 16:43, wall-clock timeout 28 800 s (four
+  hours of it lost to the sleep), log `checks/34_logs/prop_D5_w5.log`; afterwards the same shell runs
+  `34_verify.py D5_w5` into `checks/34_logs/verify_D5_w5.log`. (Another agent's job `35_logs/lead_D5_w5` also runs; not
+  mine, not touched.)
+* **Exact resume command if it dies** (from `experiments/cup_brane`):
+  `python3 proofs/checks/22_watch.py --mem-gb 8 --timeout 28800 --log proofs/checks/34_logs/prop_D5_w5.log -- sage -python
+  proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --cap 12 --compress --elim-once-per-round
+  --load-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl --pred P34_5`, then
+  `python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 3600 --log proofs/checks/34_logs/verify_D5_w5.log -- python3
+  proofs/checks/34_verify.py D5_w5`. (If the checkpoint is gone: the same without `--load-round0 …` but with
+  `--save-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl`; round 0 then takes ~45–55 min.)
+* **Still to do after it:** negative controls `sh proofs/checks/34_batch_controls.sh` (sl_6 ω_3; ~1–1.5 h, one job at a
+  time), §4.4 (D_5 ω_5 result), Status section, final report.
+
+### History (chronological; clock times of the machine, checked against the watchdog headers of the logs)
+
 - 2026-12-02 ~09:20: started. Read README_FOR_PROVERS, STATUS rows 26/31/32/33, 31, R31, R32, and the code
   R31_lib, R31_ruleg, R31_diag, R32_combo, R32_rule, R32_lib (headers), R26b_comb, R31_cartan.
 - 09:33 written `checks/34_cartan.py` (C' mod q^4 from the states, R26b's series code; no product) and
@@ -95,6 +116,13 @@
   proofs/checks/34_logs/prop_D5_w5.log -- sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every
   100000 --compress --elim-once-per-round --load-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl --pred P34_5`, then
   `34_verify.py D5_w5` into `34_logs/verify_D5_w5.log`.
+- 15:47–16:43 fourth D5_w5 run: the compressed elimination worked (510 s; two passes; the residual shrank from 108k to
+  78k roots), but round 1 then spent > 45 min without output in the 7214 deferred pairs (cap 2^16); **stopped by me**
+  (log `34_logs/prop_D5_w5_v4_stopped_slow_deferred.log`). Added progress lines for deferred pairs.
+- 16:43 RUNNING detached: the same command with `--cap 12` (log `34_logs/prop_D5_w5.log`), then `34_verify.py D5_w5`.
+- 16:45–20:40 the machine slept (network interruption); resumed 20:45 (coordinator's message): the 16:43 job was
+  still running, having used ~4 min of CPU. Files up to ~16:40 committed by the coordinator.
+- *Older notes kept below for the record (written out of order earlier in the day; superseded by the entries above):*
 - (done) 12:26 `rule D5_w5` (`python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 10800 --log
   proofs/checks/34_logs/rule_D5_w5.log -- sage -python proofs/checks/34_rule.py D5_w5`, ~50 min). NEXT: `python3
   proofs/checks/22_watch.py --mem-gb 7 --timeout 21600 --log proofs/checks/34_logs/prop_D5_w5.log -- sage -python

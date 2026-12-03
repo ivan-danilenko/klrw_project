@@ -113,6 +113,8 @@ def main():
         out.append(dict(T1=T1, T2=T2, kind=kind, x1=X.fmt(x1), x2=X.fmt(x2), cosets=kap, n_le0=nle0))
         if (n + 1) % 200 == 0:
             log("  %d arrows" % (n + 1))
+            json.dump(dict(case=case, rows=out, partial=True),
+                      open(os.path.join(HERE, "35_data", "arrows_%s_partial.json" % case), "w"))
     for k, v in sorted(stat.items()):
         log("  %5d  %s" % (v, k))
     tag = "%s_%s%s" % (case, "params" if keep else "p1", ("_max%s" % a[a.index("--max") + 1]) if "--max" in a else "")

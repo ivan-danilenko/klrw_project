@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/34_prop.py A4_w2 --seed-wrong-D 0 --tag ctl_wrongD | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 02:35:29
+[    0.0s] command: python3 34_prop.py A4_w2 --seed-wrong-D 0 --tag ctl_wrongD
+[    0.0s] A4_w2: 143 types (143 whole, 0 complements), 1126 arrows, 143 covered; 4254 sign bits; shapes {'P': 2040, 'Z': 664, 'C': 694, 'F': 418}; outside the shape rule: 0
+[    0.0s] CONTROL: D(0) replaced by the space with the sign of the 2-cycle through 2 flipped
+[    0.0s] known diagonal spaces at the start: 143 ({'rule 32.8': 133, 'dim 0': 10}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    0.0s] gauge G_0 (sign changes preserving the 143 known D's): 563 edges, 1 classes -> 564 generators; image on the bits: dim 421; slice = 421 bits set to 0 (0 s)
+[  600.2s] round 0 done: pairs joined by 3-paths 7894; waiting for unknown D's 0; deferred (enumeration > 2^12) 8; equations 15745, residual 0; pinned bits 4254 / 4254; inconsistent 0; {'enumerated, affine': 6878, 'pairs without bits': 1008, 'pairs fully pinned before enumeration': 1896} (600 s)
+[  600.2s] round 1: deferred processed 8 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 143 / 143; pairs newly usable 0 (still waiting 0); pinned bits 4254 / 4254; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[  600.2s] round 2: deferred processed 0 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 143 / 143; pairs newly usable 0 (still waiting 0); pinned bits 4254 / 4254; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[  600.2s] FINAL: known D 143 / 143 (unknown: 0, of them complements 0); pinned bits 4254 / 4254; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples []
+[  600.2s] stats {'enumerated, affine': 6886, 'pairs without bits': 1008, 'pairs fully pinned before enumeration': 1904}
+[  600.7s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 7894 of 7894 pairs (exact over Q); failures [] (0 s)
+[  600.7s] RESULT A4_w2 [ctl_wrongD]: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A4_w2_ctl_wrongD.json.gz
+# watchdog: exit 0 after 601 s, peak resident memory of the process tree 0.72 GB

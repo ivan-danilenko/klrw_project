@@ -1,0 +1,13 @@
+# watchdog: sage -python proofs/checks/34_prop.py A4_w2 --seed-wrong-c3 5,3 --tag ctl_wrongc3 | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 02:45:30
+[    0.0s] command: python3 34_prop.py A4_w2 --seed-wrong-c3 5,3 --tag ctl_wrongc3
+[    0.0s] A4_w2: 143 types (143 whole, 0 complements), 1126 arrows, 143 covered; 4254 sign bits; shapes {'P': 2040, 'Z': 664, 'C': 694, 'F': 418}; outside the shape rule: 0
+[    0.0s] CONTROL: [q^3]C'_(5,3) increased by 1
+[    0.0s] known diagonal spaces at the start: 143 ({'rule 32.8': 133, 'dim 0': 10}); unknown: 0 (complements 0, whole 0); partial-rule types available: 0 (used: False)
+[    0.0s] gauge G_0 (sign changes preserving the 143 known D's): 563 edges, 1 classes -> 564 generators; image on the bits: dim 421; slice = 421 bits set to 0 (0 s)
+[  194.8s] round 0 done: pairs joined by 3-paths 7894; waiting for unknown D's 0; deferred (enumeration > 2^12) 8; equations 15744, residual 0; pinned bits 4254 / 4254; inconsistent 1; {'enumerated, affine': 6877, 'pairs without bits': 1008, 'EMPTY admissible set (inconsistent)': 1, 'pairs fully pinned before enumeration': 1896} (195 s)
+[  194.8s] round 1: deferred processed 8 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 143 / 143; pairs newly usable 0 (still waiting 0); pinned bits 4254 / 4254; residual eqs 0; inconsistent 1; certificate stats {} (0 s)
+[  194.8s] INCONSISTENCY detected
+[  194.8s] FINAL: known D 143 / 143 (unknown: 0, of them complements 0); pinned bits 4254 / 4254; dimension of the remaining sign freedom in the slice -1; deferred pairs 0; waiting pairs 0; inconsistent 1; non-affine/empty examples [('empty', 5, 3)]
+[  194.8s] stats {'enumerated, affine': 6885, 'pairs without bits': 1008, 'EMPTY admissible set (inconsistent)': 1, 'pairs fully pinned before enumeration': 1904}
+[  194.8s] RESULT A4_w2 [ctl_wrongc3]: complete False; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_A4_w2_ctl_wrongc3.json.gz
+# watchdog: exit 0 after 195 s, peak resident memory of the process tree 0.87 GB

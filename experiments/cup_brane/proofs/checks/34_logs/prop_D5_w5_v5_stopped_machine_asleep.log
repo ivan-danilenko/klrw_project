@@ -1,0 +1,21 @@
+# watchdog: sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --cap 12 --compress --elim-once-per-round --load-round0 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/34_parts/round0_D5_w5_bounds.pkl --pred P34_5 | mem limit 8.0 GB | timeout 28800 s | start 2026-12-02 16:43:12
+[    0.0s] command: python3 34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --cap 12 --compress --elim-once-per-round --load-round0 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/34_parts/round0_D5_w5_bounds.pkl --pred P34_5
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_5.txt  SHA-256 d506119eadd77601ec21cd5b816bdd25b155876e19f95c157d60f22605587520
+[    0.0s]    | P34.5 (front 34; written 2026-12-02 at 12:25, after the sl_6 w3 results (baseline stalled with 28 unknown D's and a
+[    0.0s]    | 4-dimensional sign freedom; with the rank-interval step --bounds, resumed, complete and equal to the stored R up to an
+[    0.0s]    | arrow sign change), and BEFORE any run of 34_rule.py or 34_prop.py on D_5 w5).
+[    0.0s]    | D_5 w5, extended procedure from scratch: sage -python 34_prop.py D5_w5 --bounds --branch 8 (products-free input:
+[    0.0s]    | C' mod q^4 from the states, shapes of Conj. 31.3 with +-1 coefficients, Rule 32.8 at the 930 covered types):
+[    0.0s]    |  (a) no inconsistency;
+[    0.0s]    |  (b) complete without branching: every D(T) (1630) certified and every sign bit pinned in the slice;
+[    0.0s]    |  (c) existence check holds at every pair joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py: equal to the stored R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) every admissible set enumerated is affine.
+[    0.0s]    | Confidence (subjective): (b) about 70 % (if not: stall at a small set of types near complements, closed by branching
+[    0.0s]    | or not); (d) given (b): high.
+[    1.1s] D5_w5: 1630 types (1554 whole, 76 complements), 21354 arrows, 930 covered; 148092 sign bits; shapes {'P': 69456, 'Z': 37548, 'F': 9692, 'C': 19894}; outside the shape rule: 0
+[    1.1s] known diagonal spaces at the start: 940 ({'rule 32.8': 924, 'dim 0': 16}); unknown: 690 (complements 76, whole 614); partial-rule types available: 458 (used: False)
+[    1.7s] gauge G_0 (sign changes preserving the 940 known D's): 10677 edges, 3349 classes -> 14026 generators; image on the bits: dim 12396; slice = 12396 bits set to 0 (1 s)
+[    1.7s] elimination above 2.4e+10 bits by RANDOM COMPRESSION (sound; pins may be missed; reported freedom is an upper bound)
+[    3.1s] ROUND 0 LOADED from checkpoint /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/34_parts/round0_D5_w5_bounds.pkl (same input and options; written by an earlier run): 631802 equations, residual 586457, waiting 12574, deferred 7214
+# watchdog: exit -15 after 28303 s, peak resident memory of the process tree 4.72 GB

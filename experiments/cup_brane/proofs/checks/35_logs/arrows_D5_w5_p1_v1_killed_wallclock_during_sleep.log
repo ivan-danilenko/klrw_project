@@ -53,3 +53,6 @@ Recorded: 2026-12-02 15:45:07 PST
 [  227.9s]   200 arrows {0.29 GB}
 [  454.3s]   400 arrows {0.30 GB}
 [  700.5s]   600 arrows {0.30 GB}
+[  920.6s]   800 arrows {0.30 GB}
+# watchdog: KILLED: timeout 10800 s after 11249 s, peak resident memory of the process tree 0.32 GB
+[v1: killed by the watchdog's wall-clock timeout; the machine slept from about 16:45; 800 of 1970 arrows done, no data written; rerun in run_D5b.sh]
