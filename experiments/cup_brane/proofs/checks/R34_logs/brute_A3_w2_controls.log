@@ -1,0 +1,18 @@
+[    0.0s] A3_w2: 34 types, 180 arrows, 420 bits; outside 0; stored D at every type
+[    0.0s] CONTROL: coordinate 5 of D(0) negated
+[    2.0s] G_0 (sign changes preserving every stored D): dim 96; image on the bits: dim 62
+[    3.1s] pairs done: {'q=1': 208, 'affine': 504, 'q=4': 92, 'q=0': 84, 'pairs without bits': 72, 'q=6': 16, 'q=2': 72, 'q=8': 8, 'q=3': 16, 'q=9': 4, 'q=5': 4}; deferred (q > 16): 0; equations 936
+[    3.1s] hull system: consistent False, rank 358, dim X_hull = 62
+[    3.1s] stored bits b*: violate 8 hull equations
+[    3.1s] generators of image(G_0) violating a homogeneous hull equation: 0 of 96
+[    3.1s] stored R: dim A_3 = [q^3]C' fails at 4 of 576 pairs (exact)
+[    3.1s] RESULT A3_w2: X is NOT shown to be one orbit (dim X_hull 62, dim image(G_0) 62)
+[    0.0s] A3_w2: 34 types, 180 arrows, 420 bits; outside 0; stored D at every type
+[    0.0s] CONTROL: [q^3]C'_(0,31) increased by 1
+[    2.3s] G_0 (sign changes preserving every stored D): dim 96; image on the bits: dim 62
+[    3.3s] pairs done: {'q=1': 208, 'affine': 504, 'q=4': 92, 'q=0': 84, 'pairs without bits': 72, 'q=6': 16, 'q=2': 72, 'q=8': 8, 'q=3': 16, 'q=9': 4, 'q=5': 4}; deferred (q > 16): 0; equations 936
+[    3.3s] hull system: consistent True, rank 358, dim X_hull = 62
+[    3.3s] stored bits b*: violate 0 hull equations
+[    3.3s] generators of image(G_0) violating a homogeneous hull equation: 0 of 96
+[    3.4s] stored R: dim A_3 = [q^3]C' fails at 1 of 576 pairs (exact)
+[    3.4s] RESULT A3_w2: X is NOT shown to be one orbit (dim X_hull 62, dim image(G_0) 62)

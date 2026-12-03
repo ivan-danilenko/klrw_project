@@ -1,1 +1,14 @@
 # watchdog: sage -python proofs/checks/36_klrw_full.py D6_w1 --part 1 8 --check-koszul | mem limit 5.0 GB | timeout 10800 s | start 2026-12-03 14:41:00
+[   20.0s] Koszul coefficient vectors of d^2 (part 1/8): {'d^2 coefficient vector in R(Phi)(T,V)': 119526} [18s]
+[   41.2s]    part 1/8: 20 / 203 source types; 2380 products; {'relation holds (exact)': 1196, 'rank = #paths - dim R': 1111} [39s, 0.71 GB]
+[   63.4s]    part 1/8: 40 / 203 source types; 5638 products; {'relation holds (exact)': 2735, 'rank = #paths - dim R': 2549} [61s, 0.77 GB]
+[   81.6s]    part 1/8: 60 / 203 source types; 8690 products; {'relation holds (exact)': 4253, 'rank = #paths - dim R': 3908} [79s, 0.84 GB]
+[  103.7s]    part 1/8: 80 / 203 source types; 12021 products; {'relation holds (exact)': 5904, 'rank = #paths - dim R': 5374} [102s, 0.91 GB]
+[  133.1s]    part 1/8: 100 / 203 source types; 14841 products; {'relation holds (exact)': 7279, 'rank = #paths - dim R': 6641} [131s, 0.98 GB]
+[  164.8s]    part 1/8: 120 / 203 source types; 17648 products; {'relation holds (exact)': 8642, 'rank = #paths - dim R': 7927} [163s, 1.09 GB]
+[  187.3s]    part 1/8: 140 / 203 source types; 21057 products; {'relation holds (exact)': 10226, 'rank = #paths - dim R': 9409} [185s, 1.17 GB]
+[  212.6s]    part 1/8: 160 / 203 source types; 24614 products; {'relation holds (exact)': 11914, 'rank = #paths - dim R': 10945} [210s, 1.22 GB]
+[  238.2s]    part 1/8: 180 / 203 source types; 27429 products; {'relation holds (exact)': 13291, 'rank = #paths - dim R': 12221} [236s, 1.27 GB]
+[  257.1s]    part 1/8: 200 / 203 source types; 29901 products; {'relation holds (exact)': 14591, 'rank = #paths - dim R': 13373} [255s, 1.30 GB]
+[  262.6s] RESULT D6_w1 part 1/8: 13532 blocks, 30215 products; {'relation holds (exact)': 14757, 'rank = #paths - dim R': 13532}; failures [] [260s, 1.31 GB]
+# watchdog: exit 0 after 271 s, peak resident memory of the process tree 1.22 GB

@@ -434,3 +434,12 @@ def stored_rel(rel, T, V, Us):
     assert sorted(mids) == sorted(Us), (T, V, mids, Us)
     rows = rel["rel"].get(key, [])
     return [[dict((int(u), Fraction(c)) for u, c in row).get(U, Fraction(0)) for U in Us] for row in rows]
+
+def open_jsonl(path):
+    """open R37_data/rule_<tag>.jsonl, or its gzip-compressed form .jsonl.gz (large finished runs are kept compressed)"""
+    import gzip
+    if os.path.exists(path):
+        return open(path)
+    if os.path.exists(path + ".gz"):
+        return gzip.open(path + ".gz", "rt")
+    raise FileNotFoundError(path)

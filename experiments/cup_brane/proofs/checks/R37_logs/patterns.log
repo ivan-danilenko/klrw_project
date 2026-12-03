@@ -65,3 +65,15 @@ A5_w3_all
    F k=2: no inversion-free coset (inversion move present: True): 48
    P: no zero 2-path: 35404
    coordinates in {0, +-1}: 43096
+D5_w5_b2
+   C k=3: D_0 present, met by 2 paths: 8990
+   C k=3: no inversion-free coset (inversion move present: False): 32
+   C k=3: no inversion-free coset (inversion move present: True): 664
+   C k=4: D_0 present, met by 2 paths: 3256
+   C k=4: no inversion-free coset (inversion move present: True): 218
+   C k=5: D_0 present, met by 2 paths: 1378
+   C k=5: no inversion-free coset (inversion move present: True): 298
+   C k=6: D_0 present, met by 2 paths: 244
+   C k=6: no inversion-free coset (inversion move present: True): 6
+   F k=3: D_0 present, met by 1 paths: 4
+   coordinates in {0, +-1}: 15090

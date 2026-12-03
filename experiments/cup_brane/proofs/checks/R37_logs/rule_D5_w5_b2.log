@@ -11,3 +11,50 @@
 [  508.4s]   pair 3854 / 15090 {0.51 GB}
 [  568.4s]   pair 4345 / 15090 {0.51 GB}
 [  628.9s]   pair 4729 / 15090 {0.52 GB}
+[  689.4s]   pair 5140 / 15090 {0.52 GB}
+[  751.0s]   pair 5706 / 15090 {0.52 GB}
+[  811.1s]   pair 6368 / 15090 {0.52 GB}
+[  871.9s]   pair 6892 / 15090 {0.52 GB}
+[  931.9s]   pair 7338 / 15090 {0.52 GB}
+[  992.0s]   pair 7849 / 15090 {0.53 GB}
+[ 1052.2s]   pair 8212 / 15090 {0.53 GB}
+[ 1112.3s]   pair 8573 / 15090 {0.53 GB}
+[ 1172.3s]   pair 9125 / 15090 {0.54 GB}
+[ 1232.5s]   pair 9443 / 15090 {0.54 GB}
+[ 1292.5s]   pair 10043 / 15090 {0.54 GB}
+[ 1352.7s]   pair 10702 / 15090 {0.54 GB}
+[ 1412.8s]   pair 11169 / 15090 {0.54 GB}
+[ 1472.9s]   pair 11554 / 15090 {0.54 GB}
+[ 1532.9s]   pair 12141 / 15090 {0.54 GB}
+[ 1594.8s]   pair 12598 / 15090 {0.54 GB}
+[ 1655.7s]   pair 13068 / 15090 {0.54 GB}
+[ 1715.8s]   pair 13346 / 15090 {0.54 GB}
+[ 1776.3s]   pair 13955 / 15090 {0.55 GB}
+[ 1836.3s]   pair 14740 / 15090 {0.55 GB}
+[ 1896.3s]   pair 15005 / 15090 {0.55 GB}
+[ 1912.3s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_D5_w5_b2.jsonl {0.55 GB}
+[ 1912.3s]       ... N diagonal: 96 {0.55 GB}
+[ 1912.3s]       ... N not diagonal: 14994 {0.55 GB}
+[ 1912.3s]    37's certificate det N(p) != 0: 15090 {0.55 GB}
+[ 1912.3s]    Phi != 0 at all arrows used: 15090 {0.55 GB}
+[ 1912.3s]    Psi_D all non-zero: 15090 {0.55 GB}
+[ 1912.3s]    R_rule = stored R (params 1): 15090 {0.55 GB}
+[ 1912.3s]    b > 0: 15090 {0.55 GB}
+[ 1912.3s]    b > 0 with an inversion coset: 15090 {0.55 GB}
+[ 1912.3s]    b > 0 with an inversion move: 4128 {0.55 GB}
+[ 1912.3s]    control n1: detected: 15086 {0.55 GB}
+[ 1912.3s]    control n1: vacuous (stored R is 0 or everything): 4 {0.55 GB}
+[ 1912.3s]    control n2: detected: 14202 {0.55 GB}
+[ 1912.3s]    control n2: vacuous (no other coset or no non-zero coordinate): 888 {0.55 GB}
+[ 1912.3s]    control n2b: detected: 9310 {0.55 GB}
+[ 1912.3s]    control n2b: vacuous (no merge in a used coset): 5780 {0.55 GB}
+[ 1912.3s]    control n3: detected: 15086 {0.55 GB}
+[ 1912.3s]    control n3: vacuous (stored R is 0 or everything): 4 {0.55 GB}
+[ 1912.3s]    min delta >= 1: 15090 {0.55 GB}
+[ 1912.3s]    moves ok (one delta=1 coset, min delta >= 1): 15090 {0.55 GB}
+[ 1912.3s]    pairs: 15090 {0.55 GB}
+[ 1912.3s]    rank X = b: 15090 {0.55 GB}
+[ 1912.3s]    status: ok: 15090 {0.55 GB}
+[ 1912.3s]    coordinate values: {'1': 54844, '-1': 20796, '0': 65220} {0.55 GB}
+[ 1912.3s]    shapes: {'C k=3': 9686, 'C k=4': 3474, 'C k=5': 1676, 'C k=6': 250, 'F k=3': 4} {0.55 GB}
+# watchdog: exit 0 after 1913 s, peak resident memory of the process tree 0.55 GB

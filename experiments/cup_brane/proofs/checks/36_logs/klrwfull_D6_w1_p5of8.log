@@ -1,0 +1,8 @@
+# watchdog: sage -python proofs/checks/36_klrw_full.py D6_w1 --part 5 8 --check-koszul | mem limit 5.0 GB | timeout 10800 s | start 2026-12-03 15:00:29
+[   24.0s] Koszul coefficient vectors of d^2 (part 5/8): {'d^2 coefficient vector in R(Phi)(T,V)': 120805} [21s]
+[   51.7s]    part 5/8: 20 / 203 source types; 2363 products; {'relation holds (exact)': 1173, 'rank = #paths - dim R': 1119} [49s, 0.73 GB]
+[   76.9s]    part 5/8: 40 / 203 source types; 5464 products; {'relation holds (exact)': 2822, 'rank = #paths - dim R': 2580} [74s, 0.80 GB]
+[  101.0s]    part 5/8: 60 / 203 source types; 8321 products; {'relation holds (exact)': 4352, 'rank = #paths - dim R': 3899} [98s, 0.87 GB]
+[  123.5s]    part 5/8: 80 / 203 source types; 11694 products; {'relation holds (exact)': 6036, 'rank = #paths - dim R': 5406} [121s, 0.94 GB]
+[  151.6s]    part 5/8: 100 / 203 source types; 14634 products; {'relation holds (exact)': 7399, 'rank = #paths - dim R': 6707} [149s, 1.05 GB]
+[  183.6s]    part 5/8: 120 / 203 source types; 17569 products; {'relation holds (exact)': 8948, 'rank = #paths - dim R': 8101} [181s, 1.12 GB]

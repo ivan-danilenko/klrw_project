@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R34_brute.py D4_w1 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-03 14:56:21
+[    0.0s] D4_w1: 124 types, 948 arrows, 3488 bits; outside 0; stored D at every type
+[    1.9s] G_0 (sign changes preserving every stored D): dim 481; image on the bits: dim 357
+[    2.0s]    pair 0 / 6070; {'q=6': 1, 'affine': 1} (0 s)
+[   60.6s]    pair 2000 / 6070; {'q=6': 127, 'affine': 1817, 'q=1': 369, 'q=0': 506, 'q=2': 452, 'pairs without bits': 184, 'q=12': 8, 'q=7': 17, 'q=4': 169, 'q=11': 28, 'q=5': 2, 'q=9': 44, 'q=8': 42, 'q=3': 37, 'q=14': 4, 'q=10': 11, 'q=16': 1} (59 s)
+[  120.5s]    pair 4000 / 6070; {'q=6': 227, 'affine': 3659, 'q=1': 726, 'q=0': 907, 'q=2': 957, 'pairs without bits': 342, 'q=12': 12, 'q=7': 52, 'q=4': 368, 'q=11': 48, 'q=5': 8, 'q=9': 82, 'q=8': 113, 'q=3': 114, 'q=14': 7, 'q=10': 36, 'q=16': 2} (119 s)
+[  137.9s]    pair 6000 / 6070; {'q=6': 354, 'affine': 5483, 'q=1': 1200, 'q=0': 1438, 'q=2': 1338, 'pairs without bits': 518, 'q=12': 16, 'q=7': 76, 'q=4': 510, 'q=11': 54, 'q=5': 16, 'q=9': 103, 'q=8': 158, 'q=3': 170, 'q=14': 8, 'q=10': 40, 'q=16': 2} (136 s)
+[  138.1s] pairs done: {'q=6': 360, 'affine': 5542, 'q=1': 1224, 'q=0': 1456, 'q=2': 1344, 'pairs without bits': 528, 'q=12': 16, 'q=7': 76, 'q=4': 512, 'q=11': 54, 'q=5': 16, 'q=9': 104, 'q=8': 160, 'q=3': 170, 'q=14': 8, 'q=10': 40, 'q=16': 2}; deferred (q > 16): 0; equations 12684
+[  138.1s] hull system: consistent True, rank 3131, dim X_hull = 357
+[  138.2s] stored bits b*: violate 0 hull equations
+[  139.2s] generators of image(G_0) violating a homogeneous hull equation: 0 of 481
+[  139.7s] stored R: dim A_3 = [q^3]C' fails at 0 of 6070 pairs (exact)
+[  139.7s] RESULT D4_w1: X IS ONE G_0-ORBIT, the orbit of the stored R (dim X_hull 357, dim image(G_0) 357)
+# watchdog: exit 0 after 140 s, peak resident memory of the process tree 1.10 GB

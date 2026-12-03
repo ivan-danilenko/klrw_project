@@ -220,7 +220,22 @@ summand were not built in klrw (they would need the recursion as klrw elements; 
 
 ### 3.4 Rule SHORT [computed: `R35_arrows.py`]
 
-(pending)
+Own cosets, own complement idempotents (§3.1), own push–pulls with right-insertion words; `κ_D` from one test
+polynomial with `f·α ≠ 0` (exact, since `Hom¹` is one-dimensional), checked on a second.
+
+**sl_6 ω_3, 60 random arrows (seed 3535) + 35's 58 "shortest gives 0" arrows** (`R35_logs/arrows_A5_w3_sample60_zero35.log`,
+519 s, "exit 0"): 116 arrows selected, **109 decided** (7 skipped because none of my default test polynomials had
+`f·α ≠ 0`; rerun with larger test sets, below). At all 109: no coset with `δ ≤ 0`; `κ_D ∈ {0, 1}`; **Rule SHORT has no
+tie among the non-zero cosets and gives `κ = 1` at 109/109** (W→C 54, C→W 53, C→C 2); `D*` has a same-colour inversion
+at 68. Of 35's 58 arrows, 52 were decided: at 22 every coset of minimal `ℓ(d) − N_d` gives 0, at 30 a zero coset and the
+non-zero `D*` tie at the minimal value (E4); Rule SHORT `κ = 1` at all 52. Controls: (n2) idempotent left out —
+detected for 63 of 143 non-zero cosets (vacuous elsewhere, as in 35 §6); **(n4) "Rule LONG" (longest non-zero coset)
+also gives `κ = 1` at all 34 arrows of the sample with ≥ 2 non-zero cosets** — so on this sample the rule is not
+discriminated from its opposite; the discriminating arrows are 35's 20 arrows with a coset of `κ = −1`, tested in the
+rerun below. (n5) the shortest coset regardless of `Z`: `κ = 0` at 22, tie `{0, 1}` at 30.
+
+Rerun (`--zero35 --minus35 --deg 5`: the 58 + 35's 20 arrows with a `κ = −1` coset, larger test sets): (pending,
+`R35_logs/arrows_A5_w3_zero35_minus35_deg5.log`).
 
 ### 3.5 D_6 ω_6 cover (§7 of 35) [computed: `R35_d6.py`, log `R35_logs/d6.log`; 21 s, 0.23 GB]
 

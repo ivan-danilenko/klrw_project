@@ -90,6 +90,9 @@ running. **Referee `R37` started about 13:55** (report `R37_referee.md`, scripts
 arrow signs by product-free input and equal the stored ones; cost estimate says the global propagation does not scale
 to `D_6 ω_6`. Nothing of 34 is running. **Referee `R34` started about 14:50** (report `R34_referee.md`, scripts
 `checks/R34_*`).
+**`R37` handed back about 15:00** (STATUS row 37 has its verdicts): proofs correct; the local rule is a theorem in a
+conditional form and reproduces the stored relations with signs wherever checked (independent code); overstatements
+listed; 14 repair items, **fixer for 37 started about 15:10**. Nothing of R37 is running.
 Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
 under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
 

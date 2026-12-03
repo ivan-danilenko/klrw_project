@@ -13,13 +13,15 @@ import itertools
 from collections import Counter
 from fractions import Fraction
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import R37_lib as L  # noqa: E402  (only open_jsonl)
 
 
 def main():
     case, tag = sys.argv[1], sys.argv[2]
     theirs = json.load(gzip.open(os.path.join(HERE, "37_data", "rule_%s.json.gz" % case), "rt"))["rec"]
     st = Counter()
-    for line in open(os.path.join(HERE, "R37_data", "rule_%s.jsonl" % tag)):
+    for line in L.open_jsonl(os.path.join(HERE, "R37_data", "rule_%s.jsonl" % tag)):
         r = json.loads(line)
         key = "%d,%d" % (r["T"], r["V"])
         if key not in theirs:

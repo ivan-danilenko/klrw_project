@@ -14,12 +14,14 @@ import json
 from collections import Counter
 from fractions import Fraction
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import R37_lib as L  # noqa: E402  (only open_jsonl)
 
 
 def main():
     for tag in sys.argv[1:]:
         st = Counter()
-        for line in open(os.path.join(HERE, "R37_data", "rule_%s.jsonl" % tag)):
+        for line in L.open_jsonl(os.path.join(HERE, "R37_data", "rule_%s.jsonl" % tag)):
             r = json.loads(line)
             k, b = r["k"], r["b"]
             if not b:

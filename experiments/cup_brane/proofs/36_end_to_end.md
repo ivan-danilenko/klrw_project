@@ -2,7 +2,16 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-03 14:22)
+### CURRENT STATE (2026-12-03 14:44)
+
+* First batch DONE (all of P36.2 (a)–(h) held; §3.1–3.3 written). 37 cross-check DONE (108 984 / 108 984 pairs equal;
+  §3.2′). Degree-wise exactness DONE (5 states; §3.4).
+* **RUNNING (mine, alone), from 14:25:** `sh proofs/checks/36_batch_D6b.sh > proofs/checks/36_logs/batch_D6b.out` (from
+  `experiments/cup_brane`); now in the full klrw check, part 1 of 8 (part 0: all 15 440 relations hold exactly, 298 s);
+  then the export. If interrupted: rerun the same command (finished steps are skipped).
+* Then: fill §3.5 with the 8 parts' results, final notes, report.
+
+### CURRENT STATE (2026-12-03 14:22; superseded)
 
 * D_6 ω_1 done so far (batch `36_batch_D6.sh`, logs `36_logs/{prop,gauge,koszul,verify}_D6_w1.log`): propagation
   COMPLETE (115 952 / 115 952 bits, freedom 0, all admissible sets affine, existence at 362 454 / 362 454 pairs; 2772 s,

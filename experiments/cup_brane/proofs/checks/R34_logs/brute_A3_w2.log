@@ -1,0 +1,11 @@
+# watchdog: sage -python proofs/checks/R34_brute.py A3_w2 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 14:56:18
+[    0.0s] A3_w2: 34 types, 180 arrows, 420 bits; outside 0; stored D at every type
+[    1.8s] G_0 (sign changes preserving every stored D): dim 96; image on the bits: dim 62
+[    1.8s]    pair 0 / 576; {'q=1': 1, 'affine': 1} (0 s)
+[    2.7s] pairs done: {'q=1': 208, 'affine': 504, 'q=4': 92, 'q=0': 84, 'pairs without bits': 72, 'q=6': 16, 'q=2': 72, 'q=8': 8, 'q=3': 16, 'q=9': 4, 'q=5': 4}; deferred (q > 16): 0; equations 936
+[    2.7s] hull system: consistent True, rank 358, dim X_hull = 62
+[    2.7s] stored bits b*: violate 0 hull equations
+[    2.7s] generators of image(G_0) violating a homogeneous hull equation: 0 of 96
+[    2.8s] stored R: dim A_3 = [q^3]C' fails at 0 of 576 pairs (exact)
+[    2.8s] RESULT A3_w2: X IS ONE G_0-ORBIT, the orbit of the stored R (dim X_hull 62, dim image(G_0) 62)
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.30 GB

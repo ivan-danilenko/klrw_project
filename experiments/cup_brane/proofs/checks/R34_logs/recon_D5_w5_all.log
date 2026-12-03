@@ -1,0 +1,10 @@
+# watchdog: sage -python proofs/checks/R34_recon.py D5_w5 --all | mem limit 4.0 GB | timeout 10800 s | start 2026-12-03 14:54:10
+[    0.8s] D5_w5: 1630 types, 21354 arrows, 148092 bits (file 148092), blocks {'P': 69456, 'Z': 37548, 'F': 9692, 'C': 19894}, OUTSIDE 0; recon complete=True, '?' bits 0, D known 1630
+[    0.9s] (a) shapes: outside 0; diagonal checks all fine; covered types compared with the rule input: 930
+[   57.9s] (b) dim A_3 = [q^3]C' (exact over Q, sage): 491348 of 491348 sampled pairs fine (21354 of them adjacent, i.e. with diagonal rows), failures 0 (56 s); pairs joined by 3-paths in total 491348
+[   60.5s] (c) sign equations: 148092 off-diagonal + 20630 diagonal; problems reading the stored blocks: none
+[   75.3s]     mod-2 rank of the off-diagonal sign rows alone (= rank_2 of 34 §1.5's matrix M): 19724; #arrows - #types = 19724
+[   92.0s]     GF(2) system in the 21354 arrow signs: consistent True, rank 19724 (31 s)
+[   95.2s]     eps applied to R', block by block against the stored R (exact): {'diagonal equal': 1630, 'off-diagonal equal': 136590}
+[   95.2s] RESULT D5_w5: R' EQUALS the stored R up to an arrow sign change (eps found; 10218 arrows flipped)
+# watchdog: exit 0 after 96 s, peak resident memory of the process tree 1.49 GB

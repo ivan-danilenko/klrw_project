@@ -5,3 +5,4 @@ D5_w1 D5_w1_all {'X equal up to column order': 16326, 'b = 0 in both': 3294}
 A5_w2 A5_w2_all {'X equal up to column order': 22114, 'b = 0 in both': 4950}
 D5_w5 D5_w5_s2000 {'b = 0 in both': 552, 'X equal up to column order': 1452}
 A5_w3 A5_w3_all {'X equal up to column order': 43096, 'b = 0 in both': 12932}
+D5_w5 D5_w5_b2 {'X equal up to column order': 15090}

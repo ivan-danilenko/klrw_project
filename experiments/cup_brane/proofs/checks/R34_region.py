@@ -1,0 +1,382 @@
+#!/usr/bin/env python3
+"""
+R34 (referee of 34) -- REGIONAL UNIQUENESS TEST (task B4), own code (R34_lib, R34_brute helpers; nothing of 34_*).
+
+Region: Sigma = the types whose D(T) the baseline run of 34 left unknown (34_data/recon_A5_w3.json.gz, "unknownD",
+28 types of sl_6 w3); FREE = every sign bit of a 2-path block that touches Sigma (radius 0) or Sigma + N(Sigma)
+(radius 1), together with the bits the baseline left unpinned; D(X) free for X in Sigma.  Everything else (all other
+bits, all other D(T)) is FIXED at the values of the complete reconstruction R' (recon_A5_w3_bb).
+Question: do conditions (i)-(iii) (shapes with +-1, dim A_3 = [q^3]C' at every pair) have a solution other than R'
+up to the gauge H = {arrow sign changes fixing every fixed bit and preserving every fixed D(T)}?
+
+Method:
+  1. every pair whose rows contain a free bit: Gamma_p = image on its free bits of the sign changes that fix its fixed
+     bits and preserve its KNOWN D's; ALL 2^q coset representatives of GF(2)^{free(p)}/Gamma_p enumerated (q <= QMAX;
+     larger pairs later inside the projection of the current solution set); admissible = rank = r0 (pairs with known
+     D's), or rank of the remaining rows in [r0 - sum dim D(X), r0] when a D(X), X in Sigma, is dropped (34's step 2',
+     a valid relaxation: proved in the report); one-sided modular ranks, exact over Q below r0;
+  2. affine hulls -> GF(2) system over the free bits; solved by sage; compared with the image of H;
+  3. if the signs are unique up to H: D(X), X in Sigma, by the certificate dim(D cap Z) = rank(other) + dim D - r0
+     (own implementation; lower bound sum{Z : m = dim Z}, iterated as more D's become known), compared with R'.
+Conclusion "unique in the region" iff the solution space of the free bits = R' + image(H) and every D(X) is forced.
+
+    sage -python R34_region.py [--radius 0|1] [--qmax 16]
+"""
+import os
+import sys
+import time
+from fractions import Fraction
+from collections import Counter
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import R34_lib as RL  # noqa: E402
+import R34_brute as BR  # noqa: E402
+
+T0 = time.time()
+
+
+def log(*a):
+    print("[%7.1fs]" % (time.time() - T0), *a, flush=True)
+
+
+class P:
+    pass
+
+
+def admissible_iv(p, X, lo):
+    """rank in [lo, r0]: modular rank > r0 -> no (certain); in [lo, r0] -> yes (weaker); < lo -> exact"""
+    r, c = len(p.rows0), p.paths
+    B = X.shape[0]
+    if r == 0:
+        return np.array([lo <= 0 <= p.r0] * B)
+    base = np.zeros((r, c), dtype=np.int64)
+    for i, row in enumerate(p.rows0):
+        for k, v in row.items():
+            base[i, k] = BR.fmod(v)
+    out = np.zeros(B, dtype=bool)
+    CH = max(1, 3000000 // max(1, r * c))
+    for s0 in range(0, B, CH):
+        Xb = X[s0:s0 + CH]
+        sg = np.ones((Xb.shape[0], r, c), dtype=np.int64)
+        for (i, k, t) in p.flips:
+            sg[Xb[:, t] == 1, i, k] *= -1
+        rk = BR.batch_rank_mod((base[None] * sg) % BR.PR)
+        ok = (rk >= lo) & (rk <= p.r0)
+        for b in np.nonzero(rk < lo)[0]:
+            rows = [dict(rw) for rw in p.rows0]
+            for (i, k, t) in p.flips:
+                if Xb[b, t]:
+                    rows[i][k] = -rows[i][k]
+            q = RL.qrank(rows, c)
+            ok[b] = lo <= q <= p.r0
+        out[s0:s0 + Xb.shape[0]] = ok
+    return out
+
+
+def enum_iv(p, Gp, comp, y0, lo):
+    e = len(p.bits)
+    q = len(comp)
+    m = np.arange(2 ** q, dtype=np.int64)
+    co = ((m[:, None] >> np.arange(q)[None, :]) & 1) if q else np.zeros((1, 0), dtype=np.int64)
+    B01 = np.array([[(v >> t) & 1 for t in range(e)] for v in comp], dtype=np.int64).reshape(q, e)
+    X = (co @ B01) % 2 if q else np.zeros((1, e), dtype=np.int64)
+    X = (X + np.array([(y0 >> t) & 1 for t in range(e)], dtype=np.int64)[None, :]) % 2
+    ok = admissible_iv(p, X, lo)
+    adm = [int(sum(int(X[i, t]) << t for t in range(e))) for i in np.nonzero(ok)[0]]
+    if not adm:
+        return None
+    a0 = adm[0]
+    diffs = list(BR.reduce_basis([a ^ a0 for a in adm]).values())
+    L = list(BR.reduce_basis(list(Gp) + diffs).values())
+    aff = (len(adm) == 2 ** (len(L) - len(Gp)))
+    return [(h, BR.par(h & a0)) for h in BR.orth(L, e)], aff, len(adm)
+
+
+def main():
+    radius = int(sys.argv[sys.argv.index("--radius") + 1]) if "--radius" in sys.argv else 0
+    QMAX = int(sys.argv[sys.argv.index("--qmax") + 1]) if "--qmax" in sys.argv else 16
+    case = "A5_w3"
+    M = RL.Model(case)
+    rec_s = RL.jl(os.path.join(HERE, "34_data", "recon_A5_w3.json.gz"))
+    _, bits, Dfull = M.read_recon(os.path.join(HERE, "34_data", "recon_A5_w3_bb.json.gz"))
+    Sig = set(rec_s["unknownD"])
+    unp = set(j for j, ch in enumerate(rec_s["bits"]) if ch == "?")
+    S1 = set(Sig)
+    if radius >= 1:
+        for T in Sig:
+            S1 |= set(M.N[T])
+    FREE = set(j for j, (T, V, U, U0) in enumerate(M.bits) if {T, V, U, U0} & S1) | unp
+    fl = sorted(FREE)
+    fidx = {j: i for i, j in enumerate(fl)}
+    nf = len(fl)
+    bv = lambda j: int(bits[j])  # noqa: E731
+    D = {T: (None if T in Sig else Dfull[T]) for T in range(M.n)}
+    A = M.aidx
+    log("region radius %d: Sigma %d types %s; free bits %d (baseline-unpinned %d included); fixed bits %d" % (
+        radius, len(Sig), sorted(Sig), nf, len(unp), M.nb - nf))
+    comps_cache = {}
+
+    def comps(T):
+        if T not in comps_cache:
+            comps_cache[T] = BR.comps(D[T], M.N[T])
+        return comps_cache[T]
+
+    pairs = M.pairs3()
+    eqs = []
+    st = Counter()
+    deferred = []
+    dpairs = []
+    t1 = time.time()
+    for k, (T, W) in enumerate(pairs):
+        npth, rows0, flips, fb, miss = M.pair_template(T, W, bv, FREE, D)
+        if not fb:
+            if miss:
+                dpairs.append((T, W))
+            continue
+        p = P()
+        p.T, p.W, p.paths, p.rows0, p.flips, p.bits = T, W, npth, rows0, flips, fb
+        p.r0 = npth - M.c3.get((T, W), 0)
+        lo = p.r0 - sum(M.dimD[X] for X in miss)
+        if miss:
+            dpairs.append((T, W))
+        # local gauge
+        allb = M.bits_of_pair(T, W)
+        la = {}
+        for j in allb:
+            (a, b, c0, d0) = M.bits[j]
+            for ar in ((a, c0), (c0, b), (a, d0), (d0, b)):
+                la.setdefault(A[ar], len(la))
+        cons = []
+        for j in allb:
+            if j in FREE:
+                continue
+            (a, b, c0, d0) = M.bits[j]
+            row = 0
+            for ar in ((a, c0), (c0, b), (a, d0), (d0, b)):
+                row ^= 1 << la[A[ar]]
+            cons.append(row)
+        needs = [T, W] if W in M.out[T] else []
+        for X in needs:
+            if D[X] is None:
+                continue
+            for cc in comps(X):
+                for u, u2 in zip(cc, cc[1:]):
+                    row = 0
+                    for ar in ((X, u), (u, X), (X, u2), (u2, X)):
+                        la.setdefault(A[ar], len(la))
+                        row ^= 1 << la[A[ar]]
+                    cons.append(row)
+        gens = BR.orth(cons, len(la)) if cons else [1 << i for i in range(len(la))]
+        barr = []
+        for j in fb:
+            (a, b, c0, d0) = M.bits[j]
+            barr.append([la[A[ar]] for ar in ((a, c0), (c0, b), (a, d0), (d0, b))])
+        Gp = []
+        for g in gens:
+            y = 0
+            for t, vs in enumerate(barr):
+                if sum((g >> v) & 1 for v in vs) & 1:
+                    y |= 1 << t
+            if y:
+                Gp.append(y)
+        Gp = list(BR.reduce_basis(Gp).values())
+        comp = BR.complement(Gp, len(fb))
+        p.Gp, p.lo, p.miss = Gp, lo, miss
+        st["interval pairs" if miss else "exact pairs"] += 1
+        if len(comp) > QMAX:
+            deferred.append(p)
+            continue
+        res = enum_iv(p, Gp, comp, 0, lo)
+        if res is None:
+            st["EMPTY (inconsistent)"] += 1
+            continue
+        eq, aff, nadm = res
+        st["affine" if aff else "NOT affine"] += 1
+        for (h, rhs) in eq:
+            eqs.append(([fidx[fb[t]] for t in range(len(fb)) if (h >> t) & 1], rhs))
+        if (st["exact pairs"] + st["interval pairs"]) % 5000 == 0:
+            log("   %d pairs with free bits processed; %s (%.0f s)" % (st["exact pairs"] + st["interval pairs"],
+                                                                     dict(st), time.time() - t1))
+    log("first pass: %s; deferred (q > %d) %d; equations %d (%.0f s)" % (dict(st), QMAX, len(deferred), len(eqs),
+                                                                      time.time() - t1))
+    from sage.all import matrix, GF, vector
+    F2 = GF(2)
+    rnd = 0
+    while True:
+        rnd += 1
+        cons_ok, sol, rk = RL.gf2_solve(eqs, nf)
+        log("solve %d: consistent %s, rank %d, dim of the solution space of the free bits %d" % (rnd, cons_ok, rk,
+                                                                                               nf - rk))
+        if not deferred or not cons_ok:
+            break
+        # kernel of the system, to project onto the deferred pairs
+        E = matrix(F2, len(eqs), nf, sparse=True)
+        for i, (vs, rhs) in enumerate(eqs):
+            for v in vs:
+                E[i, v] += 1
+        Kb = E.right_kernel_matrix()
+        nd = []
+        progress = False
+        for p in deferred:
+            loc = [fidx[j] for j in p.bits]
+            proj = []
+            for i in range(Kb.nrows()):
+                y = 0
+                for t, v in enumerate(loc):
+                    if Kb[i, v]:
+                        y |= 1 << t
+                if y:
+                    proj.append(y)
+            y0 = 0
+            for t, v in enumerate(loc):
+                if sol[v]:
+                    y0 |= 1 << t
+            piv = BR.reduce_basis(list(p.Gp))
+            comp = []
+            for b in proj:
+                v = b
+                while v:
+                    h = v.bit_length() - 1
+                    if h in piv:
+                        v ^= piv[h]
+                    else:
+                        piv[h] = v
+                        comp.append(b)
+                        break
+            if len(comp) > QMAX:
+                nd.append(p)
+                continue
+            res = enum_iv(p, p.Gp, comp, y0, p.lo)
+            progress = True
+            if res is None:
+                st["EMPTY (inconsistent, deferred)"] += 1
+                continue
+            eq, aff, nadm = res
+            st["deferred: affine" if aff else "deferred: NOT affine"] += 1
+            for (h, rhs) in eq:
+                eqs.append(([fidx[p.bits[t]] for t in range(len(p.bits)) if (h >> t) & 1], rhs))
+        log("   deferred pairs processed inside the projection: %d; still too large %d; %s" % (
+            len(deferred) - len(nd), len(nd), dict(st)))
+        deferred = nd
+        if not progress:
+            break
+    # R' satisfies the equations?
+    badR = sum(1 for (vs, rhs) in eqs if (sum(bv(fl[v]) for v in vs) & 1) != rhs)
+    log("R' (free bits at its values) violates %d of %d equations" % (badR, len(eqs)))
+    # the gauge H and its image on the free bits
+    rows = []
+    for j in range(M.nb):
+        if j in FREE:
+            continue
+        (a, b, c0, d0) = M.bits[j]
+        rows.append([A[(a, c0)], A[(c0, b)], A[(a, d0)], A[(d0, b)]])
+    for T in range(M.n):
+        if D[T] is None:
+            continue
+        for cc in comps(T):
+            for u, u2 in zip(cc, cc[1:]):
+                rows.append([A[(T, u)], A[(u, T)], A[(T, u2)], A[(u2, T)]])
+    na = len(M.arrows)
+    K = matrix(F2, len(rows), na, sparse=True)
+    for i, vs in enumerate(rows):
+        for v in vs:
+            K[i, v] += 1
+    kerH = K.right_kernel_matrix()
+    Mf = matrix(F2, nf, na, sparse=True)
+    for i, j in enumerate(fl):
+        (a, b, c0, d0) = M.bits[j]
+        for ar in ((a, c0), (c0, b), (a, d0), (d0, b)):
+            Mf[i, A[ar]] += 1
+    Img = (Mf * kerH.transpose()).transpose() if kerH.nrows() else matrix(F2, 0, nf)
+    dimH = Img.rank() if Img.nrows() else 0
+    badg = 0
+    for i in range(Img.nrows()):
+        nz = set(int(x) for x in Img.row(i).nonzero_positions())
+        if any(len(nz.intersection(vs)) & 1 for (vs, rhs) in eqs):
+            badg += 1
+    log("gauge H: dim %d; image on the free bits dim %d; generators violating a homogeneous equation: %d" % (
+        kerH.nrows(), dimH, badg))
+    sign_unique = cons_ok and badR == 0 and badg == 0 and (nf - rk) == dimH and not deferred
+    log("SIGNS: %s (solution space of the free bits dim %d = dim image(H) %d: %s)" % (
+        "UNIQUE up to H, = R'" if sign_unique else "NOT shown unique", nf - rk, dimH, (nf - rk) == dimH))
+    # ---------------------------------------------------------------- the diagonal spaces at Sigma (certificate)
+    Dk = dict(D)
+    known = set(T for T in range(M.n) if Dk[T] is not None)
+    it = 0
+    while True:
+        it += 1
+        new = {}
+        for X in sorted(Sig - known):
+            dD = M.dimD[X]
+            NX = M.N[X]
+            inside = []
+            nin = 0
+            for (a, b) in [(X, W) for W in NX if W in known] + [(Y, X) for Y in NX if Y in known]:
+                npth, rows0, flips, fb, miss = M.pair_template(a, b, bv, set(), Dk)
+                assert miss == [X], (a, b, miss)
+                ps = M.pair_paths(a, b)
+                idx = {pp: i for i, pp in enumerate(ps)}
+                Ecols = [idx[(U, X)] for U in NX] if a == X else [idx[(X, U)] for U in NX]
+                r0 = npth - M.c3.get((a, b), 0)
+                ro = RL.qrank(rows0, npth)
+                # Z = {d : sum d_U e_{col(U)} in span(rows)}: left kernel of [rows; E] projected on the E part
+                Z = zspace(rows0, Ecols, npth, NX)
+                m = ro + dD - r0
+                if m < 0 or m > min(len(Z), dD) or m < dD + len(Z) - len(NX):
+                    st["CERTIFICATE INCONSISTENT"] += 1
+                    continue
+                if Z and m == len(Z):
+                    inside.extend(Z)
+                    nin += 1
+            Lo = RL.qrref(inside, NX) if inside else []
+            if len(Lo) == dD:
+                new[X] = Lo
+            elif len(Lo) > dD:
+                st["lower bound > dim D (inconsistent)"] += 1
+        for X, Lo in new.items():
+            Dk[X] = Lo
+            known.add(X)
+        log("certificate iteration %d: %d new D's (now unknown %d)" % (it, len(new), len(Sig - known)))
+        if not new:
+            break
+    agree = sum(1 for X in Sig if Dk[X] is not None and RL.same_space(Dk[X], Dfull[X], M.N[X]))
+    log("D at Sigma: certified %d of %d; equal to R's D: %d; %s" % (len(Sig & known), len(Sig), agree, dict(st)))
+    # every pair whose rows involve a D(X), X in Sigma, exact with R'
+    nbad = 0
+    for (T, W) in dpairs:
+        ps, rows, miss = M.pair_rows(T, W, bv, Dk)
+        if miss or RL.qrank(rows, len(ps)) != len(ps) - M.c3.get((T, W), 0):
+            nbad += 1
+    log("pairs involving D(Sigma), exact check with the certified D's: %d of %d fail" % (nbad, len(dpairs)))
+    ok = sign_unique and len(Sig & known) == len(Sig) and agree == len(Sig) and nbad == 0
+    log("RESULT region radius %d: %s" % (radius, "R' is the ONLY solution up to H in the region" if ok else
+                                         "uniqueness NOT established"))
+
+
+def zspace(rows, Ecols, ncols, NX):
+    """{d in Q^{N(X)} : sum_U d_U e_{Ecols[U]} in span(rows)} as RREF rows over NX"""
+    from sage.all import matrix, QQ
+    r = len(rows)
+    Mx = matrix(QQ, r + len(Ecols), ncols)
+    for i, row in enumerate(rows):
+        for k, v in row.items():
+            Mx[i, k] = QQ(v)
+    for t, c in enumerate(Ecols):
+        Mx[r + t, c] = 1
+    K = Mx.left_kernel().basis_matrix()
+    if K.nrows() == 0:
+        return []
+    Zm = K.matrix_from_columns(list(range(r, r + len(Ecols))))
+    Zm = Zm.echelon_form()
+    out = []
+    for i in range(Zm.rank()):
+        out.append({NX[t]: Fraction(int(Zm[i, t].numerator()), int(Zm[i, t].denominator()))
+                    for t in range(len(NX)) if Zm[i, t] != 0})
+    return out
+
+
+if __name__ == "__main__":
+    main()

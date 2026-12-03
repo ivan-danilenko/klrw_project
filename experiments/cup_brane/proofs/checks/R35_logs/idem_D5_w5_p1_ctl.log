@@ -1,0 +1,4 @@
+# watchdog: sage -python proofs/checks/R35_idem.py D5_w5 --controls | mem limit 3.0 GB | timeout 21600 s | start 2026-12-03 14:47:51
+[    2.0s] D5_w5: 76 complement types to test; parameters 1 {0.27 GB}
+[   33.6s] U=1554 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '1', '1', '-1'] {0.27 GB}
+[  120.4s] U=1555 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '1', '1'] {0.27 GB}

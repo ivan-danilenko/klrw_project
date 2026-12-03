@@ -1,0 +1,1 @@
+# watchdog: sage -python proofs/checks/38_cert_a.py A7_w4 1 2 2 3 3 4 5 5 4 W4 6 6 5 4 W4 3 4 7 | mem limit 2.5 GB | timeout 2400 s | start 2026-12-03 14:50:49

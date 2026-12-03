@@ -2,11 +2,10 @@
 
 ## RESUME NOTES
 
-LATEST (14:31): full sl_6 ω_3 run done (56 028 / 56 028 equal), klrw larger samples done (1928 2-paths, all hold),
-params-kept sl_5 ω_2 (all) and D_5 ω_1 (1000) done (all equal, de-duplicated after a double start — see §Rules). ONLY
-RUNNING JOB: `R37_rule.py D5_w5 --bmin 2 --tag D5_w5_b2` (pid 97198, under batch shell 94298; 15 090 pairs, ~25 min,
-log `R37_logs/rule_D5_w5_b2.log`; restartable with the last line of `R37_batch3.sh`). When it ends: fill the PENDING
-line of §2.1′, run `python3 R37_cmpX.py D5_w5 D5_w5_b2` and `R37_patterns.py D5_w5_b2`, then hand back.
+**FINAL STATE (2026-12-03 ~15:03): REPORT COMPLETE; NOTHING OF MINE IS RUNNING.** All runs finished with
+"# watchdog: exit 0": full sl_6 ω_3 (56 028 / 56 028 equal), D_5 ω_5 at all 15 090 pairs with `b ≥ 2` (all equal),
+klrw element samples (2228 2-paths, all hold), params-kept sl_5 ω_2 (all) and D_5 ω_1 (1000) (all equal; de-duplicated
+after a double start — §Rules). Large data files gzip-compressed (`*_all.jsonl.gz`, `rule_D5_w5_b2.jsonl.gz`).
 Older notes follow.
 CURRENT STATE (2026-12-03 14:01): read 37, README, CONVENTIONS, STATUS rows, 26 §1.1, 32 §§1–3, R32 §§0–5, 35 §§1–2, 5,
 37's scripts (37_lib, 37_rule, 37_compl, 37_cost), git history (task D done: see §4). Own library `checks/R37_lib.py`
@@ -47,7 +46,7 @@ every pair with `b ≥ 2` (every (C) and (F) block) the rule is "proved given a 
 not proved; strictly only `λ_TUλ_UV` independent of `U` at each pair is needed). **With my own code the rule reproduces
 the stored `R(T,V)`, signs included, at every pair I checked** — **all** whole pairs of sl_4 ω_2, D_4 ω_1, sl_5 ω_2,
 D_5 ω_1, sl_6 ω_2 and sl_6 ω_3 (109 998 pairs, full runs; my coordinate matrices equal 37's stored ones pair by pair),
-D_5 ω_5 as listed in §2 — and with **all parameters kept** at every pair of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 and at 1000
+**all 15 090 whole pairs of D_5 ω_5 with `b ≥ 2`** (every pair that needs the certificate) plus a random 2004 — and with **all parameters kept** at every pair of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 and at 1000
 pairs of D_5 ω_1 against relation spaces computed from klrw products with parameters; the operator identity
 `Φ_TUΦ_UV = Σ x_DΨ_D` holds **as an identity of elements of A (klrw products)** at every one of 2228 sampled 2-paths in
 six cases (exactly over the Laurent ring in sl_4 ω_2, D_4 ω_1). No failing pair, no pair violating a hypothesis.
@@ -64,7 +63,7 @@ six cases (exactly over the Laurent ring in sl_4 ω_2, D_4 ω_1). No failing pai
 | Lemma 37.4 (orientation of common Euler factors) | confirmed (proof correct) |
 | permanent formula for iterated divided differences over disjoint pairs | confirmed (proof correct) |
 | Lemma 37.6 (unique inversion-free run-minimal representative) | **confirmed**, independently by brute force (all pairs and arrows of three cases, 3000 random ones in each of four more); the statement is elementary |
-| "the rule = stored `R(T,V)`, signs included" (223 294 whole pairs) | **confirmed independently** at every pair I ran (§2 tables: all 109 998 whole pairs of the five all-whole cases and of sl_6 ω_3, and D_5 ω_5 as in §2.1′); with parameters kept at all pairs of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 and 1000 of D_5 ω_1 |
+| "the rule = stored `R(T,V)`, signs included" (223 294 whole pairs) | **confirmed independently** at every pair I ran (§2 tables: all 109 998 whole pairs of the five all-whole cases and of sl_6 ω_3; all 15 090 D_5 ω_5 pairs with `b ≥ 2` and a random 2004); with parameters kept at all pairs of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 and 1000 of D_5 ω_1 |
 | "every coordinate is 0 or ±1" | **true at parameters 1, a normalisation statement**: with parameters kept the coordinates are `0` or signed Laurent monomials (`1`, `±r_2u_2`, `±r_2t_{21}`, `−r_1r_2t_{12}t_{21}`, …); every `−1` at parameters 1 comes from a non-trivial monomial (§2.3) |
 | exact operator identity `Φ_TUΦ_UV = Σ x_DΨ_D` | **confirmed independently** at the level of operators on all components (every pair run) and of **elements** (klrw, 2228 2-paths, parameters kept in sl_4 ω_2, D_4 ω_1) |
 | P37.3: all 22 636 complement pairs of sl_6 ω_3 | **confirmed on a sample of 400** (≥ 26 of each of the 7 kinds) with my own Rule SHORT and the stored idempotents; "local" only with qualifications (§3) |
@@ -228,7 +227,8 @@ Own code `checks/R37_lib.py`, `R37_rule.py`; nothing imported from `37_*` or `35
   counted separately: (n1), (n3) are vacuous where the stored `R` is 0 or everything (shape Z, `k = 1`, F); (n2) where no
   coset with `δ ≠ 2` exists or no coordinate is non-zero; (n2b) where no used coset has a merge.
 
-### 2.1 Results [computed; `R37_rule.py`, logs `R37_logs/rule_*.log`, data `R37_data/rule_*.jsonl`; every log ends with
+### 2.1 Results [computed; `R37_rule.py`, logs `R37_logs/rule_*.log`, data `R37_data/rule_<tag>.jsonl`, the large
+full runs gzip-compressed as `rule_{D5_w1,A5_w2,A5_w3}_all.jsonl.gz` (and `rule_D5_w5_b2.jsonl.gz`); every log ends with
 "# watchdog: exit 0"]
 
 | case (run) | pairs | `b > 0` | inversion coset / `N` not diag. | inversion move | status ok (identity consistent, `x` constant) | `det N(p) ≠ 0` | **rule = stored R** | (n1) det. / vac. | (n2) det. / vac. | (n2b) det. / vac. | (n3) det. / vac. |
@@ -257,7 +257,15 @@ Own code `checks/R37_lib.py`, `R37_rule.py`; nothing imported from `37_*` or `35
 was alive, §Rules; the duplicate records were identical (0 of 268 resp. 1000 differ) and were removed; the summaries
 are recomputed from the de-duplicated data: `R37_logs/rule_{A4_w2_params,D5_w1_params_s1000}_dedup_summary.log`.)
 
-(PENDING: D_5 ω_5 at all whole pairs with `b ≥ 2`, `rule_D5_w5_b2.log`.)
+| D_5 ω_5, **all 15 090 whole pairs with `b ≥ 2`** (every (C) and (F) block; 1913 s, 0.55 GB) | 15 090 | 15 090 | 15 090 / 14 994 | 4128 | 15 090 | 15 090 | **15 090** | 15 086 / 4 | 14 202 / 888 | 9310 / 5780 | 15 086 / 4 |
+
+D_5 ω_5 at `b ≥ 2` (`rule_D5_w5_b2.log`, data `rule_D5_w5_b2.jsonl.gz`): these are exactly the pairs at which the rule
+needs the certificate; all certified, all equal to the stored `R(T,V)`; shapes C `k = 3…6` (9686 / 3474 / 1676 / 250) and
+F `k = 3` (4) identical to 37's counts; `X` equal to 37's stored `X` up to column order at all 15 090 (`cmpX.log`);
+coordinates `1 / −1 / 0` = 54 844 / 20 796 / 65 220 (all of 37's 65 220 zero coordinates of D_5 ω_5 lie at these pairs).
+With the 2004-pair sample (which contains 264 of them), D_5 ω_5 is checked at 15 090 + 1740 = 16 830 distinct whole pairs;
+the remaining ≈ 96 500 whole pairs have `b ≤ 1` (shape Z or P, where the rule is certificate-free) and were checked only
+on the sample.
 
 sl_6 ω_3 in full: coordinates `1 / −1 / 0` = 92 268 / 20 916 / 30 168 and the shapes (incl. F `k = 2`: 88, Z `k = 2`:
 160, C `k = 6`: 80) identical to 37's log; `X` equal to 37's stored `X` up to column order at all 43 096 pairs with
@@ -505,7 +513,8 @@ pairs at which the comparison tests ratios and signs are those counted by 37's c
   and sl_5 ω_2 **every** (C) block contains `D_0` (their 16 + 16 special blocks contain `D_0` and an inversion move —
   37's own `shapes_{D4_w1,A4_w2}.log`); the blocks without `D_0` are 16 in D_5 ω_1 and 16 in sl_6 ω_2 (my count agrees),
   416 in sl_6 ω_3 and **1218 in D_5 ω_5, of which 32 have no inversion move at all** (37's `shapes_D5_w5.log`: "C k=3
-  b=2: 0 inversion-free delta2 coset(s): 32"; in my sample e.g. `T = 235 → V = 192`, middles 165, 238, 1040, both `δ = 2`
+  b=2: 0 inversion-free delta2 coset(s): 32"; confirmed from my own `X` at all D_5 ω_5 pairs with `b ≥ 2`: 13 868 (C)
+  blocks with `D_0`, each met by exactly 2 paths; 1218 without, 32 of them with no inversion move; `patterns.log`; e.g. `T = 235 → V = 192`, middles 165, 238, 1040, both `δ = 2`
   cosets with inversions (`ncc = 2, 1`), all moves inversion-free, `X = ((0,1),(1,−1),(1,0))`). So §5's summary "shape
   (C) is `D_0` met by two paths plus `b − 1` exchange cosets" does not describe 1634 of the (C) blocks of the two
   triple-colour cases, and the reduction of Conj. 31.3 in §5 (a)–(c) has to cover (C) blocks made of exchange cosets only
@@ -586,7 +595,7 @@ No mathematical error in the proofs. Overstatements and slips, most important fi
 **Verified with my own code** (scripts `checks/R37_*.py`, logs `checks/R37_logs/`, data `checks/R37_data/`):
 the proofs of Lemmas 37.0, 37.1, 37.4, 37.6, Prop. 37.2, Cor. 37.3 and the permanent formula, by hand; Lemma 37.6 and the
 coset machinery by brute force (`validate_*`); the rule = stored `R(T,V)` with signs at **every** whole pair of sl_4 ω_2,
-D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2, sl_6 ω_3 (109 998 pairs) and at the D_5 ω_5 pairs of §2.1/§2.1′, my coordinate
+D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2, sl_6 ω_3 (109 998 pairs) and at all 15 090 D_5 ω_5 pairs with `b ≥ 2` plus a random 2004, my coordinate
 matrices equal to 37's stored ones pair by pair; with **parameters kept** at every pair of sl_4 ω_2, D_4 ω_1, sl_5 ω_2
 and 1000 of D_5 ω_1 against klrw products with parameters; the operator identity at the element level (klrw) on 2228
 sampled 2-paths of six cases (§2.2/§2.2′); P37.3 on 400 complement pairs with my own Rule SHORT and the stored idempotents; 35's cached
@@ -598,7 +607,10 @@ the 300-pair profile).
 (orbit rule, excursion signs), the generalised orbit rule, the square statistics (13 780 commuting squares) and the
 (C)/(F) pattern statistics of §5 — computed claims, not re-derived; R31's stored relation spaces themselves (refereed in
 R31) and R26b's products (refereed in R26b) are the ground truth of my comparisons; the literature behind positivity (30).
-Not checked at all: D_5 ω_5 complement pairs (no arrow table; 37 did not run them either).
+Only sampled: the ≈ 96 500 D_5 ω_5 whole pairs with `b ≤ 1` (1740 of them in my random sample; these are the
+certificate-free pairs); parameters kept only in sl_4 ω_2, D_4 ω_1, sl_5 ω_2 (all) and D_5 ω_1 (1000 pairs). Not checked
+at all: D_5 ω_5 complement pairs (no arrow table; 37 did not run them either); a full D_6 ω_6 shape count (the 20 000
+sample took 24 s; `R37_shape_d6.py --all` would take about 50 min).
 
 **Rules.** I wrote only `proofs/R37_referee.md`, `proofs/checks/R37_*.py`, `R37_*.sh`, `R37_logs/`, `R37_data/` and
 `SCRATCH/R37_parts/`; read-only git (`log`, `show --stat`, `show <commit>:<file>`, `diff --stat`). One job of mine at a
@@ -611,7 +623,9 @@ one, so batch 3 ran twice in parallel (light jobs, < 0.5 GB each). Effects: the 
 identical runs (same seed, same results); the two parameter-kept rule runs were duplicated (records identical, removed,
 summaries recomputed — §2.1′); the duplicated D_5 ω_5 `b ≥ 2` run was killed by me within seconds (its watchdog header
 remains in `rule_D5_w5_b2.log`; only the surviving run wrote results). I killed only processes I had started. No file of
-another front was edited.
+another front was edited. One change to this report (two sentence replacements in §0 and in the last section, at the end)
+was made with a small Python string replacement instead of the Edit tool — the content change is only those two
+sentences. At the coordinator's request the large data files were gzip-compressed (§Files).
 
 ## Files
 
@@ -622,6 +636,12 @@ another front was edited.
   own Rule SHORT), `R37_cost.py` (D_6 ω_6 counts, type order, inversion share), `R37_shape_d6.py` (D_6 ω_6 shape counts);
   batches `R37_batch_rule.sh`, `R37_batch2.sh`, `R37_batch3.sh`.
 * Logs: `proofs/checks/R37_logs/` (`validate_*`, `rule_*`, `klrw_*`, `compl_A5_w3_400.log`, `cost.log`,
-  `shape_d6_s20000.log`). Data: `proofs/checks/R37_data/rule_*.jsonl` (one record per pair: `X`, statuses, controls).
+  `shape_d6_s20000.log`; all end with "# watchdog: exit 0" — except `cmpX.log`, `patterns.log` and the two
+  `*_dedup_summary.log`, which are the direct output of seconds-long pure-Python / summary runs made without the
+  watchdog). Data: `proofs/checks/R37_data/rule_<tag>.jsonl` (one record per pair: `X`, statuses,
+  controls); the full runs `rule_{D5_w1,A5_w2,A5_w3}_all.jsonl.gz` and `rule_D5_w5_b2.jsonl.gz` are gzip-compressed
+  (coordinator's request; the uncompressed `rule_A5_w3_all.jsonl`, 20.7 MB, had already been committed in a progress save
+  and was replaced by the `.gz`). All my readers (`R37_lib.open_jsonl`) accept either form; regenerable with the
+  commands in `R37_batch2.sh` / `R37_batch3.sh`.
 * Scratch: `SCRATCH/R37_parts/` (batch outputs; `cost_v1_doublecount.log`, a first run of `R37_cost.py` whose "b=0" count
   was doubled by a label clash — superseded by `R37_logs/cost.log`).

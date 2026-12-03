@@ -164,8 +164,9 @@ def main():
         pairs = pairs[:int(sys.argv[sys.argv.index("--limit") + 1])]
     outp = os.path.join(HERE, "R37_data", "rule_%s.jsonl" % tag)
     done = set()
-    if os.path.exists(outp):
-        for line in open(outp):
+    if os.path.exists(outp) or os.path.exists(outp + ".gz"):
+        # a compressed (finished) run is read too; a rerun then appends to a new uncompressed .jsonl
+        for line in L.open_jsonl(outp):
             try:
                 r = json.loads(line)
                 done.add((r["T"], r["V"]))
@@ -308,7 +309,7 @@ def summarize(outp, keep, want):
     st = Counter()
     vals = Counter()
     shapes = Counter()
-    for line in open(outp):
+    for line in L.open_jsonl(outp):
         r = json.loads(line)
         if (r["T"], r["V"]) not in want:
             continue

@@ -1,0 +1,5 @@
+R34 cartan A3_w2: 34 types; [q^1] pairs 180 (values [1]), sum[q^2] 555, sum[q^3] 1188; checks {}
+  arrows: mine 180, 34's 180, equal True
+  [q^2]: equal True (mine 362 entries, 34's 362)
+  [q^3]: equal True (mine 504 entries, 34's 504)
+  whole flags equal: True

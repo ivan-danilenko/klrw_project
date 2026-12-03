@@ -1,0 +1,21 @@
+A3_w2: 34 types; arrows 34 180, R31 180, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 414 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 576; R31 dimA3 entries 576 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []
+A4_w2: 143 types; arrows 34 1126, R31 1126, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 3959 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 7894; R31 dimA3 entries 7894 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []
+D4_w1: 124 types; arrows 34 948, R31 948, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 3214 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 6070; R31 dimA3 entries 6070 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []
+D5_w1: 449 types; arrows 34 4412, R31 4412, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 20069 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 51084; R31 dimA3 entries 51084 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []
+A5_w2: 561 types; arrows 34 5766, R31 5766, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 27625 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 74814; R31 dimA3 entries 74814 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []
+A5_w3: 1120 types; arrows 34 13772, R31 13772, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 79784 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 258890; R31 dimA3 entries 258890 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []
+D5_w5: 1630 types; arrows 34 21354, R31 21354, equal True
+  [q^2] vs #2-paths - dim R: mismatches 0 of 138220 pairs joined by 2-paths; [q^2] != 0 at pairs without 2-paths: 0
+  pairs joined by 3-paths 491348; R31 dimA3 entries 491348 (same set: True); [q^3] vs R31 dim A_3: mismatches 0; [q^3] != 0 at pairs NOT joined by 3-paths: 0 []

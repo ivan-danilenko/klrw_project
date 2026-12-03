@@ -3,3 +3,39 @@
 [    2.4s] A5_w3: 116 arrows to test (of 2246 with a complement end) {0.26 GB}
 [   67.0s]   10 arrows {0.26 GB}
 [  118.7s]   20 arrows {0.27 GB}
+[  202.7s]   30 arrows {0.27 GB}
+[  235.9s]   40 arrows {0.27 GB}
+[  369.6s]   50 arrows {0.27 GB}
+[  399.8s]   60 arrows {0.27 GB}
+[  420.8s]   70 arrows {0.27 GB}
+[  438.5s]   80 arrows {0.27 GB}
+[  458.7s]   90 arrows {0.27 GB}
+[  477.5s]   100 arrows {0.27 GB}
+[  491.7s]   110 arrows {0.27 GB}
+[  518.4s]       2  C->C: D* has a same-colour inversion: False {0.27 GB}
+[  518.4s]       2  C->C: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  518.4s]       2  C->C: delta<=0 cosets: 0 {0.27 GB}
+[  518.4s]       2  C->C: kappa values ['0', '1'] {0.27 GB}
+[  518.4s]      16  C->W: D* has a same-colour inversion: False {0.27 GB}
+[  518.4s]      37  C->W: D* has a same-colour inversion: True {0.27 GB}
+[  518.4s]      53  C->W: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  518.4s]      53  C->W: delta<=0 cosets: 0 {0.27 GB}
+[  518.4s]      42  C->W: kappa values ['0', '1'] {0.27 GB}
+[  518.4s]      11  C->W: kappa values ['1'] {0.27 GB}
+[  518.4s]      23  W->C: D* has a same-colour inversion: False {0.27 GB}
+[  518.4s]      31  W->C: D* has a same-colour inversion: True {0.27 GB}
+[  518.4s]      54  W->C: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  518.4s]      54  W->C: delta<=0 cosets: 0 {0.27 GB}
+[  518.4s]      37  W->C: kappa values ['0', '1'] {0.27 GB}
+[  518.4s]      17  W->C: kappa values ['1'] {0.27 GB}
+[  518.4s]      80  control (n2) idempotent left out (per non-zero coset): detected False {0.27 GB}
+[  518.4s]      63  control (n2) idempotent left out (per non-zero coset): detected True {0.27 GB}
+[  518.4s]      34  control (n4) Rule LONG (longest non-zero coset, >= 2 non-zero): kappa = 1 {0.27 GB}
+[  518.4s]      30  control (n5) shortest coset(s) regardless of Z: kappa ['0', '1'] (number of cosets of minimal length 2) {0.27 GB}
+[  518.4s]      22  control (n5) shortest coset(s) regardless of Z: kappa ['0'] (number of cosets of minimal length 1) {0.27 GB}
+[  518.4s]      57  control (n5) shortest coset(s) regardless of Z: kappa ['1'] (number of cosets of minimal length 1) {0.27 GB}
+[  518.4s]      30  front-35 'shortest gives 0' arrows: own shortest coset kappa ['0', '1'], own Rule SHORT kappa 1 {0.27 GB}
+[  518.4s]      22  front-35 'shortest gives 0' arrows: own shortest coset kappa ['0'], own Rule SHORT kappa 1 {0.27 GB}
+[  518.4s]       7  no test polynomial with f.alpha != 0 (arrow skipped) {0.27 GB}
+[  518.4s] done {0.27 GB}
+# watchdog: exit 0 after 519 s, peak resident memory of the process tree 0.27 GB

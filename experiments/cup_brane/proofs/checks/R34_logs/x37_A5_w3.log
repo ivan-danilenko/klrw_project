@@ -1,0 +1,1 @@
+# watchdog: sage -python proofs/checks/R34_x37.py A5_w3 --tag bb | mem limit 3.0 GB | timeout 5400 s | start 2026-12-03 15:03:37

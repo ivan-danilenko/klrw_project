@@ -52,6 +52,9 @@ def main():
     P = L.Poly(C.ct, C.L)
     dec = {r["U"]: r for r in L.jload(os.path.join(L.CK, "35_data", "decomp_%s.json" % case))["rows"]}
     B = I.Builder(C, P, dec)
+    if "--deg" in a:        # larger test sets (degree up to D, 8 random combinations), for arrows the default misses
+        D = int(a[a.index("--deg") + 1])
+        B.T = (lambda s, B=B, D=D: B.tests.setdefault(s, L.run_symmetric_tests(P, s, nrand=8, deg=D, seed=hash(s) % 1000)))
     arrows = [tuple(x) for x in C.P0["arrows"] if not (C.whole[x[0]] and C.whole[x[1]])]
     rnd = random.Random(int(a[a.index("--seed") + 1]) if "--seed" in a else 3535)
     sel = set()
@@ -68,6 +71,11 @@ def main():
                 zero35.add((r["T1"], r["T2"]))
         sel |= zero35
         log("arrows where front 35 recorded that the shortest coset gives 0: %d" % len(zero35))
+    if "--minus35" in a:     # arrows at which front 35 recorded a coset with kappa = -1 (selection only)
+        A35 = L.jload(os.path.join(L.CK, "35_data", "arrows_%s_p1.json" % case))
+        m35 = set((r["T1"], r["T2"]) for r in A35["rows"] if any(c["kappa"] == "-1" for c in r["cosets"]))
+        log("arrows where front 35 recorded a coset with kappa = -1: %d" % len(m35))
+        sel |= m35
     sel = sorted(sel)
     log("%s: %d arrows to test (of %d with a complement end)" % (case, len(sel), len(arrows)))
     stat = Counter()

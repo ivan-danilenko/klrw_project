@@ -2,7 +2,12 @@
 
 ## RESUME NOTES (keep at the top; updated after every step)
 
-### CURRENT STATE (`date`: 2026-12-03 14:21 PST)
+### CURRENT STATE (`date`: 2026-12-03 14:52 PST)
+
+* **14:52:** all of batch 3 done and entered except the last job, `38_cert_a.py A7_w4` (one `sl_8 ω_4` state; started
+  14:50 under the watchdog, timeout 2400 s; log `checks/38_logs/cert_a_A7_w4.log`). The write-up is otherwise complete
+  (§6 Status). If interrupted: read that log's last line; if it did not finish, it is optional (rerun the last line of
+  `SCRATCH/38_parts/run_batch3.sh`).
 
 * **14:21:** batch 2 finished (all "exit 0"); §§4.1, 5.1 filled. **Running (started 14:20):**
   `sh SCRATCH/38_parts/run_batch3.sh` — under the watchdog, one at a time: `38_test_b.py` on `sl_5 ω_2` (`--lower`),
@@ -340,6 +345,13 @@ additive either. Not pursued further.
   (150) 416 `δ = 2` cosets (parameters 1 except where said; seeds 38; all under the watchdog, "exit 0", except the
   `D_4 ω_1` run, 22 s, run directly). In the triple-colour samples the cosets include runs of length 2 and 3 and
   2-cycles between a run and a singleton.
+* **Direct certificate in a threshold case** (`checks/38_cert_a.py`, log `checks/38_logs/cert_a_D6_w6.log`, 1473 s,
+  exit 0; parameters 1; R32's certificate: rank of the identity components of the basis of Theorem 38.2 at random
+  integer points `= #runs + #{δ = 2}`): at the three `D_6 ω_6` whole states `1 2 2 4 3 5 4 6 6 W6 W6 4 5 6 4 3 3`,
+  `1 2 2 3 3 4 5 5 4 6 6 W6 W6 4 3 6 4`, `1 2 2 3 3 4 5 6 W6 W6 4 6 6 4 3 5 4` — chosen because (HC) and (HR) fail there —
+  `dim B_2 = 41, 26, 41` (12 / 11 / 12 runs, 29 / 15 / 29 cosets of `δ = 2`, all involutions) and `rank(Id) = 41, 26, 41`:
+  the identity component is injective on `B_2(T,T)`, as Theorem 38.4 predicts. (One `sl_8 ω_4` state: §1.4 end, if it
+  finished.)
 
 ## 2. Statement (b): the push–pull arrow
 
