@@ -92,11 +92,11 @@ to `D_6 ω_6`. Nothing of 34 is running. **Referee `R34` started about 14:50** (
 `checks/R34_*`).
 **`R37` handed back about 15:00** (STATUS row 37 has its verdicts): proofs correct; the local rule is a theorem in a
 conditional form and reproduces the stored relations with signs wherever checked (independent code); overstatements
-listed; 14 repair items, **all applied by the fixer (about 15:10–15:35)**. Nothing of R37 or its fixer is running.
+listed; 14 repair items, **all applied by the fixer (about 15:04–15:17)**. Nothing of R37 or its fixer is running.
 **Front 38 handed back 15:16** (STATUS row 38): a basis theorem for `B_2(T,T)`, `Φ ≠ 0` for every move, "identity
 components suffice" under a combinatorial hypothesis (HI) checked in twelve cases incl. the three thresholds, a
 criterion for the arrows at complement types, commuting separated squares; `[q¹]C′ ≤ 1` not proved. If these stand they
-remove computed hypotheses from 32, 35 and 37. Nothing of 38 is running. **Referee `R38` started about 15:25** (report
+remove computed hypotheses from 32, 35 and 37. Nothing of 38 is running. **Referee `R38` started about 15:17** (report
 `R38_referee.md`, scripts `checks/R38_*`).
 Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
 under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
