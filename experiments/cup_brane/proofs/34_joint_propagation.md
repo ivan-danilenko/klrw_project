@@ -10,10 +10,11 @@
 * 12:40 P34.6 written (`34_data/pred_P34_6.txt`, SHA-256 5aee8e34…d1a8). Controls done: sl_5 ω_2 non-gauge wrong D
   (0,18) DETECTED (`34_logs/ctl_A4_w2_wrongD_nongauge.log`); single flips on the sl_6 ω_3 / D_5 ω_5 reconstructions all
   detected (`34_logs/flip_{A5_w3,D5_w5}.log`).
-* **RUNNING (mine, alone), from 12:41:** `sh proofs/checks/34_batch_controls.sh` (from `experiments/cup_brane`;
-  sl_6 ω_3 wrong D (7,17) — DONE 14:07, detected in round 1 (§6) — then wrong `[q^3]C′` at (1003,2), running since
-  14:07; each wrapped in `caffeinate -i` under the watchdog, `--stop-on-inconsistency`; logs `34_logs/ctl_A5_w3_*.log`).
-  If it dies: rerun only the second line of the script. Added `checks/34_gaugecheck.py` (gauge criterion, §6).
+* Control batch `sh proofs/checks/34_batch_controls.sh` (12:41–14:39): sl_6 ω_3 wrong D (7,17) detected in round 1;
+  wrong `[q^3]C′` at (1003,2) detected in round 0 at source 1003 (run stopped by me after the detection, 14:39). Added
+  `checks/34_gaugecheck.py` (gauge criterion, §6).
+* **FINAL (14:45): nothing of mine is running. Front 34 handed back.** Not done: P34.3(iii) (`--no-rule`), wrong-input
+  controls on D_5 ω_5, a from-scratch sl_6 ω_3 run with step 2′.
 * Then: §6, final notes, hand-back.
 * 13:15 the coordinator's session restarted; 13:17 resumed. The control batch was unaffected (round 0 of the wrong-D
   run, ~35 CPU-min, no outcome yet). Renamed the two logs with `_local` in their names (git-ignored):
@@ -548,6 +549,15 @@ elimination method, with no guarantee that the propagation reaches all types.
   checks `dim(D ∩ Z)` out of range, 12 lower bounds larger than `dim D`, 1 lower bound outside the upper bound, empty
   admissible sets (e.g. pairs (93, 132), (115, 118), (118, 123), …), and 96 269 contradictory GF(2) equations; no
   reconstruction is produced. [P34.6(b): held — detected, though only in round 1]
+* **Wrong `[q^3]C′`, sl_6 ω_3** (`--seed-wrong-c3 1003,2 --bounds`, log `34_logs/ctl_A5_w3_wrongc3.log`): **detected** in
+  round 0 while processing source 1003 (the complement type; 1754 s): the admissible set of the pair (1003, 2) is
+  empty. The run was then stopped by me (14:39) because, after `--stop-on-inconsistency`, the script still enters the
+  rounds and would have spent another elimination; the log therefore has no watchdog exit line. [P34.3(ii) = P34.6(c):
+  held]
+* **Summary of the controls:** every *genuine* seeded error (wrong `[q^3]C′` in sl_5 ω_2 and sl_6 ω_3, non-gauge wrong
+  `D(T)` in sl_5 ω_2 and sl_6 ω_3, every sampled single flip on both triple-colour reconstructions) was detected; the
+  one undetected seeded "error" was a gauge transform of the input, as the exact criterion shows. P34.3(iii)
+  (`--no-rule`) was not run.
 
 ## 7. The procedure as an algorithm (what a D_6 ω_6 attempt would run)
 
@@ -597,6 +607,9 @@ uniqueness statement "`S` is one orbit" needs none of these beyond the definitio
   `--seed-wrong-c3 1003,2` (`[q^3]C′` + 1 at a non-adjacent pair from a complement type) is detected; (iii) `--no-rule`
   stalls with ≥ 1000 types unknown; (iv) `34_flip.py` on the reconstruction: every sampled single bit flip and single
   2-cycle sign flip changes some `dim A_3`. The same (i), (ii), (iv) for D_5 ω_5 with the analogous choices.
+  **Outcome:** (i) void as written — the automatic choice flips the 2-cycle (2, 7), a gauge change of the input
+  (`34_gaugecheck.py`); replaced by P34.6(b), detected; (ii) **held** (detected in round 0); (iii) **not run**;
+  (iv) **held** for sl_6 ω_3 and D_5 ω_5 (single flips); (i), (ii) for D_5 ω_5 **not run**.
 * **P34.4** (written 2026-12-02 12:24 after the baseline sl_6 ω_3 stall, before any `--bounds`/`--branch` run; file
   `checks/34_data/pred_P34_4.txt`, SHA-256 `d79dd51665350d4c35d158c2425673a6828bd43198feedd011c68498ac8daaac`; the first
   hash `2b975c61…` belonged to the same text with the clock time wrongly "about 12:45", corrected within the minute
@@ -619,7 +632,7 @@ uniqueness statement "`S` is one orbit" needs none of these beyond the definitio
   `5aee8e345356ce858a379641172b28791be95901bf37f3dfbb6a8ef16973d1a8`): P34.3(i) as written is a gauge change (void) and is
   replaced by (b); (a) sl_5 ω_2 `--seed-wrong-D 0,18` detected; (b) sl_6 ω_3 `--seed-wrong-D 7,17` detected; (c) sl_6 ω_3
   `--seed-wrong-c3 1003,2` (= P34.3(ii)) detected; (d) every sampled single flip on the two complete triple-colour
-  reconstructions detected. Outcomes in §6.
+  reconstructions detected. **Outcomes: (a), (b), (c), (d) all held** (§6).
 
 ## 8. Status
 
@@ -656,8 +669,14 @@ from-scratch sl_6 ω_3 run with step 2′ (the complete result was obtained by r
 the 15 non-affine admissible sets of D_5 ω_5 were not analysed; `--partial` and `--branch` were implemented and tested
 on small cases but not needed / not used in a decisive run.
 
+**Rules broken (recorded):** two jobs of "a few minutes" overlapped once (`prop D5_w1` with `rule A5_w3`, 2026-12-02
+09:52); a few solver unit tests of seconds ran beside a heavy job; two log files were first named with `_local`
+(renamed, see RESUME NOTES); the write-up was occasionally changed by a scripted text replacement or an append instead
+of the Edit tool (targeted replacements, never a rewrite of the file); long jobs before 2026-12-03 06:46 ran without
+`caffeinate -i`, which cost several runs to machine sleep.
+
 **Files** (all new): scripts `checks/34_cartan.py`, `34_rule.py`, `34_rescale.py`, `34_lib.py`, `34_prop.py`,
-`34_verify.py` (verification only), `34_flip.py`, `34_diag.py`, `34_oracle.py` (not used), batches
+`34_verify.py` (verification only), `34_flip.py`, `34_diag.py`, `34_gaugecheck.py`, `34_oracle.py` (not used), batches
 `34_batch_cartan.sh`, `34_batch_rule.sh`, `34_batch_controls.sh`; data `checks/34_data/` (cartan, rule, recon, pred
 files); logs `checks/34_logs/`; scratch (regenerable) `SCRATCH/34_parts/` (round-0 checkpoint, solver unit tests
 `t_solver*.py`, `t_locpin.py`, `t_core.py`).

@@ -3,3 +3,13 @@
 [   53.3s] (A) idempotents and arrows: {'g^2 = g': 1624, 'Phi != 0': 19366, 'degree 1 + o_T - o_U': 19366, 'inversion-free': 18784, 'g Phi g = Phi': 19366, 'with same-colour inversions': 582} [53s]
 [   57.8s]    200 / 1624 source types; products 26597; relation failures 0; d^2 checks 83, non-zero 1; {} [58s]
 [   62.9s]    400 / 1624 source types; products 57928; relation failures 0; d^2 checks 658, non-zero 1; {} [63s]
+[   68.4s]    600 / 1624 source types; products 91556; relation failures 0; d^2 checks 2880, non-zero 1; {} [68s]
+[   73.3s]    800 / 1624 source types; products 121380; relation failures 0; d^2 checks 8287, non-zero 1; {} [73s]
+[   78.1s]    1000 / 1624 source types; products 150517; relation failures 0; d^2 checks 11285, non-zero 1; {} [78s]
+[   84.1s]    1200 / 1624 source types; products 185817; relation failures 0; d^2 checks 24237, non-zero 1; {} [84s]
+[   89.5s]    1400 / 1624 source types; products 217334; relation failures 0; d^2 checks 42389, non-zero 1; {} [89s]
+[   93.5s]    1600 / 1624 source types; products 241493; relation failures 0; d^2 checks 50514, non-zero 1; {} [94s]
+[   94.0s] (B) relations of R(Phi): {}; failing 0 []
+[   94.0s] (C) d^2: 52162 (source, target) components checked, non-zero at 1 [(16, 0)]; 2-path products computed 244302 [94s]
+[   94.0s] RESULT D6_w1 [ctl]: (A) ok; (B) relations hold skipped, rank = complement True; (C) d^2 = 0 at every source: False (1 sources with d^2 != 0) [94s, 1.30 GB]
+# watchdog: exit 0 after 94 s, peak resident memory of the process tree 1.21 GB

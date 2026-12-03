@@ -25,6 +25,9 @@
 - 13:17 coordinator restart; my queue unaffected (still running, sh pid 95981; first job `R35_idem.py A5_w3 --controls`).
   W150 log ends "# watchdog: exit 0" (150/150). New: (H3) fails at ALL complement summands (53/53, 38/38;
   `R35_h3.py`, `R35_logs/h3.log`).
+- 14:39 own sl_6 ω_3 idempotent run done (117/117 equal, "exit 0"; written in §3.1); queue now on
+  `R35_arrows.py A5_w3` (116 arrows incl. 35's 58), then D_5 idem (δ = 2 control fixed before it), D_5 arrows, leads,
+  params samples, cycles samples.
 - Done and written: §2 (proofs), §4 (blind test), §8 (blind status, wording), §5 (errors), §6 (repairs), §7 (verified / not). D done by computation
   (`R35_logs/d6.log`, λ confirmed for three reduced words); klrw element level done (`R35_logs/klrw_*.log`, 70/70 and
   38/38). Still to write: §3 (recomputations) when the queue ends, §0 verdict table, §8.
@@ -176,7 +179,27 @@ of `λ` is in §3.5.
 
 ### 3.1 Theorem 35.2 idempotents, (H1), (H3) — own code, polynomial evaluation [computed: `R35_idem.py`]
 
-(pending: filled from `R35_logs/idem_{A5_w3,D5_w5}_p1_ctl.log`)
+Own code throughout (R35_lib; cosets, words, push–pulls, idempotents, the stored element applied from its json terms).
+Only the *list* of summands of each source state is read from 35's `decomp` file, and it is then certified: own
+self-cosets give `[q^0]G_xx` with no `δ < 0`, and `c_V = [q^0]⟨b_V, m_x⟩` is computed for every listed `V` and for `U`
+itself from the stored combinations and own `[q^0]G_{sx}` (26 Lemma 26.2 with the series `H_D`); (H1) certified means
+`[q^0]G_xx = 1 + |S|` and all `c = 1`, which by Lemma 26.8 leaves no room for another summand.
+
+**sl_6 ω_3, all 117 complements, parameters 1** (`R35_logs/idem_A5_w3_p1_ctl.log`, 5428 s, 0.27 GB, "exit 0"):
+* (H1) certified 117/117.
+* **Formula = stored on the test polynomials 117/117; idempotent 117/117.** Every summand coordinate is seen by the
+  tests at 117/117 (the `T`-coordinate is not seen at 3 types, 1009, 1058, 1103; there equality follows from the
+  argument of §1: the stored element is a non-zero idempotent of `(g_xAg_x)_0`). So equality holds **as elements**.
+* Whole summands: 382, each with exactly one coset `δ ≤ 0`, namely `δ = 0` with `ncc = 0` ((H3) holds); `ba = λg_t` on
+  the tests 382/382; `λ = +1` (186), `−1` (196) — **the same counts as 35 §3.2**, with different reduced words.
+* Complement summands: 53; `δ = 0` cosets `x → s_V`: 2 (19), 3 (24), 4 (5), 5 (3), 6 (2) — identical to 35's
+  distribution; no `δ < 0`; **(H3) fails at 53/53** (also `R35_h3.py`); the first coset in my order (δ, length, d)
+  gives non-zero sandwiches in both directions at 53/53; `ba = λg_V` on the tests 53/53; `λ = +1` (27), `−1` (26) — as
+  in 35.
+* Controls: `λ` doubled for one summand 435/435 detected; one summand omitted 435/435. My third control ("`δ = 2` coset
+  in place of the `δ = 0` one") was **broken in this run** (for complement summands it silently did nothing — 9 "not
+  detected" are those; for whole summands it was counted as "not applicable" when `b′a′` is not a constant, which is
+  detection); fixed before the D_5 ω_5 run, so it is reported only there.
 
 ### 3.2 Element level in klrw [computed: `R35_klrw.py`, logs `R35_logs/klrw_A5_w3.log`, `klrw_D5_w5.log`]
 

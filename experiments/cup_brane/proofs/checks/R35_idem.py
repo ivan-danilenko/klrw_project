@@ -295,13 +295,20 @@ def main():
                     gc, _ = B.build(U, control=(kind, j), cache=False)
                     det = gc is None or not all(gc(f) == gs(f) for f in tests)
                     stat["control %s summand: detected %s" % (kind, det)] += 1
-            j = rnd.randrange(len(S))
-            gc, _ = B.build(U, control=("delta2", j), cache=False)
-            if gc is None:
-                stat["control delta=2 coset: not applicable"] += 1
+            # delta = 2 control: only for WHOLE summands having a delta = 2 coset (the complement branch of split()
+            # ignores the control -- an earlier version counted those as 'not detected', R35 report §3.1)
+            wj = [j for j, V in enumerate(S) if C.whole[V]
+                  and any(c["delta"] == 2 for c in L.double_cosets(C.adj, x, C.state[V]))]
+            if not wj:
+                stat["control delta=2 coset: not applicable (no whole summand with a delta = 2 coset)"] += 1
             else:
-                det = not all(gc(f) == gs(f) for f in tests)
-                stat["control delta=2 coset in place of delta=0: detected %s" % det] += 1
+                j = rnd.choice(wj)
+                gc, info_c = B.build(U, control=("delta2", j), cache=False)
+                if gc is None:
+                    stat["control delta=2 coset: detected (b'a' not a non-zero constant multiple of g_t)"] += 1
+                else:
+                    det = not all(gc(f) == gs(f) for f in tests)
+                    stat["control delta=2 coset in place of delta=0: formula changes, detected %s" % det] += 1
         rows.append(dict(U=U, x=L.fmt(x), S=S, q0xx=q0xx, cV={str(k): v for k, v in cV.items()}, h1=h1, equal=eq,
                          idempotent=idem, separating=sep, sep_T=sep_T, unseen=[V for V in S if not sep_V[V]],
                          lam={str(V): inf["lam"] for V, inf in infos.items()},

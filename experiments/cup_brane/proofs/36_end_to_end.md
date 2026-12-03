@@ -150,9 +150,69 @@ computed (STATUS row 26: "D_6 ω_1: terms only").
   3 099 182 three-paths.
 * Rule 32.8 (596 s, 0.33 GB; a first run was cut at 500 types by a session restart and rerun): **certificate
   `rank(Id) = dim B₂(T,T)` at all 1624 types** (1267 inversion-free, 357 with inversion arrows) — P36.2(a) held.
-* Shapes (Conj. 31.3): all 110 608 blocks have one of the four shapes (P 74 964, Z 18 112, C 13 064, F 2844; none
-  outside); 115 952 sign bits; `G₀` (sign changes preserving the 1624 diagonal spaces) has image of dimension 8070 on
-  the bits.
+* Shapes (Conj. 31.3): all 108 984 off-diagonal blocks have one of the four shapes (P 74 964, Z 18 112, C 13 064,
+  F 2844; none outside); 115 952 sign bits; `G₀` (sign changes preserving the 1624 diagonal spaces) has image of
+  dimension 8070 on the bits.
+
+**3.2 Relations, gauge, Koszul complex** [computed; logs `prop_D6_w1.log`, `gauge_D6_w1.log`, `koszul_D6_w1.log`;
+batch `36_batch_D6.sh`, its output `36_logs/batch_D6.out`].
+* Propagation (front 34's procedure, frozen copy; no `--bounds` needed since every diagonal space is known): round 0 over
+  all **362 454 pairs** joined by 3-paths (340 883 admissible sets enumerated, **all affine**; 2155 deferred, done in
+  round 1); **complete: 115 952 / 115 952 bits pinned, remaining sign freedom 0, no inconsistency; existence
+  `dim A₃(R′) = [q³]C′` at 362 454 / 362 454 pairs** (exact over ℚ). 2772 s, 2.92 GB. — P36.2(b) held.
+* Gauge fixing: the 8070 pivot bits read from 7333 blocks (7032 P, 301 C) with **15 548 products of 2-paths (6.4 % of
+  the 244 302)**, every ratio `±1` (P36.2(c) held); 42 946 of the 115 952 bits of `R′` change. 35 s.
+* Koszul spaces from `R(Φ)` alone: quotient dimensions `= [q²]C′` at all 110 608 blocks; **14 020 summands, equal to
+  (26.6) at every `(T, h)`**, by `h`: 1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612,
+  427, 251, 87, 15, 1; **`ι_h` injective at every `(T, h)`**; **167 086 components**; all 19 366 arrows used. 36 s,
+  0.63 GB. — P36.2(d) held.
+* `Ext*(L, L)`: `Hom(P_•, L)` is non-zero only on the summands of the cover type (L is the simple head of `P′_c`), and no
+  component joins two of them, so `Ext^h(L, L)` = their number at level `h`: **1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1 in degrees
+  0, 2, …, 20 = the Poincaré polynomial of `Q^{10}`** [computed, console count from `36_data/kosz_D6_w1.json.gz`]. —
+  P36.2(e) held. (As 28 §3.1 says, this tests the terms, not the maps.)
+
+**3.2′ Cross-check by front 37's local rule** [computed; `rule37_D6_w1.log`, data `36_data/rule37_D6_w1.json.gz`; 36's
+copy of 37's code, §1.1′; 37 is not refereed]: at **all 108 984 off-diagonal pairs** the local rule's `R(T,V)` **equals
+36's `R(Φ)` exactly** (row spaces over ℚ, `Φ` normalisation — no gauge left on either side); `b = #{δ = 2 cosets} =
+[q²]C′` at every pair; 67 634 pairs by the closed (Mackey) formula, 23 238 by compositions in the polynomial
+representation (13 064 with a non-diagonal `N`), 18 112 with `b = 0`; every coordinate in `{0, ±1}`; its two controls
+detected at 88 028 and 36 055 pairs. 232 s, 0.76 GB — against 46 min + 35 s for propagation + gauge fixing. So the
+off-diagonal relations of the new case were obtained by two independent methods (a global one from `C′` mod `q⁴` and a
+local one from the states) with the same result.
+
+**3.3 Verification by multiplication** [computed; `verify_D6_w1.log` (prints the prediction file and its SHA-256),
+`klrw_D6_w1.log`, controls `ctl_koszul_D6_w1.log`, `ctl_verify_D6_w1.log`, `ctl_double_D6_w1.log`].
+* Evaluation form (all of it; 378 s, 4.0 GB): `g_T² = g_T` at 1624 / 1624 types; **`Φ_TU ≠ 0` (exact), degree
+  `1 + o_T − o_U`, `g_TΦg_U = Φ` at 19 366 / 19 366 arrows** (582 with same-colour inversions); **all 122 257 relations
+  of `R(Φ)` hold**; rank of the products `= #paths − dim R` at all 108 984 off-diagonal blocks and (24 value sets) at all
+  1624 diagonal blocks — so `R(Φ)` is the whole relation space of the explicit arrows; **`d² = 0` at all 983 942
+  (source, target) components** (244 302 two-path products). — P36.2(f) held.
+* klrw, exact over ℚ (18 s): 60 / 60 sampled arrows: klrw's `Φ_TU` (built one generator at a time) equals 36's operator;
+  60 sampled blocks: 68 / 68 relations hold, ranks as above; **`d² = 0` at 20 / 20 sampled sources**; control (one sign
+  flipped) detected. — P36.2(g) held.
+* Negative controls: (i) the coefficient of the 2-path through 925 in the relation of the block (166, 1000) (into the
+  cover) flipped: the Koszul spaces collapse to 2135 summands (differences at 7831 `(T, h)`) and `d² ≠ 0`; (ii) one
+  component (899 → 150) doubled: `d² ≠ 0` at 8 sources (18 components). — P36.2(h) held.
+
+**3.4 Exactness state by state, degree by degree** [computed; `36_exact.py`, logs `exact_D6_w1_{s1,s2,n1,n2,n3}.log`;
+batch `36_batch_D6b.sh`]. `H_h(e_uP_•)_j = Tor_h(e_uA, L)_j` from the actual differential, in the evaluation form with
+48 value sets: every space `(e_uAg_T)_k` reached its true dimension (basis theorem), so every rank is a lower bound of the
+rank over ℚ and a vanishing homology bound is a proof (given `d² = 0` over ℚ). Window `j ∈ [−2, 4]`.
+
+| state `u` | kind | non-zero chain groups (dimensions) | homology |
+|---|---|---|---|
+| `W1 1 2 3 4 5 6 4 3 2 1 W1` | support (cover) | `j = 0`: 1; `j = 2`: 14, 15, 1; `j = 4`: 101, 197, 112, 17, 1 | **`H_0 = κ` at `j = 0` only** |
+| `W1 1 2 3 4 6 5 4 3 2 1 W1` | support (the other heap state) | the same pattern | **`H_0 = κ` at `j = 0` only** |
+| `1 W1 2 3 4 5 6 4 3 2 1 W1` | black strand left of `W_L` | `j = 1`: 1, 1; `j = 3`: 14, 27, 14, 1 | **0** |
+| `W1 2 1 3 4 5 6 4 3 2 1 W1` | inside, not in the support | `j = 1`: 2, 2; `j = 3`: 26, 50, 27, 3 | **0** |
+| `W1 1 2 3 5 4 6 4 3 2 1 W1` | inside, not in the support | `j = 1`: 2, 2; `j = 3`: 26, 50, 26, 2 | **0** |
+
+As predicted (25 Thm 25.6 / 28 P28.4). A finite check of the computation in a window, not a proof of exactness in all
+degrees (that is Lemma 26.15).
+
+**3.5 Full exact check in klrw** (`36_klrw_full.py`, 8 parts; logs `klrwfull_D6_w1_p{0..7}of8.log`): every relation of
+`R(Φ)` at every block, by klrw products of all 244 302 two-paths, exact over ℚ at parameters 1; and the Koszul coefficient
+vectors of every `d²` component re-checked to lie in `R(Φ)`. (Result below when finished.)
 
 ## 5. sl_7 ω_3: count and cost estimate (not run)
 
@@ -229,7 +289,45 @@ Schwartz–Zippel verification (§1.2) unless the full exact klrw check of §3 h
 
 ## Status
 
-(written at the end; see the RESUME NOTES for the current state)
+**Answer.** Yes: the new method produced the minimal projective resolution of the cup for **D_6 ω_1** (`so_12`, vector
+representation) — a case for which no complex had ever been computed — at the parameter point `r = t = u = 1`:
+14 020 summands `P′_T⟨h⟩` (1624 types, all whole), 167 086 components, each `c·Φ_TU` with `c ∈ ℚ` and `Φ_TU =
+g_Tψ_dψ_{w^U}g_U` an explicit KLRW element (file `36_data/kosz_D6_w1.json.gz`; arrows as products of generators by
+`36_lib.PhiData`; KLRW-basis export `36_data/kosz36_D6_w1.json.gz`, §3.5). **Standard of verification:** the four
+conditions of 26 Lemma 26.15 are checked — components in `B₁(T,U)` (by construction, degree checked, `Φ_TU ≠ 0` exact),
+`ι_h` injective (exact rational ranks), counts = (26.6) (exact), and `d² = 0` (by multiplication of the explicit elements:
+everywhere in the evaluation form of the faithful polynomial representation — a Schwartz–Zippel certificate — and
+everywhere exactly in klrw if §3.4's full run completes, see there) — together with (F1)–(F4) for the family; so by
+Lemma 26.15 the complex **is** the minimal graded projective resolution of `L` over `A` at that point, modulo the
+literature behind Theorem 26.12 (Cor. 25.7, Webster's positivity, (F2), (F3′)) and, for the exact `d²`, the correctness
+of klrw's products. This conclusion does **not** depend on the status of the rules used to find the complex (Conj. 31.3,
+Rule G, Rule 32.8's identity components, `λ = 1`, front 37's rule). Minimality is part of the conclusion (Lemma 26.15
+identifies it with `P_•`; it is also linear, no component of degree 0).
+
+**Proved (here, elementary):** that step 6 (gauge fixing) is well defined and determined by the pivot bits (from 34's
+slice lemma); that the degree-wise exactness test proves vanishing when its bound is 0 (lower bounds of ranks mod `p`,
+true dimensions from the basis theorem; given `d² = 0` over ℚ); that the full klrw relation check implies `d² = 0`
+exactly (the Koszul coefficient vectors lie in `R(Φ)` by exact construction, re-checked).
+
+**Computed** (exact unless said; scripts and logs at each statement): §2 (dry run), §3 (new case), §5 (counts).
+
+**Conjectural or computed-only inputs used to BUILD the complex** (not needed for the conclusion): Conj. 31.3 (shapes,
+`±1`), `dim A₃ = [q³]C′` for the true `B`, Rule 32.8 (proved for inversion-free moves; computed at inversion arrows),
+`λ = 1` (H-λ), completeness of 34's propagation (computed), 37's rule (cross-check only; not refereed), 26's terms (a
+theorem given its computation, Thm 26.12(c)).
+
+**Failed / corrected:** the first diagonal rank check (too few evaluation points; a weakness of the check, §2); the first
+`36_rule.py D6_w1` run (cut by a session restart, rerun); `36_koszul.py` had a syntax error in its control option on the
+first call (fixed before any output). No prediction failed.
+
+**Not done / not checked:** sl_7 ω_3 (estimate only, §5); no Laurent lift (the complex is a complex at the parameter
+point 1; Cor. 26.16's statement at every point is not obtained — by the rescaling isomorphism of CONVENTIONS §1 the
+algebras at all non-zero points are isomorphic, but the complex was not transported); front 28's klrw-based tools
+(`28_extLL.py`, `28_hom.py`) were not run on the new complex (the export is at parameters 1 only and 28's loader also
+evaluates at a random parameter point); degree-wise exactness only at 5 states and internal degrees `−2 … 4`; the
+evaluation-form zero tests are probabilistic (§1.2); the symbolic (non-modular) polynomial-representation check was
+done only on samples (6 arrows, one 2-cycle, scratch `t_eval.py`) — the exact checks are klrw's; the proofs of the rules
+are other fronts' work.
 
 **Files of this front** (all new): write-up `proofs/36_end_to_end.md`; scripts `checks/36_lib.py` (shared library,
 evaluation form of the polynomial representation), `36_types.py`, `36_cartan.py` (copy of 34_cartan), `36_rule.py`

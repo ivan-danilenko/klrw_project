@@ -5,3 +5,6 @@ start verify_D6_w1 14:15:04
 control block 166,1000,1
 start ctl_koszul_D6_w1 14:21:22
 start ctl_verify_D6_w1 14:21:43
+start ctl_double_D6_w1 14:23:17
+start klrw_D6_w1 14:25:05
+batch done 14:25:22

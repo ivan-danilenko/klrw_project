@@ -1,0 +1,10 @@
+# watchdog: sage -python proofs/checks/36_exact.py D6_w1 W1 1 2 3 5 4 6 4 3 2 1 W1 -2 4 --nsets 48 | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:35:13
+[    3.0s] j =  -2: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s]
+[    3.0s] j =  -1: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s]
+[    3.0s] j =   0: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s]
+[    6.1s] j =   1: chain dims {0: 2, 1: 2}; ranks {1: 2}; homology (upper bound; 0 is a proof) {} [3s]
+[    6.1s] j =   2: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s]
+[   48.1s] j =   3: chain dims {0: 26, 1: 50, 2: 26, 3: 2}; ranks {1: 26, 2: 24, 3: 2}; homology (upper bound; 0 is a proof) {} [42s]
+[   48.1s] j =   4: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s]
+[   48.1s] RESULT D6_w1 at u = W1 1 2 3 5 4 6 4 3 2 1 W1, j in [-2, 4]: {-2: {}, -1: {}, 0: {}, 1: {}, 2: {}, 3: {}, 4: {}} [48s, 0.77 GB]
+# watchdog: exit 0 after 48 s, peak resident memory of the process tree 0.65 GB

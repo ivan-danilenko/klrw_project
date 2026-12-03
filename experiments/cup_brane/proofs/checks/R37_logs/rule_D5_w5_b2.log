@@ -1,0 +1,13 @@
+# watchdog: sage -python proofs/checks/R37_rule.py D5_w5 --bmin 2 --tag D5_w5_b2 | mem limit 4.0 GB | timeout 21600 s | start 2026-12-03 14:29:57
+# watchdog: sage -python proofs/checks/R37_rule.py D5_w5 --bmin 2 --tag D5_w5_b2 | mem limit 4.0 GB | timeout 21600 s | start 2026-12-03 14:29:59
+[   25.8s] D5_w5 (parameters 1): 113296 whole pairs of 136590 pairs; 15090 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_D5_w5_b2.jsonl) {0.49 GB}
+[   86.3s]   pair 454 / 15090 {0.51 GB}
+[  147.4s]   pair 809 / 15090 {0.51 GB}
+[  207.6s]   pair 1355 / 15090 {0.51 GB}
+[  267.6s]   pair 1883 / 15090 {0.51 GB}
+[  327.6s]   pair 2527 / 15090 {0.51 GB}
+[  387.6s]   pair 2987 / 15090 {0.51 GB}
+[  447.6s]   pair 3445 / 15090 {0.51 GB}
+[  508.4s]   pair 3854 / 15090 {0.51 GB}
+[  568.4s]   pair 4345 / 15090 {0.51 GB}
+[  628.9s]   pair 4729 / 15090 {0.52 GB}

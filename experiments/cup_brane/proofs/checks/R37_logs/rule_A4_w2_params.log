@@ -1,0 +1,56 @@
+# watchdog: sage -python proofs/checks/R37_rule.py A4_w2 --params | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:29:25
+[    1.6s] A4_w2 (parameters kept): 3816 whole pairs of 3816 pairs; 3816 selected; 0 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A4_w2_params.jsonl) {0.23 GB}
+[    3.1s] stored relations with parameters (R26b Laurent products) built for 3816 pairs {0.26 GB}
+# watchdog: sage -python proofs/checks/R37_rule.py A4_w2 --params | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 14:29:38
+[    1.5s] A4_w2 (parameters kept): 3816 whole pairs of 3816 pairs; 3816 selected; 3548 already done (/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A4_w2_params.jsonl) {0.23 GB}
+[   16.0s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A4_w2_params.jsonl {0.27 GB}
+[   16.0s]       ... N diagonal: 304 {0.27 GB}
+[   16.0s]       ... N not diagonal: 694 {0.27 GB}
+[   16.0s]    37's certificate det N(p) != 0: 3152 {0.27 GB}
+[   16.0s]    Phi != 0 at all arrows used: 3816 {0.27 GB}
+[   16.0s]    Psi_D all non-zero: 3152 {0.27 GB}
+[   16.0s]    R_rule = stored R (params 1): 3816 {0.27 GB}
+[   16.0s]    R_rule = stored R with parameters kept: 3816 {0.27 GB}
+[   16.0s]    b > 0: 3152 {0.27 GB}
+[   16.0s]    b > 0 with an inversion coset: 998 {0.27 GB}
+[   16.0s]    b > 0 with an inversion move: 184 {0.27 GB}
+[   16.0s]    control n1: detected: 2734 {0.27 GB}
+[   16.0s]    control n1: vacuous (stored R is 0 or everything): 1082 {0.27 GB}
+[   16.0s]    control n3: detected: 2734 {0.27 GB}
+[   16.0s]    control n3: vacuous (stored R is 0 or everything): 1082 {0.27 GB}
+[   16.0s]    coordinates signed Laurent monomials: 3152 {0.27 GB}
+[   16.0s]    min delta >= 1: 3816 {0.27 GB}
+[   16.0s]    moves ok (one delta=1 coset, min delta >= 1): 3816 {0.27 GB}
+[   16.0s]    pairs: 3816 {0.27 GB}
+[   16.0s]    rank X = b: 3152 {0.27 GB}
+[   16.0s]    status: b=0, all paths zero: 664 {0.27 GB}
+[   16.0s]    status: ok: 3152 {0.27 GB}
+[   16.0s]    coordinate values: {'+mono': 6774, '-mono': 1436, '0': 1828} {0.27 GB}
+[   16.0s]    shapes: {'C k=3': 584, 'C k=4': 110, 'P k=1': 418, 'P k=2': 1324, 'P k=3': 716, 'Z k=1': 664} {0.27 GB}
+# watchdog: exit 0 after 16 s, peak resident memory of the process tree 0.27 GB
+[    2.8s] stored relations with parameters (R26b Laurent products) built for 3816 pairs {0.26 GB}
+[    4.0s] RESULT /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R37_data/rule_A4_w2_params.jsonl {0.27 GB}
+[    4.0s]       ... N diagonal: 331 {0.27 GB}
+[    4.0s]       ... N not diagonal: 737 {0.27 GB}
+[    4.0s]    37's certificate det N(p) != 0: 3376 {0.27 GB}
+[    4.0s]    Phi != 0 at all arrows used: 4084 {0.27 GB}
+[    4.0s]    Psi_D all non-zero: 3376 {0.27 GB}
+[    4.0s]    R_rule = stored R (params 1): 4084 {0.27 GB}
+[    4.0s]    R_rule = stored R with parameters kept: 4084 {0.27 GB}
+[    4.0s]    b > 0: 3376 {0.27 GB}
+[    4.0s]    b > 0 with an inversion coset: 1068 {0.27 GB}
+[    4.0s]    b > 0 with an inversion move: 223 {0.27 GB}
+[    4.0s]    control n1: detected: 2927 {0.27 GB}
+[    4.0s]    control n1: vacuous (stored R is 0 or everything): 1157 {0.27 GB}
+[    4.0s]    control n3: detected: 2927 {0.27 GB}
+[    4.0s]    control n3: vacuous (stored R is 0 or everything): 1157 {0.27 GB}
+[    4.0s]    coordinates signed Laurent monomials: 3376 {0.27 GB}
+[    4.0s]    min delta >= 1: 4084 {0.27 GB}
+[    4.0s]    moves ok (one delta=1 coset, min delta >= 1): 4084 {0.27 GB}
+[    4.0s]    pairs: 4084 {0.27 GB}
+[    4.0s]    rank X = b: 3376 {0.27 GB}
+[    4.0s]    status: b=0, all paths zero: 708 {0.27 GB}
+[    4.0s]    status: ok: 3376 {0.27 GB}
+[    4.0s]    coordinate values: {'+mono': 7193, '-mono': 1558, '0': 1926} {0.27 GB}
+[    4.0s]    shapes: {'C k=3': 624, 'C k=4': 113, 'P k=1': 449, 'P k=2': 1442, 'P k=3': 748, 'Z k=1': 708} {0.27 GB}
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.26 GB

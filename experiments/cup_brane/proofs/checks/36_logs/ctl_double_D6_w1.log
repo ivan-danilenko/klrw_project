@@ -1,0 +1,16 @@
+# watchdog: sage -python proofs/checks/36_verify.py D6_w1 --ctl-double --skip-B | mem limit 6.0 GB | timeout 7200 s | start 2026-12-03 14:23:17
+[    1.9s] D6_w1: 1624 types, 19366 arrows; complex: 14020 summands, 167086 components; EvalRep: |G| = 16, 6 moduli
+[   52.4s] (A) idempotents and arrows: {'g^2 = g': 1624, 'Phi != 0': 19366, 'degree 1 + o_T - o_U': 19366, 'inversion-free': 18784, 'g Phi g = Phi': 19366, 'with same-colour inversions': 582} [52s]
+[   52.7s] CONTROL: component 7010 -> 5048 (899 -> 150) doubled
+[   58.3s]    200 / 1624 source types; products 26597; relation failures 0; d^2 checks 83852, non-zero 1; {} [58s]
+[   65.2s]    400 / 1624 source types; products 57928; relation failures 0; d^2 checks 211480, non-zero 2; {} [65s]
+[   72.6s]    600 / 1624 source types; products 91556; relation failures 0; d^2 checks 343614, non-zero 2; {} [73s]
+[   78.7s]    800 / 1624 source types; products 121380; relation failures 0; d^2 checks 425648, non-zero 2; {} [79s]
+[   85.2s]    1000 / 1624 source types; products 150517; relation failures 0; d^2 checks 545216, non-zero 17; {} [85s]
+[   94.0s]    1200 / 1624 source types; products 185817; relation failures 0; d^2 checks 757340, non-zero 18; {} [94s]
+[  101.4s]    1400 / 1624 source types; products 217334; relation failures 0; d^2 checks 917284, non-zero 18; {} [101s]
+[  106.2s]    1600 / 1624 source types; products 241493; relation failures 0; d^2 checks 976722, non-zero 18; {} [106s]
+[  106.7s] (B) relations of R(Phi): {}; failing 0 []
+[  106.7s] (C) d^2: 983942 (source, target) components checked, non-zero at 18 [(7779, 5048), (7896, 5048), (7010, 3614), (7010, 3698), (7010, 3700)]; 2-path products computed 244302 [107s]
+[  106.7s] RESULT D6_w1: (A) ok; (B) relations hold skipped, rank = complement True; (C) d^2 = 0 at every source: False (8 sources with d^2 != 0) [107s, 1.38 GB]
+# watchdog: exit 0 after 107 s, peak resident memory of the process tree 1.28 GB

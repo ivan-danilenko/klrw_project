@@ -2,6 +2,12 @@
 
 ## RESUME NOTES
 
+LATEST (14:31): full sl_6 ω_3 run done (56 028 / 56 028 equal), klrw larger samples done (1928 2-paths, all hold),
+params-kept sl_5 ω_2 (all) and D_5 ω_1 (1000) done (all equal, de-duplicated after a double start — see §Rules). ONLY
+RUNNING JOB: `R37_rule.py D5_w5 --bmin 2 --tag D5_w5_b2` (pid 97198, under batch shell 94298; 15 090 pairs, ~25 min,
+log `R37_logs/rule_D5_w5_b2.log`; restartable with the last line of `R37_batch3.sh`). When it ends: fill the PENDING
+line of §2.1′, run `python3 R37_cmpX.py D5_w5 D5_w5_b2` and `R37_patterns.py D5_w5_b2`, then hand back.
+Older notes follow.
 CURRENT STATE (2026-12-03 14:01): read 37, README, CONVENTIONS, STATUS rows, 26 §1.1, 32 §§1–3, R32 §§0–5, 35 §§1–2, 5,
 37's scripts (37_lib, 37_rule, 37_compl, 37_cost), git history (task D done: see §4). Own library `checks/R37_lib.py`
 (cosets/representatives/δ own code; representation = R32_lib.Rep; stored g_json; words only) validated by brute force
@@ -39,11 +45,12 @@ Lemma 37.6, "all `δ = 2` cosets inversion-free" forces `b ≤ 1`) and is otherw
 every pair with `b ≥ 2` (every (C) and (F) block) the rule is "proved given a computed certificate", the same status as
 32's P32.2 after R32, not more. Passing to the stored relations (canonical normalisation) uses (λ) `λ_TU = 1` (computed,
 not proved; strictly only `λ_TUλ_UV` independent of `U` at each pair is needed). **With my own code the rule reproduces
-the stored `R(T,V)`, signs included, at every pair I checked** — all whole pairs of sl_4 ω_2, D_4 ω_1, sl_5 ω_2,
-D_5 ω_1 (full runs), the further cases listed in §2 — and with **all parameters kept** at every pair of sl_4 ω_2 and
-D_4 ω_1 against relation spaces computed from klrw products with parameters; the operator identity
-`Φ_TUΦ_UV = Σ x_DΨ_D` holds **as an identity of elements of A (klrw products)** at every one of 340 sampled 2-paths in
-six cases. No failing pair, no pair violating a hypothesis.
+the stored `R(T,V)`, signs included, at every pair I checked** — **all** whole pairs of sl_4 ω_2, D_4 ω_1, sl_5 ω_2,
+D_5 ω_1, sl_6 ω_2 and sl_6 ω_3 (109 998 pairs, full runs; my coordinate matrices equal 37's stored ones pair by pair),
+D_5 ω_5 as listed in §2 — and with **all parameters kept** at every pair of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 and at 1000
+pairs of D_5 ω_1 against relation spaces computed from klrw products with parameters; the operator identity
+`Φ_TUΦ_UV = Σ x_DΨ_D` holds **as an identity of elements of A (klrw products)** at every one of 2228 sampled 2-paths in
+six cases (exactly over the Laurent ring in sl_4 ω_2, D_4 ω_1). No failing pair, no pair violating a hypothesis.
 
 | statement of 37 | verdict |
 |---|---|
@@ -57,9 +64,9 @@ six cases. No failing pair, no pair violating a hypothesis.
 | Lemma 37.4 (orientation of common Euler factors) | confirmed (proof correct) |
 | permanent formula for iterated divided differences over disjoint pairs | confirmed (proof correct) |
 | Lemma 37.6 (unique inversion-free run-minimal representative) | **confirmed**, independently by brute force (all pairs and arrows of three cases, 3000 random ones in each of four more); the statement is elementary |
-| "the rule = stored `R(T,V)`, signs included" (223 294 whole pairs) | **confirmed independently** at every pair I ran (§2 table); with parameters kept at all 380 + 3090 pairs of sl_4 ω_2, D_4 ω_1 |
+| "the rule = stored `R(T,V)`, signs included" (223 294 whole pairs) | **confirmed independently** at every pair I ran (§2 tables: all 109 998 whole pairs of the five all-whole cases and of sl_6 ω_3, and D_5 ω_5 as in §2.1′); with parameters kept at all pairs of sl_4 ω_2, D_4 ω_1, sl_5 ω_2 and 1000 of D_5 ω_1 |
 | "every coordinate is 0 or ±1" | **true at parameters 1, a normalisation statement**: with parameters kept the coordinates are `0` or signed Laurent monomials (`1`, `±r_2u_2`, `±r_2t_{21}`, `−r_1r_2t_{12}t_{21}`, …); every `−1` at parameters 1 comes from a non-trivial monomial (§2.3) |
-| exact operator identity `Φ_TUΦ_UV = Σ x_DΨ_D` | **confirmed independently** at the level of operators on all components (every pair run) and of **elements** (klrw, 340 2-paths, parameters kept in sl_4 ω_2, D_4 ω_1) |
+| exact operator identity `Φ_TUΦ_UV = Σ x_DΨ_D` | **confirmed independently** at the level of operators on all components (every pair run) and of **elements** (klrw, 2228 2-paths, parameters kept in sl_4 ω_2, D_4 ω_1) |
 | P37.3: all 22 636 complement pairs of sl_6 ω_3 | **confirmed on a sample of 400** (≥ 26 of each of the 7 kinds) with my own Rule SHORT and the stored idempotents; "local" only with qualifications (§3) |
 | Observation 37.5, orbit rule, sign formulas, square statistics, (C)/(F) patterns | not re-derived (computed claims; P37.2(b) failure reported fairly, the post-hoc form is labelled as such — §4) |
 | blindness of P37.1–P37.3 | P37.1/P37.2 on D_5 ω_5 and P37.3 **verifiably blind** (git); D_5 ω_1, sl_6 ω_2, sl_6 ω_3 blind by the internal records of the logs and the author's word only; the 300 D_5 ω_1 pairs and the P37.3 hash story are consistent with all records (§4) |
@@ -237,9 +244,26 @@ Own code `checks/R37_lib.py`, `R37_rule.py`; nothing imported from `37_*` or `35
 | sl_6 ω_3 whole, sample 2000 + all 88 F (seed 3703) | 2087 | 1638 | 619 / 279 | 352 | 2087 | 1638 | **2087** | 1307 / 780 | 1552 / 86 | 876 / 762 | 1307 / 780 |
 | D_5 ω_5 whole, sample 2000 + all 4 F (seed 3705) | 2004 | 1452 | 501 / 262 | 362 | 2004 | 1452 | **2004** | 1272 / 732 | 1372 / 80 | 918 / 534 | 1272 / 732 |
 
-**§2.1′ Further runs** (PENDING — filled in from the logs as they finish): full sl_6 ω_3 whole pairs
-(`rule_A5_w3_all.log`); D_5 ω_5 at all whole pairs with `b ≥ 2` (`rule_D5_w5_b2.log`); parameters kept on all of
-sl_5 ω_2 (`rule_A4_w2_params.log`) and on 1000 pairs of D_5 ω_1 (`rule_D5_w1_params_s1000.log`).
+**§2.1′ Further runs.**
+
+| case (run) | pairs | `b > 0` | inversion coset / `N` not diag. | inversion move | status ok | `det N(p) ≠ 0` | **rule = stored R** | (n1) det. / vac. | (n2) det. / vac. | (n2b) det. / vac. | (n3) det. / vac. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sl_6 ω_3, **all 56 028 whole pairs**, p = 1 (913 s, 0.41 GB) | 56 028 | 43 096 | 15 110 / 7588 | 8984 | 56 028 | 43 096 | **56 028** | 36 780 / 19 248 | 40 680 / 2416 | 23 892 / 19 204 | 36 780 / 19 248 |
+
+| sl_5 ω_2, all, **params kept** | 3816 | 3152 | 998 / 694 | 184 | 3816 | 3152 | **3816 (also with params: 3816)** | 2734 / 1082 | — | — | 2734 / 1082 |
+| D_5 ω_1, 1000 random, **params kept** (seed 3702) | 1000 | 828 | 205 / 140 | 84 | 1000 | 828 | **1000 (also with params: 1000)** | 793 / 207 | — | — | 793 / 207 |
+
+(The two parameter-kept runs were, by an error of mine, started twice concurrently — a waiting loop I believed dead
+was alive, §Rules; the duplicate records were identical (0 of 268 resp. 1000 differ) and were removed; the summaries
+are recomputed from the de-duplicated data: `R37_logs/rule_{A4_w2_params,D5_w1_params_s1000}_dedup_summary.log`.)
+
+(PENDING: D_5 ω_5 at all whole pairs with `b ≥ 2`, `rule_D5_w5_b2.log`.)
+
+sl_6 ω_3 in full: coordinates `1 / −1 / 0` = 92 268 / 20 916 / 30 168 and the shapes (incl. F `k = 2`: 88, Z `k = 2`:
+160, C `k = 6`: 80) identical to 37's log; `X` equal to 37's stored `X` up to column order at all 43 096 pairs with
+`b > 0` (`cmpX.log`); patterns (`patterns.log`): all 27 986 (I2) pairs have `b = 1` and no zero coordinate; in all 7188
+(C) blocks with `D_0` exactly 2 paths meet it; 416 (C) blocks without `D_0`, all with an inversion move; the 88 (F)
+blocks have no `D_0` (40 of them without any inversion move) — as 37 reports for sl_6 ω_3.
 
 In every run: `min δ ≥ 1` at every pair, every move has exactly one `δ = 1` coset and `min δ ≥ 1` ((F5) locally), every
 `Φ` used and every `Ψ_D` is non-zero, `rank X = b` at every pair with `b > 0`, at every `b = 0` pair all 2-path operators
@@ -270,13 +294,29 @@ and with `b = 1`, one random middle each.
 | sl_6 ω_3 | 40 | 20 (5) | 20 | **40** | 40 | 23 / 17 | 40 / 0 |
 | D_5 ω_5 | 40 | 20 (2) | 20 | **40** | 40 | 23 / 17 | 39 / 1 |
 
-(LARGER SAMPLES: §2.2′ below.)
+**§2.2′ Larger samples** (seed 3791; logs `klrw_{A3_w2,D4_w1}_400_params.log`, `klrw_{D5_w1,A5_w2,A5_w3,D5_w5}_300.log`;
+they may overlap with the first round):
+
+| case | 2-paths | `b = 1` (of which inversion coset) | `b ≥ 2` (max `b`) | identity holds | (c1) det. | (c2) det. / vac. | (c3) det. / vac. |
+|---|---|---|---|---|---|---|---|
+| sl_4 ω_2, params kept (one 2-path at **every** pair with `b > 0`) | 328 | 240 (40) | 88 (2) | **328** | 328 | 40 / 288 | 208 / 120 |
+| D_4 ω_1, params kept | 400 | 200 (28) | 200 (3) | **400** | 400 | 126 / 274 | 324 / 76 |
+| D_5 ω_1 | 300 | 150 (12) | 150 (4) | **300** | 300 | 128 / 172 | 272 / 28 |
+| sl_6 ω_2 | 300 | 150 (20) | 150 (4) | **300** | 300 | 122 / 178 | 268 / 32 |
+| sl_6 ω_3 | 300 | 150 (38) | 150 (5) | **300** | 300 | 171 / 129 | 290 / 10 |
+| D_5 ω_5 | 300 | 150 (26) | 150 (5) | **300** | 300 | 183 / 117 | 294 / 6 |
+
+So the operator identity `Φ_TUΦ_UV = Σ_D x_D(U)Ψ_D` holds **as an identity of elements of A** (klrw products) at all
+1928 + 300 sampled 2-paths, exactly over the Laurent ring in sl_4 ω_2 and D_4 ω_1; no control was "not detected"
+(vacuous: (c2) where the coset has no merge, (c3) where the pair has a single coset).
 
 ### 2.3 Parameters kept: what "0 or ±1" means [computed; `rule_{A3_w2,D4_w1}_params.log`, data
 `R37_data/rule_{A3_w2,D4_w1}_params.jsonl`]
 
-With `r, t, u` symbolic, every coordinate at every pair of sl_4 ω_2 (1012 coordinates) and D_4 ω_1 (8054) is constant in
-`y` and is `0` or a **signed Laurent monomial**: sl_4 ω_2 — `1` (644), `0` (176), `−r_2u_2` (72), `−r_2t_{23}` (34),
+With `r, t, u` symbolic, every coordinate at every pair of sl_4 ω_2 (1012 coordinates), D_4 ω_1 (8054), sl_5 ω_2
+(10 038) and at 1000 random pairs of D_5 ω_1 (2455) is constant in `y` and is `0` or a **signed Laurent monomial**
+(8, 21, 27, 39 distinct values; the bare constant `−1` never occurs in any of the four), and the rule's relation space
+equals the one computed from klrw products with parameters at all 380 + 3090 + 3816 + 1000 pairs. In detail: sl_4 ω_2 — `1` (644), `0` (176), `−r_2u_2` (72), `−r_2t_{23}` (34),
 `−r_2t_{21}` (34), `r_2u_2` (24), `r_2t_{21}` (14), `r_2t_{23}` (14); D_4 ω_1 — 21 distinct values, e.g. `1` (5006),
 `−r_1u_1` (282), `−r_1t_{12}` (258), `−r_1r_2t_{12}t_{21}` (120). The rule's relation space equals the relation space of
 the canonical 2-paths computed from **klrw products with parameters kept** (R26b) at all 380 + 3090 pairs. So: (i) "every
@@ -546,9 +586,10 @@ No mathematical error in the proofs. Overstatements and slips, most important fi
 **Verified with my own code** (scripts `checks/R37_*.py`, logs `checks/R37_logs/`, data `checks/R37_data/`):
 the proofs of Lemmas 37.0, 37.1, 37.4, 37.6, Prop. 37.2, Cor. 37.3 and the permanent formula, by hand; Lemma 37.6 and the
 coset machinery by brute force (`validate_*`); the rule = stored `R(T,V)` with signs at **every** whole pair of sl_4 ω_2,
-D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2 and at the sl_6 ω_3 / D_5 ω_5 pairs of §2.1/§2.1′; with **parameters kept** at every
-pair of sl_4 ω_2 and D_4 ω_1 against klrw products with parameters; the operator identity at the element level (klrw) on
-the samples of §2.2/§2.2′; P37.3 on 400 complement pairs with my own Rule SHORT and the stored idempotents; 35's cached
+D_4 ω_1, sl_5 ω_2, D_5 ω_1, sl_6 ω_2, sl_6 ω_3 (109 998 pairs) and at the D_5 ω_5 pairs of §2.1/§2.1′, my coordinate
+matrices equal to 37's stored ones pair by pair; with **parameters kept** at every pair of sl_4 ω_2, D_4 ω_1, sl_5 ω_2
+and 1000 of D_5 ω_1 against klrw products with parameters; the operator identity at the element level (klrw) on 2228
+sampled 2-paths of six cases (§2.2/§2.2′); P37.3 on 400 complement pairs with my own Rule SHORT and the stored idempotents; 35's cached
 idempotents = stored ones at the 112 complement types met; all counts of §7 and the type-order assumption; the share of
 inversion pairs at D_6 ω_6; the D_6 ω_6 shape-count side check; the blindness records (git, file times, log headers,
 the 300-pair profile).
@@ -564,7 +605,13 @@ Not checked at all: D_5 ω_5 complement pairs (no arrow table; 37 did not run th
 time, except light (< 0.6 GB, < 1 min) checks run while a light rule job was running (`R37_cost.py`, `R37_shape_d6.py`,
 the first klrw tests). An attempt to start further klrw runs while a rule job was running was refused by the permission
 system; I moved them into a sequential batch instead. I stopped my own batch shell `R37_batch2.sh` (pid 67905) so that its
-last job would not overlap the next batch. No file of another front was edited.
+last job would not overlap the next batch. **A slip of mine broke "one job at a time" for about two minutes
+(14:28–14:30):** a nohup waiting loop for `R37_batch3.sh` that I wrongly believed dead was alive, and I started a second
+one, so batch 3 ran twice in parallel (light jobs, < 0.5 GB each). Effects: the klrw logs of batch 3 contain two
+identical runs (same seed, same results); the two parameter-kept rule runs were duplicated (records identical, removed,
+summaries recomputed — §2.1′); the duplicated D_5 ω_5 `b ≥ 2` run was killed by me within seconds (its watchdog header
+remains in `rule_D5_w5_b2.log`; only the surviving run wrote results). I killed only processes I had started. No file of
+another front was edited.
 
 ## Files
 

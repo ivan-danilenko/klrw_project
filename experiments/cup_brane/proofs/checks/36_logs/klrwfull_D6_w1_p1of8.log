@@ -1,0 +1,1 @@
+# watchdog: sage -python proofs/checks/36_klrw_full.py D6_w1 --part 1 8 --check-koszul | mem limit 5.0 GB | timeout 10800 s | start 2026-12-03 14:41:00

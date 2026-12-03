@@ -97,3 +97,49 @@
 [ 4337.8s] U=1097 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
 [ 4415.4s] U=1098 |S|=7 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '1', '-1', '1', '-1', '-1', '-1'] {0.27 GB}
 [ 4446.2s] U=1099 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 4474.3s] U=1100 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 4563.3s] U=1101 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 4569.3s] U=1102 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 4613.3s] U=1103 |S|=4 (H1) True  formula==stored True  idempotent True  separating False  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 4620.4s] U=1104 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 4718.7s] U=1105 |S|=7 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '1', '-1', '1', '-1', '-1', '-1'] {0.27 GB}
+[ 4764.3s] U=1106 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 4870.3s] U=1107 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 4874.3s] U=1108 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 4891.7s] U=1109 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[ 4912.7s] U=1110 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1'] {0.27 GB}
+[ 4957.0s] U=1111 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '-1', '1', '-1'] {0.27 GB}
+[ 5007.0s] U=1112 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1', '-1', '-1'] {0.27 GB}
+[ 5017.3s] U=1113 |S|=2 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1'] {0.27 GB}
+[ 5156.2s] U=1114 |S|=7 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '1', '-1', '1', '-1', '-1', '-1'] {0.27 GB}
+[ 5211.2s] U=1115 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 5362.1s] U=1116 |S|=4 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 5371.8s] U=1117 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['-1', '1', '1'] {0.27 GB}
+[ 5391.0s] U=1118 |S|=3 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1'] {0.27 GB}
+[ 5427.9s] U=1119 |S|=5 (H1) True  formula==stored True  idempotent True  separating True  lambdas ['1', '-1', '1', '-1', '1'] {0.27 GB}
+[ 5427.9s]     117  (H1) certified by own coset counts: True {0.27 GB}
+[ 5427.9s]      19  complement summand: #delta=0 cosets x->s_V = 2, s_V->x = 2, any delta<0: False {0.27 GB}
+[ 5427.9s]      24  complement summand: #delta=0 cosets x->s_V = 3, s_V->x = 3, any delta<0: False {0.27 GB}
+[ 5427.9s]       5  complement summand: #delta=0 cosets x->s_V = 4, s_V->x = 4, any delta<0: False {0.27 GB}
+[ 5427.9s]       3  complement summand: #delta=0 cosets x->s_V = 5, s_V->x = 5, any delta<0: False {0.27 GB}
+[ 5427.9s]       2  complement summand: #delta=0 cosets x->s_V = 6, s_V->x = 6, any delta<0: False {0.27 GB}
+[ 5427.9s]      53  complement summand: (H3) all delta=0 cosets x<->s_V inversion-free: False {0.27 GB}
+[ 5427.9s]      53  complement summand: b a = lam g_V on tests True {0.27 GB}
+[ 5427.9s]      53  complement summand: first coset works (a idx 0, b idx 0) {0.27 GB}
+[ 5427.9s]      26  complement summand: lambda = -1 {0.27 GB}
+[ 5427.9s]      27  complement summand: lambda = 1 {0.27 GB}
+[ 5427.9s]       9  control delta=2 coset in place of delta=0: detected False {0.27 GB}
+[ 5427.9s]     108  control delta=2 coset: not applicable {0.27 GB}
+[ 5427.9s]     435  control double summand: detected True {0.27 GB}
+[ 5427.9s]     435  control omit summand: detected True {0.27 GB}
+[ 5427.9s]     117  formula == stored on tests: True {0.27 GB}
+[ 5427.9s]     117  formula idempotent on tests: True {0.27 GB}
+[ 5427.9s]       3  separating tests (every coordinate seen): False {0.27 GB}
+[ 5427.9s]     114  separating tests (every coordinate seen): True {0.27 GB}
+[ 5427.9s]     117  separating tests (every summand coordinate seen; T coordinate then follows from idempotency): True {0.27 GB}
+[ 5427.9s]     382  whole summand: b a = lam g_t on tests True {0.27 GB}
+[ 5427.9s]     382  whole summand: cosets delta<=0 [(0, 0)] {0.27 GB}
+[ 5427.9s]     196  whole summand: lambda = -1 {0.27 GB}
+[ 5427.9s]     186  whole summand: lambda = 1 {0.27 GB}
+[ 5427.9s] done {0.27 GB}
+# watchdog: exit 0 after 5428 s, peak resident memory of the process tree 0.27 GB

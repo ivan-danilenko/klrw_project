@@ -1,0 +1,2 @@
+# watchdog: sage -python proofs/checks/38_cert_a.py D6_w6 1 2 2 4 3 5 4 6 6 W6 W6 4 5 6 4 3 3 1 2 2 3 3 4 5 5 4 6 6 W6 W6 4 3 6 4 1 2 2 3 3 4 5 6 W6 W6 4 6 6 4 3 5 4 | mem limit 2.5 GB | timeout 2400 s | start 2026-12-03 14:26:16
+[  149.3s] D6_w6  1 2 2 4 3 5 4 6 6 W6 W6 4 5 6 4 3 3: #runs 12, delta=2 cosets 29 (non-involutions 0), dim B_2 = 41; rank(Id) = 41 -> certificate HOLDS

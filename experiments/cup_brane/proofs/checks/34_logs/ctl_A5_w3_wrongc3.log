@@ -20,3 +20,4 @@
 [    0.5s] CONTROL: [q^3]C'_(1003,2) increased by 1
 [    0.5s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
 [    0.7s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)
+[ 1754.5s]    round 0: INCONSISTENCY detected while processing source 1003 (pairs so far 234198; {'enumerated, affine': 183809, 'bounded pair enumerated, affine': 8221, 'pairs without bits': 39185, 'pairs fully pinned before enumeration': 1261, 'EMPTY admissible set (inconsistent)': 1}); stopping

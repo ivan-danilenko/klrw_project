@@ -1,0 +1,24 @@
+[    0.0s] RESULT R37_data/rule_D5_w1_params_s1000.jsonl
+[    0.0s]       ... N diagonal: 65
+[    0.0s]       ... N not diagonal: 140
+[    0.0s]    37's certificate det N(p) != 0: 828
+[    0.0s]    Phi != 0 at all arrows used: 1000
+[    0.0s]    Psi_D all non-zero: 828
+[    0.0s]    R_rule = stored R (params 1): 1000
+[    0.0s]    R_rule = stored R with parameters kept: 1000
+[    0.0s]    b > 0: 828
+[    0.0s]    b > 0 with an inversion coset: 205
+[    0.0s]    b > 0 with an inversion move: 84
+[    0.0s]    control n1: detected: 793
+[    0.0s]    control n1: vacuous (stored R is 0 or everything): 207
+[    0.0s]    control n3: detected: 793
+[    0.0s]    control n3: vacuous (stored R is 0 or everything): 207
+[    0.0s]    coordinates signed Laurent monomials: 828
+[    0.0s]    min delta >= 1: 1000
+[    0.0s]    moves ok (one delta=1 coset, min delta >= 1): 1000
+[    0.0s]    pairs: 1000
+[    0.0s]    rank X = b: 828
+[    0.0s]    status: b=0, all paths zero: 172
+[    0.0s]    status: ok: 828
+[    0.0s]    coordinate values: {'+mono': 1747, '-mono': 320, '0': 388}
+[    0.0s]    shapes: {'C k=3': 128, 'C k=4': 2, 'C k=5': 10, 'P k=1': 35, 'P k=2': 531, 'P k=3': 122, 'Z k=1': 172}

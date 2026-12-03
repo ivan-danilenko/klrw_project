@@ -1,0 +1,5 @@
+# watchdog: sage -python proofs/checks/R35_arrows.py A5_w3 --sample 60 --seed 3535 --zero35 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 14:39:12
+[    2.4s] arrows where front 35 recorded that the shortest coset gives 0: 58 {0.26 GB}
+[    2.4s] A5_w3: 116 arrows to test (of 2246 with a complement end) {0.26 GB}
+[   67.0s]   10 arrows {0.26 GB}
+[  118.7s]   20 arrows {0.27 GB}

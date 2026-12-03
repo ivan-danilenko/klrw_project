@@ -1,2 +1,10 @@
 # watchdog: sage -python proofs/checks/38_test_b.py A5_w3 --inv-only --max 150 | mem limit 2.5 GB | timeout 2400 s | start 2026-12-03 14:22:37
 [    2.9s] A5_w3: 150 arrows between whole types (seed 38, parameters 1)
+[   76.4s] RESULT A5_w3
+[   76.4s]    (B1) inversion: coefficient of [d] = r^f top(d)/e_K != 0: yes: 150
+[   76.4s]    (B2) inversion: second reduced word of d gives the same Phi: yes: 131
+[   76.4s]    (B2) inversion: second word equal to the first (no test): 19
+[   76.4s]    (B3) inversion: stored arrow = lambda Phi, lambda = 1: 150
+[   76.4s]    (B4) inversion: g_T psi_canon(x_0) g_U = Phi: yes: 150
+[   76.4s]    inversion arrows: 150
+# watchdog: exit 0 after 77 s, peak resident memory of the process tree 0.26 GB

@@ -86,6 +86,10 @@ started; 38 — a basis theorem for `B_2(T,T)` and `Φ_TU ≠ 0` for every move 
 off-diagonal relations with signs, claimed proved under stated hypotheses, equal to the stored relations at every pair
 tested (all pairs of six cases, the whole pairs of `D_5 ω_5`); one sub-prediction failed (P37.2(b)). Nothing of 37 is
 running. **Referee `R37` started about 13:55** (report `R37_referee.md`, scripts `checks/R37_*`).
+**Front 34 handed back about 14:40** (STATUS row 34): the relations of `sl_6 ω_3` and `D_5 ω_5` are determined up to
+arrow signs by product-free input and equal the stored ones; cost estimate says the global propagation does not scale
+to `D_6 ω_6`. Nothing of 34 is running. **Referee `R34` started about 14:50** (report `R34_referee.md`, scripts
+`checks/R34_*`).
 Each write-up has RESUME NOTES with a "CURRENT STATE" block at its top; every long job is wrapped in `caffeinate -i`
 under the watchdog. When 34 hands back: start referee `R34`; when `R35` hands back: start the fixer for 35.
 

@@ -406,8 +406,14 @@ coefficient.
  (P3) `g_Tψ_{canon(x_0)}g_U = Φ_{TU}`, i.e. independence of the reduced word of `x_0` (Prop. 38.8 covers only the
       words of the form (word of `d`)(word of `w^U`)).
 [computed, `38_test_b.py`: (P1) — check (B5), exhaustive over all bijections `b` with `ℓ(b) < ℓ(x_0)`, `deg ψ_b ≤ m`, and
-all dot monomials of the right degree: no non-zero sandwich at all 180 arrows of `sl_4 ω_2` (parameters kept) and all
-948 of `D_4 ω_1`; (P3) — check (B4): equality at all of them; `λ = 1` — check (B3): at all of them (as R32).] (P2) was
+all dot monomials of the right degree: no non-zero sandwich at all 180 arrows of `sl_4 ω_2` (parameters kept), all
+948 of `D_4 ω_1` and all 1126 of `sl_5 ω_2` (16 with inversions; log `test_b_A4_w2_lower.log`, 105 s); (P3) — check
+(B4): equality at all of them and at all 138 inversion arrows of `D_5 ω_1` (`test_b_D5_w1_inv.log`); `λ = 1` — check
+(B3): at all of them (as R32); (B1), (B2) likewise at all of them (second reduced word different at 10 + 92 inversion
+arrows of `sl_5 ω_2`, `D_5 ω_1`). Triple-colour samples, 150 random inversion arrows each (seed 38; logs
+`test_b_A5_w3_inv150.log`, `test_b_D5_w5_inv150.log`): (B1), (B3) `λ = 1`, (B4) at 150 / 150 in `sl_6 ω_3` and in
+`D_5 ω_5`; (B2) at the 131 resp. 125 arrows where the second reduced word differs. (B5) was not run there (exhaustive
+search too large).] (P2) was
 not checked separately (it follows from (P1) and (B3), (B4) where those hold, since `λ = 1` and (B4) give
 `α = g_Tψ_{canon(x_0)}g_U`). I did not find proofs of (P1)–(P3). The obstacle in each: (P1) a basis braid `b` outside
 `D` with fewer crossings can still have subwords in `D` (the sandwich is non-zero iff its `D`-part is, and the
@@ -640,10 +646,12 @@ representation, absolute irreducibility of the representations of symmetric grou
   Φ-normalisation, `b ≥ 1`, and `b = 1` if every `δ = 2` coset `s → v` preserves the cut — given positivity and
   `[q¹]C′ = 1` at the four arrows.
 
-**Computed only (not proved):** (HI) beyond the twelve cases; `λ = 1` (reduced to (P1)–(P3) of §2.2, checked on all arrows
-of `sl_4 ω_2`, `D_4 ω_1`); "`κ_D ∈ {0, ±1}`" and Rule SHORT at complement types (35's data; Prop. 38.9 makes the zero
-pattern and the ratios a finite check from the states); `[q¹]C′ ≤ 1` ((F5): eight cases incl. `sl_7 ω_3`; searches in
-§3.1).
+**Computed only (not proved):** (HI) beyond the twelve cases; `λ = 1` (reduced to (P1)–(P3) of §2.2; (P1) checked
+exhaustively on all arrows of `sl_4 ω_2`, `D_4 ω_1`, `sl_5 ω_2`; (P3) and `λ = 1` also on all inversion arrows of
+`D_5 ω_1` and 150 sampled inversion arrows each of `sl_6 ω_3`, `D_5 ω_5`); "`κ_D ∈ {0, ±1}`" and Rule SHORT at complement types (35's data; Prop. 38.9 makes the zero
+pattern and the ratios a finite check from the states, done at all 332 arrows of its scope in `sl_6 ω_3`, §4.1);
+`[q¹]C′ ≤ 1` ((F5): eight cases incl. `sl_7 ω_3`; no counterexample in single-strand-move searches of `D_6 ω_6`,
+`E_6 ω_1`, `sl_8 ω_4`, §3.1).
 
 **Failed attempts and why.** (1) First hypothesis for (a), (HM) "the inverted same-colour pairs form a matching": fails
 at triangles of three equal-coloured strands (353 / 469 `δ = 2` cosets of `sl_6 ω_3` / `D_5 ω_5`). (2) Second, (HR)
