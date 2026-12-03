@@ -45,7 +45,7 @@ machine is awake.
   (log `checks/34_logs/prop_D5_w5.log`, wall-clock limit 21600 s) and had about two minutes of CPU time by 09:00;
   earlier attempts are kept as `prop_D5_w5_v1…v5_*.log`. Its RESUME NOTES begin with a "CURRENT STATE" block.
 
-**Update 2026-12-03 about 12:45.** The machine is on mains power. **Front 34: the propagation is complete at
+**Update 2026-12-03 about 12:40.** The machine is on mains power. **Front 34: the propagation is complete at
 `D_5 ω_5`** (all 1630 diagonal spaces and 148 092 signs; equal to the stored relations up to an arrow sign change;
 `checks/34_logs/prop_D5_w5.log`, `verify_D5_w5.log`, final lines read by the coordinator; 4.2 h, 5.6 GB; it used random
 compression in the elimination and met 21 non-affine admissible sets — the agent is to say in what sense this is a
@@ -61,7 +61,7 @@ determination). The agent is writing up (controls, cost estimate for `D_6 ω_6`,
 3. *Proofs of the computed rules*: the shape rule 31.3, "identity components suffice" (P32.2), Rule SHORT of 35, the
    scalar 1 of the push–pull arrows.
 Not chosen: contracting-homotopy certificates for Lean.
-**All three were started 2026-12-03 about 12:55 on the owner's instruction ("For the next 12 hours we don't have to
+**All three were started 2026-12-03 about 12:45 on the owner's instruction ("For the next 12 hours we don't have to
 worry about tokens. Start all three agents I selected now"), so five agents run at once for now:**
 * **Front 36, end-to-end** — `36_end_to_end.md`, `checks/36_*`: dry run of the whole product-free pipeline on a stored
   case, then `D_6 ω_1` (new), then `sl_7 ω_3` if in reach; verification by `d² = 0`, the tests of 28 and brute-force
