@@ -154,6 +154,10 @@ def main():
         S.add([j], v)
         log("CONTROL: bit %d %s forced to %d" % (j, C.bits[j], v))
     # ---------------------------------------------------------------- engine
+    if "--compress" in sys.argv:
+        L.Solver.COMPRESS = True
+        log("elimination above %.1e bits by RANDOM COMPRESSION (sound; pins may be missed; reported freedom is an upper "
+            "bound)" % L.Solver.DENSE_LIMIT)
     E = Engine(C, S, e1, cap, bounds="--bounds" in sys.argv, elim=arg("--elim-every", 400, int))
     E.slice = len(F)
     if "--resume" in sys.argv:
@@ -376,24 +380,38 @@ class Engine:
         that the certificate step needs (34_lib.Solver.local_pin), followed by a sweep over all unpinned bits"""
         C, S = self.C, self.S
         if "--local" not in sys.argv:
+            if "--elim-once-per-round" in sys.argv and getattr(self, "_elim_round", None) == self.rnd:
+                return
+            self._elim_round = self.rnd
+            t0 = time.time()
             S.eliminate_residual()
+            if time.time() - t0 > 60:
+                log("      elimination: %.0f s; core %s; compressed eliminations so far %d" % (
+                    time.time() - t0, getattr(S, "last_core", None), L.Solver.compressed_calls))
             return
         maxeq = arg("--local", 4000, int)
         t0 = time.time()
         n = 0
+        k = 0
         for T in range(C.n):
             if C.known(T):
                 continue
+            k += 1
             seeds = set()
             for pr in [(T, W) for W in C.N[T] if C.known(W)] + [(X, T) for X in C.N[T] if C.known(X)]:
                 seeds.update(C.pair(*pr).inv)
             if any(S.find(j)[0] != S.Z for j in seeds):
                 n += S.local_pin(seeds, maxeq)
+            if k % 100 == 0:
+                log("      local pinning: %d unknown types done, %d roots newly pinned (%.0f s)" % (k, n, time.time() - t0))
         unp = [j for j in range(C.nb) if S.find(j)[0] != S.Z]
         for k in range(0, len(unp), 200):
             chunk = [j for j in unp[k:k + 200] if S.find(j)[0] != S.Z]
             if chunk:
                 n += S.local_pin(chunk, maxeq)
+            if k % 20000 == 0:
+                log("      local sweep: %d / %d unpinned bits visited, %d roots newly pinned (%.0f s)" % (
+                    k, len(unp), n, time.time() - t0))
         log("   local pinning (subsystems of <= %d equations): %d roots newly pinned; unpinned bits now %d (%.0f s)" % (
             maxeq, n, sum(1 for j in range(C.nb) if S.find(j)[0] != S.Z), time.time() - t0))
 
@@ -406,8 +424,10 @@ class Engine:
             t0 = time.time()
             self.do_elim()
             nd0 = len(self.deferred)
-            for (T, W) in sorted(self.deferred, key=lambda k: self.deferred[k]):
+            for kk, (T, W) in enumerate(sorted(self.deferred, key=lambda k: self.deferred[k])):
                 self.process(C.pair(T, W), self.cap)
+                if kk % 1000 == 999:
+                    log("      deferred pairs: %d / %d processed (%.0f s)" % (kk + 1, nd0, time.time() - t0))
             nb0 = 0
             if self.bounds:
                 todo = sorted((self.waiting - self.bdone) | set(self.bdeferred))

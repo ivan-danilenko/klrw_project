@@ -10,7 +10,7 @@ the GF(2) solver of 34_prop)?
     (X,T).
 Detected = some pair has dim A_3 != [q^3]C'.
 
-    python3 34_flip.py CASE [--nbits 400] [--ntypes 200] [--derived] [--seed 34]
+    python3 34_flip.py CASE [--tag TAG] [--nbits 400] [--ntypes 200] [--derived] [--seed 34]
 """
 import os
 import sys
@@ -32,7 +32,8 @@ def main():
     ntypes = int(a[a.index("--ntypes") + 1]) if "--ntypes" in a else 200
     seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 34
     rng = random.Random(seed)
-    rec = L.jload(os.path.join(HERE, "34_data", "recon_%s.json.gz" % case))
+    tag = a[a.index("--tag") + 1] if "--tag" in a else ""
+    rec = L.jload(os.path.join(HERE, "34_data", "recon_%s%s.json.gz" % (case, ("_" + tag) if tag else "")))
     assert rec["complete"]
     C = L.Case(case, use_rule=False)
     for Ts, rows in rec["D"].items():

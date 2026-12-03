@@ -450,6 +450,11 @@ def enumerate_pair(p, Gp, y0, Pbasis, cap, stats, lo=None):
 
 # ================================================================================================= GF(2) affine solver
 class Solver:
+    DENSE_LIMIT = 2.4e10      # bits; above it the core is eliminated in batches in one re-used matrix
+    COMPRESS = False          # above DENSE_LIMIT: random compression instead of batches (sound, maybe incomplete)
+    COMPRESS_REP = 3
+    COMPRESS_EXTRA = 4000
+    compressed_calls = 0
     """affine GF(2) system on nv variables: union-find with parities (node nv = the constant 0) for equations with at
     most two unknowns after substitution, and a residual list of longer equations (watched by their roots)."""
 
@@ -710,22 +715,50 @@ class Solver:
                 expr[r] = (lin, cst)
             return len(piv), bad, [(r, c) for r, (lin, c) in expr.items() if lin == 0]
         F2 = GF(2)
-        cur = None
-        if len(core) * (nc + 1) <= 2.4e10:          # one PLE on the whole core (<= 3 GB), else batches
-            batch = len(core)
-        for s0 in range(0, len(core), batch):
-            ch = core[s0:s0 + batch]
-            B = matrix(F2, len(ch), nc + 1, sparse=False)
-            for i, (cols, rhs) in enumerate(ch):
+        if len(core) * (nc + 1) <= Solver.DENSE_LIMIT:          # one PLE on the whole core (<= 3 GB)
+            cur = matrix(F2, len(core), nc + 1, sparse=False)
+            for i, (cols, rhs) in enumerate(core):
                 for c in cols:
-                    B[i, c] = 1
+                    cur[i, c] = 1
                 if rhs:
-                    B[i, nc] = 1
-            M = B if cur is None else cur.stack(B)
-            M.echelonize(algorithm="pluq" if M.nrows() * M.ncols() > 10 ** 7 else "heuristic")
-            pv = M.pivots()
-            cur = M.matrix_from_rows(range(len(pv)))
-            del M, B
+                    cur[i, nc] = 1
+            cur.echelonize(algorithm="pluq" if cur.nrows() * cur.ncols() > 10 ** 7 else "heuristic")
+        elif Solver.COMPRESS:
+            # RANDOM COMPRESSION (sound, possibly incomplete): rows = random GF(2) combinations of the equations, each
+            # equation entering COMPRESS_REP of nc + COMPRESS_EXTRA compressed rows.  Every compressed row is a valid
+            # equation, so every pin derived is valid; the rank can only come out smaller (fewer pins, larger reported
+            # freedom), never larger.
+            import random as _r
+            rng = _r.Random(34 + len(core))
+            H = min(len(core), nc + Solver.COMPRESS_EXTRA)
+            cur = matrix(F2, H, nc + 1, sparse=False)
+            one = F2(1)
+            for cols, rhs in core:
+                for _k in range(Solver.COMPRESS_REP):
+                    i = rng.randrange(H)
+                    for c in cols:
+                        cur[i, c] += one
+                    if rhs:
+                        cur[i, nc] += one
+            Solver.compressed_calls += 1
+            cur.echelonize(algorithm="pluq")
+        else:
+            # ONE matrix of (nc + 1 + batch) rows, re-used in place: after each echelonize its first rank rows are the
+            # RREF basis and the rows below are zero; the next batch is written there (constant memory)
+            H = nc + 1 + batch
+            cur = matrix(F2, H, nc + 1, sparse=False)
+            rk = 0
+            for s0 in range(0, len(core), batch):
+                ch = core[s0:s0 + batch]
+                for i, (cols, rhs) in enumerate(ch):
+                    for c in cols:
+                        cur[rk + i, c] = 1
+                    if rhs:
+                        cur[rk + i, nc] = 1
+                cur.echelonize(algorithm="pluq")
+                rk = len(cur.pivots())
+        pv0 = cur.pivots()
+        cur = cur.matrix_from_rows(range(len(pv0)))
         pv = list(cur.pivots())
         bad = 1 if (pv and pv[-1] == nc) else 0
         if bad:
@@ -775,9 +808,11 @@ class Solver:
                 roots.add(r)
         eq_ids = set()
         frontier = set(roots)
-        while frontier and len(eq_ids) < maxeq:
+        full = False
+        while frontier and not full:
             nf = set()
-            for r in frontier:
+            # roots occurring in few equations first (they are the most constraining)
+            for r in sorted(frontier, key=lambda r: len(self.watch.get(r, ()))):
                 for i in self.watch.get(r, ()):
                     if i not in eq_ids and i in self.res:
                         eq_ids.add(i)
@@ -785,6 +820,11 @@ class Solver:
                             if r2 not in roots:
                                 roots.add(r2)
                                 nf.add(r2)
+                        if len(eq_ids) >= maxeq:
+                            full = True
+                            break
+                if full:
+                    break
             frontier = nf
         if not eq_ids:
             return 0

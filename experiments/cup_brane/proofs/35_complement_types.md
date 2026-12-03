@@ -12,11 +12,16 @@
   sl_3 model DONE (§3.0). D_6 w6 cover DONE (v1, v2 --alt; §7). Parameters kept DONE (§3.3), scalar
   Lemma 35.5 + `35_lamrule.py` DONE.
 * Arrows sl_6 w3 DONE (13:44; §5.1: Rule SHORT 2246/2246); `35_arrowrule.py` table written.
-* Leading states v1 DONE (103/117 built, all iso to stored; 14 not built: shifted slots need dot candidates);
-  14:01 RUNNING v2 with dot candidates: `python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 5400 --log
-  proofs/checks/35_logs/lead_A5_w3.log -- sage -python proofs/checks/35_lead.py A5_w3`.
-* Next: `35_cycles.py A5_w3` (needs `35_data/arrowrule_A5_w3.json`), `35_arrows_ctl.py A5_w3 200`,
-  `35_idem.py A5_w3 --generic` (test of the multiplicity path), `35_klrw.py A5_w3 10`; then predictions; then D5_w5.
+* Leading states DONE (v3: 117/117 built, idempotent, iso to stored; §4.1). Cycles sl_6 w3 DONE (C 117/117, W 150/150; §6.1).
+* **Predictions for D_5 w5 RECORDED 15:45:07** (`35_data/pred_D5_w5.txt`, section Predictions).
+* 15:45 RUNNING: the blind D_5 w5 battery `sh <scratchpad>/35_parts/run_D5.sh` (copy `run_D5_used.sh`), from
+  `experiments/cup_brane`; one job at a time, each under the watchdog and through `35_blind.py`; logs
+  `35_logs/{decomp,idem_*,lamrule,arrows,arrowrule,lead,cycles_*}_D5_w5*.log`; finished when
+  `35_logs/battery_D5_w5.done` exists. To resume after an interruption: rerun the lines of `run_D5.sh` whose log
+  does not end with "# watchdog: exit 0".
+* Still to do on sl_6 w3 (after the battery): `35_arrows_ctl.py A5_w3 200`, `35_idem.py A5_w3 --generic`,
+  `35_klrw.py A5_w3 10`. Formula idempotents are cached in `<scratchpad>/35_parts/G_CASE_p1.pkl` (regenerable by
+  `35_idem.build_all`).
 * Queue (one job at a time, each under the watchdog, from `experiments/cup_brane`):
   `sage -python proofs/checks/35_idem.py A5_w3 --keep` (parameters kept); `sage -python proofs/checks/35_klrw.py A5_w3 15`;
   `sage -python proofs/checks/35_arrows.py A5_w3`; `python3 proofs/checks/35_arrowrule.py A5_w3 proofs/checks/35_data/arrows_A5_w3_p1.json`;
@@ -28,7 +33,26 @@
 
 ## 0. Summary
 
-(to be written at the end)
+(draft, completed at the end)
+**Answer.** Yes, in the cases computed: complement idempotents and the maps into and out of complements have an
+explicit split–cross–merge form, with everything read off the states except two kinds of computed facts (which
+decomposition a state has, and — in some cases — whether a push–pull element is non-zero).
+1. **Idempotents (Theorem 35.2, proved modulo 30 Thm 30.1(d′)).** If a state `x` contains the type `T` once and every
+   other summand `V` once, in degree 0 (26's source states always do in sl_6 ω_3), then
+   `g_T = g_x − Σ_V Φ_{x→V}Φ_{V→x}/λ_V`, `Φ` the push–pull elements of the unique `δ = 0` double cosets (times `g_V` if `V`
+   is itself a complement: recursion), `λ_V = r^{f}·π_*(E/e_K)` a Gysin integral (Lemma 35.5: a signed monomial,
+   computed `±1` at parameters 1 in sl_6 ω_3); `g_T` is canonical (unique). **Equal to the 117 stored sl_6 ω_3
+   idempotents** (exact; also with all parameters kept). Leading states: shifted pairs `P′_V⟨±1⟩` occur (8 types),
+   handled by the triangular version (Prop. 35.3) with push–pull elements times one dot; all 117 built, isomorphic to
+   the stored types.
+2. **Maps (Prop. 35.4 proved; Rule SHORT computed).** `α = g_TΦ_Dg_U` for the `δ = 1` coset `D` with non-zero
+   sandwich and shortest braid — exactly the stored canonical arrow (scalar 1) at all 2246 arrows with a complement
+   end in sl_6 ω_3; every other coset gives `0` or `±α`.
+3. **Diagonal relations.** Rule 32.8 (kernel of the identity components) holds, certified, at all 117 complement types
+   of sl_6 ω_3 with these maps and no stored element.
+4. **Threshold.** The cover idempotent at `D_6 ω_6`: `g = e_{s_c} − e_{s_c}ψ_dψ_{w^t}g_tψ_{d^{-1}}e_{s_c}/λ`,
+   `λ = 2r_3^3r_4^3r_5r_6t_{32}^2t_{34}t_{43}t_{45}t_{46}t_{54}t_{64}` (computed); a theorem given 29's decomposition and
+   `λ ≠ 0` (the move has a same-colour inversion, so the closed Gysin formula does not apply).
 
 ## Predictions
 
@@ -36,6 +60,41 @@
 complement data is read or any D_5 w5 run of a front-35 test script is made. Every front-35 script run on D_5 ω_5
 is started through `checks/35_blind.py`, which prints the SHA-256 and the contents of the prediction file at the top of
 the log before starting the test.)
+
+**Recorded 2026-12-02 15:45:07 PST** in `checks/35_data/pred_D5_w5.txt` (SHA-256
+`8819c9f075c2131736fc533effba57d1741d54e66e6b5e314887a1c0c4f6dc61`), before any front-35 script touched D_5 ω_5 and
+before any D_5 ω_5 complement data (types, decompositions, idempotents, arrows, relation spaces) was opened by me.
+Everything that was found on sl_6 ω_3 was known at that time (§§3–6.1). The file is the authoritative wording; summary:
+* **P35.1** (source states): every other summand multiplicity 1 in degree 0; whole summands: one `δ = 0` coset, none
+  `< 0`, inversion-free; complement summands occur (recursion needed). Leading states: multiplicities `1` or `q + q^{-1}`.
+* **P35.2**: the formula of Theorem 35.2 equals the stored `g_U` for all 76, idempotent; all controls detected.
+* **P35.3**: `λ_V = ±1` at parameters 1; with parameters: formula = stored, every `λ_V` a signed monomial, closed Gysin
+  formula = `λ_V`, every whole-summand move a pure split, Lemma 35.5's assignment sum = `λ_V`, non-zero integrals `±1`.
+* **P35.4**: at every arrow with a complement end: no `δ ≤ 0` coset; `κ_D ∈ {0, ±1}`; Rule SHORT without ties gives the
+  stored arrow exactly.
+* **P35.5**: leading-state idempotents (Prop. 35.3, push–pull and push–pull-times-dot candidates) exist for all 76, are
+  idempotent and isomorphic to the stored types; shifted pairs have exactly one `δ = −1` and no `δ = +1` coset.
+* **P35.6**: at all 76 complement types and 150 sampled whole types with a complement neighbour, certificate 35.6 with
+  identity components holds and the kernel equals R31's `D(T)` (arrows by Rule SHORT, no stored element); controls
+  (n1), (n3) detected at more than 90 % of the types where they apply.
+
+### Outcomes (D_5 ω_5; recorded as they came, the predictions above unchanged)
+
+* **P35.1 HELD** [`35_logs/decomp_D5_w5.log`, 259 s, 1.61 GB; data `35_data/decomp_D5_w5.json`; the log begins with the
+  prediction file and its SHA-256]. Source states: 1–10 other summands per type; 291 whole summands, all multiplicity 1
+  in degree 0, each with exactly one `δ = 0` coset, none `< 0`, none with an inversion; 38 complement summands (all
+  multiplicity 1, degree 0). Leading states: 361 whole summands of multiplicity 1, 28 with `q + q^{-1}`, 34 complement
+  summands; no other multiplicities. As in sl_6 ω_3, source state ≠ leading state for all 76.
+* **P35.2 HELD** [`35_logs/idem_D5_w5_p1_ctl.log`, 1410 s, 0.33 GB; data `35_data/idem_D5_w5_p1_0_76_ctl.json`]:
+  **`g_U(formula) = g_U(stored)` exactly for all 76**, all idempotent; controls detected: `λ` doubled 329/329, summand
+  omitted 329/329, `δ = 2` coset instead 147/147 (144 summands without a `δ = 2` coset). `λ_V = ±1` at parameters 1
+  (whole 155 `+1` / 136 `−1`; complement 26 / 12); closed Gysin formula = `λ_V` at all 291 whole summands (first half of
+  P35.3 held).
+* **P35.3 HELD** [`35_logs/idem_D5_w5_params.log`, 804 s; `35_logs/lamrule_D5_w5.log`, 27 s]: with all parameters
+  kept, formula = stored for all 76, idempotent; every `λ_V` (whole and complement summands) is a signed monomial, e.g.
+  `−r_3^3r_5u_5t_{32}^2t_{34}`, `r_2^2r_3^2t_{21}t_{23}t_{32}t_{35}`; closed Gysin formula = `λ_V` at all 291 whole
+  summands; all 291 moves are pure splits; Lemma 35.5's assignment sum = `λ_V` at all 291 (252 with one assignment, 39
+  with two of which one has integral 0); non-zero integrals `+1` (155) / `−1` (136).
 
 ## 1. Setting, notation, standing facts
 
@@ -220,6 +279,11 @@ on non-symmetric monomials; it gave the same numbers; log `lamrule_A5_w3_v1_cose
 being that Gysin integral. (The simpler rule "take the coefficient of the strand whose run is split" decides only 148
 of the 382 moves — all correctly — the others have a bigon between two integrated strands, where the run counts decide.)
 
+### 3.4 Further checks on sl_6 ω_3 (after the D_5 ω_5 battery)
+
+(pending: `35_klrw.py` element-level sample with klrw products; `35_idem.py --generic`, the multiplicity code path;
+`35_arrows_ctl.py`, negative controls for Rule SHORT.)
+
 ## 4. Leading states: shifted summands (the triangular version)
 
 **Proposition 35.3 (splitting with shifted summands) [proved, modulo 30 Thm 30.1(d′)].** Let `x` be a state and
@@ -358,8 +422,16 @@ The arrows are those of Rule SHORT with `κ := 1` (table `35_data/arrowrule_A5_w
   it applied). This is not a failure of the rule but shows that the control is vacuous there: `g_TΦ_Dε_W = (g_TΦ_Da_W)b_W/λ_W`
   and `g_TΦ_Da_W ∈ Hom¹(P′_T, P′_W)`, which is 0 unless `W` is a neighbour of `T`; in these 21 cases the omitted summands
   contribute nothing. A wrong-summand control (n3: `ε_W` of another summand of the neighbour's source in place of
-  `g_U`) was added for the whole-type run; (pending).
-* Whole types with complement neighbours (sample of 150 of 540): (pending).
+  `g_U`) was added for the whole-type run.
+* **Whole types with a complement neighbour, random sample of 150 (of 540, seed 35): certificate with identity
+  components at all 150, kernel = R31's `D(T)` at all 150** (1595 s). Controls: (n1) detected 142/144 (the 2 misses: the
+  negated 2-cycle has identity component 0 at the evaluation points' level, so negating it changes nothing); (n3) wrong
+  summand detected 129/133; (n2) idempotent of the complement neighbour omitted: detected 63/133 only (vacuous where the
+  other summands of the neighbour's source are not adjacent to `T`, as above).
+So **Rule 32.8 extends, certified type by type, to the complement types (all 117) and to the whole types with
+complement neighbours (150 of 540 tested)**, with 2-cycles computed from the states alone through the explicit
+idempotents and Rule SHORT. Not tested: the other 390 whole types with complement neighbours (R32 already certified
+injectivity of `Id` at all of them with the stored 2-cycles).
 
 ## 7. The threshold: the cover idempotent at D_6 ω_6 [computed: `checks/35_d6.py`, logs `35_logs/d6_cover.log` (v2) and `35_logs/d6_cover_v1_Gseries_truncated.log` (first run; its G-series lines are empty because of a too small window, everything else valid); all parameters kept; polynomial representation only, no KLRW product]
 
@@ -412,8 +484,20 @@ is `±1` at parameters 1, §3.2; whether it is tied to the same-colour inversion
   (maps into and out of complements are sandwiched push–pulls, up to scalars); Certificate 35.6.
 * **Hypotheses that are computed, not proved, where used:** the decompositions `m_x = Σ c_V b_V` (exact Gram-series
   computations; they rest on the stored families being the classes of the indecomposables, 26/29/30); (H3)
-  (inversion-free `δ = 0` moves: computed at every whole summand of sl_6 ω_3; FAILS at the `D_6 ω_6` cover, where
-  `λ ≠ 0` was computed instead); `[q^1]C′ = 1` at arrows (26 (F5), computed).
+  (inversion-free `δ = 0` moves: computed at every whole summand of sl_6 ω_3 and D_5 ω_5; FAILS at the `D_6 ω_6` cover,
+  where `λ ≠ 0` was computed instead); `[q^1]C′ = 1` at arrows (26 (F5), computed).
+* **Computed only (rules without proof):** Rule SHORT for the arrows (which coset, and scalar 1 against klrw's
+  canonical arrows); `κ_D ∈ {0, ±1}`; `λ = ±1` at parameters 1 and the uniqueness of the contributing assignment in
+  Lemma 35.5; that the first `δ = 0` coset pair always works for complement summands; that push–pull elements (times
+  one dot for shifted pairs) suffice at the leading states; Rule 32.8 at complement types and at whole types with
+  complement neighbours (certified type by type, Certificate 35.6, not proved in general).
+* **Not checked:** element-level (klrw) equality of the formula idempotents beyond what the polynomial representation
+  gives (the representation is faithful, and R32 validated the implementation against klrw products, but not on these
+  elements) — see §3.4 for a sample if it was run; the 390 untested whole types with complement neighbours of
+  sl_6 ω_3 and the corresponding ones of D_5 ω_5 beyond the sample; multiplicities `≥ 2` in one degree (never occurred,
+  the code path `split_multi` was only exercised in the `--generic` test if it was run, §3.4); the 124 arrows out of the
+  `D_6 ω_6` cover and anything else at `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4`; the signs of the quadratic relations (front 34);
+  E-type or other cases; a proof of Rule SHORT or of a combinatorial criterion for `Z_D = 0`.
 
 ## 9. Files
 

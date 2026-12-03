@@ -1,0 +1,55 @@
+# watchdog: python3 proofs/checks/35_blind.py proofs/checks/35_data/pred_D5_w5.txt -- sage -python proofs/checks/35_arrows.py D5_w5 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-02 16:26:59
+# blind test, started 2026-12-02T16:26:59
+# prediction file proofs/checks/35_data/pred_D5_w5.txt  SHA-256 8819c9f075c2131736fc533effba57d1741d54e66e6b5e314887a1c0c4f6dc61
+# ---------------- prediction (verbatim) ----------------
+FRONT 35 -- PREDICTIONS P35.1-P35.6 for D_5 w5 (recorded 2026-12-02, see the date line at the end).
+Derived on sl_6 w3 only (35 sections 3-6).  Recorded before any D_5 w5 complement data was read and before any front-35
+script was run on D_5 w5.
+
+Notation.  U = one of the 76 stored complement types of D_5 w5 (26_data/terms_D5_w5.json, canon_D5_w5.json; stored
+idempotents and arrows in the part-0 file of 26_koszul4); x = its stored source state (26); l = its leading state
+(29_data/tri_D5_w5_V2.json.gz); "summand" = another indecomposable summand of P'_x resp. P'_l, with its graded
+multiplicity (35_decomp.py); parameters 1 unless said otherwise.
+
+P35.1 (structure at the source states; 35_decomp.py).  At every one of the 76 source states x: every other summand has
+  multiplicity exactly 1, in degree 0; every whole summand V has exactly one double coset x -> t_V with delta = 0, none
+  with delta < 0, and that coset has no same-colour inversion.  At least one complement occurs as a summand of the
+  source state of another complement (so the recursion is needed).
+  At the leading states: every multiplicity is 1 (degree 0) or q + q^-1.
+
+P35.2 (idempotents; 35_idem.py --controls).  For all 76: g_U := g_x - sum_V a_V b_V / lambda_V (Theorem 35.2 with the
+  recursion; the first delta = 0 cosets with non-zero sandwich for complement summands) EQUALS the stored g_U exactly
+  (operators on M_x) and is idempotent; every negative control is detected (lambda doubled, summand omitted, delta = 2
+  coset in place of the delta = 0 one).
+
+P35.3 (scalars; 35_idem.py --keep, 35_lamrule.py).  At parameters 1 every lambda_V (whole and complement summands) is
+  +1 or -1.  With all parameters kept: the formula again equals the stored g_U for all 76; every lambda_V is a signed
+  monomial in r, t, u; the closed Gysin formula equals lambda_V at every whole summand; every delta = 0 move from a whole
+  summand is a pure split (f_x = 0), and the assignment sum of Lemma 35.5 equals lambda_V, every non-zero assignment
+  integral being +1 or -1.
+
+P35.4 (maps; 35_arrows.py, 35_arrowrule.py).  For every stored arrow of D_5 w5 with at least one complement end (stored
+  states, formula idempotents): no double coset with delta <= 0; every Z_D = g Phi_D g with delta(D) = 1 is kappa_D times
+  the stored arrow with kappa_D in {0, 1, -1}; RULE SHORT -- the delta = 1 coset D with Z_D != 0 and l(d) - N_d minimal --
+  has no tie and gives the stored canonical arrow exactly (kappa = 1), at every such arrow.
+
+P35.5 (leading states; 35_lead.py).  For all 76 complement types: the idempotent built at the leading state by
+  Proposition 35.3 (push-pull candidates of delta = -k cosets for the slot (V, k); for shifted slots also push-pull
+  times one dot, at the target end for b of (V,+1) and at the source end for a of (V,-1)) exists (some candidate pair
+  with non-zero pairing in every slot), is idempotent, and is isomorphic to the stored complement (u v = c g, c != 0).
+  Shifted pairs come with exactly one delta = -1 coset and no delta = +1 coset.
+
+P35.6 (2-cycles; 35_cycles.py, arrows by RULE SHORT with kappa := 1, i.e. no stored arrow used).  At every complement
+  type T (all 76) and at a random sample of 150 whole types with a complement neighbour: the identity components of
+  the 2-cycles reach rank [q^2]C'_TT (certificate 35.6 with identity components, no fall-back to full operators
+  needed), and their kernel equals R31's stored D(T).  Controls: (n1) one 2-cycle negated and (n3) the idempotent of
+  another summand of the neighbour's source state in place of g_U are each detected at more than 90 % of the types
+  where they apply (no prediction for (n2), which was found vacuous in part on sl_6 w3).
+Recorded: 2026-12-02 15:45:07 PST
+
+# ---------------- test command: sage -python proofs/checks/35_arrows.py D5_w5 ----------------
+[    2.3s] D5_w5: 76 complement idempotents built from the formula (parameters 1) {0.29 GB}
+[    2.3s] arrows involving a complement: 1970 (of 21354) {0.29 GB}
+[  227.9s]   200 arrows {0.29 GB}
+[  454.3s]   400 arrows {0.30 GB}
+[  700.5s]   600 arrows {0.30 GB}

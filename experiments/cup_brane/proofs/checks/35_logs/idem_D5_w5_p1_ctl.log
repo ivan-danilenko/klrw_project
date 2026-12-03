@@ -1,0 +1,141 @@
+# watchdog: python3 proofs/checks/35_blind.py proofs/checks/35_data/pred_D5_w5.txt -- sage -python proofs/checks/35_idem.py D5_w5 --controls | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 15:49:39
+# blind test, started 2026-12-02T15:49:39
+# prediction file proofs/checks/35_data/pred_D5_w5.txt  SHA-256 8819c9f075c2131736fc533effba57d1741d54e66e6b5e314887a1c0c4f6dc61
+# ---------------- prediction (verbatim) ----------------
+FRONT 35 -- PREDICTIONS P35.1-P35.6 for D_5 w5 (recorded 2026-12-02, see the date line at the end).
+Derived on sl_6 w3 only (35 sections 3-6).  Recorded before any D_5 w5 complement data was read and before any front-35
+script was run on D_5 w5.
+
+Notation.  U = one of the 76 stored complement types of D_5 w5 (26_data/terms_D5_w5.json, canon_D5_w5.json; stored
+idempotents and arrows in the part-0 file of 26_koszul4); x = its stored source state (26); l = its leading state
+(29_data/tri_D5_w5_V2.json.gz); "summand" = another indecomposable summand of P'_x resp. P'_l, with its graded
+multiplicity (35_decomp.py); parameters 1 unless said otherwise.
+
+P35.1 (structure at the source states; 35_decomp.py).  At every one of the 76 source states x: every other summand has
+  multiplicity exactly 1, in degree 0; every whole summand V has exactly one double coset x -> t_V with delta = 0, none
+  with delta < 0, and that coset has no same-colour inversion.  At least one complement occurs as a summand of the
+  source state of another complement (so the recursion is needed).
+  At the leading states: every multiplicity is 1 (degree 0) or q + q^-1.
+
+P35.2 (idempotents; 35_idem.py --controls).  For all 76: g_U := g_x - sum_V a_V b_V / lambda_V (Theorem 35.2 with the
+  recursion; the first delta = 0 cosets with non-zero sandwich for complement summands) EQUALS the stored g_U exactly
+  (operators on M_x) and is idempotent; every negative control is detected (lambda doubled, summand omitted, delta = 2
+  coset in place of the delta = 0 one).
+
+P35.3 (scalars; 35_idem.py --keep, 35_lamrule.py).  At parameters 1 every lambda_V (whole and complement summands) is
+  +1 or -1.  With all parameters kept: the formula again equals the stored g_U for all 76; every lambda_V is a signed
+  monomial in r, t, u; the closed Gysin formula equals lambda_V at every whole summand; every delta = 0 move from a whole
+  summand is a pure split (f_x = 0), and the assignment sum of Lemma 35.5 equals lambda_V, every non-zero assignment
+  integral being +1 or -1.
+
+P35.4 (maps; 35_arrows.py, 35_arrowrule.py).  For every stored arrow of D_5 w5 with at least one complement end (stored
+  states, formula idempotents): no double coset with delta <= 0; every Z_D = g Phi_D g with delta(D) = 1 is kappa_D times
+  the stored arrow with kappa_D in {0, 1, -1}; RULE SHORT -- the delta = 1 coset D with Z_D != 0 and l(d) - N_d minimal --
+  has no tie and gives the stored canonical arrow exactly (kappa = 1), at every such arrow.
+
+P35.5 (leading states; 35_lead.py).  For all 76 complement types: the idempotent built at the leading state by
+  Proposition 35.3 (push-pull candidates of delta = -k cosets for the slot (V, k); for shifted slots also push-pull
+  times one dot, at the target end for b of (V,+1) and at the source end for a of (V,-1)) exists (some candidate pair
+  with non-zero pairing in every slot), is idempotent, and is isomorphic to the stored complement (u v = c g, c != 0).
+  Shifted pairs come with exactly one delta = -1 coset and no delta = +1 coset.
+
+P35.6 (2-cycles; 35_cycles.py, arrows by RULE SHORT with kappa := 1, i.e. no stored arrow used).  At every complement
+  type T (all 76) and at a random sample of 150 whole types with a complement neighbour: the identity components of
+  the 2-cycles reach rank [q^2]C'_TT (certificate 35.6 with identity components, no fall-back to full operators
+  needed), and their kernel equals R31's stored D(T).  Controls: (n1) one 2-cycle negated and (n3) the idempotent of
+  another summand of the neighbour's source state in place of g_U are each detected at more than 90 % of the types
+  where they apply (no prediction for (n2), which was found vacuous in part on sl_6 w3).
+Recorded: 2026-12-02 15:45:07 PST
+
+# ---------------- test command: sage -python proofs/checks/35_idem.py D5_w5 --controls ----------------
+[    2.4s] D5_w5: complements 0..76 of 76, parameters 1 {0.28 GB}
+[   32.2s] U=1554 x=W5 4 W4 2 1 3 2 4 3 3 5 5: 4 summands, lambdas ['-1', '1', '1', '-1'], == stored: True, idempotent: True, controls detected 8/8 {0.28 GB}
+[   36.3s] U=1555 x=W5 4 W4 2 1 3 5 3 2 4 3 5: 4 summands, lambdas ['1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.28 GB}
+[  184.8s] U=1556 x=W5 4 W4 2 1 5 3 2 4 3 5 3: 10 summands, lambdas ['1', '1', '1', '-1', '-1', '-1', '-1', '1', '1', '1'], == stored: True, idempotent: True, controls detected 25/25 {0.29 GB}
+[  198.7s] U=1557 x=W5 4 W4 3 2 1 4 3 2 3 5 5: 4 summands, lambdas ['1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 12/12 {0.29 GB}
+[  219.9s] U=1558 x=W5 4 W4 3 5 3 2 1 4 3 2 5: 6 summands, lambdas ['-1', '1', '1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  240.5s] U=1559 x=W5 4 W4 5 3 2 1 4 3 5 3 2: 6 summands, lambdas ['1', '1', '1', '-1', '-1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  244.5s] U=1560 x=W5 3 4 W4 2 1 3 2 3 4 5 5: 3 summands, lambdas ['1', '-1', '-1'], == stored: True, idempotent: True, controls detected 9/9 {0.29 GB}
+[  248.7s] U=1561 x=W5 2 3 4 W4 1 2 3 3 4 5 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True, controls detected 4/4 {0.29 GB}
+[  251.5s] U=1562 x=W5 5 3 4 W4 2 1 3 2 3 4 5: 3 summands, lambdas ['1', '-1', '-1'], == stored: True, idempotent: True, controls detected 9/9 {0.29 GB}
+[  256.8s] U=1563 x=W5 5 3 4 W4 2 1 3 5 3 2 4: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.29 GB}
+[  259.2s] U=1564 x=W5 2 5 3 4 W4 1 2 3 3 4 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True, controls detected 4/4 {0.29 GB}
+[  279.8s] U=1565 x=W5 2 5 3 4 W4 1 2 3 5 3 4: 6 summands, lambdas ['-1', '-1', '1', '1', '1', '-1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  309.5s] U=1566 x=5 W5 W4 2 1 3 2 5 3 3 4 4: 4 summands, lambdas ['-1', '1', '1', '-1'], == stored: True, idempotent: True, controls detected 8/8 {0.29 GB}
+[  313.6s] U=1567 x=5 W5 W4 2 1 3 4 3 2 5 3 4: 4 summands, lambdas ['1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.29 GB}
+[  374.9s] U=1568 x=5 W5 W4 2 1 4 3 2 4 5 3 3: 5 summands, lambdas ['1', '1', '-1', '-1', '1'], == stored: True, idempotent: True, controls detected 11/11 {0.29 GB}
+[  388.7s] U=1569 x=5 W5 W4 3 2 1 5 3 2 3 4 4: 4 summands, lambdas ['1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 12/12 {0.29 GB}
+[  409.3s] U=1570 x=5 W5 W4 3 4 3 2 1 5 3 2 4: 6 summands, lambdas ['-1', '1', '1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  441.6s] U=1571 x=5 W5 W4 4 3 2 1 4 5 3 2 3: 7 summands, lambdas ['1', '-1', '-1', '-1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 21/21 {0.29 GB}
+[  442.5s] U=1572 x=5 W5 4 W4 1 2 2 3 3 4 5 3: 1 summands, lambdas ['1'], == stored: True, idempotent: True, controls detected 2/2 {0.29 GB}
+[  443.1s] U=1573 x=5 W5 4 W4 1 2 3 3 4 5 3 2: 1 summands, lambdas ['1'], == stored: True, idempotent: True, controls detected 2/2 {0.29 GB}
+[  447.7s] U=1574 x=5 W5 4 W4 1 3 2 3 4 5 3 2: 4 summands, lambdas ['1', '1', '-1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.29 GB}
+[  450.5s] U=1575 x=5 W5 4 W4 2 1 2 3 3 4 5 3: 3 summands, lambdas ['1', '-1', '1'], == stored: True, idempotent: True, controls detected 6/6 {0.29 GB}
+[  466.3s] U=1576 x=5 W5 4 W4 2 1 3 2 4 3 3 5: 4 summands, lambdas ['-1', '1', '1', '-1'], == stored: True, idempotent: True, controls detected 8/8 {0.29 GB}
+[  481.5s] U=1577 x=5 W5 4 W4 2 1 3 2 5 3 3 4: 4 summands, lambdas ['-1', '1', '1', '-1'], == stored: True, idempotent: True, controls detected 8/8 {0.29 GB}
+[  482.1s] U=1578 x=5 W5 4 W4 2 1 3 3 4 5 3 2: 1 summands, lambdas ['1'], == stored: True, idempotent: True, controls detected 2/2 {0.29 GB}
+[  487.7s] U=1579 x=5 W5 4 W4 2 1 3 4 3 2 5 3: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 9/9 {0.29 GB}
+[  494.0s] U=1580 x=5 W5 4 W4 2 1 3 5 3 2 4 3: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 9/9 {0.29 GB}
+[  494.6s] U=1581 x=5 W5 4 W4 2 3 3 4 5 3 2 1: 1 summands, lambdas ['1'], == stored: True, idempotent: True, controls detected 2/2 {0.29 GB}
+[  502.6s] U=1582 x=5 W5 4 W4 3 2 1 4 3 2 3 5: 4 summands, lambdas ['1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 12/12 {0.29 GB}
+[  510.6s] U=1583 x=5 W5 4 W4 3 2 1 5 3 2 3 4: 4 summands, lambdas ['1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 12/12 {0.29 GB}
+[  515.2s] U=1584 x=5 W5 4 W4 3 2 3 4 5 3 2 1: 4 summands, lambdas ['1', '1', '-1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.29 GB}
+[  541.4s] U=1585 x=5 W5 4 W4 3 4 3 2 1 5 3 2: 6 summands, lambdas ['-1', '1', '1', '-1', '-1', '-1'], == stored: True, idempotent: True, controls detected 13/13 {0.29 GB}
+[  567.6s] U=1586 x=5 W5 4 W4 3 5 3 2 1 4 3 2: 6 summands, lambdas ['-1', '1', '-1', '1', '-1', '1'], == stored: True, idempotent: True, controls detected 13/13 {0.29 GB}
+[  595.6s] U=1587 x=5 W5 3 4 W4 1 5 3 2 4 3 2: 5 summands, lambdas ['1', '-1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  598.5s] U=1588 x=5 W5 3 4 W4 2 1 3 2 3 4 5: 3 summands, lambdas ['1', '-1', '-1'], == stored: True, idempotent: True, controls detected 9/9 {0.29 GB}
+[  623.8s] U=1589 x=5 W5 3 4 W4 5 3 2 1 3 2 4: 6 summands, lambdas ['1', '-1', '1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 13/13 {0.29 GB}
+[  626.1s] U=1590 x=5 W5 2 3 4 W4 1 2 3 3 4 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True, controls detected 4/4 {0.29 GB}
+[  629.9s] U=1591 x=5 W5 2 3 4 W4 1 5 3 2 3 4: 3 summands, lambdas ['1', '1', '-1'], == stored: True, idempotent: True, controls detected 7/7 {0.29 GB}
+[  638.4s] U=1592 x=5 W5 2 3 4 W4 2 1 5 3 3 4: 3 summands, lambdas ['1', '1', '-1'], == stored: True, idempotent: True, controls detected 7/7 {0.29 GB}
+[  658.2s] U=1593 x=5 W5 2 3 4 W4 5 3 2 1 3 4: 6 summands, lambdas ['1', '1', '1', '-1', '-1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  674.6s] U=1594 x=5 W5 5 3 4 W4 2 1 3 2 3 4: 7 summands, lambdas ['-1', '1', '1', '1', '-1', '-1', '1'], == stored: True, idempotent: True, controls detected 20/20 {0.29 GB}
+[  682.9s] U=1595 x=5 W5 1 2 3 4 W4 2 5 3 3 4: 3 summands, lambdas ['1', '1', '-1'], == stored: True, idempotent: True, controls detected 7/7 {0.29 GB}
+[  702.6s] U=1596 x=5 W5 1 2 3 4 W4 5 3 2 3 4: 6 summands, lambdas ['1', '1', '1', '-1', '-1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  718.9s] U=1597 x=5 W5 2 5 3 4 W4 1 2 3 3 4: 5 summands, lambdas ['-1', '1', '1', '-1', '-1'], == stored: True, idempotent: True, controls detected 10/10 {0.29 GB}
+[  745.0s] U=1598 x=5 W5 3 2 5 3 4 W4 1 3 2 4: 6 summands, lambdas ['-1', '1', '1', '1', '-1', '1'], == stored: True, idempotent: True, controls detected 13/13 {0.29 GB}
+[  766.3s] U=1599 x=5 W5 4 3 2 5 3 4 W4 1 3 2: 6 summands, lambdas ['1', '1', '1', '-1', '-1', '-1'], == stored: True, idempotent: True, controls detected 15/15 {0.29 GB}
+[  967.2s] U=1600 x=5 W5 2 1 3 2 5 3 4 W4 3 4: 10 summands, lambdas ['-1', '1', '1', '1', '-1', '1', '-1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 21/21 {0.31 GB}
+[ 1117.7s] U=1601 x=5 W5 2 1 4 3 2 5 3 4 W4 3: 10 summands, lambdas ['1', '1', '1', '-1', '-1', '-1', '-1', '1', '1', '-1'], == stored: True, idempotent: True, controls detected 25/25 {0.32 GB}
+[ 1122.0s] U=1602 x=3 5 W5 W4 2 1 3 2 3 4 4 5: 3 summands, lambdas ['1', '-1', '-1'], == stored: True, idempotent: True, controls detected 9/9 {0.32 GB}
+[ 1130.2s] U=1603 x=3 5 W5 4 W4 1 3 2 4 3 2 5: 4 summands, lambdas ['-1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 12/12 {0.32 GB}
+[ 1136.9s] U=1604 x=3 5 W5 4 W4 3 2 1 3 2 4 5: 4 summands, lambdas ['-1', '1', '1', '1'], == stored: True, idempotent: True, controls detected 9/9 {0.32 GB}
+[ 1142.8s] U=1605 x=3 5 W5 2 3 4 W4 1 3 2 4 5: 4 summands, lambdas ['1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 9/9 {0.32 GB}
+[ 1147.0s] U=1606 x=2 3 5 W5 W4 1 2 3 3 4 4 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True, controls detected 4/4 {0.32 GB}
+[ 1174.3s] U=1607 x=4 3 5 W5 W4 1 4 3 2 5 3 2: 5 summands, lambdas ['-1', '-1', '1', '-1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.32 GB}
+[ 1177.3s] U=1608 x=4 3 5 W5 W4 2 1 3 2 3 4 5: 3 summands, lambdas ['1', '-1', '-1'], == stored: True, idempotent: True, controls detected 9/9 {0.32 GB}
+[ 1203.1s] U=1609 x=4 3 5 W5 W4 4 3 2 1 3 2 5: 6 summands, lambdas ['1', '-1', '1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 13/13 {0.32 GB}
+[ 1204.4s] U=1610 x=2 3 5 W5 4 W4 1 3 2 3 4 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True, controls detected 5/5 {0.32 GB}
+[ 1206.8s] U=1611 x=2 3 5 W5 4 W4 2 1 3 3 4 5: 2 summands, lambdas ['-1', '1'], == stored: True, idempotent: True, controls detected 5/5 {0.32 GB}
+[ 1211.3s] U=1612 x=2 3 5 W5 4 W4 3 2 1 3 4 5: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.32 GB}
+[ 1222.4s] U=1613 x=4 3 5 W5 4 W4 2 1 3 2 3 5: 6 summands, lambdas ['1', '-1', '1', '-1', '-1', '1'], == stored: True, idempotent: True, controls detected 16/16 {0.32 GB}
+[ 1228.0s] U=1614 x=4 3 5 W5 2 3 4 W4 1 3 2 5: 4 summands, lambdas ['-1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 10/10 {0.32 GB}
+[ 1253.5s] U=1615 x=2 3 5 W5 1 2 3 4 W4 3 4 5: 6 summands, lambdas ['1', '-1', '1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 13/13 {0.32 GB}
+[ 1255.7s] U=1616 x=2 4 3 5 W5 W4 1 2 3 3 4 5: 2 summands, lambdas ['1', '-1'], == stored: True, idempotent: True, controls detected 4/4 {0.32 GB}
+[ 1259.5s] U=1617 x=2 4 3 5 W5 W4 1 4 3 2 3 5: 3 summands, lambdas ['1', '1', '-1'], == stored: True, idempotent: True, controls detected 7/7 {0.32 GB}
+[ 1268.0s] U=1618 x=2 4 3 5 W5 W4 2 1 4 3 3 5: 3 summands, lambdas ['1', '-1', '1'], == stored: True, idempotent: True, controls detected 7/7 {0.32 GB}
+[ 1287.7s] U=1619 x=2 4 3 5 W5 W4 4 3 2 1 3 5: 6 summands, lambdas ['1', '-1', '1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.32 GB}
+[ 1290.0s] U=1620 x=1 2 3 5 W5 4 W4 2 3 3 4 5: 2 summands, lambdas ['-1', '1'], == stored: True, idempotent: True, controls detected 5/5 {0.32 GB}
+[ 1294.4s] U=1621 x=1 2 3 5 W5 4 W4 3 2 3 4 5: 4 summands, lambdas ['-1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 10/10 {0.32 GB}
+[ 1303.4s] U=1622 x=2 4 3 5 W5 4 W4 1 2 3 3 5: 3 summands, lambdas ['-1', '1', '1'], == stored: True, idempotent: True, controls detected 7/7 {0.32 GB}
+[ 1323.5s] U=1623 x=2 4 3 5 W5 1 2 3 4 W4 3 5: 6 summands, lambdas ['-1', '-1', '1', '1', '1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.32 GB}
+[ 1331.8s] U=1624 x=1 2 4 3 5 W5 W4 2 4 3 3 5: 3 summands, lambdas ['1', '-1', '1'], == stored: True, idempotent: True, controls detected 7/7 {0.32 GB}
+[ 1351.7s] U=1625 x=1 2 4 3 5 W5 W4 4 3 2 3 5: 6 summands, lambdas ['1', '-1', '1', '-1', '1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.32 GB}
+[ 1357.9s] U=1626 x=3 2 4 3 5 W5 W4 1 3 2 4 5: 4 summands, lambdas ['1', '1', '-1', '1'], == stored: True, idempotent: True, controls detected 9/9 {0.32 GB}
+[ 1363.6s] U=1627 x=5 3 2 4 3 5 W5 W4 1 3 2 4: 4 summands, lambdas ['-1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 10/10 {0.32 GB}
+[ 1389.4s] U=1628 x=2 1 3 2 4 3 5 W5 W4 3 4 5: 6 summands, lambdas ['1', '1', '-1', '-1', '1', '-1'], == stored: True, idempotent: True, controls detected 13/13 {0.32 GB}
+[ 1409.1s] U=1629 x=2 1 5 3 2 4 3 5 W5 W4 3 4: 6 summands, lambdas ['-1', '-1', '1', '1', '1', '1'], == stored: True, idempotent: True, controls detected 15/15 {0.32 GB}
+[ 1409.1s]      12  complement summand lambda = -1 {0.32 GB}
+[ 1409.1s]      26  complement summand lambda = 1 {0.32 GB}
+[ 1409.1s]     329  control double detected: True {0.32 GB}
+[ 1409.1s]     329  control omit detected: True {0.32 GB}
+[ 1409.1s]     147  control wrong detected: True {0.32 GB}
+[ 1409.1s]     144  control wrong: not applicable (no delta=2 coset) {0.32 GB}
+[ 1409.1s]      76  g_U(formula) == stored: True {0.32 GB}
+[ 1409.1s]      76  g_U(formula) idempotent: True {0.32 GB}
+[ 1409.1s]     329  summand multiplicity 1 {0.32 GB}
+[ 1409.1s]     136  whole summand lambda = -1 {0.32 GB}
+[ 1409.1s]     155  whole summand lambda = 1 {0.32 GB}
+[ 1409.1s]     291  whole summand: closed Gysin formula == lambda: True {0.32 GB}
+[ 1409.1s] done {0.33 GB}
+# watchdog: exit 0 after 1410 s, peak resident memory of the process tree 0.33 GB

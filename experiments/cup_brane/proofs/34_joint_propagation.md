@@ -79,6 +79,22 @@
   100000 --local 4000 --save-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl --pred P34_5`, then `34_verify.py D5_w5`.
   If interrupted after round 0: rerun with `--load-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl` instead of
   `--save-round0 …` (same other options).
+- 15:01 round 0 of the second D5_w5 run done (identical numbers to the first: deterministic), checkpoint written
+  (42 MB). 15:01–15:38 local pinning without visible progress (subsystems uncapped inside a BFS layer: roots of large
+  union-find classes pulled in very many equations); **stopped by me at 15:38**, log
+  `34_logs/prop_D5_w5_v2_stopped_slow_local.log`. Fixed: strict cap of the subsystem size, progress lines; batched
+  global elimination now in one re-used matrix (constant memory; tested).
+- 15:39–15:46 third D5_w5 run (from the checkpoint, `--local 4000`): local pinning too weak — only 5176 roots
+  newly pinned, 117 810 bits still unpinned; **stopped by me** (log `34_logs/prop_D5_w5_v3_stopped_local_too_weak.log`).
+  Structure of the round-0 residual (scratch analysis `SCRATCH/34_parts/t_core.py`, log `t_core.log`): 586 457
+  equations of length 3–17 on 108 085 roots, every root in ≥ 7 equations (so no peeling/merging possible); a dense
+  core of 6.3·10^10 bits (7.9 GB). Added `--compress` (rows = random GF(2) combinations of the equations, each equation
+  in 3 of `nc + 4000` rows: SOUND — every row a valid equation — but pins may be missed, the reported freedom is an
+  upper bound; tested) and `--elim-once-per-round`.
+- 15:47 RUNNING detached: `python3 proofs/checks/22_watch.py --mem-gb 8 --timeout 28800 --log
+  proofs/checks/34_logs/prop_D5_w5.log -- sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8 --elim-every
+  100000 --compress --elim-once-per-round --load-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl --pred P34_5`, then
+  `34_verify.py D5_w5` into `34_logs/verify_D5_w5.log`.
 - (done) 12:26 `rule D5_w5` (`python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 10800 --log
   proofs/checks/34_logs/rule_D5_w5.log -- sage -python proofs/checks/34_rule.py D5_w5`, ~50 min). NEXT: `python3
   proofs/checks/22_watch.py --mem-gb 7 --timeout 21600 --log proofs/checks/34_logs/prop_D5_w5.log -- sage -python
@@ -329,6 +345,10 @@ only occur there. Dropping the unknown rows `D(T) ⊗ α` from such a pair does 
 makes the *remaining* rows more independent, pushing their rank above `r0`, which no choice of `D(T)` can repair (adding
 rows never lowers a rank). That one-sided condition pinned all 858 bits at once; with all bits pinned the certificate
 then determined every remaining `D(T)`. (This is an observation about these runs, not a proof that it must happen.)
+
+### 4.4 D_5 ω_5
+
+(in progress — see RESUME NOTES; filled in when the run ends)
 
 ## 5. Scale of D_6 ω_6 (for the cost estimate; nothing of D_6 ω_6 was run except counting)
 

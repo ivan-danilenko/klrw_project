@@ -1,0 +1,253 @@
+# watchdog: python3 proofs/checks/35_blind.py proofs/checks/35_data/pred_D5_w5.txt -- sage -python proofs/checks/35_idem.py D5_w5 --keep | mem limit 3.0 GB | timeout 7200 s | start 2026-12-02 16:13:08
+# blind test, started 2026-12-02T16:13:08
+# prediction file proofs/checks/35_data/pred_D5_w5.txt  SHA-256 8819c9f075c2131736fc533effba57d1741d54e66e6b5e314887a1c0c4f6dc61
+# ---------------- prediction (verbatim) ----------------
+FRONT 35 -- PREDICTIONS P35.1-P35.6 for D_5 w5 (recorded 2026-12-02, see the date line at the end).
+Derived on sl_6 w3 only (35 sections 3-6).  Recorded before any D_5 w5 complement data was read and before any front-35
+script was run on D_5 w5.
+
+Notation.  U = one of the 76 stored complement types of D_5 w5 (26_data/terms_D5_w5.json, canon_D5_w5.json; stored
+idempotents and arrows in the part-0 file of 26_koszul4); x = its stored source state (26); l = its leading state
+(29_data/tri_D5_w5_V2.json.gz); "summand" = another indecomposable summand of P'_x resp. P'_l, with its graded
+multiplicity (35_decomp.py); parameters 1 unless said otherwise.
+
+P35.1 (structure at the source states; 35_decomp.py).  At every one of the 76 source states x: every other summand has
+  multiplicity exactly 1, in degree 0; every whole summand V has exactly one double coset x -> t_V with delta = 0, none
+  with delta < 0, and that coset has no same-colour inversion.  At least one complement occurs as a summand of the
+  source state of another complement (so the recursion is needed).
+  At the leading states: every multiplicity is 1 (degree 0) or q + q^-1.
+
+P35.2 (idempotents; 35_idem.py --controls).  For all 76: g_U := g_x - sum_V a_V b_V / lambda_V (Theorem 35.2 with the
+  recursion; the first delta = 0 cosets with non-zero sandwich for complement summands) EQUALS the stored g_U exactly
+  (operators on M_x) and is idempotent; every negative control is detected (lambda doubled, summand omitted, delta = 2
+  coset in place of the delta = 0 one).
+
+P35.3 (scalars; 35_idem.py --keep, 35_lamrule.py).  At parameters 1 every lambda_V (whole and complement summands) is
+  +1 or -1.  With all parameters kept: the formula again equals the stored g_U for all 76; every lambda_V is a signed
+  monomial in r, t, u; the closed Gysin formula equals lambda_V at every whole summand; every delta = 0 move from a whole
+  summand is a pure split (f_x = 0), and the assignment sum of Lemma 35.5 equals lambda_V, every non-zero assignment
+  integral being +1 or -1.
+
+P35.4 (maps; 35_arrows.py, 35_arrowrule.py).  For every stored arrow of D_5 w5 with at least one complement end (stored
+  states, formula idempotents): no double coset with delta <= 0; every Z_D = g Phi_D g with delta(D) = 1 is kappa_D times
+  the stored arrow with kappa_D in {0, 1, -1}; RULE SHORT -- the delta = 1 coset D with Z_D != 0 and l(d) - N_d minimal --
+  has no tie and gives the stored canonical arrow exactly (kappa = 1), at every such arrow.
+
+P35.5 (leading states; 35_lead.py).  For all 76 complement types: the idempotent built at the leading state by
+  Proposition 35.3 (push-pull candidates of delta = -k cosets for the slot (V, k); for shifted slots also push-pull
+  times one dot, at the target end for b of (V,+1) and at the source end for a of (V,-1)) exists (some candidate pair
+  with non-zero pairing in every slot), is idempotent, and is isomorphic to the stored complement (u v = c g, c != 0).
+  Shifted pairs come with exactly one delta = -1 coset and no delta = +1 coset.
+
+P35.6 (2-cycles; 35_cycles.py, arrows by RULE SHORT with kappa := 1, i.e. no stored arrow used).  At every complement
+  type T (all 76) and at a random sample of 150 whole types with a complement neighbour: the identity components of
+  the 2-cycles reach rank [q^2]C'_TT (certificate 35.6 with identity components, no fall-back to full operators
+  needed), and their kernel equals R31's stored D(T).  Controls: (n1) one 2-cycle negated and (n3) the idempotent of
+  another summand of the neighbour's source state in place of g_U are each detected at more than 90 % of the types
+  where they apply (no prediction for (n2), which was found vacuous in part on sl_6 w3).
+Recorded: 2026-12-02 15:45:07 PST
+
+# ---------------- test command: sage -python proofs/checks/35_idem.py D5_w5 --keep ----------------
+[    2.4s] D5_w5: complements 0..76 of 76, parameters kept {0.28 GB}
+[   21.3s] U=1554 x=W5 4 W4 2 1 3 2 4 3 3 5 5: 4 summands, lambdas ['-r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4', 'r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4', 'r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4'], == stored: True, idempotent: True {0.29 GB}
+[   23.7s] U=1555 x=W5 4 W4 2 1 3 5 3 2 4 3 5: 4 summands, lambdas ['r_3*r_5*t_3_5*t_5_3', '-r_3^3*r_5*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3^3*t_3_2*t_3_4*t_3_5', 'r_3^3*r_5*t_3_2*t_3_4*t_3_5*t_5_3'], == stored: True, idempotent: True {0.29 GB}
+[  103.9s] U=1556 x=W5 4 W4 2 1 5 3 2 4 3 5 3: 10 summands, lambdas ['r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_4*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_4*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_4*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_4*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3^4*t_3_2*t_3_4*t_3_5^2'], == stored: True, idempotent: True {0.29 GB}
+[  108.5s] U=1557 x=W5 4 W4 3 2 1 4 3 2 3 5 5: 4 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', 'r_3^3*r_4*u_4*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2', '-r_3^3*r_4*u_4*t_3_2^2*t_3_4'], == stored: True, idempotent: True {0.29 GB}
+[  119.7s] U=1558 x=W5 4 W4 3 5 3 2 1 4 3 2 5: 6 summands, lambdas ['-r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*r_5*t_3_5*t_5_3', 'r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', '-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3^4*r_5*t_3_2^2*t_3_4*t_3_5*t_5_3'], == stored: True, idempotent: True {0.29 GB}
+[  131.1s] U=1559 x=W5 4 W4 5 3 2 1 4 3 5 3 2: 6 summands, lambdas ['r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', 'r_3^3*r_4*r_5*u_4*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', '-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*r_5*u_4*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3^4*t_3_2*t_3_4*t_3_5^2'], == stored: True, idempotent: True {0.29 GB}
+[  132.7s] U=1560 x=W5 3 4 W4 2 1 3 2 3 4 5 5: 3 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', '-r_3^3*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2'], == stored: True, idempotent: True {0.29 GB}
+[  135.6s] U=1561 x=W5 2 3 4 W4 1 2 3 3 4 5 5: 2 summands, lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*t_2_1*t_3_2*t_3_4'], == stored: True, idempotent: True {0.29 GB}
+[  136.8s] U=1562 x=W5 5 3 4 W4 2 1 3 2 3 4 5: 3 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', '-r_3^3*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2'], == stored: True, idempotent: True {0.29 GB}
+[  140.7s] U=1563 x=W5 5 3 4 W4 2 1 3 5 3 2 4: 4 summands, lambdas ['-r_3^3*t_3_2*t_3_4*t_3_5', '-r_3^3*r_5*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', 'r_3^2*t_3_2*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  142.5s] U=1564 x=W5 2 5 3 4 W4 1 2 3 3 4 5: 2 summands, lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*t_2_1*t_3_2*t_3_4'], == stored: True, idempotent: True {0.29 GB}
+[  154.0s] U=1565 x=W5 2 5 3 4 W4 1 2 3 5 3 4: 6 summands, lambdas ['-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', '-r_3*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  173.1s] U=1566 x=5 W5 W4 2 1 3 2 5 3 3 4 4: 4 summands, lambdas ['-r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5', 'r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5', 'r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5', '-r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  175.6s] U=1567 x=5 W5 W4 2 1 3 4 3 2 5 3 4: 4 summands, lambdas ['r_3*r_4*t_3_4*t_4_3', '-r_3^3*r_4*t_3_2*t_3_4*t_3_5*t_4_3', 'r_3^3*t_3_2*t_3_4*t_3_5', 'r_3^3*r_4*t_3_2*t_3_4*t_3_5*t_4_3'], == stored: True, idempotent: True {0.29 GB}
+[  213.7s] U=1568 x=5 W5 W4 2 1 4 3 2 4 5 3 3: 5 summands, lambdas ['r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3', 'r_4*t_4_3', '-r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3', '-r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3', 'r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3'], == stored: True, idempotent: True {0.29 GB}
+[  218.5s] U=1569 x=5 W5 W4 3 2 1 5 3 2 3 4 4: 4 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', 'r_3^3*r_5*u_5*t_3_2^2*t_3_5', '-r_2*r_3*t_2_1*t_3_2', '-r_3^3*r_5*u_5*t_3_2^2*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  229.4s] U=1570 x=5 W5 W4 3 4 3 2 1 5 3 2 4: 6 summands, lambdas ['-r_2*r_3^3*r_4*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*r_4*t_3_4*t_4_3', 'r_2*r_3^3*r_4*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', '-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3^4*r_4*t_3_2^2*t_3_4*t_3_5*t_4_3'], == stored: True, idempotent: True {0.29 GB}
+[  240.2s] U=1571 x=5 W5 W4 4 3 2 1 4 5 3 2 3: 7 summands, lambdas ['r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', '-r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', '-r_3^3*r_4*r_5*u_5*t_3_2^2*t_3_5*t_4_3', '-r_3*r_4*t_3_2*t_4_3', '-r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', 'r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', 'r_3^3*r_4*r_5*u_5*t_3_2^2*t_3_5*t_4_3'], == stored: True, idempotent: True {0.29 GB}
+[  241.0s] U=1572 x=5 W5 4 W4 1 2 2 3 3 4 5 3: 1 summands, lambdas ['r_3^2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  241.5s] U=1573 x=5 W5 4 W4 1 2 3 3 4 5 3 2: 1 summands, lambdas ['r_3^2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  244.6s] U=1574 x=5 W5 4 W4 1 3 2 3 4 5 3 2: 4 summands, lambdas ['r_3^3*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', '-r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2'], == stored: True, idempotent: True {0.29 GB}
+[  246.8s] U=1575 x=5 W5 4 W4 2 1 2 3 3 4 5 3: 3 summands, lambdas ['r_2*r_3^2*t_2_1*t_3_4*t_3_5', '-r_2*r_3^2*t_2_1*t_3_4*t_3_5', 'r_2*t_2_1'], == stored: True, idempotent: True {0.29 GB}
+[  256.7s] U=1576 x=5 W5 4 W4 2 1 3 2 4 3 3 5: 4 summands, lambdas ['-r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4', 'r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4', 'r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4'], == stored: True, idempotent: True {0.29 GB}
+[  266.2s] U=1577 x=5 W5 4 W4 2 1 3 2 5 3 3 4: 4 summands, lambdas ['-r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5', 'r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5', 'r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5', '-r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  266.7s] U=1578 x=5 W5 4 W4 2 1 3 3 4 5 3 2: 1 summands, lambdas ['r_3^2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  270.9s] U=1579 x=5 W5 4 W4 2 1 3 4 3 2 5 3: 4 summands, lambdas ['-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3*t_3_4', 'r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', 'r_3^3*r_4^2*u_4*t_3_2*t_3_4*t_3_5*t_4_3'], == stored: True, idempotent: True {0.29 GB}
+[  276.3s] U=1580 x=5 W5 4 W4 2 1 3 5 3 2 4 3: 4 summands, lambdas ['-r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', '-r_3*t_3_5', 'r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3^4*r_5^2*u_5*t_3_2*t_3_4*t_3_5^2*t_5_3'], == stored: True, idempotent: True {0.29 GB}
+[  276.8s] U=1581 x=5 W5 4 W4 2 3 3 4 5 3 2 1: 1 summands, lambdas ['r_3^2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  279.5s] U=1582 x=5 W5 4 W4 3 2 1 4 3 2 3 5: 4 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', 'r_3^3*r_4*u_4*t_3_2^2*t_3_4', '-r_3^3*r_4*u_4*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2'], == stored: True, idempotent: True {0.29 GB}
+[  282.2s] U=1583 x=5 W5 4 W4 3 2 1 5 3 2 3 4: 4 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', 'r_3^3*r_5*u_5*t_3_2^2*t_3_5', '-r_2*r_3*t_2_1*t_3_2', '-r_3^3*r_5*u_5*t_3_2^2*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  285.3s] U=1584 x=5 W5 4 W4 3 2 3 4 5 3 2 1: 4 summands, lambdas ['r_3^3*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', '-r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2'], == stored: True, idempotent: True {0.29 GB}
+[  302.8s] U=1585 x=5 W5 4 W4 3 4 3 2 1 5 3 2: 6 summands, lambdas ['-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3*t_3_4', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3^4*r_4^2*u_4*t_3_2^2*t_3_4*t_3_5*t_4_3'], == stored: True, idempotent: True {0.29 GB}
+[  320.6s] U=1586 x=5 W5 4 W4 3 5 3 2 1 4 3 2: 6 summands, lambdas ['-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3*t_3_5', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3^4*r_5^2*u_5*t_3_2*t_3_4*t_3_5^2*t_5_3'], == stored: True, idempotent: True {0.29 GB}
+[  329.7s] U=1587 x=5 W5 3 4 W4 1 5 3 2 4 3 2: 5 summands, lambdas ['r_2*r_3^3*r_5*u_5*t_2_3*t_3_4^2*t_3_5', '-r_2*r_3*r_4*u_4*t_2_3*t_3_4', '-r_2*t_2_3', 'r_2*r_3*r_4*u_4*t_2_3*t_3_4', '-r_2*r_3^3*r_5*u_5*t_2_3*t_3_4^2*t_3_5'], == stored: True, idempotent: True {0.29 GB}
+[  330.9s] U=1588 x=5 W5 3 4 W4 2 1 3 2 3 4 5: 3 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', '-r_3^3*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2'], == stored: True, idempotent: True {0.29 GB}
+[  347.7s] U=1589 x=5 W5 3 4 W4 5 3 2 1 3 2 4: 6 summands, lambdas ['r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2^2*r_3^2*t_2_1*t_2_3*t_3_2*t_3_4'], == stored: True, idempotent: True {0.30 GB}
+[  349.3s] U=1590 x=5 W5 2 3 4 W4 1 2 3 3 4 5: 2 summands, lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*t_2_1*t_3_2*t_3_4'], == stored: True, idempotent: True {0.30 GB}
+[  351.7s] U=1591 x=5 W5 2 3 4 W4 1 5 3 2 3 4: 3 summands, lambdas ['r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2', '-r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.30 GB}
+[  356.9s] U=1592 x=5 W5 2 3 4 W4 2 1 5 3 3 4: 3 summands, lambdas ['r_2*r_3^2*r_5*u_5*t_2_3*t_3_4*t_3_5', 'r_2*t_2_3', '-r_2*r_3^2*r_5*u_5*t_2_3*t_3_4*t_3_5'], == stored: True, idempotent: True {0.30 GB}
+[  367.4s] U=1593 x=5 W5 2 3 4 W4 5 3 2 1 3 4: 6 summands, lambdas ['r_2*r_3^3*r_5*u_5*t_2_3*t_3_2*t_3_4*t_3_5', 'r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', '-r_2*r_3^3*r_5*u_5*t_2_3*t_3_2*t_3_4*t_3_5', '-r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2'], == stored: True, idempotent: True {0.30 GB}
+[  375.1s] U=1594 x=5 W5 5 3 4 W4 2 1 3 2 3 4: 7 summands, lambdas ['-r_2*r_3*r_5*u_5*t_2_1*t_3_2', 'r_3^3*r_5*u_5*t_3_2^2*t_3_4', 'r_2*r_3*r_5*u_5*t_2_1*t_3_2', 'r_2*r_3*r_5*u_5*t_2_1*t_3_2', '-r_3^3*r_5*u_5*t_3_2^2*t_3_4', '-r_2*r_3*r_5*u_5*t_2_1*t_3_2', 'r_3^2*r_5^2*u_5*t_3_2*t_3_5*t_5_3'], == stored: True, idempotent: True {0.30 GB}
+[  380.0s] U=1595 x=5 W5 1 2 3 4 W4 2 5 3 3 4: 3 summands, lambdas ['r_2*r_3^2*r_5*u_5*t_2_3*t_3_4*t_3_5', 'r_2*t_2_3', '-r_2*r_3^2*r_5*u_5*t_2_3*t_3_4*t_3_5'], == stored: True, idempotent: True {0.30 GB}
+[  390.6s] U=1596 x=5 W5 1 2 3 4 W4 5 3 2 3 4: 6 summands, lambdas ['r_2*r_3^3*r_5*u_5*t_2_3*t_3_2*t_3_4*t_3_5', 'r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', '-r_2*r_3^3*r_5*u_5*t_2_3*t_3_2*t_3_4*t_3_5', '-r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2'], == stored: True, idempotent: True {0.30 GB}
+[  401.1s] U=1597 x=5 W5 2 5 3 4 W4 1 2 3 3 4: 5 summands, lambdas ['-r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_4', 'r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_4', 'r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_4', '-r_3*r_5^2*u_5*t_3_5*t_5_3'], == stored: True, idempotent: True {0.30 GB}
+[  418.1s] U=1598 x=5 W5 3 2 5 3 4 W4 1 3 2 4: 6 summands, lambdas ['-r_3^3*r_4*r_5*u_4*u_5*t_3_2*t_3_4*t_3_5', 'r_3^3*r_4*r_5*u_4*u_5*t_3_2*t_3_4*t_3_5', 'r_3*t_3_4', 'r_3^3*r_4*r_5*u_4*u_5*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*r_5*u_4*u_5*t_3_2*t_3_4*t_3_5', 'r_3^2*r_4*u_4*t_3_2*t_3_4'], == stored: True, idempotent: True {0.30 GB}
+[  430.1s] U=1599 x=5 W5 4 3 2 5 3 4 W4 1 3 2: 6 summands, lambdas ['r_3^3*r_4*r_5*u_5*t_3_2*t_3_4*t_3_5*t_4_3', 'r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3*r_4*t_3_4*t_4_3', '-r_3^3*r_4*r_5*u_5*t_3_2*t_3_4*t_3_5*t_4_3', '-r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', '-r_3^4*r_4^2*u_4*t_3_2*t_3_4^2*t_3_5*t_4_3'], == stored: True, idempotent: True {0.30 GB}
+[  557.1s] U=1600 x=5 W5 2 1 3 2 5 3 4 W4 3 4: 10 summands, lambdas ['-r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_4', 'r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3*r_4*u_4*t_3_4'], == stored: True, idempotent: True {0.30 GB}
+[  635.0s] U=1601 x=5 W5 2 1 4 3 2 5 3 4 W4 3: 10 summands, lambdas ['r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*r_4*t_3_4*t_4_3', '-r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3^4*r_4^2*u_4*t_3_2*t_3_4^2*t_3_5*t_4_3'], == stored: True, idempotent: True {0.30 GB}
+[  636.7s] U=1602 x=3 5 W5 W4 2 1 3 2 3 4 4 5: 3 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', '-r_3^3*t_3_2^2*t_3_5', '-r_2*r_3*t_2_1*t_3_2'], == stored: True, idempotent: True {0.30 GB}
+[  640.1s] U=1603 x=3 5 W5 4 W4 1 3 2 4 3 2 5: 4 summands, lambdas ['-r_2*r_3*r_4*u_4*t_2_3*t_3_4', '-r_2*t_2_3', 'r_2*r_3*r_4*u_4*t_2_3*t_3_4', '-r_2*r_3^3*t_2_3*t_3_4^2*t_3_5'], == stored: True, idempotent: True {0.30 GB}
+[  645.5s] U=1604 x=3 5 W5 4 W4 3 2 1 3 2 4 5: 4 summands, lambdas ['-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2^2*r_3^2*t_2_1*t_2_3*t_3_2*t_3_4'], == stored: True, idempotent: True {0.30 GB}
+[  650.3s] U=1605 x=3 5 W5 2 3 4 W4 1 3 2 4 5: 4 summands, lambdas ['r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', 'r_3*t_3_4', 'r_3^2*r_4*u_4*t_3_2*t_3_4'], == stored: True, idempotent: True {0.30 GB}
+[  653.1s] U=1606 x=2 3 5 W5 W4 1 2 3 3 4 4 5: 2 summands, lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_5', '-r_2*r_3^2*t_2_1*t_3_2*t_3_5'], == stored: True, idempotent: True {0.30 GB}
+[  662.3s] U=1607 x=4 3 5 W5 W4 1 4 3 2 5 3 2: 5 summands, lambdas ['-r_2*r_3*r_5*u_5*t_2_3*t_3_5', '-r_2*t_2_3', 'r_2*r_3^3*r_4*u_4*t_2_3*t_3_4*t_3_5^2', '-r_2*r_3^3*r_4*u_4*t_2_3*t_3_4*t_3_5^2', 'r_2*r_3*r_5*u_5*t_2_3*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  663.6s] U=1608 x=4 3 5 W5 W4 2 1 3 2 3 4 5: 3 summands, lambdas ['r_2*r_3*t_2_1*t_3_2', '-r_3^3*t_3_2^2*t_3_5', '-r_2*r_3*t_2_1*t_3_2'], == stored: True, idempotent: True {0.31 GB}
+[  680.7s] U=1609 x=4 3 5 W5 W4 4 3 2 1 3 2 5: 6 summands, lambdas ['r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_2', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2^2*r_3^2*t_2_1*t_2_3*t_3_2*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  681.5s] U=1610 x=2 3 5 W5 4 W4 1 3 2 3 4 5: 2 summands, lambdas ['r_3*t_3_2', '-r_3^3*t_3_2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  683.1s] U=1611 x=2 3 5 W5 4 W4 2 1 3 3 4 5: 2 summands, lambdas ['-r_2*r_3^2*t_2_3*t_3_4*t_3_5', 'r_2*t_2_3'], == stored: True, idempotent: True {0.31 GB}
+[  686.0s] U=1612 x=2 3 5 W5 4 W4 3 2 1 3 4 5: 4 summands, lambdas ['-r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5', '-r_3^3*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', 'r_3*t_3_2'], == stored: True, idempotent: True {0.31 GB}
+[  691.4s] U=1613 x=4 3 5 W5 4 W4 2 1 3 2 3 5: 6 summands, lambdas ['r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', '-r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', 'r_3^3*r_4*t_3_2^2*t_3_5*t_4_3', '-r_3*r_4*t_3_2*t_4_3', '-r_2*r_3*r_4*t_2_1*t_3_2*t_4_3', 'r_2*r_3*r_4*t_2_1*t_3_2*t_4_3'], == stored: True, idempotent: True {0.31 GB}
+[  695.4s] U=1614 x=4 3 5 W5 2 3 4 W4 1 3 2 5: 4 summands, lambdas ['-r_3^3*r_4*t_3_2*t_3_4*t_3_5*t_4_3', '-r_3^3*t_3_2*t_3_4*t_3_5', 'r_3*r_4*t_3_4*t_4_3', '-r_3^2*t_3_2*t_3_4'], == stored: True, idempotent: True {0.31 GB}
+[  711.7s] U=1615 x=2 3 5 W5 1 2 3 4 W4 3 4 5: 6 summands, lambdas ['r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_4', '-r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3*r_4*u_4*t_3_4'], == stored: True, idempotent: True {0.31 GB}
+[  713.2s] U=1616 x=2 4 3 5 W5 W4 1 2 3 3 4 5: 2 summands, lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_5', '-r_2*r_3^2*t_2_1*t_3_2*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  715.6s] U=1617 x=2 4 3 5 W5 W4 1 4 3 2 3 5: 3 summands, lambdas ['r_3*t_3_2', 'r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  720.9s] U=1618 x=2 4 3 5 W5 W4 2 1 4 3 3 5: 3 summands, lambdas ['r_2*r_3^2*r_4*u_4*t_2_3*t_3_4*t_3_5', '-r_2*r_3^2*r_4*u_4*t_2_3*t_3_4*t_3_5', 'r_2*t_2_3'], == stored: True, idempotent: True {0.31 GB}
+[  731.3s] U=1619 x=2 4 3 5 W5 W4 4 3 2 1 3 5: 6 summands, lambdas ['r_2*r_3^3*r_4*u_4*t_2_3*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*u_4*t_2_3*t_3_2*t_3_4*t_3_5', 'r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', 'r_3*t_3_2'], == stored: True, idempotent: True {0.31 GB}
+[  732.8s] U=1620 x=1 2 3 5 W5 4 W4 2 3 3 4 5: 2 summands, lambdas ['-r_2*r_3^2*t_2_3*t_3_4*t_3_5', 'r_2*t_2_3'], == stored: True, idempotent: True {0.31 GB}
+[  735.4s] U=1621 x=1 2 3 5 W5 4 W4 3 2 3 4 5: 4 summands, lambdas ['-r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5', '-r_3^3*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', 'r_3*t_3_2'], == stored: True, idempotent: True {0.31 GB}
+[  740.6s] U=1622 x=2 4 3 5 W5 4 W4 1 2 3 3 5: 3 summands, lambdas ['-r_2*r_3^2*r_4*t_2_1*t_3_2*t_3_5*t_4_3', 'r_4*t_4_3', 'r_2*r_3^2*r_4*t_2_1*t_3_2*t_3_5*t_4_3'], == stored: True, idempotent: True {0.31 GB}
+[  751.0s] U=1623 x=2 4 3 5 W5 1 2 3 4 W4 3 5: 6 summands, lambdas ['-r_2*r_3^3*r_4*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', '-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*r_4*t_3_4*t_4_3', 'r_2*r_3^3*r_4*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_4'], == stored: True, idempotent: True {0.31 GB}
+[  756.2s] U=1624 x=1 2 4 3 5 W5 W4 2 4 3 3 5: 3 summands, lambdas ['r_2*r_3^2*r_4*u_4*t_2_3*t_3_4*t_3_5', '-r_2*r_3^2*r_4*u_4*t_2_3*t_3_4*t_3_5', 'r_2*t_2_3'], == stored: True, idempotent: True {0.31 GB}
+[  766.6s] U=1625 x=1 2 4 3 5 W5 W4 4 3 2 3 5: 6 summands, lambdas ['r_2*r_3^3*r_4*u_4*t_2_3*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*u_4*t_2_3*t_3_2*t_3_4*t_3_5', 'r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', 'r_3*t_3_2'], == stored: True, idempotent: True {0.31 GB}
+[  771.7s] U=1626 x=3 2 4 3 5 W5 W4 1 3 2 4 5: 4 summands, lambdas ['r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3*t_3_5', '-r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5', 'r_3^2*r_5*u_5*t_3_2*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  776.1s] U=1627 x=5 3 2 4 3 5 W5 W4 1 3 2 4: 4 summands, lambdas ['-r_3^3*t_3_2*t_3_4*t_3_5', '-r_3^3*r_5*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', '-r_3^2*r_5^2*u_5*t_3_2*t_3_5*t_5_3'], == stored: True, idempotent: True {0.31 GB}
+[  792.6s] U=1628 x=2 1 3 2 4 3 5 W5 W4 3 4 5: 6 summands, lambdas ['r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_5', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3*r_5*u_5*t_3_5'], == stored: True, idempotent: True {0.31 GB}
+[  803.2s] U=1629 x=2 1 5 3 2 4 3 5 W5 W4 3 4: 6 summands, lambdas ['-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5^2*u_5*t_3_5*t_5_3'], == stored: True, idempotent: True {0.31 GB}
+[  803.2s]       2  complement summand lambda = -r_3*r_4*u_4*t_3_4 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3*r_5*u_5*t_3_5 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3*r_5^2*u_5*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3*t_3_5 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3^2*r_5^2*u_5*t_3_2*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3^2*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3^4*r_4*t_3_2^2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       2  complement summand lambda = -r_3^4*r_4^2*u_4*t_3_2*t_3_4^2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3^4*r_4^2*u_4*t_3_2^2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = -r_3^4*r_5*t_3_2^2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_2*t_2_1 {0.31 GB}
+[  803.2s]       2  complement summand lambda = r_2^2*r_3^2*t_2_1*t_2_3*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_2^2*r_3^2*t_2_1*t_2_3*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3*r_5^2*u_5*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       8  complement summand lambda = r_3*t_3_2 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3*t_3_4 {0.31 GB}
+[  803.2s]       2  complement summand lambda = r_3^2*r_4*u_4*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3^2*r_5*u_5*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3^2*r_5^2*u_5*t_3_2*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3^2*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3^3*r_4*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3^3*r_4^2*u_4*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  complement summand lambda = r_3^3*r_5*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       2  complement summand lambda = r_3^4*r_5^2*u_5*t_3_2*t_3_4*t_3_5^2*t_5_3 {0.31 GB}
+[  803.2s]       2  complement summand lambda = r_3^4*t_3_2*t_3_4*t_3_5^2 {0.31 GB}
+[  803.2s]      76  g_U(formula) == stored: True {0.31 GB}
+[  803.2s]      76  g_U(formula) idempotent: True {0.31 GB}
+[  803.2s]     329  summand multiplicity 1 {0.31 GB}
+[  803.2s]       4  whole summand lambda = -r_2*r_3*r_4*t_2_1*t_3_2*t_4_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3*r_4*u_4*t_2_3*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3*r_5*u_5*t_2_1*t_3_2 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_2*r_3*r_5*u_5*t_2_3*t_3_5 {0.31 GB}
+[  803.2s]       9  whole summand lambda = -r_2*r_3*t_2_1*t_3_2 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_2*r_3^2*r_4*t_2_1*t_3_2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       4  whole summand lambda = -r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^2*r_4*u_4*t_2_3*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       4  whole summand lambda = -r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^2*r_5*u_5*t_2_3*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       3  whole summand lambda = -r_2*r_3^2*t_2_1*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^2*t_2_1*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_2*r_3^2*t_2_1*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^2*t_2_3*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^3*r_4*r_5*u_4*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       4  whole summand lambda = -r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^3*r_4*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       8  whole summand lambda = -r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^3*r_4*u_4*t_2_3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_2*r_3^3*r_4*u_4*t_2_3*t_3_4*t_3_5^2 {0.31 GB}
+[  803.2s]       3  whole summand lambda = -r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       8  whole summand lambda = -r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_2*r_3^3*r_5*u_5*t_2_3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_2*r_3^3*r_5*u_5*t_2_3*t_3_4^2*t_3_5 {0.31 GB}
+[  803.2s]       6  whole summand lambda = -r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       4  whole summand lambda = -r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_2*r_3^3*t_2_3*t_3_4^2*t_3_5 {0.31 GB}
+[  803.2s]       3  whole summand lambda = -r_2*t_2_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3*r_4*t_3_2*t_4_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_3^3*r_4*r_5*u_4*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3^3*r_4*r_5*u_4*u_5*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_3^3*r_4*r_5*u_5*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_3^3*r_4*r_5*u_5*t_3_2^2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3^3*r_4*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       6  whole summand lambda = -r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3^3*r_4*u_4*t_3_2^2*t_3_4 {0.31 GB}
+[  803.2s]       3  whole summand lambda = -r_3^3*r_5*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       6  whole summand lambda = -r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = -r_3^3*r_5*u_5*t_3_2^2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3^3*r_5*u_5*t_3_2^2*t_3_5 {0.31 GB}
+[  803.2s]       6  whole summand lambda = -r_3^3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       3  whole summand lambda = -r_3^3*t_3_2^2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = -r_3^3*t_3_2^2*t_3_5 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_2*r_3*r_4*t_2_1*t_3_2*t_4_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3*r_4*u_4*t_2_3*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3*r_5*u_5*t_2_1*t_3_2 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_2*r_3*r_5*u_5*t_2_3*t_3_5 {0.31 GB}
+[  803.2s]       9  whole summand lambda = r_2*r_3*t_2_1*t_3_2 {0.31 GB}
+[  803.2s]       8  whole summand lambda = r_2*r_3*t_2_3*t_3_2 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_2*r_3^2*r_4*t_2_1*t_3_2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^2*r_4*u_4*t_2_3*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_2*r_3^2*r_5*u_5*t_2_1*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^2*r_5*u_5*t_2_3*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       3  whole summand lambda = r_2*r_3^2*t_2_1*t_3_2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^2*t_2_1*t_3_2*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_2*r_3^2*t_2_1*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^3*r_4*r_5*u_4*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_2*r_3^3*r_4*r_5*u_4*u_5*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^3*r_4*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       8  whole summand lambda = r_2*r_3^3*r_4*u_4*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^3*r_4*u_4*t_2_3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_2*r_3^3*r_4*u_4*t_2_3*t_3_4*t_3_5^2 {0.31 GB}
+[  803.2s]       3  whole summand lambda = r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       8  whole summand lambda = r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_2*r_3^3*r_5*u_5*t_2_3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_2*r_3^3*r_5*u_5*t_2_3*t_3_4^2*t_3_5 {0.31 GB}
+[  803.2s]       6  whole summand lambda = r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       6  whole summand lambda = r_2*t_2_3 {0.31 GB}
+[  803.2s]       6  whole summand lambda = r_3*r_4*t_3_4*t_4_3 {0.31 GB}
+[  803.2s]       8  whole summand lambda = r_3*r_5*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       6  whole summand lambda = r_3*t_3_2 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_3*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_3*t_3_5 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_3^2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_3^3*r_4*r_5*u_4*t_3_2*t_3_4*t_3_5*t_5_3 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_3^3*r_4*r_5*u_4*u_5*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_3^3*r_4*r_5*u_5*t_3_2*t_3_4*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_3^3*r_4*r_5*u_5*t_3_2^2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_3^3*r_4*t_3_2^2*t_3_5*t_4_3 {0.31 GB}
+[  803.2s]       6  whole summand lambda = r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_3^3*r_4*u_4*t_3_2^2*t_3_4 {0.31 GB}
+[  803.2s]       6  whole summand lambda = r_3^3*r_5*u_5*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       1  whole summand lambda = r_3^3*r_5*u_5*t_3_2^2*t_3_4 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_3^3*r_5*u_5*t_3_2^2*t_3_5 {0.31 GB}
+[  803.2s]       4  whole summand lambda = r_3^3*t_3_2*t_3_4*t_3_5 {0.31 GB}
+[  803.2s]       2  whole summand lambda = r_4*t_4_3 {0.31 GB}
+[  803.2s]     291  whole summand: closed Gysin formula == lambda: True {0.31 GB}
+[  803.3s] done {0.32 GB}
+# watchdog: exit 0 after 804 s, peak resident memory of the process tree 0.32 GB

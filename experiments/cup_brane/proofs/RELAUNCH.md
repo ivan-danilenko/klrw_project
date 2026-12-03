@@ -1,5 +1,50 @@
 # Relaunch notes
 
+## State saved 2026-12-02 about 16:40 PST (progress save on the owner's request; the session is running — nothing was stopped)
+
+**Read this section first; the sections below are older (the section of 10:00 the same day describes how fronts 34 and
+35 were started and their briefs).** Everything written up to this save is committed and pushed on
+`claude/youthful-ride-a6dudi`, including the partial work of the two running agents. Nothing of fronts 34, 35 has been
+handed back, checked by the coordinator beyond the log lines named here, or refereed.
+
+Two agents are running:
+* **Front 34, joint propagation** (`34_joint_propagation.md`; RESUME NOTES at its top — they are not in chronological
+  order, read all of them). By its notes and logs:
+  * the five all-whole cases: complete, equal to the stored relations up to arrow signs (prediction P34.1 held);
+  * **`sl_6 ω_3`: complete** — all 1120 diagonal spaces and all 87 600 sign bits determined without products, equal to
+    the stored relations up to an arrow sign change (final lines of `checks/34_logs/prop_A5_w3_bb.log` and
+    `verify_A5_w3_bb.log`, read by the coordinator). The procedure as first predicted stalled (28 types unknown,
+    prediction P34.2(b) failed); a rank-interval step at pairs next to unknown types (`--bounds`) closed it (P34.4);
+  * **`D_5 ω_5`: not decided.** Round 0 (55 min) is stored as a checkpoint in the scratchpad
+    (`34_parts/round0_D5_w5_bounds.pkl`, regenerable); it has 15 admissible sets that are not affine. Three attempts at
+    the later rounds were stopped by the agent (memory, speed, local pinning too weak; logs `prop_D5_w5_v*_*.log`).
+    Running at the save: `34_prop.py D5_w5 --bounds --branch 8 …` from the checkpoint, under the watchdog (8 GB), log
+    `checks/34_logs/prop_D5_w5.log`; then `34_verify.py D5_w5`, then the negative controls
+    (`checks/34_batch_controls.sh`).
+* **Front 35, complement types** (`35_complement_types.md`; RESUME NOTES at its top). By its notes and logs:
+  * a splitting formula for the idempotent of a complement type (Theorem 35.2: the idempotent of a source or leading
+    state minus the other summands, each split off by a push–pull pair), with a recursion when a summand is itself a
+    complement; equal to the stored idempotent at all 117 complement types of `sl_6 ω_3`;
+  * a rule for the degree-1 maps with a complement end ("Rule SHORT"), 2246 of 2246 arrows of `sl_6 ω_3`;
+  * the cover idempotent of `D_6 ω_6` (class 32805) written by the formula, polynomial representation only;
+  * **blind test on `D_5 ω_5` in progress**: predictions P35.1–P35.6 recorded 15:45 (`checks/35_data/pred_D5_w5.txt`);
+    the battery `run_D5.sh` (scratchpad `35_parts/`, copy `run_D5_used.sh`) runs one job at a time through
+    `checks/35_blind.py`; finished so far: decomposition, idempotents (formula = stored at all 76 complement types,
+    controls detected — last lines of `checks/35_logs/idem_D5_w5_p1_ctl.log`, read by the coordinator), scalars;
+    running at the save: `35_arrows.py D5_w5`; the battery is finished when `checks/35_logs/battery_D5_w5.done` exists.
+If the session dies: for each front start a fresh agent (model Opus) with `README_FOR_PROVERS.md`, the write-up and its
+scripts, and let it continue from the RESUME NOTES; briefs and rules as in the section of 10:00 below and under
+"Standing decisions of the owner".
+
+Also since 10:00: `experiments/cup_brane/CONVENTIONS.md` (parameters `r, t, u`, relations with signs, grading,
+dictionary to the literature; a remark on `t_{cc'}` versus `t_{c'c}`, not refereed), written on the owner's request.
+A page with strand diagrams of the lowest square of the first gluing step of `sl_4 ω_2` was made for the owner
+(generator and check script only in the scratchpad folder `sq/`, not in the repository).
+
+Next, not started (ask the owner first): referees for 34 and 35 after their hand-backs; then, if both hold at
+`D_5 ω_5`, an end-to-end run of the product-free pipeline in a case never computed by brute force (`D_6 ω_1` or
+`sl_7 ω_2`). Other open lines as listed in the section of 10:00.
+
 ## State saved 2026-12-02 about 10:00 PST (progress save on the owner's request; the session is running — nothing was stopped)
 
 **Read this section first; everything below it is older and is history (the section of 2026-12-01 still holds for the
