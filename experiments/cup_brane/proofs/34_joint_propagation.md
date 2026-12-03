@@ -2,7 +2,25 @@
 
 ## RESUME NOTES (keep current)
 
-### CURRENT STATE (updated 2026-12-02 20:50, after the machine slept ~16:45–20:40)
+### CURRENT STATE (updated 2026-12-03 06:47)
+
+* **Cause of the lost runs since 16:45:** the machine sleeps after one minute of idle time; jobs stall while the
+  watchdog's wall clock keeps counting. Every long job is now wrapped in `caffeinate -i` (coordinator's instruction).
+* **RUNNING (mine, alone), started 06:46:** `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 8 --timeout 21600
+  --log proofs/checks/34_logs/prop_D5_w5.log -- sage -python proofs/checks/34_prop.py D5_w5 --bounds --branch 8
+  --elim-every 100000 --cap 12 --compress --elim-once-per-round --load-round0 SCRATCH/34_parts/round0_D5_w5_bounds.pkl
+  --pred P34_5`, then (same shell) `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 3600 --log
+  proofs/checks/34_logs/verify_D5_w5.log -- python3 proofs/checks/34_verify.py D5_w5`. If it dies: rerun exactly this
+  (from `experiments/cup_brane`).
+* **After 20:50 (2026-12-02):** the 16:43 job got only ~8 CPU-minutes in 7.7 h (machine asleep); stopped by me 00:34,
+  log `34_logs/prop_D5_w5_v5_stopped_machine_asleep.log` (only the checkpoint load). Light controls on sl_5 ω_2 run
+  02:35–02:48 (`34_logs/ctl_A4_w2_{wrongD,wrongc3}.log`, §6): the wrong `[q^3]C′` was detected (empty admissible set at
+  the pair); the "wrong D(0)" (2-cycle through type 2 flipped) was NOT detected — and is not wrong up to gauge: `{0}` is a
+  singleton matroid component of `D(2)`, so that flip is a gauge change; the run reconstructed `R` equal to the stored
+  one up to signs (`34_verify.py A4_w2 --tag ctl_wrongD`). A non-gauge flip is needed for that control (types 18 or 31
+  of `N(0)`, where 0 lies in a component of size ≥ 2).
+
+### State at 20:50 on 2026-12-02 (superseded by the block above)
 
 * **Done:** all-whole validation (P34.1 held, §3); sl_6 ω_3 baseline stalled (§4.1), sl_6 ω_3 with `--bounds`
   COMPLETE and EQUAL to stored up to arrow signs (§4.2); C′ (all seven), Rule 32.8 (all seven), ±1-uniqueness (all
@@ -374,9 +392,27 @@ makes the *remaining* rows more independent, pushing their rank above `r0`, whic
 rows never lowers a rank). That one-sided condition pinned all 858 bits at once; with all bits pinned the certificate
 then determined every remaining `D(T)`. (This is an observation about these runs, not a proof that it must happen.)
 
-### 4.4 D_5 ω_5
+### 4.4 D_5 ω_5 (P34.5)
 
-(in progress — see RESUME NOTES; filled in when the run ends)
+[computed so far; logs `34_logs/prop_D5_w5_v*.log`; round-0 checkpoint `SCRATCH/34_parts/round0_D5_w5_bounds.pkl`,
+regenerable with the command in the RESUME NOTES and `--save-round0`].
+* Input: 1630 types (1554 whole, 76 complements), 21 354 arrows, 148 092 sign bits, shapes Z 37 548 / P 69 456 /
+  C 19 894 / F 9692 blocks, none outside Conj. 31.3; Rule 32.8 certified at all 930 covered types (`34_rule.py`;
+  2114 s); known at the start 940 `D(T)` (924 by the rule, 16 with `D = 0`), unknown 690 (76 complements); slice 12 396.
+* **Round 0 (with step 2′), computed twice with identical numbers:** all 491 348 pairs joined by 3-paths; 394 461
+  exact admissible sets enumerated (**15 of them NOT affine** — their affine hulls were used, which is valid), 11 644
+  bounded pairs (all affine), 12 574 pairs waiting for an unknown `D`, 7214 deferred (> 2^12); **no inconsistency**;
+  631 802 equations, of which 586 457 remain in the residual system on 108 085 union-find roots (lengths 3–17, every
+  root in ≥ 7 equations). 2646–3325 s, ≤ 1.7 GB.
+* **Elimination is the obstacle.** The exact dense core is 586 457 × 108 085 bits (7.9 GB): the batched exact
+  elimination was killed at 8 GB; local elimination (subsystems of ≤ 4000 equations) is sound but pinned only 5176
+  roots; the random-compression elimination (`--compress`: sound, possibly incomplete) ran in 510 s and reduced the
+  residual roots from 108 085 to 78 246 in two passes — the remainder of that run (round 1: 7214 deferred pairs with
+  cap 2^16) did not finish in 45 min and was stopped; the reruns with cap 2^12 have been stalled by the machine sleeping
+  (RESUME NOTES).
+* **Status of the answer for D_5 ω_5:** see the latest entry of the RESUME NOTES and §0; as long as no run has passed
+  round 1, **D_5 ω_5 is undecided** (neither a stall nor a completion has been observed; no inconsistency has appeared
+  either).
 
 ## 5. Scale of D_6 ω_6 (for the cost estimate; nothing of D_6 ω_6 was run except counting)
 

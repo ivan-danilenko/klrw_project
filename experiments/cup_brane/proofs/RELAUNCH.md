@@ -32,6 +32,19 @@ Two agents are running:
     `checks/35_blind.py`; finished so far: decomposition, idempotents (formula = stored at all 76 complement types,
     controls detected — last lines of `checks/35_logs/idem_D5_w5_p1_ctl.log`, read by the coordinator), scalars;
     running at the save: `35_arrows.py D5_w5`; the battery is finished when `checks/35_logs/battery_D5_w5.done` exists.
+**Update 2026-12-03 about 09:00.** The machine is set to sleep after one minute of idle time and was asleep most of
+the night (on battery; `caffeinate -i` did not prevent it). Jobs stalled while the watchdog's wall clock kept counting,
+and both agents were interrupted several times and resumed by the coordinator. Long runs only advance while the
+machine is awake.
+* **Front 35 handed back about 09:00** (STATUS row 35): idempotent formula and shape of the maps claimed proved modulo
+  positivity; blind test on `D_5 ω_5` held for the idempotents and scalars (P35.1–P35.3), unfinished for the maps,
+  the leading states and the diagonal rule (P35.4–P35.6; exact commands in the RESUME NOTES of 35, battery scripts in
+  the scratchpad `35_parts/`). Nothing of 35 is running. **Referee `R35` started about 09:10** (report
+  `R35_referee.md`, scripts `checks/R35_*`); it is also to finish P35.4–P35.6 under the recorded predictions.
+* **Front 34**: `D_5 ω_5` still undecided; a run from the round-0 checkpoint was started 06:46 under `caffeinate -i`
+  (log `checks/34_logs/prop_D5_w5.log`, wall-clock limit 21600 s) and had about two minutes of CPU time by 09:00;
+  earlier attempts are kept as `prop_D5_w5_v1…v5_*.log`. Its RESUME NOTES begin with a "CURRENT STATE" block.
+
 If the session dies: for each front start a fresh agent (model Opus) with `README_FOR_PROVERS.md`, the write-up and its
 scripts, and let it continue from the RESUME NOTES; briefs and rules as in the section of 10:00 below and under
 "Standing decisions of the owner".
