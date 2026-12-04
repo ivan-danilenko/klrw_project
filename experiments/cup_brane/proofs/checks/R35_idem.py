@@ -228,6 +228,9 @@ def main():
         rnd = random.Random(int(a[a.index("--seed") + 1]) if "--seed" in a else 3535)
         comps = sorted(rnd.sample(comps, min(len(comps), int(a[a.index("--sample") + 1]))))
     B = Builder(C, P, dec)
+    if "--deg" in a:        # larger test sets (degree up to D, 8 random combinations)
+        D = int(a[a.index("--deg") + 1])
+        B.T = (lambda s, B=B, D=D: B.tests.setdefault(s, L.run_symmetric_tests(P, s, nrand=8, deg=D, seed=hash(s) % 1000)))
     log("%s: %d complement types to test; parameters %s" % (case, len(comps), "kept" if keep else "1"))
     stat = Counter()
     rows = []
@@ -318,8 +321,10 @@ def main():
             U, len(S), h1, eq, idem, sep, sep_T, [V for V in S if not sep_V[V]], [infos[V]["lam"] for V in S]))
     for k, v in sorted(stat.items()):
         log("  %5d  %s" % (v, k))
-    out = os.path.join(L.CK, "R35_data", "idem_%s_%s%s.json" % (case, "params" if keep else "p1",
-                                                                  "_ctl" if controls else ""))
+    out = os.path.join(L.CK, "R35_data", "idem_%s_%s%s%s.json" % (case, "params" if keep else "p1",
+                                                                    "_ctl" if controls else "",
+                                                                    ("_types" + a[a.index("--types") + 1].replace(",", "_"))
+                                                                    if "--types" in a else ""))
     json.dump(dict(case=case, keep=keep, rows=rows, stats=dict(stat)), open(out, "w"), indent=0)
     log("done")
 

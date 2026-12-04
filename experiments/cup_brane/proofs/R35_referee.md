@@ -273,8 +273,21 @@ itself from the stored combinations and own `[q^0]G_{sx}` (26 Lemma 26.2 with th
   detected" are those; for whole summands it was counted as "not applicable" when `b′a′` is not a constant, which is
   detection); fixed before the D_5 ω_5 run, so it is reported only there.
 
-**D_5 ω_5, all 76 complements, parameters 1** (`R35_logs/idem_D5_w5_p1_ctl.log`): running; at 15:39, 26 of 76 types
-done, all with (H1) certified, formula = stored, idempotent, separating tests. (Final counts below when finished.)
+**D_5 ω_5, all 76 complements, parameters 1** (`R35_logs/idem_D5_w5_p1_ctl.log`, 11 721 s, 0.27 GB, "exit 0"):
+* (H1) certified 76/76.
+* **Formula = stored 75/75 decided, idempotent 75/75, every summand coordinate seen 75/75** (the `T`-coordinate unseen
+  at 1584, 1604; covered by the argument of §1). **One type not decided: U = 1623** — for its complement summand
+  `V = 1622` none of my default test polynomials (degree ≤ 3) gave a non-zero `Φ_Dg_V` for any `δ = 0` coset, so my
+  script did not build the formula there. This is a limitation of my test set, not a counterexample (35 and the blind
+  P35.2 found the first coset non-zero); rerun with test polynomials of degree ≤ 5: (pending,
+  `R35_logs/idem_D5_w5_p1_ctl_type1623_deg5.log`).
+* Whole summands: 286 (of the 291; the other 5 belong to 1623), each with exactly one coset `δ ≤ 0`, `δ = 0`, `ncc = 0`;
+  `ba = λg_t` 286/286; `λ = +1` (152), `−1` (134).
+* Complement summands: 37 (of 38); `δ = 0` cosets `x → s_V`: 1 (12), 2 (9), 3 (11), 4 (4), 5 (1); no `δ < 0`; **(H3)
+  fails 37/37** (38/38 in `h3.log`); first coset in my order works 37/37; `λ = +1` (25), `−1` (12).
+* Controls: `λ` doubled 323/323, summand omitted 323/323 detected; `δ = 2` coset in place of the `δ = 0` one (whole
+  summands with such a coset; fixed version): detected 60/60, not applicable at 15 types.
+* 35's D_5 ω_5 counts (P35.2: whole 155/136, complement 26/12) agree with mine after removing type 1623's summands.
 
 ### 3.2 Element level in klrw [computed: `R35_klrw.py`, logs `R35_logs/klrw_A5_w3.log`, `klrw_D5_w5.log`]
 

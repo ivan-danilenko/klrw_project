@@ -1,0 +1,18 @@
+# watchdog: sage -python proofs/checks/R35_arrows.py D5_w5 --sample 60 --seed 3535 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 18:03:12
+[    2.3s] D5_w5: 60 arrows to test (of 1970 with a complement end) {0.27 GB}
+[   60.7s]   10 arrows {0.27 GB}
+[  111.2s]   20 arrows {0.27 GB}
+[  203.5s]   30 arrows {0.27 GB}
+[  261.3s]   40 arrows {0.27 GB}
+[  500.2s]   50 arrows {0.27 GB}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_arrows.py", line 153, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_arrows.py", line 102, in main
+    g1f = [g1(f) for f, _ in tests]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_arrows.py", line 102, in <listcomp>
+    g1f = [g1(f) for f, _ in tests]
+           ^^^^^
+TypeError: 'NoneType' object is not callable
+# watchdog: exit 1 after 528 s, peak resident memory of the process tree 0.27 GB
