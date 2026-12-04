@@ -106,6 +106,12 @@ Next, when they hand back: fixers for 41 and 42; if `R41` confirms, enter the re
 then one agent for the pieces `D_6 ω_6` still lacks (the 14 shifted types by Prop. 42.3, a level-by-level Koszul
 complex for 1.67 million summands, verification by the exact certificate of 41). The production run itself
 (about 110–180 CPU-hours) waits for the owner's word.
+**Owner's instruction 2026-12-04 about 02:10: "try and start the D6 ω6 production run once the referee approves, use
+CPUs as you like but check back with me for big token spend".** So: when `R42` says the run may start (after any
+'before production' fixes), the coordinator starts it directly from the shell with `42_prod.py` (42 §5.2b: stages
+cartan → idem → rel, parts under the watchdog with `caffeinate -i`, resumable chunk by chunk; `status` to check), with
+as many processes as memory allows (3.5 GB each at the relation stage); no agent is needed to drive it. Agents beyond
+the normal referee / fixer loop (several at once, or a new line of work) are to be put to the owner first.
 (Older plan, superseded:) When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).
