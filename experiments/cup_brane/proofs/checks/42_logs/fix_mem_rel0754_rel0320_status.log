@@ -1,0 +1,30 @@
+# watchdog: python3 proofs/checks/42_prod.py status --files /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/rel_meas0754.json.gz,/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/rel_meas0320.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:33:50
+[    0.2s]         11475  C: certificate rank = [q^2]C': holds {0.09 GB}
+[    0.2s]          6867  C: control (one 2-path negated) changes the kernel: True {0.09 GB}
+[    0.2s]            36  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.09 GB}
+[    0.2s]            36  D: b (from cosets) = [q^2]C': True {0.09 GB}
+[    0.2s]            36  D: control (one 2-path negated) changes the kernel: True {0.09 GB}
+[    0.2s]            36  D: identity components give the same D(T) as full coordinates: True {0.09 GB}
+[    0.2s]            36  D: rank of the coordinates mod P (R39 Prop. A) = b + #runs: True {0.09 GB}
+[    0.2s]            36  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.09 GB}
+[    0.2s]         11240  W: (H-a) min delta >= 1: True {0.09 GB}
+[    0.2s]         11240  W: b (from cosets) = [q^2]C': True {0.09 GB}
+[    0.2s]          6964  W: control (one 2-path negated) changes the kernel: True {0.09 GB}
+[    0.2s]         11240  W: rank X = b: True {0.09 GB}
+[    0.2s]         11240  W: rank of the coordinates mod P (R39 Prop. A) = b: True {0.09 GB}
+[    0.2s]         23010  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.09 GB}
+[    0.2s]         24469  arrows with a complement end: Rule SHORT defined: True {0.09 GB}
+[    0.2s]         11475  blocks C {0.09 GB}
+[    0.2s]            36  blocks D {0.09 GB}
+[    0.2s]         11240  blocks W {0.09 GB}
+[    0.2s]            36  blocks skipped: a type with a shifted source (K > 0) is an end or a middle {0.09 GB}
+[    0.2s]         47236  cache: right parts computed {0.09 GB}
+[    0.2s]         10632  cache: right parts reused {0.09 GB}
+[    0.2s]         11475  shape C: #relations = k - [q^2]C': True {0.09 GB}
+[    0.2s]            36  shape D: #relations = k - (b + #runs): True {0.09 GB}
+[    0.2s]         11240  shape W: #relations = k - b: True {0.09 GB}
+[    0.2s]    blocks stored: W 11240, D 36, C (T != V) 11468, C (T = V) 7; healed by a retry 0 {0.09 GB}
+[    0.2s]    FLAGGED blocks (a failed guard or check; no rows stored): 0 {0.09 GB}
+[    0.2s]    first types skipped (an idempotent not built): 0 [] {0.09 GB}
+[    0.2s] VERDICT: nothing flagged {0.09 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

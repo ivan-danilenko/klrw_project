@@ -1,0 +1,24 @@
+# watchdog: python3 proofs/checks/42_prod.py run idem --part 1/2 --root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root | mem limit 3.0 GB | timeout 14400 s | start 2026-12-04 04:03:10
+[    0.0s] stage idem part 1/2 (root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root): 1 chunks, 0 complete, 1 present but incomplete {0.03 GB}
+[    0.0s] chunk 1: output present but unreadable (EOFError): it is (re)computed {0.03 GB}
+[    0.0s] chunk 1: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/lists/idem_1.txt --tag prod1 --resume --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz {0.03 GB}
+[    3.5s] D6_w6: 32948 types, 61 complements to build, |G| = 3456, Q = 4, set-up 3.5 s; compare with None {0.76 GB}
+[    3.5s] checkpoint /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz UNREADABLE (EOFError: Compressed file ended before the end-of-stream marker was reached): starting afresh {0.76 GB}
+[    3.5s] resumed from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz: 0 types done, 61 to do {0.76 GB}
+[    3.5s] code: {'42_idem.py': 'c42fae96842c1991', '42_lib.py': '8a123fdb64970a25'} {0.76 GB}
+[   42.3s]   61 / 61; time per idempotent median 0.238 s, mean 0.614 s, max 3.977 s; {"(Y-i) holds (T is not a summand of P'_y, y in Y): True": 61, 'n0 = #(delta = 0 self cosets) = 1 + sum c^2: True': 61, 'min delta(x -> x) = 0: True': 61, 'rank certificate n0 - 1 (dim Ann = 1): True': 61, 'a^2 = mu a, mu != 0: True': 61, 'coefficients reconstructed as fractions: True': 61, 'g != 0: True': 61, 'g^2 = g (base point, all value sets): True': 61, 'control (one coefficient + 12345): not idempotent: True': 20} {0.76 GB}
+[   42.3s] RESULT D6_w6 idempotents: {0.76 GB}
+[   42.3s]        61  (Y-i) holds (T is not a summand of P'_y, y in Y): True {0.76 GB}
+[   42.3s]        61  a^2 = mu a, mu != 0: True {0.76 GB}
+[   42.3s]        61  coefficients reconstructed as fractions: True {0.76 GB}
+[   42.3s]        20  control (one coefficient + 12345): not idempotent: True {0.76 GB}
+[   42.3s]        61  g != 0: True {0.76 GB}
+[   42.3s]        61  g^2 = g (base point, all value sets): True {0.76 GB}
+[   42.3s]        61  min delta(x -> x) = 0: True {0.76 GB}
+[   42.3s]        61  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True {0.76 GB}
+[   42.3s]        61  rank certificate n0 - 1 (dim Ann = 1): True {0.76 GB}
+[   42.3s]    time per idempotent: median 0.238 s, mean 0.614 s, p90 1.798 s, max 3.977 s (n = 61) {0.76 GB}
+[   42.3s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz (61 rows) {0.76 GB}
+[   42.6s] chunk 1: exit 0 after 43 s; output complete {0.03 GB}
+[   42.6s] stage idem part 1/2: all 1 chunks complete {0.03 GB}
+# watchdog: exit 0 after 43 s, peak resident memory of the process tree 0.77 GB

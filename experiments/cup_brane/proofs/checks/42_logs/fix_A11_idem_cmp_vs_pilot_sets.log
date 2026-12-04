@@ -1,0 +1,23 @@
+# watchdog: python3 proofs/checks/42_fixtest.py idemcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/idem_A11.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:00:21
+   file statistic    300  (Y-i) holds (T is not a summand of P'_y, y in Y): True
+   file statistic    300  a^2 = mu a, mu != 0: True
+   file statistic    300  coefficients reconstructed as fractions: True
+   file statistic     20  control (one coefficient + 12345): not idempotent: True
+   file statistic    300  g != 0: True
+   file statistic    300  g^2 = g (base point, all value sets): True
+   file statistic    300  min delta(x -> x) = 0: True
+   file statistic    300  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True
+   file statistic    300  rank certificate n0 - 1 (dim Ann = 1): True
+RESULT idemcmp idem_A11.json.gz:
+        300  (Y-i) True: True
+        300  built (gmod present): True
+        300  coefficients reconstructed (no None): True
+        156  in the reference sets: gamma, ds, gmod equal: True
+        156  in the reference sets: n0 and rank equal: True
+          1  n_requested = rows: True
+        144  not in the reference sets
+          0  partial flag (must be False)
+        300  rank certificate n0 - 1: True
+        300  rows
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

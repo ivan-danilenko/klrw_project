@@ -1,0 +1,97 @@
+# watchdog: python3 proofs/checks/42_fixtest.py relcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0000.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0000.json.gz --exact | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:26:54
+RESULT relcmp rel_0000.json.gz rel_0000.json.gz --exact:
+         33  C: certificate holds in A: True
+         33  C: every stored field equal (exact): True
+         33  C: row spaces equal over Q: True
+          2  D: every stored field equal (exact): True
+          2  D: idsame and #rows = k - bfull in A: True
+          2  D: rank of x-bar mod P = b + #runs: True
+          2  D: row spaces equal over Q: True
+        223  W: every stored field equal (exact): True
+        223  W: rank of x-bar mod P = b: True
+        223  W: row spaces equal over Q: True
+        533  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+        258  blocks of A
+        258  blocks of B
+          2  first types in common
+          0  flagged blocks recorded in A's meta
+          0  flagged blocks recorded in B's meta
+         34  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/42_fixtest.py relcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0001.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0001.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:26:55
+RESULT relcmp rel_0001.json.gz rel_0001.json.gz:
+         16  C: certificate holds in A: True
+         16  C: row spaces equal over Q: True
+          1  D: idsame and #rows = k - bfull in A: True
+          1  D: rank of x-bar mod P = b + #runs: True
+          1  D: row spaces equal over Q: True
+        110  W: rank of x-bar mod P = b: True
+        110  W: row spaces equal over Q: True
+        282  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+        127  blocks of A
+        127  blocks of B
+          1  first types in common
+          0  flagged blocks recorded in A's meta
+          0  flagged blocks recorded in B's meta
+         17  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/42_fixtest.py relcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0002.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0001.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:26:55
+RESULT relcmp rel_0002.json.gz rel_0001.json.gz:
+         17  C: certificate holds in A: True
+         17  C: row spaces equal over Q: True
+          1  D: idsame and #rows = k - bfull in A: True
+          1  D: rank of x-bar mod P = b + #runs: True
+          1  D: row spaces equal over Q: True
+         98  W: rank of x-bar mod P = b: True
+         98  W: row spaces equal over Q: True
+        254  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+        116  blocks of A
+        116  blocks of B
+          1  first types in common
+          0  flagged blocks recorded in A's meta
+          0  flagged blocks recorded in B's meta
+         18  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/42_fixtest.py relcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0003.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0002.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:26:55
+RESULT relcmp rel_0003.json.gz rel_0002.json.gz:
+        165  C: certificate holds in A: True
+        165  C: row spaces equal over Q: True
+          1  S: certificate holds in A: True
+          1  S: row spaces equal over Q: True
+        317  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+        166  blocks of A
+        166  blocks of B
+          1  first types in common
+          0  flagged blocks recorded in A's meta
+          0  flagged blocks recorded in B's meta
+         32  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/42_fixtest.py relcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0004.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0002.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:26:55
+RESULT relcmp rel_0004.json.gz rel_0002.json.gz:
+        116  C: certificate holds in A: True
+        116  C: row spaces equal over Q: True
+          1  S: certificate holds in A: True
+          1  S: row spaces equal over Q: True
+        250  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+        117  blocks of A
+        117  blocks of B
+          1  first types in common
+          0  flagged blocks recorded in A's meta
+          0  flagged blocks recorded in B's meta
+         31  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

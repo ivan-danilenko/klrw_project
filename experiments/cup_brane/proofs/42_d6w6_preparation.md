@@ -2,7 +2,56 @@
 
 ## RESUME NOTES
 
+### REVISION NOTES (after R42) — the referee's repair list, item by item
+
+The referee (R42, `proofs/R42_referee.md`) approved the production run "after these fixes". Applied by the front-42
+fixer on 2026-12-04 (code §5.6, tests §5.6, commands §5.7, open tasks §5.8):
+
+| item | applied? | where / why |
+|---|---|---|
+| 1 per-block failure flag at W and D blocks | **applied** (also at C blocks) | `42_rel.py`: `fail` field, no rows; `status` counts and lists flagged blocks (§5.6, test (ii)) |
+| 2 atomic writes; rel stage requires complete idempotent files | **applied** | `42_lib.jdump`; `42_prod.py` completeness tests, refusal (exit 2), unreadable outputs recomputed (tests (iii), (iv)) |
+| 3 durable root | **applied** | `CB/proofs/prod_D6_w6/` (the coordinator's choice; untracked); the plan is written there (§5.7) |
+| 4 retry at D blocks with more points / value sets; `QD = #colours + 2` later | **applied in part** | retry inside the chunk for every flagged block (W, D, C), other value sets, more points (test (ii)); the `QD` default for later cases is not changed (only `D_6 ω_6` is prepared; §5.8 item 5) |
+| 5 exact certificate of the 10 170 idempotents | not applied (can wait) | open task before the exact certificate (§5.8 item 2) |
+| 6 rank of `x̄` mod `P` per W and D block | **applied** | `rank_mod` (§7, test (i)) |
+| 7 launch settings | **applied** | §5.7: commands per stage for `N` parts, memory and time limits from measured peaks; in doing it I found that chunks of consecutive first types vary up to 6.5× in size, so the rel chunks are now cut by a measured budget (no chunk larger than one whose memory was measured) |
+| 8 arrow cosets equal across chunks at the merge | not applied (can wait) | the merge stage is not written; §5.8 item 3 |
+| 9 stage (6) an exact certificate, not `39_verify.py` | **applied (text)** | §5.2 row (6), §5.3 correction |
+| 10 text: "exact" for `X`; `γ_D` are reconstructions; (Y-i) a hypothesis; start-point effect; script changes after cited logs | **applied** | §7, §2.2, §4.3, §5.6; (Y-i) is now also re-asserted per type in `42_idem.py` |
+| 11 smoke test of the current code; a first short idempotent part checked | **applied** | the smoke test is the referee's (§5.5); the idempotent part: test (vi), §5.6 |
+| 12 a failed chunk is logged and the part continues | **applied** | `42_prod.run` (exit 3 at the end with the list) |
+| 13 the 14 `K > 0` types before the Koszul stage | not applied (can wait) | §5.8 item 1 |
+
+One description of the referee is corrected (R42 Q5(c)), not its repair: a relation chunk started with an incomplete
+idempotent file does **not** skip the first types that need a missing idempotent — `Idem.get` **builds** a missing one
+on the fly (certified, with the chunk's own random stream; it is then stored in that chunk's `meta.idem`); a first type
+is skipped only if such a build fails. The repair (refuse unless complete) is right all the same: on-the-fly builds cost
+time in every chunk that needs them, and a failed build would drop first types.
+
+### CURRENT STATE [after R42] (2026-12-04 04:36 by `date`) — repairs applied and tested; production planned, not started; nothing of the fixer running
+
+* The front-42 fixer ran 2026-12-04 from ≈ 03:24 (clock) after the referee's report R42 (`proofs/R42_referee.md`,
+  read in full). Repair items applied / not applied: REVISION NOTES above. Code changes and every test: §5.6; the
+  exact production commands, memory and time limits: §5.7; open tasks before the Koszul stage: §5.8.
+* **Production root** `CB/proofs/prod_D6_w6/` holds only the plan (`lists/`, `manifest.json`; written 04:12:49, log
+  `42_logs/fix_prod_plan.log`, checked by `42_plancheck.py check`, log `fix_prod_plan_check.log`): 659 cartan chunks
+  of 50 first types, 757 rel chunks (at most 50 first types, within the memory budget of §5.7), 10 idem lists. **No
+  stage has been started.** The root is untracked and not git-ignored — it must not be committed (≈ 0.7 GB at the end).
+  It lies in a folder synced by iCloud (§5.7: conflict copies appeared once and were removed; a `.nosync` root avoids it).
+* Limits measured for the run (§5.7): rel ≤ 2.4 GB per process at the budget (`--mem-gb 4`), cartan ≤ 2.6 GB
+  (`--mem-gb 4`), idem ≤ 0.9 GB (`--mem-gb 2`): 10 parts of a stage fit in 40 GB by their limits.
+* Tests (§5.6): (i) the repaired code on the 100 pilot types with production flags = the repaired pilot over ℚ and
+  bit for bit = the referee's smoke output; (ii) a forced guard failure is flagged, stored without rows, reported by
+  `status`, and healed by the in-chunk retry; (iii) truncated outputs are recomputed (= the originals); (iv) the rel
+  stage refuses partial or uncertified idempotent files; (v) end to end on test roots (also with rel chunks split by
+  the budget); (vi) a first 300-type idempotent part with the present `42_idem.py`: all certified, = the pilot sets.
+* Rules: see the fixer's hand-back; logs of this round are `42_logs/fix_*.log` (outputs in the fixer's scratch folder
+  `<scratchpad>/42fix_parts/`).
+
 ### CURRENT STATE (2026-12-04 02:03 by `date`) — all sections written; front 42 handed back; nothing running
+
+*[after R42] Superseded by the block above; kept on record. Its "to resume production: §5.2b" now reads §5.7.*
 
 * Front 42 ran 2026-12-03 23:48 – 2026-12-04 ≈ 02:00 (clock). Read: 39 (all), STATUS rows 26, 29–40, 35 (§§0–7),
   29 §§4.4–6.1, 26 §1.1, CONVENTIONS; R35b §§2–5 (at the coordinator's request, 00:10). Not read: `41_*`, `R39_*`.
@@ -41,7 +90,9 @@ pipeline — theory, a fast engine, validation, a pilot, a production plan — w
   (§7). Pilot of 100 random first types (§4): every rule held; **two predictions failed** (P4 D blocks, P5 at the 37
   C blocks with `T = V`) through an evaluation artefact — 4 value sets cannot separate the 6 colour sums of run sums
   [proved here, §4.3] — repaired (`--QD 8`) and re-run: all checks hold; exact `klrw` checks of pilot blocks (§4.4).
-  Production driver `42_prod.py` (chunks, checkpoints, status; §5.2b).
+  Production driver `42_prod.py` (chunks, checkpoints, status; §5.2b). *[after R42] Repaired after the referee's report
+  (per-block failure flags, atomic writes, completeness tests, a durable root, rel chunks cut by a memory budget):
+  §5.6; the exact production commands: §5.7; open tasks before the Koszul stage: §5.8.*
 * **Not ready.** The **14 types with shifted sources** (`K > 0`): Proposition 42.3 (lift of the central idempotent
   modulo the radical) is proved but not implemented; a re-cut at another state exists for at most 3 of them (§2.3);
   their blocks (1.1 % of all) are skipped. The Koszul complex at 1 666 274 summands needs a level-wise rewrite of 39's
@@ -165,6 +216,16 @@ complement `W`: its source). (Y-ii) holds by construction (`W` is cut from its s
 (§2.1, "no cycles", computed exactly). `Y_1`: no shifted summand and `min δ(x → y) ≥ 0`; `B_y` = the `δ = 0` push–pulls
 (= all of `Hom_0` for `y ∈ Y_1`, by (a)'s argument); for the rare `y ∉ Y_1` only `δ = 0` push–pulls are used.
 
+**[after R42] (Y-i) is a hypothesis of the rank certificate below, not a side remark** (R42 Q1, E7). The certificate
+proves `dim Ann = 1` only through (c), and (c) needs (Y-i). Without it the argument breaks in a way the certificate
+cannot see: the code stops as soon as the rank reaches `n_0 − 1` (early stop), and `Ann` with subsets `B_y` is a left
+ideal of `A_0`; if (Y-i) failed, a one-dimensional `Ann` could be `κε_W` for a one-dimensional factor `W ≠ T` whose
+state was not yet visited — a wrong idempotent with a valid-looking certificate. (Y-i) holds for whole `W` (`P′_t =
+P_W` is indecomposable) and, for complement `W`, by the exact "no cycles" computation of §2.1 (0 of 10 184). Since the
+repair, `42_idem.py` re-asserts (Y-i) for every type it builds: `T` must not occur (with any shift) in the
+decomposition of `P′_y` for any state `y ∈ Y` that is the source of a complement type; the record carries `Yi`, and a
+type that fails it is not built (§5.6).
+
 **The rank certificate [proved here].** The code evaluates `a_i b` (`a_i = Φ_{D_i}`, `b ∈ B_y`; resp. `a_ibc`) by the
 walker at the base point (class coefficients on `M_x`, `Q` value sets), and computes the rank `r` of the `n_0 × (…)`
 evaluation matrix mod `P` (after a random projection). Evaluation and reduction mod `P` can only lower ranks, and the
@@ -172,6 +233,13 @@ true rank is `≤ n_0 − 1` by (c). So **`r = n_0 − 1` proves `dim Ann = 1`**
 mod `P` of the true rational coefficient vector of `g_T` (up to scale); the normalisation `μ` is read off `a² = μa`.
 Hence the coefficients `γ_D` of `g_T = Σ_D γ_DΦ_D` are **exact mod `P`** [computed, exact mod P]; their rational lifts are
 obtained by rational reconstruction [computed, probabilistic; exact `klrw` checks in §2.4].
+**[after R42] Said plainly (R42 E5):** the stored `γ_D` (fractions) of all idempotents of this front are **rational
+reconstructions** of residues mod `P`; what is certified is their reduction mod `P` (given (Y-i), above), nothing over
+ℚ. They are exact over ℚ only where an exact check was made: 10 types in §2.4 (front 42), 28 types in R42 Q3(i) (the
+referee's own `klrw` code). An exact certificate of all 10 170 (`g̃² = g̃`, `g̃b = 0` over ℚ) is an open task before
+the exact certificate of the relations (§5.8, repair 5). (The referee's remark that the certificate's logic is tighter
+than written here — the computed kernel is the reduction of the rational kernel `κg_T` because `rank_P ≤ rank_ℚ ≤
+n_0 − 1`, and `μ ≢ 0` makes the `γ_D` `P`-integral — is R42 Q1; it does not lift the reconstruction to ℚ.)
 
 *Consequences.* No `g_W` is needed (no recursion, no depth 46), no splitting pair is chosen (R35b's warning that
 `split_summand` must not be used at multiplicity `≥ 2` does not concern this construction), and the multiplicity case is
@@ -429,6 +497,29 @@ their certificates held (and an evaluation can only lower a rank, so a held cert
 and the validations of §3.3 used `Q = 8 ≥` the number of colours (`D_6 ω_6` took `Q = 4` from 39's memory-bound
 setting of the full-orbit engine). Hence: **no rule failed; the evaluation was not faithful** for the identity coset.
 
+*[after R42] A second effect: the start points* (R42 Q2, E8; the referee's own computation, labelled as such). The
+explanation above is the main effect but not the whole story. The start points `g` of a D block are random and few
+(`⌈max(3·#runs + 8, 2k + 8, 40)/Q⌉`, i.e. 5–12 points). A colour whose strands are split into several runs contributes
+further `q`-only directions whenever the sampled `g` do not separate the non-trivial isotypic part of that colour: for
+colours 2 and 5 (two strands, two singleton runs) the difference of the two run sums is `±(q_0 − q_1)·sgn(g_c)`, and if
+every sampled `g` has the same `g_c` it is one more `q`-only column. The referee tested all 22 764 whole states with
+its own code (`R42_runsum.py`, its random points and value sets, 42's point counts; log `R42_logs/runsum_all_whole.log`,
+exit 0) [verified independently, by the referee]:
+
+| `Q` (value sets for D) | run-sum columns of full rank | rank `= #runs − max(0, 6 − Q)` exactly |
+|---|---|---|
+| 4 | 0 / 22 764 | 22 754 (10 lose a third dimension) |
+| 5 | 0 / 22 764 | 22 722 (42 lose a second dimension) |
+| 6 | 22 621 / 22 764 (143 fail; another draw of points removes them) | 22 621 |
+| 8 | **22 764 / 22 764** | 22 764 |
+
+So `QD = 8` (a margin of 2 over the 6 colours) held at every whole state in the referee's draw; this is a heuristic
+margin, not a theorem. A residual failure is caught by the run-sum guard; since the repair it is **flagged per block
+and retried** with other value sets and more points (§5.6), instead of being stored with zeroed run-sum coordinates.
+For `sl_8 ω_4` (7 colours) the planned `QD = 8` has a margin of 1 only: use `QD ≥ #colours + 2` (repair 4, §5.8).
+The C blocks with `T = V` heal themselves (a failed certificate adds start points), the D blocks did not before the
+repair.
+
 *Repair* (`42_rel.py --QD 8`): D blocks and C blocks with `T = V` are computed on a second engine with 8 value sets (the
 first 4 are the main engine's; the same idempotent coefficients, cosets and arrow choices). Re-run on the pilot
 [computed]:
@@ -485,12 +576,12 @@ of a core), so the CPU-h are upper-side]
 
 | stage | per unit (measured) | CPU-h | memory per process | wall, 3 processes | wall, 6 / 8 processes |
 |---|---|---|---|---|---|
-| (1) Cartan rows `[q^{≤3}]C′` (§6) | 100 complement first types 433 s; 100 whole ≈ 30 s | ≈ 12 (≈ 1.5 with the per-state pass, not implemented) | ≤ 1.6 GB | ≈ 4 h | ≈ 2 h / 1.5 h |
+| (1) Cartan rows `[q^{≤3}]C′` (§6) | 100 complement first types 433 s; 100 whole ≈ 30 s | ≈ 12 (≈ 1.5 with the per-state pass, not implemented) — *[after R42] re-measured: ≈ 49 ms per state (7205 states in 354 s), 321 573 states in the 659 chunks of 50 → ≈ 4.4 CPU-h + ≈ 6 s set-up per chunk ≈ 5.5 CPU-h* | ≤ 1.6 GB — *[after R42] up to 2.57 GB (the densest chunk, 7205 states; §5.7)* | ≈ 4 h | ≈ 2 h / 1.5 h |
 | (2) idempotents, 10 170 with `K = 0` (§4.1) | 0.86 s mean | ≈ 2.4 (≈ 1.1 if the pilot's 5755 are reused — by hand: the driver recomputes them) | ≤ 1.6 GB | ≈ 0.4 h | ≈ 0.2 h |
-| (3) relations, `--QD 8` (§4.2–4.3) | whole 8.9 s, compl. 17.5 s, mult-2 55 s per first type | **≈ 111** | ≤ 2.6 GB measured (allow 3.5 GB: all 10 170 idempotents loaded) | **≈ 37 h** | ≈ 19 h / 14 h |
+| (3) relations, `--QD 8` (§4.2–4.3) | whole 8.9 s, compl. 17.5 s, mult-2 55 s per first type | **≈ 111** | ≤ 2.6 GB measured (allow 3.5 GB: all 10 170 idempotents loaded) — *[after R42] wrong for chunks of 100 consecutive first types: memory grows within a chunk with its blocks, and 50 consecutive first types reach 3.8× the 2-paths and 6.5× the `Σk²` of the chunk measured; the plan now bounds every rel chunk by the measured chunk, §5.7* | **≈ 37 h** | ≈ 19 h / 14 h |
 | (4) merge/check (`42_prod.py status`, exact rank/shape counts) | — | < 0.5 | < 2 GB | < 1 h | — |
 | (5) Koszul complex (§5.3) | — | 4–12 (estimate; needs the level-wise rewrite) | target < 9 GB | 4–12 h (one process) | same |
-| (6) verification (§5.3) | — | ≈ 40 (estimate) | ≈ 2–4 GB | ≈ 13 h | ≈ 7 h / 5 h |
+| (6) verification (§5.3) — *[after R42] must be an exact certificate (R39 Prop. C, 41 Lemma 41.1), not `39_verify.py`; the figures of this row were estimated for `39_verify.py` and do not apply; cost not yet measured* | — | ≈ 40 (estimate, for `39_verify.py`) | ≈ 2–4 GB | ≈ 13 h | ≈ 7 h / 5 h |
 | **total** | | **≈ 170–180** | | **≈ 60–70 h** | **≈ 33 h / 27 h** |
 
 **Against front 39's estimate** (≈ 0.5 s per pair, ≈ 1300 CPU-h for the relations): the walker is ≈ 300× faster per
@@ -506,8 +597,20 @@ chunks reuse right parts (`g_U Z_UV g_V`): 1.6 % reuse with the pilot's random f
 
 **Storage** [measured]: 64 bytes per block (gzip) → ≈ 0.6 GB of relation chunks (330 files of ≈ 2 MB, scratch folder);
 Cartan output ≈ 6.6·10⁶ `[q²]` and 2.7·10⁷ `[q³]` entries (scratch); idempotents ≈ 1 MB (`42_data`).
+*[after R42] All under the durable root `CB/proofs/prod_D6_w6/` now (R42 E3): 757 rel files, ≈ 54 bytes per block in
+the repaired output of test (i) → ≈ 0.5 GB; 659 cartan files, ≈ 3.8 KB per complement first type (chunk of types
+32300–32399: 379 KB) → ≈ 0.1–0.2 GB; 10 idem files ≈ 1 MB (300 rows: 26 KB); in all ≈ 0.7 GB, untracked (§5.7).*
 
 ### 5.2b Stages, chunks, checkpoints (`42_prod.py`; only `plan` and `status` were run)
+
+*[after R42] This subsection describes the driver of commit 8ab99be and is kept on record; it is superseded by §5.6
+(the repaired driver) and §5.7 (the exact commands). Corrected points: the root is no longer the session scratch folder
+(R42 E3) but `CB/proofs/prod_D6_w6/`; "skips chunks whose output exists" is replaced by "skips chunks whose output is
+complete" (R42 E2: a truncated output counted as done; writes are now atomic); the relation stage checked only that
+the idempotent files exist and now refuses unless they are complete; a failed chunk no longer stops its part; the
+idempotent outputs moved from `42_data/` to `ROOT/idem/`; cartan chunks have 50 first types, rel chunks at most 50
+within a memory budget (§5.7: 757 rel chunks), idempotent lists 10. The plan of 01:13 under the scratch folder is
+obsolete.*
 
 `python3 proofs/checks/42_prod.py plan` writes the chunk lists and a manifest under `ROOT = <scratch>/42_parts/prod_D6_w6/`
 (written 01:13: 330 cartan chunks and 330 relation chunks of 100 consecutive first types, 3 idempotent lists of
@@ -534,6 +637,17 @@ of work lost on an interruption; the idempotent stage uses `42_idem.py`'s own ch
   ≈ 40 CPU-h at 39's per-component rate if the evaluation is done with the walker (per-product costs are ≈ the same as at
   `sl_7 ω_3`, §3.1, §3.3); 39's per-process memory (≈ 4 GB, it holds the complex) must be reduced by reading the complex
   by levels.
+* **[after R42] Correction (R42 E4, repair 9): stage (6) must be an exact certificate, not `39_verify.py`.** The bullet
+  above (kept on record) planned 39's verification — `d² = 0` in the evaluation form, modulo the same prime `P`. R39 E1
+  showed that such a re-check modulo the same prime cannot detect a wrong rational reconstruction (R39 Prop. B), and
+  this front had not read R39 when it wrote the plan. Stage (6) is therefore an **exact certificate** in the sense of
+  R39 Prop. C and `41_exact_certificate.md` Lemma 41.1: per block, exact evaluation of the 2-paths at finitely many
+  integer points with the rank bound `rank_ℚ M ≥ b = [q²]C′_TV` (certifiable by a rank modulo some prime of the
+  integer evaluation matrix, Lemma 41.1(iii)) and exact vanishing of every stored row; at D blocks and C blocks with
+  `T = V` at least 6, better 8, integer value sets (one orbit loses the colour sums, §4.3; 41 uses 8 orbits). Its
+  inputs are what §7 stores, **after** two preconditions: exact idempotents (repair 5, §5.8) and no flagged block left
+  (§5.6). Its cost at `D_6 ω_6` is to be measured on the pilot first (41 §7.2 gives an order of magnitude); the ≈ 40
+  CPU-h of the table were for `39_verify.py`.
 
 ### 5.4 Which case is cheapest: `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4` (by counts)
 
@@ -555,6 +669,321 @@ of the three on every count**: fewest types, fewest complements in absolute numb
 `|G|` together with `sl_8 ω_4`, one strand less. `E_6 ω_1` is next (≈ 1.5 × the blocks, `|G|` doubled, so walker states
 up to twice as large); `sl_8 ω_4` is ≈ 3 × in types and blocks and has three times the complements — and neither has
 its family certified to the extent of 29 (29 §7: estimates only).
+
+### 5.5 [after R42] The referee's independent checks (R42), entered here and labelled as the referee's
+
+All of this is **the referee's work** (`proofs/R42_referee.md`, its scripts `checks/R42_*.py`, logs `checks/R42_logs/`,
+all cited logs "# watchdog: exit 0" unless said otherwise); front 42 did not redo it. Verdict of R42: the production
+run may start "after these fixes" (repairs 1, 2, 3, 7; recommended 6, 11) — the fixes are §5.6.
+* **Theorem 42.2, Propositions 42.1, 42.3 — checked by reading, line by line, correct** (R42 Q1). Additions of the
+  referee: (Y-i) is a hypothesis of the certificate (entered in §2.2); the certificate's logic is tighter than written
+  (`rank_P ≤ rank_ℚ ≤ n_0 − 1` forces the computed kernel to be the reduction of `κg_T`); **Rule SHORT is defined by a
+  theorem** at every arrow between `K = 0` types (min `δ ≥ 0` by (d′), one parity by 26 Lemma 26.4, so min `δ = 1`;
+  Cor. 38.7′ with `k = 1` makes the `δ = 1` push–pulls span `Hom_1 ≠ 0`), and "exactly one `δ = 1` coset" at whole
+  arrows follows from `[q¹]C′ = 1` and Cor. 38.7′ — so the two `assert`s of `42_rel.Pipe.arrow` cannot fire on the
+  production types except through a false zero of the evaluation; a **cleaner proof of Proposition 42.3** (`J = ker π`
+  for the `(T,T)`-corner map `π: A_0 → κ`, so any idempotent with `π(e) = 1` and `Ae` indecomposable has image `≅ P_T`
+  without the conjugacy-of-lifts argument; Dickson's criterion valid since `P > dim A_0`). Prop. 42.1 confirmed also
+  with **other reduced words** of `w_0` for runs of length 3, 4 in the referee's `klrw` construction.
+* **Idempotents, exactly in `klrw`, the referee's own construction** (`R42_klrw.py`, no 42_* import, seeds 20421 /
+  20422, predictions `R42_data/pred_R42.txt` written first) [verified independently, by the referee]: 28 types (14
+  with a multiplicity-2 summand): `g ≠ 0`, `g² = g` exactly, `g` central in `A_0`, `gΦ_D ∈ ℚg` for every `D`, the class
+  test (`g b = 0`, `g b c = 0`), two controls detected — all True (logs `R42_logs/klrw2_idem.log`,
+  `klrw_idem_p0of2.log`). Three types of the referee's sample 1 (25178, 24544, 29824) were **not** checked (its run too
+  slow / killed at its 3 GB limit; logs kept under names saying so).
+* **Relation blocks, exactly in `klrw`** (same code) [verified independently, by the referee]: 18 blocks (sample 1) and
+  132 blocks (sample 2: W 48, C 68, D 10, C with `T = V` 6; 38 with a multiplicity-2 type): every stored whole–whole
+  coset is the unique `δ = 1` coset, every stored relation row vanishes exactly, and the rank over ℚ of the `k`
+  products equals `k − #rows = [q²]C′_TV` of the Cartan file — **150 / 150, every check True**. The referee's control
+  ("first coefficient + 1") was vacuous at 19 blocks where the 2-path through that middle is itself zero, predicted
+  exactly by `R42_ctrl.py` (a weakness of the referee's control design, noted by the referee).
+* **Stage-1 comparisons** (`R42_stage1.py`, own exact RREF over ℚ) [verified independently, by the referee]: 42's
+  output files against stored relation files, 251 690 blocks (`D_5 ω_5` 138 220, `sl_6 ω_3` 79 784, `D_6 ω_1` 26 949 +
+  6737), all equal over ℚ, none missing or extra; the failing `Q = 4` `D_6 ω_1` run: W 6637 equal, D 0/100 equal (as
+  §4.3 says) — and it **still wrote relation rows for the failing D blocks with no per-block mark** (the origin of
+  repair 1). The `sl_7 ω_3` comparison against 39's output was not redone by the referee.
+* **Production smoke test** (a run of 42's code of commit 8ab99be by the referee, as `42_prod.py` would call it, on all
+  100 pilot first types in one process; comparison by the referee's `R42_smokecmp.py`; logs
+  `R42_logs/smoke_prodconfig_100types.log`, exit 0, 1537 s, peak 2.84 GB, and `smokecmp_100types.log`, with a
+  negative control 200/200 detected): 32 030 = 32 030 blocks, row spaces equal over ℚ W 13 892, C 18 048, D 53, C with
+  `T = V` 37; arrow cosets 61 879/61 879 equal. **Memory grows within a chunk** (1.04 GB after 10 types, 1.87 GB after
+  60, 2.84 GB after 100; ≈ 25 MB per complement first type) — the reason for the chunk size of §5.7.
+* **Cost model** (`R42_cost.py`, from 42's pilot outputs) [verified independently, by the referee]: 111.0 CPU-h
+  (± 7.4 at one standard error; 104.8 size-adjusted — the pilot's types have ≈ 12 % more 2-paths than the population).
+* **Skipped blocks** (`R42_kpos.py`, from 29's arrows and 42's decomposition) [verified independently, by the referee]:
+  9 576 078 blocks (W 4 827 578, D 22 764, C 4 725 736), 105 868 skipped (W 40 484, D 631, C 64 753) — 42 §5.1's
+  numbers; `42_prod.py status` now checks the final counts against them.
+* **Housekeeping** (R42 Q6, `R42_house.py`): 36 of 46 logs end "# watchdog: exit 0"; 7 failed / stopped runs kept under
+  names saying why; 3 logs of runs under a minute have no watchdog line (`count_D6_w6.log`, `selftest_cosets_A6_w3.log`,
+  `selftest_cosets_D6_w6.log`; the last two are cited in §3 — they end with their RESULT line; R42 E10). The pilot's
+  prediction file predates every pilot run. **Scripts changed after logs that 42 cites** — see §5.6 (the referee's table
+  is reproduced there).
+
+### 5.6 [after R42] The repairs: code changes, which logs predate them, tests
+
+**Code changes** (2026-12-04 from 03:28 by the clock, by the front-42 fixer; the version before is commit `8ab99be`).
+Every log in `42_logs/` whose name does **not** start with `fix_` ran code of `8ab99be` or earlier; the `fix_*` logs ran
+the repaired code (`42_rel.py` and `42_idem.py` print the first 16 hex digits of the SHA-256 of `42_rel/42_lib/42_idem`
+at their head; outputs carry the full SHA-256 in `meta.code_sha` / `code_sha`).
+
+| script | what changed | repair |
+|---|---|---|
+| `42_lib.py` | `jdump` is atomic (temporary file `.<name>.tmp<pid>` in the same directory, flushed with `fsync`, then `os.replace`); new `atomic_text` for small text files. Nothing else. | 2 |
+| `42_rel.py` | per-block flag `fail` naming the failed guards / checks, **no rows** (`r = None`; `X = None` when the coordinates failed) — W/D guards: `N` singular, coordinates not constant, not reconstructed; D: run-sum system not of full rank, run-sum coordinate not reconstructed; C: certificate fails, kernel row not reconstructed (`rmod` kept); checks: (H-a), (HI), `b = [q²]C′`, rank `X = b`, rank `= b + #runs`, `idsame`. **Retry** of a flagged block inside the chunk (`--retry`, default 2) on a retry engine with `--QR` (default `max(12, Q, QD)`) value sets drawn with value-set seed `39 + attempt`, a fresh random stream, more points (D: `× (1 + attempt)`; C with `T = V`: `5(1 + attempt)` extra points, `4 + 2·attempt` rounds), the same arrow elements and idempotent coefficients; the record keeps `attempt`, `eng`, `fail_history`. `rank_mod` (rank of `x̄` mod `P`) at W and D blocks. `meta.flagged`, `meta.first_types_skipped`, `meta.retry`, `meta.QR`, `meta.stat_retry`, `meta.code_sha`. As long as no block is flagged, the main and the QD engines draw exactly the random numbers of `8ab99be` (test (i)). | 1, 4 (part), 6 |
+| `42_idem.py` | `--out PATH` (output and `--resume` checkpoint); a checkpoint that cannot be read is logged and the part starts afresh (it crashed before); the final file has `partial: false`, `n_requested`, `seed`, `code_sha`; old statistics kept on resume; **(Y-i) re-asserted per type** (`Yi`; a type failing it is not built). | 2, 10 (E7) |
+| `42_prod.py` | rewritten: durable default root `CB/proofs/prod_D6_w6/`, absolute paths, lists and manifest written atomically; a chunk counts as done only if its output is **complete** (readable, not partial, for its list of types) — absent, unreadable, truncated or partial outputs are recomputed; the rel stage **refuses** (exit 2) unless every idempotent file is complete with every row built and certified, and every cartan chunk it needs is complete with all checks true; a failed chunk is logged and the part continues (exit 3 at the end, listing the failed chunks); idempotent outputs under `ROOT/idem/` (no longer `42_data/`); 50 first types per cartan chunk; **rel chunks of at most 50 consecutive first types inside one cartan chunk with `Σ s1 ≤ 38 096` and `Σ s2 ≤ 198 502`** (`s1` = the 2-paths of a first type, `s2` = `Σ_V k_TV²`; the values of the chunk whose memory was measured, §5.7; `--rel-budget`; the manifest names the cartan chunk of each rel chunk, `rel_cartan`); 10 idempotent lists; `--seed` passed through; `status` lists flagged blocks, first types skipped, idempotent rows (built / certified / (Y-i)), and at the end checks the block counts against §5.1 (9 470 210 computed, 105 868 skipped); `status --files` for any 42_rel outputs; `plan --types FILE` for test plans. | 1, 2, 3, 7, 12 |
+| `42_fixtest.py` | new: the comparisons of the tests below (own RREF over ℚ; no change to any computation). | — |
+| `42_plancheck.py` | new, read-only: states per cartan chunk, `(s1, s2)` per rel chunk, the budget, and a static check of a plan (every first type once, in order; rel chunks inside their cartan chunk; sizes within the budget; idem lists = the 10 170 types with `K = 0`). | 7 |
+
+Versions at hand-back (first 16 hex digits of SHA-256; mtime by the clock): `42_rel.py` 4b0409ebc6475bb8 (03:34:06),
+`42_idem.py` c42fae96842c1991 (03:34:44), `42_lib.py` 8a123fdb64970a25 (03:30:11) — the versions printed at the head
+of **every** `fix_*` log that runs them (22 logs); `42_prod.py` d91dc84e2bedf1ec (04:11:01; the budget, the last
+change) — the version that wrote the production plan and ran test (v′) (`manifest.plan_code_sha`); test (v) and the
+logs `fix_B3_*`, `fix_B4_*` ran the driver before the budget (same `run`/`status` code apart from the cartan chunk of
+a rel chunk, which (v′) tests); `42_fixtest.py` c027f01e2251c3fb, `42_plancheck.py` ce63a1bc1646501d. One log ran a
+superseded `42_lib.py`: `fix_cartan_chunk323.log` (started 03:30:01, before the atomic `jdump` of 03:30:11; the
+computation is unaffected — only how the file is written).
+
+Not changed: `42_cartan.py` (its output is written through `42_lib.jdump`, hence atomically now), `42_decomp.py`,
+`42_count.py`, `42_recut.py`, `42_klrw.py` (its block selection already skips blocks without rows), `42_selftest.py`,
+`42_time.py`.
+
+**Scripts changed after logs that 42 cites — the referee's table (R42 Q6), entered [after R42].** Versions
+reconstructed by the referee from the commits `f4b49f5` (01:27), `ee898a9` (01:36), `8ab99be` (02:06):
+
+| script (mtime) | decisive logs started before the change | what changed | consequence (the referee's assessment) |
+|---|---|---|---|
+| `42_rel.py` (01:41:53; also 01:36) | pilot0–2 (01:26–01:29), pilotD (01:41:19), `D6_w1` `Q4` / `Q4_QD8` (01:40:58), `A6_w3_vs39`, `D5_w5_vsR31`, `D6_w1_vs36`, `A5_w3_all_final` | `--kinds`, `--QD`, kind "S"; the `K > 0` skip test moved below the kind test (the default W/C path unchanged by reading) | the pilot's W/C blocks come from an earlier version; the referee's smoke test re-ran the version of `8ab99be` on all 100 pilot types: all 32 030 blocks reproduced exactly |
+| `42_lib.py` (00:37:03) | all four `selftest_*`, `idem_*_stored`, `idem_D6_w6_sample`, `rel_A6_w3_vs39`, `rel_D5_w5_vsR31` (00:33:26), cartan pilot, `time_D6_w6_whole`, early klrw logs | not separable (one commit 00:06 → 01:10) | the `sl_7 ω_3` and `D_5 ω_5` reproductions ran on the old lib; the referee's stage-1 comparison checks the files, whichever version made them |
+| `42_idem.py` (01:00:38) | idem pilot sets a/b (00:42) | `load`, `--list`, `--resume`, partial dumps every 200 types, `--recut`, whole summands first, accumulated random projection with early stop (partly before 00:42) | the production idempotent stage had not been run on `D_6 ω_6` in its present form — done now, test (vi) below |
+| `42_klrw.py` (01:48:50) | `klrw_rel_D6_w6_pilot` (01:47:00) | recursion limit 20 000; block selection excludes failed certificates and requires `0 < #rows < k`; `--kmax` | 42's own klrw relation check ran on an earlier selection rule; the referee's klrw checks do not depend on it |
+
+And the repairs of today (table above) postdate **every** log of `42_logs/` except the `fix_*` logs.
+
+**Tests of the repaired code** (each under the watchdog, logs `42_logs/fix_*.log`, outputs in the fixer's test folder
+`<scratchpad>/42fix_parts/`; comparisons by `42_fixtest.py`, own RREF over ℚ) [computed]:
+
+*(i) Nothing else changed: the repaired pipeline, production flags, the 100 pilot first types.* `42_rel.py D6_w6 --list
+42_data/pilot_types_D6_w6.txt --c2 42_data/cartan_D6_w6_pilot.json.gz --idem <pilot sets a, b> --Q 4 --QD 8` in one
+process — exactly the referee's smoke command with the repaired code (log `fix_B1_pilot100_prodflags.log`, exit 0,
+1290 s, peak 2.91 GB; every statistic has the same count as the smoke run; 0 blocks flagged, 0 first types skipped;
+`rank_mod = b` at 13 892/13 892 W blocks and `= b + #runs` at 53/53 D blocks):
+* against the **repaired pilot** (pilot0–2, then pilotD, pilotS; `42_fixtest.py pilotcmp`, log
+  `fix_B1_cmp_vs_repaired_pilot.log`): 32 030 = 32 030 blocks, none missing on either side; row spaces **equal over ℚ**
+  W 13 892/13 892, D 53/53, C 18 048/18 048, C with `T = V` 37/37; certificates 18 048 + 37 hold; arrow cosets 61 879
+  equal; idempotent coefficients and cosets 5699 equal;
+* against the **referee's smoke output** `R42_data/smoke_rel.json.gz` (code of `8ab99be`; `42_fixtest.py relcmp
+  --exact`, log `fix_B1_cmp_vs_R42_smoke_exact.log`): **every stored field of every block identical** (rows, `X`, `b`,
+  `bfull`, `rank`, `cert`, `pts`, `proj`, `rmod`, `idsame`, `HI`; only the new fields and the timings excluded) at
+  32 030/32 030 blocks — so with no block flagged the repaired code computes bit for bit what `8ab99be` computed;
+* the referee's own comparison script, reused unmodified (`R42_smokecmp.py` on the new output, log
+  `fix_B1_R42_smokecmp_reused.log`): all its comparisons hold, as for its smoke run.
+
+*(ii) A forced guard failure is flagged, no silent rows, `status` reports it.* The failing run of §4.3 repeated with
+the repaired code, retries off: `42_rel.py D6_w1 --sample 100 --compare --Q 4 --retry 0` (log
+`fix_B2_D6w1_Q4_retry0.log`, exit 0, 11 s): **100 D blocks flagged** (`fail` = "D: run-sum system not of full column
+rank at these points (guard); D: identity components give a different D(T); D: rank of the full coordinate matrix !=
+b + #runs"), stored **without rows** and without `X`; W 6637/6637 equal to 36's stored relations, `rank_mod = b`
+6637/6637. `42_fixtest.py flagcheck` (log `fix_B2_flagcheck.log`): 100 flagged, 0 of them with rows or `X`, 6637
+unflagged all with rows, `meta.flagged` = the flagged blocks. `42_prod.py status --files …` (log
+`fix_B2_status_retry0.log`): "FLAGGED blocks … 100", each listed with its reason, VERDICT "100 FLAGGED blocks". The
+same run with the default retries (log `fix_B2_D6w1_Q4_retry2.log`, exit 0, 17 s): the 100 blocks flagged at the first
+attempt were all **healed at attempt 1** (12 value sets of value-set seed 40, twice the start points), and then
+**D 100/100 and W 6637/6637 equal to 36's stored relations**; status (log `fix_B2_status_retry2.log`): healed 100,
+flagged 0. (Compare 8ab99be on the same input, `rel_D6_w1_vs36_Q4.log`: 100 wrong D blocks stored with rows.)
+
+*(v) End to end, with exactly the commands of §5.7 apart from the root* (run first, since (iii) and (iv) use its
+outputs; the driver commands are those of §5.7 with `--root` and the test's part counts; the watchdog limits were
+provisional — 5 GB cartan / 3 GB idem / 5 GB rel — before the measurements of §5.7 fixed 4 / 2 / 4). A test root `<scratchpad>/42fix_parts/e2e_root` planned for 6 first types (`9275 20199 20485 20813` whole,
+`31390 32056` complement): `42_prod.py plan --root … --types e2e_types.txt --rel-chunk 2 --cartan-chunk 2 --idem-parts 2`
+(log `fix_E2E_plan.log`: 3 cartan, 3 rel chunks of 2 first types — the last a complement chunk —, 2 idem lists with
+the 122 complement types with `K = 0` within distance 2). Then: `run rel --part 0/2` **before** cartan and idem →
+REFUSED, exit 2, listing the absent idem files and cartan chunks (`fix_E2E_rel_refused_before_cartan_idem.log`);
+`run cartan --part 0/2`, `1/2` (`fix_E2E_cartan_0of2.log` 54 s, 0.71 GB; `fix_E2E_cartan_1of2.log`), the same part
+again skips its finished chunks (`fix_E2E_cartan_0of2_rerun_skips.log`, 0 s); `run idem --part 0/2`, `1/2`
+(`fix_E2E_idem_0of2.log`, `fix_E2E_idem_1of2.log`, 61 + 61 rows, all certified, (Y-i) 122); an idem part resumed from
+a partial checkpoint (56 of 61 rows) finishes it and equals the uninterrupted file row for row
+(`fix_E2E_idem_0of2_resume_from_partial.log`, `fix_E2E_idem_resume_cmp.log`); `run rel --part 0/2`, `1/2`
+(`fix_E2E_rel_0of2.log` 30 s, 0.82 GB; `fix_E2E_rel_1of2.log`); `status` (`fix_E2E_status_final.log`, and after a
+cosmetic change of the driver — zero counts not printed — `fix_E2E_status_finalcode.log`): **VERDICT "all stages
+complete, nothing flagged"**; W 431, D 4, C 347, C with `T = V` 2; every check true. (The idem statistics there count
+127 rows where the files hold 122: an artefact of the partial file I wrote by hand for the resume test, which carried
+the statistics of the full part; the row count 122 is authoritative.)
+*(v′) The same after the rel chunks were cut by the budget (the last change of `42_prod.py`; §5.7).* A second test root
+`42fix_parts/e2e2_root`, the same 6 first types, `plan … --cartan-chunk 3 --rel-chunk 50 --idem-parts 2 --rel-budget
+600,1500` — a budget small enough to cut (log `fix_E2E2_plan_budget_split.log`): 2 cartan chunks, **5 rel chunks**
+`[9275 20199] [20485] | [20813] [31390] [32056]` (cut by `s1` in the first cartan chunk, by `s2` in the second),
+`rel_cartan = [0, 0, 1, 1, 1]`. `run rel` before the other stages → REFUSED, exit 2 (`fix_E2E2_rel_refused_before_cartan_idem.log`);
+`run cartan --part 0/1`, `run idem --part 0/1`, `run rel --part 0/2`, `1/2` (logs `fix_E2E2_cartan_0of1.log`,
+`fix_E2E2_idem_0of1.log`, `fix_E2E2_rel_0of2.log`, `fix_E2E2_rel_1of2.log`; each rel chunk called with the cartan
+file of its own cartan chunk, e.g. rel chunk 1 → `cartan_0000`); `status` (`fix_E2E2_status.log`): VERDICT "all stages
+complete, nothing flagged". Against the rel chunks of (v) (`42_fixtest.py relcmp`, log `fix_E2E2_cmp_vs_E2E.log`):
+784 = 784 blocks, none missing, row spaces equal over ℚ for every block (W 431, D 4, C 347, C with `T = V` 2), arrow
+cosets and idempotent coefficients equal; the first rel chunk, with the same list as in (v), is **identical in every
+stored field** (258 blocks). (A first attempt of this test did not run: my script used zsh, which does not split an
+unquoted variable into words; its empty comparison log is kept in the test folder as
+`fix_E2E2_cmp_vs_E2E_script_bug_zsh_no_wordsplit.log`.)
+
+*(iii) A truncated output is not done and is recomputed.* In the root of (v), three finished outputs were cut to half
+their bytes (`rel_0002`, `idem prod1`, `cartan_0001`; originals kept in `42fix_parts/e2e_backup/`). `status`
+(`fix_B3_status_with_truncated_outputs.log`): each "present but incomplete: unreadable (EOFError)", verdict "not
+complete" for all three stages; `run rel --part 0/2` → REFUSED, exit 2 (the idem file is unreadable;
+`fix_B3_rel_refused_unreadable_idem.log`); `run cartan --part 1/2`, `run idem --part 1/2` ("checkpoint UNREADABLE …
+starting afresh"), `run rel --part 0/2` recompute exactly the three cut outputs and skip the rest
+(`fix_B3_cartan_1of2_recompute_truncated.log`, `fix_B3_idem_1of2_recompute_truncated.log`,
+`fix_B3_rel_0of2_recompute_truncated.log`); the recomputed outputs **equal the originals** — rel 283/283 blocks every
+stored field identical, idem 61 rows equal, cartan `c2`, `c3`, checks and types equal (`fix_B3_cmp_recomputed_vs_original.log`).
+(8ab99be would have counted all three cut files as done.)
+
+*(iv) The rel stage refuses unless the idempotent files are complete.* In the root of (v): idem file 0 replaced by a
+partial checkpoint (56 of 61 rows) → `run rel --part 0/1` REFUSED, exit 2, "partial (56 of 61 rows)"
+(`fix_B4_rel_refused_partial_idem.log`); one row of an otherwise complete file marked uncertified → REFUSED, exit 2,
+naming type 25499 (`fix_B4_rel_refused_uncertified_idem_row.log`); the original file restored (byte-identical).
+
+*(vi) A first short idempotent part on `D_6 ω_6` with the present `42_idem.py` (repair 11).* The first 300 types of
+the production idem list 0 (every tenth of the 10 170 types with `K = 0`, from the first), `42_idem.py D6_w6 --list …
+--tag … --resume --out <scratchpad>/42fix_parts/idem_A11.json.gz` (log `fix_A11_idem_first300_of_part0.log`, exit 0,
+149 s, peak 0.87 GB, mean 0.46 s per type): **300/300 built, rank certificate `n_0 − 1` 300/300, (Y-i) 300/300**,
+`g² = g` at the base point on all value sets, the control detected. Against the pilot sets a, b (front 42's 5755
+idempotents of 00:42; `42_fixtest.py idemcmp`, log `fix_A11_idem_cmp_vs_pilot_sets.log`): the 156 types in both have
+equal `γ`, cosets and `g mod P`, equal `n_0` and rank; 144 types were not in the pilot sets.
+
+### 5.7 [after R42] Production: exact commands (R42 repairs 3, 7, 12)
+
+**The plan** [computed]. `python3 proofs/checks/42_prod.py plan` with its defaults wrote, at 04:12:49, the root
+`CB/proofs/prod_D6_w6/` (log `fix_prod_plan.log`): `lists/` — 659 cartan lists (50 consecutive first types each), 757
+rel lists, 10 idem lists (the 10 170 complement types with `K = 0`, round robin, 1017 each) — and `manifest.json`;
+nothing else. Static check `42_plancheck.py check` (log `fix_prod_plan_check.log`): every first type once and in
+order in the cartan lists and in the rel lists; every rel list inside the cartan chunk its manifest names; sizes as
+recorded and within the budget; idem lists = the 10 170 types once — **all hold**. `status` on it
+(`fix_prod_status_after_plan.log`): 0/659, 0/10, 0/757 complete. A first plan with 659 rel chunks of 50 (04:07) was
+replaced by this one before anything ran (its logs kept in the fixer's test folder as `*_50types_superseded.log`). The
+root is **untracked and not git-ignored**: do not `git add` it.
+
+**The root lies in a folder synced by iCloud** (`~/Documents` is a File Provider domain) [observed]. When I deleted the
+first plan and wrote the second under the same names within seconds, the sync brought back 1130 of the old lists as
+conflict copies named `… 2.txt`, cloud-only ("dataless"); I deleted them (the driver reads only the names of its
+manifest, so they were harmless) and re-checked the plan (log `fix_prod_plan_check_after_icloud_cleanup.log`, all
+hold; the root: `lists/` with 1426 lists and `manifest.json`, nothing else). For the run this means: ≈ 0.7 GB will be
+uploaded; a file replaced while the sync is busy (the idem checkpoints, rewritten every 200 types; a rerun chunk) may
+leave a `… 2.json.gz` copy, which the driver ignores; a file evicted to the cloud is downloaded when read (offline, it
+would read as unreadable and be recomputed). None of this changes a result. To avoid it, the root can be a folder that
+iCloud does not sync, e.g. `--root proofs/prod_D6_w6.nosync` on every command (plan first; iCloud Drive is known to
+skip names ending in `.nosync` — not tested here) — the coordinator's choice.
+
+**Why 757 rel chunks, not 659** [computed; measured]. A `42_rel.py` process holds every record of its chunk until the
+final write, so its memory grows with the chunk's blocks (R42: ≈ 25 MB per complement first type on the pilot; here:
+1.18 GB after 10, 2.29 GB after 50, 2.73 GB after 80 first types of the types 32300–32399 — ≈ 45 KB per block at
+the end). Consecutive first types are far from uniform (`42_plancheck.py density` on the 50-type plan, log
+`fix_plan50_rel_chunk_density.log`): types 32800–32849 have 144 953 2-paths and `Σ k² = 1 282 495`, against 38 096 and
+198 502 for types 32300–32349, the chunk measured — 3.8× and 6.5× (and 32850–32899, 32900–32947 are similar). With
+50-type chunks such a chunk could have needed several times the measured memory. The plan therefore cuts each cartan
+chunk into rel chunks of at most 50 consecutive first types with `Σ s1 ≤ 38 096` and `Σ s2 ≤ 198 502` (`s1` = the
+2-paths of a first type, `s2 = Σ_V k_TV²`; the budget = the measured chunk; no single first type exceeds it: max
+3760 and 38 340, log `fix_rel_chunk_budget.log`): 576 chunks keep 50 first types, 181 have fewer (down to 1 at the
+dense end of the numbering; log `fix_prod_plan_rel_chunk_density.log` lists the largest). No rel chunk is larger than
+the measured one in either measure. The relation spaces do not depend on the chunking (chunks are independent; test
+(i), and test (v′) with chunks cut by a budget); the stored start points and projection seeds do (one random stream
+per chunk).
+
+**Measured peaks** (each under the watchdog, exit 0, outputs in the fixer's test folder; "peak" is the watchdog's
+peak resident memory of the process tree, or the run's own memory line where a stage within the run is meant):
+
+| run | size | peak | time |
+|---|---|---|---|
+| rel, types 32300–32349 (= production rel chunk 724, at the budget), pilot idempotent sets + builds on the fly (log `fix_mem_chunk323_100compl.log`) | `s1` 38 096, `s2` 198 502; 16 202 blocks | 2.29 GB after its 50 first types | 1584 s |
+| the same process continued to 100 first types (types 32300–32399; 2× the budget; exit 0) | `s1` 76 143, `s2` 400 217; 32 607 blocks | 2.98 GB (2.73 after 80) | 2888 s |
+| rel chunk 754 (types 32921–32927: 7 dense complement first types, `[q²]C′` up to 126 in their rows; the second largest `s2`), same idempotent sets (log `fix_mem_rel0754_7dense_compl.log`) | `s1` 19 999, `s2` 197 303; 6751 blocks | 2.38 GB | 850 s |
+| rel chunk 320 (types 13600–13635: 36 whole first types; the largest whole chunk by `s2`), same idempotent sets (log `fix_mem_rel0320_36whole.log`) | `s1` 37 950, `s2` 194 730; 16 000 blocks | 1.93 GB | 569 s |
+| rel, the 100 pilot first types in one process (test (i)) | `s1` 67 600, `s2` 271 228; 32 030 blocks | 2.91 GB | 1290 s |
+| cartan, chunk 641 (types 32050–32099, the densest: 7205 states) | | 2.57 GB | 368 s |
+| cartan, types 32300–32399 (3664 states) | | 2.03 GB | 206 s |
+| idem, 300 types (test (vi)) | | 0.87 GB | 149 s |
+| driver `42_prod.py` itself (between chunks; `status`) | | < 0.2 GB | — |
+
+All three rel measurements: every check true, 0 blocks flagged, 0 first types skipped (`status --files`, logs
+`fix_mem_chunk323_status.log`, `fix_mem_rel0754_rel0320_status.log`). Their idempotents came from the pilot sets and
+test (vi) plus builds on the fly; in production all 10 170 are loaded at the start (a few MB) and none is built.
+
+**Limits per process and how many parts fit in 40 GB.** rel `--mem-gb 4` (1.7× the largest peak measured at the
+budget, 2.38 GB; even a chunk of twice the budget stayed at 2.98 GB); cartan `--mem-gb 4` (1.55× the densest chunk;
+most chunks need < 1 GB); idem `--mem-gb 2` (≤ 0.9 GB measured); status `--mem-gb 3`. So **10 rel parts fit in 40 GB
+even by their limits** (actual ≤ 2.4 GB each at chunks at the budget, ≈ 1–2 GB elsewhere: ≤ 24 GB for 10 parts);
+likewise 10 cartan parts (the 22 dense cartan chunks are 620–655, consecutive, so with round-robin parts they tend to
+run at the same time: ≤ 10 × 2.6 GB). The watchdog's limit is a kill threshold, not a reservation. The machine is
+shared (R41's referee runs there too): leave room for it.
+
+**Expected times** [estimates from the measurements]: idem ≈ 0.5–0.9 s per type → 1.3–2.4 CPU-h in all (8–15 min per
+list); cartan ≈ 5.5 CPU-h (§5.2); rel ≈ 111 CPU-h (§5.2; the referee's cost model 104.8–111 ± 7.4) → ≈ 9 min per rel
+chunk on average, at most ≈ 30 min; per part ≈ 111/N CPU-h — with 10 parts ≈ 11 CPU-h, ≈ 12–16 h wall on the shared
+machine.
+
+**Commands** (from CB, as they are; `N` = number of parts of the stage, `i = 0 … N−1`, one process per part; part `i`
+runs the chunks with index `≡ i mod N` one after the other, each in a fresh subprocess; the root is the default):
+
+```
+# (1) idempotents and (2) Cartan rows: independent, may run at the same time (e.g. idem N = 3 and cartan N = 7);
+#     idem: N <= 10 (10 lists)
+caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 2 --timeout 28800 --log proofs/checks/42_logs/prod_idem_${i}of${N}.log -- python3 proofs/checks/42_prod.py run idem --part ${i}/${N}
+caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 4 --timeout 43200 --log proofs/checks/42_logs/prod_cartan_${i}of${N}.log -- python3 proofs/checks/42_prod.py run cartan --part ${i}/${N}
+
+# check before (3): cartan 659/659 and idem 10/10 complete, idem rows 10 170 built / certified / (Y-i), no CHECK mark
+caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 3600 --log proofs/checks/42_logs/prod_status_$(date +%m%d_%H%M).log -- python3 proofs/checks/42_prod.py status
+
+# (3) relations, after (1) and (2) (it refuses with exit code 2 before, and says why); e.g. N = 10
+caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 4 --timeout 259200 --log proofs/checks/42_logs/prod_rel_${i}of${N}.log -- python3 proofs/checks/42_prod.py run rel --part ${i}/${N}
+
+# status at any time (read-only, ≈ 2–3 min when all 757 rel chunks are there): the same status command as above
+```
+
+The timeouts are wall-clock and generous: idem 8 h (all 10 lists in one part need ≤ 2.4 h), cartan 12 h (all of it
+in one part ≈ 5.5 h), rel 72 h (for `N ≥ 3`: ≤ 37 CPU-h per part; for `N < 3` use at least `2 × 111/N` h). A part that
+hits its timeout loses at most the chunk in progress (below).
+
+**When everything is done** `status` must show: cartan 659/659, idem 10/10 with rows 10 170 built, certified, (Y-i)
+10 170, rel 757/757, the line `ALL CHUNKS DONE: blocks 9470210 (expected 9470210: W 4787094, D 22133, C 4660983);
+skipped 105868 (expected 105868)`, FLAGGED blocks 0, first types skipped 0, and `VERDICT: all stages complete, nothing
+flagged`.
+
+**If a part stops.**
+* *The log does not end with `# watchdog: exit 0`* (killed at the memory limit or the timeout — the watchdog says
+  which —, the machine slept or rebooted): rename the log so that its name says why (e.g.
+  `prod_rel_3of10_killed_timeout.log`), then start **the same command** again. Complete chunks are skipped; the chunk
+  that was running has no output (writes are atomic; a leftover `.<name>.tmp<pid>` file is ignored and may be deleted)
+  and is recomputed; an idem part resumes from its checkpoint (every 200 types). If the kill was for memory, rerun that
+  part alone with `--mem-gb 6`.
+* *Exit code 3*: one or more chunks failed (non-zero exit or incomplete output); the part went on with the others and
+  its last line lists them; the traceback is in the log. Rerun the same command (only the failed chunks run). A chunk
+  that fails twice must be looked at before the Koszul stage.
+* *Exit code 2* (rel only): not ready; the `NOT READY` lines name the idem file or cartan chunk (absent, unreadable,
+  partial, a row not certified, a failed check). Run or rerun that stage first.
+* *Flagged blocks or skipped first types* in the final status (none expected; the in-chunk retries heal the known
+  failure mode, test (ii)): §5.8 item 6.
+* Do not run two processes on the same part, or the same stage with two different `N`, at the same time. `caffeinate
+  -i` prevents idle sleep only — not sleep on closing the lid, a reboot or a log-out.
+* The idempotent files stay under `ROOT/idem/` (≈ 1 MB; the relation chunks store the coefficients they use in their
+  `meta.idem`); copy them to `42_data/` afterwards if wanted.
+
+### 5.8 [after R42] Open tasks before the Koszul stage (R42 repairs 4, 5, 8, 9, 13 — recorded, not done)
+
+None of these blocks the relation run; each blocks the claim "minimal resolution of `D_6 ω_6`" until done.
+1. **(repair 13) The 14 `K > 0` types** (§2.3): Proposition 42.3 (with the referee's cleaner proof, §5.5) or a re-cut
+   (3 of them); then the 105 868 skipped blocks, with the arrows incident to the 14 types **chosen once** and used
+   consistently in all later blocks. Skipping them is safe for the rest (R42 Q5: a skipped block is skipped before any
+   of its arrows is chosen; no computed block uses an arrow at a `K > 0` type).
+2. **(repair 5) An exact certificate of all 10 170 idempotents**: `g̃² = g̃` and `g̃b = 0` over ℚ for the stored
+   fractions `γ_D` (klrw at seconds–minutes per type in the referee's runs, or exact evaluation at integer points with an
+   injectivity rank check on `A_0` and the relevant `Hom_0`). Precondition of item 4.
+3. **(repair 8) At the merge**: every arrow `(U, V)` must have the same coset in every chunk that used it (Rule SHORT
+   is deterministic up to a false zero of the evaluation; chunks choose arrows independently). Not implemented; it
+   reads `meta.arrows` of all chunks (≈ 7·10⁵ ordered arrows).
+4. **(repair 9) Stage (6) = an exact certificate** (R39 Prop. C, 41 Lemma 41.1; §5.3 correction): integer points, the
+   rank bound `≥ [q²]C′`, ≥ 6 (better 8) integer value sets at D blocks and C blocks with `T = V`; flagged blocks and
+   blocks with `rmod` recomputed first. Its cost at `D_6 ω_6` is to be measured on the pilot.
+5. **(repair 4, second half) `QD` for the later cases**: default `QD = max(8, #colours + 2)` (`sl_8 ω_4`: 7 colours, so
+   `QD ≥ 9`); not changed in the code because only `D_6 ω_6` is prepared here (`42_prod.py` passes `--QD 8` explicitly).
+6. **Flagged blocks and skipped first types** of the production run, if any after the in-chunk retries: delete the
+   chunk outputs that contain them and rerun those parts with another `--seed` (§5.7), or recompute the blocks alone.
 
 ## 6. Item (d): Cartan data, types and classes
 
@@ -584,11 +1013,26 @@ its family certified to the extent of 29 (29 §7: estimates only).
   state (≈ 1100 non-zeros per state, ≈ 0.4 GB in compact arrays) and summing the rows of each combination — the 18
   Laurent types by (i). Output ≈ 200 non-zero `[q²]C′` and ≈ 800 `[q³]C′` per row: ≈ 6.6·10⁶ and 2.7·10⁷ entries in all
   (≈ 80 MB and ≈ 320 MB as compact arrays; in the scratch folder by the 50 MB rule).
+  *[after R42] Re-measured with the production chunks of 50 first types (`42_plancheck.py states`, log
+  `fix_plan_cartan_chunk_states.log`): 321 573 states in the 659 chunks (median 50, 90 % 1650, max 7205 — chunk 641,
+  types 32050–32099; 22 chunks above 3000, all among chunks 620–655). The densest chunk ran in 368 s with peak 2.57 GB,
+  every check true (log `fix_mem_cartan_chunk641_densest.log`; ≈ 49 ms per state); chunk of types 32300–32399 (3664
+  states) 206 s, 2.03 GB (`fix_cartan_chunk323.log`). So ≈ 5.5 CPU-h, not 12; the output goes to `ROOT/cartan/` (the
+  durable root, §5.7), not the scratch folder.*
 
 ## 7. Item (e): what production stores for a later exact certificate
 
-Per block (`42_rel.py`, record of `"T,V"`): kind; middles; `b`; for W/D the exact coordinate matrix `X` (rationals,
-constant over the value sets — the relation space is its left kernel, exact given `X`); for D also `bfull`, the start
+*[after R42] Corrected wording (R42 Q4(a), repair 10): the sentence below said "the exact coordinate matrix `X`"; `X`
+is the **rational reconstruction** of a mod-`P` solve (`x̄ = c̄N̄⁻¹`, constant over the value sets), exact only if the
+reconstruction is right — the adjective is dropped. New per-block fields since the repair: `rank_mod` (W, D: the rank
+of `x̄` modulo `P`, the hypothesis of R39 Prop. A — at `D_6 ω_6` `b` reaches 21 (W) and `b + #runs` 92 (D), so
+Hadamard no longer gives it from `rank X` over ℚ as it did at `sl_7 ω_3`); `fail` (the failed guards / checks; such a
+block has `r = None`, and `X = None` if the coordinates themselves failed); `attempt`, `eng`, `fail_history` (a block
+recomputed by a retry; its points refer to the retry engine `eng`); per run `meta.flagged`, `meta.first_types_skipped`,
+`meta.code_sha` (§5.6).*
+Per block (`42_rel.py`, record of `"T,V"`): kind; middles; `b`; for W/D the coordinate matrix `X` (rationals, the
+rational reconstruction of the mod-`P` coordinates, constant over the value sets — the relation space is its left
+kernel, exact given `X`); for D also `bfull`, the start
 points `g` used for the run-sum part; for C: rank mod `P`, the certificate flag, the start points `g`, the seed of the
 random projection (`proj`), and the reconstructed relation rows (or the mod-`P` kernel `rmod` where reconstruction failed);
 for all: the relation rows (rationals). Per run (`meta`): value-set seed (39), `Q` and `QD` (the D blocks and the C
@@ -597,7 +1041,13 @@ the block kinds run, the run seed, the time per first type, the coset `d` of eve
 `Z_TU` are explicit), and for every complement type **used by the stored blocks** the idempotent coefficients `γ_D`
 with their cosets `D` (`n_0`, rank certificate). What is already exact: the C-block rank certificate (rank mod `P` of
 an evaluation ≤ true rank, `≤ [q²]C′` by the basis count) makes the kernel exact **mod `P`**; the W/D coordinates are exact
-if their reconstruction is right; the idempotents are exact mod `P` (§2.2). What remains for an exact certificate: the
+if their reconstruction is right; the idempotents are exact mod `P` (§2.2) — *[after R42] their stored fractions `γ_D`
+are rational reconstructions, certified only mod `P`; an exact certificate of the relations presupposes exactly
+certified idempotents (R42 Q4 proviso 1, repair 5): a wrong `γ` makes `g̃_T` a non-idempotent, and an exact check of
+`Σ r_U Z̃_TU Z̃_UV = 0` with the wrong `Z̃` proves nothing about the true arrows. The other provisos of R42 Q4: D blocks
+and C blocks with `T = V` need ≥ 6, better 8, integer value sets in the exact pass (the stored mod-`P` points and
+projection seeds are useless there, harmless); blocks with `rmod` and flagged blocks have no valid rational candidate
+and must be recomputed.* What remains for an exact certificate: the
 rational lifts (relation rows, `X`, `γ`) — e.g. by an exact evaluation over `ℚ` of the stored 2-path elements at the
 stored points, or by `klrw` products (≈ 0.2–0.6 s per product at `sl_7 ω_3`, 39 §4; at `D_6 ω_6` 0–31 s per small
 block and 288 s for a D block with `k = 14`, §4.4 — too slow for all 9.6·10⁶ blocks, so the evaluation route).

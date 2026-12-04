@@ -3,3 +3,31 @@
 [    2.9s]   A1 pickles: 0 done (0 s) {0.78 GB}
 [   79.3s]   A1 pickles: 200 done (76 s) {0.78 GB}
 [  215.4s]   A1 pickles: 400 done (212 s) {0.78 GB}
+[  299.9s]   A1 pickles: 600 done (297 s) {0.78 GB}
+[  357.7s]   A1 pickles: 800 done (355 s) {0.78 GB}
+[  508.4s]   A1 pickles: 1000 done (505 s) {0.79 GB}
+[  655.4s]   A1 pickles: 1200 done (653 s) {0.81 GB}
+[  691.7s] A1 pickles done: {'CONTROL (one of my values + 1) detected': 1, 'idempotent pickles A1 compared': 1278, 'idempotent pickles A1 equal at all sampled points': 1278, 'idempotent A1: class values compared': 175707, 'idempotent A1: points compared': 7502, 'idempotent A1 at EVERY point of orbit A: compared': 8, 'idempotent A1 at EVERY point of orbit A: equal': 8} {0.81 GB}
+[  691.7s]   B8 pickles: 0 done (689 s) {0.81 GB}
+[  722.6s]   B8 pickles: 200 done (720 s) {0.88 GB}
+[  775.2s]   B8 pickles: 400 done (772 s) {0.88 GB}
+[  903.7s]   SKIPPED G_B8 7052 (time budget 120 s) {0.88 GB}
+[  931.3s]   B8 pickles: 600 done (928 s) {0.88 GB}
+[  955.1s]   B8 pickles: 800 done (952 s) {0.88 GB}
+[ 1018.7s]   B8 pickles: 1000 done (1016 s) {0.88 GB}
+[ 1063.0s]   B8 pickles: 1200 done (1060 s) {0.88 GB}
+[ 1079.2s] idempotents done: {'CONTROL (one of my values + 1) detected': 1, 'idempotent pickles A1 compared': 1278, 'idempotent pickles A1 equal at all sampled points': 1278, 'idempotent A1: class values compared': 175707, 'idempotent A1: points compared': 7502, 'idempotent A1 at EVERY point of orbit A: compared': 8, 'idempotent A1 at EVERY point of orbit A: equal': 8, 'idempotent pickles B8 compared': 1277, 'idempotent pickles B8 equal at all sampled points': 1277, 'idempotent B8: class values compared': 53412, 'idempotent B8: points compared': 2554, 'idempotent B8: SKIPPED (time budget 120 s)': 1} {0.88 GB}
+[ 1079.2s] RESULT comparison of 41's engine (decisive points, decisive pickles) with R41_eng: {0.88 GB}
+[ 1079.2s]           1  CONTROL (one of my values + 1) detected {0.88 GB}
+[ 1079.2s]           8  idempotent A1 at EVERY point of orbit A: compared {0.88 GB}
+[ 1079.2s]           8  idempotent A1 at EVERY point of orbit A: equal {0.88 GB}
+[ 1079.2s]      175707  idempotent A1: class values compared {0.88 GB}
+[ 1079.2s]        7502  idempotent A1: points compared {0.88 GB}
+[ 1079.2s]           1  idempotent B8: SKIPPED (time budget 120 s) {0.88 GB}
+[ 1079.2s]       53412  idempotent B8: class values compared {0.88 GB}
+[ 1079.2s]        2554  idempotent B8: points compared {0.88 GB}
+[ 1079.2s]        1278  idempotent pickles A1 compared {0.88 GB}
+[ 1079.2s]        1278  idempotent pickles A1 equal at all sampled points {0.88 GB}
+[ 1079.2s]        1277  idempotent pickles B8 compared {0.88 GB}
+[ 1079.2s]        1277  idempotent pickles B8 equal at all sampled points {0.88 GB}
+# watchdog: exit 0 after 1079 s, peak resident memory of the process tree 0.88 GB

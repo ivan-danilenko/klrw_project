@@ -14,7 +14,19 @@ constants (degree 0), recovered by rational reconstruction.
 As a module: Idem(C, dec, Kx).build(T) -> record (coefficients mod P and as fractions, certificates).
 As a script (validation): compare with the stored idempotents of 26 (klrw json, sl_6 w3 / D_5 w5) or front 39's
 formula idempotents (39_parts/<case>_G/<T>.pkl, full orbit, Q = 8, seed 39), and build all / a sample at D_6 w6:
-    python3 42_idem.py CASE [--types a:b | --sample N] [--compare stored|39] [--seed S]
+    python3 42_idem.py CASE [--types a:b | --sample N | --list FILE] [--compare stored|39] [--seed S] [--tag NAME]
+           [--resume] [--out PATH]
+
+CHANGES AFTER R42 (2026-12-04, front-42 fixer; logs of this script that started before 2026-12-04 03:30 ran the version
+of commit 8ab99be without them):
+  * --out PATH: the output (and the checkpoint read by --resume) at PATH instead of 42_data/idem_<case>_<tag>.json.gz
+    (the production driver puts it under its root).  Every write is atomic (42_lib.jdump, repair 2); --resume with an
+    unreadable checkpoint starts afresh (logged) instead of crashing.  The final file has partial = False, n_requested
+    (the number of types asked for) and code_sha; partial checkpoints every 200 types have partial = True.
+  * (Y-i) RE-ASSERTED PER TYPE (R42 Q1, E7): the certificate of Theorem 42.2 is sound only if P_T is not a degree-0
+    summand of any P'_y, y in Y.  For whole W, P'_y = P_W; for a complement summand W the decomposition of its source
+    (42_data/decomp) must not contain T.  build() records rec["Yi"] and refuses (status "(Y-i) fails", not built) if it
+    fails.  It holds at all 10 170 K = 0 types of D_6 omega_6 (42 §2.1, "no cycles").
 """
 import os
 import sys
@@ -177,6 +189,20 @@ class Idem:
             assert y != x, ("a summand with the same state", T, W)
             if y not in ys:
                 ys.append(y)
+        # [after R42] (Y-i), a hypothesis of the rank certificate: T is not a summand of P'_y for any y in Y.  Whole W:
+        # P'_y = P_W.  Complement W (any state y = C.st[W] that is the state of a complement type): T not in its
+        # decomposition.  Checked over every complement type whose state is one of the y (not only the summands).
+        if not hasattr(self, "_cstate"):
+            self._cstate = defaultdict(list)
+            for V in self.dec:
+                if not C.whole[V]:
+                    self._cstate[C.st[V]].append(V)
+        rec["Yi"] = all(T not in self.dec[V] for y in ys for V in self._cstate.get(y, []) if V != T)
+        if not rec["Yi"]:
+            rec["status"] = "(Y-i) fails: T is a summand of P'_y for some y in Y"
+            rec["time"] = time.time() - t0
+            self.fail = rec
+            return None
         # the evaluation matrix (n0 rows; columns = class coefficients of a_i b over all chains b) is never formed:
         # each chain's block is multiplied by its own random projection (n_j x m, entries < 2^20) and accumulated
         m = n0 + 12
@@ -308,14 +334,24 @@ def main():
     st = Counter()
     times = []
     out = []
-    if "--resume" in a and "--tag" in a:
-        pth = os.path.join(L.DATA, "idem_%s_%s.json.gz" % (case, a[a.index("--tag") + 1]))
-        if os.path.exists(pth):
-            old = L.jload(pth)
-            out = [r for r in old["rows"]]
+    tag = a[a.index("--tag") + 1] if "--tag" in a else "run"
+    # [after R42] --out PATH (also the checkpoint for --resume); default as before
+    outp = a[a.index("--out") + 1] if "--out" in a else os.path.join(L.DATA, "idem_%s_%s.json.gz" % (case, tag))
+    checkpoints = "--tag" in a or "--out" in a
+    n_requested = len(comps)
+    if "--resume" in a and checkpoints:
+        if os.path.exists(outp):
+            try:
+                old = L.jload(outp)
+                out = [r for r in old["rows"]]
+                st.update(old.get("stat", {}))
+            except Exception as ex:          # [after R42] an unreadable checkpoint: start afresh (it is overwritten)
+                L.log("checkpoint %s UNREADABLE (%s: %s): starting afresh" % (outp, type(ex).__name__, ex))
+                out = []
             done = set(int(r["T"]) for r in out)
             comps = [T for T in comps if T not in done]
-            L.log("resumed from %s: %d types done, %d to do" % (pth, len(done), len(comps)))
+            L.log("resumed from %s: %d types done, %d to do" % (outp, len(done), len(comps)))
+    L.log("code: %s" % {f: L.sha(os.path.join(HERE, f))[:16] for f in ("42_idem.py", "42_lib.py")})
     for i, T in enumerate(comps):
         x = C.st[T]
         g = ID.get(T)
@@ -325,6 +361,7 @@ def main():
             out.append(dict(T=T, status=f.get("status") if f.get("T") == T else "K>0"))
             continue
         times.append(g["time"])
+        st["(Y-i) holds (T is not a summand of P'_y, y in Y): %s" % g.get("Yi")] += 1
         st["n0 = #(delta = 0 self cosets) = 1 + sum c^2: %s" % (g["n0"] == g["n0_pred"])] += 1
         st["min delta(x -> x) = 0: %s" % (g["min_delta_self"] == 0)] += 1
         st["rank certificate n0 - 1 (dim Ann = 1): %s" % g["cert"]] += 1
@@ -358,10 +395,9 @@ def main():
                                                                                   E.classes(Sbb, x)))] += 1
         st["terms of g_T: %d" % g["nterms"]] += 0
         out.append(dict(T=T, n0=g["n0"], rank=g["rank"], cert=g["cert"], gamma=g["gamma"], gmod=g["gmod"],
-                        ds=g["ds"], Y=g["Y"], time=round(g["time"], 4)))
-        if (i + 1) % 200 == 0 and "--tag" in a:
-            L.jdump(dict(case=case, Q=Q, rows=out, stat=dict(st), partial=True),
-                    os.path.join(L.DATA, "idem_%s_%s.json.gz" % (case, a[a.index("--tag") + 1])))
+                        ds=g["ds"], Y=g["Y"], Yi=g.get("Yi"), time=round(g["time"], 4)))
+        if (i + 1) % 200 == 0 and checkpoints:
+            L.jdump(dict(case=case, Q=Q, rows=out, stat=dict(st), partial=True, n_requested=n_requested), outp)
         if (i + 1) % 200 == 0 or i + 1 == len(comps):
             ts = sorted(times)
             L.log("  %d / %d; time per idempotent median %.3f s, mean %.3f s, max %.3f s; %s" % (
@@ -375,8 +411,9 @@ def main():
         ts = sorted(times)
         L.log("   time per idempotent: median %.3f s, mean %.3f s, p90 %.3f s, max %.3f s (n = %d)" % (
             ts[len(ts) // 2], sum(ts) / len(ts), ts[int(0.9 * len(ts))], ts[-1], len(ts)))
-    tag = a[a.index("--tag") + 1] if "--tag" in a else "run"
-    L.jdump(dict(case=case, Q=Q, rows=out, stat=dict(st)), os.path.join(L.DATA, "idem_%s_%s.json.gz" % (case, tag)))
+    L.jdump(dict(case=case, Q=Q, rows=out, stat=dict(st), partial=False, n_requested=n_requested, seed=seed,
+                 code_sha={f: L.sha(os.path.join(HERE, f)) for f in ("42_idem.py", "42_lib.py")}), outp)
+    L.log("wrote %s (%d rows)" % (outp, len(out)))
 
 
 if __name__ == "__main__":

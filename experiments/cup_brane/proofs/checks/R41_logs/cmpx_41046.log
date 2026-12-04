@@ -1,0 +1,20 @@
+# watchdog: sh -c T2=$(python3 -c "import gzip,json,random; d=json.load(gzip.open(\"proofs/checks/39_data/idem_A6_w3.json.gz\",\"rt\")); ts=sorted(r[\"T\"] for r in d[\"rows\"] if len(r[\"summands\"])==1); print(\",\".join(map(str, random.Random(4141046).sample(ts,2))))"); echo "two single-summand complement types for the full comparison: $T2"; python3 proofs/checks/R41_cmpx.py A6_w3 proofs/checks/R41_data/sample_cmp_41042.json.gz --typesB 7052 --points 4 --seed 4141046 && python3 proofs/checks/R41_cmpx.py A6_w3 proofs/checks/R41_data/sample_cmp_41042.json.gz --typesB $T2 --points all --seed 4141047 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 03:48:48
+two single-summand complement types for the full comparison: 7289,7094
+[    1.0s] points of 41's decisive run (from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/6636_6686.json.gz): V1 = [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; VD = [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}] {0.42 GB}
+[    7.8s]   type 7052: 4 points, 0 differences (5 s) {0.78 GB}
+[    7.8s] RESULT supplementary comparison of 41's B8 pickles with R41_eng: {0.78 GB}
+[    7.8s]          48  B8 class values compared {0.78 GB}
+[    7.8s]           1  B8 pickles compared (4 points) {0.78 GB}
+[    7.8s]           1  B8 pickles equal at all compared points {0.78 GB}
+[    7.8s]           4  B8 points compared {0.78 GB}
+[    7.8s]           1  CONTROL (one of my values + 1) detected {0.78 GB}
+[    1.1s] points of 41's decisive run (from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/6636_6686.json.gz): V1 = [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; VD = [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}] {0.43 GB}
+[    6.0s]   type 7289: 1152 points, 0 differences (3 s) {0.79 GB}
+[    8.7s]   type 7094: 1152 points, 0 differences (6 s) {0.79 GB}
+[    8.7s] RESULT supplementary comparison of 41's B8 pickles with R41_eng: {0.79 GB}
+[    8.7s]        6912  B8 class values compared {0.79 GB}
+[    8.7s]           2  B8 pickles compared (all points) {0.79 GB}
+[    8.7s]           2  B8 pickles equal at all compared points {0.79 GB}
+[    8.7s]        2304  B8 points compared {0.79 GB}
+[    8.7s]           1  CONTROL (one of my values + 1) detected {0.79 GB}
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.74 GB

@@ -1,0 +1,30 @@
+# watchdog: python3 proofs/checks/42_plancheck.py density | mem limit 2.0 GB | timeout 900 s | start 2026-12-04 04:13:08
+rel chunks 757; first types: complement 10184, multiplicity 2 (K = 0) 478; s1 = 2-paths 19436234; s2 71671978
+largest chunks by s1 (2-paths):
+   chunk  724 (types 32300-32349): complement 50, mult-2  8, s1  38096, s2  198502
+   chunk  391 (types 16850-16885): complement  0, mult-2  0, s1  38093, s2  157407
+   chunk  720 (types 32150-32196): complement 47, mult-2  2, s1  38087, s2  169151
+   chunk  145 (types  6450- 6497): complement  0, mult-2  0, s1  38081, s2  132833
+   chunk  224 (types  9900- 9935): complement  0, mult-2  0, s1  38069, s2  174259
+   chunk  152 (types  6750- 6796): complement  0, mult-2  0, s1  38050, s2  158746
+   chunk  664 (types 29600-29648): complement 49, mult-2  1, s1  38028, s2  154794
+   chunk  162 (types  7150- 7198): complement  0, mult-2  0, s1  38023, s2  139751
+largest chunks by s2:
+   chunk  724 (types 32300-32349): complement 50, mult-2  8, s1  38096, s2  198502
+   chunk  754 (types 32921-32927): complement  7, mult-2  0, s1  19999, s2  197303
+   chunk  320 (types 13600-13635): complement  0, mult-2  0, s1  37950, s2  194730
+   chunk  755 (types 32928-32942): complement 15, mult-2  0, s1  26720, s2  193888
+   chunk  734 (types 32750-32789): complement 40, mult-2  5, s1  35410, s2  193110
+   chunk  746 (types 32866-32872): complement  7, mult-2  0, s1  21194, s2  193012
+   chunk  752 (types 32907-32913): complement  7, mult-2  0, s1  20410, s2  192634
+   chunk  742 (types 32832-32841): complement 10, mult-2  0, s1  24527, s2  191897
+largest chunks by multiplicity-2 first types:
+   chunk  536 (types 23200-23249): complement 50, mult-2 11, s1  28787, s2  106675
+   chunk  546 (types 23700-23749): complement 50, mult-2 11, s1  28516, s2  104572
+   chunk  631 (types 27950-27999): complement 50, mult-2 11, s1  29277, s2  108893
+   chunk  641 (types 28450-28499): complement 50, mult-2 11, s1  28516, s2  104572
+   chunk  530 (types 22900-22949): complement 50, mult-2  9, s1  23062, s2   72908
+   chunk  582 (types 25500-25549): complement 50, mult-2  9, s1  29924, s2  119996
+   chunk  725 (types 32350-32397): complement 48, mult-2  9, s1  35179, s2  181757
+   chunk  727 (types 32400-32449): complement 50, mult-2  9, s1  28733, s2  131829
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.18 GB

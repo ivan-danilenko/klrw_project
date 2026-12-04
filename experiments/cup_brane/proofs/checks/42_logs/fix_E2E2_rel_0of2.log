@@ -1,0 +1,107 @@
+# watchdog: python3 proofs/checks/42_prod.py run rel --part 0/2 --root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root | mem limit 2.0 GB | timeout 3600 s | start 2026-12-04 04:26:17
+[    0.0s] stage rel part 0/2 (root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root): 3 chunks, 0 complete, 0 present but incomplete {0.03 GB}
+[    0.0s] chunk 0: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_rel.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/lists/rel_0000.txt --c2 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0000.json.gz --idem /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod0.json.gz,/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod1.json.gz --tag prod_0000 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0000.json.gz --Q 4 --QD 8 {0.03 GB}
+[    3.0s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod0.json.gz: 61 {0.79 GB}
+[    3.0s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod1.json.gz: 61 {0.79 GB}
+[    3.0s] D6_w6: 2 first types, |G| = 3456, Q = 4, set-up 3.0 s; c2 available; compare with None {0.79 GB}
+[    3.3s] D blocks on a second engine with Q = 8 value sets {0.79 GB}
+[    3.3s] code: {'42_rel.py': '4b0409ebc6475bb8', '42_lib.py': '8a123fdb64970a25', '42_idem.py': 'c42fae96842c1991'} {0.79 GB}
+[    3.3s] retries of flagged blocks: 2 (Q = 12 on the retry engines) {0.79 GB}
+[    5.5s]   2 / 2 first types (258 blocks, 5.5 s, 1.075 s/type); {'W: (H-a) min delta >= 1: True': 223, "W: b (from cosets) = [q^2]C': True": 223, 'arrows WW: exactly one delta=1 coset and min delta >= 1: True': 451, 'cache: right parts computed': 506, 'W: rank X = b: True': 223, 'W: rank of the coordinates mod P (R39 Prop. A) = b: True': 223, 'blocks W': 223, 'arrows with a complement end: Rule SHORT defined: True': 82, "C: certificate rank = [q^2]C': holds": 33, 'blocks C': 33, 'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 2, "D: b (from cosets) = [q^2]C': True": 2, 'D: identity components give the same D(T) as full coordinates: True': 2, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 2, 'D: rank of the coordinates mod P (R39 Prop. A) = b + #runs: True': 2, 'blocks D': 2, 'shape W: #relations = k - b: True': 223, 'W: control (one 2-path negated) changes the kernel: True': 122, 'C: control (one 2-path negated) changes the kernel: True': 23, "shape C: #relations = k - [q^2]C': True": 33, 'D: control (one 2-path negated) changes the kernel: True': 2, 'shape D: #relations = k - (b + #runs): True': 2} {0.79 GB}
+[    5.5s] RESULT D6_w6 (2 first types): {0.79 GB}
+[    5.5s]          33  C: certificate rank = [q^2]C': holds {0.79 GB}
+[    5.5s]          23  C: control (one 2-path negated) changes the kernel: True {0.79 GB}
+[    5.5s]           2  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.79 GB}
+[    5.5s]           2  D: b (from cosets) = [q^2]C': True {0.79 GB}
+[    5.5s]           2  D: control (one 2-path negated) changes the kernel: True {0.79 GB}
+[    5.5s]           2  D: identity components give the same D(T) as full coordinates: True {0.79 GB}
+[    5.5s]           2  D: rank of the coordinates mod P (R39 Prop. A) = b + #runs: True {0.79 GB}
+[    5.5s]           2  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.79 GB}
+[    5.5s]         223  W: (H-a) min delta >= 1: True {0.79 GB}
+[    5.5s]         223  W: b (from cosets) = [q^2]C': True {0.79 GB}
+[    5.5s]         122  W: control (one 2-path negated) changes the kernel: True {0.79 GB}
+[    5.5s]         223  W: rank X = b: True {0.79 GB}
+[    5.5s]         223  W: rank of the coordinates mod P (R39 Prop. A) = b: True {0.79 GB}
+[    5.5s]         451  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.79 GB}
+[    5.5s]          82  arrows with a complement end: Rule SHORT defined: True {0.79 GB}
+[    5.5s]          33  blocks C {0.79 GB}
+[    5.5s]           2  blocks D {0.79 GB}
+[    5.5s]         223  blocks W {0.79 GB}
+[    5.5s]         506  cache: right parts computed {0.79 GB}
+[    5.5s]          33  shape C: #relations = k - [q^2]C': True {0.79 GB}
+[    5.5s]           2  shape D: #relations = k - (b + #runs): True {0.79 GB}
+[    5.5s]         223  shape W: #relations = k - b: True {0.79 GB}
+[    5.5s]    time per first type: median 1.140 s, mean 1.075 s, p90 1.140 s, max 1.140 s, total 2.2 s {0.79 GB}
+[    5.5s]    time per C block: median 0.0175 s, mean 0.0257 s, p90 0.0558 s, max 0.0893 s (n = 33) {0.79 GB}
+[    5.5s]    time per D block: median 0.1780 s, mean 0.1769 s, p90 0.1780 s, max 0.1780 s (n = 2) {0.79 GB}
+[    5.5s]    time per W block: median 0.0033 s, mean 0.0042 s, p90 0.0077 s, max 0.0149 s (n = 223) {0.79 GB}
+[    5.5s]    idempotents available: 122; arrows chosen: 533 {0.79 GB}
+[    5.5s]    flagged blocks (no rows stored): 0 []; first types skipped: 0 [] {0.79 GB}
+[    5.5s]    idempotents used by the stored blocks: 34 {0.79 GB}
+[    5.5s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0000.json.gz {0.79 GB}
+[    5.7s] chunk 0: exit 0 after 6 s; output complete {0.03 GB}
+[    5.7s] chunk 2: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_rel.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/lists/rel_0002.txt --c2 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0001.json.gz --idem /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod0.json.gz,/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod1.json.gz --tag prod_0002 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0002.json.gz --Q 4 --QD 8 {0.03 GB}
+[    3.0s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod0.json.gz: 61 {0.76 GB}
+[    3.0s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod1.json.gz: 61 {0.76 GB}
+[    3.0s] D6_w6: 1 first types, |G| = 3456, Q = 4, set-up 3.0 s; c2 available; compare with None {0.76 GB}
+[    3.4s] D blocks on a second engine with Q = 8 value sets {0.76 GB}
+[    3.4s] code: {'42_rel.py': '4b0409ebc6475bb8', '42_lib.py': '8a123fdb64970a25', '42_idem.py': 'c42fae96842c1991'} {0.76 GB}
+[    3.4s] retries of flagged blocks: 2 (Q = 12 on the retry engines) {0.76 GB}
+[    4.8s]   1 / 1 first types (116 blocks, 4.8 s, 1.365 s/type); {'W: (H-a) min delta >= 1: True': 98, "W: b (from cosets) = [q^2]C': True": 98, 'arrows WW: exactly one delta=1 coset and min delta >= 1: True': 205, 'cache: right parts computed': 240, 'W: rank X = b: True': 98, 'W: rank of the coordinates mod P (R39 Prop. A) = b: True': 98, 'blocks W': 98, 'arrows with a complement end: Rule SHORT defined: True': 49, "C: certificate rank = [q^2]C': holds": 17, 'blocks C': 17, 'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 1, "D: b (from cosets) = [q^2]C': True": 1, 'D: identity components give the same D(T) as full coordinates: True': 1, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 1, 'D: rank of the coordinates mod P (R39 Prop. A) = b + #runs: True': 1, 'blocks D': 1, 'W: control (one 2-path negated) changes the kernel: True': 62, 'shape W: #relations = k - b: True': 98, "shape C: #relations = k - [q^2]C': True": 17, 'C: control (one 2-path negated) changes the kernel: True': 13, 'D: control (one 2-path negated) changes the kernel: True': 1, 'shape D: #relations = k - (b + #runs): True': 1} {0.77 GB}
+[    4.8s] RESULT D6_w6 (1 first types): {0.77 GB}
+[    4.8s]          17  C: certificate rank = [q^2]C': holds {0.77 GB}
+[    4.8s]          13  C: control (one 2-path negated) changes the kernel: True {0.77 GB}
+[    4.8s]           1  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.77 GB}
+[    4.8s]           1  D: b (from cosets) = [q^2]C': True {0.77 GB}
+[    4.8s]           1  D: control (one 2-path negated) changes the kernel: True {0.77 GB}
+[    4.8s]           1  D: identity components give the same D(T) as full coordinates: True {0.77 GB}
+[    4.8s]           1  D: rank of the coordinates mod P (R39 Prop. A) = b + #runs: True {0.77 GB}
+[    4.8s]           1  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.77 GB}
+[    4.8s]          98  W: (H-a) min delta >= 1: True {0.77 GB}
+[    4.8s]          98  W: b (from cosets) = [q^2]C': True {0.77 GB}
+[    4.8s]          62  W: control (one 2-path negated) changes the kernel: True {0.77 GB}
+[    4.8s]          98  W: rank X = b: True {0.77 GB}
+[    4.8s]          98  W: rank of the coordinates mod P (R39 Prop. A) = b: True {0.77 GB}
+[    4.8s]         205  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.77 GB}
+[    4.8s]          49  arrows with a complement end: Rule SHORT defined: True {0.77 GB}
+[    4.8s]          17  blocks C {0.77 GB}
+[    4.8s]           1  blocks D {0.77 GB}
+[    4.8s]          98  blocks W {0.77 GB}
+[    4.8s]         240  cache: right parts computed {0.77 GB}
+[    4.8s]          17  shape C: #relations = k - [q^2]C': True {0.77 GB}
+[    4.8s]           1  shape D: #relations = k - (b + #runs): True {0.77 GB}
+[    4.8s]          98  shape W: #relations = k - b: True {0.77 GB}
+[    4.8s]    time per first type: median 1.365 s, mean 1.365 s, p90 1.365 s, max 1.365 s, total 1.4 s {0.77 GB}
+[    4.8s]    time per C block: median 0.0196 s, mean 0.0283 s, p90 0.0698 s, max 0.0922 s (n = 17) {0.77 GB}
+[    4.8s]    time per D block: median 0.2261 s, mean 0.2261 s, p90 0.2261 s, max 0.2261 s (n = 1) {0.77 GB}
+[    4.8s]    time per W block: median 0.0036 s, mean 0.0067 s, p90 0.0172 s, max 0.0379 s (n = 98) {0.77 GB}
+[    4.8s]    idempotents available: 122; arrows chosen: 254 {0.77 GB}
+[    4.8s]    flagged blocks (no rows stored): 0 []; first types skipped: 0 [] {0.77 GB}
+[    4.8s]    idempotents used by the stored blocks: 18 {0.77 GB}
+[    4.8s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0002.json.gz {0.77 GB}
+[   10.7s] chunk 2: exit 0 after 5 s; output complete {0.03 GB}
+[   10.7s] chunk 4: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_rel.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/lists/rel_0004.txt --c2 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0001.json.gz --idem /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod0.json.gz,/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod1.json.gz --tag prod_0004 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0004.json.gz --Q 4 --QD 8 {0.03 GB}
+[    2.9s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod0.json.gz: 61 {0.77 GB}
+[    2.9s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/idem/idem_D6_w6_prod1.json.gz: 61 {0.77 GB}
+[    2.9s] D6_w6: 1 first types, |G| = 3456, Q = 4, set-up 2.9 s; c2 available; compare with None {0.77 GB}
+[    3.2s] D blocks on a second engine with Q = 8 value sets {0.77 GB}
+[    3.2s] code: {'42_rel.py': '4b0409ebc6475bb8', '42_lib.py': '8a123fdb64970a25', '42_idem.py': 'c42fae96842c1991'} {0.77 GB}
+[    3.2s] retries of flagged blocks: 2 (Q = 12 on the retry engines) {0.77 GB}
+[   11.4s]   1 / 1 first types (117 blocks, 11.4 s, 8.179 s/type); {'arrows WW: exactly one delta=1 coset and min delta >= 1: True': 136, 'cache: right parts computed': 236, 'arrows with a complement end: Rule SHORT defined: True': 114, "C: certificate rank = [q^2]C': holds": 117, 'blocks C': 117, 'C: control (one 2-path negated) changes the kernel: True': 75, "shape C: #relations = k - [q^2]C': True": 117} {0.78 GB}
+[   11.4s] RESULT D6_w6 (1 first types): {0.78 GB}
+[   11.4s]         117  C: certificate rank = [q^2]C': holds {0.78 GB}
+[   11.4s]          75  C: control (one 2-path negated) changes the kernel: True {0.78 GB}
+[   11.4s]         136  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.78 GB}
+[   11.4s]         114  arrows with a complement end: Rule SHORT defined: True {0.78 GB}
+[   11.4s]         117  blocks C {0.78 GB}
+[   11.4s]         236  cache: right parts computed {0.78 GB}
+[   11.4s]         117  shape C: #relations = k - [q^2]C': True {0.78 GB}
+[   11.4s]    time per first type: median 8.179 s, mean 8.179 s, p90 8.179 s, max 8.179 s, total 8.2 s {0.78 GB}
+[   11.4s]    time per C block: median 0.0289 s, mean 0.0699 s, p90 0.1293 s, max 2.4105 s (n = 117) {0.78 GB}
+[   11.4s]    idempotents available: 122; arrows chosen: 250 {0.78 GB}
+[   11.4s]    flagged blocks (no rows stored): 0 []; first types skipped: 0 [] {0.78 GB}
+[   11.4s]    idempotents used by the stored blocks: 31 {0.78 GB}
+[   11.4s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/rel/rel_0004.json.gz {0.78 GB}
+[   22.3s] chunk 4: exit 0 after 12 s; output complete {0.03 GB}
+[   22.3s] stage rel part 0/2: all 3 chunks complete {0.03 GB}
+# watchdog: exit 0 after 22 s, peak resident memory of the process tree 0.81 GB

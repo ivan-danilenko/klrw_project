@@ -1,0 +1,136 @@
+# watchdog: sh -c python3 proofs/checks/R41_checksum.py proofs/checks/R41_data/sample_check_41041.json.gz proofs/checks/R41_data/check_41041_p1of3.json.gz proofs/checks/R41_data/check_41041_p0of6.json.gz proofs/checks/R41_data/check_41041_p3of6.json.gz proofs/checks/R41_data/check_41041_p2of6.json.gz proofs/checks/R41_data/check_41041_p5of6.json.gz && python3 proofs/checks/R41_checksum.py proofs/checks/R41_data/sample_skipped_41041_a.json.gz proofs/checks/R41_data/check_41041_skipped_a_p0of4.json.gz proofs/checks/R41_data/check_41041_skipped_a_p1of4.json.gz proofs/checks/R41_data/check_41041_skipped_a_p2of4.json.gz proofs/checks/R41_data/check_41041_skipped_a_p3of4.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:19:55
+check_41041_p1of3.json.gz: part 1 of 3: 657 blocks in the part, 657 records, 0 skipped, 0 failures
+check_41041_p0of6.json.gz: part 0 of 6: 329 blocks in the part, 326 records, 3 skipped, 0 failures
+check_41041_p3of6.json.gz: part 3 of 6: 328 blocks in the part, 328 records, 0 skipped, 0 failures
+check_41041_p2of6.json.gz: part 2 of 6: 328 blocks in the part, 327 records, 1 skipped, 0 failures
+check_41041_p5of6.json.gz: part 5 of 6: 328 blocks in the part, 327 records, 1 skipped, 0 failures
+sample blocks 1970; covered exactly once: True; missing 0
+          0  CC: (a) rank > b (IMPOSSIBLE)
+        150  CC: (a) rank >= b at the base point of value set 0
+        150  CC: (b) every stored row vanishes exactly
+        150  CC: (c) dim R~ = n - b
+        150  CC: (d) own exact left kernel = R~ (RREF)
+        150  CC: (e) all d^2 vectors give 0 exactly
+        599  CC: (e) d^2 vectors checked
+        150  CC: (n, b, nrel) = 41's record
+        416  CC: 2-paths
+        150  CC: b = R39's independent [q^2]C'
+        150  CC: blocks
+         11  CC: blocks with b = 0
+        181  CC: relation rows
+         35  CONTROL neg detected by the exact test
+          0  CONTROL neg passes modulo 2^31-1
+         35  CONTROL neg run
+         35  CONTROL plusP detected by the exact test
+         35  CONTROL plusP passes modulo 2^31-1
+         35  CONTROL plusP run
+          0  CT: (a) rank > b (IMPOSSIBLE)
+        350  CT: (a) rank >= b at the base point of value set 0
+        350  CT: (b) every stored row vanishes exactly
+        350  CT: (c) dim R~ = n - b
+        350  CT: (d) own exact left kernel = R~ (RREF)
+        350  CT: (e) all d^2 vectors give 0 exactly
+       1716  CT: (e) d^2 vectors checked
+        350  CT: (n, b, nrel) = 41's record
+        991  CT: 2-paths
+        350  CT: b = R39's independent [q^2]C'
+        350  CT: blocks
+         45  CT: blocks with b = 0
+        472  CT: relation rows
+          0  CV: (a) rank > b (IMPOSSIBLE)
+        350  CV: (a) rank >= b at the base point of value set 0
+        350  CV: (b) every stored row vanishes exactly
+        350  CV: (c) dim R~ = n - b
+        350  CV: (d) own exact left kernel = R~ (RREF)
+        350  CV: (e) all d^2 vectors give 0 exactly
+       1555  CV: (e) d^2 vectors checked
+        350  CV: (n, b, nrel) = 41's record
+        992  CV: 2-paths
+        350  CV: b = R39's independent [q^2]C'
+        350  CV: blocks
+         50  CV: blocks with b = 0
+        457  CV: relation rows
+          0  Cdiag: (a) rank > b (IMPOSSIBLE)
+         95  Cdiag: (a) rank >= b at the 6 orbit points of 8 value sets
+         95  Cdiag: (b) every stored row vanishes exactly
+         95  Cdiag: (c) dim R~ = n - b
+         95  Cdiag: (d) own exact left kernel = R~ (RREF)
+         95  Cdiag: (e) all d^2 vectors give 0 exactly
+       1693  Cdiag: (e) d^2 vectors checked
+         95  Cdiag: (n, b, nrel) = 41's record
+       1678  Cdiag: 2-paths
+          5  Cdiag: SKIPPED (time budget 300 s)
+         95  Cdiag: b = R39's independent [q^2]C'
+         95  Cdiag: blocks
+          0  Cdiag: blocks with b = 0
+        304  Cdiag: relation rows
+          0  D: (a) rank > b (IMPOSSIBLE)
+        120  D: (a) rank >= b at the 6 orbit points of 8 value sets
+        120  D: (b) every stored row vanishes exactly
+        120  D: (c) dim R~ = n - b
+        120  D: (d) own exact left kernel = R~ (RREF)
+        120  D: (e) all d^2 vectors give 0 exactly
+       6835  D: (e) d^2 vectors checked
+        120  D: (n, b, nrel) = 41's record
+       2851  D: 2-paths
+        120  D: b = R39's independent [q^2]C'
+        120  D: blocks
+          0  D: blocks with b = 0
+        526  D: relation rows
+          0  W: (a) rank > b (IMPOSSIBLE)
+        600  W: (a) rank >= b at the base point of value set 0
+        600  W: (b) every stored row vanishes exactly
+        600  W: (c) dim R~ = n - b
+        600  W: (d) own exact left kernel = R~ (RREF)
+        600  W: (e) all d^2 vectors give 0 exactly
+       4055  W: (e) d^2 vectors checked
+        600  W: (n, b, nrel) = 41's record
+       1784  W: 2-paths
+        600  W: b = R39's independent [q^2]C'
+        600  W: blocks
+         83  W: blocks with b = 0
+        886  W: relation rows
+          0  Wc: (a) rank > b (IMPOSSIBLE)
+        300  Wc: (a) rank >= b at the base point of value set 0
+        300  Wc: (b) every stored row vanishes exactly
+        300  Wc: (c) dim R~ = n - b
+        300  Wc: (d) own exact left kernel = R~ (RREF)
+        300  Wc: (e) all d^2 vectors give 0 exactly
+       2792  Wc: (e) d^2 vectors checked
+        300  Wc: (n, b, nrel) = 41's record
+       1230  Wc: 2-paths
+        300  Wc: b = R39's independent [q^2]C'
+        300  Wc: blocks
+         16  Wc: blocks with b = 0
+        523  Wc: relation rows
+stages reached (kind, stage): {('CT', 'base point of value set 0'): 350, ('CV', 'base point of value set 0'): 350, ('Wc', 'base point of value set 0'): 300, ('W', 'base point of value set 0'): 600, ('Cdiag', '6 orbit points of 8 value sets'): 95, ('CC', 'base point of value set 0'): 150, ('D', '6 orbit points of 8 value sets'): 120}
+failures: 0 []
+skipped: 5 [[7632, 7632, 'Cdiag', 13, 10], [7046, 7046, 'Cdiag', 10, 9], [7766, 7766, 'Cdiag', 10, 9], [7596, 7596, 'Cdiag', 15, 12], [7008, 7008, 'Cdiag', 16, 14]]
+check_41041_skipped_a_p0of4.json.gz: part 0 of 4: 1 blocks in the part, 1 records, 0 skipped, 0 failures
+check_41041_skipped_a_p1of4.json.gz: part 1 of 4: 1 blocks in the part, 1 records, 0 skipped, 0 failures
+check_41041_skipped_a_p2of4.json.gz: part 2 of 4: 1 blocks in the part, 1 records, 0 skipped, 0 failures
+check_41041_skipped_a_p3of4.json.gz: part 3 of 4: 1 blocks in the part, 1 records, 0 skipped, 0 failures
+sample blocks 4; covered exactly once: True; missing 0
+          4  CONTROL neg detected by the exact test
+          0  CONTROL neg passes modulo 2^31-1
+          4  CONTROL neg run
+          4  CONTROL plusP detected by the exact test
+          4  CONTROL plusP passes modulo 2^31-1
+          4  CONTROL plusP run
+          0  Cdiag: (a) rank > b (IMPOSSIBLE)
+          4  Cdiag: (a) rank >= b at the 6 orbit points of 8 value sets
+          4  Cdiag: (b) every stored row vanishes exactly
+          4  Cdiag: (c) dim R~ = n - b
+          4  Cdiag: (d) own exact left kernel = R~ (RREF)
+          4  Cdiag: (e) all d^2 vectors give 0 exactly
+         26  Cdiag: (e) d^2 vectors checked
+          4  Cdiag: (n, b, nrel) = 41's record
+         48  Cdiag: 2-paths
+          4  Cdiag: b = R39's independent [q^2]C'
+          4  Cdiag: blocks
+          0  Cdiag: blocks with b = 0
+          8  Cdiag: relation rows
+stages reached (kind, stage): {('Cdiag', '6 orbit points of 8 value sets'): 4}
+failures: 0 []
+skipped: 0 []
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

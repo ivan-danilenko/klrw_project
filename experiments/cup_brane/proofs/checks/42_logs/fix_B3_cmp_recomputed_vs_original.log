@@ -1,0 +1,42 @@
+# watchdog: python3 proofs/checks/42_fixtest.py relcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0002.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_backup/rel_0002_original.json.gz --exact | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:04:23
+RESULT relcmp rel_0002.json.gz rel_0002_original.json.gz --exact:
+        281  C: certificate holds in A: True
+        281  C: every stored field equal (exact): True
+        281  C: row spaces equal over Q: True
+          2  S: certificate holds in A: True
+          2  S: every stored field equal (exact): True
+          2  S: row spaces equal over Q: True
+        567  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+        283  blocks of A
+        283  blocks of B
+          2  first types in common
+          0  flagged blocks recorded in A's meta
+          0  flagged blocks recorded in B's meta
+         63  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/42_fixtest.py idemcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_backup/idem_D6_w6_prod1_original.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:04:23
+   file statistic     61  (Y-i) holds (T is not a summand of P'_y, y in Y): True
+   file statistic     61  a^2 = mu a, mu != 0: True
+   file statistic     61  coefficients reconstructed as fractions: True
+   file statistic     20  control (one coefficient + 12345): not idempotent: True
+   file statistic     61  g != 0: True
+   file statistic     61  g^2 = g (base point, all value sets): True
+   file statistic     61  min delta(x -> x) = 0: True
+   file statistic     61  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True
+   file statistic     61  rank certificate n0 - 1 (dim Ann = 1): True
+RESULT idemcmp idem_D6_w6_prod1.json.gz idem_D6_w6_prod1_original.json.gz:
+         61  (Y-i) True: True
+         61  built (gmod present): True
+         61  coefficients reconstructed (no None): True
+         61  in the reference sets: gamma, ds, gmod equal: True
+         61  in the reference sets: n0 and rank equal: True
+          1  n_requested = rows: True
+          0  partial flag (must be False)
+         61  rank certificate n0 - 1: True
+         61  rows
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB
+cartan chunk 1 recomputed = original (c2, c3, checks, types): True

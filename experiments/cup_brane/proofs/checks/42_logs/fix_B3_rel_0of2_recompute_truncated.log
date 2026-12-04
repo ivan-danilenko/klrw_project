@@ -1,0 +1,28 @@
+# watchdog: python3 proofs/checks/42_prod.py run rel --part 0/2 --root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root | mem limit 5.0 GB | timeout 172800 s | start 2026-12-04 04:03:52
+[    0.0s] stage rel part 0/2 (root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root): 2 chunks, 1 complete, 1 present but incomplete {0.03 GB}
+[    0.0s] chunk 2: output present but unreadable (EOFError): it is (re)computed {0.03 GB}
+[    0.0s] chunk 2: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_rel.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/lists/rel_0002.txt --c2 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/cartan/cartan_0002.json.gz --idem /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod0.json.gz,/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz --tag prod_0002 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0002.json.gz --Q 4 --QD 8 {0.03 GB}
+[    3.8s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod0.json.gz: 61 {0.79 GB}
+[    3.8s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod1.json.gz: 61 {0.79 GB}
+[    3.8s] D6_w6: 2 first types, |G| = 3456, Q = 4, set-up 3.8 s; c2 available; compare with None {0.79 GB}
+[    4.2s] D blocks on a second engine with Q = 8 value sets {0.79 GB}
+[    4.2s] code: {'42_rel.py': '4b0409ebc6475bb8', '42_lib.py': '8a123fdb64970a25', '42_idem.py': 'c42fae96842c1991'} {0.79 GB}
+[    4.2s] retries of flagged blocks: 2 (Q = 12 on the retry engines) {0.79 GB}
+[   22.4s]   2 / 2 first types (283 blocks, 22.4 s, 9.077 s/type); {'arrows WW: exactly one delta=1 coset and min delta >= 1: True': 357, 'cache: right parts computed': 540, 'arrows with a complement end: Rule SHORT defined: True': 210, "C: certificate rank = [q^2]C': holds": 283, 'blocks C': 283, 'C: control (one 2-path negated) changes the kernel: True': 147, "shape C: #relations = k - [q^2]C': True": 283} {0.81 GB}
+[   22.4s] RESULT D6_w6 (2 first types): {0.81 GB}
+[   22.4s]         283  C: certificate rank = [q^2]C': holds {0.81 GB}
+[   22.4s]         147  C: control (one 2-path negated) changes the kernel: True {0.81 GB}
+[   22.4s]         357  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.81 GB}
+[   22.4s]         210  arrows with a complement end: Rule SHORT defined: True {0.81 GB}
+[   22.4s]         283  blocks C {0.81 GB}
+[   22.4s]         540  cache: right parts computed {0.81 GB}
+[   22.4s]         283  shape C: #relations = k - [q^2]C': True {0.81 GB}
+[   22.4s]    time per first type: median 9.863 s, mean 9.077 s, p90 9.863 s, max 9.863 s, total 18.2 s {0.81 GB}
+[   22.4s]    time per C block: median 0.0276 s, mean 0.0641 s, p90 0.1195 s, max 2.8773 s (n = 283) {0.81 GB}
+[   22.4s]    idempotents available: 122; arrows chosen: 567 {0.81 GB}
+[   22.4s]    flagged blocks (no rows stored): 0 []; first types skipped: 0 [] {0.81 GB}
+[   22.4s]    idempotents used by the stored blocks: 63 {0.81 GB}
+[   22.5s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/rel/rel_0002.json.gz {0.81 GB}
+[   22.7s] chunk 2: exit 0 after 23 s; output complete {0.03 GB}
+[   22.7s] stage rel part 0/2: all 2 chunks complete {0.03 GB}
+# watchdog: exit 0 after 23 s, peak resident memory of the process tree 0.85 GB

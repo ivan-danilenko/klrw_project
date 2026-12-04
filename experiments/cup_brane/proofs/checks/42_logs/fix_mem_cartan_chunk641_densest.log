@@ -1,0 +1,33 @@
+# watchdog: python3 proofs/checks/42_cartan.py --list proofs/prod_D6_w6/lists/cartan_0641.txt --emax 3 --threads 1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/cartan_chunk641.json.gz | mem limit 5.5 GB | timeout 3600 s | start 2026-12-04 04:08:00
+[    6.1s] D6_w6: 32948 types; 50 first types; emax 3 {0.60 GB}
+[    6.1s] 7205 states in the combinations of the first types; largest Laurent shift 0 {0.60 GB}
+[  359.9s] series of 7205 states done (353.8 s; 99303533 pairs; lowest exponent -2) {2.56 GB}
+[  367.7s] RESULT D6_w6 Cartan rows: {2.57 GB}
+[  367.7s]         50  [q^0]C'_T. = delta: True {2.57 GB}
+[  367.7s]         50  [q^1]C'_T. = the arrows of 29 (values 1): True {2.57 GB}
+[  367.7s]          2  max [q^2]C' in the row: 10 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 11 {2.57 GB}
+[  367.7s]          6  max [q^2]C' in the row: 12 {2.57 GB}
+[  367.7s]          8  max [q^2]C' in the row: 13 {2.57 GB}
+[  367.7s]          2  max [q^2]C' in the row: 14 {2.57 GB}
+[  367.7s]          3  max [q^2]C' in the row: 15 {2.57 GB}
+[  367.7s]          2  max [q^2]C' in the row: 16 {2.57 GB}
+[  367.7s]          3  max [q^2]C' in the row: 17 {2.57 GB}
+[  367.7s]          8  max [q^2]C' in the row: 19 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 20 {2.57 GB}
+[  367.7s]          3  max [q^2]C' in the row: 21 {2.57 GB}
+[  367.7s]          2  max [q^2]C' in the row: 25 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 26 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 30 {2.57 GB}
+[  367.7s]          2  max [q^2]C' in the row: 31 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 41 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 8 {2.57 GB}
+[  367.7s]          2  max [q^2]C' in the row: 9 {2.57 GB}
+[  367.7s]          1  max [q^2]C' in the row: 94 {2.57 GB}
+[  367.7s]         50  no negative power: True {2.57 GB}
+[  367.7s]       1225  symmetry C'_TV = C'_VT at [q^0]: True {2.57 GB}
+[  367.7s]       1225  symmetry C'_TV = C'_VT at [q^1]: True {2.57 GB}
+[  367.7s]       1225  symmetry C'_TV = C'_VT at [q^2]: True {2.57 GB}
+[  367.7s]       1225  symmetry C'_TV = C'_VT at [q^3]: True {2.57 GB}
+[  367.9s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/cartan_chunk641.json.gz (9050 nonzero c2, 36197 nonzero c3) {2.57 GB}
+# watchdog: exit 0 after 368 s, peak resident memory of the process tree 2.57 GB

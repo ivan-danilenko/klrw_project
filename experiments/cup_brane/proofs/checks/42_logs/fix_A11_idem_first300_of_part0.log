@@ -1,0 +1,18 @@
+# watchdog: python3 proofs/checks/42_idem.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/idem_A11_list.txt --tag A11 --resume --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/idem_A11.json.gz | mem limit 3.0 GB | timeout 7200 s | start 2026-12-04 03:57:36
+[    3.9s] D6_w6: 32948 types, 300 complements to build, |G| = 3456, Q = 4, set-up 3.9 s; compare with None {0.78 GB}
+[    3.9s] code: {'42_idem.py': 'c42fae96842c1991', '42_lib.py': '8a123fdb64970a25'} {0.78 GB}
+[  107.1s]   200 / 300; time per idempotent median 0.129 s, mean 0.493 s, max 8.103 s; {"(Y-i) holds (T is not a summand of P'_y, y in Y): True": 200, 'n0 = #(delta = 0 self cosets) = 1 + sum c^2: True': 200, 'min delta(x -> x) = 0: True': 200, 'rank certificate n0 - 1 (dim Ann = 1): True': 200, 'a^2 = mu a, mu != 0: True': 200, 'coefficients reconstructed as fractions: True': 200, 'g != 0: True': 200, 'g^2 = g (base point, all value sets): True': 200, 'control (one coefficient + 12345): not idempotent: True': 20} {0.83 GB}
+[  148.6s]   300 / 300; time per idempotent median 0.132 s, mean 0.461 s, max 8.103 s; {"(Y-i) holds (T is not a summand of P'_y, y in Y): True": 300, 'n0 = #(delta = 0 self cosets) = 1 + sum c^2: True': 300, 'min delta(x -> x) = 0: True': 300, 'rank certificate n0 - 1 (dim Ann = 1): True': 300, 'a^2 = mu a, mu != 0: True': 300, 'coefficients reconstructed as fractions: True': 300, 'g != 0: True': 300, 'g^2 = g (base point, all value sets): True': 300, 'control (one coefficient + 12345): not idempotent: True': 20} {0.87 GB}
+[  148.6s] RESULT D6_w6 idempotents: {0.87 GB}
+[  148.6s]       300  (Y-i) holds (T is not a summand of P'_y, y in Y): True {0.87 GB}
+[  148.6s]       300  a^2 = mu a, mu != 0: True {0.87 GB}
+[  148.6s]       300  coefficients reconstructed as fractions: True {0.87 GB}
+[  148.6s]        20  control (one coefficient + 12345): not idempotent: True {0.87 GB}
+[  148.6s]       300  g != 0: True {0.87 GB}
+[  148.6s]       300  g^2 = g (base point, all value sets): True {0.87 GB}
+[  148.6s]       300  min delta(x -> x) = 0: True {0.87 GB}
+[  148.6s]       300  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True {0.87 GB}
+[  148.6s]       300  rank certificate n0 - 1 (dim Ann = 1): True {0.87 GB}
+[  148.6s]    time per idempotent: median 0.132 s, mean 0.461 s, p90 1.205 s, max 8.103 s (n = 300) {0.87 GB}
+[  148.7s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/idem_A11.json.gz (300 rows) {0.87 GB}
+# watchdog: exit 0 after 149 s, peak resident memory of the process tree 0.87 GB

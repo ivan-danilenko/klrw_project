@@ -1,0 +1,38 @@
+# watchdog: sh -c python3 proofs/checks/R41_subsample.py proofs/checks/R41_data/sample_check_41041.json.gz proofs/checks/R41_data/sample_cmp_p1of3_41041.json.gz 1 3 && python3 proofs/checks/R41_cmp41.py A6_w3 proofs/checks/R41_data/sample_cmp_p1of3_41041.json.gz --noG --seed 4141045 | mem limit 3.0 GB | timeout 5400 s | start 2026-12-04 03:44:17
+wrote proofs/checks/R41_data/sample_cmp_p1of3_41041.json.gz: 657 blocks (part 1 of 3 of proofs/checks/R41_data/sample_check_41041.json.gz, first None)
+[    1.2s] points of 41's decisive run (from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/6636_6686.json.gz): V1 = [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; VD = [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}] {0.43 GB}
+[    3.4s] A1 pickles done: {} {0.78 GB}
+[    3.4s] idempotents done: {} {0.78 GB}
+[    3.4s]   blocks: 0 done (0 s) {0.78 GB}
+[   40.8s]   blocks: 100 done (37 s) {0.79 GB}
+[   89.1s]   blocks: 200 done (86 s) {0.83 GB}
+[  118.2s]   blocks: 300 done (115 s) {0.85 GB}
+[  147.6s]   blocks: 400 done (144 s) {0.87 GB}
+[  190.7s]   blocks: 500 done (187 s) {0.87 GB}
+[  234.4s]   blocks: 600 done (231 s) {0.89 GB}
+[  256.7s] RESULT comparison of 41's engine (decisive points, decisive pickles) with R41_eng: {0.90 GB}
+[  256.7s]         124  CC: 2-paths compared at 41's base point A {0.90 GB}
+[  256.7s]        3878  CC: class values compared {0.90 GB}
+[  256.7s]         124  CC: equal {0.90 GB}
+[  256.7s]           1  CONTROL (one of my values + 1) detected {0.90 GB}
+[  256.7s]         287  CT: 2-paths compared at 41's base point A {0.90 GB}
+[  256.7s]        8219  CT: class values compared {0.90 GB}
+[  256.7s]         287  CT: equal {0.90 GB}
+[  256.7s]         329  CV: 2-paths compared at 41's base point A {0.90 GB}
+[  256.7s]        3279  CV: class values compared {0.90 GB}
+[  256.7s]         329  CV: equal {0.90 GB}
+[  256.7s]         507  Cdiag: 2-cycles compared at 2 points of the orbits B {0.90 GB}
+[  256.7s]       19860  Cdiag: class values compared {0.90 GB}
+[  256.7s]         507  Cdiag: equal {0.90 GB}
+[  256.7s]         808  D: 2-cycles compared at 2 points of the orbits B {0.90 GB}
+[  256.7s]       10189  D: class values compared {0.90 GB}
+[  256.7s]         808  D: equal {0.90 GB}
+[  256.7s]         648  W: 2-paths compared at 41's base point A {0.90 GB}
+[  256.7s]        3746  W: class values compared {0.90 GB}
+[  256.7s]         648  W: equal {0.90 GB}
+[  256.7s]         451  Wc: 2-paths compared at 41's base point A {0.90 GB}
+[  256.7s]        4877  Wc: class values compared {0.90 GB}
+[  256.7s]         451  Wc: equal {0.90 GB}
+[  256.7s]         245  arrows compared on orbit A (2 points) {0.90 GB}
+[  256.7s]         245  arrows equal {0.90 GB}
+# watchdog: exit 0 after 257 s, peak resident memory of the process tree 0.90 GB

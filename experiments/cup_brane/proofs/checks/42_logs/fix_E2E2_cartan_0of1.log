@@ -1,0 +1,38 @@
+# watchdog: python3 proofs/checks/42_prod.py run cartan --part 0/1 --root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root | mem limit 2.0 GB | timeout 3600 s | start 2026-12-04 04:24:32
+[    0.0s] stage cartan part 0/1 (root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root): 2 chunks, 0 complete, 0 present but incomplete {0.03 GB}
+[    0.0s] chunk 0: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_cartan.py --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/lists/cartan_0000.txt --emax 3 --threads 1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0000.json.gz {0.03 GB}
+[    4.8s] D6_w6: 32948 types; 3 first types; emax 3 {0.61 GB}
+[    4.8s] 3 states in the combinations of the first types; largest Laurent shift 0 {0.61 GB}
+[   20.3s] series of 3 states done (15.5 s; 32875 pairs; lowest exponent 0) {0.68 GB}
+[   20.4s] RESULT D6_w6 Cartan rows: {0.68 GB}
+[   20.4s]          3  [q^0]C'_T. = delta: True {0.68 GB}
+[   20.4s]          3  [q^1]C'_T. = the arrows of 29 (values 1): True {0.68 GB}
+[   20.4s]          1  max [q^2]C' in the row: 10 {0.68 GB}
+[   20.4s]          1  max [q^2]C' in the row: 12 {0.68 GB}
+[   20.4s]          1  max [q^2]C' in the row: 13 {0.68 GB}
+[   20.4s]          3  no negative power: True {0.68 GB}
+[   20.4s]          3  symmetry C'_TV = C'_VT at [q^0]: True {0.68 GB}
+[   20.4s]          3  symmetry C'_TV = C'_VT at [q^1]: True {0.68 GB}
+[   20.4s]          3  symmetry C'_TV = C'_VT at [q^2]: True {0.68 GB}
+[   20.4s]          3  symmetry C'_TV = C'_VT at [q^3]: True {0.68 GB}
+[   20.5s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0000.json.gz (242 nonzero c2, 902 nonzero c3) {0.68 GB}
+[   20.8s] chunk 0: exit 0 after 21 s; output complete {0.03 GB}
+[   20.8s] chunk 1: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_cartan.py --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/lists/cartan_0001.txt --emax 3 --threads 1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0001.json.gz {0.03 GB}
+[    4.8s] D6_w6: 32948 types; 3 first types; emax 3 {0.62 GB}
+[    4.8s] 37 states in the combinations of the first types; largest Laurent shift 0 {0.62 GB}
+[   20.7s] series of 37 states done (15.8 s; 425257 pairs; lowest exponent 0) {0.73 GB}
+[   20.8s] RESULT D6_w6 Cartan rows: {0.73 GB}
+[   20.8s]          3  [q^0]C'_T. = delta: True {0.73 GB}
+[   20.8s]          3  [q^1]C'_T. = the arrows of 29 (values 1): True {0.73 GB}
+[   20.8s]          1  max [q^2]C' in the row: 10 {0.73 GB}
+[   20.8s]          1  max [q^2]C' in the row: 12 {0.73 GB}
+[   20.8s]          1  max [q^2]C' in the row: 13 {0.73 GB}
+[   20.8s]          3  no negative power: True {0.73 GB}
+[   20.8s]          3  symmetry C'_TV = C'_VT at [q^0]: True {0.73 GB}
+[   20.8s]          3  symmetry C'_TV = C'_VT at [q^1]: True {0.73 GB}
+[   20.8s]          3  symmetry C'_TV = C'_VT at [q^2]: True {0.73 GB}
+[   20.8s]          3  symmetry C'_TV = C'_VT at [q^3]: True {0.73 GB}
+[   20.8s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e2_root/cartan/cartan_0001.json.gz (252 nonzero c2, 953 nonzero c3) {0.73 GB}
+[   42.0s] chunk 1: exit 0 after 21 s; output complete {0.03 GB}
+[   42.0s] stage cartan part 0/1: all 2 chunks complete {0.03 GB}
+# watchdog: exit 0 after 42 s, peak resident memory of the process tree 0.69 GB

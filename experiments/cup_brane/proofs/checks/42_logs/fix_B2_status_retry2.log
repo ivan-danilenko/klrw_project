@@ -1,0 +1,29 @@
+# watchdog: python3 proofs/checks/42_prod.py status --files /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/b2_D6w1_Q4_retry2.json.gz --show 5 | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 03:38:32
+[    0.0s]           100  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.04 GB}
+[    0.1s]           100  D: = stored relations: True {0.04 GB}
+[    0.1s]          1158  D: IDENTITY COMPONENT NOT A LINEAR FORM IN THE RUN SUMS (basis failure)  <-- CHECK {0.04 GB}
+[    0.1s]           100  D: a guard or check failed at this attempt (block retried; see 'retry' and 'BLOCK FLAGGED')  (first attempts: see 'healed' and the FLAGGED blocks below) {0.04 GB}
+[    0.1s]           100  D: b (from cosets) = [q^2]C': True {0.04 GB}
+[    0.1s]            98  D: control (one 2-path negated) detected: True {0.04 GB}
+[    0.1s]           100  D: identity components give the same D(T) as full coordinates: False  <-- CHECK {0.04 GB}
+[    0.1s]           100  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): False  <-- CHECK {0.04 GB}
+[    0.1s]          6637  W: (H-a) min delta >= 1: True {0.04 GB}
+[    0.1s]          6637  W: = stored relations: True {0.04 GB}
+[    0.1s]          6637  W: b (from cosets) = [q^2]C': True {0.04 GB}
+[    0.1s]          5287  W: control (one 2-path negated) detected: True {0.04 GB}
+[    0.1s]          6637  W: rank X = b: True {0.04 GB}
+[    0.1s]          6637  W: rank of the coordinates mod P (R39 Prop. A) = b: True {0.04 GB}
+[    0.1s]         11016  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.04 GB}
+[    0.1s]           100  blocks D {0.04 GB}
+[    0.1s]          6637  blocks W {0.04 GB}
+[    0.1s]         10530  cache: right parts computed {0.04 GB}
+[    0.1s]          4137  cache: right parts reused {0.04 GB}
+[    0.1s]           100  retry: blocks flagged at the first attempt, D  (first attempts: see 'healed' and the FLAGGED blocks below) {0.04 GB}
+[    0.1s]           100  retry: healed at attempt 1, D  (first attempts: see 'healed' and the FLAGGED blocks below) {0.04 GB}
+[    0.1s]           100  shape D: #relations = k - (b + #runs): True {0.04 GB}
+[    0.1s]          6637  shape W: #relations = k - b: True {0.04 GB}
+[    0.1s]    blocks stored: W 6637, D 100, C (T != V) 0, C (T = V) 0; healed by a retry 100 {0.04 GB}
+[    0.1s]    FLAGGED blocks (a failed guard or check; no rows stored): 0 {0.04 GB}
+[    0.1s]    first types skipped (an idempotent not built): 0 [] {0.04 GB}
+[    0.1s] VERDICT: nothing flagged {0.04 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

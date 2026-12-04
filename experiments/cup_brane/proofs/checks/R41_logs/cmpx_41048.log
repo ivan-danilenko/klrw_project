@@ -1,0 +1,30 @@
+# watchdog: sh -c T2=$(python3 -c "import gzip,json,random; d=json.load(gzip.open(\"proofs/checks/39_data/idem_A6_w3.json.gz\",\"rt\")); ts=sorted(r[\"T\"] for r in d[\"rows\"] if len(r[\"summands\"])<=3); print(\",\".join(map(str, random.Random(4141048).sample(ts,20))))"); echo "20 complement types with <= 3 summands for the full 8-orbit comparison: $T2"; python3 proofs/checks/R41_cmpx.py A6_w3 proofs/checks/R41_data/sample_cmp_41042.json.gz --typesB $T2 --points all --seed 4141048 | mem limit 3.0 GB | timeout 2400 s | start 2026-12-04 03:49:18
+20 complement types with <= 3 summands for the full 8-orbit comparison: 7372,7148,7092,7702,7662,6720,7315,7579,6636,7224,7100,7824,7663,7120,7123,6945,6731,7808,7234,7273
+[    1.0s] points of 41's decisive run (from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/6636_6686.json.gz): V1 = [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; VD = [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}] {0.42 GB}
+[   10.6s]   type 7372: 1152 points, 0 differences (8 s) {0.78 GB}
+[   11.2s]   type 7148: 1152 points, 0 differences (8 s) {0.78 GB}
+[   70.5s]   type 7092: 1152 points, 0 differences (68 s) {0.78 GB}
+[   73.1s]   type 7702: 1152 points, 0 differences (70 s) {0.78 GB}
+[   75.4s]   type 7662: 1152 points, 0 differences (72 s) {0.78 GB}
+[   78.5s]   type 6720: 1152 points, 0 differences (76 s) {0.78 GB}
+[   80.3s]   type 7315: 1152 points, 0 differences (77 s) {0.78 GB}
+[   82.8s]   type 7579: 1152 points, 0 differences (80 s) {0.78 GB}
+[  137.5s]   type 6636: 1152 points, 0 differences (135 s) {0.78 GB}
+[  143.1s]   type 7224: 1152 points, 0 differences (140 s) {0.78 GB}
+[  188.0s]   type 7100: 1152 points, 0 differences (185 s) {0.78 GB}
+[  191.2s]   type 7824: 1152 points, 0 differences (188 s) {0.78 GB}
+[  192.3s]   type 7663: 1152 points, 0 differences (189 s) {0.78 GB}
+[  199.4s]   type 7120: 1152 points, 0 differences (196 s) {0.78 GB}
+[  223.2s]   type 7123: 1152 points, 0 differences (220 s) {0.78 GB}
+[  226.5s]   type 6945: 1152 points, 0 differences (223 s) {0.78 GB}
+[  228.1s]   type 6731: 1152 points, 0 differences (225 s) {0.78 GB}
+[  231.0s]   type 7808: 1152 points, 0 differences (228 s) {0.78 GB}
+[  233.7s]   type 7234: 1152 points, 0 differences (231 s) {0.78 GB}
+[  234.6s]   type 7273: 1152 points, 0 differences (232 s) {0.78 GB}
+[  234.6s] RESULT supplementary comparison of 41's B8 pickles with R41_eng: {0.78 GB}
+[  234.6s]      148608  B8 class values compared {0.78 GB}
+[  234.6s]          20  B8 pickles compared (all points) {0.78 GB}
+[  234.6s]          20  B8 pickles equal at all compared points {0.78 GB}
+[  234.6s]       23040  B8 points compared {0.78 GB}
+[  234.6s]           1  CONTROL (one of my values + 1) detected {0.78 GB}
+# watchdog: exit 0 after 235 s, peak resident memory of the process tree 0.77 GB

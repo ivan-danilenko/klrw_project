@@ -1,0 +1,53 @@
+# watchdog: python3 proofs/checks/42_prod.py status --root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 04:06:21
+[    0.0s] root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root (plan of 2026-12-04 03:42:54, test plan, types from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_types.txt) {0.03 GB}
+[    0.0s] stage cartan: 3 / 3 chunks complete, 0.0 MB; present but incomplete: 0 [] {0.03 GB}
+[    0.0s]             6  [q^0]C'_T. = delta: True {0.03 GB}
+[    0.0s]             6  [q^1]C'_T. = the arrows of 29 (values 1): True {0.03 GB}
+[    0.0s]             2  max [q^2]C' in the row: 10 {0.03 GB}
+[    0.0s]             2  max [q^2]C' in the row: 12 {0.03 GB}
+[    0.0s]             2  max [q^2]C' in the row: 13 {0.03 GB}
+[    0.0s]             6  no negative power: True {0.03 GB}
+[    0.0s]             3  symmetry C'_TV = C'_VT at [q^0]: True {0.03 GB}
+[    0.0s]             3  symmetry C'_TV = C'_VT at [q^1]: True {0.03 GB}
+[    0.0s]             3  symmetry C'_TV = C'_VT at [q^2]: True {0.03 GB}
+[    0.0s]             3  symmetry C'_TV = C'_VT at [q^3]: True {0.03 GB}
+[    0.0s] stage idem: 2 / 2 chunks complete, 0.0 MB; present but incomplete: 0 [] {0.03 GB}
+[    0.0s]           127  (Y-i) holds (T is not a summand of P'_y, y in Y): True {0.03 GB}
+[    0.0s]           127  a^2 = mu a, mu != 0: True {0.03 GB}
+[    0.0s]           127  coefficients reconstructed as fractions: True {0.03 GB}
+[    0.0s]            45  control (one coefficient + 12345): not idempotent: True {0.03 GB}
+[    0.0s]           127  g != 0: True {0.03 GB}
+[    0.0s]           127  g^2 = g (base point, all value sets): True {0.03 GB}
+[    0.0s]           127  min delta(x -> x) = 0: True {0.03 GB}
+[    0.0s]           127  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True {0.03 GB}
+[    0.0s]           127  rank certificate n0 - 1 (dim Ann = 1): True {0.03 GB}
+[    0.0s]    rows 122, built 122, certified 122, (Y-i) 122 {0.03 GB}
+[    0.0s] stage rel: 3 / 3 chunks complete, 0.1 MB; present but incomplete: 0 [] {0.03 GB}
+[    0.0s]           349  C: certificate rank = [q^2]C': holds {0.03 GB}
+[    0.0s]           197  C: control (one 2-path negated) changes the kernel: True {0.03 GB}
+[    0.0s]             4  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.03 GB}
+[    0.0s]             4  D: b (from cosets) = [q^2]C': True {0.03 GB}
+[    0.0s]             4  D: control (one 2-path negated) changes the kernel: True {0.03 GB}
+[    0.0s]             4  D: identity components give the same D(T) as full coordinates: True {0.03 GB}
+[    0.0s]             4  D: rank of the coordinates mod P (R39 Prop. A) = b + #runs: True {0.03 GB}
+[    0.0s]             4  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.03 GB}
+[    0.0s]           431  W: (H-a) min delta >= 1: True {0.03 GB}
+[    0.0s]           431  W: b (from cosets) = [q^2]C': True {0.03 GB}
+[    0.0s]           259  W: control (one 2-path negated) changes the kernel: True {0.03 GB}
+[    0.0s]           431  W: rank X = b: True {0.03 GB}
+[    0.0s]           431  W: rank of the coordinates mod P (R39 Prop. A) = b: True {0.03 GB}
+[    0.0s]          1245  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.03 GB}
+[    0.0s]           391  arrows with a complement end: Rule SHORT defined: True {0.03 GB}
+[    0.0s]           349  blocks C {0.03 GB}
+[    0.0s]             4  blocks D {0.03 GB}
+[    0.0s]           431  blocks W {0.03 GB}
+[    0.0s]          1553  cache: right parts computed {0.03 GB}
+[    0.0s]           349  shape C: #relations = k - [q^2]C': True {0.03 GB}
+[    0.0s]             4  shape D: #relations = k - (b + #runs): True {0.03 GB}
+[    0.0s]           431  shape W: #relations = k - b: True {0.03 GB}
+[    0.0s]    blocks stored: W 431, D 4, C (T != V) 347, C (T = V) 2; healed by a retry 0 {0.03 GB}
+[    0.0s]    FLAGGED blocks (a failed guard or check; no rows stored): 0 {0.03 GB}
+[    0.0s]    first types skipped (an idempotent not built): 0 [] {0.03 GB}
+[    0.0s]    blocks skipped at the K > 0 types so far: 0 {0.03 GB}
+[    0.0s] VERDICT: all stages complete, nothing flagged {0.03 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

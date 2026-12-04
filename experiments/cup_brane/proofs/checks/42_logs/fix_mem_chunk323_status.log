@@ -1,0 +1,15 @@
+# watchdog: python3 proofs/checks/42_prod.py status --files /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/rel_chunk323.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:28:14
+[    0.3s]         32607  C: certificate rank = [q^2]C': holds {0.14 GB}
+[    0.3s]         18698  C: control (one 2-path negated) changes the kernel: True {0.14 GB}
+[    0.3s]         27745  arrows WW: exactly one delta=1 coset and min delta >= 1: True {0.14 GB}
+[    0.3s]         30703  arrows with a complement end: Rule SHORT defined: True {0.14 GB}
+[    0.3s]         32607  blocks C {0.14 GB}
+[    0.3s]           206  blocks skipped: a type with a shifted source (K > 0) is an end or a middle {0.14 GB}
+[    0.3s]         62620  cache: right parts computed {0.14 GB}
+[    0.3s]         13170  cache: right parts reused {0.14 GB}
+[    0.3s]         32607  shape C: #relations = k - [q^2]C': True {0.14 GB}
+[    0.3s]    blocks stored: W 0, D 0, C (T != V) 32509, C (T = V) 98; healed by a retry 0 {0.14 GB}
+[    0.3s]    FLAGGED blocks (a failed guard or check; no rows stored): 0 {0.14 GB}
+[    0.3s]    first types skipped (an idempotent not built): 0 [] {0.14 GB}
+[    0.3s] VERDICT: nothing flagged {0.14 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

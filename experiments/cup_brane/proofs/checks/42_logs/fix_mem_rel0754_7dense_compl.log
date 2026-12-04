@@ -1,0 +1,26 @@
+# watchdog: python3 proofs/checks/42_rel.py D6_w6 --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/meas_rel0754.txt --c2 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/cartan_meas_0754_0320.json.gz --idem proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz,proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz,/private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/idem_A11.json.gz --tag meas_0754 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/rel_meas0754.json.gz --Q 4 --QD 8 | mem limit 5.0 GB | timeout 10800 s | start 2026-12-04 04:15:05
+[    2.9s] pre-built idempotents loaded from proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz: 2878 {0.78 GB}
+[    3.0s] pre-built idempotents loaded from proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz: 2877 {0.78 GB}
+[    3.0s] pre-built idempotents loaded from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/idem_A11.json.gz: 300 {0.78 GB}
+[    3.0s] D6_w6: 7 first types, |G| = 3456, Q = 4, set-up 3.0 s; c2 available; compare with None {0.78 GB}
+[    3.3s] D blocks on a second engine with Q = 8 value sets {0.78 GB}
+[    3.3s] code: {'42_rel.py': '4b0409ebc6475bb8', '42_lib.py': '8a123fdb64970a25', '42_idem.py': 'c42fae96842c1991'} {0.78 GB}
+[    3.3s] retries of flagged blocks: 2 (Q = 12 on the retry engines) {0.78 GB}
+[  848.6s]   7 / 7 first types (6751 blocks, 848.6 s, 120.693 s/type); {'arrows WW: exactly one delta=1 coset and min delta >= 1: True': 7718, 'cache: right parts computed': 19104, 'arrows with a complement end: Rule SHORT defined: True': 12143, "C: certificate rank = [q^2]C': holds": 6751, 'blocks C': 6751, 'blocks skipped: a type with a shifted source (K > 0) is an end or a middle': 25, 'C: control (one 2-path negated) changes the kernel: True': 4341, "shape C: #relations = k - [q^2]C': True": 6751, 'cache: right parts reused': 849} {2.38 GB}
+[  848.6s] RESULT D6_w6 (7 first types): {2.38 GB}
+[  848.6s]        6751  C: certificate rank = [q^2]C': holds {2.38 GB}
+[  848.6s]        4341  C: control (one 2-path negated) changes the kernel: True {2.38 GB}
+[  848.6s]        7718  arrows WW: exactly one delta=1 coset and min delta >= 1: True {2.38 GB}
+[  848.6s]       12143  arrows with a complement end: Rule SHORT defined: True {2.38 GB}
+[  848.6s]        6751  blocks C {2.38 GB}
+[  848.6s]          25  blocks skipped: a type with a shifted source (K > 0) is an end or a middle {2.38 GB}
+[  848.6s]       19104  cache: right parts computed {2.38 GB}
+[  848.6s]         849  cache: right parts reused {2.38 GB}
+[  848.6s]        6751  shape C: #relations = k - [q^2]C': True {2.38 GB}
+[  848.6s]    time per first type: median 118.142 s, mean 120.693 s, p90 147.074 s, max 147.074 s, total 844.8 s {2.38 GB}
+[  848.6s]    time per C block: median 0.0196 s, mean 0.1251 s, p90 0.2032 s, max 13.6160 s (n = 6751) {2.38 GB}
+[  848.6s]    idempotents available: 6970; arrows chosen: 19861 {2.38 GB}
+[  848.6s]    flagged blocks (no rows stored): 0 []; first types skipped: 0 [] {2.38 GB}
+[  848.6s]    idempotents used by the stored blocks: 2121 {2.38 GB}
+[  850.0s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/rel_meas0754.json.gz {2.38 GB}
+# watchdog: exit 0 after 850 s, peak resident memory of the process tree 2.38 GB

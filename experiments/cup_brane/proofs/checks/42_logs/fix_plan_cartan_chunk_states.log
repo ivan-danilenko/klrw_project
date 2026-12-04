@@ -1,0 +1,17 @@
+# watchdog: python3 proofs/checks/42_plancheck.py states | mem limit 2.0 GB | timeout 900 s | start 2026-12-04 04:12:38
+cartan chunks 659, states in all chunks 321573
+   chunk  641 (types 32050-32099):  7205 states
+   chunk  644 (types 32200-32249):  6036 states
+   chunk  640 (types 32000-32049):  5888 states
+   chunk  642 (types 32100-32149):  5817 states
+   chunk  654 (types 32700-32749):  5768 states
+   chunk  645 (types 32250-32299):  5463 states
+   chunk  636 (types 31800-31849):  5350 states
+   chunk  635 (types 31750-31799):  5119 states
+   chunk  653 (types 32650-32699):  5088 states
+   chunk  655 (types 32750-32799):  4908 states
+   chunk  633 (types 31650-31699):  4585 states
+   chunk  639 (types 31950-31999):  4529 states
+median 50, 90% 1650, max 7205
+chunks with > 3000 states: 22, indices [620, 621, 622, 630, 631, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 652, 653, 654, 655]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

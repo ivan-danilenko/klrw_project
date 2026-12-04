@@ -1,0 +1,22 @@
+# watchdog: python3 proofs/checks/42_fixtest.py idemcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/idem/idem_D6_w6_prod0.json.gz /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_backup/idem_D6_w6_prod0_complete.json.gz | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 04:01:31
+   file statistic     66  (Y-i) holds (T is not a summand of P'_y, y in Y): True
+   file statistic     66  a^2 = mu a, mu != 0: True
+   file statistic     66  coefficients reconstructed as fractions: True
+   file statistic     25  control (one coefficient + 12345): not idempotent: True
+   file statistic     66  g != 0: True
+   file statistic     66  g^2 = g (base point, all value sets): True
+   file statistic     66  min delta(x -> x) = 0: True
+   file statistic     66  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True
+   file statistic     66  rank certificate n0 - 1 (dim Ann = 1): True
+RESULT idemcmp idem_D6_w6_prod0.json.gz idem_D6_w6_prod0_complete.json.gz:
+         61  (Y-i) True: True
+         61  built (gmod present): True
+         61  coefficients reconstructed (no None): True
+         61  in the reference sets: gamma, ds, gmod equal: True
+         61  in the reference sets: n0 and rank equal: True
+          1  n_requested = rows: True
+          0  partial flag (must be False)
+         61  rank certificate n0 - 1: True
+         61  rows
+ALL HOLD
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

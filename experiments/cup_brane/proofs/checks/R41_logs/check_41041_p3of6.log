@@ -10,3 +10,120 @@
 [   20.9s]   CONTROL block 2398,2398 kind D relation 0 coefficient of 2472: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.97 GB}
 [   21.1s]   CONTROL block 4377,1247 kind Wc relation 0 coefficient of 1467: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.97 GB}
 [   33.3s]   CONTROL block 7822,7819 kind CC relation 0 coefficient of 7816: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.97 GB}
+[  249.9s]   CONTROL block 7576,7576 kind Cdiag relation 0 coefficient of 2791: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.98 GB}
+[  249.9s]   slow block 7576,7576 kind Cdiag n 15 b 14: 216 s at the 6 orbit points of 8 value sets (2760 columns) {1.98 GB}
+[  250.4s]   50 / 328 blocks (243 s); failures so far 0; pull-back letters 2132761; memo hits 0, misses 0 {1.98 GB}
+[  341.5s]   100 / 328 blocks (334 s); failures so far 0; pull-back letters 3624216; memo hits 0, misses 0 {2.00 GB}
+[  444.0s]   150 / 328 blocks (437 s); failures so far 0; pull-back letters 4685536; memo hits 0, misses 0 {2.02 GB}
+[  587.5s]   slow block 6896,6896 kind Cdiag n 17 b 15: 127 s at the 6 orbit points of 8 value sets (3312 columns) {2.02 GB}
+[  676.4s]   slow block 7282,7282 kind Cdiag n 20 b 10: 88 s at the 6 orbit points of 8 value sets (2304 columns) {2.02 GB}
+[  774.1s]   slow block 7735,7735 kind Cdiag n 19 b 16: 80 s at the 6 orbit points of 8 value sets (6912 columns) {2.03 GB}
+[  784.7s]   200 / 328 blocks (778 s); failures so far 0; pull-back letters 8694912; memo hits 0, misses 0 {2.03 GB}
+[  875.2s]   slow block 7279,7279 kind Cdiag n 15 b 12: 89 s at the 6 orbit points of 8 value sets (3312 columns) {2.03 GB}
+[ 1067.5s]   slow block 6890,6890 kind Cdiag n 14 b 8: 77 s at the 6 orbit points of 8 value sets (2304 columns) {2.03 GB}
+[ 1070.9s]   250 / 328 blocks (1064 s); failures so far 0; pull-back letters 12542076; memo hits 0, misses 0 {2.03 GB}
+[ 1231.4s]   slow block 7029,7029 kind Cdiag n 11 b 9: 160 s at the 6 orbit points of 8 value sets (6912 columns) {2.03 GB}
+[ 1267.5s]   300 / 328 blocks (1260 s); failures so far 0; pull-back letters 13602293; memo hits 0, misses 0 {2.03 GB}
+[ 1269.3s]   328 / 328 blocks (1262 s); failures so far 0; pull-back letters 13618982; memo hits 0, misses 0 {2.03 GB}
+[ 1269.3s] RESULT A6_w3 own exact certificate, sample part 3 of 6: {2.03 GB}
+[ 1269.3s]           0  CC: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]          20  CC: (a) rank >= b at the base point of value set 0 {2.03 GB}
+[ 1269.3s]          20  CC: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]          20  CC: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]          20  CC: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]          20  CC: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]          67  CC: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]          20  CC: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]          57  CC: 2-paths {2.03 GB}
+[ 1269.3s]          20  CC: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]          20  CC: blocks {2.03 GB}
+[ 1269.3s]           2  CC: blocks with b = 0 {2.03 GB}
+[ 1269.3s]          25  CC: relation rows {2.03 GB}
+[ 1269.3s]           7  CONTROL neg detected by the exact test {2.03 GB}
+[ 1269.3s]           0  CONTROL neg passes modulo 2^31-1 {2.03 GB}
+[ 1269.3s]           7  CONTROL neg run {2.03 GB}
+[ 1269.3s]           7  CONTROL plusP detected by the exact test {2.03 GB}
+[ 1269.3s]           7  CONTROL plusP passes modulo 2^31-1 {2.03 GB}
+[ 1269.3s]           7  CONTROL plusP run {2.03 GB}
+[ 1269.3s]           0  CT: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]          64  CT: (a) rank >= b at the base point of value set 0 {2.03 GB}
+[ 1269.3s]          64  CT: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]          64  CT: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]          64  CT: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]          64  CT: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]         333  CT: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]          64  CT: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]         189  CT: 2-paths {2.03 GB}
+[ 1269.3s]          64  CT: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]          64  CT: blocks {2.03 GB}
+[ 1269.3s]           6  CT: blocks with b = 0 {2.03 GB}
+[ 1269.3s]          87  CT: relation rows {2.03 GB}
+[ 1269.3s]           0  CV: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]          52  CV: (a) rank >= b at the base point of value set 0 {2.03 GB}
+[ 1269.3s]          52  CV: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]          52  CV: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]          52  CV: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]          52  CV: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]         279  CV: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]          52  CV: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]         155  CV: 2-paths {2.03 GB}
+[ 1269.3s]          52  CV: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]          52  CV: blocks {2.03 GB}
+[ 1269.3s]           5  CV: blocks with b = 0 {2.03 GB}
+[ 1269.3s]          74  CV: relation rows {2.03 GB}
+[ 1269.3s]           0  Cdiag: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]          16  Cdiag: (a) rank >= b at the 6 orbit points of 8 value sets {2.03 GB}
+[ 1269.3s]          16  Cdiag: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]          16  Cdiag: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]          16  Cdiag: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]          16  Cdiag: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]         366  Cdiag: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]          16  Cdiag: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]         270  Cdiag: 2-paths {2.03 GB}
+[ 1269.3s]          16  Cdiag: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]          16  Cdiag: blocks {2.03 GB}
+[ 1269.3s]           0  Cdiag: blocks with b = 0 {2.03 GB}
+[ 1269.3s]          64  Cdiag: relation rows {2.03 GB}
+[ 1269.3s]           0  D: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]          12  D: (a) rank >= b at the 6 orbit points of 8 value sets {2.03 GB}
+[ 1269.3s]          12  D: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]          12  D: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]          12  D: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]          12  D: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]        1485  D: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]          12  D: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]         288  D: 2-paths {2.03 GB}
+[ 1269.3s]          12  D: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]          12  D: blocks {2.03 GB}
+[ 1269.3s]           0  D: blocks with b = 0 {2.03 GB}
+[ 1269.3s]          63  D: relation rows {2.03 GB}
+[ 1269.3s]           0  W: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]         111  W: (a) rank >= b at the base point of value set 0 {2.03 GB}
+[ 1269.3s]         111  W: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]         111  W: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]         111  W: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]         111  W: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]         718  W: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]         111  W: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]         327  W: 2-paths {2.03 GB}
+[ 1269.3s]         111  W: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]         111  W: blocks {2.03 GB}
+[ 1269.3s]          13  W: blocks with b = 0 {2.03 GB}
+[ 1269.3s]         172  W: relation rows {2.03 GB}
+[ 1269.3s]           0  Wc: (a) rank > b (IMPOSSIBLE) {2.03 GB}
+[ 1269.3s]          53  Wc: (a) rank >= b at the base point of value set 0 {2.03 GB}
+[ 1269.3s]          53  Wc: (b) every stored row vanishes exactly {2.03 GB}
+[ 1269.3s]          53  Wc: (c) dim R~ = n - b {2.03 GB}
+[ 1269.3s]          53  Wc: (d) own exact left kernel = R~ (RREF) {2.03 GB}
+[ 1269.3s]          53  Wc: (e) all d^2 vectors give 0 exactly {2.03 GB}
+[ 1269.3s]         376  Wc: (e) d^2 vectors checked {2.03 GB}
+[ 1269.3s]          53  Wc: (n, b, nrel) = 41's record {2.03 GB}
+[ 1269.3s]         217  Wc: 2-paths {2.03 GB}
+[ 1269.3s]          53  Wc: b = R39's independent [q^2]C' {2.03 GB}
+[ 1269.3s]          53  Wc: blocks {2.03 GB}
+[ 1269.3s]           2  Wc: blocks with b = 0 {2.03 GB}
+[ 1269.3s]          90  Wc: relation rows {2.03 GB}
+[ 1269.3s] blocks with any failure: 0 {2.03 GB}
+[ 1269.3s] blocks SKIPPED by the time budget: 0 [] {2.03 GB}
+[ 1269.3s] wrote R41_data/check_41041_p3of6.json.gz {2.03 GB}
+# watchdog: exit 0 after 1270 s, peak resident memory of the process tree 2.03 GB

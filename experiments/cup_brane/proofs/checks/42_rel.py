@@ -18,9 +18,37 @@ Arrow choices (coset d per arrow) and idempotent coefficients are stored with th
 
     python3 42_rel.py CASE (--types a:b | --sample N | --list FILE) [--compare] [--Q Q] [--seed S] [--tag NAME]
            [--pred FILE] [--c2 FILE] [--idem FILE[,FILE]] [--out PATH] [--kinds W,D,C,S] [--QD Q']
+           [--retry N] [--QR Q'']                                   (after R42: retries of flagged blocks)
 (D_6 omega_6: --QD 8 is required for the D blocks and the C blocks with T = V -- see the comment in main, 42 §4.3.)
-Output: 42_data/rel_<case>_<tag>.json.gz, or PATH (production chunks: in the scratch folder); meta.idem holds only the
-idempotents used by the stored blocks.
+Output: 42_data/rel_<case>_<tag>.json.gz, or PATH (production chunks: under the production root); meta.idem holds only
+the idempotents used by the stored blocks.
+
+CHANGES AFTER R42 (2026-12-04, front-42 fixer; logs of this script that started before 2026-12-04 03:30 ran the version
+of commit 8ab99be without them):
+  * [repair 1] PER-BLOCK FAILURE FLAG.  A block whose guard or check fails carries rec["fail"] = the failed guards /
+    checks ("; "-joined) and NO relation rows: rec["r"] = None (and rec["X"] = None when the coordinates themselves are
+    not valid).  Guards: W/D -- N singular mod P at a value set, coordinates not constant over the value sets,
+    coordinates not reconstructed; D -- the run-sum system not of full column rank at the start points, a run-sum
+    coordinate not reconstructed; C -- the certificate rank = [q^2]C' fails, a kernel row not reconstructed (rmod is
+    then kept: the certified kernel mod P).  Checks: W (H-a), D (HI), b = [q^2]C', W rank X = b, D rank = b + #runs,
+    D identity-component kernel = full kernel.  In 8ab99be such blocks were stored with zeroed coordinates and wrong
+    rows, marked only by a counter (R42 E1); the old counters are kept with the same text.
+  * [repair 4, the small part] RETRY INSIDE THE CHUNK.  A flagged block is recomputed (only that block) up to --retry
+    times (default 2) on a retry engine with --QR value sets (default max(12, Q, QD)) drawn with value-set seed 39 +
+    attempt (so different from the main ones), a fresh random stream (seed + 20 + attempt), and more points (D: the
+    number of start points times 1 + attempt; C with T = V: 5 (1 + attempt) extra start points and 4 + 2 attempt
+    rounds).  The same arrow elements (shared choices) and idempotent coefficients (mod P, engine-independent) are used.
+    A retried record carries "attempt", "eng" (Q and value-set seed of the engine its points refer to) and
+    "fail_history".  If every attempt fails the block keeps its "fail" and has no rows.  --retry 0 disables retries.
+  * [repair 6] rec["rank_mod"] at W and D blocks: the rank modulo P of the coordinate matrix x-bar (the mod-P solution
+    of x N = c at value set 0, k x b; at D blocks with the run-sum coordinates appended, k x (b + #runs)) -- the
+    hypothesis of R39 Prop. A; statistic "rank of the coordinates mod P = ...".  Not a failure flag (the rows are
+    exact given X); None at flagged blocks.
+  * meta: "flagged" (keys of the blocks with "fail"), "first_types_skipped" (first types lost through a KeyError --
+    an idempotent not built), "retry", "QR", "stat_retry" (the statistics of the retry engines), "code_sha"
+    (SHA-256 of 42_rel / 42_lib / 42_idem at run time).
+  As long as no block is flagged, the main and the QD engines draw exactly the random numbers they drew in 8ab99be
+  (retries have their own streams), so the output is 8ab99be's plus the new fields (tested: 42 §5.6).
 """
 import os
 import sys
@@ -76,6 +104,30 @@ def same_rowspace_mod(A, B):
     if not A and not B:
         return True
     return L.rref_mod(A) == L.rref_mod(B)
+
+
+def rank_only_mod(rows):
+    """rank modulo P of a list of integer rows (Gaussian elimination, no kernel) [after R42, repair 6]"""
+    M = [[int(x) % P for x in r] for r in rows if any(int(x) % P for x in r)]
+    if not M:
+        return 0
+    ncol = len(M[0])
+    r = 0
+    for c in range(ncol):
+        pr = next((i for i in range(r, len(M)) if M[i][c]), None)
+        if pr is None:
+            continue
+        M[r], M[pr] = M[pr], M[r]
+        iv = pow(M[r][c], P - 2, P)
+        M[r] = [(x * iv) % P for x in M[r]]
+        for i in range(r + 1, len(M)):
+            if M[i][c]:
+                f = M[i][c]
+                M[i] = [(x - f * y) % P for x, y in zip(M[i], M[r])]
+        r += 1
+        if r == len(M):
+            break
+    return r
 
 
 class Pipe:
@@ -170,8 +222,10 @@ class Pipe:
         return E.classes((H2, V), s)
 
     # ----- blocks of a first type
-    def blocks(self, T, c2get, kinds=None):
-        """the blocks (T, V) of the first type T; kinds: only these block kinds (None: all)"""
+    def blocks(self, T, c2get, kinds=None, only=None, boost=0):
+        """the blocks (T, V) of the first type T; kinds: only these block kinds (None: all); only: only these V
+        (a retry); boost >= 1 (a retry): more start points at D blocks (x (1 + boost)) and at C blocks with T = V
+        (5 (1 + boost) extra points, 4 + 2 boost rounds).  boost = 0 draws exactly the random numbers of 8ab99be."""
         C, E = self.C, self.E
         s = C.st[T]
         rep = E.rep_table(s)
@@ -182,6 +236,8 @@ class Pipe:
         res = {}
         skipK = set(W for W, kk in self.ID.K.items() if kk > 0)
         for V in sorted(mids):
+            if only is not None and V not in only:
+                continue
             Us = sorted(mids[V])
             k = len(Us)
             v = C.st[V]
@@ -201,29 +257,39 @@ class Pipe:
                 continue
             rec["k"] = kind
             t0 = time.time()
+            fails = []               # [after R42, repair 1] failed guards / checks of this block
             if kind in ("W", "D"):
                 cos = self.ID.cos(s, v)
                 D2 = [c for c in cos if c["delta"] == 2]
                 b = len(D2)
                 if kind == "W":
-                    self.stat["W: (H-a) min delta >= 1: %s" % (cos[0]["delta"] >= 1)] += 1
+                    ha = cos[0]["delta"] >= 1
+                    self.stat["W: (H-a) min delta >= 1: %s" % ha] += 1
+                    if not ha:
+                        fails.append("W: (H-a) min delta >= 1 fails")
                 else:
                     hi = all(all(c["d"][c["d"][p]] == p for p in range(len(s))) for c in D2)
                     self.stat["D: (HI) every delta=2 self coset has an involution as run-minimal representative: %s"
                               % hi] += 1
                     rec["HI"] = hi
+                    if not hi:
+                        fails.append("D: (HI) fails")
                 runsR = L.runs(s)
                 c2 = c2get(T, V)
                 if c2 is not None:
                     bb = b if kind == "W" else b + len(runsR)
                     self.stat["%s: b (from cosets) = [q^2]C': %s" % (kind, bb == c2)] += 1
+                    if bb != c2:
+                        fails.append("%s: b (from cosets) != [q^2]C'" % kind)
                 keys = [int(rep[E.gindex(c["d"], s, v)]) for c in D2]
                 assert len(set(keys)) == len(keys)
                 psis = [E.classes(E.pp(E.start(), s, v, c["d"]), s) for c in D2]
                 Nq = [[[int(psis[i][keys[j]][q]) if keys[j] in psis[i] else 0 for j in range(b)]
                        for i in range(b)] for q in range(E.Q)]
                 Xm = []
+                xbar = []            # [repair 6] the coordinates mod P at value set 0 (x-bar of R39 Prop. A)
                 bad = False
+                g_sing = g_const = g_rec = g_rs = g_rsrec = False
                 cls_base = {}
                 for U in Us:
                     cb = E.classes(self.path(None, T, U, V, base=True), s)
@@ -234,23 +300,35 @@ class Pipe:
                             xq = L.solve_mod(Nq[q], [int(cb[kk][q]) if kk in cb else 0 for kk in keys])
                             if xq is None:
                                 bad = True
+                                g_sing = True
                                 xq = [0] * b
                         else:
                             xq = []
                         xs.append(xq)
+                    xbar.append([int(x) % P for x in xs[0]])
+                    if any(xq != xs[0] for xq in xs[1:]):
+                        g_const = True
                     xc = coords_const(xs)
                     if xc is None:
                         bad = True
+                        if not g_const:
+                            g_rec = True
                         xc = [Fraction(0)] * b
                     Xm.append(xc)
                 if bad:
                     self.stat["%s: COORDINATES NOT CONSTANT or N singular" % kind] += 1
+                if g_sing:
+                    fails.append("%s: N singular mod P at a value set (guard)" % kind)
+                if g_const:
+                    fails.append("%s: coordinates not constant over the value sets (guard)" % kind)
+                if g_rec:
+                    fails.append("%s: coordinates not reconstructed as fractions" % kind)
                 if kind == "D":
                     eidx = int(rep[E.e])
                     pk = E.pk(s)
                     R = len(runsR)
                     need = max(3 * R + 8, 2 * k + 8, 40)
-                    ng = -(-need // E.Q)
+                    ng = -(-need // E.Q) * (1 + boost)
                     pts = [E.e] + self.rnd.sample(range(E.nG), min(E.nG, ng + 2))[:ng - 1]
                     rec["pts"] = [int(g) for g in pts]
                     # e_1(R) at the points: (ng, Q) flattened
@@ -285,10 +363,13 @@ class Pipe:
                         sol = lsq_mod(Mrows, R)
                         if sol is None:
                             self.stat["D: IDENTITY COMPONENT NOT A LINEAR FORM IN THE RUN SUMS (basis failure)"] += 1
+                            g_rs = True
                             sol = [0] * R
+                        xbar[iu] = xbar[iu] + [int(x) % P for x in sol]
                         pr = [L.ratrec(x) for x in sol]
                         if any(x is None for x in pr):
                             self.stat["D: run-sum coordinate not reconstructed"] += 1
+                            g_rsrec = True
                             pr = [Fraction(0)] * R
                         Xm[iu] = Xm[iu] + pr
                     ker = L.left_kernel_frac(Xm, k)
@@ -297,24 +378,46 @@ class Pipe:
                     self.stat["D: identity components give the same D(T) as full coordinates: %s" % same] += 1
                     rec["idsame"] = same
                     rec["bfull"] = b + R
-                    self.stat["D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): %s" % (
-                        k - len(ker) == b + R)] += 1
+                    okr = (k - len(ker) == b + R)
+                    self.stat["D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): %s" % okr] += 1
+                    if g_rs:
+                        fails.append("D: run-sum system not of full column rank at these points (guard)")
+                    if g_rsrec:
+                        fails.append("D: run-sum coordinate not reconstructed as a fraction")
+                    if not same:
+                        fails.append("D: identity components give a different D(T)")
+                    if not okr:
+                        fails.append("D: rank of the full coordinate matrix != b + #runs")
+                    bx = b + R
                 else:
                     ker = L.left_kernel_frac(Xm, k) if b else [[Fraction(int(i == j)) for j in range(k)]
                                                                for i in range(k)]
-                    self.stat["W: rank X = b: %s" % (k - len(ker) == b)] += 1
+                    okr = (k - len(ker) == b)
+                    self.stat["W: rank X = b: %s" % okr] += 1
+                    if not okr:
+                        fails.append("W: rank X != b")
+                    bx = b
                 rec["b"] = b
-                rec["X"] = [[str(x) for x in row] for row in Xm]
-                rec["r"] = [[str(x) for x in row] for row in ker]
+                xvalid = not (g_sing or g_const or g_rec or (kind == "D" and (g_rs or g_rsrec)))
+                if not fails:
+                    # [repair 6] rank of x-bar mod P (R39 Prop. A); recorded, not a flag
+                    rec["rank_mod"] = rank_only_mod(xbar) if bx else 0
+                    self.stat["%s: rank of the coordinates mod P (R39 Prop. A) = %s: %s" % (
+                        kind, "b" if kind == "W" else "b + #runs", rec["rank_mod"] == bx)] += 1
+                else:
+                    rec["rank_mod"] = None
+                rec["X"] = [[str(x) for x in row] for row in Xm] if xvalid else None
+                rec["r"] = [[str(x) for x in row] for row in ker] if not fails else None
             else:
                 c2 = c2get(T, V)
                 m = (c2 if c2 is not None else k) + 8
                 pts = [E.e]
                 if T == V:
-                    pts += self.rnd.sample(range(E.nG), 5)
+                    pts += self.rnd.sample(range(E.nG), 5 * (1 + boost))
                 cls_rows = [[] for _ in Us]
                 rk, kerm = -1, None
                 rounds = 0
+                rounds_max = 4 + 2 * boost
                 while True:
                     for g in pts[len(cls_rows[0]):]:
                         for iu, U in enumerate(Us):
@@ -331,7 +434,7 @@ class Pipe:
                     cm = ID_.compress(M, m, random.Random(pseed))
                     rk, kerm = L.rank_mod([list(map(int, r)) for r in cm])
                     rounds += 1
-                    if c2 is None or rk >= c2 or rounds >= 4 or rk == k:
+                    if c2 is None or rk >= c2 or rounds >= rounds_max or rk == k:
                         break
                     pts += self.rnd.sample(range(E.nG), 4 * rounds)
                 rec["pts"] = [int(g) for g in pts]
@@ -355,12 +458,20 @@ class Pipe:
                     rr.append(fr)
                 if not okr:
                     self.stat["C: kernel row not reconstructed"] += 1
+                if cert is False:
+                    fails.append("C: certificate rank = [q^2]C' fails (rank %d, b %d) (guard)" % (rk, c2))
+                if not okr:
+                    fails.append("C: kernel row not reconstructed as fractions (rmod: the kernel mod P)")
                 rec["b"] = c2
                 rec["rank"] = rk
                 rec["cert"] = cert
-                rec["r"] = [[str(x) for x in row] for row in rr]
-                rec["rmod"] = kerm if not okr else None
+                rec["r"] = [[str(x) for x in row] for row in rr] if not fails else None
+                rec["rmod"] = kerm if (not okr and cert is not False) else None
                 rec["_cm"] = cm
+            if fails:
+                rec["fail"] = "; ".join(fails)
+                self.stat["%s: a guard or check failed at this attempt (block retried; see 'retry' and 'BLOCK "
+                          "FLAGGED')" % kind] += 1
             rec["t"] = round(time.time() - t0, 4)
             res[V] = rec
             self.stat["blocks %s" % kind] += 1
@@ -457,10 +568,32 @@ def main():
         PID = Pipe(CD, IDD, random.Random(seed + 4))
         PID.arr, PID.stat = PI.arr, PI.stat               # the same arrow elements; one statistics counter
         L.log("D blocks on a second engine with Q = %d value sets" % QD)
+    # [after R42, repairs 1 and 4] retry of flagged blocks on engines with other value sets and more points
+    nretry = int(a[a.index("--retry") + 1]) if "--retry" in a else 2
+    QR = int(a[a.index("--QR") + 1]) if "--QR" in a else max(12, Q, QD or 0)
+    rstat = Counter()
+    RP = {}
+
+    def retry_pipe(att):
+        if att not in RP:
+            import copy
+            CR = copy.copy(C)
+            CR.E = L.Eng(C.ct, Counter(x for x in C.st[0] if x > 0), Q=QR, seed=39 + att)
+            CR.adj = CR.E.adj
+            IDR = ID_.Idem(CR, dec, K, rnd=random.Random(seed + 10 + att))
+            IDR.store, IDR._cos = ID.store, ID._cos
+            PR = Pipe(CR, IDR, random.Random(seed + 20 + att))
+            PR.arr, PR.stat = PI.arr, rstat               # the same arrow elements; separate statistics
+            RP[att] = PR
+            L.log("retry engine %d built: Q = %d value sets, value-set seed %d" % (att, QR, 39 + att))
+        return RP[att]
+    L.log("code: %s" % {f: L.sha(os.path.join(HERE, f))[:16] for f in ("42_rel.py", "42_lib.py", "42_idem.py")})
+    L.log("retries of flagged blocks: %d (Q = %d on the retry engines)" % (nretry, QR))
     out = {}
     ttype = []
     tbytype = {}
     tblock = defaultdict(list)
+    skipped_first = []
     for n_, T in enumerate(types):
         t1 = time.time()
         try:
@@ -471,8 +604,32 @@ def main():
                 res = PI.blocks(T, c2get, kinds=allk - {"D", "S"})
                 if allk & {"D", "S"}:
                     res.update(PID.blocks(T, c2get, kinds=allk & {"D", "S"}))
+            for V in sorted(res):
+                if not res[V].get("fail"):
+                    continue
+                kind0 = res[V]["k"]
+                hist = [res[V]["fail"]]
+                stat["retry: blocks flagged at the first attempt, %s" % kind0] += 1
+                L.log("   block %d,%d (%s) flagged at the first attempt: %s" % (T, V, kind0, res[V]["fail"]))
+                for att in range(1, nretry + 1):
+                    r2 = retry_pipe(att).blocks(T, c2get, kinds=None, only={V}, boost=att).get(V)
+                    if r2 is None:
+                        break
+                    r2["attempt"] = att
+                    r2["eng"] = dict(Q=QR, valueset_seed=39 + att)
+                    r2["fail_history"] = list(hist)
+                    res[V] = r2
+                    if not r2.get("fail"):
+                        stat["retry: healed at attempt %d, %s" % (att, kind0)] += 1
+                        L.log("   block %d,%d healed at attempt %d" % (T, V, att))
+                        break
+                    hist.append(r2["fail"])
+                if res[V].get("fail"):
+                    stat["BLOCK FLAGGED after %d retries (no rows stored), %s" % (nretry, kind0)] += 1
+                    L.log("   block %d,%d FLAGGED: %s" % (T, V, res[V]["fail"]))
         except KeyError as ex:
             stat["first type skipped (an idempotent not built: %s)" % ex] += 1
+            skipped_first.append(T)
             continue
         ttype.append(time.time() - t1)
         tbytype[T] = round(ttype[-1], 3)
@@ -481,6 +638,14 @@ def main():
             tblock[kind].append(rec["t"])
             Us = rec["m"]
             k = len(Us)
+            if rec.get("fail"):
+                # [after R42, repair 1] a flagged block has no rows: no control, no comparison, no shape statistic
+                stat["%s: flagged block stored without rows" % kind] += 1
+                if compare:
+                    rec["eq"] = None
+                rec.pop("_cm", None)
+                out["%d,%d" % (T, V)] = rec
+                continue
             if not compare:
                 # negative control against the block's own result: one 2-path negated must change the kernel
                 own = [[Fraction(x) for x in r] for r in rec["r"]]
@@ -570,12 +735,23 @@ def main():
         for W_ in [T_, V_] + list(rec["m"]):
             if not C.whole[W_]:
                 used.add(W_)
+    flagged = sorted((key for key, rec in out.items() if rec.get("fail")),
+                     key=lambda kk: tuple(int(x) for x in kk.split(",")))
+    if rstat:
+        L.log("   statistics of the retry engines:")
+        for k_, v_ in sorted(rstat.items()):
+            if v_:
+                L.log("   %8d  retry engines: %s" % (v_, k_))
+    L.log("   flagged blocks (no rows stored): %d %s; first types skipped: %d %s" % (
+        len(flagged), flagged[:20], len(skipped_first), skipped_first[:20]))
     meta = dict(case=case, Q=Q, QD=(QD if PID is not None else Q), kinds=sorted(kinds) if kinds else None,
                 valueset_seed=39, seed=seed, types=types,
                 arrows={"%d,%d" % k_: v_ for k_, v_ in PI.arr.items()},
                 idem={str(T): dict(gamma=g["gamma"], ds=g["ds"], n0=g["n0"], rank=g["rank"], cert=g["cert"])
                       for T, g in ID.store.items() if g and T in used},
-                stat=dict(stat), time_per_type={str(T): t for T, t in tbytype.items()})
+                stat=dict(stat), time_per_type={str(T): t for T, t in tbytype.items()},
+                flagged=flagged, first_types_skipped=skipped_first, retry=nretry, QR=QR, stat_retry=dict(rstat),
+                code_sha={f: L.sha(os.path.join(HERE, f)) for f in ("42_rel.py", "42_lib.py", "42_idem.py")})
     L.log("   idempotents used by the stored blocks: %d" % len(meta["idem"]))
     outp = a[a.index("--out") + 1] if "--out" in a else os.path.join(L.DATA, "rel_%s_%s.json.gz" % (case, tag))
     L.jdump(dict(meta=meta, res=out), outp)

@@ -1,0 +1,33 @@
+# watchdog: python3 proofs/checks/R41_check.py A6_w3 --sample proofs/checks/R41_data/sample_skipped_41041_b.json.gz --d2 proofs/checks/R41_data/d2vec_41041.json.gz --part 0 1 --seed 4141041 --out check_41041_skipped_b_p0of1 --pred proofs/checks/R41_data/pred_R41.txt --budget 3000 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-04 04:19:55
+[    0.0s] PREDICTION FILE proofs/checks/R41_data/pred_R41.txt SHA-256 e0db654ed6d56c539c14a4ea37c02bd099c839ce28076831d2edd9f8ca6d0884 {0.02 GB}
+[    0.0s] sample proofs/checks/R41_data/sample_skipped_41041_b.json.gz (seed 41041), part 0 of 1: 1 blocks {0.02 GB}
+[    1.1s] relations /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A6_w3.json.gz SHA-256 9253d5c9806be7d6825badde0fe12c12a14c21540f394e92046393c9c7f44854; cartan SHA-256 1540d7cbc67a2d9bedf3fa849b8f42c14b7d694d30553612dec5a6d84e3767ff {0.49 GB}
+[    7.4s] d^2 vectors proofs/checks/R41_data/d2vec_41041.json.gz (SHA-256 1048a6438901f369679db7cf8d65500a50d7e9f32ec362762872a331203f433b): 19276 distinct non-zero vectors at the sampled blocks {1.95 GB}
+[    7.4s] my value sets (seed 4141041): [{1: [-17], 2: [39, -26], 3: [-10, 41, -36], 4: [-9, -45, 13], 5: [-14, 55], 6: [-28]}, {1: [50], 2: [15, -55], 3: [29, -46, -2], 4: [-28, -17, 12], 5: [45, 34], 6: [-56]}, {1: [-48], 2: [-29, -21], 3: [-18, 17, 34], 4: [53, -51, -43], 5: [45, 33], 6: [-15]}, {1: [31], 2: [38, 44], 3: [-54, 7, -4], 4: [-48, -30, 23], 5: [-45, -20], 6: [-22]}, {1: [-20], 2: [-43, 52], 3: [23, 44, 33], 4: [51, 11, -27], 5: [-3, -43], 6: [-27]}, {1: [2], 2: [42, 16], 3: [21, -20, -31], 4: [-55, -60, -23], 5: [43, -35], 6: [50]}, {1: [-52], 2: [44, -21], 3: [-16, 32, 30], 4: [12, -36, 59], 5: [9, 57], 6: [-30]}, {1: [-13], 2: [5, 31], 3: [7, 26, -1], 4: [-31, 55, -38], 5: [47, -47], 6: [52]}] {1.95 GB}
+[  890.0s]   CONTROL block 7008,7008 kind Cdiag relation 0 coefficient of 2158: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.96 GB}
+[  890.0s]   slow block 7008,7008 kind Cdiag n 16 b 14: 883 s at the 6 orbit points of 8 value sets (2820 columns) {1.96 GB}
+[  890.0s]   1 / 1 blocks (883 s); failures so far 0; pull-back letters 4911406; memo hits 0, misses 0 {1.96 GB}
+[  890.0s] RESULT A6_w3 own exact certificate, sample part 0 of 1: {1.96 GB}
+[  890.0s]           1  CONTROL neg detected by the exact test {1.96 GB}
+[  890.0s]           0  CONTROL neg passes modulo 2^31-1 {1.96 GB}
+[  890.0s]           1  CONTROL neg run {1.96 GB}
+[  890.0s]           1  CONTROL plusP detected by the exact test {1.96 GB}
+[  890.0s]           1  CONTROL plusP passes modulo 2^31-1 {1.96 GB}
+[  890.0s]           1  CONTROL plusP run {1.96 GB}
+[  890.0s]           0  Cdiag: (a) rank > b (IMPOSSIBLE) {1.96 GB}
+[  890.0s]           1  Cdiag: (a) rank >= b at the 6 orbit points of 8 value sets {1.96 GB}
+[  890.0s]           1  Cdiag: (b) every stored row vanishes exactly {1.96 GB}
+[  890.0s]           1  Cdiag: (c) dim R~ = n - b {1.96 GB}
+[  890.0s]           1  Cdiag: (d) own exact left kernel = R~ (RREF) {1.96 GB}
+[  890.0s]           1  Cdiag: (e) all d^2 vectors give 0 exactly {1.96 GB}
+[  890.0s]           5  Cdiag: (e) d^2 vectors checked {1.96 GB}
+[  890.0s]           1  Cdiag: (n, b, nrel) = 41's record {1.96 GB}
+[  890.0s]          16  Cdiag: 2-paths {1.96 GB}
+[  890.0s]           1  Cdiag: b = R39's independent [q^2]C' {1.96 GB}
+[  890.0s]           1  Cdiag: blocks {1.96 GB}
+[  890.0s]           0  Cdiag: blocks with b = 0 {1.96 GB}
+[  890.0s]           2  Cdiag: relation rows {1.96 GB}
+[  890.0s] blocks with any failure: 0 {1.96 GB}
+[  890.0s] blocks SKIPPED by the time budget: 0 [] {1.96 GB}
+[  890.0s] wrote R41_data/check_41041_skipped_b_p0of1.json.gz {1.96 GB}
+# watchdog: exit 0 after 890 s, peak resident memory of the process tree 1.96 GB

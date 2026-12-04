@@ -65,9 +65,37 @@ def jload(path):
 
 
 def jdump(obj, path):
+    """ATOMIC write [after R42, repair 2]: the data go to a temporary file in the same directory (name
+    '.<basename>.tmp<pid>'), which is flushed to disk and then renamed onto PATH (os.replace is atomic on one file
+    system).  So PATH is either absent, the previous complete version, or the new complete version -- never a truncated
+    file, also if the process is killed during the write."""
     op = gzip.open if path.endswith(".gz") else open
-    with op(path, "wt") as f:
-        json.dump(obj, f)
+    d, b = os.path.split(os.path.abspath(path))
+    tmp = os.path.join(d, ".%s.tmp%d" % (b, os.getpid()))
+    try:
+        with op(tmp, "wt") as f:
+            json.dump(obj, f)
+        with open(tmp, "rb") as f:
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+
+
+def atomic_text(text, path):
+    """atomic write of a small text file (same scheme as jdump)"""
+    d, b = os.path.split(os.path.abspath(path))
+    tmp = os.path.join(d, ".%s.tmp%d" % (b, os.getpid()))
+    try:
+        with open(tmp, "w") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
 
 
 def sha(path):

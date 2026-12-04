@@ -1,0 +1,21 @@
+# watchdog: python3 proofs/checks/42_fixtest.py pilotcmp /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/b1_pilot100_prodflags.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 03:57:25
+RESULT pilotcmp b1_pilot100_prodflags.json.gz:
+      18048  C: certificate holds in A: True
+      18048  C: row spaces equal over Q: True
+         53  D: idsame and #rows = k - bfull in A: True
+         53  D: rank of x-bar mod P = b + #runs: True
+         53  D: row spaces equal over Q: True
+         37  S: certificate holds in A: True
+         37  S: row spaces equal over Q: True
+      13892  W: rank of x-bar mod P = b: True
+      13892  W: row spaces equal over Q: True
+      61879  arrow cosets equal where both chose one: True
+          0  blocks MISSING in A
+          0  blocks MISSING in B
+      32030  blocks of A
+      32030  blocks of B
+        100  first types in common
+          0  flagged blocks recorded in A's meta
+       5699  idempotent gamma and cosets equal: True
+ALL HOLD
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

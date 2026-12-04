@@ -1,0 +1,21 @@
+# watchdog: python3 proofs/checks/42_prod.py run cartan --part 1/2 --root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root | mem limit 5.0 GB | timeout 43200 s | start 2026-12-04 04:02:46
+[    0.0s] stage cartan part 1/2 (root /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root): 1 chunks, 0 complete, 1 present but incomplete {0.03 GB}
+[    0.0s] chunk 1: output present but unreadable (EOFError): it is (re)computed {0.03 GB}
+[    0.0s] chunk 1: /opt/anaconda3/envs/sage/bin/python3 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_cartan.py --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/lists/cartan_0001.txt --emax 3 --threads 1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/cartan/cartan_0001.json.gz {0.03 GB}
+[    5.9s] D6_w6: 32948 types; 2 first types; emax 3 {0.62 GB}
+[    5.9s] 2 states in the combinations of the first types; largest Laurent shift 0 {0.62 GB}
+[   23.2s] series of 2 states done (17.4 s; 24055 pairs; lowest exponent 0) {0.68 GB}
+[   23.3s] RESULT D6_w6 Cartan rows: {0.68 GB}
+[   23.3s]          2  [q^0]C'_T. = delta: True {0.68 GB}
+[   23.3s]          2  [q^1]C'_T. = the arrows of 29 (values 1): True {0.68 GB}
+[   23.3s]          1  max [q^2]C' in the row: 12 {0.68 GB}
+[   23.3s]          1  max [q^2]C' in the row: 13 {0.68 GB}
+[   23.3s]          2  no negative power: True {0.68 GB}
+[   23.3s]          1  symmetry C'_TV = C'_VT at [q^0]: True {0.68 GB}
+[   23.3s]          1  symmetry C'_TV = C'_VT at [q^1]: True {0.68 GB}
+[   23.3s]          1  symmetry C'_TV = C'_VT at [q^2]: True {0.68 GB}
+[   23.3s]          1  symmetry C'_TV = C'_VT at [q^3]: True {0.68 GB}
+[   23.3s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42fix_parts/e2e_root/cartan/cartan_0001.json.gz (167 nonzero c2, 636 nonzero c3) {0.68 GB}
+[   23.7s] chunk 1: exit 0 after 24 s; output complete {0.03 GB}
+[   23.7s] stage cartan part 1/2: all 1 chunks complete {0.03 GB}
+# watchdog: exit 0 after 24 s, peak resident memory of the process tree 0.66 GB

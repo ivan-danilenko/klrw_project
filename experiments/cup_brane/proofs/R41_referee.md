@@ -2,27 +2,46 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-04 03:14) — decisive runs going; report drafted except Q3 results and verdict
+### CURRENT STATE (2026-12-04 04:35) — COMPLETE; nothing of mine running; handed back
 
 * Started 2026-12-04 02:05. Predictions `checks/R41_data/pred_R41.txt` written 02:23:48 (SHA-256 `e0db654e…0884`).
-* Done (logs exit 0): `R41_selftest.py` (console, 0.05 s), `d2prep_41041.log`, `cmp41_42.log` (41's engine = mine on
-  136 blocks, 80 + 40 pickles), `house_41.log`, `idem_A6_w3_all.log` (all 1278 idempotents exact; PR41.4 held),
-  `check_41041_p1of3.log` (657 blocks, all pass).
-* Parts 0 and 2 of 3 were stopped by me at 03:04 (too slow for their 2 h timeout; logs kept as
-  `…_killed_by_me_too_slow_rerun_with_memo.log`); a memo of single-point pull-backs was added to `R41_eng.Eng.pb`
-  (`--cache N`; off by default) and they are rerun as parts 0, 3 and 2, 5 of 6 (`blocks[0::3] = blocks[0::6] ∪
-  blocks[3::6]`, `blocks[2::3] = blocks[2::6] ∪ blocks[5::6]`).
-* RUNNING (mine, from CB, each under `22_watch.py`): `R41_cmp41.py … --allG --nA 11 --nB 5 --fullA 40 --fullB 8` →
-  `cmp41_41041_allG.log` (02:42:38); `R41_memotest.py` → `memotest_41044.log` (03:04:39; memo on = memo off);
-  `R41_check.py … --part {0,2} 6 … --cache 20000` → `check_41041_p{0,2}of6.log` (03:10:44).
-  To resume: rerun any whose log does not end with "# watchdog: exit 0" (commands in the log headers).
-* Next: parts 3 and 5 of 6 (same command, `--part 3 6`, `--part 5 6`); `R41_agg.py A6_w3
-  proofs/checks/41_data/jobs_A6_w3.txt proofs/checks/41_data/pred_41_A6_w3.txt`; `R41_controls.py A6_w3
-  proofs/checks/R41_data/sample_check_41041.json.gz 300`; then Q3 results, verdict, handback.
+* Every log of mine that a result in this report comes from ends with `# watchdog: exit 0`. Stopped runs are kept under
+  names saying why (see "My own departures").
+* Verdict: yes, modulo the family hypotheses and literature, (A′) for the classes of `AG_T`, and the correctness of
+  41's engine at uncompared values. No mathematical error; 2 moderate and 7 minor defects; repair list of 10 items.
 
 ## Verdict
 
-(pending)
+**Is the sl_7 ω_3 complex (`39_data/kosz_A6_w3.json.gz`) now a verified minimal resolution of the cup at parameters 1?
+Yes, modulo** the following, and nothing else that I could find:
+1. the family hypotheses and literature that 26 Lemma 26.15, 26 Thm 26.12 and 40 Thm 40.1 rest on — the basis theorem,
+   positivity, (F2), (F3′), the count of simples — with (F1), (F4), (H1) and conditions 1, 3, 4 computed exactly by 39
+   and recomputed by R39;
+2. the classes of the complement modules `AG_T`, which give `b = dim B_2` at blocks with a complement end. They follow
+   from **39 §6 (A′)** (refereed by R39) together with the exact `G_T² = G_T` and `λ`'s (re-proved here with my own code
+   at all 1278 complements). 41 cites 35 Thm 35.2′ with a stale status instead. That route is also complete, so this
+   is a citation repair, not a gap (E1);
+3. the correctness of 41's engine at the values nobody else computed — the same proviso 41 itself states. 41's engine
+   agrees with my independent engine at **every** value compared: all 2556 stored complement idempotents, and every
+   2-path and 2-cycle of the 1970 sampled blocks (232 710 class values, 0 differences). My own exact certificate, with
+   my own engine and points, passes at **all 1970** sampled blocks of every kind (Q3(i)). It checks the rank, the
+   exact vanishing of the stored relations, `R̃ = R`, and `d² = 0` directly from the complex.
+
+**No mathematical error.** Lemmas 41.0, 41.1 and Corollary 41.2 are correct. The arithmetic is exact (no float; no
+integer overflow in the modular projection). `b ≥ dim B_2` is a theorem at all four kinds of block, applied to a table
+that R39 recomputed independently. My recount of all 93 chunks confirms that the 1 115 500 records cover every block
+exactly once, all certified, with totals equal to 41's table. The degenerate-point and `+(2³¹ − 1)` controls behave as
+41 says. Two **moderate** defects:
+* **E1** — the stale 35 citation (item 2 above);
+* **E3** — the decisive run read its complement idempotents from pickles built by earlier, uncommitted code, and did
+  not declare this. I closed this by comparing every pickle with my engine.
+
+There are seven minor defects (E2, E4–E9), listed under Errors.
+
+**Other parameters.** 40 Cor. 40.6, with `Θ = F_p` from Thm 40.5, transports the result to every point with all
+parameters non-zero, over every field of characteristic 0: the components become `c·F_p(Z_TU)` and the idempotents
+`F_p(g_T)`. 40 Cor. 40.7(b) gives the statement over the Laurent ring: exact in positive degrees, `H_0` free with cup
+fibres. Nothing follows at a zero parameter or over ℤ (Q2).
 
 ## Findings by question
 
@@ -119,73 +138,6 @@ G_T`, `G_T ≠ 0, g_x`, and `b_Wa_W = λ_Wg_W` (resp. `λ_WG_W`) for every summa
 **Is the chain through 35 Thm 35.2′ and exact `λ` complete?** Yes for sl_7 ω_3 (above), but **superseded**: (A′) is
 shorter and avoids (H2′) and Lemma 35.2″; 41 should cite (A′) (E1, repair 1).
 
-### Q3. Independent checks with my own code
-
-**My engine** (`checks/R41_eng.py`, imports only `R32_lib` for the double cosets, which R32 wrote and earlier referees
-used). Written from 01 Def. A.2: right action, dot `f·x_p = y_pf`, same-colour crossing the Demazure operator,
-different colours `s_if` or `Q·s_if` according to the order of the keys (red strands last), parameters 1. It does **not**
-port 39's or 41's engine: instead of composing class-summed operators it pulls back a **point distribution**
-`{point: Fraction}` through the generators of a word, last generator first, so that `φ_{κ,z}(a)` is read off as the
-total weight on the points of a class — no class sum before the end, no orbit tables, no denominators bookkeeping
-(`Fraction` throughout), my own points (random distinct integers in `[−60, 60]` per colour, seed 4141041). Elements:
-divided-power idempotents (`x_p ψ_{p+1}`; `x_p²x_{p+1}ψ_{p+1}ψ_{p+2}ψ_{p+1}`), push–pulls by bubble-sort words of the
-run-minimal representative and of the block reversal (as 32/38 define `Φ_D`), `G_T` and `Z_TU` from 39's records.
-`R41_selftest.py` (console, 0.05 s): 229 identities of the defining relations (dot slides, nilHecke, bigons with all
-`Q`'s, braid relations with defects, `g² = g`, symmetric image), 0 failures; a wrong defect (2 instead of 1) detected.
-
-**(i′) The complement idempotents, exactly, own engine** [verified independently] — `R41_idem.py A6_w3 --ctl 5`,
-`R41_logs/idem_A6_w3_all.log` (02:24:13, 1099 s, 0.5 GB, `# watchdog: exit 0`); my 4 value sets (seed 4141043). At **all
-1278** complement types: (H1) is an identity of 26's combinations; no `δ < 0` self coset and `dim(g_xAg_x)_0 = 1 +
-#summands`; the evaluation of `{g_x} ∪ {a_Wb_W}` has rank = that dimension (so it is injective on the degree-0 part);
-**`G_T² = G_T` exactly**, `G_T ≠ 0`, `G_T ≠ g_x`; **`b_Wa_W = λ_Wg_W` (resp. `λ_WG_W`) exactly at all 9962 summands**
-(`λ = −1` 5020 times, `+1` 4942 times — 41's and 39's counts). Control: one `λ` negated at 5 complements → `G² ≠ G`
-detected 5 / 5. Prediction PR41.4 held. With 39's klrw run and 41's two engines this is the third independent exact
-proof that the complement idempotents are what 39 says, and it supplies the inputs of (A′) (Q1) with my own code.
-
-**(iv) Recount of the aggregation** [verified independently] — `R41_agg.py`, `R41_logs/agg_41.log` (03:20:54, 18 s,
-`# watchdog: exit 0`). Own code; reads 41's job file, the 93 chunk logs and the 93 chunk outputs
-(`41_parts/A6_w3_cert/*.json.gz`), 39's relation and Cartan files, R39's `c2` file, 26's terms.
-* 93 / 93 chunk logs: header command = the job file's, last line `# watchdog: exit 0`, the prediction SHA-256
-  `a5439d6e…`, the current relation-file SHA-256 `9253d5c9…`, "NOT CERTIFIED: 0 blocks"; 93 / 93 outputs with the
-  right range, the same relation SHA-256 and `fails = []`. First chunk 00:17:21, last start 01:57:16. Every first type
-  0–7913 in exactly one chunk.
-* **Coverage, recomputed from the arrow list**: the pairs `(T, V)` joined by a 2-path are exactly the 1 115 500 keys of
-  the relation file, with exactly the stored middles (2 418 982 2-paths); 1 115 500 records, each inside its chunk's
-  range, **no key missing, none twice**; every one of the 822 008 pairs with `[q²]C′ > 0` is a block.
-* **Every record consistent**: 1 115 500 / 1 115 500 with `n` = #middles, `nrel` = #stored rows, `b` = 39's `c2` = R39's
-  independent `c2`, kind = the whole/complement flags of 26's terms, (a), (b), (c) all true, rank bound `= b` (never
-  `> b`), `nrel = n − b`; and 39's `c2` = R39's `c2` at **all** keys.
-* Totals by kind equal 41 §5's table in every entry (W 803 294 / 1 688 770 / 919 034 / 209 246 with `b = 0`; D 6636 /
-  113 294 / 28 787; C 304 292 / 598 072 / 323 816 / 84 246; Cdiag 1278 / 18 846 / 3566).
-* `Σ c2 = 1 143 779 = Σ n − Σ nrel = 2 418 982 − 1 275 203`. **41 §5 labels this "Σ (n − b)"**; it is `Σ b`
-  (`Σ (n − b) = Σ nrel = 1 275 203`) — a typo (E9); my prediction PR41.5 copied the label, the identity checked is the
-  right one.
-* The stored relation coefficients are all strings (2 578 079 of them, e.g. `"-1/2"`), parsed by `Fraction`: no float
-  anywhere in the reading.
-Prediction PR41.5 held (with the label correction above).
-
-**(ii) Negative controls of my own design** [verified independently]
-* *In-run controls of my certificate* (`R41_check.py`, first block of each kind with a relation of ≥ 2 terms, in every
-  part): one coefficient changed by `+(2³¹ − 1)` — **rejected by the exact test** and **accepted modulo `2³¹ − 1`** (the
-  test asserts that no denominator is divisible by `2³¹ − 1`, so the modular test is meaningful); one coefficient
-  negated — rejected. In every one of the 7 kinds, in every part (numbers in (i)).
-* *A degenerate point* (`R41_controls.py`, `R41_logs/controls_41041.log`, 03:21:50, 56 s, exit 0): every colour takes
-  values in `{−1, 0, 1}` (`n_c = 1: 0`; `2: 1, −1`; `3: −1, 0, 1`), so many factors `y_i + y_{i+1}` and red-bigon factors
-  `y` vanish. On the first 300 off-diagonal sampled blocks with `b ≥ 1` (in the sample's order, which mixes the
-  off-diagonal kinds; not broken down by kind in the log): the exact rank at
-  my good base point is `b` at 300 / 300; at the degenerate point it is `< b` at **176**; at each of these 176 a vector
-  `v` of the exact left kernel at the degenerate point lies **outside `R̃`**, has `vM_deg = 0` exactly and `vM_good ≠ 0`
-  (so it is not a relation) — and the certificate at the degenerate point rejects the block because (a) fails.
-  So the rank condition is necessary, as 41 §2.1 says.
-* *Wrong `b`*: at 116 of the 176 the degenerate rank is exactly `b − 1`. With `b − 1` claimed, (a) would pass and the
-  left kernel there (dimension `n − b + 1`) — which contains the non-relation `v` — would be "certified" in the
-  **construction** mode of 41 §7.1 (where `R̃` is defined as that kernel, so (c) passes too). In the certification mode
-  with the stored `R̃`, (c) (`dim R̃ = n − b′`) would still catch it. This is the concrete form of the dependence on
-  `b ≥ dim B_2` (Q1), and it matters for the `D_6 ω_6` plan (E5).
-* *Idempotents*: one `λ` negated at 5 complements → `G² ≠ G` at 5 / 5 ((i′)).
-* *Comparison with 41's engine*: one of my values `+1` → reported as a difference ((iii)).
-Prediction PR41.6 held.
-
 ### Q2. The certified statement against the stored complex; the conclusion; the "modulo" list; other parameter points
 
 **Same objects?** Yes. [verified independently, except where marked]
@@ -246,6 +198,194 @@ compare 40 Cor. 40.7(a) and R40's caveat E6):
 3. Not by Thm 40.5: a point with a parameter `0`.
 41 §6 says "the complex over `ℚ[params^{±1}]` or at other points is not addressed (39 §5 …)" — this is now out of date;
 these two sentences can be added (repair 4).
+
+### Q3. Independent checks with my own code
+
+**My engine** (`checks/R41_eng.py`, imports only `R32_lib` for the double cosets, which R32 wrote and earlier referees
+used). Written from 01 Def. A.2: right action, dot `f·x_p = y_pf`, same-colour crossing the Demazure operator,
+different colours `s_if` or `Q·s_if` according to the order of the keys (red strands last), parameters 1. It does **not**
+port 39's or 41's engine: instead of composing class-summed operators it pulls back a **point distribution**
+`{point: Fraction}` through the generators of a word, last generator first, so that `φ_{κ,z}(a)` is read off as the
+total weight on the points of a class — no class sum before the end, no orbit tables, no denominators bookkeeping
+(`Fraction` throughout), my own points (random distinct integers in `[−60, 60]` per colour, seed 4141041). Elements:
+divided-power idempotents (`x_p ψ_{p+1}`; `x_p²x_{p+1}ψ_{p+1}ψ_{p+2}ψ_{p+1}`), push–pulls by bubble-sort words of the
+run-minimal representative and of the block reversal (as 32/38 define `Φ_D`), `G_T` and `Z_TU` from 39's records.
+`R41_selftest.py` (console, 0.05 s): 229 identities of the defining relations (dot slides, nilHecke, bigons with all
+`Q`'s, braid relations with defects, `g² = g`, symmetric image), 0 failures; a wrong defect (2 instead of 1) detected.
+
+**(i) My own exact certificate on a stratified sample** [verified independently]
+* *Sample* (`R41_sample.py A6_w3 41041`, `R41_data/sample_check_41041.json.gz`). My seed; 1970 blocks of the relation
+  file. For each kind, half the blocks are drawn uniformly and half among the 10 % largest blocks (by number of middles).
+  The kinds are W 600 (whole ends, all middles whole), Wc 300 (whole ends, a complement middle), D 120, CT 350, CV 350,
+  CC 150 and Cdiag 100.
+* *`d²` vectors from the complex* (`R41_d2prep.py`, `d2prep_41041.log`, 83 s, exit 0). Read directly from
+  `kosz_A6_w3.json.gz`, not from the relation file: 133 786 (source, target) components of `d∘d` at the sampled blocks,
+  with 19 276 distinct non-zero coefficient vectors at 1883 blocks (`d2vec_41041.json.gz`, SHA-256 `1048a643…`).
+* *The test* (`R41_check.py`, own engine, own points; imports nothing from `39_*` or `41_*`). At each block it computes
+  the exact class values of the `n` 2-paths `Z_TUZ_UV` at my points and then checks:
+  - (a) the rank of the integer matrix modulo `2⁶¹ − 1` is `≥ b`. This is a lower bound for the rank over ℚ.
+    Off the diagonal the points are tried in stages: first the base point of my value set 0, then the base points of
+    8 value sets, then 6 random orbit points of each. On the diagonal: 6 orbit points of each of the 8 value sets,
+    then 18;
+  - (b) every stored relation row `μ` gives `μM = 0` exactly, in `Fraction`s;
+  - (c) the stored rows have rank `n − b` over ℚ;
+  - (d) my own exact left kernel of `M` has the same reduced row echelon form as the stored rows;
+  - (e) every distinct non-zero `d²` vector of the complex at the block, applied to my 2-paths, gives 0 exactly.
+
+  It also checks that `b` equals R39's independent `c2` and that `(n, b, nrel)` equals 41's record.
+
+  By Lemma 41.1, (a)–(c) certify the block, and they already imply `R̃ = R`; (d) is a consistency check of that. (e)
+  gives `d² = 0` directly, without the relation file.
+* *Runs* (all from CB under `22_watch.py`; every log ends with `# watchdog: exit 0`):
+  - `check_41041_p1of3.log` (02:26:17, 2384 s);
+  - parts 0, 2, 3, 5 of 6 with a 300 s time budget per block: `check_41041_p0of6.log` (03:20:54, 2002 s),
+    `…_p2of6.log` (03:20:54, 1639 s), `…_p3of6.log` (03:23:01, 1270 s), `…_p5of6.log` (03:39:07, 2437 s).
+    Together these cover parts 0 and 2 of 3 (see "My own departures");
+  - the heavy diagonal blocks that ran over the 300 s budget, rerun one per process with a 3000 s budget, at the same
+    points (the points of a block depend only on the seed and on `(T, V)`): `check_41041_skipped_a_p{0..3}of4.log` and
+    `check_41041_skipped_b_p0of1.log` (below).
+
+  `R41_checksum.py` (`checksum_41041.log`) confirms that the parts cover the 1970 blocks exactly once.
+* *Results:*
+
+  | kind | blocks | 2-paths | stored relation rows | blocks with `b = 0` | `d²` vectors checked | (a) passed at |
+  |---|---|---|---|---|---|---|
+  | W | 600 | 1784 | 886 | 83 | 4055 | the base point of value set 0: 600 |
+  | Wc | 300 | 1230 | 523 | 16 | 2792 | the base point of value set 0: 300 |
+  | CT | 350 | 991 | 472 | 45 | 1716 | the base point of value set 0: 350 |
+  | CV | 350 | 992 | 457 | 50 | 1555 | the base point of value set 0: 350 |
+  | CC | 150 | 416 | 181 | 11 | 599 | the base point of value set 0: 150 |
+  | D | 120 | 2851 | 526 | 0 | 6835 | 6 orbit points of 8 value sets: 120 |
+  | Cdiag | 95 + 4 + 1 | 1678 + 48 + 16 | 304 + 8 + 2 | 0 | 1693 + 26 + 5 | 6 orbit points of 8 value sets: 100 |
+  | **all** | **1970** | **10 006** | **3359** | 205 | **19 276** | the first stage: **1970** |
+
+  (Cdiag: the five-part run, the rerun of four blocks, the rerun of one block.)
+
+  **At every one of the 1970 sampled blocks, (a)–(e) all hold.** In detail:
+  - the rank is never `> b`;
+  - `b` equals R39's independent `c2` and 39's `c2`;
+  - `(n, b, nrel)` equals 41's record;
+  - every one of the 19 276 distinct non-zero `d²` vectors gives 0 exactly;
+  - 0 failures.
+
+  Every block passed (a) at its **first** stage. Off the diagonal one base point of my value set 0 always sufficed; on
+  the diagonal 6 orbit points of each of the 8 value sets always sufficed. This is 100 %, against the ≥ 99 % and ≥ 95 %
+  predicted.
+
+  The five diagonal blocks over the 300 s budget were 7632 (`n` 13, `b` 10), 7046 (10, 9), 7766 (10, 9), 7596 (15, 12)
+  and 7008 (16, 14). Each passes when run alone, with block times of 272 s to 883 s:
+  `check_41041_skipped_a_p{0..3}of4.log` (started 03:57:43 and 04:03:38, 282–436 s) and
+  `check_41041_skipped_b_p0of1.log` (04:19:55, 890 s), all ending with `# watchdog: exit 0`. `R41_checksum.py` also
+  checks that the four reruns of `sample_skipped_41041_a` cover that file exactly once.
+
+  In-run controls: 40 runs, in every kind and every part (35 in the five parts, 5 in the reruns). In each, a
+  coefficient changed by `+(2³¹ − 1)` was rejected by the exact test but accepted modulo `2³¹ − 1`, and a negated
+  coefficient was rejected.
+
+  **Prediction PR41.1 held at every sampled block.** Five blocks needed a rerun with a larger time budget, at the same
+  points.
+
+**(i′) The complement idempotents, exactly, own engine** [verified independently] — `R41_idem.py A6_w3 --ctl 5`,
+`R41_logs/idem_A6_w3_all.log` (02:24:13, 1099 s, 0.5 GB, `# watchdog: exit 0`); my 4 value sets (seed 4141043). At **all
+1278** complement types: (H1) is an identity of 26's combinations; no `δ < 0` self coset and `dim(g_xAg_x)_0 = 1 +
+#summands`; the evaluation of `{g_x} ∪ {a_Wb_W}` has rank = that dimension (so it is injective on the degree-0 part);
+**`G_T² = G_T` exactly**, `G_T ≠ 0`, `G_T ≠ g_x`; **`b_Wa_W = λ_Wg_W` (resp. `λ_WG_W`) exactly at all 9962 summands**
+(`λ = −1` 5020 times, `+1` 4942 times — 41's and 39's counts). Control: one `λ` negated at 5 complements → `G² ≠ G`
+detected 5 / 5. Prediction PR41.4 held. With 39's klrw run and 41's two engines this is the third independent exact
+proof that the complement idempotents are what 39 says, and it supplies the inputs of (A′) (Q1) with my own code.
+
+**(iii) 41's engine against mine, at the same points** [verified independently — my engine; 41's code is run on purpose,
+read-only, by `R41_cmp41.py`, the only script of mine that imports `41_*`]
+* *Method.* 41's numbers are recomputed with 41's own code exactly as in the decisive run (its `XEng`, its points read from
+  a decisive chunk output and asserted equal to `make_points`, its complement idempotents read from **the same pickles**
+  in `41_parts/A6_w3_G_{A1,B8}/` through its `Gstore`; all 1278 + 1278 pickles asserted present, nothing written), and
+  compared class by class, exactly (41's numerator/denominator against my `Fraction`), with my symmetrised point
+  pull-backs at the same points (41's class key `π` is mapped to the point `z∘π` and sorted inside the runs of the source).
+* `cmp41_42.log` (02:24:13, 92 s, exit 0; seed 4141042): 136 sampled blocks — the 2-paths at 41's base point A: W 129 / 129,
+  Wc 70 / 70, CT 65 / 65, CV 64 / 64, CC 26 / 26 equal; the 2-cycles at 2 points of the orbits B: D 175 / 175, Cdiag
+  147 / 147 equal; 52 / 52 arrows at 2 orbit points; 80 A1 and 40 B8 pickles at sampled points; all equal.
+* **Every pickle** — `cmp41_41041_G.log` (03:20:54, 1079 s, exit 0): **A1: 1278 / 1278 pickles equal** at all compared
+  points — 7502 points (the base point and 4 random orbit points each; **8 pickles at every one of the 144 points of
+  orbit A**), 175 707 class values; **B8: 1277 / 1278 equal** at 2 random points of random orbits each (2554 points,
+  53 412 class values); the 1278th (type 7052, drawn for the full 8-orbit comparison, 1152 points) ran over its 120 s
+  budget and was skipped — see the supplement below. Control (+1 on one of my values) detected.
+* So the cached inputs whose provenance is unclear (Q5, E3) have the values that the correct elements have, at every
+  compared point; with 41's own build-time exact checks (`G² = G`, the `λ`'s) on the same tables, the gap E3 is closed
+  for practical purposes (a single corrupted entry at an uncompared point of an uncompared orbit is not excluded).
+* *Supplement* (`R41_cmpx.py`, the same set-up and comparison function): `cmpx_41046.log` (03:48:48, 17 s, exit 0) —
+  the skipped B8 pickle 7052 equal at 4 random points; the B8 pickles of two random single-summand complements (7289,
+  7094) equal at **every one of the 1152 points of all 8 orbits B**. `cmpx_41048.log` (03:49:18, 235 s, exit 0): 20
+  random complements with ≤ 3 summands, **all 20 equal at every one of the 1152 points** (23 040 points, 148 608 class
+  values); control detected. (A first attempt, `cmpx_41046_failed_wrong_sample_file_name.log`, failed at once on a
+  wrong file name.)
+* *Blocks*: `cmp41_41041_blocks_p1of3.log` (03:44:17, 257 s, exit 0; the 657 blocks of part 1 of my sample, seed
+  4141045): **every 2-path and 2-cycle equal** — W 648, Wc 451, CT 287, CV 329, CC 124 2-paths at 41's base point A; D 808,
+  Cdiag 507 2-cycles at 2 random points of the orbits B (54 048 class values in all); 245 / 245 arrows at 2 orbit points;
+  control detected. The other 1313 sampled blocks: `cmp41_41041_blocks_p0p2of3.log` (03:49:33, 820 s, exit 0; parts 0
+  and 2 of 3, seeds 4141049, 4141050): **every 2-path and 2-cycle equal** — W 1136, Wc 779, CT 704, CV 663, CC 292;
+  D 2043, Cdiag 1235; 523 / 523 arrows; control detected in both halves.
+  **In all, over the 1970 blocks of my certificate sample:** 5413 2-paths at 41's base point (W 1784, Wc 1230, CT 991,
+  CV 992, CC 416) and 4593 2-cycles at points of the orbits B (D 2851, Cdiag 1742), i.e. 232 710 class values, plus 768
+  arrows — **0 differences**. Prediction PR41.3 held.
+
+**(iv) Recount of the aggregation** [verified independently] — `R41_agg.py`, `R41_logs/agg_41.log` (03:20:54, 18 s,
+`# watchdog: exit 0`). Own code; reads 41's job file, the 93 chunk logs and the 93 chunk outputs
+(`41_parts/A6_w3_cert/*.json.gz`), 39's relation and Cartan files, R39's `c2` file, 26's terms.
+* 93 / 93 chunk logs: header command = the job file's, last line `# watchdog: exit 0`, the prediction SHA-256
+  `a5439d6e…`, the current relation-file SHA-256 `9253d5c9…`, "NOT CERTIFIED: 0 blocks"; 93 / 93 outputs with the
+  right range, the same relation SHA-256 and `fails = []`. First chunk 00:17:21, last start 01:57:16. Every first type
+  0–7913 in exactly one chunk.
+* **Coverage, recomputed from the arrow list**: the pairs `(T, V)` joined by a 2-path are exactly the 1 115 500 keys of
+  the relation file, with exactly the stored middles (2 418 982 2-paths); 1 115 500 records, each inside its chunk's
+  range, **no key missing, none twice**; every one of the 822 008 pairs with `[q²]C′ > 0` is a block.
+* **Every record consistent**: 1 115 500 / 1 115 500 with `n` = #middles, `nrel` = #stored rows, `b` = 39's `c2` = R39's
+  independent `c2`, kind = the whole/complement flags of 26's terms, (a), (b), (c) all true, rank bound `= b` (never
+  `> b`), `nrel = n − b`; and 39's `c2` = R39's `c2` at **all** keys.
+* Totals by kind equal 41 §5's table in every entry (W 803 294 / 1 688 770 / 919 034 / 209 246 with `b = 0`; D 6636 /
+  113 294 / 28 787; C 304 292 / 598 072 / 323 816 / 84 246; Cdiag 1278 / 18 846 / 3566).
+* `Σ c2 = 1 143 779 = Σ n − Σ nrel = 2 418 982 − 1 275 203`. **41 §5 labels this "Σ (n − b)"**; it is `Σ b`
+  (`Σ (n − b) = Σ nrel = 1 275 203`) — a typo (E9); my prediction PR41.5 copied the label, the identity checked is the
+  right one.
+* The stored relation coefficients are all strings (2 578 079 of them, e.g. `"-1/2"`), parsed by `Fraction`: no float
+  anywhere in the reading.
+Prediction PR41.5 held (with the label correction above).
+
+**(ii) Negative controls of my own design** [verified independently]
+* *In-run controls of my certificate* (`R41_check.py`, first block of each kind with a relation of ≥ 2 terms, in every
+  part): one coefficient changed by `+(2³¹ − 1)` — **rejected by the exact test** and **accepted modulo `2³¹ − 1`** (the
+  test asserts that no denominator is divisible by `2³¹ − 1`, so the modular test is meaningful); one coefficient
+  negated — rejected. In every one of the 7 kinds, in every part (numbers in (i)).
+* *A degenerate point* (`R41_controls.py`, `R41_logs/controls_41041.log`, 03:21:50, 56 s, exit 0): every colour takes
+  values in `{−1, 0, 1}` (`n_c = 1: 0`; `2: 1, −1`; `3: −1, 0, 1`), so many factors `y_i + y_{i+1}` and red-bigon factors
+  `y` vanish. On the first 300 off-diagonal sampled blocks with `b ≥ 1` (in the sample's order, which mixes the
+  off-diagonal kinds; not broken down by kind in the log): the exact rank at
+  my good base point is `b` at 300 / 300; at the degenerate point it is `< b` at **176**; at each of these 176 a vector
+  `v` of the exact left kernel at the degenerate point lies **outside `R̃`**, has `vM_deg = 0` exactly and `vM_good ≠ 0`
+  (so it is not a relation) — and the certificate at the degenerate point rejects the block because (a) fails.
+  So the rank condition is necessary, as 41 §2.1 says.
+* *Wrong `b`*: at 116 of the 176 the degenerate rank is exactly `b − 1`. With `b − 1` claimed, (a) would pass and the
+  left kernel there (dimension `n − b + 1`) — which contains the non-relation `v` — would be "certified" in the
+  **construction** mode of 41 §7.1 (where `R̃` is defined as that kernel, so (c) passes too). In the certification mode
+  with the stored `R̃`, (c) (`dim R̃ = n − b′`) would still catch it. This is the concrete form of the dependence on
+  `b ≥ dim B_2` (Q1), and it matters for the `D_6 ω_6` plan (E5).
+* *Idempotents*: one `λ` negated at 5 complements → `G² ≠ G` at 5 / 5 ((i′)).
+* *Comparison with 41's engine*: one of my values `+1` → reported as a difference ((iii)).
+Prediction PR41.6 held.
+
+**Predictions and outcomes.** `checks/R41_data/pred_R41.txt`, written 02:23:48 before every decisive run of mine
+(SHA-256 `e0db654e…0884`, printed at the head of every certificate log).
+* PR41.1 (my certificate at every sampled block; the stages) — **held** at all 1970 blocks. Every block passed at its
+  first stage, against the ≥ 99 % and ≥ 95 % predicted. Five heavy Cdiag blocks first ran over my 300 s budget and passed
+  when rerun alone (Q3(i)).
+* PR41.2 (in-run controls) — **held** in every kind and part.
+* PR41.3 (41's engine = mine at every compared value) — **held**.
+* PR41.4 (all 1278 idempotents exact; the `λ` counts) — **held**.
+* PR41.5 (the recount) — **held**. The label "Σ (n − b) = 1 143 779" was copied from 41 and is 41's typo (E9); the
+  identity actually checked is `Σ b = 1 143 779`.
+* PR41.6 (a degenerate point loses rank and is rejected) — **held**.
+* PR41.7 (housekeeping) — **held** for the decisive logs: watchdog lines, the prediction SHA-256, and no modification
+  of `41_lib.py` or `41_cert.py` after 00:17:21. Not foreseen: the decisive run's cached idempotents were built by
+  earlier, uncommitted versions (E3), and ten non-decisive logs predate their scripts (E4).
 
 ### Q4. The method for later cases; the diagonal blocks; the D_6 ω_6 costs
 
@@ -394,8 +534,9 @@ wrong or stale, or a provenance gap in a decisive input); *minor* (wording, scop
   A bug in 41's engine that shows at none of the compared values is not excluded (41 §6 says the same of its own tests).
 * **klrw** not run (no exact klrw products of mine); I rely on my engine, which is checked against the defining
   relations, and on its agreement with 41's.
-* **Pickles at every point**: all 1278 + 1278 pickles were compared at sampled points; only a random subset at every
-  point of the orbits (numbers in Q3(iii)).
+* **Pickles at every point**: all 1278 + 1278 pickles were compared at sampled points, but only some at every point of
+  their orbits: 8 A1 pickles at all 144 points of orbit A, and 22 B8 pickles at all 1152 points of the 8 orbits B
+  (Q3(iii)).
 * **The linear half** (`d²` vectors in `R̃`) at all 50 639 376 components: not recomputed by me (39, R39 and 41 did it
   three times); I re-proved `d² = 0` directly at the sampled blocks (check (e)).
 * **26's combinations and the terms (26.6), conditions 1, 3, 4**: taken from 39 and R39 (not re-derived).
@@ -412,6 +553,11 @@ wrong or stale, or a provenance gap in a decisive input); *minor* (wording, scop
   stamp line was corrected with `sed` before any decisive run. The report was edited only with the Edit tool.
 * Three sub-second `python3 -c` inspections (the sample's ordering; my console test's records) ran while four of my jobs
   ran (a fifth process for < 1 s each).
+* **Five jobs at once for about 24 s.** At 04:03:38 I started the reruns of two skipped blocks
+  (`check_41041_skipped_a_p{1,2}of4`) as soon as the block comparison ended. I forgot that the rerun
+  `check_41041_skipped_a_p3of4` (started 03:57:43) was still going; it ended at about 04:04:02. So five of my
+  computing processes ran together for about 24 s, about 10 GB in total, within the 14 GB limit.
+* The console runs of `R41_pick.py` (< 1 s) and a preview of `R41_checksum.py` (< 1 s) ran outside the watchdog.
 * `R41_cmp41.py` imports `41_lib` and `41_cert` **on purpose** (it is the test of 41's engine, Q3(iii)); none of my
   decisive checks (`R41_check.py`, `R41_idem.py`, `R41_agg.py`, `R41_controls.py`) imports a `39_*` or `41_*` module.
 * **Stopped and redone runs** (all logs kept, names saying why):
@@ -425,7 +571,9 @@ wrong or stale, or a provenance gap in a decisive input); *minor* (wording, scop
     `…_killed_by_me_memo_abandoned.log`). The memo is not used in any reported result.
   - The parts were finally rerun without the memo and with a **time budget per block** (`--budget 300`: a block whose
     pull-backs exceed 300 s is recorded as SKIPPED, never as passed) as parts 0, 2, 3, 5 of 6 — together exactly the
-    blocks of parts 0 and 2 of 3 (`blocks[0::3] = blocks[0::6] ∪ blocks[3::6]`).
+    blocks of parts 0 and 2 of 3 (`blocks[0::3] = blocks[0::6] ∪ blocks[3::6]`). Five heavy Cdiag blocks ran over the
+    budget. Each was rerun alone with a 3000 s budget at the same points (`R41_pick.py` →
+    `sample_skipped_41041_{a,b}.json.gz`; `check_41041_skipped_a_p{0..3}of4.log`, `check_41041_skipped_b_p0of1.log`).
   - `cmp41_41041_allG_killed_by_me_too_slow_no_progress_lines.log` — the first all-pickle comparison (12 points per
     A1 pickle, 40 full orbits) would not have finished in its timeout. **Mistake:** I first sent SIGTERM to its
     *watchdog* (my `pgrep` pattern matched the watchdog's command line), which left the child running for 38 s until I

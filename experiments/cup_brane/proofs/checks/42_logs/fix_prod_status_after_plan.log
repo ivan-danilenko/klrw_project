@@ -1,0 +1,7 @@
+# watchdog: python3 proofs/checks/42_prod.py status | mem limit 3.0 GB | timeout 600 s | start 2026-12-04 04:13:13
+[    0.0s] root /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/prod_D6_w6 (plan of 2026-12-04 04:12:49, PRODUCTION) {0.03 GB}
+[    0.3s] stage cartan: 0 / 659 chunks complete, 0.0 MB; present but incomplete: 0 [] {0.03 GB}
+[    0.3s] stage idem: 0 / 10 chunks complete, 0.0 MB; present but incomplete: 0 [] {0.03 GB}
+[    0.8s] stage rel: 0 / 757 chunks complete, 0.0 MB; present but incomplete: 0 [] {0.03 GB}
+[    0.8s] VERDICT: cartan: 659 of 659 chunks not complete; idem: 10 of 10 chunks not complete; rel: 757 of 757 chunks not complete {0.03 GB}
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

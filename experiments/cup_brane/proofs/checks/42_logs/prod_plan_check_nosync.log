@@ -1,0 +1,12 @@
+# watchdog: python3 proofs/checks/42_plancheck.py check proofs/prod_D6_w6.nosync | mem limit 3.0 GB | timeout 900 s | start 2026-12-04 04:38:19
+plan of 2026-12-04 04:38:11 at /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/prod_D6_w6.nosync: 659 cartan, 757 rel, 10 idem lists; budget s1 <= 38096, s2 <= 198502
+rel chunks: first types per chunk min 1, max 50 (50: 576 chunks, < 50: 181); s1 max 38096; s2 max 198502; above the budget (one first type): 0
+   cartan lists cover the first types once, in order: True
+   rel lists cover the first types once, in order: True
+   every rel list lies inside the cartan chunk of manifest.rel_cartan: True
+   recomputed sizes = manifest.rel_size: True
+   every rel chunk within the budget, or of one first type: True
+   every rel chunk has at most rel_chunk first types: True
+   idem lists cover the 10 170 complement types with K = 0 once: True
+ALL HOLD
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.16 GB
