@@ -7,3 +7,22 @@
 [  366.7s] 250 types
 [  482.6s] 300 types
 [  567.6s] 350 types
+[  661.1s] 400 types
+[  724.3s] 450 types
+[  799.2s] 500 types
+[  880.3s] 550 types
+[  991.9s] 600 types
+[  991.9s] RESULT self D6_w6
+   (B) class vectors of {e_1(R)g} u {Psi_D} independent (rank = #runs + #delta2): yes: 600
+   (I) rank(Id) = #runs + #delta2 [(HI) holds]: yes: 600
+   (n4) duplicated row lowers the rank: yes: 600
+   delta=2 cosets: 3078
+   self (L1) support in double cosets <= D (ncc>0): yes: 3078
+   self (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 3078
+   self (n1) flipped same-colour sign: detected (ncc odd): 2006
+   self (n1) flipped same-colour sign: not detected (ncc even): 1072
+   self (n2) e_K omitted: detected: 1929
+   self (n3) Psi_D has classes outside D (ncc>0): 3078
+   self Phi_D != 0 (ncc>0): yes: 3078
+   types: 600
+# watchdog: exit 0 after 992 s, peak resident memory of the process tree 0.13 GB

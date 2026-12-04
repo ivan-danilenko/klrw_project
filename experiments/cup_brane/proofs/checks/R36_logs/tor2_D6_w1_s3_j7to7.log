@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/28_hom.py proofs/checks/36_data/kosz36_D6_w1.json.gz tor W1 1 2 3 4 5 4 6 3 2 1 W1 --jmin 7 --jmax 7 | mem limit 5.0 GB | timeout 5400 s | start 2026-12-03 16:32:15
+[    1.1s] kosz36_D6_w1.json.gz: {"case": "D6_w1", "kind": "minres", "summands": 14020, "entries": 167086, "terms": 167086, "nontrivial_idempotents": 12768, "by_h": [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1], "types": 1624}
+[    7.7s] parameter point: all 1
+[  142.3s]   j =   7: chain dims {0: 832, 1: 2728, 2: 3484, 3: 2278, 4: 888, 5: 230, 6: 34, 7: 2} -> homology {} | state complex P^st: {1: 418, 2: 664, 3: 284, 4: 48, 5: 2} = P {} + Q {1: 418, 2: 664, 3: 284, 4: 48, 5: 2}: OK [134.6s, 49300 products]
+[  142.4s] Tor_h(e_u A, L)_j at u = W1 1 2 3 4 5 4 6 3 2 1 W1, j in [7, 7]: non-zero only at {}; total chain dimension 10476; adapter P^st = P + Q at every j: True [134.6s, 49300 klrw products]
+# watchdog: exit 0 after 158 s, peak resident memory of the process tree 1.94 GB

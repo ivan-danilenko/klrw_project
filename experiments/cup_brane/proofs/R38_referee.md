@@ -307,11 +307,22 @@ independently of (HI)). Random parameter values mod `p` in the three smallest ca
 | `D_5 ω_5` | 1554 | 4065 | 4065 | 4065 | 1554 | 1554 | 2834 | 900 | 4065 |
 | `D_6 ω_1` | 1624 | 2845 | 2845 | 2845 | 1624 | 1624 | 2381 | — | 2845 |
 | `sl_7 ω_3` | 6636 | 24 241 | 24 241 | 24 241 | 6636 | 6636 | 16 402 | 7793 | 24 241 |
+| `D_6 ω_6` (600 random classes, seed 3838; `ops_self_D6_w6_s600.log`, 992 s) | 600 | 3078 | 3078 | 3078 | 600 | 600 | 2006 | 1929 | 3078 |
 
 (n1) is undetectable when `ncc` is even (the flipped sign cancels) — exactly the remaining cosets; (n2) is applicable
 only where some target run receives two blocks; (n3) shows that the triangularity is never vacuous here (every `δ = 2`
 self coset has a same-colour inversion — 37 Lemma 37.6 — and lower classes always occur). (n4): a duplicated row lowers
 the rank at every type (control of the rank code).
+
+**3.4 Prop. 38.8 (reduced word) and beyond its hypothesis** [computed, `R38_words.py`, logs
+`R38_logs/words_{A5_w3,D5_w5,D4_w1,A4_w2}_all.log` (first version: `t` = `s` with one letter moved),
+`words2_A5_w3_all.log`, `words3_{D4_w1,A4_w2}_all.log` (all listed states of both classes), all "exit 0"; random
+parameters mod `p`, two points, all classes on `M_s`]: at every `δ = 1` coset with a same-colour inversion where the
+bubble-sort and the right-insertion words of `d` differ, the two push–pulls have the same operator — at the **arrows**
+between whole states met (248 in `sl_6 ω_3`, 6 in `D_4 ω_1`), as Prop. 38.8 proves, **and also** at 27 524 / 55 785 /
+827 / 1001 pairs `(s,t)` of `sl_6 ω_3` / `D_5 ω_5` / `D_4 ω_1` / `sl_5 ω_2` with `t` **not whole** (where Prop. 38.8's
+argument does not apply: `Hom¹` need not be a line). Observation (not a claim of 38): word independence of the
+push–pull seems to hold without the hypothesis `[q¹]C′ = 1`; no counterexample in about 85 000 cosets.
 
 ## §4 Literature (task D)
 

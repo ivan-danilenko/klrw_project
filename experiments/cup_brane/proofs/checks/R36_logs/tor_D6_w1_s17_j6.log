@@ -1,0 +1,16 @@
+# watchdog: sage -python proofs/checks/28_hom.py proofs/checks/36_data/kosz36_D6_w1.json.gz tor 2 1 W1 W1 1 6 4 3 3 2 5 4 --jmin -4 --jmax 6 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 16:15:58
+[    1.2s] kosz36_D6_w1.json.gz: {"case": "D6_w1", "kind": "minres", "summands": 14020, "entries": 167086, "terms": 167086, "nontrivial_idempotents": 12768, "by_h": [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1], "types": 1624}
+[    8.2s] parameter point: all 1
+[   14.2s]   j =  -4: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [6.0s, 0 products]
+[   15.0s]   j =  -3: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.9s, 0 products]
+[   15.2s]   j =  -2: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[   15.4s]   j =  -1: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[   15.5s]   j =   0: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[   15.7s]   j =   1: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[   15.9s]   j =   2: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 0 products]
+[   16.2s]   j =   3: chain dims {0: 2, 1: 5, 2: 4, 3: 1} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.3s, 28 products]
+[   16.4s]   j =   4: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 28 products]
+[   21.4s]   j =   5: chain dims {0: 26, 1: 84, 2: 109, 3: 78, 4: 36, 5: 10, 6: 1} -> homology {} | state complex P^st: {1: 5, 2: 7, 3: 2} = P {} + Q {1: 5, 2: 7, 3: 2}: OK [5.0s, 1265 products]
+[   21.5s]   j =   6: chain dims {} -> homology {} | state complex P^st: {} = P {} + Q {}: OK [0.2s, 1265 products]
+[   21.5s] Tor_h(e_u A, L)_j at u = 2 1 W1 W1 1 6 4 3 3 2 5 4, j in [-4, 6]: non-zero only at {}; total chain dimension 356; adapter P^st = P + Q at every j: True [13.4s, 1265 klrw products]
+# watchdog: exit 0 after 27 s, peak resident memory of the process tree 0.97 GB

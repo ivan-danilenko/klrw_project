@@ -1,0 +1,7 @@
+# watchdog: sage -python proofs/checks/28_hom.py proofs/checks/36_data/kosz36_D6_w1.json.gz ebrane | mem limit 5.0 GB | timeout 1500 s | start 2026-12-03 16:34:59
+[    1.2s] kosz36_D6_w1.json.gz: {"case": "D6_w1", "kind": "minres", "summands": 14020, "entries": 167086, "terms": 167086, "nontrivial_idempotents": 12768, "by_h": [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1], "types": 1624}
+[    8.1s] parameter point: all 1
+Finding weight poset
+[    8.8s] Hom(P, L) [L = klrw E-brane]: 12 summands at cover states, 12 with g L != 0 (types ['1000']); chain ranks by (t,q) {(0, -20): 1, (0, -18): 1, (0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 2, (0, -8): 1, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1}; non-zero differential entries 0; homology {(0, -20): 1, (0, -18): 1, (0, -16): 1, (0, -14): 1, (0, -12): 1, (0, -10): 2, (0, -8): 1, (0, -6): 1, (0, -4): 1, (0, -2): 1, (0, 0): 1} = 1 + q^-2 + q^-4 + q^-6 + q^-8 + 2*q^-10 + q^-12 + q^-14 + q^-16 + q^-18 + q^-20 [0.7s]
+[    8.8s] summands at cover states killed by g (junk of the state complex): 0
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.90 GB

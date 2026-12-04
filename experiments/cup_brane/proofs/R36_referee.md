@@ -2,7 +2,21 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-03 16:07)
+### CURRENT STATE (2026-12-03 16:38) — REPORT FINISHED; nothing of mine is running
+
+* All runs done, all logs end with "# watchdog: exit 0"; §§0–9 complete. Verdict: the deliverable IS the minimal
+  resolution at p = 1 modulo the literature behind Thm 26.12; no mathematical error; overstatements and repair list §§7–8.
+
+### CURRENT STATE (2026-12-03 16:25; superseded)
+
+* Report body §§0–9 written (only §2.6, exactness, still says "pending"). Exactness batch: states s1–s19 done (logs
+  `R36_logs/tor_D6_w1_s{k}_j6.log`, all exit 0, homology = κ at j = 0 for the two cover states, 0 elsewhere); s20 running
+  (large at j = 6), then s21, s22. Then a second pass at j = 7 for small states:
+  `sh proofs/checks/R36_batch_exact2.sh 7 7 …/scratchpad/R36_parts/states2.txt > proofs/checks/R36_logs/batch_exact2.out`
+  (the list file: lines `tag|state` for s7, s12, s14, s17, s3; recreate it if the scratchpad was cleared). Then fill §2.6
+  and hand back.
+
+### CURRENT STATE (2026-12-03 16:07; superseded)
 
 * DONE since 16:00: `d2_D6_w1_all.log` — d² = 0 EXACTLY at all 983 942 (x, z) components in my own representation
   (139 702 distinct normalised coefficient vectors + 58 517 identically-zero ones; 238 690 two-path products, 12 472 through
@@ -61,8 +75,8 @@
 ---
 
 Referee of `36_end_to_end.md` (front 36, handed back 2026-12-03 about 15:30, commit `840d5a8`). Everything below was
-written by me; my code imports nothing from `36_*`, `34_*`, `26_*`, `R26b_*`, `R32_*` (it reads their data files), except
-where I say that I ran another front's program (`28_hom.py`). Tags: [proved] (argument given or checked here), [computed]
+written by me; my code imports nothing from `36_*`, `34_*`, `26_*`, `R26b_*`, `R32_*` (it reads their data files; `klrw` only
+through the thin interface `alg.py`), except where I say that I ran another front's program (`28_hom.py`). Tags: [proved] (argument given or checked here), [computed]
 (script, log), [lit] (literature), [author] (taken from 36's logs, not reproduced).
 
 ## 0. Verdict
@@ -77,7 +91,7 @@ where I say that I ran another front's program (`28_hom.py`). Tags: [proved] (ar
 | 6 | `d² = 0` exactly | **confirmed independently**: exactly at **all 983 942** `(source, target)` components in my own polynomial representation (no evaluation at points), and element-level in klrw at 400 components (200 through same-colour-inversion arrows) |
 | 7 | every relation of `R(Φ)` holds; `rank = #paths − dim R` (so `R(Φ)` is the whole relation space) | confirmed with the author's data only (logs re-added); **not needed** for the conclusion (§1.3) |
 | 8 | `Ext*(L, L) = 1,1,1,1,1,2,1,1,1,1,1` = Poincaré polynomial of `Q^{10}` | **confirmed independently** (a statement about the terms, not the maps — as 36 says) |
-| 9 | exactness at 5 states (36's code) and at 2 states (front 28's klrw tool) | **extended**: 28's tool at 22 states, window in §2.6 |
+| 9 | exactness at 5 states (36's code) and at 2 states (front 28's klrw tool) | **extended** with 28's tool: 22 states (2 support, 20 not), `j ∈ [−4, 6]`, five also at `j = 7`; all as predicted (§2.6) |
 | 10 | dry run: 36's `D_5 ω_1` complex ≅ the stored one, identity on the arrows | **confirmed independently** (exact; 2066 / 2066 blocks) |
 | 11 | front 37's local rule agrees with propagation + gauge at all 108 984 pairs | not checked (author's logs only); irrelevant for #1 |
 | 12 | "built by the new method, no brute-force products as input" | **weaker than stated** (§5): ≈ 16 100 products of explicit arrows are input (6.4 % of the 2-paths + the 2-cycles at 582 inversion arrows) |
@@ -234,11 +248,54 @@ control (one sign flipped) detected.
 From 2.1: the multiplicities of the cover type are `1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1` in degrees `0, 2, …, 20`; the Hom
 differential vanishes because no arrow is a loop at `c` (`[q¹]C′_{cc} = 0`) and `Hom(P′_T, L) = 0` for `T ≠ c` (`L` simple,
 head of `P′_c`). The Betti numbers of the even-dimensional quadric `Q^{10}` are `b_{2k} = 1` for `k ≠ 5` and `b_{10} = 2`
-[lit, standard]. Equal. As 36 says, this tests the terms, not the maps.
+[lit, standard]. Equal. As 36 says, this tests the terms, not the maps. Independently of the identification "`L` = head of
+`P′_c`", front 28's `28_hom.py … ebrane` with `klrw`'s own E-brane module `L` on the export (log
+`R36_logs/ebrane28_D6_w1.log`, exit 0): 12 summands at cover states, all of type 1000, `g` acts by 1 on all, no non-zero
+differential entry, homology `1 + q^{−2} + … + 2q^{−10} + … + q^{−20}` (klrw's bigrading `(t, q) = (h + eq, eq)`) — the same
+Poincaré polynomial.
 
 ### 2.6 Exactness at sampled states (front 28's `28_hom.py … tor`, on the export; batch `R36_batch_exact.sh`, logs `R36_logs/tor_D6_w1_s*_j6.log`)
 
-RESULTS PENDING (running).
+`Tor_h(e_uA, L)_j = H_h(e_uP_•)_j`, exact over `ℚ` at parameters 1, klrw's basis and products, with 28's own consistency
+asserts (`d² = 0` on the Hom complex, the idempotent blocks) and its adapter check (`H(P^st) = H(P) ⊕ Q`, true at every `j` in
+all 22 logs). The export is the deliverable (§2.2). **Window `j ∈ [−4, 6]` at 22 states** (logs
+`R36_logs/tor_D6_w1_s{1..22}_j6.log`, all "# watchdog: exit 0"; batch output `batch_exact.out`); total chain dimension of each
+window and the degrees in which the chain groups are non-zero (sum over `h` of the chain dimensions):
+
+| # | state `u` | kind | non-zero chain groups in the window | total | homology |
+|---|---|---|---|---|---|
+| s1 | `W1 1 2 3 4 5 6 4 3 2 1 W1` | cover (support) | j=0: 1, j=2: 30, j=4: 428, j=6: 3912 | 4371 | **κ at (h, j) = (0, 0) only** |
+| s2 | `W1 1 2 3 4 6 5 4 3 2 1 W1` | other heap state (support) | the same | 4371 | **κ at (0, 0) only** |
+| s3 | `W1 1 2 3 4 5 4 6 3 2 1 W1` | one swap from the cover | j=1: 4, j=3: 104, j=5: 1296 | 1404 | 0 |
+| s4 | `W1 1 2 3 4 5 6 3 4 2 1 W1` | one swap | j=1: 4, j=3: 106, j=5: 1334 | 1444 | 0 |
+| s5 | `W1 1 2 3 4 5 6 4 2 3 1 W1` | one swap | j=1: 4, j=3: 104, j=5: 1316 | 1424 | 0 |
+| s6 | `W1 1 2 3 4 5 6 4 3 1 2 W1` | one swap | j=1: 4, j=3: 106, j=5: 1340 | 1450 | 0 |
+| s7 | `W1 1 2 3 4 5 6 4 3 2 W1 1` | one swap (across `W_R`) | j=1: 2, j=3: 56, j=5: 750 | 808 | 0 |
+| s8 | `W1 1 2 3 5 4 6 4 3 2 1 W1` | one swap (36 did j ≤ 4) | j=1: 4, j=3: 104, j=5: 1296 | 1404 | 0 |
+| s9 | `W1 1 2 4 3 5 6 4 3 2 1 W1` | one swap | j=1: 4, j=3: 106, j=5: 1334 | 1444 | 0 |
+| s10 | `W1 1 3 2 4 5 6 4 3 2 1 W1` | one swap | j=1: 4, j=3: 104, j=5: 1316 | 1424 | 0 |
+| s11 | `W1 2 1 3 4 5 6 4 3 2 1 W1` | one swap (36 did j ≤ 7) | j=1: 4, j=3: 106, j=5: 1340 | 1450 | 0 |
+| s12 | `1 W1 2 3 4 5 6 4 3 2 1 W1` | one swap (across `W_L`; 36 did j ≤ 4) | j=1: 2, j=3: 56, j=5: 750 | 808 | 0 |
+| s13 | `1 W1 W1 1 4 5 6 4 3 3 2 2` | state of type 342 (random type) | j=2: 8, j=4: 192, j=6: 2264 | 2464 | 0 |
+| s14 | `2 1 W1 W1 1 3 2 4 3 6 4 5` | type 567 | j=5: 68 | 68 | 0 |
+| s15 | `3 2 2 1 W1 W1 1 5 6 4 4 3` | type 787 | j=2: 8, j=4: 212, j=6: 2552 | 2772 | 0 |
+| s16 | `1 W1 3 2 2 1 W1 5 4 4 3 6` | type 241 | j=1: 8, j=3: 184, j=5: 2068 | 2260 | 0 |
+| s17 | `2 1 W1 W1 1 6 4 3 3 2 5 4` | type 598 | j=3: 12, j=5: 344 | 356 | 0 |
+| s18 | `W1 1 1 W1 5 4 3 2 2 6 4 3` | type 967 | j=2: 40, j=4: 740, j=6: 6964 | 7744 | 0 |
+| s19 | `4 W1 2 W1 4 3 2 1 1 6 5 3` | random state of the block | j=3: 50, j=5: 908 | 958 | 0 |
+| s20 | `3 3 2 4 4 5 2 W1 6 1 1 W1` | random state | j=0: 16, j=2: 290, j=4: 2758, j=6: 18 216 | 21 280 | 0 |
+| s21 | `W1 4 1 5 3 4 W1 6 2 1 2 3` | random state | j=4: 80, j=6: 1492 | 1572 | 0 |
+| s22 | `3 6 4 2 5 W1 2 W1 1 4 1 3` | random state | j=3: 40, j=5: 784 | 824 | 0 |
+
+(Random types: `random.Random(3636).sample(range(1624), 6)`; random states: shuffled black letters with the two reds at
+random places, same generator.) All chain groups outside the listed degrees are 0 in the window (parity). 62 100 chain
+dimensions in all, every homology group as predicted by `H_0(e_uP_•) = e_uL`, `H_{>0} = 0`. **Second pass at `j = 7`**
+(`R36_batch_exact2.sh 7 7`, logs `R36_logs/tor2_D6_w1_s{3,7,12,14,17}_j7to7.log`, all exit 0; `batch_exact2.out`): chain
+dimensions s3 10 476 (h = 0…7: 832, 2728, 3484, 2278, 888, 230, 34, 2), s7 and s12 6480 each, s14 1580, s17 4172 — homology 0
+at all five. So: support states exact with `H_0 = κ` at `j = 0` in `j ∈ [−4, 6]`; 20 non-support states acyclic in
+`j ∈ [−4, 6]`, five of them also at `j = 7` (s14 was non-trivial only from `j = 5` on). 91 288 chain dimensions in all
+(36's own runs add the cover state at `j = 7, 8` and s11 at `j = 7`). As in 36, this is a finite check of the computation, not a
+proof of exactness in all degrees — that is Lemma 26.15's conclusion.
 
 ### 2.7 Not re-done
 
@@ -290,8 +347,8 @@ states are 36's type states; the change of basis exists and is invertible at **2
 Checked against the scripts:
 1. **Step 4, `36_rule.py`**: at every move with a same-colour inversion the identity component of the 2-cycle is taken from
    the operator of `Φ_TUΦ_UT` computed in R32_lib's symbolic polynomial representation (`R.sym(R.comp(Phi(T,U,M), Phi(U,T,MU)), s)`)
-   — up to 582 products of arrows (one per directed inversion arrow). The closed (Gysin) formula is used only for
-   inversion-free moves.
+   — 582 products of two arrows (one per directed arrow whose move has a same-colour inversion; 357 types). The closed
+   (Gysin) formula is used only for inversion-free moves.
 2. **Step 6, `36_gauge.py`**: 15 548 products `Φ_TXΦ_XV` (6.4 % of 244 302) in 7333 blocks, in the modular evaluation form,
    to read the 8070 pivot bits.
 3. Nowhere else in the construction (steps 1–3, 5, 7 use only states, `C′`, Rule 32.8's output and `R′`/`R(Φ)`); the
@@ -386,15 +443,20 @@ R11. §3.6: record that `Φ_TU` does not depend on the reduced words (R36 §2.2)
 **Independently, with my own code** (exact): all of §2.1 (types whole and pairwise non-isomorphic, (F1), (F2) count, (F4),
 arrows, `C′` mod `q⁴`, terms (26.6) at every `(T, h)`, structure, injectivity); §2.2 (arrows, word independence, export =
 deliverable); §2.3 (`d² = 0` at all 983 942 components); §2.4 (klrw, 400 components); §2.5; §3 (dry run).
-**With another front's tool**: exactness (§2.6, front 28's `28_hom.py`, on the export, which §2.2 identifies with the
-deliverable). **Author's data only**: the relation files and their klrw check (§1.3, logs), front 37's cross-check, the
+**With another front's tool**: exactness (§2.6) and `Ext*(L, L)` through `klrw`'s E-brane (§2.5), front 28's `28_hom.py`, on
+the export, which §2.2 identifies with the deliverable. **Author's data only**: the relation files and their klrw check (§1.3, logs), front 37's cross-check, the
 propagation and gauge statistics, the controls' outcomes. **Not checked**: the literature ((F2), (F3′), Webster's
 positivity, Cor. 25.7's inputs); `klrw` itself (my polynomial-representation check is independent of it); other parameter
 points.
 
 **Files (all new):** `proofs/R36_referee.md`; `proofs/checks/R36_lib.py` (own library: combinatorics, moves, words,
 polynomial representation, exact zero test, series), `R36_terms.py`, `R36_d2.py`, `R36_klrw.py`, `R36_dry.py`,
-`R36_batch_exact.sh`; logs `proofs/checks/R36_logs/` (`terms_D6_w1`, `terms_D5_w1`, `arrows_D6_w1`, `d2_D6_w1_all`,
-`d2_D5_w1_all`, `klrw_D6_w1`, `dry_D5_w1`, `tor_D6_w1_s*_j6`, `batch_exact.out`); scratch `…/scratchpad/R36_parts/` (timing
-tests, a `.npy` of `C′` mod `q⁴`; regenerable). `proofs/checks/R36_data/` is empty. Git: read-only `git log`, `git show
---stat`, `git show <commit>:<file>` (to hash committed versions). No web access. No other file written.
+`R36_batch_exact.sh`, `R36_batch_exact2.sh`; logs `proofs/checks/R36_logs/` (`terms_D6_w1`, `terms_D5_w1`, `arrows_D6_w1`,
+`d2_D6_w1_all`, `d2_D5_w1_all`, `klrw_D6_w1`, `dry_D5_w1`, `tor_D6_w1_s{1..22}_j6`, `tor2_D6_w1_s{3,7,12,14,17}_j7to7`,
+`ebrane28_D6_w1`, `batch_exact.out`, `batch_exact2.out`); the list of states of the second pass is
+`…/scratchpad/R36_parts/states2.txt` (its five lines are in §2.6); scratch `…/scratchpad/R36_parts/` (timing
+tests, a `.npy` of `C′` mod `q⁴`, a copy of a committed file for hashing; regenerable). `proofs/checks/R36_data/` is empty.
+Git: read-only `git log`, `git show --stat`, and `git show <commit>:<file>` (read-only, to hash the committed versions of the
+prediction and type files — slightly beyond the two commands named in the brief). No web access. No other file written.
+**Deviations:** three light inline scripts (each < 10 s, < 0.2 GB: the sl_7 ω_3 counts, a word-length count, the choice of
+states) ran outside the watchdog, two of them while one of my watched jobs was running. Nothing of mine is running.

@@ -281,6 +281,9 @@ def main():
         deferred = nd
         if not progress:
             break
+    if "--slice-refine" in sys.argv and cons_ok:
+        slice_refine(M, Sig, FREE, fl, fidx, nf, bv, D, Dfull, comps, eqs, dpairs, st, A)
+        return
     if "--refine" in sys.argv and cons_ok:
         # 34's rounds, own code: certify D(X), X in Sigma, from pairs whose free bits are all PINNED (constant on the
         # current solution space of the hull system, values valid for every candidate), then re-process exactly the
@@ -451,6 +454,170 @@ def main():
     ok = sign_unique and len(Sig & known) == len(Sig) and agree == len(Sig) and nbad == 0
     log("RESULT region radius %d: %s" % (radius, "R' is the ONLY solution up to H in the region" if ok else
                                          "uniqueness NOT established"))
+
+
+def intersect_q(Arows, Brows, NX):
+    from sage.all import QQ, VectorSpace, vector
+    V = VectorSpace(QQ, len(NX))
+    SA = V.subspace([vector(QQ, [QQ(r.get(u, 0)) for u in NX]) for r in Arows])
+    SB = V.subspace([vector(QQ, [QQ(r.get(u, 0)) for u in NX]) for r in Brows])
+    S = SA.intersection(SB)
+    return [{NX[t]: Fraction(int(b[t].numerator()), int(b[t].denominator())) for t in range(len(NX)) if b[t] != 0}
+            for b in S.basis()]
+
+
+def certify(M, X, Dr, bitfun, ok_pair):
+    """own certificate (Lemma R34.4) at X with the pairs (X,W), (Y,X) whose other end is known and whose free bits are
+    all pinned (ok_pair); sum form, then intersection form.  Returns (D or None, #inconsistencies)."""
+    NX = M.N[X]
+    dD = M.dimD[X]
+    inside, cont, bad = [], [], 0
+    for (a, b) in [(X, W) for W in NX if Dr[W] is not None] + [(Y, X) for Y in NX if Dr[Y] is not None]:
+        if not ok_pair(a, b):
+            continue
+        npth, rows0, _, _, miss = M.pair_template(a, b, bitfun, set(), Dr)
+        assert miss == [X], (a, b, miss)
+        ps = M.pair_paths(a, b)
+        idx = {pp: i for i, pp in enumerate(ps)}
+        Ecols = [idx[(U, X)] for U in NX] if a == X else [idx[(X, U)] for U in NX]
+        Z = zspace(rows0, Ecols, npth, NX)
+        m = RL.qrank(rows0, npth) + dD - (npth - M.c3.get((a, b), 0))
+        if m < 0 or m > min(len(Z), dD) or m < dD + len(Z) - len(NX):
+            bad += 1
+            continue
+        if Z and m == len(Z):
+            inside.extend(Z)
+        if m == dD:
+            cont.append(Z)
+    Lo = RL.qrref(inside, NX) if inside else []
+    if len(Lo) > dD:
+        return None, bad + 1
+    if len(Lo) == dD:
+        return Lo, bad
+    if cont:
+        I = cont[0]
+        for Z in cont[1:]:
+            I = intersect_q(I, Z, NX) if I else []
+        if len(I) == dD and (not Lo or RL.qrank_l(I + Lo, NX) == dD):
+            return I, bad
+    return None, bad
+
+
+def slice_refine(M, Sig, FREE, fl, fidx, nf, bv, D, Dfull, comps, eqs, dpairs, st, A):
+    """34's rounds with own code, in a slice of the gauge H: fix the free bits at the pivots F of image(H) to R''s values
+    (every H-orbit of candidates meets {b_F = R'_F} exactly once); then repeat: solve; pinned free bits; certificate
+    (both forms) at the unknown D(X), X in Sigma, from fully pinned pairs; re-process, inside the projection of the
+    current solution space, the pairs whose dropped D's became known (exact or a tighter interval).  Unique in the
+    region iff the end state is: solution space of dimension 0 and every D(X) certified."""
+    from sage.all import matrix, GF
+    F2 = GF(2)
+    na = len(M.arrows)
+    rows = []
+    for j in range(M.nb):
+        if j in FREE:
+            continue
+        (a, b, c0, d0) = M.bits[j]
+        rows.append(([A[(a, c0)], A[(c0, b)], A[(a, d0)], A[(d0, b)]], 0))
+    for T in range(M.n):
+        if D[T] is None:
+            continue
+        for cc in comps(T):
+            for u, u2 in zip(cc, cc[1:]):
+                rows.append(([A[(T, u)], A[(u, T)], A[(T, u2)], A[(u2, T)]], 0))
+    _, _, _, Kb_ = RL.gf2_solve(rows, na, want_basis=True)
+    del rows
+    kerH = Kb_.matrix_from_columns(list(range(na))).right_kernel_matrix()
+    del Kb_
+    Mf = matrix(F2, nf, na, sparse=False)
+    for i, j in enumerate(fl):
+        (a, b, c0, d0) = M.bits[j]
+        for ar in ((a, c0), (c0, b), (a, d0), (d0, b)):
+            Mf[i, A[ar]] += 1
+    Img = (Mf * kerH.transpose()).transpose()
+    del Mf
+    Fp = list(Img.echelon_form().pivots())
+    log("slice of H: dim H %d, image on the free bits %d; %d free bits fixed at R''s values" % (
+        kerH.nrows(), len(Fp), len(Fp)))
+    eqs = list(eqs) + [([v], bv(fl[v])) for v in Fp]
+    Dr = dict(D)
+    ninc = 0
+    rnd = 0
+    while True:
+        rnd += 1
+        cons_ok, sol, rk, basis = RL.gf2_solve(eqs, nf, want_basis=True)
+        if not cons_ok:
+            log("round %d: INCONSISTENT system" % rnd)
+            ninc += 1
+            break
+        Kb = basis.matrix_from_columns(list(range(nf))).right_kernel_matrix()
+        del basis
+        Kcols = {}
+        for i in range(Kb.nrows()):
+            for v in Kb.row(i).nonzero_positions():
+                Kcols.setdefault(int(v), []).append(i)
+        pinned = set(range(nf)) - set(Kcols)
+        bfun = lambda j: (sol[fidx[j]] if j in FREE else bv(j))  # noqa: E731
+        okp = lambda a, b: all(fidx[j] in pinned for j in M.bits_of_pair(a, b) if j in FREE)  # noqa: E731
+        new = {}
+        nbad = 0
+        for X in sorted(x for x in Sig if Dr[x] is None):
+            Dx, bad = certify(M, X, Dr, bfun, okp)
+            nbad += bad
+            if Dx is not None:
+                new[X] = Dx
+        ninc += nbad
+        nre = nskip = 0
+        for X, Dx in new.items():
+            Dr[X] = Dx
+        if new:
+            for (T, W) in dpairs:
+                if not ({T, W} & set(new)):
+                    continue
+                npth, rows0, flips, fb, miss = M.pair_template(T, W, bv, FREE, Dr)
+                if not fb:
+                    continue
+                p = P()
+                p.T, p.W, p.paths, p.rows0, p.flips, p.bits = T, W, npth, rows0, flips, fb
+                p.r0 = npth - M.c3.get((T, W), 0)
+                lo = p.r0 - sum(M.dimD[X] for X in miss)
+                loc = [fidx[j] for j in fb]
+                pr = {}
+                for t, v in enumerate(loc):
+                    for i in Kcols.get(v, ()):
+                        pr[i] = pr.get(i, 0) | (1 << t)
+                proj = list(BR.reduce_basis([y for y in pr.values() if y]).values())
+                if len(proj) > 16:
+                    nskip += 1
+                    continue
+                y0 = sum(sol[v] << t for t, v in enumerate(loc))
+                res = enum_iv(p, [], proj, y0, lo)
+                if res is None:
+                    ninc += 1
+                    continue
+                nre += 1
+                for (h, rhs) in res[0]:
+                    eqs.append(([fidx[fb[t]] for t in range(len(fb)) if (h >> t) & 1], rhs))
+        log("round %d: solution space dim %d; pinned free bits %d / %d; newly certified D's %d (unknown now %d); "
+            "certificate inconsistencies %d; pairs re-processed %d (skipped, projection > 2^16: %d)" % (
+                rnd, nf - rk, len(pinned), nf, len(new), sum(1 for x in Sig if Dr[x] is None), nbad, nre, nskip))
+        if ninc or not new:
+            break
+    cons_ok, sol, rk = RL.gf2_solve(eqs, nf)
+    badR = sum(1 for (vs, rhs) in eqs if (sum(bv(fl[v]) for v in vs) & 1) != rhs)
+    agree = sum(1 for X in Sig if Dr[X] is not None and RL.same_space(Dr[X], Dfull[X], M.N[X]))
+    ncert = sum(1 for X in Sig if Dr[X] is not None)
+    nbad = 0
+    for (T, W) in dpairs:
+        ps, rows, miss = M.pair_rows(T, W, bv, Dr)
+        if miss or RL.qrank(rows, len(ps)) != len(ps) - M.c3.get((T, W), 0):
+            nbad += 1
+    log("END: consistent %s; solution space of the free bits in the slice: dim %d; R' violates %d of %d equations; "
+        "D's certified %d / %d, equal to R''s %d; pairs involving D(Sigma) failing the exact check with the certified "
+        "D's and R''s bits: %d of %d; inconsistencies %d" % (cons_ok, nf - rk, badR, len(eqs), ncert, len(Sig), agree,
+                                                           nbad, len(dpairs), ninc))
+    ok = cons_ok and nf - rk == 0 and badR == 0 and ncert == len(Sig) and agree == len(Sig) and nbad == 0 and not ninc
+    log("RESULT region (slice-refine): %s" % ("R' is the ONLY solution up to H in the region" if ok else
+                                             "uniqueness NOT established"))
 
 
 def zspace(rows, Ecols, ncols, NX):

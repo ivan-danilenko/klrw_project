@@ -41,3 +41,11 @@
 [ 1703.4s] solve 2: consistent True, rank 32339, dim of the solution space of the free bits 1925
 [ 1703.5s] equations saved to /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R34_parts/eqs_D5_w5_r2.pkl
 [ 1703.6s] R' (free bits at its values) violates 0 of 258752 equations
+[ 1799.0s] gauge H: dim 3545; image on the free bits dim 1915; generators violating a homogeneous equation: 0
+[ 1799.0s] SIGNS: NOT shown unique (solution space of the free bits dim 1925 = dim image(H) 1915: False)
+[ 1808.7s] certificate iteration 1: 129 new D's (now unknown 2)
+[ 1809.1s] certificate iteration 2: 0 new D's (now unknown 2)
+[ 1809.1s] D at Sigma: certified 129 of 131; equal to R's D: 129; {'exact pairs': 177088, 'affine': 178828, 'interval pairs': 3100, 'NOT affine': 32, 'deferred: affine': 1328}
+[ 1810.4s] pairs involving D(Sigma), exact check with the certified D's: 84 of 3100 fail
+[ 1810.4s] RESULT region radius 0: uniqueness NOT established
+# watchdog: exit 0 after 1811 s, peak resident memory of the process tree 3.81 GB

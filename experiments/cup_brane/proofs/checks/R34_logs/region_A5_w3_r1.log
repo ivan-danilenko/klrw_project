@@ -1,0 +1,30 @@
+# watchdog: sage -python proofs/checks/R34_region.py --radius 1 --qmax 10 --slice-refine | mem limit 4.0 GB | timeout 10800 s | start 2026-12-03 16:21:04
+[    0.4s] region radius 1: Sigma 28 types [3, 26, 33, 34, 82, 83, 84, 85, 86, 87, 88, 91, 93, 160, 166, 169, 170, 177, 191, 318, 319, 323, 335, 625, 637, 642, 645, 1031]; free bits 29244 (baseline-unpinned 858 included); fixed bits 58356
+[   32.9s]    5000 pairs with free bits processed; {'exact pairs': 4911, 'affine': 4931, 'interval pairs': 89} (32 s)
+[   65.2s]    10000 pairs with free bits processed; {'exact pairs': 9821, 'affine': 9878, 'interval pairs': 179} (65 s)
+[  101.9s]    15000 pairs with free bits processed; {'exact pairs': 14762, 'affine': 14658, 'interval pairs': 238} (101 s)
+[  131.8s]    20000 pairs with free bits processed; {'exact pairs': 19747, 'affine': 19481, 'interval pairs': 253} (131 s)
+[  156.1s]    25000 pairs with free bits processed; {'exact pairs': 24659, 'affine': 24290, 'interval pairs': 341} (155 s)
+[  196.7s]    30000 pairs with free bits processed; {'exact pairs': 29630, 'affine': 29067, 'interval pairs': 370} (196 s)
+[  238.1s]    35000 pairs with free bits processed; {'exact pairs': 34627, 'affine': 33864, 'interval pairs': 373} (237 s)
+[  275.6s]    40000 pairs with free bits processed; {'exact pairs': 39575, 'affine': 38752, 'interval pairs': 425} (275 s)
+[  311.0s]    45000 pairs with free bits processed; {'exact pairs': 44543, 'affine': 43616, 'interval pairs': 457} (310 s)
+[  346.1s]    50000 pairs with free bits processed; {'exact pairs': 49534, 'affine': 48519, 'interval pairs': 466} (345 s)
+[  380.0s]    55000 pairs with free bits processed; {'exact pairs': 54532, 'affine': 53404, 'interval pairs': 468} (379 s)
+[  404.9s]    60000 pairs with free bits processed; {'exact pairs': 59524, 'affine': 58324, 'interval pairs': 476} (404 s)
+[  431.6s]    65000 pairs with free bits processed; {'exact pairs': 64504, 'affine': 63108, 'interval pairs': 496} (431 s)
+[  470.9s]    70000 pairs with free bits processed; {'exact pairs': 69500, 'affine': 67952, 'interval pairs': 500} (470 s)
+[  503.0s]    75000 pairs with free bits processed; {'exact pairs': 74424, 'affine': 72774, 'interval pairs': 576} (502 s)
+[  542.3s]    80000 pairs with free bits processed; {'exact pairs': 79422, 'affine': 77715, 'interval pairs': 578} (542 s)
+[  568.3s]    85000 pairs with free bits processed; {'exact pairs': 84422, 'affine': 82670, 'interval pairs': 578} (568 s)
+[  592.3s]    90000 pairs with free bits processed; {'exact pairs': 89420, 'affine': 87613, 'interval pairs': 580} (592 s)
+[  620.0s]    95000 pairs with free bits processed; {'exact pairs': 94401, 'affine': 92489, 'interval pairs': 599} (619 s)
+[  637.3s]    100000 pairs with free bits processed; {'exact pairs': 99369, 'affine': 97396, 'interval pairs': 631} (637 s)
+[  642.3s] first pass: {'exact pairs': 101760, 'affine': 99770, 'interval pairs': 642}; deferred (q > 10) 2632; equations 163798 (642 s)
+[  675.7s] solve 1: consistent True, rank 27526, dim of the solution space of the free bits 1718
+[  767.2s]    deferred pairs processed inside the projection: 2594; still too large 38; {'exact pairs': 101760, 'affine': 99770, 'interval pairs': 642, 'deferred: affine': 2594}
+[  807.7s] solve 2: consistent True, rank 27744, dim of the solution space of the free bits 1500
+[  816.0s]    deferred pairs processed inside the projection: 38; still too large 0; {'exact pairs': 101760, 'affine': 99770, 'interval pairs': 642, 'deferred: affine': 2632}
+[  857.5s] solve 3: consistent True, rank 27744, dim of the solution space of the free bits 1500
+[  862.2s] slice of H: dim H 2620, image on the free bits 1500; 1500 free bits fixed at R''s values
+[  910.7s] round 1: solution space dim 0; pinned free bits 29244 / 29244; newly certified D's 28 (unknown now 0); certificate inconsistencies 0; pairs re-processed 642 (skipped, projection > 2^16: 0)

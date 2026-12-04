@@ -1,0 +1,11 @@
+state s7: W1 1 2 3 4 5 6 4 3 2 W1 1  16:27:18
+# watchdog: exit 0 after 97 s, peak resident memory of the process tree 1.62 GB
+state s12: 1 W1 2 3 4 5 6 4 3 2 1 W1  16:28:56
+# watchdog: exit 0 after 89 s, peak resident memory of the process tree 1.52 GB
+state s14: 2 1 W1 W1 1 3 2 4 3 6 4 5  16:30:25
+# watchdog: exit 0 after 37 s, peak resident memory of the process tree 1.08 GB
+state s17: 2 1 W1 W1 1 6 4 3 3 2 5 4  16:31:02
+# watchdog: exit 0 after 73 s, peak resident memory of the process tree 1.42 GB
+state s3: W1 1 2 3 4 5 4 6 3 2 1 W1  16:32:15
+# watchdog: exit 0 after 158 s, peak resident memory of the process tree 1.94 GB
+batch done 16:34:53
