@@ -91,6 +91,8 @@ rational reconstruction; the referee proves independently that one exact integer
 certificate would close the gap (the method front 41 is running). **Fixer for 39 started about 01:28** (edits only
 `39_sl7_w3.md`; told not to read 41). Front 41's decisive run: 24 of 93 chunks certified at 01:03, expected end
 about 02:15. Front 42 running.
+**Fixer for 39 handed back 01:36: all 11 items applied.** 39 is refereed and repaired; its gap (condition 2 over ℚ) is
+front 41's subject.
 When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).

@@ -194,7 +194,16 @@ first run without diagnostics `recut_D6_w6_first_nodiag.log`): 1839 have `K = 0`
 combination with `P_T` in `P′_y` is the source itself (`[q^0]⟨b_T, m_x⟩ = 2` or `3` there: `c_T = 1` plus the `q^{+1}`
 terms of `C′` against the `q^{−1}`-shifted summands). So the lower states of the combination are useless, as expected
 from unitriangularity.
-(ii) over all 32 948 states of the family's combinations: see the next paragraph (run at 01:09).
+(ii) over all 32 948 states of the family's combinations (`42_recut.py --all`, log `42_logs/recut_D6_w6_all.log`, exit 0,
+1156 s, 1.77 GB, 2.17·10⁸ pairs; output `42_data/recut_D6_w6.json`): 32 934 states have `K = 0`. For **11** of the 14
+types no state at all has `P_T` as a summand in degree `≤ 0` except the type's own source(s) with `K > 0`
+(32932, 32934–32937, 32942–32947). For **3** types there is a `K = 0` state `x′` with `c_T(x′) = 1`: 32930, 32931,
+32933 — and in each case `x′` is the source of another Laurent-coefficient type with `K = 0` (32938, 32939, 32941
+respectively), `P′_{x′} = P_{T′} ⊕ P_T ⊕` (2 resp. 5 whole summands, multiplicity-free, `n_0` = 4 resp. 7). There the
+code's choice of `Y` violates (Y-i) (the complement summand `T′` is cut at `x′` itself), but Theorem 42.2(c) still
+applies with `B_{x′} = {g_{T′}}` in place of the source of `T′` (the condition `a·g_{T′} = 0` kills exactly the
+`T′`-factor of `A_0 = κ × κ × κ^{n_0−2}`; `g_{T′}` is built by Theorem 42.2 at `x′`) [proved here, by the proof of (c);
+not implemented]. So the second route can cover at most 3 of the 14 types; the other 11 need Proposition 42.3.
 
 What remains for the 14 types: Proposition 42.3 (dotted push–pulls with `δ(D) ∈ {−2, −4}`, the radical by the trace
 form, the central idempotent of the quotient, Newton lift; structure constants by `n_0²` walker products — `n_0` is

@@ -16,9 +16,77 @@
   32946,
   32947
  ],
- "rows": {},
+ "rows": {
+  "32930": {
+   "state": "5 4 3 2 1 2 3 4 6 5 4 3 W6 6 4 W6 6",
+   "n0": 4,
+   "mult": 1,
+   "yi": false,
+   "n_good": 1,
+   "dec": {
+    "32938": {
+     "0": 1
+    },
+    "17679": {
+     "0": 1
+    },
+    "14661": {
+     "0": 1
+    }
+   },
+   "source": "5 4 3 2 3 4 6 5 4 2 3 1 W6 6 4 W6 6"
+  },
+  "32931": {
+   "state": "4 3 2 1 2 3 4 6 5 4 3 W6 6 4 5 W6 6",
+   "n0": 4,
+   "mult": 1,
+   "yi": false,
+   "n_good": 1,
+   "dec": {
+    "32939": {
+     "0": 1
+    },
+    "17653": {
+     "0": 1
+    },
+    "14635": {
+     "0": 1
+    }
+   },
+   "source": "4 3 2 3 4 6 5 4 2 3 1 W6 6 4 5 W6 6"
+  },
+  "32933": {
+   "state": "6 5 4 3 4 2 3 1 2 W6 6 4 5 W6 6 4 3",
+   "n0": 7,
+   "mult": 1,
+   "yi": false,
+   "n_good": 2,
+   "dec": {
+    "32941": {
+     "0": 1
+    },
+    "13542": {
+     "0": 1
+    },
+    "10060": {
+     "0": 1
+    },
+    "10071": {
+     "0": 1
+    },
+    "6992": {
+     "0": 1
+    },
+    "4848": {
+     "0": 1
+    }
+   },
+   "source": "6 5 4 4 3 4 2 3 1 2 W6 6 4 3 5 W6 6"
+  }
+ },
  "stat": {
-  "targets with a candidate x' (K = 0, c_T = 1): False": 14,
-  "targets with a candidate x' satisfying (Y-i): False": 14
+  "targets with a candidate x' (K = 0, c_T = 1): True": 3,
+  "targets with a candidate x' satisfying (Y-i): False": 14,
+  "targets with a candidate x' (K = 0, c_T = 1): False": 11
  }
 }

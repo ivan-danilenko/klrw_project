@@ -1,0 +1,69 @@
+# watchdog: python3 proofs/checks/41_cert.py A6_w3 --types 6100:6200 --pred proofs/checks/41_data/pred_41_A6_w3.txt | mem limit 3.5 GB | timeout 7200 s | start 2026-12-04 01:30:28
+[    0.0s] PREDICTION FILE proofs/checks/41_data/pred_41_A6_w3.txt  SHA-256 a5439d6eb57eabf43202f44eec60f298685035ad103cfc8a39d4d64c64f719ff {0.03 GB}
+   | PREDICTIONS of front 41 for the exact certificate on sl_7 omega_3 (A6_w3), written 2026-12-04 00:11 (machine clock),
+   | BEFORE the decisive run (41_cert.py on all 7914 first types; 41_d2member.py on all source types) and before the sl_7
+   | omega_3 tests of the port, of klrw and of the controls.  Inputs on record when written: the stored-case runs
+   | cert_A5_w3_all.log (79 784 / 79 784 blocks certified) and cert_D5_w5_all_R31stored.log (138 220 / 138 220, against the
+   | stored klrw relations), klrwtest_A5_w3.log, idem_A6_w3_A1.log (1278 / 1278 exact), the console timing of 10 whole types
+   | of sl_7 omega_3 (2000..2009: 1785 blocks certified, 1.7 s / type including idempotent builds).
+   | 
+   | P41.1  Every one of the 1 115 500 blocks of rel_A6_w3 (803 294 W, 6636 D, 305 570 C including the 1278 complement
+   |        diagonals) is CERTIFIED with R~ = R: (a) exact-integer evaluation has rank >= b = [q^2]C' (rank lower bound mod a
+   |        prime), (b) every stored relation row vanishes EXACTLY at the points, (c) dim R~ = n - b.  No block with a rank
+   |        lower bound > b.
+   | P41.2  Off-diagonal blocks: (a) already at the base point of the single value set A (fallback stages used at fewer than
+   |        1 % of the off-diagonal blocks, and never the last stage "all points of 8 orbits" at more than 100 blocks).
+   |        Diagonal blocks: (a) at all points of the 8 orbits B, at all 7914.
+   | P41.3  All 1278 complement idempotents pass every exact check in engine B8 as they did in engine A1: 9962 / 9962
+   |        scalars lambda exact, dim (g_x A g_x)_0 = 1 + #summands, evaluation injective there, G^2 = G, G != 0.
+   | P41.4  Controls on sl_7 omega_3: a relation coefficient negated -> exactly that block not certified ((b) fails); a
+   |        coefficient changed by 2^31 - 1 -> not certified by the exact test, although it passes modulo 2^31 - 1; at the
+   |        degenerate point (values centred at 0) blocks with rank < b exist and wrong relations vanish exactly there;
+   |        one lambda negated -> the lambda check and G^2 = G fail.
+   | P41.5  The exact engine equals 39's engine at the same integer points (mod P) on every sampled operator, and equals the
+   |        klrw products exactly on every sampled 2-path (sl_7 omega_3, blocks of all kinds).
+   | P41.6  The independent recomputation of the linear half (41_d2member.py) reproduces 39's (d2)(i): 50 639 376
+   |        (source, target) components, 11 223 171 with zero coefficient vector, all 39 416 205 others in R~ exactly.
+   | P41.7  Cost: 1 - 3 s per first type (complement first types up to 3x slower), 3 - 8 CPU-hours in all, <= 3 GB per process.
+   | 
+   | Consequence if P41.1 and P41.6 hold: condition 2 (d^2 = 0) of 26 Lemma 26.15 holds EXACTLY at every component, so all four
+   | conditions hold exactly, modulo the inputs listed in 41_exact_certificate.md §2.5 / §8.
+[    1.6s] relations: /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A6_w3.json.gz (SHA-256 9253d5c9806be7d6825badde0fe12c12a14c21540f394e92046393c9c7f44854) {0.45 GB}
+[    8.1s] A6_w3: types 6100..6200 of 7914 (1278 complements), |G| = 144; points (exact integers) Q1 = 1: [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; QD = 8: [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}]; L = 2, 2 {1.71 GB}
+[   90.9s]   types 6100..6125 done (3921 blocks, 82.8 s, 3.310 s/type); not certified so far: 0 {1.98 GB}
+[  222.6s]   types 6100..6150 done (7280 blocks, 214.5 s, 4.290 s/type); not certified so far: 0 {2.06 GB}
+[  270.0s]   types 6100..6175 done (9571 blocks, 261.9 s, 3.491 s/type); not certified so far: 0 {2.06 GB}
+[  337.6s]   types 6100..6200 done (12538 blocks, 329.4 s, 3.294 s/type); not certified so far: 0 {2.07 GB}
+[  337.6s] RESULT A6_w3 certificate types 6100..6200: {2.07 GB}
+[  337.6s]            0  C: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {2.07 GB}
+[  337.6s]         2058  C: (a) rank lower bound >= b at the base points of 1 value set(s) {2.07 GB}
+[  337.6s]         2058  C: (b) every relation row vanishes exactly {2.07 GB}
+[  337.6s]         2058  C: (c) dim R~ = n - b (rows independent) {2.07 GB}
+[  337.6s]         3784  C: 2-paths {2.07 GB}
+[  337.6s]         2058  C: CERTIFIED R~ = R (a)+(b)+(c) {2.07 GB}
+[  337.6s]         2058  C: CERTIFIED R~ subset R (a)+(b) {2.07 GB}
+[  337.6s]         2058  C: blocks {2.07 GB}
+[  337.6s]          821  C: blocks with b = 0 {2.07 GB}
+[  337.6s]         2307  C: relation rows {2.07 GB}
+[  337.6s]            0  D: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {2.07 GB}
+[  337.6s]          100  D: (a) rank lower bound >= b at the all points of 8 orbits {2.07 GB}
+[  337.6s]          100  D: (b) every relation row vanishes exactly {2.07 GB}
+[  337.6s]          100  D: (c) dim R~ = n - b (rows independent) {2.07 GB}
+[  337.6s]         1473  D: 2-paths {2.07 GB}
+[  337.6s]          100  D: CERTIFIED R~ = R (a)+(b)+(c) {2.07 GB}
+[  337.6s]          100  D: CERTIFIED R~ subset R (a)+(b) {2.07 GB}
+[  337.6s]          100  D: blocks {2.07 GB}
+[  337.6s]          450  D: relation rows {2.07 GB}
+[  337.6s]            0  W: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {2.07 GB}
+[  337.6s]        10380  W: (a) rank lower bound >= b at the base points of 1 value set(s) {2.07 GB}
+[  337.6s]        10380  W: (b) every relation row vanishes exactly {2.07 GB}
+[  337.6s]        10380  W: (c) dim R~ = n - b (rows independent) {2.07 GB}
+[  337.6s]        20846  W: 2-paths {2.07 GB}
+[  337.6s]        10380  W: CERTIFIED R~ = R (a)+(b)+(c) {2.07 GB}
+[  337.6s]        10380  W: CERTIFIED R~ subset R (a)+(b) {2.07 GB}
+[  337.6s]        10380  W: blocks {2.07 GB}
+[  337.6s]         3910  W: blocks with b = 0 {2.07 GB}
+[  337.6s]        12635  W: relation rows {2.07 GB}
+[  337.6s] NOT CERTIFIED: 0 blocks {2.07 GB}
+[  337.8s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/6100_6200.json.gz {2.07 GB}
+# watchdog: exit 0 after 338 s, peak resident memory of the process tree 2.06 GB

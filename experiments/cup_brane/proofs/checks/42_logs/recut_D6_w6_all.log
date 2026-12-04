@@ -1,2 +1,37 @@
 # watchdog: python3 proofs/checks/42_recut.py --threads 1 --all | mem limit 2.8 GB | timeout 3600 s | start 2026-12-04 01:09:41
 [   11.5s] D6_w6: 14 targets (K > 0) [32930, 32931, 32932, 32933, 32934, 32935, 32936, 32937, 32942, 32943, 32944, 32945, 32946, 32947]; 32948 candidate states (all states of the family's combinations) {0.62 GB}
+[ 1155.5s] series done: 217038817 pairs; candidates with K = 0: 32934 of 32948 {1.77 GB}
+[ 1155.6s]   T = 32930: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32933, 1: 1}; (lowest e, coefficient) over all: {(0, 1, 'K = 0'): 1, (0, 2, 'K > 0'): 1, 'no entry at e <= 0': 32946} {1.77 GB}
+[ 1155.6s]   T = 32930: 1 good candidates; chosen n0 = 4, max multiplicity 1, (Y-i) False, 3 summands (1 complement) {1.77 GB}
+[ 1155.6s]   T = 32931: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32933, 1: 1}; (lowest e, coefficient) over all: {(0, 1, 'K = 0'): 1, (0, 2, 'K > 0'): 1, (0, 1, 'K > 0'): 1, 'no entry at e <= 0': 32945} {1.77 GB}
+[ 1155.6s]   T = 32931: 1 good candidates; chosen n0 = 4, max multiplicity 1, (Y-i) False, 3 summands (1 complement) {1.77 GB}
+[ 1155.6s]   T = 32932: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 2, (0, 2, 'K > 0'): 2, 'no entry at e <= 0': 32944} {1.77 GB}
+[ 1155.6s]   T = 32932: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32933: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32932, 1: 2}; (lowest e, coefficient) over all: {(0, 1, 'K > 0'): 3, (0, 7, 'K > 0'): 1, (0, 1, 'K = 0'): 2, 'no entry at e <= 0': 32942} {1.77 GB}
+[ 1155.6s]   T = 32933: 2 good candidates; chosen n0 = 7, max multiplicity 1, (Y-i) False, 6 summands (1 complement) {1.77 GB}
+[ 1155.6s]   T = 32934: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 12, 'K > 0'): 2, (0, 13, 'K > 0'): 1, 'no entry at e <= 0': 32945} {1.77 GB}
+[ 1155.6s]   T = 32934: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32935: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 13, 'K > 0'): 1, (0, 12, 'K > 0'): 2, 'no entry at e <= 0': 32945} {1.77 GB}
+[ 1155.6s]   T = 32935: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32936: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 1, 'K > 0'): 1, (0, 6, 'K > 0'): 3, 'no entry at e <= 0': 32944} {1.77 GB}
+[ 1155.6s]   T = 32936: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32937: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 1, 'K > 0'): 1, (0, 10, 'K > 0'): 1, 'no entry at e <= 0': 32946} {1.77 GB}
+[ 1155.6s]   T = 32937: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32942: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 1, 'no entry at e <= 0': 32947} {1.77 GB}
+[ 1155.6s]   T = 32942: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32943: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 1, 'no entry at e <= 0': 32947} {1.77 GB}
+[ 1155.6s]   T = 32943: NO candidate {1.77 GB}
+[ 1155.6s]   T = 32944: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 1, 'no entry at e <= 0': 32947} {1.77 GB}
+[ 1155.6s]   T = 32944: NO candidate {1.77 GB}
+[ 1155.7s]   T = 32945: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 1, 'no entry at e <= 0': 32947} {1.77 GB}
+[ 1155.7s]   T = 32945: NO candidate {1.77 GB}
+[ 1155.7s]   T = 32946: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 1, 'no entry at e <= 0': 32947} {1.77 GB}
+[ 1155.7s]   T = 32946: NO candidate {1.77 GB}
+[ 1155.7s]   T = 32947: [q^0]<b_T, m_y> over the K = 0 candidates: {0: 32934}; (lowest e, coefficient) over all: {(0, 3, 'K > 0'): 1, 'no entry at e <= 0': 32947} {1.77 GB}
+[ 1155.7s]   T = 32947: NO candidate {1.77 GB}
+[ 1155.7s] RESULT D6_w6 recut of the K > 0 types: {1.77 GB}
+[ 1155.7s]       11  targets with a candidate x' (K = 0, c_T = 1): False {1.77 GB}
+[ 1155.7s]        3  targets with a candidate x' (K = 0, c_T = 1): True {1.77 GB}
+[ 1155.7s]       14  targets with a candidate x' satisfying (Y-i): False {1.77 GB}
+[ 1155.7s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_data/recut_D6_w6.json {1.77 GB}
+# watchdog: exit 0 after 1156 s, peak resident memory of the process tree 1.77 GB
