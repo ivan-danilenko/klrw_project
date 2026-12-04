@@ -31,7 +31,33 @@ resolution by the new method: `D_6 ω_1` at parameters 1 (36, referee running)**
 types beyond the stored ones (`sl_7 ω_3` is out of reach of the global propagation; the local rule plus 35's elements
 is the route), the three threshold cases, parameters kept in the new case, Lean.
 
-Next, not started (ask the owner): fixers after the four referees; then, by the outcome, `sl_7 ω_3` by the local rule
+**Standing instruction of the owner, 2026-12-03 about 17:58: "Keep independently launching new agents to make progress
+as you see fit", and "I won't be able to prioritize new work for the next 12 hours".** So from now on new lines of
+work, referees and fixers are started on the coordinator's judgement and recorded here (this replaces "ask the owner
+before starting"; the earlier limit of two agents at a time is lifted for now — "for the next 12 hours we don't have
+to worry about tokens", said about 12:45).
+
+Started about 18:00 on that basis:
+* **Front 39, `sl_7 ω_3` by local rules** — `39_sl7_w3.md`, `checks/39_*`: a fully local pipeline for the relations
+  (off-diagonal by 37's rule, diagonal by full coordinates in the basis of Thm 38.2 — not the identity-component
+  shortcut, which `R38` showed false in general —, complement types by 35's elements), validated on the stored cases
+  and `D_6 ω_1`; then the first new case with complement types, `sl_7 ω_3` (7914 types, 1278 complements), built and
+  verified to the standard of Lemma 26.15 as far as resources allow. Up to 6 parallel workers, 24 GB.
+* **Front 40, the main theorem consolidated** — `40_main_theorem.md`, `checks/40_*` (small tests only): one clean
+  statement of what is proved about the resolution of the cup; whether the Koszul form needs (F4), (F5) (the
+  coordinator's draft says no — to be proved or refuted); a referee pass on 36 §6′ (the rescaling isomorphism) and its
+  general version for every simply-laced type; the explicit form with exact hypotheses; a dependency table.
+* **Fixer for 38** after `R38` (edits only `38_proofs_of_rules.md`).
+* **By the coordinator directly:** a from-scratch rerun of the `D_5 ω_5` propagation with the committed code
+  (`34_prop.py D5_w5 --bounds --branch 8 --elim-every 100000 --cap 12 --compress --elim-once-per-round --tag scratch
+  --pred P34_5`, then `34_verify.py D5_w5 --tag scratch`; logs `checks/34_logs/prop_D5_w5_scratch.log`,
+  `verify_D5_w5_scratch.log`; under the watchdog, 8 GB), to close the loose end found by the fixer for 34 (the script
+  was modified after the decisive run had started). Hashes of the scripts at the start are in the coordinator's log.
+* still running: referee `R35`.
+Queue: fixer for 35 when `R35` hands back; referees for 39 and 40 when they hand back; then, by the outcome of 39,
+the threshold `D_6 ω_6` (complement idempotents at scale, runs of length 4).
+
+Earlier list (superseded): fixers after the four referees; then, by the outcome, `sl_7 ω_3` by the local rule
 with 35's elements (the first new case with complement types); a consolidation of the hypotheses across 32, 35, 37, 38
 if `R38` confirms the proofs; a Laurent (parameters kept) version of the `D_6 ω_1` complex.
 
