@@ -9,17 +9,46 @@
 > closed Gysin formula of `λ_V` in 35.2(a)**, which still needs `ncc(d_V) = 0`. At complement summands this makes the
 > *existence* of non-zero sandwiches among the push–pulls, and `λ_V ≠ 0` for every pair of non-zero sandwiches, a theorem;
 > that the *particular* coset chosen (the first one in the order of `35_lib.cosets_upto`) gives a non-zero sandwich is
-> still computed (except when there is a single `δ = 0` coset): §2′, Lemma 35.2″ [proved here after R38; not refereed].
+> still computed (except when there is a single `δ = 0` coset): §2′, Lemma 35.2″ [proved here after R38; **refereed by
+> R35b: correct as stated** — after R35b; until then tagged "not refereed"].
 > (3) Lemma 35.1(d) is correct but **vacuous**; Prop. 35.4(b) was empty beyond a single coset and (c) "such `D` exist"
 > was proved only at 576 / 2246 and 794 / 1970 arrows (R35 E2) — after R38 both hold at every arrow (§2′). (4) **The blind
 > test at `D_5 ω_5` held in full** (P35.1–P35.6; P35.4–P35.6 completed by the referee, R35 §4; Predictions section).
 > (5) "Identity components suffice" (P32.2) is **false in general** (fails at an `E_7 ω_7` whole type, R38 §3.10); the
-> diagonal-rule results of §6 are per-type certificates and do not depend on it (§6, after Certificate 35.6). Every
-> changed passage is marked "[after R35]" or "[after R38]"; weakened or withdrawn statements stay on record.
+> diagonal-rule results of §6 are per-type certificates and do not depend on it (§6, after Certificate 35.6). (6) **[after
+> R35b]** The referee report `R35b_referee.md` on the after-R38 parts (§2′) finds **no mathematical error**: Lemma 35.2″,
+> Theorem 35.2′, the consequences for §3.2, Prop. 35.4′ (c′) and the remark after Lemma 35.1 are **correct as stated**,
+> under exactly their hypotheses; R35b's own exact klrw test at 7 + 10 complement summands found that every non-zero
+> splitting pair gives the same `ε_V` as an algebra element, and the stored `g_U`. Corrected wording: the tag of Theorem
+> 35.2′ overstated R38's refereeing of (b′) (it rests on Lemma 35.2″); the scalar `λ_V` at a complement summand **depends on
+> the chosen pair** (only `ε_V` does not), so the values of `λ_V` quoted at complement summands are those of the pair the
+> code chose; without multiplicity one the lemma's parts (i), (iii) are false, not just unproved. Entered from R35b (its
+> proofs): a criterion for the zero pattern of the sandwiches from products of two push–pulls, and what survives without
+> (H1)/(H2′) ((H2′) can be weakened to "every coset `x → s_V` has `δ ≥ −1`") — §2′. Every changed passage is marked
+> "[after R35]", "[after R38]" or "[after R35b]"; weakened or withdrawn statements stay on record.
 
 ## RESUME NOTES (keep current)
 
-### CURRENT STATE [after R35, R38] (`date`: 2026-12-03 20:26 PST — revision FINISHED; nothing of the fixer is running)
+### CURRENT STATE [after R35b] (`date`: 2026-12-04 00:14 PST — revision FINISHED; nothing of the fixer is running)
+
+* **Revision of 35 after the referee report `R35b_referee.md`** (on the after-R38 parts: §2′ — Theorem 35.2′, Lemma
+  35.2″, the consequences for §3.2, check (vi), the `D_0` statements, Prop. 35.4′ (c′) — and the Remark after Lemma 35.1).
+  Started 00:06 PST, finished 00:14 PST (by `date`). **All nine repair items of R35b §6 applied**, including the two
+  optional strengthenings (items 8, 9: entered as "[proved by R35b; entered by the fixer]"), plus a note on the scope at
+  `D_6 ω_6` (multiplicities, shifts; §2′); none declined, no disagreement (REVISION NOTES after R35b). Only this file
+  edited, with the Edit tool; no computation, no new script, no git command.
+* **State of §2′ after R35b:** no mathematical error; Lemma 35.2″, Theorem 35.2′ (a′), (b′), (c), the consequences for
+  §3.2, Prop. 35.4′ (c′) and the remark after Lemma 35.1 are **refereed and correct as stated** (under (H1), (H2′), 30 Thm
+  30.1(d′)). `ε_V` is canonical (independent of the pair, of `g_V`, of `s_V`); **`λ_V` at a complement summand depends on the
+  pair** (the quoted values are the first pair's). Still computed: *which* `δ = 0` cosets have non-zero sandwiches (now
+  decidable by R35b's criterion from products of two push–pulls, §2′), and that the first coset works (a theorem at
+  0 + 12 summands, `= D_0` at 40 + 14, unexplained at 13 + 12). Not covered: multiplicity `≥ 2` (the matrix version
+  `split_multi` is the correct one, never run) and shifts at `x` (Prop. 35.3 only); shifts only at `s_V` are covered with
+  (H2′) weakened to "every coset `x → s_V` has `δ ≥ −1`" — §2′, "Without (H1)/(H2′)" and "Scope at `D_6 ω_6`".
+* *To resume:* nothing pending for this file. Possible extensions named by R35b §7 (all summands in klrw; the criterion
+  computed from the states by class coefficients) are not started.
+
+### State after the revision for R35, R38 (history; `date`: 2026-12-03 20:26 PST — that revision finished)
 
 * **Revision of 35 after the referee reports `R35_referee.md` (on this file) and `R38_referee.md` (on 38, whose
   Prop. 38.7 / Cor. 38.7′ change which hypotheses 35 needs).** Started 20:15 PST, finished 20:26 PST (by `date`). All
@@ -27,7 +56,8 @@
   Only this file is edited, plus one small new check script of the fixer, `checks/35_sandwich_all.py`, with logs
   `checks/35_logs/sandwich_all_{A5_w3,D5_w5}.log` (188 s and 123 s, both "watchdog: exit 0"; §2′ (vi)). No git command.
   New in this revision and **not refereed**: Lemma 35.2″ and Prop. 35.4′ (c′) in §2′ (tagged), the remark after Lemma
-  35.1, and the computed observation on `D_0`'s sandwich.
+  35.1, and the computed observation on `D_0`'s sandwich. [after R35b: all four since refereed by R35b — the first three
+  correct as stated, the `D_0` observation correctly labelled "computed, not proved".]
 * *To resume* (only if something must be redone): the check is one command each, from `experiments/cup_brane`:
   `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 2 --timeout 1800 --log proofs/checks/35_logs/sandwich_all_CASE.log -- sage -python proofs/checks/35_sandwich_all.py CASE`
   (`CASE` = `A5_w3`, `D5_w5`; needs the cache `<scratchpad>/35_parts/G_CASE_p1.pkl`, rebuilt by `35_idem.build_all`).
@@ -67,6 +97,51 @@ watchdog's wall-clock timeouts would only have cut the runs again).
   ran P35.4–P35.6 with these scripts and this prediction file (R35 §4) and the klrw element-level check with his own
   code (R35 §3.2); see the Predictions section and §3.4.]
 
+## REVISION NOTES (after R35b)
+
+*Fixer for the referee report `R35b_referee.md` (on §2′ of this file and the passages tagged after R38), started
+2026-12-04 00:06 PST (by `date`). Every changed passage is marked "[after R35b]". Statements taken over from R35b's
+proofs are tagged **[proved by R35b; entered by the fixer]** with the section of R35b (proof there, or summarised with a
+pointer); nothing was added beyond what R35b proves. R35b's computations are labelled as the referee's and cited to its
+logs; before quoting a count the fixer read the lines of the log named (`R35b_logs/cosets_{A5_w3,D5_w5}.log`,
+`sandwich_{D5_w5,A5_w3}.log` — summary lines and the "(P)" lines; `R35_logs/idem_D5_w5_p1_ctl.log`,
+`idem_D5_w5_p1_ctl_type1623_deg5.log` — the "first coset works" lines; all end "watchdog: exit 0"). Old tags and wording
+are kept on record ("until then tagged …", "the first wording was …"). Status of each item of R35b §6:*
+
+* **R35b-1** (tags) — **applied**: the box at the top (item (2); new item (6)); in §2′ the tags of Lemma 35.2″, "Consequences
+  for §3.2" and Prop. 35.4′ (c′), and the tag of the Remark after Lemma 35.1, now read "refereed by R35b (§…): correct
+  (as stated)", the old tag kept as "until then tagged …"; Theorem 35.2′'s header marked as overstating R38's part in (b′),
+  which rests on Lemma 35.2″ (refereed by R35b, not R38); the sources paragraph of §2′; the old RESUME state block and the
+  REVISION NOTES after R35, R38 (old tags kept, brackets added); the marker at Prop. 35.4 (c) in §5; §8.0. Also marked
+  "correct (R35b §2.6)": the `D_6 ω_6` paragraph and "What R38's account does not cover".
+* **R35b-2** (`K_0` free on the indecomposables) — **applied**: proof of Lemma 35.2″ (i), citing 40 §0′.3 and 30 Thm
+  30.1(b) (both passages read by the fixer).
+* **R35b-3** (`ε_V` independent also of `g_V` and `s_V`; `λ_{ij}` depends on the pair) — **applied**: Lemma 35.2″ (iii)
+  (with R35b's example, checked in the log line "(P) U=1574 V=1573"), Theorem 35.2′ (c), "Consequences", §0 item 1, §3.2,
+  §3.3, §8.0; also the P35.2 outcome (complement `λ` counts; not named in the item, same statement). *Precision by the
+  fixer, not a disagreement:* "at parameters 1 only by a sign" (R35b §2.1, said of the `D_5 ω_5` example) — in the
+  `sl_6 ω_3` log all `λ_{ij}` at the three two-sandwich summands have sign `+1` (lines "(P) U=1042 V=1040",
+  "(P) U=1052 V=1050", "(P) U=1072 V=1070"), so the text says "at most by a sign".
+* **R35b-4** (optional: shorter argument in (iv)) — **applied** as a marked note after the proof; the original argument is
+  correct and kept.
+* **R35b-5** (Prop. 35.4′: "(modulo positivity and (F5))") — **applied**: replaced by the inputs existence uses ((H1),
+  (H2′) at `x`, `y`; `[q¹]C′ ≥ 1`), with the first wording kept; same in §5 and §8.0.
+* **R35b-6** (Remark after Lemma 35.1: cite 40 Lemma 40.8(a)) — **applied** (R40 §5.1 read: "correct").
+* **R35b-7** (first coset; check (vi)) — **applied**: both R35 logs cited (37 + 1); the split 0 + 12 / 40 + 14 / 13 + 12 as a
+  table after "Consequences"; `d_0` the Bruhat minimum [proved by R35b §2.7; entered by the fixer], hence first in both
+  orders; at (vi): it tests `λ_{ij} ≠ 0` for every pair but not the independence half of (iii), it uses 35's formula `g_V`,
+  and the zero pattern does not depend on the unit parameter point [proved by R35b §3.2; entered by the fixer]; also R35b
+  §3.1 (b) ("the first coset is not random").
+* **R35b-8** (optional: the criterion of R35b §3.1) — **applied**: stated in §2′ after the `D_0` bullet, with a summary of
+  the proof and the pointer to R35b §3.1, its scope (47 + 38 summands computable from the states; does not prove that the
+  first coset works) and R35b's test (33 of 34 sides decided, all agreeing).
+* **R35b-9** (optional: without (H1)/(H2′)) — **applied**: paragraph "Without (H1)/(H2′): multiplicity `≥ 2` and degree
+  shifts" right after Lemma 35.2″ (five items, R35b §5; argued, not tested); with a separate "Scope at `D_6 ω_6`" note at
+  the end of §2′ and pointers in §7 and §8.0.
+* *Not a numbered item:* R35b's own test (R35b §4) recorded in §2′ ("Checked by R35b with independent code and exact klrw
+  products") and §8.0; R35b's confirmation of `n = Σ_W c′_W` (53/53, 38/38) at (iv).
+* **Not applied: none. Declined: none. Disagreements: none.**
+
 ## REVISION NOTES (after R35, R38)
 
 *Fixer for the referee reports `R35_referee.md` (on this file) and `R38_referee.md` (on 38; its §2 lists consequences for
@@ -74,7 +149,8 @@ watchdog's wall-clock timeouts would only have cut the runs again).
 are labelled as theirs and cited to the report (section) and its logs (`checks/R35_logs/`, `checks/R38_logs/`); before
 quoting a number the fixer read the last lines of the log named (or, where the log does not print it, recounted it
 read-only from the data file named). Statements that combine the two reports into something neither of them states are
-proved in full and tagged **[proved here after R38; not refereed]**. Withdrawn or weakened statements are kept in place,
+proved in full and tagged **[proved here after R38; not refereed]** [after R35b: these tags now say "refereed by R35b"
+with its verdict; see the REVISION NOTES after R35b]. Withdrawn or weakened statements are kept in place,
 marked; nothing was deleted. Status of each item of the repair list R35 §6 (numbering of R35) and of the R38
 consequences:*
 
@@ -98,7 +174,8 @@ consequences:*
   `span_*_v2.log`) recorded in §3.6 and at (b). After R38: (b) and the existence in (c) hold at every arrow (Prop. 35.4′).
   *Addition by the fixer:* the intended content of (d) (independence of the push–pulls of any distinct cosets, no `ncc`
   hypothesis) is proved after Lemma 35.1 from 38 Lemma 38.1 by the triangularity argument of 38 Cor. 38.7′ — tagged
-  [proved here after R38; not refereed in this form]; nothing below depends on it.
+  [proved here after R38; not refereed in this form]; nothing below depends on it. [after R35b: refereed by R35b §2.5,
+  correct; it is the independence half of 40 Lemma 40.8(a), refereed by R40 — cited there now.]
 * R35-4 ("58 arrows where the shortest coset gives 0", E4) — **applied** (§5.1, marked paragraph after Rule SHORT; the
   old sentence kept). Verified by the fixer before writing: read-only recount on 35's `35_data/arrows_A5_w3_p1.json` —
   22 arrows (11 + 11) with every minimal coset zero, 36 (18 + 18) with a zero/non-zero tie at the minimum, no tie among
@@ -144,6 +221,8 @@ consequences:*
   arrow [proved here after R38; not refereed in this combined form]), Remark (3) corrected (in place and in §2′), the
   `D_6 ω_6` consequence (`λ ≠ 0` proved, value computed; §0 item 4, §7). Markers at Theorem 35.2, (H3), (b), its proof,
   Remark (3), Lemma 35.1(d), Prop. 35.4, §3.1, §3.2, §7, §8.
+  [after R35b: Lemma 35.2″, the consequences for §3.2 and Prop. 35.4′ (c′) are now refereed by R35b — correct as stated;
+  the "as confirmed by R38" of Theorem 35.2′ overstated R38's part in (b′) — corrected in §2′.]
 * R38 §2 (v), §3.10 ("identity components suffice" false in general) — **applied** (box at the top; §0 item 3; marked
   paragraph after Certificate 35.6 — what the certificate does and does not depend on; §6.1 two places; §8.0).
 * Not applied: none. Declined: none. *Found by the fixer, not in R35 or R38:* (i) R38 §2 (iii), (iv) take "no `δ < 0`"
@@ -195,6 +274,11 @@ computed.]
    [after R35: **confirmed independently by the referee** — own code, formula = stored at 117/117 and 76/76; **as klrw
    elements** (term by term in klrw's normal form, parameters kept) at the 70 + 38 complements whose source summands are
    all whole; `λ_V` with parameters = this file's at all 382 + 291 whole summands (R35 §§3.1–3.3; §3.5 below).]
+   [after R35b (R35b §2.3, §4; repair 3): at a **complement** summand `λ_V` is not an invariant of `V` — it **depends on
+   the chosen pair** of `δ = 0` cosets (`λ_{ij} = c_ic′_jλ_0`, Lemma 35.2″ (iii); at `D_5 ω_5`, `U = 1574`, `V = 1573`:
+   `r_3t_{32}`, `−r_3³t_{32}t_{34}t_{35}`, `r_3⁵t_{32}t_{34}²t_{35}²` for the different pairs, exact in klrw), so "every
+   `λ_V` … `±1` at parameters 1" means, at complement summands, the scalar of the pair the code chose (the first one).
+   The idempotents do not depend on the pair.]
    *Leading states:* they differ from 26's source states in all 193 cases; they contain shifted pairs `P′_V⟨1⟩ ⊕
    P′_V⟨−1⟩` (8 types of sl_6 ω_3, 28 shifted summands at D_5 ω_5), never other multiplicities. Proposition 35.3
    (triangular version, proved) handles them; the needed maps are push–pull elements and, for a shifted pair, the
@@ -245,7 +329,8 @@ complement summand); the controls of §3.4 (`35_arrows_ctl.py`, `split_multi`) w
 control "Rule LONG" (the opposite choice: longest non-zero coset) gives the wrong scalar `κ = −1` at exactly the 20
 `sl_6 ω_3` arrows with a `κ = −1` coset, so a wrong rule is detected there (R35 §3.4). Open after R35 and R38:
 Rule SHORT and `κ ∈ {0, ±1}`; which `δ = 0` coset has a non-zero sandwich at a complement summand (only the existence is
-proved, §2′); `λ = ±1` at parameters 1; a criterion for `Z_D = 0` (38 Prop. 38.9 gives one in terms of products of two
+proved, §2′ [after R35b: a criterion of R35b decides the zero pattern from products of two push–pulls, §2′; it does not
+explain why the first coset works]); `λ = ±1` at parameters 1; a criterion for `Z_D = 0` (38 Prop. 38.9 gives one in terms of products of two
 push–pulls, refereed for (a), (b) and, with whole adjacent summands, (c) — not developed here).]
 
 ## Predictions
@@ -296,7 +381,8 @@ referee's runs, but after the commit, and the predictions were not changed.]
   **`g_U(formula) = g_U(stored)` exactly for all 76**, all idempotent; controls detected: `λ` doubled 329/329, summand
   omitted 329/329, `δ = 2` coset instead 147/147 (144 summands without a `δ = 2` coset). `λ_V = ±1` at parameters 1
   (whole 155 `+1` / 136 `−1`; complement 26 / 12); closed Gysin formula = `λ_V` at all 291 whole summands (first half of
-  P35.3 held).
+  P35.3 held). [after R35b: the complement counts are those of the pair the code chose; another non-zero pair can change
+  the sign (Lemma 35.2″ (iii)).]
 * **P35.3 HELD** [`35_logs/idem_D5_w5_params.log`, 804 s; `35_logs/lamrule_D5_w5.log`, 27 s]: with all parameters
   kept, formula = stored for all 76, idempotent; every `λ_V` (whole and complement summands) is a signed monomial, e.g.
   `−r_3^3r_5u_5t_{32}^2t_{34}`, `r_2^2r_3^2t_{21}t_{23}t_{32}t_{35}`; closed Gysin formula = `λ_V` at all 291 whole
@@ -431,10 +517,12 @@ which is (b). (d) is kept for the record; it proves nothing beyond (b), and the 
 Prop. 35.4(b)) were empty in the multi-coset case.]
 [after R38 — **the intended statement holds without `ncc = 0`**: 38 Prop. 38.7 (`Φ_D ≠ 0` for every double coset between
 any two states, same-colour inversions allowed) and 38 Cor. 38.7′ (if no coset `x → y` has `δ < k`, the `Φ_D` with
-`δ(D) = k` are a basis of `Hom(P′_x, P′_y)_k`), both **confirmed by R38** (§0, §1). *Remark [proved here after R38; not
-refereed in this form]:* the push–pulls of **any** set of distinct double cosets `D_1, …, D_m: x → y` are linearly
+`δ(D) = k` are a basis of `Hom(P′_x, P′_y)_k`), both **confirmed by R38** (§0, §1). *Remark [proved here after R38;
+**refereed by R35b (§2.5): correct** — after R35b; until then tagged "not refereed in this form"]:* the push–pulls of
+**any** set of distinct double cosets `D_1, …, D_m: x → y` are linearly
 independent (any `δ`'s). *Proof:* this is the independence half of the proof of Cor. 38.7′ (and of 38 Thm 38.2), which
-does not use the value of `δ`: if `Σ_i β_iΦ_{D_i} = 0` with some `β_i ≠ 0`, take `D_j` maximal for `≼` (`D′ ≼ D :⟺
+does not use the value of `δ` [after R35b, repair 6: and, word for word, the independence half of the proof of 40 Lemma
+40.8(a), refereed by R40 (R40 §5.1: correct)]: if `Σ_i β_iΦ_{D_i} = 0` with some `β_i ≠ 0`, take `D_j` maximal for `≼` (`D′ ≼ D :⟺
 d′ ≤ d` in Bruhat order, a partial order on double cosets, R38 §1) among those with `β_i ≠ 0`. By 38 Lemma 38.1(b) every
 class in the operator of `Φ_{D_i}` on `M_x` lies in a coset `≼ D_i`; the class `[d_j]` lies in `D_j`, and `D_j ≼ D_i` with
 `i ≠ j`, `β_i ≠ 0` would contradict maximality; so only `Φ_{D_j}` contributes to the coefficient of `[d_j]`, which is
@@ -544,9 +632,17 @@ surjection in (c) correct); 37 Lemma 37.6 (confirmed by R37 and R35 §2.5′). *
 here: (H2′) (R35 E3), which the "no `δ < 0`" input of (b) needs; the *particular* cosets the computation of §3.2 uses;
 the existence clause of Prop. 35.4(c). Statements that go beyond what R38 or R35 state are tagged **[proved here after
 R38; not refereed]**.
+[after R35b — all of them have since been refereed in `R35b_referee.md` (verdict §0: no mathematical error, **correct as
+stated** under exactly the stated hypotheses (H1), (H2′), 30 Thm 30.1(d′)); their tags now say "refereed by R35b" with the
+section. Statements taken over from R35b's proofs are tagged **[proved by R35b; entered by the fixer]**; R35b's
+computations are labelled as the referee's, with its logs `checks/R35b_logs/`.]
 
 **Theorem 35.2′ (Theorem 35.2 after R38) [proved, modulo 30 Thm 30.1(d′); as confirmed by R38 §2 (iii), (iv) and R35
-§2.2, with (H2′) of R35 E3].** Let `x` be a state and `T` a type with (H1) and (H2′) of §2 (no (H3)). Then:
+§2.2, with (H2′) of R35 E3].** [after R35b, repair 1 — **the tag overstated the refereeing of (b′)** (R35b §2.2): R38
+§2 (iii), (iv) confirmed that *some* pair of non-zero sandwiches exists given (H2′), via 35's own proof, but the proof of
+(b′) written below is Lemma 35.2″, which R38 did not see. Now: (a′) and (c) as confirmed by R38 and R35 §2.2; (b′) rests on
+Lemma 35.2″, **refereed by R35b (§2.1), not by R38**; R35b §2.2: (a′), (b′), (c) **correct**.] Let `x` be a state and
+`T` a type with (H1) and (H2′) of §2 (no (H3)). Then:
 (a′) *Whole `V ∈ S`, whole state `t = t_V`:* there is exactly one double coset `D_V: x → t` with `δ = 0`, and none with
      `δ < 0`; `a_V := Φ_{D_V}` and `b_V := Φ_{D_V^{−1}}` are non-zero (38 Prop. 38.7), and `b_Va_V = λ_Vg_t` with
      `λ_V ∈ κ^×`, `λ_V` = the identity component of the operator of `b_Va_V` on `M_t`. **If moreover `ncc(d_V) = 0`** —
@@ -559,6 +655,10 @@ R38; not refereed]**.
 (c) as in Theorem 35.2 (unchanged): the `ε_V = a_Vb_V/λ_V` are pairwise orthogonal idempotents of `(g_xAg_x)_0` and
      `g_T = g_x − Σ_V a_Vb_V/λ_V` is the unique primitive idempotent of `(g_xAg_x)_0 ≅ κ^{1+|S|}` with image `≅ P′_T`; it does
      not depend on any choice.
+     [after R35b, repair 3: likewise each `ε_V` is the `V`-coordinate idempotent of `κ^{1+|S|}`, so at a complement summand
+     it depends neither on the cosets, nor on the choice of `g_V` (any idempotent of `(g_{s_V}Ag_{s_V})_0` with image
+     `≅ P′_V`), nor on the state `s_V` (any state satisfying the hypotheses) [proved by R35b §2.1 (iii); entered by the
+     fixer]; **the scalar `λ_V` does depend on the pair** — Lemma 35.2″ (iii).]
 *Proof.* As in §2, with Lemma 35.1(b), (d) and (H3) replaced by 38 Prop. 38.7 and Cor. 38.7′. (a′): uniqueness of `D_V`
 and "no `δ < 0`" are the first paragraph of the proof of 35.2(a) (positivity and (H1)); `b_V` is the push–pull of
 `D_V^{−1}`, the unique `δ = 0` coset `t → x` (inversion `D ↦ D^{−1}` is a bijection of double cosets preserving `δ`,
@@ -567,7 +667,8 @@ pairing argument of 35.2(a) (R35 §2.2: correct) gives `b_Va_V = λ_Vg_t`, `λ_V
 ((S2)), so `λ_V` is the identity component; the closed formula is Lemma 35.1(c), which needs `ncc(d_V) = 0`. (b′): Lemma
 35.2″ (ii), (iii) below. (c): §2, unchanged. ∎
 
-**Lemma 35.2″ (the sandwiches at a complement summand) [proved here after R38; not refereed].** Assume (H1), (H2′) and
+**Lemma 35.2″ (the sandwiches at a complement summand) [proved here after R38; refereed by R35b (§2.1): correct as stated
+— after R35b; until then tagged "not refereed"].** Assume (H1), (H2′) and
 30 Thm 30.1(d′). Let `V ∈ S` be a complement with state `s_V` and idempotent `g_V`, let `D_1, …, D_n` be the double cosets
 `x → s_V` with `δ = 0` and `D′_1, …, D′_n` those `s_V → x` with `δ = 0`, and put
     `α_i := Φ_{D_i}g_V ∈ Hom(P′_x, P′_V)_0`,   `β_j := g_VΦ_{D′_j} ∈ Hom(P′_V, P′_x)_0`.
@@ -579,13 +680,26 @@ pairing argument of 35.2(a) (R35 §2.2: correct) gives `b_Va_V = λ_Vg_t`, `λ_V
 (iii) For **every** `i ∈ I` and `j ∈ J`: `β_jα_i = λ_{ij}g_V` with `λ_{ij} ∈ κ^×`; writing `α_i = c_iα`, `β_j = c′_jβ` for fixed
     generators `α, β` of the two lines, `λ_{ij} = c_ic′_jλ_0` (`βα = λ_0g_V`), so `ε_V := α_iβ_j/λ_{ij} = αβ/λ_0` is the same
     idempotent for all `(i, j) ∈ I × J`.
+    [after R35b, repair 3 (R35b §2.1 (iii), §4) — two precisions. (a) "The same" is equality of elements, not conjugacy;
+    and more holds: `ε_V` is the `V`-coordinate idempotent of `(g_xAg_x)_0 ≅ κ^{1+|S|}` (Theorem 35.2(c)), the only
+    idempotent there with image `≅ P′_V`, so it is also independent of the choice of `g_V` (any idempotent of
+    `(g_{s_V}Ag_{s_V})_0` with image `≅ P′_V`) and of the state `s_V` (any state satisfying the hypotheses) [proved by R35b
+    §2.1 (iii); entered by the fixer]. (b) **The scalar `λ_{ij} = c_ic′_jλ_0` depends on the pair** — at parameters 1 at
+    most by a sign in the cases computed (a sign change at the three `D_5 ω_5` two-sandwich summands, none at the three of
+    `sl_6 ω_3`), with all parameters kept by Laurent monomials: at `D_5 ω_5`, `U = 1574`, `V = 1573`,
+    `λ_{00} = r_3t_{32}`, `λ_{01} = λ_{10} = −r_3³t_{32}t_{34}t_{35}`, `λ_{11} = r_3⁵t_{32}t_{34}²t_{35}²` (pairs indexed from
+    0 in 35's coset order; R35b's exact klrw computation, `checks/R35b_logs/sandwich_D5_w5.log`, line "(P) U=1574 V=1573"),
+    rank one as (iii) predicts. So "the value of `λ_V`" at a complement summand (§§0, 2′, 3.2, 3.3, 8.0) is the value for
+    the pair the code chose (the first one), not an invariant of `V`; only `ε_V` and `g_T` are.]
 (iv) `n = [q^0]G_{xs_V} = Σ_W c′_W`, the sum over the summands `W` of `P′_x` (i.e. `W ∈ S ∪ {T}`) of their multiplicities
     `c′_W` in `P′_{s_V}`; `V` contributes `c′_V ≥ 1`. **If `n = 1`, then `I = J = {1}`**: the sandwiches of the single coset
     are non-zero in both directions.
 (v) For `n ≥ 2` nothing in (i)–(iv) singles out a particular `i ∈ I`: that a given coset (for instance the first one in
     the order of `35_lib.cosets_upto`, which the computation of §3.2 tries first) has a non-zero sandwich is **not**
     proved.
-*Proof.* (i) By (H1) and graded Krull–Schmidt, `P′_x ≅ P′_T ⊕ ⊕_{W∈S} P′_W` (each once, in degree 0, self-dual shifts),
+*Proof.* (i) By (H1), the freeness of `K_0` on the classes of the indecomposables up to shift (40 §0′.3; 30 Thm 30.1(b))
+[after R35b, repair 2: citation added — it is what turns (H1), an identity of classes, into an isomorphism of modules]
+and graded Krull–Schmidt, `P′_x ≅ P′_T ⊕ ⊕_{W∈S} P′_W` (each once, in degree 0, self-dual shifts),
 and `Ag_V⟨N_{s_V}⟩ ≅ P′_V` by (H2) and (S1). So `Hom(P′_x, P′_V)_0 = ⊕_{W ∈ S∪{T}} Hom(P′_W, P′_V)_0 = κ`, because
 `Hom(P′_W, P′_V)_0 = δ_{WV}κ` (30 Thm 30.1(d′)) and `V ∈ S` occurs once and `V ≠ T`; likewise `Hom(P′_V, P′_x)_0 = κ`. Let
 `p: P′_x → P′_V` and `ι: P′_V → P′_x` be the projection onto and the inclusion of the summand `P′_V` (degree 0); "first
@@ -606,14 +720,55 @@ some `α_i ≠ 0`. Likewise `φ ↦ g_Vφ` and the `β_j`.
 `c′_V ≥ 1` because `g_V` cuts `P′_V` out of `P′_{s_V}`. If `n = 1`, then `Hom(P′_x, P′_{s_V})_0` is one-dimensional,
 spanned by `Φ_{D_1} ≠ 0` (Prop. 38.7), and the surjection `φ ↦ φg_V` of (ii) onto the non-zero line `Hom(P′_x, P′_V)_0`
 is a bijection, so `α_1 ≠ 0`; likewise `β_1 ≠ 0`.
+[after R35b, repair 4 (optional) — a shorter argument suffices: by (ii) the single `α_1` spans the non-zero line
+`Hom(P′_x, P′_V)_0`, so `α_1 ≠ 0`; the appeal to Prop. 38.7 and the "bijection" are not needed (R35b §2.1 (iv): harmless).
+The argument above is correct and kept. R35b also confirmed `n = Σ_W c′_W` combinatorially at all 53 + 38 complement
+summands, with `c′_T = 0` throughout (`U` is never a summand of `P′_{s_V}` in the data; `R35b_logs/cosets_{A5_w3,D5_w5}.log`).]
 (v) is a remark; (vi) below shows that it is not an empty one. ∎
 *Provenance.* The existence of *some* pair (part of (ii)) is what R38 §2 (iii), (iv) confirm for 35.2(b) (given (H2′));
 that *any* two non-zero sandwiches pair to `λ ≠ 0` ((i), (iii)) is the pairing argument R35 §2.2 confirmed ("once
 `a_V, b_V` are non-zero elements of the one-dimensional spaces …, the pairing argument gives `λ_V ≠ 0`"). New here, and
 not refereed: the statement as a whole, the surjectivity argument written out, (iv) and (v). The lemma uses nothing
 computed except (H1), (H2′).
+[after R35b: **refereed by R35b §2.1** — (i)–(iv) correct as stated, the pairing proved, not assumed; (v) correct as a
+remark; this provenance paragraph accurate. Every graded-dimension fact used is a refereed theorem in the form cited
+(R35b §2.0). Where multiplicity one enters: exactly in (i) — see the next paragraph.]
 
-*Consequences for the computation of §3.2 [proved here after R38; not refereed].* The procedure of §3.2
+*Without (H1)/(H2′): multiplicity `≥ 2` and degree shifts* [after R35b, repair 9 (optional); **proved by R35b §5 (short
+arguments there); entered by the fixer; argued, not tested** — the two cases computed here have no multiplicities at
+source states, and `35_idem.split_multi` has never run on data].
+1. *`V` of multiplicity `c ≥ 2` in `P′_x`, all summands of `P′_x` in degree 0.* (ii) survives verbatim (the `α_i` span
+   `Hom(P′_x, P′_V)_0 ≅ κ^c`, the `β_j` span `Hom(P′_V, P′_x)_0 ≅ κ^c`). **(i) and (iii) are false**, not just unproved: the
+   pairing is non-degenerate but has isotropic vectors (with inclusions `ι_k` and projections `p_l` of the `c` copies,
+   `ι_1` and `p_2` are non-zero and compose to 0), so two non-zero sandwiches can give `β_jα_i = 0`, and a single
+   `α_iβ_j/λ` (when `λ ≠ 0`) is a rank-one, **non-canonical** idempotent. The correct statement: choose `c` of the `α`'s and
+   `c` of the `β`'s whose pairing matrix `M` (`β_lα_k = M_{lk}g_V`) is invertible (possible: spanning sets of dually
+   paired spaces); then `ε_V^{(c)} = Σ_{k,l}α_k(M^{−1})_{kl}β_l` is the identity of the `Mat_c(κ)` block of
+   `(g_xAg_x)_0 ≅ Π_W Mat_{c_W}(κ)` — **canonical** (the only idempotent with image `≅ P′_V^{⊕c}`). This is what
+   `35_idem.split_multi` computes (R35b read it: its `M[l][k]`, `Mi[k, l]` agree with the formula). **The single-pair
+   procedure `35_idem.split_summand` (§3.2, "Consequences" above) must not be used there.**
+2. *`T` itself of multiplicity `≥ 2` in `P′_x`.* `g_x − Σ_Vε_V^{(c_V)}` is then the idempotent of the `T`-block, of rank
+   `c_T`; there is no canonical primitive idempotent, and the formula does not cut `P′_T` without a further
+   (non-canonical) choice. (H1) must keep "`T` once".
+3. *Shifted summands of `P′_x`* (`P′_W⟨±1⟩`, as at leading states). (i) fails (`Hom(P′_x, P′_V)_0` picks up
+   `Hom(P′_W, P′_V)_1`, non-zero when `W — V` is an arrow), `End(P′_x)_0` is not semisimple and there is no canonical
+   idempotent: **nothing of the lemma survives**; the tool is Prop. 35.3 (triangular, non-canonical), as §2′ says below.
+4. *Shifted summands only in `P′_{s_V}`* (`x` with (H1); `V` unshifted in `P′_{s_V}`; `g_V` any idempotent of
+   `(g_{s_V}Ag_{s_V})_0` with `Ag_V⟨N_{s_V}⟩ ≅ P′_V`, e.g. from Prop. 35.3 at a leading state). (i), (iii) use only (H1) at
+   `x` and (H2), so they hold ((S1) holds: the class of `Ag_V⟨N_{s_V}⟩` is still a difference of `Ψ`-invariant classes).
+   (ii) holds **if every coset `x → s_V` has `δ ≥ −1`**, by 40 Lemma 40.8(a) with `k = 0` (refereed R40) in place of 38 Cor.
+   38.7′ — a `δ = −1` coset contributes `[q¹]H_D = 0` to `Hom_0` — a finite check (the lowest exponent of `G_{xs_V}`), true
+   e.g. whenever `P′_{s_V}` has no shifts beyond `±1`. Then (iii) gives the same canonical `ε_V`, although `g_V` itself is
+   not canonical. In (iv) the count `n` changes (`[q^0]G_{xs_V}` picks up products of the `q^{∓1}` coefficients of the
+   shifted multiplicities with the `q^{±1}` coefficients of `C′`), but "`n = 1` ⇒ `α_1 ≠ 0`" stays true. **So (H2′) may be
+   weakened to "(H2) and every coset `x → s_V` (equivalently `s_V → x`) has `δ ≥ −1`"**, which admits complements cut at
+   leading states.
+5. *Prop. 35.4′ (b′), (c′) with shifts.* A shifted summand in `y` or `x` adjacent to the other end produces `δ = −1`
+   cosets `y → x`, and neither Cor. 38.7′ (`k = 1`) nor 40 Lemma 40.8(a) (which needs `δ ≥ 0` there) applies: the existence
+   of a non-zero sandwich among the `δ = 1` push–pulls is then **not proved**.
+
+*Consequences for the computation of §3.2 [proved here after R38; refereed by R35b (§2.3): correct — after R35b; until
+then tagged "not refereed"; R35b checked the description against `35_idem.split_summand`].* The procedure of §3.2
 (`35_idem.split_summand`: in each direction, the first `δ = 0` coset in the order of `35_lib.cosets_upto` whose sandwich
 is non-zero) **always finds a coset in each direction** (Lemma 35.2″(ii)), its assertion "`λ ≠ 0`" **cannot fail**
 ((iii)), and the `ε_V` and `g_T` it returns **do not depend on which cosets it finds** ((iii) and Theorem 35.2(c)). So at
@@ -623,15 +778,46 @@ computation in the faithful representation, whose success is guaranteed), the va
 complement summands), and the decompositions (H1), (H2′) (Gram series). That the **first** coset in the order already
 works — in both directions at 53/53 and 38/38 summands (35's runs; the referee's order `(δ, length, d)` likewise, R35
 §3.1) — is a computed fact, a theorem only at the 12 `D_5 ω_5` summands with `n = 1` ((iv)).
+[after R35b, repair 3: the `λ_V` the procedure **returns** is `λ_{ij}` for the cosets it found and depends on them
+(Lemma 35.2″ (iii)); "the value of `λ_V`" is a property of the code's choice, not of `V` — so the complement `λ`'s of §3.2,
+§3.3 and the agreement of complement `λ`'s in R35 §3.3 refer to the first pair (35's and R35's orders pick the same first
+coset, R35b §2.3). The recursion is sound given (H1), (H2′) at `x` and recursively at `s_V`, so that the cached `g_V` is an
+idempotent as in (H2) (R35b §2.3).]
+[after R35b, repair 7 — **sources and split** (R35b §3.1). For `D_5 ω_5`, R35's 38/38 is 37 in
+`R35_logs/idem_D5_w5_p1_ctl.log` plus 1 (type 1623) in `R35_logs/idem_D5_w5_p1_ctl_type1623_deg5.log` (lines "complement
+summand: first coset works", read by the fixer; both logs end "watchdog: exit 0"). The 53 + 38 summands split as follows
+(R35b's coset counts, `R35b_logs/cosets_{A5_w3,D5_w5}.log`, read by the fixer):
+
+| summands (`sl_6 ω_3` + `D_5 ω_5`) | count | status of "the first coset gives a non-zero sandwich" |
+|---|---|---|
+| `n = 1` | 0 + 12 | **theorem** (Lemma 35.2″ (iv)) |
+| `δ(D_0) = 0` (then the first coset **is** `D_0`, proved below) | 40 + 14 | computed — the `D_0` observation below |
+| `n ≥ 2` and `δ(D_0) ≠ 0` | 13 + 12 | computed, **no structural reason known** |
+
+(`δ(D_0) = 2` at 13 + 13 summands and `4` at 0 + 11; the 12 with `n = 1` are among these 24 of `D_5 ω_5`.) Since `D_0` is
+the Bruhat minimum (below), **both** orders — 35's `(δ, d)` and R35's `(δ, length, d)` — begin with `D_0` whenever
+`δ(D_0) = 0`, so at those 40 + 14 summands 35's and R35's runs are not two independent observations.]
 *Is (v) a real gap? — (vi) a computed check* [computed by the fixer, `checks/35_sandwich_all.py`, logs
 `35_logs/sandwich_all_A5_w3.log` (188 s) and `sandwich_all_D5_w5.log` (123 s), both "watchdog: exit 0"; parameters 1;
 the formula idempotents `g_V` from the front-35 cache `35_parts/G_CASE_p1.pkl`, read-only]: at every complement summand,
 all `δ = 0` sandwiches in both directions, and `β_jα_i` for every pair of non-zero ones.
+[after R35b, repair 7 (R35b §3.2) — **what (vi) tests**: R35b read the script and both logs in full: a sound exact test
+(an element of `g_xA` is determined by its operator on `M_x`), counts accurate. (1) It uses **35's formula `g_V`** (the
+cache), so it is not independent of 35's construction (R35b's own test below uses the stored `g_V` and klrw). (2) It tests
+the **non-vanishing half** of Lemma 35.2″ (iii) — `λ_{ij} ≠ 0` for every pair of non-zero sandwiches — **not the
+independence half** (that the non-zero `α`'s are proportional and all `ε_{ij}` coincide), which has content only at the
+3 + 3 summands with two non-zero sandwiches; R35b checked that half there exactly (below). (3) Parameters 1 only, but **the
+zero pattern is the same at every unit parameter point** [proved by R35b §3.2; entered by the fixer]: the rescaling
+isomorphism `F_p` of 40 Thm 40.5(c) (refereed R40) maps each `Φ_D` to a unit times `Φ_D` and `g_s` to `g_s`, and maps `g_V`
+to an idempotent of `(g_{s_V}Ag_{s_V})_0 ≅ κ^{1+|S_V|}` with image `≅ P′_V`, i.e. to `g_V` itself (unique, by (H1) at
+`s_V`); R35b's klrw run at generic parameters agrees.]
 * Every `Φ_D` is non-zero (157 + 157 cosets in `sl_6 ω_3`, 88 + 88 in `D_5 ω_5`; Prop. 38.7).
 * **Most sandwiches vanish**: exactly one non-zero sandwich in each direction at 50 of the 53 `sl_6 ω_3` summands and two
   at 3 (the summands with 4 or 6 cosets: 1 + 2); in `D_5 ω_5` exactly one at 35 of 38 (incl. the 12 with `n = 1`) and two
   at 3 (with `n = 2`). So a random `δ = 0` coset gives 0 most of the time, and "the first coset works" is a non-trivial
   computed fact, not a consequence of Lemma 35.2″.
+  [after R35b (R35b §3.1 (b)): fair, but the first coset is not a random one — at 54 of the 91 summands it is the
+  `≼`-minimal coset `D_0`; the genuinely unexplained cases are the 13 + 12 of the table above.]
 * Every pair of non-zero sandwiches gives `β_jα_i = λg_V` with `λ ≠ 0`: 62 / 62 pairs (`λ = +1` 36, `−1` 26) and 47 / 47
   (`+1` 29, `−1` 18) — as (iii) says (a check of the arithmetic). The first coset is non-zero in both directions at 53/53
   and 38/38.
@@ -642,6 +828,57 @@ all `δ = 0` sandwiches in both directions, and `β_jα_i` for every pair of non
   `p` is the `k`-th strand of its colour, so `d(p) > d_0(p)`], `D_0` is the first coset in the order of §3.2 whenever
   `δ(D_0) = 0`. *Observation (computed, not proved):* "if `δ(D_0(x, s_V)) = 0`, then `Φ_{D_0}g_V ≠ 0` and `g_VΦ_{D_0^{−1}}
   ≠ 0`" held at every instance (40 + 14); at the other 13 + 24 summands the first coset (not `D_0`) worked.
+  [after R35b, repair 7 (R35b §2.7) — the bracketed proof is correct, and **more is true: `d_0` is the Bruhat minimum of
+  the colour-preserving bijections** [proved by R35b §2.7; entered by the fixer]: if a colour-preserving `w` inverts a
+  same-colour pair `p < q`, then `w∘(p q) < w` is again colour-preserving; iterating ends at the colour-preserving
+  bijection without same-colour inversion, `d_0`. So `D_0` is the `≼`-minimum of the double cosets and comes first in
+  **every** order refining length — which is why R35's order `(δ, length, d)` also starts with `D_0` whenever
+  `δ(D_0) = 0`. Confirmed by R35b on the data: `d_0` is a run-minimal representative, lexicographically below all
+  representatives, the only one with `ncc = 0`, and first in both orders at all 40 + 14 summands with `δ(D_0) = 0`
+  (`R35b_logs/cosets_{A5_w3,D5_w5}.log`). The observation itself stays "computed, not proved" (R35b: correctly labelled).
+  Of "the other 13 + 24", the 12 `D_5 ω_5` summands with `n = 1` are covered by Lemma 35.2″ (iv); 13 + 12 remain.]
+
+**Criterion (which `δ = 0` sandwiches vanish, from products of two push–pulls) [proved by R35b §3.1; entered by the
+fixer — after R35b, repair 8 (optional); the `k = 0` analogue of 38 Prop. 38.9].** In the setting of Lemma 35.2″, write
+`g_{s_V} = g_V + Σ_{W∈S_V} ε′_W` (Theorem 35.2′ (c) at `s_V`; `S_V` the other summands of `P′_{s_V}`). Then the kernel `F_0`
+of `φ ↦ φg_V` on `Hom(P′_x, P′_{s_V})_0` is `⊕_W κ·ρ_W`, over the summands `W ∈ S_V` that are also summands of `P′_x`, with
+`ρ_W = Φ_{x→t_W}Φ_{t_W→s_V}` (the two unique `δ = 0` push–pulls) for whole `W`, and `ρ_W = (Φ_{x→s_W}g_W)(g_WΦ_{s_W→s_V})`
+(any non-zero sandwiches) for a complement `W`. Writing `ρ_W = Σ_iP_{Wi}Φ_{D_i}` in the basis of 38 Cor. 38.7′ (`P` has
+`n − 1` rows), **`α_i ≠ 0` iff the `i`-th coordinate of a generator of `ker P` is non-zero**, and the non-zero `α_i` are
+proportional with the ratios of that generator. Likewise for the `β_j`, with `ρ′_W = Φ_{s_V→t_W}Φ_{t_W→x}`.
+*Proof:* R35b §3.1 (complete there). In short: `φ = φg_V + Σ_Wφε′_W` and `ε′_Wg_V = 0`, so `F_0 = ⊕_W Hom_0·ε′_W`; for whole
+`W` (`ε′_W = a′_Wb′_W/λ′_W`) one has `Hom_0·ε′_W = Hom(P′_x, P′_{t_W})_0·b′_W`, of dimension `c_W ∈ {0, 1}` by (H1) and
+spanned by `ρ_W` when `c_W = 1`; for a complement `W` the same with the sandwiches and the line of Lemma 35.2″ (i) at `W`.
+Then `α_i = Φ_{D_i}g_V` is the image of `Φ_{D_i}` in the line `Hom_0/F_0`, i.e. a fixed generator times the value at
+`Φ_{D_i}` of the linear form with kernel `F_0`, which spans `ker P` (38 Prop. 38.9(b), verbatim). ∎
+*Scope.* "Exactly one non-zero sandwich" (50 + 35 summands) means that `ker P` is a coordinate line; two non-zero
+sandwiches come from Mackey sums (`D_5 ω_5`, `U = 1574`: one row `Φ_{D_1} + Φ_{D_2}`, kernel `(1, −1)`, both sandwiches
+non-zero with ratio `−1`). The coordinates of the `ρ_W` are class coefficients (the triangular solve of 40 Lemma 40.8(c)),
+so the zero pattern is computable from the states alone at the 47 + 38 summands whose common summands are all whole (at 6
+`sl_6 ω_3` summands a common summand is a complement, and its row needs `g_W`). **It does not prove that the first coset
+works.** *Tested by R35b* (§4 (K); by exact linear algebra on test-polynomial evaluations, not by the class-coefficient
+computation from the states): predicted = observed on both sides at 7/7 `D_5 ω_5` summands, and at 10/10 (`α` side) and
+9/9 (`β` side) `sl_6 ω_3` summands, including the six with a complement common summand; at `sl_6 ω_3` 1042/1041 the `β`
+side is undecided (test evaluations of rank 4 < 5) — 33 of 34 sides decided, all agreeing
+(`R35b_logs/sandwich_{D5_w5,A5_w3}.log`, last lines read by the fixer).
+
+*Checked by R35b with independent code and exact klrw products* [after R35b; R35b §4 — the referee's computation, not
+mine; counts read by the fixer from the last lines of the logs]. `checks/R35b_sandwich.py` (imports nothing from `35_*`;
+R35's polynomial library and R35's exact klrw element builder over `ℚ[parameters]`, klrw through `alg.py`; the
+**stored** klrw idempotent `g_V` of 26, not this file's formula) at 7 `D_5 ω_5` and 10 `sl_6 ω_3` complement summands —
+all 3 + 3 with two non-zero sandwiches among them, 2 + 2 of the unexplained row of the table above, and the six `sl_6 ω_3`
+summands with a complement common summand: the zero patterns of the sandwiches **as klrw elements** (generic parameters)
+= on the test polynomials = check (vi), at 7/7 and 10/10 (66 vanishing sandwiches in all, 5 + 5 and 28 + 28);
+`β_jα_i == λ_{ij}g_V` exactly for 16/16 and 19/19 pairs of non-zero sandwiches; `ε_{ij} == ε_{first}` **exactly, as
+elements**, 9/9 and 9/9 (every other pair at the 3 + 3 two-sandwich summands); `ε_{ij}² == ε_{ij}` 16/16 and 19/19; the
+full `g_U` built with every choice of pair equals the stored `g_U` 16/16 and 19/19; controls (`ε_V` omitted; its sign
+flipped) detected 7/7 + 7/7 and 4/4 + 4/4 (`R35b_logs/sandwich_D5_w5.log`, 110 s, 0.35 GB; `sandwich_A5_w3.log`, 335 s,
+0.32 GB; both "watchdog: exit 0"). With parameters kept (R35b §4 (P)): `λ_{ij} = λ_{00}(−m)^{i+j}` at the three `D_5 ω_5`
+two-sandwich summands and `λ_{ij} = λ_{00}m^{i+j}` at the three `sl_6 ω_3` ones, with one Laurent monomial `m` per summand
+(e.g. `D_5 ω_5` 1574/1573: `λ_{00} = r_3t_{32}`, `m = r_3²t_{34}t_{35}`; `sl_6 ω_3` 1052/1050: `λ_{00} = r_3t_{32}`,
+`m = r_4t_{45}`), as `λ_{ij} = c_ic′_jλ_0` predicts (Lemma 35.2″ (iii)). This also builds, at the element
+level in klrw and for every choice of pair, 4 of the 47 `sl_6 ω_3` and 7 of the 38 `D_5 ω_5` complements with a complement
+summand, which R35 §3.2 had not built.
 
 **Proposition 35.4′ (Proposition 35.4 after R38).** Setting of Prop. 35.4: `T` cut from `x` as in Theorem 35.2′ ((H1),
 (H2′)); `V ∉ S ∪ {T}` with state `y` — a whole state of `V`, or a state from which `V` is cut as in Theorem 35.2′ — and
@@ -649,7 +886,8 @@ idempotent `g_V`; `[q^1]C′_{VT} = 1` ((F5) of 26, computed).
 (a) as in Prop. 35.4 (R35 §2.5: correct) — no coset `y → x` (or `x → y`) has `δ ≤ 0`.
 (b′) [**as confirmed by R38 §2 (iv)**] The `Φ_D`, `D: y → x` with `δ(D) = 1`, are a basis of `Hom(P′_y, P′_x)_1`, **with
      no hypothesis on `ncc`** (38 Cor. 38.7′ with `k = 1`; "no `δ < 1`" is (a)); likewise `x → y`.
-(c′) [**proved here after R38; not refereed in this combined form** — it combines R35 §2.5 ("the existence clause of (c)
+(c′) [**proved here after R38; refereed by R35b (§2.4): correct as stated** — after R35b; until then tagged "not
+     refereed in this combined form" — it combines R35 §2.5 ("the existence clause of (c)
      needs exactly the spanning of (b)") with R38 §2 (iv) ("(b) holds without `ncc = 0`")]
      `α_{VT} = κ_D^{−1}·g_VΦ_Dg_T` for every `D` with `g_VΦ_Dg_T ≠ 0` (R35: unconditionally correct), **and such `D` exist
      at every arrow**, in both directions.
@@ -659,7 +897,12 @@ span the source, so their images span the non-zero target, and some `g_VΦ_Dg_T 
 `g_Tφg_V`. ∎
 So the existence clause, proved in the first version only at the arrows with a single `δ = 1` coset that is `D_0`
 (**576 of 2246** in `sl_6 ω_3`, **794 of 1970** in `D_5 ω_5`; R35 E2, `R35_logs/d0.log`), now holds at **all 2246 + 1970**
-arrows (modulo positivity and (F5)). What remains computed for the maps: *which* cosets give `Z_D ≠ 0` (a criterion in
+arrows (modulo positivity and (F5)).
+[after R35b, repair 5 — **wording corrected** (R35b §2.4): read "(modulo positivity and the computed (H1), (H2′) at `x`
+and at `y` — true at 26's source states, §3.1; (F5) is not needed for existence, only for '`= κ_D·α_{VT}`')". Existence
+needs only `[q¹]C′_{VT} ≥ 1`, as the proof of (c′) says; (F5) (`= 1`) is needed only for "every non-zero sandwich is
+`κ_D·α_{VT}`". The first wording, "(modulo positivity and (F5))", named an input existence does not use and omitted two
+that it does.] What remains computed for the maps: *which* cosets give `Z_D ≠ 0` (a criterion in
 terms of products of two push–pulls is 38 Prop. 38.9 — (a), (b) refereed correct, (c) with the hypothesis that the
 adjacent summands are whole; not developed here), the values `κ_D ∈ {0, ±1}`, and Rule SHORT (`κ = 1` at the rule's coset,
 a statement about klrw's normal forms, §5.1).
@@ -670,12 +913,32 @@ a statement about klrw's normal forms, §5.1).
 *The `D_6 ω_6` cover (§7)* is the case (a′) with `ncc(d_V) = 1` (R38 §2 (iii) names it): `a, b ≠ 0` by Prop. 38.7,
 `ba = λg_t` with `λ ≠ 0` by the pairing argument; so **`λ ≠ 0` is no longer a computed input**; its value is computed
 (§7; confirmed by the referee with three reduced words and in klrw).
+[after R35b: correct (R35b §2.6) — (H1) at `s_c` from `[q^0]G_{s_cs_c} = 2` with no negative exponent (26 Lemma 26.8, whose
+hypothesis is now a theorem by 30) and `[q^0]G_{s_ct} = 1`.]
 
 *What R38's account does not cover, and is not claimed here:* Prop. 35.3 (leading states with shifted slots). Cor. 38.7′
 is a statement about the **lowest** degree `k` occurring between two states; at a shifted pair `P′_V⟨1⟩ ⊕ P′_V⟨−1⟩` the
 maps of balanced degree `+1` (`b` of the slot `(V, +1)`, `a` of `(V, −1)`) are not in the lowest degree (there is a
 `δ = −1` coset, whose dotted elements contribute in degree `+1`, §4), so Cor. 38.7′ says nothing about them; the
 existence of `a_j, b_j` among push–pulls (times one dot) stays computed (§4, "Existence of `a_j, b_j` …"; P35.5).
+[after R35b: correct (R35b §2.6); 40 Lemma 40.8(a) does not cover these maps either (it needs `δ ≥ k − 1 = 0` for maps of
+degree `k = 1`, and there is a `δ = −1` coset).]
+
+*Scope at `D_6 ω_6`: multiplicities and shifts* [after R35b; from R35b §5 — see "Without (H1)/(H2′)" after Lemma 35.2″;
+argued there, not tested, nothing computed at `D_6 ω_6`]. The statements of §2′ are proved only where their hypotheses
+hold, and at `D_6 ω_6` (where front 42, in progress and not read here, prepares states with multiplicities and shifts —
+R35b §1, from its STATUS row) they must be checked state by state: (1) at a state `x` with every summand once in degree 0
+((H1)) and, for complement summands, `s_V` with all summands in degree 0 ((H2′)), Theorem 35.2′ and Lemma 35.2″ apply as
+they stand — e.g. the cover state `s_c` of §7 (two summands, `P′_t` whole: Theorem 35.2′ (a′)); (2) if a summand `V ≠ T` has
+multiplicity `c ≥ 2` in `P′_x`, the single-pair procedure (`split_summand`) **must not be used** — the matrix version
+(`split_multi`, canonical) is the correct one, and it has never been run on data; if `T` itself has multiplicity `≥ 2` the
+formula does not cut `P′_T` without a non-canonical choice; (3) if `P′_x` has shifted summands, nothing of Lemma 35.2″
+survives and only Prop. 35.3 (non-canonical, existence of the maps computed) is available; (4) if only `P′_{s_V}` has shifted
+summands (complements cut at leading states), Lemma 35.2″ survives with (H2′) weakened to "(H2) and every coset `x → s_V`
+has `δ ≥ −1`" (a finite check), and `ε_V` is still canonical; (5) for the arrows (e.g. the 124 arrows out of the cover),
+Prop. 35.4′ (c′) is proved under its hypotheses (each end whole or cut as in Theorem 35.2′); if a shifted summand at `y`
+or `x` adjacent to the other end produces a `δ = −1` coset `y → x`, neither 38 Cor. 38.7′ nor 40 Lemma 40.8(a) applies and
+the existence of a non-zero `δ = 1` sandwich is **not proved** — and (F5) is not computed at `D_6 ω_6` (§7).
 
 ## 3. sl_6 ω_3: the decompositions, and the formula against the stored idempotents
 
@@ -736,7 +999,9 @@ representation (no KLRW product), compared with the operator of the stored klrw 
   `35_data/idem_A5_w3_p1_0_117_ctl.json`: `a_coset = b_coset = 0` at all 53.)] [after R38: the *existence* of a coset
   with non-zero sandwich in each direction, and `λ_V ≠ 0` for every such pair, are now a theorem (Lemma 35.2″ (ii),
   (iii)); that the **first** coset works is still computed — and not automatic: at 50 of the 53 summands exactly one
-  `δ = 0` coset has a non-zero sandwich in each direction (§2′ (vi)).]
+  `δ = 0` coset has a non-zero sandwich in each direction (§2′ (vi)).] [after R35b: the counts `λ_V = +1` (27) / `−1` (26)
+  are those of the pair chosen here (the first one); `λ_V` at a complement summand depends on the pair, `ε_V` does not
+  (Lemma 35.2″ (iii)). The split of the 53 by why the first coset works (`D_0` at 40; no structural reason at 13): §2′.]
 * negative controls: `λ_V` doubled for one summand: detected 435/435; one summand omitted: 435/435; the push–pull of a
   `δ = 2` coset in place of the `δ = 0` one: 206/206 (176 summands have no `δ = 2` coset).
 By Remark (1) after Theorem 35.2 equality is forced once (H1)–(H3) hold; what this run adds is that the inputs are as
@@ -749,7 +1014,9 @@ holds and the sandwiches are non-zero. After R38: once (H1) and (H2′) hold (Th
 With `r_c, t_{cc′}, u_k` kept as indeterminates: again `g_U(formula) = g_U(stored)` for all 117 (over `ℚ(params)`, the
 stored elements read with their Laurent monomials), all idempotent; the closed Gysin formula equals `λ_V` at all 382
 whole summands. **Every `λ_V` (whole and complement summands) is a signed monomial** in `r, t, u`, e.g. `−r_3^3u_3t_{32}^2`,
-`r_2r_3t_{21}t_{32}`, `r_3^3r_4u_3^2t_{32}t_{45}`. A rule for them:
+`r_2r_3t_{21}t_{32}`, `r_3^3r_4u_3^2t_{32}t_{45}`. [after R35b: at complement summands this is the `λ_V` of the pair the
+code chose (the first one); other non-zero pairs give `λ_{ij} = c_ic′_jλ_0`, differing by Laurent monomials (R35b §4,
+exact in klrw at the 3 + 3 two-sandwich summands); Lemma 35.2″ (iii).] A rule for them:
 
 **Lemma 35.5 (the splitting scalar of a pure split) [proved].** In Theorem 35.2(a) suppose the move `d′ = d_V^{-1}:
 t → x` merges nothing (`f_x = 0`: every run of `x` receives strands from one run of `t` only). Call a strand of `t`
@@ -957,7 +1224,8 @@ idempotent `g_V` (`g_y` if `V` is whole), `V ∉ S ∪ {T}`, joined to `T` by an
     [after R35, E2: the first half ("for every `D` with non-zero sandwich") is unconditionally correct; **"and such `D`
     exist" needs the spanning of (b)**, so in the first version it is proved only at the **576 / 794** arrows above and
     was **computed** at the other 1670 / 1176 (it held at every arrow: §5.1, P35.4).] [after R38: **proved at every
-    arrow** — Proposition 35.4′ (c′), §2′ [proved here after R38; not refereed in this combined form].]
+    arrow** — Proposition 35.4′ (c′), §2′ [proved here after R38; not refereed in this combined form] [after R35b:
+    refereed by R35b §2.4 — correct as stated; existence needs (H1), (H2′) at `x`, `y` and `[q¹]C′ ≥ 1`, not (F5)].]
 *Proof.* (a) `G_{yx} = ⟨m_y, m_x⟩ = Σ_{V′,W′} C′_{V′W′}`. A common summand `V′ = W′` would give a `q^0` term, hence
 (26 Lemma 26.4: all `δ(D)`, `D: y → x`, have one parity) no odd term at all, contradicting
 `[q^1]G_{yx} ≥ [q^1]C′_{VT} = 1`; so all `V′ ≠ W′` and `G_{yx} ∈ qℕ[[q]]` (positivity). By 26 Lemma 26.2 (no
@@ -1156,6 +1424,9 @@ coset/scalar rule of §5 would be needed), anything else of the `D_6 ω_6` resol
 [after R38: that some `δ = 1` coset gives a non-zero sandwich at each such arrow is now Prop. 35.4′ (c′) (for a neighbour
 with a whole state, or one cut as in Theorem 35.2′); that the sandwich is the arrow up to a scalar needs
 `[q^1]C′ = 1`, i.e. (F5), which is **not computed at `D_6 ω_6`** (38 §3: the `26_f4.py` run was killed). Still not done.]
+[after R35b: (c′) needs the neighbour's state to be whole or cut as in Theorem 35.2′; where a shifted summand produces a
+`δ = −1` coset, existence is not proved; with multiplicities `≥ 2` the single-pair splitting must not be used — §2′,
+"Scope at `D_6 ω_6`" (R35b §5).]
 *Alternative states (v2, `--alt`).* Among 4492 states of the commutation class of `t` (breadth-first search, capped
 at 4000 visited; every state checked for wholeness by `g0`), **none** has a unique inversion-free `δ = 0` move from
 `s_c`; so the closed Gysin formula is not available for this splitting with any of these states, and `λ` is known
@@ -1164,7 +1435,7 @@ is `±1` at parameters 1, §3.2; whether it is tied to the same-colour inversion
 
 ## 8. Status (at hand-back, 2026-12-03 about 02:50 PST)
 
-### 8.0 Status after R35 and R38 [after R35, R38 — supersedes the bullets of the first hand-back below where they differ]
+### 8.0 Status after R35 and R38 [after R35, R38 — supersedes the bullets of the first hand-back below where they differ; updated after R35b, marked]
 
 * **Blind test at `D_5 ω_5`: held in full** — P35.1–P35.6, every clause (P35.1–P35.3 by me; P35.4–P35.6 completed by
   the referee with my scripts and the unchanged prediction file, R35 §4; Predictions section). Blind with respect to git
@@ -1173,30 +1444,52 @@ is `±1` at parameters 1, §3.2; whether it is tied to the same-colour inversion
 * **Proved** (modulo 30 Thm 30.1(d′) and the stated computed hypotheses): Lemma 35.1 (a)–(c) (and (d), vacuous); **Theorem
   35.2′** — the splitting formula at a multiplicity-free state with (H1), (H2′), no (H3); `λ_V ≠ 0` at every summand;
   the closed Gysin formula for `λ_V` where `ncc(d_V) = 0` (all whole summands of `sl_6 ω_3`, `D_5 ω_5`); canonical
-  (refereed: R35 §2.2, R38 §2 (iii), (iv)); **Lemma 35.2″** — at a complement summand the push–pull sandwiches contain a
-  non-zero one in each direction and every pair of non-zero ones has `λ ≠ 0`; a single coset's sandwich is non-zero
-  [proved here after R38; not refereed]; Proposition 35.3; Lemma 35.5; **Proposition 35.4′** — (a); (b′) the `δ = 1`
-  push–pulls are a basis (refereed, R38 §2 (iv)); (c′) a non-zero sandwich exists at every arrow [proved here after R38;
-  not refereed in this combined form]; Certificate 35.6; the `D_6 ω_6` cover idempotent given (d′), 29 Prop. 29.3 and
+  (refereed: R35 §2.2, R38 §2 (iii), (iv)) [after R35b: that is for (a′), (c) and the existence of *some* pair; the proof
+  of (b′) is Lemma 35.2″, refereed by R35b, not by R38; R35b §2.2: (a′), (b′), (c) correct]; **Lemma 35.2″** — at a
+  complement summand the push–pull sandwiches contain a non-zero one in each direction and every pair of non-zero ones
+  has `λ ≠ 0` and gives the same `ε_V`; a single coset's sandwich is non-zero
+  [proved here after R38; not refereed] [after R35b: **refereed by R35b (§2.1): correct as stated**; without multiplicity
+  one its parts (i), (iii) are false (§2′, "Without (H1)/(H2′)")]; Proposition 35.3; Lemma 35.5; **Proposition 35.4′** —
+  (a); (b′) the `δ = 1` push–pulls are a basis (refereed, R38 §2 (iv)); (c′) a non-zero sandwich exists at every arrow
+  [proved here after R38; not refereed in this combined form] [after R35b: **refereed by R35b (§2.4): correct as stated**;
+  modulo positivity and (H1), (H2′) at both ends, not (F5)]; the remark after Lemma 35.1 [after R35b: refereed, correct;
+  = the independence half of 40 Lemma 40.8(a)]; [after R35b, entered from R35b's proofs:] `ε_V` independent of the pair,
+  of `g_V` and of `s_V`; `d_0` the Bruhat minimum; the zero pattern of the sandwiches independent of the unit parameter
+  point; a criterion for the zero pattern from products of two push–pulls (`k = 0` analogue of 38 Prop. 38.9); (H2′)
+  weakened to "(H2) and every coset `x → s_V` has `δ ≥ −1`"; Certificate 35.6; the `D_6 ω_6` cover idempotent given (d′), 29 Prop. 29.3 and
   three Gram coefficients, now with `λ ≠ 0` proved (value computed).
 * **Computed inputs, where used:** the decompositions (H1), (H2′) (Gram series over the stored families); `ncc(d_V) = 0`
   where the closed formula of `λ_V` is used; at complement summands *which* `δ = 0` cosets have non-zero sandwiches (the
   first one worked at 53/53 and 38/38; most others give 0, §2′ (vi)) and the value of `λ_V`; `[q^1]C′ = 1` at arrows
-  ((F5)); the value of `λ` at `D_6 ω_6`.
+  ((F5)); the value of `λ` at `D_6 ω_6`. [after R35b: the value of `λ_V` at a complement summand is that of the pair
+  the code chose — it depends on the pair, `ε_V` does not (Lemma 35.2″ (iii)); (F5) is needed for "`Z_D = κ_Dα`", not for
+  the existence of a non-zero sandwich.]
 * **Computed only (rules without proof):** Rule SHORT (choice of coset and scalar 1 against klrw's canonical arrows) —
   decisive evidence at 20 + 58 (`sl_6 ω_3`) and 126 + 38 (`D_5 ω_5`) arrows (E9), confirmed independently by the referee
   at 135 + 60 arrows incl. all 78 decisive `sl_6` ones; `κ_D ∈ {0, ±1}`; `λ = ±1` at parameters 1; that the first `δ = 0`
-  coset in the order of §3.2 has a non-zero sandwich (and the observation that `D_0`'s does whenever `δ(D_0) = 0`);
+  coset in the order of §3.2 has a non-zero sandwich (and the observation that `D_0`'s does whenever `δ(D_0) = 0`)
+  [after R35b: a theorem at the 0 + 12 summands with `n = 1`; the first coset is `D_0` at 40 + 14; no structural reason
+  at 13 + 12 (§2′)];
   push–pulls (times one dot) at leading states with shifted pairs; Rule 32.8 at complement types and whole types with
   complement neighbours (per-type certificates; "identity components suffice" is false in general, R38 §3.10).
 * **Confirmed independently by the referee** (§3.5): formula = stored 117/117 and 76/76 (own code), **in klrw** at the
   70 + 38 complements with only whole source summands; `λ_V` with parameters at 382 + 291 whole summands; Rule SHORT at
   135 + 60 arrows; the `D_6 ω_6` `λ` (three words) and `ba = λg_t` in klrw at 17 strands; leading states 10 + 10;
   2-cycles at 2 + 2 types; spanning by exact ranks (§3.6).
-* **Not checked:** the 47 + 38 complements with a complement summand in klrw (polynomial representation only); the
-  `split_multi` path; `35_arrows_ctl.py`; the 390 untested whole types of `sl_6 ω_3`; `sl_6 ω_3` §6.1 not re-run by the
+* **[after R35b] Refereed by R35b** (`R35b_referee.md`): §2′ — no mathematical error; every statement in its scope
+  correct as stated (table in R35b §0); repairs applied (REVISION NOTES after R35b). **Checked by R35b with independent
+  code, exactly in klrw** (§2′): at 7 + 10 complement summands, incl. all 3 + 3 where the choice of pair matters, every
+  non-zero pair gives the same `ε_V` as an element, the full `g_U` = stored for every choice of pair, the vanishing
+  sandwiches recognised as exact zeros (66), the criterion's prediction = observed at 33 of 34 sides (one undecided).
+* **Not checked:** the 47 + 38 complements with a complement summand in klrw (polynomial representation only) [after R35b:
+  4 + 7 of them now built in klrw by R35b, for every choice of pair]; the
+  `split_multi` path [after R35b: it is the correct, canonical procedure at multiplicity `≥ 2`, where `split_summand`
+  must not be used (§2′); still never run on data]; `35_arrows_ctl.py`; the 390 untested whole types of `sl_6 ω_3`; `sl_6 ω_3` §6.1 not re-run by the
   referee; the 124 arrows out of the `D_6 ω_6` cover; anything at `D_6 ω_6` beyond §7, `E_6 ω_1`, `sl_8 ω_4`; a proof of
-  Rule SHORT, of a criterion for `Z_D = 0` beyond 38 Prop. 38.9, or of the `D_0` observation.
+  Rule SHORT, of a criterion for `Z_D = 0` beyond 38 Prop. 38.9, or of the `D_0` observation. [after R35b: also not
+  checked — the criterion of §2′ by the class-coefficient computation from the states (R35b tested it on test-polynomial
+  evaluations); Prop. 35.4′ (c′) by a new run (35's and R35's arrow runs found a non-zero sandwich at every arrow); the
+  statements without (H1)/(H2′) (argued by R35b, not tested); anything at `D_6 ω_6` beyond §7.]
 
 ### 8.1 Status at the first hand-back (kept as the record)
 
@@ -1264,3 +1557,7 @@ read-only, writes only its log) and its logs `proofs/checks/35_logs/sandwich_all
 exit 0"). Nothing else was written; the referee's files (`R35_*`, `R38_*`) and data were only read. Referee logs cited
 here that were produced outside the watchdog (no watchdog line, complete output): `R35_logs/{d0,h3,d6,klrw_A5_w3,
 klrw_D5_w5,cmp_lambda,selftest}.log`.]
+[after R35b — files of this revision: only this file was edited (Edit tool only). Read, not written: `R35b_referee.md`,
+R35b's logs `checks/R35b_logs/{cosets_A5_w3,cosets_D5_w5,sandwich_D5_w5,sandwich_A5_w3}.log` (all end "watchdog: exit 0"),
+R35's logs `idem_D5_w5_p1_ctl.log`, `idem_D5_w5_p1_ctl_type1623_deg5.log`, and the cited passages of 30, 40, R40. No new
+script, no computation, no git command.]

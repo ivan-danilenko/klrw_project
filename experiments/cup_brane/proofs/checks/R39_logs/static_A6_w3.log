@@ -7,3 +7,5 @@
 [  201.5s]   500 / 7914 first types; components 1813533 (zero vectors 343286), in R 1470247, NOT in R 0 [167s] {3.72 GB}
 [  420.1s]   1000 / 7914 first types; components 4940232 (zero vectors 1013626), in R 3926606, NOT in R 0 [386s] {3.72 GB}
 [  608.9s]   1500 / 7914 first types; components 7786835 (zero vectors 1680567), in R 6106268, NOT in R 0 [574s] {3.72 GB}
+[  824.5s]   2000 / 7914 first types; components 11016134 (zero vectors 2377636), in R 8638498, NOT in R 0 [790s] {3.72 GB}
+[ 1027.8s]   2500 / 7914 first types; components 13198878 (zero vectors 2827605), in R 10371273, NOT in R 0 [993s] {3.72 GB}

@@ -1,0 +1,14 @@
+# watchdog: python3 proofs/checks/42_idem.py D6_w6 --sample 150 --tag sample | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 00:11:14
+[    4.7s] D6_w6: 32948 types, 150 complements to build, |G| = 3456, Q = 4, set-up 4.7 s; compare with None {0.78 GB}
+[  188.9s]   150 / 150; time per idempotent median 0.302 s, mean 1.203 s, max 20.398 s; {'n0 = #(delta = 0 self cosets) = 1 + sum c^2: True': 150, 'min delta(x -> x) = 0: True': 150, 'rank certificate n0 - 1 (dim Ann = 1): True': 150, 'a^2 = mu a, mu != 0: True': 150, 'coefficients reconstructed as fractions: True': 150, 'g != 0: True': 150, 'g^2 = g (base point, all value sets): True': 150, 'control (one coefficient + 12345): not idempotent: True': 20} {2.87 GB}
+[  188.9s] RESULT D6_w6 idempotents: {2.87 GB}
+[  188.9s]       150  a^2 = mu a, mu != 0: True {2.87 GB}
+[  188.9s]       150  coefficients reconstructed as fractions: True {2.87 GB}
+[  188.9s]        20  control (one coefficient + 12345): not idempotent: True {2.87 GB}
+[  188.9s]       150  g != 0: True {2.87 GB}
+[  188.9s]       150  g^2 = g (base point, all value sets): True {2.87 GB}
+[  188.9s]       150  min delta(x -> x) = 0: True {2.87 GB}
+[  188.9s]       150  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True {2.87 GB}
+[  188.9s]       150  rank certificate n0 - 1 (dim Ann = 1): True {2.87 GB}
+[  188.9s]    time per idempotent: median 0.302 s, mean 1.203 s, p90 2.929 s, max 20.398 s (n = 150) {2.87 GB}
+# watchdog: exit 0 after 190 s, peak resident memory of the process tree 2.72 GB

@@ -1,0 +1,21 @@
+# watchdog: python3 proofs/checks/41_porttest.py A6_w3 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 00:13:15
+[    1.3s] A6_w3: points [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}, {1: [6], 2: [9, 10], 3: [12, 14, 13], 4: [17, 16, 15], 5: [19, 18], 6: [21]}] {0.43 GB}
+[   65.6s] RESULT A6_w3 port test (seed 41): {0.75 GB}
+[   65.6s]       120  2-path at the base point: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]         3  arrow CW inv: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]         6  arrow CW: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]         5  arrow WC inv: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]         6  arrow WC: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]        20  arrow WW inv: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]        20  arrow WW: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]        60  arrow non-zero (exact): True {0.75 GB}
+[   65.6s]        10  complement idempotent: exact = 39 engine mod P: True {0.75 GB}
+[   65.6s]         1  control: value + 1: detected mod P: True {0.75 GB}
+[   65.6s]         1  control: value + P (exactly different, equal mod P): detected mod P: False; detected exactly: True {0.75 GB}
+[   65.6s]       113  idempotent check G_T != 0: True {0.75 GB}
+[   65.6s]       113  idempotent check G_T^2 = G_T (exact evaluation): True {0.75 GB}
+[   65.6s]       113  idempotent check dim (g_x A g_x)_0 = 1 + #summands: True {0.75 GB}
+[   65.6s]       113  idempotent check evaluation injective on (g_x A g_x)_0 (rank = dim): True {0.75 GB}
+[   65.6s]       754  idempotent check lam: True {0.75 GB}
+[   65.6s] ALL PORT CHECKS PASSED: True {0.75 GB}
+# watchdog: exit 0 after 66 s, peak resident memory of the process tree 0.75 GB

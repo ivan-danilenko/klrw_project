@@ -1,0 +1,20 @@
+# watchdog: sage -python proofs/checks/R39_rerun39.py 39_idem A5_w3 --compare --controls | mem limit 2.0 GB | timeout 1800 s | start 2026-12-04 00:10:46
+R39 rerun of /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_idem.py with DATA -> /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R39_parts/rerun39_data, PARTS -> /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R39_parts/rerun39_parts; argv ['A5_w3', '--compare', '--controls']
+[    0.2s] A5_w3: 1120 types, 117 complements, |G| = 24, Q = 8 {0.09 GB}
+[    1.4s]   20 / 117 complements; {'G_T idempotent: True': 20, 'G_T non-zero: True': 20, 'summand: whole, multiplicity 1': 62, 'G_T (formula) == stored idempotent: True': 20, 'controls (one summand doubled / omitted) detected': 138, 'controls run': 138, 'summand: complement, multiplicity 1': 7} {0.16 GB}
+[    3.5s]   40 / 117 complements; {'G_T idempotent: True': 40, 'G_T non-zero: True': 40, 'summand: whole, multiplicity 1': 130, 'G_T (formula) == stored idempotent: True': 40, 'controls (one summand doubled / omitted) detected': 294, 'controls run': 294, 'summand: complement, multiplicity 1': 17} {0.16 GB}
+[    4.8s]   60 / 117 complements; {'G_T idempotent: True': 60, 'G_T non-zero: True': 60, 'summand: whole, multiplicity 1': 189, 'G_T (formula) == stored idempotent: True': 60, 'controls (one summand doubled / omitted) detected': 434, 'controls run': 434, 'summand: complement, multiplicity 1': 28} {0.16 GB}
+[    6.6s]   80 / 117 complements; {'G_T idempotent: True': 80, 'G_T non-zero: True': 80, 'summand: whole, multiplicity 1': 256, 'G_T (formula) == stored idempotent: True': 80, 'controls (one summand doubled / omitted) detected': 590, 'controls run': 590, 'summand: complement, multiplicity 1': 39} {0.16 GB}
+[    7.7s]   100 / 117 complements; {'G_T idempotent: True': 100, 'G_T non-zero: True': 100, 'summand: whole, multiplicity 1': 322, 'G_T (formula) == stored idempotent: True': 100, 'controls (one summand doubled / omitted) detected': 736, 'controls run': 736, 'summand: complement, multiplicity 1': 46} {0.16 GB}
+[    8.8s]   117 / 117 complements; {'G_T idempotent: True': 117, 'G_T non-zero: True': 117, 'summand: whole, multiplicity 1': 382, 'G_T (formula) == stored idempotent: True': 117, 'controls (one summand doubled / omitted) detected': 870, 'controls run': 870, 'summand: complement, multiplicity 1': 53} {0.16 GB}
+[    8.8s] RESULT A5_w3: {0.16 GB}
+[    8.8s]       117  G_T (formula) == stored idempotent: True {0.16 GB}
+[    8.8s]       117  G_T idempotent: True {0.16 GB}
+[    8.8s]       117  G_T non-zero: True {0.16 GB}
+[    8.8s]       870  controls (one summand doubled / omitted) detected {0.16 GB}
+[    8.8s]       870  controls run {0.16 GB}
+[    8.8s]        53  summand: complement, multiplicity 1 {0.16 GB}
+[    8.8s]       382  summand: whole, multiplicity 1 {0.16 GB}
+[    8.8s]    lambda values: {'1': 213, '-1': 222} {0.16 GB}
+[    8.8s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R39_parts/rerun39_data/idem_A5_w3.json.gz {0.16 GB}
+# watchdog: exit 0 after 9 s, peak resident memory of the process tree 0.16 GB

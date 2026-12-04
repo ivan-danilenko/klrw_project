@@ -84,6 +84,7 @@ reproduces all stored relation blocks of eight cases. Coordinator's check of the
 **`R35b` handed back 2026-12-04 00:05:** no mathematical error in 35 §2′; repair list of 9 items; its §5 says what fails
 at multiplicity ≥ 2 or with shifts (relevant to `D_6 ω_6`; front 42 was told about 00:06 to read it). **Fixer for 35 after
 `R35b` started about 00:06** (edits only `35_complement_types.md`).
+**Fixer for 35 handed back 00:14: all 9 items applied.** 35 is now refereed throughout (R35, R38, R35b) and repaired.
 When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).

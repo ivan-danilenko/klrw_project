@@ -1,0 +1,8 @@
+# watchdog: python3 proofs/checks/R39_stage1.py D5_w5 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/39_parts/D5_w5_rel/0_1630.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 00:10:06
+RESULT stage-1 recheck D5_w5: 138220 stored blocks
+      12594  block row spaces equal over Q (kind C): True
+       1554  block row spaces equal over Q (kind D): True
+     124072  block row spaces equal over Q (kind W): True
+          0  blocks in 39's output not in the stored file
+        200  control (one stored coefficient +1) detected: True
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.37 GB

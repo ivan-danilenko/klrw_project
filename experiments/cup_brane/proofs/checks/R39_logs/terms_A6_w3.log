@@ -6,3 +6,21 @@
 [    6.6s] self-test of the vectorised degree against a direct count: 30 / 30 random (pair, bijection) {1.71 GB}
 [    7.1s] max |Ft| = 2720; a-priori bound of the float sums 3099755520 (< 2^52: True) {1.71 GB}
 [   36.2s]   states 1000 / 7914 [29s] {1.71 GB}
+[   64.8s]   states 2000 / 7914 [58s] {1.71 GB}
+[   88.8s]   states 3000 / 7914 [82s] {1.71 GB}
+[  110.8s]   states 4000 / 7914 [104s] {1.71 GB}
+[  136.8s]   states 5000 / 7914 [130s] {1.71 GB}
+[  163.1s]   states 6000 / 7914 [156s] {1.71 GB}
+[  193.3s]   states 7000 / 7914 [186s] {1.71 GB}
+[  220.0s] lowest exponent of all 7914^2 state-pair Gram series: 0 {1.71 GB}
+[  220.0s] (4) sum_U C'_TU(q) E_U(-q) = delta_{T,cover} mod q^30: holds at 7914 / 7914 types; fails at 0 [] {1.71 GB}
+[  222.1s] [q^0]G (states) symmetric: True; [q^0]C' symmetric: True, min 0, max 1 {3.00 GB}
+[  222.2s] (F1) [q^0]C' = I: True; lowest exponent of any state pair 0 (>= 0: no negative power anywhere) {3.00 GB}
+[  223.6s] [q^1]G (states) symmetric: True; [q^1]C' symmetric: True, min 0, max 1 {3.00 GB}
+[  224.2s] (F1) [q^1]C' in {0,1}: True; arrows {[q^1]C' = 1}: 132140 {3.13 GB}
+[  224.2s] arrows = 39's Cartan file arrows: True (mine 132140, 39's 132140, symmetric difference 0) {3.14 GB}
+[  225.6s] [q^2]G (states) symmetric: True; [q^2]C' symmetric: True, min 0, max 41 {3.14 GB}
+[  227.0s] [q^2]C' = 39's c2 at every pair: True (mine: 822008 non-zero pairs, sum 1143779; 39's: 822008 pairs, sum 1143779) {3.33 GB}
+[  232.8s] (F4) arrow quiver connected: True {3.38 GB}
+[  232.8s] RESULT R39_terms A6_w3: (4) HOLDS at 7914 types; [q^0]C' = I True; arrows 132140 {3.38 GB}
+# watchdog: exit 0 after 233 s, peak resident memory of the process tree 3.38 GB

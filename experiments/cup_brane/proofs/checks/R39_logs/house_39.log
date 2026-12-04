@@ -1,0 +1,316 @@
+scripts and modification times:
+   2026-12-03 18:12:00  39_selftest.py
+   2026-12-03 18:16:22  39_lib.py
+   2026-12-03 18:18:36  39_batch_valid.sh
+   2026-12-03 18:21:20  39_types.py
+   2026-12-03 18:23:33  39_merge.py
+   2026-12-03 18:24:29  39_arrows.py
+   2026-12-03 18:24:29  39_rel.py
+   2026-12-03 18:33:18  39_batch_A6.sh
+   2026-12-03 18:33:33  39_idem.py
+   2026-12-03 18:36:24  39_chunk1.sh
+   2026-12-03 18:36:24  39_chunks.sh
+   2026-12-03 18:39:17  39_klrw.py
+   2026-12-03 19:09:50  39_koszul.py
+   2026-12-03 19:12:56  39_cost_d6.py
+   2026-12-03 19:24:14  39_klrw_full.py
+   2026-12-03 19:27:14  39_batch_A6k.sh
+   2026-12-03 19:43:37  39_batch_A6d.sh
+   2026-12-03 19:47:11  39_verify.py
+   2026-12-03 20:39:59  39_batch_A6k2.sh
+   2026-12-03 20:43:09  39_klrwsum.py
+   2026-12-03 21:14:46  39_cartan.py
+   2026-12-03 21:54:53  39_terms.py
+   2026-12-03 22:06:00  39_exact.py
+   2026-12-03 22:18:26  39_klrw_idem.py
+
+logs: name | ends with exit 0 | start | scripts | script modified after start | imported module modified after start
+   arrows_A3_w2.log                                               True  18:21:19 39_arrows.py LATER:39_arrows.py IMPLATER:39_idem.py
+   arrows_A4_w2.log                                               True  18:21:23 39_arrows.py LATER:39_arrows.py IMPLATER:39_idem.py
+   arrows_A5_w2.log                                               True  18:21:26 39_arrows.py LATER:39_arrows.py IMPLATER:39_idem.py
+   arrows_A5_w3.log                                               True  18:22:23 39_arrows.py LATER:39_arrows.py IMPLATER:39_idem.py
+   arrows_A6_w3_p0of6.log                                         True  18:33:33 39_arrows.py  IMPLATER:39_idem.py
+   arrows_A6_w3_p1of6.log                                         True  18:33:33 39_arrows.py  IMPLATER:39_idem.py
+   arrows_A6_w3_p2of6.log                                         True  18:33:33 39_arrows.py  IMPLATER:39_idem.py
+   arrows_A6_w3_p3of6.log                                         True  18:33:33 39_arrows.py  IMPLATER:39_idem.py
+   arrows_A6_w3_p4of6.log                                         True  18:33:33 39_arrows.py  IMPLATER:39_idem.py
+   arrows_A6_w3_p5of6.log                                         True  18:33:33 39_arrows.py  IMPLATER:39_idem.py
+   arrows_D4_w1.log                                               True  18:21:20 39_arrows.py LATER:39_arrows.py IMPLATER:39_idem.py
+   arrows_D5_w1.log                                               True  18:21:47 39_arrows.py LATER:39_arrows.py IMPLATER:39_idem.py
+   arrows_D5_w5.log                                               True  18:25:47 39_arrows.py  IMPLATER:39_idem.py
+   arrows_D6_w1.log                                               True  18:31:51 39_arrows.py  IMPLATER:39_idem.py
+   cartan_A6_w3.log                                               True  18:26:40 39_cartan.py LATER:39_cartan.py 
+   cartan_A6_w3_v1_killed_mem_postprocessing.log                  False 18:21:58 39_cartan.py LATER:39_cartan.py 
+        last line: # watchdog: KILLED: resident memory 6.11 GB > 6.0 GB after 235 s, peak resident memory of 
+   cost_d6.log                                                    True  19:12:56 39_cost_d6.py LATER:39_cost_d6.py 
+   cost_d6_v1_failed_arrow_format.log                             False 19:07:09 39_cost_d6.py LATER:39_cost_d6.py 
+        last line: # watchdog: exit 1 after 1 s, peak resident memory of the process tree 0.00 GB
+   cost_d6_v2_arrows_only.log                                     True  19:10:57 39_cost_d6.py LATER:39_cost_d6.py 
+   exact_A5_w3_n1.log                                             True  19:27:35 39_exact.py LATER:39_exact.py 
+   exact_A5_w3_n1_v1_stopped_by_me_slow_indep.log                 False 19:16:05 39_exact.py LATER:39_exact.py 
+        last line: [    6.3s] j =   4: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] 
+   exact_A5_w3_s1.log                                             True  19:29:33 39_exact.py LATER:39_exact.py 
+   exact_A6_w3_n1.log                                             True  19:48:08 39_exact.py LATER:39_exact.py 
+   exact_A6_w3_n1_v1_killed_mem_at_j3.log                         False 19:43:50 39_exact.py LATER:39_exact.py 
+        last line: # watchdog: KILLED: resident memory 5.06 GB > 5.0 GB after 243 s, peak resident memory of 
+   exact_A6_w3_n2.log                                             True  19:52:33 39_exact.py LATER:39_exact.py 
+   exact_A6_w3_s1.log                                             True  19:40:13 39_exact.py LATER:39_exact.py 
+   exact_A6_w3_s1_j2_v1_killed_mem_cached_all_bijections.log      False 19:36:32 39_exact.py LATER:39_exact.py 
+        last line: # watchdog: KILLED: resident memory 5.56 GB > 5.0 GB after 82 s, peak resident memory of t
+   exact_A6_w3_s1_j4.log                                          True  22:07:05 39_exact.py  
+   exact_A6_w3_s1_j4_v1_killed_mem_projection_matrices.log        False 22:02:08 39_exact.py LATER:39_exact.py 
+        last line: # watchdog: KILLED: resident memory 6.08 GB > 6.0 GB after 197 s, peak resident memory of 
+   exact_A6_w3_s2.log                                             True  19:51:05 39_exact.py LATER:39_exact.py 
+   idem_A5_w3.log                                                 True  18:22:11 39_idem.py LATER:39_idem.py 
+   idem_A6_w3.log                                                 True  18:26:46 39_idem.py LATER:39_idem.py 
+   idem_A6_w3_s4039.log                                           True  19:36:03 39_idem.py  
+   idem_D5_w5.log                                                 True  18:25:21 39_idem.py LATER:39_idem.py 
+   klrw_A6_w3_i_ii_stopped_by_me_after_part_i_slow_part_ii.log    False 19:16:05 39_klrw.py  
+        last line: [   49.2s] (i) arrows: {'(i) WW inv: klrw element = engine operator: True': 10, '(i) klrw 
+   klrwfullctl_A6_w3.log                                          True  20:20:37 39_klrw_full.py  
+   klrwidem_A6_w3.log                                             True  22:16:15 39_klrw_idem.py LATER:39_klrw_idem.py 
+   klrwidem_A6_w3_all_6636_7100.log                               True  22:19:47 39_klrw_idem.py  
+   klrwidem_A6_w3_all_7100_7914.log                               True  22:40:45 39_klrw_idem.py  
+   klrwsample_A6_w3_c1.log                                        True  20:21:33 39_klrw_full.py  
+   klrwsample_A6_w3_c2.log                                        True  20:21:33 39_klrw_full.py  
+   klrwsample_A6_w3_c3.log                                        True  20:21:33 39_klrw_full.py  
+   klrwsample_A6_w3_r1c1.log                                      True  21:05:40 39_klrw_full.py  
+   klrwsample_A6_w3_r1c2.log                                      True  21:05:40 39_klrw_full.py  
+   klrwsample_A6_w3_r1c3.log                                      True  21:05:40 39_klrw_full.py  
+   klrwsample_A6_w3_r1w1.log                                      True  21:05:40 39_klrw_full.py  
+   klrwsample_A6_w3_r1w2.log                                      True  21:05:40 39_klrw_full.py  
+   klrwsample_A6_w3_r1w3.log                                      True  21:05:40 39_klrw_full.py  
+   klrwsample_A6_w3_r2c1_killed_mem_klrw_caches.log               False 22:11:53 39_klrw_full.py  
+        last line: # watchdog: KILLED: resident memory 5.02 GB > 5.0 GB after 4927 s, peak resident memory of
+   klrwsample_A6_w3_r2c2.log                                      True  22:11:53 39_klrw_full.py  
+   klrwsample_A6_w3_r2w1.log                                      True  22:03:03 39_klrw_full.py  
+   klrwsample_A6_w3_r2w2.log                                      True  22:03:03 39_klrw_full.py  
+   klrwsample_A6_w3_r2w3.log                                      True  22:03:03 39_klrw_full.py  
+   klrwsample_A6_w3_w1.log                                        True  20:21:33 39_klrw_full.py  
+   klrwsample_A6_w3_w2.log                                        True  20:21:33 39_klrw_full.py  
+   klrwsample_A6_w3_w3.log                                        True  20:21:33 39_klrw_full.py  
+   koszul_A5_w3.log                                               True  18:30:43 39_koszul.py LATER:39_koszul.py 
+   koszul_A5_w3_lean.log                                          True  19:09:50 39_koszul.py LATER:39_koszul.py 
+   koszul_A5_w3_v1_failed_keyerror_N.log                          False 18:29:32 39_koszul.py LATER:39_koszul.py 
+        last line: # watchdog: exit 1 after 65 s, peak resident memory of the process tree 0.69 GB
+   koszul_A6_w3.log                                               True  19:10:30 39_koszul.py  
+   koszul_A6_w3_v1_failed_no_chunks_xargs.log                     False 18:35:36 39_koszul.py LATER:39_koszul.py 
+        last line: # watchdog: exit 1 after 4 s, peak resident memory of the process tree 0.51 GB
+   koszul_A6_w3_v2_stopped_by_me_memory_growth.log                False 19:07:02 39_koszul.py LATER:39_koszul.py 
+        last line: # watchdog: exit -15 after 129 s, peak resident memory of the process tree 4.52 GB
+   merge_A6_w3.log                                                True  19:06:17 39_merge.py  
+   merge_A6_w3_v1_failed_no_chunks_xargs.log                      False 18:35:36 39_merge.py  
+        last line: # watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+   rel_A3_w2.log                                                  True  18:21:20 39_rel.py LATER:39_rel.py IMPLATER:39_idem.py
+   rel_A4_w2.log                                                  True  18:21:23 39_rel.py LATER:39_rel.py IMPLATER:39_idem.py
+   rel_A5_w2.log                                                  True  18:21:28 39_rel.py LATER:39_rel.py IMPLATER:39_idem.py
+   rel_A5_w3.log                                                  True  18:22:45 39_rel.py LATER:39_rel.py IMPLATER:39_idem.py
+   rel_A6_w3_0_100.log                                            True  18:36:32 39_rel.py  
+   rel_A6_w3_1000_1100.log                                        True  18:38:33 39_rel.py  
+   rel_A6_w3_100_200.log                                          True  18:36:32 39_rel.py  
+   rel_A6_w3_1100_1200.log                                        True  18:38:47 39_rel.py  
+   rel_A6_w3_1200_1300.log                                        True  18:39:24 39_rel.py  
+   rel_A6_w3_1300_1400.log                                        True  18:39:29 39_rel.py  
+   rel_A6_w3_1400_1500.log                                        True  18:39:50 39_rel.py  
+   rel_A6_w3_1500_1600.log                                        True  18:39:54 39_rel.py  
+   rel_A6_w3_1600_1700.log                                        True  18:40:33 39_rel.py  
+   rel_A6_w3_1700_1800.log                                        True  18:40:33 39_rel.py  
+   rel_A6_w3_1800_1900.log                                        True  18:41:03 39_rel.py  
+   rel_A6_w3_1900_2000.log                                        True  18:41:16 39_rel.py  
+   rel_A6_w3_2000_2100.log                                        True  18:41:27 39_rel.py  
+   rel_A6_w3_200_300.log                                          True  18:36:32 39_rel.py  
+   rel_A6_w3_2100_2200.log                                        True  18:41:40 39_rel.py  
+   rel_A6_w3_2200_2300.log                                        True  18:42:38 39_rel.py  
+   rel_A6_w3_2300_2400.log                                        True  18:42:50 39_rel.py  
+   rel_A6_w3_2400_2500.log                                        True  18:43:06 39_rel.py  
+   rel_A6_w3_2500_2600.log                                        True  18:43:29 39_rel.py  
+   rel_A6_w3_2600_2700.log                                        True  18:43:45 39_rel.py  
+   rel_A6_w3_2700_2800.log                                        True  18:44:00 39_rel.py  
+   rel_A6_w3_2800_2900.log                                        True  18:44:34 39_rel.py  
+   rel_A6_w3_2900_3000.log                                        True  18:44:51 39_rel.py  
+   rel_A6_w3_3000_3100.log                                        True  18:44:52 39_rel.py  
+   rel_A6_w3_300_400.log                                          True  18:36:32 39_rel.py  
+   rel_A6_w3_3100_3200.log                                        True  18:45:25 39_rel.py  
+   rel_A6_w3_3200_3300.log                                        True  18:45:55 39_rel.py  
+   rel_A6_w3_3300_3400.log                                        True  18:45:59 39_rel.py  
+   rel_A6_w3_3400_3500.log                                        True  18:47:09 39_rel.py  
+   rel_A6_w3_3500_3600.log                                        True  18:47:13 39_rel.py  
+   rel_A6_w3_3600_3700.log                                        True  18:47:16 39_rel.py  
+   rel_A6_w3_3700_3800.log                                        True  18:47:59 39_rel.py  
+   rel_A6_w3_3800_3900.log                                        True  18:48:05 39_rel.py  
+   rel_A6_w3_3900_4000.log                                        True  18:48:20 39_rel.py  
+   rel_A6_w3_4000_4100.log                                        True  18:49:03 39_rel.py  
+   rel_A6_w3_400_500.log                                          True  18:36:32 39_rel.py  
+   rel_A6_w3_4100_4200.log                                        True  18:49:20 39_rel.py  
+   rel_A6_w3_4200_4300.log                                        True  18:49:40 39_rel.py  
+   rel_A6_w3_4300_4400.log                                        True  18:50:38 39_rel.py  
+   rel_A6_w3_4400_4500.log                                        True  18:50:52 39_rel.py  
+   rel_A6_w3_4500_4600.log                                        True  18:51:16 39_rel.py  
+   rel_A6_w3_4600_4700.log                                        True  18:51:44 39_rel.py  
+   rel_A6_w3_4700_4800.log                                        True  18:51:50 39_rel.py  
+   rel_A6_w3_4800_4900.log                                        True  18:52:40 39_rel.py  
+   rel_A6_w3_4900_5000.log                                        True  18:53:06 39_rel.py  
+   rel_A6_w3_5000_5100.log                                        True  18:53:48 39_rel.py  
+   rel_A6_w3_500_600.log                                          True  18:36:32 39_rel.py  
+   rel_A6_w3_5100_5200.log                                        True  18:53:56 39_rel.py  
+   rel_A6_w3_5200_5300.log                                        True  18:54:18 39_rel.py  
+   rel_A6_w3_5300_5400.log                                        True  18:54:22 39_rel.py  
+   rel_A6_w3_5400_5500.log                                        True  18:54:35 39_rel.py  
+   rel_A6_w3_5500_5600.log                                        True  18:54:53 39_rel.py  
+   rel_A6_w3_5600_5700.log                                        True  18:55:39 39_rel.py  
+   rel_A6_w3_5700_5800.log                                        True  18:56:05 39_rel.py  
+   rel_A6_w3_5800_5900.log                                        True  18:56:24 39_rel.py  
+   rel_A6_w3_5900_6000.log                                        True  18:56:42 39_rel.py  
+   rel_A6_w3_6000_6100.log                                        True  18:56:46 39_rel.py  
+   rel_A6_w3_600_700.log                                          True  18:37:51 39_rel.py  
+   rel_A6_w3_6100_6200.log                                        True  18:57:00 39_rel.py  
+   rel_A6_w3_6200_6300.log                                        True  18:57:33 39_rel.py  
+   rel_A6_w3_6300_6400.log                                        True  18:58:11 39_rel.py  
+   rel_A6_w3_6400_6500.log                                        True  18:58:15 39_rel.py  
+   rel_A6_w3_6500_6600.log                                        True  18:59:02 39_rel.py  
+   rel_A6_w3_6600_6700.log                                        True  18:59:10 39_rel.py  
+   rel_A6_w3_6700_6800.log                                        True  18:59:17 39_rel.py  
+   rel_A6_w3_6800_6900.log                                        True  18:59:29 39_rel.py  
+   rel_A6_w3_6900_7000.log                                        True  18:59:49 39_rel.py  
+   rel_A6_w3_7000_7100.log                                        True  18:59:53 39_rel.py  
+   rel_A6_w3_700_800.log                                          True  18:37:57 39_rel.py  
+   rel_A6_w3_7100_7200.log                                        True  19:00:53 39_rel.py  
+   rel_A6_w3_7200_7300.log                                        True  19:00:59 39_rel.py  
+   rel_A6_w3_7300_7400.log                                        True  19:01:10 39_rel.py  
+   rel_A6_w3_7400_7500.log                                        True  19:02:20 39_rel.py  
+   rel_A6_w3_7500_7600.log                                        True  19:02:23 39_rel.py  
+   rel_A6_w3_7600_7700.log                                        True  19:02:41 39_rel.py  
+   rel_A6_w3_7700_7800.log                                        True  19:02:58 39_rel.py  
+   rel_A6_w3_7800_7900.log                                        True  19:03:36 39_rel.py  
+   rel_A6_w3_7900_7914.log                                        True  19:03:48 39_rel.py  
+   rel_A6_w3_800_900.log                                          True  18:38:01 39_rel.py  
+   rel_A6_w3_900_1000.log                                         True  18:38:10 39_rel.py  
+   rel_D4_w1.log                                                  True  18:21:21 39_rel.py LATER:39_rel.py IMPLATER:39_idem.py
+   rel_D5_w1.log                                                  True  18:21:50 39_rel.py LATER:39_rel.py IMPLATER:39_idem.py
+   rel_D5_w5.log                                                  True  18:26:16 39_rel.py  IMPLATER:39_idem.py
+   rel_D6_w1.log                                                  True  18:32:00 39_rel.py  IMPLATER:39_idem.py
+   selftest_A5_w3.log                                             True  18:18:36 39_selftest.py  
+   selftest_D5_w5.log                                             True  18:19:21 39_selftest.py  
+   terms_A5_w3.log                                                True  21:55:06 39_terms.py  
+   terms_A5_w3_v1_dense_M.log                                     True  21:54:28 39_terms.py LATER:39_terms.py 
+   terms_A6_w3.log                                                True  21:55:15 39_terms.py  
+   types_A6_w3.log                                                True  18:21:23 39_types.py  
+   verify_A6_w3_0_100.log                                         True  19:49:18 39_verify.py  
+   verify_A6_w3_0_100_v1_stopped_by_me_weak_diag_rank.log         False 19:41:53 39_verify.py LATER:39_verify.py 
+        last line: [   15.0s] A6_w3: types 0..100, seed 4039 (construction used seed 39), 191770 summands, 43
+   verify_A6_w3_0_100_v2_stopped_by_me_diag_points.log            True  19:45:16 39_verify.py LATER:39_verify.py 
+   verify_A6_w3_1000_1100.log                                     True  19:52:11 39_verify.py  
+   verify_A6_w3_100_200.log                                       True  19:49:18 39_verify.py  
+   verify_A6_w3_100_200_v1_stopped_by_me_weak_diag_rank.log       False 19:41:53 39_verify.py LATER:39_verify.py 
+        last line: [   15.0s] A6_w3: types 100..200, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_100_200_v2_stopped_by_me_diag_points.log          True  19:45:16 39_verify.py LATER:39_verify.py 
+   verify_A6_w3_1100_1200.log                                     True  19:52:15 39_verify.py  
+   verify_A6_w3_1200_1300.log                                     True  19:52:23 39_verify.py  
+   verify_A6_w3_1300_1400.log                                     True  19:52:31 39_verify.py  
+   verify_A6_w3_1400_1500.log                                     True  19:52:33 39_verify.py  
+   verify_A6_w3_1500_1600.log                                     True  19:53:55 39_verify.py  
+   verify_A6_w3_1600_1700.log                                     True  19:53:55 39_verify.py  
+   verify_A6_w3_1700_1800.log                                     True  19:54:00 39_verify.py  
+   verify_A6_w3_1800_1900.log                                     True  19:54:03 39_verify.py  
+   verify_A6_w3_1900_2000.log                                     True  19:54:08 39_verify.py  
+   verify_A6_w3_2000_2100.log                                     True  19:55:21 39_verify.py  
+   verify_A6_w3_200_300.log                                       True  19:49:18 39_verify.py  
+   verify_A6_w3_200_300_v1_stopped_by_me_weak_diag_rank.log       False 19:41:53 39_verify.py LATER:39_verify.py 
+        last line: [   14.9s] A6_w3: types 200..300, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_200_300_v2_stopped_by_me_diag_points.log          True  19:45:16 39_verify.py LATER:39_verify.py 
+   verify_A6_w3_2100_2200.log                                     True  19:55:35 39_verify.py  
+   verify_A6_w3_2200_2300.log                                     True  19:55:46 39_verify.py  
+   verify_A6_w3_2300_2400.log                                     True  19:55:53 39_verify.py  
+   verify_A6_w3_2400_2500.log                                     True  19:56:11 39_verify.py  
+   verify_A6_w3_2500_2600.log                                     True  19:57:12 39_verify.py  
+   verify_A6_w3_2600_2700.log                                     True  19:57:29 39_verify.py  
+   verify_A6_w3_2700_2800.log                                     True  19:57:31 39_verify.py  
+   verify_A6_w3_2800_2900.log                                     True  19:57:47 39_verify.py  
+   verify_A6_w3_2900_3000.log                                     True  19:57:50 39_verify.py  
+   verify_A6_w3_3000_3100.log                                     True  19:58:25 39_verify.py  
+   verify_A6_w3_300_400.log                                       True  19:49:18 39_verify.py  
+   verify_A6_w3_300_400_v1_stopped_by_me_weak_diag_rank.log       False 19:41:53 39_verify.py LATER:39_verify.py 
+        last line: [   15.1s] A6_w3: types 300..400, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_300_400_v2_stopped_by_me_diag_points.log          True  19:45:16 39_verify.py LATER:39_verify.py 
+   verify_A6_w3_3100_3200.log                                     True  19:58:49 39_verify.py  
+   verify_A6_w3_3200_3300.log                                     True  19:58:53 39_verify.py  
+   verify_A6_w3_3300_3400.log                                     True  19:59:17 39_verify.py  
+   verify_A6_w3_3400_3500.log                                     True  19:59:28 39_verify.py  
+   verify_A6_w3_3500_3600.log                                     True  19:59:58 39_verify.py  
+   verify_A6_w3_3600_3700.log                                     True  20:00:31 39_verify.py  
+   verify_A6_w3_3700_3800.log                                     True  20:00:41 39_verify.py  
+   verify_A6_w3_3800_3900.log                                     True  20:00:57 39_verify.py  
+   verify_A6_w3_3900_4000.log                                     True  20:01:03 39_verify.py  
+   verify_A6_w3_4000_4100.log                                     True  20:02:11 39_verify.py  
+   verify_A6_w3_400_500.log                                       True  19:49:18 39_verify.py  
+   verify_A6_w3_400_500_v1_stopped_by_me_weak_diag_rank.log       False 19:41:53 39_verify.py LATER:39_verify.py 
+        last line: [   15.1s] A6_w3: types 400..500, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_400_500_v2_stopped_by_me_diag_points.log          True  19:45:16 39_verify.py LATER:39_verify.py 
+   verify_A6_w3_4100_4200.log                                     True  20:02:14 39_verify.py  
+   verify_A6_w3_4200_4300.log                                     True  20:02:32 39_verify.py  
+   verify_A6_w3_4300_4400.log                                     True  20:02:36 39_verify.py  
+   verify_A6_w3_4400_4500.log                                     True  20:02:50 39_verify.py  
+   verify_A6_w3_4500_4600.log                                     True  20:03:48 39_verify.py  
+   verify_A6_w3_4600_4700.log                                     True  20:03:52 39_verify.py  
+   verify_A6_w3_4700_4800.log                                     True  20:04:07 39_verify.py  
+   verify_A6_w3_4800_4900.log                                     True  20:04:16 39_verify.py  
+   verify_A6_w3_4900_5000.log                                     True  20:04:40 39_verify.py  
+   verify_A6_w3_5000_5100.log                                     True  20:05:33 39_verify.py  
+   verify_A6_w3_500_600.log                                       True  19:50:36 39_verify.py  
+   verify_A6_w3_500_600_v1_stopped_by_me_weak_diag_rank.log       False 19:41:53 39_verify.py LATER:39_verify.py 
+        last line: [   15.0s] A6_w3: types 500..600, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_500_600_v2_stopped_by_me_diag_points.log          False 19:46:35 39_verify.py LATER:39_verify.py 
+        last line: [   11.7s] A6_w3: types 500..600, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_5100_5200.log                                     True  20:05:43 39_verify.py  
+   verify_A6_w3_5200_5300.log                                     True  20:05:44 39_verify.py  
+   verify_A6_w3_5300_5400.log                                     True  20:05:46 39_verify.py  
+   verify_A6_w3_5400_5500.log                                     True  20:06:15 39_verify.py  
+   verify_A6_w3_5500_5600.log                                     True  20:07:14 39_verify.py  
+   verify_A6_w3_5600_5700.log                                     True  20:07:33 39_verify.py  
+   verify_A6_w3_5700_5800.log                                     True  20:07:54 39_verify.py  
+   verify_A6_w3_5800_5900.log                                     True  20:08:08 39_verify.py  
+   verify_A6_w3_5900_6000.log                                     True  20:08:15 39_verify.py  
+   verify_A6_w3_6000_6100.log                                     True  20:08:51 39_verify.py  
+   verify_A6_w3_600_700.log                                       True  19:50:40 39_verify.py  
+   verify_A6_w3_600_700_v2_stopped_by_me_diag_points.log          False 19:46:39 39_verify.py LATER:39_verify.py 
+        last line: [   12.2s] A6_w3: types 600..700, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_6100_6200.log                                     True  20:09:16 39_verify.py  
+   verify_A6_w3_6200_6300.log                                     True  20:09:41 39_verify.py  
+   verify_A6_w3_6300_6400.log                                     True  20:09:54 39_verify.py  
+   verify_A6_w3_6400_6500.log                                     True  20:10:12 39_verify.py  
+   verify_A6_w3_6500_6600.log                                     True  20:10:54 39_verify.py  
+   verify_A6_w3_6600_6700.log                                     True  20:11:06 39_verify.py  
+   verify_A6_w3_6700_6800.log                                     True  20:11:18 39_verify.py  
+   verify_A6_w3_6800_6900.log                                     True  20:11:20 39_verify.py  
+   verify_A6_w3_6900_7000.log                                     True  20:11:39 39_verify.py  
+   verify_A6_w3_7000_7100.log                                     True  20:12:26 39_verify.py  
+   verify_A6_w3_700_800.log                                       True  19:50:44 39_verify.py  
+   verify_A6_w3_700_800_v2_stopped_by_me_diag_points.log          False 19:46:43 39_verify.py LATER:39_verify.py 
+        last line: [   12.7s] A6_w3: types 700..800, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_7100_7200.log                                     True  20:13:01 39_verify.py  
+   verify_A6_w3_7200_7300.log                                     True  20:13:10 39_verify.py  
+   verify_A6_w3_7300_7400.log                                     True  20:14:44 39_verify.py  
+   verify_A6_w3_7400_7500.log                                     True  20:14:58 39_verify.py  
+   verify_A6_w3_7500_7600.log                                     True  20:15:04 39_verify.py  
+   verify_A6_w3_7600_7700.log                                     True  20:15:13 39_verify.py  
+   verify_A6_w3_7700_7800.log                                     True  20:16:12 39_verify.py  
+   verify_A6_w3_7800_7900.log                                     True  20:17:32 39_verify.py  
+   verify_A6_w3_7900_7914.log                                     True  20:17:35 39_verify.py  
+   verify_A6_w3_800_900.log                                       True  19:50:47 39_verify.py  
+   verify_A6_w3_800_900_v2_stopped_by_me_diag_points.log          False 19:46:46 39_verify.py LATER:39_verify.py 
+        last line: [   12.9s] A6_w3: types 800..900, seed 4039 (construction used seed 39), 191770 summands, 
+   verify_A6_w3_900_1000.log                                      True  19:50:49 39_verify.py  
+   verify_A6_w3_900_1000_v2_stopped_by_me_diag_points.log         False 19:46:48 39_verify.py LATER:39_verify.py 
+        last line: [   12.9s] A6_w3: types 900..1000, seed 4039 (construction used seed 39), 191770 summands,
+   verifyctl_double_A6_w3.log                                     True  19:47:42 39_verify.py  
+   verifyctl_double_A6_w3_v1_weak_diag_rank.log                   True  19:40:00 39_verify.py LATER:39_verify.py 
+   verifyctl_double_A6_w3_v2_diag_points.log                      True  19:43:37 39_verify.py LATER:39_verify.py 
+   verifyctl_flip_A6_w3.log                                       True  19:47:42 39_verify.py  
+   verifyctl_flip_A6_w3_v1_weak_diag_rank.log                     True  19:40:00 39_verify.py LATER:39_verify.py 
+   verifyctl_flip_A6_w3_v2_diag_points.log                        True  19:43:37 39_verify.py LATER:39_verify.py 
+
+prediction files:
+   2026-12-03 18:20:53  pred_A6_w3_ab.txt  SHA-256 bca12e2f44499f133876b064c4f4dc6237521c9472b469244b184bac0fddb105
+      earliest log printing this hash: ('2026-12-03 18:21:23', 'types_A6_w3.log')
+   2026-12-03 18:27:48  pred_A6_w3_cd.txt  SHA-256 296e289e322aca6ea9390f839e355a37f67deb29f8f4756d02f257b3cf8e9a27
+      earliest log printing this hash: ('2026-12-03 18:35:36', 'koszul_A6_w3_v1_failed_no_chunks_xargs.log')

@@ -1,0 +1,40 @@
+# watchdog: python3 proofs/checks/41_cert.py A6_w3 --types 2000:2002 --tag ctl --ctl-flip | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 00:14:59
+[    1.8s] relations: /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A6_w3.json.gz (SHA-256 9253d5c9806be7d6825badde0fe12c12a14c21540f394e92046393c9c7f44854) {0.45 GB}
+[    9.6s] A6_w3: types 2000..2002 of 7914 (1278 complements), |G| = 144; points (exact integers) Q1 = 1: [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; QD = 8: [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}]; L = 2, 2 {1.72 GB}
+[    9.6s] CONTROL (neg): block 2000,81, relation 0, the coefficient of the 2-path through 1924 changed {1.72 GB}
+[    9.6s]   NOT CERTIFIED: block 2000,81 kind W n 2 b 1 rank>=1 nrel 1 (a)True (b)False (c)True failing rows [0] {1.73 GB}
+[   11.6s]   types 2000..2002 done (350 blocks, 2.0 s, 1.023 s/type); not certified so far: 1 {1.74 GB}
+[   11.6s] RESULT A6_w3 certificate types 2000..2002 CONTROL neg: {1.74 GB}
+[   11.6s]            0  C: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {1.74 GB}
+[   11.6s]           47  C: (a) rank lower bound >= b at the base points of 1 value set(s) {1.74 GB}
+[   11.6s]           47  C: (b) every relation row vanishes exactly {1.74 GB}
+[   11.6s]           47  C: (c) dim R~ = n - b (rows independent) {1.74 GB}
+[   11.6s]           96  C: 2-paths {1.74 GB}
+[   11.6s]           47  C: CERTIFIED R~ = R (a)+(b)+(c) {1.74 GB}
+[   11.6s]           47  C: CERTIFIED R~ subset R (a)+(b) {1.74 GB}
+[   11.6s]           47  C: blocks {1.74 GB}
+[   11.6s]            5  C: blocks with b = 0 {1.74 GB}
+[   11.6s]           44  C: relation rows {1.74 GB}
+[   11.6s]            0  D: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {1.74 GB}
+[   11.6s]            2  D: (a) rank lower bound >= b at the all points of 8 orbits {1.74 GB}
+[   11.6s]            2  D: (b) every relation row vanishes exactly {1.74 GB}
+[   11.6s]            2  D: (c) dim R~ = n - b (rows independent) {1.74 GB}
+[   11.6s]           41  D: 2-paths {1.74 GB}
+[   11.6s]            2  D: CERTIFIED R~ = R (a)+(b)+(c) {1.74 GB}
+[   11.6s]            2  D: CERTIFIED R~ subset R (a)+(b) {1.74 GB}
+[   11.6s]            2  D: blocks {1.74 GB}
+[   11.6s]            7  D: relation rows {1.74 GB}
+[   11.6s]            0  W: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {1.74 GB}
+[   11.6s]          301  W: (a) rank lower bound >= b at the base points of 1 value set(s) {1.74 GB}
+[   11.6s]          300  W: (b) every relation row vanishes exactly {1.74 GB}
+[   11.6s]          301  W: (c) dim R~ = n - b (rows independent) {1.74 GB}
+[   11.6s]          695  W: 2-paths {1.74 GB}
+[   11.6s]          300  W: CERTIFIED R~ = R (a)+(b)+(c) {1.74 GB}
+[   11.6s]          300  W: CERTIFIED R~ subset R (a)+(b) {1.74 GB}
+[   11.6s]          301  W: blocks {1.74 GB}
+[   11.6s]           18  W: blocks with b = 0 {1.74 GB}
+[   11.6s]          301  W: relation rows {1.74 GB}
+[   11.6s] NOT CERTIFIED: 1 blocks {1.74 GB}
+[   11.6s]    (2000, 81, 'W', 2, 1, 1, 1, True, False, True, [0]) {1.74 GB}
+[   11.7s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert_ctl/2000_2002.json.gz {1.74 GB}
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 1.71 GB

@@ -1,0 +1,16 @@
+# watchdog: python3 proofs/checks/41_controls.py A5_w3 --types 0:200 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-04 00:13:24
+[    0.4s] A5_w3: good point [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [11, 10], 5: [13]}]; degenerate point [{1: [0], 2: [0, -1], 3: [1, 0, -1], 4: [0, -1], 5: [0]}] {0.15 GB}
+[    0.5s]   (deg) block 0,84: n 3, b 1, rank at the degenerate point 0; wrong relation ['1', '0', '0'] passes there: True; non-zero at the good point: True {0.15 GB}
+[    0.5s]   (deg) block 0,96: n 3, b 1, rank at the degenerate point 0; wrong relation ['1', '0', '0'] passes there: True; non-zero at the good point: True {0.15 GB}
+[    0.5s]   (deg) block 0,351: n 2, b 1, rank at the degenerate point 0; wrong relation ['1', '0'] passes there: True; non-zero at the good point: True {0.15 GB}
+[    0.5s]   (deg) block 0,568: n 2, b 1, rank at the degenerate point 0; wrong relation ['1', '0'] passes there: True; non-zero at the good point: True {0.15 GB}
+[    0.5s]   (deg) block 1,0: n 3, b 1, rank at the degenerate point 0; wrong relation ['1', '0', '0'] passes there: True; non-zero at the good point: True {0.15 GB}
+[   14.3s] RESULT A5_w3 controls types 0..200: {0.18 GB}
+[   14.3s]      4955  (deg) ... and at the good point the certificate holds for R~ (rank >= b): True {0.18 GB}
+[   14.3s]      4955  (deg) ... and is non-zero at the good point (so v is not a relation): True {0.18 GB}
+[   14.3s]      4955  (deg) blocks where rank_Q M(y0) < b at the degenerate point (certificate (a) fails there) {0.18 GB}
+[   14.3s]      9216  (deg) off-diagonal blocks with b > 0 examined {0.18 GB}
+[   14.3s]      4955  (deg) wrong relation v (outside R~) vanishes exactly at the degenerate point: True {0.18 GB}
+[   14.3s]        20  (p) coefficient + P: passes modulo P = 2^31 - 1: True; rejected by the exact test: True {0.18 GB}
+[   14.3s]        20  (p) examined {0.18 GB}
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.17 GB

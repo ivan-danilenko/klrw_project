@@ -155,7 +155,7 @@ def main():
     L.log("%s: types %d..%d of %d (%d complements), |G| = %d; points (exact integers) Q1 = %d: %s; QD = %d: %s; L = %d, %d"
           % (case, lo, hi, C.n, C.n - C.nW, E1.nG, Q1, V1, QD, VD, E1.L, ED.L))
     G1 = Gstore(E1, C, "A%d" % Q1, idem)
-    GD = Gstore(ED, C, "B%d" % QD, idem)
+    GD = Gstore(ED, C, "B%d" % QD, idem, maxn=50)
     rnd = random.Random(4141 + lo)
     cache1 = L.LRU(40000)
     cacheD = L.LRU(4000)

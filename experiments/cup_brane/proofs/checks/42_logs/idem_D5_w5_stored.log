@@ -1,0 +1,15 @@
+# watchdog: python3 proofs/checks/42_idem.py D5_w5 --compare stored --tag stored | mem limit 2.0 GB | timeout 1800 s | start 2026-12-04 00:11:11
+[    0.3s] D5_w5: 1630 types, 76 complements to build, |G| = 48, Q = 8, set-up 0.3 s; compare with stored {0.14 GB}
+[    2.1s]   76 / 76; time per idempotent median 0.012 s, mean 0.017 s, max 0.105 s; {'n0 = #(delta = 0 self cosets) = 1 + sum c^2: True': 76, 'min delta(x -> x) = 0: True': 76, 'rank certificate n0 - 1 (dim Ann = 1): True': 76, 'a^2 = mu a, mu != 0: True': 76, 'coefficients reconstructed as fractions: True': 76, 'g != 0: True': 76, 'g^2 = g (base point, all value sets): True': 76, 'g = stored idempotent of 26 (klrw json): True': 76, 'control (one coefficient + 12345): not idempotent: True': 20} {0.20 GB}
+[    2.1s] RESULT D5_w5 idempotents: {0.20 GB}
+[    2.1s]        76  a^2 = mu a, mu != 0: True {0.20 GB}
+[    2.1s]        76  coefficients reconstructed as fractions: True {0.20 GB}
+[    2.1s]        20  control (one coefficient + 12345): not idempotent: True {0.20 GB}
+[    2.1s]        76  g != 0: True {0.20 GB}
+[    2.1s]        76  g = stored idempotent of 26 (klrw json): True {0.20 GB}
+[    2.1s]        76  g^2 = g (base point, all value sets): True {0.20 GB}
+[    2.1s]        76  min delta(x -> x) = 0: True {0.20 GB}
+[    2.1s]        76  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True {0.20 GB}
+[    2.1s]        76  rank certificate n0 - 1 (dim Ann = 1): True {0.20 GB}
+[    2.1s]    time per idempotent: median 0.012 s, mean 0.017 s, p90 0.033 s, max 0.105 s (n = 76) {0.20 GB}
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

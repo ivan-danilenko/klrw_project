@@ -1,0 +1,54 @@
+# watchdog: sage -python proofs/checks/R39_rerun39.py 39_arrows A5_w3 --compare | mem limit 2.0 GB | timeout 1800 s | start 2026-12-04 00:10:55
+R39 rerun of /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_arrows.py with DATA -> /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R39_parts/rerun39_data, PARTS -> /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R39_parts/rerun39_parts; argv ['A5_w3', '--compare']
+[    0.2s] A5_w3: 1120 types (117 complements), 13772 arrows (source cartan_A5_w3.json.gz); doing 13772 {0.08 GB}
+[    0.4s] front 35's rule table: /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/35_data/arrowrule_A5_w3.json (13772 arrows) {0.16 GB}
+[    2.2s]   2000 / 13772 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 1805, 'WW: Z != 0: True': 1805, 'WW: arrows with a same-colour inversion': 78, 'WW: Z / stored canonical arrow = 1': 1805, 'WC: number of delta=1 cosets 1': 137, 'WC: Rule SHORT defined (a non-zero sandwich): True': 195, 'WC: min delta >= 0: True': 195, "WC: coset = front 35's table: True": 195, 'WC: arrows with a same-colour inversion': 14, 'WC: Z / stored canonical arrow = 1': 195, 'WC: number of delta=1 cosets 2': 35, 'WC: number of delta=1 cosets 4': 5, 'WC: number of delta=1 cosets 3': 17, 'WC: number of delta=1 cosets 5': 1} {0.16 GB}
+[    4.1s]   4000 / 13772 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 3582, 'WW: Z != 0: True': 3582, 'WW: arrows with a same-colour inversion': 174, 'WW: Z / stored canonical arrow = 1': 3582, 'WC: number of delta=1 cosets 1': 273, 'WC: Rule SHORT defined (a non-zero sandwich): True': 418, 'WC: min delta >= 0: True': 418, "WC: coset = front 35's table: True": 418, 'WC: arrows with a same-colour inversion': 65, 'WC: Z / stored canonical arrow = 1': 418, 'WC: number of delta=1 cosets 2': 85, 'WC: number of delta=1 cosets 4': 16, 'WC: number of delta=1 cosets 3': 36, 'WC: number of delta=1 cosets 5': 7, 'WC: number of delta=1 cosets 8': 1} {0.16 GB}
+[    6.1s]   6000 / 13772 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 5454, 'WW: Z != 0: True': 5454, 'WW: arrows with a same-colour inversion': 280, 'WW: Z / stored canonical arrow = 1': 5454, 'WC: number of delta=1 cosets 1': 324, 'WC: Rule SHORT defined (a non-zero sandwich): True': 546, 'WC: min delta >= 0: True': 546, "WC: coset = front 35's table: True": 546, 'WC: arrows with a same-colour inversion': 113, 'WC: Z / stored canonical arrow = 1': 546, 'WC: number of delta=1 cosets 2': 120, 'WC: number of delta=1 cosets 4': 17, 'WC: number of delta=1 cosets 3': 65, 'WC: number of delta=1 cosets 5': 14, 'WC: number of delta=1 cosets 8': 3, 'WC: number of delta=1 cosets 6': 2, 'WC: number of delta=1 cosets 10': 1} {0.16 GB}
+[    8.1s]   8000 / 13772 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 7254, 'WW: Z != 0: True': 7254, 'WW: arrows with a same-colour inversion': 387, 'WW: Z / stored canonical arrow = 1': 7254, 'WC: number of delta=1 cosets 1': 406, 'WC: Rule SHORT defined (a non-zero sandwich): True': 746, 'WC: min delta >= 0: True': 746, "WC: coset = front 35's table: True": 746, 'WC: arrows with a same-colour inversion': 191, 'WC: Z / stored canonical arrow = 1': 746, 'WC: number of delta=1 cosets 2': 163, 'WC: number of delta=1 cosets 4': 29, 'WC: number of delta=1 cosets 3': 120, 'WC: number of delta=1 cosets 5': 17, 'WC: number of delta=1 cosets 8': 4, 'WC: number of delta=1 cosets 6': 6, 'WC: number of delta=1 cosets 10': 1} {0.16 GB}
+[   10.0s]   10000 / 13772 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 9116, 'WW: Z != 0: True': 9116, 'WW: arrows with a same-colour inversion': 484, 'WW: Z / stored canonical arrow = 1': 9116, 'WC: number of delta=1 cosets 1': 445, 'WC: Rule SHORT defined (a non-zero sandwich): True': 884, 'WC: min delta >= 0: True': 884, "WC: coset = front 35's table: True": 884, 'WC: arrows with a same-colour inversion': 239, 'WC: Z / stored canonical arrow = 1': 884, 'WC: number of delta=1 cosets 2': 214, 'WC: number of delta=1 cosets 4': 31, 'WC: number of delta=1 cosets 3': 150, 'WC: number of delta=1 cosets 5': 25, 'WC: number of delta=1 cosets 8': 6, 'WC: number of delta=1 cosets 6': 10, 'WC: number of delta=1 cosets 10': 3} {0.16 GB}
+[   12.2s]   12000 / 13772 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 10988, 'WW: Z != 0: True': 10988, 'WW: arrows with a same-colour inversion': 604, 'WW: Z / stored canonical arrow = 1': 10988, 'WC: number of delta=1 cosets 1': 507, 'WC: Rule SHORT defined (a non-zero sandwich): True': 1012, 'WC: min delta >= 0: True': 1012, "WC: coset = front 35's table: True": 1012, 'WC: arrows with a same-colour inversion': 315, 'WC: Z / stored canonical arrow = 1': 1012, 'WC: number of delta=1 cosets 2': 240, 'WC: number of delta=1 cosets 4': 37, 'WC: number of delta=1 cosets 3': 177, 'WC: number of delta=1 cosets 5': 30, 'WC: number of delta=1 cosets 8': 6, 'WC: number of delta=1 cosets 6': 12, 'WC: number of delta=1 cosets 10': 3} {0.16 GB}
+[   16.7s] RESULT A5_w3: {0.16 GB}
+[   16.7s]        88  CC: Rule SHORT defined (a non-zero sandwich): True {0.16 GB}
+[   16.7s]        88  CC: Z / stored canonical arrow = 1 {0.16 GB}
+[   16.7s]         0  CC: arrows with a same-colour inversion {0.16 GB}
+[   16.7s]        88  CC: coset = front 35's table: True {0.16 GB}
+[   16.7s]        88  CC: min delta >= 0: True {0.16 GB}
+[   16.7s]         4  CC: number of delta=1 cosets 10 {0.16 GB}
+[   16.7s]         4  CC: number of delta=1 cosets 2 {0.16 GB}
+[   16.7s]        24  CC: number of delta=1 cosets 3 {0.16 GB}
+[   16.7s]        12  CC: number of delta=1 cosets 4 {0.16 GB}
+[   16.7s]        40  CC: number of delta=1 cosets 5 {0.16 GB}
+[   16.7s]         4  CC: number of delta=1 cosets 7 {0.16 GB}
+[   16.7s]      1079  CW: Rule SHORT defined (a non-zero sandwich): True {0.16 GB}
+[   16.7s]      1079  CW: Z / stored canonical arrow = 1 {0.16 GB}
+[   16.7s]       340  CW: arrows with a same-colour inversion {0.16 GB}
+[   16.7s]      1079  CW: coset = front 35's table: True {0.16 GB}
+[   16.7s]      1079  CW: min delta >= 0: True {0.16 GB}
+[   16.7s]       537  CW: number of delta=1 cosets 1 {0.16 GB}
+[   16.7s]         3  CW: number of delta=1 cosets 10 {0.16 GB}
+[   16.7s]       260  CW: number of delta=1 cosets 2 {0.16 GB}
+[   16.7s]       190  CW: number of delta=1 cosets 3 {0.16 GB}
+[   16.7s]        37  CW: number of delta=1 cosets 4 {0.16 GB}
+[   16.7s]        32  CW: number of delta=1 cosets 5 {0.16 GB}
+[   16.7s]        14  CW: number of delta=1 cosets 6 {0.16 GB}
+[   16.7s]         6  CW: number of delta=1 cosets 8 {0.16 GB}
+[   16.7s]      1079  WC: Rule SHORT defined (a non-zero sandwich): True {0.16 GB}
+[   16.7s]      1079  WC: Z / stored canonical arrow = 1 {0.16 GB}
+[   16.7s]       340  WC: arrows with a same-colour inversion {0.16 GB}
+[   16.7s]      1079  WC: coset = front 35's table: True {0.16 GB}
+[   16.7s]      1079  WC: min delta >= 0: True {0.16 GB}
+[   16.7s]       537  WC: number of delta=1 cosets 1 {0.16 GB}
+[   16.7s]         3  WC: number of delta=1 cosets 10 {0.16 GB}
+[   16.7s]       260  WC: number of delta=1 cosets 2 {0.16 GB}
+[   16.7s]       190  WC: number of delta=1 cosets 3 {0.16 GB}
+[   16.7s]        37  WC: number of delta=1 cosets 4 {0.16 GB}
+[   16.7s]        32  WC: number of delta=1 cosets 5 {0.16 GB}
+[   16.7s]        14  WC: number of delta=1 cosets 6 {0.16 GB}
+[   16.7s]         6  WC: number of delta=1 cosets 8 {0.16 GB}
+[   16.7s]     11526  WW: Z != 0: True {0.16 GB}
+[   16.7s]     11526  WW: Z / stored canonical arrow = 1 {0.16 GB}
+[   16.7s]       648  WW: arrows with a same-colour inversion {0.16 GB}
+[   16.7s]     11526  WW: exactly one delta=1 coset and min delta >= 1: True {0.16 GB}
+[   17.0s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R39_parts/rerun39_data/arrows_A5_w3.json.gz {0.16 GB}
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.16 GB

@@ -1,0 +1,11 @@
+# watchdog: python3 proofs/checks/42_selftest.py A6_w3 30 | mem limit 2.0 GB | timeout 900 s | start 2026-12-04 00:08:56
+[    1.4s] A6_w3: 7914 types (6636 whole), 132140 arrows; walker engine |G| = 144, Q = 8, set-up 1.4 s {0.42 GB}
+[    1.5s] 39 engine set-up 0.1 s; value sets identical: True {0.42 GB}
+[   26.1s] RESULT A6_w3 selftest: {0.42 GB}
+[   26.1s]        20  (1) push-pull, with inversion: walker = 39 engine: True {0.42 GB}
+[   26.1s]        10  (1) push-pull, without inversion: walker = 39 engine: True {0.42 GB}
+[   26.1s]        30  (2) 2-path at the base point: walker = 39 engine: True {0.42 GB}
+[   26.1s]         1  (3) control (one coefficient + 1) detected: True {0.42 GB}
+[   26.1s]    time walker: median 0.0006 s, mean 0.0006 s, max 0.0020 s over 60 {0.42 GB}
+[   26.1s]    time 39 engine: median 0.0018 s, mean 0.0048 s, max 0.0636 s over 60 {0.42 GB}
+# watchdog: exit 0 after 26 s, peak resident memory of the process tree 0.38 GB

@@ -4,3 +4,8 @@
 [    1.4s]   100 / 1278 complements (0 s); checks so far: {} {0.43 GB}
 [    1.4s]   150 / 1278 complements (0 s); checks so far: {} {0.43 GB}
 [   57.4s]   200 / 1278 complements (56 s); checks so far: {'lambda exact: True': 117, 'dim (g_x A g_x)_0 = 1 + #summands: True': 11, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 11, 'G_T^2 = G_T (exact evaluation): True': 11, 'G_T != 0: True': 11} {0.64 GB}
+[  187.7s]   250 / 1278 complements (186 s); checks so far: {'lambda exact: True': 578, 'dim (g_x A g_x)_0 = 1 + #summands: True': 61, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 61, 'G_T^2 = G_T (exact evaluation): True': 61, 'G_T != 0: True': 61} {0.67 GB}
+[  302.0s]   300 / 1278 complements (301 s); checks so far: {'lambda exact: True': 1029, 'dim (g_x A g_x)_0 = 1 + #summands: True': 111, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 111, 'G_T^2 = G_T (exact evaluation): True': 111, 'G_T != 0: True': 111} {0.71 GB}
+[  429.5s]   350 / 1278 complements (428 s); checks so far: {'lambda exact: True': 1451, 'dim (g_x A g_x)_0 = 1 + #summands: True': 157, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 157, 'G_T^2 = G_T (exact evaluation): True': 157, 'G_T != 0: True': 157} {0.75 GB}
+[  440.4s]   400 / 1278 complements (439 s); checks so far: {'lambda exact: True': 1483, 'dim (g_x A g_x)_0 = 1 + #summands: True': 163, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 163, 'G_T^2 = G_T (exact evaluation): True': 163, 'G_T != 0: True': 163} {0.75 GB}
+# watchdog: exit -15 after 482 s, peak resident memory of the process tree 0.78 GB
