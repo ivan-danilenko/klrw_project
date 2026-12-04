@@ -1,0 +1,27 @@
+# watchdog: sage -python proofs/checks/39_rel.py A4_w2 --types 0:100000 --compare | mem limit 4.0 GB | timeout 14400 s | start 2026-12-03 18:21:23
+[    0.0s] A4_w2: types 0..143 of 143 (0 complements), 1126 arrows, Q = 8, |G| = 4; c2 available; compare with /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R31_data/rel_A4_w2.json.gz {0.03 GB}
+[    0.8s]   types 0..50 done (1407 blocks, 0.8 s, 0.015 s/type); {'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 50, "D: b (from cosets) = [q^2]C': True": 50, 'D: identity components give the same D(T) as full coordinates: True': 50, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 50, 'D: coordinate value 0': 1510, 'D: coordinate value -1': 357, 'D: coordinate value 1': 481, 'D: = stored relations: True': 50, 'D: control (one 2-path negated) detected: True': 49, 'blocks D': 50, 'W: (H-a) min delta >= 1: True': 1357, "W: b (from cosets) = [q^2]C': True": 1357, 'W: rank X = b: True': 1357, 'W: coordinate value 1': 2332, 'W: = stored relations: True': 1357, 'W: control (one 2-path negated) detected: True': 943, 'blocks W': 1357, 'W: coordinate value -1': 505, 'W: coordinate value 0': 598} {0.04 GB}
+[    1.5s]   types 0..100 done (2796 blocks, 1.5 s, 0.015 s/type); {'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 100, "D: b (from cosets) = [q^2]C': True": 100, 'D: identity components give the same D(T) as full coordinates: True': 100, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 100, 'D: coordinate value 0': 3201, 'D: coordinate value -1': 691, 'D: coordinate value 1': 962, 'D: = stored relations: True': 100, 'D: control (one 2-path negated) detected: True': 95, 'blocks D': 100, 'W: (H-a) min delta >= 1: True': 2696, "W: b (from cosets) = [q^2]C': True": 2696, 'W: rank X = b: True': 2696, 'W: coordinate value 1': 4733, 'W: = stored relations: True': 2696, 'W: control (one 2-path negated) detected: True': 1918, 'blocks W': 2696, 'W: coordinate value -1': 971, 'W: coordinate value 0': 1188} {0.04 GB}
+[    2.1s]   types 0..143 done (3959 blocks, 2.1 s, 0.015 s/type); {'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 143, "D: b (from cosets) = [q^2]C': True": 143, 'D: identity components give the same D(T) as full coordinates: True': 143, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 143, 'D: coordinate value 0': 4762, 'D: coordinate value -1': 1030, 'D: coordinate value 1': 1388, 'D: = stored relations: True': 143, 'D: control (one 2-path negated) detected: True': 133, 'blocks D': 143, 'W: (H-a) min delta >= 1: True': 3816, "W: b (from cosets) = [q^2]C': True": 3816, 'W: rank X = b: True': 3816, 'W: coordinate value 1': 6774, 'W: = stored relations: True': 3816, 'W: control (one 2-path negated) detected: True': 2734, 'blocks W': 3816, 'W: coordinate value -1': 1436, 'W: coordinate value 0': 1828} {0.04 GB}
+[    2.1s] RESULT A4_w2 types 0..143: {0.04 GB}
+[    2.1s]         143  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.04 GB}
+[    2.1s]         143  D: = stored relations: True {0.04 GB}
+[    2.1s]         143  D: b (from cosets) = [q^2]C': True {0.04 GB}
+[    2.1s]         133  D: control (one 2-path negated) detected: True {0.04 GB}
+[    2.1s]        1030  D: coordinate value -1 {0.04 GB}
+[    2.1s]        4762  D: coordinate value 0 {0.04 GB}
+[    2.1s]        1388  D: coordinate value 1 {0.04 GB}
+[    2.1s]         143  D: identity components give the same D(T) as full coordinates: True {0.04 GB}
+[    2.1s]         143  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.04 GB}
+[    2.1s]        3816  W: (H-a) min delta >= 1: True {0.04 GB}
+[    2.1s]        3816  W: = stored relations: True {0.04 GB}
+[    2.1s]        3816  W: b (from cosets) = [q^2]C': True {0.04 GB}
+[    2.1s]        2734  W: control (one 2-path negated) detected: True {0.04 GB}
+[    2.1s]        1436  W: coordinate value -1 {0.04 GB}
+[    2.1s]        1828  W: coordinate value 0 {0.04 GB}
+[    2.1s]        6774  W: coordinate value 1 {0.04 GB}
+[    2.1s]        3816  W: rank X = b: True {0.04 GB}
+[    2.1s]         143  blocks D {0.04 GB}
+[    2.1s]        3816  blocks W {0.04 GB}
+[    2.2s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/39_parts/A4_w2_rel/0_143.json.gz {0.04 GB}
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

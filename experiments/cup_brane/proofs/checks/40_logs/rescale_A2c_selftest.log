@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/40_rescale.py A2c selftest | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 18:17:32
+# 40_rescale.py case=A2c type=['A', 2] black=[1, 2] reds=['W1', 'W2'] root=2 mode=selftest control=None
+# lam: {1: {'t_1_2': 1, 't_2_1': -1}, 2: {}}
+# states: 12
+A2         pass     8  fail     0
+A3         pass    24  fail     0
+A4diff     pass    36  fail     0
+A5         pass    30  fail     0
+A6         pass    12  fail     0
+# total relation instances: 110 pass, 0 fail; 0.0 s
+RESULT: PASS
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

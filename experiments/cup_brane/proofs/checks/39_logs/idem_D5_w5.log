@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/39_idem.py D5_w5 --compare --controls | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 18:25:21
+[    0.4s] D5_w5: 1630 types, 76 complements, |G| = 48, Q = 8 {0.14 GB}
+[    7.3s]   20 / 76 complements; {'G_T idempotent: True': 20, 'G_T non-zero: True': 20, 'summand: whole, multiplicity 1': 78, 'G_T (formula) == stored idempotent: True': 20, 'controls (one summand doubled / omitted) detected': 172, 'controls run': 172, 'summand: complement, multiplicity 1': 8} {0.21 GB}
+[   10.8s]   40 / 76 complements; {'G_T idempotent: True': 40, 'G_T non-zero: True': 40, 'summand: whole, multiplicity 1': 146, 'G_T (formula) == stored idempotent: True': 40, 'controls (one summand doubled / omitted) detected': 326, 'controls run': 326, 'summand: complement, multiplicity 1': 17} {0.21 GB}
+[   21.6s]   60 / 76 complements; {'G_T idempotent: True': 60, 'G_T non-zero: True': 60, 'summand: whole, multiplicity 1': 233, 'G_T (formula) == stored idempotent: True': 60, 'controls (one summand doubled / omitted) detected': 522, 'controls run': 522, 'summand: complement, multiplicity 1': 28} {0.21 GB}
+[   25.3s]   76 / 76 complements; {'G_T idempotent: True': 76, 'G_T non-zero: True': 76, 'summand: whole, multiplicity 1': 291, 'G_T (formula) == stored idempotent: True': 76, 'controls (one summand doubled / omitted) detected': 658, 'controls run': 658, 'summand: complement, multiplicity 1': 38} {0.21 GB}
+[   25.3s] RESULT D5_w5: {0.21 GB}
+[   25.3s]        76  G_T (formula) == stored idempotent: True {0.21 GB}
+[   25.3s]        76  G_T idempotent: True {0.21 GB}
+[   25.3s]        76  G_T non-zero: True {0.21 GB}
+[   25.3s]       658  controls (one summand doubled / omitted) detected {0.21 GB}
+[   25.3s]       658  controls run {0.21 GB}
+[   25.3s]        38  summand: complement, multiplicity 1 {0.21 GB}
+[   25.3s]       291  summand: whole, multiplicity 1 {0.21 GB}
+[   25.3s]    lambda values: {'-1': 148, '1': 181} {0.21 GB}
+[   25.4s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/idem_D5_w5.json.gz {0.21 GB}
+# watchdog: exit 0 after 26 s, peak resident memory of the process tree 0.21 GB

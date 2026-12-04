@@ -54,6 +54,10 @@ Started about 18:00 on that basis:
   `verify_D5_w5_scratch.log`; under the watchdog, 8 GB), to close the loose end found by the fixer for 34 (the script
   was modified after the decisive run had started). Hashes of the scripts at the start are in the coordinator's log.
 * still running: referee `R35`.
+**Front 40 handed back about 18:33** (STATUS row 40): Theorem 40.1, the single statement on the resolution of the cup
+for every minuscule pair, claimed unconditional modulo literature; Lemma 40.2 (linear ⇒ Koszul complex at the vertex)
+removes (F4), (F5); Theorem 40.5, the rescaling isomorphism for every forest over any ring with invertible parameters;
+36 §6′ found correct. **Referee `R40` started about 18:40** (report `R40_referee.md`, scripts `checks/R40_*`).
 Queue: fixer for 35 when `R35` hands back; referees for 39 and 40 when they hand back; then, by the outcome of 39,
 the threshold `D_6 ω_6` (complement idempotents at scale, runs of length 4).
 

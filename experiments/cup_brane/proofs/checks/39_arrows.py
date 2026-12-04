@@ -29,6 +29,8 @@ def main():
     a = sys.argv[1:]
     case = a[0]
     compare = "--compare" in a
+    if "--pred" in a:
+        X.print_pred(a[a.index("--pred") + 1])
     C = X.Case(case)
     E = C.E
     Gget = I.Gstore(case)

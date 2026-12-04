@@ -1,0 +1,44 @@
+# watchdog: python3 proofs/checks/39_cartan.py A6_w3 --pred proofs/checks/39_data/pred_A6_w3_ab.txt | mem limit 6.0 GB | timeout 7200 s | start 2026-12-03 18:26:40
+# PREDICTION FILE proofs/checks/39_data/pred_A6_w3_ab.txt SHA-256 bca12e2f44499f133876b064c4f4dc6237521c9472b469244b184bac0fddb105
+   | Front 39, predictions for sl_7 omega_3 (case A6_w3), stages (a) and (b).  Written 2026-12-03 18:21 PST (clock), before any
+   | computation of front 39 on A6_w3.  Inputs already on record and used to form them: 26_data/terms_A6_w3.json (26's types,
+   | combinations, Ext polynomials), 26_data/arrows_A6_w3.json.gz and 26_logs/f4_A6_w3.log (26's arrows), 36 §5 (counts),
+   | 38_logs/hm_scan_A6_w3_all.log ((HI) at one state per whole class).  Parameters 1 throughout.
+   | 
+   | (a) types, states, terms, arrows (39_types.py, 39_cartan.py)
+   |  P39.a1  number of simples from the root system (Kostant partition function, sum over the weights of V(w3) x V(w4))
+   |          = 7914 = number of types of 26's list.
+   |  P39.a2  6636 whole types + 1278 complement types; the cover type is 5679 (state W3 3 2 1 4 3 2 5 4 3 6 5 4 W4).
+   |  P39.a3  C' mod q^3 computed from the states (Gram series of 26 Lemma 26.1, combinations of 26): [q^0]C' = identity,
+   |          no negative power, [q^1]C' in {0, 1}, symmetric; arrows {[q^1] = 1} = exactly 26's 132 140 arrows
+   |          (32 996 with a complement end); the arrow quiver is connected.
+   |  P39.a4  2-paths: 2 418 982 in 1 115 500 blocks (pairs (T, V) joined by a 2-path, T = V included); max in/out
+   |          degree 42.
+   |  P39.a5  terms (26.6) as stored by 26: 191 770 summands, by h = 0..24:
+   |          1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, ..., 42, 1 (palindromic);
+   |          the cover row = 1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1 in even degrees 0..24 (Betti numbers of Gr(3,7)).
+   |          (Not recomputed independently in stage (a); tested in stage (c) by the Koszul spaces built from the relations.)
+   | 
+   | (b) idempotents and arrows as explicit elements (39_idem.py, 39_arrows.py)
+   |  P39.b1  at the source state x of every complement type the decomposition [P'_x] = [P_T] + sum_W c_W [P_W] read from
+   |          26's combinations exists with non-negative integers, and every c_W = 1 (no multiplicity > 1).
+   |  P39.b2  every whole summand W of a source has exactly one delta = 0 coset x -> t_W and none with delta < 0;
+   |          every formula idempotent G_T (35 Thm 35.2) is non-zero and idempotent (1278 / 1278); every splitting scalar
+   |          lambda is +1 or -1 at parameters 1.
+   |  P39.b3  every whole arrow (99 144 = 132 140 - 32 996) has exactly one delta = 1 coset and min delta >= 1; Phi != 0.
+   |  P39.b4  Rule SHORT is defined (some delta = 1 coset with a non-zero sandwich G_T Phi_D G_U) at all 32 996 arrows with
+   |          a complement end; min delta >= 0 between their states.
+   |  P39.b5  (HI) holds at every whole type (all delta = 2 self cosets have involutive run-minimal representatives).
+[    0.1s] A6_w3: 7914 types (6636 whole, 1278 complements), 7914 distinct states in the combinations, |G| = 144, emax 2 {0.04 GB}
+[   33.9s]    states 1000 / 7914 (lowest state-pair exponent so far 0) {3.25 GB}
+[   65.3s]    states 2000 / 7914 (lowest state-pair exponent so far 0) {3.48 GB}
+[   97.1s]    states 3000 / 7914 (lowest state-pair exponent so far 0) {3.50 GB}
+[  128.4s]    states 4000 / 7914 (lowest state-pair exponent so far 0) {3.53 GB}
+[  162.2s]    states 5000 / 7914 (lowest state-pair exponent so far 0) {3.55 GB}
+[  202.1s]    states 6000 / 7914 (lowest state-pair exponent so far 0) {3.56 GB}
+[  240.6s]    states 7000 / 7914 (lowest state-pair exponent so far 0) {3.57 GB}
+[  280.5s]    states 7914 / 7914 (lowest state-pair exponent so far 0) {3.63 GB}
+[  293.4s] RESULT A6_w3: 7914 types; arrows 132140; sum [q^2]C' 1143779 over 822008 pairs; checks failed {}; (F4) connected: True (7914 of 7914 reached from the cover); lowest state-pair exponent 0 {5.29 GB}
+[  293.5s]    arrows = 26_data/arrows_A6_w3.json.gz: True {5.29 GB}
+[  293.5s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/cartan_A6_w3.json.gz {5.29 GB}
+# watchdog: exit 0 after 294 s, peak resident memory of the process tree 5.25 GB

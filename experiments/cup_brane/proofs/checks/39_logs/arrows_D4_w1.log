@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/39_arrows.py D4_w1 --compare | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 18:21:20
+[    0.0s] D4_w1: 124 types (0 complements), 948 arrows (source cartan_D4_w1.json.gz); doing 948 {0.03 GB}
+[    0.2s] RESULT D4_w1: {0.03 GB}
+[    0.2s]       948  WW: Z != 0: True {0.03 GB}
+[    0.2s]       948  WW: Z / stored canonical arrow = 1 {0.03 GB}
+[    0.2s]        24  WW: arrows with a same-colour inversion {0.03 GB}
+[    0.2s]       948  WW: exactly one delta=1 coset and min delta >= 1: True {0.03 GB}
+[    0.3s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/arrows_D4_w1.json.gz {0.03 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

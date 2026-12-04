@@ -1,0 +1,104 @@
+# watchdog: sage -python proofs/checks/39_idem.py A6_w3 --pred proofs/checks/39_data/pred_A6_w3_ab.txt | mem limit 5.0 GB | timeout 14400 s | start 2026-12-03 18:26:46
+[    0.0s] PREDICTION FILE proofs/checks/39_data/pred_A6_w3_ab.txt  SHA-256 bca12e2f44499f133876b064c4f4dc6237521c9472b469244b184bac0fddb105 {0.03 GB}
+   | Front 39, predictions for sl_7 omega_3 (case A6_w3), stages (a) and (b).  Written 2026-12-03 18:21 PST (clock), before any
+   | computation of front 39 on A6_w3.  Inputs already on record and used to form them: 26_data/terms_A6_w3.json (26's types,
+   | combinations, Ext polynomials), 26_data/arrows_A6_w3.json.gz and 26_logs/f4_A6_w3.log (26's arrows), 36 §5 (counts),
+   | 38_logs/hm_scan_A6_w3_all.log ((HI) at one state per whole class).  Parameters 1 throughout.
+   | 
+   | (a) types, states, terms, arrows (39_types.py, 39_cartan.py)
+   |  P39.a1  number of simples from the root system (Kostant partition function, sum over the weights of V(w3) x V(w4))
+   |          = 7914 = number of types of 26's list.
+   |  P39.a2  6636 whole types + 1278 complement types; the cover type is 5679 (state W3 3 2 1 4 3 2 5 4 3 6 5 4 W4).
+   |  P39.a3  C' mod q^3 computed from the states (Gram series of 26 Lemma 26.1, combinations of 26): [q^0]C' = identity,
+   |          no negative power, [q^1]C' in {0, 1}, symmetric; arrows {[q^1] = 1} = exactly 26's 132 140 arrows
+   |          (32 996 with a complement end); the arrow quiver is connected.
+   |  P39.a4  2-paths: 2 418 982 in 1 115 500 blocks (pairs (T, V) joined by a 2-path, T = V included); max in/out
+   |          degree 42.
+   |  P39.a5  terms (26.6) as stored by 26: 191 770 summands, by h = 0..24:
+   |          1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, ..., 42, 1 (palindromic);
+   |          the cover row = 1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1 in even degrees 0..24 (Betti numbers of Gr(3,7)).
+   |          (Not recomputed independently in stage (a); tested in stage (c) by the Koszul spaces built from the relations.)
+   | 
+   | (b) idempotents and arrows as explicit elements (39_idem.py, 39_arrows.py)
+   |  P39.b1  at the source state x of every complement type the decomposition [P'_x] = [P_T] + sum_W c_W [P_W] read from
+   |          26's combinations exists with non-negative integers, and every c_W = 1 (no multiplicity > 1).
+   |  P39.b2  every whole summand W of a source has exactly one delta = 0 coset x -> t_W and none with delta < 0;
+   |          every formula idempotent G_T (35 Thm 35.2) is non-zero and idempotent (1278 / 1278); every splitting scalar
+   |          lambda is +1 or -1 at parameters 1.
+   |  P39.b3  every whole arrow (99 144 = 132 140 - 32 996) has exactly one delta = 1 coset and min delta >= 1; Phi != 0.
+   |  P39.b4  Rule SHORT is defined (some delta = 1 coset with a non-zero sandwich G_T Phi_D G_U) at all 32 996 arrows with
+   |          a complement end; min delta >= 0 between their states.
+   |  P39.b5  (HI) holds at every whole type (all delta = 2 self cosets have involutive run-minimal representatives).
+[    0.4s] A6_w3: 7914 types, 1278 complements, |G| = 144, Q = 8 {0.09 GB}
+[    3.1s]   20 / 1278 complements; {'G_T idempotent: True': 20, 'G_T non-zero: True': 20, 'summand: whole, multiplicity 1': 67, 'summand: complement, multiplicity 1': 9} {0.13 GB}
+[    7.1s]   40 / 1278 complements; {'G_T idempotent: True': 40, 'G_T non-zero: True': 40, 'summand: whole, multiplicity 1': 169, 'summand: complement, multiplicity 1': 24} {0.14 GB}
+[    9.9s]   60 / 1278 complements; {'G_T idempotent: True': 60, 'G_T non-zero: True': 60, 'summand: whole, multiplicity 1': 271, 'summand: complement, multiplicity 1': 38} {0.14 GB}
+[   14.6s]   80 / 1278 complements; {'G_T idempotent: True': 80, 'G_T non-zero: True': 80, 'summand: whole, multiplicity 1': 419, 'summand: complement, multiplicity 1': 58} {0.15 GB}
+[   16.5s]   100 / 1278 complements; {'G_T idempotent: True': 100, 'G_T non-zero: True': 100, 'summand: whole, multiplicity 1': 486, 'summand: complement, multiplicity 1': 71} {0.15 GB}
+[   18.1s]   120 / 1278 complements; {'G_T idempotent: True': 120, 'G_T non-zero: True': 120, 'summand: whole, multiplicity 1': 558, 'summand: complement, multiplicity 1': 79} {0.15 GB}
+[   20.8s]   140 / 1278 complements; {'G_T idempotent: True': 140, 'G_T non-zero: True': 140, 'summand: whole, multiplicity 1': 687, 'summand: complement, multiplicity 1': 103} {0.15 GB}
+[   22.1s]   160 / 1278 complements; {'G_T idempotent: True': 160, 'G_T non-zero: True': 160, 'summand: whole, multiplicity 1': 803, 'summand: complement, multiplicity 1': 118} {0.15 GB}
+[   33.3s]   180 / 1278 complements; {'G_T idempotent: True': 180, 'G_T non-zero: True': 180, 'summand: whole, multiplicity 1': 956, 'summand: complement, multiplicity 1': 150} {0.18 GB}
+[   46.6s]   200 / 1278 complements; {'G_T idempotent: True': 200, 'G_T non-zero: True': 200, 'summand: whole, multiplicity 1': 1128, 'summand: complement, multiplicity 1': 187} {0.21 GB}
+[   59.4s]   220 / 1278 complements; {'G_T idempotent: True': 220, 'G_T non-zero: True': 220, 'summand: whole, multiplicity 1': 1298, 'summand: complement, multiplicity 1': 220} {0.22 GB}
+[   65.0s]   240 / 1278 complements; {'G_T idempotent: True': 240, 'G_T non-zero: True': 240, 'summand: whole, multiplicity 1': 1440, 'summand: complement, multiplicity 1': 247} {0.23 GB}
+[   72.5s]   260 / 1278 complements; {'G_T idempotent: True': 260, 'G_T non-zero: True': 260, 'summand: whole, multiplicity 1': 1591, 'summand: complement, multiplicity 1': 272} {0.24 GB}
+[   83.2s]   280 / 1278 complements; {'G_T idempotent: True': 280, 'G_T non-zero: True': 280, 'summand: whole, multiplicity 1': 1761, 'summand: complement, multiplicity 1': 300} {0.24 GB}
+[   86.8s]   300 / 1278 complements; {'G_T idempotent: True': 300, 'G_T non-zero: True': 300, 'summand: whole, multiplicity 1': 1907, 'summand: complement, multiplicity 1': 320} {0.24 GB}
+[   96.1s]   320 / 1278 complements; {'G_T idempotent: True': 320, 'G_T non-zero: True': 320, 'summand: whole, multiplicity 1': 2066, 'summand: complement, multiplicity 1': 352} {0.25 GB}
+[  105.6s]   340 / 1278 complements; {'G_T idempotent: True': 340, 'G_T non-zero: True': 340, 'summand: whole, multiplicity 1': 2228, 'summand: complement, multiplicity 1': 373} {0.25 GB}
+[  112.0s]   360 / 1278 complements; {'G_T idempotent: True': 360, 'G_T non-zero: True': 360, 'summand: whole, multiplicity 1': 2346, 'summand: complement, multiplicity 1': 401} {0.26 GB}
+[  128.8s]   380 / 1278 complements; {'G_T idempotent: True': 380, 'G_T non-zero: True': 380, 'summand: whole, multiplicity 1': 2538, 'summand: complement, multiplicity 1': 445} {0.28 GB}
+[  136.9s]   400 / 1278 complements; {'G_T idempotent: True': 400, 'G_T non-zero: True': 400, 'summand: whole, multiplicity 1': 2706, 'summand: complement, multiplicity 1': 489} {0.28 GB}
+[  160.3s]   420 / 1278 complements; {'G_T idempotent: True': 420, 'G_T non-zero: True': 420, 'summand: whole, multiplicity 1': 2892, 'summand: complement, multiplicity 1': 554} {0.29 GB}
+[  173.8s]   440 / 1278 complements; {'G_T idempotent: True': 440, 'G_T non-zero: True': 440, 'summand: whole, multiplicity 1': 3042, 'summand: complement, multiplicity 1': 577} {0.30 GB}
+[  178.9s]   460 / 1278 complements; {'G_T idempotent: True': 460, 'G_T non-zero: True': 460, 'summand: whole, multiplicity 1': 3122, 'summand: complement, multiplicity 1': 593} {0.30 GB}
+[  181.4s]   480 / 1278 complements; {'G_T idempotent: True': 480, 'G_T non-zero: True': 480, 'summand: whole, multiplicity 1': 3172, 'summand: complement, multiplicity 1': 623} {0.30 GB}
+[  183.8s]   500 / 1278 complements; {'G_T idempotent: True': 500, 'G_T non-zero: True': 500, 'summand: whole, multiplicity 1': 3254, 'summand: complement, multiplicity 1': 634} {0.30 GB}
+[  187.3s]   520 / 1278 complements; {'G_T idempotent: True': 520, 'G_T non-zero: True': 520, 'summand: whole, multiplicity 1': 3355, 'summand: complement, multiplicity 1': 676} {0.30 GB}
+[  191.2s]   540 / 1278 complements; {'G_T idempotent: True': 540, 'G_T non-zero: True': 540, 'summand: whole, multiplicity 1': 3452, 'summand: complement, multiplicity 1': 703} {0.30 GB}
+[  197.7s]   560 / 1278 complements; {'G_T idempotent: True': 560, 'G_T non-zero: True': 560, 'summand: whole, multiplicity 1': 3546, 'summand: complement, multiplicity 1': 736} {0.30 GB}
+[  202.0s]   580 / 1278 complements; {'G_T idempotent: True': 580, 'G_T non-zero: True': 580, 'summand: whole, multiplicity 1': 3661, 'summand: complement, multiplicity 1': 758} {0.30 GB}
+[  204.2s]   600 / 1278 complements; {'G_T idempotent: True': 600, 'G_T non-zero: True': 600, 'summand: whole, multiplicity 1': 3756, 'summand: complement, multiplicity 1': 771} {0.30 GB}
+[  210.4s]   620 / 1278 complements; {'G_T idempotent: True': 620, 'G_T non-zero: True': 620, 'summand: whole, multiplicity 1': 3874, 'summand: complement, multiplicity 1': 800} {0.31 GB}
+[  215.0s]   640 / 1278 complements; {'G_T idempotent: True': 640, 'G_T non-zero: True': 640, 'summand: whole, multiplicity 1': 3983, 'summand: complement, multiplicity 1': 824} {0.31 GB}
+[  217.8s]   660 / 1278 complements; {'G_T idempotent: True': 660, 'G_T non-zero: True': 660, 'summand: whole, multiplicity 1': 4084, 'summand: complement, multiplicity 1': 842} {0.31 GB}
+[  225.2s]   680 / 1278 complements; {'G_T idempotent: True': 680, 'G_T non-zero: True': 680, 'summand: whole, multiplicity 1': 4211, 'summand: complement, multiplicity 1': 883} {0.32 GB}
+[  241.1s]   700 / 1278 complements; {'G_T idempotent: True': 700, 'G_T non-zero: True': 700, 'summand: whole, multiplicity 1': 4350, 'summand: complement, multiplicity 1': 921} {0.33 GB}
+[  245.1s]   720 / 1278 complements; {'G_T idempotent: True': 720, 'G_T non-zero: True': 720, 'summand: whole, multiplicity 1': 4472, 'summand: complement, multiplicity 1': 932} {0.33 GB}
+[  247.2s]   740 / 1278 complements; {'G_T idempotent: True': 740, 'G_T non-zero: True': 740, 'summand: whole, multiplicity 1': 4540, 'summand: complement, multiplicity 1': 942} {0.33 GB}
+[  250.3s]   760 / 1278 complements; {'G_T idempotent: True': 760, 'G_T non-zero: True': 760, 'summand: whole, multiplicity 1': 4634, 'summand: complement, multiplicity 1': 955} {0.33 GB}
+[  255.0s]   780 / 1278 complements; {'G_T idempotent: True': 780, 'G_T non-zero: True': 780, 'summand: whole, multiplicity 1': 4759, 'summand: complement, multiplicity 1': 981} {0.33 GB}
+[  262.9s]   800 / 1278 complements; {'G_T idempotent: True': 800, 'G_T non-zero: True': 800, 'summand: whole, multiplicity 1': 4909, 'summand: complement, multiplicity 1': 997} {0.34 GB}
+[  279.7s]   820 / 1278 complements; {'G_T idempotent: True': 820, 'G_T non-zero: True': 820, 'summand: whole, multiplicity 1': 5067, 'summand: complement, multiplicity 1': 1036} {0.35 GB}
+[  290.5s]   840 / 1278 complements; {'G_T idempotent: True': 840, 'G_T non-zero: True': 840, 'summand: whole, multiplicity 1': 5231, 'summand: complement, multiplicity 1': 1090} {0.36 GB}
+[  293.5s]   860 / 1278 complements; {'G_T idempotent: True': 860, 'G_T non-zero: True': 860, 'summand: whole, multiplicity 1': 5361, 'summand: complement, multiplicity 1': 1145} {0.36 GB}
+[  295.5s]   880 / 1278 complements; {'G_T idempotent: True': 880, 'G_T non-zero: True': 880, 'summand: whole, multiplicity 1': 5493, 'summand: complement, multiplicity 1': 1164} {0.36 GB}
+[  296.8s]   900 / 1278 complements; {'G_T idempotent: True': 900, 'G_T non-zero: True': 900, 'summand: whole, multiplicity 1': 5581, 'summand: complement, multiplicity 1': 1179} {0.36 GB}
+[  301.0s]   920 / 1278 complements; {'G_T idempotent: True': 920, 'G_T non-zero: True': 920, 'summand: whole, multiplicity 1': 5720, 'summand: complement, multiplicity 1': 1208} {0.37 GB}
+[  309.4s]   940 / 1278 complements; {'G_T idempotent: True': 940, 'G_T non-zero: True': 940, 'summand: whole, multiplicity 1': 5902, 'summand: complement, multiplicity 1': 1255} {0.38 GB}
+[  312.8s]   960 / 1278 complements; {'G_T idempotent: True': 960, 'G_T non-zero: True': 960, 'summand: whole, multiplicity 1': 5995, 'summand: complement, multiplicity 1': 1279} {0.38 GB}
+[  320.5s]   980 / 1278 complements; {'G_T idempotent: True': 980, 'G_T non-zero: True': 980, 'summand: whole, multiplicity 1': 6136, 'summand: complement, multiplicity 1': 1324} {0.40 GB}
+[  326.1s]   1000 / 1278 complements; {'G_T idempotent: True': 1000, 'G_T non-zero: True': 1000, 'summand: whole, multiplicity 1': 6296, 'summand: complement, multiplicity 1': 1364} {0.41 GB}
+[  334.0s]   1020 / 1278 complements; {'G_T idempotent: True': 1020, 'G_T non-zero: True': 1020, 'summand: whole, multiplicity 1': 6449, 'summand: complement, multiplicity 1': 1406} {0.42 GB}
+[  335.8s]   1040 / 1278 complements; {'G_T idempotent: True': 1040, 'G_T non-zero: True': 1040, 'summand: whole, multiplicity 1': 6526, 'summand: complement, multiplicity 1': 1421} {0.42 GB}
+[  337.4s]   1060 / 1278 complements; {'G_T idempotent: True': 1060, 'G_T non-zero: True': 1060, 'summand: whole, multiplicity 1': 6664, 'summand: complement, multiplicity 1': 1441} {0.42 GB}
+[  339.4s]   1080 / 1278 complements; {'G_T idempotent: True': 1080, 'G_T non-zero: True': 1080, 'summand: whole, multiplicity 1': 6803, 'summand: complement, multiplicity 1': 1456} {0.42 GB}
+[  346.3s]   1100 / 1278 complements; {'G_T idempotent: True': 1100, 'G_T non-zero: True': 1100, 'summand: whole, multiplicity 1': 6950, 'summand: complement, multiplicity 1': 1479} {0.43 GB}
+[  349.1s]   1120 / 1278 complements; {'G_T idempotent: True': 1120, 'G_T non-zero: True': 1120, 'summand: whole, multiplicity 1': 7080, 'summand: complement, multiplicity 1': 1499} {0.43 GB}
+[  353.8s]   1140 / 1278 complements; {'G_T idempotent: True': 1140, 'G_T non-zero: True': 1140, 'summand: whole, multiplicity 1': 7246, 'summand: complement, multiplicity 1': 1533} {0.43 GB}
+[  356.3s]   1160 / 1278 complements; {'G_T idempotent: True': 1160, 'G_T non-zero: True': 1160, 'summand: whole, multiplicity 1': 7369, 'summand: complement, multiplicity 1': 1565} {0.44 GB}
+[  359.0s]   1180 / 1278 complements; {'G_T idempotent: True': 1180, 'G_T non-zero: True': 1180, 'summand: whole, multiplicity 1': 7501, 'summand: complement, multiplicity 1': 1588} {0.45 GB}
+[  364.5s]   1200 / 1278 complements; {'G_T idempotent: True': 1200, 'G_T non-zero: True': 1200, 'summand: whole, multiplicity 1': 7642, 'summand: complement, multiplicity 1': 1619} {0.45 GB}
+[  369.6s]   1220 / 1278 complements; {'G_T idempotent: True': 1220, 'G_T non-zero: True': 1220, 'summand: whole, multiplicity 1': 7815, 'summand: complement, multiplicity 1': 1668} {0.46 GB}
+[  375.6s]   1240 / 1278 complements; {'G_T idempotent: True': 1240, 'G_T non-zero: True': 1240, 'summand: whole, multiplicity 1': 7964, 'summand: complement, multiplicity 1': 1699} {0.47 GB}
+[  378.0s]   1260 / 1278 complements; {'G_T idempotent: True': 1260, 'G_T non-zero: True': 1260, 'summand: whole, multiplicity 1': 8103, 'summand: complement, multiplicity 1': 1718} {0.48 GB}
+[  380.2s]   1278 / 1278 complements; {'G_T idempotent: True': 1278, 'G_T non-zero: True': 1278, 'summand: whole, multiplicity 1': 8229, 'summand: complement, multiplicity 1': 1733} {0.48 GB}
+[  380.2s] RESULT A6_w3: {0.48 GB}
+[  380.2s]      1278  G_T idempotent: True {0.48 GB}
+[  380.2s]      1278  G_T non-zero: True {0.48 GB}
+[  380.2s]      1733  summand: complement, multiplicity 1 {0.48 GB}
+[  380.2s]      8229  summand: whole, multiplicity 1 {0.48 GB}
+[  380.2s]    lambda values: {'-1': 5020, '1': 4942} {0.48 GB}
+[  380.4s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/idem_A6_w3.json.gz {0.48 GB}
+# watchdog: exit 0 after 381 s, peak resident memory of the process tree 0.48 GB

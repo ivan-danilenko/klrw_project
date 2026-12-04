@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/39_selftest.py D5_w5 30 8 | mem limit 2.0 GB | timeout 3600 s | start 2026-12-03 18:19:21
+[    2.0s] D5_w5: 1630 states, |G| = 48 {0.24 GB}
+[   12.0s]   5 pairs: {'push-pull (noinv): keys compared all equal': 2, 'composite: keys compared all equal': 5, 'comp_base (all classes) = full composite at the base point: True': 5, 'comp_base (wanted classes) = full composite: True': 5, 'nonzero push-pull': 5, 'control (one coefficient + 1) detected: True': 5, 'push-pull (inv): keys compared all equal': 3} {0.26 GB}
+[   18.1s]   10 pairs: {'push-pull (noinv): keys compared all equal': 5, 'composite: keys compared all equal': 10, 'comp_base (all classes) = full composite at the base point: True': 10, 'comp_base (wanted classes) = full composite: True': 10, 'nonzero push-pull': 10, 'control (one coefficient + 1) detected: True': 10, 'push-pull (inv): keys compared all equal': 5} {0.26 GB}
+[   23.9s]   15 pairs: {'push-pull (noinv): keys compared all equal': 8, 'composite: keys compared all equal': 15, 'comp_base (all classes) = full composite at the base point: True': 15, 'comp_base (wanted classes) = full composite: True': 15, 'nonzero push-pull': 15, 'control (one coefficient + 1) detected: True': 15, 'push-pull (inv): keys compared all equal': 7} {0.26 GB}
+[   33.6s]   20 pairs: {'push-pull (noinv): keys compared all equal': 11, 'composite: keys compared all equal': 20, 'comp_base (all classes) = full composite at the base point: True': 20, 'comp_base (wanted classes) = full composite: True': 20, 'nonzero push-pull': 20, 'control (one coefficient + 1) detected: True': 20, 'push-pull (inv): keys compared all equal': 9} {0.27 GB}
+[  113.4s]   25 pairs: {'push-pull (noinv): keys compared all equal': 13, 'composite: keys compared all equal': 25, 'comp_base (all classes) = full composite at the base point: True': 25, 'comp_base (wanted classes) = full composite: True': 25, 'nonzero push-pull': 25, 'control (one coefficient + 1) detected: True': 25, 'push-pull (inv): keys compared all equal': 12} {0.35 GB}
+[  118.0s]   30 pairs: {'push-pull (noinv): keys compared all equal': 17, 'composite: keys compared all equal': 30, 'comp_base (all classes) = full composite at the base point: True': 30, 'comp_base (wanted classes) = full composite: True': 30, 'nonzero push-pull': 30, 'control (one coefficient + 1) detected: True': 30, 'push-pull (inv): keys compared all equal': 13} {0.35 GB}
+[  118.0s] RESULT D5_w5: {0.35 GB}
+[  118.0s]       30  comp_base (all classes) = full composite at the base point: True {0.35 GB}
+[  118.0s]       30  comp_base (wanted classes) = full composite: True {0.35 GB}
+[  118.0s]       30  composite: keys compared all equal {0.35 GB}
+[  118.0s]       30  control (one coefficient + 1) detected: True {0.35 GB}
+[  118.0s]       30  nonzero push-pull {0.35 GB}
+[  118.0s]       13  push-pull (inv): keys compared all equal {0.35 GB}
+[  118.0s]       17  push-pull (noinv): keys compared all equal {0.35 GB}
+# watchdog: exit 0 after 118 s, peak resident memory of the process tree 0.35 GB

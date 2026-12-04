@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/39_arrows.py D6_w1 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 18:31:51
+[    0.2s] D6_w1: 1624 types (0 complements), 19366 arrows (source cartan_D6_w1.json.gz); doing 19366 {0.14 GB}
+[    0.9s]   2000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 2000, 'WW: Z != 0: True': 2000, 'WW: arrows with a same-colour inversion': 74} {0.14 GB}
+[    1.6s]   4000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 4000, 'WW: Z != 0: True': 4000, 'WW: arrows with a same-colour inversion': 93} {0.14 GB}
+[    2.3s]   6000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 6000, 'WW: Z != 0: True': 6000, 'WW: arrows with a same-colour inversion': 112} {0.14 GB}
+[    3.2s]   8000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 8000, 'WW: Z != 0: True': 8000, 'WW: arrows with a same-colour inversion': 180} {0.14 GB}
+[    4.0s]   10000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 10000, 'WW: Z != 0: True': 10000, 'WW: arrows with a same-colour inversion': 306} {0.14 GB}
+[    4.8s]   12000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 12000, 'WW: Z != 0: True': 12000, 'WW: arrows with a same-colour inversion': 461} {0.15 GB}
+[    5.7s]   14000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 14000, 'WW: Z != 0: True': 14000, 'WW: arrows with a same-colour inversion': 508} {0.15 GB}
+[    6.5s]   16000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 16000, 'WW: Z != 0: True': 16000, 'WW: arrows with a same-colour inversion': 508} {0.16 GB}
+[    7.2s]   18000 / 19366 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 18000, 'WW: Z != 0: True': 18000, 'WW: arrows with a same-colour inversion': 573} {0.16 GB}
+[    7.7s] RESULT D6_w1: {0.17 GB}
+[    7.7s]     19366  WW: Z != 0: True {0.17 GB}
+[    7.7s]       582  WW: arrows with a same-colour inversion {0.17 GB}
+[    7.7s]     19366  WW: exactly one delta=1 coset and min delta >= 1: True {0.17 GB}
+[    8.0s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/arrows_D6_w1.json.gz {0.17 GB}
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.15 GB

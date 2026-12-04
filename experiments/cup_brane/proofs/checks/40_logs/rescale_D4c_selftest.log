@@ -1,0 +1,16 @@
+# watchdog: sage -python proofs/checks/40_rescale.py D4c selftest | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 18:17:16
+# 40_rescale.py case=D4c type=['D', 4] black=[2, 4, 2] reds=['W1', 'W3'] root=1 mode=selftest control=None
+# lam: {1: {}, 2: {'t_2_1': 1, 't_1_2': -1}, 3: {'t_2_1': 1, 't_1_2': -1, 't_3_2': 1, 't_2_3': -1}, 4: {'t_2_1': 1, 't_1_2': -1, 't_4_2': 1, 't_2_4': -1}}
+# states: 30
+A2         pass    72  fail     0
+A3         pass   180  fail     0
+A4diff     pass   120  fail     0
+A4same1    pass    12  fail     0
+A4same2    pass    12  fail     0
+A5         pass   108  fail     0
+A6         pass    60  fail     0
+A6defect   pass     3  fail     0
+idem2      pass    12  fail     0
+# total relation instances: 579 pass, 0 fail; 0.1 s
+RESULT: PASS
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

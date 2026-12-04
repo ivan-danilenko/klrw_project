@@ -1,0 +1,27 @@
+# watchdog: sage -python proofs/checks/39_koszul.py A5_w3 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 18:29:32
+[    9.8s] (a) quotients V(x)V/R: 79784 blocks; dim = [q^2]C' at all blocks with 2-paths except 0 [] [5s] {0.46 GB}
+[   10.1s]    h = 2: 62 types, 62 vectors [5s] {0.47 GB}
+[   10.6s]    h = 3: 147 types, 171 vectors [6s] {0.47 GB}
+[   11.6s]    h = 4: 254 types, 377 vectors [7s] {0.47 GB}
+[   13.1s]    h = 5: 371 types, 670 vectors [8s] {0.47 GB}
+[   15.6s]    h = 6: 489 types, 1028 vectors [11s] {0.48 GB}
+[   18.9s]    h = 7: 521 types, 1353 vectors [14s] {0.50 GB}
+[   23.3s]    h = 8: 579 types, 1678 vectors [18s] {0.53 GB}
+[   33.0s]    h = 9: 541 types, 1644 vectors [28s] {0.58 GB}
+[   40.0s]    h = 10: 579 types, 1678 vectors [35s] {0.60 GB}
+[   47.5s]    h = 11: 521 types, 1353 vectors [43s] {0.66 GB}
+[   53.1s]    h = 12: 489 types, 1028 vectors [48s] {0.67 GB}
+[   57.1s]    h = 13: 371 types, 670 vectors [52s] {0.68 GB}
+[   59.4s]    h = 14: 254 types, 377 vectors [54s] {0.69 GB}
+[   60.9s]    h = 15: 147 types, 171 vectors [56s] {0.69 GB}
+[   61.6s]    h = 16: 62 types, 62 vectors [57s] {0.69 GB}
+[   62.6s]    h = 17: 21 types, 21 vectors [58s] {0.69 GB}
+[   62.9s]    h = 18: 1 types, 1 vectors [58s] {0.69 GB}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_koszul.py", line 245, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_koszul.py", line 198, in main
+    twoN = 2 * tl["N"]
+               ~~^^^^^
+KeyError: 'N'
+# watchdog: exit 1 after 65 s, peak resident memory of the process tree 0.69 GB

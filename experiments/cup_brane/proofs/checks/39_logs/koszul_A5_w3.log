@@ -1,0 +1,27 @@
+# watchdog: sage -python proofs/checks/39_koszul.py A5_w3 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 18:30:43
+[   10.0s] (a) quotients V(x)V/R: 79784 blocks; dim = [q^2]C' at all blocks with 2-paths except 0 [] [5s] {0.47 GB}
+[   10.4s]    h = 2: 62 types, 62 vectors [5s] {0.47 GB}
+[   11.0s]    h = 3: 147 types, 171 vectors [6s] {0.47 GB}
+[   11.9s]    h = 4: 254 types, 377 vectors [7s] {0.47 GB}
+[   13.4s]    h = 5: 371 types, 670 vectors [8s] {0.48 GB}
+[   15.8s]    h = 6: 489 types, 1028 vectors [11s] {0.48 GB}
+[   19.2s]    h = 7: 521 types, 1353 vectors [14s] {0.50 GB}
+[   24.1s]    h = 8: 579 types, 1678 vectors [19s] {0.53 GB}
+[   30.8s]    h = 9: 541 types, 1644 vectors [26s] {0.57 GB}
+[   39.8s]    h = 10: 579 types, 1678 vectors [35s] {0.60 GB}
+[   45.3s]    h = 11: 521 types, 1353 vectors [40s] {0.66 GB}
+[   49.0s]    h = 12: 489 types, 1028 vectors [44s] {0.67 GB}
+[   51.3s]    h = 13: 371 types, 670 vectors [46s] {0.68 GB}
+[   52.7s]    h = 14: 254 types, 377 vectors [48s] {0.69 GB}
+[   53.6s]    h = 15: 147 types, 171 vectors [49s] {0.69 GB}
+[   54.0s]    h = 16: 62 types, 62 vectors [49s] {0.69 GB}
+[   54.3s]    h = 17: 21 types, 21 vectors [49s] {0.69 GB}
+[   54.4s]    h = 18: 1 types, 1 vectors [49s] {0.69 GB}
+[   54.4s] (b) Koszul spaces at the cover: total 12366; = predicted terms (26.6) at every (T, h): True (differences at 0: []); by h [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1] {0.70 GB}
+[   54.5s] complex: 12366 summands, 170887 components; arrows used 13772 of 13772 [49s] {0.72 GB}
+[   54.6s] Ext(L, L) (summands of the cover type by level; no component joins two of them, as at 36): [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] {0.72 GB}
+[   56.9s] (c) re-reading /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A5_w3.json.gz: 12366 summands, 170887 components {0.77 GB}
+[   61.8s] (c) {'level 0 = the cover summand alone': 1, 'components with correct types, levels, non-zero coefficient': 170887, '(T, h >= 1) blocks with iota_h of full row rank (exact over Q)': 5430}; summands of level >= 1 without a component: 0; blocks NOT of full rank: 0 [] [5s] {0.79 GB}
+[   61.8s] (c) generator maps iota_h injective at every (T, h) of the written file: True {0.79 GB}
+[   61.8s] RESULT A5_w3: terms equal (26.6): True; injective (real check on the written file): True; quotient dims = [q^2]C': True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A5_w3.json.gz [57s] {0.79 GB}
+# watchdog: exit 0 after 62 s, peak resident memory of the process tree 0.79 GB

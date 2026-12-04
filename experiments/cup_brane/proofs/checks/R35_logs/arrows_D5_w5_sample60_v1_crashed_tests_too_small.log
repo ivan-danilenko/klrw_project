@@ -16,3 +16,4 @@ Traceback (most recent call last):
            ^^^^^
 TypeError: 'NoneType' object is not callable
 # watchdog: exit 1 after 528 s, peak resident memory of the process tree 0.27 GB
+# NOTE (R35, 18:30): this run crashed (exit 1) because the default test polynomials saw no non-zero sandwich at a complement summand (type 1623 resp. a leading-state summand); superseded by arrows_D5_w5_sample60_v2.log (adaptive extended test sets)

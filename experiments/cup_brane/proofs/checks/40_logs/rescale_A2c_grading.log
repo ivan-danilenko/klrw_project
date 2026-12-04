@@ -1,0 +1,5 @@
+# watchdog: sage -python proofs/checks/40_rescale.py A2c grading | mem limit 2.0 GB | timeout 600 s | start 2026-12-03 18:31:10
+# 40_rescale.py case=A2c type=['A', 2] black=[1, 2] reds=['W1', 'W2'] root=2 mode=grading control=None
+grading    pass   480  fail     0
+RESULT: PASS
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.24 GB

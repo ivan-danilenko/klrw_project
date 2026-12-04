@@ -1,0 +1,57 @@
+# watchdog: sage -python proofs/checks/39_arrows.py D5_w5 --compare | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 18:25:47
+[    0.7s] D5_w5: 1630 types (76 complements), 21354 arrows (source cartan_D5_w5.json.gz); doing 21354 {0.14 GB}
+[    1.1s] front 35's rule table: /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/R35_parts/mirror/checks/35_data/arrowrule_D5_w5.json (21354 arrows) {0.20 GB}
+[    4.2s]   2000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 1907, 'WW: Z != 0: True': 1907, 'WW: arrows with a same-colour inversion': 77, 'WW: Z / stored canonical arrow = 1': 1907, 'WC: number of delta=1 cosets 1': 64, 'WC: Rule SHORT defined (a non-zero sandwich): True': 93, 'WC: min delta >= 0: True': 93, "WC: coset = front 35's table: True": 93, 'WC: arrows with a same-colour inversion': 9, 'WC: Z / stored canonical arrow = 1': 93, 'WC: number of delta=1 cosets 2': 18, 'WC: number of delta=1 cosets 3': 5, 'WC: number of delta=1 cosets 5': 2, 'WC: number of delta=1 cosets 4': 2, 'WC: number of delta=1 cosets 7': 2} {0.21 GB}
+[    6.7s]   4000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 3826, 'WW: Z != 0: True': 3826, 'WW: arrows with a same-colour inversion': 177, 'WW: Z / stored canonical arrow = 1': 3826, 'WC: number of delta=1 cosets 1': 105, 'WC: Rule SHORT defined (a non-zero sandwich): True': 174, 'WC: min delta >= 0: True': 174, "WC: coset = front 35's table: True": 174, 'WC: arrows with a same-colour inversion': 23, 'WC: Z / stored canonical arrow = 1': 174, 'WC: number of delta=1 cosets 2': 43, 'WC: number of delta=1 cosets 3': 13, 'WC: number of delta=1 cosets 5': 4, 'WC: number of delta=1 cosets 4': 7, 'WC: number of delta=1 cosets 7': 2} {0.21 GB}
+[    9.0s]   6000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 5656, 'WW: Z != 0: True': 5656, 'WW: arrows with a same-colour inversion': 247, 'WW: Z / stored canonical arrow = 1': 5656, 'WC: number of delta=1 cosets 1': 198, 'WC: Rule SHORT defined (a non-zero sandwich): True': 344, 'WC: min delta >= 0: True': 344, "WC: coset = front 35's table: True": 344, 'WC: arrows with a same-colour inversion': 57, 'WC: Z / stored canonical arrow = 1': 344, 'WC: number of delta=1 cosets 2': 60, 'WC: number of delta=1 cosets 3': 43, 'WC: number of delta=1 cosets 5': 10, 'WC: number of delta=1 cosets 4': 22, 'WC: number of delta=1 cosets 7': 6, 'WC: number of delta=1 cosets 6': 5} {0.21 GB}
+[   11.1s]   8000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 7546, 'WW: Z != 0: True': 7546, 'WW: arrows with a same-colour inversion': 321, 'WW: Z / stored canonical arrow = 1': 7546, 'WC: number of delta=1 cosets 1': 274, 'WC: Rule SHORT defined (a non-zero sandwich): True': 454, 'WC: min delta >= 0: True': 454, "WC: coset = front 35's table: True": 454, 'WC: arrows with a same-colour inversion': 72, 'WC: Z / stored canonical arrow = 1': 454, 'WC: number of delta=1 cosets 2': 77, 'WC: number of delta=1 cosets 3': 51, 'WC: number of delta=1 cosets 5': 14, 'WC: number of delta=1 cosets 4': 25, 'WC: number of delta=1 cosets 7': 8, 'WC: number of delta=1 cosets 6': 5} {0.21 GB}
+[   13.4s]   10000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 9484, 'WW: Z != 0: True': 9484, 'WW: arrows with a same-colour inversion': 410, 'WW: Z / stored canonical arrow = 1': 9484, 'WC: number of delta=1 cosets 1': 301, 'WC: Rule SHORT defined (a non-zero sandwich): True': 516, 'WC: min delta >= 0: True': 516, "WC: coset = front 35's table: True": 516, 'WC: arrows with a same-colour inversion': 110, 'WC: Z / stored canonical arrow = 1': 516, 'WC: number of delta=1 cosets 2': 95, 'WC: number of delta=1 cosets 3': 60, 'WC: number of delta=1 cosets 5': 19, 'WC: number of delta=1 cosets 4': 27, 'WC: number of delta=1 cosets 7': 9, 'WC: number of delta=1 cosets 6': 5} {0.21 GB}
+[   15.8s]   12000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 11349, 'WW: Z != 0: True': 11349, 'WW: arrows with a same-colour inversion': 556, 'WW: Z / stored canonical arrow = 1': 11349, 'WC: number of delta=1 cosets 1': 361, 'WC: Rule SHORT defined (a non-zero sandwich): True': 651, 'WC: min delta >= 0: True': 651, "WC: coset = front 35's table: True": 651, 'WC: arrows with a same-colour inversion': 155, 'WC: Z / stored canonical arrow = 1': 651, 'WC: number of delta=1 cosets 2': 121, 'WC: number of delta=1 cosets 3': 77, 'WC: number of delta=1 cosets 5': 29, 'WC: number of delta=1 cosets 4': 43, 'WC: number of delta=1 cosets 7': 14, 'WC: number of delta=1 cosets 6': 6} {0.21 GB}
+[   17.9s]   14000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 13270, 'WW: Z != 0: True': 13270, 'WW: arrows with a same-colour inversion': 664, 'WW: Z / stored canonical arrow = 1': 13270, 'WC: number of delta=1 cosets 1': 411, 'WC: Rule SHORT defined (a non-zero sandwich): True': 730, 'WC: min delta >= 0: True': 730, "WC: coset = front 35's table: True": 730, 'WC: arrows with a same-colour inversion': 174, 'WC: Z / stored canonical arrow = 1': 730, 'WC: number of delta=1 cosets 2': 134, 'WC: number of delta=1 cosets 3': 84, 'WC: number of delta=1 cosets 5': 31, 'WC: number of delta=1 cosets 4': 46, 'WC: number of delta=1 cosets 7': 16, 'WC: number of delta=1 cosets 6': 7, 'WC: number of delta=1 cosets 8': 1} {0.21 GB}
+[   20.0s]   16000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 15168, 'WW: Z != 0: True': 15168, 'WW: arrows with a same-colour inversion': 803, 'WW: Z / stored canonical arrow = 1': 15168, 'WC: number of delta=1 cosets 1': 486, 'WC: Rule SHORT defined (a non-zero sandwich): True': 832, 'WC: min delta >= 0: True': 832, "WC: coset = front 35's table: True": 832, 'WC: arrows with a same-colour inversion': 192, 'WC: Z / stored canonical arrow = 1': 832, 'WC: number of delta=1 cosets 2': 144, 'WC: number of delta=1 cosets 3': 98, 'WC: number of delta=1 cosets 5': 33, 'WC: number of delta=1 cosets 4': 46, 'WC: number of delta=1 cosets 7': 17, 'WC: number of delta=1 cosets 6': 7, 'WC: number of delta=1 cosets 8': 1} {0.21 GB}
+[   22.3s]   18000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 17093, 'WW: Z != 0: True': 17093, 'WW: arrows with a same-colour inversion': 1011, 'WW: Z / stored canonical arrow = 1': 17093, 'WC: number of delta=1 cosets 1': 529, 'WC: Rule SHORT defined (a non-zero sandwich): True': 907, 'WC: min delta >= 0: True': 907, "WC: coset = front 35's table: True": 907, 'WC: arrows with a same-colour inversion': 224, 'WC: Z / stored canonical arrow = 1': 907, 'WC: number of delta=1 cosets 2': 161, 'WC: number of delta=1 cosets 3': 104, 'WC: number of delta=1 cosets 5': 36, 'WC: number of delta=1 cosets 4': 50, 'WC: number of delta=1 cosets 7': 19, 'WC: number of delta=1 cosets 6': 7, 'WC: number of delta=1 cosets 8': 1} {0.21 GB}
+[   24.3s]   20000 / 21354 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 19049, 'WW: Z != 0: True': 19049, 'WW: arrows with a same-colour inversion': 1154, 'WW: Z / stored canonical arrow = 1': 19049, 'WC: number of delta=1 cosets 1': 567, 'WC: Rule SHORT defined (a non-zero sandwich): True': 951, 'WC: min delta >= 0: True': 951, "WC: coset = front 35's table: True": 951, 'WC: arrows with a same-colour inversion': 229, 'WC: Z / stored canonical arrow = 1': 951, 'WC: number of delta=1 cosets 2': 163, 'WC: number of delta=1 cosets 3': 108, 'WC: number of delta=1 cosets 5': 36, 'WC: number of delta=1 cosets 4': 50, 'WC: number of delta=1 cosets 7': 19, 'WC: number of delta=1 cosets 6': 7, 'WC: number of delta=1 cosets 8': 1} {0.21 GB}
+[   28.3s] RESULT D5_w5: {0.21 GB}
+[   28.3s]        40  CC: Rule SHORT defined (a non-zero sandwich): True {0.21 GB}
+[   28.3s]        40  CC: Z / stored canonical arrow = 1 {0.21 GB}
+[   28.3s]        14  CC: arrows with a same-colour inversion {0.21 GB}
+[   28.3s]        40  CC: coset = front 35's table: True {0.21 GB}
+[   28.3s]        40  CC: min delta >= 0: True {0.21 GB}
+[   28.3s]         8  CC: number of delta=1 cosets 1 {0.21 GB}
+[   28.3s]         8  CC: number of delta=1 cosets 2 {0.21 GB}
+[   28.3s]         8  CC: number of delta=1 cosets 3 {0.21 GB}
+[   28.3s]         2  CC: number of delta=1 cosets 4 {0.21 GB}
+[   28.3s]         6  CC: number of delta=1 cosets 5 {0.21 GB}
+[   28.3s]         8  CC: number of delta=1 cosets 7 {0.21 GB}
+[   28.3s]       965  CW: Rule SHORT defined (a non-zero sandwich): True {0.21 GB}
+[   28.3s]       965  CW: Z / stored canonical arrow = 1 {0.21 GB}
+[   28.3s]       233  CW: arrows with a same-colour inversion {0.21 GB}
+[   28.3s]       965  CW: coset = front 35's table: True {0.21 GB}
+[   28.3s]       965  CW: min delta >= 0: True {0.21 GB}
+[   28.3s]       579  CW: number of delta=1 cosets 1 {0.21 GB}
+[   28.3s]       165  CW: number of delta=1 cosets 2 {0.21 GB}
+[   28.3s]       108  CW: number of delta=1 cosets 3 {0.21 GB}
+[   28.3s]        50  CW: number of delta=1 cosets 4 {0.21 GB}
+[   28.3s]        36  CW: number of delta=1 cosets 5 {0.21 GB}
+[   28.3s]         7  CW: number of delta=1 cosets 6 {0.21 GB}
+[   28.3s]        19  CW: number of delta=1 cosets 7 {0.21 GB}
+[   28.3s]         1  CW: number of delta=1 cosets 8 {0.21 GB}
+[   28.3s]       965  WC: Rule SHORT defined (a non-zero sandwich): True {0.21 GB}
+[   28.3s]       965  WC: Z / stored canonical arrow = 1 {0.21 GB}
+[   28.3s]       233  WC: arrows with a same-colour inversion {0.21 GB}
+[   28.3s]       965  WC: coset = front 35's table: True {0.21 GB}
+[   28.3s]       965  WC: min delta >= 0: True {0.21 GB}
+[   28.3s]       579  WC: number of delta=1 cosets 1 {0.21 GB}
+[   28.3s]       165  WC: number of delta=1 cosets 2 {0.21 GB}
+[   28.3s]       108  WC: number of delta=1 cosets 3 {0.21 GB}
+[   28.3s]        50  WC: number of delta=1 cosets 4 {0.21 GB}
+[   28.3s]        36  WC: number of delta=1 cosets 5 {0.21 GB}
+[   28.3s]         7  WC: number of delta=1 cosets 6 {0.21 GB}
+[   28.3s]        19  WC: number of delta=1 cosets 7 {0.21 GB}
+[   28.3s]         1  WC: number of delta=1 cosets 8 {0.21 GB}
+[   28.3s]     19384  WW: Z != 0: True {0.21 GB}
+[   28.3s]     19384  WW: Z / stored canonical arrow = 1 {0.21 GB}
+[   28.3s]      1194  WW: arrows with a same-colour inversion {0.21 GB}
+[   28.3s]     19384  WW: exactly one delta=1 coset and min delta >= 1: True {0.21 GB}
+[   28.6s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/arrows_D5_w5.json.gz {0.21 GB}
+# watchdog: exit 0 after 29 s, peak resident memory of the process tree 0.21 GB

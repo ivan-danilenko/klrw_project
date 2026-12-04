@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/40_rescale.py D4a image --control B | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 18:17:41
+# 40_rescale.py case=D4a type=['D', 4] black=[1, 2, 3, 4] reds=['W1'] root=2 mode=image control=B
+# lam: {1: {'t_1_2': 1, 't_2_1': -1}, 2: {}, 3: {'t_3_2': 1, 't_2_3': -1}, 4: {'t_4_2': 1, 't_2_4': -1}}
+# states: 120
+A2         pass   360  fail     0
+A3         pass  1152  fail     0
+A4diff     pass   768  fail     0
+A5         pass   432  fail    48
+A6         pass   360  fail     0
+# first failures: ('W1 1 2 3 4', 'A5', [(1, [('p', 1), ('p', 1)], {}), (-1, [('x', 2)], {'u_1': 1})])
+# first failures: ('W1 1 2 4 3', 'A5', [(1, [('p', 1), ('p', 1)], {}), (-1, [('x', 2)], {'u_1': 1})])
+# first failures: ('W1 1 3 2 4', 'A5', [(1, [('p', 1), ('p', 1)], {}), (-1, [('x', 2)], {'u_1': 1})])
+# first failures: ('W1 1 3 4 2', 'A5', [(1, [('p', 1), ('p', 1)], {}), (-1, [('x', 2)], {'u_1': 1})])
+# first failures: ('W1 1 4 2 3', 'A5', [(1, [('p', 1), ('p', 1)], {}), (-1, [('x', 2)], {'u_1': 1})])
+# total relation instances: 3072 pass, 48 fail; 0.4 s
+RESULT: FAIL
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

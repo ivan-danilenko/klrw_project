@@ -65,7 +65,7 @@ def main():
         parts = []
         for V in S:
             res = B.split(l, V)
-            assert res is not None
+            assert res is not None, (U, V)
             aV, bV, lam, info = res
             assert lam is not None and lam != 0
             parts.append((aV, bV, lam))
@@ -82,18 +82,26 @@ def main():
         gs = P.json_element(x, C.P0["g_json"][U])
         tx = B.T(x)
         u = v = None
-        for c in [c for c in L.double_cosets(C.adj, l, x) if c["delta"] == 0]:
-            phi = P.pushpull(l, x, c["d"])
-            cand = (lambda f, phi=phi: gs(phi(gl(f))))
-            if any(cand(f) != 0 for f in tl):
-                u = cand
-                break
-        for c in [c for c in L.double_cosets(C.adj, x, l) if c["delta"] == 0]:
-            phi = P.pushpull(x, l, c["d"])
-            cand = (lambda f, phi=phi: gl(phi(gs(f))))
-            if any(cand(f) != 0 for f in tx):
-                v = cand
-                break
+        for attempt in (0, 1):
+            if attempt == 1:
+                if u is not None and v is not None:
+                    break
+                tl, tx = tl + B.T2(l), tx + B.T2(x)        # extended test sets
+                st2["extended test sets needed for the isomorphism test"] += 1
+            if u is None:
+                for c in [c for c in L.double_cosets(C.adj, l, x) if c["delta"] == 0]:
+                    phi = P.pushpull(l, x, c["d"])
+                    cand = (lambda f, phi=phi: gs(phi(gl(f))))
+                    if any(cand(f) != 0 for f in tl):
+                        u = cand
+                        break
+            if v is None:
+                for c in [c for c in L.double_cosets(C.adj, x, l) if c["delta"] == 0]:
+                    phi = P.pushpull(x, l, c["d"])
+                    cand = (lambda f, phi=phi: gl(phi(gs(f))))
+                    if any(cand(f) != 0 for f in tx):
+                        v = cand
+                        break
         iso = None
         if u is not None and v is not None:
             cs = set()

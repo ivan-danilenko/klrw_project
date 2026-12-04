@@ -656,3 +656,62 @@ def short_key(c):
     """Rule SHORT order (35_arrowrule): the length of the shortest dot-free braid of the coset in the arrow degree,
     l(d) - N_d (26 Lemma 26.2)"""
     return len(bubble(c["d"])) - c["Nd"]
+
+
+def comp_class_full(E, A, B, s, kap):
+    """'first A (on M_s, full) then B (full)': the coefficient of the class kap at every point, array (Q, nG)"""
+    rep = E.rep_table(s)
+    acc = np.zeros((E.Q, E.nG), dtype=np.int64)
+    for sg, b in B.items():
+        a = A.get(int(rep[E.mul[E.inv[sg], kap]]))
+        if a is not None:
+            acc += (a[:, E.mul[:, sg]] * b) % P
+    return acc % P
+
+
+def left_kernel_frac(Xm, k):
+    """basis (RREF) of {mu in Q^k : mu X = 0} for a k x b matrix of Fractions"""
+    if k == 0:
+        return []
+    b = len(Xm[0]) if Xm else 0
+    M = [[Fraction(x) for x in Xm[i]] + [Fraction(int(i == j)) for j in range(k)] for i in range(k)]
+    r = 0
+    for c in range(b):
+        pr = next((i for i in range(r, k) if M[i][c] != 0), None)
+        if pr is None:
+            continue
+        M[r], M[pr] = M[pr], M[r]
+        iv = 1 / M[r][c]
+        M[r] = [x * iv for x in M[r]]
+        for i in range(k):
+            if i != r and M[i][c] != 0:
+                f = M[i][c]
+                M[i] = [x - f * y for x, y in zip(M[i], M[r])]
+        r += 1
+    ker = [row[b:] for row in M[r:]]
+    return rref_frac(ker)
+
+
+def rref_frac(rows):
+    M = [[Fraction(x) for x in r] for r in rows]
+    if not M:
+        return []
+    ncol = len(M[0])
+    r = 0
+    for c in range(ncol):
+        pr = next((i for i in range(r, len(M)) if M[i][c] != 0), None)
+        if pr is None:
+            continue
+        M[r], M[pr] = M[pr], M[r]
+        iv = 1 / M[r][c]
+        M[r] = [x * iv for x in M[r]]
+        for i in range(len(M)):
+            if i != r and M[i][c] != 0:
+                f = M[i][c]
+                M[i] = [x - f * y for x, y in zip(M[i], M[r])]
+        r += 1
+    return M[:r]
+
+
+def frac_rows_mod(rows):
+    return [[fr_mod(x) for x in r] for r in rows]

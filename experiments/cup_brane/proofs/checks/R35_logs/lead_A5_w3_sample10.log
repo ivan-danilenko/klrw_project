@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/R35_lead.py A5_w3 --sample 10 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 18:17:02
+[    2.1s]      15  shifted pair: cosets l->t_V (delta=-1, delta=+1) = (1, 0), t_V->l = (1, 0) {0.26 GB}
+[    2.1s] types without shifted slots tested: [1005, 1009, 1038, 1059, 1064, 1074, 1082, 1092, 1100, 1114] {0.26 GB}
+[   19.7s] U=1005 lead=W3 3 W3 3 2 1 4 3 2 5 4 |S|=5 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[   37.7s] U=1009 lead=5 3 W3 3 2 1 4 W3 3 2 4 |S|=5 idempotent True  u v = c g^lead with c no non-zero u or v {0.26 GB}
+[   48.2s] U=1038 lead=4 5 2 3 1 W3 3 2 4 3 W3 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[   64.3s] U=1059 lead=3 2 3 4 5 1 W3 3 2 4 W3 |S|=3 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  109.2s] U=1064 lead=5 3 2 3 4 1 2 W3 3 4 W3 |S|=6 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  122.0s] U=1074 lead=4 5 3 2 3 1 W3 W3 3 2 4 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  130.5s] U=1082 lead=5 4 3 3 1 2 W3 W3 3 2 4 |S|=2 idempotent True  u v = c g^lead with c ['-1'] {0.26 GB}
+[  183.7s] U=1092 lead=4 5 3 2 3 4 W3 3 2 1 W3 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  234.4s] U=1100 lead=4 5 3 1 2 3 W3 W3 3 2 4 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  443.1s] U=1114 lead=5 4 4 2 3 1 2 3 W3 W3 3 |S|=4 idempotent True  u v = c g^lead with c ['-1'] {0.26 GB}
+[  443.1s]       1  leading-state idempotent (own, Thm 35.2 at l): idempotent True, iso with stored None {0.26 GB}
+[  443.1s]       9  leading-state idempotent (own, Thm 35.2 at l): idempotent True, iso with stored True {0.26 GB}
+[  443.1s] done {0.26 GB}
+# watchdog: exit 0 after 443 s, peak resident memory of the process tree 0.25 GB

@@ -1,0 +1,8 @@
+# watchdog: sage -python proofs/checks/40_rescale.py D4a grading --control J0 | mem limit 2.0 GB | timeout 600 s | start 2026-12-03 18:31:18
+# 40_rescale.py case=D4a type=['D', 4] black=[1, 2, 3, 4] reds=['W1'] root=2 mode=grading control=J0
+grading    pass  2410  fail  2390
+# first failures: ('W1 1 2 3 4', '1 W1 2 3 4', {'q': Fraction(7, 1), 'eps1W': Fraction(1, 1), 'del2': Fraction(3, 1)}, {'q': Fraction(7, 1), 'del2': Fraction(7, 2)})
+# first failures: ('W1 1 2 3 4', 'W1 2 1 3 4', {'q': Fraction(1, 1), 'eps1_2': Fraction(-1, 1), 'del2': Fraction(1, 1)}, {'q': Fraction(1, 1), 'del2': Fraction(1, 2)})
+# first failures: ('W1 1 2 3 4', 'W1 1 3 2 4', {'q': Fraction(1, 1), 'eps2_3': Fraction(-1, 1), 'del2': Fraction(1, 1)}, {'q': Fraction(1, 1), 'del2': Fraction(1, 2)})
+RESULT: FAIL
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.23 GB

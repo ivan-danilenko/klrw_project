@@ -276,7 +276,11 @@ def main():
     case = a[0]
     compare = "--compare" in a
     controls = "--controls" in a
-    C = X.Case(case)
+    if "--pred" in a:
+        X.print_pred(a[a.index("--pred") + 1])
+    seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 39
+    gname = case if seed == 39 else "%s_s%d" % (case, seed)     # idempotents at another seed: separate folder
+    C = X.Case(case, seed=seed)
     E = C.E
     comps = [T for T in range(C.n) if not C.whole[T]]
     X.log("%s: %d types, %d complements, |G| = %d, Q = %d" % (case, C.n, len(comps), E.nG, E.Q))
@@ -288,7 +292,7 @@ def main():
 
     def Gget(W):
         if W not in built:
-            g = load_G(case, W)
+            g = load_G(gname, W)
             if g is None:
                 g = make(W)
             built[W] = g
@@ -305,7 +309,7 @@ def main():
                 Gget(W)
         G, infos = build(E, C, T, Gget, dec)
         infos_all[T] = infos
-        save_G(case, T, G)
+        save_G(gname, T, G)
         return G
     out = []
     for i, T in enumerate(comps):
@@ -350,8 +354,8 @@ def main():
         for W, inf in r["info"].items():
             lamc[inf.get("lam", "multi")] += 1
     X.log("   lambda values: %s" % dict(lamc))
-    X.jdump(dict(case=case, rows=out, stat=dict(stat)), os.path.join(X.DATA, "idem_%s.json.gz" % case))
-    X.log("wrote", os.path.join(X.DATA, "idem_%s.json.gz" % case))
+    X.jdump(dict(case=case, seed=seed, rows=out, stat=dict(stat)), os.path.join(X.DATA, "idem_%s.json.gz" % gname))
+    X.log("wrote", os.path.join(X.DATA, "idem_%s.json.gz" % gname))
 
 
 if __name__ == "__main__":

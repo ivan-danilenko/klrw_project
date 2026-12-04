@@ -1,0 +1,19 @@
+# watchdog: sage -python proofs/checks/39_idem.py A5_w3 --compare --controls | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 18:22:11
+[    0.1s] A5_w3: 1120 types, 117 complements, |G| = 24, Q = 8 {0.08 GB}
+[    1.8s]   20 / 117 complements; {'G_T idempotent: True': 20, 'G_T non-zero: True': 20, 'summand: whole, multiplicity 1': 62, 'G_T (formula) == stored idempotent: True': 20, 'controls (one summand doubled / omitted) detected': 138, 'controls run': 138, 'summand: complement, multiplicity 1': 7} {0.15 GB}
+[    4.6s]   40 / 117 complements; {'G_T idempotent: True': 40, 'G_T non-zero: True': 40, 'summand: whole, multiplicity 1': 130, 'G_T (formula) == stored idempotent: True': 40, 'controls (one summand doubled / omitted) detected': 294, 'controls run': 294, 'summand: complement, multiplicity 1': 17} {0.15 GB}
+[    6.3s]   60 / 117 complements; {'G_T idempotent: True': 60, 'G_T non-zero: True': 60, 'summand: whole, multiplicity 1': 189, 'G_T (formula) == stored idempotent: True': 60, 'controls (one summand doubled / omitted) detected': 434, 'controls run': 434, 'summand: complement, multiplicity 1': 28} {0.15 GB}
+[    8.5s]   80 / 117 complements; {'G_T idempotent: True': 80, 'G_T non-zero: True': 80, 'summand: whole, multiplicity 1': 256, 'G_T (formula) == stored idempotent: True': 80, 'controls (one summand doubled / omitted) detected': 590, 'controls run': 590, 'summand: complement, multiplicity 1': 39} {0.15 GB}
+[    9.7s]   100 / 117 complements; {'G_T idempotent: True': 100, 'G_T non-zero: True': 100, 'summand: whole, multiplicity 1': 322, 'G_T (formula) == stored idempotent: True': 100, 'controls (one summand doubled / omitted) detected': 736, 'controls run': 736, 'summand: complement, multiplicity 1': 46} {0.15 GB}
+[   11.1s]   117 / 117 complements; {'G_T idempotent: True': 117, 'G_T non-zero: True': 117, 'summand: whole, multiplicity 1': 382, 'G_T (formula) == stored idempotent: True': 117, 'controls (one summand doubled / omitted) detected': 870, 'controls run': 870, 'summand: complement, multiplicity 1': 53} {0.16 GB}
+[   11.1s] RESULT A5_w3: {0.16 GB}
+[   11.1s]       117  G_T (formula) == stored idempotent: True {0.16 GB}
+[   11.1s]       117  G_T idempotent: True {0.16 GB}
+[   11.1s]       117  G_T non-zero: True {0.16 GB}
+[   11.1s]       870  controls (one summand doubled / omitted) detected {0.16 GB}
+[   11.1s]       870  controls run {0.16 GB}
+[   11.1s]        53  summand: complement, multiplicity 1 {0.16 GB}
+[   11.1s]       382  summand: whole, multiplicity 1 {0.16 GB}
+[   11.1s]    lambda values: {'1': 213, '-1': 222} {0.16 GB}
+[   11.1s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/idem_A5_w3.json.gz {0.16 GB}
+# watchdog: exit 0 after 12 s, peak resident memory of the process tree 0.15 GB

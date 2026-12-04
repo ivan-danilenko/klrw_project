@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/40_rescale.py D4a image --control split | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 18:17:50
+# 40_rescale.py case=D4a type=['D', 4] black=[1, 2, 3, 4] reds=['W1'] root=2 mode=image control=split
+# lam: {1: {'t_1_2': 1, 't_2_1': -1}, 2: {}, 3: {'t_3_2': 1, 't_2_3': -1}, 4: {'t_4_2': 1, 't_2_4': -1}}
+# states: 120
+A2         pass   360  fail     0
+A3         pass  1152  fail     0
+A4diff     pass   768  fail     0
+A5         pass   480  fail     0
+A6         pass   360  fail     0
+# total relation instances: 3120 pass, 0 fail; 0.4 s
+RESULT: PASS
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.26 GB

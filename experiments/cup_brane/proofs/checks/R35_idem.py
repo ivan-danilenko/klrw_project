@@ -90,6 +90,14 @@ class Builder:
             self.tests[s] = L.run_symmetric_tests(self.P, s, nrand=3, deg=self.tests_deg, seed=hash(s) % 1000)
         return self.tests[s]
 
+    def T2(self, s):
+        """extended test set (degree <= 5, 8 random combinations), used only when the default set sees nothing"""
+        if not hasattr(self, "tests2"):
+            self.tests2 = {}
+        if s not in self.tests2:
+            self.tests2[s] = L.run_symmetric_tests(self.P, s, nrand=8, deg=5, seed=(hash(s) + 7) % 1000)
+        return self.tests2[s]
+
     def gfun(self, V):
         C, P = self.C, self.P
         if C.whole[V]:
@@ -143,7 +151,25 @@ class Builder:
                 b, info["b coset index"] = cand, k
                 break
         if a is None or b is None:
-            info["FAILED"] = "no non-zero a or b"
+            # retry with the extended test sets (the default ones may not see the V-coordinate)
+            info["extended tests"] = True
+            tx, tv = tx + self.T2(x), tv + self.T2(sV)
+            if a is None:
+                for k, c in enumerate([c for c in cxs if c["delta"] == 0]):
+                    phi = P.pushpull(x, sV, c["d"])
+                    cand = (lambda f, phi=phi: gV(phi(f)))
+                    if any(cand(f) != 0 for f in tx):
+                        a, info["a coset index"] = cand, k
+                        break
+            if b is None:
+                for k, c in enumerate([c for c in csx if c["delta"] == 0]):
+                    phi = P.pushpull(sV, x, c["d"])
+                    cand = (lambda f, phi=phi: phi(gV(f)))
+                    if any(cand(f) != 0 for f in tv):
+                        b, info["b coset index"] = cand, k
+                        break
+        if a is None or b is None:
+            info["FAILED"] = "no non-zero a or b (also with the extended tests)"
             return None
         lam = None
         ok = True

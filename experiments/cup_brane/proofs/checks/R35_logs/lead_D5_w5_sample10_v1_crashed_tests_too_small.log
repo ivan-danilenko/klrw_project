@@ -7,3 +7,13 @@
 [  202.8s] U=1582 lead=5 4 3 3 2 1 W5 W4 4 3 2 5 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
 [  215.9s] U=1584 lead=5 4 3 3 2 W5 5 W4 4 3 2 1 |S|=2 idempotent True  u v = c g^lead with c no non-zero u or v {0.27 GB}
 [  234.1s] U=1591 lead=5 3 2 3 4 1 W5 5 3 2 W4 4 |S|=3 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  258.3s] U=1597 lead=5 5 3 2 3 4 1 2 3 W5 W4 4 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_lead.py", line 122, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_lead.py", line 68, in main
+    assert res is not None
+           ^^^^^^^^^^^^^^^
+AssertionError
+# watchdog: exit 1 after 302 s, peak resident memory of the process tree 0.27 GB
+# NOTE (R35, 18:30): this run crashed (exit 1) because the default test polynomials saw no non-zero sandwich at a complement summand (type 1623 resp. a leading-state summand); superseded by lead_D5_w5_sample10_v2.log (adaptive extended test sets)

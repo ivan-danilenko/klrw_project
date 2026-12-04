@@ -1,0 +1,25 @@
+# watchdog: sage -python proofs/checks/39_rel.py A3_w2 --types 0:100000 --compare | mem limit 4.0 GB | timeout 14400 s | start 2026-12-03 18:21:20
+[    0.0s] A3_w2: types 0..34 of 34 (0 complements), 180 arrows, Q = 8, |G| = 2; c2 available; compare with /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R31_data/rel_A3_w2.json.gz {0.03 GB}
+[    0.2s]   types 0..34 done (414 blocks, 0.2 s, 0.006 s/type); {'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 34, "D: b (from cosets) = [q^2]C': True": 34, 'D: identity components give the same D(T) as full coordinates: True': 34, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 34, 'D: coordinate value -1': 127, 'D: coordinate value 0': 414, 'D: coordinate value 1': 207, 'D: = stored relations: True': 34, 'D: control (one 2-path negated) detected: True': 28, 'blocks D': 34, 'W: (H-a) min delta >= 1: True': 380, "W: b (from cosets) = [q^2]C': True": 380, 'W: rank X = b: True': 380, 'W: coordinate value 1': 696, 'W: = stored relations: True': 380, 'W: control (one 2-path negated) detected: True': 260, 'blocks W': 380, 'W: coordinate value -1': 140, 'W: coordinate value 0': 176} {0.03 GB}
+[    0.2s] RESULT A3_w2 types 0..34: {0.03 GB}
+[    0.2s]          34  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.03 GB}
+[    0.2s]          34  D: = stored relations: True {0.03 GB}
+[    0.2s]          34  D: b (from cosets) = [q^2]C': True {0.03 GB}
+[    0.2s]          28  D: control (one 2-path negated) detected: True {0.03 GB}
+[    0.2s]         127  D: coordinate value -1 {0.03 GB}
+[    0.2s]         414  D: coordinate value 0 {0.03 GB}
+[    0.2s]         207  D: coordinate value 1 {0.03 GB}
+[    0.2s]          34  D: identity components give the same D(T) as full coordinates: True {0.03 GB}
+[    0.2s]          34  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.03 GB}
+[    0.2s]         380  W: (H-a) min delta >= 1: True {0.03 GB}
+[    0.2s]         380  W: = stored relations: True {0.03 GB}
+[    0.2s]         380  W: b (from cosets) = [q^2]C': True {0.03 GB}
+[    0.2s]         260  W: control (one 2-path negated) detected: True {0.03 GB}
+[    0.2s]         140  W: coordinate value -1 {0.03 GB}
+[    0.2s]         176  W: coordinate value 0 {0.03 GB}
+[    0.2s]         696  W: coordinate value 1 {0.03 GB}
+[    0.2s]         380  W: rank X = b: True {0.03 GB}
+[    0.2s]          34  blocks D {0.03 GB}
+[    0.2s]         380  blocks W {0.03 GB}
+[    0.2s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/39_parts/A3_w2_rel/0_34.json.gz {0.03 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

@@ -28,6 +28,12 @@
 * queue 3 `R35_parts/run_R35_3.sh` (sh pid 33874, waits for `queue2.done`): `R35_span.py A5_w3`, `R35_span.py D5_w5`;
   writes `queue3.done`.
 
+* 18:30 update: queue 1 is on `R35_idem.py A5_w3 --keep --sample 30` (fast, ~11 s/type); D_5 arrows and D_5 lead
+  spot checks crashed (default test polynomials too small; logs renamed `*_v1_crashed_tests_too_small.log`); scripts
+  made adaptive (extended test sets when the default sees nothing); queue 4 (`run_R35_4.sh`: type 1623, deg 5),
+  queue 5 (`run_R35_5.sh`: `R35_lam.py` λ with parameters at all whole summands vs 35), queue 6 (`run_R35_6.sh`: reruns
+  `arrows_D5_w5_sample60_v2`, `lead_{D5_w5,A5_w3}_sample10_v2`) chained by `.done` files.
+
 **To resume** (from `experiments/cup_brane`; `SP` = the scratchpad): if the queues died, rerun only the lines of
 `$SP/R35_parts/run_R35.sh`, `run_R35_2.sh`, `run_R35_3.sh` whose logs do not end with "# watchdog: exit 0", e.g.
 `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 21600 --log proofs/checks/R35_logs/idem_D5_w5_p1_ctl.log
@@ -342,7 +348,18 @@ computed, not proved. [klrw element-level check of `ba = λg_t` at 17 strands: s
 
 ### 3.6 P35.5 spot check (leading states) [computed: `R35_lead.py`]
 
-(pending)
+* **Shifted pairs, own coset enumeration:** every shifted pair `P′_V⟨1⟩ ⊕ P′_V⟨−1⟩` at a leading state has exactly one
+  coset `l → t_V` with `δ = −1`, none with `δ = +1`, and the same for `t_V → l`: **28/28 at D_5 ω_5, 15/15 at sl_6 ω_3**
+  (35's structural claim and the second half of P35.5).
+* **Leading states without shifted slots** (Theorem 35.2 at `l`, my own elements; complement summands through my
+  source-state idempotents), sl_6 ω_3, random 10 (`R35_logs/lead_A5_w3_sample10.log`, 443 s): idempotent 10/10;
+  isomorphic to the stored complement (`uv = c·g^{lead}`, `c = ±1`) 9/10; at 1009 my default test polynomials saw no
+  non-zero `u` (1009 is a type whose `T`-coordinate my tests do not see, §3.1) — rerun with extended tests pending
+  (`lead_A5_w3_sample10_v2.log`). D_5 ω_5 (first run, `lead_D5_w5_sample10_v1_crashed_tests_too_small.log`): 6 of the
+  first 7 isomorphic with `c = 1`, 1584 undecided for the same reason, then a crash because a complement summand's
+  sandwich was not seen by the default tests; rerun with adaptive extended test sets pending (`lead_D5_w5_sample10_v2.log`).
+* Not done with my code: the 15 + 8 types with shifted slots (Prop. 35.3 with dots); there only the author's battery
+  (76/76 at D_5 ω_5) and 35's sl_6 run.
 
 ### 3.7 P35.6 spot check (2-cycles) [computed: `R35_cycles.py`]
 

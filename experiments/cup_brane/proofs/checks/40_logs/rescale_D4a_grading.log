@@ -1,0 +1,5 @@
+# watchdog: sage -python proofs/checks/40_rescale.py D4a grading | mem limit 2.0 GB | timeout 600 s | start 2026-12-03 18:30:33
+# 40_rescale.py case=D4a type=['D', 4] black=[1, 2, 3, 4] reds=['W1'] root=2 mode=grading control=None
+grading    pass  4800  fail     0
+RESULT: PASS
+# watchdog: exit 0 after 10 s, peak resident memory of the process tree 0.26 GB

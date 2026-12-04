@@ -86,6 +86,9 @@ def main():
         alpha = P.json_element(x1, C.P0["arrow_json"]["%d->%d" % (T1, T2)])
         g1 = B.gfun(T1)
         g2 = B.gfun(T2)
+        if g1 is None or g2 is None:
+            stat["complement idempotent not built (arrow skipped)"] += 1
+            continue
         tests = []
         for f in B.T(x1):
             af = alpha(f)
@@ -93,8 +96,20 @@ def main():
                 tests.append((f, af))
             if len(tests) == 2:
                 break
+        if len(tests) < 2:
+            for f in B.T2(x1):
+                af = alpha(f)
+                if af != 0:
+                    tests.append((f, af))
+                if len(tests) == 2:
+                    break
+            if tests:
+                stat["extended test set needed for f.alpha != 0"] += 1
         if not tests:
             stat["no test polynomial with f.alpha != 0 (arrow skipped)"] += 1
+            continue
+        if g1 is None or g2 is None:
+            stat["complement idempotent not built (arrow skipped)"] += 1
             continue
         cos = L.double_cosets(C.adj, x1, x2)
         le0 = [c for c in cos if c["delta"] <= 0]
