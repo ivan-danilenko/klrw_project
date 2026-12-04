@@ -1,0 +1,113 @@
+# watchdog: python3 proofs/checks/42_prod.py status --root proofs/prod_D6_w6.nosync | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 06:19:11
+[    0.0s] root /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/prod_D6_w6.nosync (plan of 2026-12-04 04:38:11, PRODUCTION) {0.03 GB}
+[    6.3s] stage cartan: 659 / 659 chunks complete, 85.9 MB; present but incomplete: 0 [] {0.13 GB}
+[    6.3s]            18  Laurent first type: sign convention +1 {0.13 GB}
+[    6.3s]         32948  [q^0]C'_T. = delta: True {0.13 GB}
+[    6.3s]         32948  [q^1]C'_T. = the arrows of 29 (values 1): True {0.13 GB}
+[    6.3s]          3494  max [q^2]C' in the row: 10 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 100 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 102 {0.13 GB}
+[    6.3s]             2  max [q^2]C' in the row: 103 {0.13 GB}
+[    6.3s]          3131  max [q^2]C' in the row: 11 {0.13 GB}
+[    6.3s]            12  max [q^2]C' in the row: 119 {0.13 GB}
+[    6.3s]          3178  max [q^2]C' in the row: 12 {0.13 GB}
+[    6.3s]             5  max [q^2]C' in the row: 123 {0.13 GB}
+[    6.3s]            12  max [q^2]C' in the row: 124 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 126 {0.13 GB}
+[    6.3s]          2933  max [q^2]C' in the row: 13 {0.13 GB}
+[    6.3s]            12  max [q^2]C' in the row: 132 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 134 {0.13 GB}
+[    6.3s]            12  max [q^2]C' in the row: 135 {0.13 GB}
+[    6.3s]             6  max [q^2]C' in the row: 136 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 137 {0.13 GB}
+[    6.3s]             2  max [q^2]C' in the row: 138 {0.13 GB}
+[    6.3s]          2091  max [q^2]C' in the row: 14 {0.13 GB}
+[    6.3s]          1757  max [q^2]C' in the row: 15 {0.13 GB}
+[    6.3s]          1733  max [q^2]C' in the row: 16 {0.13 GB}
+[    6.3s]          1637  max [q^2]C' in the row: 17 {0.13 GB}
+[    6.3s]           914  max [q^2]C' in the row: 18 {0.13 GB}
+[    6.3s]           729  max [q^2]C' in the row: 19 {0.13 GB}
+[    6.3s]           264  max [q^2]C' in the row: 20 {0.13 GB}
+[    6.3s]           874  max [q^2]C' in the row: 21 {0.13 GB}
+[    6.3s]           826  max [q^2]C' in the row: 22 {0.13 GB}
+[    6.3s]           485  max [q^2]C' in the row: 23 {0.13 GB}
+[    6.3s]           379  max [q^2]C' in the row: 24 {0.13 GB}
+[    6.3s]           184  max [q^2]C' in the row: 25 {0.13 GB}
+[    6.3s]           204  max [q^2]C' in the row: 26 {0.13 GB}
+[    6.3s]           321  max [q^2]C' in the row: 27 {0.13 GB}
+[    6.3s]           244  max [q^2]C' in the row: 28 {0.13 GB}
+[    6.3s]            84  max [q^2]C' in the row: 29 {0.13 GB}
+[    6.3s]           287  max [q^2]C' in the row: 30 {0.13 GB}
+[    6.3s]           329  max [q^2]C' in the row: 31 {0.13 GB}
+[    6.3s]           164  max [q^2]C' in the row: 32 {0.13 GB}
+[    6.3s]           152  max [q^2]C' in the row: 33 {0.13 GB}
+[    6.3s]            70  max [q^2]C' in the row: 34 {0.13 GB}
+[    6.3s]            40  max [q^2]C' in the row: 35 {0.13 GB}
+[    6.3s]            40  max [q^2]C' in the row: 36 {0.13 GB}
+[    6.3s]            72  max [q^2]C' in the row: 37 {0.13 GB}
+[    6.3s]            46  max [q^2]C' in the row: 38 {0.13 GB}
+[    6.3s]            22  max [q^2]C' in the row: 39 {0.13 GB}
+[    6.3s]            57  max [q^2]C' in the row: 40 {0.13 GB}
+[    6.3s]           182  max [q^2]C' in the row: 41 {0.13 GB}
+[    6.3s]           142  max [q^2]C' in the row: 42 {0.13 GB}
+[    6.3s]            46  max [q^2]C' in the row: 43 {0.13 GB}
+[    6.3s]            38  max [q^2]C' in the row: 44 {0.13 GB}
+[    6.3s]             6  max [q^2]C' in the row: 45 {0.13 GB}
+[    6.3s]            48  max [q^2]C' in the row: 46 {0.13 GB}
+[    6.3s]            24  max [q^2]C' in the row: 47 {0.13 GB}
+[    6.3s]            10  max [q^2]C' in the row: 48 {0.13 GB}
+[    6.3s]             1  max [q^2]C' in the row: 49 {0.13 GB}
+[    6.3s]            46  max [q^2]C' in the row: 50 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 51 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 52 {0.13 GB}
+[    6.3s]             2  max [q^2]C' in the row: 53 {0.13 GB}
+[    6.3s]            37  max [q^2]C' in the row: 54 {0.13 GB}
+[    6.3s]            24  max [q^2]C' in the row: 56 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 57 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 58 {0.13 GB}
+[    6.3s]            72  max [q^2]C' in the row: 59 {0.13 GB}
+[    6.3s]            96  max [q^2]C' in the row: 6 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 60 {0.13 GB}
+[    6.3s]            36  max [q^2]C' in the row: 62 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 63 {0.13 GB}
+[    6.3s]             9  max [q^2]C' in the row: 64 {0.13 GB}
+[    6.3s]            10  max [q^2]C' in the row: 66 {0.13 GB}
+[    6.3s]            14  max [q^2]C' in the row: 68 {0.13 GB}
+[    6.3s]            20  max [q^2]C' in the row: 69 {0.13 GB}
+[    6.3s]           736  max [q^2]C' in the row: 7 {0.13 GB}
+[    6.3s]            16  max [q^2]C' in the row: 70 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 72 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 73 {0.13 GB}
+[    6.3s]             6  max [q^2]C' in the row: 75 {0.13 GB}
+[    6.3s]             8  max [q^2]C' in the row: 77 {0.13 GB}
+[    6.3s]          1767  max [q^2]C' in the row: 8 {0.13 GB}
+[    6.3s]            10  max [q^2]C' in the row: 84 {0.13 GB}
+[    6.3s]            12  max [q^2]C' in the row: 86 {0.13 GB}
+[    6.3s]            24  max [q^2]C' in the row: 88 {0.13 GB}
+[    6.3s]             4  max [q^2]C' in the row: 89 {0.13 GB}
+[    6.3s]          2514  max [q^2]C' in the row: 9 {0.13 GB}
+[    6.3s]            24  max [q^2]C' in the row: 90 {0.13 GB}
+[    6.3s]             3  max [q^2]C' in the row: 91 {0.13 GB}
+[    6.3s]            28  max [q^2]C' in the row: 92 {0.13 GB}
+[    6.3s]            32  max [q^2]C' in the row: 93 {0.13 GB}
+[    6.3s]            10  max [q^2]C' in the row: 94 {0.13 GB}
+[    6.3s]             7  max [q^2]C' in the row: 95 {0.13 GB}
+[    6.3s]         32948  no negative power: True {0.13 GB}
+[    6.3s]        807178  symmetry C'_TV = C'_VT at [q^0]: True {0.13 GB}
+[    6.3s]        807178  symmetry C'_TV = C'_VT at [q^1]: True {0.13 GB}
+[    6.3s]        807178  symmetry C'_TV = C'_VT at [q^2]: True {0.13 GB}
+[    6.3s]        807178  symmetry C'_TV = C'_VT at [q^3]: True {0.13 GB}
+[    6.5s] stage idem: 10 / 10 chunks complete, 0.9 MB; present but incomplete: 0 [] {0.13 GB}
+[    6.5s]         10170  (Y-i) holds (T is not a summand of P'_y, y in Y): True {0.13 GB}
+[    6.5s]         10170  a^2 = mu a, mu != 0: True {0.13 GB}
+[    6.5s]         10170  coefficients reconstructed as fractions: True {0.13 GB}
+[    6.5s]           200  control (one coefficient + 12345): not idempotent: True {0.13 GB}
+[    6.5s]         10170  g != 0: True {0.13 GB}
+[    6.5s]         10170  g^2 = g (base point, all value sets): True {0.13 GB}
+[    6.5s]         10170  min delta(x -> x) = 0: True {0.13 GB}
+[    6.5s]         10170  n0 = #(delta = 0 self cosets) = 1 + sum c^2: True {0.13 GB}
+[    6.5s]         10170  rank certificate n0 - 1 (dim Ann = 1): True {0.13 GB}
+[    6.5s]    rows 10170, built 10170, certified 10170, (Y-i) 10170 {0.13 GB}
+[    6.9s] stage rel: 0 / 757 chunks complete, 0.0 MB; present but incomplete: 0 [] {0.13 GB}
+[    6.9s] VERDICT: rel: 757 of 757 chunks not complete {0.13 GB}
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.10 GB

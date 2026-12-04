@@ -143,9 +143,13 @@ chunks, 757 relation chunks, 10 idempotent lists.
 * Running since 04:38–04:39: `idem` in 3 parts (`42_logs/prod_idem_{0,1,2}of3.log`), `cartan` in 7 parts
   (`prod_cartan_{0..6}of7.log`); expected about 1 hour. Commands as in 42 §5.7 with `--root proofs/prod_D6_w6.nosync`
   appended after `--part i/N`.
-* Next: `status` (42 §5.7, with `--root`); if cartan 659/659 and idem 10/10 with 10 170 rows built and certified, start
-  `rel` in 12 parts (`--mem-gb 4 --timeout 259200`, logs `prod_rel_{i}of12.log`); about 111 CPU-hours, so about
-  10–14 hours. Never two processes on the same part, never the same stage with two different N at once.
+* **`idem` and `cartan` FINISHED** (all 10 logs end `# watchdog: exit 0`; idem 2491–3209 s per part, peak 1.24 GB;
+  cartan 5656–6006 s per part, peak 2.74 GB, about 11.4 process-hours with ten processes running). `status` at 06:19
+  (`42_logs/prod_status_1204_0619.log`): cartan 659/659 complete with all checks true, idem 10/10 with rows 10 170
+  built, certified, (Y-i) 10 170.
+* **`rel` STARTED 2026-12-04 06:19 in 12 parts** (`--mem-gb 4 --timeout 259200`, logs `prod_rel_{0..11}of12.log`);
+  about 111 CPU-hours, so expected to end between about 16:00 and 21:00 on 2026-12-04. Never two processes on the
+  same part, never the same stage with two different N at once (a restart of `rel` must use N = 12).
 * **If the session or machine went down:** rename the logs that do not end with `# watchdog: exit 0` so that the name
   says why, then start the same commands again (same N per stage as before: idem 3, cartan 7, rel 12); finished chunks
   are skipped.
