@@ -11,7 +11,7 @@ context by a message to each (their jobs keep running).
 Handed back since the save of 2026-12-02 (each has a STATUS row beginning with the current verdicts):
 | front | subject | state |
 |---|---|---|
-| 34 | joint propagation of the relations | handed back 14:40; **referee `R34` running** |
+| 34 | joint propagation of the relations | **refereed 16:38 (`R34`): correct in its exact sense; existence and equality confirmed independently, uniqueness on regions; fixer started about 16:45** |
 | 35 | complement types: idempotents and maps | handed back 09:00; blind test at `D_5 ω_5` completed by the referee (all held, by its notes); **referee `R35` running** |
 | 36 | end-to-end: the minimal resolution for `D_6 ω_1` (new case) at parameters 1 | **refereed 16:35 (`R36`): confirmed with independent code, modulo the literature behind Thm 26.12; fixer started about 16:40** |
 | 37 | local rule for the off-diagonal relations | refereed (`R37`) and repaired |

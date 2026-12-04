@@ -28,3 +28,7 @@
 [  857.5s] solve 3: consistent True, rank 27744, dim of the solution space of the free bits 1500
 [  862.2s] slice of H: dim H 2620, image on the free bits 1500; 1500 free bits fixed at R''s values
 [  910.7s] round 1: solution space dim 0; pinned free bits 29244 / 29244; newly certified D's 28 (unknown now 0); certificate inconsistencies 0; pairs re-processed 642 (skipped, projection > 2^16: 0)
+[  960.8s] round 2: solution space dim 0; pinned free bits 29244 / 29244; newly certified D's 0 (unknown now 0); certificate inconsistencies 0; pairs re-processed 0 (skipped, projection > 2^16: 0)
+[ 1003.3s] END: consistent True; solution space of the free bits in the slice: dim 0; R' violates 0 of 229328 equations; D's certified 28 / 28, equal to R''s 28; pairs involving D(Sigma) failing the exact check with the certified D's and R''s bits: 0 of 642; inconsistencies 0
+[ 1003.3s] RESULT region (slice-refine): R' is the ONLY solution up to H in the region
+# watchdog: exit 0 after 1004 s, peak resident memory of the process tree 3.11 GB
