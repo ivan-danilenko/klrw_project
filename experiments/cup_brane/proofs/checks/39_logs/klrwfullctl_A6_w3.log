@@ -1,0 +1,13 @@
+# watchdog: sage -python proofs/checks/39_klrw_full.py A6_w3 --types 6640:6643 --sample-types 1 --seed 1 --ctl-flip | mem limit 5.0 GB | timeout 7200 s | start 2026-12-03 20:20:37
+[   10.1s] A6_w3 klrw full check: types 6640..6643 CONTROL {1.98 GB}
+[   10.1s] random sample of 1 first types of 6640..6643 (seed 1): [6640] {1.98 GB}
+[   11.0s] CONTROL: block 6640,4 relation 0: coefficient of the 2-path through 256 flipped {1.99 GB}
+[   54.6s]   1 types done, last 6640 (45 s, 44.52 s/type, 0.162 s/product): {'products': 274, 'relation holds exactly (klrw): False': 1, 'relation holds exactly (klrw): True': 191, 'rank of the products = #paths - dim R (exact): True': 141, 'blocks': 141, 'blocks involving a complement type': 141} {2.07 GB}
+[   54.6s] RESULT A6_w3 klrw full types 6640..6643 CONTROL: {2.07 GB}
+[   54.6s]          141  blocks {2.07 GB}
+[   54.6s]          141  blocks involving a complement type {2.07 GB}
+[   54.6s]          274  products {2.07 GB}
+[   54.6s]          141  rank of the products = #paths - dim R (exact): True {2.07 GB}
+[   54.6s]            1  relation holds exactly (klrw): False {2.07 GB}
+[   54.6s]          191  relation holds exactly (klrw): True {2.07 GB}
+# watchdog: exit 0 after 56 s, peak resident memory of the process tree 2.07 GB

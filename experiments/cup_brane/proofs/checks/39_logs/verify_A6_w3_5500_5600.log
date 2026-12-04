@@ -26,3 +26,16 @@
    |          evaluation form.
    |  P39.d3  negative controls (one relation coefficient flipped; one component doubled) are detected.
 [    9.9s] A6_w3: types 5500..5600, seed 4039 (construction used seed 39), 191770 summands, 4339666 components {3.23 GB}
+[   69.4s]   types 5500..5550 done (50.7 s, 1.014 s/type); {'(1) Z_TU != 0 (exact: a non-zero value): True': 808, '(1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True': 808, '(1) Z g_U = Z: True': 107, '(R) all relations of the block hold: True': 6898, '(R) rank of the 2-paths = k - dim R: True': 6898, '(d2) components (source, target)': 410886, '(d2) (i) the coefficient vector lies in R(T0,T2) (exact): True': 327522, '(d2) (ii) d^2 vanishes in the evaluation form: True': 327522, '(d2) coefficient vector zero': 83364} {3.90 GB}
+[   96.6s]   types 5500..5600 done (77.9 s, 0.779 s/type); {'(1) Z_TU != 0 (exact: a non-zero value): True': 1633, '(1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True': 1633, '(1) Z g_U = Z: True': 194, '(R) all relations of the block hold: True': 13647, '(R) rank of the 2-paths = k - dim R: True': 13647, '(d2) components (source, target)': 886037, '(d2) (i) the coefficient vector lies in R(T0,T2) (exact): True': 678670, '(d2) (ii) d^2 vanishes in the evaluation form: True': 678670, '(d2) coefficient vector zero': 207367} {3.90 GB}
+[   96.6s] RESULT A6_w3 verify types 5500..5600 (seed 4039): {3.90 GB}
+[   96.6s]          194  (1) Z g_U = Z: True {3.90 GB}
+[   96.6s]         1633  (1) Z_TU != 0 (exact: a non-zero value): True {3.90 GB}
+[   96.6s]         1633  (1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True {3.90 GB}
+[   96.6s]        13647  (R) all relations of the block hold: True {3.90 GB}
+[   96.6s]        13647  (R) rank of the 2-paths = k - dim R: True {3.90 GB}
+[   96.6s]       678670  (d2) (i) the coefficient vector lies in R(T0,T2) (exact): True {3.90 GB}
+[   96.6s]       678670  (d2) (ii) d^2 vanishes in the evaluation form: True {3.90 GB}
+[   96.6s]       207367  (d2) coefficient vector zero {3.90 GB}
+[   96.6s]       886037  (d2) components (source, target) {3.90 GB}
+# watchdog: exit 0 after 98 s, peak resident memory of the process tree 3.90 GB

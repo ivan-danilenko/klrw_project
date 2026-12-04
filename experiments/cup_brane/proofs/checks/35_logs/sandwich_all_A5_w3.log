@@ -1,0 +1,73 @@
+# watchdog: sage -python proofs/checks/35_sandwich_all.py A5_w3 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 20:13:04
+[    4.2s] A5_w3: 117 cached formula idempotents read from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/35_parts/G_A5_w3_p1.pkl (read-only) {0.28 GB}
+[    6.9s] U=1009 V=1008: 4 delta=0 cosets; zero a-sandwiches [1, 2, 3], zero b-sandwiches [1, 2, 3] (by index; ncc a [0, 1, 2, 3], b [0, 1, 2, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   11.8s] U=1010 V=1007: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [2, 4], b [2, 4]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   13.8s] U=1012 V=1011: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 2], b [0, 1, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   16.2s] U=1015 V=1014: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   17.2s] U=1019 V=1017: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   20.4s] U=1020 V=1016: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 2, 3], b [0, 2, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   22.3s] U=1022 V=1021: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   23.8s] U=1025 V=1023: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 2, 3], b [0, 2, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   29.7s] U=1028 V=1027: 4 delta=0 cosets; zero a-sandwiches [1, 2, 3], zero b-sandwiches [1, 2, 3] (by index; ncc a [0, 1, 3, 4], b [0, 1, 3, 4]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   30.7s] U=1030 V=1029: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   35.8s] U=1032 V=1031: 4 delta=0 cosets; zero a-sandwiches [1, 2, 3], zero b-sandwiches [1, 2, 3] (by index; ncc a [0, 1, 3, 4], b [0, 1, 3, 4]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   37.3s] U=1034 V=1033: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 2, 3], b [0, 2, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   39.8s] U=1040 V=1039: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   41.2s] U=1041 V=1039: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   43.6s] U=1042 V=1039: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   73.3s] U=1042 V=1040: 4 delta=0 cosets; zero a-sandwiches [2, 3], zero b-sandwiches [2, 3] (by index; ncc a [2, 3, 4, 5], b [2, 3, 4, 5]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   81.1s] U=1042 V=1041: 5 delta=0 cosets; zero a-sandwiches [1, 2, 3, 4], zero b-sandwiches [1, 2, 3, 4] (by index; ncc a [0, 1, 2, 3, 4], b [0, 1, 2, 3, 4]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   82.8s] U=1044 V=1043: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   84.5s] U=1048 V=1047: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   86.6s] U=1050 V=1049: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 2], b [0, 1, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[   89.0s] U=1051 V=1049: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[   92.6s] U=1052 V=1049: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  108.2s] U=1052 V=1050: 6 delta=0 cosets; zero a-sandwiches [2, 3, 4, 5], zero b-sandwiches [2, 3, 4, 5] (by index; ncc a [0, 1, 1, 2, 3, 4], b [0, 1, 1, 2, 3, 4]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  113.5s] U=1052 V=1051: 5 delta=0 cosets; zero a-sandwiches [1, 2, 3, 4], zero b-sandwiches [1, 2, 3, 4] (by index; ncc a [0, 1, 3, 2, 4], b [0, 1, 3, 2, 4]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  114.6s] U=1055 V=1054: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  115.6s] U=1056 V=1054: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  120.2s] U=1057 V=1053: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [2, 4], b [2, 4]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  124.4s] U=1058 V=1056: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [2, 4], b [2, 4]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  128.9s] U=1064 V=1063: 4 delta=0 cosets; zero a-sandwiches [1, 2, 3], zero b-sandwiches [1, 2, 3] (by index; ncc a [0, 1, 3, 4], b [0, 1, 3, 4]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  131.1s] U=1070 V=1069: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 2], b [0, 1, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  133.5s] U=1071 V=1069: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  137.1s] U=1072 V=1069: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  151.2s] U=1072 V=1070: 6 delta=0 cosets; zero a-sandwiches [2, 3, 4, 5], zero b-sandwiches [2, 3, 4, 5] (by index; ncc a [0, 1, 1, 2, 3, 4], b [0, 1, 1, 2, 3, 4]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  155.4s] U=1072 V=1071: 5 delta=0 cosets; zero a-sandwiches [1, 2, 3, 4], zero b-sandwiches [1, 2, 3, 4] (by index; ncc a [0, 1, 3, 2, 4], b [0, 1, 3, 2, 4]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  156.4s] U=1075 V=1073: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  158.5s] U=1078 V=1076: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  160.6s] U=1079 V=1076: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  162.8s] U=1080 V=1077: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  163.8s] U=1081 V=1079: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  164.8s] U=1083 V=1082: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  165.8s] U=1084 V=1082: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [0, 2], b [0, 2]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  169.2s] U=1085 V=1084: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [2, 4], b [2, 4]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  171.2s] U=1098 V=1096: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  173.2s] U=1099 V=1096: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  175.2s] U=1100 V=1097: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  176.1s] U=1101 V=1099: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  177.1s] U=1103 V=1102: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  179.3s] U=1105 V=1104: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  181.6s] U=1106 V=1104: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  182.6s] U=1107 V=1106: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  184.7s] U=1114 V=1113: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['-1'] {0.29 GB}
+[  186.8s] U=1115 V=1113: 3 delta=0 cosets; zero a-sandwiches [1, 2], zero b-sandwiches [1, 2] (by index; ncc a [0, 1, 3], b [0, 1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  187.8s] U=1116 V=1115: 2 delta=0 cosets; zero a-sandwiches [1], zero b-sandwiches [1] (by index; ncc a [1, 3], b [1, 3]); lambdas of all non-zero pairs ['1'] {0.29 GB}
+[  187.8s] complement summands examined: 53 {0.29 GB}
+[  187.8s]      40  D_0 is a delta = 0 coset s_V -> x; its sandwich b is non-zero: True {0.29 GB}
+[  187.8s]      40  D_0 is a delta = 0 coset x -> s_V; its sandwich a is non-zero: True {0.29 GB}
+[  187.8s]     157  Phi_D != 0 (D: x -> s_V, delta 0): True {0.29 GB}
+[  187.8s]     157  Phi_D' != 0 (D': s_V -> x, delta 0): True {0.29 GB}
+[  187.8s]      53  first coset non-zero: a True, b True {0.29 GB}
+[  187.8s]      19  n = 2 cosets: zero sandwiches a 1 of 2, b 1 of 2 {0.29 GB}
+[  187.8s]      24  n = 3 cosets: zero sandwiches a 2 of 3, b 2 of 3 {0.29 GB}
+[  187.8s]       1  n = 4 cosets: zero sandwiches a 2 of 4, b 2 of 4 {0.29 GB}
+[  187.8s]       4  n = 4 cosets: zero sandwiches a 3 of 4, b 3 of 4 {0.29 GB}
+[  187.8s]       3  n = 5 cosets: zero sandwiches a 4 of 5, b 4 of 5 {0.29 GB}
+[  187.8s]       2  n = 6 cosets: zero sandwiches a 4 of 6, b 4 of 6 {0.29 GB}
+[  187.8s]      26  pair lambda = -1 {0.29 GB}
+[  187.8s]      36  pair lambda = 1 {0.29 GB}
+[  187.8s]      62  pair of non-zero sandwiches: b a = lambda g_V, lambda != 0: True {0.29 GB}
+[  187.8s]      53  some a non-zero: True; some b non-zero: True {0.29 GB}
+[  187.8s] done {0.29 GB}
+# watchdog: exit 0 after 188 s, peak resident memory of the process tree 0.29 GB

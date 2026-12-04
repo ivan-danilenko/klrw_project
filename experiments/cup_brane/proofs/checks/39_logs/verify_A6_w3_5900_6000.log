@@ -25,3 +25,17 @@
    |  P39.d2  d^2 = 0 at every (source, target) component: the coefficient vectors lie in R exactly, and d^2 vanishes in the
    |          evaluation form.
    |  P39.d3  negative controls (one relation coefficient flipped; one component doubled) are detected.
+[   11.1s] A6_w3: types 5900..6000, seed 4039 (construction used seed 39), 191770 summands, 4339666 components {3.01 GB}
+[   76.1s]   types 5900..5950 done (55.8 s, 1.115 s/type); {'(1) Z_TU != 0 (exact: a non-zero value): True': 914, '(1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True': 914, '(1) Z g_U = Z: True': 124, '(R) all relations of the block hold: True': 7303, '(R) rank of the 2-paths = k - dim R: True': 7303, '(d2) components (source, target)': 379657, '(d2) (i) the coefficient vector lies in R(T0,T2) (exact): True': 296766, '(d2) (ii) d^2 vanishes in the evaluation form: True': 296766, '(d2) coefficient vector zero': 82891} {3.11 GB}
+[  115.0s]   types 5900..6000 done (94.7 s, 0.947 s/type); {'(1) Z_TU != 0 (exact: a non-zero value): True': 1774, '(1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True': 1774, '(1) Z g_U = Z: True': 222, '(R) all relations of the block hold: True': 14975, '(R) rank of the 2-paths = k - dim R: True': 14975, '(d2) components (source, target)': 1093465, '(d2) (i) the coefficient vector lies in R(T0,T2) (exact): True': 847252, '(d2) (ii) d^2 vanishes in the evaluation form: True': 847252, '(d2) coefficient vector zero': 246213} {3.11 GB}
+[  115.0s] RESULT A6_w3 verify types 5900..6000 (seed 4039): {3.11 GB}
+[  115.0s]          222  (1) Z g_U = Z: True {3.11 GB}
+[  115.0s]         1774  (1) Z_TU != 0 (exact: a non-zero value): True {3.11 GB}
+[  115.0s]         1774  (1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True {3.11 GB}
+[  115.0s]        14975  (R) all relations of the block hold: True {3.11 GB}
+[  115.0s]        14975  (R) rank of the 2-paths = k - dim R: True {3.11 GB}
+[  115.0s]       847252  (d2) (i) the coefficient vector lies in R(T0,T2) (exact): True {3.11 GB}
+[  115.0s]       847252  (d2) (ii) d^2 vanishes in the evaluation form: True {3.11 GB}
+[  115.0s]       246213  (d2) coefficient vector zero {3.11 GB}
+[  115.0s]      1093465  (d2) components (source, target) {3.11 GB}
+# watchdog: exit 0 after 116 s, peak resident memory of the process tree 3.11 GB

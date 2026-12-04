@@ -1,0 +1,5 @@
+# watchdog: sage -python proofs/checks/39_klrw_full.py A6_w3 --types 6636:7914 --sample-types 15 --seed 22 | mem limit 5.0 GB | timeout 14400 s | start 2026-12-03 20:21:33
+[   11.1s] A6_w3 klrw full check: types 6636..7914 {1.96 GB}
+[   11.1s] random sample of 15 first types of 6636..7914 (seed 22): [6684, 6737, 6799, 6882, 6923, 7002, 7013, 7110, 7132, 7187, 7290, 7343, 7551, 7867, 7891] {1.96 GB}
+[  138.0s]   2 types done, last 6737 (127 s, 63.47 s/type, 0.261 s/product): {'products': 487, 'relation holds exactly (klrw): True': 246, 'rank of the products = #paths - dim R (exact): True': 234, 'blocks': 234, 'blocks involving a complement type': 234} {2.14 GB}
+[  290.1s]   4 types done, last 6882 (279 s, 69.76 s/type, 0.268 s/product): {'products': 1043, 'relation holds exactly (klrw): True': 535, 'rank of the products = #paths - dim R (exact): True': 519, 'blocks': 519, 'blocks involving a complement type': 519} {2.30 GB}
