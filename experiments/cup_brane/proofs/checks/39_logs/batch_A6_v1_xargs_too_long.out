@@ -1,0 +1,16 @@
+start arrows_A6_w3_p0of6 18:33:33
+start arrows_A6_w3_p1of6 18:33:33
+start arrows_A6_w3_p2of6 18:33:33
+start arrows_A6_w3_p3of6 18:33:33
+start arrows_A6_w3_p4of6 18:33:33
+start arrows_A6_w3_p5of6 18:33:33
+xargs: command line cannot be assembled, too long
+all chunks finished 18:35:36
+ls: proofs/checks/39_logs/rel_A6_w3_*.log: No such file or directory
+ls: proofs/checks/39_logs/rel_A6_w3_*.log: No such file or directory
+relation chunks:        0 logs, 0 not exit 0
+start merge_A6_w3 18:35:36
+FAILED: merge_A6_w3
+start koszul_A6_w3 18:35:36
+FAILED: koszul_A6_w3
+batch A6 (b)-(c) done 18:35:40

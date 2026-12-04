@@ -1,0 +1,50 @@
+# watchdog: sage -python proofs/checks/39_rel.py A6_w3 --types 1900:2000 --pred proofs/checks/39_data/pred_A6_w3_cd.txt | mem limit 5.0 GB | timeout 21600 s | start 2026-12-03 18:41:16
+[    0.0s] PREDICTION FILE proofs/checks/39_data/pred_A6_w3_cd.txt  SHA-256 296e289e322aca6ea9390f839e355a37f67deb29f8f4756d02f257b3cf8e9a27 {0.03 GB}
+   | Front 39, predictions for sl_7 omega_3 (case A6_w3), stages (c) and (d).  Written 2026-12-03 18:28 PST (clock), before
+   | any relation, Koszul or verification run of front 39 on A6_w3 (stage (b) partly run: 39_cartan.py finishing, 39_idem.py
+   | running).  Parameters 1.  Inputs on record: the validation runs of stage 1 on the stored cases (39_logs/rel_*.log).
+   | 
+   | (c) relations by the local pipeline (39_rel.py), Koszul complex (39_koszul.py)
+   |  P39.c1  (W) every block T != V with T, V whole: (H-a) min delta >= 1; b = #(delta = 2 cosets) = [q^2]C'_TV; the
+   |          coordinates x_D(U) are the same constants at all 8 value sets; every coordinate is 0, 1 or -1; rank X = b.
+   |  P39.c2  (D) every whole type T: Id(2-cycle) - sum beta_D Id(Psi_D) is a linear form in the run sums at all points
+   |          (the basis of 38 Thm 38.2 reproduces every 2-cycle); full coordinates and identity components give the same
+   |          D(T) at all 6636 whole types; the 2-cycles span B_2(T,T) (rank = #runs + #delta=2 self cosets = [q^2]C'_TT);
+   |          every coordinate is in {0, 1, -1, 2, -2}.
+   |  P39.c3  (C) every block with a complement end (T or V a complement; the 1278 complement diagonals included): the
+   |          certificate rank = [q^2]C'_TV holds.
+   |  P39.c4  39_koszul.py: quotient dimensions = [q^2]C' at every block; the Koszul spaces equal the terms (26.6) at every
+   |          (T, h): 191 770 summands, by h 1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396,
+   |          20817, ..., 42, 1; Ext(L, L) = 1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1 (Betti numbers of Gr(3,7)); every arrow is
+   |          used by some component.
+   |  P39.c5  the generator maps iota_h are injective (exact rank over Q) at every (T, h >= 1) of the written file.
+   | 
+   | (d) verification (39_verify.py, new seed 4039)
+   |  P39.d1  every arrow element is non-zero, lies in g_T A g_U and has a delta = 1 coset; every relation holds among the
+   |          explicit elements (evaluation form); the rank of the 2-paths is k - dim R at every block.
+   |  P39.d2  d^2 = 0 at every (source, target) component: the coefficient vectors lie in R exactly, and d^2 vanishes in the
+   |          evaluation form.
+   |  P39.d3  negative controls (one relation coefficient flipped; one component doubled) are detected.
+[    1.9s] A6_w3: types 1900..2000 of 7914 (1278 complements), 132140 arrows, Q = 8, |G| = 144; c2 available; compare with None {0.46 GB}
+[   63.9s]   types 1900..1950 done (8616 blocks, 62.0 s, 1.241 s/type); {'W: (H-a) min delta >= 1: True': 7145, "W: b (from cosets) = [q^2]C': True": 7145, 'W: rank X = b: True': 7145, 'W: coordinate value 1': 12733, 'blocks W': 7145, 'W: coordinate value -1': 2592, 'W: coordinate value 0': 3806, 'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 50, "D: b (from cosets) = [q^2]C': True": 50, 'D: identity components give the same D(T) as full coordinates: True': 50, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 50, 'D: coordinate value 0': 10223, 'D: coordinate value -1': 1209, 'D: coordinate value 1': 1365, 'blocks D': 50, "C: certificate rank = [q^2]C': holds": 1421, 'blocks C': 1421} {0.63 GB}
+[  130.8s]   types 1900..2000 done (17521 blocks, 128.9 s, 1.289 s/type); {'W: (H-a) min delta >= 1: True': 14445, "W: b (from cosets) = [q^2]C': True": 14445, 'W: rank X = b: True': 14445, 'W: coordinate value 1': 26858, 'blocks W': 14445, 'W: coordinate value -1': 5516, 'W: coordinate value 0': 10964, 'D: (HI) every delta=2 self coset has an involution as run-minimal representative: True': 100, "D: b (from cosets) = [q^2]C': True": 100, 'D: identity components give the same D(T) as full coordinates: True': 100, 'D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True': 100, 'D: coordinate value 0': 24201, 'D: coordinate value -1': 2419, 'D: coordinate value 1': 2911, 'blocks D': 100, "C: certificate rank = [q^2]C': holds": 2976, 'blocks C': 2976} {0.73 GB}
+[  130.8s] RESULT A6_w3 types 1900..2000: {0.73 GB}
+[  130.8s]        2976  C: certificate rank = [q^2]C': holds {0.73 GB}
+[  130.8s]         100  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True {0.73 GB}
+[  130.8s]         100  D: b (from cosets) = [q^2]C': True {0.73 GB}
+[  130.8s]        2419  D: coordinate value -1 {0.73 GB}
+[  130.8s]       24201  D: coordinate value 0 {0.73 GB}
+[  130.8s]        2911  D: coordinate value 1 {0.73 GB}
+[  130.8s]         100  D: identity components give the same D(T) as full coordinates: True {0.73 GB}
+[  130.8s]         100  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True {0.73 GB}
+[  130.8s]       14445  W: (H-a) min delta >= 1: True {0.73 GB}
+[  130.8s]       14445  W: b (from cosets) = [q^2]C': True {0.73 GB}
+[  130.8s]        5516  W: coordinate value -1 {0.73 GB}
+[  130.8s]       10964  W: coordinate value 0 {0.73 GB}
+[  130.8s]       26858  W: coordinate value 1 {0.73 GB}
+[  130.8s]       14445  W: rank X = b: True {0.73 GB}
+[  130.8s]        2976  blocks C {0.73 GB}
+[  130.8s]         100  blocks D {0.73 GB}
+[  130.8s]       14445  blocks W {0.73 GB}
+[  131.4s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/39_parts/A6_w3_rel/1900_2000.json.gz {0.73 GB}
+# watchdog: exit 0 after 132 s, peak resident memory of the process tree 0.73 GB

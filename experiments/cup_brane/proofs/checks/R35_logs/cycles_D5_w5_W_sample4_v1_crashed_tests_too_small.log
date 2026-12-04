@@ -1,0 +1,16 @@
+# watchdog: sage -python proofs/checks/R35_cycles.py D5_w5 --types W --sample 4 | mem limit 3.0 GB | timeout 14400 s | start 2026-12-03 18:48:05
+[    4.4s] D5_w5: 4 types of kind W to test: [173, 816, 875, 1443] {0.42 GB}
+[   95.6s] T=173 (W): |N| = 26, dim D_R31 = 1, rank E = 25 (9 test polynomials), D annihilates True, certificate True, kappas [(1, 1)] {0.59 GB}
+[  200.3s] T=816 (W): |N| = 12, dim D_R31 = 2, rank E = 10 (9 test polynomials), D annihilates True, certificate True, kappas [(1, 1)] {0.77 GB}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 150, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 111, in main
+    zUT, kUT, n2 = arrow(U, T)
+                   ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 74, in arrow
+    assert f0 is not None
+           ^^^^^^^^^^^^^^
+AssertionError
+# watchdog: exit 1 after 226 s, peak resident memory of the process tree 0.77 GB
+# NOTE (R35, 18:55): crashed (exit 1): no default test polynomial with f.alpha != 0 at one arrow; superseded by cycles_D5_w5_W_sample4_v2.log (extended test sets)

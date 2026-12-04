@@ -176,24 +176,31 @@ class K:
         return self.L.mul(x, self.gdiv_json(t))
 
     def G(self, T):
-        """the complement idempotent in klrw (only when every summand is whole)"""
+        """the complement idempotent in klrw: g_x - sum_W a_W b_W / lambda_W (35 Thm 35.2; recursion through complement
+        summands with the cosets and scalars recorded by 39_idem.py)"""
         C = self.C
         key = ("G", T)
         if key in self.cache:
             return self.cache[key]
         x = C.st[T]
         dec = I.decompose(C, T)
-        assert all(C.whole[W] for W in dec), "a complement summand (recursion not implemented in the klrw check)"
         info = self.idem[T]["info"]
         g = self.gdiv_json(x)
         terms = [(1, g)]
         for W in sorted(dec):
             t = C.st[W]
-            c0 = [c for c in X.cosets(C.adj, x, t) if c["delta"] == 0]
-            d = c0[0]["d"]
-            a = self.pp(x, t, d)
-            b = self.pp(t, x, X.inverse(d))
             lam = Fraction(info[str(W)]["lam"])
+            if C.whole[W]:
+                c0 = [c for c in X.cosets(C.adj, x, t) if c["delta"] == 0]
+                d = c0[0]["d"]
+                a = self.pp(x, t, d)
+                b = self.pp(t, x, X.inverse(d))
+            else:
+                ca = [c for c in X.cosets(C.adj, x, t) if c["delta"] <= 0]
+                cb = [c for c in X.cosets(C.adj, t, x) if c["delta"] <= 0]
+                GW = self.G(W)
+                a = self.L.mul(self.pp(x, t, ca[info[str(W)]["a_coset"]]["d"]), GW)
+                b = self.L.mul(GW, self.pp(t, x, cb[info[str(W)]["b_coset"]]["d"]))
             terms.append((-1 / lam, self.L.mul(a, b)))
         out = self.L.lin(*[(QQ(c), y) for c, y in terms])
         self.cache[key] = out
@@ -245,7 +252,7 @@ def main():
     Gget = I.Gstore(case)
     arr = R_.load_arrow_table(case)
     idem = {r["T"]: r for r in X.jload(os.path.join(X.DATA, "idem_%s.json.gz" % case))["rows"]} if C.n > C.nW else {}
-    okG = {T for T in idem if all(C.whole[int(W)] for W in idem[T]["summands"])}
+    okG = set(idem)          # every complement (recursion through complement summands implemented)
     Kx = K(C, idem)
     t0 = time.time()
     # (i) arrows

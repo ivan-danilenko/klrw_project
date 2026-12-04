@@ -71,7 +71,9 @@ def main():
         alpha = P.json_element(x1, C.P0["arrow_json"]["%d->%d" % (T, U)])
         g1, g2 = B.gfun(T), B.gfun(U)
         f0 = next((f for f in B.T(x1) if alpha(f) != 0), None)
-        assert f0 is not None
+        if f0 is None:
+            f0 = next((f for f in B.T2(x1) if alpha(f) != 0), None)     # extended test set
+        assert f0 is not None, (T, U)
         af = alpha(f0)
         h = g1(f0)
         cand = []
@@ -102,7 +104,7 @@ def main():
         key = "%d,%d" % (T, T)
         assert sorted(rel["mids"].get(key, [])) == Us
         D31 = [{int(u): Fraction(c) for u, c in row} for row in rel["rel"].get(key, [])]
-        alltests = B.T(x)
+        alltests = B.T(x) + B.T2(x)      # the rank loop stops as soon as the rank is reached
         cyc = {U: [] for U in Us}
         kap = {}
         fns = {}

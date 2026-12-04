@@ -1,0 +1,34 @@
+# watchdog: sage -python proofs/checks/R35_idem.py D5_w5 --keep --sample 15 --seed 3535 | mem limit 3.0 GB | timeout 14400 s | start 2026-12-03 18:35:20
+[    3.8s] D5_w5: 15 complement types to test; parameters kept {0.27 GB}
+[   15.8s] U=1557 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3*t_2_1*t_3_2', 'r_3^3*r_4*u_4*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2', '-r_3^3*r_4*u_4*t_3_2^2*t_3_4'] {0.27 GB}
+[   20.5s] U=1561 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*t_2_1*t_3_2*t_3_4'] {0.27 GB}
+[   28.7s] U=1562 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3*t_2_1*t_3_2', '-r_3^3*t_3_2^2*t_3_4', '-r_2*r_3*t_2_1*t_3_2'] {0.27 GB}
+[   34.3s] U=1564 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3^2*t_2_1*t_3_2*t_3_4', '-r_2*r_3^2*t_2_1*t_3_2*t_3_4'] {0.27 GB}
+[   77.2s] U=1565 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', 'r_3*r_5*t_3_5*t_5_3', 'r_2*r_3^3*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*t_2_1*t_3_2*t_3_4*t_3_5*t_5_3', '-r_3*t_3_5'] {0.27 GB}
+[  106.7s] U=1568 |S|=5 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3', 'r_4*t_4_3', '-r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3', '-r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3', 'r_2*r_3^2*r_4*r_5*u_5*t_2_1*t_3_2*t_3_5*t_4_3'] {0.27 GB}
+[  111.2s] U=1573 |S|=1 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_3^2*t_3_4*t_3_5'] {0.27 GB}
+[  114.9s] U=1581 |S|=1 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_3^2*t_3_4*t_3_5'] {0.27 GB}
+[  286.0s] U=1594 |S|=7 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3*r_5*u_5*t_2_1*t_3_2', 'r_3^3*r_5*u_5*t_3_2^2*t_3_4', 'r_2*r_3*r_5*u_5*t_2_1*t_3_2', 'r_2*r_3*r_5*u_5*t_2_1*t_3_2', '-r_3^3*r_5*u_5*t_3_2^2*t_3_4', '-r_2*r_3*r_5*u_5*t_2_1*t_3_2', 'r_3^2*r_5^2*u_5*t_3_2*t_3_5*t_5_3'] {0.27 GB}
+[  593.7s] U=1601 |S|=10 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*r_4*t_3_4*t_4_3', '-r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_4*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5*t_4_3', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3^4*r_4^2*u_4*t_3_2*t_3_4^2*t_3_5*t_4_3'] {0.27 GB}
+[  636.2s] U=1612 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5', '-r_3^3*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', 'r_3*t_3_2'] {0.27 GB}
+[  652.8s] U=1617 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_3*t_3_2', 'r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5', '-r_3^3*r_4*u_4*t_3_2*t_3_4*t_3_5'] {0.27 GB}
+[  681.7s] U=1621 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3^3*t_2_3*t_3_2*t_3_4*t_3_5', '-r_3^3*t_3_2*t_3_4*t_3_5', 'r_2*r_3*t_2_3*t_3_2', 'r_3*t_3_2'] {0.27 GB}
+[  703.9s] U=1622 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3^2*r_4*t_2_1*t_3_2*t_3_5*t_4_3', 'r_4*t_4_3', 'r_2*r_3^2*r_4*t_2_1*t_3_2*t_3_5*t_4_3'] {0.27 GB}
+[  757.5s] U=1628 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_3*t_3_5', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', 'r_2*r_3^3*r_5*u_5*t_2_1*t_3_2*t_3_4*t_3_5', '-r_3*r_5*u_5*t_3_5'] {0.27 GB}
+[  757.5s]      15  (H1) certified by own coset counts: True {0.27 GB}
+[  757.5s]       1  complement summand: #delta=0 cosets x->s_V = 1, s_V->x = 1, any delta<0: False {0.27 GB}
+[  757.5s]       1  complement summand: #delta=0 cosets x->s_V = 2, s_V->x = 2, any delta<0: False {0.27 GB}
+[  757.5s]       4  complement summand: #delta=0 cosets x->s_V = 3, s_V->x = 3, any delta<0: False {0.27 GB}
+[  757.5s]       6  complement summand: (H3) all delta=0 cosets x<->s_V inversion-free: False {0.27 GB}
+[  757.5s]       6  complement summand: b a = lam g_V on tests True {0.27 GB}
+[  757.5s]       6  complement summand: first coset works (a idx 0, b idx 0) {0.27 GB}
+[  757.5s]       6  complement summand: lambda = +-monomial {0.27 GB}
+[  757.5s]      15  formula == stored on tests: True {0.27 GB}
+[  757.5s]      15  formula idempotent on tests: True {0.27 GB}
+[  757.5s]      15  separating tests (every coordinate seen): True {0.27 GB}
+[  757.5s]      15  separating tests (every summand coordinate seen; T coordinate then follows from idempotency): True {0.27 GB}
+[  757.5s]      55  whole summand: b a = lam g_t on tests True {0.27 GB}
+[  757.5s]      55  whole summand: cosets delta<=0 [(0, 0)] {0.27 GB}
+[  757.5s]      55  whole summand: lambda = +-monomial {0.27 GB}
+[  757.5s] done {0.27 GB}
+# watchdog: exit 0 after 758 s, peak resident memory of the process tree 0.27 GB

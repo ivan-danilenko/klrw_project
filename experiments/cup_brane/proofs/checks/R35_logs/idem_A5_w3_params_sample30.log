@@ -29,3 +29,23 @@
 [  543.8s] U=1111 |S|=5 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3^3*r_4*u_3^2*t_2_3*t_3_4*t_4_5', 'r_2*r_3^3*r_4*u_3^2*t_2_3*t_3_4*t_4_5', '-r_2*r_3*u_3*t_2_3', 'r_2*r_3*u_3*t_2_3', '-r_2*r_3*u_3*t_2_3'] {0.26 GB}
 [  549.0s] U=1113 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_2*r_3^2*u_3^2*t_2_3', 'r_2*t_2_3'] {0.26 GB}
 [  637.6s] U=1116 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-r_3^3*u_3^2*t_3_4', '-r_3^3*r_4*u_3^2*t_3_4*t_4_3', 'r_3*r_4*t_3_4*t_4_3', 'r_3^2*t_3_2*t_3_4'] {0.26 GB}
+[  654.2s] U=1118 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['r_3^3*r_4*u_3*t_3_2*t_3_4*t_4_5', '-r_3^3*r_4*u_3*t_3_2*t_3_4*t_4_5', 'r_3*u_3'] {0.26 GB}
+[  654.2s]      30  (H1) certified by own coset counts: True {0.26 GB}
+[  654.2s]       7  complement summand: #delta=0 cosets x->s_V = 2, s_V->x = 2, any delta<0: False {0.26 GB}
+[  654.2s]       5  complement summand: #delta=0 cosets x->s_V = 3, s_V->x = 3, any delta<0: False {0.26 GB}
+[  654.2s]       2  complement summand: #delta=0 cosets x->s_V = 4, s_V->x = 4, any delta<0: False {0.26 GB}
+[  654.2s]       2  complement summand: #delta=0 cosets x->s_V = 5, s_V->x = 5, any delta<0: False {0.26 GB}
+[  654.2s]       1  complement summand: #delta=0 cosets x->s_V = 6, s_V->x = 6, any delta<0: False {0.26 GB}
+[  654.2s]      17  complement summand: (H3) all delta=0 cosets x<->s_V inversion-free: False {0.26 GB}
+[  654.2s]      17  complement summand: b a = lam g_V on tests True {0.26 GB}
+[  654.2s]      17  complement summand: first coset works (a idx 0, b idx 0) {0.26 GB}
+[  654.2s]      17  complement summand: lambda = +-monomial {0.26 GB}
+[  654.2s]      30  formula == stored on tests: True {0.26 GB}
+[  654.2s]      30  formula idempotent on tests: True {0.26 GB}
+[  654.2s]      30  separating tests (every coordinate seen): True {0.26 GB}
+[  654.2s]      30  separating tests (every summand coordinate seen; T coordinate then follows from idempotency): True {0.26 GB}
+[  654.2s]      95  whole summand: b a = lam g_t on tests True {0.26 GB}
+[  654.2s]      95  whole summand: cosets delta<=0 [(0, 0)] {0.26 GB}
+[  654.2s]      95  whole summand: lambda = +-monomial {0.26 GB}
+[  654.2s] done {0.26 GB}
+# watchdog: exit 0 after 655 s, peak resident memory of the process tree 0.26 GB

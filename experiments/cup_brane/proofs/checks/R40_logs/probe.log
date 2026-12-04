@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R40_probe.py | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 18:43:25
+dot algebra: Multivariate Laurent Polynomial Ring in r_1, r_2, t_1_2, u_1, t_2_1, u_2, x_1_1, x_2_1 over Integer Ring <class 'klrw.dot_algebra.KLRWUpstairsDotsAlgebra_invertible_parameters_with_category'>
+gens: (r_1, r_2, t_1_2, u_1, t_2_1, u_2, x_1_1, x_2_1)
+t12, 1/t12: t_1_2 t_1_2^-1
+bigon: (t_1_2*x_1_1+t_2_1*x_2_1)*E_(V1, V2)
+ braid KLRWbraid_data(state_=(V1, V2), word_=()) word () left (V1, V2) right (V1, V2) coeff t_1_2*x_1_1 + t_2_1*x_2_1 <class 'klrw.dot_algebra.KLRWUpstairsDotsAlgebra_invertible_parameters.element_class'>
+dot: x_1_1*E_(V1, V2)
+scaled: (t_1_2*t_2_1^-1)*E_(V1, V2)*s1*E_(V2, V1)
+ coeff t_1_2*t_2_1^-1 Multivariate Laurent Polynomial Ring in r_1, r_2, t_1_2, u_1, t_2_1, u_2, x_1_1, x_2_1 over Integer Ring
+ dict {(0, 0, 1, 0, -1, 0, 0, 0): 1}
+word 121 on 112: E_(V1, V1, V2)*s1*s2*s1*E_(V2, V1, V1)
+ braid word (1, 2, 1) left (V1, V1, V2) 1
+variable names: ('r_1', 'r_2', 't_1_2', 'u_1', 't_2_1', 'u_2', 'x_1_1', 'x_2_1')
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.20 GB

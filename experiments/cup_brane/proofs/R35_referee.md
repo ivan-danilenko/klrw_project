@@ -34,6 +34,11 @@
   queue 5 (`run_R35_5.sh`: `R35_lam.py` λ with parameters at all whole summands vs 35), queue 6 (`run_R35_6.sh`: reruns
   `arrows_D5_w5_sample60_v2`, `lead_{D5_w5,A5_w3}_sample10_v2`) chained by `.done` files.
 
+* 18:55 update: queue 1 finished (`queue.done`); params samples done (§3.3: all λ = 35's, formula = stored 30/30,
+  15/15); cycles samples crashed on test-set size (logs renamed `*_v1_crashed_*`), `R35_cycles.py` made adaptive, rerun
+  in queue 7 (`run_R35_7.sh`, after `queue6.done`). Chain now: queue 2 (running) → 3 → 4 → 5 → 6 → 7, each waiting
+  for the previous `.done`.
+
 **To resume** (from `experiments/cup_brane`; `SP` = the scratchpad): if the queues died, rerun only the lines of
 `$SP/R35_parts/run_R35.sh`, `run_R35_2.sh`, `run_R35_3.sh` whose logs do not end with "# watchdog: exit 0", e.g.
 `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 21600 --log proofs/checks/R35_logs/idem_D5_w5_p1_ctl.log
@@ -310,7 +315,15 @@ summand were not built in klrw (they would need the recursion as klrw elements; 
 
 ### 3.3 The splitting scalars with parameters kept [computed: `R35_idem.py --keep`, `R35_cmp_lambda.py`]
 
-(pending)
+Random samples (seed 3535) of 30 complements of sl_6 ω_3 and 15 of D_5 ω_5, all parameters `r, t, u` kept
+(`R35_logs/idem_A5_w3_params_sample30.log`, 655 s; `idem_D5_w5_params_sample15.log`, 758 s; both "exit 0"): (H1)
+certified 30/30, 15/15; **formula = stored over `ℚ(params)` 30/30 and 15/15**, idempotent, all coordinates seen; every
+`λ_V` a signed monomial (whole 95 + 55, complement 17 + 6), e.g. `−r_2r_3^2u_3^2t_{23}`, `r_3^3r_4u_3t_{32}t_{34}t_{45}`.
+**Every `λ_V` equals 35's value exactly** (`R35_logs/cmp_lambda.log`: whole 95/95 and 55/55, complement 17/17 and 6/6 —
+for complement summands this was not forced, since cosets and words differ; it says that the first `δ = 0` cosets of
+both orders give the same scalar there). The full comparison at all whole summands with parameters kept is queued
+(`R35_lam.py`, logs `R35_logs/lam_{A5_w3,D5_w5}.log`). With §3.2 (klrw, parameters kept, 108 types) the
+parameter-kept formula is confirmed at the element level wherever the summands are whole.
 
 ### 3.4 Rule SHORT [computed: `R35_arrows.py`]
 

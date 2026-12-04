@@ -1,0 +1,273 @@
+"""
+39 -- exactness of the complex STATE BY STATE and DEGREE BY DEGREE: H_h(e_u P_.)_j = Tor_h(e_u A, L)_j for a state u
+and internal degrees j in a window, by ranks of the actual differential.  PORT of 36_exact.py (SHA-256 printed at run
+time) to front 39's engine (sparse orbit evaluation, complement idempotents, runs of length 3).
+Grading as 36 / 28: (e_u P_h)_j = (+)_{summands x at level h} (e_u A g_{T(x)})_{j - h - o_T}, o_T = N_{x_T}.
+
+Spaces.  (e_u A g_T)_k is spanned by x^m psi_w g_{x_T} (G_T for a complement), w a colour-preserving bijection
+u -> x_T (reds in order), m a dot monomial at u of degree (k - deg psi_w)/2.  Its true dimension:
+   whole T:      dim_q e_u A g_s = sum_w q^{deg psi_w} / ((1 - q^2)^n R_s(q^2))   (26 Lemma 26.1; R_s = prod_runs [l]_{q^2}!)
+   complement T: dim_q e_u A g_T = sum_s M[s,T] q^{N_s - N_x} dim_q e_u A g_s        (26's combination; [P'_T] in K_0)
+Certificate of the linear algebra (as 36): every rank mod P of evaluated (and randomly projected) elements is a LOWER
+bound of the rank over Q.  (1) If the evaluated spanning set of a space has rank = its true dimension, an independent
+subset is a basis.  (2) dim H_h <= D_h - r_h - r_{h+1}; a vanishing bound is a proof (given d^2 = 0 over Q).
+Expected (25 Thm 25.6 / 28 P28.4): H_0 = kappa at j = 0 at the support states, 0 elsewhere.
+
+    sage -python 39_exact.py CASE "STATE" JMIN JMAX [--seed S]
+"""
+import os
+import sys
+import time
+import random
+import hashlib
+import itertools
+import importlib
+from fractions import Fraction
+from collections import defaultdict, Counter
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+X = importlib.import_module("39_lib")
+I = importlib.import_module("39_idem")
+R_ = importlib.import_module("39_rel")
+P = X.P
+
+
+def bijections(u, s):
+    cols = sorted(set(a for a in u if a > 0))
+    pu = {c: [p for p, a in enumerate(u) if a == c] for c in cols}
+    ps = {c: [p for p, a in enumerate(s) if a == c] for c in cols}
+    ru = [p for p, a in enumerate(u) if a < 0]
+    rs = [p for p, a in enumerate(s) if a < 0]
+    if [u[p] for p in ru] != [s[p] for p in rs]:
+        return
+    for combo in itertools.product(*[itertools.permutations(ps[c]) for c in cols]):
+        w = [None] * len(u)
+        for a, b in zip(ru, rs):
+            w[a] = b
+        for c, img in zip(cols, combo):
+            for p, q in zip(pu[c], img):
+                w[p] = q
+        yield w
+
+
+def series_whole(adj, u, s, kmax, kmin=-200):
+    """{k: dim (e_u A g_s)_k} for k <= kmax"""
+    n = sum(1 for a in u if a > 0)
+    degs = Counter()
+    for w in bijections(u, s):
+        degs[X.RL.deg_perm(adj, u, w)] += 1
+    if not degs:
+        return {}
+    lo = min(degs)
+    N = kmax - lo + 1
+    if N <= 0:
+        return {}
+    num = [0] * N
+    for d, c in degs.items():
+        if d - lo < N:
+            num[d - lo] += c
+
+    def mul_series(a, b):
+        out = [0] * N
+        for i, x in enumerate(a):
+            if x:
+                for j, y in enumerate(b):
+                    if i + j < N:
+                        out[i + j] += x * y
+        return out
+
+    def inv_series(den):
+        out = [0] * N
+        out[0] = 1
+        for m in range(1, N):
+            out[m] = -sum(den[j] * out[m - j] for j in range(1, min(m, len(den) - 1) + 1))
+        return out
+    den = [1]
+    for _ in range(n):
+        den = mul_series(den, [1, 0, -1])
+    for (_, _, ln) in X.runs(s):
+        for j in range(1, ln + 1):         # [ln]_{q^2}! = prod_j (1 - q^{2j}) / (1 - q^2)
+            f = [0] * (2 * j + 1)
+            f[0], f[2 * j] = 1, -1
+            den = mul_series(den, f)
+            den = mul_series(den, inv_series([1, 0, -1]))
+    num = mul_series(num, inv_series(den))
+    return {lo + i: v for i, v in enumerate(num) if v}
+
+
+def monomials(nvar, deg):
+    for c in itertools.combinations_with_replacement(range(nvar), deg):
+        yield c
+
+
+class Proj:
+    """a fixed random linear map from operators (dict key -> (Q, nG) arrays) to Z/P^m (rank lower bounds)"""
+
+    def __init__(self, E, m, seed):
+        self.E, self.m, self.rnd = E, m, random.Random(seed)
+        self.R = {}
+
+    def __call__(self, op):
+        out = np.zeros(self.m, dtype=np.int64)
+        for k, v in op.items():
+            if k not in self.R:
+                self.R[k] = np.array([[self.rnd.randrange(1, 2 ** 20) for _ in range(self.m)]
+                                      for _ in range(v.size)], dtype=np.int64)
+            out = (out + (v.reshape(-1) @ self.R[k]) % P) % P
+        return out
+
+
+def rank_rows(rows):
+    if not rows:
+        return 0, []
+    r, _ = X.rank_mod([list(map(int, x)) for x in rows])
+    return r
+
+
+def indep(rows):
+    """indices of an independent subset (greedy) of rows mod P"""
+    chosen = []
+    basis = []
+    for i, v in enumerate(rows):
+        test = basis + [list(map(int, v))]
+        r, _ = X.rank_mod(test)
+        if r == len(test):
+            basis = test
+            chosen.append(i)
+    return chosen
+
+
+def main():
+    a = sys.argv[1:]
+    case, utext, jmin, jmax = a[0], a[1], int(a[2]), int(a[3])
+    seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 4039     # idempotents of 39_idem.py --seed 4039
+    src = open(os.path.join(HERE, "36_exact.py"), "rb").read()
+    X.log("ported from 36_exact.py (current SHA-256 %s)" % hashlib.sha256(src).hexdigest())
+    t0 = time.time()
+    C = X.Case(case, Q=8, seed=seed)
+    E = C.E
+    Gget = I.Gstore("%s_s%d" % (case, seed)) if C.n > C.nW else None
+    arr = R_.load_arrow_table(case)
+    kz = X.jload(os.path.join(X.DATA, "kosz_%s.json.gz" % case))
+    u = X.parse_state(utext)
+    summ = kz["summands"]
+    outs = defaultdict(list)
+    for (s, t, c, T0, T1) in kz["components"]:
+        outs[s].append((t, Fraction(c), T0, T1))
+    byh = defaultdict(list)
+    for x, (T, h, r) in enumerate(summ):
+        byh[h].append(x)
+    H = max(byh)
+    off = {T: X.Nruns(C.st[T]) for T in range(C.n)}
+    ublack = [q for q, x in enumerate(u) if x > 0]
+    dimc = {}
+
+    def dims(T):
+        if T not in dimc:
+            x = C.st[T]
+            if C.whole[T]:
+                dimc[T] = series_whole(E.adj, u, x, jmax + 30)
+            else:
+                acc = Counter()
+                for s, mc in C.combo[T].items():
+                    sh = X.Nruns(s) - X.Nruns(x)
+                    for k, v in series_whole(E.adj, u, s, jmax + 30 + abs(sh)).items():
+                        acc[k + sh] += mc * v
+                dimc[T] = {k: v for k, v in acc.items() if v}
+        return dimc[T]
+    wcache = {}
+
+    def psiw(T):
+        if T not in wcache:
+            x = C.st[T]
+            gx = E.gdiv(x)
+            lst = []
+            for w in bijections(u, x):
+                d = X.RL.deg_perm(E.adj, u, w)
+                op, t = E.word(u, X.bubble(w))
+                assert t == x
+                op = E.comp(op, gx)
+                if not C.whole[T]:
+                    op = E.comp(op, Gget(T))
+                lst.append((d, op))
+            wcache[T] = lst
+        return wcache[T]
+    zc = {}
+
+    def Z(T0, T1):
+        if (T0, T1) not in zc:
+            zc[(T0, T1)] = X.arrow_op(C, T0, T1, arr[(T0, T1)][0], Gget)
+        return zc[(T0, T1)]
+    report = {}
+    for j in range(jmin, jmax + 1):
+        tj = time.time()
+        basis = {}
+        Dh = Counter()
+        bad = []
+        projs = {}
+        for h in range(0, H + 1):
+            for x in byh[h]:
+                T = summ[x][0]
+                k = j - h - off[T]
+                dk = dims(T).get(k, 0)
+                if dk == 0:
+                    continue
+                if T not in projs:
+                    projs[T] = Proj(E, dk + 12, seed * 1000 + T)
+                vecs, els = [], []
+                for (d, op) in psiw(T):
+                    if d > k or (k - d) % 2:
+                        continue
+                    for mono in monomials(len(ublack), (k - d) // 2):
+                        el = op
+                        for i in mono:
+                            el = E.dot_left(el, u, ublack[i], 1)
+                        els.append(el)
+                        vecs.append(projs[T](el))
+                ch = indep(vecs)
+                if len(ch) != dk:
+                    bad.append((x, T, h, k, len(ch), dk))
+                basis[x] = [els[i] for i in ch]
+                Dh[h] += dk
+        if bad:
+            X.log("j = %d: rank of the evaluated spanning set != true dimension at %d summands, e.g. %s" % (
+                j, len(bad), bad[:3]))
+            report[j] = None
+            continue
+        ranks = {}
+        for h in range(1, H + 1):
+            src = [x for x in byh[h] if x in basis]
+            tgt = [y for y in byh[h - 1] if y in basis]
+            if not src or not tgt:
+                ranks[h] = 0
+                continue
+            rows = []
+            for x in src:
+                for b in basis[x]:
+                    parts = {}
+                    for (y, c, T0, T1) in outs[x]:
+                        if y not in basis:
+                            continue
+                        v = projs[T1](E.comp(b, Z(T0, T1)))
+                        cm = X.fr_mod(c)
+                        parts[y] = ((parts.get(y, 0) + v * cm) % P)
+                    rows.append(np.concatenate([parts[y] if y in parts else np.zeros(projs[summ[y][0]].m, dtype=np.int64)
+                                                for y in tgt]))
+            ranks[h], _ = X.rank_mod([list(map(int, r)) for r in rows])
+        homol = {}
+        for h in range(0, H + 1):
+            hd = Dh[h] - ranks.get(h, 0) - ranks.get(h + 1, 0)
+            if hd:
+                homol[h] = hd
+        report[j] = homol
+        X.log("j = %3d: chain dims %s; ranks %s; homology (upper bound; 0 is a proof) %s [%.0fs]" % (
+            j, {h: v for h, v in sorted(Dh.items()) if v}, {h: v for h, v in sorted(ranks.items()) if v}, homol,
+            time.time() - tj))
+    X.log("RESULT %s at u = %s, j in [%d, %d]: %s [%.0fs]" % (case, utext, jmin, jmax, report, time.time() - t0))
+
+
+if __name__ == "__main__":
+    main()

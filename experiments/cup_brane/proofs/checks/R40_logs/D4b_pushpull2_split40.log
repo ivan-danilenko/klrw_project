@@ -1,0 +1,8 @@
+# watchdog: sage -python proofs/checks/R40_rescale_indep.py D4b pushpull split40 - 120 11 | mem limit 2.0 GB | timeout 1500 s | start 2026-12-03 18:53:06
+# case D4b ['D', 4] 2 1 W1 2 3 | mode pushpull | split split40 | control None | root 1
+# lambda: {1: '1', 2: 't_1_2^-1*t_2_1', 3: 't_1_2^-1*t_2_1*t_2_3^-1*t_3_2', 4: 't_1_2^-1*t_2_1*t_2_4^-1*t_4_2'}
+# states: 60
+# push-pull elements tested: 155 (non-zero), with same-colour inversions: 35
+# RESULT pushpull: g failures 0; F(Phi) = m_D Phi failures: left words 0, right words 0
+# CONTROLS pushpull: mD_nomu detected 25 of 25 non-vacuous; mD_rev detected 143 of 143 non-vacuous
+# watchdog: exit 0 after 6 s, peak resident memory of the process tree 0.27 GB

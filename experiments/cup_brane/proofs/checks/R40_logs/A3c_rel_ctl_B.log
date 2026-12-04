@@ -1,0 +1,10 @@
+# watchdog: sage -python proofs/checks/R40_rescale_indep.py A3c rel ctl_B | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 18:49:40
+# case A3c ['A', 3] 2 2 2 W2 3 | mode rel | split split40 | control ctl_B | root 3
+# lambda: {3: '1', 2: 't_2_3*t_3_2^-1', 1: 't_1_2*t_2_1^-1*t_2_3*t_3_2^-1'}
+# states: 20
+  FAIL bigon at W2 2 2 2 3 : (-t_2_3*t_3_2^-1*x_2_1+x_2_1)*E_(W2, V2, V2, V2, V3)
+  FAIL bigon at W2 2 2 3 2 : (-t_2_3*t_3_2^-1*x_2_1+x_2_1)*E_(W2, V2, V2, V3, V2)
+  FAIL bigon at W2 2 3 2 2 : (-t_2_3*t_3_2^-1*x_2_1+x_2_1)*E_(W2, V2, V3, V2, V2)
+# per relation (pass/fail): {'bigon': '56/24', 'dotfar': '192/0', 'dotsame1': '24/0', 'dotsame2': '24/0', 'dotslide1': '40/0', 'dotslide2': '40/0', 'far': '60/0', 'triple': '54/6'}
+# RESULT rel: 520 instances, 30 failures
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.19 GB

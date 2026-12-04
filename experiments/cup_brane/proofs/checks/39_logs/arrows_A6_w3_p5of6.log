@@ -40,3 +40,81 @@
 [   53.9s]   16000 / 22023 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 13997, 'WW: Z != 0: True': 13997, 'WW: arrows with a same-colour inversion': 927, 'WC: number of delta=1 cosets 1': 966, 'WC: Rule SHORT defined (a non-zero sandwich): True': 2003, 'WC: min delta >= 0: True': 2003, 'WC: arrows with a same-colour inversion': 644, 'WC: number of delta=1 cosets 2': 422, 'WC: number of delta=1 cosets 5': 58, 'WC: number of delta=1 cosets 3': 292, 'WC: number of delta=1 cosets 8': 13, 'WC: number of delta=1 cosets 4': 130, 'WC: number of delta=1 cosets 7': 40, 'WC: number of delta=1 cosets 14': 6, 'WC: number of delta=1 cosets 13': 3, 'WC: number of delta=1 cosets 6': 28, 'WC: number of delta=1 cosets 9': 13, 'WC: number of delta=1 cosets 10': 16, 'WC: number of delta=1 cosets 11': 3, 'WC: number of delta=1 cosets 16': 3, 'WC: number of delta=1 cosets 15': 2, 'WC: number of delta=1 cosets 19': 1, 'WC: number of delta=1 cosets 12': 6, 'WC: number of delta=1 cosets 20': 1} {0.57 GB}
 [   59.8s]   18000 / 22023 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 15777, 'WW: Z != 0: True': 15777, 'WW: arrows with a same-colour inversion': 1019, 'WC: number of delta=1 cosets 1': 1101, 'WC: Rule SHORT defined (a non-zero sandwich): True': 2223, 'WC: min delta >= 0: True': 2223, 'WC: arrows with a same-colour inversion': 732, 'WC: number of delta=1 cosets 2': 463, 'WC: number of delta=1 cosets 5': 66, 'WC: number of delta=1 cosets 3': 310, 'WC: number of delta=1 cosets 8': 15, 'WC: number of delta=1 cosets 4': 142, 'WC: number of delta=1 cosets 7': 41, 'WC: number of delta=1 cosets 14': 6, 'WC: number of delta=1 cosets 13': 3, 'WC: number of delta=1 cosets 6': 30, 'WC: number of delta=1 cosets 9': 14, 'WC: number of delta=1 cosets 10': 16, 'WC: number of delta=1 cosets 11': 3, 'WC: number of delta=1 cosets 16': 3, 'WC: number of delta=1 cosets 15': 2, 'WC: number of delta=1 cosets 19': 1, 'WC: number of delta=1 cosets 12': 6, 'WC: number of delta=1 cosets 20': 1} {0.60 GB}
 [   83.1s]   20000 / 22023 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 16547, 'WW: Z != 0: True': 16547, 'WW: arrows with a same-colour inversion': 1048, 'WC: number of delta=1 cosets 1': 1194, 'WC: Rule SHORT defined (a non-zero sandwich): True': 2335, 'WC: min delta >= 0: True': 2335, 'WC: arrows with a same-colour inversion': 757, 'WC: number of delta=1 cosets 2': 469, 'WC: number of delta=1 cosets 5': 66, 'WC: number of delta=1 cosets 3': 319, 'WC: number of delta=1 cosets 8': 15, 'WC: number of delta=1 cosets 4': 146, 'WC: number of delta=1 cosets 7': 41, 'WC: number of delta=1 cosets 14': 6, 'WC: number of delta=1 cosets 13': 3, 'WC: number of delta=1 cosets 6': 30, 'WC: number of delta=1 cosets 9': 14, 'WC: number of delta=1 cosets 10': 16, 'WC: number of delta=1 cosets 11': 3, 'WC: number of delta=1 cosets 16': 3, 'WC: number of delta=1 cosets 15': 2, 'WC: number of delta=1 cosets 19': 1, 'WC: number of delta=1 cosets 12': 6, 'WC: number of delta=1 cosets 20': 1, 'CW: number of delta=1 cosets 1': 441, 'CW: Rule SHORT defined (a non-zero sandwich): True': 838, 'CW: min delta >= 0: True': 838, 'CW: arrows with a same-colour inversion': 253, 'CC: number of delta=1 cosets 4': 34, 'CC: Rule SHORT defined (a non-zero sandwich): True': 280, 'CC: min delta >= 0: True': 280, 'CC: arrows with a same-colour inversion': 93, 'CC: number of delta=1 cosets 5': 21, 'CW: number of delta=1 cosets 3': 104, 'CW: number of delta=1 cosets 2': 189, 'CC: number of delta=1 cosets 7': 29, 'CC: number of delta=1 cosets 3': 10, 'CC: number of delta=1 cosets 10': 23, 'CC: number of delta=1 cosets 8': 21, 'CW: number of delta=1 cosets 4': 51, 'CC: number of delta=1 cosets 6': 25, 'CW: number of delta=1 cosets 6': 7, 'CC: number of delta=1 cosets 9': 15, 'CC: number of delta=1 cosets 14': 13, 'CC: number of delta=1 cosets 12': 13, 'CW: number of delta=1 cosets 5': 17, 'CC: number of delta=1 cosets 11': 10, 'CC: number of delta=1 cosets 18': 5, 'CC: number of delta=1 cosets 1': 16, 'CW: number of delta=1 cosets 9': 2, 'CC: number of delta=1 cosets 13': 5, 'CC: number of delta=1 cosets 16': 14, 'CC: number of delta=1 cosets 2': 12, 'CC: number of delta=1 cosets 19': 1, 'CW: number of delta=1 cosets 10': 5, 'CW: number of delta=1 cosets 8': 4, 'CW: number of delta=1 cosets 7': 3, 'CW: number of delta=1 cosets 16': 4, 'CC: number of delta=1 cosets 28': 1, 'CW: number of delta=1 cosets 11': 2, 'CW: number of delta=1 cosets 19': 1, 'CW: number of delta=1 cosets 13': 1, 'CC: number of delta=1 cosets 21': 2, 'CW: number of delta=1 cosets 15': 2, 'CC: number of delta=1 cosets 15': 1, 'CC: number of delta=1 cosets 17': 1, 'CC: number of delta=1 cosets 20': 3, 'CW: number of delta=1 cosets 12': 1, 'CC: number of delta=1 cosets 26': 2, 'CW: number of delta=1 cosets 14': 2, 'CW: number of delta=1 cosets 20': 2, 'CC: number of delta=1 cosets 22': 3} {0.63 GB}
+[  121.8s]   22000 / 22023 arrows; {'WW: exactly one delta=1 coset and min delta >= 1: True': 16547, 'WW: Z != 0: True': 16547, 'WW: arrows with a same-colour inversion': 1048, 'WC: number of delta=1 cosets 1': 1194, 'WC: Rule SHORT defined (a non-zero sandwich): True': 2335, 'WC: min delta >= 0: True': 2335, 'WC: arrows with a same-colour inversion': 757, 'WC: number of delta=1 cosets 2': 469, 'WC: number of delta=1 cosets 5': 66, 'WC: number of delta=1 cosets 3': 319, 'WC: number of delta=1 cosets 8': 15, 'WC: number of delta=1 cosets 4': 146, 'WC: number of delta=1 cosets 7': 41, 'WC: number of delta=1 cosets 14': 6, 'WC: number of delta=1 cosets 13': 3, 'WC: number of delta=1 cosets 6': 30, 'WC: number of delta=1 cosets 9': 14, 'WC: number of delta=1 cosets 10': 16, 'WC: number of delta=1 cosets 11': 3, 'WC: number of delta=1 cosets 16': 3, 'WC: number of delta=1 cosets 15': 2, 'WC: number of delta=1 cosets 19': 1, 'WC: number of delta=1 cosets 12': 6, 'WC: number of delta=1 cosets 20': 1, 'CW: number of delta=1 cosets 1': 1231, 'CW: Rule SHORT defined (a non-zero sandwich): True': 2324, 'CW: min delta >= 0: True': 2324, 'CW: arrows with a same-colour inversion': 741, 'CC: number of delta=1 cosets 4': 88, 'CC: Rule SHORT defined (a non-zero sandwich): True': 794, 'CC: min delta >= 0: True': 794, 'CC: arrows with a same-colour inversion': 268, 'CC: number of delta=1 cosets 5': 63, 'CW: number of delta=1 cosets 3': 277, 'CW: number of delta=1 cosets 2': 509, 'CC: number of delta=1 cosets 7': 97, 'CC: number of delta=1 cosets 3': 22, 'CC: number of delta=1 cosets 10': 71, 'CC: number of delta=1 cosets 8': 63, 'CW: number of delta=1 cosets 4': 129, 'CC: number of delta=1 cosets 6': 61, 'CW: number of delta=1 cosets 6': 19, 'CC: number of delta=1 cosets 9': 55, 'CC: number of delta=1 cosets 14': 36, 'CC: number of delta=1 cosets 12': 31, 'CW: number of delta=1 cosets 5': 67, 'CC: number of delta=1 cosets 11': 26, 'CC: number of delta=1 cosets 18': 16, 'CC: number of delta=1 cosets 1': 38, 'CW: number of delta=1 cosets 9': 13, 'CC: number of delta=1 cosets 13': 20, 'CC: number of delta=1 cosets 16': 34, 'CC: number of delta=1 cosets 2': 22, 'CC: number of delta=1 cosets 19': 3, 'CW: number of delta=1 cosets 10': 18, 'CW: number of delta=1 cosets 8': 17, 'CW: number of delta=1 cosets 7': 18, 'CW: number of delta=1 cosets 16': 5, 'CC: number of delta=1 cosets 28': 3, 'CW: number of delta=1 cosets 11': 5, 'CW: number of delta=1 cosets 19': 2, 'CW: number of delta=1 cosets 13': 2, 'CC: number of delta=1 cosets 21': 4, 'CW: number of delta=1 cosets 15': 2, 'CC: number of delta=1 cosets 15': 10, 'CC: number of delta=1 cosets 17': 8, 'CC: number of delta=1 cosets 20': 10, 'CW: number of delta=1 cosets 12': 3, 'CC: number of delta=1 cosets 26': 5, 'CW: number of delta=1 cosets 14': 5, 'CW: number of delta=1 cosets 20': 2, 'CC: number of delta=1 cosets 22': 5, 'CC: number of delta=1 cosets 27': 2, 'CC: number of delta=1 cosets 29': 1} {0.63 GB}
+[  122.6s] RESULT A6_w3_p5of6: {0.63 GB}
+[  122.6s]       800  CC: Rule SHORT defined (a non-zero sandwich): True {0.63 GB}
+[  122.6s]       272  CC: arrows with a same-colour inversion {0.63 GB}
+[  122.6s]       800  CC: min delta >= 0: True {0.63 GB}
+[  122.6s]        39  CC: number of delta=1 cosets 1 {0.63 GB}
+[  122.6s]        72  CC: number of delta=1 cosets 10 {0.63 GB}
+[  122.6s]        26  CC: number of delta=1 cosets 11 {0.63 GB}
+[  122.6s]        31  CC: number of delta=1 cosets 12 {0.63 GB}
+[  122.6s]        20  CC: number of delta=1 cosets 13 {0.63 GB}
+[  122.6s]        36  CC: number of delta=1 cosets 14 {0.63 GB}
+[  122.6s]        10  CC: number of delta=1 cosets 15 {0.63 GB}
+[  122.6s]        35  CC: number of delta=1 cosets 16 {0.63 GB}
+[  122.6s]         8  CC: number of delta=1 cosets 17 {0.63 GB}
+[  122.6s]        16  CC: number of delta=1 cosets 18 {0.63 GB}
+[  122.6s]         3  CC: number of delta=1 cosets 19 {0.63 GB}
+[  122.6s]        22  CC: number of delta=1 cosets 2 {0.63 GB}
+[  122.6s]        10  CC: number of delta=1 cosets 20 {0.63 GB}
+[  122.6s]         4  CC: number of delta=1 cosets 21 {0.63 GB}
+[  122.6s]         5  CC: number of delta=1 cosets 22 {0.63 GB}
+[  122.6s]         5  CC: number of delta=1 cosets 26 {0.63 GB}
+[  122.6s]         2  CC: number of delta=1 cosets 27 {0.63 GB}
+[  122.6s]         3  CC: number of delta=1 cosets 28 {0.63 GB}
+[  122.6s]         1  CC: number of delta=1 cosets 29 {0.63 GB}
+[  122.6s]        22  CC: number of delta=1 cosets 3 {0.63 GB}
+[  122.6s]        91  CC: number of delta=1 cosets 4 {0.63 GB}
+[  122.6s]        63  CC: number of delta=1 cosets 5 {0.63 GB}
+[  122.6s]        61  CC: number of delta=1 cosets 6 {0.63 GB}
+[  122.6s]        97  CC: number of delta=1 cosets 7 {0.63 GB}
+[  122.6s]        63  CC: number of delta=1 cosets 8 {0.63 GB}
+[  122.6s]        55  CC: number of delta=1 cosets 9 {0.63 GB}
+[  122.6s]      2341  CW: Rule SHORT defined (a non-zero sandwich): True {0.63 GB}
+[  122.6s]       743  CW: arrows with a same-colour inversion {0.63 GB}
+[  122.6s]      2341  CW: min delta >= 0: True {0.63 GB}
+[  122.6s]      1243  CW: number of delta=1 cosets 1 {0.63 GB}
+[  122.6s]        18  CW: number of delta=1 cosets 10 {0.63 GB}
+[  122.6s]         5  CW: number of delta=1 cosets 11 {0.63 GB}
+[  122.6s]         3  CW: number of delta=1 cosets 12 {0.63 GB}
+[  122.6s]         2  CW: number of delta=1 cosets 13 {0.63 GB}
+[  122.6s]         5  CW: number of delta=1 cosets 14 {0.63 GB}
+[  122.6s]         2  CW: number of delta=1 cosets 15 {0.63 GB}
+[  122.6s]         5  CW: number of delta=1 cosets 16 {0.63 GB}
+[  122.6s]         2  CW: number of delta=1 cosets 19 {0.63 GB}
+[  122.6s]       511  CW: number of delta=1 cosets 2 {0.63 GB}
+[  122.6s]         2  CW: number of delta=1 cosets 20 {0.63 GB}
+[  122.6s]       279  CW: number of delta=1 cosets 3 {0.63 GB}
+[  122.6s]       130  CW: number of delta=1 cosets 4 {0.63 GB}
+[  122.6s]        67  CW: number of delta=1 cosets 5 {0.63 GB}
+[  122.6s]        19  CW: number of delta=1 cosets 6 {0.63 GB}
+[  122.6s]        18  CW: number of delta=1 cosets 7 {0.63 GB}
+[  122.6s]        17  CW: number of delta=1 cosets 8 {0.63 GB}
+[  122.6s]        13  CW: number of delta=1 cosets 9 {0.63 GB}
+[  122.6s]      2335  WC: Rule SHORT defined (a non-zero sandwich): True {0.63 GB}
+[  122.6s]       757  WC: arrows with a same-colour inversion {0.63 GB}
+[  122.6s]      2335  WC: min delta >= 0: True {0.63 GB}
+[  122.6s]      1194  WC: number of delta=1 cosets 1 {0.63 GB}
+[  122.6s]        16  WC: number of delta=1 cosets 10 {0.63 GB}
+[  122.6s]         3  WC: number of delta=1 cosets 11 {0.63 GB}
+[  122.6s]         6  WC: number of delta=1 cosets 12 {0.63 GB}
+[  122.6s]         3  WC: number of delta=1 cosets 13 {0.63 GB}
+[  122.6s]         6  WC: number of delta=1 cosets 14 {0.63 GB}
+[  122.6s]         2  WC: number of delta=1 cosets 15 {0.63 GB}
+[  122.6s]         3  WC: number of delta=1 cosets 16 {0.63 GB}
+[  122.6s]         1  WC: number of delta=1 cosets 19 {0.63 GB}
+[  122.6s]       469  WC: number of delta=1 cosets 2 {0.63 GB}
+[  122.6s]         1  WC: number of delta=1 cosets 20 {0.63 GB}
+[  122.6s]       319  WC: number of delta=1 cosets 3 {0.63 GB}
+[  122.6s]       146  WC: number of delta=1 cosets 4 {0.63 GB}
+[  122.6s]        66  WC: number of delta=1 cosets 5 {0.63 GB}
+[  122.6s]        30  WC: number of delta=1 cosets 6 {0.63 GB}
+[  122.6s]        41  WC: number of delta=1 cosets 7 {0.63 GB}
+[  122.6s]        15  WC: number of delta=1 cosets 8 {0.63 GB}
+[  122.6s]        14  WC: number of delta=1 cosets 9 {0.63 GB}
+[  122.6s]     16547  WW: Z != 0: True {0.63 GB}
+[  122.6s]      1048  WW: arrows with a same-colour inversion {0.63 GB}
+[  122.6s]     16547  WW: exactly one delta=1 coset and min delta >= 1: True {0.63 GB}
+[  123.0s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/arrows_A6_w3_p5of6.json.gz {0.63 GB}
+# watchdog: exit 0 after 123 s, peak resident memory of the process tree 0.63 GB

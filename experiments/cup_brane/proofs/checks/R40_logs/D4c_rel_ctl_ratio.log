@@ -1,0 +1,10 @@
+# watchdog: sage -python proofs/checks/R40_rescale_indep.py D4c rel ctl_ratio | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 18:54:20
+# case D4c ['D', 4] W1 2 1 2 4 W3 | mode rel | split split40 | control ctl_ratio | root 4
+# lambda: {4: '1', 2: 't_2_4^-1*t_4_2', 1: 't_1_2^-1*t_2_1*t_2_4^-1*t_4_2', 3: 't_2_3*t_2_4^-1*t_3_2^-1*t_4_2'}
+# states: 180
+  FAIL bigon at W1 W3 1 2 2 4 : (-t_2_4^-1*t_4_2*x_2_1+t_1_2^-2*t_2_1^2*t_2_4^-1*t_4_2*x_2_1)*E_(W1, W3, V1, V2, V2, V4)
+  FAIL bigon at W1 W3 1 2 2 4 : (-x_4_1+t_2_4^-2*t_4_2^2*x_4_1)*E_(W1, W3, V1, V2, V2, V4)
+  FAIL bigon at W1 W3 1 2 4 2 : (-t_2_4^-1*t_4_2*x_2_1+t_1_2^-2*t_2_1^2*t_2_4^-1*t_4_2*x_2_1)*E_(W1, W3, V1, V2, V4, V2)
+# per relation (pass/fail): {'bigon': '600/240', 'dotfar': '2160/0', 'dotsame1': '60/0', 'dotsame2': '60/0', 'dotslide1': '540/0', 'dotslide2': '540/0', 'far': '936/0', 'triple': '564/12'}
+# RESULT rel: 5712 instances, 252 failures
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.27 GB

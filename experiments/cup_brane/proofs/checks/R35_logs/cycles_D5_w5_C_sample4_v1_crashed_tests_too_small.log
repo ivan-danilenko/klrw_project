@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R35_cycles.py D5_w5 --types C --sample 4 | mem limit 3.0 GB | timeout 14400 s | start 2026-12-03 18:47:58
+[    4.4s] D5_w5: 4 types of kind C to test: [1562, 1597, 1602, 1628] {0.43 GB}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 150, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 110, in main
+    zTU, kTU, n1 = arrow(T, U)
+                   ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 74, in arrow
+    assert f0 is not None
+           ^^^^^^^^^^^^^^
+AssertionError
+# watchdog: exit 1 after 7 s, peak resident memory of the process tree 0.43 GB
+# NOTE (R35, 18:55): crashed (exit 1): no default test polynomial with f.alpha != 0 at one arrow; superseded by cycles_D5_w5_C_sample4_v2.log (extended test sets)
