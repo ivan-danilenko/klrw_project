@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/41_klrwtest.py A5_w3 25 --seed 41 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-04 00:02:46
+[   33.8s] RESULT A5_w3 klrw test (25 blocks, seed 41): {0.48 GB}
+[   33.8s]        1  control (product doubled) detected: True {0.48 GB}
+[   33.8s]       15  diag whole: exact engine product = klrw product (exactly, at the points): True {0.48 GB}
+[   33.8s]        2  diag whole: rank_Q of the klrw products = b = n - #rows: True {0.48 GB}
+[   33.8s]        4  diag whole: stored relation holds exactly in klrw: True {0.48 GB}
+[   33.8s]       61  diag with complement: exact engine product = klrw product (exactly, at the points): True {0.48 GB}
+[   33.8s]        8  diag with complement: rank_Q of the klrw products = b = n - #rows: True {0.48 GB}
+[   33.8s]       14  diag with complement: stored relation holds exactly in klrw: True {0.48 GB}
+[   33.8s]       17  whole: exact engine product = klrw product (exactly, at the points): True {0.48 GB}
+[   33.8s]        8  whole: rank_Q of the klrw products = b = n - #rows: True {0.48 GB}
+[   33.8s]        7  whole: stored relation holds exactly in klrw: True {0.48 GB}
+[   33.8s]       13  with complement: exact engine product = klrw product (exactly, at the points): True {0.48 GB}
+[   33.8s]        7  with complement: rank_Q of the klrw products = b = n - #rows: True {0.48 GB}
+[   33.8s]        8  with complement: stored relation holds exactly in klrw: True {0.48 GB}
+[   33.8s] ALL KLRW COMPARISONS PASSED: True {0.48 GB}
+# watchdog: exit 0 after 35 s, peak resident memory of the process tree 0.48 GB

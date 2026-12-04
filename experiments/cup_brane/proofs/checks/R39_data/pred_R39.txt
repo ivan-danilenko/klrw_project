@@ -1,0 +1,27 @@
+R39 predictions, written 2026-12-03 23:52 (machine clock), before any decisive check of R39 was run.
+Case sl_7 omega_3 (A6_w3); file under test: 39_data/kosz_A6_w3.json.gz, 39_data/rel_A6_w3.json.gz.
+What I expect if 39 is right (from 39's own claims); a deviation is a finding.
+
+PR1 (structure, R39_static.py): 191 770 summands, 4 339 666 components; level 0 = the cover 5679 alone; every component
+     joins level h to level h-1 with the types written in the summands, non-zero coefficient, at most one component
+     per (source, target), (T0, T1) an arrow of the Cartan file; cover row 1,1,2,3,4,4,5,4,4,3,2,1,1.
+PR2 (condition 3, R39_static.py): iota_h of full row rank at all 50 464 blocks (T, h >= 1) (rank mod a prime = #rows,
+     which proves full rank over Q).
+PR3 (condition 2, linear-algebra half, R39_static.py): 50 639 376 (source, target) components of d o d, 11 223 171 with
+     an identically zero coefficient vector, the other 39 416 205 in the row space of rel_A6_w3 exactly (exact integer
+     arithmetic).  Negative controls: one component doubled -> some component fails; one relation coefficient changed
+     in a block that carries non-zero d^2 vectors -> some component fails.
+PR4 (condition 4 and (F1), R39_terms.py, my own Gram series from 26 Lemma 26.1 and 26's combinations):
+     C'(q) E(-q) = e_cover mod q^30 for every type, with E_T(t) = sum_h dim E_h(T) t^h read from the complex file;
+     [q^0]C' = I, no negative power; {[q^1]C' = 1} = the 132 140 arrows of 39's Cartan file, [q^1]C' in {0,1};
+     [q^2]C' = 39's c2 at every pair (sum 1 143 779 over 822 008 ordered pairs).  Control: one summand count changed
+     -> the identity fails.
+PR5 (complement decompositions): for every complement T, 26's combination of T equals [x_T] - sum_W c_W combination(W)
+     with the summands W and multiplicities of 39_data/idem_A6_w3.json.gz.
+PR6 (condition 2, exact relations in klrw, R39_klrw.py, my own element construction, own seed, first types NOT in
+     39's klrw sample, complement and diagonal blocks included): every relation row of every sampled block holds
+     exactly; rank of the products over Q = #paths - dim R.  Control (one coefficient flipped) detected.
+PR7 (condition 1 on samples): every sampled arrow element non-zero and homogeneous of degree 1 + o_T - o_U in klrw;
+     sampled complement idempotents G_T exact idempotents, G_T != 0, G_T != g_x.
+PR8 (stage 1): 39's relation output for sl_6 omega_3 and D_5 omega_5 equals the stored R31 relations block by block
+     (row spaces over Q), no gauge; a rerun of 39's pipeline on sl_6 omega_3 gives the same output.

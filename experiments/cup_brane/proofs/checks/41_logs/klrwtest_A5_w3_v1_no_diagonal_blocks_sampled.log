@@ -1,0 +1,11 @@
+# watchdog: sage -python proofs/checks/41_klrwtest.py A5_w3 25 --seed 41 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-04 00:01:49
+[    9.8s] RESULT A5_w3 klrw test (15 blocks, seed 41): {0.44 GB}
+[    9.8s]        1  control (product doubled) detected: True {0.44 GB}
+[    9.8s]       17  whole: exact engine product = klrw product (exactly, at the points): True {0.44 GB}
+[    9.8s]        8  whole: rank_Q of the klrw products = b = n - #rows: True {0.44 GB}
+[    9.8s]        7  whole: stored relation holds exactly in klrw: True {0.44 GB}
+[    9.8s]       13  with complement: exact engine product = klrw product (exactly, at the points): True {0.44 GB}
+[    9.8s]        7  with complement: rank_Q of the klrw products = b = n - #rows: True {0.44 GB}
+[    9.8s]        8  with complement: stored relation holds exactly in klrw: True {0.44 GB}
+[    9.8s] ALL KLRW COMPARISONS PASSED: True {0.44 GB}
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.44 GB

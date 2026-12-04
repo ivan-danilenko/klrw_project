@@ -1,0 +1,95 @@
+# watchdog: python3 proofs/checks/41_cert.py A5_w3 --types 0:1120 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 23:58:11
+[    0.1s] relations: /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A5_w3.json.gz (SHA-256 eb82a7cbdab7f8462b07fc72dadcb4604600406da2391f1f84d783f07ee96353) {0.07 GB}
+[    0.5s] A5_w3: types 0..1120 of 1120 (117 complements), |G| = 24; points (exact integers) Q1 = 1: [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [11, 10], 5: [13]}]; QD = 8: [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [42, 41], 5: [25]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [11, 12], 5: [39]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25], 5: [9]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40], 5: [23]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [10, 9], 5: [37]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [23, 24], 5: [51]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [38, 37], 5: [21]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [51, 52], 5: [35]}]; L = 2, 2 {0.16 GB}
+[    2.0s]   types 0..25 done (1380 blocks, 1.5 s, 0.061 s/type); not certified so far: 0 {0.17 GB}
+[    3.8s]   types 0..50 done (2918 blocks, 3.3 s, 0.065 s/type); not certified so far: 0 {0.17 GB}
+[    5.1s]   types 0..75 done (4316 blocks, 4.6 s, 0.061 s/type); not certified so far: 0 {0.18 GB}
+[    7.8s]   types 0..100 done (6034 blocks, 7.4 s, 0.074 s/type); not certified so far: 0 {0.18 GB}
+[    9.7s]   types 0..125 done (7857 blocks, 9.3 s, 0.074 s/type); not certified so far: 0 {0.19 GB}
+[   11.5s]   types 0..150 done (9706 blocks, 11.0 s, 0.073 s/type); not certified so far: 0 {0.20 GB}
+[   13.4s]   types 0..175 done (11515 blocks, 13.0 s, 0.074 s/type); not certified so far: 0 {0.20 GB}
+[   15.6s]   types 0..200 done (13779 blocks, 15.1 s, 0.075 s/type); not certified so far: 0 {0.20 GB}
+[   18.1s]   types 0..225 done (15655 blocks, 17.6 s, 0.078 s/type); not certified so far: 0 {0.21 GB}
+[   19.7s]   types 0..250 done (17554 blocks, 19.2 s, 0.077 s/type); not certified so far: 0 {0.21 GB}
+[   21.5s]   types 0..275 done (19655 blocks, 21.0 s, 0.076 s/type); not certified so far: 0 {0.22 GB}
+[   23.7s]   types 0..300 done (21576 blocks, 23.3 s, 0.078 s/type); not certified so far: 0 {0.22 GB}
+[   25.7s]   types 0..325 done (23353 blocks, 25.3 s, 0.078 s/type); not certified so far: 0 {0.22 GB}
+[   27.4s]   types 0..350 done (24871 blocks, 26.9 s, 0.077 s/type); not certified so far: 0 {0.23 GB}
+[   28.8s]   types 0..375 done (26664 blocks, 28.3 s, 0.075 s/type); not certified so far: 0 {0.23 GB}
+[   30.5s]   types 0..400 done (28294 blocks, 30.0 s, 0.075 s/type); not certified so far: 0 {0.23 GB}
+[   31.4s]   types 0..425 done (29939 blocks, 30.9 s, 0.073 s/type); not certified so far: 0 {0.23 GB}
+[   32.6s]   types 0..450 done (31970 blocks, 32.1 s, 0.071 s/type); not certified so far: 0 {0.24 GB}
+[   33.9s]   types 0..475 done (33674 blocks, 33.4 s, 0.070 s/type); not certified so far: 0 {0.24 GB}
+[   35.0s]   types 0..500 done (35256 blocks, 34.5 s, 0.069 s/type); not certified so far: 0 {0.24 GB}
+[   36.1s]   types 0..525 done (37091 blocks, 35.6 s, 0.068 s/type); not certified so far: 0 {0.25 GB}
+[   37.1s]   types 0..550 done (38681 blocks, 36.7 s, 0.067 s/type); not certified so far: 0 {0.25 GB}
+[   38.3s]   types 0..575 done (40525 blocks, 37.8 s, 0.066 s/type); not certified so far: 0 {0.25 GB}
+[   39.6s]   types 0..600 done (42586 blocks, 39.1 s, 0.065 s/type); not certified so far: 0 {0.25 GB}
+[   40.5s]   types 0..625 done (44403 blocks, 40.1 s, 0.064 s/type); not certified so far: 0 {0.25 GB}
+[   42.1s]   types 0..650 done (46310 blocks, 41.6 s, 0.064 s/type); not certified so far: 0 {0.26 GB}
+[   43.3s]   types 0..675 done (47805 blocks, 42.8 s, 0.063 s/type); not certified so far: 0 {0.26 GB}
+[   44.6s]   types 0..700 done (49637 blocks, 44.1 s, 0.063 s/type); not certified so far: 0 {0.26 GB}
+[   45.9s]   types 0..725 done (51267 blocks, 45.4 s, 0.063 s/type); not certified so far: 0 {0.26 GB}
+[   46.9s]   types 0..750 done (53154 blocks, 46.4 s, 0.062 s/type); not certified so far: 0 {0.26 GB}
+[   48.1s]   types 0..775 done (54851 blocks, 47.6 s, 0.061 s/type); not certified so far: 0 {0.26 GB}
+[   49.3s]   types 0..800 done (57088 blocks, 48.8 s, 0.061 s/type); not certified so far: 0 {0.26 GB}
+[   50.9s]   types 0..825 done (59247 blocks, 50.5 s, 0.061 s/type); not certified so far: 0 {0.26 GB}
+[   52.5s]   types 0..850 done (61287 blocks, 52.0 s, 0.061 s/type); not certified so far: 0 {0.26 GB}
+[   53.8s]   types 0..875 done (62999 blocks, 53.3 s, 0.061 s/type); not certified so far: 0 {0.27 GB}
+[   54.7s]   types 0..900 done (64635 blocks, 54.3 s, 0.060 s/type); not certified so far: 0 {0.27 GB}
+[   56.1s]   types 0..925 done (66347 blocks, 55.6 s, 0.060 s/type); not certified so far: 0 {0.27 GB}
+[   57.8s]   types 0..950 done (68504 blocks, 57.4 s, 0.060 s/type); not certified so far: 0 {0.27 GB}
+[   59.2s]   types 0..975 done (70205 blocks, 58.7 s, 0.060 s/type); not certified so far: 0 {0.27 GB}
+[   60.7s]   types 0..1000 done (71968 blocks, 60.2 s, 0.060 s/type); not certified so far: 0 {0.27 GB}
+[   63.0s]   types 0..1025 done (73646 blocks, 62.5 s, 0.061 s/type); not certified so far: 0 {0.27 GB}
+[   65.9s]   types 0..1050 done (75356 blocks, 65.4 s, 0.062 s/type); not certified so far: 0 {0.27 GB}
+[   68.2s]   types 0..1075 done (76943 blocks, 67.8 s, 0.063 s/type); not certified so far: 0 {0.27 GB}
+[   70.7s]   types 0..1100 done (78532 blocks, 70.2 s, 0.064 s/type); not certified so far: 0 {0.27 GB}
+[   72.7s]   types 0..1120 done (79784 blocks, 72.2 s, 0.064 s/type); not certified so far: 0 {0.27 GB}
+[   72.7s] RESULT A5_w3 certificate types 0..1120: {0.27 GB}
+[   72.7s]            0  C: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {0.27 GB}
+[   72.7s]        14014  C: (a) rank lower bound >= b at the base points of 1 value set(s) {0.27 GB}
+[   72.7s]        14014  C: (b) every relation row vanishes exactly {0.27 GB}
+[   72.7s]        14014  C: (c) dim R~ = n - b (rows independent) {0.27 GB}
+[   72.7s]        27298  C: 2-paths {0.27 GB}
+[   72.7s]        14014  C: CERTIFIED R~ = R (a)+(b)+(c) {0.27 GB}
+[   72.7s]        14014  C: CERTIFIED R~ subset R (a)+(b) {0.27 GB}
+[   72.7s]        14014  C: blocks {0.27 GB}
+[   72.7s]         3942  C: blocks with b = 0 {0.27 GB}
+[   72.7s]        15242  C: relation rows {0.27 GB}
+[   72.7s]            0  Cdiag: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {0.27 GB}
+[   72.7s]          117  Cdiag: (a) rank lower bound >= b at the all points of 8 orbits {0.27 GB}
+[   72.7s]          117  Cdiag: (b) every relation row vanishes exactly {0.27 GB}
+[   72.7s]          117  Cdiag: (c) dim R~ = n - b (rows independent) {0.27 GB}
+[   72.7s]         1167  Cdiag: 2-paths {0.27 GB}
+[   72.7s]          117  Cdiag: CERTIFIED R~ = R (a)+(b)+(c) {0.27 GB}
+[   72.7s]          117  Cdiag: CERTIFIED R~ subset R (a)+(b) {0.27 GB}
+[   72.7s]          117  Cdiag: blocks {0.27 GB}
+[   72.7s]          233  Cdiag: relation rows {0.27 GB}
+[   72.7s]            0  D: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {0.27 GB}
+[   72.7s]         1003  D: (a) rank lower bound >= b at the all points of 8 orbits {0.27 GB}
+[   72.7s]         1003  D: (b) every relation row vanishes exactly {0.27 GB}
+[   72.7s]         1003  D: (c) dim R~ = n - b (rows independent) {0.27 GB}
+[   72.7s]        12605  D: 2-paths {0.27 GB}
+[   72.7s]         1003  D: CERTIFIED R~ = R (a)+(b)+(c) {0.27 GB}
+[   72.7s]         1003  D: CERTIFIED R~ subset R (a)+(b) {0.27 GB}
+[   72.7s]         1003  D: blocks {0.27 GB}
+[   72.7s]         3043  D: relation rows {0.27 GB}
+[   72.7s]            0  W: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {0.27 GB}
+[   72.7s]        64650  W: (a) rank lower bound >= b at the base points of 1 value set(s) {0.27 GB}
+[   72.7s]        64650  W: (b) every relation row vanishes exactly {0.27 GB}
+[   72.7s]        64650  W: (c) dim R~ = n - b (rows independent) {0.27 GB}
+[   72.7s]       139282  W: 2-paths {0.27 GB}
+[   72.7s]        64650  W: CERTIFIED R~ = R (a)+(b)+(c) {0.27 GB}
+[   72.7s]        64650  W: CERTIFIED R~ subset R (a)+(b) {0.27 GB}
+[   72.7s]        64650  W: blocks {0.27 GB}
+[   72.7s]        13644  W: blocks with b = 0 {0.27 GB}
+[   72.7s]        72632  W: relation rows {0.27 GB}
+[   72.7s]          123  idempotents built in this run: G_T != 0: True {0.27 GB}
+[   72.7s]          123  idempotents built in this run: G_T^2 = G_T (exact evaluation): True {0.27 GB}
+[   72.7s]          123  idempotents built in this run: dim (g_x A g_x)_0 = 1 + #summands: True {0.27 GB}
+[   72.7s]          123  idempotents built in this run: evaluation injective on (g_x A g_x)_0 (rank = dim): True {0.27 GB}
+[   72.7s]          453  idempotents built in this run: lambda exact: True {0.27 GB}
+[   72.7s] NOT CERTIFIED: 0 blocks {0.27 GB}
+[   73.9s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A5_w3_cert/0_1120.json.gz {0.27 GB}
+# watchdog: exit 0 after 74 s, peak resident memory of the process tree 0.27 GB

@@ -1,0 +1,28 @@
+# watchdog: python3 proofs/checks/42_decomp.py --threads 3 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 23:55:32
+[    4.6s] D6_w6: family 32948 classes ({'whole': 22764, 'compl': 10166, 'laurent': 18}), 32948 states; 10184 complement sources {maxrss 0.58 GB}
+[    5.3s] K (largest shift) of the sources: {0: 10170, 1: 11, 2: 3} {maxrss 0.62 GB}
+[   56.0s]    K = 0 sources 2000 / 10170 {maxrss 1.14 GB}
+[   89.7s]    K = 0 sources 4000 / 10170 {maxrss 1.22 GB}
+[  134.4s]    K = 0 sources 6000 / 10170 {maxrss 1.50 GB}
+[  187.2s]    K = 0 sources 8000 / 10170 {maxrss 1.56 GB}
+[  253.3s]    K = 0 sources 10000 / 10170 {maxrss 1.80 GB}
+[  262.3s]    K = 0 sources 10170 / 10170 {maxrss 1.80 GB}
+[  273.4s] level algorithm done for 14 shifted sources {maxrss 1.82 GB}
+[  273.7s] recursion depth (1 = only whole summands): {1: 1727, 2: 1106, 3: 807, 4: 718, 5: 619, 6: 556, 7: 492, 8: 452, 9: 434, 10: 356, 11: 282, 12: 262, 13: 240, 14: 216, 15: 195, 16: 155, 17: 135, 18: 121, 19: 147, 20: 133, 21: 116, 22: 95, 23: 85, 24: 64, 25: 68, 26: 82, 27: 73, 28: 70, 29: 60, 30: 50, 31: 38, 32: 33, 33: 33, 34: 23, 35: 23, 36: 25, 37: 21, 38: 18, 39: 18, 40: 16, 41: 8, 42: 4, 43: 4, 44: 2, 45: 1, 46: 1} {maxrss 1.87 GB}
+[  273.7s] RESULT D6_w6 decompositions of the complement sources: {maxrss 1.87 GB}
+[  273.7s]      10170  K = 0: sum c_W^2 = [q^0] G_xx (exact check): True {maxrss 1.87 GB}
+[  273.7s]         14  K > 0: residual of the level algorithm is 0: True {maxrss 1.87 GB}
+[  273.7s]      10184  c_T = 1 (in degree 0): True {maxrss 1.87 GB}
+[  273.7s]        478  source: degree 0, a multiplicity >= 2 {maxrss 1.87 GB}
+[  273.7s]       9692  source: degree 0, multiplicity-free {maxrss 1.87 GB}
+[  273.7s]         14  source: shifted summands {maxrss 1.87 GB}
+[  273.7s]      34710  summands: complement, multiplicity 1 {maxrss 1.87 GB}
+[  273.7s]         19  summands: complement, multiplicity 2 {maxrss 1.87 GB}
+[  273.7s]         14  summands: complement, shifted [(-1, 1), (1, 1)] {maxrss 1.87 GB}
+[  273.7s]      99899  summands: whole, multiplicity 1 {maxrss 1.87 GB}
+[  273.7s]        570  summands: whole, multiplicity 2 {maxrss 1.87 GB}
+[  273.7s]         91  summands: whole, shifted [(-1, 1), (1, 1)] {maxrss 1.87 GB}
+[  273.7s]          2  summands: whole, shifted [(-2, 1), (0, 2), (2, 1)] {maxrss 1.87 GB}
+[  273.7s]          4  summands: whole, shifted [(-2, 1), (0, 3), (2, 1)] {maxrss 1.87 GB}
+[  274.8s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_data/decomp_D6_w6.json.gz {maxrss 1.87 GB}
+# watchdog: exit 0 after 275 s, peak resident memory of the process tree 1.82 GB

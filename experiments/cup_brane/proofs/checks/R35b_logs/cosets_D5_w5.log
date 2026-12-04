@@ -1,0 +1,19 @@
+# watchdog: sage -python proofs/checks/R35b_sandwich.py D5_w5 --cosets | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 23:54:56
+[    0.0s] D5_w5: complement summands of 26 source states: 38 {0.02 GB}
+[    0.0s]      38  (iv) n == sum_W c'_W: True {0.02 GB}
+[    0.0s]      38  U itself a summand of P'_{s_V}: False {0.02 GB}
+[    0.0s]      38  all common summands W != V whole: True {0.02 GB}
+[    0.0s]      38  d_0 is the run-minimal representative of a coset: True {0.02 GB}
+[    0.0s]      38  d_0 lexicographically <= every representative: True {0.02 GB}
+[    0.0s]      14  delta(D_0) == 0: D_0 first in 35's order True, in R35's order True {0.02 GB}
+[    0.0s]      13  delta(D_0) == 0: False (delta(D_0) = 2) {0.02 GB}
+[    0.0s]      11  delta(D_0) == 0: False (delta(D_0) = 4) {0.02 GB}
+[    0.0s]      12  n = 1 {0.02 GB}
+[    0.0s]       9  n = 2 {0.02 GB}
+[    0.0s]      11  n = 3 {0.02 GB}
+[    0.0s]       5  n = 4 {0.02 GB}
+[    0.0s]       1  n = 5 {0.02 GB}
+[    0.0s]      38  ncc(d_0) == 0 and d_0 the only representative with ncc 0: True {0.02 GB}
+[    0.0s]      38  no delta < 0 coset x -> s_V: True {0.02 GB}
+[    0.0s] done {0.02 GB}
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

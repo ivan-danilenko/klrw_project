@@ -81,6 +81,9 @@ reproduces all stored relation blocks of eight cases. Coordinator's check of the
   about 100 first types, a production plan; the full run is not to be started by it.
 * **Referee `R35b`** — `R35b_referee.md`, `checks/R35b_*`: the unrefereed 35 §2′ (Theorem 35.2′, Lemma 35.2″,
   Prop. 35.4′(c′), check (vi)).
+**`R35b` handed back 2026-12-04 00:05:** no mathematical error in 35 §2′; repair list of 9 items; its §5 says what fails
+at multiplicity ≥ 2 or with shifts (relevant to `D_6 ω_6`; front 42 was told about 00:06 to read it). **Fixer for 35 after
+`R35b` started about 00:06** (edits only `35_complement_types.md`).
 When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).

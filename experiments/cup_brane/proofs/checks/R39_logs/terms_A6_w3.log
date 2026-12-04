@@ -1,0 +1,8 @@
+# watchdog: python3 proofs/checks/R39_terms.py A6_w3 --K 30 | mem limit 6.0 GB | timeout 7200 s | start 2026-12-04 00:05:55
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/pred_R39.txt SHA-256 3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927 {0.03 GB}
+[    5.4s] A6_w3: 7914 types (6636 whole), cover 5679, 7914 distinct states in the combinations, file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A6_w3.json.gz {1.70 GB}
+[    5.4s] (H1) {'(H1) combination(T) = [x_T] - sum_W c_W combination(W): True': 1278, "(H1) x_T is the first state of T's combination: True": 1278, '(H1) multiplicities all 1: True': 1278} {1.70 GB}
+[    5.9s] colours {1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 1}, reds [3, 4], |G| = 144, edges [(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)], degree range of psi_w [-16, 31] {1.71 GB}
+[    6.6s] self-test of the vectorised degree against a direct count: 30 / 30 random (pair, bijection) {1.71 GB}
+[    7.1s] max |Ft| = 2720; a-priori bound of the float sums 3099755520 (< 2^52: True) {1.71 GB}
+[   36.2s]   states 1000 / 7914 [29s] {1.71 GB}

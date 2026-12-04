@@ -1,0 +1,20 @@
+# watchdog: python3 proofs/checks/R39_terms.py A6_w3 --K 30 | mem limit 5.0 GB | timeout 10800 s | start 2026-12-03 23:58:56
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/pred_R39.txt SHA-256 3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927 {0.03 GB}
+[    6.0s] A6_w3: 7914 types (6636 whole), cover 5679, 7914 distinct states in the combinations, file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A6_w3.json.gz {1.71 GB}
+[    6.1s] (H1) {'(H1) combination(T) = [x_T] - sum_W c_W combination(W): True': 1278, "(H1) x_T is the first state of T's combination: True": 1278, '(H1) multiplicities all 1: True': 1278} {1.71 GB}
+[    6.4s] colours {1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 1}, reds [3, 4], |G| = 144, edges [(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)], degree range of psi_w [-16, 31] {1.71 GB}
+[    7.3s] self-test of the vectorised degree against a direct count: 30 / 30 random (pair, bijection) {1.75 GB}
+[    7.9s] max |Ft| = 2720; a-priori bound of the float sums 3099755520 (< 2^52: True) {1.75 GB}
+[   43.1s]   states 1000 / 7914 [35s] {1.92 GB}
+[   73.0s]   states 2000 / 7914 [65s] {2.01 GB}
+[  101.8s]   states 3000 / 7914 [94s] {2.10 GB}
+[  134.0s]   states 4000 / 7914 [126s] {2.19 GB}
+[  163.7s]   states 5000 / 7914 [156s] {2.29 GB}
+[  195.1s]   states 6000 / 7914 [187s] {2.37 GB}
+[  224.5s]   states 7000 / 7914 [217s] {2.46 GB}
+[  253.8s] lowest exponent of all 7914^2 state-pair Gram series: 0 {2.54 GB}
+[  253.9s] (4) sum_U C'_TU(q) E_U(-q) = delta_{T,cover} mod q^30: holds at 7914 / 7914 types; fails at 0 [] {2.54 GB}
+[  255.8s] [q^0]G (states) symmetric: True; [q^0]C' symmetric: True, min 0, max 1 {4.49 GB}
+[  257.3s] [q^1]G (states) symmetric: True; [q^1]C' symmetric: True, min 0, max 1 {4.95 GB}
+[  258.8s] [q^2]G (states) symmetric: True; [q^2]C' symmetric: True, min 0, max 41 {5.42 GB}
+# watchdog: KILLED: resident memory 5.42 GB > 5.0 GB after 259 s, peak resident memory of the process tree 5.42 GB

@@ -1,0 +1,62 @@
+# watchdog: sage -python proofs/checks/R35b_sandwich.py D5_w5 1574:1573 1575:1572 1584:1581 1627:1594 1628:1561 1555:1554 1629:1597 --deg 5 --nrand 4 --keep --klrw | mem limit 2.0 GB | timeout 2400 s | start 2026-12-03 23:55:47
+[    2.1s] D5_w5: summands [(1574, 1573), (1575, 1572), (1584, 1581), (1627, 1594), (1628, 1561), (1555, 1554), (1629, 1597)]; tests deg <= 5, 4 random; parameters kept for lambda: True; klrw: True {0.27 GB}
+[    7.8s] U=1574 V=1573 n=2: zero alpha [], zero beta [] (35's index order; ncc a [0, 2]); ratios a ['-1'] b ['-1']; lambdas ['-1', '1']; eps equal True idempotent True seen True; common summands [(105, 'w')]; criterion {'a': ('[1, -1]', '[[1, 1]]'), 'b': ('[1, -1]', '[[1, 1]]')} {0.28 GB}
+[    9.2s]   (P) U=1574 V=1573: lambda_ij with parameters {(0, 0): ('1', {'r_3': 1, 't_3_2': 1}), (0, 1): ('-1', {'r_3': 3, 't_3_2': 1, 't_3_4': 1, 't_3_5': 1}), (1, 0): ('-1', {'r_3': 3, 't_3_2': 1, 't_3_4': 1, 't_3_5': 1}), (1, 1): ('1', {'r_3': 5, 't_3_2': 1, 't_3_4': 2, 't_3_5': 2})} {0.28 GB}
+[   18.7s] U=1575 V=1572 n=2: zero alpha [], zero beta [] (35's index order; ncc a [0, 1]); ratios a ['-1'] b ['-1']; lambdas ['-1', '1']; eps equal True idempotent True seen True; common summands [(29, 'w')]; criterion {'a': ('[1, -1]', '[[1, 1]]'), 'b': ('[1, -1]', '[[1, 1]]')} {0.28 GB}
+[   20.3s]   (P) U=1575 V=1572: lambda_ij with parameters {(0, 0): ('1', {'r_2': 1, 't_2_1': 1}), (0, 1): ('-1', {'r_2': 1, 'r_3': 2, 't_2_1': 1, 't_3_4': 1, 't_3_5': 1}), (1, 0): ('-1', {'r_2': 1, 'r_3': 2, 't_2_1': 1, 't_3_4': 1, 't_3_5': 1}), (1, 1): ('1', {'r_2': 1, 'r_3': 4, 't_2_1': 1, 't_3_4': 2, 't_3_5': 2})} {0.28 GB}
+[   27.0s] U=1584 V=1581 n=2: zero alpha [], zero beta [] (35's index order; ncc a [0, 2]); ratios a ['-1'] b ['-1']; lambdas ['-1', '1']; eps equal True idempotent True seen True; common summands [(569, 'w')]; criterion {'a': ('[1, -1]', '[[1, 1]]'), 'b': ('[1, -1]', '[[1, 1]]')} {0.28 GB}
+[   28.5s]   (P) U=1584 V=1581: lambda_ij with parameters {(0, 0): ('1', {'r_3': 1, 't_3_2': 1}), (0, 1): ('-1', {'r_3': 3, 't_3_2': 1, 't_3_4': 1, 't_3_5': 1}), (1, 0): ('-1', {'r_3': 3, 't_3_2': 1, 't_3_4': 1, 't_3_5': 1}), (1, 1): ('1', {'r_3': 5, 't_3_2': 1, 't_3_4': 2, 't_3_5': 2})} {0.28 GB}
+[   47.0s] U=1627 V=1594 n=2: zero alpha [1], zero beta [1] (35's index order; ncc a [2, 4]); ratios a [] b []; lambdas ['-1']; eps equal True idempotent True seen True; common summands [(422, 'w')]; criterion {'a': ('[1, 0]', '[[0, 1]]'), 'b': ('[1, 0]', '[[0, 1]]')} {0.28 GB}
+[   50.1s]   (P) U=1627 V=1594: lambda_ij with parameters {(0, 0): ('-1', {'r_3': 2, 'r_5': 2, 'u_5': 1, 't_3_2': 1, 't_3_5': 1, 't_5_3': 1})} {0.28 GB}
+[   67.6s] U=1628 V=1561 n=3: zero alpha [1, 2], zero beta [1, 2] (35's index order; ncc a [0, 2, 3]); ratios a [] b []; lambdas ['-1']; eps equal True idempotent True seen True; common summands [(957, 'w'), (1151, 'w')]; criterion {'a': ('[1, 0, 0]', '[[0, 0, 1], [0, -1, 1]]'), 'b': ('[1, 0, 0]', '[[0, 0, 1], [0, -1, 1]]')} {0.28 GB}
+[   68.9s]   (P) U=1628 V=1561: lambda_ij with parameters {(0, 0): ('-1', {'r_3': 1, 'r_5': 1, 'u_5': 1, 't_3_5': 1})} {0.28 GB}
+[   72.7s] U=1555 V=1554 n=1: zero alpha [], zero beta [] (35's index order; ncc a [1]); ratios a [] b []; lambdas ['1']; eps equal True idempotent True seen True; common summands []; criterion {'a': ('[1]', '[]'), 'b': ('[1]', '[]')} {0.28 GB}
+[   73.3s]   (P) U=1555 V=1554: lambda_ij with parameters {(0, 0): ('1', {'r_3': 3, 'r_5': 1, 't_3_2': 1, 't_3_4': 1, 't_3_5': 1, 't_5_3': 1})} {0.28 GB}
+[   99.9s] U=1629 V=1597 n=3: zero alpha [1, 2], zero beta [1, 2] (35's index order; ncc a [1, 3, 4]); ratios a [] b []; lambdas ['1']; eps equal True idempotent True seen True; common summands [(27, 'w'), (491, 'w')]; criterion {'a': ('[1, 0, 0]', '[[0, 0, 1], [0, -1, 1]]'), 'b': ('[1, 0, 0]', '[[0, 0, 1], [0, -1, 1]]')} {0.28 GB}
+[  102.5s]   (P) U=1629 V=1597: lambda_ij with parameters {(0, 0): ('1', {'r_3': 1, 'r_5': 2, 'u_5': 1, 't_3_5': 1, 't_5_3': 1})} {0.28 GB}
+[  103.1s]   (E) U=1574 V=1573: zero alpha [], zero beta [] in klrw; pairs [(0, 0), (0, 1), (1, 0), (1, 1)] {0.31 GB}
+[  103.4s]   (E) U=1574: full g_U built for 4 choices of pairs (complement summands [1573]) {0.31 GB}
+[  103.4s]   (E) U=1575 V=1572: zero alpha [], zero beta [] in klrw; pairs [(0, 0), (0, 1), (1, 0), (1, 1)] {0.31 GB}
+[  103.8s]   (E) U=1575: full g_U built for 4 choices of pairs (complement summands [1572]) {0.32 GB}
+[  103.9s]   (E) U=1584 V=1581: zero alpha [], zero beta [] in klrw; pairs [(0, 0), (0, 1), (1, 0), (1, 1)] {0.32 GB}
+[  104.1s]   (E) U=1584: full g_U built for 4 choices of pairs (complement summands [1581]) {0.32 GB}
+[  104.8s]   (E) U=1627 V=1594: zero alpha [1], zero beta [1] in klrw; pairs [(0, 0)] {0.32 GB}
+[  105.2s]   (E) U=1627: full g_U built for 1 choices of pairs (complement summands [1594]) {0.32 GB}
+[  106.3s]   (E) U=1628 V=1561: zero alpha [1, 2], zero beta [1, 2] in klrw; pairs [(0, 0)] {0.33 GB}
+[  107.1s]   (E) U=1628: full g_U built for 1 choices of pairs (complement summands [1561]) {0.34 GB}
+[  107.2s]   (E) U=1555 V=1554: zero alpha [], zero beta [] in klrw; pairs [(0, 0)] {0.34 GB}
+[  107.4s]   (E) U=1555: full g_U built for 1 choices of pairs (complement summands [1554]) {0.34 GB}
+[  109.1s]   (E) U=1629 V=1597: zero alpha [1, 2], zero beta [1, 2] in klrw; pairs [(0, 0)] {0.35 GB}
+[  109.5s]   (E) U=1629: full g_U built for 1 choices of pairs (complement summands [1597]) {0.35 GB}
+[  109.5s]       7  (A) eps idempotent on the tests: True {0.35 GB}
+[  109.5s]       7  (A) eps seen by the tests (non-zero on some test): True {0.35 GB}
+[  109.5s]       4  (A) eps_ij equal for all 1 pairs on the tests: True {0.35 GB}
+[  109.5s]       3  (A) eps_ij equal for all 4 pairs on the tests: True {0.35 GB}
+[  109.5s]       7  (A) non-zero alphas on one line (constant ratios): True {0.35 GB}
+[  109.5s]       7  (A) non-zero betas on one line (constant ratios): True {0.35 GB}
+[  109.5s]      16  (A) pair of non-zero sandwiches: beta alpha = lambda g_V, lambda != 0 on the tests: True {0.35 GB}
+[  109.5s]       7  (A) some alpha and some beta non-zero on the tests: True {0.35 GB}
+[  109.5s]      16  (E) beta_j alpha_i == lambda_ij g_V exactly: True {0.35 GB}
+[  109.5s]       7  (E) control: complement eps omitted -> difference non-zero: True {0.35 GB}
+[  109.5s]       7  (E) control: complement eps sign flipped -> difference non-zero: True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1572, pair (0, 1) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1572, pair (1, 0) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1572, pair (1, 1) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1573, pair (0, 1) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1573, pair (1, 0) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1573, pair (1, 1) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1581, pair (0, 1) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1581, pair (1, 0) vs (0, 0)): True {0.35 GB}
+[  109.5s]       1  (E) eps_ij == eps_first exactly (V=1581, pair (1, 1) vs (0, 0)): True {0.35 GB}
+[  109.5s]      16  (E) eps_ij idempotent exactly: True {0.35 GB}
+[  109.5s]      16  (E) full g_U(choice) == stored g_U exactly: True {0.35 GB}
+[  109.5s]       7  (E) zero alphas in klrw == zero on the tests (A): True {0.35 GB}
+[  109.5s]       7  (E) zero betas in klrw == zero on the tests (A): True {0.35 GB}
+[  109.5s]       7  (K) side a: ker P one-dimensional: True {0.35 GB}
+[  109.5s]       7  (K) side a: number of rows == n - 1: True {0.35 GB}
+[  109.5s]       7  (K) side a: predicted non-zero sandwiches == observed: True {0.35 GB}
+[  109.5s]       7  (K) side b: ker P one-dimensional: True {0.35 GB}
+[  109.5s]       7  (K) side b: number of rows == n - 1: True {0.35 GB}
+[  109.5s]       7  (K) side b: predicted non-zero sandwiches == observed: True {0.35 GB}
+[  109.5s] done {0.35 GB}
+# watchdog: exit 0 after 110 s, peak resident memory of the process tree 0.35 GB

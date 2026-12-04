@@ -1,0 +1,9 @@
+# watchdog: python3 proofs/checks/R39_static.py | mem limit 6.0 GB | timeout 7200 s | start 2026-12-03 23:55:28
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/pred_R39.txt SHA-256 3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927 {0.05 GB}
+[    3.9s] complex: 191770 summands, 4339666 components, cover 5679; Cartan file: 132140 arrows {1.93 GB}
+[   17.2s] cover row [1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1]; lcm of the denominators of the coefficients 2 {2.80 GB}
+[   17.2s] summands by level: [1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, 19334, 15112, 11972, 7807, 5024, 2601, 1306, 499, 172, 42, 1] {2.80 GB}
+[   24.1s] (3) done: 50464 blocks, 0 not of full rank mod p {2.80 GB}
+[  201.5s]   500 / 7914 first types; components 1813533 (zero vectors 343286), in R 1470247, NOT in R 0 [167s] {3.72 GB}
+[  420.1s]   1000 / 7914 first types; components 4940232 (zero vectors 1013626), in R 3926606, NOT in R 0 [386s] {3.72 GB}
+[  608.9s]   1500 / 7914 first types; components 7786835 (zero vectors 1680567), in R 6106268, NOT in R 0 [574s] {3.72 GB}

@@ -1,0 +1,22 @@
+# watchdog: sage -python proofs/checks/42_klrw.py pp 12 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 00:00:46
+[    3.6s] Lau copied from R26b_d2.py (current SHA-256 1869377cfa5f739e6dae57918c9ce8ab5a6a0fdc8f5ff1385fbcb1e061c06526) {0.26 GB}
+[    8.9s] D6_w6: klrw algebra built (17 strands) {1.01 GB}
+[    9.0s] 2400 of 22764 whole states have a run of length 4 {1.01 GB}
+[    9.2s]   arrow 20159 -> 20194 (3 terms, 0 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 1, 'klrw element != 0: True': 1, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.4s]   arrow 9649 -> 3150 (2 terms, 0 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 2, 'klrw element != 0: True': 2, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.4s]   arrow 5629 -> 269 (1 terms, 0 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 3, 'klrw element != 0: True': 3, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.4s]   arrow 22481 -> 22211 (5 terms, 0 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 4, 'klrw element != 0: True': 4, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.5s]   arrow 11118 -> 8369 (5 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 5, 'klrw element != 0: True': 5, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.5s]   arrow 7553 -> 7554 (1 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 6, 'klrw element != 0: True': 6, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.6s]   arrow 7314 -> 7315 (1 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 7, 'klrw element != 0: True': 7, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.6s]   arrow 4083 -> 3351 (5 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 8, 'klrw element != 0: True': 8, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.6s]   arrow 22641 -> 22131 (5 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 9, 'klrw element != 0: True': 9, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.7s]   arrow 1339 -> 2935 (1 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 10, 'klrw element != 0: True': 10, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.8s]   arrow 20884 -> 20806 (2 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 11, 'klrw element != 0: True': 11, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.8s]   arrow 22055 -> 22205 (1 terms, 1 s): {'push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True': 12, 'klrw element != 0: True': 12, 'control (one klrw term dropped) detected: False': 1, 'control done': 1} {1.01 GB}
+[    9.8s] RESULT D6_w6 pp: {1.01 GB}
+[    9.8s]         1  control (one klrw term dropped) detected: False {1.01 GB}
+[    9.8s]         1  control done {1.01 GB}
+[    9.8s]        12  klrw element != 0: True {1.01 GB}
+[    9.8s]        12  push-pull into a run-4 state (delta 1, no inversion): klrw normal form = walker: True {1.01 GB}
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.99 GB

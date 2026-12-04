@@ -1,0 +1,3 @@
+# watchdog: python3 proofs/checks/42_selftest.py D6_w6 40 | mem limit 4.0 GB | timeout 1800 s | start 2026-12-03 23:52:26
+[    2.8s] D6_w6: 32948 types (22764 whole), 715130 arrows; walker engine |G| = 3456, Q = 4, set-up 2.8 s {0.77 GB}
+[   29.9s] 39 engine set-up 27.1 s; value sets identical: True {0.77 GB}
