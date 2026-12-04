@@ -1,0 +1,8 @@
+# watchdog: sage -python proofs/checks/39_cost_d6.py 40 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 19:12:56
+[    1.4s] D6_w6: 22764 whole types, 357565 arrows, 161502 whole-whole arrows with runs <= 3 {0.32 GB}
+[   29.8s] engine: |G| = 3456, Q = 8, setup 28 s {0.42 GB}
+[   50.5s] arrow: 40 timed, median 0.039 s, mean 0.513 s, max 11.715 s; keys median 2 max 144; with inversions 3 {1.02 GB}
+[   59.3s] 2-path at the base point (all classes): 30 timed, median 0.0000 s, max 0.0002 s {1.06 GB}
+[   74.7s] W blocks: 30 whole pairs, b = |Delta_2| mean 1.47 max 7 (23 cosets with an inversion); cosets + push-pulls per pair: median 0.046 s, mean 0.513 s, max 10.056 s {1.18 GB}
+[   74.7s] RESULT cost sample D6_w6 done [73 s] {1.18 GB}
+# watchdog: exit 0 after 75 s, peak resident memory of the process tree 1.16 GB

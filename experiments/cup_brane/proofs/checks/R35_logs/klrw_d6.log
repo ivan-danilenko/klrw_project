@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/R35_klrw_d6.py | mem limit 4.0 GB | timeout 7200 s | start 2026-12-03 19:06:05
+[    0.0s] algebra built {0.26 GB}
+[    0.1s] a built: 1 terms {0.26 GB}
+[    0.1s] b built: 1 terms {0.26 GB}
+[    0.2s] b*a computed: 1 terms, exponents {'r_6': -2, 'r_3': -6, 'r_5': -2, 'r_4': -2} {0.26 GB}
+[    0.2s] b a - lambda g_t == 0 in klrw: True {0.26 GB}
+[    0.2s] control (lambda negated): b a + lambda g_t == 0? False (detected = True) {0.26 GB}
+[    0.2s] done {0.26 GB}
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

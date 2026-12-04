@@ -52,6 +52,12 @@ def main():
             cos = [c for c in L.double_cosets(C.adj, x, s) if c["delta"] == 0]
             fns = [P.pushpull(x, s, c["d"]) for c in cos]
             rk = rank_of(P, fns, tests)
+            if rk < len(cos):
+                big = tests + L.run_symmetric_tests(P, x, nrand=12, deg=6, seed=13)
+                rk = rank_of(P, fns, big)
+                nz = [any(fn(f) != 0 for f in big) for fn in fns]
+                log("deficient (default tests): U=%d V=%d cosets (ncc) %s; rank with extended tests %d; non-zero %s" % (
+                    r["U"], e["V"], [c["ncc"] for c in cos], rk, nz))
             st["complement summand: %d delta=0 cosets, rank of the push-pulls %d" % (len(cos), rk)] += 1
             st["complement summand: push-pulls independent (span Hom_0): %s" % (rk == len(cos))] += 1
     rnd = random.Random(int(a[a.index("--seed") + 1]) if "--seed" in a else 3538)
@@ -70,6 +76,12 @@ def main():
         tests = L.run_symmetric_tests(P, x1, nrand=6, deg=4, seed=12)
         fns = [P.pushpull(x1, x2, c["d"]) for c in cos]
         rk = rank_of(P, fns, tests)
+        if rk < len(cos):
+            big = tests + L.run_symmetric_tests(P, x1, nrand=12, deg=6, seed=14)
+            rk = rank_of(P, fns, big)
+            nz = [any(fn(f) != 0 for f in big) for fn in fns]
+            log("deficient (default tests): arrow %d->%d cosets (ncc) %s; rank with extended tests %d; non-zero %s" % (
+                T1, T2, [c["ncc"] for c in cos], rk, nz))
         st["arrow: %d delta=1 cosets, rank %d" % (len(cos), rk)] += 1
         st["arrow: push-pulls independent (basis of Hom^1): %s" % (rk == len(cos))] += 1
     for k, v in sorted(st.items()):

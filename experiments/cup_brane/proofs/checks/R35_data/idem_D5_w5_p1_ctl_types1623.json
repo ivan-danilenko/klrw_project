@@ -1,0 +1,107 @@
+{
+"case": "D5_w5",
+"keep": false,
+"rows": [
+{
+"U": 1623,
+"x": "2 4 3 5 W5 1 2 3 4 W4 3 5",
+"S": [
+23,
+28,
+343,
+487,
+492,
+1622
+],
+"q0xx": 7,
+"cV": {
+"23": 1,
+"28": 1,
+"343": 1,
+"487": 1,
+"492": 1,
+"1622": 1,
+"1623": 1
+},
+"h1": true,
+"equal": true,
+"idempotent": true,
+"separating": true,
+"sep_T": true,
+"unseen": [],
+"lam": {
+"23": "-1",
+"28": "-1",
+"343": "1",
+"487": "1",
+"492": "1",
+"1622": "1"
+},
+"info": {
+"23": {
+"cosets_le0": "[(0, 0)]",
+"ncc": 0,
+"b a = lam g_t on tests": true,
+"lam": "-1",
+"lamobj": "-1"
+},
+"28": {
+"cosets_le0": "[(0, 0)]",
+"ncc": 0,
+"b a = lam g_t on tests": true,
+"lam": "-1",
+"lamobj": "-1"
+},
+"343": {
+"cosets_le0": "[(0, 0)]",
+"ncc": 0,
+"b a = lam g_t on tests": true,
+"lam": "1",
+"lamobj": "1"
+},
+"487": {
+"cosets_le0": "[(0, 0)]",
+"ncc": 0,
+"b a = lam g_t on tests": true,
+"lam": "1",
+"lamobj": "1"
+},
+"492": {
+"cosets_le0": "[(0, 0)]",
+"ncc": 0,
+"b a = lam g_t on tests": true,
+"lam": "1",
+"lamobj": "1"
+},
+"1622": {
+"cosets_le0 x->s_V": "[(0, 0), (0, 1), (0, 3), (0, 4)]",
+"cosets_le0 s_V->x": "[(0, 0), (0, 1), (0, 3), (0, 4)]",
+"a coset index": 0,
+"b coset index": 0,
+"b a = lam g_V on tests": true,
+"lam": "1",
+"lamobj": "1"
+}
+}
+}
+],
+"stats": {
+"(H1) certified by own coset counts: True": 1,
+"formula == stored on tests: True": 1,
+"formula idempotent on tests: True": 1,
+"separating tests (every coordinate seen): True": 1,
+"separating tests (every summand coordinate seen; T coordinate then follows from idempotency): True": 1,
+"whole summand: lambda = -1": 2,
+"whole summand: cosets delta<=0 [(0, 0)]": 5,
+"whole summand: b a = lam g_t on tests True": 5,
+"whole summand: lambda = 1": 3,
+"complement summand: lambda = 1": 1,
+"complement summand: (H3) all delta=0 cosets x<->s_V inversion-free: False": 1,
+"complement summand: #delta=0 cosets x->s_V = 4, s_V->x = 4, any delta<0: False": 1,
+"complement summand: first coset works (a idx 0, b idx 0)": 1,
+"complement summand: b a = lam g_V on tests True": 1,
+"control double summand: detected True": 6,
+"control omit summand: detected True": 6,
+"control delta=2 coset: detected (b'a' not a non-zero constant multiple of g_t)": 1
+}
+}

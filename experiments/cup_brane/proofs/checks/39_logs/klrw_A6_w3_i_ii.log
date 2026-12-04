@@ -1,0 +1,3 @@
+# watchdog: sage -python proofs/checks/39_klrw.py A6_w3 30 20 0 | mem limit 5.0 GB | timeout 7200 s | start 2026-12-03 19:16:05
+[    2.2s] Lau copied from R26b_d2.py (current SHA-256 1869377cfa5f739e6dae57918c9ce8ab5a6a0fdc8f5ff1385fbcb1e061c06526) {0.26 GB}
+[   49.2s] (i) arrows: {'(i) WW inv: klrw element = engine operator: True': 10, '(i) klrw element != 0: True': 30, '(i) WW: klrw element = engine operator: True': 10, '(i) WC: klrw element = engine operator: True': 4, '(i) CW inv: klrw element = engine operator: True': 1, '(i) CW: klrw element = engine operator: True': 4, '(i) CC: klrw element = engine operator: True': 1} [45s] {0.76 GB}

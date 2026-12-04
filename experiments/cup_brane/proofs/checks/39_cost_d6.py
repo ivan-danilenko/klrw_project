@@ -27,7 +27,7 @@ def main():
     ty = X.jload(os.path.join(HERE, "29_data", "types_D6_w6.json.gz"))
     whole = [X.parse_state(s) for s in ty["whole"]]
     ar = X.jload(os.path.join(HERE, "29_data", "arrows_D6_w6.json.gz"))
-    arrows = [tuple(a) for a in (ar["arrows"] if isinstance(ar, dict) else ar)]
+    arrows = [tuple(a[:2]) for a in (ar["arrows"] if isinstance(ar, dict) else ar)]     # entries (T, U, [q^1]C')
     nW = len(whole)
     ww = [(a, b) for a, b in arrows if a < nW and b < nW and max(ln for _, _, ln in X.runs(whole[a])) <= 3 and
           max(ln for _, _, ln in X.runs(whole[b])) <= 3]
@@ -69,6 +69,27 @@ def main():
         times.sort()
         X.log("2-path at the base point (all classes): %d timed, median %.4f s, max %.4f s" % (
             len(times), times[len(times) // 2], times[-1]))
+    # W blocks: the push-pulls Psi_D of the delta = 2 cosets of random whole pairs joined by 2-paths (the N matrix)
+    pairs = set()
+    for (a, b) in ar_sample(ww, 200, rnd):
+        for c in outs.get(b, []):
+            if c != a:
+                pairs.add((a, c))
+    pairs = rnd.sample(sorted(pairs), min(30, len(pairs)))
+    tp, nb, ninv = [], [], 0
+    for (a, c) in pairs:
+        t1 = time.time()
+        D2 = [x for x in X.cosets(E.adj, whole[a], whole[c]) if x["delta"] == 2]
+        for x in D2:
+            E.pp(whole[a], whole[c], x["d"])
+            ninv += int(X.ncc_of(whole[a], x["d"]) > 0)
+        tp.append(time.time() - t1)
+        nb.append(len(D2))
+    if tp:
+        tp.sort()
+        X.log("W blocks: %d whole pairs, b = |Delta_2| mean %.2f max %d (%d cosets with an inversion); cosets + push-pulls "
+              "per pair: median %.3f s, mean %.3f s, max %.3f s" % (len(tp), sum(nb) / len(nb), max(nb), ninv,
+                                                                   tp[len(tp) // 2], sum(tp) / len(tp), tp[-1]))
     X.log("RESULT cost sample D6_w6 done [%.0f s]" % (time.time() - t0))
 
 

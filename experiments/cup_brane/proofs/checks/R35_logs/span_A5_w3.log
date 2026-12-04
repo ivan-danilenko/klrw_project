@@ -1,0 +1,23 @@
+# watchdog: sage -python proofs/checks/R35_span.py A5_w3 --arrows 60 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 19:06:17
+[   48.1s] A5_w3: 1172 arrows with a complement end have >= 2 delta = 1 cosets; sample 60
+[  113.3s]      24  arrow: 2 delta=1 cosets, rank 2
+[  113.3s]       1  arrow: 3 delta=1 cosets, rank 2
+[  113.3s]      19  arrow: 3 delta=1 cosets, rank 3
+[  113.3s]       1  arrow: 4 delta=1 cosets, rank 2
+[  113.3s]       4  arrow: 4 delta=1 cosets, rank 4
+[  113.3s]       3  arrow: 5 delta=1 cosets, rank 4
+[  113.3s]       5  arrow: 5 delta=1 cosets, rank 5
+[  113.3s]       2  arrow: 6 delta=1 cosets, rank 5
+[  113.3s]       1  arrow: 6 delta=1 cosets, rank 6
+[  113.3s]       7  arrow: push-pulls independent (basis of Hom^1): False
+[  113.3s]      53  arrow: push-pulls independent (basis of Hom^1): True
+[  113.3s]      19  complement summand: 2 delta=0 cosets, rank of the push-pulls 2
+[  113.3s]      24  complement summand: 3 delta=0 cosets, rank of the push-pulls 3
+[  113.3s]       5  complement summand: 4 delta=0 cosets, rank of the push-pulls 4
+[  113.3s]       1  complement summand: 5 delta=0 cosets, rank of the push-pulls 4
+[  113.3s]       2  complement summand: 5 delta=0 cosets, rank of the push-pulls 5
+[  113.3s]       2  complement summand: 6 delta=0 cosets, rank of the push-pulls 6
+[  113.3s]       1  complement summand: push-pulls independent (span Hom_0): False
+[  113.3s]      52  complement summand: push-pulls independent (span Hom_0): True
+[  113.3s] done
+# watchdog: exit 0 after 114 s, peak resident memory of the process tree 0.27 GB

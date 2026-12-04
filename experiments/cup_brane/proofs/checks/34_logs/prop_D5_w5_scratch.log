@@ -17,3 +17,4 @@
 [    1.1s] known diagonal spaces at the start: 940 ({'rule 32.8': 924, 'dim 0': 16}); unknown: 690 (complements 76, whole 614); partial-rule types available: 458 (used: False)
 [    1.7s] gauge G_0 (sign changes preserving the 940 known D's): 10677 edges, 3349 classes -> 14026 generators; image on the bits: dim 12396; slice = 12396 bits set to 0 (1 s)
 [    1.7s] elimination above 2.4e+10 bits by RANDOM COMPRESSION (sound; pins may be missed; reported freedom is an upper bound)
+[ 4722.1s] round 0 done: pairs joined by 3-paths 491348; waiting for unknown D's 12574; deferred (enumeration > 2^12) 7214; equations 631802, residual 586457; pinned bits 18893 / 148092; inconsistent 0; {'bounded pair enumerated, affine': 11644, 'enumerated, affine': 394461, 'pairs without bits': 77084, 'pairs fully pinned before enumeration': 4158, 'enumerated, NOT affine': 15} (4720 s)

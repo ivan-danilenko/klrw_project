@@ -26,3 +26,10 @@
    |          evaluation form.
    |  P39.d3  negative controls (one relation coefficient flipped; one component doubled) are detected.
 [    1.9s] A6_w3: types 7800..7900 of 7914 (1278 complements), 132140 arrows, Q = 8, |G| = 144; c2 available; compare with None {0.47 GB}
+[   99.3s]   types 7800..7850 done (7056 blocks, 97.5 s, 1.949 s/type); {"C: certificate rank = [q^2]C': holds": 7056, 'blocks C': 7056} {0.73 GB}
+[  160.6s]   types 7800..7900 done (13742 blocks, 158.8 s, 1.588 s/type); {"C: certificate rank = [q^2]C': holds": 13742, 'blocks C': 13742} {0.82 GB}
+[  160.6s] RESULT A6_w3 types 7800..7900: {0.82 GB}
+[  160.6s]       13742  C: certificate rank = [q^2]C': holds {0.82 GB}
+[  160.6s]       13742  blocks C {0.82 GB}
+[  160.9s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/39_parts/A6_w3_rel/7800_7900.json.gz {0.82 GB}
+# watchdog: exit 0 after 161 s, peak resident memory of the process tree 0.82 GB

@@ -60,8 +60,9 @@ removes (F4), (F5); Theorem 40.5, the rescaling isomorphism for every forest ove
 36 §6′ found correct. **Referee `R40` started about 18:37** (report `R40_referee.md`, scripts `checks/R40_*`).
 **`R40` handed back about 19:03:** Theorem 40.1 is a theorem for every minuscule pair modulo the listed literature; the
 rescaling theorem and the Laurent-ring corollary confirmed (independent derivation and test); defects of provenance,
-citation and wording only; repair list in `R40_referee.md` §9; **fixer for 40 started about 19:06** — it is also to
-make the file readable for an outside mathematician (the referee's suggested wording, §7).
+citation and wording only; repair list in `R40_referee.md` §9; **fixer for 40 ran about 19:05–19:23: all items applied**; the file
+now has a "Setting and notation" section, Theorem 40.1 in the referee's wording (§2.1) and the `sl_2` illustration.
+**`40_main_theorem.md` is the statement of record of the project's main theorem.**
 Queue: fixer for 35 when `R35` hands back; referees for 39 and 40 when they hand back; then, by the outcome of 39,
 the threshold `D_6 ω_6` (complement idempotents at scale, runs of length 4).
 

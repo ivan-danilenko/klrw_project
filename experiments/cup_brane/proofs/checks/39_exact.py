@@ -13,7 +13,7 @@ bound of the rank over Q.  (1) If the evaluated spanning set of a space has rank
 subset is a basis.  (2) dim H_h <= D_h - r_h - r_{h+1}; a vanishing bound is a proof (given d^2 = 0 over Q).
 Expected (25 Thm 25.6 / 28 P28.4): H_0 = kappa at j = 0 at the support states, 0 elsewhere.
 
-    sage -python 39_exact.py CASE "STATE" JMIN JMAX [--seed S]
+    sage -python 39_exact.py CASE "STATE" JMIN JMAX [--seed S] [--Q NVALUESETS (default 48)]
 """
 import os
 import sys
@@ -147,9 +147,20 @@ def main():
     src = open(os.path.join(HERE, "36_exact.py"), "rb").read()
     X.log("ported from 36_exact.py (current SHA-256 %s)" % hashlib.sha256(src).hexdigest())
     t0 = time.time()
-    C = X.Case(case, Q=8, seed=seed)
+    Qn = int(a[a.index("--Q") + 1]) if "--Q" in a else 48
+    C = X.Case(case, Q=Qn, seed=seed)
     E = C.E
-    Gget = I.Gstore("%s_s%d" % (case, seed)) if C.n > C.nW else None
+    # complement idempotents rebuilt in this process with this engine (Q value sets), on demand, by 35 Thm 35.2
+    built = {}
+
+    def Gget(W):
+        if W not in built:
+            dec = I.decompose(C, W)
+            for V in dec:
+                if not C.whole[V]:
+                    Gget(V)
+            built[W], _ = I.build(E, C, W, Gget, dec)
+        return built[W]
     arr = R_.load_arrow_table(case)
     kz = X.jload(os.path.join(X.DATA, "kosz_%s.json.gz" % case))
     u = X.parse_state(utext)

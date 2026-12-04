@@ -1,0 +1,21 @@
+# watchdog: sage -python proofs/checks/R35_span.py D5_w5 --arrows 60 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 19:08:11
+[   42.2s] D5_w5: 804 arrows with a complement end have >= 2 delta = 1 cosets; sample 60
+[  125.1s]      29  arrow: 2 delta=1 cosets, rank 2
+[  125.1s]      20  arrow: 3 delta=1 cosets, rank 3
+[  125.1s]       2  arrow: 4 delta=1 cosets, rank 3
+[  125.1s]       4  arrow: 4 delta=1 cosets, rank 4
+[  125.1s]       3  arrow: 5 delta=1 cosets, rank 5
+[  125.1s]       1  arrow: 6 delta=1 cosets, rank 6
+[  125.1s]       1  arrow: 7 delta=1 cosets, rank 7
+[  125.1s]       2  arrow: push-pulls independent (basis of Hom^1): False
+[  125.1s]      58  arrow: push-pulls independent (basis of Hom^1): True
+[  125.1s]      12  complement summand: 1 delta=0 cosets, rank of the push-pulls 1
+[  125.1s]       9  complement summand: 2 delta=0 cosets, rank of the push-pulls 2
+[  125.1s]       3  complement summand: 3 delta=0 cosets, rank of the push-pulls 2
+[  125.1s]       8  complement summand: 3 delta=0 cosets, rank of the push-pulls 3
+[  125.1s]       5  complement summand: 4 delta=0 cosets, rank of the push-pulls 4
+[  125.1s]       1  complement summand: 5 delta=0 cosets, rank of the push-pulls 5
+[  125.1s]       3  complement summand: push-pulls independent (span Hom_0): False
+[  125.1s]      35  complement summand: push-pulls independent (span Hom_0): True
+[  125.1s] done
+# watchdog: exit 0 after 125 s, peak resident memory of the process tree 0.27 GB

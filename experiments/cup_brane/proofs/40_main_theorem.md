@@ -2,6 +2,20 @@
 
 ## CURRENT STATE (resume notes; keep current)
 
+- **[after R40] 2026-12-03 19:05 PST (clock): revision started** by a fixer after the referee report `R40_referee.md`
+  (verdict: Theorem 40.1 is a theorem for every minuscule pair, modulo the listed literature; no mathematical error; one
+  false phrase in Theorem 40.5(c); defects of provenance, citation and wording; repair list R40 §9, items 1–11, cosmetic
+  points R40 §8 E8). Tasks: apply the repair list; adopt the referee's wording of Theorem 40.1 (R40 §7); add a
+  self-contained "Setting and notation" section (§0′) with the `sl_2` illustration; a block "Confirmed independently by
+  the referee" (§7′). Every change is marked "[after R40]"; corrected statements stay on record. Progress: **REVISION
+  NOTES (after R40) at the end of this file** (one entry per item). Only this file is edited; no git command.
+- **[after R40] 19:23 PST (clock): revision FINISHED. Nothing of mine is running** (I started no process; no computation
+  was run). All eleven repair items of R40 §9 and the cosmetic points E8 applied, except E8's request that
+  `40_rescale.py` print "vacuous" (a script; not editable in this revision — §3.5 names the five logs instead). Theorem
+  40.1 now stands in the referee's wording (§2.1) with "What this rests on"; the author's seven-clause statement is kept as
+  its "detailed form" (the clause numbers used elsewhere). New: §0′ (self-contained setting and notation, `sl_2`
+  illustration checked by hand), §7′ (the referee's independent confirmations, numbers checked against the 145 logs).
+  Found while revising (not in R40, no consequence): `D_4 ω_1` also has fibre checks at 6 sampled states (26 §8.3).
 - Started 2026-12-03 18:00 PST (machine clock, `date`). Front 40: consolidation (tasks A, B, C, D of the brief).
 - *Correction of record (18:33, clock):* the intermediate times first written in these notes (18:40, 19:20, 19:55, 20:40,
   20:55, 21:00) were estimates, not clock readings, and were wrong; the clock read 18:33 when the work below was done.
@@ -28,6 +42,20 @@
 
 ---
 
+# Mathematical content (readers outside the project: start here)
+
+> **[after R40] Status after refereeing.** This file was refereed in `R40_referee.md` (2026-12-03; one pass by a separate
+> agent of the project — nobody outside the project has checked anything). Verdict: **Theorem 40.1 is a theorem** for
+> every minuscule pair, over every field of characteristic 0, at every parameter point at which all `r_c`, both `t_{cc′}`
+> of every edge and the two `u` of the red colours are non-zero, modulo the literature listed after the statement
+> (§2.1) and in §2.6; the new steps of this file (Lemmas 40.2, 40.3, Theorem 40.5, Cor. 40.6) are correct; nothing in the
+> statement is stronger than its proof. One phrase in Theorem 40.5(c) was false and is corrected there (nothing
+> downstream is affected); the other repairs concern provenance, citations and wording (REVISION NOTES at the end).
+> *Reading guide:* §0 (what the file is); **§0′ (setting and notation, self-contained, with the smallest example)**;
+> **§2.1 (Theorem 40.1 as the referee would sign it, and what it rests on)**; §§1–2 (the technical setting and the
+> proofs); §3 (the rescaling isomorphism between parameter points); §4 (how explicit the resolution is); §5 (dependency
+> table); §7′ (what the referee confirmed independently).
+
 ## 0. What this file is
 
 A consolidation of fronts 21–38: one statement of what is proved about the minimal projective resolution of the cup
@@ -46,7 +74,10 @@ instance `Ext^*(L, L)` has the Betti numbers of `G/P_ω` in all seven stored cas
 Webster's algebra (§3). The question is: what is the minimal projective resolution of `L`, as explicitly as possible?
 
 *Results in brief.* (1) **Theorem 40.1**: for every minuscule pair, over any field of characteristic 0 and at any
-non-zero parameters, the minimal resolution of `L` is the Koszul complex at the cover vertex of the basic algebra `B` of
+non-zero parameters [after R40: precisely — every field of characteristic 0, algebraic closure not needed, and every
+point at which all `r_c`, both `t_{cc′}` of every edge and `u_k`, `u_{k*}` of the two red colours are non-zero; §0′, §2.1],
+the minimal resolution of `L` is the Koszul complex at the cover vertex [after R40: the *cover* `c` is the type whose
+indecomposable projective has `L` as its head, §0′] of the basic algebra `B` of
 `A` (in the self-dual normalisation of the indecomposable projectives, which are indexed by Lusztig's canonical basis),
 with `R` the kernel of the multiplication `B_1 ⊗ B_1 → B_2`; it has length `2N = 2 dim G/P_ω`, begins and ends at the
 cover, and its multiplicities are the canonical-basis coefficients of the invariant vector. Unconditional modulo the
@@ -54,7 +85,13 @@ literature (Webster's papers and the canonical-basis literature, §2.6); the for
 "(F5) `[q¹]C′ ≤ 1`" are not needed. (2) **Theorem 40.5**: an explicit graded isomorphism `A_1 → A_p` for every point
 with unit parameters, for every simply-laced finite type and every set of red labels, over any commutative ring; it
 transports every resolution computed at parameters 1 to every non-zero point with explicit monomial scalars, and it
-makes the stored Laurent complexes resolutions over the Laurent ring itself (Cor. 40.7). (3) **§4**: what of the
+~~makes the stored Laurent complexes resolutions over the Laurent ring itself (Cor. 40.7)~~ **[after R40, E4 — misattribution
+corrected]** makes the transported `D_6 ω_1` complex a resolution over every commutative `ℚ`-algebra with unit parameters,
+`ℚ[params^{±1}]` included (Cor. 40.7(b)). *Separately, and not by Theorem 40.5:* the seven stored Laurent complexes of 26
+are exact in positive degrees over `ℚ[params^{±1}]` itself — the Laurent ring over `ℚ`, **not over `ℤ`** — by 26
+Cor. 26.16 at every prime of that ring together with Lemma 40.7′ (Cor. 40.7(c)); this is conditional exactly as 26.16 is:
+on the literature behind Theorem 40.1, on R26b's checks of the static facts of exactly these seven files, and on the
+correctness of klrw's products. (3) **§4**: what of the
 resolution is explicit for every minuscule pair (terms; whole types; leading states; push–pull bases of the arrow spaces
 between whole types; the relations at whole triples), what needs finite checks (all types whole; 35's multiplicity-free
 source states; (HI)), and what is only observed (`λ = 1`, Rule SHORT, the shape rule).
@@ -65,7 +102,160 @@ anything); `[lit]` — a statement of the literature, with the source and who re
 computation, with script and log; *conjecture* / *computed rule* — observed, not proved. "Modulo literature" means: the
 proof is complete given the cited statements.
 
+## 0′. Setting and notation for the statement (self-contained) [after R40]
+
+This section defines everything Theorem 40.1 (§2.1) uses. Each convention is the one fixed in the write-up cited; where
+two write-ups of the project differ, this is said at the end (0′.9) together with the choice made here. §1 repeats the
+setting in the generality the proofs need (any number of red strands, the base ring `ℤ[r, t, u]`). *Abbreviations:*
+**KIHRT** = Webster, *Knot invariants and higher representation theory*, arXiv:1309.3796 v3; **WebCB** = Webster,
+*Canonical bases and higher representation theory*, arXiv:1209.0051 v5 (Compositio Math. 151 (2015)); the other sources
+are listed in §2.6. Numbers like "30 Thm 30.1" refer to the project's write-ups `NN_*.md` in this folder.
+
+**0′.1 Lie data.** `g` is simple of type A, D or E; its Dynkin diagram `Γ` is a tree whose nodes are called *colours*;
+`α_c`, `ω_c` are the simple roots and fundamental weights, `W` the Weyl group, `w_0` its longest element,
+`ht(Σ_c m_cα_c) := Σ_c m_c`. A fundamental weight `ω = ω_k` is *minuscule* if the weights of `V(ω)` form one `W`-orbit;
+the minuscule pairs are: `sl_n` with any `ω_i`; `D_n` with `ω_1, ω_{n−1}, ω_n`; `E_6` with `ω_1, ω_6`; `E_7` with `ω_7`.
+`ω* := −w_0ω = ω_{k*}` (again minuscule) and `N := ht(ω − w_0ω) = 2⟨ρ^∨, ω⟩ = dim G/P_ω` (§1.3; 30 Cor. 30.10).
+
+**0′.2 The algebra `A`.** Fix a field `κ` of characteristic 0. A *state* is a left-to-right sequence of two red strands
+`W_L` (colour `k`, label `ω`) and `W_R` (colour `k*`, label `ω*`), with `W_L` left of `W_R`, and `N` black strands whose
+colours form the multiset `ν` with `Σ_c ν(c)α_c = ω + ω*`. `A` is the `κ`-algebra generated by the idempotents `e(s)`,
+the dots `x_{j,s}` (on the black strand at position `j` of `s`) and the crossings `ψ_{i,s}: s → s_is` (positions `i, i+1`,
+not both red), with the relations of `CONVENTIONS.md` §3 (= 01 Def. A.1/A.1′) at a point of the parameters: `r_c` (one per
+colour; a dot moving through a crossing of two strands of colour `c` costs `r_c`), `t_{cc′}` (one per *ordered* pair of
+adjacent colours; the bigon of colours `c, c′` is `t_{cc′}x_c + t_{c′c}x_{c′}`), and `u_k`, `u_{k*}` (the bigon of a black
+strand of colour `k` with a red strand of colour `k` is `u_k` times its dot); the braid relation holds up to the defects
+`r_ct_{cc′}` on `(c, c′, c)` and `r_ku_k` on `(k, W, k)`. **Products: `a·b` means first `a`, then `b`.** Theorem 40.1
+assumes that **all `r_c`, both `t_{cc′}` and `t_{c′c}` of every edge, and `u_k`, `u_{k*}` are non-zero** (a `u_c` of another
+colour occurs in no relation). At such a point `A` is isomorphic, by an explicit rescaling of the generators that fixes
+every `e(s)` (Theorem 40.5), to the algebra with all parameters `1`, and hence to Webster's KLRW algebra
+`T̃^{(ω,ω*)}_{ω+ω*}` (KIHRT Def. 4.5, 4.7) for some admissible choice of its polynomials `Q` (21 Remark 1.2, 24 §1.1; by
+Theorem 40.5 the sign conventions of `T̃` do not matter, R40 §3.1). `A` has a basis of diagrams (one reduced word for each
+colour-preserving bijection of strands, times dot monomials; 01 Thm A.5, KIHRT Prop. 4.16), so every `e(s)A_de(t)` is
+finite-dimensional. **Grading** (the `q`-grading; 24 §1.1 = Webster's grading for minuscule red labels): dot `2`; crossing
+of two strands of one colour `−2`; of adjacent colours `1`; of a black strand of colour `k` with a red strand of colour `k`
+`1`; every other crossing `0`.
+
+**0′.3 Graded modules and projectives.** Modules are left graded `A`-modules. `M⟨h⟩_d := M_{d−h}` (so `Ae(s)⟨h⟩` has its
+generator in degree `h`); `Hom(M, M′)_d` = homogeneous maps raising degrees by `d`, `dim_q Hom(M, M′) := Σ_d dim
+Hom(M, M′)_d q^d`; for degree-0 idempotents `g, g′`, `Hom(Ag, Ag′)_d ≅ (gAg′)_d`, a map being right multiplication by an
+element. A *graded projective* is a direct summand of a finite sum of modules `Ae(s)⟨h⟩`; graded Krull–Schmidt holds.
+`K_0(A)` is the split Grothendieck group of graded projectives, a free `ℤ[q^{±1}]`-module on the indecomposables up to
+shift, with **`[P⟨h⟩] = q^h[P]`** (30 §1.2).
+
+**0′.4 Duality.** `⋆` is the diagram flip (reflection of diagrams in a horizontal line): the anti-automorphism of `A` that
+fixes every `e(s)` and every dot and sends `ψ_{i,s}: s → s_is` to `ψ_{i,s_is}: s_is → s`; it preserves the grading (24 §3.1,
+§1.4 below; reading the relations of `CONVENTIONS.md` §3 upside down exchanges the two same-colour dot rules and leaves the
+bigons and braid relations unchanged, so no sign is needed — KIHRT's flip carries a sign on same-label crossings, 30
+§1.1). For a finite-dimensional graded module, `M^⊛ := Hom_κ(M, κ)` with `(M^⊛)_d = Hom_κ(M_{−d}, κ)` and `A` acting
+through `⋆`. **For a graded projective `P`, `P^⊛ := Hom_A(P, A)`** (graded Homs, a right module) **made a left module
+through `⋆`** (30 Prop. 30.3(iii); WebCB Lemma 1.3); thus `(Ag)^⊛ ≅ A⋆(g)`, `Ae(s)^⊛ ≅ Ae(s)`, `(P⟨h⟩)^⊛ ≅ P^⊛⟨−h⟩`. `P` is
+*self-dual* if `P ≅ P^⊛`; every indecomposable graded projective has exactly one self-dual shift (30 Thm 30.1(d′), from
+WebCB Prop. 5.16, Thm 5.17).
+
+**0′.5 The cup.** A *cup state* is `s_c := W_L w W_R` with `w` a reduced word of the minimal-length representative of `w_0`
+in `W/W_ω` (`W_ω` the stabiliser of `ω`), read as a sequence of colours (equivalently, a linear extension of the minuscule
+heap). **The cup `L`** is the unique (up to isomorphism and shift) simple graded `A`-module annihilated by every `e(s)`
+whose state has a black strand left of `W_L` or right of `W_R` (24 Prop. 24.1, from KIHRT Lemma 7.3; it is Webster's
+`L_co`). It is finite-dimensional, `e(s_c)L` is one-dimensional (R29 §3.1; 30 Cor. 30.10(a)), and **`L` is graded so that
+`e(s_c)L` sits in degree 0** (27 §5.1′, 30 Cor. 30.10).
+
+**0′.6 The quantum-group side** (30 §§1.2–1.4, 27 §5.1′). `v` is an indeterminate, `U_v(g)` Lusztig's quantum group with
+coproduct `Δ(E_i) = E_i ⊗ 1 + K̃_i ⊗ E_i`, `Δ(F_i) = F_i ⊗ K̃_{−i} + 1 ⊗ F_i` (Lusztig 3.1.4), `f ≅ U_v^−(g)` Lusztig's algebra
+with its canonical basis `B(∞)`, `V(λ)` the irreducible module of highest weight `λ`. For minuscule `ω` every weight space
+of `V(ω)` is a line; **`v_λ` (`λ ∈ Wω`) is the canonical basis vector of weight `λ`**: `v_ω` is the highest weight vector
+and every `E_i`, `F_i` acts by a 0/1 matrix in this basis (the canonical basis `B(ω)` of `V(ω)`, which here is also the
+dual canonical basis; 30 §1.3, R27 §1.3). Likewise `v′_μ` (`μ ∈ Wω* = −Wω`) in `V(ω*)`; `v′_{ω*}` is its highest weight
+vector. **`𝕍 := f ⊗ V(ω) ⊗ V(ω*)`**, with `F_i` acting on `f` by left multiplication and on `𝕍` through the iterated
+coproduct (`K̃` never acts on the `f` factor); `y ⊗ w` has weight `−|y| + wt(w)`; `𝕍_0` is the weight-zero space. Its
+*standard basis* is `S := (B(∞) ⊗ B(ω) ⊗ B(ω*)) ∩ 𝕍_0` (pure tensors; finite), `ℒ := ℤ[v^{−1}]·S`, `𝕍^ℤ_0 := ℤ[v^{±1}]·S`.
+* *Monomials of states.* For a state `s`, `m^{full}_s` is obtained from `1 ∈ f` by reading `s` from left to right: a black
+  letter `i` applies `F_i` to the vector built so far, `W_L` tensors `v_ω` on the right, `W_R` tensors `v′_{ω*}` on the right;
+  `m_s` is the same with divided powers `F_i^{(a)}` on maximal runs `i^a`, so `m^{full}_s = Π_{runs}[a]!·m_s`.
+* *The class map* (30 Thm 30.1(b)): the unique `ℤ[q^{±1}]`-linear isomorphism `κ: K_0(A) → 𝕍^ℤ_0` with **`q ↦ v^{−1}`**
+  and `κ[Ae(s)] = m^{full}_s` for every state `s`. (As in 30, the letter `κ` also denotes the field; context decides.)
+  `q = v^{−1}` because Webster's grading variable `q_W` is Lusztig's `v` while the project's shift raises degrees (30 §1.2,
+  R27 §1.1).
+* *The bar involution* (30 Def. 30.0): `Ψ: 𝕍_0 → 𝕍_0` is the unique additive map with `Ψ(ax) = ā·Ψ(x)` for `a ∈ ℚ(v)`
+  (`v̄ = v^{−1}`) and `Ψ(m_s) = m_s` for every state `s` (existence and uniqueness: 30 Lemma 30.5; it equals Lusztig's
+  `Θ ∘ (‾ ⊗ Ψ_{V(ω)⊗V(ω*)})`, `Θ` the quasi-R-matrix — Lusztig 27.3.1, as restated by Fang–He and Bao–Wang; 30 §1.4).
+* *Lusztig's canonical basis* (30 Def. 30.0; Lusztig 27.3.2; existence and uniqueness: Bao–Wang Thm 2.9, 30 Thm 30.1(a)):
+  **`𝔹_0 := {b ∈ 𝕍_0 : Ψ(b) = b and b − e ∈ v^{−1}ℒ for some e ∈ S}`**; `e` is the *leading term* of `b`, and `b ↦ e` is a
+  bijection `𝔹_0 → S` (30 Cor. 30.11(a)). [30 writes `B_0` for `𝔹_0`; here `B_0` is the degree-0 part of `B`, 0′.8.]
+* *The invariant vector* (30 Lemma 30.9, 27 §5.1′): `x := Σ_{λ ∈ Wω} (−v)^{ht(ω − λ)} 1 ⊗ v_λ ⊗ v′_{−λ}`, the vector of
+  `1 ⊗ (V(ω) ⊗ V(ω*))_0` killed by every `E_i`, normalised by `1` at `1 ⊗ v_ω ⊗ v′_{−ω}`; it is `Ψ`-invariant (30 Lemma
+  30.9), and with `q = v^{−1}`, `(−q)^N x = Σ_λ (−q)^{ht(λ − w_0ω)} 1 ⊗ v_λ ⊗ v′_{−λ}`, which is `κ[L]` (27 Thm 27.1(I)(b)).
+  The signs depend on the normalisation of `v_λ`, `v′_{−λ}` fixed above.
+
+**0′.7 The self-dual projectives and the cover.** For `b ∈ 𝔹_0`, **`P_b`** (written `P′_b` in §§1–5) denotes the
+indecomposable graded projective with `κ[P_b] = b`; Theorem 40.1(1) says that it exists, is unique and self-dual. **The
+cover** `c ∈ 𝔹_0` is the element with leading term `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`; Theorem 40.1(2) says that `L` is the head of
+`P_c`.
+
+**0′.8 The basic algebra and the Koszul complex at a vertex** (26 §7.1 (F6), 21 Lemma 4.4; §1.5, Lemma 40.2 below). Choose
+degree-0 idempotents `g_b` and integers `o_b` with `P_b ≅ Ag_b⟨o_b⟩`. **`B := End_A(⊕_b P_b)^{op}`** `= ⊕_{b,b′} B(b, b′)`,
+`B_d(b, b′) := Hom(P_b, P_{b′})_d = (g_bAg_{b′})_{d+o_b−o_{b′}}`, with the product of `A` (first, then); `e_b ∈ B_0(b, b)` is
+the identity of `P_b`. Put **`V := B_1`**, a `B_0`-bimodule with `e_bVe_{b′} = B_1(b, b′)` (the degree-1 maps `P_b → P_{b′}`;
+**any dimension**); all tensor products are over `B_0`; `V^{⊗h}` is the space of paths of length `h` (the first factor at
+the left end); `μ: V ⊗ V → B_2` is the product and **`R := ker μ`**. The **Koszul spaces at the vertex `c`** are
+`K_0 := κe_c`, `K_1 := Ve_c`, `K_h := (V ⊗ K_{h−1}) ∩ (R ⊗ V^{⊗(h−2)})` for `h ≥ 2` — equivalently
+`K_h = ⋂_{i+j=h−2} V^{⊗i} ⊗ R ⊗ V^{⊗j}e_c` (Lemma 40.2(b)) — spaces of paths ending at `c`; `e_bK_h` are those starting at
+`b`. **The Koszul complex of `B` at `c`:** `𝒦_h := ⊕_b P_b⟨h⟩ ⊗_κ e_bK_h` with `d(y ⊗ a ⊗ k) := ya ⊗ k` for `a ∈ e_bVe_{b′}`,
+`k ∈ e_{b′}K_{h−1}` (right multiplication by `a`, a map `P_b⟨h⟩ → P_{b′}⟨h−1⟩`: "peel off the first letter"), augmented by
+`𝒦_0 = P_c → L`; `d² = 0` because the first two letters of an element of `K_h` lie in `R`. `R` is the kernel of the
+multiplication of `B` itself: no quadratic dual is involved, and `B` is not assumed quadratic, generated in degree 1 or
+Koszul.
+
+**0′.9 Where the project's write-ups differ, and what is used here.** (i) *Projectives:* 26 and 27 §5.1′ use the
+"balanced" normalisation `P′_s = Ag_s⟨N_s⟩` of whole states; 30 the self-dual one; they agree for every family of 26 (§2.4).
+25 Cor. 25.7 and 27 §2 state linearity in Webster's geometric positive normalisation (24 Thm 24.2), which may differ from
+the self-dual one by a constant on each connected component of the arrow quiver (24 Lemma 24.3, 30 Cor. 30.8(c)) —
+Theorem 40.1 uses the **self-dual** one. (ii) *The cup:* 25 §2.6 placed `L` in degree 0 of Webster's geometric positive
+normalisation; 27 §5.1′ and 30 Cor. 30.10 grade it by `e(s_c)L` in degree 0; that the two agree is known only given (F4)
+(computed in the seven cases of 26) or given further geometric input (30 Cor. 30.10(a)) — Theorem 40.1 uses **`e(s_c)L` in
+degree 0**. (iii) *Shifts and `q`:* Webster's `M(1)` lowers degrees and
+`[M(1)] = q_W[M]`; the project's `⟨1⟩` raises them, `[P⟨1⟩] = q[P]`, so `P⟨h⟩ = P(−h)` and `q = q_W^{−1} = v^{−1}` (30 §1.2,
+§1.5) — used here: **`⟨·⟩` and `q = v^{−1}`**. (iv) *Sides:* KIHRT uses right modules, the project left modules; KIHRT's
+statements are transported by `⋆` (30 §1.1, §1.5). (v) *The `f` factor:* KIHRT builds it by right multiplication, 27 and
+30 by left multiplication; the two models are intertwined by the word-reversing anti-automorphism of `f`, and nothing
+depends on the choice (27 §5.1′, 30 §1.5) — used here: **left multiplication**. (vi) *Names:* 30 writes `B_0` for the
+canonical basis `𝔹_0`; 21 writes the Koszul complex as `B ⊗ (B^!)^*e_c` (the same when `B` is quadratic, which is not
+known); §1.5 below and 21 Lemma 4.4 set `K_0 := B_0`, 26 §7.1 and 0′.8 `K_0 := κe_c` — only `K_0e_c = κe_c` is ever used.
+
+**0′.10 Illustration: `sl_2`, `ω = ω_1`** [illustration, not used anywhere; the complex is 02 §9 and 21 Props 2.1–2.2 with
+`n = 1`; checked against Theorem 40.1 by hand for this revision]. One colour `1`; `ω = ω* = ω_1`, `ν = {1}` (`α_1 = 2ω_1`),
+`N = 1 = dim ℙ¹`. Three states, `s_1 = 1W_LW_R`, `s_c = W_L1W_R` (the cup state), `s_3 = W_LW_R1`; generators: the dot `x`
+on the black strand and the crossings `ψ_1: s_1 ⇄ s_c`, `ψ_2: s_c ⇄ s_3` (one in each direction, degree 1). Relations:
+every bigon equals `u_1x` (a black strand of colour 1 with a red strand of colour 1, in either order), dots slide through
+every crossing, and there is no braid relation (each triple contains both red strands). So `e(s)Ae(t) = κ[x]·ψ_{st}` with
+`ψ_{st}` the crossing word from `s` to `t` (02 Lemma 2.6; 21 Prop. 2.1), of degree the number of red strands passed.
+* *Types.* `End(Ae(s)) = κ[x]`, so each `Ae(s)` is indecomposable; `Ae(s)^⊛ ≅ Ae(s)`; no two are isomorphic up to shift
+  (maps between different states have degree `≥ 1`). With `v_± := v_{±ω}`, `v′_± := v′_{±ω}`:
+  `m_{s_1} = F_1 ⊗ v_+ ⊗ v′_+`, `m_{s_c} = 1 ⊗ v_− ⊗ v′_+ + v^{−1}F_1 ⊗ v_+ ⊗ v′_+`,
+  `m_{s_3} = 1 ⊗ v_+ ⊗ v′_− + v^{−1}·1 ⊗ v_− ⊗ v′_+ + v^{−2}F_1 ⊗ v_+ ⊗ v′_+`. Each is `Ψ`-invariant (as every `m_s`) and a pure
+  tensor modulo `v^{−1}ℒ`, so `𝔹_0 = {m_{s_1}, m_{s_c}, m_{s_3}}` (`dim 𝕍_0 = 3`), `P_b = Ae(s)` for the three states, and
+  the cover is `c = m_{s_c}` (leading term `1 ⊗ v_{w_0ω} ⊗ v′_{ω*} = 1 ⊗ v_− ⊗ v′_+`). `L = κ` at `s_c`, in degree 0.
+* *Multiplicities (clause 3).* `(−q)^N x = 1 ⊗ v_− ⊗ v′_+ − q·1 ⊗ v_+ ⊗ v′_− = −q·m_{s_1} + (1 + q²)·m_{s_c} − q·m_{s_3}`
+  (`q = v^{−1}`), so `m_c(0) = m_c(2) = 1`, `m_{s_1}(1) = m_{s_3}(1) = 1`, all others 0: length `2 = 2N`, `P_0 = P_c`,
+  `P_2 = P_c⟨2⟩`, palindromic.
+* *Koszul form (clause 4).* `B = A`; `V = B_1` has the basis `a_{1c} = e(s_1)ψ_1`, `a_{c1} = e(s_c)ψ_1`, `a_{c3} = e(s_c)ψ_2`,
+  `a_{3c} = e(s_3)ψ_2`. The products of paths of length 2 are `a_{1c}a_{c1} = u_1x e(s_1)`, `a_{c1}a_{1c} = a_{c3}a_{3c} =
+  u_1x e(s_c)`, `a_{3c}a_{c3} = u_1x e(s_3)`, `a_{1c}a_{c3} = ψ_1ψ_2`, `a_{3c}a_{c1} = ψ_2ψ_1`, all non-zero, so
+  `R = κ·(a_{c1} ⊗ a_{1c} − a_{c3} ⊗ a_{3c})`. Hence `K_0 = κe_c`, `K_1 = κa_{1c} ⊕ κa_{3c}`, `K_2 = R` (at `c`), `K_3 = 0`
+  (`V ⊗ K_2` consists of paths starting at `s_1` or `s_3`, `R ⊗ V` of paths starting at `s_c`): `dim e_bK_h = m_b(h)`. The
+  Koszul complex is
+      `0 → Ae(s_c)⟨2⟩ —d_2→ Ae(s_1)⟨1⟩ ⊕ Ae(s_3)⟨1⟩ —d_1→ Ae(s_c) → L → 0`,  `d_2(y) = (yψ_1, −yψ_2)`,  `d_1(y_1, y_3) = y_1ψ_1 + y_3ψ_2`;
+  `d_1d_2(y) = y(u_1x − u_1x) = 0`. It is exact: `d_2` is injective and the image of `d_1` is the kernel of `Ae(s_c) → L`
+  (read off the basis), and the graded Euler characteristic is `(1 + 2q) − 2q(1 + q + q²) + q²(1 + 2q)` over `1 − q²`,
+  i.e. `1 = dim_q L` (`dim_q Ae(s_c) = (1 + 2q)/(1 − q²)`, `dim_q Ae(s_1) = dim_q Ae(s_3) = (1 + q + q²)/(1 − q²)`). 02 §9
+  obtained the same complex from the I-brane, with `d_2 = (−ψ_1, +ψ_2)` (isomorphic: change the sign of the last term), and
+  02 Thm 8.1 proved it a resolution of `L`; by 21 Prop. 2.2 (`n = 1`), `Ext^*(L, L)` has the graded dimension of
+  `H^*(ℙ¹)`.
+
 ## 1. Setting and notation
+
+*[after R40] The technical setting used by the proofs (any number of red strands, the base ring `R = ℤ[r, t, u]`, points
+over rings). For reading the statement of Theorem 40.1, §0′ suffices; where the two overlap they agree.*
 
 **1.1 The algebra.** `Γ` is a simply-laced Dynkin diagram of finite type (a tree; its nodes are the *colours*). There are
 red strands `W_1, …, W_n` (never crossing each other, no dots) with colours `k_1, …, k_n ∈ Γ`, and a multiset `ν` of black
@@ -89,8 +279,9 @@ labels, 24 §1.1). The multigrading of `CONVENTIONS.md` §4 exists over `R` and 
 
 **1.3 The cup.** `ω = ω_k` minuscule, `ω* = −w_0ω = ω_{k*}`; two red strands `W_L` (colour `k`) left of `W_R` (colour `k*`);
 `ν` with `Σ_c ν(c)α_c = ω + ω*`; `N := |ν| = 2⟨ρ^∨, ω⟩ = dim G/P_ω`. `Γ_+` (`Γ_−`) is the two-sided ideal generated by the
-`e(s)` with a black strand left of `W_L` (right of `W_R`). A *cup state* is `s_c = W_L w W_R` with `w` a linear extension of
-the minuscule heap (a reduced word of the minimal coset representative of `w_0` in `W/W_ω`, read as colours). **The cup
+`e(s)` with a black strand left of `W_L` (right of `W_R`). A *cup state* is `s_c = W_L w W_R` with `w` [after R40: a reduced
+word of the minimal coset representative of `w_0` in `W/W_ω`, read as colours — equivalently] a linear extension of
+the minuscule heap ~~(a reduced word of the minimal coset representative of `w_0` in `W/W_ω`, read as colours)~~. **The cup
 `L`** is the unique (up to isomorphism and shift) simple graded `A_p`-module killed by `Γ_+ + Γ_−` (24 Prop. 24.1 [proved in
 24, refereed R24]; it is KIHRT's `L_co`, KIHRT Lemma 7.3 [lit]), graded so that `e(s_c)L` sits in degree 0.
 
@@ -98,14 +289,20 @@ the minuscule heap (a reduced word of the minimal coset representative of `w_0` 
 `Hom(M, M′)_d` = homogeneous maps raising degree by `d`. For idempotents `g, g′` of degree 0,
 `Hom_A(Ag⟨o⟩, Ag′⟨o′⟩)_d ≅ (gAg′)_{d+o−o′}`, `φ ↦ φ(g)`, and the map is right multiplication by that element; composition
 "first `φ`, then `φ′`" corresponds to the product in `A` in the same order. `D = Hom_κ(−, κ)`; `⋆` is the diagram flip
-(an anti-automorphism of `A_p` fixing every `e(s)`; 24 §3.1); `M^⊛ := D(M)` with `A` acting through `⋆`.
+(an anti-automorphism of `A_p` fixing every `e(s)`; 24 §3.1); `M^⊛ := D(M)` with `A` acting through `⋆` [after R40: this is
+the duality of *finite-dimensional* modules]. **[after R40, repair 6]** For a finitely generated graded *projective* `P`,
+`P^⊛ := Hom_A(P, A)` (graded Homs, a right module) made a left module through `⋆` (30 Prop. 30.3(iii); WebCB Lemma 1.3);
+so `(Ag⟨o⟩)^⊛ ≅ A⋆(g)⟨−o⟩`. "Self-dual" for a projective (§1.5, Theorem 40.1(1)) refers to this duality; for the cup
+(Theorem 40.1(2): `L^⊛ ≅ L`) to `D(−)` with `⋆`. (R40 §2, precision point (i).)
 
 **1.5 Types and the basic algebra.** A *type* is an isomorphism class of indecomposable graded projective modules up to
 shift. By 30 Thm 30.1(d′) [proved in 30, refereed R30, R30b] each type has exactly one `⊛`-self-dual member; call it
 `P′_b`. By 30 Thm 30.1(b),(c) the types are in bijection with Lusztig's canonical basis `𝔹_0` of the weight-zero space
 `𝕍_0` of `𝕍 = U⁻ ⊗ V(ω) ⊗ V(ω*)` (30's `f ⊗ V(ω) ⊗ V(ω*)`; `q = v^{−1}`, 30 §1.2), by `b = κ[P′_b]` (`κ: K_0(A) → 𝕍_0`
 is 30's map, not the field). The *cover* `c ∈ 𝔹_0`
-is the element with leading pure tensor `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}` (30, remark after Cor. 30.10). Choose degree-0
+is the element with leading pure tensor `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}` (30, remark after Cor. 30.10 [after R40: that remark was
+written into 30 by the R29 fixer on 2026-12-01, after R30 and R30b, from R29's argument (R29 §§3.1–3.3, table V12); it was
+re-checked in R40 §2, not by R30/R30b]). Choose degree-0
 idempotents `g_b` and offsets `o_b` with `P′_b ≅ Ag_b⟨o_b⟩`, `g := Σ_b g_b`, and put
     `B := End_A(⊕_b P′_b)^{op}`,  concretely  `B = ⊕_{b,b′} B(b, b′)`, `B_d(b, b′) := Hom(P′_b, P′_{b′})_d = (g_bAg_{b′})_{d+o_b−o_{b′}}`,
 with the product of `A` (so `B ≅ gAg`, regraded). `e_b := g_b ∈ B_0(b,b)`. **`V := B_1`**, a `B_0`-bimodule with
@@ -114,12 +311,63 @@ tensor products below are over `B_0`; `V^{⊗h}` is the space of paths of length
 end). `μ: V ⊗ V → B_2` is the product and **`R := ker μ`**. The **Koszul spaces** are
     `K_0 := B_0`, `K_1 := V`, `K_h := ⋂_{i+j=h−2} V^{⊗i} ⊗ R ⊗ V^{⊗j} ⊆ V^{⊗h}`, and `K_h(b) := e_bK_he_c`.
 (Neither quadraticity nor generation in degree 1 of `B` is assumed anywhere; `R` is the kernel of the multiplication.)
+[after R40, E8: only `K_he_c` is used; in particular `K_0e_c = κe_c`, which is what Theorem 40.1(4) and §0′.8 write as
+"`K_0 = κe_c`".]
 
 ## 2. The abstract main theorem (task A)
 
 ### 2.1 Statement
 
-**Theorem 40.1 (the minimal resolution of the cup).** *Hypotheses:* `g` simply-laced of finite type; `ω` minuscule,
+*[after R40] The statement below is the wording the referee would sign (R40 §7), with notation from §0′; it has the same
+content as the detailed form further down (clauses 1–7), nothing added. Provenance is given after it, not inside it.*
+
+**Theorem 40.1 (the minimal resolution of the cup).** Let `g` be simple of type A, D or E and `ω` a minuscule
+fundamental weight — that is, `(g, ω)` is one of `(sl_n, ω_i)` for any `i`, `(D_n, ω_1)`, `(D_n, ω_{n−1})`, `(D_n, ω_n)`,
+`(E_6, ω_1)`, `(E_6, ω_6)`, `(E_7, ω_7)` — let `ω* = −w_0ω` and `N = dim G/P_ω = 2⟨ρ^∨, ω⟩`. Let `κ` be any field of
+characteristic 0 (algebraic closure is not needed) and `A` the KLRW algebra over `κ` with red strands labelled `ω` (left)
+and `ω*` (right) and black strands of total weight `ω + ω*`, with the relations of §0′.2 at parameter values such that
+**every `r_c`, both `t_{cc′}` and `t_{c′c}` of every edge `c — c′`, and `u_k`, `u_{k*}` (the two red colours) are non-zero**,
+graded by the `q`-grading. Let `L` be the unique simple graded `A`-module annihilated by every `e(s)` whose state has a
+black strand outside the red strands, graded so that `e(s_c)L` is in degree 0 for a cup state `s_c` (§0′.5). Let
+`𝕍 = U_v^−(g) ⊗ V(ω) ⊗ V(ω*)`, `𝔹_0` Lusztig's canonical basis of its weight-zero space `𝕍_0`, and `κ: K_0(A) → 𝕍_0`,
+`[Ae(s)] ↦ m^{full}_s`, with `q = v^{−1}` (§0′.6).
+1. For every `b ∈ 𝔹_0` there is an indecomposable graded projective `P_b`, unique up to isomorphism, with `κ[P_b] = b`;
+   `P_b` is self-dual (§0′.4), and every indecomposable graded projective is `P_b⟨k⟩` for a unique pair `(b, k)`.
+   `Hom(P_b, P_{b′})` vanishes in negative degrees and is `δ_{bb′}κ` in degree 0. Hence `B := End_A(⊕_b P_b)^{op}` is
+   non-negatively graded with `B_0 = ∏_b κe_b`, and graded `A`-modules are equivalent to graded `B`-modules.
+2. `L` is self-dual and is the head of `P_c` in degree 0, where `c ∈ 𝔹_0` is the element with leading term
+   `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`.
+3. The minimal graded projective resolution `P_• → L` has `P_h ≅ ⊕_b P_b⟨h⟩^{m_b(h)}` (it is linear), length `2N`,
+   `P_0 = P_c`, `P_{2N} = P_c⟨2N⟩`, `m_b(h) = m_b(2N − h)`, and `Σ_h m_b(h)(−q)^h` is the coefficient of `b` in
+   `Σ_{λ ∈ wt V(ω)} (−q)^{ht(λ − w_0ω)} 1 ⊗ v_λ ⊗ v′_{−λ}`.
+4. Let `V = B_1`, `R = ker(V ⊗_{B_0} V → B_2)`, `K_0 = κe_c`, `K_1 = Ve_c`, `K_h = (V ⊗ K_{h−1}) ∩ (R ⊗ V^{⊗(h−2)})` for
+   `h ≥ 2`. Then `P_•` is isomorphic, as an augmented complex, to the Koszul complex `P_h = ⊕_b P_b⟨h⟩ ⊗ e_bK_h` with
+   `d(y ⊗ a ⊗ k) = ya ⊗ k` (`a ∈ e_bVe_{b′}` acting by right multiplication; §0′.8); in particular `m_b(h) = dim e_bK_h`.
+5. For two parameter points `p, p′` over `κ` as above, the isomorphism `A_p → A_{p′}` of Theorem 40.5 fixes every `e(s)`,
+   preserves the grading and carries `L`, the `P_b`, `B` and `P_•` at `p` to those at `p′`.
+
+No hypothesis on `dim B_1`, on quadraticity or on generation of `B` in degree 1 is made.
+
+*What this rests on* (R40 §0 and §2; details: §2.6, dependency table §5.1). **Literature:** KIHRT (Defs 4.3–4.7,
+Prop. 4.16, Lemmas 4.36, 4.37, Thm 4.38, Lemma 7.3, Props 6.21, 7.11, 8.3, Thm 8.11, §5); WebCB (Prop. 5.16, Thm 5.17,
+Cor. 8.10, Thm 7.8, Lemma 8.9, Prop. 7.3, Prop. 1.10); Webster arXiv:1611.06541 (Lemma 2.34, `cor:pos-grading`, with base
+change from `ℂ`); Webster arXiv:1409.4461 Thm 5.5; Brundan arXiv:2305.05122 (Lemmas 7.2, 11.1/11.2); Varagnolo–Vasserot
+arXiv:0901.3992 Thm 4.5 (only for the indexing by `𝔹_0` in 1, the leading term of `c` in 2 and the multiplicity formula
+in 3); Bao–Wang arXiv:1403.0039 Thm 2.9; Lusztig's *Introduction to quantum groups* through the restatements of Fang–He
+(arXiv:2510.12154) and Bao–Wang. All were read in the arXiv TeX sources by agents of the project, **except** Lusztig's book
+(read by nobody), the geometric input of Varagnolo–Vasserot (not checked), and one inclusion in KIHRT §5's
+standard-filtration proposition, which KIHRT asserts without argument (flagged by 30's fixer; unresolved). Lusztig's bar
+involution, as restated, enters clauses 2–4 (through 30 Cor. 30.10(a) and Lemma 30.9) even where the canonical basis does
+not. **Earlier refereed results of the project:** 30 (refereed R30, R30b; the cover's leading term by R29, re-checked by
+R40), 25 (R25), 24 (R24, R24b), 27 Thm 27.1(I)(b) (R27), and the identification of `A` at parameters 1 with Webster's `T̃`
+(21 Remark 1.2, 24 §1.1; R21, R24). **New in this file:** Lemmas 40.2, 40.3, Theorem 40.5, Cor. 40.6 — checked by R40.
+**Referee report:** `R40_referee.md` (verdict §0; clause by clause §2; this wording §7). All refereeing is internal to
+the project: nobody outside it has checked anything.
+
+**Theorem 40.1, detailed form** [after R40: the author's statement, kept; same content as the statement above, clause by
+clause with provenance; tags corrected after R40]. *In the rest of this file, in `R40_referee.md` and in `STATUS.md`,
+"Theorem 40.1(k)", `k = 1, …, 7`, refers to the clauses of this form.* Correspondence with the statement above: clause 1 →
+1; 2 → 2; 3, 5, 6 → 3; 4 → 4; 7 → 5. *Hypotheses:* `g` simply-laced of finite type; `ω` minuscule,
 `ω* = −w_0ω`, `N = dim G/P_ω`; `κ` a field of characteristic 0; `A = A_p` the project's algebra with two red strands
 `(ω, ω*)` and black weight `ω + ω*` at a point `p` with every parameter `r_c, t_{cc′}, u_k` in `κ^×`; the `q`-grading;
 `L` the cup of §1.3; `P′_b`, `B`, `V`, `R`, `K_h` as in §1.5. *Conclusions:*
@@ -128,14 +376,16 @@ end). `μ: V ⊗ V → B_2` is the product and **`R := ker μ`**. The **Koszul s
    [proved in 30 (Thm 30.1(c),(d′), Cor. 30.8(a)), refereed R30, R30b; the indexing by `𝔹_0` (30.1(c)) uses in addition
    the literature of Prop. 30.7′, the rest (30.1(d′)) does not]
 2. **(the cover)** `L` is the head of `P′_c` in degree 0, and `L^⊛ ≅ L`. [proved in 30 (Cor. 30.10(a) and the remark after
-   it), refereed R30, R30b]
+   it), ~~refereed R30, R30b~~ **[after R40, E1]** Cor. 30.10(a): refereed R30, R30b; the remark after it (the cover is the
+   canonical basis element with leading term `1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`): R29's argument (R29 §§3.1–3.3, table V12), written
+   into 30 by the R29 fixer after R30b, re-derived in R40 §2 — not checked by R30, R30b]
 3. **(linearity)** The minimal graded projective resolution `P_• → L` has `P_h ≅ ⊕_b P′_b⟨h⟩^{m_b(h)}`. [proved in 30
    (Cor. 30.10(b)), refereed R30b — from 25 Cor. 25.7 (CY) and 24 Prop. 24.19's argument; **no (F4)**]
 4. **(Koszul form)** `P_•` is isomorphic, as an augmented complex, to the **Koszul complex of `B` at `c`**:
        `P^K_h = ⊕_b P′_b⟨h⟩ ⊗_κ K_h(b)`,  `d(x ⊗ k) = Σ_a x·a ⊗ (a^∨ ⌟ k)`,
    where `a` runs over a basis of `V` (each `a ∈ B_1(b, b′)` acts `P′_b⟨h⟩ → P′_{b′}⟨h−1⟩` by right multiplication) and
    `a^∨ ⌟` removes the first tensor factor against the dual basis; `P^K_0 = P′_c → L` the projection. Equivalently
-   `K_0 = κe_c`, `K_1(b) = B_1(b, c)` and, for `h ≥ 2`, `K_he_c = (V ⊗ K_{h−1}e_c) ∩ (R ⊗ V^{⊗(h−2)})e_c`. In particular
+   `K_0 = κe_c` [after R40: i.e. `K_0e_c = κe_c`; §1.5 defines `K_0 := B_0`], `K_1(b) = B_1(b, c)` and, for `h ≥ 2`, `K_he_c = (V ⊗ K_{h−1}e_c) ∩ (R ⊗ V^{⊗(h−2)})e_c`. In particular
    `m_b(h) = dim K_h(b)`. [**proved here**: Lemma 40.2 + Lemma 40.3 applied to 1–3; no hypothesis on `dim B_1`, i.e. **no
    (F5)**]
 5. **(length, ends, symmetry)** `K_he_c = 0` for `h > 2N`; `P_0 = P′_c`, `P_{2N} = P′_c⟨2N⟩` (so `K_{2N}e_c = K_{2N}(c)` is a
@@ -148,9 +398,15 @@ end). `μ: V ⊗ V → B_2` is the product and **`R := ker μ`**. The **Koszul s
    `P′_b` to `P′_b`, `B_p` onto `B_{p′}` and the resolution at `p` onto the resolution at `p′`. [**proved here**, §3]
 
 *Status of the whole.* **Unconditional for every minuscule pair** (`sl_n` all `ω_i`; `D_n ω_1, ω_{n−1}, ω_n`; `E_6 ω_1, ω_6`;
-`E_7 ω_7`), **modulo the literature listed in §2.6.** Clauses 1 (the indexing by `𝔹_0`), 2 (the identification of the
+`E_7 ω_7`), **modulo the literature listed in §2.6** [after R40: and the earlier refereed project results listed under
+"What this rests on" above]. Clauses 1 (the indexing by `𝔹_0`), 2 (the identification of the
 cover by its leading tensor) and 6 use 30 Thm 30.1(c), i.e. the cyclotomic canonical-basis theorem (WebCB Cor. 8.10 with
-Prop. 30.7′: VV Thm 4.5, KIHRT §5, Bao–Wang Thm 2.9); clauses 1 (without the indexing), 3, 4, 5, 7 do not.
+Prop. 30.7′: VV Thm 4.5, KIHRT §5, Bao–Wang Thm 2.9); clauses 1 (without the indexing), 3, 4, 5, 7 do not. **[after R40,
+E3]** They do not avoid all quantum-group input, however: clause 2's "`L` in degree 0" (30 Cor. 30.10(a), the argument
+giving `k = 0`) uses 30 Lemma 30.9 (Lusztig 24.1.2 as restated by Fang–He; 30 Lemma 30.5(c), i.e. Lusztig 27.3.6 via
+Bao–Wang §2.3; WebCB Prop. 7.3) and 27 Thm 27.1(I)(b) (KIHRT Lemma 4.36), and clauses 3–5 are stated with `L` in that
+degree. So **clauses 2–5 use Lusztig's bar involution as restated** (his book was read by nobody in the project), even
+where they do not use the canonical basis (R40 §2).
 
 *What is not claimed.* Koszulity of `B` (resolutions of the other simples), quadraticity of `B`, generation of `B` in
 degree 1 (observed: `B_2 = B_1B_1` in every computed case), a closed formula for `R` or for the coefficients of `d`, and
@@ -171,6 +427,13 @@ anything for a parameter equal to 0, in positive characteristic, over a ring, or
 No hypothesis on `dim V` (in particular not "`dim e_bVe_{b′} ≤ 1`"), on generation of `B` in degree 1, on quadraticity, or
 on Koszulity of `B` is made.
 
+*[after R40] Not new in substance.* The statement is that of 21 Lemma 4.4 (= R21's Lemma R1; proved in 21, refereed R21),
+which already has no condition on `dim B_1`. What this file adds: the identification of the complexes written out step
+by step (21's proof of 4.4(b) is a sketch of a few lines), the converse in (c), and the explicit remark that no condition on
+`dim B_1` is needed — which matters because 26 Thm 26.12(d) invoked the lemma under (F5) (`dim B_1(b, b′) ≤ 1`, §2.4).
+Confirmed by the referee line by line, per vertex, over any field; R40 §1.1 also checks it on three small quiver
+algebras (§7′).
+
 *Proof.* **Preliminaries.** (P1) `B_0` is semisimple, so every `B_0`-module is projective, hence flat; for every
 `B_0`-bimodule `X` the functors `X ⊗_{B_0} −` and `− ⊗_{B_0} X` are exact. An exact functor preserves finite
 intersections of submodules (`Y ∩ Y′ = ker(M → M/Y ⊕ M/Y′)`), so `X ⊗ (⋂ Y_i) = ⋂ (X ⊗ Y_i)` for finitely many `Y_i ⊆ M`, and
@@ -179,11 +442,12 @@ of copies of the `κe_b`, and `B ⊗_{B_0} κe_b = Be_b`). (P3) *Graded Nakayama
 bounded below, `B_+M = M` implies `M = 0` (look at the lowest degree). If `Q` is graded projective and bounded below and
 `E ⊆ Q` a graded `B_0`-submodule mapping isomorphically onto `Q/B_+Q` (such `E` exists: the projection `Q → Q/B_+Q` has a
 graded `B_0`-linear section by (P1)), then `B ⊗_{B_0} E → Q` is an isomorphism: it is surjective by Nakayama applied to its
-cokernel; it splits since `Q` is projective; its kernel `K` is then a direct summand with `K/B_+K = 0` (apply `− ⊗_B B_0`,
+cokernel; it splits since `Q` is projective; its kernel `K` is then a direct summand with `K/B_+K = 0` (apply ~~`− ⊗_B B_0`~~
+`B_0 ⊗_B −` [after R40, E8: side corrected; for left modules `B_0 ⊗_B M = M/B_+M`, `B_0 = B/B_+` as a right module],
 which sends `B ⊗ E → Q` to the isomorphism `E → Q/B_+Q`), so `K = 0`. Minimal graded resolutions of bounded-below modules
 exist (projective cover `B ⊗_{B_0} (M/B_+M) → M` built from such a section) and are unique up to isomorphism; *minimal*
 means `d(Q_h) ⊆ B_+Q_{h−1}`.
-**(a)** For a minimal resolution `Q_h ⊗_B B_0 = Q_h/B_+Q_h` and the induced differentials are 0, so
+**(a)** For a minimal resolution ~~`Q_h ⊗_B B_0`~~ `B_0 ⊗_B Q_h` [after R40, E8] `= Q_h/B_+Q_h` and the induced differentials are 0, so
 `Q_h/B_+Q_h ≅ Tor^B_h(B_0, S_c)` (graded `B_0`-modules). Compute `Tor` with the normalised bar resolution of `S_c` relative
 to `B_0`: `Bar_h = B ⊗_{B_0} B_+^{⊗h} ⊗_{B_0} S_c`, `∂(β ⊗ x_1 ⊗ ⋯ ⊗ x_h ⊗ s) = βx_1 ⊗ x_2 ⊗ ⋯ ⊗ s + Σ_{i=1}^{h−1} (−1)^i β ⊗ ⋯ ⊗
 x_ix_{i+1} ⊗ ⋯ ⊗ s + (−1)^h β ⊗ x_1 ⊗ ⋯ ⊗ x_{h−1} ⊗ x_hs`; it is a resolution by projectives (P2), with the `κ`-linear
@@ -221,7 +485,9 @@ compatible with the augmentations. *Converse.* If `𝒦_• → S_c` is exact it
 `𝒦_h` generated in degree `h` and `d(𝒦_h) ⊆ B_1𝒦_{h−1} ⊆ B_+𝒦_{h−1}`: a minimal resolution, linear. ∎
 
 *Remarks.* (1) Lemma 40.2 is 21 Lemma 4.4 (= R21's Lemma R1 [proved in 21, refereed R21]) with the identification of the
-complexes written out; the "embedding" steps are those of 26 Lemma 26.15's proof [proved in 26, refereed R26b], which
+complexes written out; the "embedding" steps are those of 26 Lemma 26.15's proof [~~proved in 26, refereed R26b~~ **[after
+R40, E1]** Lemma 26.15 is R26b's own lemma (R26b's Lemma R26b.2), written by that referee and checked line by line by
+26's fixer; its first independent check is R40 §1.1, §6.1], which
 proves the stronger certificate statement. Part (a) is Mazorchuk–Ovsienko–Stroppel's Prop. 17 in `Tor` form (as cited in
 21; not re-read). (2) The resolution is *not* the Koszul complex of the quadratic dual in the sense of a Koszul algebra:
 `R` is the kernel of the multiplication of `B` itself, and the complex is `B ⊗ K_•`, which is exact here because the
@@ -271,11 +537,18 @@ Clause 6 is Cor. 30.10(c) combined with `m_b(h) = dim K_h(b)`. Clause 7 is Theor
   members are the self-dual `P′_b`**. Every family of 26 is of this kind: a whole type has class `m_s`, which is
   `Ψ`-invariant by definition (30 Def. 30.0), hence self-dual (30 Thm 30.1(d′), "Ψ-invariance ⟺ self-duality"); a
   complement of 26/35 has class `m_s − Σ c_Tb_T` with palindromic `c_T`, again `Ψ`-invariant (30, Remark (i) after
-  Cor. 30.10). So 30 Remark (i) is right: (F4) can be dropped from 26.12(b)–(d) for these families.
+  Cor. 30.10). So 30 Remark (i) is right: (F4) can be dropped from 26.12(b)–(d) for these families. [after R40, R40 §1.3
+  (cosmetic): 30 Remark (i) proves only "a `Ψ`-invariant class is the class of a self-dual indecomposable"; the reason the
+  complements are self-dual is that 26 §7.1 gives `P′_s = P′_U ⊕ ⊕_T (P′_T)^{c_T}` with integer `c_T` and all summands
+  unshifted, so `[P′_U] = m_s − Σc_Tb_T` is `Ψ`-invariant. The referee's cleaner reason, valid even with shifted summands:
+  `P′_s` is self-dual, so the multiset of its indecomposable summands with shifts is `⊛`-stable, and a summand alone in its
+  shift orbit is self-dual.]
 * **(F1)** becomes automatic for a self-dual family (30 Cor. 30.8(a)); **(F2)** (completeness) remains a hypothesis on a
   family, but is a count; **(F3′)** is Theorem 40.1(2).
 
-**Corollary 40.4 (the certificate, without (F4), (F5)) [proved here, from Theorem 40.1 and the proof of 26 Lemma 26.15].**
+**Corollary 40.4 (the certificate, without (F4), (F5)) [proved here, from Theorem 40.1 and the proof of 26 Lemma 26.15;
+after R40: 26.15 is R26b's own lemma (R26b's Lemma R26b.2), checked by 26's fixer; R40 §1.1, §1.3, §6.1 is its first
+independent check, and confirms this corollary].**
 Let `κ`, `p` be as in Theorem 40.1, and let `{g_T}` be degree-0 idempotents with offsets `o_T` such that the modules
 `P′_T := Ag_T⟨o_T⟩` are indecomposable, `⊛`-self-dual (equivalently: `Ψ(κ[P′_T]) = κ[P′_T]`), pairwise non-isomorphic, and as
 many as `dim 𝕍_0`. Let `X` be a complex with `X_h = ⊕_T P′_T⟨h⟩ ⊗ E_h(T)`, `X_0 = P′_c`, satisfying conditions 1–4 of 26
@@ -286,7 +559,8 @@ self-dual, then `P′_U⟨k⟩ ≅ P′_U⟨−k⟩`, so `k = 0`), so the family
 26 Lemma 26.15's proof uses its hypotheses (F1)–(F4) only through 26.12(a)–(c): (a) is Theorem 40.1(1), (b) is 40.1(3), (c)
 (the counts `E_T(t) = [C′(−t)^{−1}]_{Tc}`) follows from linearity by 26 Lemma 26.6 (and equals 40.1(6)). The rest of that
 proof (steps (i)–(v)) is the argument of Lemma 40.2(c) with `ι_h` given instead of derived; it uses no further hypothesis
-(R26b checked it, and I re-derived it in Lemma 40.2). ∎
+(~~R26b checked it~~ [after R40, E1: R26b *wrote* it; 26's fixer checked it line by line; R40 re-derived its core
+independently], and I re-derived it in Lemma 40.2). ∎
 So in a new case the certificate needs: self-dual idempotents for all types (whole types: automatic), the four conditions,
 and nothing about connectivity or `[q¹]C′`.
 
@@ -294,7 +568,7 @@ and nothing about connectivity or `[q¹]C′`.
 
 | input | its hypotheses | how it is used here | match? |
 |---|---|---|---|
-| 30 Thm 30.1(b),(d′), Cor. 30.8 | simply-laced finite type, any dominant red labels, any weight space, `κ` char 0, KIHRT's `T̃` with any admissible `Q` | `A_p` at a non-zero point, two red labels `(ω, ω*)`, weight 0 | yes, through `A_p ≅ T̃`: Theorem 40.5 (`A_p ≅ A_1`) + 21 Rem. 1.2 / 24 §1.1 (`A_1 ≅ T̃` for some admissible `Q`; refereed R24); the product-order and left/right conventions of KIHRT are matched through `⋆` in 30 §1.1, §1.5 (refereed R30), not re-derived here |
+| 30 Thm 30.1(b),(d′), Cor. 30.8 | simply-laced finite type, any dominant red labels, any weight space, `κ` char 0, KIHRT's `T̃` with any admissible `Q` | `A_p` at a non-zero point, two red labels `(ω, ω*)`, weight 0 | yes, through `A_p ≅ T̃`: Theorem 40.5 (`A_p ≅ A_1`) + 21 Rem. 1.2 / 24 §1.1 (`A_1 ≅ T̃` for some admissible `Q`; refereed R24); the product-order and left/right conventions of KIHRT are matched through `⋆` in 30 §1.1, §1.5 (refereed R30), not re-derived here. **[after R40, repair 9]** By Theorem 40.5 every sign convention of Webster's relations is covered, provided `T̃` is the project's algebra at *some* unit point (any nilHecke sign, any `Q_{cc′}` of the form `au + bv` with units `a, b`, any red-bigon unit; the braid defects are then forced by the dot rules and bigons). That is the residual input (R24 E1, 30 §1.1): nobody in the project has written KIHRT Def. 4.5 out against 01 Def. A.1′ sign by sign (R40 §3.1) |
 | 30 Thm 30.1(c) (Prop. 30.7′) | as above; VV Thm 4.5 is for the geometric `Q` over a field of char 0 | indexing by `𝔹_0`; clause 6 | yes: WebCB Lemma 8.9 / Thm 7.8 change `Q` and the field for the cyclotomic quotients (30 §5); for `A` itself Theorem 40.5 does it |
 | 30 Cor. 30.10(a),(b),(d) | minuscule, char 0, non-zero parameters, `L` graded by `e(s_c)L` in degree 0 | clauses 2, 3, 5 | yes |
 | 25 Thm 25.6, Cor. 25.7 (CY, `pd = 2N`, end terms) | simply-laced, minuscule, char 0, `T̃` "and equally the project's presentation with all parameters non-zero" (25 §0.0) | clause 5; (CY) inside 30.10(b) | yes; the shift `2N` in (CY) is intrinsic (`Ext^{2N}(L, L⟨m⟩) ≠ 0` does not depend on how `L` is shifted), fixed by 24 Prop. 24.6 in Webster's normalisation, hence valid in the self-dual one |
@@ -309,36 +583,62 @@ and nothing about connectivity or `[q¹]C′`.
 ### 2.6 The literature the theorem rests on
 
 Who read what is as recorded in the cited write-ups; I did not re-read any source for this file (no web access was used).
+[after R40, repair 4: the "read by" entries below follow the referee's table L1–L13 (R40 §2); "read" means read in the
+arXiv TeX source by the named agent of the project; nobody outside the project has checked anything. Neither the author
+of 40 nor R40 re-read any source.]
 * **Webster, *Knot invariants and higher representation theory*, arXiv:1309.3796 v3 (KIHRT).** Defs 4.3–4.7 (`T̃`, the
   cyclotomic `T^λ`, violated diagrams), Prop. 4.16 (basis of `T̃`), Lemma 4.37 and Thm 4.38 (`K_0(T^λ) ≅ V^ℤ_λ`), Lemma 7.3
   (`L_co` is the unique simple killed by all `E_i`; head of `P_{i_λ}`), Prop. 6.21 (Serre functor = full twist up to shift),
   Prop. 7.11 (braiding of `L_co`), proof of Prop. 8.3 (finite global dimension of `T^λ` for minuscule labels), Thm 8.11;
   §5 (standard modules: Props 5.6, 5.7, 5.21, 5.26, Thm 5.8, Cor. 5.24, Lemma 5.19). Provides: the algebra, the cup, the
   Serre functor of the cyclotomic quotient and its value on the cup (→ 25.6), the standard stratification (→ 30.7′). Read
-  in the TeX source by 25/R25 and 30/R30/R30b.
+  in the TeX source by 25/R25 and 30/R30/R30b. **[after R40, repair 4]** Also **Lemma 4.36** (the cyclotomic Euler form
+  equals the form on `V_λ`), used through 27 Thm 27.1(I)(b) (`κ[L] = (−q)^Nx`) in 30 Cor. 30.10(a),(c), hence in clauses
+  2–6 of the detailed form. *Who read what (R40 table L1–L5):* Defs 4.3–4.7, Prop. 4.16 — 30, R30, R25 (4.16: the number
+  only; the project's 01 Thm A.5 is an independent proof of the basis theorem, R01); Lemma 7.3 — R24, R24b, R25 (statement
+  and proof); Props 6.21, 7.11, 8.3, Thm 8.11 — R25 (which found Thm 8.11's proof to be one line depending on 7.11;
+  repaired in 25); Lemmas 4.36, 4.37, Thm 4.38 — 30 (4.36–4.39), R30 (4.37, 4.38), R27 (4.36); §5 — 30's fixer, R30b.
+  **Unresolved (R40 L5; 30 §10):** in KIHRT's proof of Prop. 5.21 the key inclusion `x_φ·U^{κ_φ}_{i_φ} ⊆ P_{>φ}` is asserted in
+  one sentence without argument (flagged by 30's last fixer); it is used, as part of the cited Prop. 5.21, in 30's
+  Prop. 30.7′ and hence in 30 Thm 30.1(c) (the indexing by `𝔹_0`, the cover's leading term, the multiplicity formula), and
+  has not been re-proved in the project. (The support statement that KIHRT §5 only asserts is proved in 30 as
+  Lemma 30.7‴.)
 * **Webster, *Canonical bases and higher representation theory*, arXiv:1209.0051 v5 (WebCB).** Prop. 5.16/Thm 5.17
   (unique self-dual shift of each indecomposable projective of the cyclotomic `T^λ`), **Cor. 8.10** (finite simply-laced,
   char 0, any `Q`: the orthodox basis is canonical — mixedness, i.e. positivity, of the cyclotomic quotients), Thm 7.8,
   Lemma 8.9, Prop. 7.3, Prop. 1.10. Provides: 30 Thm 30.1(d′) (positivity and self-duality, passed from the cyclotomic
-  quotient by 30's map `r_M`). Read in TeX by 30/R30.
+  quotient by 30's map `r_M`). Read in TeX by 30/R30. [after R40, L6: WebCB Thm 7.4 (a sketch) is bypassed by Prop. 30.7′.]
 * **Webster, arXiv:1611.06541.** Lemma 2.34 (graded triangular basis), `thm:steadied`, `thm:wKLR`, `prop:ext-algebra`,
   `cor:pos-grading` (positivity in the geometric normalisation, 24 Thm 24.2). Provides: the homological epimorphism
   `A → T^+` (with Brundan) used in 25.6, and the positivity used in 24 Prop. 24.6 (→ the shift `2N` in (CY)). Read by 24/R24.
+  [after R40, L9: read by 24, R24, R24b, R25; `cor:pos-grading` is stated over `ℂ`, and the base change to `κ ⊇ ℚ` is argued
+  in 24 §3.1 (R24 E5).]
 * **Webster, arXiv:1409.4461.** Thm 5.5 (the cyclotomic quotients `T^±` are Koszul), §5.1 (reduced weighted KLR = `T̃`).
   Provides: 24 Prop. 24.6 (linearity at the type of `L`, hence the shift `2N`); 25 §0.0 notes KIHRT's explicit shift in
-  Thm 8.11 gives the same. Read by 24/R24.
+  Thm 8.11 gives the same. Read by 24/R24. [after R40, L10: read by R24; replaceable by KIHRT's explicit shift plus
+  positivity (R25).]
 * **Brundan, *Graded triangular bases*, arXiv:2305.05122 v2.** Lemma 7.2 (`Tor^A_{>0}(T^+, T^+) = 0`), Lemma 11.1 + change of
-  rings (`pd_A L < ∞`). Provides: steps 1–2 and Prop. 25.5 of 25.6. Read by 24/R24, R25.
+  rings (`pd_A L < ∞`). Provides: steps 1–2 and Prop. 25.5 of 25.6. Read by 24/R24, R25. [after R40, L11: read by R24,
+  R24b, R25; Lemmas 11.1/11.2.]
 * **Varagnolo–Vasserot, arXiv:0901.3992, Thm 4.5** (indecomposable projectives of KLR algebras = canonical basis of `f`,
   geometric `Q`, char 0). Provides: Prop. 30.7′, hence 30 Thm 30.1(c) (clauses 1-indexing, 2-leading tensor, 6). Statement and
-  §4.7 read by 30; the geometric input not checked.
+  §4.7 read by 30; the geometric input not checked. [after R40, L7: the geometric input = VV §§1–3, Thm 3.6, Lemma 4.8;
+  checked by nobody in the project.]
 * **Bao–Wang, arXiv:1403.0039, Thm 2.9** (existence, uniqueness, unitriangularity of canonical bases of tensor products,
   Lusztig's conventions). Provides: the canonical basis `𝔹_0` (30 Thm 30.1(a)). Read by 30.
 * **Lusztig, *Introduction to quantum groups*** — 14.4.11, 24.1.2, 27.3.1–27.3.6, the definition of `V(λ)`: **not read**;
-  used as restated in Fang–He, arXiv:2510.12154 v2, §1 (read by 30) and Bao–Wang §2.
+  used as restated in Fang–He, arXiv:2510.12154 v2, §1 (read by 30) and Bao–Wang §2. **[after R40, E3]** Not read by
+  anyone in the project. Its bar-involution facts enter not only the clauses that use the canonical basis but, through
+  30 Lemma 30.9 and Cor. 30.10(a), clauses 2–5 of the detailed form (§2.1, "Status of the whole").
+* **[after R40, L12] The identification `A_1 ≅ T̃`** (the project's algebra at parameters 1 is Webster's for some admissible
+  `Q`; product-order and side conventions matched through `⋆`): 21 Rem. 1.2 (R21), 24 §1.1 (R24 E1), 30 §1.1, §1.5 (R30).
+  Not written out relation by relation against KIHRT Def. 4.5; by Theorem 40.5 only the *shape* of Webster's relations
+  matters (§2.5, R40 §3.1).
 * **Standard algebra** (not checked against a source in this file): graded Krull–Schmidt for Hom-finite Karoubian
   categories; graded Morita theory; the relative normalised bar resolution; for 26 Lemma 26.2: parabolic double cosets
-  (Geck–Pfeiffer 2.1.7).
+  (Geck–Pfeiffer 2.1.7). [after R40, L13: used in Lemmas 40.2, 40.3, whose proofs write out what is needed.]
+* **[after R40] Not used by Theorem 40.1** (only by Theorem 40.9 or §4.4; R40 §2): Kleshchev–Ram, Leclerc, BKM, McNamara,
+  Papi, Rosso (through 33); Björner–Brenti, Geck–Pfeiffer (26, 38); KTWWY (24 Prop. 24.1 steps 5–6, counts only).
 * **Mazorchuk–Ovsienko–Stroppel (2009), Prop. 17** — cited for Lemma 40.2(a) by 21; not needed, the proof is above.
 
 ## 3. Every point with non-zero parameters (task B)
@@ -374,21 +674,36 @@ and a fixed *root* in each connected component (every simply-laced Dynkin diagra
   `ν(a,b) := μ_c` if `a = b = c`; `A_{ab}` if `a ∼ b`, `a < b`; `1` if `a ∼ b`, `a > b`; `B_k` if `a = k` is black and `b` is a
   red strand of colour `k`; `1` in every other case.
 Then:
-**(a)** `e(s) ↦ e(s)`, `x_{q,s} ↦ λ_{s_q}x_{q,s}`, `ψ_{i,s} ↦ ν(s_i, s_{i+1})ψ_{i,s}` extends to an isomorphism of `S`-algebras
+**(a)** `e(s) ↦ e(s)`, `x_{j,s} ↦ λ_{s_j}x_{j,s}` [after R40, E8: position index renamed from `q`, which is the grading
+variable], `ψ_{i,s} ↦ ν(s_i, s_{i+1})ψ_{i,s}` extends to an isomorphism of `S`-algebras
 `F_p : A_1 ⊗_ℤ S → A_p`, with inverse given by the inverse scalars. It fixes every `e(s)` and preserves the `q`-grading.
 **(b)** Any other split of `A_{cc′}` and `B_k` between the two orientations of a crossing (any units `α, β` with
 `αβ = A_{cc′}`, resp. `B_k`), any other roots or order, gives another isomorphism `F′_p`; `F′_p∘F_p^{−1}` multiplies every
 generator by a unit and fixes every `e(s)`.
-**(c)** *Standard elements.* For every state `s`: `F_p(g^{(1)}_s) = g^{(p)}_s`, where `g_s = Π_{runs} e_{c,k}` with
+**(c)** *Standard elements.* ~~For every state `s`: `F_p(g^{(1)}_s) = g^{(p)}_s`, where `g_s = Π_{runs} e_{c,k}` with
 `e_{c,k} = r_c^{−ℓ}x^{δ}ψ_{w_0}` (`ℓ = k(k−1)/2`, `x^δ` any dot monomial of degree `ℓ` on the run, `ψ_{w_0}` any reduced word of
-the longest element of the run) — whatever choice of `δ` and word is used at both points. For every double coset `D: s → t`
+the longest element of the run) — whatever choice of `δ` and word is used at both points.~~
+**[after R40, E2 — corrected; the struck text calls `r_c^{−ℓ}x^δψ_{w_0}` "the divided-power idempotent" for *any* dot
+monomial `x^δ` of degree `ℓ`, which is false: on the state `(c, c)`, `ψx_2 = x_1ψ − r_c` and `ψψ = 0` give
+`(x_2ψ)² = x_2(x_1ψ − r_c)ψ = −r_c·x_2ψ`, so `r_c^{−1}x_2ψ` is not an idempotent (its negative is), and `x_1x_2x_3ψ_{w_0}` is not
+an idempotent multiple either (R40 §3.1).]** For every run `c^k` of a state, with `ℓ = k(k−1)/2`, every dot monomial
+`x^δ` of degree `ℓ` on the run and every reduced word `ψ_{w_0}` of the longest element of the run (the same choices at both
+points): `F_p(r_c^{−ℓ}x^δψ_{w_0}) = r_c^{−ℓ}x^δψ_{w_0}`. In particular `F_p(g^{(1)}_s) = g^{(p)}_s` for the divided-power
+idempotents `g_s = Π_{runs} e_{c,k}`, `e_{c,k} = r_c^{−ℓ}x^δψ_{w_0}` with `δ = (k−1, …, 1, 0)` (26 Def. 26.1; `k = 2`:
+`r_c^{−1}x_iψ_i`). (The transport identity holds for every monomial, so nothing that uses (c) is affected: 26, 32, 36, 38 and
+this file use `δ = (k−1, …, 1, 0)`.) For every double coset `D: s → t`
 the push–pull element (32, 38 §0) satisfies `F_p(Φ^{(1)}_D) = m_D(p)·Φ^{(p)}_D` with the **word-independent** unit
-    `m_D(p) = Π_{p′<q′ inverted by d} ν(s_{p′}, s_{q′}) · Π_c μ_c^{ℓ_c(w^t)}`,
+    `m_D(p) = Π_{j<j′ inverted by d} ν(s_j, s_{j′}) · Π_c μ_c^{ℓ_c(w^t)}`
+[after R40, E8: positions renamed from `p′ < q′`],
 `d` the run-minimal representative, `w^t` the block reversal, `ℓ_c(w^t)` its number of crossings of colour `c`.
-**(d)** *Gradings.* For `S = R^± := ℤ[r_c^{±1}, t_{cc′}^{±1}, u_c^{±1}]` (the universal unit point), `A_{R^±}` carries the
+**(d)** *Gradings.* For `S = R^± := ℤ[r_c^{±1}, t_{cc′}^{±1}, u_c^{±1}]` (the universal unit point) [after R40, E8: with `u_c`
+only for the colours `c` that carry a red strand — a `u_c` of another colour occurs in no relation and has no degree in
+`CONVENTIONS.md` §4, which has `ε_{cW}` only for such `c`], `A_{R^±}` carries the
 multigrading of `CONVENTIONS.md` §4 (parameters homogeneous units). If `Γ` is connected with root `ρ`, `F` is homogeneous of
 degree 0 when `A_1 ⊗ R^±` is given the grading
-    `deg_T(a ⊗ m) := n(a)·(q + ½δ_ρ) + J(s,t) + deg m`,  `J(s,t) := Σ_e (½δ_ρ − ε_e)(N_e(s) − N_e(t))`,
+    `deg_T(a ⊗ m) := n(a)·(q + ½δ_ρ) + J(s,t) + deg m`,  `J(s,t) := Σ_e (½δ_ρ − ε_e)(N_e(s) − N_e(t))`
+[after R40, E8: as written `deg_T` takes values in the grading group `⊗ ℤ[½]`; on each `e(s)A_1e(t)` it is integral, since
+`n(a) ≡ Σ_e |N_e(s) − N_e(t)|` mod 2 (R40 §4.1)],
 for `a ∈ e(s)A_1e(t)` of `q`-degree `n(a)` and `m` a Laurent monomial, where `e` runs over the edges of the framed diagram
 (`{c, c′}` with `c < c′`, and `{k, W}` for each red colour `k`) and `N_e(s)` is the number of pairs of positions `i < j` of `s`
 with `(s_i, s_j) = (c, c′)`, resp. (black `k`, red of colour `k`). Consequently every element of `e(s)A_{R^±}e(t)`
@@ -468,6 +783,9 @@ hence commuting with the maps `κ` of 30 Thm 30.1(b) (determined by these values
 class (`K_0` is free on the indecomposables up to shift), so `Θ_*(P′_b)` is the indecomposable with class `b`, i.e. `P′_b`.
 *Cup:* `Θ_*(L_p)` is simple and killed by `Γ_+ + Γ_−` (the generating idempotents are fixed by `Θ`), so it is the cup up to
 shift (24 Prop. 24.1); `e(s_c)Θ_*(L_p) = e(s_c)L_p` sits in degree 0. ∎
+[after R40, R40 §3.2: uniqueness can also be transported from `p` instead of invoking 24 Prop. 24.1 at `p′` — `Θ_*` is a
+bijection between the simple modules killed by `Γ_+ + Γ_−` at the two points; this is what justifies "no literature
+invoked at `p`" in Cor. 40.7(a).]
 
 **Corollary 40.7 (every non-zero point; the Laurent ring) [proved here].**
 (a) *`D_6 ω_1`.* Let `X` be the complex of `checks/36_data/kosz_D6_w1.json.gz` at `p = 1` (the minimal resolution over `ℚ`,
@@ -475,7 +793,11 @@ shift (24 Prop. 24.1); `e(s_c)Θ_*(L_p) = e(s_c)L_p` sits in degree 0. ∎
     complex with the same summands and components `c·m_{TU}(p)·Φ^{(p)}_{TU}` (36's notation; `m_{TU}(p) = m_D(p)` of Theorem
     40.5(c) for the arrow's coset) is the minimal resolution of the cup over `A_p`. This is Cor. 36.7; here it follows from
     Corollary 40.6 with `Θ = F_p` and Theorem 40.5(c), with no literature invoked at `p`. The same applies to the
-    parameters-1 file `kosz26p1_A5_w3.json(.gz)` (superseded by the Laurent file, see (c)).
+    parameters-1 file `kosz26p1_A5_w3.json(.gz)` (superseded by the Laurent file, see (c)) [after R40, E6: **with that
+    file's weaker status** — transport presupposes that the file is the minimal resolution at `p = 1`, and its `d² = 0` was
+    re-checked by a referee only on R26's 300-source sample (the full check is the author's; 26 §7.1′); so the
+    transported statement for `sl_6 ω_3` is as good as that sample check and no better. Harmless: the Laurent file
+    `kosz26L_A5_w3.json.gz` of (c) supersedes it].
 (b) *Over the Laurent ring, by transport.* Let `S` be a commutative `ℚ`-algebra and `p` a unit point of `S` (e.g.
     `S = ℚ[params^{±1}]`, `p` generic). Then `F_{p*}(X ⊗_ℚ S)` (components `c·m_{TU}(p)Φ_{TU}`) is a complex of finitely
     generated projective `A_p`-modules, exact in positive degrees, with `H_0 = L_S := F_{p*}(L_1 ⊗_ℚ S)`; `L_S` is a free
@@ -490,6 +812,14 @@ shift (24 Prop. 24.1); `e(s_c)Θ_*(L_p) = e(s_c)L_p` sits in degree 0. ∎
     Cor. 26.16 (`kosz26_A3_w2.json`, `kosz26L_D4_w1.json.gz`, `kosz26_A4_w2.json`, `kosz26_D5_w1.json`, `kosz26_A5_w2.json`,
     `kosz26L_A5_w3.json.gz`, `kosz26L_D5_w5.json.gz`; static facts and `d² = 0` verified by R26b). Then `F` is exact in positive
     degrees over `S` itself, and `H_0(F)` is projective over `S` in each state and degree, with fibre the cup at every point.
+    **[after R40, E4 — scope]** (c) does **not** use Theorem 40.5: it is 26 Cor. 26.16 at every prime plus Lemma 40.7′.
+    `S` is the Laurent ring **over `ℚ`**; nothing is claimed over `ℤ[params^{±1}]` (the coefficients `c_{xy}` are rational and
+    the literature is in characteristic 0). (c) is conditional exactly as 26.16 is: on the literature behind Theorem 40.1,
+    on (F1)–(F4) and `[q¹]C′ ≤ 1` for these files (computed), on the static facts (s1)–(s6) as verified by R26b for exactly
+    these seven files, and on the correctness of klrw's products (the one computational input not reproduced outside klrw;
+    R26b). For `D_6 ω_1` the corresponding statement is (b), over every commutative `ℚ`-algebra with unit parameters, by
+    Theorem 40.5 from R36's verdict at `p = 1` (whose `d² = 0` check does not use klrw's products, §4.4). R40 §3.3
+    confirms (a)–(c) and Lemma 40.7′.
     *Proof.* For a state `s` and a degree `d`, `e(s)F_{•,d}` is a bounded complex (`h ∈ [0, 2N]`) of finitely generated
     projective `S`-modules (`e(s)(A_Sg_T)_d` is a direct summand of the finite free `e(s)(A_S)_de(s_T)`; the differential is
     right multiplication, so it preserves `s` and `d`). For every prime `𝔭` of `S`, `e(s)F_{•,d} ⊗ κ(𝔭)` is the specialisation at
@@ -559,6 +889,11 @@ two cases; the positive control passes everywhere. The trivalent node is covered
 red strand at a leaf with `λ_1 ≠ 1`, so `B_1 = λ_1/u_1` is tested) and D4b (red strand *on* the trivalent node, defects
 `(2,1,2)` and `(2,W2,2)`, with `λ_2 ≠ 1`). Prediction recorded before the runs (in the docstring of the script and the plan
 of this file): `image` passes everywhere, controls fail where not vacuous — held.
+[after R40, E8] A reader of the logs alone should know that the five vacuous negative controls (`rescale_A3a_ctl_mu`,
+`rescale_D4a_ctl_mu`, `rescale_D4a_ctl_sign`, `rescale_A3b_ctl_ratio`, `rescale_D4c_ctl_B`) end in "RESULT: PASS", because
+the control changes no scalar that occurs there; the table above records them as vacuous, and R40 §4.4 re-derived each
+vacuity. (R40 suggested that the script print "vacuous"; not done, since this revision edits no script.) This test does
+not cover Theorem 40.5(c); the referee's independent test does (§7′).
 
 *The transported grading (Theorem 40.5(d))* [computed, pure combinatorics, mode `grading` of the same script, run
 18:30–18:31]: for 40 random words (crossings and dots, length 1–6) read from **every** state of each of the six cases, the
@@ -573,7 +908,7 @@ term `J` dropped) fails at 2390 / 4800 (D4a) and 1233 / 2400 (A3a). A first vers
 
 * **Runs, divided powers** (26 Def. 26.1 [refereed R26]). A run of a state `s` is a maximal block `c^k` of equal adjacent
   black letters; `N_s = Σ_runs k(k−1)/2`; `g_s := Π_runs e_{c,k}` with `e_{c,k} = r_c^{−ℓ}x^δψ_{w_0}` the divided-power idempotent
-  (`k = 2`: `r_c^{−1}x_iψ_i`); `P′_s := Ag_s⟨N_s⟩`, `Ae(s) ≅ P′_s ⊗ F_s` (`F_s` = product of balanced quantum factorials).
+  (`k = 2`: `r_c^{−1}x_iψ_i`; [after R40] `δ = (k−1, …, 1, 0)`, not an arbitrary monomial — Theorem 40.5(c)); `P′_s := Ag_s⟨N_s⟩`, `Ae(s) ≅ P′_s ⊗ F_s` (`F_s` = product of balanced quantum factorials).
 * **The series** `G_{st}(q) := dim_q Hom(P′_s, P′_t) = Σ_D q^{δ(D)}H_D(q)` over the double cosets `D = S_tdS_s` of
   colour-preserving bijections `s → t` (reds fixed), `d` run-minimal, `δ(D) = deg ψ_d − N_s − N_t + 2N_d`,
   `H_D ∈ 1 + q²ℕ[[q²]]` (26 Lemmas 26.1, 26.2 [proved, refereed R26]) — **pure combinatorics of the two states**.
@@ -629,12 +964,17 @@ coefficient of the class `[d″]`: `c_{[d″]}(Y) = Σ_{D′} x_{D′}c_{[d″]}
 only). The matrix `N_{D″D′} = c_{[d″]}(Φ_{D′})` vanishes unless `D″ ≼ D′` and has non-zero diagonal (38.1(a),(b)), so it is
 invertible and the `x` are determined; for `T = V` the identity-class coefficient then gives `Σ_R y_Re_1(R) = c_{[e]}(Y) −
 Σ x_{D′}c_{[e]}(Ψ_{D′})`, and the `e_1(R)` are linearly independent. Relations among elements of `g_TAg_V` are relations among
-their operators (faithfulness, 01 Thm A.5(v) [R01]; an element of `g_TAg_V` is determined by its action on `M_{s_T} =
+their operators (faithfulness, 01 Thm A.5(v) [R01] [after R40, E7: 01 Thm A.5(v) is stated over `R = ℤ[r, t, u]`; at a
+non-zero point over a field, faithfulness follows from the same leading-term argument over `κ(y)`, which needs the
+parameters non-zero, or by transport along Theorem 40.5 — the polynomial representation at `p` pulls back to a rescaled
+polynomial representation at `1`, faithful by R36's reading of 01's proof (R40 §5.1)]; an element of `g_TAg_V` is determined by its action on `M_{s_T} =
 V_{s_T}·g_T`). The operators of words are explicit (01 Def. A.2; 38 Lemma 38.0). ∎
 *Consequences.* (1) **Between whole types (F5) is not needed for an explicit description**: the components of the
 differential are linear combinations of the `Φ_D`, `δ(D) = 1`. (2) 37 Thm 37.3′ (one arrow per pair, hypothesis (H-b)
 `[q¹]C′ = 1`) is the special case of (c) with one `δ = 1` coset per pair; after R38 its (H-c), (H-d) are theorems, so 37's rule
-holds under (H-a) (positivity, a theorem) and (H-b) alone, and (c) removes (H-b). (3) Rule 32.8 in **full-operator form** —
+holds under (H-a) (positivity, a theorem) and (H-b) alone, and (c) removes (H-b) [after R40, E8: for the computation of
+the kernel `R(T, V)` in push–pull bases of any size; 37's local *sign* rule, stated for one arrow per middle, still has
+(H-b)]. (3) Rule 32.8 in **full-operator form** —
 `D(T)` = the linear relations among the operators of the 2-cycles on `M_{s_T}` — is the case `T = V` of (c) and a theorem at
 every whole type with whole neighbours (no (F5), no computed `Φ ≠ 0`); in **identity-component form** it needs (HI) at the
 type (38 Thm 38.4 [R38]), and (HI) fails in `E_7 ω_7` (R38 §3.10).
@@ -668,7 +1008,7 @@ Setting of Theorem 40.1. Write `T, U, V` for types, `s_T` for a whole state of a
 | maps at complement types: source states `x ∋ T`, `t ∋ U` all of whose summands sit in degree 0 (e.g. (H1); a finite check on `G_{xx}`, `G_{tt}`) | then every coset `x → t` has `δ ≥ 0`, so `{Φ_D : δ(D) = 1}` is a basis of `Hom(P′_x, P′_t)_1` (Lemma 40.8(a), `k = 1`; 38 Cor. 38.7′ when no `δ = 0` coset) and `B_1(T,U)` is spanned by the sandwiches `g_TΦ_Dg_U`; which sandwiches vanish: kernel of an explicit matrix (38 Prop. 38.9, with R38's added hypothesis: adjacent summands whole) | Lemma 40.8(a); 38 [R38]; 35 Prop. 35.4 [R35 provisional] | every complement arrow of `sl_6 ω_3` (2246) and `D_5 ω_5` (1970) has a non-zero sandwich (35; R35) |
 | **(HI)** at a whole type (every `δ = 2` self coset self-inverse) | Rule 32.8 in identity-component form (`D(T)` = kernel of explicit rational functions) | 38 Thm 38.4 [R38] | every whole class of twelve cases incl. `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4` (38 §1.4, R38 rescan). **False** at whole states of `E_7 ω_7` (R38 §3.10) |
 | `[q¹]C′_{TU} ≤ 1` at the arrows used | statements naming "the" arrow `α_{TU}` (32 Lemma 32.1, 37 Thm 37.3′ (H-b), 38 Prop. 38.8) — **not needed** for (i)/(W) by Lemma 40.8 | — | all arrows of the seven stored cases and `D_6 ω_1`; all of `sl_7 ω_3` (38); 53 501 arrows sampled in threshold cases, no counterexample (R38 §3.9) |
-| self-dual idempotents for all types + conditions 1–4 of Lemma 26.15 | the complex is the minimal resolution (Cor. 40.4; no (F4), (F5)) | Cor. 40.4 | the eight objects of §4.4 |
+| self-dual idempotents for all types + conditions 1–4 of Lemma 26.15 | the complex is the minimal resolution (Cor. 40.4; no (F4), (F5)) | Cor. 40.4 | ~~the eight objects of §4.4~~ **[after R40, E6]** the eight objects of §4.4 were certified via 26.15/26.16 (with (F1)–(F4) computed; R26b's lemmas) and, for `D_6 ω_1`, R36 — not via Cor. 40.4; their families are self-dual and the four conditions hold there, so Cor. 40.4 also applies |
 
 **(iii) Computed rules only (observed, not proved; used to *find* complexes, never to certify them):**
 * **`λ = 1`**: the code's canonical arrow `α_{TU}` (first klrw basis element with non-zero sandwich) equals `Φ_{TU}` with
@@ -681,8 +1021,12 @@ Setting of Theorem 40.1. Write `T, U, V` for types, `s_T` for a whole state of a
   (seven cases; `D_6 ω_1`; 20 000 random whole pairs of `D_6 ω_6`, R37). Lemma 40.8(c) computes `R(T,V)` without it.
 * **Rule G** (31): signs from `dim A_3 = [q³]C′` up to gauge (four cases); **`dim A_3 = [q³]C′`** and **`B_2 = B_1B_1`**
   (computed in the seven cases); **joint propagation** (34: each deduction proved valid, completion computed).
-* `[q¹]C′ ≤ 1` in general (conjecture); 29.A for general orders in `D_n` spin, `n ≥ 9` (33 Conj. 33.C); (HI) and P32.2 in
-  general (**false**).
+* `[q¹]C′ ≤ 1` in general (conjecture); 29.A for general orders in `D_n` spin, `n ≥ 9` (33 Conj. 33.C); ~~(HI) and P32.2 in
+  general (**false**).~~ [after R40, E8: moved to the next line — they are refuted statements, not computed rules.]
+
+**Refuted (not rules):** (HI) and P32.2 ("identity components suffice") in general — **false** at whole states of `E_7 ω_7`
+(R38 §3.10: a `δ = 2` self double coset whose run-minimal representative has a 4-cycle; the vanishing of the identity
+component that refutes P32.2 there was computed only probabilistically, 38's box at the top).
 
 ### 4.4 The established objects
 
@@ -691,13 +1035,13 @@ file; "is the minimal resolution" means of the cup over `A_p`, in the sense of T
 
 | case (`G/P`, `N`) | types (whole + complement) | summands | file | statement | rests on |
 |---|---|---|---|---|---|
-| `sl_4 ω_2` (`Gr(2,4)`, 4) | 34 + 0 | 100 | `26_data/kosz26_A3_w2.json` | minimal resolution at every non-zero point of every field `⊇ ℚ` (26 Cor. 26.16); a resolution over `ℚ[params^{±1}]` (Cor. 40.7(c)); exact at all 180 states checked directly (R26) | Thm 40.1's literature; Cor. 40.4 / 26.15–26.16; R26b's complete recomputation; klrw's products |
-| `D_4 ω_1` (`Q⁶`, 6) | 124 + 0 | 554 | `kosz26L_D4_w1.json.gz` | same | same |
-| `sl_5 ω_2` (`Gr(2,5)`, 6) | 143 + 0 | 692 | `kosz26_A4_w2.json` | same | same |
-| `D_5 ω_1` (`Q⁸`, 8) | 449 + 0 | 2854 | `kosz26_D5_w1.json` | same | same |
-| `sl_6 ω_2` (`Gr(2,6)`, 8) | 561 + 0 | 4273 | `kosz26_A5_w2.json` | same | same |
-| `sl_6 ω_3` (`Gr(3,6)`, 9) | 1003 + 117 | 12 366 | `kosz26L_A5_w3.json.gz` | same (complement idempotents explicit, C0–C4 verified by R26b) | same |
-| `D_5 ω_5` (`OGr(5,10)`, 10) | 1554 + 76 | 20 108 | `kosz26L_D5_w5.json.gz` | same | same |
+| `sl_4 ω_2` (`Gr(2,4)`, 4) | 34 + 0 | 100 | `26_data/kosz26_A3_w2.json` | minimal resolution at every non-zero point of every field `⊇ ℚ` (26 Cor. 26.16); a resolution over `ℚ[params^{±1}]` (Cor. 40.7(c)); exact at all 180 states checked directly (R26) — **[after R40, E6] the only one of the eight with a direct exactness check at all states** | Thm 40.1's literature; ~~Cor. 40.4 /~~ 26.15–26.16 [after R40: R26b's own lemmas, checked by 26's fixer, first independent check R40; Cor. 40.4 also applies]; R26b's complete recomputation; klrw's products |
+| `D_4 ω_1` (`Q⁶`, 6) | 124 + 0 | 554 | `kosz26L_D4_w1.json.gz` | ~~same~~ [after R40, E6] minimal resolution at every non-zero point of every field `⊇ ℚ` (26.16); a resolution over `ℚ[params^{±1}]` (40.7(c)); exactness follows from the certificate, not from a direct check — direct exactness was checked only at 6 sampled non-support states (author's run, 26 §8.3, log `26_logs/fibre_D4_w1.log`; not counted in R26b's and R40's summaries, see REVISION NOTES) | same |
+| `sl_5 ω_2` (`Gr(2,5)`, 6) | 143 + 0 | 692 | `kosz26_A4_w2.json` | ~~same~~ [after R40, E6] minimal resolution at every non-zero point (26.16); a resolution over `ℚ[params^{±1}]` (40.7(c)); exactness from the certificate; no direct exactness check of the file | same |
+| `D_5 ω_1` (`Q⁸`, 8) | 449 + 0 | 2854 | `kosz26_D5_w1.json` | ~~same~~ [after R40, E6] as for `sl_5 ω_2`; direct exactness checked only at 4 sampled non-support states (author's run, 26 §8.3, R26b) | same |
+| `sl_6 ω_2` (`Gr(2,6)`, 8) | 561 + 0 | 4273 | `kosz26_A5_w2.json` | ~~same~~ [after R40, E6] as for `sl_5 ω_2`; direct exactness checked only at 4 sampled non-support states (author's run, 26 §8.3, R26b) | same |
+| `sl_6 ω_3` (`Gr(3,6)`, 9) | 1003 + 117 | 12 366 | `kosz26L_A5_w3.json.gz` | ~~same~~ [after R40, E6] as for `sl_5 ω_2`; no direct exactness check of the file (the fibre run was not obtained, 26 §8.3) (complement idempotents explicit, C0–C4 verified by R26b) | same |
+| `D_5 ω_5` (`OGr(5,10)`, 10) | 1554 + 76 | 20 108 | `kosz26L_D5_w5.json.gz` | ~~same~~ [after R40, E6] as for `sl_5 ω_2`; no direct exactness check of the file | same |
 | `D_6 ω_1` (`Q^{10}`, 10) | 1624 + 0 | 14 020 | `36_data/kosz_D6_w1.json.gz` (parameters 1) | minimal resolution at `p = 1` over every field `⊇ ℚ` (R36); at every non-zero point with components `c·m_{TU}(p)Φ_{TU}` (36 Cor. 36.7 = Cor. 40.7(a)); a resolution over every `ℚ`-algebra with unit parameters (Cor. 40.7(b)) | Thm 40.1's literature; 26.15 (= Cor. 40.4); R36's exact `d² = 0` at all 983 942 components in its own polynomial representation (so **not** klrw: faithfulness of the polynomial representation at `p = 1`, 01 Thm A.5) and injectivity at all 9307 blocks; terms reproduced by R36 |
 
 For the seven 26 files, "klrw's products" is the one computational input not reproduced outside klrw (R26b's verdict); R32
@@ -714,20 +1058,23 @@ counts — but Theorem 40.1 applies to them.
 ### 5.1 Dependency table
 
 "Refereed" = one pass by a separate agent of the project. Arrows "→" read "is used by". `lit` = literature (§2.6).
+[after R40: R40 checked 31 entries of this table against their sources (R40 §6.1) and found them correct except the
+provenance of 26.15/26.16 and of the cover remark in 30.10, corrected below; "40: none" in the column "refereed" now reads
+"R40"; struck entries are kept.]
 
 | result | where | refereed | rests on | used by |
 |---|---|---|---|---|
 | presentation, signs; basis theorem over `ℤ[r,t,u]`; faithful polynomial representation | 01 Def. A.1/A.1′, Thm A.5 | R01 | own proof; Rouquier 0812.5023 Thm 3.7 via the dictionary of 01 Rem. A.5″ | everything |
 | klrw = the algebra of 01 | 01 §A.2 | R01 | **computation only** | all stored complexes except `D_6 ω_1`'s `d²` (R36) |
 | only the `q`-grading survives at a point | 21 Rem. 1.1 | R21 | grading table | 40.5(d) |
-| `A_p ≅ A_1` for all non-zero `p` (explicit) | **40 Thm 40.5**; 36 Prop. 36.6 (`D_6`, red colour 1); 21 Rem. 1.2 (sketch); CONVENTIONS §1 (remark) | 40: none; 36 §6′: refereed here (§3.1); 21: R21 | relations (A0)–(A6) | 40.1(7), 40.6, 40.7; the passage to `T̃` in 25, 30 |
+| `A_p ≅ A_1` for all non-zero `p` (explicit) | **40 Thm 40.5**; 36 Prop. 36.6 (`D_6`, red colour 1); 21 Rem. 1.2 (sketch); CONVENTIONS §1 (remark) | 40: ~~none~~ R40 [after R40; also tested independently, §7′]; 36 §6′: refereed here (§3.1) and in R40 §3.4; 21: R21 | relations (A0)–(A6) | 40.1(7), 40.6, 40.7; the passage to `T̃` in 25, 30 |
 | `A_1 ≅ T̃` (KIHRT's algebra, some admissible `Q`; order/side conventions via `⋆`) | 21 Rem. 1.2, 24 §1.1, 30 §1.1, §1.5 | R21, R24, R30 | Webster's definitions (lit) | 24, 25, 30 |
 | the cup = unique simple killed by `Γ_+ + Γ_−` | 24 Prop. 24.1 | R24 | KIHRT Lemma 7.3 (lit) | 25.6, 40.6 |
 | positivity in Webster's normalisation | 24 Thm 24.2 | R24 | 1611.06541 (lit), base change | 24.6 → 25.7 (shift `2N`) |
 | `A → T^+` homological epimorphism | 24 Thm 24.4 | R24, R24b | 1611.06541 Lemma 2.34, `thm:steadied`; Brundan Lemma 7.2 (lit) | 24.6, 25.6 |
 | `T^±` Koszul | 24 Thm 24.5 | R24 | 1409.4461 Thm 5.5 (lit) | 24.6 |
 | linearity at the types of `Irr T^±` | 24 Prop. 24.6 | R24 | 24.1, 24.2, 24.4, 24.5 | 25.7 step 3 (the shift `2N`) |
-| offsets unique up to a constant per component | 24 Lemma 24.3 | R24 | — | old 26.12(b) only (**not** used by 40.1) |
+| offsets unique up to a constant per component | 24 Lemma 24.3 | R24 | — | old 26.12(b) only (**not** used by 40.1) [after R40, R40 §6.1: also 30 Cor. 30.8(c), which 40.1 does not use] |
 | Serre-duality criterion | 24 Prop. 24.19 | R24b | positivity + (CY) dimensions | 25.7, 30.10(b) |
 | `pd L < ∞` | 25 Prop. 25.5 (= 24 Lemma 24.23) | R25, R24b | Brundan Lemma 11.1 (lit) | 25.6 |
 | self-duality `Ext^i(L,A) = 0` (`i ≠ 2N`), `Ext^{2N}(L,A) ≅ D(L)` up to shift | 25 Thm 25.6 | R25 | 25.1–25.5, 24.4, KIHRT 6.21, 7.11, 7.3, 8.3 (lit) | 25.7, 30.10 |
@@ -735,13 +1082,13 @@ counts — but Theorem 40.1 applies to them.
 | `κ[L] = (−q)^N x` | 27 Thm 27.1(I)(b) | R27 | 30 Prop. 30.3(ii) (after R30), KIHRT Lemma 4.36 | 30.10(a),(c) |
 | self-dual shifts, positivity, `B_0 = ∏κ` (**no Thm 7.4**) | 30 Thm 30.1(b),(d′), Cor. 30.8 | R30, R30b | 30 Props 30.2–30.6; KIHRT 4.16, 4.37, 4.38; WebCB 5.16, 8.10; Bao–Wang 2.9 (lit) | 40.1(1), 40.4, 40.6, 35, 38, 40.8 |
 | projectives = Lusztig's canonical basis | 30 Thm 30.1(c) | R30, R30b | + Prop. 30.7′ (VV Thm 4.5, KIHRT §5, Lemma 30.7‴) (lit) | 40.1 indexing, (2) leading tensor, (6); 29.4; 33 |
-| linear in the self-dual normalisation (no (F4)); `L` in degree 0; palindromic; terms = canonical-basis coefficients | 30 Cor. 30.10 | R30, R30b | 30.1, 30.8, 30.9, 25.6, 25.7, 24.19, 27.1(I)(b) | 40.1(2),(3),(5),(6) |
-| linear minimal resolution of a simple ⇒ Koszul complex at its vertex | 21 Lemma 4.4; **40 Lemma 40.2** | R21; 40: none | — | 26.12(d), 26.15, **40.1(4)** |
-| graded Morita reduction | **40 Lemma 40.3** | none | standard | 40.1(4) |
-| **the abstract main theorem** | **40 Thm 40.1** | none | 30.1, 30.8, 30.10, 25.6, 25.7, 40.2, 40.3, 40.5 | — |
-| certificate (a complex with the right shape is the resolution) | 26 Lemma 26.15; **40 Cor. 40.4** (without (F4), (F5)) | R26b; 40: none | 26.12(a)–(c) → 40.1(1),(3) | 26.16, 36 |
-| specialisation of the stored Laurent files | 26 Cor. 26.16 | R26b | 26.15 + static facts (R26b) | §4.4, 40.7(c) |
-| exactness over the Laurent ring | **40 Cor. 40.7(b),(c)**, Lemma 40.7′ | none | 40.5, 26.16 | §4.4 |
+| linear in the self-dual normalisation (no (F4)); `L` in degree 0; palindromic; terms = canonical-basis coefficients | 30 Cor. 30.10 | R30, R30b [after R40, E1: for (a)–(e); **the cover's leading term (the remark after 30.10): R29** (§§3.1–3.3, V12), written into 30 by the R29 fixer after R30b, re-checked in R40 §2] | 30.1, 30.8, 30.9, 25.6, 25.7, 24.19, 27.1(I)(b) | 40.1(2),(3),(5),(6) |
+| linear minimal resolution of a simple ⇒ Koszul complex at its vertex | 21 Lemma 4.4; **40 Lemma 40.2** | R21; 40: ~~none~~ R40 | — | 26.12(d), 26.15, **40.1(4)** |
+| graded Morita reduction | **40 Lemma 40.3** | ~~none~~ R40 | standard | 40.1(4) |
+| **the abstract main theorem** | **40 Thm 40.1** | ~~none~~ R40 | 30.1, 30.8, 30.10, 25.6, 25.7, 40.2, 40.3, 40.5 [after R40, R40 §6.1: and, through 30.10 and the definition of `L`, 24 Prop. 24.1, 27 Thm 27.1(I)(b), 21 Rem. 1.2] | — |
+| certificate (a complex with the right shape is the resolution) | 26 Lemma 26.15; **40 Cor. 40.4** (without (F4), (F5)) | ~~R26b; 40: none~~ [after R40, E1] 26.15: R26b's own lemma (Lemma R26b.2), checked line by line by 26's fixer; first independent check R40 §1.1, §6.1; 40.4: R40 | 26.12(a)–(c) → 40.1(1),(3) | 26.16, 36 |
+| specialisation of the stored Laurent files | 26 Cor. 26.16 | ~~R26b~~ [after R40, E1] R26b's own statement (its specialisation paragraph), checked by 26's fixer; its proof re-read and confirmed in R40 §3.3, §6.1 | 26.15 + static facts (R26b) | §4.4, 40.7(c) |
+| exactness over the Laurent ring | **40 Cor. 40.7(b),(c)**, Lemma 40.7′ | ~~none~~ R40 | ~~40.5, 26.16~~ [after R40, E4] (b): 40.5 (from R36's verdict at `p = 1`); (c): 26.16 + Lemma 40.7′ — **not** 40.5 | §4.4 |
 | series `G`, double cosets, whole states, isomorphism criterion | 26 Lemmas 26.1, 26.2, 26.4, Props 26.2, 26.3 | R26 | basis theorem; Geck–Pfeiffer 2.1.7; positivity (26.3, "only if" of 26.2) | 32–38, 40.8 |
 | `L^⊛ ≅ L`; palindromic Ext type by type | 26 Prop. 26.13; 30 Cor. 30.8(b), 30.10(a),(d) | R26b; R30 | (CY), linearity | — |
 | leading-state rule (29.A) | 33 Thm 33.0 (via 29 Lemma 29.4) | R33 (29.4: R29) | KR 0909.1984, Leclerc math/0209133, BKM 1210.6900, McNamara, Papi, Rosso (lit); 30.1(b),(c) | 40.9 (i-3); 29's `D_6 ω_6` types; 35 |
@@ -756,7 +1103,7 @@ counts — but Theorem 40.1 applies to them.
 | complement idempotents; maps at complements | 35 Thm 35.2, Prop. 35.3, 35.4, Lemma 35.5, Cert. 35.6 | **R35 running (provisional verdict: theorem modulo (d′) + (H1), errors of hypotheses only)** | 30.1(d′); 38.7′ (R38 (iv)) | 26/35 complement types, 40.9 (ii) |
 | which sandwiches vanish | 38 Prop. 38.9 | R38 (hypothesis added: adjacent summands whole) | 35.2 | 35 |
 | `D_6 ω_1` resolution at `p = 1` | 36 §§1–4 | R36 | 26.15, 40.1's literature, computation (R36 independent) | 36.7, 40.7(a) |
-| `D_6 ω_1` at every non-zero point | 36 Cor. 36.7; 40 Cor. 40.7(a) | refereed here (§3.1); 40: none | 36.6 / 40.5 | — |
+| `D_6 ω_1` at every non-zero point | 36 Cor. 36.7; 40 Cor. 40.7(a) | refereed here (§3.1) and in R40 §3.4; 40: ~~none~~ R40 | 36.6 / 40.5 | — |
 | shape rule; Rule G; `λ = 1`; Rule SHORT; joint propagation | 31 Conj. 31.3, 31 Rule G, 32/38 §2.2, 35 §5, 34 | R31, R32, R35, R34 | **computed** | finding complexes (36) — never certifying them |
 
 ### 5.2 Names used for different things (flagged)
@@ -846,12 +1193,19 @@ counts — but Theorem 40.1 applies to them.
   by Prop. 30.7′.
 * **klrw**: that klrw implements 01's algebra is verified by computation, not proved; the seven stored 26 complexes depend
   on klrw's products (R26b), `D_6 ω_1` does not (R36).
-* **This file is not refereed.** In particular: Lemma 40.2 (re-proof of 21 Lemma 4.4 with the identification written out),
-  Lemma 40.3, Theorem 40.1 as an assembly, Cor. 40.4, Theorem 40.5, Cor. 40.6, 40.7, Lemma 40.7′, Lemma 40.8.
+* ~~**This file is not refereed.** In particular: Lemma 40.2 (re-proof of 21 Lemma 4.4 with the identification written out),
+  Lemma 40.3, Theorem 40.1 as an assembly, Cor. 40.4, Theorem 40.5, Cor. 40.6, 40.7, Lemma 40.7′, Lemma 40.8.~~
+  **[after R40]** This file has now been refereed once, inside the project (`R40_referee.md`): Lemma 40.2, Lemma 40.3,
+  Theorem 40.1 as an assembly, Cor. 40.4, Theorem 40.5 (after the correction of one phrase in (c)), Cor. 40.6, 40.7,
+  Lemma 40.7′ and Lemma 40.8 were found correct. Not checked by the referee (R40 §10): any literature source; the results
+  32–38 behind Theorem 40.9 beyond their statements and statuses; the correctness of klrw's products; the stored data
+  files themselves; the multigrading test of 40.5(d) by computation (re-derived by hand only). Nobody outside the project
+  has checked anything.
 
 ## 7. Status
 
-**Proved here (complete proofs above; not refereed):**
+**Proved here (complete proofs above; ~~not refereed~~ [after R40] refereed in `R40_referee.md`, all confirmed; one phrase
+of Theorem 40.5(c) corrected):**
 * Lemma 40.2 (a linear minimal resolution of a simple module over a non-negatively graded locally finite algebra with
   semisimple `B_0` is the Koszul complex `B ⊗ K_•e_c`, `K` built from `R = ker(B_1 ⊗ B_1 → B_2)`; any `dim B_1`); Lemma 40.3.
 * **Theorem 40.1** (the abstract main theorem; the coordinator's draft statement, for every minuscule pair, modulo the
@@ -859,7 +1213,9 @@ counts — but Theorem 40.1 applies to them.
 * **Theorem 40.5** (explicit rescaling isomorphism `A_1 ⊗ S ≅ A_p` for any forest, any red labels, any commutative ring
   with unit parameters; `q`-grading preserved; the multigrading only in transported form; word-independent scalars
   `m_D(p)` of push–pull elements; divided-power idempotents preserved); Cor. 40.6 (transport); Cor. 40.7 (`D_6 ω_1` at every
-  non-zero point; exactness over the Laurent ring for `D_6 ω_1` and for the seven stored Laurent complexes); Lemma 40.7′.
+  non-zero point; exactness over the Laurent ring for `D_6 ω_1` and for the seven stored Laurent complexes [after R40, E4:
+  the latter by 26 Cor. 26.16 + Lemma 40.7′, over `ℚ[params^{±1}]` only, conditional as 26.16 is — not by Theorem 40.5]);
+  Lemma 40.7′.
 * Lemma 40.8 (push–pull bases of `B_1`, `B_2` at whole pairs without `[q¹]C′ ≤ 1`; `R(T,V)` from the states).
 **Refereed here:** 36 §6′ — Prop. 36.6, Cor. 36.7 correct, Remark 36.8 correct and strengthened (§3.1). CONVENTIONS §1
 remark correct as written, three imprecisions (§3.4).
@@ -869,4 +1225,94 @@ the relation list is klrw's (selftest, 5647 instances incl. run idempotents); fo
 positive control passes; the transported grading of Theorem 40.5(d) on 9520 random words, control detected (§3.5).
 **Not done:** a second, independent check of Lemma 40.8(c) by computation (it is a direct consequence of 38's refereed
 lemmas); re-running 36's test; reading any source.
+
+## 7′. Confirmed independently by the referee [after R40]
+
+What follows is the referee's own work in `R40_referee.md`, not the author's. The numbers were checked against the report
+and, for the computations, against the last lines of the logs in `checks/R40_logs/` (145 logs, each ending
+"# watchdog: exit 0"; checked for this revision).
+* **Lemma 40.2** (R40 §1.1): checked line by line, including the per-vertex form (nothing about the other simples is
+  used), and tested by hand on small quiver algebras (`e_xBe_y` = paths `x → y`): (1) the path `3 → 2 → 1 → c` with the
+  cubic relation `zyx = 0` — non-linear resolution `Be_3⟨3⟩ → Be_1⟨1⟩ → Be_c`, `R = 0`, `K_2e_c = 0`, and (a) correctly
+  predicts no generator of degree 2 in `Q_2`; (2) a degree-1 arrow `b → c` with a degree-2 generator `z → b` (`B` not
+  generated in degree 1) — linear resolution `Be_b⟨1⟩ → Be_c`, `𝒦 = Q`; (3) the square `a → b_i → c` (`i = 1, 2`) with
+  `β_1α_1 = β_2α_2` — `Q_2 = Be_a⟨2⟩`, `K_2e_c = ⟨β_1 ⊗ α_1 − β_2 ⊗ α_2⟩`; with the relations `β_iα_i = 0` instead `K_2e_c` is
+  2-dimensional and `Q_2 = Be_a⟨2⟩²`; with no relation `R = 0` and `Q_2 = 0`. A Kronecker pair `b ⇉ c` (`dim B_1(b, c) = 2`)
+  gives `Q_1 = Be_b⟨1⟩²`: (F5) is irrelevant. Each agrees with the lemma.
+* **Lemma 40.3, Cor. 40.4** (against the proof of 26.15), **Theorem 40.1 clause by clause** against the cited statements
+  of 30, 25, 24, 21 (R40 §§1.2–1.3, 2); **the cover's leading term** re-derived (R40 §2: in `(−q)^Nx = Σ_T E_T(−q)b_T` one
+  has `E_T(0) = δ_{Tc}` and `b_T ∈ e_T + qℤ[q]S`, so the `q⁰`-part gives `e_c = 1 ⊗ v_{w_0ω} ⊗ v′_{ω*}`).
+* **The rescaling, re-derived by hand** (R40 §4.1, written before reading `40_rescale.py`): solving relation by relation
+  for all maps `e(s) ↦ e(s)`, `x ↦ λx`, `ψ ↦ νψ` gives exactly Theorem 40.5(a),(b) — `λ` with `λ_{c′}/λ_c = t_{c′c}/t_{cc′}` on
+  every edge (fixed by its value at one root per component), `μ_c = 1/(λ_cr_c)`, any factorisation of `A_{cc′} = λ_c/t_{cc′}`
+  and of `B_k = λ_k/u_k` over the two orientations; the triple-point defects then hold automatically; the units needed are
+  exactly every `r_c`, both `t` of every edge and the `u_k` of the red colours; no square roots, no characteristic
+  assumption. Also by hand: the images of the divided-power factors and of the push–pull elements (40.5(c), `m_D`
+  word-independent) and the transported grading of 40.5(d).
+* **The independent klrw test** (R40 §§4.2–4.3; script `checks/R40_rescale_indep.py`, the referee's own code sharing only
+  `alg.py` with 40's; logs `checks/R40_logs/<case>_<mode>_<split>.log`; runs 18:47–18:56 PST, each at most 9 s and
+  0.28 GB by the watchdog lines). klrw over the Laurent ring `ℤ[r^{±1}, t^{±1}, u^{±1}]` with all parameters kept — the
+  universal unit point, so the test covers every unit point of every commutative ring by base change. Eight cases of types
+  `A_3`, `D_4` with one or two red strands and 4–6 strands (`A3a`–`A3d`, `D4a`–`D4d`: the trivalent node of `D_4` with a
+  red strand on it and on a leaf, a run of three next to a red strand of its colour, two red strands); three splits (40's;
+  the flipped one; an asymmetric one) and three non-default roots. Results:
+  - *relations:* 18 544 relation instances for each of the three splits, 0 failures (plus a selftest of the referee's
+    relation list against klrw at symbolic parameters; the three non-default roots also pass);
+  - *a global test that uses no relation list:* 150 random words per case and split, expanded in the basis of `A_1` and
+    mapped term by term — 1 200 words for each of two splits, 0 failures;
+  - *standard elements:* 2 398 non-zero push–pull elements (1 202 for 40's split, 1 196 for the asymmetric one), 598 of
+    them with same-colour inversions, each with two reduced words of `d`: `F(g^{(1)}_s) = g^{(p)}_s` and
+    `F(Φ^{(1)}_D) = m_D(p)Φ^{(p)}_D` with 40's formula, 0 failures;
+  - *controls:* six negative controls of `F` (edge ratio inverted; `μ = 1/r`; `B = 1/u`; `ν(c,c) = −μ_c`; `A` on both
+    orientations; `A_{cc′} = λ_{c′}/t_{cc′}`) and two of `m_D` (without the `μ`-factor; `ν` reversed), each detected wherever
+    it changes a scalar that occurs. The prediction was recorded in the script's docstring before the first run; it held.
+* **The dependency table** (R40 §6.1): 31 entries checked against their sources, all correct except the provenance of
+  26.15/26.16 and of the cover remark in 30.10 (corrected in §5.1); the inconsistencies in other files reported in §§3.4,
+  5.2–5.3 confirmed, none affecting a proof (R40 §6.2).
+* **Also confirmed:** 36 §6′ (R40 §3.4); Cor. 40.6, Cor. 40.7(a)–(c), Lemma 40.7′ and the proof of 26 Cor. 26.16 (R40
+  §§3.2–3.3); Lemma 40.8 and the statuses in Theorem 40.9 (R40 §5).
+
+---
+
+## REVISION NOTES (after R40)
+
+*Fixer for `R40_referee.md`, started 2026-12-03 19:05 PST (clock). Placed after the mathematical content so that an outside
+reader meets the mathematics first; the RESUME NOTES at the top point here. Every changed passage is marked "[after R40]";
+corrected statements stay on record (struck through, with the correction next to them). Only this file was edited; no new
+computation; no git command. Status of each item of the repair list R40 §9 (its numbering), of the cosmetic points E8 of
+R40 §8, and of the additional tasks of the brief:*
+
+| item | status | where |
+|---|---|---|
+| R1 (E1) — the cover's leading term is R29's argument, written into 30 after R30b, re-checked in R40 | **applied** | Thm 40.1 detailed form (2); §1.5; "What this rests on" (§2.1); dependency-table row 30.10 (§5.1) |
+| R2 (E1) — 26.15 / 26.16 are R26b's own lemma and corollary, checked by 26's fixer; R40 is their first independent check | **applied** | Lemma 40.2 Remark (1); Cor. 40.4 (heading and proof); §4.4 "rests on"; §5.1 rows "certificate", "specialisation" |
+| R3 (E2) — Theorem 40.5(c): "any dot monomial of degree `ℓ`" does not give the divided-power idempotent | **applied**: old wording struck and kept, the referee's counterexample `(x_2ψ)² = −r_c·x_2ψ` recorded, (c) restated as the referee formulates it (transport identity for every monomial; the idempotent is `δ = (k−1, …, 1, 0)`); nothing downstream affected (26, 32, 36, 38 and 40 use that `δ`) | §3.2 (c); §4.1 |
+| R4 (E3) — literature: KIHRT Lemma 4.36; the unresolved inclusion in KIHRT §5 (proof of Prop. 5.21); Lusztig's bar involution in clauses 2–5; who read what | **applied** | §2.1 ("What this rests on", "Status of the whole"); §2.6 (every item with its readers, R40 L1–L13; L12, L13 and the "not used" list added) |
+| R5 (E4) — the Laurent exactness of the seven files rests on 26.16 + Lemma 40.7′, not on Theorem 40.5 | **applied**, with the exact scope (`ℚ[params^{±1}]`, not `ℤ`; conditional as 26.16 is; `D_6 ω_1` over every `ℚ`-algebra with unit parameters) | §0 "Results in brief" (2); Cor. 40.7(c); §5.1 row; §7 |
+| R6 (E5) — `⊛` on projectives; `Ψ`, `κ`, coproduct, `q = v^{−1}`, normalisation of `v_λ`, `v′_{−λ}` | **applied** | §1.4; §0′.4, §0′.6 |
+| R7 (E6) — §4.4 "same"; Thm 40.9(ii) last row; the `kosz26p1_A5_w3` remark | **applied** (the actual statement in every row; only `sl_4 ω_2` has a direct check at all states) | §4.4; §4.3(ii); Cor. 40.7(a) |
+| R8 (E7) — Lemma 40.8(c): faithfulness at a non-zero point | **applied** (the referee's sentence) | §4.2 (proof of (c)) |
+| R9 — §2.5: by Theorem 40.5 every sign convention of `T̃` is covered, given `T̃` = the project's algebra at some unit point | **applied** | §2.5, first row |
+| R10 (E8) — cosmetic: `B_0 ⊗_B Q_h`; `K_0e_c = κe_c`; `½δ_ρ` integral on blocks; `R^±` with the `u_k` of red colours only; position indices in 40.5; (HI)/P32.2 moved to "refuted"; "(c) removes (H-b)" qualified | **applied**, except: | §2.2; §1.5, §2.1; §3.2 (a),(c),(d); §4.2; §4.3(iii) |
+| — E8: `40_rescale.py` should print "vacuous" for a negative control that changes no scalar | **not applied**: this revision may edit only `40_main_theorem.md`, not scripts; instead §3.5 now names the five vacuous-control logs that end in "RESULT: PASS" | §3.5 |
+| R11 — readability: statement separated from provenance; the referee's wording; "KIHRT", "WebCB" expanded at first use; no internal file references inside the statement | **applied** | §2.1; §0′ (abbreviations at first use) |
+| R40 §1.3 (cosmetic, not in §9) — reason why 26's complements are self-dual | **applied** | §2.4, (F4) bullet |
+| R40 §3.2 (remark, not in §9) — Cor. 40.6 can transport uniqueness of the cup from `p` | **applied** (one sentence) | §3.3, after the proof of Cor. 40.6 |
+| R40 §6.1 (cosmetic) — missing "rests on"/"used by" entries | **applied** | §5.1 rows 24 Lemma 24.3 and Thm 40.1 |
+| Brief — the referee's wording of Theorem 40.1, with "What this rests on" and a pointer to R40 | **applied**; the author's seven-clause statement kept as the "detailed form" (clauses 1–7 are what the rest of the file, R40 and STATUS cite; correspondence given) | §2.1 |
+| Brief — "Setting and notation" (§0′), self-contained, with the sources of each convention and the points where write-ups differ (0′.9) | **applied** | §0′ |
+| Brief — `sl_2`, `ω_1` illustration | **applied**; checked against Theorem 40.1 by hand (types, `𝔹_0`, cover, multiplicities from the invariant vector, `R`, `K_h`, the complex, `d² = 0`, exactness, Euler characteristic); agrees with 02 §9 up to the sign of `d_2` and with 21 Prop. 2.2 (`n = 1`); no computation run | §0′.10 |
+| Brief — "Confirmed independently by the referee" | **applied**; numbers checked against R40 and the 145 logs of `checks/R40_logs/` | §7′ |
+| Top of the file: status box after R40, reading guide, heading "Mathematical content" | **applied** | before §0 |
+
+**Found while revising (not in R40; no mathematical consequence):**
+* *The fibre checks of the stored files.* R40 §5.3 (repeating R26b's summary) says that apart from `sl_4 ω_2` the direct
+  fibre checks covered only 8 sampled non-support states (`D_5 ω_1`, `sl_6 ω_2`). 26 §8.3 and its log
+  `checks/26_logs/fibre_D4_w1.log` also record, for `kosz26L_D4_w1.json.gz`, acyclic fibres at 6 random non-support states
+  (author's run; the negative control was evaluated in a separate run at one cup state and one random state, and was
+  detected). This strengthens nothing that matters — the conclusion "only `sl_4 ω_2` has a direct check at all states" is
+  unchanged — and §4.4 now states it for `D_4 ω_1` (a weakening of "same", not a strengthening of any claim).
+* *Resources of the referee's runs.* R40 gives "≤ 0.2 GB", "5–40 s" (§4.3) and "0.21 GB" (§10); the watchdog lines of the
+  logs show at most 0.28 GB and 9 s. Immaterial; §7′ quotes the logs.
+* *No error in 40 beyond those R40 lists was found.* The `sl_2` illustration agrees with every clause of Theorem 40.1.
 

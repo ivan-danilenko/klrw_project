@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/39_cost_d6.py 40 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 19:07:09
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_cost_d6.py", line 80, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_cost_d6.py", line 32, in main
+    ww = [(a, b) for a, b in arrows if a < nW and b < nW and max(ln for _, _, ln in X.runs(whole[a])) <= 3 and
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_cost_d6.py", line 32, in <listcomp>
+    ww = [(a, b) for a, b in arrows if a < nW and b < nW and max(ln for _, _, ln in X.runs(whole[a])) <= 3 and
+                     ^^^^
+ValueError: too many values to unpack (expected 2)
+# watchdog: exit 1 after 1 s, peak resident memory of the process tree 0.00 GB

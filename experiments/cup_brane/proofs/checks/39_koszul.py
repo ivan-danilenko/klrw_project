@@ -103,11 +103,16 @@ def quotient_coords(Us, rows):
     out = {}
     for j in range(k):
         if j in cidx:
-            out[j] = [(cidx[j], QQ(1))]
+            out[j] = ((cidx[j], 1),)
         else:
             rr = piv.index(j)
-            out[j] = [(cidx[jj], -QQ(M[rr][jj])) for jj in npv if M[rr][jj] != 0]
+            out[j] = tuple((cidx[jj], small(-M[rr][jj])) for jj in npv if M[rr][jj] != 0)
     return len(npv), out
+
+
+def small(x):
+    """a Fraction as an int when integral (memory)"""
+    return int(x) if x.denominator == 1 else x
 
 
 def main():
@@ -134,6 +139,7 @@ def main():
     relf = X.jload(os.path.join(X.DATA, "rel_%s.json.gz" % case))
     mids = {tuple(int(x) for x in k.split(",")): v for k, v in relf["mids"].items()}
     rel = {tuple(int(x) for x in k.split(",")): v for k, v in relf["rel"].items()}
+    del relf
     if "--flip-rel" in sys.argv:
         T, V, kk = (int(x) for x in sys.argv[sys.argv.index("--flip-rel") + 1].split(","))
         rows = rel[(T, V)]
@@ -143,7 +149,11 @@ def main():
         log("CONTROL: in the block (%d, %d) the coefficient of the 2-path through %d of the first relation flipped: %s -> %s"
             % (T, V, U, r0, rel[(T, V)][0]))
         tag = tag or "ctl"
-    # ---- quotient coordinates of every block
+    fn = os.path.join(X.DATA, "kosz_%s%s.json.gz" % (case, ("_" + tag) if tag else ""))
+    if os.path.exists(fn) and "--overwrite" not in sys.argv:
+        log("REFUSED: %s exists (use --tag or --overwrite); nothing written" % fn)
+        sys.exit(2)
+    # ---- quotient coordinates of every block: prod1[(T0, T2)][U] = ((coordinate, coefficient), ...)
     prod1 = {}
     bad_b2 = []
     for (T0, T2), Us in mids.items():
@@ -159,42 +169,60 @@ def main():
         dq, coords = quotient_coords(Us, fr)
         if dq != c2.get((T0, T2), 0):
             bad_b2.append((T0, T2, dq, c2.get((T0, T2), 0)))
-        for j, U in enumerate(Us):
-            prod1[(T0, U, T2)] = coords[j]
+        prod1[(T0, T2)] = {U: coords[j] for j, U in enumerate(Us)}
+    del rel, mids
     log("(a) quotients V(x)V/R: %d blocks; dim = [q^2]C' at all blocks with 2-paths except %d %s [%.0fs]" % (
-        len(mids), len(bad_b2), bad_b2[:5], time.time() - t0))
-    # ---- Koszul recursion (as 36_koszul / 26_koszul4.assemble)
-    Kz = {0: {cover: [None]}}
-    Kz[1] = {T0: [{((T0, cover), 0): QQ(1)}] for T0 in range(nT) if (T0, cover) in arrowset}
-    for h in range(2, 80):
-        Kh = {}
-        prev = Kz[h - 1]
+        len(prod1), len(bad_b2), bad_b2[:5], time.time() - t0))
+    # ---- Koszul recursion (as 36_koszul / 26_koszul4.assemble); only the previous level is kept; the components of
+    # every level are kept as compact tuples (T0, r, T1, i, coeff)
+    dimsK = {(cover, 0): 1}
+    prev = {cover: [None]}
+    levels = {0: {cover: 1}}
+    comp_lv = {}
+    K1 = {T0: [{(T0, cover, 0): 1}] for T0 in range(nT) if (T0, cover) in arrowset}
+    h = 1
+    cur = K1
+    while cur:
+        levels[h] = {T: len(v) for T, v in cur.items()}
+        comp_lv[h] = [(T0, r, T1, i, cf) for T0, sols in cur.items() for r, v in enumerate(sols)
+                      for (_, T1, i), cf in v.items()]
+        for T, v in cur.items():
+            dimsK[(T, h)] = len(v)
+        log("   h = %d: %d types, %d vectors [%.0fs]" % (h, len(cur), sum(len(v) for v in cur.values()), time.time() - t0))
+        prev = cur
+        h += 1
+        cur = {}
         for T0 in range(nT):
-            unk = [((T0, T1), i) for T1 in out_arrows[T0] for i in range(len(prev.get(T1, [])))]
+            unk = [(T1, i) for T1 in out_arrows[T0] for i in range(len(prev.get(T1, [])))]
             if not unk:
                 continue
-            rows = defaultdict(lambda: defaultdict(lambda: QQ(0)))
-            for u, ((T0_, T1), i) in enumerate(unk):
-                for ((T1_, T2), j), cf in prev[T1][i].items():
-                    for kk, cc in prod1[(T0, T1, T2)]:
+            rows = defaultdict(lambda: defaultdict(Fraction))
+            for u, (T1, i) in enumerate(unk):
+                for (_, T2, j), cf in prev[T1][i].items():
+                    for kk, cc in prod1[(T0, T2)][T1]:
                         rows[(T2, j, kk)][u] += cf * cc
             if rows:
                 Mc = matrix(QQ, len(rows), len(unk), sparse=True)
                 for r, (key, rr) in enumerate(rows.items()):
                     for u, cf in rr.items():
                         if cf:
-                            Mc[r, u] = cf
+                            Mc[r, u] = QQ(cf)
                 ker = Mc.right_kernel().basis()
             else:
                 ker = [vector(QQ, [1 if j == u else 0 for j in range(len(unk))]) for u in range(len(unk))]
-            sols = [{unk[u]: cf for u, cf in enumerate(v) if cf} for v in ker]
+            sols = []
+            for v in ker:
+                d_ = {}
+                for u, cf in enumerate(v):
+                    if cf:
+                        q = Fraction(int(cf.numerator()), int(cf.denominator()))
+                        d_[(T0,) + unk[u]] = small(q)
+                sols.append(d_)
             if sols:
-                Kh[T0] = sols
-        if not Kh:
+                cur[T0] = sols
+        if h > 80:
             break
-        Kz[h] = Kh
-        log("   h = %d: %d types, %d vectors [%.0fs]" % (h, len(Kh), sum(len(v) for v in Kh.values()), time.time() - t0))
-    dimsK = {(T, h): len(sols) for h, byT in Kz.items() for T, sols in byT.items()}
+    del prev, cur
     twoN = 2 * tl.get("N", sum(1 for a_ in C.st[cover] if a_ > 0))     # N = dim G/P = number of black strands
     hmc = len(tl["types"][0]["ext"]) - 1
     pred = {}
@@ -204,37 +232,32 @@ def main():
                 pred[(T, hh)] = mlt
                 if twoN - hh > hmc:
                     pred[(T, twoN - hh)] = mlt
-    hmax = max(h for _, h in dimsK)
+    hmax = max(h_ for _, h_ in dimsK)
     byh = [sum(v for (T, hh), v in dimsK.items() if hh == x) for x in range(hmax + 1)]
     diff = sorted(set(dimsK) ^ set(pred) | set(k for k in dimsK if k in pred and dimsK[k] != pred[k]))
     log("(b) Koszul spaces at the cover: total %d; = predicted terms (26.6) at every (T, h): %s (differences at %d: %s); "
         "by h %s" % (sum(dimsK.values()), dimsK == pred, len(diff), diff[:6], byh))
     ksumm, kid = [], {}
-    for h in sorted(Kz):
-        for T, sols in sorted(Kz[h].items()):
-            for r in range(len(sols)):
-                kid[(T, h, r)] = len(ksumm)
-                ksumm.append((T, h, r))
+    for h_ in sorted(levels):
+        for T in sorted(levels[h_]):
+            for r in range(levels[h_][T]):
+                kid[(T, h_, r)] = len(ksumm)
+                ksumm.append((T, h_, r))
     comps = []
-    for h in sorted(Kz):
-        if h == 0:
-            continue
-        for T0, sols in Kz[h].items():
-            for r, v in enumerate(sols):
-                for ((T0_, T1), i), cf in v.items():
-                    comps.append((kid[(T0, h, r)], kid[(T1, h - 1, i)], str(cf), T0, T1))
+    for h_ in sorted(comp_lv):
+        for (T0, r, T1, i, cf) in comp_lv[h_]:
+            comps.append((kid[(T0, h_, r)], kid[(T1, h_ - 1, i)], str(cf), T0, T1))
+    del comp_lv
     comps.sort()
     used = set((c[3], c[4]) for c in comps)
     log("complex: %d summands, %d components; arrows used %d of %d [%.0fs]" % (len(ksumm), len(comps), len(used),
                                                                              len(arrowset), time.time() - t0))
-    cov_row = [sum(1 for (T, hh, r) in ksumm if T == cover and hh == x) for x in range(hmax + 1)]
-    log("Ext(L, L) (summands of the cover type by level; no component joins two of them, as at 36): %s" % cov_row)
-    fn = os.path.join(X.DATA, "kosz_%s%s.json.gz" % (case, ("_" + tag) if tag else ""))
-    if os.path.exists(fn) and "--overwrite" not in sys.argv:
-        log("REFUSED: %s exists (use --tag or --overwrite); nothing written" % fn)
-        sys.exit(2)
+    cov_row = [levels.get(x, {}).get(cover, 0) for x in range(hmax + 1)]
+    loops = sum(1 for c in comps if c[3] == cover and c[4] == cover)
+    log("Ext(L, L) = the summands of the cover type by level (components between two of them: %d): %s" % (loops, cov_row))
     X.jdump(dict(case=case, cover=cover, summands=ksumm, components=comps, equal_terms=(dimsK == pred),
                  b2_bad=len(bad_b2), byh=byh), fn)
+    del comps
     inj_ok = check_injective(fn, cover)
     log("RESULT %s%s: terms equal (26.6): %s; injective (real check on the written file): %s; quotient dims = [q^2]C': "
         "%s; written %s [%.0fs]" % (case, (" [" + tag + "]") if tag else "", dimsK == pred, inj_ok, not bad_b2, fn,

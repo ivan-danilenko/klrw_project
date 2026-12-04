@@ -11,7 +11,7 @@ in R(T0, T2), and every relation of R holds in A.  Depends on the correctness of
 Negative control (--ctl-flip): the coefficient of the second 2-path of the first relation with >= 2 terms flipped, in
 memory: must fail at exactly that row.
 
-    sage -python 39_klrw_full.py CASE --types a:b [--ctl-flip]
+    sage -python 39_klrw_full.py CASE --types a:b [--sample-types K --seed S] [--ctl-flip]
 """
 import os
 import sys
@@ -51,7 +51,14 @@ def main():
             z = Kx.Z(T, U, arr[(T, U)][0])
             zc.put((T, U), z)
         return z
-    for T in range(lo, hi):
+    tlist = list(range(lo, hi))
+    if "--sample-types" in a:
+        import random
+        K = int(a[a.index("--sample-types") + 1])
+        sd = int(a[a.index("--seed") + 1]) if "--seed" in a else 39
+        tlist = sorted(random.Random(sd).sample(tlist, min(K, len(tlist))))
+        X.log("random sample of %d first types of %d..%d (seed %d): %s" % (len(tlist), lo, hi, sd, tlist))
+    for nT_, T in enumerate(tlist):
         mids = defaultdict(list)
         for U in C.out[T]:
             for V in C.out[U]:
@@ -86,9 +93,10 @@ def main():
             Kx.L.pc.clear()
             Kx.L.clear_klrw()
             Kx.L.nprod = 0
-        if (T - lo + 1) % 10 == 0 or T + 1 == hi:
+        if (nT_ + 1) % 2 == 0 or nT_ + 1 == len(tlist):
             el = time.time() - t0
-            X.log("  types %d..%d (%.0f s, %.2f s/type): %s" % (lo, T + 1, el, el / (T - lo + 1), dict(st)))
+            X.log("  %d types done, last %d (%.0f s, %.2f s/type, %.3f s/product): %s" % (
+                nT_ + 1, T, el, el / (nT_ + 1), el / max(1, st["products"]), dict(st)))
     X.log("RESULT %s klrw full types %d..%d%s:" % (case, lo, hi, " CONTROL" if ctl else ""))
     for k, v in sorted(st.items()):
         X.log("   %9d  %s" % (v, k))

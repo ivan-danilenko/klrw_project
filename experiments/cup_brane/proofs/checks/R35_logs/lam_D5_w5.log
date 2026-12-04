@@ -1,0 +1,10 @@
+# watchdog: sage -python proofs/checks/R35_lam.py D5_w5 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 19:14:20
+[   14.6s]     291  b a = lambda g_t (constant) on tests: True
+[   14.6s]     291  lambda == front 35's: True
+[   14.6s]     291  lambda a signed monomial: True
+[   14.6s]   example: U=1554 V=952 lambda = -r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4
+[   14.6s]   example: U=1554 V=1146 lambda = r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4
+[   14.6s]   example: U=1554 V=1341 lambda = r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4
+[   14.6s]   example: U=1554 V=1453 lambda = -r_2*r_3^2*r_4*u_4*t_2_1*t_3_2*t_3_4
+[   14.6s] done
+# watchdog: exit 0 after 15 s, peak resident memory of the process tree 0.23 GB

@@ -1,0 +1,17 @@
+# watchdog: python3 proofs/checks/39_merge.py A6_w3 | mem limit 6.0 GB | timeout 3600 s | start 2026-12-03 19:06:17
+files 80, type ranges (0, 100) ... (7900, 7914), gaps [], covers 0..7914 of 7914
+blocks 1115500 (by kind {'D': 6636, 'W': 803294, 'C': 305570})
+      305570  C: certificate rank = [q^2]C': holds
+        6636  D: (HI) every delta=2 self coset has an involution as run-minimal representative: True
+        6636  D: b (from cosets) = [q^2]C': True
+        6636  D: identity components give the same D(T) as full coordinates: True
+        6636  D: rank of the full coordinate matrix = dim B_2(T,T) (2-cycles span): True
+      803294  W: (H-a) min delta >= 1: True
+      803294  W: b (from cosets) = [q^2]C': True
+      803294  W: rank X = b: True
+      305570  blocks C
+        6636  blocks D
+      803294  blocks W
+coordinate values: {'D: coordinate value 0': 1323153, 'D: coordinate value 1': 174252, 'D: coordinate value -1': 135502, 'W: coordinate value -1': 338372, 'W: coordinate value 1': 1310740, 'W: coordinate value 0': 557356, 'D: coordinate value -2': 120, 'D: coordinate value 2': 120}
+wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A6_w3.json.gz (21.8 MB)
+# watchdog: exit 0 after 45 s, peak resident memory of the process tree 1.00 GB

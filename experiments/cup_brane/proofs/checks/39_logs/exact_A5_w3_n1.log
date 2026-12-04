@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/39_exact.py A5_w3 W3 2 3 1 4 3 2 5 4 3 W3 -2 5 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 19:16:05
+[    0.0s] ported from 36_exact.py (current SHA-256 175b92f8652b589b2e8445522fbe7ed41dc8664d866bf6f30a4756fd99ff5646) {0.03 GB}
+[    1.4s] j =  -2: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [1s] {0.16 GB}
+[    1.5s] j =  -1: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.16 GB}
+[    1.5s] j =   0: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.16 GB}
+[    1.6s] j =   1: chain dims {0: 4, 1: 4}; ranks {1: 4}; homology (upper bound; 0 is a proof) {} [0s] {0.17 GB}
+[    1.6s] j =   2: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.17 GB}
+[    6.3s] j =   3: chain dims {0: 52, 1: 86, 2: 45, 3: 11}; ranks {1: 52, 2: 34, 3: 11}; homology (upper bound; 0 is a proof) {} [5s] {0.35 GB}
+[    6.3s] j =   4: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.35 GB}

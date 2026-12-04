@@ -1,161 +1,90 @@
 skip arrows_A6_w3_p0of6 (done)
 skip arrows_A6_w3_p1of6 (done)
-skip arrows_A6_w3_p3of6 (done)
 skip arrows_A6_w3_p2of6 (done)
+skip arrows_A6_w3_p3of6 (done)
 skip arrows_A6_w3_p4of6 (done)
 skip arrows_A6_w3_p5of6 (done)
-start rel_A6_w3_0_100 18:36:31
-start rel_A6_w3_100_200 18:36:31
-start rel_A6_w3_200_300 18:36:31
-start rel_A6_w3_300_400 18:36:31
-start rel_A6_w3_400_500 18:36:31
-start rel_A6_w3_500_600 18:36:31
-done rel_A6_w3_200_300 18:37:51
-start rel_A6_w3_600_700 18:37:51
-done rel_A6_w3_100_200 18:37:57
-start rel_A6_w3_700_800 18:37:57
-done rel_A6_w3_0_100 18:38:01
-start rel_A6_w3_800_900 18:38:01
-done rel_A6_w3_400_500 18:38:10
-start rel_A6_w3_900_1000 18:38:10
-done rel_A6_w3_300_400 18:38:33
-start rel_A6_w3_1000_1100 18:38:33
-done rel_A6_w3_500_600 18:38:47
-start rel_A6_w3_1100_1200 18:38:47
-done rel_A6_w3_900_1000 18:39:24
-start rel_A6_w3_1200_1300 18:39:24
-done rel_A6_w3_800_900 18:39:29
-start rel_A6_w3_1300_1400 18:39:29
-done rel_A6_w3_600_700 18:39:49
-start rel_A6_w3_1400_1500 18:39:49
-done rel_A6_w3_700_800 18:39:54
-start rel_A6_w3_1500_1600 18:39:54
-done rel_A6_w3_1100_1200 18:40:33
-start rel_A6_w3_1600_1700 18:40:33
-done rel_A6_w3_1000_1100 18:40:33
-start rel_A6_w3_1700_1800 18:40:33
-done rel_A6_w3_1300_1400 18:41:03
-start rel_A6_w3_1800_1900 18:41:03
-done rel_A6_w3_1400_1500 18:41:16
-start rel_A6_w3_1900_2000 18:41:16
-done rel_A6_w3_1200_1300 18:41:27
-start rel_A6_w3_2000_2100 18:41:27
-done rel_A6_w3_1500_1600 18:41:40
-start rel_A6_w3_2100_2200 18:41:40
-done rel_A6_w3_1700_1800 18:42:38
-start rel_A6_w3_2200_2300 18:42:38
-done rel_A6_w3_1800_1900 18:42:50
-start rel_A6_w3_2300_2400 18:42:50
-done rel_A6_w3_1600_1700 18:43:06
-start rel_A6_w3_2400_2500 18:43:06
-done rel_A6_w3_1900_2000 18:43:28
-start rel_A6_w3_2500_2600 18:43:28
-done rel_A6_w3_2000_2100 18:43:45
-start rel_A6_w3_2600_2700 18:43:45
-done rel_A6_w3_2100_2200 18:44:00
-start rel_A6_w3_2700_2800 18:44:00
-done rel_A6_w3_2300_2400 18:44:34
-start rel_A6_w3_2800_2900 18:44:34
-done rel_A6_w3_2400_2500 18:44:51
-start rel_A6_w3_2900_3000 18:44:51
-done rel_A6_w3_2500_2600 18:44:52
-start rel_A6_w3_3000_3100 18:44:52
-done rel_A6_w3_2200_2300 18:45:25
-start rel_A6_w3_3100_3200 18:45:25
-done rel_A6_w3_2600_2700 18:45:55
-start rel_A6_w3_3200_3300 18:45:55
-done rel_A6_w3_2700_2800 18:45:59
-start rel_A6_w3_3300_3400 18:45:59
-done rel_A6_w3_2900_3000 18:47:09
-start rel_A6_w3_3400_3500 18:47:09
-done rel_A6_w3_2800_2900 18:47:13
-start rel_A6_w3_3500_3600 18:47:13
-done rel_A6_w3_3000_3100 18:47:16
-start rel_A6_w3_3600_3700 18:47:16
-done rel_A6_w3_3300_3400 18:47:59
-start rel_A6_w3_3700_3800 18:47:59
-done rel_A6_w3_3200_3300 18:48:05
-start rel_A6_w3_3800_3900 18:48:05
-done rel_A6_w3_3100_3200 18:48:20
-start rel_A6_w3_3900_4000 18:48:20
-done rel_A6_w3_3600_3700 18:49:03
-start rel_A6_w3_4000_4100 18:49:03
-done rel_A6_w3_3400_3500 18:49:20
-start rel_A6_w3_4100_4200 18:49:20
-done rel_A6_w3_3500_3600 18:49:40
-start rel_A6_w3_4200_4300 18:49:40
-done rel_A6_w3_3900_4000 18:50:38
-start rel_A6_w3_4300_4400 18:50:38
-done rel_A6_w3_3700_3800 18:50:52
-start rel_A6_w3_4400_4500 18:50:52
-done rel_A6_w3_3800_3900 18:51:16
-start rel_A6_w3_4500_4600 18:51:16
-done rel_A6_w3_4100_4200 18:51:43
-start rel_A6_w3_4600_4700 18:51:43
-done rel_A6_w3_4000_4100 18:51:49
-start rel_A6_w3_4700_4800 18:51:49
-done rel_A6_w3_4200_4300 18:52:40
-start rel_A6_w3_4800_4900 18:52:40
-done rel_A6_w3_4300_4400 18:53:06
-start rel_A6_w3_4900_5000 18:53:06
-done rel_A6_w3_4700_4800 18:53:48
-start rel_A6_w3_5000_5100 18:53:48
-done rel_A6_w3_4400_4500 18:53:56
-start rel_A6_w3_5100_5200 18:53:56
-done rel_A6_w3_4500_4600 18:54:18
-start rel_A6_w3_5200_5300 18:54:18
-done rel_A6_w3_4800_4900 18:54:22
-start rel_A6_w3_5300_5400 18:54:22
-done rel_A6_w3_4600_4700 18:54:35
-start rel_A6_w3_5400_5500 18:54:35
-done rel_A6_w3_4900_5000 18:54:53
-start rel_A6_w3_5500_5600 18:54:53
-done rel_A6_w3_5000_5100 18:55:39
-start rel_A6_w3_5600_5700 18:55:39
-done rel_A6_w3_5100_5200 18:56:05
-start rel_A6_w3_5700_5800 18:56:05
-done rel_A6_w3_5300_5400 18:56:24
-start rel_A6_w3_5800_5900 18:56:24
-done rel_A6_w3_5400_5500 18:56:42
-start rel_A6_w3_5900_6000 18:56:42
-done rel_A6_w3_5500_5600 18:56:46
-start rel_A6_w3_6000_6100 18:56:46
-done rel_A6_w3_5200_5300 18:57:00
-start rel_A6_w3_6100_6200 18:57:00
-done rel_A6_w3_5600_5700 18:57:33
-start rel_A6_w3_6200_6300 18:57:33
-done rel_A6_w3_5700_5800 18:58:11
-start rel_A6_w3_6300_6400 18:58:11
-done rel_A6_w3_5800_5900 18:58:15
-start rel_A6_w3_6400_6500 18:58:15
-done rel_A6_w3_5900_6000 18:59:02
-start rel_A6_w3_6500_6600 18:59:02
-done rel_A6_w3_6200_6300 18:59:10
-start rel_A6_w3_6600_6700 18:59:10
-done rel_A6_w3_6000_6100 18:59:17
-start rel_A6_w3_6700_6800 18:59:17
-done rel_A6_w3_6100_6200 18:59:29
-start rel_A6_w3_6800_6900 18:59:29
-done rel_A6_w3_6300_6400 18:59:49
-start rel_A6_w3_6900_7000 18:59:49
-done rel_A6_w3_6400_6500 18:59:53
-start rel_A6_w3_7000_7100 18:59:53
-done rel_A6_w3_6500_6600 19:00:53
-start rel_A6_w3_7100_7200 19:00:53
-done rel_A6_w3_6700_6800 19:00:59
-start rel_A6_w3_7200_7300 19:00:59
-done rel_A6_w3_6600_6700 19:01:10
-start rel_A6_w3_7300_7400 19:01:10
-done rel_A6_w3_7000_7100 19:02:20
-start rel_A6_w3_7400_7500 19:02:20
-done rel_A6_w3_7100_7200 19:02:23
-start rel_A6_w3_7500_7600 19:02:23
-done rel_A6_w3_6900_7000 19:02:41
-start rel_A6_w3_7600_7700 19:02:41
-done rel_A6_w3_6800_6900 19:02:58
-start rel_A6_w3_7700_7800 19:02:58
-done rel_A6_w3_7200_7300 19:03:36
-start rel_A6_w3_7800_7900 19:03:36
-done rel_A6_w3_7300_7400 19:03:48
-start rel_A6_w3_7900_7914 19:03:48
-done rel_A6_w3_7900_7914 19:04:18
+skip rel_A6_w3_0_100
+skip rel_A6_w3_100_200
+skip rel_A6_w3_300_400
+skip rel_A6_w3_200_300
+skip rel_A6_w3_400_500
+skip rel_A6_w3_500_600
+skip rel_A6_w3_600_700
+skip rel_A6_w3_700_800
+skip rel_A6_w3_800_900
+skip rel_A6_w3_1000_1100
+skip rel_A6_w3_900_1000
+skip rel_A6_w3_1100_1200
+skip rel_A6_w3_1200_1300
+skip rel_A6_w3_1300_1400
+skip rel_A6_w3_1400_1500
+skip rel_A6_w3_1500_1600
+skip rel_A6_w3_1600_1700
+skip rel_A6_w3_1700_1800
+skip rel_A6_w3_1800_1900
+skip rel_A6_w3_1900_2000
+skip rel_A6_w3_2100_2200
+skip rel_A6_w3_2000_2100
+skip rel_A6_w3_2300_2400
+skip rel_A6_w3_2200_2300
+skip rel_A6_w3_2400_2500
+skip rel_A6_w3_2500_2600
+skip rel_A6_w3_2600_2700
+skip rel_A6_w3_2700_2800
+skip rel_A6_w3_2800_2900
+skip rel_A6_w3_2900_3000
+skip rel_A6_w3_3000_3100
+skip rel_A6_w3_3200_3300
+skip rel_A6_w3_3100_3200
+skip rel_A6_w3_3300_3400
+skip rel_A6_w3_3400_3500
+skip rel_A6_w3_3500_3600
+skip rel_A6_w3_3600_3700
+skip rel_A6_w3_3700_3800
+skip rel_A6_w3_3800_3900
+skip rel_A6_w3_3900_4000
+skip rel_A6_w3_4000_4100
+skip rel_A6_w3_4100_4200
+skip rel_A6_w3_4200_4300
+skip rel_A6_w3_4300_4400
+skip rel_A6_w3_4500_4600
+skip rel_A6_w3_4400_4500
+skip rel_A6_w3_4600_4700
+skip rel_A6_w3_4700_4800
+skip rel_A6_w3_4800_4900
+skip rel_A6_w3_4900_5000
+skip rel_A6_w3_5000_5100
+skip rel_A6_w3_5100_5200
+skip rel_A6_w3_5200_5300
+skip rel_A6_w3_5300_5400
+skip rel_A6_w3_5400_5500
+skip rel_A6_w3_5500_5600
+skip rel_A6_w3_5600_5700
+skip rel_A6_w3_5700_5800
+skip rel_A6_w3_5800_5900
+skip rel_A6_w3_5900_6000
+skip rel_A6_w3_6000_6100
+skip rel_A6_w3_6100_6200
+skip rel_A6_w3_6200_6300
+skip rel_A6_w3_6300_6400
+skip rel_A6_w3_6400_6500
+skip rel_A6_w3_6500_6600
+skip rel_A6_w3_6600_6700
+skip rel_A6_w3_6700_6800
+skip rel_A6_w3_6900_7000
+skip rel_A6_w3_6800_6900
+skip rel_A6_w3_7000_7100
+skip rel_A6_w3_7100_7200
+skip rel_A6_w3_7200_7300
+skip rel_A6_w3_7300_7400
+skip rel_A6_w3_7400_7500
+skip rel_A6_w3_7500_7600
+skip rel_A6_w3_7600_7700
+skip rel_A6_w3_7700_7800
+skip rel_A6_w3_7800_7900
+skip rel_A6_w3_7900_7914
+all chunks finished 19:10:30
+relation chunks:       80 logs, 0 not exit 0
+skip merge_A6_w3 (done)
+start koszul_A6_w3 19:10:30

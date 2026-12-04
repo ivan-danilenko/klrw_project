@@ -63,7 +63,7 @@ self-dual normalisation) and the computed decomposition (H1) — **for whole sum
 hypothesis (H3) fails in every case (53/53, 38/38; structurally impossible as soon as there are two `δ = 0` cosets, by
 37 Lemma 37.6), so there the non-vanishing of the two sandwiches is a computed input; given it, the rest of the proof
 (pairing, orthogonality, canonicity) is correct. The formula was confirmed independently: own code at all 117
-complements of sl_6 ω_3 and (in progress) D_5 ω_5, and **as klrw elements** at the 70 + 38 complements with only whole
+complements of sl_6 ω_3 and all 76 of D_5 ω_5, and **as klrw elements** at the 70 + 38 complements with only whole
 summands. **The blind test at D_5 ω_5 held in full** (P35.1–P35.6, every clause; P35.4 on all 1970 arrows). No
 mathematical error that changes a result; the errors are about hypotheses (E1–E3) and wording (E4–E8).
 
@@ -81,12 +81,12 @@ mathematical error that changes a result; the errors are about hypotheses (E1–
 | Prop. 35.4 (b), (c) | (b) correct but empty beyond one coset; (c) "such `D` exist" proved only at 576/2246 and 794/1970 arrows, computed elsewhere (E2) |
 | Certificate 35.6 | correct |
 | §3.2 formula = stored, sl_6 ω_3 (117) | **confirmed independently** (own code; klrw element level for 70) |
-| §3.3 λ with parameters, signed monomials | spot check pending (§3.3) |
-| P35.2 formula = stored, D_5 ω_5 (76) | confirmed with the author's data; independent run in progress (26/76 equal at 15:39); klrw element level 38/38 |
-| §5.1 Rule SHORT, sl_6 ω_3 (2246) | **confirmed independently on a sample** (109/109 decided incl. 52 of the 58; the 20 `κ = −1` arrows pending); "58 shortest gives 0" inaccurate (22 + 36 ties, E4) |
+| §3.3 λ with parameters, signed monomials | **confirmed independently** on samples of 30 + 15 types: every λ a signed monomial and equal to 35's (§3.3) |
+| P35.2 formula = stored, D_5 ω_5 (76) | **confirmed independently 76/76** (own code; klrw element level 38/38) |
+| §5.1 Rule SHORT, sl_6 ω_3 (2246) | **confirmed independently at 135 arrows** (60 random + all 58 "shortest gives 0" + all 20 with a `κ = −1` coset; Rule LONG fails at those 20); still a computed rule, unproved; "58 shortest gives 0" inaccurate (22 + 36 ties, E4) |
 | §4 leading states | confirmed with the author's scripts at D_5 ω_5 (76/76); own spot check pending (§3.6) |
 | §6 Rule 32.8 at complement / mixed types | confirmed with the author's scripts at D_5 ω_5 (76 + 150); own spot check pending (§3.7); sl_6 ω_3 not checked |
-| §7 D_6 ω_6 cover | derivation correct; **λ confirmed independently** (3 reduced words); klrw check pending (§3.8) |
+| §7 D_6 ω_6 cover | derivation correct; **λ confirmed independently** (3 reduced words) and **`ba = λg_t` confirmed in klrw** (§3.5, §3.8) |
 | Blind test D_5 ω_5 | **held in full** (§4); blind w.r.t. git for P35.4–6; for P35.1–3 self-certified (§8.1) |
 | §0 "exactly as for whole types", "in a few places" | overstated (E5) |
 
@@ -290,8 +290,10 @@ itself from the stored combinations and own `[q^0]G_{sx}` (26 Lemma 26.2 with th
   at 1584, 1604; covered by the argument of §1). **One type not decided: U = 1623** — for its complement summand
   `V = 1622` none of my default test polynomials (degree ≤ 3) gave a non-zero `Φ_Dg_V` for any `δ = 0` coset, so my
   script did not build the formula there. This is a limitation of my test set, not a counterexample (35 and the blind
-  P35.2 found the first coset non-zero); rerun with test polynomials of degree ≤ 5: (pending,
-  `R35_logs/idem_D5_w5_p1_ctl_type1623_deg5.log`).
+  P35.2 found the first coset non-zero). **Rerun with test polynomials of degree ≤ 5**
+  (`R35_logs/idem_D5_w5_p1_ctl_type1623_deg5.log`, 186 s, "exit 0"): (H1) certified, **formula = stored**, idempotent,
+  every coordinate seen; λ's (whole `+1, +1, +1, −1, −1`, complement `+1`) equal to 35's; controls 12/12 + 1/1.
+  **So: 76/76 equal at D_5 ω_5.**
 * Whole summands: 286 (of the 291; the other 5 belong to 1623), each with exactly one coset `δ ≤ 0`, `δ = 0`, `ncc = 0`;
   `ba = λg_t` 286/286; `λ = +1` (152), `−1` (134).
 * Complement summands: 37 (of 38); `δ = 0` cosets `x → s_V`: 1 (12), 2 (9), 3 (11), 4 (4), 5 (1); no `δ < 0`; **(H3)
@@ -341,8 +343,16 @@ also gives `κ = 1` at all 34 arrows of the sample with ≥ 2 non-zero cosets** 
 discriminated from its opposite; the discriminating arrows are 35's 20 arrows with a coset of `κ = −1`, tested in the
 rerun below. (n5) the shortest coset regardless of `Z`: `κ = 0` at 22, tie `{0, 1}` at 30.
 
-Rerun (`--zero35 --minus35 --deg 5`: the 58 + 35's 20 arrows with a `κ = −1` coset, larger test sets): (pending,
-`R35_logs/arrows_A5_w3_zero35_minus35_deg5.log`).
+**Rerun on the discriminating arrows** (`--zero35 --minus35 --deg 5`: all 58 "shortest gives 0" arrows and all 20
+arrows at which 35 recorded a coset with `κ = −1`; test polynomials of degree ≤ 5; `R35_logs/arrows_A5_w3_zero35_minus35_deg5.log`,
+825 s, "exit 0"): **78/78 decided; Rule SHORT has no tie among the non-zero cosets and gives `κ = 1` at 78/78**
+(39 W→C, 39 C→W; `D*` with a same-colour inversion at 64); `κ_D ∈ {−1, 0, 1}` (value sets `{0,1}` 58, `{−1,1}` 8,
+`{−1,0,1}` 12); no `δ ≤ 0` coset. Of the 58: 22 with every minimal coset zero, 36 with a zero/non-zero tie at the minimal
+`ℓ(d) − N_d` (exactly E4). **Control (n4), Rule LONG: `κ = −1` at 20 of the 56 arrows with ≥ 2 non-zero cosets** — so at
+these arrows the rule is discriminated from its opposite, and Rule SHORT is right where it matters. (n2) detected 80 of
+142 non-zero cosets (vacuous elsewhere).
+**Together: Rule SHORT confirmed independently at 109 + 78 − 52 = 135 distinct arrows of sl_6 ω_3** (the 52 of the first
+run are among the 78), including all 58 + 20 arrows where the choice matters.
 
 ### 3.5 D_6 ω_6 cover (§7 of 35) [computed: `R35_d6.py`, log `R35_logs/d6.log`; 21 s, 0.23 GB]
 
@@ -378,13 +388,26 @@ computed, not proved. [klrw element-level check of `ba = λg_t` at 17 strands: s
 
 (pending)
 
-### 3.8 klrw check of `ba = λg_t` at D_6 ω_6 [computed: `R35_klrw_d6.py`]
+### 3.8 klrw check of `ba = λg_t` at D_6 ω_6 [computed: `R35_klrw_d6.py`, log `R35_logs/klrw_d6.log`, "exit 0"]
 
-(pending; queued after the main queue, `R35_parts/run_R35_2.sh`)
+`a = e_{s_c}ψ_dψ_{w^t}g_t`, `b = g_tψ_{d^{−1}}` (right-insertion words) built **in klrw at 17 positions with all
+parameters kept**; the klrw product `b·a` equals `λ·g_t` with `λ = 2r_3^3r_4^3r_5r_6t_{32}^2t_{34}t_{43}t_{45}t_{46}t_{54}t_{64}`
+**exactly, as elements** (control `λ → −λ`: non-zero difference, detected). Hence `ε = ab/λ` is an idempotent element
+(`ε² = a(ba)b/λ² = ε`) and `g_{32805} = e_{s_c} − ε` is the cover idempotent given (d′) and 29 Prop. 29.3 — the klrw check
+35 §7 said was "not attempted, heavy" took 0.2 s.
 
 ### 3.9 Do the push–pulls of several cosets span? [computed: `R35_span.py`]
 
-(pending; queued in `R35_parts/run_R35_3.sh`, logs `R35_logs/span_{A5_w3,D5_w5}.log`)
+Rank of the evaluated push–pulls `Φ_D` (with `g_x`, `g_{s_V}` resp. `g_{x_1}`, `g_{x_2}`, no complement idempotent) on
+test polynomials of the source; full rank proves linear independence, hence (by the dimension count) a basis; a smaller
+rank on finitely many tests proves nothing by itself. First run (`R35_logs/span_{A5_w3,D5_w5}.log`, default tests of
+degree ≤ 4, "exit 0"): complement summands — independent at 52/53 (sl_6 ω_3) and 35/38 (D_5 ω_5); deficient: one with
+5 cosets (rank 4), three with 3 cosets (rank 2). Random arrows with ≥ 2 `δ = 1` cosets (of 1172 resp. 804) — independent at
+53/60 and 58/60; deficient 7 + 2 (rank one less). Rerun of the deficient cases with extended tests (degree ≤ 6) and the
+per-coset non-vanishing: (pending, `R35_logs/span_{A5_w3,D5_w5}_v2.log`).
+**Proved by this computation:** at 52 + 35 complement summands and 53 + 58 sampled arrows the push–pulls of all cosets of
+the relevant `δ` are a basis — the spanning claims of Thm 35.2(b) and Prop. 35.4(b) hold there, although 35's argument
+for them is empty (§2.5′).
 
 ## 4. The blind test at D_5 ω_5, completed (task C)
 

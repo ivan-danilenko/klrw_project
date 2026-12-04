@@ -6,3 +6,31 @@
 [  342.5s]   20 arrows {0.27 GB}
 [  587.9s]   30 arrows {0.27 GB}
 [  718.3s]   40 arrows {0.27 GB}
+[  747.1s]   50 arrows {0.27 GB}
+[  778.2s]   60 arrows {0.27 GB}
+[  802.9s]   70 arrows {0.27 GB}
+[  823.9s]       7  C->W: D* has a same-colour inversion: False {0.27 GB}
+[  823.9s]      32  C->W: D* has a same-colour inversion: True {0.27 GB}
+[  823.9s]      39  C->W: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  823.9s]      39  C->W: delta<=0 cosets: 0 {0.27 GB}
+[  823.9s]       6  C->W: kappa values ['-1', '0', '1'] {0.27 GB}
+[  823.9s]       4  C->W: kappa values ['-1', '1'] {0.27 GB}
+[  823.9s]      29  C->W: kappa values ['0', '1'] {0.27 GB}
+[  823.9s]       7  W->C: D* has a same-colour inversion: False {0.27 GB}
+[  823.9s]      32  W->C: D* has a same-colour inversion: True {0.27 GB}
+[  823.9s]      39  W->C: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  823.9s]      39  W->C: delta<=0 cosets: 0 {0.27 GB}
+[  823.9s]       6  W->C: kappa values ['-1', '0', '1'] {0.27 GB}
+[  823.9s]       4  W->C: kappa values ['-1', '1'] {0.27 GB}
+[  823.9s]      29  W->C: kappa values ['0', '1'] {0.27 GB}
+[  823.9s]      62  control (n2) idempotent left out (per non-zero coset): detected False {0.27 GB}
+[  823.9s]      80  control (n2) idempotent left out (per non-zero coset): detected True {0.27 GB}
+[  823.9s]      20  control (n4) Rule LONG (longest non-zero coset, >= 2 non-zero): kappa = -1 {0.27 GB}
+[  823.9s]      36  control (n4) Rule LONG (longest non-zero coset, >= 2 non-zero): kappa = 1 {0.27 GB}
+[  823.9s]      36  control (n5) shortest coset(s) regardless of Z: kappa ['0', '1'] (number of cosets of minimal length 2) {0.27 GB}
+[  823.9s]      22  control (n5) shortest coset(s) regardless of Z: kappa ['0'] (number of cosets of minimal length 1) {0.27 GB}
+[  823.9s]      20  control (n5) shortest coset(s) regardless of Z: kappa ['1'] (number of cosets of minimal length 1) {0.27 GB}
+[  823.9s]      36  front-35 'shortest gives 0' arrows: own shortest coset kappa ['0', '1'], own Rule SHORT kappa 1 {0.27 GB}
+[  823.9s]      22  front-35 'shortest gives 0' arrows: own shortest coset kappa ['0'], own Rule SHORT kappa 1 {0.27 GB}
+[  824.0s] done {0.27 GB}
+# watchdog: exit 0 after 825 s, peak resident memory of the process tree 0.27 GB
