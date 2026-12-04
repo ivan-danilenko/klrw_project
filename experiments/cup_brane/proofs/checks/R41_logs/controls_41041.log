@@ -1,0 +1,11 @@
+# watchdog: python3 proofs/checks/R41_controls.py A6_w3 proofs/checks/R41_data/sample_check_41041.json.gz 300 | mem limit 3.5 GB | timeout 3600 s | start 2026-12-04 03:21:50
+[    6.6s] degenerate values {1: [0], 2: [1, -1], 3: [-1, 0, 1], 4: [-1, 0, 1], 5: [1, -1], 6: [0]}; good values {1: [-17], 2: [39, -26], 3: [-10, 41, -36], 4: [-9, -45, 13], 5: [-14, 55], 6: [-28]} {1.70 GB}
+[   55.4s] RESULT negative controls (degenerate point; wrong b) on 300 off-diagonal blocks with b >= 1: {1.75 GB}
+[   55.4s]       116    (b-1) with b - 1 claimed, (a) would pass and the non-relation v would be 'certified' {1.75 GB}
+[   55.4s]       176    ... and v M_good != 0 (v is not a relation) {1.75 GB}
+[   55.4s]       176    a vector v outside R~ with v M_deg = 0 exactly {1.75 GB}
+[   55.4s]       176    certificate at the degenerate point rejects it: rank < b {1.75 GB}
+[   55.4s]       300  blocks tried (b >= 1) {1.75 GB}
+[   55.4s]       300  rank at my good base point = b {1.75 GB}
+[   55.4s]       176  rank at the degenerate point < b {1.75 GB}
+# watchdog: exit 0 after 56 s, peak resident memory of the process tree 1.75 GB

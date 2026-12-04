@@ -1,0 +1,20 @@
+# watchdog: python3 proofs/checks/R41_check.py A6_w3 --sample proofs/checks/R41_data/sample_check_41041.json.gz --d2 proofs/checks/R41_data/d2vec_41041.json.gz --part 0 3 --seed 4141041 --out check_41041_p0of3 --pred proofs/checks/R41_data/pred_R41.txt | mem limit 3.0 GB | timeout 7200 s | start 2026-12-04 02:26:17
+[    0.0s] PREDICTION FILE proofs/checks/R41_data/pred_R41.txt SHA-256 e0db654ed6d56c539c14a4ea37c02bd099c839ce28076831d2edd9f8ca6d0884 {0.02 GB}
+[    0.0s] sample proofs/checks/R41_data/sample_check_41041.json.gz (seed 41041), part 0 of 3: 657 blocks {0.02 GB}
+[    1.8s] relations /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A6_w3.json.gz SHA-256 9253d5c9806be7d6825badde0fe12c12a14c21540f394e92046393c9c7f44854; cartan SHA-256 1540d7cbc67a2d9bedf3fa849b8f42c14b7d694d30553612dec5a6d84e3767ff {0.51 GB}
+[   11.0s] d^2 vectors proofs/checks/R41_data/d2vec_41041.json.gz (SHA-256 1048a6438901f369679db7cf8d65500a50d7e9f32ec362762872a331203f433b): 19276 distinct non-zero vectors at the sampled blocks {1.97 GB}
+[   11.0s] my value sets (seed 4141041): [{1: [-17], 2: [39, -26], 3: [-10, 41, -36], 4: [-9, -45, 13], 5: [-14, 55], 6: [-28]}, {1: [50], 2: [15, -55], 3: [29, -46, -2], 4: [-28, -17, 12], 5: [45, 34], 6: [-56]}, {1: [-48], 2: [-29, -21], 3: [-18, 17, 34], 4: [53, -51, -43], 5: [45, 33], 6: [-15]}, {1: [31], 2: [38, 44], 3: [-54, 7, -4], 4: [-48, -30, 23], 5: [-45, -20], 6: [-22]}, {1: [-20], 2: [-43, 52], 3: [23, 44, 33], 4: [51, 11, -27], 5: [-3, -43], 6: [-27]}, {1: [2], 2: [42, 16], 3: [21, -20, -31], 4: [-55, -60, -23], 5: [43, -35], 6: [50]}, {1: [-52], 2: [44, -21], 3: [-16, 32, 30], 4: [12, -36, 59], 5: [9, 57], 6: [-30]}, {1: [-13], 2: [5, 31], 3: [7, 26, -1], 4: [-31, 55, -38], 5: [47, -47], 6: [52]}] {1.97 GB}
+[   11.3s]   CONTROL block 3391,7745 kind CV relation 0 coefficient of 3253: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.97 GB}
+[   12.7s]   CONTROL block 6708,6773 kind CC relation 0 coefficient of 1178: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.97 GB}
+[   13.9s]   CONTROL block 7480,3400 kind CT relation 0 coefficient of 3403: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.98 GB}
+[   13.9s]   CONTROL block 5705,3535 kind W relation 0 coefficient of 5700: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {1.98 GB}
+[   23.5s]   CONTROL block 4039,4039 kind D relation 0 coefficient of 2794: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {2.00 GB}
+[  108.0s]   CONTROL block 4377,1247 kind Wc relation 0 coefficient of 1467: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {2.02 GB}
+[  112.9s]   50 / 657 blocks (102 s); failures so far 0; pull-back letters 695106 {2.02 GB}
+[  229.6s]   CONTROL block 6782,6782 kind Cdiag relation 0 coefficient of 361: plusP: exact test passes: False, test mod 2^31-1 passes: True; neg: exact test passes: False, test mod 2^31-1 passes: False {2.02 GB}
+[  563.9s]   100 / 657 blocks (553 s); failures so far 0; pull-back letters 3770947 {2.02 GB}
+[  734.2s]   150 / 657 blocks (723 s); failures so far 0; pull-back letters 6376989 {2.03 GB}
+[ 1481.9s]   200 / 657 blocks (1471 s); failures so far 0; pull-back letters 10540974 {2.03 GB}
+[ 1519.5s]   250 / 657 blocks (1508 s); failures so far 0; pull-back letters 10923291 {2.03 GB}
+[ 2223.7s]   300 / 657 blocks (2213 s); failures so far 0; pull-back letters 14984103 {2.03 GB}
+# watchdog: exit -15 after 2296 s, peak resident memory of the process tree 2.03 GB

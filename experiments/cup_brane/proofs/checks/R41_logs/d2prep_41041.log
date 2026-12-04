@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/R41_d2prep.py A6_w3 proofs/checks/R41_data/sample_check_41041.json.gz proofs/checks/R41_data/d2vec_41041.json.gz | mem limit 5.0 GB | timeout 1200 s | start 2026-12-04 02:24:13
+[    0.0s] complex /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A6_w3.json.gz SHA-256 252754e5b9441fa101bbf209ff8a2275d7d6861a4a534eb8c965a15adb6ccdab; sample proofs/checks/R41_data/sample_check_41041.json.gz (1970 blocks) {0.04 GB}
+[   12.7s] components 4339666, summands 191770 {2.20 GB}
+[   81.6s] (source, target) components at the sampled blocks: 133786; distinct non-zero vectors: 19276 at 1883 blocks {2.20 GB}
+[   82.2s] wrote proofs/checks/R41_data/d2vec_41041.json.gz {2.20 GB}
+# watchdog: exit 0 after 83 s, peak resident memory of the process tree 2.17 GB

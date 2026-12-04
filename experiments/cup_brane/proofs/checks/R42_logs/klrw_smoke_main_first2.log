@@ -1,0 +1,18 @@
+# watchdog: sage -python proofs/checks/R42_klrw.py main --first 2 | mem limit 3.0 GB | timeout 600 s | start 2026-12-04 02:19:44
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_data/pred_R42.txt SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c {0.26 GB}
+[    0.4s] klrw algebra built (17 strands); sample seed 20421; group main {0.44 GB}
+[    0.8s]   block 22017,22034 (W, k = 2, 1 rows, rank 1, c2 1, 0 s) {0.57 GB}
+[    0.8s]    {"[W] middles = {U: T-U, U-V edges of 29's arrows}: True": 1, '[W] whole arrow: stored coset = my unique delta = 1 coset, min delta >= 1: True': 4, '[W] arrow element non-zero: True': 4, '[W] arrow element homogeneous: True': 4, '[W] every stored relation row vanishes exactly: True': 1, '[W] rank over QQ of the products = k - #rows (rows independent): True': 1, "[W] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True": 1, '[W] control (one coefficient + 1) does not vanish: True': 1, '[W] blocks': 1} {0.57 GB}
+[    1.0s]   block 16932,17060 (W, k = 2, 1 rows, rank 1, c2 1, 0 s) {0.57 GB}
+[    1.0s]    {"[W] middles = {U: T-U, U-V edges of 29's arrows}: True": 2, '[W] whole arrow: stored coset = my unique delta = 1 coset, min delta >= 1: True': 8, '[W] arrow element non-zero: True': 8, '[W] arrow element homogeneous: True': 8, '[W] every stored relation row vanishes exactly: True': 2, '[W] rank over QQ of the products = k - #rows (rows independent): True': 2, "[W] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True": 2, '[W] control (one coefficient + 1) does not vanish: True': 2, '[W] blocks': 2} {0.57 GB}
+[    1.0s] RESULT group main: {0.57 GB}
+[    1.0s]         8  [W] arrow element homogeneous: True {0.57 GB}
+[    1.0s]         8  [W] arrow element non-zero: True {0.57 GB}
+[    1.0s]         2  [W] blocks {0.57 GB}
+[    1.0s]         2  [W] control (one coefficient + 1) does not vanish: True {0.57 GB}
+[    1.0s]         2  [W] every stored relation row vanishes exactly: True {0.57 GB}
+[    1.0s]         2  [W] middles = {U: T-U, U-V edges of 29's arrows}: True {0.57 GB}
+[    1.0s]         2  [W] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True {0.57 GB}
+[    1.0s]         2  [W] rank over QQ of the products = k - #rows (rows independent): True {0.57 GB}
+[    1.0s]         8  [W] whole arrow: stored coset = my unique delta = 1 coset, min delta >= 1: True {0.57 GB}
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.49 GB

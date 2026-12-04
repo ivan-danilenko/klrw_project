@@ -1,0 +1,35 @@
+# watchdog: python3 proofs/checks/R41_cmp41.py A6_w3 proofs/checks/R41_data/sample_cmp_41042.json.gz --ntypes 80 | mem limit 4.0 GB | timeout 5400 s | start 2026-12-04 02:24:13
+[    1.1s] points of 41's decisive run (from /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/6636_6686.json.gz): V1 = [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}]; VD = [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}] {0.43 GB}
+[   46.9s] idempotents done: {'CONTROL (one of my values + 1) detected': 1, 'idempotent pickles A1 compared': 80, 'idempotent pickles A1 equal at all sampled points': 80, 'idempotent A1: class values compared': 8265, 'idempotent pickles B8 compared': 40, 'idempotent pickles B8 equal at all sampled points': 40, 'idempotent B8: class values compared': 1806} {0.78 GB}
+[   91.8s] RESULT comparison of 41's engine (decisive points, decisive pickles) with R41_eng: {0.82 GB}
+[   91.8s]          26  CC: 2-paths compared at 41's base point A {0.82 GB}
+[   91.8s]         729  CC: class values compared {0.82 GB}
+[   91.8s]          26  CC: equal {0.82 GB}
+[   91.8s]           1  CONTROL (one of my values + 1) detected {0.82 GB}
+[   91.8s]          65  CT: 2-paths compared at 41's base point A {0.82 GB}
+[   91.8s]        1987  CT: class values compared {0.82 GB}
+[   91.8s]          65  CT: equal {0.82 GB}
+[   91.8s]          64  CV: 2-paths compared at 41's base point A {0.82 GB}
+[   91.8s]        1408  CV: class values compared {0.82 GB}
+[   91.8s]          64  CV: equal {0.82 GB}
+[   91.8s]         147  Cdiag: 2-cycles compared at 2 points of the orbits B {0.82 GB}
+[   91.8s]        4920  Cdiag: class values compared {0.82 GB}
+[   91.8s]         147  Cdiag: equal {0.82 GB}
+[   91.8s]         175  D: 2-cycles compared at 2 points of the orbits B {0.82 GB}
+[   91.8s]        1672  D: class values compared {0.82 GB}
+[   91.8s]         175  D: equal {0.82 GB}
+[   91.8s]         129  W: 2-paths compared at 41's base point A {0.82 GB}
+[   91.8s]         619  W: class values compared {0.82 GB}
+[   91.8s]         129  W: equal {0.82 GB}
+[   91.8s]          70  Wc: 2-paths compared at 41's base point A {0.82 GB}
+[   91.8s]         899  Wc: class values compared {0.82 GB}
+[   91.8s]          70  Wc: equal {0.82 GB}
+[   91.8s]          52  arrows compared on orbit A (2 points) {0.82 GB}
+[   91.8s]          52  arrows equal {0.82 GB}
+[   91.8s]        8265  idempotent A1: class values compared {0.82 GB}
+[   91.8s]        1806  idempotent B8: class values compared {0.82 GB}
+[   91.8s]          80  idempotent pickles A1 compared {0.82 GB}
+[   91.8s]          80  idempotent pickles A1 equal at all sampled points {0.82 GB}
+[   91.8s]          40  idempotent pickles B8 compared {0.82 GB}
+[   91.8s]          40  idempotent pickles B8 equal at all sampled points {0.82 GB}
+# watchdog: exit 0 after 92 s, peak resident memory of the process tree 0.81 GB

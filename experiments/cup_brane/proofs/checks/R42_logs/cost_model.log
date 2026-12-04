@@ -1,0 +1,11 @@
+pilot first types: 100; 2-paths per first type, population vs pilot (median / mean / p90):
+   whole  population n = 22764:   533 /   596.6 /   952;  pilot n =  60:   536 /   668.3 /  1133
+   free   population n =  9692:   469 /   552.3 /   836;  pilot n =  30:   458 /   546.2 /   835
+   mult2  population n =   478:   766 /   998.2 /  2079;  pilot n =  10:   953 /  1111.9 /  2120
+   K>0    population n =    14:  2140 /  1840.7 /  2170;  pilot n =   0: -
+time per first type (s), as run (Q = 4) and repaired (D, T = V re-run at QD = 8):
+   whole  n = 60: as run mean 9.3; repaired mean 9.0 (sd 6.8, s.e. 0.9), median 7.1, max 31.9; per 2-path 0.0134 s; size-adjusted mean 8.0; x 22764 types = 56.6 / 50.5 CPU-h
+   free   n = 30: as run mean 27.2; repaired mean 17.5 (sd 9.4, s.e. 1.7), median 15.4, max 38.6; per 2-path 0.0321 s; size-adjusted mean 17.7; x 9692 types = 47.1 / 47.7 CPU-h
+   mult2  n = 10: as run mean 96.2; repaired mean 54.9 (sd 26.5, s.e. 8.4), median 55.3, max 91.2; per 2-path 0.0494 s; size-adjusted mean 49.3; x 478 types = 7.3 / 6.5 CPU-h
+TOTAL relations: 111.0 CPU-h (pilot strata means), 104.8 CPU-h (size-adjusted)
+blocks touching a K > 0 type, in the pilot: 0 skipped

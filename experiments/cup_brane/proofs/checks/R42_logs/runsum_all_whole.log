@@ -1,0 +1,21 @@
+# watchdog: python3 proofs/checks/R42_runsum.py 4207 | mem limit 2.0 GB | timeout 3000 s | start 2026-12-04 02:22:08
+prediction file SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c
+colours {1: 1, 2: 2, 3: 3, 4: 4, 5: 2, 6: 3} number of colours 6
+Q = 4 done
+Q = 5 done
+Q = 6 done
+Q = 8 done
+RESULT run-sum columns at all 22764 whole states:
+      22764  Q = 4: full column rank (solve possible): False
+         10  Q = 4: rank = #runs - max(0, 6 - Q): False
+      22754  Q = 4: rank = #runs - max(0, 6 - Q): True
+      22764  Q = 5: full column rank (solve possible): False
+         42  Q = 5: rank = #runs - max(0, 6 - Q): False
+      22722  Q = 5: rank = #runs - max(0, 6 - Q): True
+        143  Q = 6: full column rank (solve possible): False
+      22621  Q = 6: full column rank (solve possible): True
+        143  Q = 6: rank = #runs - max(0, 6 - Q): False
+      22621  Q = 6: rank = #runs - max(0, 6 - Q): True
+      22764  Q = 8: full column rank (solve possible): True
+      22764  Q = 8: rank = #runs - max(0, 6 - Q): True
+# watchdog: exit 0 after 87 s, peak resident memory of the process tree 0.29 GB

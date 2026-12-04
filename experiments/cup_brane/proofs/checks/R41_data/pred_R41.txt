@@ -1,0 +1,26 @@
+PREDICTIONS of referee R41 (referee of 41_exact_certificate.md), written 2026-12-04 02:23 (machine clock), BEFORE any
+decisive run of mine.  Inputs seen so far: 41's write-up, scripts and logs (read), console tests of my engine
+(R41_selftest.py: the defining relations; R41_check.py on 16 blocks of seed 999; R41_idem.py on types 7900-7913).
+
+PR41.1  My own exact certificate (R41_check.py, own engine, own points, nothing from 39_/41_ imported) on a stratified
+        sample of about 1970 blocks of sl_7 omega_3 (seed 41041; kinds W, Wc, D, CT, CV, CC, Cdiag): at EVERY block
+        (a) rank >= b, (b) every stored row vanishes exactly, (c) dim R~ = n - b, (d) my own exact left kernel = R~,
+        (e) every distinct non-zero d^2 vector of the complex at the block gives 0 exactly; no rank > b; b = R39's
+        independent c2 = 39's c2; (n, b, nrel) = 41's record.  Off the diagonal the base point of one of my value sets
+        suffices at >= 99 % of the blocks; on the diagonal 6 orbit points of 8 value sets suffice at >= 95 %.
+PR41.2  In-run controls of R41_check.py: a coefficient + (2^31 - 1) is rejected by the exact test and passes modulo
+        2^31 - 1, in every kind; a negated coefficient is rejected.
+PR41.3  41's engine (its code, its decisive points, its decisive idempotent pickles A1 and B8) equals my engine class by
+        class at every compared value (2-paths at the base point A, 2-cycles at points of the orbits B, idempotents,
+        arrows); my control (+1) is detected.
+PR41.4  All 1278 complement idempotents pass my exact checks (H1, dim (g_xAg_x)_0 = 1 + #summands, injectivity,
+        G^2 = G, G != 0, G != g_x, b_W a_W = lambda_W g_W at all 9962 summands; lambda: 5020 x -1, 4942 x +1);
+        negated-lambda controls detected.
+PR41.5  Recount of 41's decisive output: the 93 chunk files cover the 1 115 500 keys of rel_A6_w3 exactly once, every
+        record (a), (b), (c) true, n = #middles, nrel = #rows, b = 39's c2 = R39's c2 at every block, kinds W 803 294,
+        D 6636, C 304 292, Cdiag 1278; sum (n - b) = 1 143 779; every pair with c2 > 0 is a block (822 008).
+PR41.6  At a degenerate point (values with vanishing bigon factors / centred values) some sampled blocks lose rank, a
+        vector outside R~ vanishes exactly there and not at my good points; the rank test rejects them.
+PR41.7  Housekeeping: every decisive 41 log ends with "# watchdog: exit 0"; the prediction file (00:11) predates the
+        first chunk (00:17:21) and its SHA-256 is in every chunk log; I expect no script of 41 modified after its
+        decisive logs started (not sure).

@@ -1,0 +1,19 @@
+# watchdog: sage -python proofs/checks/R42_klrw.py D --budget 6600 | mem limit 3.5 GB | timeout 7200 s | start 2026-12-04 02:20:00
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_data/pred_R42.txt SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c {0.26 GB}
+[    0.4s] klrw algebra built (17 strands); sample seed 20421; group D {0.44 GB}
+[   12.4s]   block 5617,5617 (D, k = 17, 1 rows, rank 16, c2 16, 12 s) {0.63 GB}
+[   12.4s]    {"[D] middles = {U: T-U, U-V edges of 29's arrows}: True": 1, '[D] whole arrow: stored coset = my unique delta = 1 coset, min delta >= 1: True': 24, '[D] arrow element non-zero: True': 34, '[D] arrow element homogeneous: True': 34, '[D] complement-end arrow: stored coset is a delta = 1 coset: True': 10, '[D] every stored relation row vanishes exactly: True': 1, '[D] rank over QQ of the products = k - #rows (rows independent): True': 1, "[D] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True": 1, '[D] control (one coefficient + 1) does not vanish: True': 1, '[D] blocks': 1} {0.63 GB}
+[   16.6s]   block 22023,22023 (D, k = 19, 6 rows, rank 13, c2 13, 4 s) {0.63 GB}
+[   16.6s]    {"[D] middles = {U: T-U, U-V edges of 29's arrows}: True": 2, '[D] whole arrow: stored coset = my unique delta = 1 coset, min delta >= 1: True': 52, '[D] arrow element non-zero: True': 72, '[D] arrow element homogeneous: True': 72, '[D] complement-end arrow: stored coset is a delta = 1 coset: True': 20, '[D] every stored relation row vanishes exactly: True': 2, '[D] rank over QQ of the products = k - #rows (rows independent): True': 2, "[D] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True": 2, '[D] control (one coefficient + 1) does not vanish: True': 2, '[D] blocks': 2} {0.63 GB}
+[   16.6s] RESULT group D: {0.63 GB}
+[   16.6s]        72  [D] arrow element homogeneous: True {0.63 GB}
+[   16.6s]        72  [D] arrow element non-zero: True {0.63 GB}
+[   16.6s]         2  [D] blocks {0.63 GB}
+[   16.6s]        20  [D] complement-end arrow: stored coset is a delta = 1 coset: True {0.63 GB}
+[   16.6s]         2  [D] control (one coefficient + 1) does not vanish: True {0.63 GB}
+[   16.6s]         2  [D] every stored relation row vanishes exactly: True {0.63 GB}
+[   16.6s]         2  [D] middles = {U: T-U, U-V edges of 29's arrows}: True {0.63 GB}
+[   16.6s]         2  [D] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True {0.63 GB}
+[   16.6s]         2  [D] rank over QQ of the products = k - #rows (rows independent): True {0.63 GB}
+[   16.6s]        52  [D] whole arrow: stored coset = my unique delta = 1 coset, min delta >= 1: True {0.63 GB}
+# watchdog: exit 0 after 20 s, peak resident memory of the process tree 0.63 GB

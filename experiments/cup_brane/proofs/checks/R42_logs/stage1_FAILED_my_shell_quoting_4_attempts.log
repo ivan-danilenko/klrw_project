@@ -1,0 +1,76 @@
+# watchdog: python3 proofs/checks/R42_stage1.py proofs/checks/42_data/rel_D5_w5_vsR31 R31_data/rel_D5_w5 D5_w5.json.gz proofs/checks/.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 02:20:51
+prediction file SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 139, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 77, in main
+    O = jload(outp)
+        ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 29, in jload
+    with op(p, "rt") as f:
+         ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'proofs/checks/42_data/rel_D5_w5_vsR31 R31_data/rel_D5_w5 D5_w5.json.gz'
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/R42_stage1.py proofs/checks/42_data/rel_A5_w3_A5_w3_all_handback R31_data/rel_A5_w3 A5_w3_handback.json.gz proofs/checks/.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 02:20:51
+prediction file SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 139, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 77, in main
+    O = jload(outp)
+        ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 29, in jload
+    with op(p, "rt") as f:
+         ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'proofs/checks/42_data/rel_A5_w3_A5_w3_all_handback R31_data/rel_A5_w3 A5_w3_handback.json.gz'
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/R42_stage1.py proofs/checks/42_data/rel_D6_w1_vs36_Q4_QD8 36_data/rel_D6_w1 D6_w1_Q4_QD8.json.gz proofs/checks/.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 02:20:51
+prediction file SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 139, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 77, in main
+    O = jload(outp)
+        ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 29, in jload
+    with op(p, "rt") as f:
+         ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'proofs/checks/42_data/rel_D6_w1_vs36_Q4_QD8 36_data/rel_D6_w1 D6_w1_Q4_QD8.json.gz'
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/R42_stage1.py proofs/checks/42_data/rel_D6_w1_vs36_Q4 36_data/rel_D6_w1 D6_w1_Q4_negative.json.gz proofs/checks/.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 02:20:51
+prediction file SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 139, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 77, in main
+    O = jload(outp)
+        ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_stage1.py", line 29, in jload
+    with op(p, "rt") as f:
+         ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/sage/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'proofs/checks/42_data/rel_D6_w1_vs36_Q4 36_data/rel_D6_w1 D6_w1_Q4_negative.json.gz'
+# watchdog: exit 1 after 0 s, peak resident memory of the process tree 0.00 GB

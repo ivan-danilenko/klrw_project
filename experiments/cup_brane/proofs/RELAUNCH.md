@@ -112,6 +112,15 @@ CPUs as you like but check back with me for big token spend".** So: when `R42` s
 cartan → idem → rel, parts under the watchdog with `caffeinate -i`, resumable chunk by chunk; `status` to check), with
 as many processes as memory allows (3.5 GB each at the relation stage); no agent is needed to drive it. Agents beyond
 the normal referee / fixer loop (several at once, or a new line of work) are to be put to the owner first.
+**`R42` handed back 2026-12-04 03:22** (STATUS row 42): the production run may start after small code fixes (per-block
+failure flag, atomic writes, complete idempotent files, a durable root, launch settings); the mathematics of 42 is
+correct. **Fixer for 42 started about 03:27** (code `checks/42_*` and the write-up; tests in the scratch folder
+`42fix_parts/`; it writes only the plan into the production root). **Production root: `proofs/prod_D6_w6/`** — inside
+the project so that it survives a reboot, untracked, NEVER to be committed (about 1–2 GB; do not use `git add -A`).
+A first attempt to name the root with `_local` (git-ignored) was refused by the permission system, in line with the
+standing rule against `_local` names. When the fixer hands back: check its tests, commit the code, then start the
+stages cartan → idem → rel with its exact commands (as many parts as memory allows; `R41` is still running with up to
+4 processes / 14 GB), each part under `caffeinate -i` and the watchdog; check with `42_prod.py status`.
 (Older plan, superseded:) When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).

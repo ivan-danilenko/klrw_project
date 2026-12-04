@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/R42_klrw.py S --budget 6600 | mem limit 3.5 GB | timeout 7200 s | start 2026-12-04 02:20:00
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_data/pred_R42.txt SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c {0.26 GB}
+[    0.4s] klrw algebra built (17 strands); sample seed 20421; group S {0.44 GB}
+[  116.2s]   block 30861,30861 (S, k = 16, 6 rows, rank 10, c2 10, 116 s) {1.07 GB}
+[  116.2s]    {"[S] middles = {U: T-U, U-V edges of 29's arrows}: True": 1, '[S] complement-end arrow: stored coset is a delta = 1 coset: True': 32, '[S] arrow element non-zero: True': 32, '[S] arrow element homogeneous: True': 32, '[S] every stored relation row vanishes exactly: True': 1, '[S] rank over QQ of the products = k - #rows (rows independent): True': 1, "[S] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True": 1, '[S] control (one coefficient + 1) does not vanish: True': 1, '[S] blocks': 1} {1.07 GB}
+[  116.3s] RESULT group S: {1.07 GB}
+[  116.3s]        32  [S] arrow element homogeneous: True {1.07 GB}
+[  116.3s]        32  [S] arrow element non-zero: True {1.07 GB}
+[  116.3s]         1  [S] blocks {1.07 GB}
+[  116.3s]        32  [S] complement-end arrow: stored coset is a delta = 1 coset: True {1.07 GB}
+[  116.3s]         1  [S] control (one coefficient + 1) does not vanish: True {1.07 GB}
+[  116.3s]         1  [S] every stored relation row vanishes exactly: True {1.07 GB}
+[  116.3s]         1  [S] middles = {U: T-U, U-V edges of 29's arrows}: True {1.07 GB}
+[  116.3s]         1  [S] rank over QQ of the products = [q^2]C'_TV (42's cartan file): True {1.07 GB}
+[  116.3s]         1  [S] rank over QQ of the products = k - #rows (rows independent): True {1.07 GB}
+[  116.3s]         1  g_s with a run of length 4 (my word) idempotent: True {1.07 GB}
+# watchdog: exit 0 after 123 s, peak resident memory of the process tree 1.07 GB

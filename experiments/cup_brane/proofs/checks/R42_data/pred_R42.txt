@@ -1,0 +1,41 @@
+R42 predictions (written before any decisive run; 2026-12-04, by the machine clock at the time of writing: see the
+file's mtime and the SHA-256 printed at the head of every R42 log).
+
+PR1 (Q3 iii, own comparison R42_stage1.py, no 42_* import): 42's output files reproduce the stored relation spaces
+     exactly over Q, block by block, with identical middles and no missing or extra block:
+       42_data/rel_D5_w5_vsR31.json.gz   vs R31_data/rel_D5_w5.json.gz : 138 220 / 138 220 equal (all first types);
+       42_data/rel_D6_w1_vs36.json.gz    vs 36_data/rel_D6_w1.json.gz  : all blocks of the file equal (26 949);
+       42_data/rel_D6_w1_vs36_Q4_QD8.json.gz vs 36_data/rel_D6_w1.json.gz : all equal (6737);
+       42_data/rel_D6_w1_vs36_Q4.json.gz vs 36: the D blocks DIFFER (the Q = 4 failure of 42 §4.3), W blocks equal.
+     Negative control: one coefficient of one stored row changed per file -> detected (not equal).
+PR2 (Q3 i, exact in klrw, own element construction R42_klrw.py, parameters 1): for a sample of complement types of
+     D_6 w6 with K = 0 chosen with my seed among the 5755 built by 42 (at least 4 with a multiplicity-2 summand, none of
+     the 10 types of 42's klrw check), with 42's stored coefficients gamma_D:
+       my delta = 0 self double cosets of the source = 42's list ds, and #ds = 1 + sum c_W^2 (42's decomposition);
+       g != 0; g g = g; g central in A_0 (g Phi_D = Phi_D g for all delta = 0 D); g Phi_D in Q g for all D
+       (so g is the unit of a one-dimensional factor of A_0); g b = 0 for every delta = 0 push-pull b from x to the
+       state of every whole summand W (min delta(x -> y_W) >= 0 checked);
+     controls: one gamma + 12345 -> not idempotent; the complementary idempotent g_x - g -> FAILS the class test
+     (some g b != 0). Expected: all hold.
+PR3 (Q3 ii, exact in klrw, own construction): about 20 blocks of the repaired pilot chosen with my seed, every kind
+     (W without and with a complement middle, D, C with complement first type, C with complement end, C with both,
+     C with T = V; some with a multiplicity-2 source):
+       the middles are exactly the U with arrows T -> U -> V in 29's arrow file;
+       every stored whole-whole arrow coset = my unique delta = 1 coset (and min delta = 1);
+       every stored complement-end coset is a delta = 1 coset (own enumeration) and the arrow element is non-zero;
+       every stored relation row vanishes exactly; rank over Q of the k products = k - #rows = [q^2]C'_TV of 42's
+       cartan file (so the stored rows span the relation space exactly);
+     control: one coefficient + 1 in one row -> non-zero. Expected: all hold.
+PR4 (Q2, robustness of the production configuration, with 42's own code -- a reproduction, not an independent check):
+     on a fresh random sample of whole first types (D blocks) and complement first types (C blocks with T = V), not in
+     the pilot: with QD = 8 every D certificate holds (lsq solvable, rank = b + #runs, D_id = D) and every T = V
+     certificate holds; with QD = 6 also all hold (theory: exactly the 6 colour sums are limited by the number of
+     value sets); with QD = 5 every D block fails (at least one dimension lost) -- a negative control of the theory.
+     Uncertain: QD = 6 (other value-set-limited directions would make it fail).
+PR5 (Q5, production smoke test, 42's code exactly as 42_prod.py would call it, on 4 pilot first types, output to
+     R42_data): the stored relation rows equal the repaired pilot's at every block (same arrows, same rows); every
+     certificate holds; peak resident memory below 3 GB with the 5755 pilot idempotents loaded. Uncertain: memory.
+PR6 (Q6, housekeeping): every log cited as decisive in 42 ends with "# watchdog: exit 0" (except the two runs 42 says
+     had no log); 42_rel.py was modified (01:41:53) after the pilot runs pilot0-2 started -- the diff touches only the
+     kind filter and the QD routing (no W/C code path), so the W/C pilot results are those of the current code;
+     the prediction file pred_D6_w6_pilot.txt predates every pilot run.

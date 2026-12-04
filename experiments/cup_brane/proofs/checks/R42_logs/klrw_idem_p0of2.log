@@ -1,0 +1,42 @@
+# watchdog: sage -python proofs/checks/R42_klrw.py idem --budget 1500 --part 0/2 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 03:03:19
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R42_data/pred_R42.txt SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c {0.26 GB}
+[    0.5s] klrw algebra built (17 strands); sample seed 20421; group idem {0.44 GB}
+[   27.4s]   idempotent 32368 (mult2, n0 = 28, 2 klrw terms, 27 s) {0.49 GB}
+[   27.4s]    {'[mult2] min delta(x -> x) = 0 (own cosets): True': 1, "[mult2] own delta = 0 self cosets = 42's ds: True": 1, '[mult2] #ds = 1 + sum c_W^2: True': 1, '[mult2] g != 0: True': 1, '[mult2] g g = g exactly: True': 1, '[mult2] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True': 1, '[mult2] g A_0 = QQ g (g Phi_D in QQ g, all D): True': 1, '[mult2] whole summand: min delta(x -> y_W) >= 0: True': 24, "[mult2] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True": 25, '[mult2] class test passed (all of the above zero): True': 1, '[mult2] control: g_x - g fails the class test: True': 1, '[mult2] control: one gamma + 12345 -> not idempotent: True': 1, '[mult2] types': 1} {0.49 GB}
+[   93.4s]   idempotent 24885 (mult2, n0 = 28, 1 klrw terms, 66 s) {0.67 GB}
+[   93.4s]    {'[mult2] min delta(x -> x) = 0 (own cosets): True': 2, "[mult2] own delta = 0 self cosets = 42's ds: True": 2, '[mult2] #ds = 1 + sum c_W^2: True': 2, '[mult2] g != 0: True': 2, '[mult2] g g = g exactly: True': 2, '[mult2] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True': 2, '[mult2] g A_0 = QQ g (g Phi_D in QQ g, all D): True': 2, '[mult2] whole summand: min delta(x -> y_W) >= 0: True': 45, "[mult2] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True": 47, '[mult2] class test passed (all of the above zero): True': 2, '[mult2] control: g_x - g fails the class test: True': 2, '[mult2] control: one gamma + 12345 -> not idempotent: True': 2, '[mult2] types': 2, '[mult2] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True': 33} {0.67 GB}
+[  118.6s]   idempotent 26688 (free, n0 = 11, 2 klrw terms, 25 s) {0.68 GB}
+[  118.6s]    {'[mult2] min delta(x -> x) = 0 (own cosets): True': 2, "[mult2] own delta = 0 self cosets = 42's ds: True": 2, '[mult2] #ds = 1 + sum c_W^2: True': 2, '[mult2] g != 0: True': 2, '[mult2] g g = g exactly: True': 2, '[mult2] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True': 2, '[mult2] g A_0 = QQ g (g Phi_D in QQ g, all D): True': 2, '[mult2] whole summand: min delta(x -> y_W) >= 0: True': 45, "[mult2] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True": 47, '[mult2] class test passed (all of the above zero): True': 2, '[mult2] control: g_x - g fails the class test: True': 2, '[mult2] control: one gamma + 12345 -> not idempotent: True': 2, '[mult2] types': 2, '[mult2] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True': 33, '[free] min delta(x -> x) = 0 (own cosets): True': 1, "[free] own delta = 0 self cosets = 42's ds: True": 1, '[free] #ds = 1 + sum c_W^2: True': 1, '[free] g != 0: True': 1, '[free] g g = g exactly: True': 1, '[free] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True': 1, '[free] g A_0 = QQ g (g Phi_D in QQ g, all D): True': 1, '[free] whole summand: min delta(x -> y_W) >= 0: True': 6, "[free] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True": 6, '[free] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True': 30, '[free] class test passed (all of the above zero): True': 1, '[free] control: g_x - g fails the class test: True': 1, '[free] control: one gamma + 12345 -> not idempotent: True': 1, '[free] types': 1} {0.68 GB}
+[  126.5s]   idempotent 24642 (free, n0 = 6, 1 klrw terms, 8 s) {0.69 GB}
+[  126.5s]    {'[mult2] min delta(x -> x) = 0 (own cosets): True': 2, "[mult2] own delta = 0 self cosets = 42's ds: True": 2, '[mult2] #ds = 1 + sum c_W^2: True': 2, '[mult2] g != 0: True': 2, '[mult2] g g = g exactly: True': 2, '[mult2] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True': 2, '[mult2] g A_0 = QQ g (g Phi_D in QQ g, all D): True': 2, '[mult2] whole summand: min delta(x -> y_W) >= 0: True': 45, "[mult2] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True": 47, '[mult2] class test passed (all of the above zero): True': 2, '[mult2] control: g_x - g fails the class test: True': 2, '[mult2] control: one gamma + 12345 -> not idempotent: True': 2, '[mult2] types': 2, '[mult2] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True': 33, '[free] min delta(x -> x) = 0 (own cosets): True': 2, "[free] own delta = 0 self cosets = 42's ds: True": 2, '[free] #ds = 1 + sum c_W^2: True': 2, '[free] g != 0: True': 2, '[free] g g = g exactly: True': 2, '[free] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True': 2, '[free] g A_0 = QQ g (g Phi_D in QQ g, all D): True': 2, '[free] whole summand: min delta(x -> y_W) >= 0: True': 11, "[free] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True": 11, '[free] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True': 30, '[free] class test passed (all of the above zero): True': 2, '[free] control: g_x - g fails the class test: True': 2, '[free] control: one gamma + 12345 -> not idempotent: True': 2, '[free] types': 2} {0.69 GB}
+[  128.0s] RESULT group idem: {0.69 GB}
+[  128.0s]         2  [free] #ds = 1 + sum c_W^2: True {0.69 GB}
+[  128.0s]         2  [free] class test passed (all of the above zero): True {0.69 GB}
+[  128.0s]         2  [free] control: g_x - g fails the class test: True {0.69 GB}
+[  128.0s]         2  [free] control: one gamma + 12345 -> not idempotent: True {0.69 GB}
+[  128.0s]         2  [free] g != 0: True {0.69 GB}
+[  128.0s]         2  [free] g A_0 = QQ g (g Phi_D in QQ g, all D): True {0.69 GB}
+[  128.0s]        11  [free] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True {0.69 GB}
+[  128.0s]        30  [free] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True {0.69 GB}
+[  128.0s]         2  [free] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True {0.69 GB}
+[  128.0s]         2  [free] g g = g exactly: True {0.69 GB}
+[  128.0s]         2  [free] min delta(x -> x) = 0 (own cosets): True {0.69 GB}
+[  128.0s]         2  [free] own delta = 0 self cosets = 42's ds: True {0.69 GB}
+[  128.0s]         2  [free] types {0.69 GB}
+[  128.0s]        11  [free] whole summand: min delta(x -> y_W) >= 0: True {0.69 GB}
+[  128.0s]         2  [mult2] #ds = 1 + sum c_W^2: True {0.69 GB}
+[  128.0s]         2  [mult2] class test passed (all of the above zero): True {0.69 GB}
+[  128.0s]         2  [mult2] control: g_x - g fails the class test: True {0.69 GB}
+[  128.0s]         2  [mult2] control: one gamma + 12345 -> not idempotent: True {0.69 GB}
+[  128.0s]         2  [mult2] g != 0: True {0.69 GB}
+[  128.0s]         2  [mult2] g A_0 = QQ g (g Phi_D in QQ g, all D): True {0.69 GB}
+[  128.0s]        47  [mult2] g b = 0 (b: delta = 0 push-pull to a whole summand's state): True {0.69 GB}
+[  128.0s]        33  [mult2] g b c = 0 (complement summand, delta = 0 b, c; capped 4 x 4): True {0.69 GB}
+[  128.0s]         2  [mult2] g central in A_0 (g Phi_D = Phi_D g, all delta = 0 D): True {0.69 GB}
+[  128.0s]         2  [mult2] g g = g exactly: True {0.69 GB}
+[  128.0s]         2  [mult2] min delta(x -> x) = 0 (own cosets): True {0.69 GB}
+[  128.0s]         2  [mult2] own delta = 0 self cosets = 42's ds: True {0.69 GB}
+[  128.0s]         2  [mult2] types {0.69 GB}
+[  128.0s]        45  [mult2] whole summand: min delta(x -> y_W) >= 0: True {0.69 GB}
+[  128.0s]         5  g_s with a run of length 4 (my word) idempotent: True {0.69 GB}
+# watchdog: exit 0 after 133 s, peak resident memory of the process tree 0.69 GB

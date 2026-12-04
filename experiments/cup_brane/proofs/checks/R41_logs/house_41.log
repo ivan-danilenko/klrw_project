@@ -1,0 +1,171 @@
+prediction file: modified 2026-12-04 00:11:06.225310, SHA-256 a5439d6eb57eabf43202f44eec60f298685035ad103cfc8a39d4d64c64f719ff
+script 41_aggregate.py    modified 2026-12-04 00:26:13.967779  SHA-256 b9e0d5c63c550380
+script 41_batch.py        modified 2026-12-04 00:16:04.387283  SHA-256 fa22ee5aa56a5ca6
+script 41_cert.py         modified 2026-12-04 00:16:28.919849  SHA-256 726eb7c4c3591e12
+script 41_controls.py     modified 2026-12-04 00:04:08.365663  SHA-256 c149d1778d6ad816
+script 41_cost_d6.py      modified 2026-12-04 00:50:48.865931  SHA-256 830a2bc678c4d3bc
+script 41_d2member.py     modified 2026-12-04 00:16:28.919590  SHA-256 473b4d16776512a1
+script 41_idem.py         modified 2026-12-04 00:00:16.136008  SHA-256 13429ee62e1492f9
+script 41_klrwtest.py     modified 2026-12-04 00:24:36.696393  SHA-256 f03240e832d39f51
+script 41_lib.py          modified 2026-12-04 00:04:52.685142  SHA-256 0e1a089095732ae8
+script 41_porttest.py     modified 2026-12-03 23:56:28.798870  SHA-256 596fab0d26c890c3
+   41_aggregate.py imports ['41_lib', 'importlib', 'json', 'os', 're', 'sys']
+   41_batch.py imports ['os', 'subprocess', 'sys', 'time']
+   41_cert.py imports ['41_lib', 'importlib', 'numpy', 'os', 'pickle', 'random', 'sys', 'time']
+   41_controls.py imports ['41_cert', '41_lib', 'importlib', 'numpy', 'os', 'random', 'sys']
+   41_cost_d6.py imports ['41_lib', 'importlib', 'os', 'random', 'sys', 'time']
+   41_d2member.py imports ['41_lib', 'importlib', 'os', 'sys', 'time']
+   41_idem.py imports ['41_cert', '41_lib', 'importlib', 'os', 'sys', 'time']
+   41_klrwtest.py imports ['39_klrw', '39_lib', '41_cert', '41_lib', 'importlib', 'os', 'random', 'sys']
+   41_lib.py imports ['R32_lib', 'gzip', 'hashlib', 'itertools', 'json', 'math', 'numpy', 'os', 'random', 'resource', 'sys', 'time']
+   41_porttest.py imports ['39_idem', '39_lib', '41_lib', 'importlib', 'numpy', 'os', 'random', 'sys']
+
+aggregate_A6_w3.log                                            start 02:01:42 | # watchdog: exit 0 after 10 s, pea | pred SHA yes | -
+batch_A6_w3_cert.log                                           start 00:17:21 | # watchdog: exit 0 after 6250 s, p | pred SHA no  | -
+batch_A6_w3_d2.log                                             start 00:17:21 | # watchdog: exit 0 after 290 s, pe | pred SHA no  | -
+cert_A5_w3_all.log                                             start 23:58:11 | # watchdog: exit 0 after 74 s, pea | pred SHA no  | 41_cert.py modified 00:16:28; 41_lib.py modified 00:04:52
+cert_A6_w3_0_100.log                                           start 00:17:21 | # watchdog: exit 0 after 245 s, pe | pred SHA yes | -
+cert_A6_w3_1000_1100.log                                       start 00:35:38 | # watchdog: exit 0 after 178 s, pe | pred SHA yes | -
+cert_A6_w3_100_200.log                                         start 00:21:26 | # watchdog: exit 0 after 187 s, pe | pred SHA yes | -
+cert_A6_w3_1100_1200.log                                       start 00:35:53 | # watchdog: exit 0 after 177 s, pe | pred SHA yes | -
+cert_A6_w3_1200_1300.log                                       start 00:38:38 | # watchdog: exit 0 after 196 s, pe | pred SHA yes | -
+cert_A6_w3_1300_1400.log                                       start 00:38:53 | # watchdog: exit 0 after 115 s, pe | pred SHA yes | -
+cert_A6_w3_1400_1500.log                                       start 00:40:53 | # watchdog: exit 0 after 156 s, pe | pred SHA yes | -
+cert_A6_w3_1500_1600.log                                       start 00:41:58 | # watchdog: exit 0 after 163 s, pe | pred SHA yes | -
+cert_A6_w3_1600_1700.log                                       start 00:43:34 | # watchdog: exit 0 after 271 s, pe | pred SHA yes | -
+cert_A6_w3_1700_1800.log                                       start 00:44:44 | # watchdog: exit 0 after 231 s, pe | pred SHA yes | -
+cert_A6_w3_1800_1900.log                                       start 00:48:09 | # watchdog: exit 0 after 149 s, pe | pred SHA yes | -
+cert_A6_w3_1900_2000.log                                       start 00:48:39 | # watchdog: exit 0 after 167 s, pe | pred SHA yes | -
+cert_A6_w3_2000_2100.log                                       start 00:50:39 | # watchdog: exit 0 after 227 s, pe | pred SHA yes | -
+cert_A6_w3_200_300.log                                         start 00:22:27 | # watchdog: exit 0 after 140 s, pe | pred SHA yes | -
+cert_A6_w3_2100_2200.log                                       start 00:51:29 | # watchdog: exit 0 after 187 s, pe | pred SHA yes | -
+cert_A6_w3_2200_2300.log                                       start 00:54:30 | # watchdog: exit 0 after 387 s, pe | pred SHA yes | -
+cert_A6_w3_2300_2400.log                                       start 00:54:40 | # watchdog: exit 0 after 333 s, pe | pred SHA yes | -
+cert_A6_w3_2400_2500.log                                       start 01:00:15 | # watchdog: exit 0 after 348 s, pe | pred SHA yes | -
+cert_A6_w3_2500_2600.log                                       start 01:00:55 | # watchdog: exit 0 after 230 s, pe | pred SHA yes | -
+cert_A6_w3_2600_2700.log                                       start 01:01:00 | # watchdog: exit 0 after 255 s, pe | pred SHA yes | -
+cert_A6_w3_2700_2800.log                                       start 01:02:15 | # watchdog: exit 0 after 237 s, pe | pred SHA yes | -
+cert_A6_w3_2800_2900.log                                       start 01:04:45 | # watchdog: exit 0 after 303 s, pe | pred SHA yes | -
+cert_A6_w3_2900_3000.log                                       start 01:05:16 | # watchdog: exit 0 after 159 s, pe | pred SHA yes | -
+cert_A6_w3_3000_3100.log                                       start 01:06:06 | # watchdog: exit 0 after 183 s, pe | pred SHA yes | -
+cert_A6_w3_300_400.log                                         start 00:24:37 | # watchdog: exit 0 after 150 s, pe | pred SHA yes | -
+cert_A6_w3_3100_3200.log                                       start 01:06:16 | # watchdog: exit 0 after 285 s, pe | pred SHA yes | -
+cert_A6_w3_3200_3300.log                                       start 01:07:56 | # watchdog: exit 0 after 302 s, pe | pred SHA yes | -
+cert_A6_w3_3300_3400.log                                       start 01:09:11 | # watchdog: exit 0 after 194 s, pe | pred SHA yes | -
+cert_A6_w3_3400_3500.log                                       start 01:09:51 | # watchdog: exit 0 after 144 s, pe | pred SHA yes | -
+cert_A6_w3_3500_3600.log                                       start 01:11:01 | # watchdog: exit 0 after 134 s, pe | pred SHA yes | -
+cert_A6_w3_3600_3700.log                                       start 01:12:16 | # watchdog: exit 0 after 138 s, pe | pred SHA yes | -
+cert_A6_w3_3700_3800.log                                       start 01:12:26 | # watchdog: exit 0 after 186 s, pe | pred SHA yes | -
+cert_A6_w3_3800_3900.log                                       start 01:13:01 | # watchdog: exit 0 after 228 s, pe | pred SHA yes | -
+cert_A6_w3_3900_4000.log                                       start 01:13:16 | # watchdog: exit 0 after 171 s, pe | pred SHA yes | -
+cert_A6_w3_4000_4100.log                                       start 01:14:36 | # watchdog: exit 0 after 180 s, pe | pred SHA yes | -
+cert_A6_w3_400_500.log                                         start 00:24:47 | # watchdog: exit 0 after 128 s, pe | pred SHA yes | -
+cert_A6_w3_4100_4200.log                                       start 01:15:37 | # watchdog: exit 0 after 121 s, pe | pred SHA yes | -
+cert_A6_w3_4200_4300.log                                       start 01:16:12 | # watchdog: exit 0 after 174 s, pe | pred SHA yes | -
+cert_A6_w3_4300_4400.log                                       start 01:16:52 | # watchdog: exit 0 after 167 s, pe | pred SHA yes | -
+cert_A6_w3_4400_4500.log                                       start 01:17:37 | # watchdog: exit 0 after 207 s, pe | pred SHA yes | -
+cert_A6_w3_4500_4600.log                                       start 01:17:42 | # watchdog: exit 0 after 200 s, pe | pred SHA yes | -
+cert_A6_w3_4600_4700.log                                       start 01:19:07 | # watchdog: exit 0 after 257 s, pe | pred SHA yes | -
+cert_A6_w3_4700_4800.log                                       start 01:19:42 | # watchdog: exit 0 after 215 s, pe | pred SHA yes | -
+cert_A6_w3_4800_4900.log                                       start 01:21:02 | # watchdog: exit 0 after 134 s, pe | pred SHA yes | -
+cert_A6_w3_4900_5000.log                                       start 01:21:07 | # watchdog: exit 0 after 134 s, pe | pred SHA yes | -
+cert_A6_w3_5000_5100.log                                       start 01:23:17 | # watchdog: exit 0 after 187 s, pe | pred SHA yes | -
+cert_A6_w3_500_600.log                                         start 00:26:57 | # watchdog: exit 0 after 262 s, pe | pred SHA yes | -
+cert_A6_w3_5100_5200.log                                       start 01:23:17 | # watchdog: exit 0 after 185 s, pe | pred SHA yes | -
+cert_A6_w3_5200_5300.log                                       start 01:23:22 | # watchdog: exit 0 after 215 s, pe | pred SHA yes | -
+cert_A6_w3_5300_5400.log                                       start 01:23:27 | # watchdog: exit 0 after 166 s, pe | pred SHA yes | -
+cert_A6_w3_5400_5500.log                                       start 01:26:18 | # watchdog: exit 0 after 247 s, pe | pred SHA yes | -
+cert_A6_w3_5500_5600.log                                       start 01:26:28 | # watchdog: exit 0 after 185 s, pe | pred SHA yes | -
+cert_A6_w3_5600_5700.log                                       start 01:26:28 | # watchdog: exit 0 after 140 s, pe | pred SHA yes | -
+cert_A6_w3_5700_5800.log                                       start 01:27:03 | # watchdog: exit 0 after 161 s, pe | pred SHA yes | -
+cert_A6_w3_5800_5900.log                                       start 01:28:48 | # watchdog: exit 0 after 164 s, pe | pred SHA yes | -
+cert_A6_w3_5900_6000.log                                       start 01:29:33 | # watchdog: exit 0 after 212 s, pe | pred SHA yes | -
+cert_A6_w3_6000_6100.log                                       start 01:29:48 | # watchdog: exit 0 after 220 s, pe | pred SHA yes | -
+cert_A6_w3_600_700.log                                         start 00:27:12 | # watchdog: exit 0 after 171 s, pe | pred SHA yes | -
+cert_A6_w3_6100_6200.log                                       start 01:30:28 | # watchdog: exit 0 after 338 s, pe | pred SHA yes | -
+cert_A6_w3_6200_6300.log                                       start 01:31:33 | # watchdog: exit 0 after 205 s, pe | pred SHA yes | -
+cert_A6_w3_6300_6400.log                                       start 01:33:08 | # watchdog: exit 0 after 206 s, pe | pred SHA yes | -
+cert_A6_w3_6400_6500.log                                       start 01:33:28 | # watchdog: exit 0 after 293 s, pe | pred SHA yes | -
+cert_A6_w3_6500_6600.log                                       start 01:34:59 | # watchdog: exit 0 after 219 s, pe | pred SHA yes | -
+cert_A6_w3_6600_6636.log                                       start 01:36:09 | # watchdog: exit 0 after 115 s, pe | pred SHA yes | -
+cert_A6_w3_6636_6686.log                                       start 01:36:39 | # watchdog: exit 0 after 124 s, pe | pred SHA yes | -
+cert_A6_w3_6686_6736.log                                       start 01:38:04 | # watchdog: exit 0 after 152 s, pe | pred SHA yes | -
+cert_A6_w3_6736_6786.log                                       start 01:38:24 | # watchdog: exit 0 after 94 s, pea | pred SHA yes | -
+cert_A6_w3_6786_6836.log                                       start 01:38:39 | # watchdog: exit 0 after 272 s, pe | pred SHA yes | -
+cert_A6_w3_6836_6886.log                                       start 01:38:44 | # watchdog: exit 0 after 272 s, pe | pred SHA yes | -
+cert_A6_w3_6886_6936.log                                       start 01:39:59 | # watchdog: exit 0 after 214 s, pe | pred SHA yes | -
+cert_A6_w3_6936_6986.log                                       start 01:40:39 | # watchdog: exit 0 after 317 s, pe | pred SHA yes | -
+cert_A6_w3_6986_7036.log                                       start 01:43:14 | # watchdog: exit 0 after 233 s, pe | pred SHA yes | -
+cert_A6_w3_700_800.log                                         start 00:30:07 | # watchdog: exit 0 after 326 s, pe | pred SHA yes | -
+cert_A6_w3_7036_7086.log                                       start 01:43:19 | # watchdog: exit 0 after 238 s, pe | pred SHA yes | -
+cert_A6_w3_7086_7136.log                                       start 01:43:34 | # watchdog: exit 0 after 112 s, pe | pred SHA yes | -
+cert_A6_w3_7136_7186.log                                       start 01:45:30 | # watchdog: exit 0 after 99 s, pea | pred SHA yes | -
+cert_A6_w3_7186_7236.log                                       start 01:46:00 | # watchdog: exit 0 after 220 s, pe | pred SHA yes | -
+cert_A6_w3_7236_7286.log                                       start 01:47:10 | # watchdog: exit 0 after 208 s, pe | pred SHA yes | -
+cert_A6_w3_7286_7336.log                                       start 01:47:10 | # watchdog: exit 0 after 320 s, pe | pred SHA yes | -
+cert_A6_w3_7336_7386.log                                       start 01:47:20 | # watchdog: exit 0 after 117 s, pe | pred SHA yes | -
+cert_A6_w3_7386_7436.log                                       start 01:49:20 | # watchdog: exit 0 after 152 s, pe | pred SHA yes | -
+cert_A6_w3_7436_7486.log                                       start 01:49:40 | # watchdog: exit 0 after 252 s, pe | pred SHA yes | -
+cert_A6_w3_7486_7536.log                                       start 01:50:40 | # watchdog: exit 0 after 195 s, pe | pred SHA yes | -
+cert_A6_w3_7536_7586.log                                       start 01:51:55 | # watchdog: exit 0 after 295 s, pe | pred SHA yes | -
+cert_A6_w3_7586_7636.log                                       start 01:52:30 | # watchdog: exit 0 after 103 s, pe | pred SHA yes | -
+cert_A6_w3_7636_7686.log                                       start 01:53:55 | # watchdog: exit 0 after 129 s, pe | pred SHA yes | -
+cert_A6_w3_7686_7736.log                                       start 01:53:55 | # watchdog: exit 0 after 200 s, pe | pred SHA yes | -
+cert_A6_w3_7736_7786.log                                       start 01:54:16 | # watchdog: exit 0 after 270 s, pe | pred SHA yes | -
+cert_A6_w3_7786_7836.log                                       start 01:56:06 | # watchdog: exit 0 after 196 s, pe | pred SHA yes | -
+cert_A6_w3_7836_7886.log                                       start 01:56:51 | # watchdog: exit 0 after 270 s, pe | pred SHA yes | -
+cert_A6_w3_7886_7914.log                                       start 01:57:16 | # watchdog: exit 0 after 117 s, pe | pred SHA yes | -
+cert_A6_w3_800_900.log                                         start 00:31:22 | # watchdog: exit 0 after 154 s, pe | pred SHA yes | -
+cert_A6_w3_900_1000.log                                        start 00:33:58 | # watchdog: exit 0 after 114 s, pe | pred SHA yes | -
+cert_A6_w3_ctl_flip_2000_2002.log                              start 00:14:59 | # watchdog: exit 0 after 12 s, pea | pred SHA no  | 41_cert.py modified 00:16:28
+cert_A6_w3_ctl_plusP_6640_6642.log                             start 00:15:24 | # watchdog: exit 0 after 15 s, pea | pred SHA no  | 41_cert.py modified 00:16:28
+cert_D5_w5_all_R31stored.log                                   start 23:58:11 | # watchdog: exit 0 after 248 s, pe | pred SHA no  | 41_cert.py modified 00:16:28; 41_lib.py modified 00:04:52
+controls_A5_w3_0_200.log                                       start 00:13:24 | # watchdog: exit 0 after 14 s, pea | pred SHA no  | 41_cert.py modified 00:16:28
+controls_A6_w3_2000_2040.log                                   start 00:14:00 | # watchdog: exit 0 after 163 s, pe | pred SHA no  | 41_cert.py modified 00:16:28
+cost_d6.log                                                    start 00:40:16 | # watchdog: exit 0 after 573 s, pe | pred SHA no  | 41_cost_d6.py modified 00:50:48
+cost_d6_diag.log                                               start 00:50:55 | # watchdog: exit 0 after 667 s, pe | pred SHA no  | -
+cost_d6_v1_middles_from_one_arrow_direction_only.log           start 00:33:16 | # watchdog: exit 0 after 360 s, pe | pred SHA no  | 41_cost_d6.py modified 00:50:48
+d2member_A5_w3_all.log                                         start 00:16:34 | # watchdog: exit 0 after 8 s, peak | pred SHA no  | -
+d2member_A6_w3_0_2000.log                                      start 00:17:21 | # watchdog: exit 0 after 70 s, pea | pred SHA no  | -
+d2member_A6_w3_2000_4000.log                                   start 00:18:31 | # watchdog: exit 0 after 71 s, pea | pred SHA no  | -
+d2member_A6_w3_4000_6000.log                                   start 00:19:46 | # watchdog: exit 0 after 86 s, pea | pred SHA no  | -
+d2member_A6_w3_6000_7914.log                                   start 00:21:16 | # watchdog: exit 0 after 46 s, pea | pred SHA no  | -
+d2member_A6_w3_ctl_double_500_600.log                          start 00:32:55 | # watchdog: exit 0 after 15 s, pea | pred SHA no  | -
+idem_A6_w3_A1.log                                              start 00:00:22 | # watchdog: exit 0 after 407 s, pe | pred SHA no  | 41_lib.py modified 00:04:52; 41_cert.py modified 00:16:28
+idem_A6_w3_A1_ctl_lam.log                                      start 00:32:50 | # watchdog: exit 0 after 2 s, peak | pred SHA no  | -
+idem_A6_w3_B8.log                                              start 00:32:41 | # watchdog: exit 0 after 5 s, peak | pred SHA no  | -
+idem_A6_w3_B8_part7000.log                                     start 00:08:32 | # watchdog: exit 0 after 658 s, pe | pred SHA no  | 41_cert.py modified 00:16:28
+idem_A6_w3_B8_part7400.log                                     start 00:08:32 | # watchdog: exit 0 after 1440 s, p | pred SHA no  | 41_cert.py modified 00:16:28
+idem_A6_w3_B8_v1_stopped_by_me_slow_rank_check.log             start 00:00:22 | NO WATCHDOG LINE: [  148.6s]   150 | pred SHA no  | 41_lib.py modified 00:04:52; 41_cert.py modified 00:16:28
+idem_A6_w3_B8_v2_stopped_by_me_overlapped_parts_7000_7914.log  start 00:04:58 | # watchdog: exit -15 after 482 s,  | pred SHA no  | 41_cert.py modified 00:16:28
+klrwtest_A5_w3.log                                             start 00:02:46 | # watchdog: exit 0 after 35 s, pea | pred SHA no  | 41_klrwtest.py modified 00:24:36; 41_lib.py modified 00:04:52
+klrwtest_A5_w3_v1_no_diagonal_blocks_sampled.log               start 00:01:49 | # watchdog: exit 0 after 11 s, pea | pred SHA no  | 41_klrwtest.py modified 00:24:36; 41_lib.py modified 00:04:52
+klrwtest_A6_w3.log                                             start 00:24:48 | # watchdog: exit 0 after 2092 s, p | pred SHA no  | -
+klrwtest_A6_w3_v1_no_diagonal_blocks_sampled.log               start 00:22:33 | # watchdog: exit 0 after 63 s, pea | pred SHA no  | 41_klrwtest.py modified 00:24:36
+porttest_A6_w3.log                                             start 00:13:15 | # watchdog: exit 0 after 66 s, pea | pred SHA no  | -
+
+logs whose script (or an imported 41_ module) was modified after the log started: 16
+    ('cert_A5_w3_all.log', ['41_cert.py modified 00:16:28', '41_lib.py modified 00:04:52'])
+    ('cert_A6_w3_ctl_flip_2000_2002.log', ['41_cert.py modified 00:16:28'])
+    ('cert_A6_w3_ctl_plusP_6640_6642.log', ['41_cert.py modified 00:16:28'])
+    ('cert_D5_w5_all_R31stored.log', ['41_cert.py modified 00:16:28', '41_lib.py modified 00:04:52'])
+    ('controls_A5_w3_0_200.log', ['41_cert.py modified 00:16:28'])
+    ('controls_A6_w3_2000_2040.log', ['41_cert.py modified 00:16:28'])
+    ('cost_d6.log', ['41_cost_d6.py modified 00:50:48'])
+    ('cost_d6_v1_middles_from_one_arrow_direction_only.log', ['41_cost_d6.py modified 00:50:48'])
+    ('idem_A6_w3_A1.log', ['41_lib.py modified 00:04:52', '41_cert.py modified 00:16:28'])
+    ('idem_A6_w3_B8_part7000.log', ['41_cert.py modified 00:16:28'])
+    ('idem_A6_w3_B8_part7400.log', ['41_cert.py modified 00:16:28'])
+    ('idem_A6_w3_B8_v1_stopped_by_me_slow_rank_check.log', ['41_lib.py modified 00:04:52', '41_cert.py modified 00:16:28'])
+    ('idem_A6_w3_B8_v2_stopped_by_me_overlapped_parts_7000_7914.log', ['41_cert.py modified 00:16:28'])
+    ('klrwtest_A5_w3.log', ['41_klrwtest.py modified 00:24:36', '41_lib.py modified 00:04:52'])
+    ('klrwtest_A5_w3_v1_no_diagonal_blocks_sampled.log', ['41_klrwtest.py modified 00:24:36', '41_lib.py modified 00:04:52'])
+    ('klrwtest_A6_w3_v1_no_diagonal_blocks_sampled.log', ['41_klrwtest.py modified 00:24:36'])
+
+$ git log --format=%h %ad %s --date=iso ...
+8ab99be 2026-12-04 02:06:08 -0800 Cup brane proofs: fronts 41 and 42 handed back - 41: an exact certificate (exact evaluation at finitely many integer
+88c7b98 2026-12-04 01:10:01 -0800 Cup brane proofs: work in progress of referee R39 and fronts 41 (exact certificate: lemma written, decisive run on s
+2be522c 2026-12-04 00:15:16 -0800 Cup brane proofs: 35 repaired after referee R35b - all 9 items applied (tags, citations, the scalar depends on the s
+127a171 2026-12-04 00:06:32 -0800 Cup brane proofs: referee report R35b on the unrefereed section of 35 - no mathematical error; Lemma 35.2'' and Theo
+$ git status --short -- ...
+

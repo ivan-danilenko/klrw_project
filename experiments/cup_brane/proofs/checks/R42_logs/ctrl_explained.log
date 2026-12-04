@@ -1,0 +1,27 @@
+Fri Dec  4 02:36:47 PST 2026
+group main part 0/2:
+      28  [C] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+       3  [C] control vacuous (e_j in the row space: the 2-path through middle j is 0): True
+      18  [W] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+       4  [W] control vacuous (e_j in the row space: the 2-path through middle j is 0): True
+group main part 1/2:
+      28  [C] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+       5  [C] control vacuous (e_j in the row space: the 2-path through middle j is 0): True
+      18  [W] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+       6  [W] control vacuous (e_j in the row space: the 2-path through middle j is 0): True
+group D part 0/2:
+       5  [D] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+group D part 1/2:
+       5  [D] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+group S part 0/2:
+       3  [S] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+group S part 1/2:
+       3  [S] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+group main part 0/1:
+       8  [C] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+       6  [W] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+       1  [W] control vacuous (e_j in the row space: the 2-path through middle j is 0): True
+group D part 0/1:
+       2  [D] control vacuous (e_j in the row space: the 2-path through middle j is 0): False
+group S part 0/1:
+       1  [S] control vacuous (e_j in the row space: the 2-path through middle j is 0): False

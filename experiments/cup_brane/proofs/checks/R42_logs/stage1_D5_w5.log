@@ -1,0 +1,12 @@
+# watchdog: python3 proofs/checks/R42_stage1.py proofs/checks/42_data/rel_D5_w5_vsR31.json.gz proofs/checks/R31_data/rel_D5_w5.json.gz | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 02:20:58
+prediction file SHA-256 a96205235c31c4a9ac06eb7bed633479552de34ef924ec7cad8976739cc6ed9c
+RESULT rel_D5_w5_vsR31.json.gz vs rel_D5_w5.json.gz:
+     138220  42 output blocks
+          0  42 output blocks NOT in the stored file
+        300  control (one stored coefficient + 1) detected: True
+      12594  kind C: row spaces equal over Q: True
+       1554  kind D: row spaces equal over Q: True
+     124072  kind W: row spaces equal over Q: True
+          0  stored blocks MISSING from 42's output
+     138220  stored blocks with first type in 42's list
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.41 GB

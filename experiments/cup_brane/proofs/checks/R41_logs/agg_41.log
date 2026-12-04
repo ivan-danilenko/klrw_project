@@ -1,0 +1,49 @@
+# watchdog: python3 proofs/checks/R41_agg.py A6_w3 proofs/checks/41_data/jobs_A6_w3.txt proofs/checks/41_data/pred_41_A6_w3.txt | mem limit 5.0 GB | timeout 3600 s | start 2026-12-04 03:20:54
+[    0.0s] prediction file proofs/checks/41_data/pred_41_A6_w3.txt SHA-256 a5439d6eb57eabf43202f44eec60f298685035ad103cfc8a39d4d64c64f719ff; relation file SHA-256 9253d5c9806be7d6825badde0fe12c12a14c21540f394e92046393c9c7f44854 {0.04 GB}
+[   16.8s] types of the stored relation coefficients: {'str': 2578079} {2.44 GB}
+[   17.5s] first chunk started 2026-12-04 00:17:21 (cert_A6_w3_0_100.log), last chunk started 2026-12-04 01:57:16 (cert_A6_w3_7886_7914.log) {2.48 GB}
+[   17.5s] RESULT recount of 41's decisive run (93 chunks): {2.48 GB}
+[   17.5s]      2418982  2-paths (my recomputation) {2.48 GB}
+[   17.5s]            1  39's c2 = R39's c2 (all keys) {2.48 GB}
+[   17.5s]            0  blocks seen twice or more {2.48 GB}
+[   17.5s]       822008  c2 entries (non-zero) {2.48 GB}
+[   17.5s]            0  c2 entries that are not blocks {2.48 GB}
+[   17.5s]           93  chunk logs ending '# watchdog: exit 0' {2.48 GB}
+[   17.5s]           93  chunk logs whose header command = the job file's {2.48 GB}
+[   17.5s]           93  chunk logs with 'NOT CERTIFIED: 0 blocks' {2.48 GB}
+[   17.5s]           93  chunk logs with the current relation file SHA-256 {2.48 GB}
+[   17.5s]           93  chunk logs with the prediction SHA-256 {2.48 GB}
+[   17.5s]           93  chunk outputs with fails = [] {2.48 GB}
+[   17.5s]           93  chunk outputs with the current relation SHA-256 {2.48 GB}
+[   17.5s]           93  chunk outputs with the right range {2.48 GB}
+[   17.5s]            1  first types covered exactly once {2.48 GB}
+[   17.5s]       304292  kind C {2.48 GB}
+[   17.5s]       598072  kind C: 2-paths {2.48 GB}
+[   17.5s]        84246  kind C: b = 0 {2.48 GB}
+[   17.5s]       323816  kind C: relation rows {2.48 GB}
+[   17.5s]         1278  kind Cdiag {2.48 GB}
+[   17.5s]        18846  kind Cdiag: 2-paths {2.48 GB}
+[   17.5s]            0  kind Cdiag: b = 0 {2.48 GB}
+[   17.5s]         3566  kind Cdiag: relation rows {2.48 GB}
+[   17.5s]         6636  kind D {2.48 GB}
+[   17.5s]       113294  kind D: 2-paths {2.48 GB}
+[   17.5s]            0  kind D: b = 0 {2.48 GB}
+[   17.5s]        28787  kind D: relation rows {2.48 GB}
+[   17.5s]       803294  kind W {2.48 GB}
+[   17.5s]      1688770  kind W: 2-paths {2.48 GB}
+[   17.5s]       209246  kind W: b = 0 {2.48 GB}
+[   17.5s]       919034  kind W: relation rows {2.48 GB}
+[   17.5s]            1  middles of every key = my recomputed middles {2.48 GB}
+[   17.5s]      1115500  pairs joined by a 2-path (my recomputation from the arrow list) {2.48 GB}
+[   17.5s]            1  pairs joined by a 2-path = relation-file keys {2.48 GB}
+[   17.5s]            0  rank bound > b {2.48 GB}
+[   17.5s]      1115500  records {2.48 GB}
+[   17.5s]      1115500  records fully consistent {2.48 GB}
+[   17.5s]      1115500  records inside the chunk's range {2.48 GB}
+[   17.5s]            0  relation coefficients stored as float {2.48 GB}
+[   17.5s]      1115500  relation-file keys {2.48 GB}
+[   17.5s]            0  relation-file keys missing from the records {2.48 GB}
+[   17.5s]      1275203  sum (n - b) {2.48 GB}
+[   17.5s]      1115500  sum of 'blocks' over the chunk logs' RESULT lines {2.48 GB}
+[   17.5s]      1143779  sum of c2 {2.48 GB}
+# watchdog: exit 0 after 18 s, peak resident memory of the process tree 2.44 GB

@@ -1,0 +1,27 @@
+# watchdog: python3 proofs/checks/R41_idem.py A6_w3 --ctl 5 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 02:24:13
+[    1.4s] A6_w3: idem file SHA-256 b085887c13220fc1c09fc7444231e1e6c91b04c2a3f1fa06d40245c9cf7e01e2; my value sets (seed 4141043): [{1: [-11], 2: [35, -24], 3: [56, -28, 46], 4: [9, -6, -3], 5: [-58, -25], 6: [-33]}, {1: [-11], 2: [52, -57], 3: [2, 37, -21], 4: [38, -10, 60], 5: [3, -51], 6: [-21]}, {1: [0], 2: [15, -42], 3: [52, 18, -46], 4: [6, -33, 44], 5: [-24, -10], 6: [40]}, {1: [-26], 2: [40, 19], 3: [-25, -55, -39], 4: [58, -43, 57], 5: [-5, 57], 6: [34]}] {0.51 GB}
+[   31.5s]   100 / 1278 complements (30 s); failed so far 0 {0.51 GB}
+[   87.1s]   200 / 1278 complements (86 s); failed so far 0 {0.51 GB}
+[  156.6s]   300 / 1278 complements (155 s); failed so far 0 {0.51 GB}
+[  280.9s]   400 / 1278 complements (279 s); failed so far 0 {0.51 GB}
+[  385.4s]   500 / 1278 complements (384 s); failed so far 0 {0.51 GB}
+[  466.2s]   600 / 1278 complements (465 s); failed so far 0 {0.51 GB}
+[  527.9s]   700 / 1278 complements (527 s); failed so far 0 {0.51 GB}
+[  567.1s]   800 / 1278 complements (566 s); failed so far 0 {0.51 GB}
+[  703.0s]   900 / 1278 complements (702 s); failed so far 0 {0.51 GB}
+[  830.2s]   1000 / 1278 complements (829 s); failed so far 0 {0.51 GB}
+[  919.2s]   1100 / 1278 complements (918 s); failed so far 0 {0.51 GB}
+[ 1023.2s]   1200 / 1278 complements (1022 s); failed so far 0 {0.51 GB}
+[ 1099.0s]   1278 / 1278 complements (1098 s); failed so far 0 {0.51 GB}
+[ 1099.0s] RESULT A6_w3 complement idempotents 0..7914 (1278 types), own engine: {0.51 GB}
+[ 1099.0s]      1278  (H1) identity of 26's combinations: True {0.51 GB}
+[ 1099.0s]         5  CONTROL lambda negated: G^2 != G detected: True {0.51 GB}
+[ 1099.0s]      1278  G_T != 0: True {0.51 GB}
+[ 1099.0s]      1278  G_T != g_x: True {0.51 GB}
+[ 1099.0s]      1278  G_T^2 = G_T exactly at the points: True {0.51 GB}
+[ 1099.0s]      1278  b_W a_W = lambda_W g_W exactly, every summand: True {0.51 GB}
+[ 1099.0s]      1278  evaluation injective on (g_xAg_x)_0 (rank = dim): True {0.51 GB}
+[ 1099.0s]      1278  no delta < 0 self coset; dim (g_xAg_x)_0 = 1 + #summands: True {0.51 GB}
+[ 1099.0s]    lambda values: {'-1': 5020, '1': 4942} (total 9962) {0.51 GB}
+[ 1099.0s] types with a failed check: 0 [] {0.51 GB}
+# watchdog: exit 0 after 1099 s, peak resident memory of the process tree 0.50 GB

@@ -1,0 +1,18 @@
+# watchdog: python3 proofs/checks/R42_smokecmp.py proofs/checks/R42_data/smoke_rel.json.gz | mem limit 4.0 GB | timeout 1800 s | start 2026-12-04 03:02:18
+time over 100 common first types: smoke 1520 s, pilot repaired 1612 s, ratio 0.94
+RESULT smoke run vs repaired pilot:
+      61879  arrow cosets equal where both runs chose one: True
+       5699  idempotent gamma equal: True
+      18048  kind C: row spaces equal over Q: True
+      18048  kind C: smoke certificate holds: True
+         53  kind D: row spaces equal over Q: True
+         53  kind D: smoke idsame and #rows = k - bfull: True
+         37  kind S: row spaces equal over Q: True
+         37  kind S: smoke certificate holds: True
+      13892  kind W: row spaces equal over Q: True
+          0  pilot blocks MISSING in the smoke run
+      32030  pilot blocks of these first types
+      32030  smoke blocks
+          0  smoke blocks NOT in the pilot
+          1  smoke run statistics with a failure word: 0
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

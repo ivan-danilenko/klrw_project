@@ -1,0 +1,12 @@
+# watchdog: python3 proofs/checks/R42_kpos.py | mem limit 3.0 GB | timeout 600 s | start 2026-12-04 02:44:38
+K > 0 types: 14 [32930, 32931, 32932, 32933, 32934, 32935, 32936, 32937, 32942, 32943, 32944, 32945, 32946, 32947]
+      9576078  blocks
+      4725736  blocks C
+        22764  blocks D
+      4827578  blocks W
+       105868  skipped
+        64753  skipped C
+          631  skipped D
+        40484  skipped W
+skipped fraction: 1.1055 %
+# watchdog: exit 0 after 10 s, peak resident memory of the process tree 0.36 GB

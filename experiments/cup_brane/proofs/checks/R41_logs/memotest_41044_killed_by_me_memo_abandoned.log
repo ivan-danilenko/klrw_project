@@ -1,0 +1,2 @@
+# watchdog: python3 proofs/checks/R41_memotest.py A6_w3 proofs/checks/R41_data/sample_memotest_41044.json.gz 40 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-04 03:04:39
+# watchdog: exit -15 after 913 s, peak resident memory of the process tree 0.93 GB

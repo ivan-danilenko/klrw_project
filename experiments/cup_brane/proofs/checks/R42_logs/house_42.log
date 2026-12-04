@@ -1,0 +1,73 @@
+42 scripts, modification times:
+   12-04 00:57:35  42_cartan.py
+   12-03 23:48:43  42_count.py
+   12-03 23:55:23  42_decomp.py
+   12-04 01:00:38  42_idem.py
+   12-04 01:48:50  42_klrw.py
+   12-04 00:37:03  42_lib.py
+   12-04 01:47:48  42_prod.py
+   12-04 01:09:37  42_recut.py
+   12-04 01:41:53  42_rel.py
+   12-04 00:37:32  42_selftest.py
+   12-04 00:05:05  42_time.py
+
+log | start | last line | 42 scripts run (with imports) | of these modified AFTER the start | prediction
+cartan_D6_w6_calib_compl100.log | 00:58:27 | exit 0 | 42_cartan.py,42_lib.py | - | 
+cartan_D6_w6_pilot.log | 00:16:31 | exit 0 | 42_cartan.py,42_lib.py | 42_cartan.py,42_lib.py | 
+count_D6_w6.log | - | NO WATCHDOG LINE | - | - | 
+decomp_D6_w6.log | 23:55:32 | exit 0 | 42_decomp.py | - | 
+idem_A5_w3_stored.log | 00:11:09 | exit 0 | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_A6_w3_vs39.log | 00:11:09 | exit 0 | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_D5_w5_stored.log | 00:11:11 | exit 0 | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_D6_w6_pilotset_a.log | 00:42:28 | exit 0 | 42_idem.py,42_lib.py | 42_idem.py | 
+idem_D6_w6_pilotset_a_STOPPED_by_me_memory_near_limit.log | 00:33:05 | # watchdog: exit -15 after 559 s, peak r | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_D6_w6_pilotset_a_STOPPED_by_me_slow_projection.log | 00:29:09 | # watchdog: exit -15 after 233 s, peak r | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_D6_w6_pilotset_b.log | 00:42:28 | exit 0 | 42_idem.py,42_lib.py | 42_idem.py | 
+idem_D6_w6_pilotset_b_STOPPED_by_me_memory_near_limit.log | 00:33:05 | # watchdog: exit -15 after 559 s, peak r | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_D6_w6_pilotset_b_STOPPED_by_me_slow_projection.log | 00:29:09 | # watchdog: exit -15 after 233 s, peak r | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+idem_D6_w6_sample.log | 00:11:14 | exit 0 | 42_idem.py,42_lib.py | 42_idem.py,42_lib.py | 
+klrw_idem_D6_w6.log | 00:19:12 | exit 0 | 42_klrw.py,42_lib.py | 42_klrw.py,42_lib.py | 
+klrw_idem_D6_w6_weakcontrol.log | 00:18:13 | exit 0 | 42_klrw.py,42_lib.py | 42_klrw.py,42_lib.py | 
+klrw_pp_D6_w6.log | 00:00:46 | exit 0 | 42_klrw.py,42_lib.py | 42_klrw.py,42_lib.py | 
+klrw_rel_D6_w6_pilot.log | 01:47:00 | exit 0 | 42_klrw.py,42_lib.py | 42_klrw.py | 
+klrw_rel_D6_w6_pilotS.log | 01:48:50 | exit 0 | 42_klrw.py,42_lib.py | 42_klrw.py | 
+klrw_rel_D6_w6_pilot_FAILED_recursion.log | 01:43:05 | # watchdog: exit 1 after 208 s, peak res | 42_klrw.py,42_lib.py | 42_klrw.py | 
+klrw_run4_D6_w6.log | 23:57:47 | exit 0 | 42_klrw.py,42_lib.py | 42_klrw.py,42_lib.py | 
+prof_132.log | 00:26:56 | exit 0 | - | - | 
+recut_D6_w6.log | 01:07:24 | exit 0 | 42_lib.py,42_recut.py | 42_recut.py | 
+recut_D6_w6_all.log | 01:09:41 | exit 0 | 42_lib.py,42_recut.py | - | 
+recut_D6_w6_first_nodiag.log | 01:05:44 | exit 0 | 42_lib.py,42_recut.py | 42_recut.py | 
+rel_A5_w3_all_final.log | 00:49:49 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_idem.py,42_rel.py | 
+rel_A5_w3_all_handback.log | 01:55:14 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | - | 
+rel_A6_w3_vs39.log | 00:14:00 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_idem.py,42_lib.py,42_rel.py | 
+rel_D5_w5_vsR31.log | 00:33:26 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_idem.py,42_lib.py,42_rel.py | 
+rel_D6_w1_vs36.log | 00:40:19 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_idem.py,42_rel.py | 
+rel_D6_w1_vs36_Q4.log | 01:40:58 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_rel.py | 
+rel_D6_w1_vs36_Q4_QD8.log | 01:40:58 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_rel.py | 
+rel_D6_w6_pilot0.log | 01:26:29 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_rel.py | pred before start: True
+rel_D6_w6_pilot1.log | 01:26:29 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_rel.py | pred before start: True
+rel_D6_w6_pilot2.log | 01:29:03 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_rel.py | pred before start: True
+rel_D6_w6_pilotD.log | 01:41:19 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | 42_rel.py | 
+rel_D6_w6_pilotS.log | 01:43:01 | exit 0 | 42_idem.py,42_lib.py,42_rel.py | - | 
+rel_D6_w6_pilot_FAILED_namebug.log | 00:19:54 | # watchdog: exit 1 after 7 s, peak resid | 42_idem.py,42_lib.py,42_rel.py | 42_idem.py,42_lib.py,42_rel.py | pred before start: True
+rel_D6_w6_pilot_KILLED_mem4GB.log | 00:20:40 | # watchdog: KILLED: resident memory 4.29 | 42_idem.py,42_lib.py,42_rel.py | 42_idem.py,42_lib.py,42_rel.py | pred before start: True
+selftest_A5_w3.log | 00:08:54 | exit 0 | 42_lib.py,42_selftest.py | 42_lib.py,42_selftest.py | 
+selftest_A6_w3.log | 00:08:56 | exit 0 | 42_lib.py,42_selftest.py | 42_lib.py,42_selftest.py | 
+selftest_D5_w5.log | 00:08:54 | exit 0 | 42_lib.py,42_selftest.py | 42_lib.py,42_selftest.py | 
+selftest_D6_w6.log | 23:52:26 | exit 0 | 42_lib.py,42_selftest.py | 42_lib.py,42_selftest.py | 
+selftest_cosets_A6_w3.log | - | NO WATCHDOG LINE | - | - | 
+selftest_cosets_D6_w6.log | - | NO WATCHDOG LINE | - | - | 
+time_D6_w6_whole.log | 00:05:27 | exit 0 | 42_lib.py,42_time.py | 42_lib.py | 
+
+logs not ending with '# watchdog: exit 0': 10 of 46
+   count_D6_w6.log: NO WATCHDOG LINE
+   idem_D6_w6_pilotset_a_STOPPED_by_me_memory_near_limit.log: # watchdog: exit -15 after 559 s, peak r
+   idem_D6_w6_pilotset_a_STOPPED_by_me_slow_projection.log: # watchdog: exit -15 after 233 s, peak r
+   idem_D6_w6_pilotset_b_STOPPED_by_me_memory_near_limit.log: # watchdog: exit -15 after 559 s, peak r
+   idem_D6_w6_pilotset_b_STOPPED_by_me_slow_projection.log: # watchdog: exit -15 after 233 s, peak r
+   klrw_rel_D6_w6_pilot_FAILED_recursion.log: # watchdog: exit 1 after 208 s, peak res
+   rel_D6_w6_pilot_FAILED_namebug.log: # watchdog: exit 1 after 7 s, peak resid
+   rel_D6_w6_pilot_KILLED_mem4GB.log: # watchdog: KILLED: resident memory 4.29
+   selftest_cosets_A6_w3.log: NO WATCHDOG LINE
+   selftest_cosets_D6_w6.log: NO WATCHDOG LINE
+logs whose scripts changed after their start: 37
