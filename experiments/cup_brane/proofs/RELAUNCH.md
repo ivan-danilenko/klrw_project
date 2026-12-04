@@ -126,7 +126,9 @@ minimal resolution of the cup at parameters 1, modulo (1) the family hypotheses 
 26 Thm 26.12, 40 Thm 40.1, (2) the classes of the complement modules by 39 §6 (A′), (3) 41's engine at values nobody
 else computed; no mathematical error; 10 repair items (citations, provenance of pickles, parameters section).
 **Fixer for 41 started 04:37** (edits `41_exact_certificate.md`; enters the result in `39_sl7_w3.md` with marks
-"[after R41]"; at most one sentence in 40; one process, 2 GB). When it hands back: check, STATUS rows 39 and 41, commit.
+"[after R41]"; at most one sentence in 40; one process, 2 GB). **It handed back 04:54**: all 10 items applied, the
+result entered in 39 (§0, §4′, §6, §7) and in 40 §4.4 (one sentence); STATUS rows 39 and 41 updated. Front 41 and
+`sl_7 ω_3` are closed for now; nothing of it is running.
 **Fixer for 42 handed back 2026-12-04 04:36** (STATUS row 42; 42 §5.5–5.8; code committed as `a2b307c`): repairs 1, 2,
 3, 6, 7, 9–12 applied, 4 in part; open (42 §5.8): exact certificate of the 10 170 idempotents, arrow cosets equal
 across chunks at the merge, the 14 types with K > 0. Relation chunks are now cut by a memory budget: 659 cartan

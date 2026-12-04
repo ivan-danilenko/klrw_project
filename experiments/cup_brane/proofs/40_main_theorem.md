@@ -1052,6 +1052,12 @@ without complements and `D_6 ω_1` are of form (W); `sl_6 ω_3` and `D_5 ω_5` h
 *Terms only* (no complex): `sl_7 ω_3` (7914 types, 191 770 summands; 26 §10.2, not reproduced), `D_6 ω_6` (32 948 types,
 1 666 274 summands; 29 §6.1, partly reproduced). *Nothing computed*: `E_6 ω_1`, `sl_8 ω_4`, `E_7 ω_7` beyond the whole-class
 counts — but Theorem 40.1 applies to them.
+[after R41] `sl_7 ω_3` is now a verified case and no longer "terms only": the complex `39_data/kosz_A6_w3.json.gz` of 39
+(7914 types of which 1278 complements, 191 770 summands; refereed R39), with condition 2 of 26 Lemma 26.15 made exact at
+every block by 41's certificate (refereed R41), is the minimal resolution of the cup at parameters 1 over every field of
+characteristic 0, modulo R41's list — the family hypotheses and literature behind 26 Lemma 26.15, 26 Thm 26.12 and
+Theorem 40.1, the classes of the complement modules `AG_T` via 39 §6 (A′), and the correctness of 41's engine at the
+values nobody else computed (`R41_referee.md`, Verdict; transport to other points: 39 §4′).
 
 ## 5. The logical structure on one page (task D)
 
