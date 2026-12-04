@@ -31,6 +31,7 @@ def main():
     case = a[0]
     nb = int(a[1])
     seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 41
+    maxdiag = int(a[a.index("--maxdiag") + 1]) if "--maxdiag" in a else 8     # most middles of a sampled diagonal block
     rnd = random.Random(seed)
     C = L.CaseData(case)
     C39 = X39.Case(case, Q=1)
@@ -44,7 +45,7 @@ def main():
     GD = CE.Gstore(ED, C, "B8", idem)
     Kx = KL.K(C39, idem)
     blocks = [tuple(int(x) for x in k.split(",")) for k, v in rel["mids"].items()
-              if 1 <= len(v) <= (8 if k.split(",")[0] == k.split(",")[1] else 5)]
+              if 1 <= len(v) <= (maxdiag if k.split(",")[0] == k.split(",")[1] else 5)]
     off_w = [k for k in blocks if k[0] != k[1] and C.whole[k[0]] and C.whole[k[1]]]
     off_c = [k for k in blocks if k[0] != k[1] and not (C.whole[k[0]] and C.whole[k[1]])]
     diag = [k for k in blocks if k[0] == k[1]]

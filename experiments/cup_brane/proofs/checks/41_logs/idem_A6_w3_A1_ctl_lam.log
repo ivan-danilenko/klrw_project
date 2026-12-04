@@ -1,0 +1,9 @@
+# watchdog: python3 proofs/checks/41_idem.py A6_w3 --engine A1 --ctl-lam 5 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-04 00:32:50
+[    1.4s] A6_w3: engine A1, points [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [10, 12, 11], 5: [13, 14], 6: [16]}], |G| = 144, L = 2 {0.43 GB}
+[    1.8s] RESULT controls: {0.43 GB}
+[    1.8s]       1  control lambda_0 negated at type 6636: lambda check detects: True; G^2 != G: True {0.43 GB}
+[    1.8s]       1  control lambda_2 negated at type 6637: lambda check detects: True; G^2 != G: True {0.43 GB}
+[    1.8s]       1  control lambda_2 negated at type 6638: lambda check detects: True; G^2 != G: True {0.43 GB}
+[    1.8s]       1  control lambda_4 negated at type 6640: lambda check detects: True; G^2 != G: True {0.43 GB}
+[    1.8s]       1  control lambda_6 negated at type 6639: lambda check detects: True; G^2 != G: True {0.43 GB}
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

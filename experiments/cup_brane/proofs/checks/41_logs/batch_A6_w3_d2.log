@@ -1,0 +1,11 @@
+# watchdog: python3 proofs/checks/41_batch.py proofs/checks/41_data/jobs_A6_w3_d2.txt proofs/checks/41_data/batch_N_d2.txt | mem limit 4.5 GB | timeout 21600 s | start 2026-12-04 00:17:21
+00:17:21 started d2member_A6_w3_0_2000.log
+00:18:31 started d2member_A6_w3_2000_4000.log
+00:19:46 started d2member_A6_w3_4000_6000.log
+00:21:16 started d2member_A6_w3_6000_7914.log
+00:22:12 all jobs finished
+OK   d2member_A6_w3_0_2000.log
+OK   d2member_A6_w3_2000_4000.log
+OK   d2member_A6_w3_4000_6000.log
+OK   d2member_A6_w3_6000_7914.log
+# watchdog: exit 0 after 290 s, peak resident memory of the process tree 2.23 GB

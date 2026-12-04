@@ -1,0 +1,11 @@
+# watchdog: python3 proofs/checks/41_cost_d6.py 40 30 3 --QD 6 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 00:40:16
+[    5.0s] D6_w6: 22764 whole types, 357565 arrows, 323004 whole-whole arrows with runs <= 3 {0.35 GB}
+[   56.0s] engine A (Q = 1): |G| = 3456, L = 6, set-up 51 s, points [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [13, 10, 12, 11], 5: [13, 14], 6: [17, 16, 18]}] {0.45 GB}
+[   71.4s] (1) arrow on the full orbit (Q = 1, exact): 40 timed, median 0.041 s, mean 0.384 s, max 7.234 s; classes median 2, max 54 {0.60 GB}
+[  126.7s] (3) W blocks: 30, n mean 2.03 max 5, b mean 1.03 max 4; time per block (arrows on the full orbit + 2-paths at the base point + rank) median 0.216 s, mean 1.837 s, max 42.952 s; of which 2-paths + rank: mean 0.0002 s {0.80 GB}
+[  176.0s] engine B (Q = 6): set-up 49 s, L = 6 {0.80 GB}
+[  572.8s] (4) D blocks: 3, n mean 18.0, b mean 14.7; time per block mean 132.3 s, max 358.3 s {2.68 GB}
+[  572.8s] RESULT cost sample D6_w6: {2.68 GB}
+[  572.8s]         3  D blocks (6 orbits): rank >= b: True {2.68 GB}
+[  572.8s]        30  W blocks: rank at the base point of 1 value set >= b: True {2.68 GB}
+# watchdog: exit 0 after 573 s, peak resident memory of the process tree 2.68 GB

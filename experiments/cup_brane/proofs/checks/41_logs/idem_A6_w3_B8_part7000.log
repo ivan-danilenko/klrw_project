@@ -4,3 +4,15 @@
 [  314.2s]   100 / 400 complements (313 s); checks so far: {'lambda exact: True': 806, 'dim (g_x A g_x)_0 = 1 + #summands: True': 78, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 78, 'G_T^2 = G_T (exact evaluation): True': 78, 'G_T != 0: True': 78} {0.84 GB}
 [  340.7s]   150 / 400 complements (339 s); checks so far: {'lambda exact: True': 1000, 'dim (g_x A g_x)_0 = 1 + #summands: True': 115, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 115, 'G_T^2 = G_T (exact evaluation): True': 115, 'G_T != 0: True': 115} {0.84 GB}
 [  390.3s]   200 / 400 complements (389 s); checks so far: {'lambda exact: True': 1328, 'dim (g_x A g_x)_0 = 1 + #summands: True': 165, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 165, 'G_T^2 = G_T (exact evaluation): True': 165, 'G_T != 0: True': 165} {0.84 GB}
+[  444.3s]   250 / 400 complements (443 s); checks so far: {'lambda exact: True': 1605, 'dim (g_x A g_x)_0 = 1 + #summands: True': 206, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 206, 'G_T^2 = G_T (exact evaluation): True': 206, 'G_T != 0: True': 206} {0.84 GB}
+[  496.3s]   300 / 400 complements (495 s); checks so far: {'lambda exact: True': 1927, 'dim (g_x A g_x)_0 = 1 + #summands: True': 253, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 253, 'G_T^2 = G_T (exact evaluation): True': 253, 'G_T != 0: True': 253} {0.84 GB}
+[  634.3s]   350 / 400 complements (633 s); checks so far: {'lambda exact: True': 2343, 'dim (g_x A g_x)_0 = 1 + #summands: True': 301, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 301, 'G_T^2 = G_T (exact evaluation): True': 301, 'G_T != 0: True': 301} {0.86 GB}
+[  657.2s]   400 / 400 complements (656 s); checks so far: {'lambda exact: True': 2469, 'dim (g_x A g_x)_0 = 1 + #summands: True': 324, 'evaluation injective on (g_x A g_x)_0 (rank = dim): True': 324, 'G_T^2 = G_T (exact evaluation): True': 324, 'G_T != 0: True': 324} {0.86 GB}
+[  658.0s] RESULT A6_w3 engine B8: 400 complement idempotents (pickles in /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_G_B8): {0.86 GB}
+[  658.0s]       400  G_T != 0: True {0.86 GB}
+[  658.0s]       400  G_T^2 = G_T (exact evaluation): True {0.86 GB}
+[  658.0s]       400  dim (g_x A g_x)_0 = 1 + #summands: True {0.86 GB}
+[  658.0s]       400  evaluation injective on (g_x A g_x)_0 (rank = dim): True {0.86 GB}
+[  658.0s]      2839  lambda exact: True {0.86 GB}
+[  658.0s] types with a failed check: 0 [] {0.86 GB}
+# watchdog: exit 0 after 658 s, peak resident memory of the process tree 0.81 GB

@@ -1,0 +1,32 @@
+# watchdog: python3 /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42_parts/prof1.py 132 | mem limit 3.0 GB | timeout 900 s | start 2026-12-04 00:26:56
+T 132 whole True out 13 compl nbrs 3
+arrows of T: 1.0 s
+blocks: 189 in 337.1 s
+{'W': 3.349000000000001, 'D': 0.4759, 'C': 333.2685999999999} {'W': 124, 'D': 1, 'C': 64}
+         842517276 function calls (842198339 primitive calls) in 310.733 seconds
+
+   Ordered by: cumulative time
+   List reduced from 229 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.011    0.011  337.097  337.097 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_rel.py:145(blocks)
+      437    0.003    0.000  336.680    0.770 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_rel.py:122(path)
+     1659    0.007    0.000  327.601    0.197 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:111(apply)
+      423    0.504    0.001  324.446    0.767 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:122(get)
+       64    0.285    0.004  323.941    5.062 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:127(build)
+       64    0.013    0.000  219.534    3.430 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:50(rank_kernel)
+      128    5.560    0.043  219.105    1.712 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:38(compress)
+       82    1.449    0.018  209.527    2.555 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:43(<listcomp>)
+107218992   93.423    0.000  181.741    0.000 /opt/anaconda3/envs/sage/lib/python3.11/random.py:284(randrange)
+    53791    0.316    0.000   71.066    0.001 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_lib.py:483(pp)
+107219004   53.321    0.000   69.235    0.000 /opt/anaconda3/envs/sage/lib/python3.11/random.py:235(_randbelow_with_getrandbits)
+   164883    2.990    0.000   61.283    0.000 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_lib.py:453(word)
+  1461914   19.184    0.000   57.445    0.000 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_lib.py:419(letter)
+   361681    2.255    0.000   29.845    0.000 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_lib.py:400(merge)
+     1294    0.007    0.000   28.983    0.022 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_idem.py:103(cos)
+     1294    0.007    0.000   28.976    0.022 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_lib.py:106(cosets)
+     1294   12.165    0.009   27.886    0.022 /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R32_lib.py:143(double_cosets)
+321656976   19.083    0.000   19.083    0.000 {built-in method _operator.index}
+
+
+# watchdog: exit 0 after 343 s, peak resident memory of the process tree 2.28 GB

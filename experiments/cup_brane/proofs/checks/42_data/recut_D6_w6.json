@@ -1,0 +1,24 @@
+{
+ "case": "D6_w6",
+ "targets": [
+  32930,
+  32931,
+  32932,
+  32933,
+  32934,
+  32935,
+  32936,
+  32937,
+  32942,
+  32943,
+  32944,
+  32945,
+  32946,
+  32947
+ ],
+ "rows": {},
+ "stat": {
+  "targets with a candidate x' (K = 0, c_T = 1): False": 14,
+  "targets with a candidate x' satisfying (Y-i): False": 14
+ }
+}

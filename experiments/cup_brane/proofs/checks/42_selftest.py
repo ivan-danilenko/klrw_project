@@ -38,6 +38,27 @@ def same(cl, op39):
 def main():
     a = sys.argv[1:]
     case, n = a[0], int(a[1])
+    if "--cosets" in a:
+        # the vectorised enumerator 42_lib.cosets_low = R32_lib.double_cosets restricted to delta <= 2 (same d, delta,
+        # N_d, order) and the same min delta, on (T, V), (T, U), (T, T) for random 2-paths T -> U -> V
+        rnd = random.Random(5)
+        C = L.Case(case, Q=2, seed=39)
+        E = C.E
+        ok = tot = 0
+        t1 = t2 = 0.0
+        for it in range(n):
+            T, U = rnd.choice(C.arrows)
+            V = rnd.choice(C.out[U])
+            for (x, y) in ((T, V), (T, U), (T, T), (V, T)):
+                s, t = C.st[x], C.st[y]
+                t0 = time.time(); full = L.cosets(E.adj, s, t); t1 += time.time() - t0
+                t0 = time.time(); low, mn = L.cosets_low(E.adj, s, t); t2 += time.time() - t0
+                ref = [dict(d=c["d"], delta=c["delta"], Nd=c["Nd"]) for c in full if c["delta"] <= 2]
+                ok += (ref == low and mn == full[0]["delta"])
+                tot += 1
+        L.log("RESULT %s cosets: vectorised = R32_lib (delta <= 2 list and min delta): %d of %d; time R32 %.1f s, "
+              "vectorised %.1f s" % (case, ok, tot, t1, t2))
+        return
     seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 4242
     rnd = random.Random(seed)
     Q = 4 if case == "D6_w6" else 8

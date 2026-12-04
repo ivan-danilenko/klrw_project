@@ -110,6 +110,74 @@ def cosets(adj, s, t):
     return out
 
 
+def cosets_low(adj, s, t, dmax=2):
+    """the double cosets s -> t with delta <= dmax, in the order (delta, d), as slim dicts {d, delta, Nd}, plus min delta
+    over ALL cosets.  Same enumeration as R32_lib.double_cosets (contingency matrices per colour, the same run-minimal
+    representative d), with deg psi_d vectorised over all cosets (numpy); validated against R32_lib in 42_selftest
+    (`cosets`)."""
+    rs, rt = runs(s), runs(t)
+    cols = sorted(set(a for a in s if a > 0))
+    Rs = {c: [k for k, r in enumerate(rs) if r[0] == c] for c in cols}
+    Rt = {c: [k for k, r in enumerate(rt) if r[0] == c] for c in cols}
+
+    def matrices(rows, colsums):
+        res = []
+
+        def rec(i, rem, acc):
+            if i == len(rows):
+                if all(x == 0 for x in rem):
+                    res.append(tuple(acc))
+                return
+            for row in RL.compositions_bounded(rows[i], rem):
+                rec(i + 1, [a - b for a, b in zip(rem, row)], acc + [row])
+        rec(0, list(colsums), [])
+        return res
+    L_ = len(s)
+    redS = [p for p, a in enumerate(s) if a < 0]
+    redT = [p for p, a in enumerate(t) if a < 0]
+    # per colour: the list of (partial d on the positions of that colour, N_d contribution)
+    percol = []
+    for c in cols:
+        opts = []
+        for m in matrices([rs[k][2] for k in Rs[c]], [rt[k][2] for k in Rt[c]]):
+            dpart = {}
+            Nd = 0
+            for i, ks in enumerate(Rs[c]):
+                _, p0, ln = rs[ks]
+                k = 0
+                for j, kt in enumerate(Rt[c]):
+                    off = sum(m[i2][j] for i2 in range(i))
+                    for x in range(m[i][j]):
+                        dpart[p0 + k] = rt[kt][1] + off + x
+                        k += 1
+                    Nd += m[i][j] * (m[i][j] - 1) // 2
+            opts.append((dpart, Nd))
+        percol.append(opts)
+    combos = list(itertools.product(*percol))
+    n = len(combos)
+    D = np.zeros((n, L_), dtype=np.int64)
+    for a, b in zip(redS, redT):
+        D[:, a] = b
+    NdA = np.zeros(n, dtype=np.int64)
+    for r, combo in enumerate(combos):
+        for dpart, Nd in combo:
+            for p, v in dpart.items():
+                D[r, p] = v
+            NdA[r] += Nd
+    Wm = np.array([[RL.cross_deg(adj, s[p], s[q]) if q > p else 0 for q in range(L_)] for p in range(L_)],
+                  dtype=np.int64)
+    deg = np.zeros(n, dtype=np.int64)
+    for p in range(L_):
+        for q in range(p + 1, L_):
+            if Wm[p, q]:
+                deg += Wm[p, q] * (D[:, p] > D[:, q])
+    delta = deg - RL.Nruns(s) - RL.Nruns(t) + 2 * NdA
+    sel = np.nonzero(delta <= dmax)[0]
+    out = [dict(d=[int(v) for v in D[r]], delta=int(delta[r]), Nd=int(NdA[r])) for r in sel]
+    out.sort(key=lambda c: (c["delta"], c["d"]))
+    return out, int(delta.min())
+
+
 def swap(s, i):
     t = list(s)
     t[i - 1], t[i] = t[i], t[i - 1]

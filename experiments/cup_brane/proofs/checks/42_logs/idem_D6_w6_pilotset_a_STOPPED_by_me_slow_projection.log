@@ -1,0 +1,3 @@
+# watchdog: python3 proofs/checks/42_idem.py D6_w6 --list proofs/checks/42_data/pilot_idem_list_a.txt --tag pilotset_a | mem limit 2.8 GB | timeout 10800 s | start 2026-12-04 00:29:09
+[    6.0s] D6_w6: 32948 types, 2878 complements to build, |G| = 3456, Q = 4, set-up 6.0 s; compare with None {0.78 GB}
+# watchdog: exit -15 after 233 s, peak resident memory of the process tree 2.17 GB

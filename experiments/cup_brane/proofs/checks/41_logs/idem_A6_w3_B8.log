@@ -1,0 +1,36 @@
+# watchdog: python3 proofs/checks/41_idem.py A6_w3 --engine B8 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-04 00:32:41
+[    1.4s] A6_w3: engine B8, points [{1: [1], 2: [30, 29], 3: [14, 15, 13], 4: [41, 43, 42], 5: [25, 26], 6: [9]}, {1: [15], 2: [43, 44], 3: [27, 29, 28], 4: [13, 12, 11], 5: [40, 39], 6: [23]}, {1: [29], 2: [14, 13], 3: [43, 42, 41], 4: [26, 25, 27], 5: [9, 10], 6: [37]}, {1: [43], 2: [27, 28], 3: [12, 11, 13], 4: [39, 40, 41], 5: [24, 23], 6: [7]}, {1: [13], 2: [42, 41], 3: [25, 26, 27], 4: [11, 9, 10], 5: [37, 38], 6: [21]}, {1: [27], 2: [11, 12], 3: [41, 39, 40], 4: [24, 25, 23], 5: [52, 51], 6: [35]}, {1: [41], 2: [26, 25], 3: [54, 55, 53], 4: [37, 39, 38], 5: [21, 22], 6: [49]}, {1: [55], 2: [39, 40], 3: [23, 25, 24], 4: [53, 52, 51], 5: [36, 35], 6: [19]}], |G| = 144, L = 2 {0.43 GB}
+[    1.5s]   50 / 1278 complements (0 s); checks so far: {} {0.43 GB}
+[    1.5s]   100 / 1278 complements (0 s); checks so far: {} {0.43 GB}
+[    1.6s]   150 / 1278 complements (0 s); checks so far: {} {0.43 GB}
+[    1.7s]   200 / 1278 complements (0 s); checks so far: {} {0.43 GB}
+[    1.8s]   250 / 1278 complements (0 s); checks so far: {} {0.48 GB}
+[    1.9s]   300 / 1278 complements (0 s); checks so far: {} {0.48 GB}
+[    2.0s]   350 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.1s]   400 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.2s]   450 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.3s]   500 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.3s]   550 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.4s]   600 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.5s]   650 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.6s]   700 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.7s]   750 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.7s]   800 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.8s]   850 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.8s]   900 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.9s]   950 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    2.9s]   1000 / 1278 complements (1 s); checks so far: {} {0.48 GB}
+[    3.0s]   1050 / 1278 complements (2 s); checks so far: {} {0.48 GB}
+[    3.0s]   1100 / 1278 complements (2 s); checks so far: {} {0.48 GB}
+[    3.1s]   1150 / 1278 complements (2 s); checks so far: {} {0.48 GB}
+[    3.1s]   1200 / 1278 complements (2 s); checks so far: {} {0.48 GB}
+[    3.2s]   1250 / 1278 complements (2 s); checks so far: {} {0.48 GB}
+[    3.2s]   1278 / 1278 complements (2 s); checks so far: {} {0.49 GB}
+[    4.5s] RESULT A6_w3 engine B8: 1278 complement idempotents (pickles in /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_G_B8): {0.49 GB}
+[    4.5s]      1278  G_T != 0: True {0.49 GB}
+[    4.5s]      1278  G_T^2 = G_T (exact evaluation): True {0.49 GB}
+[    4.5s]      1278  dim (g_x A g_x)_0 = 1 + #summands: True {0.49 GB}
+[    4.5s]      1278  evaluation injective on (g_x A g_x)_0 (rank = dim): True {0.49 GB}
+[    4.5s]      9962  lambda exact: True {0.49 GB}
+[    4.5s] types with a failed check: 0 [] {0.49 GB}
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.44 GB

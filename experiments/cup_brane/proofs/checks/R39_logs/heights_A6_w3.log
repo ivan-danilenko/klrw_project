@@ -1,0 +1,7 @@
+# watchdog: python3 proofs/checks/R39_heights.py A6_w3 | mem limit 3.0 GB | timeout 900 s | start 2026-12-04 00:17:38
+relation rows by kind: {'D': 28787, 'W': 919034, 'C': 327382}
+height of the relation coefficients (max(|num|, den)): distribution [(1, 2570933), (2, 7137), (3, 9)]
+by kind: [(('C', 1), 634982), (('C', 2), 1657), (('C', 3), 2), (('D', 1), 139865), (('D', 2), 5480), (('D', 3), 7), (('W', 1), 1796086)]
+maximal height h = 3; a wrong lift would need a true coefficient of height >= P/(2h) = 3.58e+08
+height of the component coefficients: distribution [(1, 4082183), (2, 190930), (3, 48216), (4, 8696), (5, 3997), (6, 4136), (7, 463), (8, 553), (9, 286), (10, 36), (11, 25), (12, 77), (13, 38), (14, 16), (15, 6), (16, 4), (18, 2), (21, 2)]
+# watchdog: exit 0 after 36 s, peak resident memory of the process tree 2.57 GB

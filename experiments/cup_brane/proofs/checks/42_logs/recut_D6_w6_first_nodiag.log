@@ -1,0 +1,22 @@
+# watchdog: python3 proofs/checks/42_recut.py --threads 1 | mem limit 2.5 GB | timeout 1800 s | start 2026-12-04 01:05:44
+[   11.7s] D6_w6: 14 targets (K > 0) [32930, 32931, 32932, 32933, 32934, 32935, 32936, 32937, 32942, 32943, 32944, 32945, 32946, 32947]; 1853 candidate states (the states of their combinations) {0.62 GB}
+[   87.4s] series done: 8561497 pairs; candidates with K = 0: 1839 of 1853 {1.29 GB}
+[   87.6s]   T = 32930: NO candidate {1.29 GB}
+[   87.7s]   T = 32931: NO candidate {1.29 GB}
+[   87.8s]   T = 32932: NO candidate {1.29 GB}
+[   87.9s]   T = 32933: NO candidate {1.29 GB}
+[   88.0s]   T = 32934: NO candidate {1.29 GB}
+[   88.1s]   T = 32935: NO candidate {1.29 GB}
+[   88.2s]   T = 32936: NO candidate {1.29 GB}
+[   88.3s]   T = 32937: NO candidate {1.29 GB}
+[   88.5s]   T = 32942: NO candidate {1.29 GB}
+[   88.6s]   T = 32943: NO candidate {1.29 GB}
+[   88.7s]   T = 32944: NO candidate {1.29 GB}
+[   88.8s]   T = 32945: NO candidate {1.29 GB}
+[   88.9s]   T = 32946: NO candidate {1.29 GB}
+[   89.0s]   T = 32947: NO candidate {1.29 GB}
+[   89.0s] RESULT D6_w6 recut of the K > 0 types: {1.29 GB}
+[   89.0s]       14  targets with a candidate x' (K = 0, c_T = 1): False {1.29 GB}
+[   89.0s]       14  targets with a candidate x' satisfying (Y-i): False {1.29 GB}
+[   89.0s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_data/recut_D6_w6.json {1.29 GB}
+# watchdog: exit 0 after 90 s, peak resident memory of the process tree 1.29 GB

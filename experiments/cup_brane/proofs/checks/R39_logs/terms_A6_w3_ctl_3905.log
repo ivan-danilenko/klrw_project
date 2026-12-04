@@ -1,0 +1,27 @@
+# watchdog: python3 proofs/checks/R39_terms.py A6_w3 --K 30 --ctl 3905 | mem limit 5.0 GB | timeout 1800 s | start 2026-12-04 00:54:52
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/pred_R39.txt SHA-256 3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927 {0.03 GB}
+[    5.7s] A6_w3: 7914 types (6636 whole), cover 5679, 7914 distinct states in the combinations, file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A6_w3.json.gz {1.70 GB}
+[    5.8s] (H1) {'(H1) combination(T) = [x_T] - sum_W c_W combination(W): True': 1278, "(H1) x_T is the first state of T's combination: True": 1278, '(H1) multiplicities all 1: True': 1278} {1.70 GB}
+[    6.1s] CONTROL: count at (T, h) = (2625, 22) increased by 1 {1.70 GB}
+[    6.3s] colours {1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 1}, reds [3, 4], |G| = 144, edges [(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)], degree range of psi_w [-16, 31] {1.70 GB}
+[    7.0s] self-test of the vectorised degree against a direct count: 30 / 30 random (pair, bijection) {1.70 GB}
+[    7.6s] max |Ft| = 2720; a-priori bound of the float sums 3099755520 (< 2^52: True) {1.70 GB}
+[   81.5s]   states 1000 / 7914 [74s] {1.70 GB}
+[  157.6s]   states 2000 / 7914 [150s] {1.70 GB}
+[  235.7s]   states 3000 / 7914 [228s] {1.70 GB}
+[  315.1s]   states 4000 / 7914 [308s] {1.70 GB}
+[  396.5s]   states 5000 / 7914 [389s] {1.70 GB}
+[  476.1s]   states 6000 / 7914 [469s] {1.70 GB}
+[  554.4s]   states 7000 / 7914 [547s] {1.70 GB}
+[  625.9s] lowest exponent of all 7914^2 state-pair Gram series: 0 {1.70 GB}
+[  626.0s] (4) sum_U C'_TU(q) E_U(-q) = delta_{T,cover} mod q^30: holds at 4822 / 7914 types; fails at 3092 [18, 19, 20, 25, 27, 29, 32, 54, 55, 56] {1.70 GB}
+[  629.5s] [q^0]G (states) symmetric: True; [q^0]C' symmetric: True, min 0, max 1 {2.19 GB}
+[  629.6s] (F1) [q^0]C' = I: True; lowest exponent of any state pair 0 (>= 0: no negative power anywhere) {2.19 GB}
+[  632.0s] [q^1]G (states) symmetric: True; [q^1]C' symmetric: True, min 0, max 1 {2.36 GB}
+[  632.9s] (F1) [q^1]C' in {0,1}: True; arrows {[q^1]C' = 1}: 132140 {2.46 GB}
+[  633.0s] arrows = 39's Cartan file arrows: True (mine 132140, 39's 132140, symmetric difference 0) {2.48 GB}
+[  635.1s] [q^2]G (states) symmetric: True; [q^2]C' symmetric: True, min 0, max 41 {2.64 GB}
+[  637.3s] [q^2]C' = 39's c2 at every pair: True (mine: 822008 non-zero pairs, sum 1143779; 39's: 822008 pairs, sum 1143779) {2.71 GB}
+[  644.8s] (F4) arrow quiver connected: True {2.74 GB}
+[  644.8s] RESULT R39_terms A6_w3 CONTROL: (4) FAILS at 7914 types; [q^0]C' = I True; arrows 132140 {2.74 GB}
+# watchdog: exit 0 after 645 s, peak resident memory of the process tree 2.74 GB

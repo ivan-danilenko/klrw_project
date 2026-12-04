@@ -1,0 +1,10 @@
+# watchdog: python3 proofs/checks/41_d2member.py A6_w3 --types 2000:4000 | mem limit 4.0 GB | timeout 10800 s | start 2026-12-04 00:18:31
+[    0.0s] complex /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A6_w3.json.gz (SHA-256 252754e5b9441fa101bbf209ff8a2275d7d6861a4a534eb8c965a15adb6ccdab); relations /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A6_w3.json.gz (SHA-256 9253d5c9806be7d6825badde0fe12c12a14c21540f394e92046393c9c7f44854) {0.07 GB}
+[   16.1s] loaded (16 s): 191770 summands {2.20 GB}
+[   39.5s]   20000 / 43723 sources (39 s): {'(source, target) components': 5300568, 'non-zero coefficient vector lies in R~(T0, T2) exactly: True': 4169817, 'coefficient vector identically zero': 1130751} {2.20 GB}
+[   66.2s]   40000 / 43723 sources (66 s): {'(source, target) components': 11583702, 'non-zero coefficient vector lies in R~(T0, T2) exactly: True': 8980530, 'coefficient vector identically zero': 2603172} {2.20 GB}
+[   70.0s] RESULT A6_w3 d^2 membership, source types 2000..4000: {2.20 GB}
+[   70.0s]      12370754  (source, target) components {2.20 GB}
+[   70.0s]       2766524  coefficient vector identically zero {2.20 GB}
+[   70.0s]       9604230  non-zero coefficient vector lies in R~(T0, T2) exactly: True {2.20 GB}
+# watchdog: exit 0 after 71 s, peak resident memory of the process tree 2.20 GB

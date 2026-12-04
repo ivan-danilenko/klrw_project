@@ -5,6 +5,8 @@ but did not end so is renamed <log>_v<k>_failed_or_cut.log and rerun.
 
     python3 proofs/checks/41_batch.py JOBFILE N
 JOBFILE: one job per line:  LOGNAME|MEM_GB|TIMEOUT_S|command ...   (LOGNAME relative to proofs/checks/41_logs/)
+N: the number of jobs at once, or the path of a file holding that number (re-read every 5 s, so the number can be
+changed while the driver runs, e.g. to respect a limit on processes shared with other jobs).
 """
 import os
 import sys
@@ -27,7 +29,15 @@ def done(log):
 
 
 def main():
-    jobfile, N = sys.argv[1], int(sys.argv[2])
+    jobfile, Narg = sys.argv[1], sys.argv[2]
+
+    def nmax():
+        if os.path.exists(Narg):
+            try:
+                return int(open(Narg).read().strip())
+            except ValueError:
+                return 0
+        return int(Narg)
     jobs = []
     for line in open(jobfile):
         line = line.strip()
@@ -50,7 +60,7 @@ def main():
     running = []
     while todo or running:
         running = [(p, lg) for (p, lg) in running if p.poll() is None]
-        while todo and len(running) < N:
+        while todo and len(running) < nmax():
             log, mem, to, cmd = todo.pop(0)
             full = ["caffeinate", "-i", "python3", "proofs/checks/22_watch.py", "--mem-gb", mem, "--timeout", to,
                     "--log", log, "--"] + cmd.split()

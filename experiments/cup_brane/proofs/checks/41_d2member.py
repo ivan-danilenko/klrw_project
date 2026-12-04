@@ -86,9 +86,13 @@ def main():
     L.log("loaded (%.0f s): %d summands" % (time.time() - t0, len(summ)))
     kers = {}
     st = Counter()
-    srcs = [x for x in range(len(summ)) if lo <= typ[x] < hi and lev[x] >= 2]
+    srcs = sorted((x for x in range(len(summ)) if lo <= typ[x] < hi and lev[x] >= 2), key=lambda x: (typ[x], x))
+    lastT0 = None
     for i, x in enumerate(srcs):
         T0 = typ[x]
+        if T0 != lastT0:
+            kers.clear()          # the kernels of the blocks (T0, *) are needed only while T0 is the source type
+            lastT0 = T0
         acc = defaultdict(lambda: defaultdict(int))
         for (y, c1) in outc[x]:
             T1 = typ[y]

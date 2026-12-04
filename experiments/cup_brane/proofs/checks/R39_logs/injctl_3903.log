@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/R39_injctl.py 3903 | mem limit 4.0 GB | timeout 1800 s | start 2026-12-04 00:21:01
+[   24.2s] RESULT R39_injctl seed 3903, 40 blocks (T, h) with >= 3 rows: {2.05 GB}
+[   24.2s]       40  (a) row 2 := row 1: rank drop detected: True {2.05 GB}
+[   24.2s]       40  (b) row 2 := 3 row 1 - 2 row last: rank drop detected: True {2.05 GB}
+[   24.2s]       40  uncorrupted block of full row rank: True {2.05 GB}
+# watchdog: exit 0 after 25 s, peak resident memory of the process tree 2.03 GB

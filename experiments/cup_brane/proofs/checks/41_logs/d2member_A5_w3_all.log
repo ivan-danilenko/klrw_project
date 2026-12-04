@@ -1,0 +1,8 @@
+# watchdog: python3 proofs/checks/41_d2member.py A5_w3 --types 0:100000 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 00:16:34
+[    0.0s] complex /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A5_w3.json.gz (SHA-256 75ef5dc44a33108b8d25f7428f3de43a6096fb6accd5e3c1c157db53e1964fa5); relations /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/rel_A5_w3.json.gz (SHA-256 eb82a7cbdab7f8462b07fc72dadcb4604600406da2391f1f84d783f07ee96353) {0.03 GB}
+[    0.6s] loaded (1 s): 12366 summands {0.16 GB}
+[    7.5s] RESULT A5_w3 d^2 membership, source types 0..100000: {0.16 GB}
+[    7.5s]       1208396  (source, target) components {0.16 GB}
+[    7.5s]        202223  coefficient vector identically zero {0.16 GB}
+[    7.5s]       1006173  non-zero coefficient vector lies in R~(T0, T2) exactly: True {0.16 GB}
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.16 GB

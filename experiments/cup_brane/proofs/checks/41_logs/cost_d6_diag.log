@@ -1,0 +1,13 @@
+# watchdog: python3 proofs/checks/41_cost_d6.py 0 0 4 --QD 6 | mem limit 3.5 GB | timeout 3600 s | start 2026-12-04 00:50:55
+[    5.4s] D6_w6: 22764 whole types, 357565 arrows, 323004 whole-whole arrows with runs <= 3 {0.33 GB}
+[   61.5s] engine A (Q = 1): |G| = 3456, L = 6, set-up 56 s, points [{1: [1], 2: [5, 4], 3: [8, 9, 7], 4: [13, 10, 12, 11], 5: [13, 14], 6: [17, 16, 18]}] {0.42 GB}
+[  113.2s] engine B (Q = 6): set-up 52 s, L = 6 {0.53 GB}
+[  581.5s]   D block 20874: n 12, b 9 (#runs 8), rank on 6 orbits 9, at the 6 base points 7; arrows 465.1 s, products on the orbits + rank 3.2 s, at the base points + rank 0.00 s {2.52 GB}
+[  590.7s]   D block 6501: n 17, b 13 (#runs 11), rank on 6 orbits 13, at the 6 base points 8; arrows 7.0 s, products on the orbits + rank 2.2 s, at the base points + rank 0.00 s {2.52 GB}
+[  645.0s]   D block 1177: n 25, b 22 (#runs 12), rank on 6 orbits 22, at the 6 base points 16; arrows 41.1 s, products on the orbits + rank 13.1 s, at the base points + rank 0.01 s {2.52 GB}
+[  666.7s]   D block 5993: n 19, b 15 (#runs 11), rank on 6 orbits 15, at the 6 base points 10; arrows 18.6 s, products on the orbits + rank 3.1 s, at the base points + rank 0.00 s {2.52 GB}
+[  666.7s] (4) D blocks: 4, n mean 18.2, b mean 14.8; time per block mean 138.4 s, max 468.3 s {2.52 GB}
+[  666.7s] RESULT cost sample D6_w6: {2.52 GB}
+[  666.7s]         4  D blocks (6 orbits): rank >= b: True {2.52 GB}
+[  666.7s]         4  D blocks (base points of the 6 value sets only): rank >= b: False {2.52 GB}
+# watchdog: exit 0 after 667 s, peak resident memory of the process tree 2.52 GB

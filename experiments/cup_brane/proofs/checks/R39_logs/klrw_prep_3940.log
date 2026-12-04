@@ -1,0 +1,7 @@
+# watchdog: python3 proofs/checks/R39_klrw_prep.py 3940 150 120 60 250 250 70 --exclude proofs/checks/R39_data/klrw_sample_3939.json.gz | mem limit 4.0 GB | timeout 900 s | start 2026-12-04 00:28:49
+first types in 39's klrw logs (18 sample lists, control ranges included): 481
+available blocks per stratum (first type not in 39's sample): {'D': 6318, 'Wc': 128514, 'W': 636215, 'CV': 130263, 'CT': 146504, 'CD': 1115}
+blocks of earlier samples excluded: 440; available now: {'D': 6293, 'Wc': 128454, 'W': 636095, 'CV': 130163, 'CT': 146384, 'CD': 1100}
+chosen blocks: Counter({'CV': 250, 'CT': 250, 'W': 150, 'Wc': 120, 'CD': 70, 'D': 60}); distinct non-zero d^2 vectors per stratum: {'W': 581, 'CV': 657, 'CT': 781, 'D': 1403, 'Wc': 818, 'CD': 936}; total 2-paths 3606
+wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/klrw_sample_3940.json.gz
+# watchdog: exit 0 after 31 s, peak resident memory of the process tree 3.11 GB

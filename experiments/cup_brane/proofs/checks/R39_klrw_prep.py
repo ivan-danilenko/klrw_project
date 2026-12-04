@@ -71,6 +71,16 @@ def main():
             st = "CV"
         strata[st].append(key)
     print("available blocks per stratum (first type not in 39's sample): %s" % {k: len(v) for k, v in strata.items()})
+    # optional (added 00:30 on 2026-12-04, after the run that wrote klrw_sample_3939; default behaviour unchanged):
+    # --exclude FILE ... drops the blocks of earlier samples of mine
+    if "--exclude" in sys.argv:
+        ex = set()
+        for p in sys.argv[sys.argv.index("--exclude") + 1:]:
+            ex.update(b["key"] for b in jload(p)["blocks"])
+        for st in strata:
+            strata[st] = [k for k in strata[st] if k not in ex]
+        print("blocks of earlier samples excluded: %d; available now: %s" % (len(ex), {k: len(v) for k, v in
+                                                                              strata.items()}))
     rnd = random.Random(seed)
     chosen = []
     for st in ["W", "Wc", "D", "CT", "CV", "CD"]:

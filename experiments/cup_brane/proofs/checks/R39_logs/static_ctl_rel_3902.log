@@ -1,0 +1,23 @@
+# watchdog: python3 proofs/checks/R39_static.py --no-inj --ctl-rel 3902 | mem limit 5.0 GB | timeout 1800 s | start 2026-12-04 00:20:03
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/pred_R39.txt SHA-256 3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927 {0.05 GB}
+[    6.5s] complex: 191770 summands, 4339666 components, cover 5679; Cartan file: 132140 arrows {1.92 GB}
+[   27.2s] cover row [1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1]; lcm of the denominators of the coefficients 2 {2.80 GB}
+[   27.2s] summands by level: [1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, 19334, 15112, 11972, 7807, 5024, 2601, 1306, 499, 172, 42, 1] {2.80 GB}
+[   39.9s] CONTROL: block 3962,2074, relation 0, coefficient at middle 2740 changed 1 -> 2 {3.73 GB}
+[   39.9s]    d2 membership FAILS at block 3962,2074: 6 (x, z) pairs {3.73 GB}
+[   57.2s] largest a-priori entry bound in the integer products: 168 (< 2^62 asserted); max |2c| = 42 {3.73 GB}
+[   57.2s] CONTROL (relation changed at 3962,2074) detected: True {3.73 GB}
+[   57.2s] RESULT R39_static types 0..7914 CONTROL: {3.73 GB}
+[   57.2s]            1  (S) arrows used: 132140 {3.73 GB}
+[   57.2s]      4339666  (S) component well formed (types, level h -> h-1, c != 0, arrow, unique): True {3.73 GB}
+[   57.2s]            1  (S) level 0 = the cover alone: True {3.73 GB}
+[   57.2s]            1  (S) r runs over 0..m-1 at every (T, h): True {3.73 GB}
+[   57.2s]            1  (S) summand labels (T, h, r) distinct: True {3.73 GB}
+[   57.2s]            1  (S) summands of level >= 1 without a component: 0 {3.73 GB}
+[   57.2s]            1  (d2) (source, target) components reachable by a 2-path: 238150 {3.73 GB}
+[   57.2s]            1  (d2) ... non-zero vector IN the row space of R (exact): 189712 {3.73 GB}
+[   57.2s]            1  (d2) ... non-zero vector NOT in the row space of R: 6 {3.73 GB}
+[   57.2s]            1  (d2) ... with an identically zero coefficient vector: 48432 {3.73 GB}
+[   57.2s]            1  (d2) blocks (T0, T2) used: 5174 {3.73 GB}
+[   57.2s]            1  printed failures {3.73 GB}
+# watchdog: exit 0 after 59 s, peak resident memory of the process tree 3.59 GB

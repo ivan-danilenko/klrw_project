@@ -13,9 +13,12 @@ reached through checks/alg.py (read-only).
 
     sage -python 42_klrw.py run4 N [--seed S]
     sage -python 42_klrw.py pp N [--seed S]
+    sage -python 42_klrw.py idem N [--from 42_data/idem_D6_w6_sample.json.gz]
+    sage -python 42_klrw.py rel N [--from 42_data/rel_D6_w6_pilot.json.gz]
 """
 import os
 import sys
+import json
 import time
 import random
 import hashlib
@@ -285,6 +288,144 @@ def main():
             B.L.pc.clear()
             B.L.clear_klrw()
             L.log("  arrow %d -> %d (%d terms, %.0f s): %s" % (U, T, len(x), time.time() - t0, dict(st)))
+    elif mode == "idem":
+        # complement idempotents of 42_idem (Theorem 42.2), coefficients computed at parameters 1: build
+        # g = sum_D gamma_D Phi_D (Phi_D = g_x psi_d psi_{w^x} g_x) in klrw, specialise the parameters to 1 (a ring
+        # homomorphism), and check exactly: g != 0, g g = g, g_x g = g = g g_x, g b = 0 for the delta = 0 push-pull b to
+        # the state of a whole summand (Theorem 42.2(c)); control: one coefficient changed -> g g != g.
+        src = a[a.index("--from") + 1] if "--from" in a else os.path.join(L.DATA, "idem_D6_w6_sample.json.gz")
+        rows = [r for r in L.jload(src)["rows"] if r.get("gamma")]
+        dec = L.jload(os.path.join(L.DATA, "decomp_D6_w6.json.gz"))["rows"]
+        if "--recut" in a:
+            # the K > 0 types cut at their new state x' (42_recut.py): state and decomposition of P'_x'
+            rc = json.load(open(os.path.join(L.DATA, "recut_D6_w6.json")))["rows"]
+            for T, r in rc.items():
+                if r["yi"]:
+                    C.st[int(T)] = L.parse_state(r["state"])
+                    dec[T] = dict(K=0, cls="recut (K > 0 source; new state x')", dec=r["dec"])
+            rows = [r for r in rows if str(r["T"]) in rc]
+            pick = sorted(rows, key=lambda r: r["n0"])[:n]
+        else:
+            mult = [r for r in rows if dec[str(r["T"])]["cls"].startswith("degree 0, a mult")]
+            free = [r for r in rows if not dec[str(r["T"])]["cls"].startswith("degree 0, a mult")]
+            mult.sort(key=lambda r: r["n0"])
+            free.sort(key=lambda r: r["n0"])
+            pick = mult[:max(1, n // 2)] + free[:n - max(1, n // 2)]
+        z = tuple(0 for _ in B.L.PN)
+
+        def one(x):
+            out = defaultdict(lambda: QQ(0))
+            for k, Pp in x.items():
+                for pe, c in Pp.items():
+                    out[k] += c
+            return {k: {z: c} for k, c in out.items() if c}
+
+        def mul1(x, y):
+            return one(B.L.mul(x, y))
+        for r in pick:
+            T = r["T"]
+            x = C.st[T]
+            cls = dec[str(T)]["cls"]
+            t1 = time.time()
+            Ph = [one(B.pp(x, x, d, left_g=True)) for d in r["ds"]]
+            gam = [Fraction(g) for g in r["gamma"]]
+            g = one(B.L.lin(*[(QQ(str(c)), ph) for c, ph in zip(gam, Ph) if c]))
+            st["[%s] g != 0" % cls] += int(bool(g))
+            gg = mul1(g, g)
+            st["[%s] g g = g exactly (parameters 1)" % cls] += int(B.L.lin((1, gg), (-1, g)) == {})
+            gx = one(B.gdiv(x))
+            st["[%s] g_x g = g = g g_x exactly" % cls] += int(B.L.lin((1, mul1(gx, g)), (-1, g)) == {} and
+                                                             B.L.lin((1, mul1(g, gx)), (-1, g)) == {})
+            Ws = [int(W) for W, p in dec[str(T)]["dec"].items() if int(W) < C.nW]
+            if Ws:
+                t = C.st[Ws[0]]
+                c0 = [c for c in L.cosets(E.adj, x, t) if c["delta"] == 0]
+                b = one(B.pp(x, t, c0[0]["d"], left_g=True))
+                st["[%s] g b = 0 exactly (b: the delta = 0 push-pull to a whole summand's state)" % cls] += int(
+                    mul1(g, b) == {})
+                st["[%s] b != 0" % cls] += int(bool(b))
+            j = next(i for i, c in enumerate(gam) if c)
+            gam2 = list(gam)
+            gam2[j] += 12345
+            g2 = one(B.L.lin(*[(QQ(str(c)), ph) for c, ph in zip(gam2, Ph) if c]))
+            st["[%s] control (one coefficient + 12345): g g != g" % cls] += int(B.L.lin((1, mul1(g2, g2)), (-1, g2)) != {})
+            st["[%s] types" % cls] += 1
+            B.L.pc.clear()
+            B.L.clear_klrw()
+            L.log("  type %d (n0 = %d, %s, %d klrw terms, %.0f s): %s" % (T, r["n0"], cls, len(g), time.time() - t1,
+                                                                         dict(st)))
+    elif mode == "rel":
+        # relation blocks of a 42_rel run, exactly in klrw at parameters 1: every stored relation row r of the block
+        # gives sum_U r_U Z_TU Z_UV == 0 (Z = the arrow elements of the run: push-pulls; complement ends g_T Phi g_U
+        # with the run's idempotent coefficients); control: one coefficient of the row changed -> non-zero.
+        src = a[a.index("--from") + 1] if "--from" in a else os.path.join(L.DATA, "rel_D6_w6_pilot.json.gz")
+        if "--recut" in a:
+            for T, r in json.load(open(os.path.join(L.DATA, "recut_D6_w6.json")))["rows"].items():
+                if r["yi"]:
+                    C.st[int(T)] = L.parse_state(r["state"])
+        arrd, idem, res = {}, {}, {}
+        for f in src.split(","):          # several parts of one run (same seeds, disjoint first types) may be merged
+            R = L.jload(f)
+            meta = R["meta"]
+            arrd.update({tuple(int(v) for v in kk.split(",")): d for kk, d in meta["arrows"].items()})
+            idem.update({int(T): g for T, g in meta["idem"].items()})
+            res.update(R["res"])
+        L.log("rel: %d blocks from %s" % (len(res), src))
+        z = tuple(0 for _ in B.L.PN)
+
+        def one(x):
+            out = defaultdict(lambda: QQ(0))
+            for k, Pp in x.items():
+                for pe, c in Pp.items():
+                    out[k] += c
+            return {k: {z: c} for k, c in out.items() if c}
+        gcache = {}
+
+        def gel(T):
+            if T not in gcache:
+                x = C.st[T]
+                g = idem[T]
+                gcache[T] = one(B.L.lin(*[(QQ(str(Fraction(c))), one(B.pp(x, x, d, left_g=True)))
+                                          for c, d in zip(g["gamma"], g["ds"]) if Fraction(c)]))
+            return gcache[T]
+
+        def Zel(T, U):
+            x = one(B.pp(C.st[T], C.st[U], arrd[(T, U)], left_g=True))
+            if not C.whole[T]:
+                x = one(B.L.mul(gel(T), x))
+            if not C.whole[U]:
+                x = one(B.L.mul(x, gel(U)))
+            return x
+        want = {"W": n // 3, "C": n - 2 * (n // 3), "D": n // 3}
+        cand = defaultdict(list)
+        for key, rec in res.items():
+            if rec["r"]:
+                cand[rec["k"]].append((len(rec["m"]), key))
+        for kind, m in want.items():
+            # blocks with at most 6 middles (D blocks have about out-degree many: the smallest 3 * m of them)
+            small = sorted(cand[kind])
+            keys = [key for kk, key in small if kk <= 6] if kind != "D" else [key for kk, key in small[:3 * m]]
+            L.log("rel: %s blocks with relations: %d; candidates for the check: %d (k = %s)" % (
+                kind, len(small), len(keys), sorted(set(len(res[x]["m"]) for x in keys))))
+            for key in rnd.sample(sorted(keys), min(m, len(keys))):
+                T, V = (int(v) for v in key.split(","))
+                rec = res[key]
+                t1 = time.time()
+                paths = {U: one(B.L.mul(Zel(T, U), Zel(U, V))) for U in rec["m"]}
+                ok = True
+                for row in rec["r"]:
+                    tot = one(B.L.lin(*[(QQ(str(Fraction(c))), paths[U]) for c, U in zip(row, rec["m"]) if Fraction(c)]))
+                    ok = ok and tot == {}
+                st["%s: every relation row vanishes exactly in klrw (parameters 1): %s" % (kind, ok)] += 1
+                row = [Fraction(c) for c in rec["r"][0]]
+                j = next(i for i, c in enumerate(row) if c)
+                row[j] += 1
+                tot = one(B.L.lin(*[(QQ(str(c)), paths[U]) for c, U in zip(row, rec["m"]) if c]))
+                st["%s: control (one coefficient + 1) does not vanish: %s" % (kind, tot != {})] += 1
+                B.L.pc.clear()
+                B.L.clear_klrw()
+                L.log("  block %s (%s, k = %d, %d relations, %.0f s): %s" % (key, kind, len(rec["m"]), len(rec["r"]),
+                                                                           time.time() - t1, dict(st)))
     L.log("RESULT %s %s:" % (case, mode))
     for k, v in sorted(st.items()):
         L.log("   %6d  %s" % (v, k))

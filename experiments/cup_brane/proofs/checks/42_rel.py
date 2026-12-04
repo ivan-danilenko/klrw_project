@@ -17,8 +17,9 @@ rank, certificate, the relation rows (rationals), the evaluation points (value-s
 Arrow choices (coset d per arrow) and idempotent coefficients are stored with the run.
 
     python3 42_rel.py CASE (--types a:b | --sample N | --list FILE) [--compare] [--Q Q] [--seed S] [--tag NAME]
-           [--pred FILE] [--c2 FILE]
-Output: 42_data/rel_<case>_<tag>.json.gz (small runs) or <scratch>/42_parts/<case>_rel_<tag>/<a>_<b>.json.gz.
+           [--pred FILE] [--c2 FILE] [--idem FILE[,FILE]] [--out PATH]
+Output: 42_data/rel_<case>_<tag>.json.gz, or PATH (production chunks: in the scratch folder); meta.idem holds only the
+idempotents used by the stored blocks.
 """
 import os
 import sys
@@ -82,6 +83,10 @@ class Pipe:
         self.rnd = rnd
         self.arr = {}
         self.stat = Counter()
+        from collections import OrderedDict
+        self.rcache = OrderedDict()
+        self.rmax = 3_000_000          # walker points held in the cache (x (Q + 1) int64: about 120 MB at Q = 4)
+        self.rsize = 0
 
     # ----- arrows
     def arrow(self, T, U):
@@ -119,12 +124,34 @@ class Pipe:
         S = E.pp(S, C.st[T], C.st[U], d)
         return self.ID.apply(S, T)
 
-    def path(self, S, T, U, V):
-        """Z_TU Z_UV applied to S (g_U once)"""
+    def right(self, S, U, V):
+        """g_U Z_UV g_V applied to S"""
         C, E = self.C, self.E
         S = self.ID.apply(S, V)
         S = E.pp(S, C.st[U], C.st[V], self.arrow(U, V))
-        S = self.ID.apply(S, U)
+        return self.ID.apply(S, U)
+
+    def path(self, S, T, U, V, base=False):
+        """Z_TU Z_UV applied to S (g_U once); base=True: S is the base-point start and the right part g_U Z_UV g_V
+        (independent of T) is taken from an LRU cache"""
+        C, E = self.C, self.E
+        if base:
+            key = (U, V)
+            R = self.rcache.get(key)
+            if R is None:
+                R = self.right(E.start(), U, V)
+                self.rcache[key] = R
+                self.rsize += len(R[0])
+                while self.rsize > self.rmax and len(self.rcache) > 1:
+                    old = self.rcache.pop(next(iter(self.rcache)))
+                    self.rsize -= len(old[0])
+                self.stat["cache: right parts computed"] += 1
+            else:
+                self.rcache.move_to_end(key)
+                self.stat["cache: right parts reused"] += 1
+            S = R
+        else:
+            S = self.right(S, U, V)
         S = E.pp(S, C.st[T], C.st[U], self.arrow(T, U))
         return self.ID.apply(S, T)
 
@@ -151,11 +178,15 @@ class Pipe:
             for V in C.out[U]:
                 mids[V].append(U)
         res = {}
+        skipK = set(W for W, kk in self.ID.K.items() if kk > 0)
         for V in sorted(mids):
             Us = sorted(mids[V])
             k = len(Us)
             v = C.st[V]
             rec = {"m": Us}
+            if T in skipK or V in skipK or any(U in skipK for U in Us):
+                self.stat["blocks skipped: a type with a shifted source (K > 0) is an end or a middle"] += 1
+                continue
             if T == V and C.whole[T]:
                 kind = "D"
             elif C.whole[T] and C.whole[V]:
@@ -189,7 +220,7 @@ class Pipe:
                 bad = False
                 cls_base = {}
                 for U in Us:
-                    cb = E.classes(self.path(E.start(), T, U, V), s)
+                    cb = E.classes(self.path(None, T, U, V, base=True), s)
                     cls_base[U] = cb
                     xs = []
                     for q in range(E.Q):
@@ -281,19 +312,24 @@ class Pipe:
                 while True:
                     for g in pts[len(cls_rows[0]):]:
                         for iu, U in enumerate(Us):
-                            cls_rows[iu].append(self.classes_at(self.path(self.start_at(g), T, U, V), s, g))
+                            if g == E.e:
+                                cls_rows[iu].append(E.classes(self.path(None, T, U, V, base=True), s))
+                            else:
+                                cls_rows[iu].append(self.classes_at(self.path(self.start_at(g), T, U, V), s, g))
                     blocks = []
                     for j in range(len(pts)):
                         Mj, _ = ID_.class_matrix([cls_rows[iu][j] for iu in range(k)])
                         blocks.append(Mj)
                     M = np.concatenate(blocks, axis=1)
-                    cm = ID_.compress(M, m, self.rnd)
+                    pseed = self.rnd.randrange(2 ** 62)
+                    cm = ID_.compress(M, m, random.Random(pseed))
                     rk, kerm = L.rank_mod([list(map(int, r)) for r in cm])
                     rounds += 1
                     if c2 is None or rk >= c2 or rounds >= 4 or rk == k:
                         break
                     pts += self.rnd.sample(range(E.nG), 4 * rounds)
                 rec["pts"] = [int(g) for g in pts]
+                rec["proj"] = pseed           # seed of the random projection (42_idem.compress(M, b + 8, Random(proj)))
                 if c2 is not None:
                     cert = (rk == c2)
                     self.stat["C: certificate rank = [q^2]C': %s" % ("holds" if cert else ("FAILS (rank %s b)" % (
@@ -368,8 +404,11 @@ def main():
     t0 = time.time()
     C = L.Case(case, Q=Q, seed=39)
     E = C.E
-    dec, K = ID_.load_dec(case, C)
+    dec, K = ID_.load_dec(case, C, recut="--recut" in a)
     ID = ID_.Idem(C, dec, K, rnd=random.Random(seed + 1))
+    if "--idem" in a:
+        for f in a[a.index("--idem") + 1].split(","):
+            L.log("pre-built idempotents loaded from %s: %d" % (f, ID.load(f)))
     c2tab = None
     if "--c2" in a:
         d = L.jload(a[a.index("--c2") + 1])
@@ -410,6 +449,28 @@ def main():
             tblock[kind].append(rec["t"])
             Us = rec["m"]
             k = len(Us)
+            if not compare:
+                # negative control against the block's own result: one 2-path negated must change the kernel
+                own = [[Fraction(x) for x in r] for r in rec["r"]]
+                if 0 < len(own) < k:
+                    supp = [i for i in range(k) if any(r[i] != 0 for r in own)]
+                    if kind in ("W", "D"):
+                        M_ = [[Fraction(x) for x in row] for row in rec["X"]]
+                        supp = [i for i in supp if any(x != 0 for x in M_[i])]
+                        if supp:
+                            Mc = [list(r) for r in M_]
+                            Mc[supp[0]] = [-x for x in Mc[supp[0]]]
+                            det = L.rref_frac(L.left_kernel_frac(Mc, k)) != L.rref_frac(own)
+                            stat["%s: control (one 2-path negated) changes the kernel: %s" % (kind, det)] += 1
+                    elif rec.get("_cm") is not None:
+                        cm = rec["_cm"]
+                        supp = [i for i in supp if cm[i].any()]
+                        if supp:
+                            Mc = cm.copy()
+                            Mc[supp[0]] = (P - Mc[supp[0]]) % P
+                            _, kc = L.rank_mod([list(map(int, r)) for r in Mc])
+                            det = not same_rowspace_mod(kc, L.frac_rows_mod(own))
+                            stat["%s: control (one 2-path negated) changes the kernel: %s" % (kind, det)] += 1
             if compare:
                 sb = stored_block(st, T, V, Us)
                 if sb is None:
@@ -443,6 +504,13 @@ def main():
                     if not eq and stat["printed fails"] < 5:
                         stat["printed fails"] += 1
                         L.log("   MISMATCH", kind, T, V, Us, rec.get("r"), [[str(x) for x in r] for r in sb])
+            nrel = len(rec["r"])
+            if kind == "W":
+                stat["shape W: #relations = k - b: %s" % (nrel == k - rec["b"])] += 1
+            elif kind == "D":
+                stat["shape D: #relations = k - (b + #runs): %s" % (nrel == k - rec["bfull"])] += 1
+            elif rec.get("b") is not None:
+                stat["shape C: #relations = k - [q^2]C': %s" % (nrel == k - rec["b"])] += 1
             rec.pop("_cm", None)
             out["%d,%d" % (T, V)] = rec
         if (n_ + 1) % 10 == 0 or n_ + 1 == len(types):
@@ -462,14 +530,23 @@ def main():
         ts = sorted(ts)
         L.log("   time per %s block: median %.4f s, mean %.4f s, p90 %.4f s, max %.4f s (n = %d)" % (
             kind, ts[len(ts) // 2], sum(ts) / len(ts), ts[int(0.9 * len(ts))], ts[-1], len(ts)))
-    L.log("   idempotents built: %d; arrows chosen: %d" % (len([g for g in ID.store.values() if g]), len(PI.arr)))
+    L.log("   idempotents available: %d; arrows chosen: %d" % (len([g for g in ID.store.values() if g]), len(PI.arr)))
+    # the idempotents USED by the stored blocks (complement ends and middles), not every pre-loaded one
+    used = set()
+    for key, rec in out.items():
+        T_, V_ = (int(x) for x in key.split(","))
+        for W_ in [T_, V_] + list(rec["m"]):
+            if not C.whole[W_]:
+                used.add(W_)
     meta = dict(case=case, Q=Q, valueset_seed=39, seed=seed, types=types,
                 arrows={"%d,%d" % k_: v_ for k_, v_ in PI.arr.items()},
                 idem={str(T): dict(gamma=g["gamma"], ds=g["ds"], n0=g["n0"], rank=g["rank"], cert=g["cert"])
-                      for T, g in ID.store.items() if g},
+                      for T, g in ID.store.items() if g and T in used},
                 stat=dict(stat))
-    L.jdump(dict(meta=meta, res=out), os.path.join(L.DATA, "rel_%s_%s.json.gz" % (case, tag)))
-    L.log("wrote", os.path.join(L.DATA, "rel_%s_%s.json.gz" % (case, tag)))
+    L.log("   idempotents used by the stored blocks: %d" % len(meta["idem"]))
+    outp = a[a.index("--out") + 1] if "--out" in a else os.path.join(L.DATA, "rel_%s_%s.json.gz" % (case, tag))
+    L.jdump(dict(meta=meta, res=out), outp)
+    L.log("wrote", outp)
 
 
 if __name__ == "__main__":

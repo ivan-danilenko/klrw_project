@@ -1,0 +1,39 @@
+# watchdog: python3 proofs/checks/42_cartan.py --list /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42_parts/cart_test_compl.txt --emax 3 --threads 1 --out /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42_parts/cart_test_compl.json.gz | mem limit 2.5 GB | timeout 1800 s | start 2026-12-04 00:58:27
+[   12.0s] D6_w6: 32948 types; 100 first types; emax 3 {0.61 GB}
+[   12.0s] 3230 states in the combinations of the first types; largest Laurent shift 0 {0.61 GB}
+[  416.4s] series of 3230 states done (404.3 s; 45309923 pairs; lowest exponent -1) {1.56 GB}
+[  431.2s] RESULT D6_w6 Cartan rows: {1.56 GB}
+[  431.2s]        100  [q^0]C'_T. = delta: True {1.56 GB}
+[  431.2s]        100  [q^1]C'_T. = the arrows of 29 (values 1): True {1.56 GB}
+[  431.2s]          3  max [q^2]C' in the row: 10 {1.56 GB}
+[  431.2s]          3  max [q^2]C' in the row: 11 {1.56 GB}
+[  431.2s]         10  max [q^2]C' in the row: 12 {1.56 GB}
+[  431.2s]         18  max [q^2]C' in the row: 13 {1.56 GB}
+[  431.2s]         15  max [q^2]C' in the row: 14 {1.56 GB}
+[  431.2s]          5  max [q^2]C' in the row: 15 {1.56 GB}
+[  431.2s]          8  max [q^2]C' in the row: 16 {1.56 GB}
+[  431.2s]          4  max [q^2]C' in the row: 17 {1.56 GB}
+[  431.2s]          3  max [q^2]C' in the row: 19 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 21 {1.56 GB}
+[  431.2s]          4  max [q^2]C' in the row: 22 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 24 {1.56 GB}
+[  431.2s]          4  max [q^2]C' in the row: 26 {1.56 GB}
+[  431.2s]          3  max [q^2]C' in the row: 27 {1.56 GB}
+[  431.2s]          3  max [q^2]C' in the row: 28 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 30 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 31 {1.56 GB}
+[  431.2s]          4  max [q^2]C' in the row: 32 {1.56 GB}
+[  431.2s]          2  max [q^2]C' in the row: 33 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 35 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 36 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 37 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 39 {1.56 GB}
+[  431.2s]          1  max [q^2]C' in the row: 41 {1.56 GB}
+[  431.2s]          2  max [q^2]C' in the row: 9 {1.56 GB}
+[  431.2s]        100  no negative power: True {1.56 GB}
+[  431.2s]       4950  symmetry C'_TV = C'_VT at [q^0]: True {1.56 GB}
+[  431.2s]       4950  symmetry C'_TV = C'_VT at [q^1]: True {1.56 GB}
+[  431.2s]       4950  symmetry C'_TV = C'_VT at [q^2]: True {1.56 GB}
+[  431.2s]       4950  symmetry C'_TV = C'_VT at [q^3]: True {1.56 GB}
+[  432.0s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/42_parts/cart_test_compl.json.gz (19979 nonzero c2, 81945 nonzero c3) {1.56 GB}
+# watchdog: exit 0 after 433 s, peak resident memory of the process tree 1.56 GB

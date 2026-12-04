@@ -40,7 +40,7 @@ def compress(M, m, rnd):
     k, n = M.shape
     if n <= m:
         return M % P
-    Rm = np.array([[rnd.randrange(1, 2 ** 20) for _ in range(m)] for _ in range(n)], dtype=np.int64)
+    Rm = np.random.default_rng(rnd.randrange(2 ** 62)).integers(1, 2 ** 20, size=(n, m), dtype=np.int64)
     out = np.zeros((k, m), dtype=np.int64)
     for c0 in range(0, n, 1024):
         out = (out + (M[:, c0:c0 + 1024] @ Rm[c0:c0 + 1024]) % P) % P
@@ -71,15 +71,27 @@ def class_matrix(cls_list):
     return M, keys
 
 
-def load_dec(case, C):
+def load_dec(case, C, recut=False):
     """{T: {W: {shift: mult}}} and K(T) for the complement types.  D6_w6: 42_data/decomp (exact, Gram series);
-    other cases: front 39's decomposition from 26's combinations (all in degree 0)."""
+    other cases: front 39's decomposition from 26's combinations (all in degree 0).
+    recut=True (D6_w6): the K > 0 types listed in 42_data/recut_D6_w6.json (42_recut.py) are cut at their new state x'
+    instead of the source: C.st[T] := x' (MUTATES the Case), dec[T] := the decomposition of P'_x', K[T] := 0."""
     if case == "D6_w6":
         d = L.jload(os.path.join(L.DATA, "decomp_D6_w6.json.gz"))
         dec, K = {}, {}
         for T, r in d["rows"].items():
             dec[int(T)] = {int(W): {int(e): int(x) for e, x in p.items()} for W, p in r["dec"].items()}
             K[int(T)] = int(r["K"])
+        if recut:
+            rc = json.load(open(os.path.join(L.DATA, "recut_D6_w6.json")))
+            for T, r in rc["rows"].items():
+                if r["yi"]:
+                    T = int(T)
+                    C.st[T] = L.parse_state(r["state"])
+                    dec[T] = {int(W): {0: int(p["0"])} for W, p in r["dec"].items()}
+                    K[T] = 0
+            L.log("recut: %d K > 0 types cut at a new state x' (42_recut.py)" % sum(1 for r in rc["rows"].values()
+                                                                                   if r["yi"]))
         return dec, K
     I39 = importlib.import_module("39_idem")       # read-only import (decompose, gauss_solve)
     dec, K = {}, {}
@@ -101,12 +113,29 @@ class Idem:
         self._cos = {}
 
     def cos(self, s, t):
+        """the double cosets s -> t with delta <= 2 in the order (delta, d) (slim: d, delta, Nd), preceded by nothing
+        else; if min delta > 2 only the first coset (so that cos[0]['delta'] is always min delta)"""
         key = (s, t)
         if key not in self._cos:
-            if len(self._cos) > 20000:
+            if len(self._cos) > 4000:
                 self._cos.clear()
-            self._cos[key] = L.cosets(self.E.adj, s, t)
+            slim, mn = L.cosets_low(self.E.adj, s, t, 2)
+            if not slim or slim[0]["delta"] != mn:
+                full = L.cosets(self.E.adj, s, t)
+                slim = [dict(d=full[0]["d"], delta=full[0]["delta"], Nd=full[0]["Nd"])] + slim
+            self._cos[key] = slim
         return self._cos[key]
+
+    def load(self, path):
+        """pre-built idempotents (rows with T, ds, gmod) -> store"""
+        d = L.jload(path)
+        n = 0
+        for r in d["rows"]:
+            if r.get("gmod"):
+                self.store[int(r["T"])] = dict(gmod=[int(c) for c in r["gmod"]], ds=r["ds"], gamma=r["gamma"],
+                                               n0=r["n0"], rank=r["rank"], cert=r["cert"], time=0.0)
+                n += 1
+        return n
 
     def apply(self, S, T):
         """walker: the factor g_T (T complement) applied to the state S (right-to-left); whole T: identity on M_x"""
@@ -143,14 +172,19 @@ class Idem:
         rec["n0"] = n0
         rec["n0_pred"] = n0_pred
         ys = []
-        for W in sorted(others):
+        for W in sorted(others, key=lambda W: (not C.whole[W], W)):      # whole summands first (cheapest chains)
             y = C.st[W]
             assert y != x, ("a summand with the same state", T, W)
             if y not in ys:
                 ys.append(y)
-        rows = [[] for _ in range(n0)]
+        # the evaluation matrix (n0 rows; columns = class coefficients of a_i b over all chains b) is never formed:
+        # each chain's block is multiplied by its own random projection (n_j x m, entries < 2^20) and accumulated
+        m = n0 + 12
+        acc = np.zeros((n0, m), dtype=np.int64)
+        prng = np.random.default_rng(self.rnd.randrange(2 ** 62))
         nchain = 0
         y1 = y2 = 0
+        rk, ker = 0, [[int(i == j) for j in range(n0)] for i in range(n0)]
         for y in ys:
             cxy = self.cos(x, y)
             Wy = [W for W in others if C.st[W] == y]
@@ -172,16 +206,18 @@ class Idem:
                         cols.append(E.pp(Sc, x, y, d))
             for Sb in cols:
                 nchain += 1
-                for i, d in enumerate(D0):
-                    rows[i].append(E.classes(E.pp(Sb, x, x, d), x))
-        rec["Y"] = dict(one_sided=y1, two_sided=y2, chains=nchain)
-        # one long row per i: concatenate the class vectors of all chains
-        blocks = []
-        for j in range(nchain):
-            Mj, _ = class_matrix([rows[i][j] for i in range(n0)])
-            blocks.append(Mj)
-        M = np.concatenate(blocks, axis=1) if blocks else np.zeros((n0, 0), dtype=np.int64)
-        rk, ker = rank_kernel(M, self.rnd)
+                Mj, _ = class_matrix([E.classes(E.pp(Sb, x, x, d), x) for d in D0])
+                nj = Mj.shape[1]
+                for c0 in range(0, nj, 1024):
+                    Rj = prng.integers(1, 2 ** 20, size=(min(1024, nj - c0), m), dtype=np.int64)
+                    acc = (acc + (Mj[:, c0:c0 + 1024] @ Rj) % P) % P
+            # early stop: the rank certificate n0 - 1 is reached (Theorem 42.2(c) allows any subsets B_y, C_y)
+            rk, ker = L.rank_mod([list(map(int, r)) for r in acc])
+            if rk >= n0 - 1:
+                break
+        rec["Y"] = dict(one_sided=y1, two_sided=y2, chains=nchain, of_states=len(ys))
+        if n0 == 1:
+            rk, ker = 0, [[1]]
         rec["rank"] = rk
         rec["cert"] = (rk == n0 - 1 and len(ker) == 1)
         if len(ker) != 1:
@@ -252,11 +288,14 @@ def main():
     t0 = time.time()
     C = L.Case(case, Q=Q, seed=39)
     E = C.E
-    dec, K = load_dec(case, C)
+    dec, K = load_dec(case, C, recut="--recut" in a)
     comps = [T for T in range(C.n) if not C.whole[T]]
     if "--types" in a:
         lo, hi = (int(v) for v in a[a.index("--types") + 1].split(":"))
         comps = [T for T in comps if lo <= T < hi]
+    if "--list" in a:
+        want = set(int(v) for v in open(a[a.index("--list") + 1]).read().split())
+        comps = [T for T in comps if T in want]
     if "--sample" in a:
         comps = sorted(rnd.sample(comps, min(len(comps), int(a[a.index("--sample") + 1]))))
     L.log("%s: %d types, %d complements to build, |G| = %d, Q = %d, set-up %.1f s; compare with %s" % (
@@ -269,6 +308,14 @@ def main():
     st = Counter()
     times = []
     out = []
+    if "--resume" in a and "--tag" in a:
+        pth = os.path.join(L.DATA, "idem_%s_%s.json.gz" % (case, a[a.index("--tag") + 1]))
+        if os.path.exists(pth):
+            old = L.jload(pth)
+            out = [r for r in old["rows"]]
+            done = set(int(r["T"]) for r in out)
+            comps = [T for T in comps if T not in done]
+            L.log("resumed from %s: %d types done, %d to do" % (pth, len(done), len(comps)))
     for i, T in enumerate(comps):
         x = C.st[T]
         g = ID.get(T)
@@ -310,8 +357,11 @@ def main():
             st["control (one coefficient + 12345): not idempotent: %s" % (not same_cls(E.classes(Sb, x),
                                                                                   E.classes(Sbb, x)))] += 1
         st["terms of g_T: %d" % g["nterms"]] += 0
-        out.append(dict(T=T, n0=g["n0"], rank=g["rank"], cert=g["cert"], gamma=g["gamma"],
+        out.append(dict(T=T, n0=g["n0"], rank=g["rank"], cert=g["cert"], gamma=g["gamma"], gmod=g["gmod"],
                         ds=g["ds"], Y=g["Y"], time=round(g["time"], 4)))
+        if (i + 1) % 200 == 0 and "--tag" in a:
+            L.jdump(dict(case=case, Q=Q, rows=out, stat=dict(st), partial=True),
+                    os.path.join(L.DATA, "idem_%s_%s.json.gz" % (case, a[a.index("--tag") + 1])))
         if (i + 1) % 200 == 0 or i + 1 == len(comps):
             ts = sorted(times)
             L.log("  %d / %d; time per idempotent median %.3f s, mean %.3f s, max %.3f s; %s" % (

@@ -5,3 +5,12 @@
 [    9.5s]   (deg) block 2000,386: n 2, b 1, rank at the degenerate point 0; wrong relation ['1', '0'] passes there: True; non-zero at the good point: True {1.75 GB}
 [    9.5s]   (deg) block 2000,393: n 2, b 1, rank at the degenerate point 0; wrong relation ['1', '0'] passes there: True; non-zero at the good point: True {1.75 GB}
 [    9.5s]   (deg) block 2000,397: n 2, b 1, rank at the degenerate point 0; wrong relation ['1', '0'] passes there: True; non-zero at the good point: True {1.75 GB}
+[  162.2s] RESULT A6_w3 controls types 2000..2040: {1.89 GB}
+[  162.2s]      2939  (deg) ... and at the good point the certificate holds for R~ (rank >= b): True {1.89 GB}
+[  162.2s]      2939  (deg) ... and is non-zero at the good point (so v is not a relation): True {1.89 GB}
+[  162.2s]      2939  (deg) blocks where rank_Q M(y0) < b at the degenerate point (certificate (a) fails there) {1.89 GB}
+[  162.2s]      5789  (deg) off-diagonal blocks with b > 0 examined {1.89 GB}
+[  162.2s]      2939  (deg) wrong relation v (outside R~) vanishes exactly at the degenerate point: True {1.89 GB}
+[  162.2s]        20  (p) coefficient + P: passes modulo P = 2^31 - 1: True; rejected by the exact test: True {1.89 GB}
+[  162.2s]        20  (p) examined {1.89 GB}
+# watchdog: exit 0 after 163 s, peak resident memory of the process tree 1.89 GB

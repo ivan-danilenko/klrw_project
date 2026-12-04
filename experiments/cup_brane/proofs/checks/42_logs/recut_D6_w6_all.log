@@ -1,0 +1,2 @@
+# watchdog: python3 proofs/checks/42_recut.py --threads 1 --all | mem limit 2.8 GB | timeout 3600 s | start 2026-12-04 01:09:41
+[   11.5s] D6_w6: 14 targets (K > 0) [32930, 32931, 32932, 32933, 32934, 32935, 32936, 32937, 32942, 32943, 32944, 32945, 32946, 32947]; 32948 candidate states (all states of the family's combinations) {0.62 GB}

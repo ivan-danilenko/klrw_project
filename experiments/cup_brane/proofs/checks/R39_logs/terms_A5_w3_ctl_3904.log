@@ -1,0 +1,21 @@
+# watchdog: python3 proofs/checks/R39_terms.py A5_w3 --K 30 --ctl 3904 | mem limit 3.0 GB | timeout 1200 s | start 2026-12-04 00:54:28
+[    0.0s] prediction file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R39_data/pred_R39.txt SHA-256 3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927 {0.03 GB}
+[    0.2s] A5_w3: 1120 types (1003 whole), cover 258, 1120 distinct states in the combinations, file /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/39_data/kosz_A5_w3.json.gz {0.09 GB}
+[    0.2s] (H1) {'(H1) combination(T) = [x_T] - sum_W c_W combination(W): True': 117, "(H1) x_T is the first state of T's combination: True": 117, '(H1) multiplicities all 1: True': 117} {0.09 GB}
+[    0.2s] CONTROL: count at (T, h) = (981, 5) increased by 1 {0.09 GB}
+[    0.2s] colours {1: 1, 2: 2, 3: 3, 4: 2, 5: 1}, reds [3, 3], |G| = 24, edges [(1, 2), (2, 3), (3, 4), (4, 5)], degree range of psi_w [-10, 22] {0.09 GB}
+[    0.2s] self-test of the vectorised degree against a direct count: 30 / 30 random (pair, bijection) {0.09 GB}
+[    0.3s] max |Ft| = 255; a-priori bound of the float sums 6854400 (< 2^52: True) {0.09 GB}
+[    5.4s]   states 1000 / 1120 [5s] {0.09 GB}
+[    5.9s] lowest exponent of all 1120^2 state-pair Gram series: 0 {0.09 GB}
+[    5.9s] (4) sum_U C'_TU(q) E_U(-q) = delta_{T,cover} mod q^30: holds at 0 / 1120 types; fails at 1120 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] {0.09 GB}
+[    6.1s] [q^0]G (states) symmetric: True; [q^0]C' symmetric: True, min 0, max 1 {0.13 GB}
+[    6.1s] (F1) [q^0]C' = I: True; lowest exponent of any state pair 0 (>= 0: no negative power anywhere) {0.13 GB}
+[    6.2s] [q^1]G (states) symmetric: True; [q^1]C' symmetric: True, min 0, max 1 {0.13 GB}
+[    6.2s] (F1) [q^1]C' in {0,1}: True; arrows {[q^1]C' = 1}: 13772 {0.14 GB}
+[    6.2s] arrows = 39's Cartan file arrows: True (mine 13772, 39's 13772, symmetric difference 0) {0.14 GB}
+[    6.2s] [q^2]G (states) symmetric: True; [q^2]C' symmetric: True, min 0, max 20 {0.14 GB}
+[    6.3s] [q^2]C' = 39's c2 at every pair: True (mine: 62198 non-zero pairs, sum 89202; 39's: 62198 pairs, sum 89202) {0.16 GB}
+[    6.8s] (F4) arrow quiver connected: True {0.16 GB}
+[    6.8s] RESULT R39_terms A5_w3 CONTROL: (4) FAILS at 1120 types; [q^0]C' = I True; arrows 13772 {0.16 GB}
+# watchdog: exit 0 after 7 s, peak resident memory of the process tree 0.09 GB

@@ -1,0 +1,5 @@
+# 41: independent exact recomputation of 39's (d2)(i) on sl_7 omega_3, by ranges of source types; written 2026-12-04 00:17
+d2member_A6_w3_0_2000.log|4|10800|python3 proofs/checks/41_d2member.py A6_w3 --types 0:2000
+d2member_A6_w3_2000_4000.log|4|10800|python3 proofs/checks/41_d2member.py A6_w3 --types 2000:4000
+d2member_A6_w3_4000_6000.log|4|10800|python3 proofs/checks/41_d2member.py A6_w3 --types 4000:6000
+d2member_A6_w3_6000_7914.log|4|10800|python3 proofs/checks/41_d2member.py A6_w3 --types 6000:7914

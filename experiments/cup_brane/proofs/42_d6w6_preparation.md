@@ -2,15 +2,29 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-04 00:15) — §1 (run 4) done; §3.1 walker done; decompositions done; engine for complements next
+### CURRENT STATE (2026-12-04 00:58 by `date`) — §§1, 2, 3.1–3.3 written; pilot being prepared
+
+* 00:58: idempotent precompute at 800/2878 and 800/2877 (mean 0.85 s per type, all certified so far); a Cartan
+  calibration on 100 complement first types running (`42_logs/cartan_D6_w6_calib_compl100.log`); production driver
+  `42_prod.py` written (`plan` run: chunk lists in `<scratch>/42_parts/prod_D6_w6/`; no stage started). The pilot will
+  run in three parts `pilot_types_D6_w6_part{0,1,2}.txt` (tags `pilot0/1/2`), then `42_klrw.py rel 9 --from` the three
+  outputs (comma-separated).
 
 * Front 42 started 2026-12-03 23:48 (clock). Read: 39 (all), STATUS rows 26, 29–40, 35 (§§0–7), 29 §§4.4–6.1, 26 §1.1,
   CONVENTIONS; R35b §§2–5 (at the coordinator's request, 00:10).
-* Done: §1 (run-4 idempotent, exact `klrw` checks); §3.1 (walker validated against 39's engine at `D_6 ω_6`, speed
-  ≈ 300×); 42_decomp (all 10 184 complement sources decomposed exactly, `42_data/decomp_D6_w6.json.gz`).
-* Running: selftests A5_w3, D5_w5, A6_w3 (short; logs `42_logs/selftest_<case>.log`).
-* Next: `42_idem.py` (complement idempotents by the annihilator construction of §2), `42_rel.py` (walker pipeline),
-  validation against 39 / stored blocks, Cartan `[q²]C′` for the pilot, pilot, production plan.
+* Done: §1 (run-4 idempotent, exact `klrw` checks); §2 (decompositions of all 10 184 complement sources; Theorem 42.2:
+  non-recursive complement idempotents with a rank certificate; validated = stored / = 39 on three cases; exact `klrw`
+  checks at `D_6 ω_6`); §3.1 (walker = 39's engine at `D_6 ω_6`, ≈ 300× faster); §3.3 (pipeline = 39's relation
+  spaces on 41 924 + 4309 blocks); Cartan rows `[q^{≤3}]C′` for the 100 pilot first types (`42_data/cartan_D6_w6_pilot`).
+* A first pilot run was killed by the watchdog at 4.29 GB (coset cache of full coset lists; log
+  `rel_D6_w6_pilot_KILLED_mem4GB.log`); fixed (slim cache of `δ ≤ 2` cosets). The pilot's 2-path neighbourhood contains
+  19 418 types, 5755 complement idempotents (`K = 0`) — being precomputed.
+* Running (mine): `42_idem.py D6_w6 --list 42_data/pilot_idem_list_{a,b}.txt --tag pilotset_{a,b}` (two processes, logs
+  `42_logs/idem_D6_w6_pilotset_{a,b}.log`, output `42_data/idem_D6_w6_pilotset_{a,b}.json.gz`); a profile of one first
+  type (`42_logs/prof_132.log`, scratch script `42_parts/prof1.py`).
+* Resume: when both idempotent runs end with "watchdog: exit 0", run from CB
+  `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 4 --timeout 14400 --log proofs/checks/42_logs/rel_D6_w6_pilot.log -- python3 proofs/checks/42_rel.py D6_w6 --list proofs/checks/42_data/pilot_types_D6_w6.txt --c2 proofs/checks/42_data/cartan_D6_w6_pilot.json.gz --idem proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz,proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz --pred proofs/checks/42_data/pred_D6_w6_pilot.txt --tag pilot`
+  (predictions file SHA-256 11945e38…c0, written 00:19), then `sage -python proofs/checks/42_klrw.py rel 9` on its output.
 * Files of this front: this write-up; scripts `proofs/checks/42_*.py`; logs `proofs/checks/42_logs/`; data
   `proofs/checks/42_data/`; scratch `<scratchpad>/42_parts/`.
 
@@ -62,6 +76,144 @@ length `> 4` raises an error (none occurs in the cases treated).
   against front 39's engine, whose `k ≤ 3` idempotents were checked against `klrw`), so run-4 push–pulls with
   inversions are checked only through `e_4` itself.
 
+## 2. Item (b): complement types whose source is not multiplicity-free or has shifted summands
+
+### 2.1 The decompositions at `D_6 ω_6` (all 10 184 complement types)
+
+`42_decomp.py` (log `42_logs/decomp_D6_w6.log`, exit 0, 275 s, 1.8 GB; data `42_data/decomp_D6_w6.json.gz`) decomposes
+the balanced projective of the source state `x` of every complement type `T`,
+`[P′_x] = [P_T] + Σ_{W≠T} c_W(q)[P_W]`, over the certified family of 29 (32 948 classes), exactly from the Gram series
+(no KLRW product): `K(x) = −(lowest exponent of G_xx)/2`; for `K = 0`, `c_W = [q^0]⟨b_W, m_x⟩` (positivity), with the exact
+check `Σ_W c_W² = [q^0]G_xx`; for `K > 0` the level algorithm of 29 §4.4 (`29_shift.py`, imported read-only) and the
+residual check of 29 Lemma 29.1(iii). [computed, exact]
+
+| | count |
+|---|---|
+| sources with `K = 0`, multiplicity-free (35's (H1)) | 9 692 |
+| sources with `K = 0` and some `c_W = 2` (no `c_W ≥ 3`) | 478 |
+| sources with shifted summands (`K = 1`: 11, `K = 2`: 3) — types 32930–32937, 32942–32947 | 14 |
+| checks: `Σc_W² = [q^0]G_xx` (`K = 0`) 10 170/10 170; residual 0 (`K > 0`) 14/14; `c_T = 1` in degree 0 | 10 184/10 184 |
+| summands `W ≠ T` per source: mean 13.3, max 65; complement summands: mean 3.4, max 34; only whole summands | 1 727 sources |
+| summand occurrences: whole ×1 99 899, whole ×2 570, complement ×1 34 710, complement ×2 19 | |
+| shifted occurrences: `q^{−1}+q` whole 91 / complement 14; `q^{−2}+2+q^2` 2, `q^{−2}+3+q^2` 4 (whole) | |
+| depth of the recursion "complement summand of a complement source" (1 = only whole summands) | 1 … 46 (1: 1727, 2: 1106, …, 46: 1) |
+| `T` a summand of the source of one of its own complement summands | 0 (no cycles) |
+
+Two corrections to earlier statements [computed, exact]: (i) 39 §4 says "a third" of the `D_6 ω_6` complements need
+Laurent coefficients — only **18** classes of 29's family carry Laurent coefficients, and only **14** sources have
+shifted summands; (ii) the multiplicity case is **not** rare: 478 sources (4.7 %), so 35's (H1) fails at 492 of the
+10 184 complement types. The recursion depth 46 means that 35/39's recursive formula `g_T = g_x − Σ a_V g_V b_V/λ_V`,
+expanded as an expression (which the walker needs), would be exponentially long; 39 avoided this by storing every `g_T`
+on full orbits, which at `|G| = 3456` costs `(#classes) × Q × 3456` numbers per type. Hence a non-recursive
+construction.
+
+### 2.2 Theorem 42.2: the idempotent of a complement type when `K(x) = 0` (any multiplicities)
+
+*Setting.* `x` a state, `P′_x = Ag_x⟨N_x⟩` (balanced, self-dual shift), `[P′_x] = [P_T] + Σ_{W≠T} c_W[P_W]` with all
+`c_W ∈ ℕ` (i.e. `K(x) = 0`), `c_T = 1`. Facts used: 30 Thm 30.1(d′) (`Hom(P_V,P_W)_d = 0` for `d < 0`, `δ_{VW}κ` for
+`d = 0`, self-dual indecomposables), graded Krull–Schmidt and freeness of `K_0` (30 Thm 30.1(b), 40 §0′.3), 26 Lemma 26.2,
+38 Cor. 38.7′ (lowest-`δ` push–pulls are a basis) — all refereed (R35b §2.0's table).
+
+**Theorem 42.2 [proved here].**
+(a) `A_0 := End(P′_x)_0 = (g_xAg_x)_{deg 0}` has the basis `{Φ_D : D ∈ S_x\G/S_x, δ(D) = 0}`, of size
+`n_0 = 1 + Σ_W c_W²`, and `A_0 ≅ κ × Π_{W≠T} Mat_{c_W}(κ)`.
+(b) There is exactly one idempotent `g_T ∈ A_0` with `Ag_T⟨N_x⟩ ≅ P_T`; it is the unit of the factor `κ`, central in
+`A_0`. In particular 35's `g_x − Σ_V ε_V` (Thm 35.2′), `split_multi`'s version (R35b §5.1) and 39's stored idempotents
+are all equal to it.
+(c) Let `Y` be a finite set of states such that **(Y-i)** `P_T` is not a degree-0 summand of any `P′_y`, `y ∈ Y`, and let
+`Y_1 ⊆ Y` be the states with `K(y) = 0`. For subsets `B_y ⊆ Hom(P′_x,P′_y)_0`, `C_y ⊆ Hom(P′_y,P′_x)_0` put
+`Ann = {a ∈ A_0 : ab = 0 (b ∈ B_y, y ∈ Y_1), abc = 0 (b ∈ B_y, c ∈ C_y, y ∈ Y∖Y_1)}` ("first `a`, then `b`"). Then
+`κg_T ⊆ Ann`. If moreover **(Y-ii)** every `W ≠ T` with `c_W > 0` is a degree-0 summand of some `P′_y` and the `B_y`,
+`C_y` are all of `Hom_0`, then `Ann = κg_T`.
+(d) If `a` spans `Ann`, then `a² = μa` with `μ ≠ 0` and `g_T = a/μ`.
+
+*Proof.* (a) `G_xx = Σ_{V,W} c_Vc_W C′_{VW}` with constant `c`'s and `C′ ∈ δ + qℕ[[q]]` (d′), so no coset has `δ < 0` and
+`#{δ(D) = 0} = [q^0]G_xx = Σ c_W²` (26 Lemma 26.2: every `H_D` has constant term 1); the basis is Cor. 38.7′ with `k = 0`.
+By Krull–Schmidt `P′_x ≅ P_T ⊕ ⊕_W P_W^{c_W}` and by (d′) `End_0 = Π Mat_{c_W}(κ)` (no maps of degree 0 between distinct
+indecomposables). (b) An idempotent `e` of `κ × Π Mat_{c_W}(κ)` is a sum of idempotents `e_W` of the factors and
+`Ae ≅ ⊕ P_W^{rk e_W}`; `Ae ≅ P_T` forces `e_W = 0` for `W ≠ T` and `e_T = 1`. (c) `g_T` is central, so for
+`a = αg_T`: `ab = αg_Tb` is a degree-0 map that factors through `P_T`; for `y ∈ Y_1`,
+`Hom(P_T,P′_y)_0 = ⊕_Z Hom(P_T,P_Z)_0 = 0` (all summands `Z ≠ T` of `P′_y` unshifted, (Y-i), (d′)). For `y ∉ Y_1`,
+`abc = αg_T(bc)g_T ∈ End(P_T)_0 = κ` factors through `P′_y`; a non-zero scalar would make `P_T` a degree-0 summand of
+`P′_y`, against (Y-i). Conversely let `a = αg_T + Σ_W a_W` (`a_W ∈ Mat_{c_W}`), `W ≠ T`, `P_W` a degree-0 summand of
+`P′_y`. If `y ∈ Y_1`, the maps `b = e_Wb` that are zero off the `W`-block and land in that summand give `a_Wb`, and
+`a_Wb = 0` for all columns `b ∈ κ^{c_W}` forces `a_W = 0`; if `y ∉ Y_1`, the products `bc` of such maps and their
+transposes span `Mat_{c_W}(κ)`, so `a_W Mat_{c_W} = 0`, `a_W = 0`. (d) `a = αg_T`, `μ = α`. ∎
+
+*Choice of `Y` in the code* (`42_idem.py`): the states of the summands `W ≠ T` (whole `W`: its state, `P′_t = P_W`;
+complement `W`: its source). (Y-ii) holds by construction (`W` is cut from its source in degree 0); (Y-i) holds because
+`P′_t` is indecomposable for whole `W`, and because no `T` is a summand of the source of one of its complement summands
+(§2.1, "no cycles", computed exactly). `Y_1`: no shifted summand and `min δ(x → y) ≥ 0`; `B_y` = the `δ = 0` push–pulls
+(= all of `Hom_0` for `y ∈ Y_1`, by (a)'s argument); for the rare `y ∉ Y_1` only `δ = 0` push–pulls are used.
+
+**The rank certificate [proved here].** The code evaluates `a_i b` (`a_i = Φ_{D_i}`, `b ∈ B_y`; resp. `a_ibc`) by the
+walker at the base point (class coefficients on `M_x`, `Q` value sets), and computes the rank `r` of the `n_0 × (…)`
+evaluation matrix mod `P` (after a random projection). Evaluation and reduction mod `P` can only lower ranks, and the
+true rank is `≤ n_0 − 1` by (c). So **`r = n_0 − 1` proves `dim Ann = 1`** and the computed kernel vector is the reduction
+mod `P` of the true rational coefficient vector of `g_T` (up to scale); the normalisation `μ` is read off `a² = μa`.
+Hence the coefficients `γ_D` of `g_T = Σ_D γ_DΦ_D` are **exact mod `P`** [computed, exact mod P]; their rational lifts are
+obtained by rational reconstruction [computed, probabilistic; exact `klrw` checks in §2.4].
+
+*Consequences.* No `g_W` is needed (no recursion, no depth 46), no splitting pair is chosen (R35b's warning that
+`split_summand` must not be used at multiplicity `≥ 2` does not concern this construction), and the multiplicity case is
+covered by the same formula. In the walker, applying `g_T` costs `n_0` push–pulls (`n_0` = mean 14 at `D_6 ω_6`).
+
+**How R35b §5 was used.** Its points 1–2 (multiplicity `≥ 2`: pairing-matrix idempotent canonical; `T` must occur once)
+agree with Theorem 42.2(b) — a shorter proof here: uniqueness of an idempotent with image `P_T` in a semisimple
+`κ × Π Mat`. Its point 3 (shifted summands in `P′_x`: no canonical idempotent) is §2.3 below. Its point 4 (shifts only in
+`P′_{s_V}`) concerns the recursion through `g_V`, which this construction does not use; the corresponding situation
+here is a `y ∉ Y_1` (two-sided products), covered by (c) without any hypothesis on `δ(x → y)`. Its criterion for
+vanishing sandwiches (§3.1 there) is not needed: no sandwich is formed.
+
+### 2.3 Sources with shifted summands (`K(x) > 0`; 14 types at `D_6 ω_6`)
+
+**What is true [proved here, short].** `A_0 = End(P′_x)_0` is no longer semisimple (degree-0 maps `P_W⟨k⟩ → P_V⟨l⟩`
+are maps of degree `l − k` and need not vanish); the idempotents `e ∈ A_0` with `Ae ≅ P_T` form one conjugacy class
+under `A_0^×` and are **not unique** (R35b §5.3 agrees). Let `J ⊆ A_0` be the ideal of maps factoring through
+`add{P′_y⟨k⟩ : y ∈ Y, k ∈ ℤ}` (`Y` as above, now with (Y-i) for all shifts). Then `rad A_0 ⊆ J` and `A_0/J ≅ κ` (in
+the decomposition `P′_x = P_T ⊕ R`, `J` is the set of maps with zero `(T,T)`-corner: such a corner of a map through
+`add(R)` lies in `rad End(P_T)_0 = 0`). **Proposition 42.3.** *Let `z̄` be the central idempotent of the semisimple
+algebra `A_0/rad A_0` with `z̄J = 0` (unique; `rad` computable by Dickson's trace-form criterion since `char ≫ dim`). Any
+idempotent lift `e` of `z̄` (Newton iteration `e ← 3e² − 2e³`, finite since `rad` is nilpotent) satisfies `Ae ≅ P_T`.*
+[proved here: `ē = z̄` is primitive with the image of `P_T` in the semisimple quotient, and idempotents lifting the same
+idempotent modulo a nilpotent ideal are conjugate.] A basis of `A_0` now includes the dotted push–pulls `Φ_D·m` with
+`δ(D) < 0` and `m` an `S_d`-invariant polynomial of degree `−δ(D)` (26 Lemma 26.2), so `n_0 = [q^0]G_xx` and the
+structure constants are `n_0²` walker products. Alternative: cut `T` at another state `x′` with `K(x′) = 0` and
+`c_T(x′) = 1` if one exists (then Theorem 42.2 applies; the arrows of `T` change by isomorphisms, harmless for a minimal
+resolution) — a search over states with the decomposition code of §2.1.
+**Status: [open] — neither route is implemented.** The 14 types are `32930–32937, 32942–32947`; every block that has
+one of them as an end or a middle is skipped (and counted) by the pipeline of §3. Estimated work: half a day of coding;
+compute time negligible (14 types).
+
+### 2.4 Validation of Theorem 42.2's construction
+
+`42_idem.py` (logs `42_logs/idem_*.log`, all "watchdog: exit 0") [computed; equalities at the base points of all
+value sets mod `P`, i.e. probabilistic as identities of elements, except where marked exact]:
+
+| case | types built | rank certificate `n_0 − 1` | `n_0 = 1 + Σc²` | `g² = g`, `g ≠ 0` | equal to | control | time / type (median, mean, max) |
+|---|---|---|---|---|---|---|---|
+| `sl_6 ω_3` | 117/117 | 117 | 117 | 117 | the **stored** idempotents of 26 (`klrw` json, walked): 117/117 | 20/20 | 8 ms, 11 ms, 68 ms |
+| `D_5 ω_5` | 76/76 | 76 | 76 | 76 | the stored idempotents of 26: 76/76 | 20/20 | 12 ms, 17 ms, 0.1 s |
+| `sl_7 ω_3` | 1278/1278 | 1278 | 1278 | 1278 | front 39's formula idempotents (`39_parts/A6_w3_G`, base point, `Q = 8`): 1278/1278 | 20/20 | 45 ms, 96 ms, 1.3 s |
+| `D_6 ω_6` (random 150 of the 10 170 with `K = 0`) | 150/150 | 150 | 150 | 150 | — | 20/20 | 0.30 s, 1.2 s, 20 s |
+
+(control: one coefficient changed by 12345 → not idempotent.)
+
+**Exact checks in `klrw` at `D_6 ω_6`** (`42_klrw.py idem 10`, 17 strands, log `42_logs/klrw_idem_D6_w6.log`, exit 0,
+55 s) [computed, exact at parameters 1]: `g_T = Σ_D γ_DΦ_D` built in `klrw` from the reconstructed rational `γ_D`
+(`Φ_D = g_xψ_dψ_{w^x}g_x` generator by generator), parameters specialised to 1 (a ring homomorphism), for 5 types with a
+multiplicity-2 summand (`T` = 22952, 32324, 23198, 27572, 31692; `n_0` = 26, 28, 34, 34, 36) and 5 multiplicity-free
+ones (`n_0` = 2, 2, 2, 3, 3): `g ≠ 0` 10/10, **`g·g = g` exactly 10/10**, `g_x g = g = g g_x` (so `g ∈ g_xAg_x`) 10/10,
+`g·b = 0` exactly for `b` the `δ = 0` push–pull to the state of a whole summand (Theorem 42.2(c)) 10/10 (`b ≠ 0`);
+control (one `γ` + 12345) not idempotent 10/10. (A first run with the control "+1" detected only 3 of 6: adding `Φ_D`
+can produce the other idempotent when `Φ_D = ε_W`; log kept as `klrw_idem_D6_w6_weakcontrol.log`.) The normal forms are
+short: `g_T` has 1–4 `klrw` terms although `n_0` is up to 36. Exact checks with generic parameters were not done (the
+`γ_D` were computed at parameters 1).
+
+At `D_6 ω_6` the slowest types have `n_0` = 56–68
+(`T` = 26247: `n_0 = 68`, 61 states in `Y`, 167 chains, 20 s). All 10 170 `K = 0` idempotents: ≈ 3.4 CPU-h at the
+sampled mean (not run).
+
 ## 3. Item (c): the engine
 
 ### 3.1 The walker (right-to-left base-point evaluation)
@@ -75,25 +227,178 @@ its right). The walker processes the factors **right to left**, keeping a sparse
 partial key = the next evaluation point): a same-colour crossing splits each `h` into `h, h∘τ` with `±1/(y_j − y_{j+1})`
 at `h`, a crossing going down multiplies by `Q(y)` at `h`, a dot by `y_p` at `h`. No full orbit is stored; the cost is
 `Σ` (state size) per letter. At the end, keys are summed over the right cosets `hS_s` (classes on `M_s`, as in 39).
+Starting from `{g: 1}` instead of `{e: 1}` gives the product at the point `g` (keys `g^{−1}∘h`).
 [`42_lib.Eng`; mathematically identical to 39's base-point values, proved by the displayed formula.]
 
 **Validation against front 39's engine** (`42_selftest.py`, same `G` ordering and same random value sets, seed 39)
 [computed, probabilistic; equality mod `P` at all value sets]:
 
-| case | push–pulls of random cosets (first 20 in 39's order) | 2-paths of whole arrows | control | time walker / 39 (median) |
+| case | push–pulls of random cosets (first 20 in 39's order) | 2-paths of whole arrows | control | time walker / 39 (median; mean) |
 |---|---|---|---|---|
-| `D_6 ω_6` (`Q = 4`, runs `≤ 3`) | 40/40 (34 with a same-colour inversion) | 40/40 | detected | 1.7 ms / 167 ms; mean 2.2 ms / 1.48 s; max 14 ms / 23.8 s |
+| `sl_6 ω_3` (`Q = 8`) | 30/30 (16 with a same-colour inversion) | 30/30 | detected | 0.4 / 0.5 ms; 0.4 / 0.7 ms |
+| `D_5 ω_5` | 30/30 (21) | 30/30 | detected | 0.5 / 0.9 ms; 0.5 / 1.7 ms |
+| `sl_7 ω_3` | 30/30 (20) | 30/30 | detected | 0.6 / 1.8 ms; 0.6 / 4.8 ms |
+| `D_6 ω_6` (`Q = 4`, runs `≤ 3`) | 40/40 (34) | 40/40 | detected | 1.7 / 167 ms; 2.2 ms / 1.48 s (max 14 ms / 23.8 s) |
 
-(log `42_logs/selftest_D6_w6.log`, exit 0 after 942 s — the time is front 39's engine). The smaller cases are in §3.4.
+(logs `42_logs/selftest_<case>.log`, all exit 0; `D_6 ω_6` 942 s — the time is front 39's engine.)
+
+**Coset enumeration.** `42_lib.cosets_low` enumerates the double cosets with `δ ≤ 2` (and `min δ`) as
+`R32_lib.double_cosets` does, with `deg ψ_d` vectorised over all cosets: identical lists (`d`, `δ`, `N_d`, order) and
+`min δ` at 1000/1000 pairs of `D_6 ω_6` (`(T,V)`, `(T,U)`, `(T,T)`, `(V,T)` of random 2-paths) and 1200/1200 of
+`sl_7 ω_3`, 9.5× faster at `D_6 ω_6` (logs `42_logs/selftest_cosets_*.log`) [computed, exact].
 
 **Speed at `D_6 ω_6`** (`42_time.py D6_w6 1000`, `Q = 4`, log `42_logs/time_D6_w6_whole.log`) [computed]:
 
 | quantity (1000 random whole arrows / 2-paths) | median | mean | p90 | p99 | max |
 |---|---|---|---|---|---|
-| coset enumeration `s → u` (all cosets; median 24, max 1728 cosets) | 1.0 ms | 2.3 ms | 5.2 ms | 21 ms | 101 ms |
+| coset enumeration `s → u` (R32_lib, all cosets; median 24, max 1728 cosets) | 1.0 ms | 2.3 ms | 5.2 ms | 21 ms | 101 ms |
 | whole arrow (`δ = 1` push–pull, classes on `M_s`) | 0.8 ms | 1.6 ms | 3.4 ms | 14 ms | 40 ms |
 | whole 2-path (two push–pulls at the base point) | 1.0 ms | 1.6 ms | 3.2 ms | 9.5 ms | 20 ms |
 
 Front 39 measured 0.05 s median, 0.46–0.51 s mean, ≈ 10 s max per arrow and per pair at `D_6 ω_6` (39 §4). Speed-up
 on the mean: **≈ 300×** per arrow / pair (≈ 670× on the selftest's mix of cosets); the set-up is 3 s instead of 27–31 s.
 Every arrow sampled had exactly one `δ = 1` coset and `min δ = 1` ((H-a), (H-b) at the arrow) 1000/1000.
+
+### 3.2 The pipeline on the walker (`42_rel.py`)
+
+`42_rel.py` rewrites 39's local pipeline (`39_rel.py`, read; not imported) on the walker: the same three block kinds
+W / D / C and rules, the same normalisation (whole arrows: the unique `δ = 1` push–pull; complement ends: Rule SHORT,
+first non-zero sandwich in 39's order, `κ = 1`), the same certificates (W: `rank X = b`; D: rank `= b + #runs`; C: rank
+`= [q²]C′`). Differences: (i) complement idempotents are Theorem 42.2's `Σγ_DΦ_D` (walked: `n_0` push–pulls per
+application), equal to 39's (§2.4); (ii) where 39 used the full orbit (D blocks: identity components at all points; C
+blocks with `T = V`: 24 random points of the full orbits) the walker is started at `≥ max(3·#runs + 8, 2k + 8, 40)/Q`
+random points `g` (D) or 6 points (C, `T = V`), and C blocks add points while the rank is below `[q²]C′` (evaluation
+can only lower the rank, so this does not affect soundness); (iii) a block that has a type with a shifted source
+(`K > 0`, §2.3) as an end or middle is skipped and counted; (iv) self-controls on `D_6 ω_6` (one 2-path negated must
+change the kernel); (v) the right part `g_U Z_UV g_V` of a 2-path at the base point is cached (LRU, ≤ 3·10⁶ walker
+points), since it does not depend on the first type. Storage: §7.
+
+### 3.3 Validation of the pipeline: equal relation spaces
+
+[computed; relation spaces compared exactly over `ℚ` (RREF of the reconstructed rows) — no gauge, no rescaling]
+
+| case | first types | blocks W / D / C | equal to the reference relation spaces | certificates | controls (one 2-path negated) detected |
+|---|---|---|---|---|---|
+| `sl_6 ω_3` (`39_data/rel_A5_w3`), **final code** | **all 1120** | 64 650 / 1003 / 14 131 | **79 784/79 784** | all | 44 396/44 396, 983/1003, 9085/9085 |
+| `sl_7 ω_3` (`39_data/rel_A6_w3`) | 300 random (of 7914) | 29 369 / 245 / 12 310 | **41 924/41 924** | all | 19 334/19 334, 243/245, 7729/7729 |
+| `D_5 ω_5` (stored, `R31_data/rel_D5_w5`) | **all 1630** | 124 072 / 1554 / 12 594 | **138 220/138 220** (= R31's stored relations) | all | 80 650/80 650, 1538/1554, 8776/8776 |
+| `D_6 ω_1` (stored, `36_data/rel_D6_w1`) | 400 random | 26 549 / 400 / 0 | **26 949/26 949** | all | 21 352/21 352, 395/400, — |
+
+(logs `42_logs/rel_A5_w3_all_final.log` (exit 0, 0.15 s per first type; right parts reused 166 786 times, computed
+13 772), `rel_A6_w3_vs39.log` (exit 0, 493 s, 2.7 GB), `rel_D5_w5_vsR31.log` (exit 0, 412 s), `rel_D6_w1_vs36.log`
+(exit 0, 59 s); an earlier 60-type `sl_6 ω_3` test with the first version, 4309/4309 equal, was run in the foreground
+without a log.) The undetected D controls are blocks where negating the chosen 2-path leaves the kernel unchanged (as
+in 39's own control statistics). Also at every block: (H-a) at W, `b = [q²]C′` at W and D, (HI) at D, identity-component
+kernel = full kernel at D, `#relations = k − b` (W), `k − (b + #runs)` (D), `k − [q²]C′` (C), Rule SHORT defined at every
+arrow with a complement end. **Speed at small `|G|`:** `sl_7 ω_3` 1.54 s per first type (including building 1269
+complement idempotents on the way) against 39's 1.30 s; `D_5 ω_5` 0.23 s — the walker gives **no** speed-up at
+`|G| ≤ 144`; its advantage is at large `|G|` (§3.1). (The `sl_7 ω_3`, `D_5 ω_5`, `D_6 ω_1` runs used R32_lib's coset
+enumerator, and only `D_6 ω_1` had the right-part cache; the `sl_6 ω_3` run is the final code — the one of the pilot.)
+
+## 4. The pilot at `D_6 ω_6`
+
+### 4.1 Design
+
+* **First types** (`42_data/pilot_types_D6_w6.txt`, seed 4242): 60 random whole types, 30 random multiplicity-free
+  complement types and 10 random complement types whose source has a multiplicity-2 summand (all `K = 0`).
+* **Cartan data** (`42_cartan.py --list … --emax 3`, log `42_logs/cartan_D6_w6_pilot.log`, exit 0, 122 s, 1.3 GB;
+  `42_data/cartan_D6_w6_pilot.json.gz`) [computed, exact]: rows `[q^e]C′_{T,·}`, `e ≤ 3`, for the 100 first types over all
+  32 948 types (series of the 2029 states of their combinations, 103 s). Checks: no negative power 100/100;
+  `[q^0]C′_{T·} = δ` 100/100; `[q^1]C′_{T·}` = the arrows of 29 (values 1) 100/100; symmetry `C′_{TV} = C′_{VT}` at
+  `q^0…q^3` on all 4950 pairs of first types. 19 020 non-zero `[q²]C′` and 75 115 non-zero `[q³]C′` entries in the 100
+  rows; the largest `[q²]C′` of a row is 7–92 (the diagonal `b + #runs` and large `C`-blocks).
+* **Idempotents**: every complement type within distance 2 of a first type — 19 418 types are within distance 2 of the
+  100 first types, among them 5755 complement types with `K = 0` and 13 with `K > 0` — precomputed by `42_idem.py`
+  (two processes) and loaded by `42_rel.py --idem`.
+* **Predictions** written first: `42_data/pred_D6_w6_pilot.txt` (SHA-256 `11945e38…ffff0fd6abc20c0`, 00:19 by the clock;
+  printed at the head of the log): P1 arrows, P2 idempotents, P3 W blocks ((H-a), `b = [q²]C′`, `rank X = b`), P4 D
+  blocks, P5 C-block certificates, P6 no rule fails (blocks at the 14 `K > 0` types skipped, < 1 %), P7 controls, P8 cost
+  3–30 s per first type.
+
+## 6. Item (d): Cartan data, types and classes
+
+* **Types and classes on disk** (`29_data/types_D6_w6.json.gz`): 32 948 classes = the number of simples (26 §1.4):
+  22 764 whole states, 10 166 integral complement combinations, 18 with Laurent coefficients; each with its source state.
+  **Complete and certified** [literature/refereed]: every class is certified as the class of an indecomposable
+  projective in its self-dual shift by 29's procedure (Lemma 29.1, Thm 29.B; R29) on top of 30 Thm 30.1 (positivity,
+  self-duality; R30, R30b); completeness = the count; the leading-state rule 29.A is a theorem modulo literature in all six
+  project cases (33, R33) — and is not needed for the certification of the outputs (29 §8). (F1) to degree 1 and (F4)
+  hold for all classes (`29_logs/f4_D6_w6.log`: `[q^1]C′ ≤ 1`, 715 130 ordered arrows, connected). [Note: STATUS row 35
+  and 35 §2′ say "(F5) not computed at `D_6 ω_6`"; the first half of (F5), `[q¹]C′ ≤ 1`, *is* in 29's log.] Not on disk
+  before this front: the decompositions of the sources (now `42_data/decomp_D6_w6.json.gz`, §2.1) and `[q^{2,3}]C′`.
+* **`[q^k]C′`, `k ≤ 3`, on the pairs that matter** (`42_cartan.py`): rows `[q^e]C′_{T,·}`, `e = 0…3`, for any list of
+  first types `T` over all 32 948 types `V`, from the Gram series of the states in the combinations of the `T`'s
+  (29_fam / 26_kern, read-only) — never the dense `32 948²` matrix. Measured on the pilot's 100 rows: 2029 states, 103 s
+  of series (2 threads), 1.3 GB; all checks hold (§4.1). The pairs that matter for the relations are the 9.58·10⁶ block
+  pairs (`T`, `V` joined by a 2-path; `[q²]C′` is the C-block certificate and the W/D check `b = [q²]C′`); `[q³]C′`
+  (for the next step of the resolution) is stored for the same rows. **Calibration on 100 complement first types**
+  (types 30000–30099; log `42_logs/cartan_D6_w6_calib_compl100.log`, exit 0, 433 s, 1.56 GB, one thread on the shared
+  machine) [computed, exact]: 3230 states in their combinations (32 per complement type: almost no sharing inside a
+  chunk), 4.53·10⁷ pairs, series 404 s (8.9 µs per pair); all checks hold (no negative power, `[q^0]` = δ, `[q^1]` = the
+  arrows, symmetry on 4950 pairs at `q^0…q^3`); 19 979 non-zero `[q²]C′`, 81 945 non-zero `[q³]C′` (200 and 820 per
+  row). **Production estimate:** (i) as run here, per chunk of 100 first types: whole first types cost one state each
+  (22 764 states, ≈ 47 CPU-min), complement first types ≈ 32 states each (≈ 3.3·10⁵ state series, ≈ 11.4 CPU-h) —
+  ≈ 12 CPU-h in all, ≈ 4 h wall on 3 processes, ≤ 1.6 GB each (`42_prod.py run cartan`); (ii) cheaper, not implemented:
+  one series pass over the 32 948 states of all combinations (≈ 4.6·10⁸ pairs, ≈ 70 CPU-min), keeping `[q^{0…3}]` per
+  state (≈ 1100 non-zeros per state, ≈ 0.4 GB in compact arrays) and summing the rows of each combination — the 18
+  Laurent types by (i). Output ≈ 200 non-zero `[q²]C′` and ≈ 800 `[q³]C′` per row: ≈ 6.6·10⁶ and 2.7·10⁷ entries in all
+  (≈ 80 MB and ≈ 320 MB as compact arrays; in the scratch folder by the 50 MB rule).
+
+## 7. Item (e): what production stores for a later exact certificate
+
+Per block (`42_rel.py`, record of `"T,V"`): kind; middles; `b`; for W/D the exact coordinate matrix `X` (rationals,
+constant over the value sets — the relation space is its left kernel, exact given `X`); for D also `bfull`, the start
+points `g` used for the run-sum part; for C: rank mod `P`, the certificate flag, the start points `g`, the seed of the
+random projection (`proj`), and the reconstructed relation rows (or the mod-`P` kernel `rmod` where reconstruction failed);
+for all: the relation rows (rationals). Per run (`meta`): value-set seed (39) and `Q`, the run seed, the coset `d` of every
+arrow element used (so the elements `Z_TU` are explicit), and for every complement type the idempotent coefficients
+`γ_D` with their cosets `D` (`n_0`, rank certificate). What is already exact: the C-block rank certificate (rank mod `P` of
+an evaluation ≤ true rank, `≤ [q²]C′` by the basis count) makes the kernel exact **mod `P`**; the W/D coordinates are exact
+if their reconstruction is right; the idempotents are exact mod `P` (§2.2). What remains for an exact certificate: the
+rational lifts (relation rows, `X`, `γ`) — e.g. by an exact evaluation over `ℚ` of the stored 2-path elements at the
+stored points, or by `klrw` products (≈ 0.2–0.6 s per product at `sl_7 ω_3`, 39 §4; `D_6 ω_6` samples in §4.3).
+
+## 5. Production plan (nothing of it started)
+
+### 5.1 Sizes [computed, exact; `42_count.py`, log `42_logs/count_D6_w6.log`]
+
+32 948 types (22 764 whole, 10 170 complements with `K = 0`, 14 with `K > 0`); 715 130 ordered arrows (out-degree mean
+21.7, max 139); 19 436 234 2-paths (per first type mean 590, max 3760); **9 576 078 blocks** (W 4 827 578, D 22 764,
+C 4 725 736); blocks touching one of the 14 `K > 0` types: 105 868 (1.1 %), with 238 887 2-paths, 1034 arrows. Koszul
+complex: (26.6) gives **1 666 274 summands** (29's terms, `29_data/terms_D6_w6.json.gz`; levels `h = 0…30`, largest
+147 102 at `h = 15`) against 191 770 at `sl_7 ω_3` (× 8.7).
+
+### 5.3 Koszul complex and verification [estimates, not measured]
+
+* *Koszul complex* (39's `39_koszul.py` design: spaces `K_h(T)` level by level from the relation blocks, exact rational
+  linear algebra): 39 measured 1515 s and 4.3 GB at 191 770 summands / 4.34·10⁶ components. At `D_6 ω_6`: × 8.7 summands,
+  components ≈ 8.7 × (21.7/16.7) × 4.34·10⁶ ≈ 4.9·10⁷. Linear scaling gives ≈ 4 h and ≈ 40 GB **in 39's data layout —
+  above the 9 GB budget**; required changes: process level by level keeping only levels `h−1, h` in memory (the
+  largest two levels are 18 % of the summands), store components as compact integer arrays (≈ 40 bytes each: ≈ 2 GB
+  in all) and write each level to disk. Then ≈ 4–12 h on one core (the blocks are larger than at `sl_7 ω_3`; `b` up to
+  92), parallel over first types within a level if needed.
+* *Verification* (39's `39_verify.py`: `d² = 0` in the evaluation form and exact membership): 39 needed ≈ 31 min wall on
+  5 processes (≈ 2.6 CPU-h) for 5.06·10⁷ `d²` components; at `D_6 ω_6` ≈ 8.7 × 1.7 × 5.06·10⁷ ≈ 7·10⁸ components, i.e.
+  ≈ 40 CPU-h at 39's per-component rate if the evaluation is done with the walker (per-product costs are ≈ the same as at
+  `sl_7 ω_3`, §3.1, §3.3); 39's per-process memory (≈ 4 GB, it holds the complex) must be reduced by reading the complex
+  by levels.
+
+### 5.4 Which case is cheapest: `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4` (by counts)
+
+| | `D_6 ω_6` | `E_6 ω_1` | `sl_8 ω_4` |
+|---|---|---|---|
+| types (simples) | 32 948 | 50 604 | 97 301 |
+| whole / complement | 22 764 / 10 184 | 40 051 / 10 553 | 64 598 / 32 703 |
+| black strands, colour counts | 15: (1,2,3,4,2,3) | 16: (2,2,3,4,3,2) | 16: (1,2,3,4,3,2,1) |
+| `|G|` (walker state size bound) | 3456 | 6912 | 3456 |
+| longest run | 4 | 4 | 4 |
+| dimension of the variety (top `h`/2) | 15 (`OG(6,12)`) | 16 (`E_6/P_1`) | 16 (`Gr(4,8)`) |
+| Koszul summands | 1 666 274 (exact) | not computed (29 §7: terms run 2.5–5 × `D_6 ω_6`) | not computed (10–30 ×) |
+| blocks (if the out-degree is similar, ∝ types) | 9.6·10⁶ (exact) | ≈ 1.5·10⁷ | ≈ 2.8·10⁷ |
+
+(colour counts and `|G|` read off the cover states of 29 §4.9; type counts 26 §1.4 / 29 §7.) **`D_6 ω_6` is the cheapest
+of the three on every count**: fewest types, fewest complements in absolute number except `E_6 ω_1` (similar), smallest
+`|G|` together with `sl_8 ω_4`, one strand less. `E_6 ω_1` is next (≈ 1.5 × the blocks, `|G|` doubled, so walker states
+up to twice as large); `sl_8 ω_4` is ≈ 3 × in types and blocks and has three times the complements — and neither has
+its family certified to the extent of 29 (29 §7: estimates only).
+

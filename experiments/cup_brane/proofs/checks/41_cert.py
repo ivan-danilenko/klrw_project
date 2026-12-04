@@ -64,9 +64,10 @@ class Gstore:
                 self.built["%s: %s" % ("lambda exact" if k.startswith("lam") else k, v)] += 1
             if not all(chk.values()):
                 L.log("IDEMPOTENT CHECK FAILED at type %d: %s" % (T, chk))
-            with open(p + ".tmp", "wb") as f:
+            tmp = p + ".tmp%d" % os.getpid()      # one temporary name per process: concurrent builders do not collide
+            with open(tmp, "wb") as f:
                 pickle.dump(dict(d=G.d, den=G.den, chk=chk), f, protocol=4)
-            os.replace(p + ".tmp", p)
+            os.replace(tmp, p)
         if len(self.c) >= self.maxn:
             self.c.clear()
         self.c[T] = G

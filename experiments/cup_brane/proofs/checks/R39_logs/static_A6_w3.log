@@ -9,3 +9,29 @@
 [  608.9s]   1500 / 7914 first types; components 7786835 (zero vectors 1680567), in R 6106268, NOT in R 0 [574s] {3.72 GB}
 [  824.5s]   2000 / 7914 first types; components 11016134 (zero vectors 2377636), in R 8638498, NOT in R 0 [790s] {3.72 GB}
 [ 1027.8s]   2500 / 7914 first types; components 13198878 (zero vectors 2827605), in R 10371273, NOT in R 0 [993s] {3.72 GB}
+[ 1261.2s]   3000 / 7914 first types; components 15199319 (zero vectors 3279141), in R 11920178, NOT in R 0 [1227s] {3.72 GB}
+[ 1508.3s]   3500 / 7914 first types; components 17792974 (zero vectors 3856576), in R 13936398, NOT in R 0 [1474s] {3.72 GB}
+[ 1805.9s]   4000 / 7914 first types; components 23386888 (zero vectors 5144160), in R 18242728, NOT in R 0 [1771s] {3.72 GB}
+[ 2051.7s]   4500 / 7914 first types; components 26274925 (zero vectors 5895507), in R 20379418, NOT in R 0 [2017s] {3.72 GB}
+[ 2282.3s]   5000 / 7914 first types; components 29902214 (zero vectors 6678340), in R 23223874, NOT in R 0 [2248s] {3.72 GB}
+[ 2551.0s]   5500 / 7914 first types; components 37424738 (zero vectors 8324284), in R 29100454, NOT in R 0 [2516s] {3.72 GB}
+[ 2812.3s]   6000 / 7914 first types; components 43034670 (zero vectors 9506197), in R 33528473, NOT in R 0 [2778s] {3.72 GB}
+[ 3000.7s]   6500 / 7914 first types; components 44659360 (zero vectors 9753547), in R 34905813, NOT in R 0 [2966s] {3.72 GB}
+[ 3164.9s]   7000 / 7914 first types; components 46158770 (zero vectors 10054172), in R 36104598, NOT in R 0 [3130s] {3.72 GB}
+[ 3351.7s]   7500 / 7914 first types; components 48569356 (zero vectors 10701142), in R 37868214, NOT in R 0 [3317s] {3.72 GB}
+[ 3527.1s] largest a-priori entry bound in the integer products: 876 (< 2^62 asserted); max |2c| = 42 {3.72 GB}
+[ 3527.1s] RESULT R39_static types 0..7914: {3.72 GB}
+[ 3527.1s]            1  (3) blocks (T, h >= 1) checked: 50464 {3.72 GB}
+[ 3527.1s]            1  (3) blocks with iota_h of full row rank (rank mod 2^61-1 = #rows; proves full rank over Q): 50464 {3.72 GB}
+[ 3527.1s]            1  (S) arrows used: 132140 {3.72 GB}
+[ 3527.1s]      4339666  (S) component well formed (types, level h -> h-1, c != 0, arrow, unique): True {3.72 GB}
+[ 3527.1s]            1  (S) level 0 = the cover alone: True {3.72 GB}
+[ 3527.1s]            1  (S) r runs over 0..m-1 at every (T, h): True {3.72 GB}
+[ 3527.1s]            1  (S) summand labels (T, h, r) distinct: True {3.72 GB}
+[ 3527.1s]            1  (S) summands of level >= 1 without a component: 0 {3.72 GB}
+[ 3527.1s]            1  (d2) (source, target) components reachable by a 2-path: 50639376 {3.72 GB}
+[ 3527.1s]            1  (d2) ... non-zero vector IN the row space of R (exact): 39416205 {3.72 GB}
+[ 3527.1s]            1  (d2) ... non-zero vector NOT in the row space of R: 0 {3.72 GB}
+[ 3527.1s]            1  (d2) ... with an identically zero coefficient vector: 11223171 {3.72 GB}
+[ 3527.1s]            1  (d2) blocks (T0, T2) used: 1017673 {3.72 GB}
+# watchdog: exit 0 after 3529 s, peak resident memory of the process tree 3.61 GB

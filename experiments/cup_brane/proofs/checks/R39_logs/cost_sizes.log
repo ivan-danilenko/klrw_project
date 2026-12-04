@@ -1,0 +1,4 @@
+# watchdog: python3 proofs/checks/R39_cost.py | mem limit 2.0 GB | timeout 600 s | start 2026-12-04 00:21:29
+A6_w3: 7914 types (6636 whole), 132140 ordered arrows (symmetric: True), 2418982 2-paths, 1115500 blocks {'D': 6636, 'W': 803294, 'C': 304292, 'CD': 1278}
+D6_w6 (arrow list symmetrised): 32948 types (22764 whole), 715130 ordered arrows (symmetric: True), 19436234 2-paths, 9576078 blocks {'D': 22764, 'W': 4827578, 'C': 4715552, 'CD': 10184}
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.57 GB
