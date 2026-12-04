@@ -2,7 +2,14 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-04 01:03)
+### CURRENT STATE (2026-12-04 01:26) — REPORT COMPLETE; nothing of mine is running
+
+* All runs finished; every log in `checks/R39_logs/` ends with "# watchdog: exit 0" except
+  `terms_A6_w3_v1_killed_mem_F1_postprocessing.log` (named so) and `house_39.log` (the plain output of the seconds-long
+  `R39_house.py`, run without the watchdog). Klrw sample 3940: 900 / 900 blocks done, no failure.
+* Nothing to resume. The verdict is below; the repair list for 39 is after the errors.
+
+### CURRENT STATE (2026-12-04 01:03; superseded)
 
 * Done since 00:38: `static_A6_w3.log` (exit 0; all 50 639 376 components, 0 not in R); `terms_A5_w3.log` and its
   control; all report sections except the verdict and the 3940 row of Q3(b).
@@ -59,10 +66,12 @@ outside the klrw samples, so the minimal resolution of the cup for sl_7 ω_3 is 
 it.** No mathematical error; every number of 39 that I recomputed with my own code agrees (counts (26.6) at all 7914
 types from my own Gram series; injectivity at all 50 464 blocks; (F1), (F4), arrows, `[q²]C′`; exact membership of
 all 39 416 205 non-zero `d²` vectors; stage 1 on sl_6 ω_3 and D_5 ω_5, and a rerun; the relations and `d²` exactly in
-klrw at further blocks of every kind outside 39's sample, with my own construction of the elements — see Q3(b)).
+klrw at 1340 further blocks of every kind outside 39's sample — 805 with a complement end, 170 diagonal —, with my own
+construction of the elements, Q3(b)).
 **One substantive misdescription (E1):** the "probabilistic evaluation-form" check of the relations at all blocks is
 modulo the same prime used for the rational reconstruction and cannot detect a wrong lift. What 39's computations do
-prove, rigorously and without randomness, is `d² = 0` **modulo `P = 2³¹ − 1`** at every component (Proposition A);
+prove, without randomness (given the correctness of the evaluation code and the KLRW basis theorem over `ℤ_(P)`), is
+`d² = 0` **modulo `P = 2³¹ − 1`** at every component (Proposition A);
 over ℚ the relations are exact only on the klrw samples and rest elsewhere on rational reconstruction (all 2.6 million
 coefficients of height ≤ 3 — a strong heuristic, not a proof). The gap can be closed rigorously by one exact
 evaluation per block at an integer point plus the existing rank certificate (Proposition C, a few to ≈ 20 CPU-hours).
@@ -75,7 +84,8 @@ Own scripts only for the decisive checks (none imports a `39_*.py`; `R39_rerun39
 a reproduction and is labelled so). Predictions were written before any decisive run (`checks/R39_data/pred_R39.txt`,
 23:52, SHA-256 `3dd35959bd78967cb9b4d7f359247127239bdaea32bf66bb1a35090e4f818927`; its hash is printed at the top of the
 `R39_static` and `R39_terms` logs; the klrw and stage-1 scripts do not print it, their runs started after 23:52 by the
-watchdog headers). Every decisive check has a negative control, and every control was detected. All logs are in
+watchdog headers). All eight predictions PR1–PR8 held. Every decisive check has a negative control, and every
+control was detected. All logs are in
 `checks/R39_logs/` and end with "# watchdog: exit 0" unless their name says otherwise.
 
 ## Q1. Is the claimed status exactly right?
@@ -131,7 +141,7 @@ phrases in §1.4 and §6 are stronger than what is computed. In detail [checked 
 7. **The engine** (composition `C[σπ][:, g] += A[π][:, gσ]·B[σ][:, g]` on full orbits, base-point composition
    `comp_base`, classes of right cosets) [checked by reading]: consistent; it is validated by 39 against `R32_lib` and
    klrw, and — independently of 39's validation — by my klrw run, whose arrows, idempotents and products are built by
-   my own code (`R39_klrw.py`) and which confirms 39's relation rows exactly at 440 further blocks.
+   my own code (`R39_klrw.py`) and which confirms 39's relation rows exactly at 1340 further blocks.
 8. **Does the d²-membership test what Lemma 26.15 needs?** Yes: the component `(x, z)` of `d∘d` is right
    multiplication by `Σ_y c_xy c_yz Z_{T₀T₁}Z_{T₁T₂}`; it vanishes if the coefficient vector `v(T₁) = Σ_{y of type T₁}
    c_xy c_yz` lies in the span of rows that are true relations. With exact membership (done) the only open input is
@@ -226,11 +236,15 @@ does not use 39's rows at all. Along the way: every arrow used non-zero and homo
 | sample (seed) | blocks W / Wc / D / CT / CV / CD | 2-paths | relation rows exact | rank = `k − dim R` | `d²` vectors = 0 exactly | (x, z) components covered | logs |
 |---|---|---|---|---|---|---|---|
 | 3939 | 120 / 60 / 25 / 120 / 100 / 15 = 440 | 1485 | 607 / 607 | 440 / 440 | 2814 / 2814 | 21 151 | `klrw_s3939_p{0,1}of2.log` |
-| 3940 | (running) | | | | | | `klrw_s3940_p{0,1,2}of3.log` |
+| 3940 (blocks of 3939 excluded) | 150 / 120 / 60 / 250 / 250 / 70 = 900 | 3606 | 1288 / 1288 | 900 / 900 | 5176 / 5176 | 41 055 | `klrw_s3940_p{0,1,2}of3.log` |
+| **total** | 270 / 180 / 85 / 370 / 350 / 85 = **1340** | 5091 | 1895 / 1895 | 1340 / 1340 | 7990 / 7990 | 62 206 | 5 logs, all exit 0, no FAILURE line |
 
-**So condition 2 holds exactly at every sampled block**, with no failure. Together with 39's own klrw sample (66 255
-blocks of 455 first types, which I did not rerun) this is exact evidence at ≈ 6 % of the blocks. It is not a proof at
-the remaining blocks (Q6).
+**So condition 2 holds exactly at every one of the 1340 sampled blocks**, with no failure (all three budgets were
+enough to finish every block; negative controls detected 5 / 5). 39's relation rows are confirmed exactly — they hold,
+and they span the whole relation space — at blocks of every kind: 805 with a complement end (85 of them complement
+diagonals), 180 more with a complement middle, 85 whole diagonals. Together with
+39's own klrw sample (66 255 blocks of 455 first types, which I did not rerun) this is exact evidence at ≈ 6 % of the
+blocks. It is not a proof at the remaining blocks (Q6).
 
 ## Q5. Hypotheses (39 §6): are the citations right in their post-referee form? [checked by reading]
 

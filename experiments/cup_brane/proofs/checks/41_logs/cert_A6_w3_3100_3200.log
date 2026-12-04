@@ -33,3 +33,37 @@
 [   51.2s]   types 3100..3125 done (3166 blocks, 39.9 s, 1.597 s/type); not certified so far: 0 {1.80 GB}
 [  147.8s]   types 3100..3150 done (7711 blocks, 136.5 s, 2.729 s/type); not certified so far: 0 {2.15 GB}
 [  211.1s]   types 3100..3175 done (11437 blocks, 199.8 s, 2.664 s/type); not certified so far: 0 {2.22 GB}
+[  284.0s]   types 3100..3200 done (14302 blocks, 272.6 s, 2.726 s/type); not certified so far: 0 {2.26 GB}
+[  284.0s] RESULT A6_w3 certificate types 3100..3200: {2.26 GB}
+[  284.0s]            0  C: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {2.26 GB}
+[  284.0s]         1971  C: (a) rank lower bound >= b at the base points of 1 value set(s) {2.26 GB}
+[  284.0s]         1971  C: (b) every relation row vanishes exactly {2.26 GB}
+[  284.0s]         1971  C: (c) dim R~ = n - b (rows independent) {2.26 GB}
+[  284.0s]         4055  C: 2-paths {2.26 GB}
+[  284.0s]         1971  C: CERTIFIED R~ = R (a)+(b)+(c) {2.26 GB}
+[  284.0s]         1971  C: CERTIFIED R~ subset R (a)+(b) {2.26 GB}
+[  284.0s]         1971  C: blocks {2.26 GB}
+[  284.0s]          430  C: blocks with b = 0 {2.26 GB}
+[  284.0s]         1902  C: relation rows {2.26 GB}
+[  284.0s]            0  D: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {2.26 GB}
+[  284.0s]          100  D: (a) rank lower bound >= b at the all points of 8 orbits {2.26 GB}
+[  284.0s]          100  D: (b) every relation row vanishes exactly {2.26 GB}
+[  284.0s]          100  D: (c) dim R~ = n - b (rows independent) {2.26 GB}
+[  284.0s]         1882  D: 2-paths {2.26 GB}
+[  284.0s]          100  D: CERTIFIED R~ = R (a)+(b)+(c) {2.26 GB}
+[  284.0s]          100  D: CERTIFIED R~ subset R (a)+(b) {2.26 GB}
+[  284.0s]          100  D: blocks {2.26 GB}
+[  284.0s]          235  D: relation rows {2.26 GB}
+[  284.0s]            0  W: (a) rank lower bound > b (IMPOSSIBLE if dim B_2 = b) {2.26 GB}
+[  284.0s]        12231  W: (a) rank lower bound >= b at the base points of 1 value set(s) {2.26 GB}
+[  284.0s]        12231  W: (b) every relation row vanishes exactly {2.26 GB}
+[  284.0s]        12231  W: (c) dim R~ = n - b (rows independent) {2.26 GB}
+[  284.0s]        26769  W: 2-paths {2.26 GB}
+[  284.0s]        12231  W: CERTIFIED R~ = R (a)+(b)+(c) {2.26 GB}
+[  284.0s]        12231  W: CERTIFIED R~ subset R (a)+(b) {2.26 GB}
+[  284.0s]        12231  W: blocks {2.26 GB}
+[  284.0s]         2137  W: blocks with b = 0 {2.26 GB}
+[  284.0s]        12333  W: relation rows {2.26 GB}
+[  284.0s] NOT CERTIFIED: 0 blocks {2.26 GB}
+[  284.2s] wrote /private/tmp/claude-501/-Users-marco-Documents--research-klrw-project/74b900cf-f14a-404c-8ada-376dc11468cc/scratchpad/41_parts/A6_w3_cert/3100_3200.json.gz {2.26 GB}
+# watchdog: exit 0 after 285 s, peak resident memory of the process tree 2.22 GB

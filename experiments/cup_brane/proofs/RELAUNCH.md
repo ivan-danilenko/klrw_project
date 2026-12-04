@@ -85,6 +85,12 @@ reproduces all stored relation blocks of eight cases. Coordinator's check of the
 at multiplicity ≥ 2 or with shifts (relevant to `D_6 ω_6`; front 42 was told about 00:06 to read it). **Fixer for 35 after
 `R35b` started about 00:06** (edits only `35_complement_types.md`).
 **Fixer for 35 handed back 00:14: all 9 items applied.** 35 is now refereed throughout (R35, R38, R35b) and repaired.
+**`R39` handed back 2026-12-04 01:26** (STATUS row 39): 39's answer confirmed (conditions 1, 3, 4 exact; condition 2 not
+proved over ℚ outside the klrw samples); main finding: the re-check modulo the same prime cannot detect a wrong
+rational reconstruction; the referee proves independently that one exact integer point per block plus the rank
+certificate would close the gap (the method front 41 is running). **Fixer for 39 started about 01:28** (edits only
+`39_sl7_w3.md`; told not to read 41). Front 41's decisive run: 24 of 93 chunks certified at 01:03, expected end
+about 02:15. Front 42 running.
 When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).

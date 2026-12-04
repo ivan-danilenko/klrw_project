@@ -1,0 +1,25 @@
+# watchdog: python3 proofs/checks/42_rel.py D6_w6 --list proofs/checks/42_data/pilot_types_D6_w6_part0.txt --c2 proofs/checks/42_data/cartan_D6_w6_pilot.json.gz --idem proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz,proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz --pred proofs/checks/42_data/pred_D6_w6_pilot.txt --tag pilot0 | mem limit 3.0 GB | timeout 10800 s | start 2026-12-04 01:26:29
+[    0.0s] PREDICTION FILE proofs/checks/42_data/pred_D6_w6_pilot.txt  SHA-256 11945e3809687cf8e5175a2644dfca3e482fc7a847fdadceaffff0fd6abc20c0 {0.03 GB}
+   | Front 42 -- predictions for the D_6 omega_6 pilot of the local pipeline (42_rel.py on the 100 first types of
+   | 42_data/pilot_types_D6_w6.txt: 60 random whole types, 30 random multiplicity-free complement types, 10 random complement
+   | types with a multiplicity-2 summand; seed 4242), written BEFORE the run (2026-12-04, about 00:25 by the clock).
+   | 
+   | P1  Arrows.  Every whole -> whole arrow met has exactly one delta = 1 coset and min delta >= 1 ((H-a), (H-b) at the
+   |     arrow).  Rule SHORT is defined (a non-zero sandwich among the delta = 1 cosets) at every arrow with a complement end.
+   | P2  Complement idempotents (Theorem 42.2) needed by the pilot: all built with the rank certificate n0 - 1, n0 = 1 + sum
+   |     c_W^2, g^2 = g at the base points.
+   | P3  W blocks (T != V whole): (H-a) min delta(s_T -> s_V) >= 1; b = #(delta = 2 cosets) = [q^2]C'_TV; N invertible and the
+   |     coordinates constant over the value sets; rank X = b; #relations = k - b.
+   | P4  D blocks (T = V whole): (HI) holds; b + #runs = [q^2]C'_TT; the identity component minus sum beta Id(Psi) is a linear
+   |     form in the run sums; rank of the full coordinate matrix = b + #runs; the identity-component kernel equals the
+   |     full-coordinate kernel.
+   | P5  C blocks (an end a complement): the certificate rank = [q^2]C'_TV holds at every block (after adding points if
+   |     needed); #relations = k - [q^2]C'.
+   | P6  No rule fails.  Blocks touching one of the 14 types with a shifted source (K > 0) are skipped (counted); expected
+   |     to be few (< 1 % of the blocks).
+   | P7  Negative controls (one 2-path negated in a block with 0 < #relations < k) change the kernel in (almost) every case.
+   | P8  Cost: mean time per first type between 3 s and 30 s (whole first types cheaper than complement first types); mean
+   |     per W block < 20 ms; C blocks with a complement middle dominated by the n0 push-pulls of g_U.
+[    4.6s] pre-built idempotents loaded from proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz: 2878 {0.79 GB}
+[    4.8s] pre-built idempotents loaded from proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz: 2877 {0.79 GB}
+[    4.8s] D6_w6: 34 first types, |G| = 3456, Q = 4, set-up 4.8 s; c2 available; compare with None {0.79 GB}

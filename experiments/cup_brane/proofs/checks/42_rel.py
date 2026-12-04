@@ -435,6 +435,7 @@ def main():
     stat = PI.stat
     out = {}
     ttype = []
+    tbytype = {}
     tblock = defaultdict(list)
     for n_, T in enumerate(types):
         t1 = time.time()
@@ -444,6 +445,7 @@ def main():
             stat["first type skipped (an idempotent not built: %s)" % ex] += 1
             continue
         ttype.append(time.time() - t1)
+        tbytype[T] = round(ttype[-1], 3)
         for V, rec in res.items():
             kind = rec["k"]
             tblock[kind].append(rec["t"])
@@ -542,7 +544,7 @@ def main():
                 arrows={"%d,%d" % k_: v_ for k_, v_ in PI.arr.items()},
                 idem={str(T): dict(gamma=g["gamma"], ds=g["ds"], n0=g["n0"], rank=g["rank"], cert=g["cert"])
                       for T, g in ID.store.items() if g and T in used},
-                stat=dict(stat))
+                stat=dict(stat), time_per_type={str(T): t for T, t in tbytype.items()})
     L.log("   idempotents used by the stored blocks: %d" % len(meta["idem"]))
     outp = a[a.index("--out") + 1] if "--out" in a else os.path.join(L.DATA, "rel_%s_%s.json.gz" % (case, tag))
     L.jdump(dict(meta=meta, res=out), outp)

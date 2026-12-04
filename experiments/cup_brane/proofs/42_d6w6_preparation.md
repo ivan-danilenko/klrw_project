@@ -2,13 +2,13 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-04 00:58 by `date`) — §§1, 2, 3.1–3.3 written; pilot being prepared
+### CURRENT STATE (2026-12-04 01:27 by `date`) — §§1, 2, 3.1–3.3, 4.1 written; pilot running
 
-* 00:58: idempotent precompute at 800/2878 and 800/2877 (mean 0.85 s per type, all certified so far); a Cartan
-  calibration on 100 complement first types running (`42_logs/cartan_D6_w6_calib_compl100.log`); production driver
-  `42_prod.py` written (`plan` run: chunk lists in `<scratch>/42_parts/prod_D6_w6/`; no stage started). The pilot will
-  run in three parts `pilot_types_D6_w6_part{0,1,2}.txt` (tags `pilot0/1/2`), then `42_klrw.py rel 9 --from` the three
-  outputs (comma-separated).
+* 01:26: idempotent precompute done (5755/5755 certified, §4.1). Pilot parts 0 and 1 running (mine, logs
+  `42_logs/rel_D6_w6_pilot{0,1}.log`, tags `pilot0/1`, lists `42_data/pilot_types_D6_w6_part{0,1}.txt`); part 2 to be
+  started when `42_recut.py --all` (mine, log `42_logs/recut_D6_w6_all.log`, §2.3) ends — same command with `2`. Then
+  `sage -python proofs/checks/42_klrw.py rel 9 --from <the three rel_D6_w6_pilot{0,1,2}.json.gz, comma-separated>`.
+  Production driver `42_prod.py` (`plan` run 01:13; no stage started). Cartan calibration done (§6).
 
 * Front 42 started 2026-12-03 23:48 (clock). Read: 39 (all), STATUS rows 26, 29–40, 35 (§§0–7), 29 §§4.4–6.1, 26 §1.1,
   CONVENTIONS; R35b §§2–5 (at the coordinator's request, 00:10).
@@ -181,9 +181,25 @@ idempotent modulo a nilpotent ideal are conjugate.] A basis of `A_0` now include
 structure constants are `n_0²` walker products. Alternative: cut `T` at another state `x′` with `K(x′) = 0` and
 `c_T(x′) = 1` if one exists (then Theorem 42.2 applies; the arrows of `T` change by isomorphisms, harmless for a minimal
 resolution) — a search over states with the decomposition code of §2.1.
-**Status: [open] — neither route is implemented.** The 14 types are `32930–32937, 32942–32947`; every block that has
-one of them as an end or a middle is skipped (and counted) by the pipeline of §3. Estimated work: half a day of coding;
-compute time negligible (14 types).
+**Status: [open] — Proposition 42.3 is not implemented; the second route was tried and fails on the states tried.**
+The 14 types are `32930–32937, 32942–32947`; every block that has one of them as an end or a middle is skipped (and
+counted) by the pipeline of §3.
+
+*The second route, tried* (`42_recut.py`, exact from the Gram series; `K(y) = 0` iff `[q^e]⟨b_V, m_y⟩ = 0` for all `V`
+and `e < 0` — by positivity a shifted summand `P_W⟨±k⟩` of `P′_y` gives a non-zero `[q^{−k}]⟨b_W, m_y⟩`; then
+`c_T(y) = [q^0]⟨b_T, m_y⟩`) [computed, exact]:
+(i) over the 1853 states of the combinations `b_T` of the 14 types (log `42_logs/recut_D6_w6.log`, exit 0, 91 s; a
+first run without diagnostics `recut_D6_w6_first_nodiag.log`): 1839 have `K = 0`, and at **every** one of them
+`[q^e]⟨b_T, m_y⟩ = 0` for all `e ≤ 0` — `P_T` is not a summand of `P′_y` at all; for each `T` the only state of its
+combination with `P_T` in `P′_y` is the source itself (`[q^0]⟨b_T, m_x⟩ = 2` or `3` there: `c_T = 1` plus the `q^{+1}`
+terms of `C′` against the `q^{−1}`-shifted summands). So the lower states of the combination are useless, as expected
+from unitriangularity.
+(ii) over all 32 948 states of the family's combinations: see the next paragraph (run at 01:09).
+
+What remains for the 14 types: Proposition 42.3 (dotted push–pulls with `δ(D) ∈ {−2, −4}`, the radical by the trace
+form, the central idempotent of the quotient, Newton lift; structure constants by `n_0²` walker products — `n_0` is
+`[q^0]G_xx` of the 14 sources, the only non-trivial part being the dotted basis), or a search for `x′` over states
+outside the family's combinations. Estimated work: half a day of coding; compute time negligible (14 types).
 
 ### 2.4 Validation of Theorem 42.2's construction
 
@@ -309,7 +325,15 @@ enumerator, and only `D_6 ω_1` had the right-part cache; the `sl_6 ω_3` run is
   rows; the largest `[q²]C′` of a row is 7–92 (the diagonal `b + #runs` and large `C`-blocks).
 * **Idempotents**: every complement type within distance 2 of a first type — 19 418 types are within distance 2 of the
   100 first types, among them 5755 complement types with `K = 0` and 13 with `K > 0` — precomputed by `42_idem.py`
-  (two processes) and loaded by `42_rel.py --idem`.
+  (two processes, `--list 42_data/pilot_idem_list_{a,b}.txt`, logs `42_logs/idem_D6_w6_pilotset_{a,b}.log`, exit 0
+  after 2517 s and 2626 s, peak 1.58 / 1.61 GB; data `42_data/idem_D6_w6_pilotset_{a,b}.json.gz`) and loaded by
+  `42_rel.py --idem`. **Result** [computed; certificate exact mod `P`, the rest at the base points of all value sets]:
+  5755/5755 built; `n_0 = 1 + Σc²` 5755/5755; rank certificate `n_0 − 1` 5755/5755; `a² = μa`, `μ ≠ 0` 5755/5755;
+  coefficients reconstructed as fractions 5755/5755; `g ≠ 0`, `g² = g` 5755/5755; controls (+12345) 40/40. Time per
+  idempotent: median 0.25 s, mean 0.86 s, p90 2.0 s, max 41 s (the machine was shared; one process ran at ≈ 65–85 %
+  CPU). All 10 170 `K = 0` idempotents: ≈ 2.4 CPU-h (the 5755 of the pilot can be reused: ≈ 1.1 CPU-h left).
+  (Two earlier attempts were stopped by me — slow random projection, then memory near the limit; logs kept as
+  `idem_D6_w6_pilotset_*_STOPPED_*.log`.)
 * **Predictions** written first: `42_data/pred_D6_w6_pilot.txt` (SHA-256 `11945e38…ffff0fd6abc20c0`, 00:19 by the clock;
   printed at the head of the log): P1 arrows, P2 idempotents, P3 W blocks ((H-a), `b = [q²]C′`, `rank X = b`), P4 D
   blocks, P5 C-block certificates, P6 no rule fails (blocks at the 14 `K > 0` types skipped, < 1 %), P7 controls, P8 cost
@@ -367,6 +391,19 @@ stored points, or by `klrw` products (≈ 0.2–0.6 s per product at `sl_7 ω_3`
 C 4 725 736); blocks touching one of the 14 `K > 0` types: 105 868 (1.1 %), with 238 887 2-paths, 1034 arrows. Koszul
 complex: (26.6) gives **1 666 274 summands** (29's terms, `29_data/terms_D6_w6.json.gz`; levels `h = 0…30`, largest
 147 102 at `h = 15`) against 191 770 at `sl_7 ω_3` (× 8.7).
+
+### 5.2a Stages, chunks, checkpoints (`42_prod.py`; only `plan` and `status` were run)
+
+`python3 proofs/checks/42_prod.py plan` writes the chunk lists and a manifest under `ROOT = <scratch>/42_parts/prod_D6_w6/`
+(written 01:13: 330 cartan chunks and 330 relation chunks of 100 consecutive first types, 3 idempotent lists of
+3390 types each; the 14 `K > 0` types listed as skipped). Each stage part runs as
+`caffeinate -i python3 proofs/checks/22_watch.py --mem-gb G --timeout S --log proofs/checks/42_logs/prod_<stage>_<i>of<n>.log -- python3 proofs/checks/42_prod.py run <stage> --part <i>/<n>`
+from CB; a part runs its chunks (index ≡ i mod n) one after the other, **each chunk in a fresh subprocess** (memory is
+returned between chunks), and skips chunks whose output exists — the checkpoint is one finished chunk (≤ a few minutes
+of work lost on an interruption; the idempotent stage uses `42_idem.py`'s own checkpoints every 200 types, `--resume`).
+`python3 proofs/checks/42_prod.py status` sums the per-chunk statistics and flags any statistic whose text says
+`False`/`FAIL`/`NOT` (rule failures). Order: **(1) cartan → (2) idem → (3) rel → (4) merge/check → (5) Koszul →
+(6) verification**; (1) and (2) are independent and can share the processes.
 
 ### 5.3 Koszul complex and verification [estimates, not measured]
 
