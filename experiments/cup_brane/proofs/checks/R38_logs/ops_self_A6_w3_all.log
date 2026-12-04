@@ -1,0 +1,148 @@
+# watchdog: python3 proofs/checks/R38_ops.py self A6_w3 0 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 15:42:30
+[    0.0s] # self A6_w3 N=0 seed=3838 params=1 maxcos=0
+[    4.0s] 50 types
+[    9.6s] 100 types
+[   13.4s] 150 types
+[   16.7s] 200 types
+[   20.5s] 250 types
+[   24.1s] 300 types
+[   29.5s] 350 types
+[   36.6s] 400 types
+[   42.1s] 450 types
+[   43.8s] 500 types
+[   51.4s] 550 types
+[   57.2s] 600 types
+[   60.3s] 650 types
+[   69.8s] 700 types
+[   78.0s] 750 types
+[   81.5s] 800 types
+[   84.9s] 850 types
+[   87.4s] 900 types
+[   97.8s] 950 types
+[  101.6s] 1000 types
+[  105.4s] 1050 types
+[  108.3s] 1100 types
+[  110.9s] 1150 types
+[  113.4s] 1200 types
+[  116.9s] 1250 types
+[  119.2s] 1300 types
+[  120.9s] 1350 types
+[  146.1s] 1400 types
+[  148.8s] 1450 types
+[  199.1s] 1500 types
+[  202.7s] 1550 types
+[  207.2s] 1600 types
+[  257.6s] 1650 types
+[  319.5s] 1700 types
+[  330.6s] 1750 types
+[  331.9s] 1800 types
+[  333.6s] 1850 types
+[  338.2s] 1900 types
+[  571.3s] 1950 types
+[  574.6s] 2000 types
+[  592.1s] 2050 types
+[  599.3s] 2100 types
+[  602.9s] 2150 types
+[  608.1s] 2200 types
+[  613.7s] 2250 types
+[  618.7s] 2300 types
+[  622.8s] 2350 types
+[  629.0s] 2400 types
+[  633.1s] 2450 types
+[  636.3s] 2500 types
+[  639.5s] 2550 types
+[  643.1s] 2600 types
+[  649.1s] 2650 types
+[  656.0s] 2700 types
+[  661.4s] 2750 types
+[  664.3s] 2800 types
+[  672.6s] 2850 types
+[  679.4s] 2900 types
+[  685.4s] 2950 types
+[  687.6s] 3000 types
+[  695.2s] 3050 types
+[  698.6s] 3100 types
+[  707.2s] 3150 types
+[  716.7s] 3200 types
+[  721.8s] 3250 types
+[  726.3s] 3300 types
+[  730.9s] 3350 types
+[  735.8s] 3400 types
+[  743.3s] 3450 types
+[  750.1s] 3500 types
+[  752.9s] 3550 types
+[  755.4s] 3600 types
+[  758.1s] 3650 types
+[  763.1s] 3700 types
+[  766.2s] 3750 types
+[  774.9s] 3800 types
+[  781.5s] 3850 types
+[  787.6s] 3900 types
+[  790.8s] 3950 types
+[  795.9s] 4000 types
+[  803.4s] 4050 types
+[  805.7s] 4100 types
+[  808.6s] 4150 types
+[  814.0s] 4200 types
+[  819.3s] 4250 types
+[  826.0s] 4300 types
+[  830.8s] 4350 types
+[  835.3s] 4400 types
+[  840.4s] 4450 types
+[  846.3s] 4500 types
+[  851.7s] 4550 types
+[  856.2s] 4600 types
+[  861.7s] 4650 types
+[  867.5s] 4700 types
+[  871.5s] 4750 types
+[  876.0s] 4800 types
+[  881.0s] 4850 types
+[  884.0s] 4900 types
+[  886.6s] 4950 types
+[  892.1s] 5000 types
+[  898.3s] 5050 types
+[  903.8s] 5100 types
+[  908.2s] 5150 types
+[  913.4s] 5200 types
+[  917.0s] 5250 types
+[  924.7s] 5300 types
+[  927.7s] 5350 types
+[  931.3s] 5400 types
+[  934.0s] 5450 types
+[  938.9s] 5500 types
+[  943.3s] 5550 types
+[  948.2s] 5600 types
+[  950.8s] 5650 types
+[  955.9s] 5700 types
+[  961.6s] 5750 types
+[  965.0s] 5800 types
+[  971.8s] 5850 types
+[  977.4s] 5900 types
+[  983.8s] 5950 types
+[  988.3s] 6000 types
+[  993.8s] 6050 types
+[  997.4s] 6100 types
+[ 1001.8s] 6150 types
+[ 1005.1s] 6200 types
+[ 1008.0s] 6250 types
+[ 1011.8s] 6300 types
+[ 1015.9s] 6350 types
+[ 1018.1s] 6400 types
+[ 1021.1s] 6450 types
+[ 1023.5s] 6500 types
+[ 1027.2s] 6550 types
+[ 1031.6s] 6600 types
+[ 1034.4s] RESULT self A6_w3
+   (B) class vectors of {e_1(R)g} u {Psi_D} independent (rank = #runs + #delta2): yes: 6636
+   (I) rank(Id) = #runs + #delta2 [(HI) holds]: yes: 6636
+   (n4) duplicated row lowers the rank: yes: 6636
+   delta=2 cosets: 24241
+   self (L1) support in double cosets <= D (ncc>0): yes: 24241
+   self (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 24241
+   self (n1) flipped same-colour sign: detected (ncc odd): 16402
+   self (n1) flipped same-colour sign: not detected (ncc even): 7839
+   self (n2) e_K omitted: detected: 7793
+   self (n3) Psi_D has classes outside D (ncc>0): 24241
+   self Phi_D != 0 (ncc>0): yes: 24241
+   types: 6636
+# watchdog: exit 0 after 1034 s, peak resident memory of the process tree 0.04 GB

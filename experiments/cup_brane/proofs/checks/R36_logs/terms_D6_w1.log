@@ -1,0 +1,21 @@
+# watchdog: sage -python proofs/checks/R36_terms.py D6_w1 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 15:43:31
+[    0.0s] D6_w1: 1624 types; states equal to 26's terms file members: True; cover 1000 = 26's cover_type 1000; state W1 1 2 3 4 5 6 4 3 2 1 W1
+[    0.0s] (2) (F2) own Kostant count: sum_{lambda,mu} K(lambda+mu) = 1624 (77 pairs (lambda, mu) with lambda+mu in Q+); |types| = 1624: True
+[    0.1s]    series row 0 / 1624
+[    3.3s]    series row 400 / 1624
+[    6.6s]    series row 800 / 1624
+[   10.0s]    series row 1200 / 1624
+[   12.8s]    series row 1600 / 1624
+[   13.1s] (1) [q^0]G_ss = 1 (whole, 26 Prop. 26.2) at 1624 / 1624 types; [q^0] off-diagonal non-zero at 0 pairs; negative powers {}; smallest exponent off the diagonal 1; C' symmetric: True
+[   13.2s] (3) [q^1]C' values {0: 2618010, 1: 19366}; arrows ([q^1] = 1): 19366; diagonal [q^1] non-zero: 0
+[   13.2s] (3) (F4) arrow quiver connected: True (1624 of 1624 reached from the cover)
+[   13.7s] (3) vs 36's cartan file: arrows equal True; [q^2] equal True (sum 122045); [q^3] equal True (sum 538464)
+[   17.7s] (4) own terms (26.6) through t^26: negative coefficients 0; non-zero up to h = 20; total 14020; by h [1, 15, 87, 251, 427, 612, 971, 1250, 1349, 1364, 1366, 1364, 1349, 1250, 971, 612, 427, 251, 87, 15, 1]; palindromic: True; types occurring 1624
+[   17.7s] (4) Ext(L, L) = cover row: [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 2, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1]
+[   17.7s] (4) own terms = 36's / 26's ext (types file) at every (T, h): True
+[   17.7s] (4) palindromic type by type (26 Prop. 26.13(b)): True
+[   17.8s] (5) deliverable: 14020 summands; multiplicities = own (26.6) at every (T, h): True; level 0 = [cover]: True
+[   18.5s] (5) 167086 components: {'type labels consistent': 167086, 'level h -> h-1': 167086, "on an arrow ([q^1]C' = 1)": 167086, 'coefficient non-zero': 167086}
+[   23.1s] (5) iota_h injective (exact rank over Q, written in the basis {Phi_TU} of B_1) at every (T, h >= 1): True (failures 0; 9307 blocks; sources with a component 14019 of 14019 at h >= 1)
+[   23.4s] RESULT D6_w1: whole 1624/1624, F1 ok True, F2 True, F4 True, arrows = 36's True, terms = deliverable True, injective True
+# watchdog: exit 0 after 24 s, peak resident memory of the process tree 1.24 GB

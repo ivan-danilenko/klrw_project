@@ -1,0 +1,33 @@
+# watchdog: python3 proofs/checks/R38_hi_walk.py A8_w4 3000 --anneal | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:43:17
+[    0.0s] # A8_w4 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 4, 6: 3, 7: 2, 8: 1} reds (-4, -5), 3000 annealing steps, T 1.0, seed 3838
+[    4.5s] 500 whole states, 26044 delta=2 cosets, step 2538
+[    5.5s] RESULT A8_w4 (anneal, T = 1.0)
+   (HCyc): yes: 33526
+   (HI) d an involution: yes: 33526
+   delta=2 cosets: 33526
+   delta=2 cosets with cycle type (2, 2): 7919
+   delta=2 cosets with cycle type (2, 2, 2): 7763
+   delta=2 cosets with cycle type (2, 2, 2, 2): 6284
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2): 3352
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2): 1285
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2): 237
+   delta=2 cosets with cycle type (2,): 6686
+   delta=2 cosets with ncc = 1: 4913
+   delta=2 cosets with ncc = 10: 1033
+   delta=2 cosets with ncc = 11: 618
+   delta=2 cosets with ncc = 12: 217
+   delta=2 cosets with ncc = 13: 45
+   delta=2 cosets with ncc = 14: 3
+   delta=2 cosets with ncc = 2: 4058
+   delta=2 cosets with ncc = 3: 4623
+   delta=2 cosets with ncc = 4: 4525
+   delta=2 cosets with ncc = 5: 3648
+   delta=2 cosets with ncc = 6: 3500
+   delta=2 cosets with ncc = 7: 2609
+   delta=2 cosets with ncc = 8: 2152
+   delta=2 cosets with ncc = 9: 1582
+   distinct whole states visited: 650
+   moves accepted: 1349
+   moves proposed: 2665
+   states with a run of length >= 2: 650
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.03 GB

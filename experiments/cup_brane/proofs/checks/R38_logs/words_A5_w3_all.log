@@ -1,0 +1,4 @@
+# watchdog: python3 proofs/checks/R38_words.py A5_w3 100000 | mem limit 1.5 GB | timeout 1200 s | start 2026-12-03 16:06:03
+[   48.9s] RESULT A5_w3
+   t not whole: Phi independent of the reduced word (ncc > 0): yes: 27524
+# watchdog: exit 0 after 49 s, peak resident memory of the process tree 0.03 GB

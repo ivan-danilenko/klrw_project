@@ -327,8 +327,8 @@ class LowDelta:
             self.best[c] = b
         self.roots = [c for c in self.order if self.parent[c] is None]
 
-    def enumerate(self, bound):
-        """all assignments (dict colour -> choice index) with delta <= bound"""
+    def enumerate(self, bound, limit=None):
+        """all assignments (dict colour -> choice index) with delta <= bound (at most `limit` of them if given)"""
         np = self.np
         order = self.order
         out = []
@@ -346,6 +346,8 @@ class LowDelta:
             return lb
 
         def rec(k, assign, cost):
+            if limit is not None and len(out) >= limit:
+                return
             if k == len(order):
                 out.append(dict(assign))
                 return

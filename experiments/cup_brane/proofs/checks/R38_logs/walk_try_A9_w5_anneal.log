@@ -1,0 +1,40 @@
+# watchdog: python3 proofs/checks/R38_hi_walk.py A9_w5 1000 --anneal | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:54:44
+[    0.0s] # A9_w5 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 4, 7: 3, 8: 2, 9: 1} reds (-5, -5), 1000 annealing steps, T 1.0, seed 3838
+[    3.0s] RESULT A9_w5 (anneal, T = 1.0)
+   moves accepted: 928
+   moves proposed: 928
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.03 GB
+# watchdog: python3 proofs/checks/R38_hi_walk.py A9_w5 2000 --anneal --from-sorted --temp 0.7 | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:55:17
+[    0.0s] # A9_w5 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 4, 7: 3, 8: 2, 9: 1} reds (-5, -5), 2000 annealing steps, T 0.7, seed 3838
+[    0.1s] start 1 2 2 3 3 3 4 4 4 4 5 5 5 5 5 6 6 6 6 7 7 7 8 8 9 W5 W5, energy 0
+[    4.5s] RESULT A9_w5 (anneal, T = 0.7)
+   (HCyc): yes: 5638
+   (HI) d an involution: yes: 5638
+   delta=2 cosets: 5638
+   delta=2 cosets with cycle type (2, 2): 1484
+   delta=2 cosets with cycle type (2, 2, 2): 989
+   delta=2 cosets with cycle type (2, 2, 2, 2): 480
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2): 335
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2): 115
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2): 52
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2, 2): 7
+   delta=2 cosets with cycle type (2,): 2176
+   delta=2 cosets with ncc = 1: 1896
+   delta=2 cosets with ncc = 10: 87
+   delta=2 cosets with ncc = 11: 66
+   delta=2 cosets with ncc = 12: 35
+   delta=2 cosets with ncc = 13: 21
+   delta=2 cosets with ncc = 14: 7
+   delta=2 cosets with ncc = 2: 1019
+   delta=2 cosets with ncc = 3: 719
+   delta=2 cosets with ncc = 4: 492
+   delta=2 cosets with ncc = 5: 469
+   delta=2 cosets with ncc = 6: 306
+   delta=2 cosets with ncc = 7: 238
+   delta=2 cosets with ncc = 8: 140
+   delta=2 cosets with ncc = 9: 143
+   distinct whole states visited: 334
+   moves accepted: 572
+   moves proposed: 1583
+   states with a run of length >= 2: 334
+# watchdog: exit 0 after 5 s, peak resident memory of the process tree 0.03 GB

@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/R38_hi_walk.py E7_w7 1000 --anneal | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:54:47
+[    0.0s] # E7_w7 content {1: 2, 2: 3, 3: 4, 4: 6, 5: 5, 6: 4, 7: 3} reds (-7, -7), 1000 annealing steps, T 1.0, seed 3838
+[   11.2s] RESULT E7_w7 (anneal, T = 1.0)
+   moves accepted: 896
+   moves proposed: 896
+# watchdog: exit 0 after 11 s, peak resident memory of the process tree 0.05 GB

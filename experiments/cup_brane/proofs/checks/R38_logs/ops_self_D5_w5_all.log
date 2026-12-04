@@ -1,0 +1,47 @@
+# watchdog: python3 proofs/checks/R38_ops.py self D5_w5 0 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 15:41:36
+[    0.0s] # self D5_w5 N=0 seed=3838 params=1 maxcos=0
+[    1.1s] 50 types
+[    2.7s] 100 types
+[    3.4s] 150 types
+[    5.0s] 200 types
+[    6.3s] 250 types
+[    7.3s] 300 types
+[    8.9s] 350 types
+[   10.0s] 400 types
+[   11.0s] 450 types
+[   12.0s] 500 types
+[   13.6s] 550 types
+[   14.8s] 600 types
+[   15.9s] 650 types
+[   17.3s] 700 types
+[   18.9s] 750 types
+[   20.2s] 800 types
+[   21.7s] 850 types
+[   23.0s] 900 types
+[   24.4s] 950 types
+[   25.6s] 1000 types
+[   26.6s] 1050 types
+[   27.9s] 1100 types
+[   29.0s] 1150 types
+[   30.3s] 1200 types
+[   31.5s] 1250 types
+[   33.0s] 1300 types
+[   34.3s] 1350 types
+[   35.5s] 1400 types
+[   36.4s] 1450 types
+[   37.4s] 1500 types
+[   38.8s] 1550 types
+[   38.8s] RESULT self D5_w5
+   (B) class vectors of {e_1(R)g} u {Psi_D} independent (rank = #runs + #delta2): yes: 1554
+   (I) rank(Id) = #runs + #delta2 [(HI) holds]: yes: 1554
+   (n4) duplicated row lowers the rank: yes: 1554
+   delta=2 cosets: 4065
+   self (L1) support in double cosets <= D (ncc>0): yes: 4065
+   self (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 4065
+   self (n1) flipped same-colour sign: detected (ncc odd): 2834
+   self (n1) flipped same-colour sign: not detected (ncc even): 1231
+   self (n2) e_K omitted: detected: 900
+   self (n3) Psi_D has classes outside D (ncc>0): 4065
+   self Phi_D != 0 (ncc>0): yes: 4065
+   types: 1554
+# watchdog: exit 0 after 39 s, peak resident memory of the process tree 0.02 GB

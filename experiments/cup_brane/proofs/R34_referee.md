@@ -32,12 +32,23 @@ region_A5_w3_r0_v2_killed_mem_sparse_kernel.log; its sign stage: 49 774 equation
 bits has dim 362 (after the 266 deferred pairs too). Code changed to dense kernels / RREF-based kernel.
 (15:20) region sl_6 w3 radius 0 DONE: unique up to H (362 = 362), all 28 D certified = R' (log region_A5_w3_r0.log);
 §2.4 written for it.
-RUNNING (mine): `sage -python proofs/checks/R34_region.py --case D5_w5 --sigma-rounds 2 --radius 0 --qmax 10` under
-watchdog + caffeinate (log R34_logs/region_D5_w5_r2.log), started 15:20:29. If it dies: rerun the same from
-experiments/cup_brane (add --refine if signs come out non-unique).
-NEXT: §2.4 with its result; then (one at a time) `R34_region.py --case D5_w5 --sigma-rounds 2 --radius 0 --qmax 10`
-(131 types = all certified in rounds 2-3, 34 264 free bits; log region_D5_w5_r2.log), then A5_w3 `--radius 1`
-(29 244 free bits; log region_A5_w3_r1.log) if time permits. Then final pass over §0 and hand-back.
+(15:40) SAVE POINT. D_5 w5 region run (131 types certified in rounds 2-3 of 34's run, 34 264 free bits) KILLED by the
+watchdog at 4.26 GB after 1168 s, in the gauge-H step (dense kernel of ~120k x 21k); before that, verified: 180 188
+pairs with free bits (177 088 exact, 3100 interval = 34's "still waiting 3100"), 32 non-affine sets on the full local
+space, 1328 deferred pairs done in the projection, 258 752 equations consistent, R' violates none, solution space of the
+free bits dim 1925 — dim image(H) NOT yet computed, so no verdict for D5 yet. Log renamed to
+region_D5_w5_r2_v1_killed_mem_gauge.log. Fix in progress: H via chunked RREF (gf2_solve) and eqs freed before it.
+NOTHING of mine was running at this save point.
+(15:42) RUNNING (mine): the D5 region test again with the memory fix, started ~15:42 (from experiments/cup_brane):
+`caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 4 --timeout 14400 --log
+proofs/checks/R34_logs/region_D5_w5_r2.log -- sage -python proofs/checks/R34_region.py --case D5_w5 --sigma-rounds 2
+--radius 0 --qmax 10 --save-eqs SCRATCH/R34_parts/eqs_D5_w5_r2.pkl` (SCRATCH = the session scratchpad). If it dies
+after "equations saved": rerun with `--load-eqs SCRATCH/R34_parts/eqs_D5_w5_r2.pkl` instead of `--save-eqs …`
+(skips the ~20-min first pass; log name e.g. region_D5_w5_r2_resumed.log).
+All findings so far are written in §§0-10 (verdict table, soundness A with Lemmas R34.1-R34.4, recomputations
+B1-B3, B4 for sl_6 w3, non-affine exact check, D_6 w6 counts, controls/predictions, x37, wording, errors, repairs).
+NEXT: D5 region verdict into §2.4 and §0; optionally A5_w3 `--radius 1` (29 244 free bits; log region_A5_w3_r1.log);
+final pass; hand-back.
 Files of mine: this report; proofs/checks/R34_*.py; proofs/checks/R34_logs/; proofs/checks/R34_data/;
 scratch R34_parts/ in the session scratchpad.
 
@@ -331,6 +342,15 @@ killed for speed and memory, logs kept with the reason in their names]:
 types and in their diagonal spaces.** This independently confirms the decisive step of 34 (the rank-interval step
 closing the stall) and the soundness of its outcome on that region. It does *not* exclude a second candidate that
 differs from `R′` also outside the region; global uniqueness rests on 34's runs (whose steps are all valid, §1).
+
+**D_5 ω_5 region.** Σ = the 131 types whose `D(T)` 34's decisive run certified only in rounds 2–3 (Dsrc of
+`recon_D5_w5`; **all 76 complement types** and 55 whole types); free: all 34 264 bits of blocks touching Σ and the 131
+`D`'s; fixed: the other 113 828 bits and 1499 `D`'s at `R′`. First run (log
+`R34_logs/region_D5_w5_r2_v1_killed_mem_gauge.log`, killed by the watchdog at 4.26 GB in the gauge step): 180 188 pairs
+with a free bit — 177 088 exact, **3100 rank-interval pairs (= 34's "still waiting 3100" after its round 1)** —, 32
+admissible sets non-affine on the full local space, 1328 pairs done inside the projection, 258 752 equations,
+consistent, `R′` violates none; solution space of the free bits of dimension 1925. Verdict pending the gauge dimension
+(rerun with a memory fix; see RESUME NOTES).
 
 ### 2.5 The non-affine admissible sets of D_5 ω_5, decided exactly
 

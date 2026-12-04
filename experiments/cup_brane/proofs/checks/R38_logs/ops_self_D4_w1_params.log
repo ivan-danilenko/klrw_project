@@ -1,0 +1,17 @@
+# watchdog: python3 proofs/checks/R38_ops.py self D4_w1 0 --params | mem limit 2.5 GB | timeout 1800 s | start 2026-12-03 15:41:18
+[    0.0s] # self D4_w1 N=0 seed=3838 params=random maxcos=0
+[    0.1s] 50 types
+[    0.2s] 100 types
+[    0.2s] RESULT self D4_w1
+   (B) class vectors of {e_1(R)g} u {Psi_D} independent (rank = #runs + #delta2): yes: 124
+   (I) rank(Id) = #runs + #delta2 [(HI) holds]: yes: 124
+   (n4) duplicated row lowers the rank: yes: 124
+   delta=2 cosets: 112
+   self (L1) support in double cosets <= D (ncc>0): yes: 112
+   self (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 112
+   self (n1) flipped same-colour sign: detected (ncc odd): 96
+   self (n1) flipped same-colour sign: not detected (ncc even): 16
+   self (n3) Psi_D has classes outside D (ncc>0): 112
+   self Phi_D != 0 (ncc>0): yes: 112
+   types: 124
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

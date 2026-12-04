@@ -1,0 +1,38 @@
+# watchdog: python3 proofs/checks/R38_hi_walk.py D7_w7 1000 --anneal | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:54:58
+[    0.0s] # D7_w7 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 3, 7: 3} reds (-7, -6), 1000 annealing steps, T 1.0, seed 3838
+[    2.3s] RESULT D7_w7 (anneal, T = 1.0)
+   moves accepted: 897
+   moves proposed: 902
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB
+# watchdog: python3 proofs/checks/R38_hi_walk.py D7_w7 2000 --anneal --from-sorted --temp 0.7 | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:55:22
+[    0.0s] # D7_w7 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 3, 7: 3} reds (-7, -6), 2000 annealing steps, T 0.7, seed 3838
+[    0.1s] start 1 2 2 3 3 3 4 4 4 4 5 5 5 5 5 6 6 6 7 7 7 W7 W6, energy 0
+[    3.0s] RESULT D7_w7 (anneal, T = 0.7)
+   (HCyc): yes: 5498
+   (HI) d an involution: yes: 5498
+   delta=2 cosets: 5498
+   delta=2 cosets with cycle type (2, 2): 1397
+   delta=2 cosets with cycle type (2, 2, 2): 1029
+   delta=2 cosets with cycle type (2, 2, 2, 2): 584
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2): 329
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2): 106
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2): 27
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2, 2): 12
+   delta=2 cosets with cycle type (2,): 2014
+   delta=2 cosets with ncc = 1: 1747
+   delta=2 cosets with ncc = 10: 4
+   delta=2 cosets with ncc = 11: 10
+   delta=2 cosets with ncc = 12: 9
+   delta=2 cosets with ncc = 2: 1064
+   delta=2 cosets with ncc = 3: 914
+   delta=2 cosets with ncc = 4: 515
+   delta=2 cosets with ncc = 5: 507
+   delta=2 cosets with ncc = 6: 374
+   delta=2 cosets with ncc = 7: 159
+   delta=2 cosets with ncc = 8: 133
+   delta=2 cosets with ncc = 9: 62
+   distinct whole states visited: 357
+   moves accepted: 551
+   moves proposed: 1538
+   states with a run of length >= 2: 357
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.03 GB

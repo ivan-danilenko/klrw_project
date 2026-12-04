@@ -1,0 +1,36 @@
+# watchdog: python3 proofs/checks/R38_ops.py self A5_w3 0 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 15:41:22
+[    0.0s] # self A5_w3 N=0 seed=3838 params=1 maxcos=0
+[    0.7s] 50 types
+[    1.5s] 100 types
+[    2.1s] 150 types
+[    2.6s] 200 types
+[    3.3s] 250 types
+[    3.8s] 300 types
+[    4.6s] 350 types
+[    5.3s] 400 types
+[    6.2s] 450 types
+[    6.9s] 500 types
+[    7.6s] 550 types
+[    8.3s] 600 types
+[    9.0s] 650 types
+[    9.6s] 700 types
+[   10.2s] 750 types
+[   10.8s] 800 types
+[   11.6s] 850 types
+[   12.4s] 900 types
+[   12.9s] 950 types
+[   13.3s] 1000 types
+[   13.3s] RESULT self A5_w3
+   (B) class vectors of {e_1(R)g} u {Psi_D} independent (rank = #runs + #delta2): yes: 1003
+   (I) rank(Id) = #runs + #delta2 [(HI) holds]: yes: 1003
+   (n4) duplicated row lowers the rank: yes: 1003
+   delta=2 cosets: 2317
+   self (L1) support in double cosets <= D (ncc>0): yes: 2317
+   self (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 2317
+   self (n1) flipped same-colour sign: detected (ncc odd): 1677
+   self (n1) flipped same-colour sign: not detected (ncc even): 640
+   self (n2) e_K omitted: detected: 456
+   self (n3) Psi_D has classes outside D (ncc>0): 2317
+   self Phi_D != 0 (ncc>0): yes: 2317
+   types: 1003
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.01 GB

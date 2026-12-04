@@ -1,0 +1,18 @@
+# watchdog: sage -python proofs/checks/R36_terms.py D5_w1 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 15:43:24
+[    0.0s] D5_w1: 449 types; states equal to 26's terms file members: True; cover 136 = 26's cover_type 136; state W1 1 2 3 4 5 3 2 1 W1
+[    0.0s] (2) (F2) own Kostant count: sum_{lambda,mu} K(lambda+mu) = 449 (54 pairs (lambda, mu) with lambda+mu in Q+); |types| = 449: True
+[    0.0s]    series row 0 / 449
+[    0.4s]    series row 400 / 449
+[    0.4s] (1) [q^0]G_ss = 1 (whole, 26 Prop. 26.2) at 449 / 449 types; [q^0] off-diagonal non-zero at 0 pairs; negative powers {}; smallest exponent off the diagonal 1; C' symmetric: True
+[    0.4s] (3) [q^1]C' values {0: 197189, 1: 4412}; arrows ([q^1] = 1): 4412; diagonal [q^1] non-zero: 0
+[    0.4s] (3) (F4) arrow quiver connected: True (449 of 449 reached from the cover)
+[    0.5s] (3) vs 36's cartan file: arrows equal True; [q^2] equal True (sum 23152); [q^3] equal True (sum 85364)
+[    0.7s] (4) own terms (26.6) through t^26: negative coefficients 0; non-zero up to h = 16; total 2854; by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]; palindromic: True; types occurring 449
+[    0.7s] (4) Ext(L, L) = cover row: [1, 0, 1, 0, 1, 0, 1, 0, 2, 0, 1, 0, 1, 0, 1, 0, 1]
+[    0.7s] (4) own terms = 36's / 26's ext (types file) at every (T, h): True
+[    0.7s] (4) palindromic type by type (26 Prop. 26.13(b)): True
+[    0.8s] (5) deliverable: 2854 summands; multiplicities = own (26.6) at every (T, h): True; level 0 = [cover]: True
+[    0.8s] (5) 27217 components: {'type labels consistent': 27217, 'level h -> h-1': 27217, "on an arrow ([q^1]C' = 1)": 27217, 'coefficient non-zero': 27217}
+[    3.7s] (5) iota_h injective (exact rank over Q, written in the basis {Phi_TU} of B_1) at every (T, h >= 1): True (failures 0; 2065 blocks; sources with a component 2853 of 2853 at h >= 1)
+[    3.7s] RESULT D5_w1: whole 449/449, F1 ok True, F2 True, F4 True, arrows = 36's True, terms = deliverable True, injective True
+# watchdog: exit 0 after 4 s, peak resident memory of the process tree 0.34 GB

@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/R38_klrw.py D4_w1 5 5 | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 15:42:42
+[    0.2s] RESULT D4_w1
+   (K1) Phi_D with ncc > 0 non-zero in A: yes: 5
+   (K1) cosets with delta 2: 2
+   (K1) cosets with delta 3: 1
+   (K1) cosets with delta >= 4: 2
+   (K1) operator of klrw's expansion = own operator: yes: 5
+   (K2) Phi_{a+b} != 0: yes: 5
+   (K2) Phi_{s->u1} Phi_{u1->v} = Phi_{a+b}: yes: 5
+   (K2) Phi_{s->u2} Phi_{u2->v} = Phi_{a+b}: yes: 5
+   (K2) squares with a same-colour inversion in a or b: 0
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

@@ -1,0 +1,9 @@
+# watchdog: python3 proofs/checks/R38_ops.py self D6_w6 600 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 15:59:59
+[    0.0s] # self D6_w6 N=600 seed=3838 params=1 maxcos=0
+[   76.4s] 50 types
+[  148.7s] 100 types
+[  246.4s] 150 types
+[  292.4s] 200 types
+[  366.7s] 250 types
+[  482.6s] 300 types
+[  567.6s] 350 types

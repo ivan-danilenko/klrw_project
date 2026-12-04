@@ -137,6 +137,15 @@ def main():
     deferred = []
     dpairs = []
     t1 = time.time()
+    if "--load-eqs" in sys.argv:            # equations of an earlier identical run (deterministic first pass)
+        import pickle
+        with open(sys.argv[sys.argv.index("--load-eqs") + 1], "rb") as f:
+            ck = pickle.load(f)
+        assert ck["nf"] == nf and ck["Sig"] == sorted(Sig) and ck["case"] == case
+        eqs, st, dpairs = ck["eqs"], Counter(ck["st"]), ck["dpairs"]
+        pairs = []
+        log("equations LOADED from %s: %d equations, %s" % (sys.argv[sys.argv.index("--load-eqs") + 1], len(eqs),
+                                                            dict(st)))
     for k, (T, W) in enumerate(pairs):
         npth, rows0, flips, fb, miss = M.pair_template(T, W, bv, FREE, D)
         if not fb:
@@ -341,39 +350,48 @@ def main():
                 break
         cons_ok, sol, rk = RL.gf2_solve(eqs, nf)
         log("after refinement: consistent %s, dim of the solution space of the free bits %d" % (cons_ok, nf - rk))
+    if "--save-eqs" in sys.argv and "--load-eqs" not in sys.argv:
+        import pickle
+        fn = sys.argv[sys.argv.index("--save-eqs") + 1]
+        with open(fn, "wb") as f:
+            pickle.dump(dict(case=case, nf=nf, Sig=sorted(Sig), eqs=eqs, st=dict(st), dpairs=dpairs), f, protocol=4)
+        log("equations saved to %s" % fn)
     # R' satisfies the equations?
     badR = sum(1 for (vs, rhs) in eqs if (sum(bv(fl[v]) for v in vs) & 1) != rhs)
     log("R' (free bits at its values) violates %d of %d equations" % (badR, len(eqs)))
-    # the gauge H and its image on the free bits
+    # homogeneous RREF rows of the final system (for the gauge test below); then the equation list is freed
+    _, _, _, bas = RL.gf2_solve(eqs, nf, want_basis=True)
+    Hom = bas.matrix_from_columns(list(range(nf)))
+    del bas, basis
+    neqs = len(eqs)
+    eqs = None
+    # the gauge H and its image on the free bits (constraint rows reduced chunk by chunk: memory ~ #arrows^2 bits)
     rows = []
     for j in range(M.nb):
         if j in FREE:
             continue
         (a, b, c0, d0) = M.bits[j]
-        rows.append([A[(a, c0)], A[(c0, b)], A[(a, d0)], A[(d0, b)]])
+        rows.append(([A[(a, c0)], A[(c0, b)], A[(a, d0)], A[(d0, b)]], 0))
     for T in range(M.n):
         if D[T] is None:
             continue
         for cc in comps(T):
             for u, u2 in zip(cc, cc[1:]):
-                rows.append([A[(T, u)], A[(u, T)], A[(T, u2)], A[(u2, T)]])
+                rows.append(([A[(T, u)], A[(u, T)], A[(T, u2)], A[(u2, T)]], 0))
     na = len(M.arrows)
-    K = matrix(F2, len(rows), na, sparse=False)
-    for i, vs in enumerate(rows):
-        for v in vs:
-            K[i, v] += 1
-    kerH = K.right_kernel_matrix()
-    del K
+    _, _, _, Kb_ = RL.gf2_solve(rows, na, want_basis=True)
+    del rows
+    kerH = Kb_.matrix_from_columns(list(range(na))).right_kernel_matrix()
+    del Kb_
     Mf = matrix(F2, nf, na, sparse=False)
     for i, j in enumerate(fl):
         (a, b, c0, d0) = M.bits[j]
         for ar in ((a, c0), (c0, b), (a, d0), (d0, b)):
             Mf[i, A[ar]] += 1
     Img = (Mf * kerH.transpose()).transpose() if kerH.nrows() else matrix(F2, 0, nf)
+    del Mf
     dimH = Img.rank() if Img.nrows() else 0
     # image(H) inside the direction space of the solution set  <=>  (homogeneous RREF rows) * Img^T = 0
-    _, _, _, bas = RL.gf2_solve(eqs, nf, want_basis=True)
-    Hom = bas.matrix_from_columns(list(range(nf)))
     prod = Hom * Img.transpose() if Img.nrows() else None
     badg = 0 if prod is None else len(set(int(c) for (r, c) in prod.nonzero_positions()))
     log("gauge H: dim %d; image on the free bits dim %d; generators violating a homogeneous equation: %d" % (

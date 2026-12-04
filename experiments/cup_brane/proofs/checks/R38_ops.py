@@ -81,6 +81,26 @@ def check_pushpull(cs, s, t, D, par, P, st, tag, words=False):
     want = rf * top % PR * L.inv_mod(e) % PR
     got = op.get(tuple(d), [0])[0]
     st["%s (L2) coefficient of [d] = r^f top(d)/e_K (%s): %s" % (tag, kind, "yes" if got == want else "NO")] += 1
+    # (L2full) the whole D-part: class [v o d] has coefficient r^f (top(d)/e_K)(P o v), v in S_t sending each block
+    # d(K) increasingly onto pi(K) (pi the class representative, increasing on the source runs)
+    okf = True
+    nD = 0
+    for pi, val in op.items():
+        if L.run_minimal_of(s, t, pi) != tuple(d):
+            continue
+        nD += 1
+        v = list(range(len(t)))
+        for p in range(len(s)):
+            v[d[p]] = pi[p]
+        Pv = [P[v[q]] for q in range(len(t))]
+        e2, rf2 = L.eK_rf_mod(s, t, d, Pv, par)
+        w2 = rf2 * L.top_mod(s, d, Pv, par) % PR * L.inv_mod(e2) % PR
+        if w2 != val[0]:
+            okf = False
+    st["%s (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (%s): %s" % (
+        tag, kind, "yes" if okf else "NO")] += 1
+    if nD > 1:
+        st["%s (L2full) non-vacuous (several classes in D)" % tag] += 1
     st["%s Phi_D != 0 (%s): %s" % (tag, kind, "yes" if op else "NO")] += 1
     bad1 = rf * L.top_mod(s, d, P, par, flip_same=True) % PR * L.inv_mod(e) % PR
     st["%s (n1) flipped same-colour sign: %s (ncc %s)" % (

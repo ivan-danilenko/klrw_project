@@ -1,0 +1,11 @@
+# watchdog: python3 proofs/checks/R38_hi_walk.py A8_w4 300 | mem limit 2.0 GB | timeout 300 s | start 2026-12-03 15:42:50
+[    0.0s] # A8_w4 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 4, 6: 3, 7: 2, 8: 1} reds (-4, -5), 300 steps, seed 3838
+[    0.1s] start states: ['1 2 2 3 3 3 4 4 4 4 5 5 5 5 6 6 6 7 7 8 W4 W5', 'W4 1 2 2 3 3 3 4 4 4 4 5 5 5 5 6 6 6 7 7 8 W5', 'W4 W5 1 2 2 3 3 3 4 4 4 4 5 5 5 5 6 6 6 7 7 8', '8 7 7 6 6 6 5 5 5 5 4 4 4 4 3 3 3 2 2 1 W4 W5', 'W4 8 7 7 6 6 6 5 5 5 5 4 4 4 4 3 3 3 2 2 1 W5']
+[    0.1s] RESULT A8_w4
+   distinct whole states visited: 3
+   moves proposed: 112
+   moves rejected (not whole): 102
+   moves to a visited state: 8
+   sorted start candidates whole: 5
+   states with a run of length >= 2: 3
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

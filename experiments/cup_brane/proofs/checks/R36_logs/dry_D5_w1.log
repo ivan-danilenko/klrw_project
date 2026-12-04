@@ -1,0 +1,7 @@
+# watchdog: sage -python proofs/checks/R36_dry.py | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 16:02:53
+[    0.2s] (c) stored summands 2854: {"stored summand state = 36's state of its type": 2854}
+[    9.4s] (a) stored components 27217: {'stored component = c * Phi_TU (exact)': 27217}; arrow pairs used 4412
+[    9.5s] (b) multiplicities equal at every (T, h): True
+[   11.1s] (b) change of basis found and invertible at 2066 / 2066 (T, h) blocks; failures 0 []
+[   11.1s] RESULT dry run D5_w1: stored components all c * Phi: True; isomorphic complexes (identity on the arrows): True
+# watchdog: exit 0 after 14 s, peak resident memory of the process tree 0.30 GB
