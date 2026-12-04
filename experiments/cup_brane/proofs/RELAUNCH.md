@@ -114,7 +114,7 @@ as many processes as memory allows (3.5 GB each at the relation stage); no agent
 the normal referee / fixer loop (several at once, or a new line of work) are to be put to the owner first.
 **`R42` handed back 2026-12-04 03:22** (STATUS row 42): the production run may start after small code fixes (per-block
 failure flag, atomic writes, complete idempotent files, a durable root, launch settings); the mathematics of 42 is
-correct. **Fixer for 42 started about 03:27** (code `checks/42_*` and the write-up; tests in the scratch folder
+correct. **Fixer for 42 started about 03:24** (code `checks/42_*` and the write-up; tests in the scratch folder
 `42fix_parts/`; it writes only the plan into the production root). **Production root: `proofs/prod_D6_w6/`** — inside
 the project so that it survives a reboot, untracked, NEVER to be committed (about 1–2 GB; do not use `git add -A`).
 A first attempt to name the root with `_local` (git-ignored) was refused by the permission system, in line with the
