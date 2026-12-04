@@ -1,0 +1,6 @@
+# watchdog: sage -python proofs/checks/36_koszul.py D5_w1 --check-file proofs/checks/36_data/kosz_D5_w1.json.gz | mem limit 2.0 GB | timeout 900 s | start 2026-12-03 16:43:14
+[    1.9s] (c) re-reading proofs/checks/36_data/kosz_D5_w1.json.gz: 2854 summands, 27217 components
+[    2.6s] (c) {'level 0 = the cover summand alone': 1, 'components with correct types, levels, non-zero coefficient': 27217, '(T, h >= 1) blocks with iota_h of full row rank (exact over Q)': 2065}; summands of level >= 1 without a component: 0; blocks NOT of full rank: 0 [] [1s]
+[    2.6s] (c) generator maps iota_h injective at every (T, h) of the written file (real check, after R36): True
+[    2.6s] RESULT D5_w1 --check-file: iota_h injective (exact) and file structure ok: True [1s]
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

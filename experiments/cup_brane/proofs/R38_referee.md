@@ -308,6 +308,27 @@ independently of (HI)). Random parameter values mod `p` in the three smallest ca
 | `D_6 ω_1` | 1624 | 2845 | 2845 | 2845 | 1624 | 1624 | 2381 | — | 2845 |
 | `sl_7 ω_3` | 6636 | 24 241 | 24 241 | 24 241 | 6636 | 6636 | 16 402 | 7793 | 24 241 |
 | `D_6 ω_6` (600 random classes, seed 3838; `ops_self_D6_w6_s600.log`, 992 s) | 600 | 3078 | 3078 | 3078 | 600 | 600 | 2006 | 1929 | 3078 |
+| `E_6 ω_1` (500 random classes; `ops_self_E6_w1_s500.log`, 1506 s; also (L2full): the whole `D`-part `= r^f Σ_v v(top(d)/e_K)f^{v∘d}` at all 2677, several classes in `D` at 1530) | 500 | 2677 | 2677 | 2677 | 500 | 500 | 1736 | 1530 | 2677 |
+| `sl_8 ω_4` (400 random classes; `ops_self_A7_w4_s400.log`, 920 s; (L2full) at all 2997, non-vacuous at 1489) | 400 | 2997 | 2997 | 2997 | 400 | 400 | 1890 | 1489 | 2997 |
+
+So in the three threshold cases the conclusion of Theorem 38.4 (injectivity of `Id` on `B_2(T,T)`) is certified at 1500
+further whole types (38 had certified 4 states), and Lemma 38.1 holds at 8752 further `δ = 2` cosets with up to 11
+same-colour inversions.
+
+**3.5 Prop. 38.7 / Lemma 38.0–38.1 at arbitrary pairs of states, every double coset** [computed, `R38_ops.py pairs`,
+random states (not whole, mostly not neighbours), **random parameter values** mod `p`, logs
+`R38_logs/ops_pairs_CASE_params.log`, "exit 0"]:
+
+| case | pairs | cosets (δ ≤ 0 / 1 / 2 / ≥ 3) | with `ncc > 0` | (L1), (L2), (L2full), `Φ_D ≠ 0`, Lemma 38.0(b) for two words | (n1) detected (odd `ncc`) | (n2) detected | (L2full) with several classes in `D` |
+|---|---|---|---|---|---|---|---|
+| `sl_4 ω_2` | 400 | 569 (32 / 73 / 140 / 324) | 169 | all 569 | 169 | 114 | 114 |
+| `D_4 ω_1` | 400 | 977 (33 / 52 / 150 / 742) | 577 | all 977 | 446 | 200 | 200 |
+| `sl_6 ω_3` | 150 | 1501 (55 / 58 / 69 / 1319) | 1351 | all 1501 | 744 | 584 | 584 |
+| `D_5 ω_5` | 150 (23 with 40 sampled cosets) | 2525 (46 / 107 / 101 / 2271) | 2377 | all 2525 | 1246 | 959 | 959 |
+
+Every coset, of every `δ` (including `δ ≤ 0` and `δ ≥ 3`) and with up to many same-colour inversions, gives a non-zero
+push–pull with the predicted top part; at every pair exactly one coset is inversion-free (consistent with 37 Lemma 37.6).
+
 
 (n1) is undetectable when `ncc` is even (the flipped sign cancels) — exactly the remaining cosets; (n2) is applicable
 only where some target run receives two blocks; (n3) shows that the triangularity is never vacuous here (every `δ = 2`

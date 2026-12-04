@@ -1,0 +1,9 @@
+# watchdog: python3 proofs/checks/R38_ops.py pairs D6_w6 150 --params --maxcos 40 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 16:57:19
+[    0.0s] # pairs D6_w6 N=150 seed=3838 params=random maxcos=40
+[   32.7s] 20 pairs
+[   51.9s] 40 pairs
+[   72.0s] 60 pairs
+[   93.3s] 80 pairs
+[  115.0s] 100 pairs
+[  139.7s] 120 pairs
+[  165.4s] 140 pairs

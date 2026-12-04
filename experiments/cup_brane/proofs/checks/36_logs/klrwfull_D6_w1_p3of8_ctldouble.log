@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/36_klrw_full.py D6_w1 --part 3 8 --check-koszul --ctl-double | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 16:51:14
+[    3.3s] CONTROL (double): component 7010 -> 5048 (types 899 -> 150) doubled; source type % 8 = 3 (this part: 3)
+[   20.3s] Koszul coefficient vectors of d^2 (part 3/8): {'d^2 coefficient vector in R(Phi)(T,V)': 123868, 'NOT in R(Phi)': 12} [18s]
+[   42.9s]    part 3/8: 20 / 203 source types; 2441 products; {'relation holds (exact)': 1153, 'rank = #paths - dim R': 1114} [41s, 0.71 GB]
+[   64.0s]    part 3/8: 40 / 203 source types; 5864 products; {'relation holds (exact)': 2927, 'rank = #paths - dim R': 2674} [62s, 0.78 GB]
+[   83.9s]    part 3/8: 60 / 203 source types; 9301 products; {'relation holds (exact)': 4637, 'rank = #paths - dim R': 4205} [82s, 0.85 GB]
+[  105.9s]    part 3/8: 80 / 203 source types; 12676 products; {'relation holds (exact)': 6279, 'rank = #paths - dim R': 5691} [104s, 0.92 GB]
+[  135.8s]    part 3/8: 100 / 203 source types; 15421 products; {'relation holds (exact)': 7656, 'rank = #paths - dim R': 6949} [134s, 1.03 GB]
+[  168.1s]    part 3/8: 120 / 203 source types; 18383 products; {'relation holds (exact)': 9143, 'rank = #paths - dim R': 8314} [166s, 1.10 GB]
+[  191.4s]    part 3/8: 140 / 203 source types; 21639 products; {'relation holds (exact)': 10774, 'rank = #paths - dim R': 9767} [189s, 1.19 GB]
+[  218.5s]    part 3/8: 160 / 203 source types; 25209 products; {'relation holds (exact)': 12693, 'rank = #paths - dim R': 11377} [216s, 1.23 GB]
+[  246.4s]    part 3/8: 180 / 203 source types; 27895 products; {'relation holds (exact)': 14049, 'rank = #paths - dim R': 12607} [244s, 1.28 GB]
+[  268.5s]    part 3/8: 200 / 203 source types; 30467 products; {'relation holds (exact)': 15277, 'rank = #paths - dim R': 13778} [266s, 1.32 GB]
+[  274.5s] RESULT D6_w1 part 3/8: 13929 blocks, 30760 products; {'relation holds (exact)': 15444, 'rank = #paths - dim R': 13929}; failures [] [272s, 1.32 GB]
+[  274.5s] [after R36] d^2 coefficient vectors NOT in R(Phi): 12, e.g. (source, target, T, V) [(7010, 3614, 899, 0), (7010, 3698, 899, 151), (7010, 3700, 899, 153), (7010, 3708, 899, 160), (7010, 3736, 899, 185), (7010, 3876, 899, 350)]
+[  274.5s] CONTROL (double) RESULT: d^2 coefficient vectors outside R(Phi): 12; detected: True; relation failures 0
+# watchdog: exit 0 after 283 s, peak resident memory of the process tree 1.23 GB

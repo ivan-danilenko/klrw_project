@@ -1,0 +1,26 @@
+# watchdog: sage -python proofs/checks/36_koszul.py D5_w1 --tag r36 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-03 16:43:47
+[    7.2s] (a) quotients V(x)V/R: 20069 blocks; dim = [q^2]C' at all blocks with 2-paths except 0 [] [5s]
+[    7.2s]    h = 2: 52 types, 52 vectors [5s]
+[    7.4s]    h = 3: 103 types, 105 vectors [5s]
+[    7.6s]    h = 4: 125 types, 145 vectors [6s]
+[    7.9s]    h = 5: 193 types, 279 vectors [6s]
+[    8.3s]    h = 6: 206 types, 316 vectors [6s]
+[    8.8s]    h = 7: 233 types, 352 vectors [7s]
+[    9.2s]    h = 8: 216 types, 330 vectors [7s]
+[    9.7s]    h = 9: 233 types, 352 vectors [8s]
+[   10.0s]    h = 10: 206 types, 316 vectors [8s]
+[   10.5s]    h = 11: 193 types, 279 vectors [8s]
+[   10.8s]    h = 12: 125 types, 145 vectors [9s]
+[   11.0s]    h = 13: 103 types, 105 vectors [9s]
+[   11.2s]    h = 14: 52 types, 52 vectors [9s]
+[   11.3s]    h = 15: 12 types, 12 vectors [9s]
+[   11.3s]    h = 16: 1 types, 1 vectors [9s]
+[   11.3s] (b) Koszul spaces at the cover: total 2854; = predicted terms (26.6) at every (T, h): True (differences at 0: []); by h [1, 12, 52, 105, 145, 279, 316, 352, 330, 352, 316, 279, 145, 105, 52, 12, 1]
+[   11.3s] (c0) kernel-basis rows independent (true by construction -- not a check, R36 §1.4): True (failures 0)
+[   11.4s] complex: 2854 summands, 27217 components; arrows used 4412 of 4412 [9s]
+[   11.6s] (c) re-reading /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/kosz_D5_w1_r36.json.gz: 2854 summands, 27217 components
+[   12.2s] (c) {'level 0 = the cover summand alone': 1, 'components with correct types, levels, non-zero coefficient': 27217, '(T, h >= 1) blocks with iota_h of full row rank (exact over Q)': 2065}; summands of level >= 1 without a component: 0; blocks NOT of full rank: 0 [] [1s]
+[   12.2s] (c) generator maps iota_h injective at every (T, h) of the written file (real check, after R36): True
+[   12.3s] [after R36] summands and components identical to /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/kosz_D5_w1.json.gz: True
+[   12.3s] RESULT D5_w1 [r36]: terms equal (26.6): True; injective (real check on the written file): True; quotient dims = [q^2]C': True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/36_data/kosz_D5_w1_r36.json.gz; identical to the stored kosz_D5_w1: True [10s]
+# watchdog: exit 0 after 13 s, peak resident memory of the process tree 0.32 GB

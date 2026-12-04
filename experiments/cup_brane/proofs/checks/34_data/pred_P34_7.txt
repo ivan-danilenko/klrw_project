@@ -1,0 +1,28 @@
+P34.7 (front 34, written by the fixer after the referee report R34, 2026-12-03 at 16:43, BEFORE the run below was
+started; no from-scratch run of sl_6 w3 with --bounds and without a seeded error had ever been made).
+Context: the decisive sl_6 w3 result (34 §4.2) resumed the deductions of the baseline run (recon_A5_w3.json.gz), which
+were made by code versions that are not in the repository (R34 §1.9).  This run makes the result reproducible from the
+committed code, or shows that it is not.
+Run (from experiments/cup_brane, under the watchdog, committed 34_prop.py / 34_lib.py unchanged):
+  sage -python proofs/checks/34_prop.py A5_w3 --bounds --branch 6 --tag scratch --pred P34_7
+  (products-free input only; no --oracle, no --partial, no --resume, no --load-round0, no --compress; defaults
+  --e1 12 --cap 16 --elim-every 400), then  python3 proofs/checks/34_verify.py A5_w3 --tag scratch.
+Predictions:
+ (a) no inconsistency;
+ (b) complete WITHOUT branching: all 1120 D(T) certified (the 117 complements included), all 87 600 sign bits pinned in
+     the slice (slice size 9019, as before), remaining sign freedom 0;
+ (b') if (b) fails: the stall leaves a sign freedom of dimension <= 6, the branching step runs, and exactly one leaf
+     survives and is complete;
+ (c) existence: dim A_3(R') = [q^3]C' at all 258 890 pairs joined by 3-paths;
+ (d) 34_verify.py --tag scratch: R' equals the stored R (R31_data) up to an arrow sign change;
+ (e) R' equals the earlier reconstruction recon_A5_w3_bb.json.gz exactly: the same 87 600 bits bit for bit (same slice
+     positions, computed by the same deterministic routine from the same input) and the same 1120 diagonal spaces (equal
+     as subspaces) -- checked by a read-only comparison of the two files;
+ (f) every admissible set enumerated is affine (exact and bounded pairs);
+ (g) at most 6 rounds after round 0 that certify a D(T) or pin a bit;
+ (h) peak memory under 8 GB, wall time under 3 hours (machine awake).
+Main risk for (b): in 34_prop.py a bounded pair (step 2') is processed once -- here in round 0, when both of its ends may
+still be unknown (wider rank interval) and the projection of the solution set is coarse -- and is not re-processed with a
+tighter interval or a smaller projection until both ends are known; the resumed run 'bb' processed the 642 last waiting
+pairs only when every other bit was pinned.  So a stall is possible; it would be reported as a failure of (b).
+Confidence (subjective): (b) about 50 %; (b) or (b') about 70 %; (d), (e) given (b): high; (f) about 85 %.

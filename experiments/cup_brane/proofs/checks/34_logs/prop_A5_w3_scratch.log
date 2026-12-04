@@ -1,0 +1,35 @@
+# watchdog: sage -python proofs/checks/34_prop.py A5_w3 --bounds --branch 6 --tag scratch --pred P34_7 | mem limit 8.0 GB | timeout 28800 s | start 2026-12-03 16:41:43
+[    0.0s] command: python3 34_prop.py A5_w3 --bounds --branch 6 --tag scratch --pred P34_7
+[    0.0s] PREDICTION FILE /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/pred_P34_7.txt  SHA-256 557c06017707f6486e2bec93ab864a427ba0701a3f67a9f54af0c52ce18a450d
+[    0.0s]    | P34.7 (front 34, written by the fixer after the referee report R34, 2026-12-03 at 16:43, BEFORE the run below was
+[    0.0s]    | started; no from-scratch run of sl_6 w3 with --bounds and without a seeded error had ever been made).
+[    0.0s]    | Context: the decisive sl_6 w3 result (34 §4.2) resumed the deductions of the baseline run (recon_A5_w3.json.gz), which
+[    0.0s]    | were made by code versions that are not in the repository (R34 §1.9).  This run makes the result reproducible from the
+[    0.0s]    | committed code, or shows that it is not.
+[    0.0s]    | Run (from experiments/cup_brane, under the watchdog, committed 34_prop.py / 34_lib.py unchanged):
+[    0.0s]    |   sage -python proofs/checks/34_prop.py A5_w3 --bounds --branch 6 --tag scratch --pred P34_7
+[    0.0s]    |   (products-free input only; no --oracle, no --partial, no --resume, no --load-round0, no --compress; defaults
+[    0.0s]    |   --e1 12 --cap 16 --elim-every 400), then  python3 proofs/checks/34_verify.py A5_w3 --tag scratch.
+[    0.0s]    | Predictions:
+[    0.0s]    |  (a) no inconsistency;
+[    0.0s]    |  (b) complete WITHOUT branching: all 1120 D(T) certified (the 117 complements included), all 87 600 sign bits pinned in
+[    0.0s]    |      the slice (slice size 9019, as before), remaining sign freedom 0;
+[    0.0s]    |  (b') if (b) fails: the stall leaves a sign freedom of dimension <= 6, the branching step runs, and exactly one leaf
+[    0.0s]    |      survives and is complete;
+[    0.0s]    |  (c) existence: dim A_3(R') = [q^3]C' at all 258 890 pairs joined by 3-paths;
+[    0.0s]    |  (d) 34_verify.py --tag scratch: R' equals the stored R (R31_data) up to an arrow sign change;
+[    0.0s]    |  (e) R' equals the earlier reconstruction recon_A5_w3_bb.json.gz exactly: the same 87 600 bits bit for bit (same slice
+[    0.0s]    |      positions, computed by the same deterministic routine from the same input) and the same 1120 diagonal spaces (equal
+[    0.0s]    |      as subspaces) -- checked by a read-only comparison of the two files;
+[    0.0s]    |  (f) every admissible set enumerated is affine (exact and bounded pairs);
+[    0.0s]    |  (g) at most 6 rounds after round 0 that certify a D(T) or pin a bit;
+[    0.0s]    |  (h) peak memory under 8 GB, wall time under 3 hours (machine awake).
+[    0.0s]    | Main risk for (b): in 34_prop.py a bounded pair (step 2') is processed once -- here in round 0, when both of its ends may
+[    0.0s]    | still be unknown (wider rank interval) and the projection of the solution set is coarse -- and is not re-processed with a
+[    0.0s]    | tighter interval or a smaller projection until both ends are known; the resumed run 'bb' processed the 642 last waiting
+[    0.0s]    | pairs only when every other bit was pinned.  So a stall is possible; it would be reported as a failure of (b).
+[    0.0s]    | Confidence (subjective): (b) about 50 %; (b) or (b') about 70 %; (d), (e) given (b): high; (f) about 85 %.
+[    0.6s] A5_w3: 1120 types (1003 whole, 117 complements), 13772 arrows, 463 covered; 87600 sign bits; shapes {'P': 41072, 'Z': 17586, 'F': 7714, 'C': 12292}; outside the shape rule: 0
+[    0.6s] known diagonal spaces at the start: 483 ({'rule 32.8': 463, 'dim 0': 20}); unknown: 637 (complements 117, whole 520); partial-rule types available: 297 (used: False)
+[    1.0s] gauge G_0 (sign changes preserving the 483 known D's): 6886 edges, 3253 classes -> 10139 generators; image on the bits: dim 9019; slice = 9019 bits set to 0 (0 s)
+[  926.4s]    round 0: source 400 / 1120; pairs 91517; pinned bits 11525 / 87600; deferred 642; residual eqs 113144 (rank 53164; core rows/cols, peeled, extra free (97052, 39981, 16092, 1363); elimination 129 s); inconsistent 0; {'enumerated, affine': 71392, 'bounded pair enumerated, affine': 3700, 'pairs without bits': 15564, 'pairs fully pinned before enumeration': 257} (925 s)

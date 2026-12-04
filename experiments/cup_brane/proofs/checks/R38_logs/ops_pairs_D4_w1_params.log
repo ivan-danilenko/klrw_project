@@ -1,0 +1,47 @@
+# watchdog: python3 proofs/checks/R38_ops.py pairs D4_w1 400 --params | mem limit 2.5 GB | timeout 1800 s | start 2026-12-03 16:56:57
+[    0.0s] # pairs D4_w1 N=400 seed=3838 params=random maxcos=0
+[    0.0s] 20 pairs
+[    0.0s] 40 pairs
+[    0.0s] 60 pairs
+[    0.1s] 80 pairs
+[    0.1s] 100 pairs
+[    0.1s] 120 pairs
+[    0.1s] 140 pairs
+[    0.1s] 160 pairs
+[    0.1s] 180 pairs
+[    0.2s] 200 pairs
+[    0.2s] 220 pairs
+[    0.2s] 240 pairs
+[    0.2s] 260 pairs
+[    0.2s] 280 pairs
+[    0.2s] 300 pairs
+[    0.2s] 320 pairs
+[    0.3s] 340 pairs
+[    0.3s] 360 pairs
+[    0.3s] 380 pairs
+[    0.3s] 400 pairs
+[    0.3s] RESULT pairs D4_w1
+   cosets: 977
+   cosets with delta 1: 52
+   cosets with delta 2: 150
+   cosets with delta <= 0: 33
+   cosets with delta >= 3: 742
+   pair (L1) support in double cosets <= D (ncc=0): yes: 400
+   pair (L1) support in double cosets <= D (ncc>0): yes: 577
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc=0): yes: 400
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 577
+   pair (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (ncc=0): yes: 400
+   pair (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (ncc>0): yes: 577
+   pair (L2full) non-vacuous (several classes in D): 200
+   pair (n1) flipped same-colour sign: detected (ncc odd): 446
+   pair (n1) flipped same-colour sign: not detected (ncc even): 531
+   pair (n2) e_K omitted: detected: 200
+   pair (n3) Psi_D has classes outside D (ncc>0): 577
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc=0): yes: 400
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc>0): yes: 577
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc=0): yes: 400
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc>0): yes: 577
+   pair Phi_D != 0 (ncc=0): yes: 400
+   pair Phi_D != 0 (ncc>0): yes: 577
+   pairs: 400
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

@@ -12,7 +12,16 @@ levels]; hence d^2(x)_z = sum_U (coeff)_U Phi_TU Phi_UV = 0 as soon as every rel
 
 In parts (klrw's memory grows with the number of products): source types T with T % M == k.
 
-    sage -python 36_klrw_full.py CASE --part k M [--check-koszul]
+[after R36] Negative controls (in memory only; no file is changed), asked for by R36 §4.1 / R3:
+  --ctl-flip-rel T,V,j  the sign of the coefficient of the j-th middle type (in the sorted mids) of the FIRST relation row
+                        of the block (T, V) is flipped before both checks (as 36_koszul.py --flip-rel); the relation
+                        check must fail at that block (and the d^2 vectors of the block may leave the changed R);
+  --ctl-double          one component of the complex doubled before --check-koszul, chosen exactly as in
+                        36_verify.py --ctl-double (the first component of the middle source summand); some d^2
+                        coefficient vector must leave R(Phi).
+The RESULT line then reports whether the control was detected.
+
+    sage -python 36_klrw_full.py CASE --part k M [--check-koszul] [--ctl-flip-rel T,V,j | --ctl-double]
 """
 import os
 import sys
@@ -38,6 +47,16 @@ def main():
     relf = X.jload(os.path.join(X.DATA, "rel_%s.json.gz" % case))
     mids = {tuple(int(v) for v in kk.split(",")): v for kk, v in relf["mids"].items()}
     rel = {tuple(int(v) for v in kk.split(",")): v for kk, v in relf["rel"].items()}
+    ctl_block = None
+    if "--ctl-flip-rel" in sys.argv:                     # [after R36] negative control (in memory)
+        cT, cV, cj = (int(v) for v in sys.argv[sys.argv.index("--ctl-flip-rel") + 1].split(","))
+        ctl_block = (cT, cV)
+        U0 = mids[ctl_block][cj]
+        r0 = rel[ctl_block][0]
+        assert any(u == U0 for u, c in r0), "the chosen middle type does not occur in the first row"
+        rel[ctl_block] = [[[u, (str(-Fraction(c)) if u == U0 else c)] for u, c in r0]] + rel[ctl_block][1:]
+        log("CONTROL (flip-rel): block (%d, %d), first relation row, coefficient of the 2-path through %d flipped: %s -> %s"
+            " (block in this part: %s)" % (cT, cV, U0, r0, rel[ctl_block][0], cT % M == k))
     Kx = KL.K(case, ty)
     st = Counter()
     bad = []
@@ -46,11 +65,18 @@ def main():
     for (T, V) in mids:
         if T % M == k:
             byT[T].append(V)
+    notin = []
     if "--check-koszul" in sys.argv:
         kz = X.jload(os.path.join(X.DATA, "kosz_%s.json.gz" % case))
         outs = defaultdict(list)
         for (s, t, c, T0, T1) in kz["components"]:
             outs[s].append((t, Fraction(c), T0, T1))
+        if "--ctl-double" in sys.argv:                   # [after R36] negative control, as 36_verify.py --ctl-double
+            k0 = sorted(outs)[len(outs) // 2]
+            t_, c_, T0_, T1_ = outs[k0][0]
+            outs[k0][0] = (t_, 2 * c_, T0_, T1_)
+            log("CONTROL (double): component %d -> %d (types %d -> %d) doubled; source type %% %d = %d (this part: %d)"
+                % (k0, t_, T0_, T1_, M, T0_ % M, k))
         relsp = {}
         kst = Counter()
         for x, (T, h, r) in enumerate(kz["summands"]):
@@ -72,6 +98,8 @@ def main():
                 v = matrix(QQ, 1, len(Us), {(0, Us.index(U)): QQ(c) for U, c in vec.items() if c})
                 inside = (Rm.stack(v).rank() == Rm.rank()) if nr else (v == 0)
                 kst["d^2 coefficient vector in R(Phi)(T,V)" if inside else "NOT in R(Phi)"] += 1
+                if not inside:
+                    notin.append((x, z, T, V))
         log("Koszul coefficient vectors of d^2 (part %d/%d): %s [%.0fs]" % (k, M, dict(kst), time.time() - t0))
     for n, T in enumerate(sorted(byT)):
         for V in sorted(byT[T]):
@@ -104,6 +132,17 @@ def main():
                 k, M, n + 1, len(byT), nprod, dict(st), time.time() - t0, X.rss_gb()))
     log("RESULT %s part %d/%d: %d blocks, %d products; %s; failures %s [%.0fs, %.2f GB]" % (
         case, k, M, sum(len(v) for v in byT.values()), nprod, dict(st), bad[:3], time.time() - t0, X.rss_gb()))
+    if notin:
+        log("[after R36] d^2 coefficient vectors NOT in R(Phi): %d, e.g. (source, target, T, V) %s" % (len(notin),
+                                                                                                 notin[:6]))
+    if ctl_block is not None:                            # [after R36]
+        fails = sorted(set((T, V) for (T, V, row) in bad))
+        log("CONTROL (flip-rel) RESULT: relation failures at blocks %s; d^2 vectors outside the changed R(Phi): %d; "
+            "detected by the relation check: %s; only at the controlled block: %s" % (
+                fails, len(notin), ctl_block in fails, fails == [ctl_block]))
+    if "--ctl-double" in sys.argv:                       # [after R36]
+        log("CONTROL (double) RESULT: d^2 coefficient vectors outside R(Phi): %d; detected: %s; relation failures %d" % (
+            len(notin), len(notin) > 0, len(bad)))
 
 
 if __name__ == "__main__":

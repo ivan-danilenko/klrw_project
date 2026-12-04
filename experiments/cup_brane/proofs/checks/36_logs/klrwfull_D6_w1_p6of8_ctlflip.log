@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/36_klrw_full.py D6_w1 --part 6 8 --check-koszul --ctl-flip-rel 166,1000,1 | mem limit 3.0 GB | timeout 3600 s | start 2026-12-03 16:45:41
+[    3.4s] CONTROL (flip-rel): block (166, 1000), first relation row, coefficient of the 2-path through 925 flipped: [[211, '1'], [925, '1'], [1190, '-1']] -> [[211, '1'], [925, '-1'], [1190, '-1']] (block in this part: True)
+[   24.9s] Koszul coefficient vectors of d^2 (part 6/8): {'NOT in R(Phi)': 11, 'd^2 coefficient vector in R(Phi)(T,V)': 125314} [22s]
+[   51.3s]    part 6/8: 20 / 203 source types; 2540 products; {'relation holds (exact)': 1171, 'rank = #paths - dim R': 1144} [49s, 0.71 GB]
+[   80.3s]    part 6/8: 40 / 203 source types; 5764 products; {'relation holds (exact)': 2750, 'rank = #paths - dim R': 2578, 'relation FAILS': 1} [78s, 0.78 GB]
+[  104.8s]    part 6/8: 60 / 203 source types; 8961 products; {'relation holds (exact)': 4279, 'rank = #paths - dim R': 3975, 'relation FAILS': 1} [102s, 0.85 GB]
+[  134.3s]    part 6/8: 80 / 203 source types; 12496 products; {'relation holds (exact)': 5918, 'rank = #paths - dim R': 5490, 'relation FAILS': 1} [132s, 0.93 GB]
+[  170.4s]    part 6/8: 100 / 203 source types; 15474 products; {'relation holds (exact)': 7363, 'rank = #paths - dim R': 6826, 'relation FAILS': 1} [168s, 1.05 GB]
+[  207.0s]    part 6/8: 120 / 203 source types; 18520 products; {'relation holds (exact)': 8866, 'rank = #paths - dim R': 8224, 'relation FAILS': 1} [204s, 1.17 GB]
+[  230.1s]    part 6/8: 140 / 203 source types; 21899 products; {'relation holds (exact)': 10519, 'rank = #paths - dim R': 9722, 'relation FAILS': 1} [227s, 1.21 GB]
+[  257.9s]    part 6/8: 160 / 203 source types; 25839 products; {'relation holds (exact)': 12551, 'rank = #paths - dim R': 11482, 'relation FAILS': 1} [255s, 1.26 GB]
+[  285.7s]    part 6/8: 180 / 203 source types; 28653 products; {'relation holds (exact)': 13995, 'rank = #paths - dim R': 12787, 'relation FAILS': 1} [283s, 1.29 GB]
+[  306.3s]    part 6/8: 200 / 203 source types; 31051 products; {'relation holds (exact)': 15192, 'rank = #paths - dim R': 13901, 'relation FAILS': 1} [304s, 1.32 GB]
+[  311.4s] RESULT D6_w1 part 6/8: 14073 blocks, 31405 products; {'relation holds (exact)': 15367, 'rank = #paths - dim R': 14073, 'relation FAILS': 1}; failures [(166, 1000, [[211, '1'], [925, '-1'], [1190, '-1']])] [309s, 1.33 GB]
+[  311.4s] [after R36] d^2 coefficient vectors NOT in R(Phi): 11, e.g. (source, target, T, V) [(16, 0, 166, 1000), (364, 50, 166, 1000), (1453, 567, 166, 1000), (3716, 1908, 166, 1000), (6431, 4394, 166, 1000), (9159, 7122, 166, 1000)]
+[  311.4s] CONTROL (flip-rel) RESULT: relation failures at blocks [(166, 1000)]; d^2 vectors outside the changed R(Phi): 11; detected by the relation check: True; only at the controlled block: True
+# watchdog: exit 0 after 321 s, peak resident memory of the process tree 1.24 GB

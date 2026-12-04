@@ -1,0 +1,35 @@
+# watchdog: python3 proofs/checks/R38_ops.py pairs D5_w5 150 --params --maxcos 40 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 16:56:59
+[    0.0s] # pairs D5_w5 N=150 seed=3838 params=random maxcos=40
+[    0.4s] 20 pairs
+[    0.8s] 40 pairs
+[    1.2s] 60 pairs
+[    1.8s] 80 pairs
+[    2.2s] 100 pairs
+[    2.6s] 120 pairs
+[    3.1s] 140 pairs
+[    3.4s] RESULT pairs D5_w5
+   cosets: 2525
+   cosets with delta 1: 107
+   cosets with delta 2: 101
+   cosets with delta <= 0: 46
+   cosets with delta >= 3: 2271
+   pair (L1) support in double cosets <= D (ncc=0): yes: 148
+   pair (L1) support in double cosets <= D (ncc>0): yes: 2377
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc=0): yes: 148
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 2377
+   pair (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (ncc=0): yes: 148
+   pair (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (ncc>0): yes: 2377
+   pair (L2full) non-vacuous (several classes in D): 959
+   pair (n1) flipped same-colour sign: detected (ncc odd): 1246
+   pair (n1) flipped same-colour sign: not detected (ncc even): 1279
+   pair (n2) e_K omitted: detected: 959
+   pair (n3) Psi_D has classes outside D (ncc>0): 2377
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc=0): yes: 148
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc>0): yes: 2377
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc=0): yes: 148
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc>0): yes: 2377
+   pair Phi_D != 0 (ncc=0): yes: 148
+   pair Phi_D != 0 (ncc>0): yes: 2377
+   pairs: 150
+   pairs with cosets sampled (more than 40): 23
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.01 GB
