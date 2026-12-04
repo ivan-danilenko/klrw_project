@@ -1,0 +1,30 @@
+# watchdog: python3 proofs/checks/39_terms.py A5_w3 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 21:55:06
+[    0.0s] A5_w3: 1120 types, 1120 states, N = 9, degrees 0..18 {0.03 GB}
+[    2.1s]    series rows 200 / 1120 (max coefficient so far 369655) {0.29 GB}
+[    7.3s]    series rows 1120 / 1120 (max coefficient so far 338910) {0.30 GB}
+[    7.3s] C'_0 = I: True; G_1, G_2 symmetric: True {0.32 GB}
+[    7.3s]    h = 1: sum 21, negative entries 0 {0.32 GB}
+[    7.3s]    h = 2: sum 62, negative entries 0 {0.32 GB}
+[    7.3s]    h = 3: sum 171, negative entries 0 {0.32 GB}
+[    7.3s]    h = 4: sum 377, negative entries 0 {0.32 GB}
+[    7.3s]    h = 5: sum 670, negative entries 0 {0.32 GB}
+[    7.4s]    h = 6: sum 1028, negative entries 0 {0.32 GB}
+[    7.4s]    h = 7: sum 1353, negative entries 0 {0.32 GB}
+[    7.4s]    h = 8: sum 1678, negative entries 0 {0.32 GB}
+[    7.4s]    h = 9: sum 1644, negative entries 0 {0.32 GB}
+[    7.4s]    h = 10: sum 1678, negative entries 0 {0.32 GB}
+[    7.5s]    h = 11: sum 1353, negative entries 0 {0.32 GB}
+[    7.5s]    h = 12: sum 1028, negative entries 0 {0.32 GB}
+[    7.5s]    h = 13: sum 670, negative entries 0 {0.32 GB}
+[    7.5s]    h = 14: sum 377, negative entries 0 {0.32 GB}
+[    7.6s]    h = 15: sum 171, negative entries 0 {0.32 GB}
+[    7.6s]    h = 16: sum 62, negative entries 0 {0.32 GB}
+[    7.7s]    h = 17: sum 21, negative entries 0 {0.32 GB}
+[    7.7s]    h = 18: sum 1, negative entries 0 {0.32 GB}
+[    7.7s] terms by h (own computation of (26.6)): [1, 21, 62, 171, 377, 670, 1028, 1353, 1678, 1644, 1678, 1353, 1028, 670, 377, 171, 62, 21, 1]; total 12366 {0.32 GB}
+[    7.7s] = 26's stored terms at every (T, h): True (differences at 0: []) {0.32 GB}
+[    7.7s] own terms palindromic m_T(h) = m_T(2N - h) at every (T, h): True {0.32 GB}
+[    7.9s] = the Koszul spaces of kosz_A5_w3.json.gz at every (T, h): True {0.37 GB}
+[    7.9s] cover row: [1, 0, 1, 0, 2, 0, 3, 0, 3, 0, 3, 0, 3, 0, 2, 0, 1, 0, 1] {0.37 GB}
+[    7.9s] RESULT A5_w3 terms recomputed: total 12366 {0.37 GB}
+# watchdog: exit 0 after 8 s, peak resident memory of the process tree 0.29 GB

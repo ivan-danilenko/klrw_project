@@ -1,0 +1,72 @@
+# watchdog: python3 proofs/checks/39_terms.py A6_w3 --pred proofs/checks/39_data/pred_A6_w3_ab.txt | mem limit 6.0 GB | timeout 14400 s | start 2026-12-03 21:55:15
+# PREDICTION FILE proofs/checks/39_data/pred_A6_w3_ab.txt SHA-256 bca12e2f44499f133876b064c4f4dc6237521c9472b469244b184bac0fddb105
+   | Front 39, predictions for sl_7 omega_3 (case A6_w3), stages (a) and (b).  Written 2026-12-03 18:21 PST (clock), before any
+   | computation of front 39 on A6_w3.  Inputs already on record and used to form them: 26_data/terms_A6_w3.json (26's types,
+   | combinations, Ext polynomials), 26_data/arrows_A6_w3.json.gz and 26_logs/f4_A6_w3.log (26's arrows), 36 §5 (counts),
+   | 38_logs/hm_scan_A6_w3_all.log ((HI) at one state per whole class).  Parameters 1 throughout.
+   | 
+   | (a) types, states, terms, arrows (39_types.py, 39_cartan.py)
+   |  P39.a1  number of simples from the root system (Kostant partition function, sum over the weights of V(w3) x V(w4))
+   |          = 7914 = number of types of 26's list.
+   |  P39.a2  6636 whole types + 1278 complement types; the cover type is 5679 (state W3 3 2 1 4 3 2 5 4 3 6 5 4 W4).
+   |  P39.a3  C' mod q^3 computed from the states (Gram series of 26 Lemma 26.1, combinations of 26): [q^0]C' = identity,
+   |          no negative power, [q^1]C' in {0, 1}, symmetric; arrows {[q^1] = 1} = exactly 26's 132 140 arrows
+   |          (32 996 with a complement end); the arrow quiver is connected.
+   |  P39.a4  2-paths: 2 418 982 in 1 115 500 blocks (pairs (T, V) joined by a 2-path, T = V included); max in/out
+   |          degree 42.
+   |  P39.a5  terms (26.6) as stored by 26: 191 770 summands, by h = 0..24:
+   |          1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, ..., 42, 1 (palindromic);
+   |          the cover row = 1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1 in even degrees 0..24 (Betti numbers of Gr(3,7)).
+   |          (Not recomputed independently in stage (a); tested in stage (c) by the Koszul spaces built from the relations.)
+   | 
+   | (b) idempotents and arrows as explicit elements (39_idem.py, 39_arrows.py)
+   |  P39.b1  at the source state x of every complement type the decomposition [P'_x] = [P_T] + sum_W c_W [P_W] read from
+   |          26's combinations exists with non-negative integers, and every c_W = 1 (no multiplicity > 1).
+   |  P39.b2  every whole summand W of a source has exactly one delta = 0 coset x -> t_W and none with delta < 0;
+   |          every formula idempotent G_T (35 Thm 35.2) is non-zero and idempotent (1278 / 1278); every splitting scalar
+   |          lambda is +1 or -1 at parameters 1.
+   |  P39.b3  every whole arrow (99 144 = 132 140 - 32 996) has exactly one delta = 1 coset and min delta >= 1; Phi != 0.
+   |  P39.b4  Rule SHORT is defined (some delta = 1 coset with a non-zero sandwich G_T Phi_D G_U) at all 32 996 arrows with
+   |          a complement end; min delta >= 0 between their states.
+   |  P39.b5  (HI) holds at every whole type (all delta = 2 self cosets have involutive run-minimal representatives).
+[    0.1s] A6_w3: 7914 types, 7914 states, N = 12, degrees 0..24 {0.04 GB}
+[   14.3s]    series rows 200 / 7914 (max coefficient so far 19046664) {2.06 GB}
+[   70.1s]    series rows 1200 / 7914 (max coefficient so far 79705418) {2.21 GB}
+[  123.4s]    series rows 2200 / 7914 (max coefficient so far 49497812) {2.26 GB}
+[  173.6s]    series rows 3200 / 7914 (max coefficient so far 77337182) {2.32 GB}
+[  222.8s]    series rows 4200 / 7914 (max coefficient so far 98995624) {2.60 GB}
+[  271.0s]    series rows 5200 / 7914 (max coefficient so far 60767928) {2.61 GB}
+[  319.2s]    series rows 6200 / 7914 (max coefficient so far 87876672) {2.62 GB}
+[  367.4s]    series rows 7200 / 7914 (max coefficient so far 89774620) {2.62 GB}
+[  403.1s] C'_0 = I: True; G_1, G_2 symmetric: True {4.20 GB}
+[  403.2s]    h = 1: sum 42, negative entries 0 {4.20 GB}
+[  403.4s]    h = 2: sum 172, negative entries 0 {4.20 GB}
+[  403.7s]    h = 3: sum 499, negative entries 0 {4.20 GB}
+[  404.1s]    h = 4: sum 1306, negative entries 0 {4.20 GB}
+[  404.6s]    h = 5: sum 2601, negative entries 0 {4.20 GB}
+[  405.2s]    h = 6: sum 5024, negative entries 0 {4.20 GB}
+[  405.9s]    h = 7: sum 7807, negative entries 0 {4.20 GB}
+[  406.7s]    h = 8: sum 11972, negative entries 0 {4.20 GB}
+[  407.6s]    h = 9: sum 15112, negative entries 0 {4.20 GB}
+[  408.6s]    h = 10: sum 19334, negative entries 0 {4.20 GB}
+[  409.6s]    h = 11: sum 20817, negative entries 0 {4.20 GB}
+[  410.8s]    h = 12: sum 22396, negative entries 0 {4.20 GB}
+[  412.1s]    h = 13: sum 20817, negative entries 0 {4.20 GB}
+[  413.5s]    h = 14: sum 19334, negative entries 0 {4.20 GB}
+[  415.1s]    h = 15: sum 15112, negative entries 0 {4.20 GB}
+[  416.8s]    h = 16: sum 11972, negative entries 0 {4.20 GB}
+[  418.6s]    h = 17: sum 7807, negative entries 0 {4.20 GB}
+[  420.6s]    h = 18: sum 5024, negative entries 0 {4.20 GB}
+[  422.7s]    h = 19: sum 2601, negative entries 0 {4.20 GB}
+[  424.8s]    h = 20: sum 1306, negative entries 0 {4.20 GB}
+[  427.1s]    h = 21: sum 499, negative entries 0 {4.20 GB}
+[  429.5s]    h = 22: sum 172, negative entries 0 {4.20 GB}
+[  431.9s]    h = 23: sum 42, negative entries 0 {4.20 GB}
+[  434.5s]    h = 24: sum 1, negative entries 0 {4.20 GB}
+[  434.7s] terms by h (own computation of (26.6)): [1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396, 20817, 19334, 15112, 11972, 7807, 5024, 2601, 1306, 499, 172, 42, 1]; total 191770 {4.20 GB}
+[  434.7s] = 26's stored terms at every (T, h): True (differences at 0: []) {4.20 GB}
+[  434.7s] own terms palindromic m_T(h) = m_T(2N - h) at every (T, h): True {4.20 GB}
+[  438.2s] = the Koszul spaces of kosz_A6_w3.json.gz at every (T, h): True {5.27 GB}
+[  438.2s] cover row: [1, 0, 1, 0, 2, 0, 3, 0, 4, 0, 4, 0, 5, 0, 4, 0, 4, 0, 3, 0, 2, 0, 1, 0, 1] {5.27 GB}
+[  438.2s] RESULT A6_w3 terms recomputed: total 191770 {5.27 GB}
+# watchdog: exit 0 after 439 s, peak resident memory of the process tree 4.67 GB

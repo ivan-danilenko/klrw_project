@@ -2,3 +2,17 @@
 [   11.1s] A6_w3 klrw full check: types 6636..7914 {1.94 GB}
 [   11.1s] random sample of 15 first types of 6636..7914 (seed 23): [6664, 6670, 6807, 6902, 7029, 7088, 7183, 7229, 7264, 7369, 7412, 7503, 7546, 7721, 7848] {1.94 GB}
 [  110.8s]   2 types done, last 6670 (100 s, 49.87 s/type, 0.203 s/product): {'products': 491, 'relation holds exactly (klrw): True': 247, 'rank of the products = #paths - dim R (exact): True': 242, 'blocks': 242, 'blocks involving a complement type': 242} {2.08 GB}
+[  530.9s]   4 types done, last 6902 (520 s, 129.96 s/type, 0.545 s/product): {'products': 954, 'relation holds exactly (klrw): True': 509, 'rank of the products = #paths - dim R (exact): True': 483, 'blocks': 483, 'blocks involving a complement type': 483} {2.48 GB}
+[  865.6s]   6 types done, last 7088 (855 s, 142.42 s/type, 0.609 s/product): {'products': 1403, 'relation holds exactly (klrw): True': 774, 'rank of the products = #paths - dim R (exact): True': 721, 'blocks': 721, 'blocks involving a complement type': 721} {2.56 GB}
+[ 1066.9s]   8 types done, last 7229 (1056 s, 131.98 s/type, 0.565 s/product): {'products': 1868, 'relation holds exactly (klrw): True': 1017, 'rank of the products = #paths - dim R (exact): True': 942, 'blocks': 942, 'blocks involving a complement type': 942} {2.56 GB}
+[ 1217.7s]   10 types done, last 7369 (1207 s, 120.67 s/type, 0.523 s/product): {'products': 2305, 'relation holds exactly (klrw): True': 1243, 'rank of the products = #paths - dim R (exact): True': 1160, 'blocks': 1160, 'blocks involving a complement type': 1160} {2.56 GB}
+[ 1343.8s]   12 types done, last 7503 (1333 s, 111.06 s/type, 0.452 s/product): {'products': 2947, 'relation holds exactly (klrw): True': 1602, 'rank of the products = #paths - dim R (exact): True': 1448, 'blocks': 1448, 'blocks involving a complement type': 1448} {2.56 GB}
+[ 1742.2s]   14 types done, last 7721 (1731 s, 123.65 s/type, 0.509 s/product): {'products': 3404, 'relation holds exactly (klrw): True': 1831, 'rank of the products = #paths - dim R (exact): True': 1679, 'blocks': 1679, 'blocks involving a complement type': 1679} {2.89 GB}
+[ 2265.0s]   15 types done, last 7848 (2254 s, 150.26 s/type, 0.627 s/product): {'products': 3595, 'relation holds exactly (klrw): True': 1945, 'rank of the products = #paths - dim R (exact): True': 1774, 'blocks': 1774, 'blocks involving a complement type': 1774} {3.10 GB}
+[ 2265.0s] RESULT A6_w3 klrw full types 6636..7914: {3.10 GB}
+[ 2265.0s]         1774  blocks {3.10 GB}
+[ 2265.0s]         1774  blocks involving a complement type {3.10 GB}
+[ 2265.0s]         3595  products {3.10 GB}
+[ 2265.0s]         1774  rank of the products = #paths - dim R (exact): True {3.10 GB}
+[ 2265.0s]         1945  relation holds exactly (klrw): True {3.10 GB}
+# watchdog: exit 0 after 2297 s, peak resident memory of the process tree 3.10 GB

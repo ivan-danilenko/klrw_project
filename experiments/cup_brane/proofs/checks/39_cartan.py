@@ -199,7 +199,7 @@ class Pairing:
                     rj += 1
         return pos
 
-    def series(self, A, B, emin, emax, chunk=200):
+    def series(self, A, B, emin, emax, chunk=200, dtype=np.int32):
         """arr[i, j, e - emin] = [q^e] G_{A_i B_j} for emin <= e <= emax; also the lowest exponent seen"""
         Lb = self.Lb
         L = Lb.L
@@ -217,7 +217,7 @@ class Pairing:
         Nb = self._Nb
         UbwT = self._UbwT
         width = emax - emin + 1
-        cnt = np.zeros((len(A), len(B), width), dtype=np.int32)
+        cnt = np.zeros((len(A), len(B), width), dtype=dtype)
         lowest = 10 ** 9
         for a0 in range(0, len(A), chunk):
             I = np.arange(a0, min(len(A), a0 + chunk))

@@ -65,7 +65,26 @@ rescaling theorem and the Laurent-ring corollary confirmed (independent derivati
 citation and wording only; repair list in `R40_referee.md` §9; **fixer for 40 ran about 19:05–19:23: all items applied**; the file
 now has a "Setting and notation" section, Theorem 40.1 in the referee's wording (§2.1) and the `sl_2` illustration.
 **`40_main_theorem.md` is the statement of record of the project's main theorem.**
-Queue: fixer for 35 when `R35` hands back; referees for 39 and 40 when they hand back; then, by the outcome of 39,
+**Front 39 handed back 23:37** (STATUS row 39): the `sl_7 ω_3` complex is built by local rules (191 770 summands) and
+satisfies conditions 1, 3, 4 of Lemma 26.15 exactly; condition 2 is exact on a 5 % sample (klrw) and probabilistic
+elsewhere (evaluation form modulo a prime), so the agent does not claim the minimal resolution. The local pipeline
+reproduces all stored relation blocks of eight cases. Coordinator's check of the logs at 23:38: all exit 0, nothing running.
+**Started about 23:41 on the coordinator's judgement (four agents, limits 4 + 4 + 3 + 1 processes, 12 + 14 + 9 + 2 GB):**
+* **Referee `R39`** — `R39_referee.md`, `checks/R39_*`: independent check of 39 with its own code (conditions 1–4 from
+  the data files, exact relations at blocks outside 39's sample, the stage-1 claim on a stored case, the hypotheses,
+  the cost model); asked independently whether the evaluation checks can be made a proof; told not to read `41_*`.
+* **Front 41, exact certificate** — `41_exact_certificate.md`, `checks/41_*`: prove or refute the sketch "one exact
+  evaluation point with `R̃·M = 0`, rank `M ≥ b = [q²]C′` and `dim R̃ = n − b` gives `R̃` = the true relation space",
+  then run it on all blocks of `sl_7 ω_3`; fallback: exact symbolic check or prioritised klrw products.
+* **Front 42, `D_6 ω_6` preparation** — `42_d6w6_preparation.md`, `checks/42_*`: missing theory (run-length-4
+  idempotent; complement idempotents with shifted summands / multiplicity), a faster engine, Cartan data, a pilot on
+  about 100 first types, a production plan; the full run is not to be started by it.
+* **Referee `R35b`** — `R35b_referee.md`, `checks/R35b_*`: the unrefereed 35 §2′ (Theorem 35.2′, Lemma 35.2″,
+  Prop. 35.4′(c′), check (vi)).
+When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
+gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
+machine time — tell the owner before starting it).
+(Older queue line, superseded:) Queue: fixer for 35 when `R35` hands back; referees for 39 and 40 when they hand back; then, by the outcome of 39,
 the threshold `D_6 ω_6` (complement idempotents at scale, runs of length 4).
 
 Earlier list (superseded): fixers after the four referees; then, by the outcome, `sl_7 ω_3` by the local rule

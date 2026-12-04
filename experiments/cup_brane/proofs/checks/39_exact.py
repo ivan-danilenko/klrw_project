@@ -104,19 +104,25 @@ def monomials(nvar, deg):
 
 
 class Proj:
-    """a fixed random linear map from operators (dict key -> (Q, nG) arrays) to Z/P^m (rank lower bounds)"""
+    """a fixed random linear map from operators (dict key -> (Q, nG) arrays) to Z/P^m (rank lower bounds):
+    v |-> sum_k (v_k * d_k) @ R, with one shared random matrix R (Q nG x m) and a random scaling vector d_k per key
+    (memory: one vector per key instead of one matrix per key)"""
 
     def __init__(self, E, m, seed):
         self.E, self.m, self.rnd = E, m, random.Random(seed)
-        self.R = {}
+        n = E.Q * E.nG
+        rs = np.random.RandomState(seed % (2 ** 31))
+        self.R = rs.randint(1, 2 ** 20, size=(n, m)).astype(np.int64)
+        self.d = {}
+        self.rs = rs
 
     def __call__(self, op):
         out = np.zeros(self.m, dtype=np.int64)
         for k, v in op.items():
-            if k not in self.R:
-                self.R[k] = np.array([[self.rnd.randrange(1, 2 ** 20) for _ in range(self.m)]
-                                      for _ in range(v.size)], dtype=np.int64)
-            out = (out + (v.reshape(-1) @ self.R[k]) % P) % P
+            if k not in self.d:
+                self.d[k] = self.rs.randint(1, 2 ** 20, size=v.size).astype(np.int64)
+            w = (v.reshape(-1) * self.d[k]) % P
+            out = (out + (w @ self.R) % P) % P
         return out
 
 
@@ -269,12 +275,16 @@ def main():
 
     def Z(T0, T1):
         if (T0, T1) not in zc:
+            if len(zc) > 200:
+                zc.clear()
             zc[(T0, T1)] = X.arrow_op(C, T0, T1, arr[(T0, T1)][0], Gget)
         return zc[(T0, T1)]
     report = {}
     projs = {}
     for j in range(jmin, jmax + 1):
         tj = time.time()
+        bcache.clear()
+        projs.clear()
         basis = {}
         Dh = Counter()
         bad = []
