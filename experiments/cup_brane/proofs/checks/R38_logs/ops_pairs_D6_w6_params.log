@@ -7,3 +7,29 @@
 [  115.0s] 100 pairs
 [  139.7s] 120 pairs
 [  165.4s] 140 pairs
+[  175.0s] RESULT pairs D6_w6
+   cosets: 5952
+   cosets with delta 1: 99
+   cosets with delta 2: 173
+   cosets with delta <= 0: 193
+   cosets with delta >= 3: 5487
+   pair (L1) support in double cosets <= D (ncc=0): yes: 30
+   pair (L1) support in double cosets <= D (ncc>0): yes: 5922
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc=0): yes: 30
+   pair (L2) coefficient of [d] = r^f top(d)/e_K (ncc>0): yes: 5922
+   pair (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (ncc=0): yes: 30
+   pair (L2full) every class [v o d] of D has coefficient r^f v(top(d)/e_K) (ncc>0): yes: 5922
+   pair (L2full) non-vacuous (several classes in D): 4696
+   pair (n1) flipped same-colour sign: detected (ncc odd): 2980
+   pair (n1) flipped same-colour sign: not detected (ncc even): 2972
+   pair (n2) e_K omitted: detected: 4696
+   pair (n3) Psi_D has classes outside D (ncc>0): 5922
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc=0): yes: 30
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), bubble word (ncc>0): yes: 5922
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc=0): yes: 30
+   pair Lemma 38.0(b) coefficient of f^d in psi_d = top(d), right-insert word (ncc>0): yes: 5922
+   pair Phi_D != 0 (ncc=0): yes: 30
+   pair Phi_D != 0 (ncc>0): yes: 5922
+   pairs: 150
+   pairs with cosets sampled (more than 40): 148
+# watchdog: exit 0 after 175 s, peak resident memory of the process tree 0.02 GB

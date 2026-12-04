@@ -17,6 +17,10 @@
   38's). First run of the scan had a bug in my involution test (moved to `R38_logs/superseded/`).
 - 15:40 `run_hi.sh` finished (all "exit 0"). `R38_ops.py` written and tried (`ops_try_A3.log`, `ops_try_pairs_D4.log`:
   all checks pass, controls detected).
+- **≈17:05:** ops (self/pairs/offdiag), klrw validation, klrw element checks, lemma tests all finished, "exit 0", no
+  failure; entered in §3.1–3.8. RUNNING (same driver): `R38_f5.py` (D6_w6, E6_w1, A7_w4, A6_w3, D5_w5), then the (HI)
+  walks `R38_hi_walk.py --anneal` (A8_w4, A9_w5, D7_w7 ×2, E7_w7, D8_w8, A10_w5). Still to enter: §3.9 (F5), §3.10
+  walks; final §0 table.
 - **16:05 (by `date`):** `R38_ops.py self` done at all whole types of the nine smaller cases (all pass; §3.3 written).
   §§4–8 written (literature, accounts, wording, errors, repair list). Batch driver
   `SCRATCH/R38_parts/run_ops2.sh` RUNNING in the background (started 15:59): self samples of the three threshold cases,
@@ -266,8 +270,13 @@ lower bound of the rank over `ℚ`, so "rank = number of elements" is a certific
   by iterated sorting), `d` has maximal `deg ψ` and minimal length in its coset, `|D| = |S_s||S_t|/|S_d|`, the tree DP
   returns exactly the cosets with `δ ≤ b` for `b = −2, 0, 2, 4`, the two word routines give reduced words; Bruhat order
   by ranks = subword order on all 14 400 pairs of `S_5`.
-* Polynomial representation against klrw [computed, `R38_validate.py`; trial `validate_A3_w2_try.log` 20/20; full runs
-  in 3.6].
+* Polynomial representation against klrw [computed, `R38_validate.py`, logs `R38_logs/validate_{A3_w2,D4_w1,A5_w3,
+  D5_w5}.log`, "exit 0"]: random products of 4–9 generators (crossings with bigons and braid triples, dots, red strands)
+  on random states, computed in klrw over `ℚ[r,t,u]` and expanded in klrw's basis; the operator of the expansion equals
+  the operator of the generator sequence at a random point and **random parameter values**: 200 / 200 / 120 / 100 of
+  200 / 200 / 120 / 100 (`sl_4 ω_2`, `D_4 ω_1`, `sl_6 ω_3`, `D_5 ω_5`). Controls (a wrong representation on the same
+  products): `t_ab ↔ t_ba` detected at 94 / 100 / 66 / 45, `r → −r` at 22 / 28 / 18 / 15 products (undetectable where the product has an even number of same-colour
+  letters or no adjacent-colour bigon).
 
 **3.2 (HI) re-scanned with own code** [computed, `R38_hi_scan.py`, logs `R38_logs/hi_scan_CASE_{first,last}.log`, all
 "exit 0"; a first run with a bug in my involution test is kept in `R38_logs/superseded/`]. Every whole class of
@@ -328,6 +337,66 @@ random states (not whole, mostly not neighbours), **random parameter values** mo
 
 Every coset, of every `δ` (including `δ ≤ 0` and `δ ≥ 3`) and with up to many same-colour inversions, gives a non-zero
 push–pull with the predicted top part; at every pair exactly one coset is inversion-free (consistent with 37 Lemma 37.6).
+Also `sl_7 ω_3` (150 pairs, 4538 cosets, 61 pairs with 40 sampled cosets) and `D_6 ω_6` (150 pairs, 5952 cosets):
+(L1), (L2), (L2full), `Φ_D ≠ 0` and Lemma 38.0(b) at all; (n1) detected at 2263 / 2980, (n2) at 2349 / 4696
+(`ops_pairs_{A6_w3,D6_w6}_params.log`).
+
+**3.6 37's matrix `N` at pairs `T ≠ V` with `b ≥ 2`** [computed, `R38_ops.py offdiag`, random pairs of whole classes
+with `min δ ≥ 1` and two or more `δ = 2` cosets (at most 12), random parameters, logs
+`R38_logs/ops_offdiag_CASE_params.log`, "exit 0"]: `N_{D,D′} = c_{D′}(Ψ_D) ≠ 0` only if `d′ ≤ d`; diagonal non-zero;
+`det N ≠ 0`:
+
+| case | pairs (`b ≥ 2`) | `δ = 2` cosets | triangular, diagonal ≠ 0, `det N ≠ 0` | pairs where `N` is **not** diagonal (control: non-vacuous) | non-zero off-diagonal entries |
+|---|---|---|---|---|---|
+| `sl_6 ω_2` | 123 | 280 | 123 | 123 | 191 |
+| `D_5 ω_1` | 135 | 295 | 135 | 135 | 190 |
+| `sl_6 ω_3` | 106 | 253 | 106 | 104 | 181 |
+| `D_5 ω_5` | 78 | 193 | 78 | 78 | 147 |
+| `sl_7 ω_3` | 28 | 76 | 28 | 28 | 73 |
+| `D_6 ω_6` | 11 | 30 | 11 | 10 | 26 |
+| `E_6 ω_1` | 5 | 14 | 5 | 5 | 14 |
+| `sl_8 ω_4` | 4 | 12 | 4 | 3 | 13 |
+
+(Fewer pairs than the 200 requested in the larger cases: random pairs of whole classes rarely have `b ≥ 2`; the search
+stops after `50 × 200` draws.) So consequence (ii) is confirmed at pairs `T ≠ V`, where `N` is genuinely
+non-diagonal: R37's "proved only for `b ≤ 1`" is superseded by Lemma 38.1(b).
+
+**3.7 Element level through klrw** [computed, `R38_klrw.py`, klrw over `ℚ[r^{±1},t^{±1},u^{±1}]` (glue patches), elements
+built one generator at a time, logs `R38_logs/klrw_{D4_w1,A5_w3,D5_w5}.log`, "exit 0"]:
+* (K1) push–pulls `Φ_D` of random double cosets **with same-colour inversions** between random states (any `δ`: 15 with
+  `δ ≤ 0`, 24 with `δ = 1`, 23 with `δ = 2`, 24 with `δ = 3`, 44 with `δ ≥ 4`): **non-zero in `A`** at 60 / 40 / 30 of
+  60 / 40 / 30 (`D_4 ω_1`, `sl_6 ω_3`, `D_5 ω_5`) — Prop. 38.7 at the element level; and the operator of klrw's expansion
+  equals my operator of the generator sequence at all 130 (a second validation of the representation, on push–pulls).
+* (K2) Lemma 38.10: random separated squares (cut not inside a run of any of the four states, random run-minimal `a`,
+  `b`; 36 with a same-colour inversion in `a` or `b`): `Φ_{s→u_1}Φ_{u_1→v} = Φ_{a⊔b} = Φ_{s→u_2}Φ_{u_2→v} ≠ 0`
+  **exactly in `A`** at 60 / 40 / 30 of 60 / 40 / 30. Controls: `ψ_{w^v}` omitted in `Φ_{u_1→v}` (where it is not the
+  identity) detected at 7 / 8 / 5 of 7 / 8 / 5; `Φ_{a⊔b′}` for another `b′` differs at 3 / – / 2 of 3 / 0 / 2.
+
+**3.8 Lemmas 38.5, 38.6 and the mechanism of Theorem 38.4 on full operators** [computed, `R38_lemmas.py`, values in
+`F_p(ε)` along a line through the locus, full operators on `V_s` of `Ψ_D` (left idempotent included), parameters 1]:
+`D_4 ω_1` (all types with `δ = 2` cosets, 112 cosets; `lemmas_D4_w1.log`): (L5) at most simple poles along `y_a = y_b`
+and residues of `c_π`, `c_{τπ}` cancelling, at 224 random same-colour pairs (154 with a non-zero residue); (L6)
+`Δ_Λc_v` regular on `Λ` and `ρ_Λ(c_v) = sgn(v)ρ_Λ(c_e)` on `W_Λ` (2-cycles of `d`) at 112 / 112; (T4) `ρ_Λ(c_d) ≠ 0` at
+112; controls: trivial character instead of `sgn` fails at 112 / 112, the `D`-part alone violates (L6) at 112 / 112.
+Likewise at random whole types of `sl_6 ω_3` (150 types, 499 cosets), `D_5 ω_5` (150, 613), `D_6 ω_6` (40, 230),
+`sl_8 ω_4` (30, 190) (`lemmas_{A5_w3,D5_w5,D6_w6,A7_w4}.log`, "exit 0"): (L5) at 998 / 1226 / 460 / 380 pairs, (L6) and
+(T4) at 499 / 613 / 230 / 190 cosets, both controls detected at every coset.
+
+**3.9 (F5) counterexample search, own code** [computed, `R38_f5.py`, logs `R38_logs/f5_CASE_sN.log`, "exit 0"]: from
+sampled whole classes `s` (seed 3838), all `t` obtained by moving one letter, by **exchanging two letters at any
+distance**, and 100 random two-letter moves per `s` (the last two not covered by 38's search); `t` must be whole (own
+test). A counterexample = both whole, `min δ ≥ 1`, two or more `δ = 1` cosets.
+
+| case | sampled `s` | candidate pairs (move one / exchange two / move two) | `t` whole | `min δ = 0` (isomorphic) | `min δ < 0` (would contradict positivity) | arrows found (one / exchange / two) | counterexamples |
+|---|---|---|---|---|---|---|---|
+| `D_5 ω_5` | 400 | 32 142 / 18 127 / 25 023 | 23 166 | 4008 | 0 | 4313 / 1018 / 1043 | **0** |
+| `sl_7 ω_3` | 600 | 69 945 / 39 575 / 41 134 | 43 884 | 8618 | 0 | 8486 / 2042 / 1432 | **0** |
+| `D_6 ω_6` | 600 | 91 949 / 59 927 / 42 515 | 41 787 | 8401 | 0 | 8018 / 1851 / 741 | **0** |
+| `E_6 ω_1` | 600 | 103 210 / 68 706 / 43 641 | 42 727 | 8555 | 0 | 8625 / 1871 / 660 | **0** |
+| `sl_8 ω_4` | 600 | 113 766 / 69 793 / 44 560 | 52 001 | 11 205 | 0 | 10 372 / 2199 / 830 | **0** |
+
+So 38's negative search result is confirmed and extended (two-letter exchanges and moves; 53 501 arrows met in all);
+also no pair of whole states with `min δ < 0` (a check of positivity at these pairs).
 
 
 (n1) is undetectable when `ncc` is even (the flipped sign cancels) — exactly the remaining cosets; (n2) is applicable

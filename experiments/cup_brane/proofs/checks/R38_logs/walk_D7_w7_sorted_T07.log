@@ -1,0 +1,75 @@
+# watchdog: python3 proofs/checks/R38_hi_walk.py D7_w7 100000 --anneal --from-sorted --temp 0.7 | mem limit 2.0 GB | timeout 2400 s | start 2026-12-03 17:23:39
+[    0.0s] # D7_w7 content {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 3, 7: 3} reds (-7, -6), 100000 annealing steps, T 0.7, seed 3838
+[    0.1s] start 1 2 2 3 3 3 4 4 4 4 5 5 5 5 5 6 6 6 7 7 7 W7 W6, energy 0
+[    3.2s] 500 whole states, 8762 delta=2 cosets, step 2844
+[    9.2s] 1000 whole states, 26695 delta=2 cosets, step 4910
+[   13.9s] 1500 whole states, 36219 delta=2 cosets, step 7950
+[   17.7s] 2000 whole states, 44261 delta=2 cosets, step 11565
+[   22.6s] 2500 whole states, 65550 delta=2 cosets, step 13608
+[   25.7s] 3000 whole states, 72732 delta=2 cosets, step 16429
+[   33.3s] 3500 whole states, 102749 delta=2 cosets, step 19402
+[   38.2s] 4000 whole states, 117744 delta=2 cosets, step 22443
+[   43.1s] 4500 whole states, 142497 delta=2 cosets, step 24888
+[   48.5s] 5000 whole states, 174501 delta=2 cosets, step 27411
+[   55.0s] 5500 whole states, 237052 delta=2 cosets, step 28924
+[   60.0s] 6000 whole states, 264797 delta=2 cosets, step 31465
+[   63.4s] 6500 whole states, 286841 delta=2 cosets, step 33898
+[   66.5s] 7000 whole states, 298013 delta=2 cosets, step 36347
+[   69.3s] 7500 whole states, 307209 delta=2 cosets, step 38754
+[   73.1s] 8000 whole states, 317768 delta=2 cosets, step 41504
+[   76.2s] 8500 whole states, 327420 delta=2 cosets, step 44708
+[   79.2s] 9000 whole states, 333155 delta=2 cosets, step 48178
+[   84.4s] 9500 whole states, 360774 delta=2 cosets, step 50713
+[   89.1s] 10000 whole states, 390166 delta=2 cosets, step 52874
+[   93.4s] 10500 whole states, 400066 delta=2 cosets, step 55793
+[   97.1s] 11000 whole states, 408618 delta=2 cosets, step 58761
+[   99.5s] 11500 whole states, 414406 delta=2 cosets, step 61666
+[  103.3s] 12000 whole states, 417745 delta=2 cosets, step 65490
+[  106.6s] 12500 whole states, 429160 delta=2 cosets, step 68235
+[  109.1s] 13000 whole states, 436290 delta=2 cosets, step 70981
+[  112.5s] 13500 whole states, 439879 delta=2 cosets, step 75104
+[  121.4s] 14000 whole states, 463715 delta=2 cosets, step 77797
+[  131.7s] 14500 whole states, 526462 delta=2 cosets, step 79668
+[  135.4s] 15000 whole states, 535737 delta=2 cosets, step 82708
+[  138.0s] 15500 whole states, 539177 delta=2 cosets, step 85804
+[  143.8s] 16000 whole states, 555294 delta=2 cosets, step 88608
+[  146.9s] 16500 whole states, 560969 delta=2 cosets, step 91790
+[  150.2s] 17000 whole states, 570767 delta=2 cosets, step 94365
+[  153.7s] 17500 whole states, 584285 delta=2 cosets, step 97143
+[  159.4s] 18000 whole states, 616369 delta=2 cosets, step 99733
+[  159.7s] RESULT D7_w7 (anneal, T = 0.7)
+   (HCyc): yes: 616966
+   (HI) d an involution: yes: 616966
+   delta=2 cosets: 616966
+   delta=2 cosets with cycle type (2, 2): 127354
+   delta=2 cosets with cycle type (2, 2, 2): 126041
+   delta=2 cosets with cycle type (2, 2, 2, 2): 105952
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2): 74684
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2): 37565
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2): 8667
+   delta=2 cosets with cycle type (2, 2, 2, 2, 2, 2, 2, 2): 803
+   delta=2 cosets with cycle type (2,): 135900
+   delta=2 cosets with ncc = 1: 102761
+   delta=2 cosets with ncc = 10: 19796
+   delta=2 cosets with ncc = 11: 13348
+   delta=2 cosets with ncc = 12: 11638
+   delta=2 cosets with ncc = 13: 7302
+   delta=2 cosets with ncc = 14: 5818
+   delta=2 cosets with ncc = 15: 1512
+   delta=2 cosets with ncc = 16: 920
+   delta=2 cosets with ncc = 17: 73
+   delta=2 cosets with ncc = 18: 4
+   delta=2 cosets with ncc = 19: 17
+   delta=2 cosets with ncc = 2: 71011
+   delta=2 cosets with ncc = 3: 81011
+   delta=2 cosets with ncc = 4: 69715
+   delta=2 cosets with ncc = 5: 64101
+   delta=2 cosets with ncc = 6: 57814
+   delta=2 cosets with ncc = 7: 49755
+   delta=2 cosets with ncc = 8: 34958
+   delta=2 cosets with ncc = 9: 25412
+   distinct whole states visited: 18024
+   moves accepted: 27740
+   moves proposed: 79015
+   states with a run of length >= 2: 18024
+# watchdog: exit 0 after 160 s, peak resident memory of the process tree 0.03 GB

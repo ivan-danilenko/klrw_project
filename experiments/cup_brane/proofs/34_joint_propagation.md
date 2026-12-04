@@ -12,8 +12,18 @@ logs `checks/34_logs/{prop,verify}_A5_w3_scratch.log` and the data `checks/34_da
 one run of item 1. The scripts `34_*.py` were run as committed, not changed. Status of each item of the repair list
 (R34 §8; numbered as there) — ticked off as done:*
 
-* R1 (reproducibility of the sl_6 ω_3 result; "computed" wording) — *in progress*: prediction P34.7 written and hashed
-  before the run (§Predictions); from-scratch run started 16:41:43.
+* R1 (reproducibility of the sl_6 ω_3 result; "computed" wording) — **applied, option (a)** (run from scratch with the
+  committed code). Prediction P34.7 written and hashed before the run (file mtime 16:41:30, run start 16:41:43; hash in
+  the log). **Outcome: complete without branching, every part of P34.7 held** — `34_logs/prop_A5_w3_scratch.log`
+  (watchdog exit 0 after 2702 s, peak 5.03 GB): round 0 66 836 / 87 600 bits pinned, round 1 all bits and 455 `D`'s,
+  rounds 2–3 the remaining 182 `D`'s; all admissible sets affine; existence at 258 890 / 258 890 pairs;
+  `verify_A5_w3_scratch.log` (exit 0): equal to the stored `R` up to an arrow sign change; read-only comparison: bit for
+  bit and `D` for `D` equal to `recon_A5_w3_bb`. Written up in §4.2′; the "computed by which code" statement and the
+  lost code versions in §4.2 (baseline `34_lib.py` lost; baseline `34_prop.py` only in the scratchpad, hash recorded);
+  conclusion wording in §0, §4.2, §4.4 (D_5 ω_5: computed by the code as it stood at the run; the current
+  `34_prop.py` is newer — mtime 2026-12-03 12:40:06 — a point R34 does not make), §8 "Computed", "Not checked". Option
+  (b) (committing the baseline's code) is not the fixer's to do (no git); the backup's path and hash are in §4.2. The
+  STATUS row is not this fixer's file.
 * R2 (hypotheses) — **applied** (§8 "Conjectural inputs": the old list kept, a complete list added — (H1), (H2),
   (H3) with Rule 32.8's own inputs (Prop. 32.4, `Φ ≠ 0` at inversion arrows, the stored `g_T`, Lemma 32.0), (H-λ),
   (H-span) "the 2-cycles span `B_2(T,T)`" at the uncovered types, (H-pos) positivity and `[q^1]C′ ≤ 1` — each with
@@ -57,15 +67,17 @@ one run of item 1. The scripts `34_*.py` were run as committed, not changed. Sta
 
 ## RESUME NOTES (keep current)
 
-### CURRENT STATE [after R34] (fixer, updated 2026-12-03 16:49 by `date`)
+### CURRENT STATE [after R34] (fixer, updated 2026-12-03 17:29 by `date`)
 
-* **RUNNING (fixer's, alone among the fixer's jobs), started 16:41:43**, from `experiments/cup_brane`:
-  `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 8 --timeout 28800 --log
-  proofs/checks/34_logs/prop_A5_w3_scratch.log -- sage -python proofs/checks/34_prop.py A5_w3 --bounds --branch 6 --tag
-  scratch --pred P34_7`; afterwards `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 3600 --log
-  proofs/checks/34_logs/verify_A5_w3_scratch.log -- python3 proofs/checks/34_verify.py A5_w3 --tag scratch`. If it
-  dies: keep its log under a name saying why, rerun the same. Other agents' jobs (R35, R38) are not the fixer's.
-* Editing items of the R34 repair list: see REVISION NOTES above.
+* **Revision after R34 done; nothing of the fixer's is running.** Every item of R34 §8 is applied except R8 (logs of
+  the D_4 ω_1 flip run and the verifier controls) and R9 (optional controls), which need new runs outside the fixer's
+  brief — see REVISION NOTES.
+* **From-scratch sl_6 ω_3 run DONE** (16:41:43–17:26:45): from `experiments/cup_brane`, `caffeinate -i python3
+  proofs/checks/22_watch.py --mem-gb 8 --timeout 28800 --log proofs/checks/34_logs/prop_A5_w3_scratch.log -- sage
+  -python proofs/checks/34_prop.py A5_w3 --bounds --branch 6 --tag scratch --pred P34_7` (exit 0, 2702 s, 5.03 GB;
+  COMPLETE, no branching), then `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 3600 --log
+  proofs/checks/34_logs/verify_A5_w3_scratch.log -- python3 proofs/checks/34_verify.py A5_w3 --tag scratch` (exit 0;
+  EQUALS stored up to arrow signs). §4.2′. To regenerate: the same two commands.
 
 ### CURRENT STATE (updated 2026-12-03 12:42; superseded by the block above)
 
@@ -259,9 +271,20 @@ arrows, graded Cartan matrix C' through degree 3), without any stored product of
   **equals the stored `R` up to an arrow sign change** (verified separately). This needs the rank-interval step 2′
   (§2), added after the procedure as first predicted (P34.2) had stalled with 28 unknown diagonal spaces and a
   4-dimensional sign freedom (§4.1); with it, everything is determined without branching (§4.2).
+  **[after R34] Status of this conclusion:** `S ∩ slice = {R′}` was *computed* — every step a valid deduction (proved by
+  the referee, R34 §1) — by the code of `34_prop.py` / `34_lib.py`. As first reported (§4.2) it resumed deductions made by
+  earlier code versions that are **not in the repository** (the baseline's `34_lib.py` is lost; its `34_prop.py`
+  survives only in the scratchpad; §4.2). It has now been **reproduced from scratch with the committed code** (§4.2′,
+  P34.7: complete without branching in 45 min, 5.03 GB; existence at all 258 890 pairs; equal to the stored `R` up to an
+  arrow sign change; bit for bit equal to the earlier `R′`). Independently, the referee confirmed existence and equality
+  at every pair, and uniqueness on regions around the 28 stall types (§8).
 * **D_5 ω_5: yes**, in the same sense: with the same input (Rule 32.8 at 930 covered types) and step 2′, the candidate
   set is one sign-orbit; its point (148 092 signs, 1630 diagonal spaces including the 76 complements) satisfies every
-  degree-3 number and **equals the stored `R` up to an arrow sign change** (§4.4). The exact elimination did not fit in
+  degree-3 number and **equals the stored `R` up to an arrow sign change** (§4.4) [after R34: computed by the code of
+  `34_prop.py` / `34_lib.py` as it stood at the run (2026-12-03 06:46), continuing a round-0 checkpoint written by the
+  14:06 code of 2026-12-02; the current `34_prop.py` was modified afterwards (mtime 2026-12-03 12:40:06), so that run's
+  `34_prop.py` was not byte-identical to the committed one — not compared by the fixer; existence, equality and
+  regional uniqueness confirmed independently by the referee, §8]. The exact elimination did not fit in
   8 GB; a sound random-compression elimination was used, and because it nevertheless ended with everything pinned, the
   conclusion is exact (§4.4, "In which sense"). 21 admissible sets were not affine (affine hulls used, valid).
   **[after R34]** As computed, "not affine" came from one-sided modular ranks (supersets), so it was not exact; the
@@ -535,6 +558,8 @@ of Conj. 31.3 and `±1` off-diagonal coefficients, Rule 32.8's `D(T)` at the 463
 `dim A_3 = [q^3]C′` at every pair — is a single orbit `G₀·R′` of the sign group, and `R′` is the stored `R` up to an
 arrow sign change* [computed: every step is an exact deduction (enumeration modulo gauge, exact ranks or one-sided modular
 ranks, exact GF(2) elimination, the certificate of R31 §5.3), plus the existence check; the hypotheses are those of §2].
+[after R34: "computed" by code partly not in the repository, as explained below; reproduced from scratch with the
+committed code in §4.2′; the hypotheses of §2 are completed in §8.]
 **Outcome of P34.4: (b), (c) held in a stronger form — exactly one point and complete, reached without any branching
 (the branching step, which P34.4 was about, was not needed); (a) void.**
 
@@ -560,7 +585,52 @@ deterministically, but not a check). It is now backed (i) by the referee's indep
 
 ### 4.2′ sl_6 ω_3 from scratch with the committed code (P34.7) [after R34]
 
-*(run in progress, started 2026-12-03 16:41:43; filled in when it ends)*
+[computed by the fixer; `sage -python 34_prop.py A5_w3 --bounds --branch 6 --tag scratch --pred P34_7` (no `--oracle`,
+`--partial`, `--resume`, `--load-round0`, `--compress`; defaults `--e1 12 --cap 16 --elim-every 400`), under the
+watchdog with `caffeinate -i`, log `34_logs/prop_A5_w3_scratch.log` (start 2026-12-03 16:41:43, **"# watchdog: exit 0
+after 2702 s, peak resident memory of the process tree 5.03 GB"**; CPU time ≈ wall time — 37:53 CPU-minutes at 37:56 of
+wall, the machine stayed awake); data `34_data/recon_A5_w3_scratch.json.gz`; verification
+`34_logs/verify_A5_w3_scratch.log` (watchdog exit 0 after 14 s, 0.99 GB)]. The scripts were run **as they are in the
+repository** (the git status at the start of the fixer's session showed no change to any `34_*.py`; none was edited
+since): `34_prop.py` SHA-256 `6690af2e61762befd51b3045f04583da0c6d32cfbea47109c19ea0fde0ca2d3e` (mtime 2026-12-03
+12:40:06), `34_lib.py` `54f16f966ac10045c1c2d69bd98a10af01925d8b134a5255be9f2f58c33e056a` (mtime 2026-12-02 15:47:12),
+`34_verify.py` `d1a1902edd036ae19e9b37f4ac1cb18e7b0aad48b1814af345e7b56681f92ece`; helpers `R31_ruleg.py` `ebd5253d…`,
+`R31_lib.py` `03629db3…` (hashes for matching against a commit; the fixer ran no git command).
+* Start as in §4.1: 483 known `D(T)` (463 Rule 32.8, 20 with `D = 0`), 637 unknown (117 complements); `G₀` 10 139
+  generators, image (slice) **9019** — the same slice size as the earlier runs.
+* **Round 0** (all 258 890 pairs, rank-interval sets at the pairs with an unknown diagonal end; elimination every 400
+  sources: 129 s, 501 s): 203 270 exact admissible sets and 9398 bounded ones, **all affine**; 9892 pairs waiting for
+  an unknown `D`, 2252 deferred (> 2^12); 350 344 equations, residual 67 924; **66 836 / 87 600 bits pinned** (the
+  baseline without step 2′ had 54 537 at this point, §4.1); inconsistent 0; 2602 s.
+* **Round 1** (57 s): the 2252 deferred pairs (none left) and the 494 bounded pairs deferred in round 0; **all 87 600
+  bits pinned**; **455 `D(T)` certified** (439 sum form, 16 intersection form), known 938 / 1120; 6464 pairs newly
+  usable, processed exactly. **Round 2**: 181 more (sum form), known 1119; **round 3**: the last one (sum form), known
+  1120; round 4: nothing new. No inconsistency anywhere; no branching (the `--branch 6` step was not triggered).
+* **FINAL: complete** — all 1120 `D(T)` (the 117 complements included; 637 certified: 621 sum form, 16 intersection
+  form), all 87 600 bits pinned, remaining sign freedom 0. Totals: 215 414 exact admissible sets and 9892 bounded ones,
+  **every one affine**. **Existence: `dim A_3(R′) = [q^3]C′` at 258 890 / 258 890 pairs** (exact over ℚ, 25 s).
+* **Verification** (`34_verify.py A5_w3 --tag scratch`): **`R′` equals the stored `R` up to an arrow sign change** —
+  41 072 P and 12 292 C blocks read, 17 586 Z and 7714 F blocks equal, all 1120 `D(T)` equal up to coordinate signs;
+  99 002 equations in the arrow signs, consistent.
+* **Equal to the earlier result, exactly** (read-only inline comparison of `recon_A5_w3_scratch` with `recon_A5_w3_bb`):
+  same slice (9019), **all 87 600 bits identical** (0 differences), **all 1120 `D(T)` equal as subspaces** (exact rank
+  of the union over ℚ); controls of the comparison: one flipped bit and one flipped coordinate sign of `D(0)` are both
+  detected.
+
+**Outcome of P34.7: every part held.** (a) no inconsistency; (b) complete *without* branching ((b′) not needed);
+(c) existence at all 258 890 pairs; (d) equal to the stored `R` up to an arrow sign change; (e) equal to `recon_A5_w3_bb`
+bit for bit and `D` for `D`; (f) every admissible set affine; (g) 3 productive rounds after round 0; (h) 5.03 GB, 45 min.
+The main risk named in advance (bounded pairs processed once, in round 0, with wider intervals and coarser projections)
+did not materialise: in this run the rank-interval sets of round 0 together with the exact ones already pinned 66 836
+bits, and round 1 pinned the rest before most diagonal spaces were certified — a different order of deductions from the
+baseline-plus-resume path (which stalled at 28 types before step 2′ was applied), ending at the same point.
+
+**Consequence.** The sl_6 ω_3 result of §4.2 — `S ∩ slice = {R′}`, `R′` = the stored `R` up to an arrow sign change —
+is now **reproducible from the code in the repository, from scratch**, in one run of 45 minutes; it no longer rests on
+the lost baseline code versions (§4.2, "Which code produced this result"). What the from-scratch run does *not* add: it
+is the same algorithm, so it does not test the soundness of the code independently (that is the referee's regional
+re-derivation, §8 "Confirmed independently by the referee", and his proofs of each step); and the hypotheses for
+"`R′` ≅ the true `R`" are unchanged (§8 "Conjectural inputs").
 
 ### 4.3 Why the rank-interval step closes the gap (heuristic reading of §§4.1–4.2)
 
@@ -847,7 +917,12 @@ code that ran to be right (R34 §1, §5.5).]
   8 GB and 3 h. Main risk named in advance: a bounded pair is processed once (here in round 0, with a possibly wider
   interval and a coarser projection) and not re-processed until both ends are known, whereas the resumed run `bb`
   processed the 642 last waiting pairs only when every other bit was pinned — so a stall is possible. Confidence: (b)
-  ≈ 50 %, (b) or (b′) ≈ 70 %, (f) ≈ 85 %. **Outcome:** *(run in progress; filled in below when it ends)*.
+  ≈ 50 %, (b) or (b′) ≈ 70 %, (f) ≈ 85 %. **Outcome (run `34_logs/prop_A5_w3_scratch.log`, watchdog exit 0 after
+  2702 s, 5.03 GB; verification `verify_A5_w3_scratch.log`; §4.2′): ALL HELD** — (a) no inconsistency; (b) complete
+  without branching (1120 / 1120, 87 600 / 87 600, freedom 0, slice 9019; (b′) not needed); (c) existence at
+  258 890 / 258 890 pairs; (d) equal to the stored `R` up to an arrow sign change (99 002 equations, consistent);
+  (e) bit for bit and `D` for `D` equal to `recon_A5_w3_bb`; (f) all 215 414 exact and 9892 bounded admissible sets
+  affine; (g) 3 productive rounds after round 0; (h) 5.03 GB, 45 min. The risk named in advance did not materialise.
 
 **Blind status of each prediction [after R34]** (the referee's assessment, R34 §3.2, from read-only `git log` /
 `git show` — the fixer ran no git command — plus file times and the hash lines of the logs, which the fixer re-read:
@@ -940,8 +1015,9 @@ logs):
     `R′`'s: **unique up to gauge in the region.**
   - **Scope:** these are uniqueness statements on regions — a second candidate that differs from `R′` also outside the
     region is not excluded by them. **Uniqueness over a whole case rests on the author's runs** (every step valid, as
-    proved by the referee), and for sl_6 ω_3 now also on the from-scratch run with the committed code, §4.2′ *(outcome
-    to be entered when the run ends)*.
+    proved by the referee), and for sl_6 ω_3 now also on the from-scratch run with the committed code, §4.2′ (complete,
+    single point in the slice, equal to the earlier `R′` bit for bit). That run is the author's algorithm again, not an
+    independent check of it.
 * Non-affine sets of D_5 ω_5: exactly 3 admissible classes at each of the 10 listed pairs (`nonaff_D5_w5.log`; §4.4).
 * Slice sizes 9019 / 12 396 and `dim G₀` 10 139 / 14 026 (`R34_logs/slice_sizes.log`, a console log without watchdog
   line); the gauge status of every seeded-`D` control (`gauge_controls.log`, console); the D_6 ω_6 counts of §5 (from the
@@ -963,6 +1039,9 @@ logs):
   cases; first global test of Rule G on sl_6 ω_2).
 * **sl_6 ω_3: the candidate set is a single sign-orbit and equals the stored `R` up to signs** (§4.2), with step 2′; the
   procedure without step 2′ stalls (§4.1).
+  [after R34: as first computed (§4.2) by resuming deductions of code versions not in the repository; **reproduced from
+  scratch with the committed code** (§4.2′, P34.7: complete without branching, 2702 s, 5.03 GB, existence at all
+  258 890 pairs, equal to the stored `R` up to an arrow sign change and bit for bit equal to `recon_A5_w3_bb`).]
 * **D_5 ω_5: the same** (§4.4), with step 2′ and a sound random-compression elimination; 21 non-affine admissible sets.
   [after R34: "21 non-affine" as computed with one-sided modular ranks (supersets); exactly non-affine at the 10 listed
   pairs (referee, R34 §2.5); 21 of 414 264 exact sets, not of 426 838. The run continued from a round-0 checkpoint
@@ -1019,7 +1098,8 @@ formalism and of the scripts; P34.3(i) as written (shown to be a gauge change, h
 control (7, 17), §6); P34.3(iii) (`--no-rule` on sl_6 ω_3: not run within the time box — R32's combination run already
 showed that without Rule 32.8 the certificate does not start); wrong-input controls on D_5 ω_5 (only the single-flip
 controls on its reconstruction were run); a
-from-scratch sl_6 ω_3 run with step 2′ (the complete result was obtained by resuming the baseline's deductions);
+from-scratch sl_6 ω_3 run with step 2′ (the complete result was obtained by resuming the baseline's deductions)
+[after R34: now done, §4.2′ — complete and equal];
 the 15 non-affine admissible sets of D_5 ω_5 were not analysed; `--partial` and `--branch` were implemented and tested
 on small cases but not needed / not used in a decisive run.
 **[after R34] Updates to this list:** the referee's re-derivation of the slice formalism and of the scripts has now
@@ -1037,7 +1117,7 @@ of the Edit tool (targeted replacements, never a rewrite of the file); long jobs
 
 **[after R34] Fixer's record.** Files added in the revision: `checks/34_data/pred_P34_7.txt`; the logs
 `checks/34_logs/prop_A5_w3_scratch.log`, `verify_A5_w3_scratch.log`; the data `checks/34_data/recon_A5_w3_scratch.json.gz`
-(and, if the branching step had run, its leaf files). No script changed; the comparison for P34.7(e) was an inline,
+(the branching step was not triggered, so no leaf files). No script changed; the comparison for P34.7(e) was an inline,
 read-only Python command (not saved as a file; its output is quoted in §4.2′). Slips of the fixer, recorded: the clock
 time inside `pred_P34_7.txt` ("16:43") is wrong (file written 16:41:30; left as is because the hash was fixed); two
 CURRENT STATE timestamps were first written ahead of the clock and corrected.

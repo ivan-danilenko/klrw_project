@@ -1,0 +1,12 @@
+# watchdog: python3 proofs/checks/R38_ops.py offdiag D5_w5 200 --params --maxcos 12 | mem limit 2.5 GB | timeout 3600 s | start 2026-12-03 17:00:17
+[    0.0s] # offdiag D5_w5 N=200 seed=3838 params=random maxcos=12
+[    1.2s] RESULT offdiag D5_w5
+   (n3) non-zero off-diagonal entries: 147
+   (n3) pairs where N is not diagonal: 78
+   N[D][D'] != 0 only if d' <= d: yes: 78
+   delta=2 cosets: 193
+   det N != 0 (rank mod p): yes: 78
+   diagonal non-zero: yes: 78
+   pairs with a delta=2 coset with same-colour inversions: 78
+   pairs with b >= 2: 78
+# watchdog: exit 0 after 1 s, peak resident memory of the process tree 0.00 GB

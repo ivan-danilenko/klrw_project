@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R38_lemmas.py D4_w1 200 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 17:00:59
+[    0.1s] 20 types
+[    0.1s] 40 types
+[    0.2s] 60 types
+[    0.2s] RESULT D4_w1
+   (L5) at most simple poles along y_a = y_b: yes: 224
+   (L5) non-vacuous (some non-zero residue): 154
+   (L5) residues of c_pi and c_{tau pi} add to 0: yes: 224
+   (L6) Delta_Lambda c_v regular on Lambda (all v in W_Lambda): yes: 112
+   (L6) rho(c_v) = sgn(v) rho(c_e): yes: 112
+   (T4) rho(c_d) != 0 for Psi_D: yes: 112
+   (n1) trivial character instead: fails (detected): 112
+   (n2) D-part alone satisfies (L6): no (detected): 112
+# watchdog: exit 0 after 2 s, peak resident memory of the process tree 0.00 GB

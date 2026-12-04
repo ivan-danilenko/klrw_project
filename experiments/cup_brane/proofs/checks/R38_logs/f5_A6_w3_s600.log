@@ -1,0 +1,20 @@
+# watchdog: python3 proofs/checks/R38_f5.py A6_w3 600 --two 100 | mem limit 2.0 GB | timeout 1800 s | start 2026-12-03 17:10:34
+# A6_w3: 6636 whole classes, 600 sampled, two-letter moves 100 per state, seed 3838
+[   10.5s] 100 states
+[   21.9s] 200 states
+[   33.1s] 300 states
+[   44.3s] 400 states
+[   54.5s] 500 states
+[   64.4s] 600 states
+[   64.4s] RESULT A6_w3
+   arrows found (control): exactly one delta=1 coset (exchange two): 2042
+   arrows found (control): exactly one delta=1 coset (move one): 8486
+   arrows found (control): exactly one delta=1 coset (move two): 1432
+   candidate pairs (exchange two): 39575
+   candidate pairs (move one): 69945
+   candidate pairs (move two): 41134
+   pairs with min delta = 0 (isomorphic types): 8618
+   pairs with t whole (exchange two): 10327
+   pairs with t whole (move one): 26742
+   pairs with t whole (move two): 6815
+# watchdog: exit 0 after 64 s, peak resident memory of the process tree 0.06 GB

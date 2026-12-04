@@ -1,0 +1,14 @@
+# watchdog: sage -python proofs/checks/R38_validate.py D4_w1 200 | mem limit 3.0 GB | timeout 1800 s | start 2026-12-03 17:00:39
+[    0.1s] 50 products
+[    0.1s] 100 products
+[    0.1s] 150 products
+[    0.2s] 200 products
+[    0.2s] RESULT D4_w1
+   control (n1) t_ab <-> t_ba: detected: 100
+   control (n1) t_ab <-> t_ba: not detected: 86
+   control (n2) r -> -r: detected: 28
+   control (n2) r -> -r: not detected: 158
+   op(klrw expansion) == op(generator sequence): yes: 200
+   products: 200
+   zero products: 14
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.00 GB

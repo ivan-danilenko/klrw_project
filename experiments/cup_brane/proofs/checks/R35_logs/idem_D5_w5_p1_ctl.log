@@ -47,3 +47,17 @@
 [ 6674.2s] U=1598 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '1', '1', '1', '-1', '1'] {0.27 GB}
 [ 7273.0s] U=1599 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '1', '1', '-1', '-1', '-1'] {0.27 GB}
 [ 7722.9s] U=1600 |S|=10 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '1', '1', '1', '-1', '1', '-1', '-1', '1', '-1'] {0.27 GB}
+[ 8737.1s] U=1601 |S|=10 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '1', '1', '-1', '-1', '-1', '-1', '1', '1', '-1'] {0.27 GB}
+[ 8754.8s] U=1602 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '-1'] {0.27 GB}
+[ 8791.1s] U=1603 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '-1', '1', '-1'] {0.27 GB}
+[ 8901.1s] U=1604 |S|=4 (H1) True  formula==stored True  idempotent True  separating False (T seen False, unseen summands [])  lambdas ['-1', '1', '1', '1'] {0.27 GB}
+[ 8977.9s] U=1605 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '1', '1'] {0.27 GB}
+[ 8989.9s] U=1606 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1'] {0.27 GB}
+[ 9060.0s] U=1607 |S|=5 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '-1', '1', '-1', '1'] {0.27 GB}
+[ 9076.6s] U=1608 |S|=3 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '-1'] {0.27 GB}
+[ 9331.5s] U=1609 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '1', '-1', '1', '1'] {0.27 GB}
+[ 9342.9s] U=1610 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1'] {0.27 GB}
+[ 9355.1s] U=1611 |S|=2 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '1'] {0.27 GB}
+[ 9416.4s] U=1612 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '-1', '1', '1'] {0.27 GB}
+[ 9498.7s] U=1613 |S|=6 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['1', '-1', '1', '-1', '-1', '1'] {0.27 GB}
+[ 9678.9s] U=1614 |S|=4 (H1) True  formula==stored True  idempotent True  separating True (T seen True, unseen summands [])  lambdas ['-1', '-1', '1', '-1'] {0.27 GB}
