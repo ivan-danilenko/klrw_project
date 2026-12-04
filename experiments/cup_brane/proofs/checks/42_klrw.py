@@ -219,6 +219,9 @@ def walk_json(E, s, terms):
 
 def main():
     a = sys.argv[1:]
+    # klrw's product recurses once per crossing of a braid word; the 2-cycles of D blocks at D_6 omega_6 exceed the
+    # default limit of 1000 (log 42_logs/klrw_rel_D6_w6_pilot_FAILED_recursion.log)
+    sys.setrecursionlimit(20000)
     mode, n = a[0], int(a[1])
     seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 42
     case = a[a.index("--case") + 1] if "--case" in a else "D6_w6"
@@ -399,12 +402,16 @@ def main():
         want = {"W": n // 3, "C": n - 2 * (n // 3), "D": n // 3}
         cand = defaultdict(list)
         for key, rec in res.items():
-            if rec["r"]:
+            # only blocks whose own checks hold (later files override earlier ones: reruns of D / T = V blocks last)
+            # and, for an informative control, 0 < #relations < k (with #relations = k every 2-path is 0 by itself)
+            if rec["r"] and rec.get("cert") is not False and rec.get("idsame") is not False and \
+                    len(rec["r"]) < len(rec["m"]):
                 cand[rec["k"]].append((len(rec["m"]), key))
         for kind, m in want.items():
             # blocks with at most 6 middles (D blocks have about out-degree many: the smallest 3 * m of them)
             small = sorted(cand[kind])
-            keys = [key for kk, key in small if kk <= 6] if kind != "D" else [key for kk, key in small[:3 * m]]
+            kmax = int(a[a.index("--kmax") + 1]) if "--kmax" in a else 6
+            keys = [key for kk, key in small if kk <= kmax] if kind != "D" else [key for kk, key in small[:3 * m]]
             L.log("rel: %s blocks with relations: %d; candidates for the check: %d (k = %s)" % (
                 kind, len(small), len(keys), sorted(set(len(res[x]["m"]) for x in keys))))
             for key in rnd.sample(sorted(keys), min(m, len(keys))):

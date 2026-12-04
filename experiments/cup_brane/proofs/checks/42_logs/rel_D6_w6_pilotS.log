@@ -1,0 +1,23 @@
+# watchdog: python3 proofs/checks/42_rel.py D6_w6 --list proofs/checks/42_data/pilot_types_D6_w6_compl.txt --c2 proofs/checks/42_data/cartan_D6_w6_pilot.json.gz --idem proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz,proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz --Q 4 --QD 8 --kinds S --tag pilotS | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 01:43:01
+[    4.9s] pre-built idempotents loaded from proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz: 2878 {0.78 GB}
+[    5.1s] pre-built idempotents loaded from proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz: 2877 {0.78 GB}
+[    5.2s] D6_w6: 40 first types, |G| = 3456, Q = 4, set-up 5.2 s; c2 available; compare with None {0.78 GB}
+[    5.7s] D blocks on a second engine with Q = 8 value sets {0.78 GB}
+[   80.7s]   10 / 40 first types (9 blocks, 80.7 s, 7.496 s/type); {'arrows with a complement end: Rule SHORT defined: True': 396, 'cache: right parts computed': 198, "C: certificate rank = [q^2]C': holds": 9, 'blocks C': 9, 'C: control (one 2-path negated) changes the kernel: True': 9, "shape C: #relations = k - [q^2]C': True": 9, 'blocks skipped: a type with a shifted source (K > 0) is an end or a middle': 1} {0.86 GB}
+[  118.8s]   20 / 40 first types (19 blocks, 118.8 s, 5.647 s/type); {'arrows with a complement end: Rule SHORT defined: True': 890, 'cache: right parts computed': 446, "C: certificate rank = [q^2]C': holds": 19, 'blocks C': 19, 'C: control (one 2-path negated) changes the kernel: True': 19, "shape C: #relations = k - [q^2]C': True": 19, 'blocks skipped: a type with a shifted source (K > 0) is an end or a middle': 1} {0.92 GB}
+[  232.3s]   30 / 40 first types (27 blocks, 232.3 s, 7.537 s/type); {'arrows with a complement end: Rule SHORT defined: True': 1480, 'cache: right parts computed': 742, "C: certificate rank = [q^2]C': holds": 27, 'blocks C': 27, 'C: control (one 2-path negated) changes the kernel: True': 27, "shape C: #relations = k - [q^2]C': True": 27, 'blocks skipped: a type with a shifted source (K > 0) is an end or a middle': 3} {1.15 GB}
+[  284.3s]   40 / 40 first types (37 blocks, 284.3 s, 6.951 s/type); {'arrows with a complement end: Rule SHORT defined: True': 1936, 'cache: right parts computed': 970, "C: certificate rank = [q^2]C': holds": 37, 'blocks C': 37, 'C: control (one 2-path negated) changes the kernel: True': 37, "shape C: #relations = k - [q^2]C': True": 37, 'blocks skipped: a type with a shifted source (K > 0) is an end or a middle': 3} {1.19 GB}
+[  284.3s] RESULT D6_w6 (40 first types): {1.19 GB}
+[  284.3s]          37  C: certificate rank = [q^2]C': holds {1.19 GB}
+[  284.3s]          37  C: control (one 2-path negated) changes the kernel: True {1.19 GB}
+[  284.3s]        1936  arrows with a complement end: Rule SHORT defined: True {1.19 GB}
+[  284.3s]          37  blocks C {1.19 GB}
+[  284.3s]           3  blocks skipped: a type with a shifted source (K > 0) is an end or a middle {1.19 GB}
+[  284.3s]         970  cache: right parts computed {1.19 GB}
+[  284.3s]          37  shape C: #relations = k - [q^2]C': True {1.19 GB}
+[  284.3s]    time per first type: median 3.968 s, mean 6.951 s, p90 21.461 s, max 25.798 s, total 278.0 s {1.19 GB}
+[  284.3s]    time per C block: median 4.5447 s, mean 7.5086 s, p90 21.4465 s, max 25.7746 s (n = 37) {1.19 GB}
+[  284.3s]    idempotents available: 5755; arrows chosen: 1936 {1.19 GB}
+[  284.3s]    idempotents used by the stored blocks: 371 {1.19 GB}
+[  284.6s] wrote /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/42_data/rel_D6_w6_pilotS.json.gz {1.19 GB}
+# watchdog: exit 0 after 285 s, peak resident memory of the process tree 1.19 GB

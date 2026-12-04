@@ -2,35 +2,54 @@
 
 ## RESUME NOTES
 
-### CURRENT STATE (2026-12-04 01:27 by `date`) — §§1, 2, 3.1–3.3, 4.1 written; pilot running
+### CURRENT STATE (2026-12-04 02:03 by `date`) — all sections written; front 42 handed back; nothing running
 
-* 01:26: idempotent precompute done (5755/5755 certified, §4.1). Pilot parts 0 and 1 running (mine, logs
-  `42_logs/rel_D6_w6_pilot{0,1}.log`, tags `pilot0/1`, lists `42_data/pilot_types_D6_w6_part{0,1}.txt`); part 2 to be
-  started when `42_recut.py --all` (mine, log `42_logs/recut_D6_w6_all.log`, §2.3) ends — same command with `2`. Then
-  `sage -python proofs/checks/42_klrw.py rel 9 --from <the three rel_D6_w6_pilot{0,1,2}.json.gz, comma-separated>`.
-  Production driver `42_prod.py` (`plan` run 01:13; no stage started). Cartan calibration done (§6).
-
-* Front 42 started 2026-12-03 23:48 (clock). Read: 39 (all), STATUS rows 26, 29–40, 35 (§§0–7), 29 §§4.4–6.1, 26 §1.1,
-  CONVENTIONS; R35b §§2–5 (at the coordinator's request, 00:10).
-* Done: §1 (run-4 idempotent, exact `klrw` checks); §2 (decompositions of all 10 184 complement sources; Theorem 42.2:
-  non-recursive complement idempotents with a rank certificate; validated = stored / = 39 on three cases; exact `klrw`
-  checks at `D_6 ω_6`); §3.1 (walker = 39's engine at `D_6 ω_6`, ≈ 300× faster); §3.3 (pipeline = 39's relation
-  spaces on 41 924 + 4309 blocks); Cartan rows `[q^{≤3}]C′` for the 100 pilot first types (`42_data/cartan_D6_w6_pilot`).
-* A first pilot run was killed by the watchdog at 4.29 GB (coset cache of full coset lists; log
-  `rel_D6_w6_pilot_KILLED_mem4GB.log`); fixed (slim cache of `δ ≤ 2` cosets). The pilot's 2-path neighbourhood contains
-  19 418 types, 5755 complement idempotents (`K = 0`) — being precomputed.
-* Running (mine): `42_idem.py D6_w6 --list 42_data/pilot_idem_list_{a,b}.txt --tag pilotset_{a,b}` (two processes, logs
-  `42_logs/idem_D6_w6_pilotset_{a,b}.log`, output `42_data/idem_D6_w6_pilotset_{a,b}.json.gz`); a profile of one first
-  type (`42_logs/prof_132.log`, scratch script `42_parts/prof1.py`).
-* Resume: when both idempotent runs end with "watchdog: exit 0", run from CB
-  `caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 4 --timeout 14400 --log proofs/checks/42_logs/rel_D6_w6_pilot.log -- python3 proofs/checks/42_rel.py D6_w6 --list proofs/checks/42_data/pilot_types_D6_w6.txt --c2 proofs/checks/42_data/cartan_D6_w6_pilot.json.gz --idem proofs/checks/42_data/idem_D6_w6_pilotset_a.json.gz,proofs/checks/42_data/idem_D6_w6_pilotset_b.json.gz --pred proofs/checks/42_data/pred_D6_w6_pilot.txt --tag pilot`
-  (predictions file SHA-256 11945e38…c0, written 00:19), then `sage -python proofs/checks/42_klrw.py rel 9` on its output.
-* Files of this front: this write-up; scripts `proofs/checks/42_*.py`; logs `proofs/checks/42_logs/`; data
-  `proofs/checks/42_data/`; scratch `<scratchpad>/42_parts/`.
+* Front 42 ran 2026-12-03 23:48 – 2026-12-04 ≈ 02:00 (clock). Read: 39 (all), STATUS rows 26, 29–40, 35 (§§0–7),
+  29 §§4.4–6.1, 26 §1.1, CONVENTIONS; R35b §§2–5 (at the coordinator's request, 00:10). Not read: `41_*`, `R39_*`.
+* Done: §0 answer; §1 run-4 idempotent; §2 Theorem 42.2 (non-recursive complement idempotents, any multiplicity) and
+  its validation, §2.3 the 14 `K > 0` types (open; re-cut search done); §3 walker + pipeline, equal relation spaces on
+  4 cases; §4 pilot of 100 first types — P4/P5 failed through 4 value sets (proved, repaired by `--QD 8`, re-run, all
+  checks hold), exact `klrw` checks 9/9 + one repaired `T = V` block (§4.4); §5 production plan with measured
+  costs and the driver `42_prod.py` (only `plan`, `status` run); §6 Cartan rows (+ calibration); §7 storage.
+* The repaired pilot = `42_data/rel_D6_w6_pilot{0,1,2}.json.gz` with `rel_D6_w6_pilotD` (D blocks) and
+  `rel_D6_w6_pilotS` (C blocks with `T = V`) read after them.
+* Nothing of this front is running (last job, the exact `klrw` check of a repaired `T = V` block, ended 02:03 with
+  "watchdog: exit 0"; §4.4).
+* To resume production: §5.2b (`python3 proofs/checks/42_prod.py plan`, then `run cartan`, `run idem`, `run rel` parts
+  under the watchdog; `status`). Open before production: Proposition 42.3 for the 14 `K > 0` types (§2.3), the
+  level-wise Koszul code (§5.3).
+* Rules broken by this front: two profiling runs of 110–115 s in the foreground without the watchdog (before 00:40;
+  `42_logs/prof_132.log`, scratch `42_parts/prof1.py`).
+* Files of this front: this write-up; scripts `proofs/checks/42_*.py` (`42_lib, 42_idem, 42_rel, 42_klrw, 42_cartan,
+  42_decomp, 42_count, 42_selftest, 42_time, 42_recut, 42_prod`); logs `proofs/checks/42_logs/`; data
+  `proofs/checks/42_data/`; scratch `<scratchpad>/42_parts/` (production lists in `42_parts/prod_D6_w6/`).
 
 ## 0. Task and answer (kept current)
 
-(to be filled)
+*Task.* Prepare `D_6 ω_6` (`so_12` half-spin; 15 black + 2 red strands; 32 948 types; `|G| = 3456`) for front 39's local
+pipeline — theory, a fast engine, validation, a pilot, a production plan — without starting production.
+
+*Answer.*
+* **Ready.** (a) The run-4 divided-power idempotent (§1) [proved here; exact `klrw` checks]. (b) Theorem 42.2 (§2.2):
+  a **non-recursive** idempotent for every complement type whose source has no shifted summand (`K = 0`: 10 170 of the
+  10 184), **any multiplicities** (478 sources have a `c_W = 2`), with a rank certificate that makes the coefficients
+  exact mod `P` [proved here]; equal to the stored / front-39 idempotents on 117 + 76 + 1278 types; exact in `klrw` at
+  `D_6 ω_6` 10/10 (5 with multiplicity 2) [computed, exact]; 5755 built at `D_6 ω_6`, all certified. (c) The walker
+  engine (§3.1: ≈ 300× per whole arrow / 2-path) and the pipeline `42_rel.py`, which reproduces the stored relation spaces
+  exactly on 4 cases, 286 877 blocks (§3.3). (d) Cartan rows `[q^{≤3}]C′` for any list of first types, with checks
+  (§6); types and classes on disk complete and certified (29). (e) What production stores for a later exact certificate
+  (§7). Pilot of 100 random first types (§4): every rule held; **two predictions failed** (P4 D blocks, P5 at the 37
+  C blocks with `T = V`) through an evaluation artefact — 4 value sets cannot separate the 6 colour sums of run sums
+  [proved here, §4.3] — repaired (`--QD 8`) and re-run: all checks hold; exact `klrw` checks of pilot blocks (§4.4).
+  Production driver `42_prod.py` (chunks, checkpoints, status; §5.2b).
+* **Not ready.** The **14 types with shifted sources** (`K > 0`): Proposition 42.3 (lift of the central idempotent
+  modulo the radical) is proved but not implemented; a re-cut at another state exists for at most 3 of them (§2.3);
+  their blocks (1.1 % of all) are skipped. The Koszul complex at 1 666 274 summands needs a level-wise rewrite of 39's
+  code to fit memory; the verification and the exact (rational) certificate are not prepared (§5.3, §7).
+* **Cost** (§5.2): relations ≈ 111 CPU-h — ≈ 12× below front 39's ≈ 1300 CPU-h, **not the 30× asked**; the
+  complement first types (31 % of the types; `n_0` push–pulls of `g_T` on every 2-path) take half of it; three unvalidated
+  improvements are listed. All stages ≈ 170–180 CPU-h: ≈ 60–70 h wall on 3 processes, ≈ 27–33 h on 6–8.
+  `D_6 ω_6` is the cheapest of `D_6 ω_6`, `E_6 ω_1`, `sl_8 ω_4` (§5.4).
 
 ## 1. Item (a): the divided-power idempotent for runs of length 4
 
@@ -190,14 +209,14 @@ and `e < 0` — by positivity a shifted summand `P_W⟨±k⟩` of `P′_y` gives
 `c_T(y) = [q^0]⟨b_T, m_y⟩`) [computed, exact]:
 (i) over the 1853 states of the combinations `b_T` of the 14 types (log `42_logs/recut_D6_w6.log`, exit 0, 91 s; a
 first run without diagnostics `recut_D6_w6_first_nodiag.log`): 1839 have `K = 0`, and at **every** one of them
-`[q^e]⟨b_T, m_y⟩ = 0` for all `e ≤ 0` — `P_T` is not a summand of `P′_y` at all; for each `T` the only state of its
-combination with `P_T` in `P′_y` is the source itself (`[q^0]⟨b_T, m_x⟩ = 2` or `3` there: `c_T = 1` plus the `q^{+1}`
-terms of `C′` against the `q^{−1}`-shifted summands). So the lower states of the combination are useless, as expected
-from unitriangularity.
+`[q^e]⟨b_T, m_y⟩ = 0` for all `e ≤ 0` — `P_T` is not a summand of `P′_y` at all; the states of the combination with a
+non-zero `[q^{≤0}]⟨b_T, m_y⟩` are 1–4 states per type, **all with `K > 0`** (among them the source), with
+`[q^0]⟨b_T, m_y⟩` between 1 and 13 (at a source: `c_T = 1` plus the `q^{+1}` terms of `C′` against the `q^{−1}`-shifted
+summands). So the combination's states are useless for a re-cut.
 (ii) over all 32 948 states of the family's combinations (`42_recut.py --all`, log `42_logs/recut_D6_w6_all.log`, exit 0,
 1156 s, 1.77 GB, 2.17·10⁸ pairs; output `42_data/recut_D6_w6.json`): 32 934 states have `K = 0`. For **11** of the 14
-types no state at all has `P_T` as a summand in degree `≤ 0` except the type's own source(s) with `K > 0`
-(32932, 32934–32937, 32942–32947). For **3** types there is a `K = 0` state `x′` with `c_T(x′) = 1`: 32930, 32931,
+types every state with `P_T` as a summand (`[q^{≤0}]⟨b_T, m_y⟩ ≠ 0`) has `K > 0` — 1–4 states per type, among them
+the source (32932, 32934–32937, 32942–32947). For **3** types there is a `K = 0` state `x′` with `c_T(x′) = 1`: 32930, 32931,
 32933 — and in each case `x′` is the source of another Laurent-coefficient type with `K = 0` (32938, 32939, 32941
 respectively), `P′_{x′} = P_{T′} ⊕ P_T ⊕` (2 resp. 5 whole summands, multiplicity-free, `n_0` = 4 resp. 7). There the
 code's choice of `Y` violates (Y-i) (the complement summand `T′` is cut at `x′` itself), but Theorem 42.2(c) still
@@ -236,8 +255,8 @@ short: `g_T` has 1–4 `klrw` terms although `n_0` is up to 36. Exact checks wit
 `γ_D` were computed at parameters 1).
 
 At `D_6 ω_6` the slowest types have `n_0` = 56–68
-(`T` = 26247: `n_0 = 68`, 61 states in `Y`, 167 chains, 20 s). All 10 170 `K = 0` idempotents: ≈ 3.4 CPU-h at the
-sampled mean (not run).
+(`T` = 26247: `n_0 = 68`, 61 states in `Y`, 167 chains, 20 s). All 10 170 `K = 0` idempotents: ≈ 3.4 CPU-h at this
+sample's mean; the pilot's 5755 (§4.1, all certified, mean 0.86 s) give ≈ 2.4 CPU-h (not run for all).
 
 ## 3. Item (c): the engine
 
@@ -296,7 +315,8 @@ random points `g` (D) or 6 points (C, `T = V`), and C blocks add points while th
 can only lower the rank, so this does not affect soundness); (iii) a block that has a type with a shifted source
 (`K > 0`, §2.3) as an end or middle is skipped and counted; (iv) self-controls on `D_6 ω_6` (one 2-path negated must
 change the kernel); (v) the right part `g_U Z_UV g_V` of a 2-path at the base point is cached (LRU, ≤ 3·10⁶ walker
-points), since it does not depend on the first type. Storage: §7.
+points), since it does not depend on the first type; (vi) at `D_6 ω_6` the D blocks and the C blocks with `T = V` run
+on 8 value sets, the rest on 4 (`--QD 8`, §4.3). Storage: §7.
 
 ### 3.3 Validation of the pipeline: equal relation spaces
 
@@ -318,7 +338,10 @@ kernel = full kernel at D, `#relations = k − b` (W), `k − (b + #runs)` (D), 
 arrow with a complement end. **Speed at small `|G|`:** `sl_7 ω_3` 1.54 s per first type (including building 1269
 complement idempotents on the way) against 39's 1.30 s; `D_5 ω_5` 0.23 s — the walker gives **no** speed-up at
 `|G| ≤ 144`; its advantage is at large `|G|` (§3.1). (The `sl_7 ω_3`, `D_5 ω_5`, `D_6 ω_1` runs used R32_lib's coset
-enumerator, and only `D_6 ω_1` had the right-part cache; the `sl_6 ω_3` run is the final code — the one of the pilot.)
+enumerator, and only `D_6 ω_1` had the right-part cache; the `sl_6 ω_3` run is the code of the pilot.) **Hand-back
+code** (with `--kinds`, `--QD`, `--out`; 01:55): `sl_6 ω_3`, all 1120 first types, again **79 784/79 784** equal
+(W 64 650, D 1003, C 14 131), controls 44 396 / 983 / 9085, 0.105 s per first type (log
+`42_logs/rel_A5_w3_all_handback.log`, exit 0, 131 s); `D_6 ω_1` with `--Q 4 --QD 8`: 6737/6737 equal (§4.3).
 
 ## 4. The pilot at `D_6 ω_6`
 
@@ -348,60 +371,143 @@ enumerator, and only `D_6 ω_1` had the right-part cache; the `sl_6 ω_3` run is
   blocks, P5 C-block certificates, P6 no rule fails (blocks at the 14 `K > 0` types skipped, < 1 %), P7 controls, P8 cost
   3–30 s per first type.
 
-## 6. Item (d): Cartan data, types and classes
+### 4.2 The run and the predictions
 
-* **Types and classes on disk** (`29_data/types_D6_w6.json.gz`): 32 948 classes = the number of simples (26 §1.4):
-  22 764 whole states, 10 166 integral complement combinations, 18 with Laurent coefficients; each with its source state.
-  **Complete and certified** [literature/refereed]: every class is certified as the class of an indecomposable
-  projective in its self-dual shift by 29's procedure (Lemma 29.1, Thm 29.B; R29) on top of 30 Thm 30.1 (positivity,
-  self-duality; R30, R30b); completeness = the count; the leading-state rule 29.A is a theorem modulo literature in all six
-  project cases (33, R33) — and is not needed for the certification of the outputs (29 §8). (F1) to degree 1 and (F4)
-  hold for all classes (`29_logs/f4_D6_w6.log`: `[q^1]C′ ≤ 1`, 715 130 ordered arrows, connected). [Note: STATUS row 35
-  and 35 §2′ say "(F5) not computed at `D_6 ω_6`"; the first half of (F5), `[q¹]C′ ≤ 1`, *is* in 29's log.] Not on disk
-  before this front: the decompositions of the sources (now `42_data/decomp_D6_w6.json.gz`, §2.1) and `[q^{2,3}]C′`.
-* **`[q^k]C′`, `k ≤ 3`, on the pairs that matter** (`42_cartan.py`): rows `[q^e]C′_{T,·}`, `e = 0…3`, for any list of
-  first types `T` over all 32 948 types `V`, from the Gram series of the states in the combinations of the `T`'s
-  (29_fam / 26_kern, read-only) — never the dense `32 948²` matrix. Measured on the pilot's 100 rows: 2029 states, 103 s
-  of series (2 threads), 1.3 GB; all checks hold (§4.1). The pairs that matter for the relations are the 9.58·10⁶ block
-  pairs (`T`, `V` joined by a 2-path; `[q²]C′` is the C-block certificate and the W/D check `b = [q²]C′`); `[q³]C′`
-  (for the next step of the resolution) is stored for the same rows. **Calibration on 100 complement first types**
-  (types 30000–30099; log `42_logs/cartan_D6_w6_calib_compl100.log`, exit 0, 433 s, 1.56 GB, one thread on the shared
-  machine) [computed, exact]: 3230 states in their combinations (32 per complement type: almost no sharing inside a
-  chunk), 4.53·10⁷ pairs, series 404 s (8.9 µs per pair); all checks hold (no negative power, `[q^0]` = δ, `[q^1]` = the
-  arrows, symmetry on 4950 pairs at `q^0…q^3`); 19 979 non-zero `[q²]C′`, 81 945 non-zero `[q³]C′` (200 and 820 per
-  row). **Production estimate:** (i) as run here, per chunk of 100 first types: whole first types cost one state each
-  (22 764 states, ≈ 47 CPU-min), complement first types ≈ 32 states each (≈ 3.3·10⁵ state series, ≈ 11.4 CPU-h) —
-  ≈ 12 CPU-h in all, ≈ 4 h wall on 3 processes, ≤ 1.6 GB each (`42_prod.py run cartan`); (ii) cheaper, not implemented:
-  one series pass over the 32 948 states of all combinations (≈ 4.6·10⁸ pairs, ≈ 70 CPU-min), keeping `[q^{0…3}]` per
-  state (≈ 1100 non-zeros per state, ≈ 0.4 GB in compact arrays) and summing the rows of each combination — the 18
-  Laurent types by (i). Output ≈ 200 non-zero `[q²]C′` and ≈ 800 `[q³]C′` per row: ≈ 6.6·10⁶ and 2.7·10⁷ entries in all
-  (≈ 80 MB and ≈ 320 MB as compact arrays; in the scratch folder by the 50 MB rule).
+Three processes, `42_rel.py D6_w6 --list 42_data/pilot_types_D6_w6_part{0,1,2}.txt` (`Q = 4`, seed 4242, the 5755
+pre-built idempotents), started 01:26–01:29; logs `42_logs/rel_D6_w6_pilot{0,1,2}.log`, all "watchdog: exit 0" after
+797 / 773 / 790 s, peak 1.67 / 1.91 / 2.53 GB; outputs `42_data/rel_D6_w6_pilot{0,1,2}.json.gz` (2.0 MB together).
+**32 030 blocks** computed (W 13 892, D 53, C 18 085; 914 skipped, §2.3); relations W 17 847, C 18 927 (the latter
+before the repair of §4.3).
+[computed; certificates exact mod `P`, W/D coordinates by rational reconstruction]
 
-## 7. Item (e): what production stores for a later exact certificate
+| prediction | outcome |
+|---|---|
+| P1 arrows | **held**: whole arrows with exactly one `δ = 1` coset and `min δ ≥ 1` 31 079/31 079; Rule SHORT defined at 35 843/35 843 arrows with a complement end |
+| P2 idempotents | **held**: 5755/5755 (§4.1) |
+| P3 W blocks | **held**: (H-a) 13 892/13 892, `b = [q²]C′` 13 892/13 892, `rank X = b` 13 892/13 892, `#rel = k − b` 13 892/13 892 (`b` up to 21) |
+| P4 D blocks | **failed at `Q = 4`**: (HI) 53/53 and `b + #runs = [q²]C′` 53/53 hold, but the run-sum part was undetermined at all 1227 middles, so `rank ≠ b + #runs` and `D_id ≠ D` at 53/53. Cause and repair §4.3: an evaluation artefact; with 8 value sets for the D blocks **all checks hold 53/53** |
+| P5 C certificates | **held at 18 048/18 085**; **failed at 37** — exactly the 37 C blocks with `T = V` (2-cycles at a complement first type), each with rank `= [q²]C′ − 2` after 4 rounds of points. Same cause (§4.3); repaired with 8 value sets |
+| P6 no rule fails, skipped < 1 % | no rule of the pipeline (arrows, Rule SHORT, (H-a), (HI), `b = [q²]C′`) failed; the failures of P4/P5 are of the evaluation, not of the rules. Skipped blocks: 914 of 32 944 = **2.8 %** in the pilot (prediction < 1 % wrong for this sample: the 100 first types have 13 `K > 0` types within distance 2); over all blocks the exact count is 1.1 % (§5.1) |
+| P7 controls | **held**: one 2-path negated changes the kernel W 6259/6259, C 9162/9162 (blocks with `0 < #rel < k`); D 53/53 and C(`T = V`) all after the repair |
+| P8 cost | **mixed**: mean over the 100 first types 23.4 s (in 3–30 s) and whole < complement as predicted; but complement first types with a multiplicity-2 summand cost 96 s mean; mean W block 16 ms (< 20 ms, held) |
 
-Per block (`42_rel.py`, record of `"T,V"`): kind; middles; `b`; for W/D the exact coordinate matrix `X` (rationals,
-constant over the value sets — the relation space is its left kernel, exact given `X`); for D also `bfull`, the start
-points `g` used for the run-sum part; for C: rank mod `P`, the certificate flag, the start points `g`, the seed of the
-random projection (`proj`), and the reconstructed relation rows (or the mod-`P` kernel `rmod` where reconstruction failed);
-for all: the relation rows (rationals). Per run (`meta`): value-set seed (39) and `Q`, the run seed, the coset `d` of every
-arrow element used (so the elements `Z_TU` are explicit), and for every complement type the idempotent coefficients
-`γ_D` with their cosets `D` (`n_0`, rank certificate). What is already exact: the C-block rank certificate (rank mod `P` of
-an evaluation ≤ true rank, `≤ [q²]C′` by the basis count) makes the kernel exact **mod `P`**; the W/D coordinates are exact
-if their reconstruction is right; the idempotents are exact mod `P` (§2.2). What remains for an exact certificate: the
-rational lifts (relation rows, `X`, `γ`) — e.g. by an exact evaluation over `ℚ` of the stored 2-path elements at the
-stored points, or by `klrw` products (≈ 0.2–0.6 s per product at `sl_7 ω_3`, 39 §4; `D_6 ω_6` samples in §4.3).
+**Timings** (`Q = 4`, three processes on the shared machine; per first type, from `meta.time_per_type`; analysis script
+`<scratch>/42_parts/pilot_an.py`) [computed]:
+
+| first types | n | median | mean | p90 | max | blocks per type | of which the failing `T = V` C block |
+|---|---|---|---|---|---|---|---|
+| whole | 60 | 7.3 s | 9.3 s | 22 s | 33 s | W 231.5, C 87.6, D 0.9 | — |
+| complement, multiplicity-free | 30 | 22 s | 27 s | 53 s | 72 s | C 274 | 14 s of the 27 s |
+| complement, a multiplicity-2 summand | 10 | 95 s | 96 s | 174 s | 174 s | C 460 | 57 s of the 96 s |
+
+Per block: W median 6 ms, mean 16 ms (max 1.2 s); C with a whole first type median 28 ms, mean 47 ms; C with a
+complement first type median 27–57 ms, mean 0.10–0.21 s (max 111 s: the failing `T = V` blocks, 30 points); D (at
+`Q = 4`) median 0.8 s, mean 1.6 s. The C blocks with a complement first type pay `n_0(T)` push–pulls for `g_T` on every
+2-path, the dominant cost. The right-part cache was reused only 1023 times against 64 750 computed (random first types
+share few `(U, V)`). Storage: 64 bytes per block (gzip), i.e. ≈ 0.6 GB for all 9.58·10⁶ blocks.
+
+### 4.3 The failure of P4 and P5: exact blocks, reduction, explanation, repair
+
+*Where.* Every D block (first: `T = V = 132`, state `1 2 2 3 3 6 W6 W6 4 4 5 5 6 6 4 4 3`, 13 middles — the run-sum
+system had no unique solution at each middle) and every C block with `T = V` (first: `T = V = 22914`, source
+`1 2 2 3 4 3 5 4 6 W6 6 W6 4 3 5 4 6`, 30 middles, rank 25 against `[q²]C′ = 27` after 30 points); nothing else.
+
+*Reduction to a known case* [computed]: `D_6 ω_1` (stored relations of 36; `|G| = 16`) run with `Q = 4` instead of 8
+reproduces it — D blocks 100/100 differ from the stored ones, 1158 middles "not a linear form in the run sums", while W
+6637/6637 equal the stored ones (log `42_logs/rel_D6_w1_vs36_Q4.log`); the same run with the D blocks on 8 value sets
+(`--Q 4 --QD 8`) gives D 100/100 and W 6637/6637 equal to the stored relations, all D checks true (log
+`rel_D6_w1_vs36_Q4_QD8.log`; both exit 0, 14 s).
+
+*Explanation* [proved here]. The run-sum part of a D block is solved from the identity components at points `g` and value
+sets `q`, with one unknown per run. For a colour `c`, the sum of the run sums of all runs of colour `c` evaluated at
+`(g, q)` is `Σ_k V_q(c)_{g_c(k)} = Σ_k V_q(c)_k` — the same at every `g`. So these vectors (one per colour present)
+lie in the `Q`-dimensional space of functions of `q` alone. `D_6 ω_6` has 6 colours and the pilot used `Q = 4`: the run-sum
+columns satisfy at least 2 linear relations at **every** D block, and the solve (which needs full column rank) fails.
+The C blocks with `T = V` contain the same run sums of the source state in their degree-2 span, and lose exactly these
+2 dimensions (rank `= [q²]C′ − 2` at all 37). W blocks and C blocks with `T ≠ V` do not involve the identity coset;
+their certificates held (and an evaluation can only lower a rank, so a held certificate is valid regardless). Front 39
+and the validations of §3.3 used `Q = 8 ≥` the number of colours (`D_6 ω_6` took `Q = 4` from 39's memory-bound
+setting of the full-orbit engine). Hence: **no rule failed; the evaluation was not faithful** for the identity coset.
+
+*Repair* (`42_rel.py --QD 8`): D blocks and C blocks with `T = V` are computed on a second engine with 8 value sets (the
+first 4 are the main engine's; the same idempotent coefficients, cosets and arrow choices). Re-run on the pilot
+[computed]:
+* D blocks of the 60 whole first types (`--kinds D`, log `42_logs/rel_D6_w6_pilotD.log`, exit 0, 69 s, 0.92 GB; output
+  `42_data/rel_D6_w6_pilotD.json.gz`): (HI), `b + #runs = [q²]C′`, `rank = b + #runs`, `D_id = D`, `#rel = k − (b +
+  #runs)` **53/53**; controls 53/53; 0.56 s median, 1.17 s mean per D block (`b + #runs` up to 92, `k` up to 88).
+* C blocks with `T = V` of the 40 complement first types (`--kinds S`, log `rel_D6_w6_pilotS.log`, exit 0, 285 s,
+  1.19 GB; output `rel_D6_w6_pilotS.json.gz`): certificate `rank = [q²]C′` **37/37** in the first round (6 points),
+  `#rel = k − [q²]C′` 37/37, controls 37/37; 4.5 s mean per block (multiplicity-free first types, `k` mean 20) and
+  15.7 s (multiplicity 2, `k` mean 43), against 15 s and 57 s for the failing runs.
+The repaired pilot = `rel_D6_w6_pilot{0,1,2}` with the D blocks of `pilotD` and the `T = V` blocks of `pilotS` in
+place of theirs (in this order of reading). `42_prod.py` passes `--Q 4 --QD 8`.
+
+*Cost with the repair* (pilot times with the D and `T = V` blocks replaced by the re-runs): whole first types ≈ 8.9 s,
+complement multiplicity-free ≈ 17.5 s, multiplicity 2 ≈ 55 s per first type; the 100 first types ≈ 1610 s, i.e.
+≈ 24 ms per 2-path and ≈ 50 ms per block (all included: arrows, idempotent applications, linear algebra).
+
+### 4.4 Exact checks of pilot blocks in `klrw`
+
+`sage -python 42_klrw.py rel 9 --from rel_D6_w6_pilot{0,1,2},rel_D6_w6_pilotD` (log `42_logs/klrw_rel_D6_w6_pilot.log`,
+exit 0, 368 s, 1.38 GB) [computed, exact at parameters 1]: the arrow elements `Z_TU` of the run (the stored cosets;
+complement ends `g_TΦg_U` with the stored rational `γ`) built in `klrw` generator by generator, the 2-paths multiplied,
+parameters specialised to 1, and every stored relation row `Σ_U r_U Z_TU Z_UV` reduced to normal form. Blocks: random
+among those with `0 < #relations < k` whose own checks hold (W and C with `k ≤ 6`; D among the smallest `k`):
+W (6059,5897), (11284,10864), (10061,9883); C (27612,28904), (27147,5943), (27048,16932) — complement first types
+and a complement end; D (132,132) `k = 13`, (11650,11650) `k = 14`, (21900,21900) `k = 14` (the repaired D blocks).
+**Every relation row vanishes exactly: 9/9 blocks**; control (one coefficient + 1) does not vanish 9/9. (A first
+attempt stopped at the third D block with a recursion-depth error inside `klrw`'s product — braid words of the
+2-cycles are long; log kept as `klrw_rel_D6_w6_pilot_FAILED_recursion.log`; its 8 finished blocks also vanished, but its
+controls included blocks with `#relations = k`, where a control cannot fail. Fixed by raising Python's recursion
+limit in `42_klrw.py`.) Cost: 0–31 s per block, 288 s for the last D block.
+
+A repaired C block with `T = V` (`42_klrw.py rel 1 --kmax 13 --from rel_D6_w6_pilotS`, log
+`42_logs/klrw_rel_D6_w6_pilotS.log`, exit 0, 879 s, 2.02 GB) [computed, exact at parameters 1]: block (29359, 29359),
+complement first type, `k = 12`, 3 relations — every relation row vanishes exactly, control (+1) does not vanish
+(867 s: `g_T` on both ends of 12 2-paths).
 
 ## 5. Production plan (nothing of it started)
 
-### 5.1 Sizes [computed, exact; `42_count.py`, log `42_logs/count_D6_w6.log`]
+### 5.1 Sizes [computed, exact; `42_count.py`, output `42_data/count_D6_w6.json` (a run of < 1 min, no log file)]
 
 32 948 types (22 764 whole, 10 170 complements with `K = 0`, 14 with `K > 0`); 715 130 ordered arrows (out-degree mean
 21.7, max 139); 19 436 234 2-paths (per first type mean 590, max 3760); **9 576 078 blocks** (W 4 827 578, D 22 764,
-C 4 725 736); blocks touching one of the 14 `K > 0` types: 105 868 (1.1 %), with 238 887 2-paths, 1034 arrows. Koszul
+C 4 725 736); blocks touching one of the 14 `K > 0` types: 105 868 (1.1 %), with 238 887 2-paths, 1034 unordered (2068 ordered)
+arrows (recounted at hand-back, inline, < 1 min). Koszul
 complex: (26.6) gives **1 666 274 summands** (29's terms, `29_data/terms_D6_w6.json.gz`; levels `h = 0…30`, largest
 147 102 at `h = 15`) against 191 770 at `sl_7 ω_3` (× 8.7).
 
-### 5.2a Stages, chunks, checkpoints (`42_prod.py`; only `plan` and `status` were run)
+### 5.2 Cost of each stage
+
+[computed on the pilot, extrapolated by strata — 22 764 whole, 9692 multiplicity-free and 478 multiplicity-2
+complement first types; the 14 `K > 0` first types excluded; the machine was shared (my processes ran at ≈ 65–100 %
+of a core), so the CPU-h are upper-side]
+
+| stage | per unit (measured) | CPU-h | memory per process | wall, 3 processes | wall, 6 / 8 processes |
+|---|---|---|---|---|---|
+| (1) Cartan rows `[q^{≤3}]C′` (§6) | 100 complement first types 433 s; 100 whole ≈ 30 s | ≈ 12 (≈ 1.5 with the per-state pass, not implemented) | ≤ 1.6 GB | ≈ 4 h | ≈ 2 h / 1.5 h |
+| (2) idempotents, 10 170 with `K = 0` (§4.1) | 0.86 s mean | ≈ 2.4 (≈ 1.1 if the pilot's 5755 are reused — by hand: the driver recomputes them) | ≤ 1.6 GB | ≈ 0.4 h | ≈ 0.2 h |
+| (3) relations, `--QD 8` (§4.2–4.3) | whole 8.9 s, compl. 17.5 s, mult-2 55 s per first type | **≈ 111** | ≤ 2.6 GB measured (allow 3.5 GB: all 10 170 idempotents loaded) | **≈ 37 h** | ≈ 19 h / 14 h |
+| (4) merge/check (`42_prod.py status`, exact rank/shape counts) | — | < 0.5 | < 2 GB | < 1 h | — |
+| (5) Koszul complex (§5.3) | — | 4–12 (estimate; needs the level-wise rewrite) | target < 9 GB | 4–12 h (one process) | same |
+| (6) verification (§5.3) | — | ≈ 40 (estimate) | ≈ 2–4 GB | ≈ 13 h | ≈ 7 h / 5 h |
+| **total** | | **≈ 170–180** | | **≈ 60–70 h** | **≈ 33 h / 27 h** |
+
+**Against front 39's estimate** (≈ 0.5 s per pair, ≈ 1300 CPU-h for the relations): the walker is ≈ 300× faster per
+whole arrow and per whole 2-path in isolation (§3.1), but the relation stage as a whole is **≈ 12× cheaper (111 vs
+1300 CPU-h), not 30×**: per 2-path ≈ 24 ms, per block ≈ 50 ms, all included. Where the time goes (repaired pilot):
+whole first types 33 % (W blocks 14 %, C blocks with a complement middle or end 15 %, D 4 %), complement first types
+67 % — every 2-path of a complement first type ends with `g_T`, i.e. `n_0(T)` push–pulls on a large walker state
+(`n_0` mean 14, up to 68). Improvements not made (each would need validation as in §3.3): (i) the short normal forms of
+the `g_T` (1–4 `klrw` terms at the 10 types checked in §2.4, against `n_0` up to 36) as walker words instead of `n_0`
+push–pulls — up to `n_0/#terms` on the dominant part; (ii) for `T` complement, `V` whole, the anti-involution of the
+algebra puts `g_T` on the right, where it acts on the one-point start state once per first type; (iii) consecutive
+chunks reuse right parts (`g_U Z_UV g_V`): 1.6 % reuse with the pilot's random first types, 92 % on all of `sl_6 ω_3`.
+
+**Storage** [measured]: 64 bytes per block (gzip) → ≈ 0.6 GB of relation chunks (330 files of ≈ 2 MB, scratch folder);
+Cartan output ≈ 6.6·10⁶ `[q²]` and 2.7·10⁷ `[q³]` entries (scratch); idempotents ≈ 1 MB (`42_data`).
+
+### 5.2b Stages, chunks, checkpoints (`42_prod.py`; only `plan` and `status` were run)
 
 `python3 proofs/checks/42_prod.py plan` writes the chunk lists and a manifest under `ROOT = <scratch>/42_parts/prod_D6_w6/`
 (written 01:13: 330 cartan chunks and 330 relation chunks of 100 consecutive first types, 3 idempotent lists of
@@ -441,10 +547,58 @@ of work lost on an interruption; the idempotent stage uses `42_idem.py`'s own ch
 | dimension of the variety (top `h`/2) | 15 (`OG(6,12)`) | 16 (`E_6/P_1`) | 16 (`Gr(4,8)`) |
 | Koszul summands | 1 666 274 (exact) | not computed (29 §7: terms run 2.5–5 × `D_6 ω_6`) | not computed (10–30 ×) |
 | blocks (if the out-degree is similar, ∝ types) | 9.6·10⁶ (exact) | ≈ 1.5·10⁷ | ≈ 2.8·10⁷ |
+| colours (value sets for D / `T = V` blocks must exceed this, §4.3) | 6 (`QD = 8`) | 6 (`QD = 8`) | 7 (`QD = 8`, or 10 for margin) |
+| relations, CPU-h (D6 measured; others scaled by blocks, complements and state size — estimates) | ≈ 111 | ≈ 250–350 | ≈ 350–450 |
 
 (colour counts and `|G|` read off the cover states of 29 §4.9; type counts 26 §1.4 / 29 §7.) **`D_6 ω_6` is the cheapest
 of the three on every count**: fewest types, fewest complements in absolute number except `E_6 ω_1` (similar), smallest
 `|G|` together with `sl_8 ω_4`, one strand less. `E_6 ω_1` is next (≈ 1.5 × the blocks, `|G|` doubled, so walker states
 up to twice as large); `sl_8 ω_4` is ≈ 3 × in types and blocks and has three times the complements — and neither has
 its family certified to the extent of 29 (29 §7: estimates only).
+
+## 6. Item (d): Cartan data, types and classes
+
+* **Types and classes on disk** (`29_data/types_D6_w6.json.gz`): 32 948 classes = the number of simples (26 §1.4):
+  22 764 whole states, 10 166 integral complement combinations, 18 with Laurent coefficients; each with its source state.
+  **Complete and certified** [literature/refereed]: every class is certified as the class of an indecomposable
+  projective in its self-dual shift by 29's procedure (Lemma 29.1, Thm 29.B; R29) on top of 30 Thm 30.1 (positivity,
+  self-duality; R30, R30b); completeness = the count; the leading-state rule 29.A is a theorem modulo literature in all six
+  project cases (33, R33) — and is not needed for the certification of the outputs (29 §8). (F1) to degree 1 and (F4)
+  hold for all classes (`29_logs/f4_D6_w6.log`: `[q^1]C′ ≤ 1`, 715 130 ordered arrows, connected). [Note: STATUS row 35
+  and 35 §2′ say "(F5) not computed at `D_6 ω_6`"; the first half of (F5), `[q¹]C′ ≤ 1`, *is* in 29's log.] Not on disk
+  before this front: the decompositions of the sources (now `42_data/decomp_D6_w6.json.gz`, §2.1) and `[q^{2,3}]C′`.
+* **`[q^k]C′`, `k ≤ 3`, on the pairs that matter** (`42_cartan.py`): rows `[q^e]C′_{T,·}`, `e = 0…3`, for any list of
+  first types `T` over all 32 948 types `V`, from the Gram series of the states in the combinations of the `T`'s
+  (29_fam / 26_kern, read-only) — never the dense `32 948²` matrix. Measured on the pilot's 100 rows: 2029 states, 103 s
+  of series (2 threads), 1.3 GB; all checks hold (§4.1). The pairs that matter for the relations are the 9.58·10⁶ block
+  pairs (`T`, `V` joined by a 2-path; `[q²]C′` is the C-block certificate and the W/D check `b = [q²]C′`); `[q³]C′`
+  (for the next step of the resolution) is stored for the same rows. **Calibration on 100 complement first types**
+  (types 30000–30099; log `42_logs/cartan_D6_w6_calib_compl100.log`, exit 0, 433 s, 1.56 GB, one thread on the shared
+  machine) [computed, exact]: 3230 states in their combinations (32 per complement type: almost no sharing inside a
+  chunk), 4.53·10⁷ pairs, series 404 s (8.9 µs per pair); all checks hold (no negative power, `[q^0]` = δ, `[q^1]` = the
+  arrows, symmetry on 4950 pairs at `q^0…q^3`); 19 979 non-zero `[q²]C′`, 81 945 non-zero `[q³]C′` (200 and 820 per
+  row). **Production estimate:** (i) as run here, per chunk of 100 first types: whole first types cost one state each
+  (22 764 states, ≈ 47 CPU-min), complement first types ≈ 32 states each (≈ 3.3·10⁵ state series, ≈ 11.4 CPU-h) —
+  ≈ 12 CPU-h in all, ≈ 4 h wall on 3 processes, ≤ 1.6 GB each (`42_prod.py run cartan`); (ii) cheaper, not implemented:
+  one series pass over the 32 948 states of all combinations (≈ 4.6·10⁸ pairs, ≈ 70 CPU-min), keeping `[q^{0…3}]` per
+  state (≈ 1100 non-zeros per state, ≈ 0.4 GB in compact arrays) and summing the rows of each combination — the 18
+  Laurent types by (i). Output ≈ 200 non-zero `[q²]C′` and ≈ 800 `[q³]C′` per row: ≈ 6.6·10⁶ and 2.7·10⁷ entries in all
+  (≈ 80 MB and ≈ 320 MB as compact arrays; in the scratch folder by the 50 MB rule).
+
+## 7. Item (e): what production stores for a later exact certificate
+
+Per block (`42_rel.py`, record of `"T,V"`): kind; middles; `b`; for W/D the exact coordinate matrix `X` (rationals,
+constant over the value sets — the relation space is its left kernel, exact given `X`); for D also `bfull`, the start
+points `g` used for the run-sum part; for C: rank mod `P`, the certificate flag, the start points `g`, the seed of the
+random projection (`proj`), and the reconstructed relation rows (or the mod-`P` kernel `rmod` where reconstruction failed);
+for all: the relation rows (rationals). Per run (`meta`): value-set seed (39), `Q` and `QD` (the D blocks and the C
+blocks with `T = V` use the `QD = 8` value sets, whose first 4 are the main ones; their stored points refer to these),
+the block kinds run, the run seed, the time per first type, the coset `d` of every arrow element used (so the elements
+`Z_TU` are explicit), and for every complement type **used by the stored blocks** the idempotent coefficients `γ_D`
+with their cosets `D` (`n_0`, rank certificate). What is already exact: the C-block rank certificate (rank mod `P` of
+an evaluation ≤ true rank, `≤ [q²]C′` by the basis count) makes the kernel exact **mod `P`**; the W/D coordinates are exact
+if their reconstruction is right; the idempotents are exact mod `P` (§2.2). What remains for an exact certificate: the
+rational lifts (relation rows, `X`, `γ`) — e.g. by an exact evaluation over `ℚ` of the stored 2-path elements at the
+stored points, or by `klrw` products (≈ 0.2–0.6 s per product at `sl_7 ω_3`, 39 §4; at `D_6 ω_6` 0–31 s per small
+block and 288 s for a D block with `k = 14`, §4.4 — too slow for all 9.6·10⁶ blocks, so the evaluation route).
 

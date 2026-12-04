@@ -1,0 +1,25 @@
+# watchdog: sage -python proofs/checks/42_klrw.py rel 9 --from proofs/checks/42_data/rel_D6_w6_pilot0.json.gz,proofs/checks/42_data/rel_D6_w6_pilot1.json.gz,proofs/checks/42_data/rel_D6_w6_pilot2.json.gz,proofs/checks/42_data/rel_D6_w6_pilotD.json.gz | mem limit 3.0 GB | timeout 5400 s | start 2026-12-04 01:47:00
+[    3.6s] Lau copied from R26b_d2.py (current SHA-256 1869377cfa5f739e6dae57918c9ce8ab5a6a0fdc8f5ff1385fbcb1e061c06526) {0.26 GB}
+[    7.9s] D6_w6: klrw algebra built (17 strands) {1.00 GB}
+[    8.0s] 2400 of 22764 whole states have a run of length 4 {1.00 GB}
+[    8.7s] rel: 32030 blocks from proofs/checks/42_data/rel_D6_w6_pilot0.json.gz,proofs/checks/42_data/rel_D6_w6_pilot1.json.gz,proofs/checks/42_data/rel_D6_w6_pilot2.json.gz,proofs/checks/42_data/rel_D6_w6_pilotD.json.gz {1.00 GB}
+[    8.7s] rel: W blocks with relations: 6259; candidates for the check: 6126 (k = [2, 3, 4, 5, 6]) {1.00 GB}
+[    9.1s]   block 6059,5897 (W, k = 3, 2 relations, 0 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 1, 'W: control (one coefficient + 1) does not vanish: True': 1} {1.00 GB}
+[   11.2s]   block 11284,10864 (W, k = 2, 1 relations, 2 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 2, 'W: control (one coefficient + 1) does not vanish: True': 2} {1.00 GB}
+[   11.3s]   block 10061,9883 (W, k = 3, 2 relations, 0 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3} {1.00 GB}
+[   11.3s] rel: C blocks with relations: 9133; candidates for the check: 8906 (k = [2, 3, 4, 5, 6]) {1.00 GB}
+[   15.3s]   block 27612,28904 (C, k = 2, 1 relations, 4 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3, 'C: every relation row vanishes exactly in klrw (parameters 1): True': 1, 'C: control (one coefficient + 1) does not vanish: True': 1} {1.01 GB}
+[   36.7s]   block 27147,5943 (C, k = 2, 1 relations, 21 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3, 'C: every relation row vanishes exactly in klrw (parameters 1): True': 2, 'C: control (one coefficient + 1) does not vanish: True': 2} {1.04 GB}
+[   43.3s]   block 27048,16932 (C, k = 4, 3 relations, 7 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3, 'C: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'C: control (one coefficient + 1) does not vanish: True': 3} {1.04 GB}
+[   43.3s] rel: D blocks with relations: 53; candidates for the check: 9 (k = [13, 14, 15]) {1.04 GB}
+[   46.2s]   block 132,132 (D, k = 13, 3 relations, 3 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3, 'C: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'C: control (one coefficient + 1) does not vanish: True': 3, 'D: every relation row vanishes exactly in klrw (parameters 1): True': 1, 'D: control (one coefficient + 1) does not vanish: True': 1} {1.04 GB}
+[   77.7s]   block 11650,11650 (D, k = 14, 4 relations, 31 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3, 'C: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'C: control (one coefficient + 1) does not vanish: True': 3, 'D: every relation row vanishes exactly in klrw (parameters 1): True': 2, 'D: control (one coefficient + 1) does not vanish: True': 2} {1.10 GB}
+[  365.7s]   block 21900,21900 (D, k = 14, 6 relations, 288 s): {'W: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'W: control (one coefficient + 1) does not vanish: True': 3, 'C: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'C: control (one coefficient + 1) does not vanish: True': 3, 'D: every relation row vanishes exactly in klrw (parameters 1): True': 3, 'D: control (one coefficient + 1) does not vanish: True': 3} {1.38 GB}
+[  365.7s] RESULT D6_w6 rel: {1.38 GB}
+[  365.7s]         3  C: control (one coefficient + 1) does not vanish: True {1.38 GB}
+[  365.7s]         3  C: every relation row vanishes exactly in klrw (parameters 1): True {1.38 GB}
+[  365.7s]         3  D: control (one coefficient + 1) does not vanish: True {1.38 GB}
+[  365.7s]         3  D: every relation row vanishes exactly in klrw (parameters 1): True {1.38 GB}
+[  365.7s]         3  W: control (one coefficient + 1) does not vanish: True {1.38 GB}
+[  365.7s]         3  W: every relation row vanishes exactly in klrw (parameters 1): True {1.38 GB}
+# watchdog: exit 0 after 368 s, peak resident memory of the process tree 1.38 GB

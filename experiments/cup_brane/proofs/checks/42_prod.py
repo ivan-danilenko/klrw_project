@@ -86,7 +86,8 @@ def command(root, man, stage, j):
     jc = j * man["rel_chunk"] // man["cartan_chunk"]
     idem = ",".join(outputs(root, man, "idem"))
     return py + [CASE, "--list", man["rel"][j], "--c2", outputs(root, man, "cartan")[jc], "--idem", idem,
-                 "--tag", "prod_%04d" % j, "--out", outputs(root, man, "rel")[j]]
+                 "--tag", "prod_%04d" % j, "--out", outputs(root, man, "rel")[j],
+                 "--Q", "4", "--QD", "8"]          # 8 value sets for D and T = V blocks (42 §4.3)
 
 
 def run(root, man, stage, part):

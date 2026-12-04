@@ -1,0 +1,13 @@
+# watchdog: sage -python proofs/checks/42_klrw.py rel 1 --kmax 13 --from proofs/checks/42_data/rel_D6_w6_pilotS.json.gz | mem limit 3.0 GB | timeout 3600 s | start 2026-12-04 01:48:50
+[    3.5s] Lau copied from R26b_d2.py (current SHA-256 1869377cfa5f739e6dae57918c9ce8ab5a6a0fdc8f5ff1385fbcb1e061c06526) {0.26 GB}
+[    8.1s] D6_w6: klrw algebra built (17 strands) {1.01 GB}
+[    8.2s] 2400 of 22764 whole states have a run of length 4 {1.01 GB}
+[    8.2s] rel: 37 blocks from proofs/checks/42_data/rel_D6_w6_pilotS.json.gz {1.01 GB}
+[    8.2s] rel: W blocks with relations: 0; candidates for the check: 0 (k = []) {1.01 GB}
+[    8.2s] rel: C blocks with relations: 37; candidates for the check: 2 (k = [12, 13]) {1.01 GB}
+[  875.0s]   block 29359,29359 (C, k = 12, 3 relations, 867 s): {'C: every relation row vanishes exactly in klrw (parameters 1): True': 1, 'C: control (one coefficient + 1) does not vanish: True': 1} {2.02 GB}
+[  875.0s] rel: D blocks with relations: 0; candidates for the check: 0 (k = []) {2.02 GB}
+[  875.0s] RESULT D6_w6 rel: {2.02 GB}
+[  875.0s]         1  C: control (one coefficient + 1) does not vanish: True {2.02 GB}
+[  875.0s]         1  C: every relation row vanishes exactly in klrw (parameters 1): True {2.02 GB}
+# watchdog: exit 0 after 879 s, peak resident memory of the process tree 2.02 GB

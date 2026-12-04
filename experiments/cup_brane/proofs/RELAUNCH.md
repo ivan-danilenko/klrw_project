@@ -93,7 +93,20 @@ certificate would close the gap (the method front 41 is running). **Fixer for 39
 about 02:15. Front 42 running.
 **Fixer for 39 handed back 01:36: all 11 items applied.** 39 is refereed and repaired; its gap (condition 2 over ℚ) is
 front 41's subject.
-When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
+**Front 42 handed back 2026-12-04 02:03** (STATUS row 42): `D_6 ω_6` ready for production except 14 types with shifted
+summands; new non-recursive idempotent formula (Thm 42.2, unrefereed); engine about 300× faster per arrow, relations
+about 111 CPU-hours; pilot of 100 first types held; a diagonal-block failure traced to too few value sets and fixed.
+Not ready: the 14 types, the Koszul complex at 1.67 million summands, verification / exact certificate. **The
+production run is NOT started; the owner is to be asked first** (said to him at 23:45).
+**Front 41 handed back 2026-12-04 02:04** (STATUS row 41): all 1 115 500 blocks of `sl_7 ω_3` certified exactly
+(`R̃ = R`), so it claims the complex of 39 is the minimal resolution at parameters 1. **Started about 02:05–02:06:
+referee `R42`** (`R42_referee.md`, `checks/R42_*`; must answer whether the `D_6 ω_6` production run may start as
+planned) **and referee `R41`** (`R41_referee.md`, `checks/R41_*`). Limits 4 processes / 14 GB each.
+Next, when they hand back: fixers for 41 and 42; if `R41` confirms, enter the result in 39 (title, §0, §7) and STATUS;
+then one agent for the pieces `D_6 ω_6` still lacks (the 14 shifted types by Prop. 42.3, a level-by-level Koszul
+complex for 1.67 million summands, verification by the exact certificate of 41). The production run itself
+(about 110–180 CPU-hours) waits for the owner's word.
+(Older plan, superseded:) When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).
 (Older queue line, superseded:) Queue: fixer for 35 when `R35` hands back; referees for 39 and 40 when they hand back; then, by the outcome of 39,

@@ -17,8 +17,8 @@ rank, certificate, the relation rows (rationals), the evaluation points (value-s
 Arrow choices (coset d per arrow) and idempotent coefficients are stored with the run.
 
     python3 42_rel.py CASE (--types a:b | --sample N | --list FILE) [--compare] [--Q Q] [--seed S] [--tag NAME]
-           [--pred FILE] [--c2 FILE] [--idem FILE[,FILE]] [--out PATH] [--kinds W,D,C] [--QD Q']
-(D_6 omega_6: --QD 8 is required for the D blocks -- see the comment in main and 42 §4.3.)
+           [--pred FILE] [--c2 FILE] [--idem FILE[,FILE]] [--out PATH] [--kinds W,D,C,S] [--QD Q']
+(D_6 omega_6: --QD 8 is required for the D blocks and the C blocks with T = V -- see the comment in main, 42 §4.3.)
 Output: 42_data/rel_<case>_<tag>.json.gz, or PATH (production chunks: in the scratch folder); meta.idem holds only the
 idempotents used by the stored blocks.
 """
@@ -192,7 +192,9 @@ class Pipe:
                 kind = "W"
             else:
                 kind = "C"
-            if kinds is not None and kind not in kinds:
+            # filter key: "S" = a C block with T = V (2-cycles at a complement type; stored with kind "C")
+            fk = "S" if (kind == "C" and T == V) else kind
+            if kinds is not None and fk not in kinds:
                 continue
             if T in skipK or V in skipK or any(U in skipK for U in Us):
                 self.stat["blocks skipped: a type with a shifted source (K > 0) is an end or a middle"] += 1
@@ -437,10 +439,11 @@ def main():
         case, len(types), E.nG, Q, time.time() - t0, "available" if c2tab is not None else "NOT available", stp))
     PI = Pipe(C, ID, random.Random(seed + 2))
     stat = PI.stat
-    # --kinds W,D,C: only these block kinds.  --QD Q': the D blocks on an engine with Q' value sets (the first Q of them
-    # are the Q value sets of the main engine: same seed 39, drawn in order).  Needed at D_6 omega_6 (42 §4.3): the sum
-    # of the run sums of one colour is G-invariant, so at a fixed value set it is the same at every start point g; with
-    # 6 colours and Q = 4 value sets these 6 columns are linearly dependent and the run-sum part is not determined.
+    # --kinds W,D,C,S: only these block kinds (S = C blocks with T = V).  --QD Q': the D and S blocks on an engine with Q'
+    # value sets (the first Q of them are the Q value sets of the main engine: same seed 39, drawn in order).  Needed at
+    # D_6 omega_6 (42 §4.3): the sum of the run sums of one colour is G-invariant, so at a fixed value set it is the same
+    # at every start point g; with 6 colours and Q = 4 value sets these 6 vectors span at most 4 dimensions, so the
+    # run-sum part of a 2-cycle (D: coordinates; S: the rank) is not determined -- 2 dimensions are lost.
     kinds = set(a[a.index("--kinds") + 1].split(",")) if "--kinds" in a else None
     QD = int(a[a.index("--QD") + 1]) if "--QD" in a else None
     PID = None
@@ -464,9 +467,10 @@ def main():
             if PID is None:
                 res = PI.blocks(T, c2get, kinds=kinds)
             else:
-                res = PI.blocks(T, c2get, kinds=(kinds or {"W", "D", "C"}) - {"D"})
-                if kinds is None or "D" in kinds:
-                    res.update(PID.blocks(T, c2get, kinds={"D"}))
+                allk = kinds or {"W", "D", "C", "S"}
+                res = PI.blocks(T, c2get, kinds=allk - {"D", "S"})
+                if allk & {"D", "S"}:
+                    res.update(PID.blocks(T, c2get, kinds=allk & {"D", "S"}))
         except KeyError as ex:
             stat["first type skipped (an idempotent not built: %s)" % ex] += 1
             continue
