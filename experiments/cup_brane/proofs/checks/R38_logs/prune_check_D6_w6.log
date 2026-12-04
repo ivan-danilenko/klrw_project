@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/R38_prune_check.py D6_w6 20 | mem limit 2.0 GB | timeout 1200 s | start 2026-12-03 17:39:55
+RESULT D6_w6
+   non-zero Id: 115
+   pruned Id = unpruned Id (left idempotent False): yes: 115
+   pruned Id = unpruned Id (left idempotent True): yes: 115
+# watchdog: exit 0 after 3 s, peak resident memory of the process tree 0.03 GB

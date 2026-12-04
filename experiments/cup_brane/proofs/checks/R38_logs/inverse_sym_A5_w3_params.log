@@ -1,0 +1,8 @@
+# watchdog: python3 proofs/checks/R38_inverse_sym.py A5_w3 40 --params --lmax 14 | mem limit 2.0 GB | timeout 1200 s | start 2026-12-03 17:55:13
+RESULT A5_w3 (parameters random, lmax 14)
+   Id(Psi_D) non-zero: 14
+   control: Id(Psi_D) = Id(Psi_D') for another coset of the same delta: no (detected): 4
+   pairs {D, D^-1}, D != D^-1, delta 4: Id(Psi_D) = Id(Psi_D^-1): yes: 8
+   pairs {D, D^-1}, D != D^-1, delta 6: Id(Psi_D) = Id(Psi_D^-1): yes: 4
+   pairs {D, D^-1}, D != D^-1, delta >6: Id(Psi_D) = Id(Psi_D^-1): yes: 2
+# watchdog: exit 0 after 0 s, peak resident memory of the process tree 0.00 GB

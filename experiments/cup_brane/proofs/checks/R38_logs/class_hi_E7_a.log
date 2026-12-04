@@ -1,0 +1,10 @@
+# watchdog: python3 proofs/checks/R38_class_hi.py E7_w7 3 6 1 4 5 5 3 7 7 2 6 4 4 4 W7 5 5 2 2 6 3 7 W7 4 4 1 5 3 6 --cap 3000 | mem limit 1.5 GB | timeout 1500 s | start 2026-12-03 17:34:47
+[  189.7s] RESULT E7_w7 from 3 6 1 4 5 5 3 7 7 2 6 4 4 4 W7 5 5 2 2 6 3 7 W7 4 4 1 5 3 6
+   delta=2 cosets per state = 232: 298
+   states visited: 2223
+   states with (HCyc) at every delta=2 coset: 0
+   states with every delta=2 coset an involution (HI): 0
+   whole: False: 1925
+   whole: True: 298
+   queue exhausted: False (class size >= 3006)
+# watchdog: exit 0 after 190 s, peak resident memory of the process tree 0.13 GB

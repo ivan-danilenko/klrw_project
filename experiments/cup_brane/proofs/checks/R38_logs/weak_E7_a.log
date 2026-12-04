@@ -1,0 +1,6 @@
+# watchdog: python3 proofs/checks/R38_weak.py E7_w7 3 6 1 4 5 5 3 7 7 2 6 4 4 4 W7 5 5 2 2 6 3 7 W7 4 4 1 5 3 6 | mem limit 2.0 GB | timeout 1200 s | start 2026-12-03 17:30:26
+# E7_w7 3 6 1 4 5 5 3 7 7 2 6 4 4 4 W7 5 5 2 2 6 3 7 W7 4 4 1 5 3 6: |S_s| = 192, 232 delta=2 cosets
+   d = (6, 1, 25, 23, 4, 15, 0, 7, 8, 17, 19, 3, 11, 24, 14, 5, 26, 9, 18, 10, 27, 21, 22, 12, 13, 2, 16, 20, 28), involution False, cycles [[0, 6], [2, 25], [3, 11, 12, 23], [5, 15], [9, 17], [10, 19], [13, 24], [16, 26], [20, 27]]: weakened hypothesis FAILS for every x in D (tried 36864 of 36864 (v,u))
+   d = (6, 1, 25, 11, 4, 15, 0, 7, 8, 17, 19, 12, 23, 24, 14, 5, 26, 9, 18, 10, 27, 21, 22, 3, 13, 2, 16, 20, 28), involution False, cycles [[0, 6], [2, 25], [3, 11, 12, 23], [5, 15], [9, 17], [10, 19], [13, 24], [16, 26], [20, 27]]: weakened hypothesis FAILS for every x in D (tried 36864 of 36864 (v,u))
+[   22.9s] done
+# watchdog: exit 0 after 23 s, peak resident memory of the process tree 0.26 GB

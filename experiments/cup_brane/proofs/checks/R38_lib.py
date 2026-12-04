@@ -805,6 +805,79 @@ def op_mod(s, gens, Ps, par, scalar=1):
     return cur
 
 
+def id_component_mod(s, gens, Ps, par, scalar=1):
+    """the IDENTITY-CLASS coefficient on M_s (sum of the coefficients c_kappa, kappa in the run group S_s) of the
+    operator of a generator sequence from s back to s, at the points Ps -- with pruning: in the right-to-left pass a
+    suffix permutation sigma (positions after gens[:idx] -> final positions) is kept only if every position j can still
+    be reached, through some subword of gens[:idx] (same-colour letters optional, other letters forced), by a source
+    strand p in the run of sigma(j) (necessary for sigma o eps to lie in S_s).  Validated against op_mod + classes_mod
+    in R38_verify_ce.py --check-prune."""
+    n = len(s)
+    m = len(Ps)
+    sts = states_along(s, gens)
+    rid = runid(s)
+    runof = [rid.get(p, ("red", p)) for p in range(n)]
+    # reach[k][j] = set of source runs of strands that can be at position j after gens[:k]
+    reach = [[{runof[j]} for j in range(n)]]
+    for k, g in enumerate(gens):
+        cur = [set(x) for x in reach[-1]]
+        if g[0] == "psi":
+            j = g[1]
+            a, b = sts[k][j], sts[k][j + 1]
+            if a > 0 and a == b:
+                u = cur[j] | cur[j + 1]
+                cur[j], cur[j + 1] = set(u), set(u)
+            else:
+                cur[j], cur[j + 1] = cur[j + 1], cur[j]
+        reach.append(cur)
+
+    def alive(sg, k):
+        R = reach[k]
+        return all(runof[sg[j]] in R[j] for j in range(n))
+    ident = tuple(range(n))
+    cur = {ident: [scalar % PR] * m}
+    for idx in range(len(gens) - 1, -1, -1):
+        g = gens[idx]
+        st = sts[idx]
+        new = {}
+        if g[0] == "x":
+            p = g[1]
+            for sg, v in cur.items():
+                q = sg[p]
+                new[sg] = [(P[q] * x) % PR for P, x in zip(Ps, v)]
+        else:
+            j = g[1]
+            a, b = st[j], st[j + 1]
+            same = a > 0 and a == b
+            up = key(a) < key(b)
+            for sg, v in cur.items():
+                ssw = list(sg)
+                ssw[j], ssw[j + 1] = sg[j + 1], sg[j]
+                ssw = tuple(ssw)
+                q0, q1 = sg[j], sg[j + 1]
+                if same:
+                    r = par.r[a]
+                    cf = [r * inv_mod(P[q0] - P[q1]) % PR for P in Ps]
+                    add = [(c * x) % PR for c, x in zip(cf, v)]
+                    o = new.get(sg)
+                    new[sg] = add if o is None else [(x + y) % PR for x, y in zip(o, add)]
+                    o = new.get(ssw)
+                    new[ssw] = [(-x) % PR for x in add] if o is None else [(x - y) % PR for x, y in zip(o, add)]
+                elif up:
+                    o = new.get(ssw)
+                    new[ssw] = list(v) if o is None else [(x + y) % PR for x, y in zip(o, v)]
+                else:
+                    add = [(par.Q(b, a, P[q0], P[q1]) * x) % PR for P, x in zip(Ps, v)]
+                    o = new.get(ssw)
+                    new[ssw] = add if o is None else [(x + y) % PR for x, y in zip(o, add)]
+        cur = {k: v for k, v in new.items() if any(v) and alive(k, idx)}
+    tot = [0] * m
+    for kappa, v in cur.items():
+        if all(runof[kappa[p]] == runof[p] for p in range(n)):
+            tot = [(x + y) % PR for x, y in zip(tot, v)]
+    return tot
+
+
 def classes_mod(s, op):
     rr = [list(range(p0, p0 + ln)) for (_, p0, ln) in runs(s) if ln > 1]
     if not rr:

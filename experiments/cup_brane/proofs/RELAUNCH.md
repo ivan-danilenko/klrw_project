@@ -15,7 +15,7 @@ Handed back since the save of 2026-12-02 (each has a STATUS row beginning with t
 | 35 | complement types: idempotents and maps | handed back 09:00; blind test at `D_5 ω_5` completed by the referee (all held, by its notes); **referee `R35` running** |
 | 36 | end-to-end: the minimal resolution for `D_6 ω_1` (new case) at parameters 1 | **refereed 16:35 (`R36`): confirmed with independent code, modulo the literature behind Thm 26.12; repaired about 17:00, with a new unrefereed corollary: every non-zero parameter point by an explicit rescaling isomorphism (36 §6′)** |
 | 37 | local rule for the off-diagonal relations | refereed (`R37`) and repaired |
-| 38 | proofs of the computed rules | handed back 15:16; **referee `R38` running** |
+| 38 | proofs of the computed rules | **refereed 17:55 (`R38`): basis theorem and `Φ ≠ 0` are theorems; 'identity components suffice' holds only under (HI), which fails in `E_7 ω_7` (counterexample); the hypotheses `Φ ≠ 0`, `det N ≠ 0` of 32 / 35 / 37 can be dropped; fixer started about 18:00** |
 
 Running at this save: the four referees `R34`, `R35`, `R36`, `R38` (reports `R3x_referee.md`, each with RESUME NOTES at
 its top; scripts `checks/R3x_*`). Each was asked at 15:40 to bring its notes up to date. When a referee hands back:

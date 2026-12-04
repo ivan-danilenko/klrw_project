@@ -1,0 +1,13 @@
+# watchdog: python3 proofs/checks/R38_kernel.py E7_w7 3 6 1 4 5 5 3 7 7 2 6 4 4 4 W7 5 5 2 2 6 3 7 W7 4 4 1 5 3 6 | mem limit 2.0 GB | timeout 3000 s | start 2026-12-03 17:48:34
+[   22.3s] # E7_w7 3 6 1 4 5 5 3 7 7 2 6 4 4 4 W7 5 5 2 2 6 3 7 W7 4 4 1 5 3 6: 232 delta=2 cosets, 2 non-involutive, 72 used; 20 runs; elements 92
+[  180.7s] prime 2305843009213693951: rank 91 of 92 elements at 98 points; kernel dimension 1
+[  247.4s]    kernel vector: support 2 elements (0 run sums, 2 Psi_D; non-involutive in support: 2); <=-maximal cosets of the support: 2, all non-involutive: True
+[  247.4s]    (3) combination vanishes at 40 fresh points: True
+[  247.4s]    (4) control (one coefficient changed) vanishes: False
+[  329.9s] prime 2147483647: rank 91 of 92 elements at 98 points; kernel dimension 1
+[  365.2s]    kernel vector: support 2 elements (0 run sums, 2 Psi_D; non-involutive in support: 2); <=-maximal cosets of the support: 2, all non-involutive: True
+[  365.2s]    (3) combination vanishes at 40 fresh points: True
+[  365.2s]    (4) control (one coefficient changed) vanishes: False
+[  365.2s]    coefficients (mod 2^31-1, centred): [('Psi*', -1), ('Psi*', 1)]
+[  365.2s] done
+# watchdog: exit 0 after 365 s, peak resident memory of the process tree 0.26 GB
