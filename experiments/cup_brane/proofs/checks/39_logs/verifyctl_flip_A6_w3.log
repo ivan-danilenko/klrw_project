@@ -1,0 +1,3 @@
+# watchdog: sage -python proofs/checks/39_verify.py A6_w3 --types 6600:6700 --ctl-flip | mem limit 5.0 GB | timeout 21600 s | start 2026-12-03 19:43:37
+[    9.2s] A6_w3: types 6600..6700, seed 4039 (construction used seed 39), 191770 summands, 4339666 components {3.24 GB}
+[   17.2s] CONTROL: block 6600,2861, first relation, the coefficient of the path through 6491 flipped {3.80 GB}

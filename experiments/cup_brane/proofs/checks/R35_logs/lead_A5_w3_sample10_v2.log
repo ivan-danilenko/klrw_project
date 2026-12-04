@@ -1,0 +1,9 @@
+# watchdog: sage -python proofs/checks/R35_lead.py A5_w3 --sample 10 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 19:41:22
+[    2.8s]      15  shifted pair: cosets l->t_V (delta=-1, delta=+1) = (1, 0), t_V->l = (1, 0) {0.26 GB}
+[    2.8s] types without shifted slots tested: [1005, 1009, 1038, 1059, 1064, 1074, 1082, 1092, 1100, 1114] {0.26 GB}
+[   24.9s] U=1005 lead=W3 3 W3 3 2 1 4 3 2 5 4 |S|=5 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[   96.3s] U=1009 lead=5 3 W3 3 2 1 4 W3 3 2 4 |S|=5 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  106.6s] U=1038 lead=4 5 2 3 1 W3 3 2 4 3 W3 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  122.4s] U=1059 lead=3 2 3 4 5 1 W3 3 2 4 W3 |S|=3 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  161.7s] U=1064 lead=5 3 2 3 4 1 2 W3 3 4 W3 |S|=6 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  173.0s] U=1074 lead=4 5 3 2 3 1 W3 W3 3 2 4 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}

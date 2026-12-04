@@ -18,3 +18,20 @@
 [    1.7s] gauge G_0 (sign changes preserving the 940 known D's): 10677 edges, 3349 classes -> 14026 generators; image on the bits: dim 12396; slice = 12396 bits set to 0 (1 s)
 [    1.7s] elimination above 2.4e+10 bits by RANDOM COMPRESSION (sound; pins may be missed; reported freedom is an upper bound)
 [ 4722.1s] round 0 done: pairs joined by 3-paths 491348; waiting for unknown D's 12574; deferred (enumeration > 2^12) 7214; equations 631802, residual 586457; pinned bits 18893 / 148092; inconsistent 0; {'bounded pair enumerated, affine': 11644, 'enumerated, affine': 394461, 'pairs without bits': 77084, 'pairs fully pinned before enumeration': 4158, 'enumerated, NOT affine': 15} (4720 s)
+[ 5411.9s]       elimination: 690 s; core (514519, 78246, 0, 0); compressed eliminations so far 2
+[ 5665.4s]       deferred pairs: 1000 / 7214 processed (943 s)
+[ 5828.0s]       deferred pairs: 2000 / 7214 processed (1106 s)
+[ 5936.8s]       deferred pairs: 3000 / 7214 processed (1215 s)
+[ 5980.0s]       deferred pairs: 4000 / 7214 processed (1258 s)
+[ 6000.4s]       deferred pairs: 5000 / 7214 processed (1278 s)
+[ 6008.5s]       deferred pairs: 6000 / 7214 processed (1286 s)
+[ 6016.8s]       deferred pairs: 7000 / 7214 processed (1295 s)
+[ 6099.1s] round 1: deferred processed 7214 (left 990); bounded pairs processed 930; newly certified D's 559 ({'certificate (sum)': 526, 'certificate (intersection)': 33}); known 1499 / 1630; pairs newly usable 9474 (still waiting 3100); pinned bits 147840 / 148092; residual eqs 464; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 379, 'not certified': 131} (1377 s)
+[ 6134.3s] round 2: deferred processed 990 (left 0); bounded pairs processed 0; newly certified D's 121 ({'certificate (sum)': 119, 'certificate (intersection)': 2}); known 1620 / 1630; pairs newly usable 2880 (still waiting 220); pinned bits 148092 / 148092; residual eqs 0; inconsistent 0; certificate stats {'pair skipped: bits not pinned': 156, 'not certified': 10} (35 s)
+[ 6135.1s] round 3: deferred processed 0 (left 0); bounded pairs processed 0; newly certified D's 10 ({'certificate (sum)': 10}); known 1630 / 1630; pairs newly usable 220 (still waiting 0); pinned bits 148092 / 148092; residual eqs 0; inconsistent 0; certificate stats {} (1 s)
+[ 6135.1s] round 4: deferred processed 0 (left 0); bounded pairs processed 0; newly certified D's 0 ({}); known 1630 / 1630; pairs newly usable 0 (still waiting 0); pinned bits 148092 / 148092; residual eqs 0; inconsistent 0; certificate stats {} (0 s)
+[ 6135.2s] FINAL: known D 1630 / 1630 (unknown: 0, of them complements 0); pinned bits 148092 / 148092; dimension of the remaining sign freedom in the slice 0; deferred pairs 0; waiting pairs 0; inconsistent 0; non-affine/empty examples [('nonaffine', 135, 136, 3, 10), ('nonaffine', 136, 135, 3, 10), ('nonaffine', 136, 279, 3, 11), ('nonaffine', 279, 136, 3, 11), ('nonaffine', 650, 651, 3, 10), ('nonaffine', 651, 650, 3, 7), ('nonaffine', 651, 854, 3, 11), ('nonaffine', 854, 651, 3, 4), ('nonaffine', 1388, 1395, 3, 11), ('nonaffine', 1388, 1400, 3, 10)]
+[ 6135.2s] stats {'bounded pair enumerated, affine': 12574, 'enumerated, affine': 414243, 'pairs without bits': 77084, 'pairs fully pinned before enumeration': 20349, 'enumerated, NOT affine': 21}
+[ 6184.0s] EXISTENCE CHECK: dim A_3 of R' = [q^3]C' at 491348 of 491348 pairs (exact over Q); failures [] (49 s)
+[ 6185.0s] RESULT D5_w5 [scratch]: complete True; written /Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/34_data/recon_D5_w5_scratch.json.gz
+# watchdog: exit 0 after 6185 s, peak resident memory of the process tree 4.88 GB

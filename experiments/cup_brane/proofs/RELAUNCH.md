@@ -53,6 +53,8 @@ Started about 18:00 on that basis:
   --pred P34_5`, then `34_verify.py D5_w5 --tag scratch`; logs `checks/34_logs/prop_D5_w5_scratch.log`,
   `verify_D5_w5_scratch.log`; under the watchdog, 8 GB), to close the loose end found by the fixer for 34 (the script
   was modified after the decisive run had started). Hashes of the scripts at the start are in the coordinator's log.
+  **Finished 19:44: complete, equal to the stored relations, identical to the earlier reconstruction except for the
+  tag** (STATUS row 34).
 * still running: referee `R35`.
 **Front 40 handed back about 18:33** (STATUS row 40): Theorem 40.1, the single statement on the resolution of the cup
 for every minuscule pair, claimed unconditional modulo literature; Lemma 40.2 (linear ⇒ Koszul complex at the vertex)

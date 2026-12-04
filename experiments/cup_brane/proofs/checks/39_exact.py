@@ -128,15 +128,27 @@ def rank_rows(rows):
 
 
 def indep(rows):
-    """indices of an independent subset (greedy) of rows mod P"""
+    """indices of an independent subset (greedy, incremental echelon form mod P)"""
+    piv = {}            # pivot column -> normalised row (list of ints)
     chosen = []
-    basis = []
     for i, v in enumerate(rows):
-        test = basis + [list(map(int, v))]
-        r, _ = X.rank_mod(test)
-        if r == len(test):
-            basis = test
-            chosen.append(i)
+        r = [int(x) % P for x in v]
+        for c in sorted(piv):
+            if r[c]:
+                f = r[c]
+                pr = piv[c]
+                r = [(x - f * y) % P for x, y in zip(r, pr)]
+        nz = next((c for c, x in enumerate(r) if x), None)
+        if nz is None:
+            continue
+        iv = pow(r[nz], P - 2, P)
+        r = [(x * iv) % P for x in r]
+        for c in list(piv):
+            if piv[c][nz]:
+                f = piv[c][nz]
+                piv[c] = [(x - f * y) % P for x, y in zip(piv[c], r)]
+        piv[nz] = r
+        chosen.append(i)
     return chosen
 
 
@@ -147,7 +159,7 @@ def main():
     src = open(os.path.join(HERE, "36_exact.py"), "rb").read()
     X.log("ported from 36_exact.py (current SHA-256 %s)" % hashlib.sha256(src).hexdigest())
     t0 = time.time()
-    Qn = int(a[a.index("--Q") + 1]) if "--Q" in a else 48
+    Qn = int(a[a.index("--Q") + 1]) if "--Q" in a else 40
     C = X.Case(case, Q=Qn, seed=seed)
     E = C.E
     # complement idempotents rebuilt in this process with this engine (Q value sets), on demand, by 35 Thm 35.2
@@ -189,23 +201,70 @@ def main():
                         acc[k + sh] += mc * v
                 dimc[T] = {k: v for k, v in acc.items() if v}
         return dimc[T]
-    wcache = {}
+    wdeg = {}
 
-    def psiw(T):
-        if T not in wcache:
+    def wlist(T):
+        """[(deg psi_w, w)] for the bijections u -> x_T (operators built lazily)"""
+        if T not in wdeg:
             x = C.st[T]
-            gx = E.gdiv(x)
-            lst = []
-            for w in bijections(u, x):
-                d = X.RL.deg_perm(E.adj, u, w)
-                op, t = E.word(u, X.bubble(w))
-                assert t == x
-                op = E.comp(op, gx)
-                if not C.whole[T]:
-                    op = E.comp(op, Gget(T))
-                lst.append((d, op))
-            wcache[T] = lst
-        return wcache[T]
+            wdeg[T] = sorted(((X.RL.deg_perm(E.adj, u, w), w) for w in bijections(u, x)), key=lambda z: z[0])
+        return wdeg[T]
+    gxc = {}
+
+    def gx(T):
+        if T not in gxc:
+            gxc[T] = E.gdiv(C.st[T])
+        return gxc[T]
+    bcache = {}
+
+    def space_basis(T, k, dk):
+        """a basis (list of operators) of (e_u A g_T)_k found greedily among x^m psi_w g (lazily; only the chosen
+        elements are kept), and the number found"""
+        key = (T, k)
+        if key in bcache:
+            return bcache[key]
+        x = C.st[T]
+        if key not in projs:
+            projs[key] = Proj(E, dk + 12, seed * 100000 + T * 100 + (k % 100))
+        pj = projs[key]
+        piv = {}
+        chosen = []
+        for (d, w) in wlist(T):
+            if d > k or (k - d) % 2:
+                continue
+            op = None
+            for mono in monomials(len(ublack), (k - d) // 2):
+                if op is None:
+                    op, t = E.word(u, X.bubble(w))
+                    assert t == x
+                    op = E.comp(op, gx(T))
+                    if not C.whole[T]:
+                        op = E.comp(op, Gget(T))
+                el = op
+                for i in mono:
+                    el = E.dot_left(el, u, ublack[i], 1)
+                r = [int(v) % P for v in pj(el)]
+                for c in sorted(piv):
+                    if r[c]:
+                        f = r[c]
+                        r = [(a_ - f * b_) % P for a_, b_ in zip(r, piv[c])]
+                nz = next((c for c, v in enumerate(r) if v), None)
+                if nz is None:
+                    continue
+                iv = pow(r[nz], P - 2, P)
+                r = [(v * iv) % P for v in r]
+                for c in list(piv):
+                    if piv[c][nz]:
+                        f = piv[c][nz]
+                        piv[c] = [(a_ - f * b_) % P for a_, b_ in zip(piv[c], r)]
+                piv[nz] = r
+                chosen.append(el)
+                if len(chosen) == dk:
+                    break
+            if len(chosen) == dk:
+                break
+        bcache[key] = chosen
+        return chosen
     zc = {}
 
     def Z(T0, T1):
@@ -213,12 +272,12 @@ def main():
             zc[(T0, T1)] = X.arrow_op(C, T0, T1, arr[(T0, T1)][0], Gget)
         return zc[(T0, T1)]
     report = {}
+    projs = {}
     for j in range(jmin, jmax + 1):
         tj = time.time()
         basis = {}
         Dh = Counter()
         bad = []
-        projs = {}
         for h in range(0, H + 1):
             for x in byh[h]:
                 T = summ[x][0]
@@ -226,22 +285,10 @@ def main():
                 dk = dims(T).get(k, 0)
                 if dk == 0:
                     continue
-                if T not in projs:
-                    projs[T] = Proj(E, dk + 12, seed * 1000 + T)
-                vecs, els = [], []
-                for (d, op) in psiw(T):
-                    if d > k or (k - d) % 2:
-                        continue
-                    for mono in monomials(len(ublack), (k - d) // 2):
-                        el = op
-                        for i in mono:
-                            el = E.dot_left(el, u, ublack[i], 1)
-                        els.append(el)
-                        vecs.append(projs[T](el))
-                ch = indep(vecs)
-                if len(ch) != dk:
-                    bad.append((x, T, h, k, len(ch), dk))
-                basis[x] = [els[i] for i in ch]
+                bs = space_basis(T, k, dk)
+                if len(bs) != dk:
+                    bad.append((x, T, h, k, len(bs), dk))
+                basis[x] = bs
                 Dh[h] += dk
         if bad:
             X.log("j = %d: rank of the evaluated spanning set != true dimension at %d summands, e.g. %s" % (
@@ -262,11 +309,12 @@ def main():
                     for (y, c, T0, T1) in outs[x]:
                         if y not in basis:
                             continue
-                        v = projs[T1](E.comp(b, Z(T0, T1)))
+                        v = projs[(T1, j - (h - 1) - off[T1])](E.comp(b, Z(T0, T1)))
                         cm = X.fr_mod(c)
                         parts[y] = ((parts.get(y, 0) + v * cm) % P)
-                    rows.append(np.concatenate([parts[y] if y in parts else np.zeros(projs[summ[y][0]].m, dtype=np.int64)
-                                                for y in tgt]))
+                    rows.append(np.concatenate([parts[y] if y in parts else
+                                                np.zeros(projs[(summ[y][0], j - (h - 1) - off[summ[y][0]])].m,
+                                                         dtype=np.int64) for y in tgt]))
             ranks[h], _ = X.rank_mod([list(map(int, r)) for r in rows])
         homol = {}
         for h in range(0, H + 1):

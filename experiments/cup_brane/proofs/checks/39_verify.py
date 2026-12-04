@@ -110,15 +110,25 @@ def main():
             Us = sorted(mids[V])
             key = "%d,%d" % (T, V)
             assert relf["mids"][key] == Us
-            cbs = [E.comp_base(A[U], Zbase(U, V), s, None) for U in Us]
-            keys = sorted(set(kk for cb in cbs for kk in cb))
-            vec = {U: np.concatenate([cb[kk] if kk in cb else np.zeros(E.Q, dtype=np.int64) for kk in keys])
-                   for U, cb in zip(Us, cbs)}
+            if V == T:
+                # diagonal block: the identity class needs more points than the Q base points (its coefficient is a
+                # linear form in up to 12 run sums): all classes at 24 random points of the full orbits
+                fulls = [E.sym(E.comp(A[U], Zfull(U, V)), s) for U in Us]
+                keys = sorted(set(kk for f_ in fulls for kk in f_))
+                npts = E.Q * E.nG
+                pts = rnd.sample(range(npts), min(npts, 24))
+                vec = {U: np.concatenate([f_[kk].reshape(-1)[pts] if kk in f_ else np.zeros(len(pts), dtype=np.int64)
+                                          for kk in keys]) for U, f_ in zip(Us, fulls)}
+            else:
+                cbs = [E.comp_base(A[U], Zbase(U, V), s, None) for U in Us]
+                keys = sorted(set(kk for cb in cbs for kk in cb))
+                vec = {U: np.concatenate([cb[kk] if kk in cb else np.zeros(E.Q, dtype=np.int64) for kk in keys])
+                       for U, cb in zip(Us, cbs)}
             vecs[V] = vec
             rows = relf["rel"][key]
             ok = True
             for ir, row in enumerate(rows):
-                acc = np.zeros(len(keys) * E.Q, dtype=np.int64)
+                acc = np.zeros_like(next(iter(vec.values())))
                 for U, c in row:
                     cm = X.fr_mod(c)
                     if ctl_flip and not flipped and ir == 0 and len(row) >= 2 and U == row[1][0]:
@@ -135,7 +145,12 @@ def main():
             m = len(Us) + 4
             cm_ = R_.compress([vec[U] for U in Us], m, rnd)
             rk, _ = X.rank_mod(cm_)
-            stat["(R) rank of the 2-paths = k - dim R: %s" % (rk == len(Us) - len(rows))] += 1
+            okr = (rk == len(Us) - len(rows))
+            stat["(R) rank of the 2-paths = k - dim R: %s" % okr] += 1
+            if not okr and stat["printed rank failures"] < 5:
+                stat["printed rank failures"] += 1
+                X.log("   rank failure at block %s (diagonal %s): rank %d, k %d, dim R %d" % (key, V == T, rk, len(Us),
+                                                                                         len(rows)))
         # (d2) for every source summand of type T
         qc = {}
         for x in srcs_by_type[T]:

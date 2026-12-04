@@ -21,7 +21,8 @@ run idem_${C}_s4039 5 14400 sage -python proofs/checks/39_idem.py $C --seed 4039
 run verifyctl_flip_$C 5 21600 sage -python proofs/checks/39_verify.py $C --types 6600:6700 --ctl-flip &
 run verifyctl_double_$C 5 21600 sage -python proofs/checks/39_verify.py $C --types 6600:6700 --ctl-double &
 wait
-sh proofs/checks/39_chunks.sh 39_verify.py $C 7914 100 6 5 43200 verify_$C --pred $PCD
+# 5 at a time: each process holds the complex (4.3 million components), about 3.9 GB
+sh proofs/checks/39_chunks.sh 39_verify.py $C 7914 100 5 5 43200 verify_$C --pred $PCD
 bad=0; for f in $(ls $L/verify_${C}_*.log | grep -v _cut_); do tail -1 $f | grep -q "^# watchdog: exit 0" || bad=$((bad+1)); done
 echo "verify chunks not exit 0: $bad"
 echo "batch A6 (d) done $(date +%H:%M:%S)"

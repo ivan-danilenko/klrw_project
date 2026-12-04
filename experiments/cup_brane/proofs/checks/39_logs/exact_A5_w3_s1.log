@@ -1,0 +1,12 @@
+# watchdog: sage -python proofs/checks/39_exact.py A5_w3 W3 3 2 1 4 3 2 5 4 3 W3 -2 5 | mem limit 4.0 GB | timeout 3600 s | start 2026-12-03 19:29:33
+[    0.0s] ported from 36_exact.py (current SHA-256 175b92f8652b589b2e8445522fbe7ed41dc8664d866bf6f30a4756fd99ff5646) {0.03 GB}
+[    1.9s] j =  -2: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [1s] {0.16 GB}
+[    1.9s] j =  -1: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.16 GB}
+[    1.9s] j =   0: chain dims {0: 1}; ranks {}; homology (upper bound; 0 is a proof) {0: 1} [0s] {0.17 GB}
+[    1.9s] j =   1: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.17 GB}
+[    3.1s] j =   2: chain dims {0: 20, 1: 21, 2: 1}; ranks {1: 20, 2: 1}; homology (upper bound; 0 is a proof) {} [1s] {0.24 GB}
+[    3.2s] j =   3: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.24 GB}
+[   16.9s] j =   4: chain dims {0: 155, 1: 265, 2: 153, 3: 45, 4: 2}; ranks {1: 155, 2: 110, 3: 43, 4: 2}; homology (upper bound; 0 is a proof) {} [14s] {0.57 GB}
+[   17.0s] j =   5: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {0.57 GB}
+[   17.0s] RESULT A5_w3 at u = W3 3 2 1 4 3 2 5 4 3 W3, j in [-2, 5]: {-2: {}, -1: {}, 0: {0: 1}, 1: {}, 2: {}, 3: {}, 4: {}, 5: {}} [17s] {0.57 GB}
+# watchdog: exit 0 after 17 s, peak resident memory of the process tree 0.57 GB

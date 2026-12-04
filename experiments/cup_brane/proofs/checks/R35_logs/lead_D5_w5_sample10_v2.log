@@ -1,0 +1,17 @@
+# watchdog: sage -python proofs/checks/R35_lead.py D5_w5 --sample 10 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 19:28:57
+[    3.2s]      28  shifted pair: cosets l->t_V (delta=-1, delta=+1) = (1, 0), t_V->l = (1, 0) {0.27 GB}
+[    3.2s] types without shifted slots tested: [1555, 1557, 1572, 1582, 1584, 1591, 1597, 1603, 1610, 1620] {0.27 GB}
+[   90.3s] U=1555 lead=4 2 3 1 W5 5 3 2 W4 4 3 5 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  112.9s] U=1557 lead=4 3 3 2 1 W5 5 W4 4 3 2 5 |S|=3 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  226.3s] U=1572 lead=5 4 2 3 1 2 3 W5 5 W4 4 3 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  242.7s] U=1582 lead=5 4 3 3 2 1 W5 W4 4 3 2 5 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  282.0s] U=1584 lead=5 4 3 3 2 W5 5 W4 4 3 2 1 |S|=2 idempotent True  u v = c g^lead with c ['-1'] {0.27 GB}
+[  304.7s] U=1591 lead=5 3 2 3 4 1 W5 5 3 2 W4 4 |S|=3 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  335.4s] U=1597 lead=5 5 3 2 3 4 1 2 3 W5 W4 4 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  594.7s] U=1603 lead=3 5 4 3 3 2 1 2 W5 5 W4 4 |S|=3 idempotent True  u v = c g^lead with c ['-1'] {0.27 GB}
+[  637.9s] U=1610 lead=3 2 3 5 4 3 1 2 W5 5 W4 4 |S|=5 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  744.6s] U=1620 lead=2 3 1 2 3 5 4 3 W5 5 W4 4 |S|=10 idempotent True  u v = c g^lead with c ['1'] {0.27 GB}
+[  744.6s]       1  extended test sets needed for the isomorphism test {0.27 GB}
+[  744.6s]      10  leading-state idempotent (own, Thm 35.2 at l): idempotent True, iso with stored True {0.27 GB}
+[  744.6s] done {0.27 GB}
+# watchdog: exit 0 after 745 s, peak resident memory of the process tree 0.27 GB

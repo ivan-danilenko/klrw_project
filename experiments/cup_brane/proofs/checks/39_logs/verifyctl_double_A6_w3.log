@@ -1,0 +1,3 @@
+# watchdog: sage -python proofs/checks/39_verify.py A6_w3 --types 6600:6700 --ctl-double | mem limit 5.0 GB | timeout 21600 s | start 2026-12-03 19:43:37
+[    9.1s] A6_w3: types 6600..6700, seed 4039 (construction used seed 39), 191770 summands, 4339666 components {3.26 GB}
+[   17.1s] CONTROL: component 1884 -> 215 (types 6639 -> 359) doubled {3.80 GB}

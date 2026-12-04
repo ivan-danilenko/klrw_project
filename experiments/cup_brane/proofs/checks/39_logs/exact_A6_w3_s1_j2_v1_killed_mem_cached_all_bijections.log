@@ -1,0 +1,7 @@
+# watchdog: sage -python proofs/checks/39_exact.py A6_w3 W3 3 2 1 4 3 2 5 4 3 6 5 4 W4 -2 2 | mem limit 5.0 GB | timeout 3600 s | start 2026-12-03 19:36:32
+[    0.0s] ported from 36_exact.py (current SHA-256 175b92f8652b589b2e8445522fbe7ed41dc8664d866bf6f30a4756fd99ff5646) {0.03 GB}
+[   61.3s] j =  -2: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [46s] {2.60 GB}
+[   61.4s] j =  -1: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {2.60 GB}
+[   62.0s] j =   0: chain dims {0: 1}; ranks {}; homology (upper bound; 0 is a proof) {0: 1} [1s] {2.77 GB}
+[   62.1s] j =   1: chain dims {}; ranks {}; homology (upper bound; 0 is a proof) {} [0s] {2.77 GB}
+# watchdog: KILLED: resident memory 5.56 GB > 5.0 GB after 82 s, peak resident memory of the process tree 5.56 GB

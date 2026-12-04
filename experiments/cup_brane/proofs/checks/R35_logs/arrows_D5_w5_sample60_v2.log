@@ -4,3 +4,28 @@
 [  116.5s]   20 arrows {0.27 GB}
 [  236.3s]   30 arrows {0.27 GB}
 [  310.3s]   40 arrows {0.27 GB}
+[  656.4s]   50 arrows {0.27 GB}
+[  850.6s]   60 arrows {0.27 GB}
+[  850.6s]      24  C->W: D* has a same-colour inversion: False {0.27 GB}
+[  850.6s]       3  C->W: D* has a same-colour inversion: True {0.27 GB}
+[  850.6s]      27  C->W: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  850.6s]      27  C->W: delta<=0 cosets: 0 {0.27 GB}
+[  850.6s]       1  C->W: kappa values ['-1', '1'] {0.27 GB}
+[  850.6s]       4  C->W: kappa values ['0', '1'] {0.27 GB}
+[  850.6s]      22  C->W: kappa values ['1'] {0.27 GB}
+[  850.6s]      27  W->C: D* has a same-colour inversion: False {0.27 GB}
+[  850.6s]       6  W->C: D* has a same-colour inversion: True {0.27 GB}
+[  850.6s]      33  W->C: RULE SHORT kappa = 1, ties 1 {0.27 GB}
+[  850.6s]      33  W->C: delta<=0 cosets: 0 {0.27 GB}
+[  850.6s]       1  W->C: kappa values ['-1', '0', '1'] {0.27 GB}
+[  850.6s]       2  W->C: kappa values ['-1', '1'] {0.27 GB}
+[  850.6s]      17  W->C: kappa values ['0', '1'] {0.27 GB}
+[  850.6s]      13  W->C: kappa values ['1'] {0.27 GB}
+[  850.6s]      40  control (n2) idempotent left out (per non-zero coset): detected False {0.27 GB}
+[  850.6s]      27  control (n2) idempotent left out (per non-zero coset): detected True {0.27 GB}
+[  850.6s]       4  control (n4) Rule LONG (longest non-zero coset, >= 2 non-zero): kappa = -1 {0.27 GB}
+[  850.6s]       2  control (n4) Rule LONG (longest non-zero coset, >= 2 non-zero): kappa = 1 {0.27 GB}
+[  850.6s]      60  control (n5) shortest coset(s) regardless of Z: kappa ['1'] (number of cosets of minimal length 1) {0.27 GB}
+[  850.6s]       7  extended test set needed for f.alpha != 0 {0.27 GB}
+[  850.6s] done {0.27 GB}
+# watchdog: exit 0 after 851 s, peak resident memory of the process tree 0.27 GB
