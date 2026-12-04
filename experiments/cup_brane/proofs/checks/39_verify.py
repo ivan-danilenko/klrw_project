@@ -115,8 +115,11 @@ def main():
                 # linear form in up to 12 run sums): all classes at 24 random points of the full orbits
                 fulls = [E.sym(E.comp(A[U], Zfull(U, V)), s) for U in Us]
                 keys = sorted(set(kk for f_ in fulls for kk in f_))
-                npts = E.Q * E.nG
-                pts = rnd.sample(range(npts), min(npts, 24))
+                # 4 points on each of the Q orbits (the base point and 3 random ones): the colour-symmetric parts of
+                # the identity coefficient are constant on an orbit, so every orbit must be met
+                pts = []
+                for q in range(E.Q):
+                    pts += [q * E.nG + E.e] + [q * E.nG + g for g in rnd.sample(range(E.nG), 3)]
                 vec = {U: np.concatenate([f_[kk].reshape(-1)[pts] if kk in f_ else np.zeros(len(pts), dtype=np.int64)
                                           for kk in keys]) for U, f_ in zip(Us, fulls)}
             else:

@@ -1,0 +1,10 @@
+# watchdog: sage -python proofs/checks/R35_cycles.py D5_w5 --types C --only 1606,1618 | mem limit 4.0 GB | timeout 2400 s | start 2026-12-03 20:03:23
+[    3.9s] D5_w5: 2 types of kind C to test: [1606, 1618] {0.42 GB}
+[   71.5s] T=1606 (C): |N| = 12, dim D_R31 = 1, rank E = 11 (9 test polynomials), D annihilates True, certificate True, kappas [(1, 1)] {0.49 GB}
+[  164.9s] T=1618 (C): |N| = 12, dim D_R31 = 1, rank E = 11 (9 test polynomials), D annihilates True, certificate True, kappas [(1, 1)] {0.64 GB}
+[  164.9s]       2  C: D_R31(T) annihilates the evaluated 2-cycles: True {0.64 GB}
+[  164.9s]       2  C: Rule SHORT kappa against the stored arrows all 1: True {0.64 GB}
+[  164.9s]       2  C: rank E = |N(T)| - dim D(T) (so relations = D_R31(T)): True {0.64 GB}
+[  164.9s]       2  control (n1) one 2-cycle negated: detected True {0.64 GB}
+[  164.9s] done {0.64 GB}
+# watchdog: exit 0 after 165 s, peak resident memory of the process tree 0.49 GB

@@ -1,0 +1,41 @@
+# watchdog: sage -python proofs/checks/39_verify.py A6_w3 --types 2000:2100 --pred proofs/checks/39_data/pred_A6_w3_cd.txt | mem limit 5.0 GB | timeout 43200 s | start 2026-12-03 19:55:21
+[    0.0s] PREDICTION FILE proofs/checks/39_data/pred_A6_w3_cd.txt  SHA-256 296e289e322aca6ea9390f839e355a37f67deb29f8f4756d02f257b3cf8e9a27 {0.03 GB}
+   | Front 39, predictions for sl_7 omega_3 (case A6_w3), stages (c) and (d).  Written 2026-12-03 18:28 PST (clock), before
+   | any relation, Koszul or verification run of front 39 on A6_w3 (stage (b) partly run: 39_cartan.py finishing, 39_idem.py
+   | running).  Parameters 1.  Inputs on record: the validation runs of stage 1 on the stored cases (39_logs/rel_*.log).
+   | 
+   | (c) relations by the local pipeline (39_rel.py), Koszul complex (39_koszul.py)
+   |  P39.c1  (W) every block T != V with T, V whole: (H-a) min delta >= 1; b = #(delta = 2 cosets) = [q^2]C'_TV; the
+   |          coordinates x_D(U) are the same constants at all 8 value sets; every coordinate is 0, 1 or -1; rank X = b.
+   |  P39.c2  (D) every whole type T: Id(2-cycle) - sum beta_D Id(Psi_D) is a linear form in the run sums at all points
+   |          (the basis of 38 Thm 38.2 reproduces every 2-cycle); full coordinates and identity components give the same
+   |          D(T) at all 6636 whole types; the 2-cycles span B_2(T,T) (rank = #runs + #delta=2 self cosets = [q^2]C'_TT);
+   |          every coordinate is in {0, 1, -1, 2, -2}.
+   |  P39.c3  (C) every block with a complement end (T or V a complement; the 1278 complement diagonals included): the
+   |          certificate rank = [q^2]C'_TV holds.
+   |  P39.c4  39_koszul.py: quotient dimensions = [q^2]C' at every block; the Koszul spaces equal the terms (26.6) at every
+   |          (T, h): 191 770 summands, by h 1, 42, 172, 499, 1306, 2601, 5024, 7807, 11972, 15112, 19334, 20817, 22396,
+   |          20817, ..., 42, 1; Ext(L, L) = 1, 1, 2, 3, 4, 4, 5, 4, 4, 3, 2, 1, 1 (Betti numbers of Gr(3,7)); every arrow is
+   |          used by some component.
+   |  P39.c5  the generator maps iota_h are injective (exact rank over Q) at every (T, h >= 1) of the written file.
+   | 
+   | (d) verification (39_verify.py, new seed 4039)
+   |  P39.d1  every arrow element is non-zero, lies in g_T A g_U and has a delta = 1 coset; every relation holds among the
+   |          explicit elements (evaluation form); the rank of the 2-paths is k - dim R at every block.
+   |  P39.d2  d^2 = 0 at every (source, target) component: the coefficient vectors lie in R exactly, and d^2 vanishes in the
+   |          evaluation form.
+   |  P39.d3  negative controls (one relation coefficient flipped; one component doubled) are detected.
+[   11.3s] A6_w3: types 2000..2100, seed 4039 (construction used seed 39), 191770 summands, 4339666 components {3.22 GB}
+[   68.1s]   types 2000..2050 done (46.4 s, 0.928 s/type); {'(1) Z_TU != 0 (exact: a non-zero value): True': 949, '(1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True': 949, '(1) Z g_U = Z: True': 122, '(R) all relations of the block hold: True': 7769, '(R) rank of the 2-paths = k - dim R: True': 7769, '(d2) components (source, target)': 350579, '(d2) (i) the coefficient vector lies in R(T0,T2) (exact): True': 264622, '(d2) (ii) d^2 vanishes in the evaluation form: True': 264622, '(d2) coefficient vector zero': 85957} {3.87 GB}
+[  110.2s]   types 2000..2100 done (88.5 s, 0.885 s/type); {'(1) Z_TU != 0 (exact: a non-zero value): True': 1879, '(1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True': 1879, '(1) Z g_U = Z: True': 274, '(R) all relations of the block hold: True': 15243, '(R) rank of the 2-paths = k - dim R: True': 15243, '(d2) components (source, target)': 562136, '(d2) (i) the coefficient vector lies in R(T0,T2) (exact): True': 439232, '(d2) (ii) d^2 vanishes in the evaluation form: True': 439232, '(d2) coefficient vector zero': 122904} {3.87 GB}
+[  110.2s] RESULT A6_w3 verify types 2000..2100 (seed 4039): {3.87 GB}
+[  110.2s]          274  (1) Z g_U = Z: True {3.87 GB}
+[  110.2s]         1879  (1) Z_TU != 0 (exact: a non-zero value): True {3.87 GB}
+[  110.2s]         1879  (1) the coset of Z has delta = 1 (degree 1 + o_T - o_U): True {3.87 GB}
+[  110.2s]        15243  (R) all relations of the block hold: True {3.87 GB}
+[  110.2s]        15243  (R) rank of the 2-paths = k - dim R: True {3.87 GB}
+[  110.2s]       439232  (d2) (i) the coefficient vector lies in R(T0,T2) (exact): True {3.87 GB}
+[  110.2s]       439232  (d2) (ii) d^2 vanishes in the evaluation form: True {3.87 GB}
+[  110.2s]       122904  (d2) coefficient vector zero {3.87 GB}
+[  110.2s]       562136  (d2) components (source, target) {3.87 GB}
+# watchdog: exit 0 after 111 s, peak resident memory of the process tree 3.87 GB

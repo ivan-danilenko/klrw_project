@@ -2,49 +2,17 @@
 
 ## RESUME NOTES (keep current; referee may be interrupted)
 
-### CURRENT STATE (save point 2026-12-03 15:40 PST)
+### CURRENT STATE (final, 2026-12-03 20:10 PST) — work complete, report handed back
 
-**Verdicts so far** (details in the sections named):
-* **Blind test at D_5 ω_5: HELD IN FULL** — P35.1–P35.3 (author, 12-02), P35.4 1970/1970 arrows, P35.5 76/76,
-  P35.6 76/76 complement + 150/150 whole types; my battery with the author's scripts, all five logs "exit 0" (§4).
-* **Theorem 35.2 (idempotent formula): a theorem modulo 30 Thm 30.1(d′)** for whole summands; at complement summands
-  (H3) fails everywhere (53/53, 38/38) — and by 37 Lemma 37.6 cannot hold when there are ≥ 2 `δ = 0` cosets — so there
-  the non-vanishing of the sandwiches is a computed input (E1). (H2) incomplete (E3). Canonicity: correct.
-* Prop. 35.3, Lemma 35.5, Certificate 35.6: correct. Lemma 35.1(d): correct but vacuous; Prop. 35.4(b) empty beyond
-  one coset, (c)'s existence clause proved only at 576/2246 and 794/1970 arrows (E2; R37's pointer confirmed, §2.5′).
-* Independent recomputation (own code `R35_lib.py`, polynomial evaluation, other reduced words): sl_6 ω_3 117/117
-  formula = stored, (H1) certified 117/117, λ counts as 35 (§3.1); **klrw element level 70/70 + 38/38** (§3.2); Rule
-  SHORT κ = 1 at 109/109 decided sl_6 arrows incl. 52 of 35's 58 (§3.4); **D_6 ω_6 λ reproduced exactly, three reduced
-  words** (§3.5). Errors E1–E8 (§5), repairs (§6); blind status (§8.1): git proves predictions only from 2da77b5,
-  which already contains P35.1–P35.3 outcomes.
-
-**Running (mine), one job at a time, all under `caffeinate -i` and the watchdog:**
-* queue 1 `R35_parts/run_R35.sh` (sh pid 95981): now `R35_idem.py D5_w5 --controls` (pid 15523, watchdog 15522; log
-  `checks/R35_logs/idem_D5_w5_p1_ctl.log`, 26/76 types at 15:39, all equal); then `R35_arrows.py D5_w5 --sample 60`,
-  `R35_lead.py D5_w5/A5_w3 --sample 10`, `R35_idem.py A5_w3/D5_w5 --keep --sample 30/15`, `R35_cycles.py D5_w5
-  --types C/W --sample 4`; writes `R35_logs/queue.done`.
-* queue 2 `R35_parts/run_R35_2.sh` (sh pid 16246, waits for `queue.done`): `R35_arrows.py A5_w3 --zero35 --minus35
-  --deg 5`, `R35_klrw_d6.py`; writes `queue2.done`.
-* queue 3 `R35_parts/run_R35_3.sh` (sh pid 33874, waits for `queue2.done`): `R35_span.py A5_w3`, `R35_span.py D5_w5`;
-  writes `queue3.done`.
-
-* 18:30 update: queue 1 is on `R35_idem.py A5_w3 --keep --sample 30` (fast, ~11 s/type); D_5 arrows and D_5 lead
-  spot checks crashed (default test polynomials too small; logs renamed `*_v1_crashed_tests_too_small.log`); scripts
-  made adaptive (extended test sets when the default sees nothing); queue 4 (`run_R35_4.sh`: type 1623, deg 5),
-  queue 5 (`run_R35_5.sh`: `R35_lam.py` λ with parameters at all whole summands vs 35), queue 6 (`run_R35_6.sh`: reruns
-  `arrows_D5_w5_sample60_v2`, `lead_{D5_w5,A5_w3}_sample10_v2`) chained by `.done` files.
-
-* 18:55 update: queue 1 finished (`queue.done`); params samples done (§3.3: all λ = 35's, formula = stored 30/30,
-  15/15); cycles samples crashed on test-set size (logs renamed `*_v1_crashed_*`), `R35_cycles.py` made adaptive, rerun
-  in queue 7 (`run_R35_7.sh`, after `queue6.done`). Chain now: queue 2 (running) → 3 → 4 → 5 → 6 → 7, each waiting
-  for the previous `.done`.
-
-**To resume** (from `experiments/cup_brane`; `SP` = the scratchpad): if the queues died, rerun only the lines of
-`$SP/R35_parts/run_R35.sh`, `run_R35_2.sh`, `run_R35_3.sh` whose logs do not end with "# watchdog: exit 0", e.g.
-`caffeinate -i python3 proofs/checks/22_watch.py --mem-gb 3 --timeout 21600 --log proofs/checks/R35_logs/idem_D5_w5_p1_ctl.log
--- sage -python proofs/checks/R35_idem.py D5_w5 --controls` (delete or rename the partial log first). Then fill the
-"(pending)" subsections of §3 from the logs, run `sage -python proofs/checks/R35_cmp_lambda.py A5_w3` (and `D5_w5`) after
-the `--keep` runs, write §0's table, hand back.
+**Nothing of mine is running** (all queue scripts `R35_parts/run_R35*.sh` finished: `R35_logs/queue{,2,…,8}.done`).
+**Verdicts** (details in §0 and the sections named): blind test at D_5 ω_5 **held in full** (§4); Theorem 35.2 a
+theorem modulo (d′) for whole summands, at complement summands (H3) fails everywhere (structurally, 37 Lemma 37.6) and
+non-vanishing/spanning are computed inputs — true at all 53 + 38 (E1, §3.9); Lemma 35.1(d) vacuous, Prop. 35.4(b)/(c)
+weaker than stated (E2); Props. 35.3, Lemma 35.5, Certificate 35.6 correct; independent confirmation: formula =
+stored 117/117 and 76/76 (own code), 70 + 38 in klrw, λ with parameters = 35's at all 382 + 291 whole summands, Rule
+SHORT at 135 + 60 arrows, D_6 ω_6 λ and `ba = λg_t` (own code and klrw), leading states 10 + 10, 2-cycles 4 types.
+**To resume** (only if something must be redone): every run is one line of `$SP/R35_parts/run_R35*.sh` (from
+`experiments/cup_brane`, under `caffeinate -i` and `proofs/checks/22_watch.py`); logs in `proofs/checks/R35_logs/`.
 
 ### History (short)
 * 09:23 start; 10:00:07 battery `R35_parts/run_D5c.sh` (author's scripts through symlinks in
@@ -65,27 +33,27 @@ hypothesis (H3) fails in every case (53/53, 38/38; structurally impossible as so
 (pairing, orthogonality, canonicity) is correct. The formula was confirmed independently: own code at all 117
 complements of sl_6 ω_3 and all 76 of D_5 ω_5, and **as klrw elements** at the 70 + 38 complements with only whole
 summands. **The blind test at D_5 ω_5 held in full** (P35.1–P35.6, every clause; P35.4 on all 1970 arrows). No
-mathematical error that changes a result; the errors are about hypotheses (E1–E3) and wording (E4–E8).
+mathematical error that changes a result; the errors are about hypotheses (E1–E3), wording and the weight of the evidence (E4–E9).
 
 | statement of 35 | verdict |
 |---|---|
 | Lemma 35.1 (a)–(c) | correct (32 Prop. 32.4 needs no wholeness; runs ≤ 3 unstated) |
 | Lemma 35.1 (d) | correct but **vacuous** (one inversion-free coset per pair, 37 Lemma 37.6; R37's pointer confirmed) |
 | Thm 35.2 (a) whole summands | **correct, modulo (d′)**; (H3) holds at all 382 + 291 whole summands (the `δ = 0` coset is `D_0`) — confirmed independently |
-| Thm 35.2 (b) complement summands | **weaker than stated**: (H3) fails at 53/53 and 38/38; spanning never proved; non-vanishing computed (it holds); (H2) incomplete (E1, E3) |
+| Thm 35.2 (b) complement summands | **weaker than stated**: (H3) fails at 53/53 and 38/38, so its proof of spanning is empty; spanning and non-vanishing **true by computation** at all 53 + 38 (§3.1, §3.9); (H2) incomplete (E1, E3) |
 | Thm 35.2 (c) formula, canonicity | correct; canonicity justified (stored `g_U ∈ (g_xAg_x)_0` checked) |
 | Remark (1) "a check, not a normalisation" | correct |
 | Prop. 35.3 (triangular version) | correct |
 | Lemma 35.5 (pure split scalar) | correct |
 | Prop. 35.4 (a) | correct |
-| Prop. 35.4 (b), (c) | (b) correct but empty beyond one coset; (c) "such `D` exist" proved only at 576/2246 and 794/1970 arrows, computed elsewhere (E2) |
+| Prop. 35.4 (b), (c) | (b) correct but empty beyond one coset (its conclusion true by computation at 120/120 sampled multi-coset arrows, §3.9); (c) "such `D` exist" proved only at 576/2246 and 794/1970 arrows, computed elsewhere (held everywhere) (E2) |
 | Certificate 35.6 | correct |
 | §3.2 formula = stored, sl_6 ω_3 (117) | **confirmed independently** (own code; klrw element level for 70) |
-| §3.3 λ with parameters, signed monomials | **confirmed independently** on samples of 30 + 15 types: every λ a signed monomial and equal to 35's (§3.3) |
+| §3.3 λ with parameters, signed monomials | **confirmed independently**: at all 382 + 291 whole summands λ is a signed monomial equal to 35's; full formula with parameters on samples of 30 + 15 types (all λ incl. complement summands = 35's) (§3.3) |
 | P35.2 formula = stored, D_5 ω_5 (76) | **confirmed independently 76/76** (own code; klrw element level 38/38) |
-| §5.1 Rule SHORT, sl_6 ω_3 (2246) | **confirmed independently at 135 arrows** (60 random + all 58 "shortest gives 0" + all 20 with a `κ = −1` coset; Rule LONG fails at those 20); still a computed rule, unproved; "58 shortest gives 0" inaccurate (22 + 36 ties, E4) |
-| §4 leading states | confirmed with the author's scripts at D_5 ω_5 (76/76); own spot check pending (§3.6) |
-| §6 Rule 32.8 at complement / mixed types | confirmed with the author's scripts at D_5 ω_5 (76 + 150); own spot check pending (§3.7); sl_6 ω_3 not checked |
+| §5.1 Rule SHORT, sl_6 ω_3 (2246) | **confirmed independently at 135 arrows** (60 random + all 58 "shortest gives 0" + all 20 with a `κ = −1` coset; Rule LONG fails at those 20); still a computed rule, unproved, and decisive only at 20 + 58 arrows (E9); "58 shortest gives 0" inaccurate (22 + 36 ties, E4) |
+| §4 leading states | confirmed with the author's scripts at D_5 ω_5 (76/76); own spot check: shifted-pair coset structure 28/28 + 15/15, unshifted leading-state idempotents 10/10 + 10/10 idempotent and isomorphic (§3.6); shifted types not rebuilt by me |
+| §6 Rule 32.8 at complement / mixed types | confirmed with the author's scripts at D_5 ω_5 (76 + 150); own spot check with a different certificate at 2 complement + 2 whole types (§3.7; a larger own sample was killed for memory); sl_6 ω_3 not re-run |
 | §7 D_6 ω_6 cover | derivation correct; **λ confirmed independently** (3 reduced words) and **`ba = λg_t` confirmed in klrw** (§3.5, §3.8) |
 | Blind test D_5 ω_5 | **held in full** (§4); blind w.r.t. git for P35.4–6; for P35.1–3 self-certified (§8.1) |
 | §0 "exactly as for whole types", "in a few places" | overstated (E5) |
@@ -110,7 +78,9 @@ Read: 35 (all), README_FOR_PROVERS, CONVENTIONS.md, 26 §§1.1–1.7, 29 §4.9 (
   D_5 ω_5); the stored complement idempotents lie in `g_xAg_x` (`f·g = (f·g_x)·g = ((f·g)·g_x)` on random
   non-symmetric `f`, 24 + 24) — this is what Remark (1) after Theorem 35.2 needs (see §2.2).
 * `R35_idem.py` (Theorem 35.2 and an independent certificate of (H1)), `R35_arrows.py` (Rule SHORT), `R35_klrw.py`
-  (element-level comparison **in klrw**), `R35_d6.py` (§7 of 35).
+  (element-level comparison **in klrw**), `R35_d6.py` and `R35_klrw_d6.py` (§7 of 35), `R35_lam.py` and
+  `R35_cmp_lambda.py` (λ with parameters), `R35_h3.py` ((H3) at complement summands), `R35_d0.py` (37 Lemma 37.6 on the
+  data), `R35_span.py` (spanning), `R35_lead.py` (leading states), `R35_cycles.py` (2-cycles).
 
 **How equality is decided with polynomials.** For two elements of `(g_xAg_x)_0 = κ^{1+|S|}` (Theorem 35.2) equality on a
 set `F ⊂ M_x` of test polynomials implies equality as elements as soon as `F` *sees every coordinate*: `M_x =
@@ -323,8 +293,11 @@ certified 30/30, 15/15; **formula = stored over `ℚ(params)` 30/30 and 15/15**,
 `λ_V` a signed monomial (whole 95 + 55, complement 17 + 6), e.g. `−r_2r_3^2u_3^2t_{23}`, `r_3^3r_4u_3t_{32}t_{34}t_{45}`.
 **Every `λ_V` equals 35's value exactly** (`R35_logs/cmp_lambda.log`: whole 95/95 and 55/55, complement 17/17 and 6/6 —
 for complement summands this was not forced, since cosets and words differ; it says that the first `δ = 0` cosets of
-both orders give the same scalar there). The full comparison at all whole summands with parameters kept is queued
-(`R35_lam.py`, logs `R35_logs/lam_{A5_w3,D5_w5}.log`). With §3.2 (klrw, parameters kept, 108 types) the
+both orders give the same scalar there). **At all whole summands, parameters kept** (`R35_lam.py`, logs
+`R35_logs/lam_{A5_w3,D5_w5}.log`, 10 s and 15 s, "exit 0"): `ba` acts as a constant on test polynomials of `M_t`, the
+constant `λ_V` is a signed monomial, and **`λ_V` = 35's value at 382/382 (sl_6 ω_3) and 291/291 (D_5 ω_5)** (e.g.
+`U = 1554`, `V = 952`: `−r_2r_3^2r_4u_4t_{21}t_{32}t_{34}`). This confirms 35's closed-formula and Lemma 35.5 numbers
+indirectly (35 reports Gysin formula = `λ_V` at all of these). With §3.2 (klrw, parameters kept, 108 types) the
 parameter-kept formula is confirmed at the element level wherever the summands are whole.
 
 ### 3.4 Rule SHORT [computed: `R35_arrows.py`]
@@ -351,6 +324,11 @@ arrows at which 35 recorded a coset with `κ = −1`; test polynomials of degree
 `ℓ(d) − N_d` (exactly E4). **Control (n4), Rule LONG: `κ = −1` at 20 of the 56 arrows with ≥ 2 non-zero cosets** — so at
 these arrows the rule is discriminated from its opposite, and Rule SHORT is right where it matters. (n2) detected 80 of
 142 non-zero cosets (vacuous elsewhere).
+**D_5 ω_5, 60 random arrows** (seed 3535; `R35_logs/arrows_D5_w5_sample60_v2.log`, 851 s, "exit 0"; the first attempt
+crashed on test-set size, `…_v1_crashed_tests_too_small.log`): 60/60 decided (7 needed the extended test set); no
+`δ ≤ 0` coset; `κ_D ∈ {−1, 0, 1}`; **Rule SHORT no tie, `κ = 1` at 60/60** (27 C→W, 33 W→C; no C→C in the sample);
+Rule LONG gives `κ = −1` at 4 of the 6 arrows with ≥ 2 non-zero cosets. This spot-checks the blind P35.4 run with my
+own code.
 **Together: Rule SHORT confirmed independently at 109 + 78 − 52 = 135 distinct arrows of sl_6 ω_3** (the 52 of the first
 run are among the 78), including all 58 + 20 arrows where the choice matters.
 
@@ -376,17 +354,28 @@ computed, not proved. [klrw element-level check of `ba = λg_t` at 17 strands: s
   (35's structural claim and the second half of P35.5).
 * **Leading states without shifted slots** (Theorem 35.2 at `l`, my own elements; complement summands through my
   source-state idempotents), sl_6 ω_3, random 10 (`R35_logs/lead_A5_w3_sample10.log`, 443 s): idempotent 10/10;
-  isomorphic to the stored complement (`uv = c·g^{lead}`, `c = ±1`) 9/10; at 1009 my default test polynomials saw no
-  non-zero `u` (1009 is a type whose `T`-coordinate my tests do not see, §3.1) — rerun with extended tests pending
-  (`lead_A5_w3_sample10_v2.log`). D_5 ω_5 (first run, `lead_D5_w5_sample10_v1_crashed_tests_too_small.log`): 6 of the
-  first 7 isomorphic with `c = 1`, 1584 undecided for the same reason, then a crash because a complement summand's
-  sandwich was not seen by the default tests; rerun with adaptive extended test sets pending (`lead_D5_w5_sample10_v2.log`).
+  isomorphic to the stored complement (`uv = c·g^{lead}`, `c = ±1`) 9/10 in the first run, 1009 undecided (test set);
+  **rerun with adaptive extended test sets (`lead_A5_w3_sample10_v2.log`, 476 s): 10/10 idempotent and isomorphic**
+  (`c = 1` at 8, `−1` at 2). D_5 ω_5 random 10 (`lead_D5_w5_sample10_v2.log`, 745 s; the first attempt crashed on
+  test-set size): **10/10 idempotent and isomorphic** (`c = 1` at 8, `−1` at 2), `|S|` up to 10.
 * Not done with my code: the 15 + 8 types with shifted slots (Prop. 35.3 with dots); there only the author's battery
   (76/76 at D_5 ω_5) and 35's sl_6 run.
 
 ### 3.7 P35.6 spot check (2-cycles) [computed: `R35_cycles.py`]
 
-(pending)
+A **different certificate** from 35's: arrows by Rule SHORT computed with my own code (`κ := 1`; zero-ness of a
+sandwich decided exactly against the stored arrow), 2-cycles `Z_{TU}Z_{UT}` applied to test polynomials of `M_{x_T}`;
+R31's `D(T)` must annihilate the evaluated 2-cycles, and `rank E = |N(T)| − dim D(T)` then forces "relations = `D(T)`".
+* Complement types 1606, 1618 of D_5 ω_5 (`R35_logs/cycles_D5_w5_C_only1606_1618.log`, 165 s, "exit 0"): `|N| = 12`,
+  `dim D = 1`, rank 11 with 9 test polynomials, `D(T)` annihilates: **certificate holds at 2/2**; Rule SHORT `κ = 1` at
+  all 48 arrows involved; control (n1) detected 2/2.
+* Whole types with a complement neighbour 173 (`|N| = 26`, `dim D = 1`) and 816 (`|N| = 12`, `dim D = 2`): **certificate
+  holds at 2/2** (`R35_logs/cycles_D5_w5_W_sample4_v2_crashed_arrow_1570_875_untested.log`; that run then stopped at
+  the type 875 because no test polynomial of degree ≤ 5 had `f·α ≠ 0` at the arrow 1570 → 875; 875 and 1443 untested).
+* A random sample of 4 complement types (1562, 1597, 1602, 1628) was **killed by the watchdog for memory** (4.54 GB > 3 GB
+  at the first type, `…_C_sample4_v2_killed_memory.log`; the earlier attempts crashed on test-set size, `…_v1_*`).
+So my own P35.6 check covers only 4 types (2 complement, 2 whole), all certified; P35.6 as a whole rests on the
+author's script run in my battery (76/76 + 150/150, §4).
 
 ### 3.8 klrw check of `ba = λg_t` at D_6 ω_6 [computed: `R35_klrw_d6.py`, log `R35_logs/klrw_d6.log`, "exit 0"]
 
@@ -399,15 +388,19 @@ parameters kept**; the klrw product `b·a` equals `λ·g_t` with `λ = 2r_3^3r_4
 ### 3.9 Do the push–pulls of several cosets span? [computed: `R35_span.py`]
 
 Rank of the evaluated push–pulls `Φ_D` (with `g_x`, `g_{s_V}` resp. `g_{x_1}`, `g_{x_2}`, no complement idempotent) on
-test polynomials of the source; full rank proves linear independence, hence (by the dimension count) a basis; a smaller
-rank on finitely many tests proves nothing by itself. First run (`R35_logs/span_{A5_w3,D5_w5}.log`, default tests of
-degree ≤ 4, "exit 0"): complement summands — independent at 52/53 (sl_6 ω_3) and 35/38 (D_5 ω_5); deficient: one with
-5 cosets (rank 4), three with 3 cosets (rank 2). Random arrows with ≥ 2 `δ = 1` cosets (of 1172 resp. 804) — independent at
-53/60 and 58/60; deficient 7 + 2 (rank one less). Rerun of the deficient cases with extended tests (degree ≤ 6) and the
-per-coset non-vanishing: (pending, `R35_logs/span_{A5_w3,D5_w5}_v2.log`).
-**Proved by this computation:** at 52 + 35 complement summands and 53 + 58 sampled arrows the push–pulls of all cosets of
-the relevant `δ` are a basis — the spanning claims of Thm 35.2(b) and Prop. 35.4(b) hold there, although 35's argument
-for them is empty (§2.5′).
+test polynomials of the source; full rank proves linear independence, hence (by the dimension count `#cosets = dim`)
+a basis; a smaller rank on finitely many tests proves nothing. First run with tests of degree ≤ 4
+(`R35_logs/span_{A5_w3,D5_w5}.log`) left 1 + 3 summands and 7 + 2 arrows deficient; **the rerun with test polynomials of
+degree ≤ 6 at the deficient cases (`span_{A5_w3,D5_w5}_v2.log`, "exit 0") gives full rank everywhere**, and every
+single `Φ_D` is non-zero (also those of cosets with up to 5 same-colour inversions):
+* **complement summands: the `Φ_D` of all `δ = 0` cosets `x → s_V` are a basis of `Hom(P′_x,P′_{s_V})_0` at 53/53
+  (sl_6 ω_3; 2–6 cosets) and 38/38 (D_5 ω_5; 1–5 cosets);**
+* **random arrows with ≥ 2 `δ = 1` cosets (60 of 1172 and 60 of 804): the `Φ_D` are a basis of `Hom(P′_{x_1},P′_{x_2})_1`
+  at 60/60 and 60/60** (2–6 resp. 2–7 cosets).
+So the spanning statements of Thm 35.2(b) and Prop. 35.4(b) are **true wherever tested, by computation**, although 35's
+argument for them (Lemma 35.1(d) + (H3)) is empty in exactly these cases (§2.5′). A proof would need an argument that
+does not go through inversion-free representatives (e.g. a triangularity of the push–pulls against a basis of the
+double-coset filtration) — none is given.
 
 ## 4. The blind test at D_5 ω_5, completed (task C)
 
@@ -426,7 +419,7 @@ lead_D5_w5, cycles_D5_w5_C, cycles_D5_w5_W150}.log`, each ending with "# watchdo
 | P35.1 (source / leading-state structure) | **held** (author, 12-02); confirmed independently for the source states by my own coset counts (§3.1) | `35_logs/decomp_D5_w5.log`; `R35_logs/idem_D5_w5_p1_ctl.log` |
 | P35.2 (formula = stored, idempotent, controls) | **held** (author); confirmed independently (§3.1), and at the element level in klrw for the 38 types with only whole summands (§3.2) | `35_logs/idem_D5_w5_p1_ctl.log`; `R35_logs/idem_D5_w5_p1_ctl.log`, `klrw_D5_w5.log` |
 | P35.3 (scalars with parameters) | **held** (author); spot-checked independently (§3.3) | `35_logs/idem_D5_w5_params.log`, `lamrule_D5_w5.log`; `R35_logs/idem_D5_w5_params_sample15.log` |
-| **P35.4** (maps; Rule SHORT) | **HELD at all 1970 of 1970 arrows** (965 W→C, 965 C→W, 40 C→C): no coset with `δ ≤ 0` at any arrow; every `Z_D` proportional to the stored arrow ("all kappa proportional" 1970/1970), `κ_D ∈ {0, 1, −1}` (value sets `{1}` 1166, `{0,1}` 678, `{−1,1}` 76, `{−1,0,1}` 50); **Rule SHORT: no tie at any arrow, `κ = 1` at all 1970** (arrowrule log: "measured kappa at the rule's coset = 1" 40 + 965 + 965). Further: 1–8 `δ = 1` cosets; ≥ 2 non-zero `Z_D` at 190 arrows; the shortest coset gives 0 at 26 arrows (13 + 13), where Rule SHORT takes the next; 480 of the `D*` have a same-colour inversion; at 1176 arrows some `δ = 1` coset has one (so Prop. 35.4(b)'s hypothesis fails there, E2); the coset of the stored arrow's leading braid has `κ = −1` at 118 arrows (as in sl_6 ω_3, "leading braid" is not the rule) | `R35_logs/arrows_D5_w5_p1.log` (5219 s), `arrowrule_D5_w5.log`; counts from `mirror/…/35_data/arrows_D5_w5_p1.json` |
+| **P35.4** (maps; Rule SHORT) | **HELD at all 1970 of 1970 arrows** (965 W→C, 965 C→W, 40 C→C): no coset with `δ ≤ 0` at any arrow; every `Z_D` proportional to the stored arrow ("all kappa proportional" 1970/1970), `κ_D ∈ {0, 1, −1}` (value sets `{1}` 1166, `{0,1}` 678, `{−1,1}` 76, `{−1,0,1}` 50); **Rule SHORT: no tie at any arrow, `κ = 1` at all 1970** (arrowrule log: "measured kappa at the rule's coset = 1" 40 + 965 + 965). Further: 1–8 `δ = 1` cosets; ≥ 2 non-zero `Z_D` at 190 arrows; every coset of minimal `ℓ(d) − N_d` gives 0 at 26 arrows (13 + 13) and a zero coset ties with `D*` at the minimum at 12 more (E4); 480 of the `D*` have a same-colour inversion; at 1176 arrows some `δ = 1` coset has one (so Prop. 35.4(b)'s hypothesis fails there, E2); the coset of the stored arrow's leading braid has `κ = −1` at 118 arrows (as in sl_6 ω_3, "leading braid" is not the rule) | `R35_logs/arrows_D5_w5_p1.log` (5219 s), `arrowrule_D5_w5.log`; counts from `mirror/…/35_data/arrows_D5_w5_p1.json` |
 | **P35.5** (leading states) | **HELD for all 76 of 76**: every leading-state idempotent built (Prop. 35.3 with push–pull candidates, push–pull × one dot for shifted pairs), idempotent 76/76, isomorphic to the stored complement 76/76 (`uv = c·g`, `c = ±1`); 28 shifted pairs, each with exactly one `δ = −1` coset and no `δ = +1` coset in either direction ("slot shift +1: #cosets a/b = 1/0" 28, "slot shift −1: 0/1" 28); `N` has off-diagonal entries in 15 types, control "`N` replaced by its diagonal" detected 15/15; unshifted slots: the first coset pair always works; `λ = ±1` | `R35_logs/lead_D5_w5.log` (2332 s) |
 | **P35.6** (2-cycles, Rule 32.8) | complement types: **HELD 76/76** (certificate with identity components 76/76, kernel = R31's `D(T)` 76/76); control (n1) detected 76/76 (> 90 % ✓), (n3) detected 24/24 at the 24 types where it applies (✓); (n2) 0/24 (no prediction, vacuous as on sl_6 ω_3). Whole types with a complement neighbour, sample of 150: see the row below | `R35_logs/cycles_D5_w5_C.log` (1385 s) |
 | P35.6, whole part (150 sampled whole types with a complement neighbour, seed 35 of the script) | **HELD 150/150** (certificate with identity components 150/150, kernel = R31's `D(T)` 150/150); control (n1) detected 149/149 where applicable, (n3) 134/134 (both > 90 % ✓); (n2) 61/134 (no prediction) | `R35_logs/cycles_D5_w5_W150.log` (2300 s) |
@@ -454,7 +447,8 @@ in the bookkeeping of hypotheses and in wording.
   35.2(b)'s spanning (via (H3)) can apply only to a single `δ = 0` coset — never in the data; Prop. 35.4(b)'s "basis"
   only to a single `δ = 1` coset that is `D_0` (576 / 2246 and 794 / 1970 arrows); and **Prop. 35.4(c) "and such `D`
   exist"**, which needs (b), is proved only there. At the other 1670 / 1176 arrows the existence of a non-zero sandwich
-  is computed (it held everywhere). The statements read as if they covered several cosets; they do not.
+  is computed (it held everywhere). The statements read as if they covered several cosets; they do not. (The spanning
+  itself is **true by computation** at all 53 + 38 complement summands and at 120 sampled multi-coset arrows, §3.9.)
 * **E3 — (H2) is incomplete**: the proof of 35.2(b) needs `P′_{s_V}` to have all summands in degree 0. True in the
   applications (source states), not stated.
 * **E4 — "58 arrows where the shortest coset gives 0" (35 §5.1) is inaccurate.** In 35's own data
@@ -475,6 +469,13 @@ in the bookkeeping of hypotheses and in wording.
 * **E8 — blind status** (§8.1): the git record shows the prediction file only from 2da77b5 (16:39:42), together
   with the outcomes of P35.1–P35.3; the write-up should say that for P35.1–P35.3 the order "prediction before run" rests
   on the logs' own time stamps and hash lines.
+* **E9 — the evidence for Rule SHORT is narrower than "2246 of 2246" suggests** (task F, controls): at most arrows every
+  non-zero coset gives `κ = 1`, so any choice works there. The rule's choice is tested only at arrows with a coset of
+  `κ = −1` (20 in sl_6 ω_3; 126 in the blind D_5 ω_5 run) and its zero test only at the arrows where a minimal coset
+  gives 0 (58; 38). 35 ran no control that could fail ("exact equality of operators" is not a control;
+  `35_arrows_ctl.py` was not run). My control "Rule LONG" fails at exactly the 20 sl_6 arrows and at 4 of 6 sampled
+  D_5 arrows (§3.4), so the rule is genuinely discriminated there — but the honest count is "20 + 58 decisive arrows in
+  sl_6 ω_3, 126 + 38 in D_5 ω_5".
 
 ## 6. Repair list for the author (35 not edited by me)
 
@@ -496,7 +497,7 @@ in the bookkeeping of hypotheses and in wording.
 7. 35 §5.1: mark the "first basis braid" explanation of scalar 1 as an interpretation (E7).
 8. §§0, 8 and the outcomes: P35.4–P35.6 are now decided (all held; R35 §4); §3.4's klrw sample is done by R35 §3.2
    (70/70 whole-summand complements; the 47 with complement summands not built in klrw); §7: `λ` confirmed by a second
-   implementation (R35 §3.5) [and, if §3.8 succeeded, in klrw].
+   implementation (R35 §3.5) and `ba = λg_t` in klrw (R35 §3.8); the λ's with parameters confirmed (R35 §3.3).
 9. Predictions section: add the git facts of R35 §8.1 (first commit 2da77b5 contains the outcomes of P35.1–P35.3).
 
 ## 7. What I verified independently, and what I could not check
@@ -507,9 +508,12 @@ in the bookkeeping of hypotheses and in wording.
 * (H1) at all source states, (H3) at all whole summands and its failure at all complement summands (§3.1, `h3.log`).
 * Theorem 35.2's idempotent = stored idempotent: all complements of both cases by polynomial evaluation with
   separating tests (§3.1); **element level in klrw** for the 70 + 38 complements with only whole summands (§3.2).
-* `λ_V` with parameters kept on samples, against 35's values (§3.3); Rule SHORT on a random sample of sl_6 ω_3 arrows
-  plus all 58 arrows where a shortest coset gives 0, and on a D_5 ω_5 sample (§3.4); the D_6 ω_6 `λ` for three reduced
-  words (§3.5); P35.5 and P35.6 spot checks (§§3.6–3.7).
+* `λ_V` with parameters kept at all 382 + 291 whole summands and, with the full formula, on samples of 30 + 15 types:
+  equal to 35's values (§3.3); Rule SHORT at 135 arrows of sl_6 ω_3 (incl. all 58 + 20 decisive ones) and 60 of
+  D_5 ω_5 (§3.4); the D_6 ω_6 `λ` for three reduced words and `ba = λg_t` in klrw (§§3.5, 3.8); the spanning of several
+  push–pulls (all 53 + 38 complement summands, 120 sampled arrows, §3.9); 37 Lemma 37.6 on the data (§2.5′); P35.5
+  spot checks (shifted-pair cosets 28 + 15, unshifted leading states 10 + 10) and P35.6 spot checks (2 complement +
+  2 whole types, a different certificate) (§§3.6–3.7).
 * Every proof of 35 read line by line (§2); git facts for the blind status (§8.1).
 
 **Confirmed with the author's scripts only:** the full P35.4 (1970 arrows), P35.5 (76 types), P35.6 (76 + 150 types)
@@ -518,7 +522,19 @@ at D_5 ω_5 (§4) — spot-checked with my code as above.
 **Not checked:** the sl_6 ω_3 diagonal rule at the 117 + 150 types (35 §6.1) beyond reading the logs; the leading-state
 idempotents with shifted pairs (Prop. 35.3 with dots) with my own code — only the coset structure of the shifted pairs and
 the unshifted leading states (§3.6); the alternative-state search of 35 §7 (`--alt`); Lemma 35.5's assignment sums
-(only its proof); the `split_multi` code path; anything at E_6 ω_1, sl_8 ω_4 or the other complements of D_6 ω_6.
+(only its proof); the `split_multi` code path; anything at E_6 ω_1, sl_8 ω_4 or the other complements of D_6 ω_6; the
+47 + 38 complements with a complement summand were not rebuilt in klrw (only in my polynomial representation).
+
+**Rules.** I wrote only my own files (this report, `checks/R35_*.py`, `checks/R35_logs/`, `checks/R35_data/`, scratch
+`R35_parts/`); the author's scripts were run from a mirror whose `35_data/` is mine, so nothing in `35_data/` or
+`35_logs/` was written; the author's formula cache `35_parts/G_D5_w5_p1.pkl` was read, not written; no `.pyc` was
+written (`PYTHONDONTWRITEBYTECODE=1`). Deviations to report: (i) besides `git log` and `git show --stat` I used two other
+read-only git commands for task E, `git show 2da77b5:<path> | shasum` and `git diff --stat` / `git diff` between commits;
+(ii) while the battery ran I ran short light jobs of my own beside it (self-test, the klrw element check, the D_6 λ,
+coset counts; each seconds to minutes, < 0.5 GB); an attempt to start two queues at once was refused by the
+permission system and not run; afterwards everything ran strictly one job at a time (chained queues); (iii) four of my
+own spot-check runs crashed or were killed (test sets too small, memory > 3 GB); their logs are kept with renamed
+names (`*_v1_crashed_*`, `*_killed_memory*`, `*_crashed_arrow_*`); no process of another agent was touched.
 
 ## 8. Blind status and wording (task E)
 

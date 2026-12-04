@@ -12,7 +12,7 @@ Handed back since the save of 2026-12-02 (each has a STATUS row beginning with t
 | front | subject | state |
 |---|---|---|
 | 34 | joint propagation of the relations | **refereed 16:38 (`R34`): correct in its exact sense; existence and equality confirmed independently, uniqueness on regions; repaired about 17:30, with a from-scratch `sl_6 ω_3` run from the committed code that completed and equals the stored relations** |
-| 35 | complement types: idempotents and maps | handed back 09:00; blind test at `D_5 ω_5` completed by the referee (all held, by its notes); **referee `R35` running** |
+| 35 | complement types: idempotents and maps | **refereed 20:08 (`R35`): the formula is a conditional theorem; hypothesis (H3) fails at complement summands (non-vanishing computed there); the blind test at `D_5 ω_5` held in full; fixer started about 20:15, to apply `R35`'s list and the consequences of `R38`** |
 | 36 | end-to-end: the minimal resolution for `D_6 ω_1` (new case) at parameters 1 | **refereed 16:35 (`R36`): confirmed with independent code, modulo the literature behind Thm 26.12; repaired about 17:00, with a new unrefereed corollary: every non-zero parameter point by an explicit rescaling isomorphism (36 §6′)** |
 | 37 | local rule for the off-diagonal relations | refereed (`R37`) and repaired |
 | 38 | proofs of the computed rules | **refereed 17:55 (`R38`): basis theorem and `Φ ≠ 0` are theorems; 'identity components suffice' holds only under (HI), which fails in `E_7 ω_7` (counterexample); the hypotheses `Φ ≠ 0`, `det N ≠ 0` of 32 / 35 / 37 can be dropped; repaired about 18:15** |

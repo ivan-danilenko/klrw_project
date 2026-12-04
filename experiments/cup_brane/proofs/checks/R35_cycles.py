@@ -58,7 +58,9 @@ def main():
             continue
         todo.append(T)
     rnd = random.Random(int(a[a.index("--seed") + 1]) if "--seed" in a else 3536)
-    if "--sample" in a:
+    if "--only" in a:
+        todo = [int(z) for z in a[a.index("--only") + 1].split(",")]
+    elif "--sample" in a:
         todo = sorted(rnd.sample(todo, min(len(todo), int(a[a.index("--sample") + 1]))))
     log("%s: %d types of kind %s to test: %s" % (case, len(todo), which, todo))
     zc = {}

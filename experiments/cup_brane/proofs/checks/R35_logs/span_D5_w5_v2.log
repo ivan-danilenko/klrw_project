@@ -1,0 +1,22 @@
+# watchdog: sage -python proofs/checks/R35_span.py D5_w5 --arrows 60 | mem limit 3.0 GB | timeout 7200 s | start 2026-12-03 19:59:30
+[   18.3s] deficient (default tests): U=1589 V=1587 cosets (ncc) [2, 4, 5]; rank with extended tests 3; non-zero [True, True, True]
+[   41.9s] deficient (default tests): U=1609 V=1607 cosets (ncc) [2, 4, 5]; rank with extended tests 3; non-zero [True, True, True]
+[   71.5s] deficient (default tests): U=1629 V=1597 cosets (ncc) [1, 3, 4]; rank with extended tests 3; non-zero [True, True, True]
+[   72.6s] D5_w5: 804 arrows with a complement end have >= 2 delta = 1 cosets; sample 60
+[  158.0s] deficient (default tests): arrow 1589->900 cosets (ncc) [0, 1, 3, 4]; rank with extended tests 4; non-zero [True, True, True, True]
+[  187.3s] deficient (default tests): arrow 1619->784 cosets (ncc) [0, 2, 1, 3]; rank with extended tests 4; non-zero [True, True, True, True]
+[  190.7s]      29  arrow: 2 delta=1 cosets, rank 2
+[  190.7s]      20  arrow: 3 delta=1 cosets, rank 3
+[  190.7s]       6  arrow: 4 delta=1 cosets, rank 4
+[  190.7s]       3  arrow: 5 delta=1 cosets, rank 5
+[  190.7s]       1  arrow: 6 delta=1 cosets, rank 6
+[  190.7s]       1  arrow: 7 delta=1 cosets, rank 7
+[  190.7s]      60  arrow: push-pulls independent (basis of Hom^1): True
+[  190.7s]      12  complement summand: 1 delta=0 cosets, rank of the push-pulls 1
+[  190.7s]       9  complement summand: 2 delta=0 cosets, rank of the push-pulls 2
+[  190.7s]      11  complement summand: 3 delta=0 cosets, rank of the push-pulls 3
+[  190.7s]       5  complement summand: 4 delta=0 cosets, rank of the push-pulls 4
+[  190.7s]       1  complement summand: 5 delta=0 cosets, rank of the push-pulls 5
+[  190.7s]      38  complement summand: push-pulls independent (span Hom_0): True
+[  190.7s] done
+# watchdog: exit 0 after 191 s, peak resident memory of the process tree 0.27 GB

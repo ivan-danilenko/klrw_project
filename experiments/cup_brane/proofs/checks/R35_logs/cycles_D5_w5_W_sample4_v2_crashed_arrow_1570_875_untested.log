@@ -1,0 +1,15 @@
+# watchdog: sage -python proofs/checks/R35_cycles.py D5_w5 --types W --sample 4 | mem limit 3.0 GB | timeout 14400 s | start 2026-12-03 19:52:48
+[    4.0s] D5_w5: 4 types of kind W to test: [173, 816, 875, 1443] {0.43 GB}
+[   74.0s] T=173 (W): |N| = 26, dim D_R31 = 1, rank E = 25 (9 test polynomials), D annihilates True, certificate True, kappas [(1, 1)] {0.59 GB}
+[  149.5s] T=816 (W): |N| = 12, dim D_R31 = 2, rank E = 10 (9 test polynomials), D annihilates True, certificate True, kappas [(1, 1)] {0.73 GB}
+Traceback (most recent call last):
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 152, in <module>
+    main()
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 113, in main
+    zUT, kUT, n2 = arrow(U, T)
+                   ^^^^^^^^^^^
+  File "/Users/marco/Documents/-research/klrw_project/experiments/cup_brane/proofs/checks/R35_cycles.py", line 76, in arrow
+    assert f0 is not None, (T, U)
+           ^^^^^^^^^^^^^^
+AssertionError: (1570, 875)
+# watchdog: exit 1 after 170 s, peak resident memory of the process tree 0.73 GB

@@ -7,3 +7,11 @@
 [  122.4s] U=1059 lead=3 2 3 4 5 1 W3 3 2 4 W3 |S|=3 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
 [  161.7s] U=1064 lead=5 3 2 3 4 1 2 W3 3 4 W3 |S|=6 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
 [  173.0s] U=1074 lead=4 5 3 2 3 1 W3 W3 3 2 4 |S|=2 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  182.2s] U=1082 lead=5 4 3 3 1 2 W3 W3 3 2 4 |S|=2 idempotent True  u v = c g^lead with c ['-1'] {0.26 GB}
+[  235.1s] U=1092 lead=4 5 3 2 3 4 W3 3 2 1 W3 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  304.7s] U=1100 lead=4 5 3 1 2 3 W3 W3 3 2 4 |S|=4 idempotent True  u v = c g^lead with c ['1'] {0.26 GB}
+[  476.0s] U=1114 lead=5 4 4 2 3 1 2 3 W3 W3 3 |S|=4 idempotent True  u v = c g^lead with c ['-1'] {0.26 GB}
+[  476.0s]       1  extended test sets needed for the isomorphism test {0.26 GB}
+[  476.0s]      10  leading-state idempotent (own, Thm 35.2 at l): idempotent True, iso with stored True {0.26 GB}
+[  476.0s] done {0.26 GB}
+# watchdog: exit 0 after 476 s, peak resident memory of the process tree 0.26 GB
