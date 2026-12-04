@@ -121,6 +121,35 @@ A first attempt to name the root with `_local` (git-ignored) was refused by the 
 standing rule against `_local` names. When the fixer hands back: check its tests, commit the code, then start the
 stages cartan → idem → rel with its exact commands (as many parts as memory allows; `R41` is still running with up to
 4 processes / 14 GB), each part under `caffeinate -i` and the watchdog; check with `42_prod.py status`.
+**`R41` handed back 2026-12-04 04:36** (STATUS row 41): verdict yes — the `sl_7 ω_3` complex of 39 is a verified
+minimal resolution of the cup at parameters 1, modulo (1) the family hypotheses and literature behind 26 Lemma 26.15,
+26 Thm 26.12, 40 Thm 40.1, (2) the classes of the complement modules by 39 §6 (A′), (3) 41's engine at values nobody
+else computed; no mathematical error; 10 repair items (citations, provenance of pickles, parameters section).
+**Fixer for 41 started 04:37** (edits `41_exact_certificate.md`; enters the result in `39_sl7_w3.md` with marks
+"[after R41]"; at most one sentence in 40; one process, 2 GB). When it hands back: check, STATUS rows 39 and 41, commit.
+**Fixer for 42 handed back 2026-12-04 04:36** (STATUS row 42; 42 §5.5–5.8; code committed as `a2b307c`): repairs 1, 2,
+3, 6, 7, 9–12 applied, 4 in part; open (42 §5.8): exact certificate of the 10 170 idempotents, arrow cosets equal
+across chunks at the merge, the 14 types with K > 0. Relation chunks are now cut by a memory budget: 659 cartan
+chunks, 757 relation chunks, 10 idempotent lists.
+**PRODUCTION RUN OF `D_6 ω_6` STARTED 2026-12-04 04:38–04:39 by the coordinator from the shell.**
+* **Root: `proofs/prod_D6_w6.nosync/`** (NOT `proofs/prod_D6_w6/`, which was removed): `~/Documents` is synced by
+  iCloud, and the fixer saw the sync bring back deleted lists as conflict copies; iCloud skips names ending in
+  `.nosync`. The plan there is identical to the fixer's (`diff -rq` of the lists; manifests equal except the time;
+  `42_plancheck.py check`: all hold; logs `42_logs/prod_plan_nosync.log`, `prod_plan_check_nosync.log`). **Every
+  command needs `--root proofs/prod_D6_w6.nosync`** (without it the driver finds no manifest in the default root and
+  stops). Untracked, NEVER to be committed.
+* Running since 04:38–04:39: `idem` in 3 parts (`42_logs/prod_idem_{0,1,2}of3.log`), `cartan` in 7 parts
+  (`prod_cartan_{0..6}of7.log`); expected about 1 hour. Commands as in 42 §5.7 with `--root proofs/prod_D6_w6.nosync`
+  appended after `--part i/N`.
+* Next: `status` (42 §5.7, with `--root`); if cartan 659/659 and idem 10/10 with 10 170 rows built and certified, start
+  `rel` in 12 parts (`--mem-gb 4 --timeout 259200`, logs `prod_rel_{i}of12.log`); about 111 CPU-hours, so about
+  10–14 hours. Never two processes on the same part, never the same stage with two different N at once.
+* **If the session or machine went down:** rename the logs that do not end with `# watchdog: exit 0` so that the name
+  says why, then start the same commands again (same N per stage as before: idem 3, cartan 7, rel 12); finished chunks
+  are skipped.
+* After `rel`: final `status` must give the lines of 42 §5.7 ("ALL CHUNKS DONE: blocks 9470210 … skipped 105868",
+  "VERDICT: all stages complete, nothing flagged"). Then the remaining pieces (the 14 types with K > 0, level-wise
+  Koszul complex, exact certificate, exact idempotents) need an agent — **to be put to the owner first** (token spend).
 (Older plan, superseded:) When they hand back: fixer for 39 after `R39` (and enter 41's result in 39's status); referee for 41 if it claims the
 gap closed; fixer for 35 §2′ after `R35b`; referee for 42, then the decision on the `D_6 ω_6` production run (days of
 machine time — tell the owner before starting it).
