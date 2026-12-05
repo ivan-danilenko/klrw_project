@@ -150,6 +150,16 @@ chunks, 757 relation chunks, 10 idempotent lists.
 * **`rel` STARTED 2026-12-04 06:19 in 12 parts** (`--mem-gb 4 --timeout 259200`, logs `prod_rel_{0..11}of12.log`);
   about 111 CPU-hours, so expected to end between about 16:00 and 21:00 on 2026-12-04. Never two processes on the
   same part, never the same stage with two different N at once (a restart of `rel` must use N = 12).
+* **`rel` FINISHED 2026-12-04 about 16:43** (all 12 logs end `# watchdog: exit 0`; 34 232–37 463 s per part, in all
+  about 118.8 process-hours; peak 2.39 GB). **Final `status` at 16:44 (`42_logs/prod_status_1204_1644.log`): cartan
+  659/659, idem 10/10, rel 757/757; "ALL CHUNKS DONE: blocks 9470210 (expected 9470210: W 4787094, D 22133,
+  C 4660983); skipped 105868 (expected 105868)"; FLAGGED blocks 0; healed by a retry 0; first types skipped 0;
+  "VERDICT: all stages complete, nothing flagged"; every check line true.** Nothing of the production run is running.
+  The root `proofs/prod_D6_w6.nosync/` holds 498 MB (cartan 86 MB, rel 413 MB, idem 1 MB) and must be kept.
+* What these relation blocks are and are not: computed modulo `P = 2³¹ − 1` with rational reconstruction and rank
+  certificates, as in 39 before 41 — not yet exact over ℚ. Still to do for `D_6 ω_6` (42 §5.8): the 14 types with
+  K > 0 (105 868 blocks), arrow cosets equal across chunks at the merge, the level-wise Koszul complex (1 666 274
+  summands), the exact certificate of the relations (41's method) and of the 10 170 idempotents, a referee.
 * **If the session or machine went down:** rename the logs that do not end with `# watchdog: exit 0` so that the name
   says why, then start the same commands again (same N per stage as before: idem 3, cartan 7, rel 12); finished chunks
   are skipped.
